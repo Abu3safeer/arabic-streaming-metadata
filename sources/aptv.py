@@ -26,14 +26,15 @@ class Source:
     def list_titles(self):
         seen = set()
         for idx in self.INDEXES:
-            for u in sitemap_urls(self.http, idx, max_maps=400, shuffle=True):
+            for u in sitemap_urls(self.http, idx, max_maps=120, shuffle=True):
                 m = re.search(r"/(show|movie)/[^/]*/(umc\.cmc\.[a-z0-9]+)", u)
                 if m and m.group(2) not in seen:
                     seen.add(m.group(2))
-                    yield "%s-%s" % (m.group(1), m.group(2)), "https://tv.apple.com/sa/%s/%s" % (m.group(1), m.group(2)), None
+                    yield "%s-%s" % (m.group(1), m.group(2)), None, None  # url rebuilt in fetch_title (smaller state)
 
     def fetch_title(self, tid, url):
         kind, cid = tid.split("-", 1)
+        url = url or "https://tv.apple.com/sa/%s/%s" % (kind, cid)
         r = self.http.get(UTS + ("shows/" if kind == "show" else "movies/") + cid, params=P)
         if r.status_code != 200:
             return None

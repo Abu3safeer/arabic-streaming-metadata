@@ -31,12 +31,12 @@ jobs:
           - { p: NF, max: 300 }
           - { p: SHAHID, max: 150 }
           - { p: APTV, max: 200 }
-          - { p: STARZ, max: 300 }
+          - { p: STARZ, geo: true, max: 300 }
           - { p: YANGO, max: 300 }
-          - { p: WCHT, max: 300 }
+          - { p: WCHT, geo: true, max: 300 }
           - { p: NP, max: 300 }
           - { p: ARBY, max: 300 }
-          - { p: VIU, max: 200 }
+          - { p: VIU, geo: true, max: 200 }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -47,6 +47,11 @@ jobs:
         if: inputs.platforms == '' || inputs.platforms == null || contains(format(',{0},', inputs.platforms), format(',{0},', matrix.p))
         continue-on-error: true
         timeout-minutes: 52
+        env:
+          # Optional: platforms marked geo: true are geo-blocked from US runners. Add a repo secret SA_PROXY
+          # (e.g. http://user:pass@host:port, a Saudi IP) to route only those platforms through it.
+          HTTPS_PROXY: ${{ matrix.geo && secrets.SA_PROXY || '' }}
+          HTTP_PROXY: ${{ matrix.geo && secrets.SA_PROXY || '' }}
         run: python run.py --platform ${{ matrix.p }} --max ${{ inputs.max || matrix.max }} --budget-min 45
       - uses: actions/upload-artifact@v4
         with:
