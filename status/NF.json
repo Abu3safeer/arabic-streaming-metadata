@@ -1,17 +1,21 @@
 {
  "platform": "NF",
  "name": "Netflix",
- "started_at": "2026-12-14T18:53:11+00:00",
+ "started_at": "2026-12-14T21:04:25+00:00",
  "runner": "github-actions",
  "ok": true,
  "error": null,
  "catalog": 26614,
- "fetched": 66,
- "changed": 66,
- "unavailable": 102,
- "failed": 0,
- "errors_sample": [],
- "titles_total": 66,
- "finished_at": "2026-12-14T18:54:31+00:00",
- "duration_s": 79
+ "fetched": 43,
+ "changed": 43,
+ "unavailable": 50,
+ "failed": 3,
+ "errors_sample": [
+  "81040639: IncompleteRead: IncompleteRead(933888 bytes read)",
+  "70115356: IncompleteRead: IncompleteRead(949364 bytes read)",
+  "81762865: IncompleteRead: IncompleteRead(983040 bytes read)"
+ ],
+ "titles_total": 109,
+ "finished_at": "2026-12-14T21:05:23+00:00",
+ "duration_s": 58
 }
