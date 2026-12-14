@@ -1,0 +1,86 @@
+"""Shahid (SA): the same anonymous JSON API the shahid.mbc.net web app calls (api2.shahid.net/proxy/v2.1)."""
+import json
+
+from core import Http, new_title, episode, finalize
+
+API = "https://api2.shahid.net/proxy/v2.1/"
+
+
+def img(u, w=600, h=900):
+    return u.replace("{height}", str(h)).replace("{width}", str(w)).replace("{croppingPoint}", "mc") if u else None
+
+
+class Source:
+    code, name = "SHAHID", "Shahid"
+
+    def __init__(self):
+        self.http = Http(min_interval=0.35, headers={"language": "ar", "Origin": "https://shahid.mbc.net",
+                                                     "Referer": "https://shahid.mbc.net/"})
+
+    def _get(self, path, key, obj):
+        return self.http.json(API + path, params={key: json.dumps(obj), "country": "SA"})
+
+    def list_titles(self):
+        for ptype, sub in (("SHOW", "SERIES"), ("SHOW", "PROGRAM"), ("MOVIE", None)):
+            page = 0
+            while True:
+                f = {"pageNumber": page, "pageSize": 100, "productType": ptype}
+                if sub:
+                    f["productSubType"] = sub
+                try:
+                    pl = self._get("product/filter", "filter", f)["productList"]
+                except Exception:  # noqa: BLE001
+                    break
+                for p in pl.get("products") or []:
+                    u = ((p.get("productUrl") or {}).get("url"))
+                    yield "%s-%s" % (ptype.lower(), p["id"]), u, (p.get("modifiedDate") or "")[:19] or None
+                if not pl.get("hasMore") or not pl.get("products"):
+                    break
+                page += 1
+
+    def fetch_title(self, tid, url):
+        ptype, pid = tid.split("-", 1)
+        pm = self._get("product/id", "request", {"id": pid, "productType": ptype.upper()})["productModel"]
+        im = pm.get("image") or {}
+        t = new_title(self.code, tid, url or (pm.get("productUrl") or {}).get("url"), source="shahid-api",
+                      type="movie" if ptype == "movie" else "series")
+        t["title"]["ar"], t["description"]["ar"] = pm.get("title"), pm.get("description")
+        t["poster"] = img(im.get("posterClean") or im.get("posterImage") or pm.get("thumbnailImage"))
+        t["backdrop"] = img(im.get("heroSliderImage") or pm.get("mainImage"), 1920, 1080)
+        t["genres"] = [g.get("title") for g in pm.get("genres") or [] if g.get("title")]
+        yr = str(pm.get("productionDate") or "")[:4]
+        t["year"] = int(yr) if yr.isdigit() else None
+        t["cast"] = [{"name": p.get("fullName")} for p in pm.get("persons") or [] if p.get("fullName")]
+        for role, job in (("directors", "Director"), ("writers", "Writer"), ("producers", "Producer"),
+                          ("presenters", "Presenter")):
+            t["crew"] += [{"name": p.get("fullName"), "job": job} for p in pm.get(role) or [] if p.get("fullName")]
+        t["episodes_count"] = pm.get("totalNumberOfEpisodes")
+        for s in pm.get("seasons") or []:
+            try:
+                sm = self._get("product/id", "request", {"id": str(s["id"]), "productType": "SEASON"})["productModel"]
+            except RuntimeError:
+                sm = {}
+            pls = [p for p in sm.get("playlists") or [] if p.get("type") == "EPISODE" and not p.get("playlistType")]
+            eps = []
+            if pls:
+                page = 0
+                while page < 20:
+                    try:
+                        pl = self._get("product/playlist", "request", {
+                        "pageNumber": page, "pageSize": 50, "playListId": pls[0]["id"],
+                        "sorts": [{"order": "ASC", "type": "SORTDATE"}], "isDynamicPlaylist": False})["productList"]
+                    except RuntimeError:
+                        break  # playlist not available in this country
+                    for e in pl.get("products") or []:
+                        eps.append(episode(number=e.get("number"), id=e.get("id"), title=e.get("title") or None,
+                                           description=e.get("description") or None,
+                                           thumbnail=img(e.get("thumbnailImage"), 640, 360),
+                                           url=(e.get("productUrl") or {}).get("url"), duration=e.get("duration"),
+                                           air_date=(e.get("createdDate") or "")[:10] or None))
+                    if not pl.get("hasMore"):
+                        break
+                    page += 1
+            sn = s.get("seasonNumber")
+            t["seasons"].append({"number": int(sn) if str(sn).isdigit() else sn, "id": str(s["id"]),
+                                 "title": s.get("title"), "episodes": eps})
+        return finalize(t)

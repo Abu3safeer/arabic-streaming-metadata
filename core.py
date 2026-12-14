@@ -1,0 +1,212 @@
+"""Shared helpers: polite HTTP session, common title schema, JSON-LD / meta extraction, sitemaps."""
+import html
+import json
+import logging
+import random
+import re
+import threading
+import time
+
+import requests
+
+log = logging.getLogger("meta")
+UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
+      "Chrome/131.0.0.0 Safari/537.36")
+
+
+class Http:
+    """requests.Session with a minimum interval between calls, retries and exponential backoff."""
+
+    def __init__(self, min_interval=0.4, lang="ar-SA,ar;q=0.9,en;q=0.6", timeout=30, headers=None):
+        self.s = requests.Session()
+        self.s.headers.update({"User-Agent": UA, "Accept-Language": lang,
+                               "Accept": "text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.8"})
+        if headers:
+            self.s.headers.update(headers)
+        self.min_interval, self.timeout = min_interval, timeout
+        self._lock, self._last = threading.Lock(), 0.0
+
+    def _wait(self):
+        with self._lock:
+            d = self._last + self.min_interval - time.time()
+            if d > 0:
+                time.sleep(d)
+            self._last = time.time()
+
+    def get(self, url, tries=4, **kw):
+        kw.setdefault("timeout", self.timeout)
+        last = None
+        for a in range(tries):
+            self._wait()
+            try:
+                r = self.s.get(url, **kw)
+                if r.status_code in (429, 500, 502, 503, 504):
+                    last = "HTTP %s" % r.status_code
+                    time.sleep(min(60, 2 ** (a + 1)) + random.random())
+                    continue
+                if r.encoding is None or r.encoding.lower() == "iso-8859-1":
+                    r.encoding = "utf-8"
+                return r
+            except requests.RequestException as e:
+                last = repr(e)
+                time.sleep(2 ** (a + 1))
+        raise RuntimeError("GET %s failed: %s" % (url, last))
+
+    def text(self, url, **kw):
+        r = self.get(url, **kw)
+        if r.status_code != 200:
+            raise RuntimeError("GET %s -> HTTP %s" % (url, r.status_code))
+        return r.text
+
+    def json(self, url, **kw):
+        r = self.get(url, **kw)
+        if r.status_code != 200:
+            raise RuntimeError("GET %s -> HTTP %s %s" % (url, r.status_code, r.text[:150]))
+        return r.json()
+
+
+def new_title(platform, tid, url, **kw):
+    """Common schema used by every platform."""
+    t = {"platform": platform, "id": str(tid), "url": url, "type": None,
+         "title": {"ar": None, "en": None}, "description": {"ar": None, "en": None},
+         "poster": None, "backdrop": None, "year": None, "genres": [],
+         "seasons_count": None, "episodes_count": None, "seasons": [],
+         "cast": [], "crew": [], "source": None}
+    t.update(kw)
+    return t
+
+
+def episode(number=None, title=None, description=None, thumbnail=None, url=None, duration=None,
+            air_date=None, id=None, **kw):
+    e = {"number": number, "id": str(id) if id is not None else None, "title": title, "description": description,
+         "thumbnail": thumbnail, "url": url, "duration_sec": duration, "air_date": air_date}
+    e.update(kw)
+    return e
+
+
+def finalize(t):
+    """Fill derived counts and drop empty dict values."""
+    if t["seasons"]:
+        t["seasons_count"] = t["seasons_count"] or len(t["seasons"])
+        n = sum(len(s.get("episodes") or []) for s in t["seasons"])
+        if n:
+            t["episodes_count"] = max(n, t["episodes_count"] or 0)
+    for k in ("title", "description"):
+        for lang in list(t[k]):
+            if isinstance(t[k][lang], str):
+                t[k][lang] = html.unescape(t[k][lang]).strip() or None
+    return t
+
+
+# ----------------------------------------------------------------- page parsing
+LD_RE = re.compile(r'<script[^>]*application/ld\+json[^>]*>(.*?)<\/script>', re.S | re.I)
+
+
+def json_ld(page):
+    out = []
+    for raw in LD_RE.findall(page):
+        try:
+            d = json.loads(raw.strip())
+        except ValueError:
+            continue
+        for x in (d if isinstance(d, list) else d.get("@graph", [d]) if isinstance(d, dict) else []):
+            if isinstance(x, dict):
+                out.append(x)
+    return out
+
+
+def meta(page, name):
+    for pat in (r'<meta[^>]+(?:property|name)="%s"[^>]+content="([^"]*)"' % re.escape(name),
+                r'<meta[^>]+content="([^"]*)"[^>]+(?:property|name)="%s"' % re.escape(name)):
+        m = re.search(pat, page, re.I)
+        if m:
+            return html.unescape(m.group(1)).replace("&#x2F;", "/").strip() or None
+    return None
+
+
+def _img(v):
+    if isinstance(v, list):
+        v = v[0] if v else None
+    if isinstance(v, dict):
+        v = v.get("url") or v.get("contentUrl")
+    if isinstance(v, str) and v.startswith("//"):
+        v = "https:" + v
+    return v or None
+
+
+def _people(v):
+    out = []
+    for p in (v if isinstance(v, list) else [v] if v else []):
+        n = p.get("name") if isinstance(p, dict) else p
+        if n:
+            out.append(str(n))
+    return out
+
+
+MAIN_TYPES = ("TVSeries", "Movie", "TVSeason", "VideoObject", "TVEpisode", "CreativeWorkSeries")
+
+
+def from_page(t, page, lang="ar"):
+    """Fill title fields from JSON-LD + OpenGraph. Returns the main JSON-LD node (or {})."""
+    lds = [x for x in json_ld(page) if x.get("@type") in MAIN_TYPES]
+    ld = lds[0] if lds else {}
+    typ = ld.get("@type")
+    if typ in ("TVSeries", "TVSeason", "CreativeWorkSeries"):
+        t["type"] = t["type"] or "series"
+    elif typ == "Movie":
+        t["type"] = t["type"] or "movie"
+    t["title"][lang] = t["title"][lang] or ld.get("name") or meta(page, "og:title")
+    t["description"][lang] = t["description"][lang] or ld.get("description") or meta(page, "og:description") \
+        or meta(page, "description")
+    t["poster"] = t["poster"] or _img(ld.get("image")) or _img(ld.get("thumbnailUrl")) or meta(page, "og:image")
+    g = ld.get("genre")
+    if g and not t["genres"]:
+        t["genres"] = g if isinstance(g, list) else [g]
+    for k in ("numberOfSeasons", "numberOfEpisodes"):
+        v = ld.get(k)
+        try:
+            v = int(v)
+        except (TypeError, ValueError):
+            v = None
+        if v:
+            t["seasons_count" if k == "numberOfSeasons" else "episodes_count"] = v
+    yr = str(ld.get("dateCreated") or ld.get("datePublished") or ld.get("startDate") or ld.get("uploadDate") or "")[:4]
+    if yr.isdigit():
+        t["year"] = t["year"] or int(yr)
+    if not t["cast"]:
+        t["cast"] = [{"name": n} for n in _people(ld.get("actor") or ld.get("actors"))]
+    if not t["crew"]:
+        t["crew"] = [{"name": n, "job": "Director"} for n in _people(ld.get("director"))] + \
+                    [{"name": n, "job": "Creator"} for n in _people(ld.get("creator"))]
+    return ld
+
+
+# ----------------------------------------------------------------- sitemaps
+LOC_RE = re.compile(r"<loc>\s*(?:<!\[CDATA\[)?\s*([^<\s\]]+)", re.I)
+
+
+def sitemap_urls(http, url, depth=0, max_maps=200, _seen=None, shuffle=False):
+    """Yield every <loc> page URL reachable from a sitemap (index files are followed, lazily)."""
+    _seen = _seen if _seen is not None else set()
+    if url in _seen or len(_seen) >= max_maps:
+        return
+    _seen.add(url)
+    r = http.get(url)
+    if r.status_code != 200:
+        raise RuntimeError("sitemap %s -> HTTP %s" % (url, r.status_code))
+    raw = r.content
+    if raw[:2] == b"\x1f\x8b":
+        import gzip
+        raw = gzip.decompress(raw)
+    body = raw.decode("utf-8", "replace")
+    locs = [html.unescape(x) for x in LOC_RE.findall(body)]
+    if "<sitemapindex" in body[:2000] and depth < 3:
+        if shuffle:
+            random.shuffle(locs)
+        for l in locs:
+            try:
+                yield from sitemap_urls(http, l, depth + 1, max_maps, _seen, shuffle)
+            except Exception as e:  # noqa: BLE001
+                log.warning("sitemap %s failed: %s", l, e)
+        return
+    yield from locs

@@ -1,0 +1,82 @@
+"""Apple TV (SA storefront, Arabic): public tv.apple.com sitemaps + the anonymous UTS JSON API the
+tv.apple.com web app itself calls (static public web caller key embedded in the page)."""
+import re
+
+from core import Http, new_title, episode, sitemap_urls, finalize
+
+UTS = "https://tv.apple.com/api/uts/v3/"
+P = {"caller": "web", "sf": "143479", "v": "82", "pfm": "web", "locale": "ar-SA", "utscf": "OjAAAAAAAAA~",
+     "utsk": "6e3013c6d6fae3c2::::::235656c069bb0efb"}
+
+
+def img(i, w=600, h=900):
+    u = (i or {}).get("url")
+    return u.replace("{w}", str(w)).replace("{h}", str(h)).replace("{c}", "").replace("{f}", "jpg") if u else None
+
+
+class Source:
+    code, name = "APTV", "Apple TV"
+    INDEXES = ["https://tv.apple.com/sitemaps_tv_index_original-show_1.xml",
+               "https://tv.apple.com/sitemaps_tv_index_original-movie_1.xml",
+               "https://tv.apple.com/sitemaps_tv_index_show_1.xml"]
+
+    def __init__(self):
+        self.http = Http(min_interval=0.3)
+
+    def list_titles(self):
+        seen = set()
+        for idx in self.INDEXES:
+            for u in sitemap_urls(self.http, idx, max_maps=400, shuffle=True):
+                m = re.search(r"/(show|movie)/[^/]*/(umc\.cmc\.[a-z0-9]+)", u)
+                if m and m.group(2) not in seen:
+                    seen.add(m.group(2))
+                    yield "%s-%s" % (m.group(1), m.group(2)), "https://tv.apple.com/sa/%s/%s" % (m.group(1), m.group(2)), None
+
+    def fetch_title(self, tid, url):
+        kind, cid = tid.split("-", 1)
+        r = self.http.get(UTS + ("shows/" if kind == "show" else "movies/") + cid, params=P)
+        if r.status_code != 200:
+            return None
+        d = r.json().get("data") or {}
+        c = d.get("content") or {}
+        if not c:
+            return None
+        t = new_title(self.code, tid, c.get("url") or url, source="apple-uts",
+                      type="series" if kind == "show" else "movie")
+        t["title"]["ar"], t["description"]["ar"] = c.get("title"), c.get("description")
+        im = c.get("images") or {}
+        t["poster"] = img(im.get("coverArt") or im.get("coverArt16X9") or im.get("contentImage"))
+        t["backdrop"] = img(im.get("contentImage") or im.get("previewFrame"), 1920, 1080)
+        t["genres"] = [g.get("name") for g in c.get("genres") or [] if g.get("name")]
+        try:
+            import datetime
+            t["year"] = datetime.datetime.utcfromtimestamp(int(c["releaseDate"]) / 1000).year
+        except Exception:  # noqa: BLE001
+            pass
+        for sh in (d.get("canvas") or {}).get("shelves") or []:
+            if "CastAndCrew" in (sh.get("id") or ""):
+                for p in sh.get("items") or []:
+                    role = p.get("roleTitle") or p.get("role")
+                    if p.get("characterName") or (role or "").lower() in ("actor", "cast", "ممثل"):
+                        t["cast"].append({"name": p.get("title") or p.get("name"), "character": p.get("characterName")})
+                    else:
+                        t["crew"].append({"name": p.get("title") or p.get("name"), "job": role})
+        if not t["cast"]:
+            t["cast"] = [{"name": n} for n in (c.get("rolesSummary") or {}).get("cast") or []]
+        if kind == "show":
+            seasons, token = {}, "0:100"
+            for _ in range(30):
+                er = self.http.json(UTS + "shows/%s/episodes" % cid, params={**P, "nextToken": token})
+                ed = er.get("data") or {}
+                for e in ed.get("episodes") or []:
+                    sn = e.get("seasonNumber")
+                    s = seasons.setdefault(sn, {"number": sn, "id": e.get("seasonId"), "title": None, "episodes": []})
+                    s["episodes"].append(episode(number=e.get("episodeNumber"), id=e.get("id"), title=e.get("title"),
+                                                 description=e.get("description"),
+                                                 thumbnail=img((e.get("images") or {}).get("contentImage"), 640, 360),
+                                                 url=e.get("url"), duration=e.get("duration")))
+                token = ed.get("nextToken")
+                if not token:
+                    break
+            t["seasons"] = [seasons[k] for k in sorted(seasons, key=lambda x: (x is None, x))]
+        return finalize(t)

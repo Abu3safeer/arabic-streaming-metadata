@@ -1,0 +1,55 @@
+"""Generic source: public sitemap -> public title page -> JSON-LD + OpenGraph metadata.
+
+Used for platforms whose title pages are server-rendered with schema.org / OpenGraph data. Gives the title
+URL, name, description, poster and (when the page publishes them) season/episode counts and cast.
+"""
+import re
+
+from core import Http, new_title, from_page, sitemap_urls, finalize
+
+CONFIGS = {
+    # code: sitemaps, regex (group 1 = id), url rewrite, notes
+    "STARZ": {"sitemaps": ["https://starzplay.com/tv-shows-sitemap-ar.xml", "https://starzplay.com/movies-sitemap-ar.xml"],
+              "re": r"starzplay\.com/ar/(?:[^/]+/)?(?:series|movies?)/[^/]+/(\d+)"},
+    "YANGO": {"sitemaps": ["https://play.yango.com/sitemap.xml"], "re": r"/ar/movies/film/([0-9a-f]{32})"},
+    "WCHT": {"sitemaps": ["https://www.watchit.com/watch-assets/sitemaps/series.xml",
+                          "https://www.watchit.com/watch-assets/sitemaps/movie.xml",
+                          "https://www.watchit.com/watch-assets/sitemaps/show.xml"],
+             "re": r"watchit\.com/watch/ar/[^/]+/[^/]+/((?:series|movie|show)-\d+)"},
+    "NP": {"sitemaps": ["https://noorplay.com/sitemap.xml"], "re": r"noorplay\.com/(?:en|ar)/(?:show|movie)/(\d+)",
+           "rewrite": ("/en/", "/ar/")},
+    "ARBY": {"sitemaps": ["https://www.alarabyplus.com/sitemap.xml"],
+             "re": r"alarabyplus\.com/en/((?:shows|movies)/[0-9a-z]+)", "rewrite": ("/en/", "/ar/")},
+}
+
+
+class GenericSource:
+    def __init__(self, code):
+        self.code, self.cfg = code, CONFIGS[code]
+        self.http = Http(min_interval=self.cfg.get("interval", 0.5))
+
+    def list_titles(self):
+        seen, rx = set(), re.compile(self.cfg["re"])
+        for sm in self.cfg["sitemaps"]:
+            for u in sitemap_urls(self.http, sm):
+                m = rx.search(u)
+                if not m:
+                    continue
+                tid = m.group(1).replace("/", "-")
+                if tid in seen:
+                    continue
+                seen.add(tid)
+                rw = self.cfg.get("rewrite")
+                yield tid, u.replace(*rw) if rw else u, None
+
+    def fetch_title(self, tid, url):
+        r = self.http.get(url)
+        if r.status_code != 200:
+            if r.status_code in (404, 410):
+                return None
+            raise RuntimeError("HTTP %s" % r.status_code)
+        t = new_title(self.code, tid, url, source="page-jsonld/og")
+        from_page(t, r.text, "ar")
+        if not (t["title"]["ar"] or t["description"]["ar"]):
+            raise RuntimeError("no metadata in page (client-side rendered)")
+        return finalize(t)

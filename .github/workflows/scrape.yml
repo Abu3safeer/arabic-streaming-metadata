@@ -1,0 +1,88 @@
+name: scrape-metadata
+
+on:
+  schedule:
+    - cron: "0 0 * * *"   # daily 00:00 UTC = 03:00 Riyadh
+  workflow_dispatch:
+    inputs:
+      platforms:
+        description: "Comma separated platform codes (empty = all)"
+        default: ""
+      max:
+        description: "Max titles per platform this run (empty = per-platform default)"
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scrape-metadata
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 9
+      matrix:
+        include:
+          - { p: NF, max: 300 }
+          - { p: SHAHID, max: 150 }
+          - { p: APTV, max: 200 }
+          - { p: STARZ, max: 300 }
+          - { p: YANGO, max: 300 }
+          - { p: WCHT, max: 300 }
+          - { p: NP, max: 300 }
+          - { p: ARBY, max: 300 }
+          - { p: VIU, max: 200 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Scrape ${{ matrix.p }}
+        if: inputs.platforms == '' || inputs.platforms == null || contains(format(',{0},', inputs.platforms), format(',{0},', matrix.p))
+        continue-on-error: true
+        timeout-minutes: 52
+        run: python run.py --platform ${{ matrix.p }} --max ${{ inputs.max || matrix.max }} --budget-min 45
+      - uses: actions/upload-artifact@v4
+        with:
+          name: out-${{ matrix.p }}
+          path: |
+            data/${{ matrix.p }}
+            state/${{ matrix.p }}.json
+            status/${{ matrix.p }}.json
+          if-no-files-found: ignore
+          retention-days: 3
+
+  commit:
+    needs: scrape
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: out-*
+          merge-multiple: true
+          path: .
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python build_readme.py
+      - name: Commit and push (rebase-safe retries)
+        run: |
+          git config user.name "metadata-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data state status README.md
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -q -m "data: update $(date -u +'%Y-%m-%d %H:%M') UTC"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            echo "push failed, retry $i"; sleep $((i*10))
+          done
+          exit 1
