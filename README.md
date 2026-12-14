@@ -10,7 +10,7 @@ episode descriptions and cast/crew where the platform publishes them. Images are
 * Run status per platform: `status/<PLATFORM>.json` · incremental state: `state/<PLATFORM>.json`
 * Every run fetches only new titles + titles not refreshed for 14 days, capped per platform.
 
-Total titles: **2555** · last README build: 2026-12-14 21:18 UTC
+Total titles: **2567** · last README build: 2026-12-14 21:22 UTC
 
 | Code | Platform | Status | Titles saved | Titles in catalog | Last run (UTC) |
 |---|---|---|---|---|---|
@@ -24,14 +24,14 @@ Total titles: **2555** · last README build: 2026-12-14 21:18 UTC
 | MRYA | Maraya | ✅ working | 56 | 1537 | 2026-12-14 21:06 |
 | NF | Netflix | ✅ working | 109 | 26614 | 2026-12-14 21:05 |
 | NP | Noor Play | ✅ working | 108 | 200 | 2026-12-14 21:04 |
-| ORBIT | Orbit Now | ✅ working | 85 | 773 | 2026-12-14 21:17 |
-| OSN | OSN+ | ✅ working | 1098 | 1098 | 2026-12-14 21:14 |
+| ORBIT | Orbit Now | ✅ working | 97 | 773 | 2026-12-14 21:21 |
+| OSN | OSN+ | ✅ working | 1098 | 1098 | 2026-12-14 21:19 |
 | OULA | Aloula | ✅ working | 56 | 452 | 2026-12-14 21:05 |
 | SHA | Shasha | ✅ working | 56 | 174 | 2026-12-14 21:04 |
 | SHAHID | Shahid | ✅ working | 108 | 4109 | 2026-12-14 21:05 |
 | STARZ | STARZPLAY | ✅ working | 84 | 2097 | 2026-12-14 21:15 |
 | STC | STC TV | ✅ working | 56 | 5091 | 2026-12-14 21:04 |
-| TOD | TOD | ✅ working | 92 | 964 | 2026-12-14 21:15 |
+| TOD | TOD | ⚠️ RuntimeError: 25 consecutive failures, first: 5008325: RuntimeError: HTTP 403 | 92 | 964 | 2026-12-14 21:19 |
 | VIU | Viu | ✅ working | 60 | 306 | 2026-12-14 21:18 |
 | WCHT | Watch It | ✅ working | 48 | 680 | 2026-12-14 21:04 |
 | WK | Wide Khaliji | ⛔ not scraped: No web service: widekhaliji.com has no DNS record (dig returns nothing) and wide.sa is an unrelated agency; Wide exists only as the Android app 'واجد Wide' (com.ims.widekhaliji). | 0 | – | – |
