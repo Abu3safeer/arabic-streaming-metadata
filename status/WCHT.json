@@ -1,0 +1,23 @@
+{
+ "platform": "WCHT",
+ "name": "Watch It",
+ "started_at": "2026-12-14T18:53:00+00:00",
+ "runner": "github-actions",
+ "ok": false,
+ "error": "RuntimeError: 25 consecutive failures, first: series-709: RuntimeError: HTTP 403",
+ "catalog": 680,
+ "fetched": 0,
+ "changed": 0,
+ "unavailable": 0,
+ "failed": 25,
+ "errors_sample": [
+  "series-709: RuntimeError: HTTP 403",
+  "series-1059: RuntimeError: HTTP 403",
+  "series-1094: RuntimeError: HTTP 403",
+  "series-1034: RuntimeError: HTTP 403",
+  "series-1079: RuntimeError: HTTP 403"
+ ],
+ "titles_total": 0,
+ "finished_at": "2026-12-14T18:53:16+00:00",
+ "duration_s": 15
+}
