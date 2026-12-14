@@ -10,16 +10,16 @@ episode descriptions and cast/crew where the platform publishes them. Images are
 * Run status per platform: `status/<PLATFORM>.json` · incremental state: `state/<PLATFORM>.json`
 * Every run fetches only new titles + titles not refreshed for 14 days, capped per platform.
 
-Total titles: **423** · last README build: 2026-12-14 20:58 UTC
+Total titles: **439** · last README build: 2026-12-14 21:02 UTC
 
 | Code | Platform | Status | Titles saved | Titles in catalog | Last run (UTC) |
 |---|---|---|---|---|---|
 | AMZN | Amazon Prime Video | ✅ working | 8 | 351 | 2026-12-14 20:45 |
 | APTV | Apple TV | ✅ working | 77 | 153444 | 2026-12-14 18:58 |
 | ARBY | Alarabyplus | ✅ working | 36 | 271 | 2026-12-14 18:53 |
-| DP | Dubai Plus | ⛔ not scraped: Dubai Plus pages are client-side rendered (no metadata in HTML); sitemap lists ~700 titles but data needs its app API. | 0 | – | – |
+| DP | Dubai Plus | ✅ working | 8 | 716 | 2026-12-14 21:02 |
 | DSNP | Disney+ | ✅ working | 8 | 1156 | 2026-12-14 20:45 |
-| HP | Hilal Play | ⛔ not scraped: Hilal Play pages are client-side rendered (no metadata in HTML); data needs its app API. | 0 | – | – |
+| HP | Hilal Play | ✅ working | 8 | 165 | 2026-12-14 21:02 |
 | IT | iTunes | ⛔ not scraped: iTunes Search API returns no TV seasons for the Saudi store (country=sa); Apple catalog is covered by APTV. | 0 | – | – |
 | MRYA | Maraya | ✅ working | 8 | 1537 | 2026-12-14 20:58 |
 | NF | Netflix | ✅ working | 66 | 26614 | 2026-12-14 18:54 |

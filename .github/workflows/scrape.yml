@@ -54,6 +54,8 @@ jobs:
           - { p: SHA, max: 200 }
           - { p: MRYA, geo: true, max: 150 }
           - { p: OULA, geo: true, max: 150 }
+          - { p: DP, geo: true, max: 200 }
+          - { p: HP, max: 165 }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
