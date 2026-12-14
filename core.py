@@ -178,7 +178,42 @@ def from_page(t, page, lang="ar"):
     if not t["crew"]:
         t["crew"] = [{"name": n, "job": "Director"} for n in _people(ld.get("director"))] + \
                     [{"name": n, "job": "Creator"} for n in _people(ld.get("creator"))]
+    ld_seasons(t, ld)
     return ld
+
+
+def _int(v):
+    try:
+        return int(v)
+    except (TypeError, ValueError):
+        return None
+
+
+def ld_seasons(t, ld):
+    """Fill t['seasons'] from schema.org containsSeason / episode lists when the page publishes them."""
+    if t["seasons"] or not isinstance(ld, dict):
+        return
+    seasons = ld.get("containsSeason") or []
+    if isinstance(seasons, dict):
+        seasons = [seasons]
+    if not seasons and ld.get("episode"):
+        seasons = [{"seasonNumber": 1, "episode": ld.get("episode")}]
+    for i, s in enumerate(seasons):
+        if not isinstance(s, dict):
+            continue
+        eps = s.get("episode") or s.get("episodes") or []
+        if isinstance(eps, dict):
+            eps = [eps]
+        out = []
+        for j, e in enumerate(eps):
+            if not isinstance(e, dict):
+                continue
+            out.append(episode(number=_int(e.get("episodeNumber")) or j + 1, title=e.get("name"),
+                               description=e.get("description"), url=e.get("url"),
+                               thumbnail=_img(e.get("image")) or _img(e.get("thumbnailUrl")),
+                               air_date=e.get("datePublished") or e.get("uploadDate")))
+        t["seasons"].append({"number": _int(s.get("seasonNumber")) or i + 1, "id": None, "title": s.get("name"),
+                             "episodes": out, "episodes_count": _int(s.get("numberOfEpisodes")) or len(out) or None})
 
 
 # ----------------------------------------------------------------- sitemaps

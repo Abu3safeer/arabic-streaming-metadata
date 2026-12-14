@@ -34,7 +34,7 @@ jobs:
     timeout-minutes: 60
     strategy:
       fail-fast: false
-      max-parallel: 9
+      max-parallel: 15
       matrix:
         include:
           - { p: NF, max: 300 }
@@ -46,6 +46,12 @@ jobs:
           - { p: NP, max: 300 }
           - { p: ARBY, max: 300 }
           - { p: VIU, geo: true, max: 200 }
+          - { p: TOD, max: 300 }
+          - { p: DSNP, max: 300 }
+          - { p: AMZN, geo: true, max: 200 }
+          - { p: STC, max: 300 }
+          - { p: ORBIT, geo: true, max: 200 }
+          - { p: SHA, max: 200 }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -68,6 +74,7 @@ jobs:
           path: |
             data/${{ matrix.p }}
             state/${{ matrix.p }}.json
+            state/${{ matrix.p }}.*.json
             status/${{ matrix.p }}.json
           if-no-files-found: ignore
           retention-days: 3

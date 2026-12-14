@@ -1,0 +1,153 @@
+"""Orbit Now (OSN-owned, Arabic): the web app's public API with the anonymous guest session every visitor gets
+(no account). Full VOD catalog with Arabic names/descriptions, posters, cast; seasons and episodes via /children."""
+import threading
+import time
+import uuid
+
+import requests
+
+from core import UA, new_title, episode, finalize
+
+B = "https://watch.orbit-now.com/vcs/v1"
+WEB = "https://watch.orbit-now.com"
+
+
+def _loc(x, name, lang="AR"):
+    for l in x.get("localization") or []:
+        if l.get("name") == name and l.get("language") == lang:
+            return (l.get("value") or "").strip() or None
+    return None
+
+
+def _asset(x, typ, lang="AR"):
+    best = None
+    for a in x.get("assets") or []:
+        if a.get("type") == typ:
+            if a.get("language") == lang:
+                return a.get("path")
+            best = best or a.get("path")
+    return best
+
+
+class Source:
+    code, name = "ORBIT", "Orbit Now"
+
+    def __init__(self):
+        self.s = requests.Session()
+        self.s.headers.update({"User-Agent": UA, "x-version": "3.8.0", "x-app-version": "2", "Accept-Language": "ar-SA",
+                               "Content-Type": "application/json", "Origin": WEB, "Referer": WEB + "/"})
+        self.lock, self.ts, self.items = threading.Lock(), 0, None
+        self.list_lock = threading.Lock()
+
+    def _auth(self):
+        with self.lock:
+            if time.time() - self.ts < 1800:
+                return
+            self.s.headers.pop("Authorization", None)
+            dev = str(uuid.uuid4())
+            r = self.s.post(B + "/authenticate/guest", timeout=30, json={
+                "deviceInfo": {"caDeviceType": "CASTLAB", "deviceModel": "PC", "deviceName": "Windows",
+                               "deviceSoftware": "web", "manufacturer": "Linux x86_64", "physicalDeviceId": dev,
+                               "caDeviceId": dev}, "timezone": "-3", "readyForBarkerChannel": 0})
+            if r.status_code != 200:
+                raise RuntimeError("guest auth HTTP %s %s" % (r.status_code, r.text[:150]))
+            d = r.json()["data"]
+            self.s.headers["Authorization"] = d["accessToken"]
+            prof = (d.get("profiles") or [{}])[0]
+            r = self.s.post(B + "/profiles/switch/direct", timeout=30,
+                            json={"id": prof.get("id"), "platform": "web", "language": "ar"})
+            tok = ((r.json() or {}).get("data") or {}).get("accessToken") if r.status_code == 200 else None
+            if tok:
+                self.s.headers["Authorization"] = tok
+            self.ts = time.time()
+
+    def _post(self, path, body):
+        self._auth()
+        for a in range(4):
+            time.sleep(0.3)
+            try:
+                r = self.s.post(B + path, json=body, timeout=30)
+            except requests.RequestException:
+                time.sleep(2 ** a)
+                continue
+            if r.status_code == 401:
+                self.ts = 0
+                self._auth()
+                continue
+            if r.status_code in (429, 500, 502, 503, 504):
+                time.sleep(2 ** (a + 1))
+                continue
+            if r.status_code != 200:
+                raise RuntimeError("%s HTTP %s %s" % (path, r.status_code, r.text[:150]))
+            return r.json().get("data") or {}
+        raise RuntimeError("%s failed" % path)
+
+    def _load(self):
+        items, off = {}, 0
+        while True:
+            d = self._post("/videoOnDemand", {"offset": off, "count": 50})
+            page = d.get("list") or []
+            for x in page:
+                items[x["id"]] = x
+            off += len(page)
+            if not page or off >= (d.get("total") or 0):
+                break
+        self.items = items
+
+    def list_titles(self):
+        self._load()
+        for x in self.items.values():
+            yield x["id"], "%s/vod/%s" % (WEB, x["id"]), "%s|%s" % (x.get("version") or "", x.get("vodType"))
+
+    def _children(self, vid):
+        return self._post("/children", {"id": vid, "directChildren": 1}).get("children") or []
+
+    def fetch_title(self, tid, url):
+        with self.list_lock:
+            if self.items is None:
+                self._load()
+        x = self.items.get(tid)
+        kids = self._children(tid) if x is None or str(x.get("vodType")) == "1" else []
+        if x is None and not kids:
+            return None
+        x = x or {}
+        is_series = str(x.get("vodType")) == "1" or bool(kids)
+        t = new_title(self.code, tid, url, source="orbitnow-guest-api", type="series" if is_series else "movie")
+        t["title"]["ar"], t["title"]["en"] = _loc(x, "name"), _loc(x, "name", "EN")
+        t["description"]["ar"], t["description"]["en"] = _loc(x, "description"), _loc(x, "description", "EN")
+        t["poster"] = (x.get("images") or {}).get("poster") or _asset(x, "poster")
+        t["backdrop"] = _asset(x, "background")
+        y = str(x.get("produceDate") or "")[:4]
+        t["year"] = int(y) if y.isdigit() else None
+        t["genres"] = [_loc(g, "name") or g.get("name") for g in x.get("genres") or [] if isinstance(g, dict)]
+
+        def people(src):
+            for c in src.get("casts") or []:
+                n = _loc(c, "name") or _loc(c, "name", "EN")
+                if not n:
+                    continue
+                if (c.get("type") or "").upper() in ("ACTOR", "CAST"):
+                    if {"name": n} not in t["cast"]:
+                        t["cast"].append({"name": n})
+                elif {"name": n, "job": c.get("type")} not in t["crew"]:
+                    t["crew"].append({"name": n, "job": (c.get("type") or "").title()})
+        people(x)
+        if is_series:
+            for s in sorted(kids, key=lambda k: int(k.get("seasonNumber") or 0)):
+                people(s)
+                if not t["poster"]:
+                    t["poster"] = (s.get("images") or {}).get("poster")
+                if not t["year"]:
+                    y = str(s.get("produceDate") or "")[:4]
+                    t["year"] = int(y) if y.isdigit() else None
+                eps = []
+                for e in self._children(s["id"]):
+                    eps.append(episode(number=e.get("sitComNum"), id=e.get("id"),
+                                       title=_loc(e, "name"), description=_loc(e, "description"),
+                                       thumbnail=(e.get("images") or {}).get("thumbnail") or _asset(e, "thumbnail")
+                                       or _asset(e, "expanded_thumbnail"), duration=e.get("duration")))
+                t["seasons"].append({"number": int(s.get("seasonNumber") or 0) or None, "id": s.get("id"),
+                                     "title": _loc(s, "name"), "episodes": sorted(eps, key=lambda z: z["number"] or 0)})
+        else:
+            t["duration_sec"] = x.get("duration")
+        return finalize(t)

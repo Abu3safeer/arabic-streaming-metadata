@@ -10,28 +10,28 @@ episode descriptions and cast/crew where the platform publishes them. Images are
 * Run status per platform: `status/<PLATFORM>.json` · incremental state: `state/<PLATFORM>.json`
 * Every run fetches only new titles + titles not refreshed for 14 days, capped per platform.
 
-Total titles: **383** · last README build: 2026-12-14 18:58 UTC
+Total titles: **407** · last README build: 2026-12-14 20:48 UTC
 
 | Code | Platform | Status | Titles saved | Titles in catalog | Last run (UTC) |
 |---|---|---|---|---|---|
-| AMZN | Amazon Prime Video | ⛔ not scraped: Prime Video pages are behind bot protection and geo/locale redirects; catalog API needs a signed-in session. | 0 | – | – |
+| AMZN | Amazon Prime Video | ✅ working | 8 | 351 | 2026-12-14 20:45 |
 | APTV | Apple TV | ✅ working | 77 | 153444 | 2026-12-14 18:58 |
-| ARBY | Alarabyplus | ✅ working | 60 | 271 | 2026-12-14 18:53 |
+| ARBY | Alarabyplus | ✅ working | 36 | 271 | 2026-12-14 18:53 |
 | DP | Dubai Plus | ⛔ not scraped: Dubai Plus pages are client-side rendered (no metadata in HTML); sitemap lists ~700 titles but data needs its app API. | 0 | – | – |
-| DSNP | Disney+ | ⛔ not scraped: Disney+ catalog/metadata is only served to signed-in sessions (robots.txt disallows all generic crawling). | 0 | – | – |
+| DSNP | Disney+ | ✅ working | 8 | 1156 | 2026-12-14 20:45 |
 | HP | Hilal Play | ⛔ not scraped: Hilal Play pages are client-side rendered (no metadata in HTML); data needs its app API. | 0 | – | – |
 | IT | iTunes | ⛔ not scraped: iTunes Search API returns no TV seasons for the Saudi store (country=sa); Apple catalog is covered by APTV. | 0 | – | – |
 | MRYA | Maraya | ⛔ not scraped: Maraya pages are client-side rendered (no metadata in HTML); catalog is listed in a public sitemap but data needs its private API. | 0 | – | – |
 | NF | Netflix | ✅ working | 66 | 26614 | 2026-12-14 18:54 |
 | NP | Noor Play | ✅ working | 60 | 200 | 2026-12-14 18:53 |
-| ORBIT | Orbit Now | ⛔ not scraped: orbitnow.com does not respond to scripted requests (connection refused / geo). | 0 | – | – |
+| ORBIT | Orbit Now | ✅ working | 8 | 1 | 2026-12-14 20:48 |
 | OSN | OSN+ | ⛔ not scraped: osnplus.com answers HTTP 406 (bot protection) to scripted requests; needs a real browser session or proxy. | 0 | – | – |
 | OULA | Aloula | ⛔ not scraped: aloula.sa did not resolve / respond from the scraper host. | 0 | – | – |
-| SHA | Shasha | ⛔ not scraped: shasha.com exposes no sitemap/public catalog endpoint without login. | 0 | – | – |
+| SHA | Shasha | ✅ working | 8 | 174 | 2026-12-14 20:47 |
 | SHAHID | Shahid | ✅ working | 60 | 4109 | 2026-12-14 18:55 |
 | STARZ | STARZPLAY | ⚠️ RuntimeError: sitemap https://starzplay.com/tv-shows-sitemap-ar.xml -> HTTP 403 | 0 | 0 | 2026-12-14 18:53 |
-| STC | STC TV | ⛔ not scraped: stctv.com has no usable sitemap and is a client-side app; its API needs a session token. | 0 | – | – |
-| TOD | TOD | ⛔ not scraped: tod.tv rejects scripted requests (WAF 'Request Rejected'). | 0 | – | – |
+| STC | STC TV | ✅ working | 8 | 5091 | 2026-12-14 20:46 |
+| TOD | TOD | ✅ working | 8 | 964 | 2026-12-14 20:42 |
 | VIU | Viu | ⚠️ no titles yet | 0 | 306 | 2026-12-14 18:55 |
 | WCHT | Watch It | ⚠️ RuntimeError: 25 consecutive failures, first: series-709: RuntimeError: HTTP 403 | 0 | 680 | 2026-12-14 18:53 |
 | WK | Wide Khaliji | ⛔ not scraped: widekhaliji.com does not respond to scripted requests. | 0 | – | – |

@@ -19,14 +19,25 @@ CONFIGS = {
     "NP": {"sitemaps": ["https://noorplay.com/sitemap.xml"], "re": r"noorplay\.com/(?:en|ar)/(?:show|movie)/(\d+)",
            "rewrite": ("/en/", "/ar/")},
     "ARBY": {"sitemaps": ["https://www.alarabyplus.com/sitemap.xml"],
-             "re": r"alarabyplus\.com/en/((?:shows|movies)/[0-9a-z]+)", "rewrite": ("/en/", "/ar/")},
+             "re": r"alarabyplus\.com/en/((?:shows|movies)/[0-9a-z]+)", "rewrite": ("/en/", "/ar/"),
+             # some movie ids redirect to a broken generic page: app icon as og:image + site name as title
+             "placeholder_img": "web-app-manifest", "placeholder_title": "العربي بلس"},
+    "TOD": {"sitemaps": ["https://www.tod.tv/sitemap-ar-series.xml", "https://www.tod.tv/sitemap-ar-movies.xml"],
+            "re": r"tod\.tv/ar/(?:series|movies?)/[^?#]*?-(\d+)/?(?:[?#]|$)", "browser": True},
 }
+
+BROWSER_HEADERS = {"Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
+                   "Sec-Fetch-Dest": "document", "Sec-Fetch-Mode": "navigate", "Sec-Fetch-Site": "none",
+                   "Sec-Fetch-User": "?1", "Upgrade-Insecure-Requests": "1",
+                   "sec-ch-ua": '"Chromium";v="131", "Not_A Brand";v="24"', "sec-ch-ua-mobile": "?0",
+                   "sec-ch-ua-platform": '"Windows"'}
 
 
 class GenericSource:
     def __init__(self, code):
         self.code, self.cfg = code, CONFIGS[code]
-        self.http = Http(min_interval=self.cfg.get("interval", 0.5))
+        self.http = Http(min_interval=self.cfg.get("interval", 0.5),
+                         headers=BROWSER_HEADERS if self.cfg.get("browser") else None)
 
     def list_titles(self):
         seen, rx = set(), re.compile(self.cfg["re"])
@@ -50,6 +61,11 @@ class GenericSource:
             raise RuntimeError("HTTP %s" % r.status_code)
         t = new_title(self.code, tid, url, source="page-jsonld/og")
         from_page(t, r.text, "ar")
+        ph = self.cfg.get("placeholder_img")
+        if ph and ph in (t["poster"] or ""):
+            t["poster"] = None
+            if (t["title"]["ar"] or "").strip() == self.cfg.get("placeholder_title"):
+                return None  # broken redirect to the site's generic page
         if not (t["title"]["ar"] or t["description"]["ar"]):
             raise RuntimeError("no metadata in page (client-side rendered)")
         return finalize(t)
