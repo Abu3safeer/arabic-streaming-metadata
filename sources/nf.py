@@ -5,6 +5,10 @@ from core import Http, new_title, episode, from_page, sitemap_urls, finalize
 from sources._netflix_client import NetflixClient, season_list, season_number
 
 
+# Generic grey artwork Netflix serves to non-SA (e.g. US runner) IPs for some titles; never keep it as a poster.
+PLACEHOLDERS = ("37QsK15PXaizta7bPDhtTdm9IUKiyJvPI0TZ", "cPKQ_PL7t8lKv5ILdrygtmygLL")
+
+
 class Source:
     code, name = "NF", "Netflix"
 
@@ -26,6 +30,8 @@ class Source:
         if r.status_code != 200:
             return None  # not available in SA
         from_page(t, r.text, "ar")
+        if t["poster"] and any(p in t["poster"] for p in PLACEHOLDERS):
+            t["poster"] = None
         r_en = self.http.get("https://www.netflix.com/sa-en/title/%s" % tid,
                              headers={"Accept-Language": "en-US,en;q=0.9"})
         if r_en.status_code == 200:

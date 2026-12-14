@@ -10,7 +10,7 @@ episode descriptions and cast/crew where the platform publishes them. Images are
 * Run status per platform: `status/<PLATFORM>.json` · incremental state: `state/<PLATFORM>.json`
 * Every run fetches only new titles + titles not refreshed for 14 days, capped per platform.
 
-Total titles: **439** · last README build: 2026-12-14 21:02 UTC
+Total titles: **451** · last README build: 2026-12-14 21:03 UTC
 
 | Code | Platform | Status | Titles saved | Titles in catalog | Last run (UTC) |
 |---|---|---|---|---|---|
@@ -25,7 +25,7 @@ Total titles: **439** · last README build: 2026-12-14 21:02 UTC
 | NF | Netflix | ✅ working | 66 | 26614 | 2026-12-14 18:54 |
 | NP | Noor Play | ✅ working | 60 | 200 | 2026-12-14 18:53 |
 | ORBIT | Orbit Now | ✅ working | 8 | 1 | 2026-12-14 20:48 |
-| OSN | OSN+ | ⛔ not scraped: osnplus.com answers HTTP 406 (bot protection) to scripted requests; needs a real browser session or proxy. | 0 | – | – |
+| OSN | OSN+ | ✅ working | 12 | 1098 | 2026-12-14 21:03 |
 | OULA | Aloula | ✅ working | 8 | 452 | 2026-12-14 20:55 |
 | SHA | Shasha | ✅ working | 8 | 174 | 2026-12-14 20:47 |
 | SHAHID | Shahid | ✅ working | 60 | 4109 | 2026-12-14 18:55 |
@@ -34,7 +34,7 @@ Total titles: **439** · last README build: 2026-12-14 21:02 UTC
 | TOD | TOD | ✅ working | 8 | 964 | 2026-12-14 20:42 |
 | VIU | Viu | ⚠️ no titles yet | 0 | 306 | 2026-12-14 18:55 |
 | WCHT | Watch It | ⚠️ RuntimeError: 25 consecutive failures, first: series-709: RuntimeError: HTTP 403 | 0 | 680 | 2026-12-14 18:53 |
-| WK | Wide Khaliji | ⛔ not scraped: widekhaliji.com does not respond to scripted requests. | 0 | – | – |
+| WK | Wide Khaliji | ⛔ not scraped: No web service: widekhaliji.com has no DNS record (dig returns nothing) and wide.sa is an unrelated agency; Wide exists only as the Android app 'واجد Wide' (com.ims.widekhaliji). | 0 | – | – |
 | YANGO | Yango Play | ✅ working | 60 | 2068 | 2026-12-14 18:53 |
 
 ## Schema (`data/<PLATFORM>/<id>.json`)

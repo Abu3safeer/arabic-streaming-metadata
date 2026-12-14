@@ -37,7 +37,7 @@ jobs:
       max-parallel: 15
       matrix:
         include:
-          - { p: NF, max: 300 }
+          - { p: NF, geo: true, max: 300 }
           - { p: SHAHID, max: 150 }
           - { p: APTV, max: 200 }
           - { p: STARZ, geo: true, max: 300 }
@@ -56,6 +56,7 @@ jobs:
           - { p: OULA, geo: true, max: 150 }
           - { p: DP, geo: true, max: 200 }
           - { p: HP, max: 165 }
+          - { p: OSN, max: 1100 }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
