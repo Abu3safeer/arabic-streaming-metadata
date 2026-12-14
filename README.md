@@ -10,7 +10,7 @@ episode descriptions and cast/crew where the platform publishes them. Images are
 * Run status per platform: `status/<PLATFORM>.json` · incremental state: `state/<PLATFORM>.json`
 * Every run fetches only new titles + titles not refreshed for 14 days, capped per platform.
 
-Total titles: **407** · last README build: 2026-12-14 20:48 UTC
+Total titles: **423** · last README build: 2026-12-14 20:58 UTC
 
 | Code | Platform | Status | Titles saved | Titles in catalog | Last run (UTC) |
 |---|---|---|---|---|---|
@@ -21,12 +21,12 @@ Total titles: **407** · last README build: 2026-12-14 20:48 UTC
 | DSNP | Disney+ | ✅ working | 8 | 1156 | 2026-12-14 20:45 |
 | HP | Hilal Play | ⛔ not scraped: Hilal Play pages are client-side rendered (no metadata in HTML); data needs its app API. | 0 | – | – |
 | IT | iTunes | ⛔ not scraped: iTunes Search API returns no TV seasons for the Saudi store (country=sa); Apple catalog is covered by APTV. | 0 | – | – |
-| MRYA | Maraya | ⛔ not scraped: Maraya pages are client-side rendered (no metadata in HTML); catalog is listed in a public sitemap but data needs its private API. | 0 | – | – |
+| MRYA | Maraya | ✅ working | 8 | 1537 | 2026-12-14 20:58 |
 | NF | Netflix | ✅ working | 66 | 26614 | 2026-12-14 18:54 |
 | NP | Noor Play | ✅ working | 60 | 200 | 2026-12-14 18:53 |
 | ORBIT | Orbit Now | ✅ working | 8 | 1 | 2026-12-14 20:48 |
 | OSN | OSN+ | ⛔ not scraped: osnplus.com answers HTTP 406 (bot protection) to scripted requests; needs a real browser session or proxy. | 0 | – | – |
-| OULA | Aloula | ⛔ not scraped: aloula.sa did not resolve / respond from the scraper host. | 0 | – | – |
+| OULA | Aloula | ✅ working | 8 | 452 | 2026-12-14 20:55 |
 | SHA | Shasha | ✅ working | 8 | 174 | 2026-12-14 20:47 |
 | SHAHID | Shahid | ✅ working | 60 | 4109 | 2026-12-14 18:55 |
 | STARZ | STARZPLAY | ⚠️ RuntimeError: sitemap https://starzplay.com/tv-shows-sitemap-ar.xml -> HTTP 403 | 0 | 0 | 2026-12-14 18:53 |
