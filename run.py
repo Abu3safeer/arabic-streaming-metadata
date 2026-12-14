@@ -81,6 +81,7 @@ def main():
     code, t0 = a.platform.upper(), time.time()
     sp, stp = os.path.join(ROOT, "state", code + ".json"), os.path.join(ROOT, "status", code + ".json")
     state = load(sp, {"catalog": [], "listed_at": None, "titles": {}})
+    orig_titles = json.loads(json.dumps(state["titles"]))
     status = {"platform": code, "name": PLATFORMS.get(code), "started_at": now(),
               "runner": "github-actions" if os.environ.get("GITHUB_ACTIONS") else "local",
               "ok": False, "error": None, "catalog": len(state["catalog"]), "fetched": 0, "changed": 0,
@@ -178,6 +179,12 @@ def main():
         status["error"] = "%s: %s" % (type(e).__name__, str(e)[:300])
         log.error("%s failed: %s\n%s", code, e, traceback.format_exc())
     finally:
+        if status["fetched"] == 0 and status["unavailable"] >= 20:
+            # everything "unavailable" and nothing fetched = blocked/geo-filtered runner, not real removals
+            log.warning("%s: %d unavailable, 0 fetched - not persisting unavailable marks", code, status["unavailable"])
+            state["titles"] = orig_titles
+            status["error"] = status["error"] or "every title unavailable from this runner (geo-blocked?)"
+            status["ok"] = False
         save(sp, state)
         status["titles_total"] = build_index(code)
         status["finished_at"] = now()
