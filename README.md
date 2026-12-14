@@ -10,12 +10,12 @@ episode descriptions and cast/crew where the platform publishes them. Images are
 * Run status per platform: `status/<PLATFORM>.json` · incremental state: `state/<PLATFORM>.json`
 * Every run fetches only new titles + titles not refreshed for 14 days, capped per platform.
 
-Total titles: **373** · last README build: 2026-12-14 18:56 UTC
+Total titles: **383** · last README build: 2026-12-14 18:58 UTC
 
 | Code | Platform | Status | Titles saved | Titles in catalog | Last run (UTC) |
 |---|---|---|---|---|---|
 | AMZN | Amazon Prime Video | ⛔ not scraped: Prime Video pages are behind bot protection and geo/locale redirects; catalog API needs a signed-in session. | 0 | – | – |
-| APTV | Apple TV | ✅ working | 67 | 153444 | 2026-12-14 18:56 |
+| APTV | Apple TV | ✅ working | 77 | 153444 | 2026-12-14 18:58 |
 | ARBY | Alarabyplus | ✅ working | 60 | 271 | 2026-12-14 18:53 |
 | DP | Dubai Plus | ⛔ not scraped: Dubai Plus pages are client-side rendered (no metadata in HTML); sitemap lists ~700 titles but data needs its app API. | 0 | – | – |
 | DSNP | Disney+ | ⛔ not scraped: Disney+ catalog/metadata is only served to signed-in sessions (robots.txt disallows all generic crawling). | 0 | – | – |
