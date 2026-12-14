@@ -1,6 +1,12 @@
 name: scrape-metadata
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "site/**"
+      - "build_site.py"
+      - ".github/workflows/scrape.yml"
   schedule:
     - cron: "0 0 * * *"   # daily 00:00 UTC = 03:00 Riyadh
   workflow_dispatch:
@@ -14,6 +20,8 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: scrape-metadata
@@ -21,6 +29,7 @@ concurrency:
 
 jobs:
   scrape:
+    if: github.event_name != 'push'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     strategy:
@@ -65,11 +74,13 @@ jobs:
 
   commit:
     needs: scrape
-    if: always()
+    if: always() && github.event_name != 'push'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/download-artifact@v4
         with:
           pattern: out-*
@@ -79,11 +90,12 @@ jobs:
         with:
           python-version: "3.12"
       - run: python build_readme.py
+      - run: python build_site.py
       - name: Commit and push (rebase-safe retries)
         run: |
           git config user.name "metadata-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A data state status README.md
+          git add -A data state status README.md site
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -q -m "data: update $(date -u +'%Y-%m-%d %H:%M') UTC"
           for i in 1 2 3 4 5; do
@@ -91,3 +103,36 @@ jobs:
             echo "push failed, retry $i"; sleep $((i*10))
           done
           exit 1
+
+  deploy:
+    needs: [scrape, commit]
+    if: always() && !cancelled() && (needs.commit.result == 'success' || needs.commit.result == 'skipped')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python build_site.py
+      - name: Assemble site
+        run: |
+          mkdir -p _site
+          cp -r site/. _site/
+          cp -r data _site/data
+          touch _site/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4
