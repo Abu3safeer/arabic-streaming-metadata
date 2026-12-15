@@ -47,13 +47,20 @@ Next steps: none.
 - Current step: DONE.
 - Next steps: none for the guide. (Percentages in README are a snapshot of 1ba3e52f; refresh them if needed.)
 
-## Review fixes (user t145u "fix all problems") - started 2026-12-15 ~16:00 Riyadh, worktree /workspace/asm-fix
-AMZN + NF are handled by another worker: do not touch.
+## Review fixes (user t145u "fix all problems") - started 2026-12-15 ~16:00 Riyadh
+AMZN + NF are handled by another worker: do not touch. Worktrees: /workspace/asm-code (code commits, clean), /workspace/asm-fix (STARZ box run), /workspace/asm-yango (YANGO box run). Logs /workspace/asm-logs.
 ### Done
-- 07e866cc workflow: commit job = merge_run.py (3-way merge onto newest main, base = run sha; platform skipped if its parser changed since; files deleted on main stay deleted; newer fetched_at/ts wins) + postfix.py, retry from fresh main (no -X theirs). Discard rule only for geo-block signatures (all 403/451, "geo-blocked", listing failure). Chain limit 40, no second chain while another scrape run is queued/running.
-- 07e866cc postfix.py: STARZ 1992 hero->portrait https, 27 placeholder pages dropped; STC 12 https; YANGO 10 '//' posters; WCHT type=series (680); SHAHID 1973 titles had ep description == title -> emptied; TOD 54 subcategory/not-found pages dropped (state "excluded").
-- 923fd8d2 generic.py: STARZ episodes (public static-api.aws.playco.com catalog, header client-type: website), NP h1 title + seasons/episodes (load-more JSON), YANGO type/seasons_count, WCHT type, TOD skip.
+- 07e866cc workflow: merge_run.py 3-way merge commit job + postfix.py, discard only geo-block signatures, chain max 40 without parallel chains.
+- 07e866cc postfix.py data fixes: STARZ 1992 portraits/https + 27 placeholders dropped; STC 12 https; YANGO 10 '//'; WCHT type; SHAHID 1973 titles ep desc==title emptied; TOD 54 promo/not-found dropped.
+- 923fd8d2 generic.py: STARZ episodes API, NP title/type/episodes, YANGO type, WCHT type, TOD skip.
+- 78237b35 SHAHID: 15 HTTP-400 ids -> unavailable; parser ep desc != title.
+- 3f9133f9 VIU episode list via gateway product-list (guest token).
+- 64f6a9f0 YANGO episodes via the app's GraphQL queries.
+- eac159ef NP (4,666 eps, clean titles, 167 series/33 movies) + WCHT (type) data.
+- 7925e756 TOD (50 errors retried, 1204 titles) + VIU (6,305 eps) data.
+- Not possible: WCHT episodes (api.watchit.com answers 401 without app-signed headers, responses AES-encrypted -> would need breaking the app's crypto). TOD Arabic titles: the /ar/ page itself (title, og:title, page data) only carries the Latin name (e.g. 'Alimny Hubak').
 ### Current step
-- Box seeding running (logs /workspace/asm-logs/*.log): STARZ NP WCHT TOD(+50 error retries) YANGO. When done: python3 postfix.py; git add data state status; commit; pull --rebase; push.
+- STARZ (asm-fix) + YANGO (asm-yango) box runs; STC link check in browser (candidate https://web.stctv.com/play?id=<b64 id>&guid=<b64 guid>).
 ### Next steps
-1. STC real page URL. 2. SHAHID HTTP 400 -> unavailable. 3. VIU episodes. 4. TOD Arabic titles. 5. WCHT/YANGO episodes if public. 6. README + schema/platforms.json. 7. trigger workflow, verify.
+1. When STARZ/YANGO runs finish: copy data/<P>, state/<P>.json, status/<P>.json into asm-code, python3 postfix.py, commit, push.
+2. STC url fix (sources/stc.py + data) after browser check. 3. README sections 5.3/5.4/9/11 + schema/platforms.json. 4. gh workflow run scrape.yml; verify merge log.
