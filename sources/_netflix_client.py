@@ -1,4 +1,5 @@
 """No-login Netflix web GraphQL client (copied from Abu3safeer/tmdb-arabic-feeder sources/netflix.py)."""
+import http.client
 import http.cookiejar
 import json
 import logging
@@ -36,8 +37,19 @@ class NetflixClient:
     def _get(self, url, lang="ar-SA,ar;q=0.9"):
         req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": lang,
                                                    "Accept": "text/html,application/xhtml+xml"})
-        with self.opener.open(req, timeout=self.timeout) as r:
-            return r.read().decode("utf-8", "replace")
+        last = None
+        for attempt in range(4):  # large title pages are sometimes cut off mid-body (IncompleteRead): retry
+            try:
+                with self.opener.open(req, timeout=self.timeout) as r:
+                    return r.read().decode("utf-8", "replace")
+            except urllib.error.HTTPError as e:
+                if e.code not in (429, 500, 502, 503, 504):
+                    raise
+                last = e
+            except (http.client.IncompleteRead, http.client.HTTPException, OSError) as e:
+                last = e
+            time.sleep(2 * (attempt + 1))
+        raise last
 
     def warm(self, title_id=None):
         with self._warm_lock:
