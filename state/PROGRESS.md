@@ -60,6 +60,10 @@ Done:
 - NF box backfill runs 9372963e..fecfd785: 2,752 targeted ids refetched from SA (1,978 fetched, 773 unavailable in SA, 1 error). Series without episodes 2,487 -> 492; all 492 have numberOfSeasons 0 on Netflix SA's own page (nothing published).
 - b6c6f701 NF boxshots from title pages; 47d16cfa AMZN/NF notes in schema/platforms.json + dedupe_amzn.py rewrites stored AMZN links to /-/ar/detail/<id>.
 - AMZN box loop: run 1 01df4276 (1,648 not-in-SA records removed), run 2 6d4f443f. ~46% of newly discovered ids are SA-available unique titles; catalog grows by BFS until the SA catalog is covered.
+- 1a3894c2 NF boxshots applied: portrait posters 3,978 -> 6,914 exact boxshot (+764 older boxshot URLs); landscape-only 3,165; no image 1,603 (Netflix shows only the grey placeholder). ad4c8fd1: last NF error (81747803) resolved -> NF errors 119 -> 0.
+- AMZN SA-verified records so far (1,966): title.ar Arabic 57% (was 14%), description 68% (was 19%), episode descriptions 79% (was 13%). Not-yet-reverified old records: 9% / 13% / 8%.
+- Background: /workspace/asm-amzn-nf-tools/loop.sh AMZN (bounded, 12 x 20-min runs, ends by ~20:15 Riyadh or when remaining = 0), log /workspace/asm-amzn-nf-tools/amzn.log; each run commits "AMZN: SA box backfill run N".
+Next steps: when the loop ends, check status/AMZN.json remaining; if > 0, run it again from the box: cd /workspace/asm-amzn-nf && /workspace/asm-amzn-nf-tools/loop.sh AMZN 6 20. AMZN cannot run on Actions (US territory) without a Saudi IP.
 Current step: one-time SA box backfill loops (AMZN: run.py 20-min runs x<=12 + dedupe_amzn.py removes not-in-SA files; NF: 2,752 targeted ids). Each loop iteration commits "AMZN|NF: SA box backfill run N".
 Next steps: when loops end -> measure Arabic %, episodes, posters; update README AMZN/NF sections + schema/platforms.json; AMZN must be re-seeded from a Saudi IP (Actions refuses non-SA territory).
 
