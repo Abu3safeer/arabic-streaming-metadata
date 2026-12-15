@@ -1,6 +1,18 @@
 """STC TV (Saudi, Arabic): the app's public mpx (thePlatform) catalog feeds. Series/movies with Arabic titles,
 descriptions, posters, year, genres, credits; episodes per series (season/episode numbers, thumbnails, runtime)."""
+import base64
+from urllib.parse import quote
+
 from core import Http, new_title, episode, finalize
+
+PA = "http://data.entertainment.tv.theplatform.eu/entertainment/data/ProgramAvailability/"
+
+
+def web_url(typ, num, guid):
+    """The title's details overlay on the public web app (what a card's "more info" opens):
+    https://web.stctv.com/?<movie|series>=<base64 ProgramAvailability URI>&guid=<base64 guid>."""
+    b = lambda v: quote(base64.b64encode(str(v).encode()).decode(), safe="")
+    return "https://web.stctv.com/?%s=%s&guid=%s" % ("movie" if typ == "movie" else "series", b(PA + str(num)), b(guid or ""))
 
 FEED = "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true"
 PAGE = 500
@@ -44,7 +56,7 @@ class Source:
         if not ents:
             return None
         e = ents[0]
-        t = new_title(self.code, tid, url, source="stctv-mpx-feed", type=typ)
+        t = new_title(self.code, tid, web_url(typ, num, e.get("guid")), source="stctv-mpx-feed", type=typ)
         t["title"]["ar"], t["title"]["en"] = _loc(e, "title") or _loc(e, "sortTitle"), e.get("title")
         t["description"]["ar"] = _loc(e, "longDescription") or _loc(e, "description")
         t["description"]["en"] = e.get("longDescription") or e.get("description")

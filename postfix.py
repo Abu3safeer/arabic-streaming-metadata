@@ -4,7 +4,7 @@
 
 - STARZ: portrait poster (<asset>-portrait-poster-v2.jpg) instead of the landscape hero, https only; drop
   generic placeholder pages (site default share image + generic page title, e.g. "news-01" clips, "coming soon").
-- STC / YANGO: https posters ("http://" -> "https://", protocol-relative "//" -> "https://").
+- STC: url = the public web app details link (not the feed). STC / YANGO: https posters ("http://" -> "https://", protocol-relative "//" -> "https://").
 - WCHT: type from the id prefix (series-/movie-/show-).
 - SHAHID: an episode description that only repeats the episode title is emptied.
 - TOD: drop /subcategory/ promo + listing pages and "page not found" pages.
@@ -53,6 +53,9 @@ def starz(t):
 def stc(t):
     for k in ("poster", "backdrop"):
         t[k] = https(t.get(k))
+    from sources.stc import web_url
+    typ, num = t["id"].split("-", 1)
+    t["url"] = web_url(typ, num, t.get("guid"))
 
 
 def yango(t):
