@@ -428,3 +428,322 @@ Percentages are the share of saved titles (or of episodes, where marked) where t
 - **Removed titles:** the index lists exactly the title files present. A title that is no longer in `data/<CODE>/index.json` is no longer published. The scraper does not delete a saved file when a later fetch finds the title unavailable, so removal from the platform is not always reflected immediately; treat absence from the index as the removal signal, and compare with `state/<CODE>.json` for the reason an id has no data.
 - **Additive changes:** new optional fields may appear. Readers should ignore unknown keys (the schemas allow them).
 
+## 11. Platforms in detail
+
+Each section lists the id format, the link format, quirks and how completely fields are filled (snapshot `1ba3e52f`). "Series with episode list" counts series (plus MRYA `audio`) titles whose `seasons` is non-empty. Episode percentages are over all episodes of the platform.
+
+### AMZN — Amazon Prime Video
+
+- **Saved titles:** 7758 (catalog ids: 85298). **Types:** movie 5198, series 2560.
+- **Id format:** `^[0-9A-Z]{26}$` (example `0F5PIYIVMRFRAKPMMOQG9U53CG`).
+- **Link format:** `https://www.primevideo.com/-/ar/region/eu/detail/<id>`.
+- **Source value:** `primevideo-page`. **Last run:** 2026-12-15T11:28:19+00:00, runner `github-actions`, queue left 71820.
+- **State statuses:** ok 7758, unavailable 6933.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 99%, genres 100%, cast 96%, crew 97%. `poster == backdrop`: 0%. No image at all: 1.
+- **Series with episode list:** 2560 of 2560 (100%); 8314 seasons, 118741 episodes.
+- **Episodes filled:** number 100%, id 100%, title 100%, description 100%, thumbnail 100%, url 0%, duration_sec 100%, air_date 100%.
+- A series or movie can be reached through many Prime ids (season pages, episode pages, ASIN/GTI forms). Each show is stored once, under the first id that resolved to it: series are keyed by the id of their first season, movies by (title.ar, poster). Other ids are recorded as unavailable in state/AMZN.json and have no file.
+- title.ar and description.ar hold the Arabic-storefront text, which is often in English (title.ar is Latin-script for most titles). title.en and description.en are always null.
+- Series title is the parent show title with a trailing ' - الموسم N' removed.
+- poster is the portrait packshot for movies; series packshots are 4:3 key art. backdrop is the landscape heroshot.
+- Episode air_date is Arabic date text, e.g. '4 سبتمبر 1997', not ISO.
+- Catalog is still being backfilled (large queue); the count grows with every run.
+
+### APTV — Apple TV
+
+- **Saved titles:** 4730 (catalog ids: 153444). **Types:** series 4617, movie 113.
+- **Id format:** `^(show|movie)-umc\.cmc\.[0-9a-z]+$` (example `show-umc.cmc.103uvcrrghttyn93pwq9ctqnd`).
+- **Link format:** `https://tv.apple.com/sa/show/<slug>/<umc id>`; `https://tv.apple.com/sa/movie/<slug>/<umc id>`.
+- **Source value:** `apple-uts`. **Last run:** 2026-12-15T11:28:20+00:00, runner `github-actions`, queue left 35919.
+- **State statuses:** ok 4730, unavailable 112795.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 98%, description.en 0%, poster 99%, backdrop 99%, year 71%, genres 96%, cast 58%, crew 61%. `poster == backdrop`: 0%. No image at all: 43.
+- **Series with episode list:** 4612 of 4617 (100%); 7413 seasons, 113298 episodes.
+- **Episodes filled:** number 100%, id 100%, title 100%, description 100%, thumbnail 100%, url 100%, duration_sec 100%, air_date 0%.
+- id = 'show-' or 'movie-' + the Apple umc.cmc id; the URL ends with the umc.cmc id.
+- Covers the Apple catalog; IT (iTunes) is not scraped separately.
+- Most of the listed catalog is marked unavailable (titles not offered on the Saudi storefront), so saved titles are far fewer than catalog entries.
+- poster 600x900 (portrait), backdrop 1920x1080.
+- Catalog is still being backfilled.
+
+### ARBY — Alarabyplus
+
+- **Saved titles:** 246 (catalog ids: 271). **Types:** series 173, movie 73.
+- **Id format:** `^(shows|movies)-[0-9a-f]{24}$` (example `shows-0816c2c34101fe0ecc87ec9e`).
+- **Link format:** `https://www.alarabyplus.com/ar/shows/<slug>`; `https://www.alarabyplus.com/ar/movies/<slug>`.
+- **Source value:** `alarabyplus-api`. **Last run:** 2026-12-15T05:30:35+00:00, runner `github-actions`, queue left 0.
+- **State statuses:** ok 246, unavailable 25.
+- **Filled:** title.ar 100%, title.en 70%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 100%, genres 100%, cast 37%, crew 57%. `poster == backdrop`: 0%. No image at all: 0.
+- **Optional fields filled:** content_rating 80% (present on 246), tags 70% (present on 246), duration_sec 30% (present on 73).
+- **Series with episode list:** 173 of 173 (100%); 230 seasons, 5256 episodes.
+- **Episodes filled:** number 100%, id 100%, title 100%, description 92%, thumbnail 100%, url 100%, duration_sec 100%, air_date 0%.
+- The URL uses a slug, not the id; always use the stored url.
+- Optional fields: content_rating, tags, and duration_sec (movies).
+
+### DP — Dubai Plus
+
+- **Saved titles:** 498 (catalog ids: 716). **Types:** series 493, movie 5.
+- **Id format:** `^(series|movie)-\d+$` (example `series-691618344307`).
+- **Link format:** `https://www.dubaiplus.net/web/ar-AE/s/series/<numeric id>_<slug>`; `https://www.dubaiplus.net/web/ar-AE/m/movie/<numeric id>_<slug>`.
+- **Source value:** `dubaiplus-public-api`. **Last run:** 2026-12-15T05:38:18+00:00, runner `github-actions`, queue left 0.
+- **State statuses:** ok 498, unavailable 218.
+- **Filled:** title.ar 100%, title.en 100%, description.ar 95%, description.en 0%, poster 100%, backdrop 100%, year 90%, genres 95%, cast 53%, crew 0%. `poster == backdrop`: 2%. No image at all: 0.
+- **Optional fields filled:** content_rating 95% (present on 498), duration_sec 1% (present on 5).
+- **Series with episode list:** 492 of 493 (100%); 615 seasons, 15370 episodes.
+- **Episodes filled:** number 100%, id 100%, title 100%, description 30%, thumbnail 100%, url 0%, duration_sec 99%, air_date 0%.
+- Seasons carry description and episodes_count.
+- Optional fields: content_rating, duration_sec (movies).
+
+### DSNP — Disney+
+
+- **Saved titles:** 3057 (catalog ids: 3064). **Types:** movie 2016, series 1041.
+- **Id format:** `^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$` (example `bb33d0c2-b077-4bc0-a549-d2ca27d4afa8`).
+- **Link format:** `https://www.disneyplus.com/ar-sa/browse/entity-<id>`.
+- **Source value:** `disneyplus-page`. **Last run:** 2026-12-15T09:30:13+00:00, runner `github-actions`, queue left 0.
+- **State statuses:** ok 3057, unavailable 7.
+- **Filled:** title.ar 100%, title.en 100%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 100%, genres 100%, cast 85%, crew 73%. `poster == backdrop`: 0%. No image at all: 0.
+- **Optional fields filled:** content_rating 100% (present on 3057).
+- **Series with episode list:** 1038 of 1041 (100%); 1845 seasons, 24775 episodes.
+- **Episodes filled:** number 100%, id 100%, title 100%, description 100%, thumbnail 100%, url 0%, duration_sec 0%, air_date 0%.
+- title.ar is the ar-sa page title; title.en is the en-sa page title (often identical to title.ar when Disney keeps the Latin title).
+- Optional field: content_rating (always filled).
+- Episodes have no url, duration or air_date.
+
+### HP — Hilal Play
+
+- **Saved titles:** 165 (catalog ids: 165). **Types:** series 130, movie 35.
+- **Id format:** `^[a-z0-9-]+$` (example `a-bunch-of-lives`).
+- **Link format:** `https://hilalplay.com/ar/detail/<id>`.
+- **Source value:** `hilalplay-public-api`. **Last run:** 2026-12-15T05:33:24+00:00, runner `github-actions`, queue left 0.
+- **State statuses:** ok 165.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 100%, genres 100%, cast 69%, crew 88%. `poster == backdrop`: 0%. No image at all: 0.
+- **Optional fields filled:** duration_sec 21% (present on 35).
+- **Series with episode list:** 128 of 130 (98%); 209 seasons, 7436 episodes.
+- **Episodes filled:** number 100%, id 100%, title 100%, description 100%, thumbnail 100%, url 100%, duration_sec 100%, air_date 0%.
+- id is a slug.
+- Season id is an integer (other platforms use strings).
+- Optional field: duration_sec (movies).
+
+### IT — iTunes
+
+Not scraped: iTunes Search API returns no TV seasons for the Saudi store (country=sa); Apple catalog is covered by APTV. No `data/IT/` folder.
+
+### MRYA — Maraya
+
+- **Saved titles:** 1534 (catalog ids: 1537). **Types:** series 1096, movie 302, audio 136.
+- **Id format:** `^\d+$` (example `104`).
+- **Link format:** `https://maraya.sba.net.ae/ar/title/<id>`.
+- **Source value:** `faulio-public-api`. **Last run:** 2026-12-15T06:00:23+00:00, runner `github-actions`, queue left 0.
+- **State statuses:** ok 1534, unavailable 3.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 100%, genres 99%, cast 13%, crew 46%. `poster == backdrop`: 3%. No image at all: 0.
+- **Optional fields filled:** channels 85% (present on 1534).
+- **Series with episode list:** 1232 of 1232 (100%); 2244 seasons, 53450 episodes.
+- **Episodes filled:** number 100%, id 100%, title 100%, description 39%, thumbnail 100%, url 100%, duration_sec 100%, air_date 0%.
+- type can be 'audio' (radio programs) besides movie and series.
+- Optional field: channels.
+- Seasons carry episodes_count.
+- Long daily shows are capped at 300 episodes per season by the scraper.
+- poster equals backdrop for some titles (no separate portrait).
+- Marked geo-blocked in the workflow (needs SA_PROXY on Actions).
+- Ids are numeric strings of 1-4 digits; MRYA and OULA ids are independent namespaces.
+
+### NF — Netflix
+
+- **Saved titles:** 13171 (catalog ids: 26614). **Types:** movie 8857, series 4312, null 2.
+- **Id format:** `^\d+$` (example `81676358`).
+- **Link format:** `https://www.netflix.com/sa/title/<id>`.
+- **Source value:** `netflix-web+graphql`. **Last run:** 2026-12-15T08:12:05+00:00, runner `github-actions`, queue left 0.
+- **State statuses:** error 119, ok 13171, unavailable 13324.
+- **Filled:** title.ar 99%, title.en 99%, description.ar 98%, description.en 98%, poster 79%, backdrop 70%, year 50%, genres 97%, cast 88%, crew 0%. `poster == backdrop`: 37%. No image at all: 2792.
+- **Series with episode list:** 1825 of 4312 (42%); 2645 seasons, 21615 episodes.
+- **Episodes filled:** number 100%, id 100%, title 100%, description 99%, thumbnail 100%, url 100%, duration_sec 100%, air_date 100%.
+- poster is the portrait boxshot when known; otherwise poster holds the landscape image and poster == backdrop. Many titles have no image at all (poster and backdrop null).
+- Only part of the series have a season/episode list.
+- Episode url is https://www.netflix.com/watch/<episode id>; air_date is YYYY-MM-DD.
+- About half of the catalog is marked unavailable (not offered in Saudi Arabia).
+- Marked geo-blocked in the workflow.
+
+### NP — Noor Play
+
+- **Saved titles:** 200 (catalog ids: 200). **Types:** null 200.
+- **Id format:** `^\d+$` (example `238440`).
+- **Link format:** `https://noorplay.com/ar/show/<id>/<slug>`.
+- **Source value:** `page-jsonld/og`. **Last run:** 2026-12-15T08:22:50+00:00, runner `local`, queue left 0.
+- **State statuses:** ok 200.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 82%, year 0%, genres 0%, cast 0%, crew 0%. `poster == backdrop`: 0%. No image at all: 0.
+- type is always null; seasons are always empty.
+- title.ar is the page <title>: it starts with 'نور بلاي - ' and is cut off with ' ...'.
+- poster is the portrait card image when one was found on listing pages; otherwise poster is the landscape image and backdrop is null or landscape.
+- year, genres, cast and crew are never filled.
+
+### ORBIT — Orbit Now
+
+- **Saved titles:** 773 (catalog ids: 773). **Types:** series 398, movie 375.
+- **Id format:** `^vod-[A-Za-z0-9_-]+$` (example `vod-MLuExn3205uRb7sHgAJhM`).
+- **Link format:** `movies: https://watch.orbit-now.com/watch/<contentId>/VOD`; `series: https://watch.orbit-now.com/home?contentId=<series contentId>&contentType=VOD`.
+- **Source value:** `orbitnow-guest-api`. **Last run:** 2026-12-15T05:33:54+00:00, runner `github-actions`, queue left 0.
+- **State statuses:** ok 773.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 99%, description.en 0%, poster 100%, backdrop 100%, year 100%, genres 100%, cast 18%, crew 42%. `poster == backdrop`: 0%. No image at all: 1.
+- **Optional fields filled:** duration_sec 49% (present on 375).
+- **Series with episode list:** 398 of 398 (100%); 506 seasons, 10352 episodes.
+- **Episodes filled:** number 100%, id 100%, title 100%, description 100%, thumbnail 100%, url 0%, duration_sec 100%, air_date 0%.
+- Movie links are playback links (the player route). A guest opening one is redirected to the home page; playback needs a subscription. This is intentional, per the owner.
+- Series links use the series' own contentId from the API details and open the series details.
+- id == contentId.
+- Optional field: duration_sec (movies).
+- Marked geo-blocked in the workflow.
+
+### OSN — OSN+
+
+- **Saved titles:** 2234 (catalog ids: 2234). **Types:** series 1136, movie 1098.
+- **Id format:** `^(\d+|series-\d+)$` (example `series-77762`).
+- **Link format:** `movies: https://osnplus.com/ar-sa/movie/<slug>-<id>`; `series: https://osnplus.com/ar-sa/series/<slug>-<numeric series id>`.
+- **Source value:** `osn-series-page`, `osn-video-sitemap`. **Last run:** 2026-12-15T08:48:41+00:00, runner `local`, queue left 0.
+- **State statuses:** ok 2234.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 51%, genres 51%, cast 46%, crew 32%. `poster == backdrop`: 8%. No image at all: 4.
+- **Optional fields filled:** content_rating 51% (present on 1136), tags 49% (present on 1098), duration_sec 49% (present on 1098), release_date 49% (present on 1098).
+- **Series with episode list:** 1136 of 1136 (100%); 2338 seasons, 26644 episodes.
+- **Episodes filled:** number 98%, id 100%, title 100%, description 82%, thumbnail 82%, url 100%, duration_sec 47%, air_date 80%.
+- Movie ids are numeric strings; series ids are 'series-<number>' and the file is series-<number>.json.
+- Movies come from the video sitemap (source osn-video-sitemap); series from series pages (source osn-series-page).
+- poster is portrait artwork when harvested; otherwise poster holds the landscape image (poster == backdrop).
+- Optional fields: content_rating (series); duration_sec, release_date, tags (movies).
+- Episode air_date is YYYY-MM-DD or a year only (YYYY).
+- Geo-blocked from GitHub Actions: data is seeded from a machine with a Saudi IP and can lag behind the platform.
+
+### OULA — Aloula
+
+- **Saved titles:** 452 (catalog ids: 452). **Types:** series 402, movie 50.
+- **Id format:** `^\d+$` (example `12`).
+- **Link format:** `https://aloula.sba.sa/ar/title/<id>`.
+- **Source value:** `faulio-public-api`. **Last run:** 2026-12-15T05:39:08+00:00, runner `github-actions`, queue left 0.
+- **State statuses:** ok 452.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 100%, genres 99%, cast 1%, crew 0%. `poster == backdrop`: 23%. No image at all: 0.
+- **Optional fields filled:** channels 100% (present on 452).
+- **Series with episode list:** 402 of 402 (100%); 687 seasons, 22048 episodes.
+- **Episodes filled:** number 100%, id 100%, title 100%, description 50%, thumbnail 100%, url 100%, duration_sec 100%, air_date 0%.
+- Same platform software as MRYA.
+- Optional field: channels.
+- Seasons carry episodes_count.
+- poster equals backdrop for some titles.
+- Long daily shows are capped at 300 episodes per season.
+- Marked geo-blocked in the workflow.
+
+### SHA — Shasha
+
+- **Saved titles:** 174 (catalog ids: 174). **Types:** series 174.
+- **Id format:** `^\d+$` (example `112240811197729`).
+- **Link format:** `https://shasha.com/?id=s<id>`.
+- **Source value:** `shasha-api`. **Last run:** 2026-12-15T05:30:55+00:00, runner `github-actions`, queue left 0.
+- **State statuses:** ok 174.
+- **Filled:** title.ar 100%, title.en 100%, description.ar 52%, description.en 52%, poster 100%, backdrop 100%, year 100%, genres 100%, cast 27%, crew 36%. `poster == backdrop`: 0%. No image at all: 0.
+- **Optional fields filled:** content_rating 59% (present on 174).
+- **Series with episode list:** 173 of 174 (99%); 174 seasons, 3226 episodes.
+- **Episodes filled:** number 100%, id 100%, title 100%, description 17%, thumbnail 100%, url 0%, duration_sec 100%, air_date 0%.
+- Only series. The 's' prefix in the link is not part of the id.
+- Arabic and English titles and descriptions.
+- Optional field: content_rating.
+
+### SHAHID — Shahid
+
+- **Saved titles:** 4094 (catalog ids: 4109). **Types:** series 2734, movie 1360.
+- **Id format:** `^(show|movie)-\d+$` (example `show-1000112`).
+- **Link format:** `series: https://shahid.mbc.net/ar/series/<slug>/series-<n> or https://shahid.mbc.net/ar/shows/<slug>/show-<n>`; `movies: https://shahid.mbc.net/ar/player/movies/<slug>/id-<n>`.
+- **Source value:** `shahid-api`. **Last run:** 2026-12-15T06:48:14+00:00, runner `github-actions`, queue left 15.
+- **State statuses:** error 15, ok 4094.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 97%, description.en 0%, poster 100%, backdrop 43%, year 92%, genres 100%, cast 58%, crew 73%. `poster == backdrop`: 0%. No image at all: 0.
+- **Series with episode list:** 2734 of 2734 (100%); 3719 seasons, 111829 episodes.
+- **Episodes filled:** number 100%, id 100%, title 26%, description 26%, thumbnail 100%, url 100%, duration_sec 100%, air_date 100%.
+- Episode title and description are often null or blank.
+- backdrop is missing for most titles.
+- Episode air_date is YYYY-MM-DD.
+
+### STARZ — STARZPLAY
+
+- **Saved titles:** 2097 (catalog ids: 2097). **Types:** movie 1083, series 987, null 27.
+- **Id format:** `^\d+$` (example `129170472357`).
+- **Link format:** `https://starzplay.com/ar/series/<slug>/<id>`; `https://starzplay.com/ar/movies/<slug>/<id>`; `also with a channel segment, e.g. /ar/admn/movies/<slug>/<id> or /ar/jiohotstar/series/<slug>/<id>`.
+- **Source value:** `page-jsonld/og`. **Last run:** 2026-12-15T05:47:46+00:00, runner `github-actions`, queue left 0.
+- **State statuses:** ok 2097.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 4%, year 52%, genres 96%, cast 44%, crew 44%. `poster == backdrop`: 0%. No image at all: 1.
+- **Series with episode list:** 0 of 987 (0%); 0 seasons, 0 episodes.
+- Series have seasons_count and episodes_count but seasons is always an empty list (no episode list).
+- Most posters are the landscape hero image (-hero-main-v2-*.jpg, often http://) with backdrop null; only some titles have a portrait poster with the hero image as backdrop.
+- type is null for some titles.
+- Geo-blocked from GitHub Actions: seeded from a machine with a Saudi IP; can lag.
+
+### STC — STC TV
+
+- **Saved titles:** 5089 (catalog ids: 5091). **Types:** movie 4237, series 852.
+- **Id format:** `^(movie|series)-\d+$` (example `movie-106833448347`).
+- **Link format:** `https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=<numeric id>`.
+- **Source value:** `stctv-mpx-feed`. **Last run:** 2026-12-15T05:59:26+00:00, runner `github-actions`, queue left 0.
+- **State statuses:** ok 5089, unavailable 2.
+- **Filled:** title.ar 100%, title.en 100%, description.ar 100%, description.en 100%, poster 100%, backdrop 100%, year 100%, genres 100%, cast 0%, crew 0%. `poster == backdrop`: 0%. No image at all: 0.
+- **Optional fields filled:** duration_sec 83% (present on 4237), guid 100% (present on 5089).
+- **Series with episode list:** 850 of 852 (100%); 1282 seasons, 16800 episodes.
+- **Episodes filled:** number 100%, id 100%, title 100%, description 100%, thumbnail 100%, url 0%, duration_sec 100%, air_date 0%.
+- url is the public catalog feed entry (JSON), not a web page for viewers. No viewer page link is stored.
+- Optional fields: guid (always), duration_sec (movies, may be a float).
+- Season id and title are always null.
+- Arabic and English titles and descriptions.
+
+### TOD — TOD
+
+- **Saved titles:** 1208 (catalog ids: 1258). **Types:** movie 789, series 415, null 4.
+- **Id format:** `^\d+$` (example `101450`).
+- **Link format:** `https://www.tod.tv/ar/series/<category>/<slug>-<id>`; `https://www.tod.tv/ar/movies/<category>/<slug>-<id>`.
+- **Source value:** `page-jsonld/og`. **Last run:** 2026-12-15T05:42:10+00:00, runner `local`, queue left 0.
+- **State statuses:** error 50, ok 1208.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 0%, genres 100%, cast 9%, crew 58%. `poster == backdrop`: 0%. No image at all: 0.
+- **Series with episode list:** 413 of 415 (100%); 413 seasons, 3739 episodes.
+- **Episodes filled:** number 100%, id 0%, title 100%, description 100%, thumbnail 0%, url 100%, duration_sec 0%, air_date 0%.
+- year is never filled.
+- Seasons carry episodes_count; season id/title and episode id/thumbnail/duration are null.
+- poster is the portrait rendition (400x600), backdrop the landscape one.
+- Geo-blocked from GitHub Actions: seeded from a machine with a Saudi IP; can lag.
+- Some catalog entries fail to parse and are recorded as error in state/TOD.json.
+
+### VIU — Viu
+
+- **Saved titles:** 306 (catalog ids: 306). **Types:** series 249, movie 57.
+- **Id format:** `^\d+$` (example `1116589`).
+- **Link format:** `https://www.viu.com/ott/sa/ar/vod/<id>/<slug>`.
+- **Source value:** `viu-page`. **Last run:** 2026-12-15T05:33:03+00:00, runner `local`, queue left 0.
+- **State statuses:** ok 306.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 100%, genres 54%, cast 99%, crew 74%. `poster == backdrop`: 3%. No image at all: 0.
+- **Optional fields filled:** series_id 100% (present on 306).
+- **Series with episode list:** 249 of 249 (100%); 306 seasons, 5618 episodes.
+- **Episodes filled:** number 5%, id 100%, title 5%, description 5%, thumbnail 5%, url 100%, duration_sec 0%, air_date 0%, duration 5%.
+- Episodes of a series are grouped by slug; the record id is the lowest episode product id in the group, so the id of a series can change if an episode with a lower id appears.
+- series_id holds Viu's series id.
+- Every title (movies too) has one season (number 1). Episodes carry id and url; only the last episode carries number, title, description, thumbnail and duration (extra key 'duration', seconds as a string).
+- Geo-blocked from GitHub Actions: seeded from a machine with a Saudi IP; can lag.
+
+### WCHT — Watch It
+
+- **Saved titles:** 680 (catalog ids: 680). **Types:** null 680.
+- **Id format:** `^series-\d+$` (example `series-1184`).
+- **Link format:** `https://www.watchit.com/watch/ar/series/<slug>/<id>`.
+- **Source value:** `page-jsonld/og`. **Last run:** 2026-12-15T08:14:23+00:00, runner `local`, queue left 0.
+- **State statuses:** ok 680.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 0%, genres 0%, cast 0%, crew 0%. `poster == backdrop`: 0%. No image at all: 0.
+- type is always null; seasons always empty; year, genres, cast, crew never filled.
+- The same show can appear as two ids: the original and a subtitled version whose title ends with 'مترجم' (e.g. series-1184 'زوجين شابين' and series-1185 'زوجين شابين - مترجم'). They are separate records.
+- poster is the portrait rendition served to phones; backdrop is the landscape image.
+- Marked geo-blocked in the workflow.
+
+### WK — Wide Khaliji
+
+Not scraped: No web service: widekhaliji.com has no DNS record (dig returns nothing) and wide.sa is an unrelated agency; Wide exists only as the Android app 'واجد Wide' (com.ims.widekhaliji). No `data/WK/` folder.
+
+### YANGO — Yango Play
+
+- **Saved titles:** 2068 (catalog ids: 2068). **Types:** null 2068.
+- **Id format:** `^[0-9a-f]{32}$` (example `002d1ffb3b7d480ca21f72d1d98592b7`).
+- **Link format:** `https://play.yango.com/ar/movies/film/<id>`.
+- **Source value:** `page-jsonld/og`. **Last run:** 2026-12-15T05:47:29+00:00, runner `github-actions`, queue left 0.
+- **State statuses:** ok 2068.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 99%, genres 0%, cast 0%, crew 0%. `poster == backdrop`: 0%. No image at all: 0.
+- type is always null although the URL path says movies/film; seasons always empty; genres, cast, crew never filled.
+- poster is the vertical poster (600x900) when published, backdrop the landscape one (816x459).
+
