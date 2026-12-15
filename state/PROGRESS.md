@@ -47,20 +47,15 @@ Next steps: none.
 - Current step: DONE.
 - Next steps: none for the guide. (Percentages in README are a snapshot of 1ba3e52f; refresh them if needed.)
 
-## Review fixes (user t145u "fix all problems") - started 2026-12-15 ~16:00 Riyadh
-AMZN + NF are handled by another worker: do not touch. Worktrees: /workspace/asm-code (code commits, clean), /workspace/asm-fix (STARZ box run), /workspace/asm-yango (YANGO box run). Logs /workspace/asm-logs.
-### Done
-- 07e866cc workflow: merge_run.py 3-way merge commit job + postfix.py, discard only geo-block signatures, chain max 40 without parallel chains.
-- 07e866cc postfix.py data fixes: STARZ 1992 portraits/https + 27 placeholders dropped; STC 12 https; YANGO 10 '//'; WCHT type; SHAHID 1973 titles ep desc==title emptied; TOD 54 promo/not-found dropped.
-- 923fd8d2 generic.py: STARZ episodes API, NP title/type/episodes, YANGO type, WCHT type, TOD skip.
-- 78237b35 SHAHID: 15 HTTP-400 ids -> unavailable; parser ep desc != title.
-- 3f9133f9 VIU episode list via gateway product-list (guest token).
-- 64f6a9f0 YANGO episodes via the app's GraphQL queries.
-- eac159ef NP (4,666 eps, clean titles, 167 series/33 movies) + WCHT (type) data.
-- 7925e756 TOD (50 errors retried, 1204 titles) + VIU (6,305 eps) data.
-- Not possible: WCHT episodes (api.watchit.com answers 401 without app-signed headers, responses AES-encrypted -> would need breaking the app's crypto). TOD Arabic titles: the /ar/ page itself (title, og:title, page data) only carries the Latin name (e.g. 'Alimny Hubak').
-### Current step
-- STARZ (asm-fix) + YANGO (asm-yango) box runs; STC link check in browser (candidate https://web.stctv.com/play?id=<b64 id>&guid=<b64 guid>).
-### Next steps
-1. When STARZ/YANGO runs finish: copy data/<P>, state/<P>.json, status/<P>.json into asm-code, python3 postfix.py, commit, push.
-2. STC url fix (sources/stc.py + data) after browser check. 3. README sections 5.3/5.4/9/11 + schema/platforms.json. 4. gh workflow run scrape.yml; verify merge log.
+## AMZN + NF fixes (worker T-22, started 2026-12-15 ~16:00 Riyadh)
+Findings (evidence):
+- AMZN: GitHub runners get Prime Video territory US / region na (probe run 49547229722: "currentTerritory" US, url /region/na/). From the Saudi box: territory SA, region eu. The 72k queue was the US catalog via BFS (every /detail/ link incl. episode/season ids and recommendations). Not-in-SA titles show only the message "هذا الفيديو غير متاح حاليًا" and English metadata -> the low Arabic share. ?language=, cookies, Accept-Language change nothing (tested).
+- NF: the no-login GraphQL answers for the caller IP country. From Actions (US) series 81610895 has 0 seasons, from the SA box 1 season / 12 episodes -> cause of the 2,487 series without episodes. The 174 empty records are complete when fetched from SA. IncompleteRead came from the warm-up page (probe log).
+Done:
+- 6ddafc2d NF: no empty records saved; keep SA episode lists when a non-SA runner gets none; harvest_nf_boxshots.py (genre pages).
+- e96e7c86 NF: warm-up tolerates IncompleteRead (cookies already set).
+- 8dea08dc NF: +2576 portrait boxshots, portrait posters 3,978 -> 6,311 of 13,171.
+- 07846196 AMZN: SA-only (territory check, not-available titles skipped), links https://www.primevideo.com/-/ar/detail/<id>, discovery only from SA-available titles minus own season/episode ids, B0 ASIN ids ignored; queue reset 88,875 -> 7,984 (saved titles, re-verified with SCHEMA 4).
+Current step: one-time SA box backfill loops (AMZN: run.py 20-min runs x<=12 + dedupe_amzn.py removes not-in-SA files; NF: 2,752 targeted ids). Each loop iteration commits "AMZN|NF: SA box backfill run N".
+Next steps: when loops end -> measure Arabic %, episodes, posters; update README AMZN/NF sections + schema/platforms.json; AMZN must be re-seeded from a Saudi IP (Actions refuses non-SA territory).
+
