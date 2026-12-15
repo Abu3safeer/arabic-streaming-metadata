@@ -1,63 +1,49 @@
-# Arabic streaming metadata
+# Arabic streaming metadata — data guide for programs and bots
 
-Automatic, self-running scraper of title metadata from streaming platforms available in Saudi Arabia / MENA
-(Arabic first). Updated daily by GitHub Actions (`.github/workflows/scrape.yml`).
+This file is the contract for reading this repository. It describes every file, every field and every platform, so a program never has to guess. Machine-readable companions are in [`schema/`](schema/): [`title.schema.json`](schema/title.schema.json), [`index.schema.json`](schema/index.schema.json) and [`platforms.json`](schema/platforms.json).
 
-For each title: page URL, poster, description (ar/en), seasons & episodes count, episode thumbnails,
-episode descriptions and cast/crew where the platform publishes them. Images are stored as URLs.
+## 1. What this repository is
 
-* Data: `data/<PLATFORM>/<id>.json` (one file per title) + `data/<PLATFORM>/index.json`
-* Run status per platform: `status/<PLATFORM>.json` · incremental state: `state/<PLATFORM>.json`
-* Every run fetches new titles first, then titles whose parser version is old, then titles not refreshed for 14 days.
-  No per-run title cap, only a ~47 min time budget; while a queue is left the workflow starts the next run itself (full backfill).
-* `poster` is the portrait image and `backdrop` the landscape one. Platforms that publish no portrait artwork keep the
-  landscape image as `poster` (see "Posters" below).
+Metadata of movies and series offered by streaming platforms available in Saudi Arabia, collected automatically from each platform's public pages, sitemaps and guest APIs. Arabic first. Images are stored as URLs, never as files. GitHub Actions refreshes the data (`.github/workflows/scrape.yml`).
 
-Total titles: **50534** · last README build: 2026-12-15 11:28 UTC
+Titles saved: **50534** across 20 platforms (snapshot of commit `1ba3e52f`, 2026-12-15 11:29 UTC). Counts change with every run; read `data/<CODE>/index.json` → `count` for the current number.
 
-| Code | Platform | Status | Titles saved | Titles in catalog | Queue left | Last run (UTC) |
-|---|---|---|---|---|---|---|
-| AMZN | Amazon Prime Video | ✅ working | 7758 | 76534 | 71820 | 2026-12-15 11:28 |
-| APTV | Apple TV | ✅ working | 4730 | 153444 | 35919 | 2026-12-15 11:28 |
-| ARBY | Alarabyplus | ✅ working | 246 | 271 | 0 | 2026-12-15 05:30 |
-| DP | Dubai Plus | ✅ working | 498 | 716 | 0 | 2026-12-15 05:38 |
-| DSNP | Disney+ | ✅ working | 3057 | 3064 | 0 | 2026-12-15 09:30 |
-| HP | Hilal Play | ✅ working | 165 | 165 | 0 | 2026-12-15 05:33 |
-| IT | iTunes | ⛔ not scraped: iTunes Search API returns no TV seasons for the Saudi store (country=sa); Apple catalog is covered by APTV. | 0 | – | – | – |
-| MRYA | Maraya | ✅ working | 1534 | 1537 | 0 | 2026-12-15 06:00 |
-| NF | Netflix | ✅ working | 13171 | 26614 | 0 | 2026-12-15 08:12 |
-| NP | Noor Play | ✅ working | 200 | 200 | 0 | 2026-12-15 08:22 |
-| ORBIT | Orbit Now | ✅ working | 773 | 773 | 0 | 2026-12-15 05:33 |
-| OSN | OSN+ | ✅ working | 2234 | 2234 | 0 | 2026-12-15 08:48 |
-| OULA | Aloula | ✅ working | 452 | 452 | 0 | 2026-12-15 05:39 |
-| SHA | Shasha | ✅ working | 174 | 174 | 0 | 2026-12-15 05:30 |
-| SHAHID | Shahid | ✅ working | 4094 | 4109 | 15 | 2026-12-15 06:48 |
-| STARZ | STARZPLAY | ✅ working | 2097 | 2097 | 0 | 2026-12-15 05:47 |
-| STC | STC TV | ✅ working | 5089 | 5091 | 0 | 2026-12-15 05:59 |
-| TOD | TOD | ✅ working | 1208 | 1258 | 0 | 2026-12-15 05:42 |
-| VIU | Viu | ✅ working | 306 | 306 | 0 | 2026-12-15 05:33 |
-| WCHT | Watch It | ✅ working | 680 | 680 | 0 | 2026-12-15 08:14 |
-| WK | Wide Khaliji | ⛔ not scraped: No web service: widekhaliji.com has no DNS record (dig returns nothing) and wide.sa is an unrelated agency; Wide exists only as the Android app 'واجد Wide' (com.ims.widekhaliji). | 0 | – | – | – |
-| YANGO | Yango Play | ✅ working | 2068 | 2068 | 0 | 2026-12-15 05:47 |
+## 2. Where to fetch files
 
-## Posters
-Portrait `poster` + landscape `backdrop`: ARBY, DSNP, TOD, YANGO, NF (portrait where Netflix shows the title's boxshot in
-another title's page; others fall back to landscape), AMZN (movies; series only have a 4:3 key art), and the platforms whose
-own API/page publishes a vertical image (SHAHID, STC, ORBIT, SHA, DP, HP, MRYA, OULA, STARZ, VIU, APTV).
-No public portrait artwork: WCHT (its API is signed/encrypted, not used), OSN (title pages answer 406, only the sitemap thumbnail
-exists), NP.
-
-## Schema (`data/<PLATFORM>/<id>.json`)
-```json
-{"platform": "NF", "id": "81676358", "url": "https://www.netflix.com/sa/title/81676358", "type": "series",
- "title": {"ar": "...", "en": "..."}, "description": {"ar": "...", "en": "..."},
- "poster": "https://...", "backdrop": null, "year": 2024, "genres": ["..."],
- "seasons_count": 3, "episodes_count": 37,
- "seasons": [{"number": 1, "id": "...", "title": "...", "episodes": [
-   {"number": 1, "id": "...", "title": "...", "description": "...", "thumbnail": "https://...",
-    "url": "https://...", "duration_sec": 3408, "air_date": "2024-08-07"}]}],
- "cast": [{"name": "...", "character": "..."}], "crew": [{"name": "...", "job": "Director"}],
- "source": "netflix-web+graphql", "fetched_at": "2026-12-14T18:49:45+00:00"}
+```
+https://raw.githubusercontent.com/Abu3safeer/arabic-streaming-metadata/main/data/<CODE>/index.json
+https://raw.githubusercontent.com/Abu3safeer/arabic-streaming-metadata/main/data/<CODE>/<file>
+https://abu3safeer.github.io/arabic-streaming-metadata/            (viewer site)
+https://abu3safeer.github.io/arabic-streaming-metadata/data/<CODE>/index.json   (same data via GitHub Pages)
+https://abu3safeer.github.io/arabic-streaming-metadata/feed.json
 ```
 
-Run locally: `pip install requests && python run.py --platform SHAHID --max 20`
+All JSON is UTF-8. Raw GitHub URLs can be cached for a few minutes; use the `generated` field of an index to see when it was built. To read a consistent snapshot, clone the repository or read a specific commit SHA instead of `main`.
+
+## 3. Directory layout
+
+| Path | What it is | For consumers |
+|---|---|---|
+| `data/<CODE>/<file>.json` | One title. `<CODE>` is the platform code (section 8). | Main data. |
+| `data/<CODE>/index.json` | List of all titles saved for that platform, with summary fields. | Start here. |
+| `status/<CODE>.json` | Result of the platform's last run (counts, errors, queue left). | Health check. |
+| `state/<CODE>.json` | Scraper bookkeeping: cached catalog and per-title fetch status (`ok`, `unavailable`, `error`). | Tells which catalog ids have no data and why. |
+| `state/<CODE>.*.json` | Helper caches (e.g. `AMZN.shows.json`, `NF.boxshots.json`, `OSN.portraits.json`, `NP.portraits.json`, `AMZN.discovered.json`). | Internal; not needed to read titles. |
+| `site/history.json` | First-seen and last-change time per title, key `"<CODE>/<id>"`. | Incremental sync. |
+| `site/feed.json` | All platforms merged into one list for the viewer (short keys). | Optional shortcut. |
+| `site/index.html`, `site/app.js`, `site/style.css` | Viewer web page (GitHub Pages). | Humans. |
+| `schema/` | JSON Schemas and platform manifest. | Validation. |
+| `state/PROGRESS.md` | Work log of the maintainer bots. | Informational. |
+| `run.py`, `core.py`, `sources/`, `dedupe_amzn.py`, `apply_boxshots.py`, `build_site.py`, `build_readme.py` | Scraper and build scripts. | Do not need to run them to read data. |
+
+File names: `<file>` is the title `id` with every character outside `[0-9A-Za-z._-]` replaced by `_`, cut to 120 characters, plus `.json`. Today every file name equals `<id>.json`. Always use the `file` field from the index instead of building the name.
+
+## 4. Update schedule
+
+- `.github/workflows/scrape.yml` runs on schedule at **00:23 UTC** and **12:41 UTC** (03:23 and 15:41 Riyadh), and can be started manually.
+- Each run scrapes platforms in parallel, then a commit job merges results, runs the Amazon dedupe and the Netflix/OSN poster pass, rebuilds the site and pushes one commit `data: update <date> <time> UTC`.
+- A platform run has a time budget of about 47 minutes. If titles are still queued (`status/<CODE>.json` → `remaining` > 0 and something was fetched), the workflow starts the next run itself, up to 10 chained runs. Large catalogs (AMZN, APTV) are still being backfilled, so their title counts grow.
+- Inside a platform, new titles are fetched first, then titles whose sitemap date changed, then titles fetched with an older parser version, then titles not refreshed for 14 days. The catalog list itself is re-listed about every 3 days.
+- A title file is rewritten only when its content changed; `fetched_at` is the time of that last change.
+- Some platforms are geo-blocked from GitHub's US runners (workflow flag `geo: true`: NF, STARZ, WCHT, VIU, TOD, AMZN, ORBIT, MRYA, OULA, DP, OSN). If a run fetches nothing, its output is discarded and the previous data stays. `status/<CODE>.json` → `runner` says whether the last run was `github-actions` or `local` (seeded from a machine with a Saudi IP).
+
