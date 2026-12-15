@@ -26,3 +26,27 @@ for f in glob.glob("data/NF/*.json"):
     n += 1
     idx = None
 print("NF portrait posters: %d of %d titles" % (n, total))
+
+
+# --- OSN: portrait artwork harvested from other title pages (state/OSN.portraits.json: item code -> url)
+import re
+try:
+    por = json.load(open("state/OSN.portraits.json"))
+except (OSError, ValueError):
+    por = {}
+n = total = 0
+for f in glob.glob("data/OSN/*.json"):
+    if f.endswith("index.json"):
+        continue
+    t = json.load(open(f))
+    total += 1
+    m = re.search(r"/([A-Za-z0-9-]+)_[^/_]*$", t.get("backdrop") or t.get("poster") or "")
+    p = por.get(m.group(1)) if m else None
+    if not p:
+        continue
+    n += 1
+    if t.get("poster") != p:
+        t["backdrop"] = t.get("backdrop") or t.get("poster")
+        t["poster"] = p
+        json.dump(t, open(f, "w"), ensure_ascii=False, indent=2)
+print("OSN portrait posters: %d of %d titles" % (n, total))
