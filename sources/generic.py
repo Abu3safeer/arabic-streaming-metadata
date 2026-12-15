@@ -18,11 +18,8 @@ CONFIGS = {
              "re": r"watchit\.com/watch/ar/[^/]+/[^/]+/((?:series|movie|show)-\d+)"},
     "NP": {"sitemaps": ["https://noorplay.com/sitemap.xml"], "re": r"noorplay\.com/(?:en|ar)/(?:show|movie)/(\d+)",
            "rewrite": ("/en/", "/ar/")},
-    "ARBY": {"sitemaps": ["https://www.alarabyplus.com/sitemap.xml"],
-             "re": r"alarabyplus\.com/en/((?:shows|movies)/[0-9a-z]+)", "rewrite": ("/en/", "/ar/"),
-             # some movie ids redirect to a broken generic page: app icon as og:image + site name as title
-             "placeholder_img": "web-app-manifest", "placeholder_title": "العربي بلس"},
-    "TOD": {"sitemaps": ["https://www.tod.tv/sitemap-ar-series.xml", "https://www.tod.tv/sitemap-ar-movies.xml"],
+    "TOD": {"sitemaps": ["https://www.tod.tv/sitemap-ar-series.xml", "https://www.tod.tv/sitemap-ar-movies.xml",
+                         "https://www.tod.tv/sitemap-ar-kids.xml"],
             "re": r"tod\.tv/ar/(?:series|movies?)/[^?#]*?-(\d+)/?(?:[?#]|$)", "browser": True},
 }
 
@@ -33,7 +30,27 @@ BROWSER_HEADERS = {"Accept": "text/html,application/xhtml+xml,application/xml;q=
                    "sec-ch-ua-platform": '"Windows"'}
 
 
+def _tod_portrait(t, page):
+    """TOD's ld image is a landscape rendition of a portrait crop; the resizer path segment sets the output size."""
+    u = t["poster"] or ""
+    n = re.sub(r"/\d+(?:\.\d+)?x\d+(?:\.\d+)?/([^/]+)$", r"/400x600/\1", u)
+    if n != u:
+        t["backdrop"], t["poster"] = u, n
+
+
+def _yango_portrait(t, page):
+    """Yango publishes the vertical poster as an avatars base URL; the landscape one stays as backdrop."""
+    m = re.search(r'"posters":\{"vertical":\{"avatarsUrl":"(?:https?:)?(//[^"]+)"', page)
+    if m:
+        t["backdrop"], t["poster"] = t["poster"], "https:" + m.group(1) + "/600x900"
+
+
+POST = {"TOD": _tod_portrait, "YANGO": _yango_portrait}
+
+
 class GenericSource:
+    SCHEMA = 2
+
     def __init__(self, code):
         self.code, self.cfg = code, CONFIGS[code]
         self.http = Http(min_interval=self.cfg.get("interval", 0.5),
@@ -66,6 +83,8 @@ class GenericSource:
             t["poster"] = None
             if (t["title"]["ar"] or "").strip() == self.cfg.get("placeholder_title"):
                 return None  # broken redirect to the site's generic page
+        if self.code in POST:
+            POST[self.code](t, r.text)
         if not (t["title"]["ar"] or t["description"]["ar"]):
             raise RuntimeError("no metadata in page (client-side rendered)")
         return finalize(t)

@@ -9,6 +9,8 @@ SM = "https://www.disneyplus.com/sitemap.xml"
 RX = re.compile(r"/browse/entity-([0-9a-f-]{36})")
 IMG = "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/%s/compose?format=webp&width=%d"
 
+IMG_P = "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/%s/compose?format=jpeg&width=600"
+
 
 def _num(s, word):
     m = re.search(word + r"\s*(\d+)", s or "")
@@ -17,6 +19,7 @@ def _num(s, word):
 
 class Source:
     code, name = "DSNP", "Disney+"
+    SCHEMA = 2
 
     def __init__(self):
         self.http = Http(min_interval=0.6)
@@ -60,9 +63,13 @@ class Source:
         t["title"]["ar"] = md.get("title") or eps.get("seriesTitle")
         desc = md.get("summary") or hero.get("synopsisText") or ld.get("description")
         t["description"]["ar"] = re.sub(r"<br\s*/?>", "\n", desc) if desc else None
-        t["poster"] = ld.get("image")
+        # the page's og/twitter image is the portrait artwork (ripcut id); ld.image is the landscape one
+        tw = next((x.get("content") for x in meta.get("metaTags") or []
+                   if x.get("property") == "twitter:image" and "ripcut-delivery" in str(x.get("content"))), None)
+        pid = re.search(r"/disney/([0-9a-f-]{36})", tw or "")
         bg = (hero.get("backgroundImage") or {}).get("defaultImage") or {}
-        t["backdrop"] = bg.get("source")
+        t["backdrop"] = bg.get("source") or ld.get("image")
+        t["poster"] = (IMG_P % pid.group(1)) if pid else ld.get("image")
         t["genres"] = md.get("genres") or ld.get("genre") or []
         yr = re.search(r"(19|20)\d\d", md.get("release") or str(ld.get("datePublished") or ""))
         t["year"] = int(yr.group(0)) if yr else None

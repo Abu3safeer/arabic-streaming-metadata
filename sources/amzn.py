@@ -3,6 +3,7 @@
 import json
 import os
 import re
+import threading
 
 from core import Http, new_title, episode, finalize
 
@@ -23,10 +24,16 @@ def _hydration(page):
 
 class Source:
     code, name = "AMZN", "Amazon Prime Video"
+    SCHEMA = 2
 
     def __init__(self):
         self.http = Http(min_interval=0.8)
-        self.found = set()
+        self.known, self.queue, self.lock = set(), [], threading.Lock()
+
+    def pop_new(self):
+        with self.lock:
+            out, self.queue = self.queue, []
+        return out
 
     def list_titles(self):
         ids = []
@@ -39,25 +46,27 @@ class Source:
                 ids += DET.findall(self.http.text(BASE + PREFIX + f))
             except Exception:  # noqa: BLE001
                 pass
-        seen = set()
+        seen = self.known
         for i in ids:
             if i not in seen:
                 seen.add(i)
                 yield i, BASE + PREFIX + "/detail/" + i, None
 
     def _remember(self, page):
-        new = set(DET.findall(page))
-        if not new:
-            return
-        try:
-            old = set(json.load(open(SEEN)))
-        except (OSError, ValueError):
-            old = set()
-        if not new - old:
-            return
-        os.makedirs(os.path.dirname(SEEN), exist_ok=True)
-        with open(SEEN, "w") as f:
-            json.dump(sorted(old | new), f)
+        """Breadth-first discovery: every /detail/ link on a fetched page is a title to fetch too."""
+        with self.lock:
+            new = set(DET.findall(page)) - self.known
+            if not new:
+                return
+            self.known |= new
+            self.queue += [(i, BASE + PREFIX + "/detail/" + i, None) for i in sorted(new)]
+            try:
+                old = set(json.load(open(SEEN)))
+            except (OSError, ValueError):
+                old = set()
+            os.makedirs(os.path.dirname(SEEN), exist_ok=True)
+            with open(SEEN, "w") as f:
+                json.dump(sorted(old | new), f)
 
     def _page(self, url):
         r = self.http.get(url)
@@ -78,13 +87,17 @@ class Source:
         if not hd.get("title"):
             return None
         is_series = hd.get("titleType") in ("season", "series", "SEASON") or bool((atf.get("seasons") or {}).get(gti))
+        if is_series:  # one record per show: only the first season's page id is kept (it lists every season)
+            ss = sorted((atf.get("seasons") or {}).get(gti) or [], key=lambda s: s.get("sequenceNumber") or 0)
+            if ss and ss[0].get("seasonId") not in (None, gti):
+                return None
         t = new_title(self.code, tid, url, source="primevideo-page", type="series" if is_series else "movie")
         name = hd.get("parentTitle") or hd.get("title")
         t["title"]["ar"] = re.sub(r"\s*[-–]\s*الموسم\s*\S+$", "", name) if is_series else name
         t["description"]["ar"] = hd.get("synopsis")
         im = hd.get("images") or {}
-        t["poster"] = im.get("covershot") or im.get("packshot")
-        t["backdrop"] = im.get("heroshot")
+        t["poster"] = im.get("packshot") or im.get("covershot")  # packshot = portrait key art
+        t["backdrop"] = im.get("heroshot") or im.get("covershot")
         t["year"] = hd.get("releaseYear")
         t["genres"] = [g.get("text") if isinstance(g, dict) else g for g in hd.get("genres") or []]
         con = hd.get("contributors") or {}
