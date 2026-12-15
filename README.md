@@ -13,25 +13,25 @@ episode descriptions and cast/crew where the platform publishes them. Images are
 * `poster` is the portrait image and `backdrop` the landscape one. Platforms that publish no portrait artwork keep the
   landscape image as `poster` (see "Posters" below).
 
-Total titles: **23365** · last README build: 2026-12-15 06:33 UTC
+Total titles: **32311** · last README build: 2026-12-15 07:21 UTC
 
 | Code | Platform | Status | Titles saved | Titles in catalog | Queue left | Last run (UTC) |
 |---|---|---|---|---|---|---|
-| AMZN | Amazon Prime Video | ✅ working | 1761 | 351 | 14067 | 2026-12-15 06:17 |
-| APTV | Apple TV | ✅ working | 684 | 153444 | 144360 | 2026-12-15 06:17 |
+| AMZN | Amazon Prime Video | ✅ working | 1590 | 16022 | 22699 | 2026-12-15 07:20 |
+| APTV | Apple TV | ✅ working | 1419 | 153444 | 126303 | 2026-12-15 07:20 |
 | ARBY | Alarabyplus | ✅ working | 246 | 271 | 0 | 2026-12-15 05:30 |
 | DP | Dubai Plus | ✅ working | 498 | 716 | 0 | 2026-12-15 05:38 |
 | DSNP | Disney+ | ✅ working | 1155 | 1156 | 0 | 2026-12-15 05:41 |
 | HP | Hilal Play | ✅ working | 165 | 165 | 0 | 2026-12-15 05:33 |
 | IT | iTunes | ⛔ not scraped: iTunes Search API returns no TV seasons for the Saudi store (country=sa); Apple catalog is covered by APTV. | 0 | – | – | – |
 | MRYA | Maraya | ✅ working | 1534 | 1537 | 0 | 2026-12-15 06:00 |
-| NF | Netflix | ✅ working | 3048 | 26614 | 20506 | 2026-12-15 06:17 |
+| NF | Netflix | ✅ working | 8097 | 26614 | 10151 | 2026-12-15 07:20 |
 | NP | Noor Play | ✅ working | 200 | 200 | 0 | 2026-12-15 05:31 |
 | ORBIT | Orbit Now | ✅ working | 773 | 773 | 0 | 2026-12-15 05:33 |
 | OSN | OSN+ | ✅ working | 1098 | 1098 | 0 | 2026-12-15 05:32 |
 | OULA | Aloula | ✅ working | 452 | 452 | 0 | 2026-12-15 05:39 |
 | SHA | Shasha | ✅ working | 174 | 174 | 0 | 2026-12-15 05:30 |
-| SHAHID | Shahid | ✅ working | 2123 | 4109 | 1986 | 2026-12-15 06:17 |
+| SHAHID | Shahid | ✅ working | 4094 | 4109 | 15 | 2026-12-15 06:48 |
 | STARZ | STARZPLAY | ✅ working | 2097 | 2097 | 0 | 2026-12-15 05:47 |
 | STC | STC TV | ✅ working | 5089 | 5091 | 0 | 2026-12-15 05:59 |
 | TOD | TOD | ⚠️ RuntimeError: 25 consecutive failures, first: 5065946: RuntimeError: HTTP 403 | 92 | 964 | 0 | 2026-12-15 05:30 |
