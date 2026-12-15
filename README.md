@@ -45,7 +45,7 @@ File names: `<file>` is the title `id` with every character outside `[0-9A-Za-z.
 - A platform run has a time budget of about 47 minutes. If titles are still queued (`status/<CODE>.json` → `remaining` > 0 and something was fetched), the workflow starts the next run itself, up to 10 chained runs. Large catalogs (AMZN, APTV) are still being backfilled, so their title counts grow.
 - Inside a platform, new titles are fetched first, then titles whose sitemap date changed, then titles fetched with an older parser version, then titles not refreshed for 14 days. The catalog list itself is re-listed about every 3 days.
 - A title file is rewritten only when its content changed; `fetched_at` is the time of that last change.
-- Some platforms are geo-blocked from GitHub's US runners (workflow flag `geo: true`: NF, STARZ, WCHT, VIU, TOD, AMZN, ORBIT, MRYA, OULA, DP, OSN). If a run fetches nothing, its output is discarded and the previous data stays. `status/<CODE>.json` → `runner` says whether the last run was `github-actions` or `local` (seeded from a machine with a Saudi IP).
+- Some platforms are geo-blocked from GitHub's US runners (workflow flag `geo: true`: NF, STARZ, WCHT, VIU, TOD, AMZN, ORBIT, MRYA, OULA, DP, OSN). If a run fetches nothing, its output is discarded and the previous data stays. `status/<CODE>.json` → `runner` says whether the last run was `github-actions` or `local`. OSN, STARZ, VIU and TOD are seeded from a machine with a Saudi IP, so their data can lag behind the platform.
 
 
 ## 5. Title files: `data/<CODE>/<file>.json`
@@ -669,7 +669,7 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - Series have seasons_count and episodes_count but seasons is always an empty list (no episode list).
 - Most posters are the landscape hero image (-hero-main-v2-*.jpg, often http://) with backdrop null; only some titles have a portrait poster with the hero image as backdrop.
 - type is null for some titles.
-- Geo-blocked from GitHub Actions: seeded from a machine with a Saudi IP; can lag.
+- Marked geo-blocked in the workflow. The owner lists STARZ among the platforms seeded from a machine with a Saudi IP; its last run was on github-actions.
 
 ### STC — STC TV
 
