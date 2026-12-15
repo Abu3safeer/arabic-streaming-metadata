@@ -23,7 +23,9 @@ class Http:
                                "Accept": "text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.8"})
         if headers:
             self.s.headers.update(headers)
-        self.min_interval, self.timeout = min_interval, timeout
+        import os
+        self.min_interval = min_interval * float(os.environ.get("INTERVAL_SCALE", "1"))
+        self.timeout = timeout
         self._lock, self._last = threading.Lock(), 0.0
 
     def _wait(self):

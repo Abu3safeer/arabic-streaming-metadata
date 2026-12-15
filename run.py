@@ -71,11 +71,11 @@ def build_index(code):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--platform", required=True)
-    ap.add_argument("--max", type=int, default=150)
-    ap.add_argument("--budget-min", type=float, default=40)
+    ap.add_argument("--max", type=int, default=1000000)
+    ap.add_argument("--budget-min", type=float, default=48)
     ap.add_argument("--refresh-days", type=float, default=14)
     ap.add_argument("--relist-days", type=float, default=3)
-    ap.add_argument("--workers", type=int, default=3)
+    ap.add_argument("--workers", type=int, default=6)
     a = ap.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
     code, t0 = a.platform.upper(), time.time()
@@ -110,6 +110,8 @@ def main():
         titles = state["titles"]
         cutoff = time.time() - a.refresh_days * 86400
 
+        schema = getattr(src, "SCHEMA", 1)
+
         def prio(item):
             tid, url, lastmod = item
             s = titles.get(tid)
@@ -117,8 +119,10 @@ def main():
                 return (0, 0)
             if lastmod and s.get("lastmod") != lastmod:
                 return (1, 0)
+            if s.get("v", 1) != schema and s.get("status") == "ok":
+                return (2, s.get("ts", 0))  # fetched by older parser version: refresh after new titles
             if s.get("ts", 0) < cutoff:
-                return (2, s.get("ts", 0))
+                return (3, s.get("ts", 0))
             return None
 
         todo = sorted([(p, it) for it in state["catalog"] for p in [prio(it)] if p is not None], key=lambda x: x[0])
@@ -135,13 +139,26 @@ def main():
                 return tid, lastmod, "error", "%s: %s" % (type(e).__name__, str(e)[:200])
 
         consecutive_err = 0
+
         def results():
+            nonlocal todo
             with ThreadPoolExecutor(a.workers) as ex:
-                for i in range(0, len(todo), a.workers * 4):
-                    if status["fetched"] >= a.max or time.time() - t0 > a.budget_min * 60 \
-                            or i >= a.max * 6:
+                i = 0
+                while True:
+                    if status["fetched"] >= a.max or time.time() - t0 > a.budget_min * 60 or i >= a.max * 6:
                         return
-                    yield from ex.map(work, todo[i:i + a.workers * 4])
+                    if hasattr(src, "pop_new"):  # BFS-style discovery (titles found on fetched pages)
+                        known = {c[0] for c in state["catalog"]}
+                        for it in src.pop_new():
+                            if it[0] not in known:
+                                state["catalog"].append(list(it))
+                                todo.append(tuple(it))
+                                known.add(it[0])
+                    chunk = todo[i:i + a.workers * 4]
+                    if not chunk:
+                        return
+                    i += len(chunk)
+                    yield from ex.map(work, chunk)
 
         if True:
             for tid, lastmod, st, res in results():
@@ -171,7 +188,8 @@ def main():
                     res["fetched_at"] = now()
                     save(fp, res, indent=1)
                     status["changed"] += 1
-                titles[tid] = {"ts": time.time(), "lastmod": lastmod, "hash": h, "status": "ok"}
+                titles[tid] = {"ts": time.time(), "lastmod": lastmod, "hash": h, "status": "ok", "v": schema}
+        status["remaining"] = sum(1 for it in state["catalog"] if (prio(it) or (9,))[0] <= 2)
         status["ok"] = status["fetched"] > 0 or status["failed"] == 0
         if status["fetched"] == 0 and status["failed"]:
             status["error"] = "all fetches failed"

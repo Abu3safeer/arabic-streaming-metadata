@@ -4,7 +4,7 @@ import re
 
 from core import Http, new_title, episode, finalize
 
-MAX_PAGES = 5  # per season, 100 episodes per page (long daily shows are capped at 500 per season)
+MAX_PAGES = 3  # per season, 100 episodes per page (long daily shows are capped at 300 per season)
 
 
 def _img(imgs, *kinds):

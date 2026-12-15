@@ -8,20 +8,26 @@ on:
       - "build_site.py"
       - ".github/workflows/scrape.yml"
   schedule:
-    - cron: "0 0 * * *"   # daily 00:00 UTC = 03:00 Riyadh
+    # off-peak minutes: GitHub drops scheduled runs that land exactly on the top of the hour; the second one is a fallback
+    - cron: "23 0 * * *"   # daily ~00:23 UTC = 03:23 Riyadh
+    - cron: "41 12 * * *"
   workflow_dispatch:
     inputs:
       platforms:
         description: "Comma separated platform codes (empty = all)"
         default: ""
       max:
-        description: "Max titles per platform this run (empty = per-platform default)"
+        description: "Max titles per platform this run (empty = no cap, time budget only)"
         default: ""
+      chain:
+        description: "Internal: number of follow-up runs already chained (backfill continues until nothing remains)"
+        default: "0"
 
 permissions:
   contents: write
   pages: write
   id-token: write
+  actions: write
 
 concurrency:
   group: scrape-metadata
@@ -37,26 +43,26 @@ jobs:
       max-parallel: 15
       matrix:
         include:
-          - { p: NF, geo: true, max: 300 }
-          - { p: SHAHID, max: 150 }
-          - { p: APTV, max: 200 }
-          - { p: STARZ, geo: true, max: 300 }
-          - { p: YANGO, max: 300 }
-          - { p: WCHT, geo: true, max: 300 }
-          - { p: NP, max: 300 }
-          - { p: ARBY, max: 300 }
-          - { p: VIU, geo: true, max: 200 }
-          - { p: TOD, geo: true, max: 300 }
-          - { p: DSNP, max: 300 }
-          - { p: AMZN, geo: true, max: 200 }
-          - { p: STC, max: 300 }
-          - { p: ORBIT, geo: true, max: 200 }
-          - { p: SHA, max: 200 }
-          - { p: MRYA, geo: true, max: 150 }
-          - { p: OULA, geo: true, max: 150 }
-          - { p: DP, geo: true, max: 200 }
-          - { p: HP, max: 165 }
-          - { p: OSN, geo: true, max: 1100 }
+          - { p: NF, geo: true }
+          - { p: SHAHID }
+          - { p: APTV }
+          - { p: STARZ, geo: true }
+          - { p: YANGO }
+          - { p: WCHT, geo: true }
+          - { p: NP }
+          - { p: ARBY }
+          - { p: VIU, geo: true }
+          - { p: TOD, geo: true }
+          - { p: DSNP }
+          - { p: AMZN, geo: true }
+          - { p: STC }
+          - { p: ORBIT, geo: true }
+          - { p: SHA }
+          - { p: MRYA, geo: true }
+          - { p: OULA, geo: true }
+          - { p: DP, geo: true }
+          - { p: HP }
+          - { p: OSN, geo: true }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -72,7 +78,7 @@ jobs:
           # (e.g. http://user:pass@host:port, a Saudi IP) to route only those platforms through it.
           HTTPS_PROXY: ${{ matrix.geo && secrets.SA_PROXY || '' }}
           HTTP_PROXY: ${{ matrix.geo && secrets.SA_PROXY || '' }}
-        run: python run.py --platform ${{ matrix.p }} --max ${{ inputs.max || matrix.max }} --budget-min 45
+        run: python run.py --platform ${{ matrix.p }} --workers 6 --budget-min 47 ${{ inputs.max && format('--max {0}', inputs.max) || '' }}
       - uses: actions/upload-artifact@v4
         with:
           name: out-${{ matrix.p }}
@@ -148,3 +154,33 @@ jobs:
           path: _site
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  chain:
+    # Full backfill: while any platform still has titles left in its queue, start the next run (max 10 chained runs)
+    needs: [commit, deploy]
+    if: always() && !cancelled() && needs.commit.result == 'success' && github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Dispatch next backfill run
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CHAIN: ${{ inputs.chain || '0' }}
+        run: |
+          left=$(python - <<'PY'
+          import glob, json
+          out = []
+          for f in sorted(glob.glob("status/*.json")):
+              s = json.load(open(f))
+              if (s.get("remaining") or 0) > 0 and (s.get("fetched") or 0) > 0:
+                  out.append(f.split("/")[-1][:-5])
+          print(",".join(out))
+          PY
+          )
+          echo "platforms with queue left: $left (chain=$CHAIN)"
+          if [ -n "$left" ] && [ "$CHAIN" -lt 10 ]; then
+            gh workflow run scrape.yml --ref "${GITHUB_REF_NAME}" -f platforms="$left" -f chain=$((CHAIN+1))
+          fi
