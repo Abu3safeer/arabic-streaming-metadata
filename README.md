@@ -13,19 +13,19 @@ episode descriptions and cast/crew where the platform publishes them. Images are
 * `poster` is the portrait image and `backdrop` the landscape one. Platforms that publish no portrait artwork keep the
   landscape image as `poster` (see "Posters" below).
 
-Total titles: **39927** · last README build: 2026-12-15 08:10 UTC
+Total titles: **41956** · last README build: 2026-12-15 08:59 UTC
 
 | Code | Platform | Status | Titles saved | Titles in catalog | Queue left | Last run (UTC) |
 |---|---|---|---|---|---|---|
-| AMZN | Amazon Prime Video | ✅ working | 3493 | 24476 | 38190 | 2026-12-15 08:09 |
-| APTV | Apple TV | ✅ working | 2070 | 153444 | 108166 | 2026-12-15 08:09 |
+| AMZN | Amazon Prime Video | ✅ working | 4875 | 43405 | 48931 | 2026-12-15 08:59 |
+| APTV | Apple TV | ✅ working | 2705 | 153444 | 90225 | 2026-12-15 08:59 |
 | ARBY | Alarabyplus | ✅ working | 246 | 271 | 0 | 2026-12-15 05:30 |
 | DP | Dubai Plus | ✅ working | 498 | 716 | 0 | 2026-12-15 05:38 |
 | DSNP | Disney+ | ✅ working | 1155 | 1156 | 0 | 2026-12-15 05:41 |
 | HP | Hilal Play | ✅ working | 165 | 165 | 0 | 2026-12-15 05:33 |
 | IT | iTunes | ⛔ not scraped: iTunes Search API returns no TV seasons for the Saudi store (country=sa); Apple catalog is covered by APTV. | 0 | – | – | – |
 | MRYA | Maraya | ✅ working | 1534 | 1537 | 0 | 2026-12-15 06:00 |
-| NF | Netflix | ✅ working | 13159 | 26614 | 23 | 2026-12-15 08:09 |
+| NF | Netflix | ✅ working | 13171 | 26614 | 0 | 2026-12-15 08:12 |
 | NP | Noor Play | ✅ working | 200 | 200 | 0 | 2026-12-15 05:31 |
 | ORBIT | Orbit Now | ✅ working | 773 | 773 | 0 | 2026-12-15 05:33 |
 | OSN | OSN+ | ✅ working | 1098 | 1098 | 0 | 2026-12-15 06:16 |
