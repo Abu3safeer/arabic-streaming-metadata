@@ -6,32 +6,30 @@ This file is the contract for reading this repository. It describes every file, 
 
 Metadata of movies and series offered by streaming platforms available in Saudi Arabia, collected automatically from each platform's public pages, sitemaps and guest APIs. Arabic first. Images are stored as URLs, never as files. GitHub Actions refreshes the data (`.github/workflows/scrape.yml`).
 
-Total titles: **51410** · last README build: 2026-12-15 12:19 UTC
+Total titles: **50292** · last README build: 2026-12-15 13:53 UTC
 
 | Code | Platform | Status | Titles saved | Titles in catalog | Queue left | Last run (UTC) |
 |---|---|---|---|---|---|---|
-| AMZN | Amazon Prime Video | ✅ working | 7970 | 85298 | 73740 | 2026-12-15 12:18 |
-| APTV | Apple TV | ✅ working | 5394 | 153444 | 18249 | 2026-12-15 12:18 |
-| ARBY | Alarabyplus | ✅ working | 246 | 271 | 0 | 2026-12-15 05:30 |
-| DP | Dubai Plus | ✅ working | 498 | 716 | 0 | 2026-12-15 05:38 |
-| DSNP | Disney+ | ✅ working | 3057 | 3064 | 0 | 2026-12-15 09:30 |
-| HP | Hilal Play | ✅ working | 165 | 165 | 0 | 2026-12-15 05:33 |
-| IT | iTunes | ⛔ not scraped: iTunes Search API returns no TV seasons for the Saudi store (country=sa); Apple catalog is covered by APTV. | 0 | – | – | – |
-| MRYA | Maraya | ✅ working | 1534 | 1537 | 0 | 2026-12-15 06:00 |
-| NF | Netflix | ✅ working | 13171 | 26614 | 0 | 2026-12-15 08:12 |
-| NP | Noor Play | ✅ working | 200 | 200 | 0 | 2026-12-15 08:22 |
-| ORBIT | Orbit Now | ✅ working | 773 | 773 | 0 | 2026-12-15 05:33 |
-| OSN | OSN+ | ✅ working | 2234 | 2234 | 0 | 2026-12-15 08:48 |
-| OULA | Aloula | ✅ working | 452 | 452 | 0 | 2026-12-15 05:39 |
-| SHA | Shasha | ✅ working | 174 | 174 | 0 | 2026-12-15 05:30 |
-| SHAHID | Shahid | ✅ working | 4094 | 4109 | 15 | 2026-12-15 06:48 |
-| STARZ | STARZPLAY | ✅ working | 2097 | 2097 | 0 | 2026-12-15 05:47 |
-| STC | STC TV | ✅ working | 5089 | 5091 | 0 | 2026-12-15 05:59 |
-| TOD | TOD | ✅ working | 1208 | 1258 | 0 | 2026-12-15 05:42 |
-| VIU | Viu | ✅ working | 306 | 306 | 0 | 2026-12-15 05:33 |
-| WCHT | Watch It | ✅ working | 680 | 680 | 0 | 2026-12-15 08:14 |
-| WK | Wide Khaliji | ⛔ not scraped: No web service: widekhaliji.com has no DNS record (dig returns nothing) and wide.sa is an unrelated agency; Wide exists only as the Android app 'واجد Wide' (com.ims.widekhaliji). | 0 | – | – | – |
-| YANGO | Yango Play | ✅ working | 2068 | 2068 | 0 | 2026-12-15 05:47 |
+| AMZN | Amazon Prime Video | 6959 | 14785 | movie 4838, series 2121 | 100% | 0% | 100% | 100% | 100% | 100% | local |
+| APTV | Apple TV | 6043 | 153444 | series 5930, movie 113 | 100% | 0% | 98% | 99% | 99% | 100% | github-actions |
+| ARBY | Alarabyplus | 246 | 271 | series 173, movie 73 | 100% | 70% | 100% | 100% | 100% | 100% | github-actions |
+| DP | Dubai Plus | 498 | 716 | series 493, movie 5 | 100% | 100% | 95% | 100% | 100% | 100% | github-actions |
+| DSNP | Disney+ | 3057 | 3064 | movie 2016, series 1041 | 100% | 100% | 100% | 100% | 100% | 100% | github-actions |
+| HP | Hilal Play | 165 | 165 | series 130, movie 35 | 100% | 0% | 100% | 100% | 100% | 98% | github-actions |
+| MRYA | Maraya | 1534 | 1537 | series 1096, movie 302, audio 136 | 100% | 0% | 100% | 100% | 100% | 100% | github-actions |
+| NF | Netflix | 12446 | 26614 | movie 8801, series 3645 | 100% | 100% | 99% | 87% | 78% | 88% | local |
+| NP | Noor Play | 200 | 200 | series 167, movie 33 | 100% | 0% | 100% | 100% | 82% | 100% | local |
+| ORBIT | Orbit Now | 773 | 773 | series 398, movie 375 | 100% | 0% | 99% | 100% | 100% | 100% | github-actions |
+| OSN | OSN+ | 2234 | 2234 | series 1136, movie 1098 | 100% | 0% | 100% | 100% | 100% | 100% | local |
+| OULA | Aloula | 452 | 452 | series 402, movie 50 | 100% | 0% | 100% | 100% | 100% | 100% | github-actions |
+| SHA | Shasha | 174 | 174 | series 174 | 100% | 100% | 52% | 100% | 100% | 99% | github-actions |
+| SHAHID | Shahid | 4094 | 4109 | series 2734, movie 1360 | 100% | 0% | 97% | 100% | 43% | 100% | github-actions |
+| STARZ | STARZPLAY | 2070 | 2097 | movie 1083, series 987 | 100% | 0% | 100% | 100% | 100% | 100% | local |
+| STC | STC TV | 5089 | 5091 | movie 4237, series 852 | 100% | 100% | 100% | 100% | 100% | 100% | github-actions |
+| TOD | TOD | 1204 | 1258 | movie 744, series 460 | 100% | 0% | 100% | 100% | 100% | 100% | local |
+| VIU | Viu | 306 | 306 | series 249, movie 57 | 100% | 0% | 100% | 100% | 100% | 100% | local |
+| WCHT | Watch It | 680 | 680 | series 680 | 100% | 0% | 100% | 100% | 100% | 0% | local |
+| YANGO | Yango Play | 2068 | 2068 | movie 1264, series 804 | 100% | 0% | 100% | 100% | 100% | 59% | local |
 
 ```
 https://raw.githubusercontent.com/Abu3safeer/arabic-streaming-metadata/main/data/<CODE>/index.json
@@ -415,7 +413,7 @@ for p in manifest["platforms"]:
 
 ## 9. Platform overview
 
-Percentages are the share of saved titles (or of episodes, where marked) where the field has a non-empty value. Snapshot: commit `1ba3e52f`, 2026-12-15 11:29 UTC.
+Percentages are the share of saved titles (or of episodes, where marked) where the field has a non-empty value. Snapshot: commit `6d4f443f`, 2026-12-15 13:53 UTC.
 
 | Code | Platform | Saved titles | Catalog ids | Types | title.ar | title.en | desc.ar | poster | backdrop | seasons listed (series) | Last run runner |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -457,13 +455,13 @@ Each section lists the id format, the link format, quirks and how completely fie
 
 ### AMZN — Amazon Prime Video
 
-- **Saved titles:** 7758 (catalog ids: 85298). **Types:** movie 5198, series 2560.
+- **Saved titles:** 6959 (catalog ids: 14785). **Types:** movie 4838, series 2121.
 - **Id format:** `^[0-9A-Z]{26}$` (example `0F5PIYIVMRFRAKPMMOQG9U53CG`).
 - **Link format:** `https://www.primevideo.com/-/ar/region/eu/detail/<id>`.
-- **Source value:** `primevideo-page`. **Last run:** 2026-12-15T11:28:19+00:00, runner `github-actions`, queue left 71820.
-- **State statuses:** ok 7758, unavailable 6933.
-- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 99%, genres 100%, cast 96%, crew 97%. `poster == backdrop`: 0%. No image at all: 1.
-- **Series with episode list:** 2560 of 2560 (100%); 8314 seasons, 118741 episodes.
+- **Source value:** `primevideo-page`. **Last run:** 2026-12-15T13:52:37+00:00, runner `local`, queue left 10904.
+- **State statuses:** ok 6959, unavailable 2362.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 100%, genres 100%, cast 96%, crew 97%. `poster == backdrop`: 0%. No image at all: 1.
+- **Series with episode list:** 2121 of 2121 (100%); 5995 seasons, 83037 episodes.
 - **Episodes filled:** number 100%, id 100%, title 100%, description 100%, thumbnail 100%, url 0%, duration_sec 100%, air_date 100%.
 - A series or movie can be reached through many Prime ids (season pages, episode pages, ASIN/GTI forms). Each show is stored once, under the first id that resolved to it: series are keyed by the id of their first season, movies by (title.ar, poster). Other ids are recorded as unavailable in state/AMZN.json and have no file.
 - title.ar and description.ar hold the Arabic-storefront text, which is often in English (title.ar is Latin-script for most titles). title.en and description.en are always null.
@@ -474,13 +472,13 @@ Each section lists the id format, the link format, quirks and how completely fie
 
 ### APTV — Apple TV
 
-- **Saved titles:** 4730 (catalog ids: 153444). **Types:** series 4617, movie 113.
+- **Saved titles:** 6043 (catalog ids: 153444). **Types:** series 5930, movie 113.
 - **Id format:** `^(show|movie)-umc\.cmc\.[0-9a-z]+$` (example `show-umc.cmc.103uvcrrghttyn93pwq9ctqnd`).
 - **Link format:** `https://tv.apple.com/sa/show/<slug>/<umc id>`; `https://tv.apple.com/sa/movie/<slug>/<umc id>`.
-- **Source value:** `apple-uts`. **Last run:** 2026-12-15T11:28:20+00:00, runner `github-actions`, queue left 35919.
-- **State statuses:** ok 4730, unavailable 112795.
-- **Filled:** title.ar 100%, title.en 0%, description.ar 98%, description.en 0%, poster 99%, backdrop 99%, year 71%, genres 96%, cast 58%, crew 61%. `poster == backdrop`: 0%. No image at all: 43.
-- **Series with episode list:** 4612 of 4617 (100%); 7413 seasons, 113298 episodes.
+- **Source value:** `apple-uts`. **Last run:** 2026-12-15T13:07:57+00:00, runner `github-actions`, queue left 129.
+- **State statuses:** ok 6043, unavailable 147272.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 98%, description.en 0%, poster 99%, backdrop 99%, year 71%, genres 96%, cast 57%, crew 61%. `poster == backdrop`: 0%. No image at all: 53.
+- **Series with episode list:** 5925 of 5930 (100%); 9581 seasons, 147209 episodes.
 - **Episodes filled:** number 100%, id 100%, title 100%, description 100%, thumbnail 100%, url 100%, duration_sec 100%, air_date 0%.
 - id = 'show-' or 'movie-' + the Apple umc.cmc id; the URL ends with the umc.cmc id.
 - Covers the Apple catalog; IT (iTunes) is not scraped separately.
@@ -496,7 +494,7 @@ Each section lists the id format, the link format, quirks and how completely fie
 - **Source value:** `alarabyplus-api`. **Last run:** 2026-12-15T05:30:35+00:00, runner `github-actions`, queue left 0.
 - **State statuses:** ok 246, unavailable 25.
 - **Filled:** title.ar 100%, title.en 70%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 100%, genres 100%, cast 37%, crew 57%. `poster == backdrop`: 0%. No image at all: 0.
-- **Optional fields filled:** content_rating 80% (present on 246), tags 70% (present on 246), duration_sec 30% (present on 73).
+- **Optional fields filled:** content_rating 80% (present on 246), duration_sec 30% (present on 73), tags 70% (present on 246).
 - **Series with episode list:** 173 of 173 (100%); 230 seasons, 5256 episodes.
 - **Episodes filled:** number 100%, id 100%, title 100%, description 92%, thumbnail 100%, url 100%, duration_sec 100%, air_date 0%.
 - The URL uses a slug, not the id; always use the stored url.
@@ -571,14 +569,14 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 
 ### NF — Netflix
 
-- **Saved titles:** 13171 (catalog ids: 26614). **Types:** movie 8857, series 4312, null 2.
+- **Saved titles:** 12446 (catalog ids: 26614). **Types:** movie 8801, series 3645.
 - **Id format:** `^\d+$` (example `81676358`).
 - **Link format:** `https://www.netflix.com/sa/title/<id>`.
-- **Source value:** `netflix-web+graphql`. **Last run:** 2026-12-15T08:12:05+00:00, runner `github-actions`, queue left 0.
-- **State statuses:** error 119, ok 13171, unavailable 13324.
-- **Filled:** title.ar 99%, title.en 99%, description.ar 98%, description.en 98%, poster 79%, backdrop 70%, year 50%, genres 97%, cast 88%, crew 0%. `poster == backdrop`: 37%. No image at all: 2792.
-- **Series with episode list:** 1825 of 4312 (42%); 2645 seasons, 21615 episodes.
-- **Episodes filled:** number 100%, id 100%, title 100%, description 99%, thumbnail 100%, url 100%, duration_sec 100%, air_date 100%.
+- **Source value:** `netflix-web+graphql`. **Last run:** 2026-12-15T13:39:20+00:00, runner `local`, queue left 0.
+- **State statuses:** error 1, ok 12445, unavailable 14168.
+- **Filled:** title.ar 100%, title.en 100%, description.ar 99%, description.en 99%, poster 87%, backdrop 78%, year 48%, genres 100%, cast 91%, crew 0%. `poster == backdrop`: 26%. No image at all: 1641.
+- **Series with episode list:** 3196 of 3645 (88%); 5501 seasons, 54840 episodes.
+- **Episodes filled:** number 100%, id 100%, title 100%, description 93%, thumbnail 100%, url 100%, duration_sec 100%, air_date 100%.
 - poster is the portrait boxshot when known; otherwise poster holds the landscape image and poster == backdrop. Many titles have no image at all (poster and backdrop null).
 - Only part of the series have a season/episode list.
 - Episode url is https://www.netflix.com/watch/<episode id>; air_date is YYYY-MM-DD.
@@ -587,12 +585,14 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 
 ### NP — Noor Play
 
-- **Saved titles:** 200 (catalog ids: 200). **Types:** null 200.
+- **Saved titles:** 200 (catalog ids: 200). **Types:** series 167, movie 33.
 - **Id format:** `^\d+$` (example `238440`).
 - **Link format:** `https://noorplay.com/ar/show/<id>/<slug>`.
-- **Source value:** `page-jsonld/og`. **Last run:** 2026-12-15T08:22:50+00:00, runner `local`, queue left 0.
+- **Source value:** `page-jsonld/og`. **Last run:** 2026-12-15T13:18:57+00:00, runner `local`, queue left 0.
 - **State statuses:** ok 200.
 - **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 82%, year 0%, genres 0%, cast 0%, crew 0%. `poster == backdrop`: 0%. No image at all: 0.
+- **Series with episode list:** 167 of 167 (100%); 204 seasons, 4666 episodes.
+- **Episodes filled:** number 100%, id 100%, title 100%, description 57%, thumbnail 100%, url 100%, duration_sec 100%, air_date 0%.
 - type: `series` when the page lists episodes, otherwise `movie`.
 - title.ar is the show name from the page heading (`<h1>`, without the suffix ' - جميع المواسم').
 - Seasons come from the page's season list (promo/trailer seasons skipped); all episodes of each season are read through the page's own "load more" endpoint. Season `id` is Noor Play's season id and `title` its label (e.g. 'الموسم 1'). Episodes have id, title ('حلقة N'), synopsis when given, thumbnail, url (`https://noorplay.com/ar/video/<id>/<slug>`) and duration.
@@ -624,7 +624,7 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - **Source value:** `osn-series-page`, `osn-video-sitemap`. **Last run:** 2026-12-15T08:48:41+00:00, runner `local`, queue left 0.
 - **State statuses:** ok 2234.
 - **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 51%, genres 51%, cast 46%, crew 32%. `poster == backdrop`: 8%. No image at all: 4.
-- **Optional fields filled:** content_rating 51% (present on 1136), tags 49% (present on 1098), duration_sec 49% (present on 1098), release_date 49% (present on 1098).
+- **Optional fields filled:** content_rating 51% (present on 1136), duration_sec 49% (present on 1098), release_date 49% (present on 1098), tags 49% (present on 1098).
 - **Series with episode list:** 1136 of 1136 (100%); 2338 seasons, 26644 episodes.
 - **Episodes filled:** number 98%, id 100%, title 100%, description 82%, thumbnail 82%, url 100%, duration_sec 47%, air_date 80%.
 - Movie ids are numeric strings; series ids are 'series-<number>' and the file is series-<number>.json.
@@ -672,11 +672,11 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - **Saved titles:** 4094 (catalog ids: 4109). **Types:** series 2734, movie 1360.
 - **Id format:** `^(show|movie)-\d+$` (example `show-1000112`).
 - **Link format:** `series: https://shahid.mbc.net/ar/series/<slug>/series-<n> or https://shahid.mbc.net/ar/shows/<slug>/show-<n>`; `movies: https://shahid.mbc.net/ar/player/movies/<slug>/id-<n>`.
-- **Source value:** `shahid-api`. **Last run:** 2026-12-15T06:48:14+00:00, runner `github-actions`, queue left 15.
-- **State statuses:** error 15, ok 4094.
+- **Source value:** `shahid-api`. **Last run:** 2026-12-15T06:48:14+00:00, runner `github-actions`, queue left 0.
+- **State statuses:** ok 4094, unavailable 15.
 - **Filled:** title.ar 100%, title.en 0%, description.ar 97%, description.en 0%, poster 100%, backdrop 43%, year 92%, genres 100%, cast 58%, crew 73%. `poster == backdrop`: 0%. No image at all: 0.
 - **Series with episode list:** 2734 of 2734 (100%); 3719 seasons, 111829 episodes.
-- **Episodes filled:** number 100%, id 100%, title 26%, description 26%, thumbnail 100%, url 100%, duration_sec 100%, air_date 100%.
+- **Episodes filled:** number 100%, id 100%, title 26%, description 0%, thumbnail 100%, url 100%, duration_sec 100%, air_date 100%.
 - Episode title and description are often null or blank. An episode description that only repeated the episode title is stored as null.
 - Ids that the API answers with HTTP 400 ('content could not be shown' for SA) are recorded as `unavailable` in state and not retried every run.
 - backdrop is missing for most titles.
@@ -684,13 +684,14 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 
 ### STARZ — STARZPLAY
 
-- **Saved titles:** 2097 (catalog ids: 2097). **Types:** movie 1083, series 987, null 27.
+- **Saved titles:** 2070 (catalog ids: 2097). **Types:** movie 1083, series 987.
 - **Id format:** `^\d+$` (example `129170472357`).
 - **Link format:** `https://starzplay.com/ar/series/<slug>/<id>`; `https://starzplay.com/ar/movies/<slug>/<id>`; some URLs add a channel segment, e.g. `https://starzplay.com/ar/admn/movies/<slug>/<id>` or `https://starzplay.com/ar/jiohotstar/series/<slug>/<id>`.
-- **Source value:** `page-jsonld/og`. **Last run:** 2026-12-15T05:47:46+00:00, runner `github-actions`, queue left 0.
-- **State statuses:** ok 2097.
-- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 4%, year 52%, genres 96%, cast 44%, crew 44%. `poster == backdrop`: 0%. No image at all: 1.
-- **Series with episode list:** 0 of 987 (0%); 0 seasons, 0 episodes.
+- **Source value:** `page-jsonld/og`. **Last run:** 2026-12-15T13:50:15+00:00, runner `local`, queue left 0.
+- **State statuses:** excluded 27, ok 2069, unavailable 1.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 52%, genres 97%, cast 44%, crew 44%. `poster == backdrop`: 0%. No image at all: 1.
+- **Series with episode list:** 987 of 987 (100%); 1395 seasons, 34582 episodes.
+- **Episodes filled:** number 100%, id 100%, title 96%, description 100%, thumbnail 100%, url 0%, duration_sec 100%, air_date 0%.
 - Seasons and episodes come from STARZPLAY's public catalog API (the one its website calls, `static-api.aws.playco.com`). Episode title is null when the catalog only repeats the show name; description is the episode synopsis; thumbnail is the landscape still; duration in seconds. Season `id` is null.
 - poster is the portrait artwork `<asset>-portrait-poster-v2.jpg` (https); backdrop is the landscape hero image `<asset>-hero-main-v2-<lang>.jpg`.
 - Generic pages listed in the sitemap (site default share image plus a generic title such as 'شاهد افضل واحدث الأفلام اونلاين | STARZPLAY', ADMN 'news-NN' clips, 'coming soon' placeholders) are not saved; they are `excluded` in state.
@@ -714,13 +715,13 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 
 ### TOD — TOD
 
-- **Saved titles:** 1208 (catalog ids: 1258). **Types:** movie 789, series 415, null 4.
+- **Saved titles:** 1204 (catalog ids: 1258). **Types:** movie 744, series 460.
 - **Id format:** `^\d+$` (example `101450`).
 - **Link format:** `https://www.tod.tv/ar/series/<category>/<slug>-<id>`; `https://www.tod.tv/ar/movies/<category>/<slug>-<id>`.
-- **Source value:** `page-jsonld/og`. **Last run:** 2026-12-15T05:42:10+00:00, runner `local`, queue left 0.
-- **State statuses:** error 50, ok 1208.
-- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 0%, genres 100%, cast 9%, crew 58%. `poster == backdrop`: 0%. No image at all: 0.
-- **Series with episode list:** 413 of 415 (100%); 413 seasons, 3739 episodes.
+- **Source value:** `page-jsonld/og`. **Last run:** 2026-12-15T13:23:11+00:00, runner `local`, queue left 0.
+- **State statuses:** excluded 54, ok 1199, unavailable 5.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 0%, genres 100%, cast 12%, crew 58%. `poster == backdrop`: 0%. No image at all: 0.
+- **Series with episode list:** 459 of 460 (100%); 459 seasons, 4138 episodes.
 - **Episodes filled:** number 100%, id 0%, title 100%, description 100%, thumbnail 0%, url 100%, duration_sec 0%, air_date 0%.
 - year is never filled.
 - Seasons carry episodes_count; season id/title and episode id/thumbnail/duration are null.
@@ -734,12 +735,12 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - **Saved titles:** 306 (catalog ids: 306). **Types:** series 249, movie 57.
 - **Id format:** `^\d+$` (example `1116589`).
 - **Link format:** `https://www.viu.com/ott/sa/ar/vod/<id>/<slug>`.
-- **Source value:** `viu-page`. **Last run:** 2026-12-15T05:33:03+00:00, runner `local`, queue left 0.
+- **Source value:** `viu-page`. **Last run:** 2026-12-15T13:24:16+00:00, runner `local`, queue left 0.
 - **State statuses:** ok 306.
 - **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 100%, genres 54%, cast 99%, crew 74%. `poster == backdrop`: 3%. No image at all: 0.
 - **Optional fields filled:** series_id 100% (present on 306).
-- **Series with episode list:** 249 of 249 (100%); 306 seasons, 5618 episodes.
-- **Episodes filled:** number 5%, id 100%, title 5%, description 5%, thumbnail 5%, url 100%, duration_sec 0%, air_date 0%, duration 5%.
+- **Series with episode list:** 249 of 249 (100%); 306 seasons, 6305 episodes.
+- **Episodes filled:** number 100%, id 100%, title 100%, description 33%, thumbnail 89%, url 100%, duration_sec 100%, air_date 0%.
 - Episodes of a series are grouped by slug; the record id is the lowest episode product id in the group, so the id of a series can change if an episode with a lower id appears.
 - series_id holds Viu's series id.
 - Every title (movies too) has one season (number 1). The full episode list comes from Viu's own web gateway (`/vod/product-list` by series_id, anonymous guest token, no account): number, id, title (Viu's episode title, usually '<show> - الحلقة N'), description (only when it differs from the show synopsis), thumbnail, duration_sec and url. Trailers are skipped. If the list cannot be loaded, the old fallback applies: episodes from the sitemap, only the last one with details (extra key 'duration').
@@ -747,10 +748,10 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 
 ### WCHT — Watch It
 
-- **Saved titles:** 680 (catalog ids: 680). **Types:** null 680.
+- **Saved titles:** 680 (catalog ids: 680). **Types:** series 680.
 - **Id format:** `^series-\d+$` (example `series-1184`).
 - **Link format:** `https://www.watchit.com/watch/ar/series/<slug>/<id>`.
-- **Source value:** `page-jsonld/og`. **Last run:** 2026-12-15T08:14:23+00:00, runner `local`, queue left 0.
+- **Source value:** `page-jsonld/og`. **Last run:** 2026-12-15T13:18:32+00:00, runner `local`, queue left 0.
 - **State statuses:** ok 680.
 - **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 0%, genres 0%, cast 0%, crew 0%. `poster == backdrop`: 0%. No image at all: 0.
 - type comes from the id prefix (`series-` → series, `movie-` → movie, `show-` → series); the sitemaps currently list only series.
@@ -765,12 +766,14 @@ Not scraped: No web service: widekhaliji.com has no DNS record (dig returns noth
 
 ### YANGO — Yango Play
 
-- **Saved titles:** 2068 (catalog ids: 2068). **Types:** null 2068.
+- **Saved titles:** 2068 (catalog ids: 2068). **Types:** movie 1264, series 804.
 - **Id format:** `^[0-9a-f]{32}$` (example `002d1ffb3b7d480ca21f72d1d98592b7`).
 - **Link format:** `https://play.yango.com/ar/movies/film/<id>`.
-- **Source value:** `page-jsonld/og`. **Last run:** 2026-12-15T05:47:29+00:00, runner `github-actions`, queue left 0.
+- **Source value:** `page-jsonld/og`. **Last run:** 2026-12-15T13:41:39+00:00, runner `local`, queue left 0.
 - **State statuses:** ok 2068.
 - **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 99%, genres 0%, cast 0%, crew 0%. `poster == backdrop`: 0%. No image at all: 0.
+- **Series with episode list:** 477 of 804 (59%); 790 seasons, 17463 episodes.
+- **Episodes filled:** number 100%, id 100%, title 63%, description 66%, thumbnail 100%, url 0%, duration_sec 100%, air_date 42%.
 - Every title uses the path `/movies/film/`; type comes from the page data (`__typename` Film → movie, TvSeries/MiniSeries → series).
 - Series: seasons_count from the page; seasons and episodes from Yango's own anonymous GraphQL queries (SeasonsMetadata, SeasonWithEpisodes). Episode title/synopsis are often null (Yango has none for many local series); thumbnail is `https://ott-avatars.akamaized.net/.../640x360`; air_date is the planned availability date. Series that Yango lists without episodes keep `seasons` empty.
 - genres, cast, crew never filled. Posters are https (protocol-relative `//` URLs are prefixed).
