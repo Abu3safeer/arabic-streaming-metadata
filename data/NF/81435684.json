@@ -1,58 +1,253 @@
 {
-  "platform": "NF",
-  "id": "81435684",
-  "url": "https://www.netflix.com/sa/title/81435684",
-  "type": "series",
-  "title": {
-    "ar": "آركين",
-    "en": "Arcane"
-  },
-  "description": {
-    "ar": null,
-    "en": null
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTFZECVf2OuDvGjs0MviuRM2OGbbt6fbdL4W15Vk1M6B_qcPPCwbcjHe-Ip8LIJ9PssZIvfeGT4apDbzqwMF9qPxLLsdfsT7a6PMKqihZb0vB3N8lUTEKvkwd42FTTFtODEKjA.jpg?r=c70",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSkoLLVovx0mXa9Tx8ss_IPUgim7BGJJiaBZ3WsOAqEkAedHFrm9xWHhKmJcDVwOJniDlms7I5XySjrQwhlSQZ5FdAr-Hqe_Lybr.jpg?r=b9b",
-  "year": 2024,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "81435684",
+ "url": "https://www.netflix.com/sa/title/81435684",
+ "type": "series",
+ "title": {
+  "ar": "آركين",
+  "en": "Arcane"
+ },
+ "description": {
+  "ar": "وسط صراع مرير يفصل بين مدينتي \"بيلتوفر\" و\"زون\" المترابطتين، تُقاتل أختان على طرفي نقيض في حرب بين التقنيات السحرية والمعتقدات المتضاربة.",
+  "en": "Amid the stark discord of twin cities Piltover and Zaun, two sisters fight on rival sides of a war between magic technologies and clashing convictions."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTFZECVf2OuDvGjs0MviuRM2OGbbt6fbdL4W15Vk1M6B_qcPPCwbcjHe-Ip8LIJ9PssZIvfeGT4apDbzqwMF9qPxLLsdfsT7a6PMKqihZb0vB3N8lUTEKvkwd42FTTFtODEKjA.jpg?r=c70",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSkoLLVovx0mXa9Tx8ss_IPUgim7BGJJiaBZ3WsOAqEkAedHFrm9xWHhKmJcDVwOJniDlms7I5XySjrQwhlSQZ5FdAr-Hqe_Lybr.jpg?r=b9b",
+ "year": 2021,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": 2,
+ "episodes_count": 18,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81435685",
+   "title": "موسم 1",
+   "episodes": [
     {
-      "name": "هيلي ستاينفيلد"
+     "number": 1,
+     "id": "81446667",
+     "title": "مرحبًا بكم في ساحة اللعب",
+     "description": "تستجلب الشقيقتان اليتيمتان \"فاي\" و\"باودر\" المتاعب إلى شوارع المدينة السفلية \"زون\" في أعقاب عملية سطو وقعت في مدينة \"بيلتوفر\" المرموقة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVNSdsj6tt1GLS7tyxmKbfXXi5zq1l_edScUJ-HKUy-TO3fZD9PMACUEMsiK3Lk_HVQN-NNXxHV0OWe_NOVwZBBND9SmDbEQgAI1fCgucpT843uJ7YW8ykGI.jpg?r=4bd",
+     "url": "https://www.netflix.com/watch/81446667",
+     "duration_sec": 2610,
+     "air_date": "2021-11-07"
     },
     {
-      "name": "ايلا بورنيل"
+     "number": 2,
+     "id": "81446668",
+     "title": "بعض الألغاز يُفضّل أن تُترك دون حلّ",
+     "description": "يحاول المُخترع المثالي \"جايس\"، رغم تحذيرات مرشده، تطويع السحر بالعلم فيما يختبر \"سيلكو\" الزعيم الإجرامي مادّة قويّة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQC6EUk6l0JNElmOhEPxB4WDljRMUe3bQvBflOijQ0aUTDrEkICYGBTe7-LOX1RLuLSwsJ_mYWCljIjAQq8YvpmfIGg11lTyZm6rA15oWn1b0rbBTDiZm8p-.jpg?r=e7f",
+     "url": "https://www.netflix.com/watch/81446668",
+     "duration_sec": 2436,
+     "air_date": "2021-11-07"
     },
     {
-      "name": "كيفن أليهاندرو"
+     "number": 3,
+     "id": "81446669",
+     "title": "العنف الأساسي الضروري لأجل التغيير",
+     "description": "تقود مواجهة ملحمية بين خصمين قديمين إلى لحظة مصيرية في تاريخ \"زون\"، ويخاطر \"جايس\" و\"فيكتور\" بكلّ شيء في سبيل بحثهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVwR4f2y1YLyIOUBBl0pDvve6zDfQxA8gaUq28N-TT8CiYlW7unoaUmTxuJNz3dGTDmJCgobZZRfbkxUtJHw3JtqL3_zVfW-kwRnz_XV1ssE9ArWaZcUt50W.jpg?r=2fb",
+     "url": "https://www.netflix.com/watch/81446669",
+     "duration_sec": 2661,
+     "air_date": "2021-11-07"
     },
     {
-      "name": "كاتي ليونغ"
+     "number": 4,
+     "id": "81446670",
+     "title": "يوم تقدّم سعيد!",
+     "description": "فيما تنعم \"بيلتوفر\" بالازدهار من تكنولوجيا ابتكراها، يفكّر \"جايس\" و\"فيكتور\" في خطوتهما القادمة، ويظهر شخص مألوف مجددًا من \"زون\" لنشر الفوضى.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa29qJ9JCZBeJM2ZkcNBgxdMgFD9MF-yifvGvkyaiX_NggsYEWMDw1ISZgfHQNUqRFgYhRhuhaIsaCITeoz3LzOmZG0TosXV5C3z4dHe-xhAkXDNqqTAiAWt.jpg?r=7e8",
+     "url": "https://www.netflix.com/watch/81446670",
+     "duration_sec": 2445,
+     "air_date": "2021-11-13"
     },
     {
-      "name": "توكس أولاغوندويي"
+     "number": 5,
+     "id": "81446671",
+     "title": "الجميع يريدون أن يصبحوا أعدائي",
+     "description": "تجول الشرطية المخادعة \"كايتلين\" في المدينة السفلية لتعقّب \"سيلكو\". أمّا \"جايس\"، فيجعل نفسه مستهدفًا وهو يحاول استئصال الفساد في \"بيلتوفر\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYd9m5i6T9_uNhK9LPDwgHdUM9wvnyVEg8usx4INBZRF1S3_UJFqmubKMhHbj4cWcd_GojXbu_HE9LM7V4dE8UdlboI9FYEBtzYhvSA4GaJRZ3wdP2_PK9c9.jpg?r=4c8",
+     "url": "https://www.netflix.com/watch/81446671",
+     "duration_sec": 2440,
+     "air_date": "2021-11-13"
     },
     {
-      "name": "ريد شانون"
+     "number": 6,
+     "id": "81446672",
+     "title": "عندما تنهار هذه الجدران",
+     "description": "يقوّض تلميذ متحمّس معلّمه في المجلس بينما تتطوّر تكنولوجيا سحريّة بسرعة. ومع مطاردة السُّلطات لها، يتعيّن على \"جينكس\" مواجهة ماضيها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZqKqc0fyhBvRu3m2Hvv5ziP7CYfqPuhaCCvdasaS1XqXDdJgf6WQPJU7kXd28uXy1SQDFsVWef5ytFUiYlcpagfeyUD3y-rH8dsvhA7m5sv1J0m_9qzFt7O.jpg?r=bd5",
+     "url": "https://www.netflix.com/watch/81446672",
+     "duration_sec": 2532,
+     "air_date": "2021-11-13"
     },
     {
-      "name": "أميرة فان"
+     "number": 7,
+     "id": "81446673",
+     "title": "الفتى المنقذ",
+     "description": "تقابل \"كايتلين\" و\"فاي\" حليفًا في شوارع \"زون\" ويتوجّهون إلى معركة محمومة مع عدوّة مشتركة، ويتّخذ \"فيكتور\" قرارًا خطيرًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRz3_Ihw2KXHzzUtHjGYq9jTaioRopwW44uvr8GBY3eXSe_cCH34h7ciUqvkcbZh-rzqeVp-E5r1iduOTLepZxNCX8uAMJ3GlFcDFHeAKfI0BGEGXtLfyFRB.jpg?r=f87",
+     "url": "https://www.netflix.com/watch/81446673",
+     "duration_sec": 2409,
+     "air_date": "2021-11-20"
     },
     {
-      "name": "ألين توماس"
+     "number": 8,
+     "id": "81446674",
+     "title": "زيت وماء",
+     "description": "تتبادل \"ميل\"، الوريثة المنفيّة، ووالدتها الزائرة أساليب القتال، وتشكّل \"كايتلين\" و\"فاي\" تحالفًا غير متوقّع، وتمرّ \"جينكس\" بتغيير صادم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaaQeDNjokm3AoIrnavwBvt7bzdKQLz1A-YRUfmOSz6y6Xy9VbcbHvZ-9ziM-Q0h3sRa2zXxPzftfQ7S2zjXS8uxjmKEqU26FFn6tNRnR1K87QdvP_J_Bd9U.jpg?r=9ff",
+     "url": "https://www.netflix.com/watch/81446674",
+     "duration_sec": 2431,
+     "air_date": "2021-11-20"
     },
     {
-      "name": "جاي بي بلانك"
-    },
-    {
-      "name": "هاري لويد"
+     "number": 9,
+     "id": "81446675",
+     "title": "الوحش الذي صنعته",
+     "description": "مع اقتراب الحرب على نحو تحفّه المخاطر، يصل قائدا \"بيلتوفر\" و\"زون\" إلى اتّفاق نهائي، لكنّ مواجهة مصيرية تغيّر كلتا المدينتين إلى الأبد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc8AU0Agig1AcPZH03edaXtS7fQR-oCBtaYbI9mnJjYCQp7ro-goYSwDmqRmisqN1RVSfkU_IBlbbiMvqJC2qEIZiDFnbSOzwN6KqX9As6OckYKL1T_PiAuP.jpg?r=abb",
+     "url": "https://www.netflix.com/watch/81446675",
+     "duration_sec": 2470,
+     "air_date": "2021-11-20"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:04:27+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "81516572",
+   "title": "موسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81516573",
+     "title": "عبء القيادة",
+     "description": "تصارع \"فاي\" و\"كايتلين\" للعثور على أفضل السبل للرد في أعقاب مأساة بشعة تحصد الأرواح وتصعّد التوترات بين المدينتين الشقيقتين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUuTyt2cJ2LfWv7Oj9h5BwPmbqj-kEL64sHnZPpHkLufoX_jHD_l_kvu182TmpAJoTvcDNuUZ0rgNYSDvM3ERTZhBqok93_V8wOMyK1r6Mug7gsp51QGpGRk.jpg?r=256",
+     "url": "https://www.netflix.com/watch/81516573",
+     "duration_sec": 2415,
+     "air_date": "2024-11-09"
+    },
+    {
+     "number": 2,
+     "id": "81516574",
+     "title": "مشاهدة العالم يحترق",
+     "description": "تزن \"المدينة السفلية\" خياراتها مع تأهب \"بيلتوفر\" للحرب، في حين تتوارى \"جينكس\" عن الأنظار وترتب لخطوتها التالية. ويحدث نقاش في غاية الأهمية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcdtNl_burNZIAIeQQbxsyJTOssAi1WLtE0sDQUOz9oiSYaZSowTnkWZk4aC1QJcs2LvawYyKBiqYxMUj994ZrTUgV0iERXK1slb4Sf-R-uRdDAeaOXhXiPS.jpg?r=99c",
+     "url": "https://www.netflix.com/watch/81516574",
+     "duration_sec": 2371,
+     "air_date": "2024-11-09"
+    },
+    {
+     "number": 3,
+     "id": "81516575",
+     "title": "حزرت الاسم أخيرًا",
+     "description": "تضاعف \"كايتلين\" جهودها في مطاردة \"جينكس\"، وتوافق \"أمبيزا\" على عقد لقاء مصيري، وتقود بعض التغيرات في \"زون\" إلى اكتشاف صادم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdDto9Oq5tHfcBeTjX2zkJIdAlLUrJ3SbwdGzpSxsXaDxhfWfK_-1teXd1W-luDdt0c4uiJVJGHRq6CHo_1TsBcElkFNWBxS8NyGFsnOSCobxi8nu5NMS55V.jpg?r=a34",
+     "url": "https://www.netflix.com/watch/81516575",
+     "duration_sec": 2406,
+     "air_date": "2024-11-09"
+    },
+    {
+     "number": 4,
+     "id": "81516576",
+     "title": "طلاء المدينة بالأزرق",
+     "description": "مع انتشار شائعات حول عودة \"جينكس\"، تسعى \"أمبيزا\" لتحقيق هدفها بحماسة متقدة ودؤوبة. فيما تتخفى \"جينكس\" و\"سيفيكا\" وتتسللان إلى قلب المخاطر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXWRkpG6rt49YHuSBoZepCf5gctOsX8Qerz3oy3oyQsRiKxNU6IHXX10xYzhMg0MM-EinOLGKbjEeO0zkBAkyUxxy0yQfo2X5r6oZLCIgKk9xzidjd93TKhL.jpg?r=e92",
+     "url": "https://www.netflix.com/watch/81516576",
+     "duration_sec": 2346,
+     "air_date": "2024-11-16"
+    },
+    {
+     "number": 5,
+     "id": "81516577",
+     "title": "العمل بجدّ لمستقبل أفضل",
+     "description": "تستيقظ \"فاي\" على خبر مفاجئ ويتّضح أن لمّ شمل مقلق ليس كما يبدو بالفعل، فيما تكتشف \"كايتلين\" أصول \"البريق\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABd6dCz448M8_wyD95jhTrzkaP0OaEn2HSiQwbd4p6T5CJitp20e_svmWfhekWzkhtk0F-yS4W8WvVKD_7x2vOEvd9lYuOyCmR7ZwRxUz-Unn0umB16ZOtJ8j.jpg?r=a27",
+     "url": "https://www.netflix.com/watch/81516577",
+     "duration_sec": 2540,
+     "air_date": "2024-11-16"
+    },
+    {
+     "number": 6,
+     "id": "81516578",
+     "title": "الرسالة المختفية بالنمط",
+     "description": "تأتي مرحلة التشافي من خلال شخص مألوف... وفي مكان غريب ومجهول. وتهدد خيانة صادمة بتغيير حياة عدد لا حصر له من الأشخاص.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdijsDtEofehRhIbUbXKKZskzaU0__MeWX06I8tqj3Ihit7CwzsLL5P-1RVMZKPoU1Z0avOg2HF4MW-3zua14nukjEaqJI9La_q68EjEhjVjKbHhVooA_4r8.jpg?r=e5e",
+     "url": "https://www.netflix.com/watch/81516578",
+     "duration_sec": 2367,
+     "air_date": "2024-11-16"
+    },
+    {
+     "number": 7,
+     "id": "81516579",
+     "title": "تظاهر كما لو أنها المرة الأولى",
+     "description": "لحظات من الظلمة ولحظات تشعّ بالنور، ونظرة لما كان مقدرًا ليحدث.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWkcKQYJoo5-OV2nPTMcL1H0C-OXc0unssYRGK_OLvd_MnTzntibma9CysQ_JHOa2x_wk-ugwIecJwK3MXPNwhvtE793xEVD9Ek8RLyVlowdLkaKmE0vuM31.jpg?r=7af",
+     "url": "https://www.netflix.com/watch/81516579",
+     "duration_sec": 2493,
+     "air_date": "2024-11-23"
+    },
+    {
+     "number": 8,
+     "id": "81516580",
+     "title": "القتل كالدوران في حلقة مفرغة",
+     "description": "تثير عاصفة وشيكة سلسلة من التحوّلات المروّعة. وفي مكان ما آخر، ما زالت شرارة الثورة متّقدة!",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfMFp-DJq45l9s1eHuIm_uOWnBmgTZmk0VHtx1iqVi2GDvkZ8k8lTqHzr1mYOTm69ssXD4C4BMr6BgGCZy7LIEZAIba-p0kyabWrtM7IP3HOVXx67TEm6GGQ.jpg?r=557",
+     "url": "https://www.netflix.com/watch/81516580",
+     "duration_sec": 2412,
+     "air_date": "2024-11-23"
+    },
+    {
+     "number": 9,
+     "id": "81516581",
+     "title": "أنا التراب الذي تحت أظافرك",
+     "description": "بين السحر والعلم والسلطة والانتقام، تتصادم الأقدار في هذا الجزء الأخير الملحمي… حتى تندلع حرب شاملة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfT3KUU4AIyUSpFqMrszEVZQrzLBWek7l_GEvgMLJ9rYO8vrNxvzc8hlZuC-lsR0T0PDCOzt9EuMIMfz5cg-Eg2dSVfPAM8QMUbioIBkzYO8h0Owx2bOQOKJ.jpg?r=cc9",
+     "url": "https://www.netflix.com/watch/81516581",
+     "duration_sec": 3021,
+     "air_date": "2024-11-23"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "هيلي ستاينفيلد"
+  },
+  {
+   "name": "ايلا بورنيل"
+  },
+  {
+   "name": "كيفن أليهاندرو"
+  },
+  {
+   "name": "كاتي ليونغ"
+  },
+  {
+   "name": "توكس أولاغوندويي"
+  },
+  {
+   "name": "ريد شانون"
+  },
+  {
+   "name": "أميرة فان"
+  },
+  {
+   "name": "ألين توماس"
+  },
+  {
+   "name": "جاي بي بلانك"
+  },
+  {
+   "name": "هاري لويد"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:37:53+00:00"
 }

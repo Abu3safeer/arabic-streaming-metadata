@@ -1,58 +1,327 @@
 {
-  "platform": "NF",
-  "id": "80133335",
-  "url": "https://www.netflix.com/sa/title/80133335",
-  "type": "series",
-  "title": {
-    "ar": "Call My Agent!‎",
-    "en": "Call My Agent!"
-  },
-  "description": {
-    "ar": "في إحدى أرقى مؤسسات استكشاف المواهب في باريس، يكافح الوكلاء لإسعاد عملائهم من النجوم، وإنعاش أعمالهم... بعد وقوع أزمة غير متوقعة.",
-    "en": "At a top Paris talent firm, agents scramble to keep their star clients happy -- and their business afloat -- after an unexpected crisis."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeWFjcXkYe4IBKFF0SRHK9IzKNJtHXHZhXs8C5M6kqZCHKJmBm0VU8jCuIAkvv6ekwhtRacK0SeF6gbmwhVkumjdlqwFoy2Q8CPFOmHjQXIMrFvBZ3YR5r2jfQ5CD_5wLuY_MA.jpg?r=204",
-  "backdrop": null,
-  "year": 2021,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "80133335",
+ "url": "https://www.netflix.com/sa/title/80133335",
+ "type": "series",
+ "title": {
+  "ar": "Call My Agent!‎",
+  "en": "Call My Agent!"
+ },
+ "description": {
+  "ar": "في إحدى أرقى مؤسسات استكشاف المواهب في باريس، يكافح الوكلاء لإسعاد عملائهم من النجوم، وإنعاش أعمالهم... بعد وقوع أزمة غير متوقعة.",
+  "en": "At a top Paris talent firm, agents scramble to keep their star clients happy -- and their business afloat -- after an unexpected crisis."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeWFjcXkYe4IBKFF0SRHK9IzKNJtHXHZhXs8C5M6kqZCHKJmBm0VU8jCuIAkvv6ekwhtRacK0SeF6gbmwhVkumjdlqwFoy2Q8CPFOmHjQXIMrFvBZ3YR5r2jfQ5CD_5wLuY_MA.jpg?r=204",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaPhECEw_4rZawSh96KJA7-a-sVNWWirk8s0IlXOKHWUkvBQ9cZOsBZAmh48xf4UiSPO7mUQG3iFh2duZc8bMpDPVUrjt7HRMcsU.jpg?r=031",
+ "year": 2025,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": 4,
+ "episodes_count": 24,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "80133336",
+   "title": "موسم 1",
+   "episodes": [
     {
-      "name": "كاميل كوتن"
+     "number": 1,
+     "id": "80133467",
+     "title": "سيسيل",
+     "description": "بينما يفكر وكيل المواهب \"غابريال\" في طريقة لإخبار الممثلة \"سيسيل دي فرانس\" بالأخبار السيئة، تثير وافدة جديدة مَكيدة في المكتب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR-Sy7VgXL0_9K_vPU2p8ycVu6Wf4aMRnnutqaz8yliJt5f51i2YxA-85JCJmwuHMhH4CMkWDV4FvVY0N8fACiEoNc3-xw4vKEDuvsmqeZIos4ChK_eaEM70.jpg?r=b95",
+     "url": "https://www.netflix.com/watch/80133467",
+     "duration_sec": 3324,
+     "air_date": "2025-11-22"
     },
     {
-      "name": "ثيبولت دي مونتاليمبيرت"
+     "number": 2,
+     "id": "80133468",
+     "title": "لين وفرانسواز",
+     "description": "يلقي تطور مثير للأحداث تساؤلًا حول مستقبل الوكالة، بينما تخرج المنافسة بين \"فرانسواز فابيان\" و\"لين رونو\" عن نطاق السيطرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdz0bFwO_uSuvW6wI7Q41_59WdGLPfDb0pjOD7qLE8ep3ZTw7jrX8IeLX5d7PjlscPK-XsSDR4MQLFyZ3eoJxgcwDZ34eX-sHVcOX9H9Dlt4mvnyFdNRtJCK.jpg?r=cad",
+     "url": "https://www.netflix.com/watch/80133468",
+     "duration_sec": 3179,
+     "air_date": "2025-11-22"
     },
     {
-      "name": "غريغوري مونتيل"
+     "number": 3,
+     "id": "80133469",
+     "title": "ناتالي ولورا",
+     "description": "تواجه العميلتان \"ناتالي باي\" وابنتها \"لورا سميت\" مأزقًا عندما يتم عرض ذات السيناريو على كل منهما، بينما تتلقى \"كاميل\" دعوة غير متوقعة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXM8sfyhCpbjzm_w6j5yfmq1Rq4wxqbZ-7adSkIJh8k5Abees_mxSxJ3s168NiCV6mum4jl46y_a5GDajD9MzhtNKqswXf0yr_a2tybxWMJ4mjY45woJOrF3.jpg?r=111",
+     "url": "https://www.netflix.com/watch/80133469",
+     "duration_sec": 3125,
+     "air_date": "2025-11-22"
     },
     {
-      "name": "ليليان روفير"
+     "number": 4,
+     "id": "80133470",
+     "title": "أودري",
+     "description": "بسبب احتياجها للمال، تقبل \"أودري فلورو\" دورًا جديدًا صعبًا في الوقت الذي تعتني فيه بطفلين، وتستجمع \"أندريا\" جهودها لإغواء \"كوليت\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUlVa8pCB5S0uGPojCbuQGNnAaRw-VcyVZ8vyPpTHt8j1JvxHbokEu2YQMYGCyl4_gNXPkRSA-bri4v41iLLrc2vBQIRfMQ0eSmI1RRkmr0WusrEEPe61UXj.jpg?r=1ff",
+     "url": "https://www.netflix.com/watch/80133470",
+     "duration_sec": 3174,
+     "air_date": "2025-11-22"
     },
     {
-      "name": "أسعد بواب"
+     "number": 5,
+     "id": "80133471",
+     "title": "جولي وجوي",
+     "description": "يسارع \"غابريال\" و\"أندريا\" لتهدئة خلاف في موقع التصوير بين \"جوي ستار\" و\"جولي غاييه\"، ويكتشف \"ماتياس\" أن عميلًا مهمًا سوف يقتل في مسلسل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTdnpK3r5fvSnkBkBsTQowmJwS2OfuoRVDzutnc5fNVa4WGPQzgrHPPstcAxtqJoqJZt8uJ56Hi8a0bozvk1Gb9OE3ORIVO6KPBF5vjTMmJF2Jykk_siMU7X.jpg?r=059",
+     "url": "https://www.netflix.com/watch/80133471",
+     "duration_sec": 2878,
+     "air_date": "2025-11-22"
     },
     {
-      "name": "فاني سيدني"
-    },
-    {
-      "name": "لوري كلامي"
-    },
-    {
-      "name": "نيكولا موري"
-    },
-    {
-      "name": "ستيفي سيلما"
-    },
-    {
-      "name": "أوفيليا كولب"
+     "number": 6,
+     "id": "80133472",
+     "title": "فرانسوا",
+     "description": "يواجه \"ماتياس\" تبعات اعترافه، بينما تحاول \"أندريا\" إنقاذ إنتاج مسرحي مليء بالتوتر من بطولة \"فرانسوا بيرليان\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABT18NMWtuy7cfrpbPlwWv9MgJ0v0R-ngQfN-wyA-I5uymkoc4CxvhIDvj4bGoYOS0VuDzYOn4TQbLYQIRxzsj9E75tiq94BtpkYHYdXbk3m971hCLvxu5-un.jpg?r=a71",
+     "url": "https://www.netflix.com/watch/80133472",
+     "duration_sec": 3137,
+     "air_date": "2025-11-22"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:07:51+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "80187149",
+   "title": "موسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80187150",
+     "title": "فيرجيني ورمزي",
+     "description": "تترك فضيحة مصوّرة \"ماتياس\" عالقًا بين عميلين مرتبطين عاطفيًا، \"فيرجيني إيفيرا\" و\"رمزي بيديا\"، وتغازل \"أندريا\" مستثمرًا محتملًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb6voLekclVVie_f91zakpPIxi5NY3AzuskEz4VbHmLHdfn3kTuhdDpb2xMoygyUw5p3w5uwT4SlAl2n3ci9xKl_VaoJJIOOs_pIxiKGKPqQPSJCYMQ16W7o.jpg?r=d5c",
+     "url": "https://www.netflix.com/watch/80187150",
+     "duration_sec": 3075,
+     "air_date": "2025-11-22"
+    },
+    {
+     "number": 2,
+     "id": "80187151",
+     "title": "فابريس لوكيني",
+     "description": "يفتتح الوكلاء مزادًا تحت ضغط من رئيسهم الجديد لسرقة أكبر عملاء \"ستارميديا\"، \"فابريس لوكيني\"، وتفقد \"صوفيا\" رباطة جأشها في تجربة أداء.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWIULX10xpMbfTAt2A3HIk6vDeC10oYbAp83ikcSwdsk7V7kbzc3fTN38Uy2WYu8DYLi2EKmsTQnfCm7bA7tKk6UjFjGhpnyArkE_FHN-XKodlO_AZsnXmlP.jpg?r=a0f",
+     "url": "https://www.netflix.com/watch/80187151",
+     "duration_sec": 3217,
+     "air_date": "2025-11-22"
+    },
+    {
+     "number": 3,
+     "id": "80187152",
+     "title": "نورمان",
+     "description": "فيما يسرع \"غابريال\" لمساعدة \"نورمان ثافود\" في اجتياز اختبار القيادة لأجل دور تمثيلي، يخطط \"هشام\" لحفل عيد ميلاد ملحمي لابنه الزائر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXPDHfGMzjQswsiQIQAGG7mA-mdWXqWC1ZkEz9DFEPLk2Hb_LP1EBjyRmwhUTj2Zu78Qvzk1UhgLq5wAc-dLSGocRARziYbAYY519IyPyLIX4O5gNz6FxZtW.jpg?r=082",
+     "url": "https://www.netflix.com/watch/80187152",
+     "duration_sec": 3175,
+     "air_date": "2025-11-22"
+    },
+    {
+     "number": 4,
+     "id": "80187153",
+     "title": "إيزابيل",
+     "description": "تتحول جهود \"أندريا\" لتواصل \"إيزابيل أدجاني\" مع مخرج شاب ناجح إلى كارثة، بينما تخاطر \"كاميل\" بعملها لانتشال \"ماتياس\" من محنة مؤرّقة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSSAew2kKURJvjX0cJ-twkCWFGhpuCZvUuSu6uNxjva2QORZe_PcIBbODTUtDuZbe0DRxc3SwzQSB3t3iX4WKgblMcjjuvl_t_rK78G4vospb80JtVUXKSsx.jpg?r=365",
+     "url": "https://www.netflix.com/watch/80187153",
+     "duration_sec": 3322,
+     "air_date": "2025-11-22"
+    },
+    {
+     "number": 5,
+     "id": "80187154",
+     "title": "غي",
+     "description": "يدفع سلوك \"غي مارشاند\" الغريب في موقع التصوير إلى حالة من الهلع في الوكالة، بينما تعاني كل من \"أندريا\" و\"كاميل\" من مفاجآت غير متوقعة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdA75hfeYzlvPOMSg208FldIvpvmvRlsDChc3H39v3RmyDvNP4PpKYvUbgLqMSFk6PCT7wvyFnetckzzwRXg8YJQYJs5xE7uZIM92FBsWPNKslcDD2yFUBXp.jpg?r=807",
+     "url": "https://www.netflix.com/watch/80187154",
+     "duration_sec": 3030,
+     "air_date": "2025-11-22"
+    },
+    {
+     "number": 6,
+     "id": "80187155",
+     "title": "جوليت",
+     "description": "فيما يصل الوكلاء إلى مهرجان \"كان\" لقضاء بضعة أيام مصيرية، تساعد \"أندريا\" مقدمة المهرجان \"جوليت بينوش\" بتخطي سلسلة من كوارث اللحظات الأخيرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQwUQATFp6n-WlST-EpZVQMT6VJZ3AMYSsonJEY3HHf9DfWnH-lWncT4zpsIN7t-IIXRYwAVF1C9xd5z65OKKQQ_a3dotYZk8DalrFaUkampmY1vENtloxRj.jpg?r=f76",
+     "url": "https://www.netflix.com/watch/80187155",
+     "duration_sec": 3347,
+     "air_date": "2025-11-22"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "id": "80234139",
+   "title": "موسم 3",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81026897",
+     "title": "جان",
+     "description": "تواجه \"أندريا\" عراقيل لمحاولتها توقيع عقود عمل أكثر من تلك التي وقّعها \"ماتياس\"، وذلك عند اكتشافها تعلّق \"دوجاردان\" الشديد بدوره الأخير.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU8dTQpqvoUqdFBjMyZ1CdAKmQs9kbCJ2oHjcXBb-E3_D-YNw5YoP1t3peuVSDSRWkPd2JFn-qcvzOmVvuF67OKtl5NxpR63PHLxFrl8BwZJ1kK_PolDtqzY.jpg?r=5b3",
+     "url": "https://www.netflix.com/watch/81026897",
+     "duration_sec": 3221,
+     "air_date": "2025-11-22"
+    },
+    {
+     "number": 2,
+     "id": "81026898",
+     "title": "مونيكا",
+     "description": "تطلب \"مونيكا بيلوتشي\" المساعدة من \"غابريال\" لمقابلة شخص عادي، ويعيد هشام النظر في اتفاقه مع \"أندريا\"، فيما تعلن \"نويمي\" عن خبر صاعق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQAIY9-ftZMdK-UN6P98I8yeRWUaCvlUK5wZpJ4xZf4mxQKQujgMHdDfHUUkeeZYdcQ0W5GfYlxnrxJ0BbvMXGRoa5I2GmmaoBAk3UALIcpKaei0kAun-XyW.jpg?r=730",
+     "url": "https://www.netflix.com/watch/81026898",
+     "duration_sec": 3470,
+     "air_date": "2025-11-22"
+    },
+    {
+     "number": 3,
+     "id": "81026899",
+     "title": "جيرارد",
+     "description": "يطلب \"جيرارد لانفين\" من \"ماتياس\" إجراء اختبار لنادل لطيف، لكنّ الالتباس الذي تقع فيه \"كاميل\" المثقلة بالأعباء يؤدّي إلى إثارة الفوضى.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQUGDtJzJZtiQtmQz037xj-vidrYQVWRtVsLb4Csm-52w6-E8GCIC2iP9nKvzF-JsTc-MBvB5viCXEdffxH86V35WH3kP6gZMKdIIGD5nwX7-0si2iRf-xhw.jpg?r=24c",
+     "url": "https://www.netflix.com/watch/81026899",
+     "duration_sec": 3347,
+     "air_date": "2025-11-22"
+    },
+    {
+     "number": 4,
+     "id": "81026900",
+     "title": "إيزابيل",
+     "description": "يكافح \"غابريال\" لإبقاء \"إيزابيل هوبرت\" بعيدة عن المتاعب عندما يحدّد المنتجون الفرنسيون والأمريكيون أوقات التصوير في الليلة ذاتها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVn-v210waGwjZCJRzewCjSFmeUTQXfvYu-PxE5TE1F7mLXYQAKBJJis1OSVe3uESUzomf2tVj9CYeizRuA45Ih-eGuyVx7Nu_jP7DybhpU8REb4eK_gvbQx.jpg?r=8d7",
+     "url": "https://www.netflix.com/watch/81026900",
+     "duration_sec": 4035,
+     "air_date": "2025-11-22"
+    },
+    {
+     "number": 5,
+     "id": "81026901",
+     "title": "بياتريس",
+     "description": "تُقطع إجازة الأمومة لـ\"أندريا\" عندما يحاول المخرج إجبار \"بياتريس دول\" على التصوير عارية، وتسود أجواء الصدمة في الوكالة عند وصول دعوى قضائية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSw21HVauca-7LpryXBIDjANSsNT5hQgPaM9ynTH5WmoYGcGey7Zi0eFSUhLuileqXxS3db3N2-r5u99_nq2kKjmD0fZmBovtHjai67tMsanPwU8I2OVlqMk.jpg?r=02c",
+     "url": "https://www.netflix.com/watch/81026901",
+     "duration_sec": 3288,
+     "air_date": "2025-11-22"
+    },
+    {
+     "number": 6,
+     "id": "81026902",
+     "title": "إي إس كي",
+     "description": "مع اكتشاف العميل الخائن، يتسابق العملاء الآخرون لإيجاد حلول لمشكلة \"هوبيرتغيت\". وتسبّب الذكرى الثلاثون للوكالة توتّرًا يصل إلى حدّ الغليان.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABezYERSquLoNYGnOqVlq4u7aUngggSmX7yNImDZWlVfFuRmhDODgUlPU-7GEh3iCV_XoJzFvGHinj4ZYLeRln9oNlzE750xp-cN6QvrVXH7IFJgDUGPA75oh.jpg?r=f0d",
+     "url": "https://www.netflix.com/watch/81026902",
+     "duration_sec": 3982,
+     "air_date": "2025-11-22"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "id": "81354348",
+   "title": "موسم 4",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81354356",
+     "title": "شارلوت",
+     "description": "تحاول \"أندريا\" إنقاذ \"شارلوت غينسبورغ\" من فيلم خيال علمي كارثي، وتسوّي \"ميمي ماتي\" حساباتها مع \"إي إس كي\"، ويأتي حفل جوائز \"سيزار\" بمفاجأة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZLXSs3S9_iSQjMQ-kWVQL72vm3sgb3z8IOaHr_lE8jJpP5NsA6T05NZjFo_Kcdf7xWjCV9PYQFkKsY53pIHYvaVaXS0WP1BJIweIZ9wAO0Q4n2xqHOpcuYO.jpg?r=802",
+     "url": "https://www.netflix.com/watch/81354356",
+     "duration_sec": 3467,
+     "air_date": "2025-11-22"
+    },
+    {
+     "number": 2,
+     "id": "81354357",
+     "title": "فرانك",
+     "description": "فيما يبذل \"غابريال\" ما بوسعه كي لا يخسر \"فرانك دوبوسك\"، تتودّد \"أندريا\" لشخص مقرّب من \"داني بون\"، وتلقي \"ناتالي باي\" درسًا عن الـ\"فينج شوي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa6IuYj7RVApcWbatR0S0DJkJXtdIp3HxlyImm02KCzhbQ6Ta2DSNz_B-FBpPXg5pAL3uq0lQqnJfudwpkpfwm28LdP-rP9DqaBFY-u7wpKuGEnnVEybOrxi.jpg?r=230",
+     "url": "https://www.netflix.com/watch/81354357",
+     "duration_sec": 3265,
+     "air_date": "2025-11-22"
+    },
+    {
+     "number": 3,
+     "id": "81354358",
+     "title": "جوزيه",
+     "description": "على الرغم من الفوضى التي تعمّ حياة \"أندريا\"، تساعد \"جوزيه غارسيا\" على اجتياز حالة عاطفية صعبة، وتتقدّم \"إليز فورمان\" بعرض مثير للاهتمام.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcoXKI2zR7Lk7e8lD85Q7y9gRT3bxbKE0DZVK4nzqmz4JXz4fNvOWCdUeN9Ig-dqgdgP5L7bfSb1HIJ8yWFlO_0alQdjaHlQt3g7cxGbD7euJUiyuD3qXI4J.jpg?r=360",
+     "url": "https://www.netflix.com/watch/81354358",
+     "duration_sec": 3348,
+     "air_date": "2025-11-22"
+    },
+    {
+     "number": 4,
+     "id": "81354359",
+     "title": "ساندريني",
+     "description": "يشقّ على \"غابريال\" إقناع \"ساندريني كيبرلاين\" أنّها غير ملائمة لأداء عرض ارتجالي، ويعيش \"هيرفي\" روعة عالَم التمثيل، ويخون \"ماتياس\" \"كاميل\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVuV1ed-FcHOQv6ZH4GtW_dJXoYdo24aW_Z32thZ8SbiN5kYD7YZXgv55xH7lWSLghujPktunBlvr4fH5uK7DYDRbi7nx1i8mQi81UWSmxsXXRf9BbgE9awM.jpg?r=6ed",
+     "url": "https://www.netflix.com/watch/81354359",
+     "duration_sec": 4015,
+     "air_date": "2025-11-22"
+    },
+    {
+     "number": 5,
+     "id": "81354360",
+     "title": "سيغورني",
+     "description": "تطلب \"سيغورني ويفر\" ممثلًا أصغر سنًّا لدور حبيبها حين تصل إلى باريس لتصوير فيلم، ويتجسس \"غابريال\" و\"هيرفي\" على \"إليز\"، وتشعر \"كاميل\" بالذنب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXjSACz3ho-58xZqgBDFBS82G1vPhH_tmP514-9qEbvGOzS9N7FqZIWbO7mLf3idIth1mcJzCmXDkzLb_Cb7vxVm2UJJDI9L3utsdG3zSzIE3ucQB1sy4i8Y.jpg?r=22f",
+     "url": "https://www.netflix.com/watch/81354360",
+     "duration_sec": 3606,
+     "air_date": "2025-11-22"
+    },
+    {
+     "number": 6,
+     "id": "81354361",
+     "title": "جان",
+     "description": "في خضمّ وابل من انفطارات القلب ولحظات الصحوة، تقدّم \"أندريا\" لـ\"جان رينو\" مشروعًا قد ينقذ وكالة \"إي إس كي\"، لكنّها تكتشف أنّه اعتزل التمثيل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbUyZ3z2q2YYI28FZZiDszcrgWOZjc7VKV9VOPLrZzL4ryZ9hQIvH0kQr4PyHxxx5HloK7hLNZQh-sNYRhwI8Fdao5Gftn_G9S-S9mYa6GsMSETvOKC3Hy3B.jpg?r=fc5",
+     "url": "https://www.netflix.com/watch/81354361",
+     "duration_sec": 3657,
+     "air_date": "2025-11-22"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "كاميل كوتن"
+  },
+  {
+   "name": "ثيبولت دي مونتاليمبيرت"
+  },
+  {
+   "name": "غريغوري مونتيل"
+  },
+  {
+   "name": "ليليان روفير"
+  },
+  {
+   "name": "أسعد بواب"
+  },
+  {
+   "name": "فاني سيدني"
+  },
+  {
+   "name": "لوري كلامي"
+  },
+  {
+   "name": "نيكولا موري"
+  },
+  {
+   "name": "ستيفي سيلما"
+  },
+  {
+   "name": "أوفيليا كولب"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:38:35+00:00"
 }

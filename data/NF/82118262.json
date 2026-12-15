@@ -1,27 +1,115 @@
 {
-  "platform": "NF",
-  "id": "82118262",
-  "url": "https://www.netflix.com/sa/title/82118262",
-  "type": "series",
-  "title": {
-    "ar": "التحدي الكبير: في الخارج",
-    "en": "Outside"
-  },
-  "description": {
-    "ar": "يطلق فريق مشاهير الإنترنت \"سايدمن\" مجموعةً من صانعي المحتوى في بقاع ريفية نائية للصمود أمام التحديات والإغراءات والمكائد لنيل نصيبهم من جائزة قدرها مليون جنيه إسترليني.",
-    "en": "Internet icons the Sidemen drop content creators into the great outdoors to battle through challenges, temptations and scheming for a share of £1 million."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSg1bYawUf6UYp9nZGpy7bfFt0fDnl0Y4IO5jZUjIhTvd5oIdLvzmWkOQJKRw9egMpjo5czgnpK_ckD-qpRx_l1SR_ijzScXKoSxgg4eBrb85bZNV2pkZONPuyeBp8Gf5n0XBg.jpg?r=501",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABSd2Mp3IykNV5WOWdc5FWPLvAD3QW1cfXjxqY4zJnO93VdHwHix14F_TBYoe0Y7EZQgSgjv_SfeoLndwn5NhC8jJ5AGEsefH6sQT.jpg?r=581",
-  "year": 2026,
-  "genres": [
-    "برامج تلفزيون الواقع"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:04:33+00:00"
+ "platform": "NF",
+ "id": "82118262",
+ "url": "https://www.netflix.com/sa/title/82118262",
+ "type": "series",
+ "title": {
+  "ar": "التحدي الكبير: في الخارج",
+  "en": "Outside"
+ },
+ "description": {
+  "ar": "يطلق فريق مشاهير الإنترنت \"سايدمن\" مجموعةً من صانعي المحتوى في بقاع ريفية نائية للصمود أمام التحديات والإغراءات والمكائد لنيل نصيبهم من جائزة قدرها مليون جنيه إسترليني.",
+  "en": "Internet icons the Sidemen drop content creators into the great outdoors to battle through challenges, temptations and scheming for a share of £1 million."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSg1bYawUf6UYp9nZGpy7bfFt0fDnl0Y4IO5jZUjIhTvd5oIdLvzmWkOQJKRw9egMpjo5czgnpK_ckD-qpRx_l1SR_ijzScXKoSxgg4eBrb85bZNV2pkZONPuyeBp8Gf5n0XBg.jpg?r=501",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABT7BzQp32dwJQkezO4z8PsGIOaUbEc-6w4gezRR8ULdmPuQ29j4rPlVRyBxrOYyoLldOLXMSSPu2D-GMEvSG8RAaP0dDVa_Egl3a.jpg?r=706",
+ "year": 2026,
+ "genres": [
+  "برامج تلفزيون الواقع"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 8,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "82118263",
+   "title": "التحدي الكبير: في الخارج",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "82719615",
+     "title": "عقاب الخاسرين",
+     "description": "بعد تركهم وسط غابة نائية، يشرع اثنا عشر صانع محتوى في مسعاهم للفوز بجائزة مقدارها مليون جنيه إسترليني، لكن إعلانًا صادمًا يشعل فوضى من الإنفاق ببذخ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaCO8WZR51R8Dy91nfcI0TVZCrNr2uwnJAKiWyTn4R142hNW0oj0sGEchzRh9vWzcD9ihThsXORzaOuFAo11VRThmDjxy5uB9iAfUveYkac9VdsiaCP26Jw0.jpg?r=d58",
+     "url": "https://www.netflix.com/watch/82719615",
+     "duration_sec": 3345,
+     "air_date": "2026-09-28"
+    },
+    {
+     "number": 2,
+     "id": "82719616",
+     "title": "صراع على القيادة",
+     "description": "يتعين على \"مات\" و\"كيسي\" اتخاذ قرار مصيري وسط التوترات المتصاعدة. وفي الأثناء، يُعرض على \"داني\" موعد مغرٍ مع رجل أحلامها، ولكن بأيّ ثمن؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABW1EkiOEayhLyUXhIHu8wnt0UgXEFOPsiaCNVmyXKoeK2PcN1i7UY_-pVNYzEf-MKMVEyaR5KcXO4k3vl8OaoidqnriZERAuQTS3SZ2Mg0XXDHPbQE4yLsI5.jpg?r=00c",
+     "url": "https://www.netflix.com/watch/82719616",
+     "duration_sec": 3458,
+     "air_date": "2026-09-29"
+    },
+    {
+     "number": 3,
+     "id": "82719617",
+     "title": "القليل من الفوضى",
+     "description": "يضع تحدّ مفاجئ ولاء أفراد المجموعة على المحك وينتهي بإقصاء أحدهم، فيما يتمادى أحد المتسابقين في حبك المكائد وإشعال الخلافات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABe8IymtAZXdcgut4tV2990h9Ijp_DIXB7Lp2ecJuFLPGZ-4p_9c7nxFnxgNT8ePYQp5Y02GH5BypnLNSD6kpINO6ccIQNxxYsNc4GATw8oE2WxnxJFLX8pWc.jpg?r=8ba",
+     "url": "https://www.netflix.com/watch/82719617",
+     "duration_sec": 3019,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 4,
+     "id": "82719618",
+     "title": "انتهى الوقت",
+     "description": "يتيح تحدي \"متاهة الرعب\" فرصة لاسترداد جزء من مبلغ الجائزة. وبينما تتشكل التحالفات قبيل عملية الإقصاء، يجد أحد المتسابقين نفسه أمام مكافأة محتملة... أو عاقبة وخيمة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR643UYmIEUYFBNpdMbxczffA2OaTHhPcvD5Gy0MtbK7wNRCQyiY4xJFecLdaxXiBIRzGRUL-L1Pn6ffuSatep3WwnZ8Q9ao28IKnbz9e90d1V_oKTts2vW-.jpg?r=cf8",
+     "url": "https://www.netflix.com/watch/82719618",
+     "duration_sec": 2693,
+     "air_date": "2026-10-01"
+    },
+    {
+     "number": 5,
+     "id": "82719619",
+     "title": "المُنفق السري",
+     "description": "تهبط مستويات الصدق والثقة إلى أدنى حدّ بينما يسعى أحد المتسابقين للانتقام، وتهدد الأسئلة ذات الخيارات المتعددة باستنزاف جزء كبير من الميزانية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfmEF0GBZCdmmBAEbJL3ygK5W6UYc8afwu6Z9shTgSK48RJo84s-f-vP60RuMhmAd1QBWkM0A4-HsNn0c4Y-p_E1U8DRdMC-i4Mxn-pUemVS53bGMbVuNCZt.jpg?r=7cd",
+     "url": "https://www.netflix.com/watch/82719619",
+     "duration_sec": 3486,
+     "air_date": "2026-10-02"
+    },
+    {
+     "number": 6,
+     "id": "82719620",
+     "title": "أنا صياد مفترس",
+     "description": "تشتد التوترات حين يُوضع \"المتسابقون\" في مواجهة بعضهم بعضًا خلال جولة إقصاء شرسة. وفي الأثناء، يثير غرض غامض جديد موجة من التكهنات في المخيم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABadt87kAlcQItBvWDewAM-8SOwHjSx4EbFKMAD4DfXLcGuaKhQz7NB8biLVDBSZZ4on9Yr63YdEGX5DhPWEORiBBUP3HD5TjMzoNJH5Sy9u81UobSD1akqTZ.jpg?r=cc7",
+     "url": "https://www.netflix.com/watch/82719620",
+     "duration_sec": 2898,
+     "air_date": "2026-10-03"
+    },
+    {
+     "number": 7,
+     "id": "82719621",
+     "title": "الصفقة",
+     "description": "يتعيّن على أحد المتسابقين اتخاذ قرار صعب، قبل أن يتواجه المتأهلون للنهائيات في سلسلة من التحدّيات الشرسة لتتويج الفائز.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUNvXki6-noeCaL63u2f70zbSstp8jL_VE6FHevvWo56YhiVgGwqtR0ejeGOQzoJy0jNYh3NS3YYHPzOs8ukDyiy7y5M_mK8yrG9_Sr3RyoWycqvP8wu1U50.jpg?r=5b3",
+     "url": "https://www.netflix.com/watch/82719621",
+     "duration_sec": 3324,
+     "air_date": "2026-10-04"
+    },
+    {
+     "number": 8,
+     "id": "82719622",
+     "title": "لمّ الشمل",
+     "description": "يستضيف \"ستيفان ترايز\" لقاء لمّ شمل يجمع المتسابقين، فتعود الحسابات القديمة إلى الواجهة، وتنفضح الأسرار، ويستعيدون معًا أبرز أحداث الموسم وأكثرها إثارة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSETFo7KrOEAYMkqpijTcD3IC7rxtsZlviwKy-6xIVn8KypC_gdJtG5yJBHFpyuUgcqOvJKmLcHvwSlZSkUK4g_ZxeCrow0OljbdDhXp5I_ySGHSl5wa7_1c.jpg?r=d32",
+     "url": "https://www.netflix.com/watch/82719622",
+     "duration_sec": 1953,
+     "air_date": "2026-10-04"
+    }
+   ]
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:37:53+00:00"
 }

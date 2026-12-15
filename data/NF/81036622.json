@@ -1,58 +1,283 @@
 {
-  "platform": "NF",
-  "id": "81036622",
-  "url": "https://www.netflix.com/sa/title/81036622",
-  "type": "series",
-  "title": {
-    "ar": "الرقص مع الأفاعي",
-    "en": "Toy Boy"
-  },
-  "description": {
-    "ar": "بعد قضائه سبع سنوات في السجن، يحظى راقص بارع بإطلاق سراح مشروط حتى إعادة محاكمته، فيشرع في إثبات أن عشيقته هي من لفّقت له تهمة قتل زوجها.",
-    "en": "After seven years in prison, a male stripper is released pending retrial and sets out to prove his lover framed him for her husband's murder."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRDXLdlNZBUfAYn0BR6BFu4DBi3S78AA-Xpp-uZ7XiUm2CZiFTPwngT1tka0pdhM8moMPPaTKHevqfYAkhh56lPi4yM0cr5lCFEYG-QQwQlDY-hHtxhS2SOXpECiDYAaeIuHOA.jpg?r=703",
-  "backdrop": null,
-  "year": 2021,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "81036622",
+ "url": "https://www.netflix.com/sa/title/81036622",
+ "type": "series",
+ "title": {
+  "ar": "الرقص مع الأفاعي",
+  "en": "Toy Boy"
+ },
+ "description": {
+  "ar": "بعد قضائه سبع سنوات في السجن، يحظى راقص بارع بإطلاق سراح مشروط حتى إعادة محاكمته، فيشرع في إثبات أن عشيقته هي من لفّقت له تهمة قتل زوجها.",
+  "en": "After seven years in prison, a male stripper is released pending retrial and sets out to prove his lover framed him for her husband's murder."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRDXLdlNZBUfAYn0BR6BFu4DBi3S78AA-Xpp-uZ7XiUm2CZiFTPwngT1tka0pdhM8moMPPaTKHevqfYAkhh56lPi4yM0cr5lCFEYG-QQwQlDY-hHtxhS2SOXpECiDYAaeIuHOA.jpg?r=703",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaipUI8Im6al3twfEh6Gd8qagFElES9ia60iOZixt4GRNAqKSUummOsc995pwFo-JQQwLGHuasq9BAa3u0tJ5yRFuwgKr6ZpJa4Q.jpg?r=ddf",
+ "year": 2020,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": 2,
+ "episodes_count": 21,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81036703",
+   "title": "موسم 1",
+   "episodes": [
     {
-      "name": "خيسوس موسكيرا"
+     "number": 1,
+     "id": "81036704",
+     "title": "البداية",
+     "description": "بعد سبع سنوات في السجن، يحظى راقص بارع بإطلاق سراح مشروط وبإعادة محاكمته دون توقُّع منه، فيبحث عن دليل لإثبات أن تهمة القتل قد لُفِّقت إليه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcFCf3oO5mu0rs8AnjAoccCVsHlWpStokYnwZNpptwS0BW7MuQi-TeXxWyojLwCibm9hTArpqIYf7CuvBE3ahutGrZE31ZPxvNADyX-fgPZfKRbTjmSMlkFb.jpg?r=bb0",
+     "url": "https://www.netflix.com/watch/81036704",
+     "duration_sec": 4809,
+     "air_date": "2020-02-28"
     },
     {
-      "name": "كريستينا كاستانيو"
+     "number": 2,
+     "id": "81036705",
+     "title": "وسط الموتى",
+     "description": "يجد \"هوغو\" طريقة ليفحص عن قرب سيارة الطبيب الشرعي المحطمة، وتتعقب \"تريانا\" مسار أموال مشبوهة في \"مليلية\"، ويصادق \"أندريا\" شخصًا مختلفًا عنه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTZZ_cE_IC_h84KP9ppCYol3WvxBwN5bbAlNFTHADGplL0JkMtpoufs9hQzS5THb0hNDJTel4WlorijEULFHNctEo9AlNSEULLIlFBpPGM4UJUgLw6KKh9Gt.jpg?r=d5d",
+     "url": "https://www.netflix.com/watch/81036705",
+     "duration_sec": 4153,
+     "air_date": "2020-02-28"
     },
     {
-      "name": "ماريا بيدرازا"
+     "number": 3,
+     "id": "81036706",
+     "title": "الحكم النهائي",
+     "description": "حين يُلمح \"أندريا\" أن حادثته في ليلة جريمة القتل كانت غطاء، يفحص \"هوغو\" سجلات المستشفى ليتأكد من إجراءات دخول \"ماكارينا\" ومغادرتها كما ادعت.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABenhY9aYuY3JXA5vqpmtEnK2xk_fmbLlfi6eqcbeTDKQYgZ-LbkX_HeeBCXaIsUmNVJzrnse-uheWKVD1F5aJXp70YY_mu6exV-deXt8kaABYE8bJzeWNJhY.jpg?r=c1d",
+     "url": "https://www.netflix.com/watch/81036706",
+     "duration_sec": 4163,
+     "air_date": "2020-02-28"
     },
     {
-      "name": "خوسيه دي لا توري"
+     "number": 4,
+     "id": "81036707",
+     "title": "نقطة الصفر",
+     "description": "يستميت \"هوغو\" لإخفاء حقيقة مغادرته \"إنفرنو\" وقت وقوع جريمة القتل الجديدة، فيما تتقرّب من \"أندريا\" والدة صديق قديم له وتتوسّل إليه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU4AbAH3xe5DNE5VWhMl5iOIlzeqmlXuOi-03lcJImTpFL5gH4CQNCAgdvzAECfqthqBJiMXcDbqUdzdy_ilpp4bZjD-XPJbpmBI_lPWUDsfjZ2PuCKkbPlc.jpg?r=a84",
+     "url": "https://www.netflix.com/watch/81036707",
+     "duration_sec": 4068,
+     "air_date": "2020-02-28"
     },
     {
-      "name": "كارلو كوستانزيا"
+     "number": 5,
+     "id": "81036708",
+     "title": "نبض القاتل",
+     "description": "تلحظ \"تريانا\" أنّ ساعة يد \"فيليب\" مفقودة من أدلة الشرطة ثمّ تدرك أنها تُرسل معلوماتها لصفحة إلكترونية، وتكتشف \"ماكارينا\" المزيد عن \"ألفارو\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSi3CAunO8sZsY5mIp66_Z37OpPsvpLyVaEKCBbELbhAZg1Bim2g9rJZtE6ilrTF1LT9G36Ro28htHdFmbUU21MMgsNJDBGlL0b-0loXg4XnTVXsq8fCUVLW.jpg?r=a22",
+     "url": "https://www.netflix.com/watch/81036708",
+     "duration_sec": 3920,
+     "air_date": "2020-02-28"
     },
     {
-      "name": "راودل راؤول مارتياتو"
+     "number": 6,
+     "id": "81036709",
+     "title": "نهاية النفق",
+     "description": "تُحدَّد هوية الجثة التي وُجدت في القارب، لكن الشكّ يدفع \"هوغو\" ليتحقّق من صحّتها، فيما تكتشف \"ماكارينا\" أنّ والدة \"ألفارو\" تعرف بمكانه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVA4cgjp5iMU_yjBJ9tR5hXIwKOSsDIOZxT9RVwTWfylNQXalxVfLMyLbzKyZFe-GnvNFGW2A0nKxBrwnPkRh3EDk_-cWqlJJfDtDcu3bg3YUMlMdrgy2cE7.jpg?r=d3c",
+     "url": "https://www.netflix.com/watch/81036709",
+     "duration_sec": 4051,
+     "air_date": "2020-02-28"
     },
     {
-      "name": "خوانخو ألميدا"
+     "number": 7,
+     "id": "81036710",
+     "title": "الأقنعة",
+     "description": "يتذكّر \"هوغو\" تحت التنويم المغناطيسي تفاصيل مهمّة عن ليلة تورّطه، ويُعثر على ساعة يد \"فيليب\"، وعلى \"كلاوديا\" الاختيار ما بين زوجها و\"إيفان\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABT3_guebJimO4jFNg0NDOYp_LZmqQHG7PZMtZk2MD7oQk5otqWLamWhV6KKMbA7xvCeEXNjFFsx3tA0VKjtRWmkXUt2WvQcllKqITsF70lShHA5WgNK9Etk7.jpg?r=167",
+     "url": "https://www.netflix.com/watch/81036710",
+     "duration_sec": 4296,
+     "air_date": "2020-02-28"
     },
     {
-      "name": "ماكسي إغليسياس"
+     "number": 8,
+     "id": "81036711",
+     "title": "الشاهد الوحيد",
+     "description": "يخطّط \"إيفان\" للسفر فجأةً، وتأخذ مفوّضة الشرطة الجديدة \"زاباتا\" على حين غرّة، فيما يتلقّى \"أندريا\" هدية غير متوقّعة من عمّه \"ماتيو\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWOAExUIijF_ffFtPwNBxXDKoumgpK62I-_8Yal1qgUew7qwVhm3nHHi26AVWaXAxh4jntt0W4BKkTMLoKDyHpoHY_2OO7AdUsHAQtNybjenxXsbD4Kjxgea.jpg?r=a33",
+     "url": "https://www.netflix.com/watch/81036711",
+     "duration_sec": 4345,
+     "air_date": "2020-02-28"
     },
     {
-      "name": "خوسيه مانويل سيدا"
+     "number": 9,
+     "id": "81036712",
+     "title": "حبّ الأم",
+     "description": "يسرق \"هوغو\" من خاطفه دليلًا يقوده إلى قاتل الجثّة المحروقة، ويتّصل \"أندريا\" بـ\"خايرو\" طالبًا المساعدة، فيما يتلقّى \"أوسكار\" عرض عمل مغريًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZrtw6hPkR4ixZvWcauZ2rhLBIRmjazrjHyVJ7ZwzEosWSWxQ-FewO6wxAMLMb3orOGUYvrivHEb5kWjysU1tx2YBUbEvCI0M4-Oy7xqJxTlIjHQdz5y3IfP.jpg?r=238",
+     "url": "https://www.netflix.com/watch/81036712",
+     "duration_sec": 3844,
+     "air_date": "2020-02-28"
     },
     {
-      "name": "أليكس غاديا"
+     "number": 10,
+     "id": "81036713",
+     "title": "الصور",
+     "description": "يتلقّى \"أندريا\" رسالة تهديد، وتتلقّى \"ماكارينا\" إرشادات بالتوجّه إلى خزينة فيها قرص تخزين غامض، ويُجبر \"زاباتا\" \"إيفان\" على إسداء خدمة له.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWY2iM0XBOJot6hrIYLLvyv24HCiS9F4aC2dnvB6MxwrSa6S61rY_Zmdwy9XJNRYvdxBK2eDWG6Bb8DxfynmbE56cCQ6TR2XjAZOjq1WvIGt-j6n3uRWuyAP.jpg?r=779",
+     "url": "https://www.netflix.com/watch/81036713",
+     "duration_sec": 4295,
+     "air_date": "2020-02-28"
+    },
+    {
+     "number": 11,
+     "id": "81036714",
+     "title": "جرو صغير",
+     "description": "تُصاب \"ماكارينا\" بذهول إثر تعرّضها للخيانة، وتُقدّم \"تريانا\" إلى مفوّضة الشرطة دليلًا من محطّة الوقود، فيما يتلقّى \"خايرو\" عرضًا مربحًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABesFm7efZ21vT-A-XFzYWIRq_JZ_fqkFIY2O7sLCCejMEjGJmYdXuSWC2iJw83bP_3AHI_2l20xesC5spKbXfBEWWAIuTBsjjsgtZq_cjOdX7Sw7SAnPzFFf.jpg?r=b4d",
+     "url": "https://www.netflix.com/watch/81036714",
+     "duration_sec": 4183,
+     "air_date": "2020-02-28"
+    },
+    {
+     "number": 12,
+     "id": "81036715",
+     "title": "الخلاص",
+     "description": "تكتشف \"تريانا\" أنّ \"إيفان\" يخفي سرًّا بشأن ملهى \"إنفرنو\"، وحين يتعرّض \"خايرو\" لسرقة قرص تخزين \"أندريا\"، يتخفّى راقصو \"إنفرنو\" لاستعادته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZesyKMwtRTXI_mayjaSU1wrFx69Ne2lybdK-PohjKeSu0eiL847V4lNXGQYur9GDjj5zyK4K9W7hzL5EOvIVfCB_pMKg10SyJHC_V89z7pRzYLveCblNiB7.jpg?r=d69",
+     "url": "https://www.netflix.com/watch/81036715",
+     "duration_sec": 4066,
+     "air_date": "2020-02-28"
+    },
+    {
+     "number": 13,
+     "id": "81036716",
+     "title": "ملائكة منبوذة",
+     "description": "يأتي شخصان من المافيا الأيرلندية للبحث عن نقود مسروقة من ملهاهما، ويواجه \"هوغو\" القاتل المغتصِب، ولكن ما قصّة الفيديو المتسرّب إلى الصحافة؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXz3hu3EPW-1RrvCd9Cnw6VGaXpHCeczBPVr0FAwU-F1wlhJG9rb7EKhdTo1fdPYzgg3ZS21nHIzu3hHPxWP7__CdJrxLgsHib0-oEJM9CniRcVp3n3E5Aoq.jpg?r=224",
+     "url": "https://www.netflix.com/watch/81036716",
+     "duration_sec": 3828,
+     "air_date": "2020-02-28"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:09:31+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "80240299",
+   "title": "موسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81305613",
+     "title": "أكثر شخص تحبه",
+     "description": "يبحث \"هوغو\" بعنف عن إجابات حول هويّة مفجّر \"إنفرنو\"، وتشرع \"ماكارينا\" في طلب المغفرة... فيما يؤدّي راقصو التعرّي استعراضًا لزبونة جديدة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQqpy5MfdopFrDv5LnF0rLZZ9HerxsQw5QJs5dro9LiPLldkJXWMqQt70YUGlFKtfwQzHQAQGiZddkwnONp7ElbfrQjZb1hI4lkG3xtVFtlvfWtQgXouQBGI.jpg?r=176",
+     "url": "https://www.netflix.com/watch/81305613",
+     "duration_sec": 2961,
+     "air_date": "2022-02-11"
+    },
+    {
+     "number": 2,
+     "id": "81305614",
+     "title": "ما هو الجنس بالنسبة إليك؟",
+     "description": "على الرغم من اعتراضات \"إيفان\"، يُقدِم \"هوغو\" على مخاطرة أثناء تقصّيه أمر \"رانيا\". أمّا \"ماكارينا\" فينتابها الفضول لمعرفة المزيد عن \"التركي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXKFjZS9U6RxAkldivKxtEKOil7_EmpJCy53gttiEFKQWaA6046ofpvtaRqhIB216gggTqAC9MHrhacN9BtxFJoxPcNs2o5N004WguWDFJ5a4KLnwwGEqbn8.jpg?r=807",
+     "url": "https://www.netflix.com/watch/81305614",
+     "duration_sec": 2961,
+     "air_date": "2022-02-11"
+    },
+    {
+     "number": 3,
+     "id": "81305615",
+     "title": "ثمن الآلهة",
+     "description": "تحاول \"رانيا\" العثور على \"ديفيد\" المفقود قبل أخيها، ويتخلّى \"هوغو\" عن مبادئه ليتمكّن من دفع تكاليف الرعاية الصحيّة لـ\"تريانا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXOB44tRoFupquJ7VvicbdDmvQhHDwMP8Ot2h7IEnsYMWie0iKFpG9BIRsbmf9XGGKgbDyDp_IjR2RIhOAAccC49P-8dyfXaZ62lno4nRMbKrTlIXBTn4gA_.jpg?r=585",
+     "url": "https://www.netflix.com/watch/81305615",
+     "duration_sec": 2817,
+     "air_date": "2022-02-11"
+    },
+    {
+     "number": 4,
+     "id": "81305616",
+     "title": "الجنة والجحيم",
+     "description": "يستخدم \"التركي\" طرقًا غير تقليديّة للتودّد لـ\"ماكارينا\"، بينما تتقرّب أخته من \"إيفان\"، ويعرض \"أندريا\" فكرة فيلمه التي استلهمها من \"خايرو\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSmTBDgHxNnz3r_jeW6hjU6I6KL-p4IdbY8Wb6tHQRGrfVy24DNBNBO6qv6KXllyw4vshxiWxbwESWtLjmbMH94zxBK8ZLPrmYEEn9N0wix5_BbIbMrtwMas.jpg?r=24b",
+     "url": "https://www.netflix.com/watch/81305616",
+     "duration_sec": 2917,
+     "air_date": "2022-02-11"
+    },
+    {
+     "number": 5,
+     "id": "81305617",
+     "title": "معابد مُنتهكة",
+     "description": "تناضل \"تريانا\" لاستعادة قوّتها، ويبحث \"التركي\" باستماتة عن \"رانيا\"، لكن يؤدّي الخيط الذي يتبعه إلى اتّهام صاعق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABd7ueNeovAJ4UyXLiOIwH5c9p8LEca5Q6ncO8xMGbEfp9d9vp1uyxl1opH43RpVdUJ9KrgpPRIdGUAwp--wVX-EM_OVz-Ier3LUrp_KiA1O9w5r5p06iK28L.jpg?r=e89",
+     "url": "https://www.netflix.com/watch/81305617",
+     "duration_sec": 3032,
+     "air_date": "2022-02-11"
+    },
+    {
+     "number": 6,
+     "id": "81305618",
+     "title": "لفتة كبرى",
+     "description": "يتفاجأ \"هوغو\" بزيارة من صديق قديم. وبعد استشارة \"أندريا\" لمحاميته، يتّخذ قرارًا يتعلّق بمستقبله، أمّا \"التركي\" فيخطّط للفتة كبرى.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcHdqoVfB6Y1Mas_nLygXjp54KPnw0d3L-nDbcoQCk1hHyXS80rpReBxu_emRu9n9iINx_Ej9T8A2lo2aYZ9K1Sep3aCMwseAvfY0qHPamZY3E8-HxwstrxR.jpg?r=de6",
+     "url": "https://www.netflix.com/watch/81305618",
+     "duration_sec": 3133,
+     "air_date": "2022-02-11"
+    },
+    {
+     "number": 7,
+     "id": "81305619",
+     "title": "لماذا ينادونني بـ(التركي)؟",
+     "description": "يحاول \"هوغو\" مساعدة \"داريو\" في الحصول على عمل، وينشأ تحالف غير متوقّع ضدّ \"التركي\" دون علمه. أمّا \"بورخا\" فيطلب من \"ماكارينا\" أمرًا عسيرًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVbIXHh35K7_TLpOq7Pu66TvHjIAjqf9WT-3YvUJhRXL5f7D4yqsgWEz8flqmA1NtB10gwTZlRL6sKDvE3a7U3zNetiBKZF93H5R1cMUwYyhRo06dQFPMKPq.jpg?r=7d2",
+     "url": "https://www.netflix.com/watch/81305619",
+     "duration_sec": 3131,
+     "air_date": "2022-02-11"
+    },
+    {
+     "number": 8,
+     "id": "81305620",
+     "title": "أبواب مفتوحة",
+     "description": "تستعدّ \"ماكارينا\" و\"التركي\" لأجل حفل زفافهما. أمّا \"هوغو\" و\"تريانا\"، فيجدان نفسيهما في موقف خطير، ويتعرّض \"أندريا\" لنكبة فادحة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWifZg47_dEeNHmysZlXUOOmWe6HKs0aXYFQSv-YWzt47LrFxw-cVn2hlmwJU2_ttp5HTRqg9P9TJJfvi4tSvR5Gt6CTOKvRg-kAitPv91abrVB8zZk8DAUt.jpg?r=939",
+     "url": "https://www.netflix.com/watch/81305620",
+     "duration_sec": 2938,
+     "air_date": "2022-02-11"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "خيسوس موسكيرا"
+  },
+  {
+   "name": "كريستينا كاستانيو"
+  },
+  {
+   "name": "ماريا بيدرازا"
+  },
+  {
+   "name": "خوسيه دي لا توري"
+  },
+  {
+   "name": "كارلو كوستانزيا"
+  },
+  {
+   "name": "راودل راؤول مارتياتو"
+  },
+  {
+   "name": "خوانخو ألميدا"
+  },
+  {
+   "name": "ماكسي إغليسياس"
+  },
+  {
+   "name": "خوسيه مانويل سيدا"
+  },
+  {
+   "name": "أليكس غاديا"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:39:01+00:00"
 }

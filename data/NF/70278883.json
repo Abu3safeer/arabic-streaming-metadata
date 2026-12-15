@@ -1,52 +1,300 @@
 {
-  "platform": "NF",
-  "id": "70278883",
-  "url": "https://www.netflix.com/sa/title/70278883",
-  "type": "series",
-  "title": {
-    "ar": "الطبيبة العظيمة",
-    "en": "The Great Doctor"
-  },
-  "description": {
-    "ar": "يسافر محارب من عهد مملكة \"غوريو\" عبر الزمن إلى \"كوريا\" في العصر الحديث، بحثًا عن طبيب لإنقاذ شخصية تحتضر من أفراد العائلة الملكية، لينتهي به المطاف في خضم قصة حب غير متوقعة.",
-    "en": "A warrior from the Goryeo Dynasty time-travels to modern-day Korea in search of a doctor to save a dying royal, only to end up in an unexpected romance."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSxc1f2tZDyQs4P0J60DB1r90iP2-WwQpwbGDMb_ctudd8eSq6Q98vEGZOu6zG0VtUso8q2SPQurm3NXaqhEfx9VPJZlBe7dLpYD.jpg?r=88a",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZom7xO9nlcaVpC8W1SHRYAqV89yFul7_szsvJnKDQC5U4pDTxTwZdGfRX90I6E5EVJtm2fzEgfbM_btmnj9JLiIlunoK4pvZK5H.jpg?r=fce",
-  "year": 2012,
-  "genres": [
-    "فانتازيا"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "70278883",
+ "url": "https://www.netflix.com/sa/title/70278883",
+ "type": "series",
+ "title": {
+  "ar": "الطبيبة العظيمة",
+  "en": "The Great Doctor"
+ },
+ "description": {
+  "ar": "يسافر محارب من عهد مملكة \"غوريو\" عبر الزمن إلى \"كوريا\" في العصر الحديث، بحثًا عن طبيب لإنقاذ شخصية تحتضر من أفراد العائلة الملكية، لينتهي به المطاف في خضم قصة حب غير متوقعة.",
+  "en": "A warrior from the Goryeo Dynasty time-travels to modern-day Korea in search of a doctor to save a dying royal, only to end up in an unexpected romance."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSxc1f2tZDyQs4P0J60DB1r90iP2-WwQpwbGDMb_ctudd8eSq6Q98vEGZOu6zG0VtUso8q2SPQurm3NXaqhEfx9VPJZlBe7dLpYD.jpg?r=88a",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZom7xO9nlcaVpC8W1SHRYAqV89yFul7_szsvJnKDQC5U4pDTxTwZdGfRX90I6E5EVJtm2fzEgfbM_btmnj9JLiIlunoK4pvZK5H.jpg?r=fce",
+ "year": 2026,
+ "genres": [
+  "فانتازيا"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 24,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "70277437",
+   "title": "The Great Doctor",
+   "episodes": [
     {
-      "name": "لي مين هو"
+     "number": 1,
+     "id": "70277438",
+     "title": "حلقة 1",
+     "description": "In the year 1351, Gen. Choi Young must find a doctor to cure a wounded princess. As he enters Cheon-hyeol, he finds himself in Seoul in the year 2012.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVug4B3AbaBOfY0_tr8rFsOoV8ps7q2HmRNjTYlmc7RcjmSfNNYhsrF5m1S-A4gj4Ik-5b7HMDrkhGvoTazciDx8E3Bs5M8mNXeAJpGTX9AFrbQXMNXlYpud.jpg?r=a09",
+     "url": "https://www.netflix.com/watch/70277438",
+     "duration_sec": 3778,
+     "air_date": "2026-11-14"
     },
     {
-      "name": "كيم هي-سون"
+     "number": 2,
+     "id": "70277439",
+     "title": "حلقة 2",
+     "description": "Eun Soo urges Choi Young to call an ambulance. Yet Choi Young will only let her go if she can save No Guk, forcing Eun Soo to perform the surgery.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSAzQBRBb-Zdk1I0MpSF12il0YCNvRI8U46LHGViBDjX3mfSrBp4YUCBRMM0tr9q1Q9Nwu_5bB8af5yP5zaWrnfub-Dc_2razca52F60_2aT5SmAam31OBio.jpg?r=6d6",
+     "url": "https://www.netflix.com/watch/70277439",
+     "duration_sec": 3843,
+     "air_date": "2026-11-14"
     },
     {
-      "name": "يو أوه سونغ"
+     "number": 3,
+     "id": "70277440",
+     "title": "حلقة 3",
+     "description": "Choi Young awakens from surgery and, knowing that they will all die if they don't run away now, gets ready to leave. But Eun Soo refuses to go.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa--tNKx-jGL68BNyf87WsGqgFUT91fFkNgq1WP3b8k1yge7wP8Y7HBiiaAccaW9UQ3MOwhXLGmlwlgb5GeZUre2_usf2v-hGOLSqzYW9U9Bf3UmLy91Fxus.jpg?r=c67",
+     "url": "https://www.netflix.com/watch/70277440",
+     "duration_sec": 3831,
+     "air_date": "2026-11-14"
     },
     {
-      "name": "فيليب لي"
+     "number": 4,
+     "id": "70277441",
+     "title": "حلقة 4",
+     "description": "Despite Gong Min's pleas for her to stay, Eun Soo still plans to return to her time -- yet there's no way of knowing when the door will open again.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZPCOje9aeFCZ8QFTxD9gSD6aps7GlRoJqtEUGSwidKZEmOnoEDYWoPfCAPONWxavkpLRX_S9MfDC2KQ-rH6V6S_06tQzGIwyiR0MRJnA_3hVejM0NuBFWXr.jpg?r=e86",
+     "url": "https://www.netflix.com/watch/70277441",
+     "duration_sec": 3820,
+     "air_date": "2026-11-14"
     },
     {
-      "name": "سونغ هون"
+     "number": 5,
+     "id": "70277442",
+     "title": "حلقة 5",
+     "description": "King Gong Min and Ki Chul are at odds, placing Eun Soo in the middle. But both are taken aback when Eun Soo unexpectedly strikes back.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXzuF4txs6pD4Xrw0zehChU1Jc6PBpEv0hwVj5q8jf1slt2pwvLyY2LKifKcAL4zxjHg3CorhjtII8F7_oJUrUDY1gA4FJyyM2eRtFbiJL0CM0zM6O8vIo0w.jpg?r=959",
+     "url": "https://www.netflix.com/watch/70277442",
+     "duration_sec": 3875,
+     "air_date": "2026-11-14"
     },
     {
-      "name": "ريو ديوك-هوان"
+     "number": 6,
+     "id": "70277443",
+     "title": "حلقة 6",
+     "description": "As Eun Soo and Choi Young start their long journey together, Gong Min gets anxious. Ki Chul takes advantage of the situation to plant a seed of doubt.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf3ayXGEQ35VBr9JPcnEI32HsdpexEvUUY6KeXmUoFGSa4Ay28_390GyKUWR-4gYe-2mUfr2WBl2Y8v3biWA_Iwpvr6ApU0dyZivr4OQ8GRRB4oUIsBmgDP9.jpg?r=7c0",
+     "url": "https://www.netflix.com/watch/70277443",
+     "duration_sec": 3872,
+     "air_date": "2026-11-14"
     },
     {
-      "name": "شين يون-جانغ"
+     "number": 7,
+     "id": "70277444",
+     "title": "حلقة 7",
+     "description": "Choi Young is chased down by both Ki Chul and Kwan Gun, as Ki Chul manages to take away the trust Gong Min has in Choi Young little by little.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVePgGVqrIuwLtg7nfYstRbXuPn7VizVLm2KV42jGQurtcavrMNIBLTk0YzXHjWozHZndnquNc0tTsDDtkZunKP7eZthjDXJT2bE4zRYBOV0JY4cJbWFdHbU.jpg?r=73f",
+     "url": "https://www.netflix.com/watch/70277444",
+     "duration_sec": 3884,
+     "air_date": "2026-11-14"
     },
     {
-      "name": "بارك سو-يونغ"
+     "number": 8,
+     "id": "70277445",
+     "title": "حلقة 8",
+     "description": "Choi Young is imprisoned under suspicion of treason. Eun Soo fails to make a deal with Ki Chul to save him, so she hatches an escape plan.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfmIPhQWDFEEtpWfdSyksYqsJyHWAbQAlddezyXg2Qn0zjOlKpMglzdJc-WTUfkVhwh3iQeOlU9lQ6GAI-XYeiVyfwuBEp_qVxILw4BustyEcoJyivGnoyAu.jpg?r=812",
+     "url": "https://www.netflix.com/watch/70277445",
+     "duration_sec": 3960,
+     "air_date": "2026-11-14"
+    },
+    {
+     "number": 9,
+     "id": "70277446",
+     "title": "حلقة 9",
+     "description": "Choi Young and Gong Min take the first steps to install a new political framework. Ki Chul has Eun Soo imprisoned so he can gain her knowledge.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfr5T2GKyK_3bpHnUJtuOTD6JqYHgPQdyIm_3sSzL4DcHNdagJoHXnPRF_NDgAteUqDCm38mhwsG4o-uT1zJSCjdYoAS0As8bRJYX1wodbyizcekU35TYbAn.jpg?r=504",
+     "url": "https://www.netflix.com/watch/70277446",
+     "duration_sec": 3774,
+     "air_date": "2026-11-14"
+    },
+    {
+     "number": 10,
+     "id": "70277447",
+     "title": "حلقة 10",
+     "description": "Eun Soo despairs because she can't steal Ki Chul's notebook. While operating on an emergency patient, Eun Soo is shocked to learn the patient's name.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRvelhGnWDROgSW-QehVyunqaVM6iE6fo_w3chdnlkYRvw3j_fMqKEJP_M-6NzHR7Vuk8eZ6Zq2Z7tZrJ6hh_YF7rFLHqkNXKh4n4KpO5hHLg_OgIV706HDA.jpg?r=87b",
+     "url": "https://www.netflix.com/watch/70277447",
+     "duration_sec": 3803,
+     "air_date": "2026-11-14"
+    },
+    {
+     "number": 11,
+     "id": "70277448",
+     "title": "حلقة 11",
+     "description": "Ki Chul threatens King Gong Min with people's lives, and Choi Young counterattacks and manages to save Eun Soo.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVcXrcnZf0h--BFajhdztR40UXzo6A4-B4_Kl04lk5id_thHJqo2LzCRBh3e24U6rlkF-b8_M1hoJA3CcQERb3AYtV2uijZtLt96lYDZO955YhXb-RwEMl_w.jpg?r=ae0",
+     "url": "https://www.netflix.com/watch/70277448",
+     "duration_sec": 3841,
+     "air_date": "2026-11-14"
+    },
+    {
+     "number": 12,
+     "id": "70277449",
+     "title": "حلقة 12",
+     "description": "Ready to die, Choi Young throws himself in a one-on-one battle with Ki Chul. Eun Soo goes back to save Choi Young and offers to be his partner.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYQYMJb6-scgf6fS3Mmn4NclI4ETNOD3mcO1_jtQhrOvk5J7UF2DJndgM9qtJH171jrRpTZoo1lt5gWUI9ibG4l_NztHdY26cbBvt_Y8K237SBCyH3_l3LuG.jpg?r=ff5",
+     "url": "https://www.netflix.com/watch/70277449",
+     "duration_sec": 3846,
+     "air_date": "2026-11-14"
+    },
+    {
+     "number": 13,
+     "id": "70277450",
+     "title": "حلقة 13",
+     "description": "Thanks to Eun Soo, Choi Young finds happiness again, but Ki Chul plots to name Duk Heung-gun as the new king. No Guk worries about King Gong Min.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSLE_ExdyS-TUJ6dWC3AEwTsJUdqCEEEa0Ugvg_kT5GuV7kpoqnHoXPCchvlvVBgYPBGtu1BVTid2yLSe-YKLJeWcuSsN8UR1IGvypxUJQN-RBDTPl-K-N5E.jpg?r=9ca",
+     "url": "https://www.netflix.com/watch/70277450",
+     "duration_sec": 3830,
+     "air_date": "2026-11-14"
+    },
+    {
+     "number": 14,
+     "id": "70277451",
+     "title": "حلقة 14",
+     "description": "Choi Young is outraged to be accused of accepting bribes. Choi Young tells Eun Soo they should both leave the palace -- not knowing there's a trap.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWenpuaSI3VfxAOnmqx1l91nYRd2IaHZZqjqYC3rE4E41xzbLqUrpHP8_lPUjUpkJNl4HJs-EWFmEB3arSwfjloSe4559gr8allwv9zTLMBNq-OotHOkp-gx.jpg?r=c6f",
+     "url": "https://www.netflix.com/watch/70277451",
+     "duration_sec": 3843,
+     "air_date": "2026-11-14"
+    },
+    {
+     "number": 15,
+     "id": "70277452",
+     "title": "حلقة 15",
+     "description": "Eun Soo is in and out of consciousness, and Jang Bin warns that she may not survive the day. Choi Young finds Duk Heung-gun to ask for the antidote.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABW-rgXCBiEdH1oWBnRdUxe4QwuICDJe6nb2bZxStmI6pZTMvyEHZo9MELXQYBzt-KkogVeOo3xbJItE7yQSbgDQg1giFo_KCdBSt1aQiHfXOAwpcHPS7dtD_.jpg?r=ad4",
+     "url": "https://www.netflix.com/watch/70277452",
+     "duration_sec": 4073,
+     "air_date": "2026-11-14"
+    },
+    {
+     "number": 16,
+     "id": "70277453",
+     "title": "حلقة 16",
+     "description": "With Cho Il Shin's rebellion, Gong Min has no choice but to flee the palace, while Duk Heung continues his dangerous deal with the throne at stake.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYjlfnuusGJ0TW0Juzldjxa9ZF9bZVwiwHekVRnDJ3jD2FjyJxkU6vfuRHWA_u3FK9HXWqh-Fo1ktW5p739Vf72tDJIXuu_8Yncbsj8ddR49TZaIZXiWFxjj.jpg?r=dff",
+     "url": "https://www.netflix.com/watch/70277453",
+     "duration_sec": 3909,
+     "air_date": "2026-11-14"
+    },
+    {
+     "number": 17,
+     "id": "70277454",
+     "title": "حلقة 17",
+     "description": "Desperate to save Choi Young, Eun Soo makes a deal with Duk Heung-gun. Upon hearing this, Choi Young is furious and asks Eun Soo if she can be loyal.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYunQPKAGYD2tFxVETFjZbEXcUgfQw5eU06DWW0PcC0VieTdbkYYxsjS8G67m-44BwhbC0GA2ADQKrlMQ5ZIFKfS7FeaqPbEW5KivFjo9ulNtoYFbe5yf3wN.jpg?r=f4d",
+     "url": "https://www.netflix.com/watch/70277454",
+     "duration_sec": 3917,
+     "air_date": "2026-11-14"
+    },
+    {
+     "number": 18,
+     "id": "70277455",
+     "title": "حلقة 18",
+     "description": "Choi Young stops Eun Soo's wedding and waits for Gong Min while laying out recapture plans. Duk Heung is cornered and threatens Eun Soo.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTShrpTkhoHzj1i7NGF_EYCayoedYrV7W3ddsUwxoER9kD8qeV1ceF_ZkzcUXwkWQm8NKr2_v98jNWwHJsBwk3xrMrtnfhCczLVuYg-gNlcz1mEpeknLiM0h.jpg?r=d9d",
+     "url": "https://www.netflix.com/watch/70277455",
+     "duration_sec": 3797,
+     "air_date": "2026-11-14"
+    },
+    {
+     "number": 19,
+     "id": "70277456",
+     "title": "حلقة 19",
+     "description": "The envoy from Won says he will give the throne to whoever is willing to give up sovereignty. Choi Young takes on a journey to let Eun Soo go.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSlFsLBG0XE_YQPxgsg3sjYJOZsp3KbHSCAXMR8WYw754TY1L6tFz7-jm75b9JgciOQ8A91s6SmWXFVPmMVjFxM8k3V3shqiRCYqP9rT9juKI1hXOmxJnQ69.jpg?r=7a2",
+     "url": "https://www.netflix.com/watch/70277456",
+     "duration_sec": 3894,
+     "air_date": "2026-11-14"
+    },
+    {
+     "number": 20,
+     "id": "70277457",
+     "title": "حلقة 20",
+     "description": "No Guk's kidnapping turns the palace upside down, and Gong Min starts to waiver. Choi Young and Eun Soo both return to devise a plan to save No Guk.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfLvpughchgwA9w6sq017Z4t7Msm4ZWhelbWg0dXurPHMRK5jkCFtp01tNtQUI7iYW22zBNsunnPOq82WGpQjBhAQwQ2Ewp78czGBH7F8zuwZmlIPzMETr1e.jpg?r=a1e",
+     "url": "https://www.netflix.com/watch/70277457",
+     "duration_sec": 3833,
+     "air_date": "2026-11-14"
+    },
+    {
+     "number": 21,
+     "id": "70277458",
+     "title": "حلقة 21",
+     "description": "Eun Soo is a member of Woo Dal Chi and accompanies Choi Young. Ki Chul is furious about the betrayal and plans to attack the palace with Duk Heung.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU1b2V3CIifh9LpXOGLiQ1gvSZBcS3QWsCr9LkHkgoHU36i5HueAvpUFZxtNCoBcZAAdrhcF0MXPgB3OTgcjWIoi97k-Aj9QEKAA56pco58LRxzUgC354biY.jpg?r=5b1",
+     "url": "https://www.netflix.com/watch/70277458",
+     "duration_sec": 3809,
+     "air_date": "2026-11-14"
+    },
+    {
+     "number": 22,
+     "id": "70277459",
+     "title": "حلقة 22",
+     "description": "Gong Min brings an attack against all those in favor of Won. Choi Young wants to keep Eun Soo by his side and gets more and more nervous.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbN_soPFntfkC_4FQpKcPuJep_NhNgnLxSYuHZX0iWEQMe6IVTYsVi2GwaqlAi0KX0oLIaIINxpfz_c39nmpd1kvtkPjjkmye7xUcNF7MJlMLct5HnfgpqT2.jpg?r=964",
+     "url": "https://www.netflix.com/watch/70277459",
+     "duration_sec": 3807,
+     "air_date": "2026-11-14"
+    },
+    {
+     "number": 23,
+     "id": "70277460",
+     "title": "حلقة 23",
+     "description": "Choi Young is unwilling to let go of Eun Soo even for one moment. Eun Soo hasn't given hope on the antidote and examines Choi Young's hand.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABT8FRdVdvTyH6j9ynHVUgBxqEgwAKTcs93qQ0cuLdz4ul7J2OXT5I-87Ny19kjNeT3aMcf2J297ESPdHnqDe5A4j-y8HI_XkAwz6wF9GKZnmydNT3_kYZJ_m.jpg?r=39b",
+     "url": "https://www.netflix.com/watch/70277460",
+     "duration_sec": 3760,
+     "air_date": "2026-11-14"
+    },
+    {
+     "number": 24,
+     "id": "70277461",
+     "title": "حلقة 24",
+     "description": "Eun Soo, who has been suffering from fever all night long, is kidnapped by Ki Chul, and Ki Chul wants to go to the heavens with her.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaZksnGmiKX-2SP6WmRClKeAA2QLAwLj4cvq_TBoCDRmyIt_96Q87jv7gJQjUs7UlYPQbu7PvPZ0N_DmMMFXhccdhI4asiw5q30rrym-B4h21P9By1pqmKRk.jpg?r=07d",
+     "url": "https://www.netflix.com/watch/70277461",
+     "duration_sec": 3745,
+     "air_date": "2026-11-14"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:08:28+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "لي مين هو"
+  },
+  {
+   "name": "كيم هي-سون"
+  },
+  {
+   "name": "يو أوه سونغ"
+  },
+  {
+   "name": "فيليب لي"
+  },
+  {
+   "name": "سونغ هون"
+  },
+  {
+   "name": "ريو ديوك-هوان"
+  },
+  {
+   "name": "شين يون-جانغ"
+  },
+  {
+   "name": "بارك سو-يونغ"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:38:42+00:00"
 }

@@ -1,31 +1,59 @@
 {
-  "platform": "NF",
-  "id": "81435750",
-  "url": "https://www.netflix.com/sa/title/81435750",
-  "type": "series",
-  "title": {
-    "ar": "Russell Howard: Lubricant",
-    "en": "Russell Howard: Lubricant"
-  },
-  "description": {
-    "ar": "يُعلن هذا العرض الخاصّ المكوّن من جزأين عودة الكوميدي \"راسل هاورد\" المتأخّرة والمبهجة للمسرح، ويلقي نظرة على حياته في فترة إغلاق غير متوقعة.",
-    "en": "This two-part special features comic Russell Howard's delayed-yet-delighted return to the stage and a look at his life during an unexpected lockdown."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUg9vDDiV6fZjCFEP-yrz6ff99vKbWgf6rU5pE4W5vTy4VXPblGRGU-xnCxaos0cShGUPvJ28sMTHBw8rPze0pcuvt2WE2FCt55hKpwJWSgqD_fgllKavM9kSpVqEAK2d7HN7w.jpg?r=cb7",
-  "backdrop": null,
-  "year": 2021,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "81435750",
+ "url": "https://www.netflix.com/sa/title/81435750",
+ "type": "series",
+ "title": {
+  "ar": "Russell Howard: Lubricant",
+  "en": "Russell Howard: Lubricant"
+ },
+ "description": {
+  "ar": "يُعلن هذا العرض الخاصّ المكوّن من جزأين عودة الكوميدي \"راسل هاورد\" المتأخّرة والمبهجة للمسرح، ويلقي نظرة على حياته في فترة إغلاق غير متوقعة.",
+  "en": "This two-part special features comic Russell Howard's delayed-yet-delighted return to the stage and a look at his life during an unexpected lockdown."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUg9vDDiV6fZjCFEP-yrz6ff99vKbWgf6rU5pE4W5vTy4VXPblGRGU-xnCxaos0cShGUPvJ28sMTHBw8rPze0pcuvt2WE2FCt55hKpwJWSgqD_fgllKavM9kSpVqEAK2d7HN7w.jpg?r=cb7",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABc3qZkekE2-CZmvJzm5dxH3XTU9FyTvwJBhJ_7SbBypMiH3LYSkv3d3t-MmZpgUXWUt6wMsHpRomzaiMuGN65G_CZ6Rk3A5LyfU-.jpg?r=ba9",
+ "year": 2021,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 2,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81270624",
+   "title": "مسلسل محدود",
+   "episodes": [
     {
-      "name": "راسل هاورد"
+     "number": 1,
+     "id": "81435755",
+     "title": "راسل هاورد: ملطّف الحياة",
+     "description": "يقدّم الكوميدي الارتجالي الناكر للذات آراءً مختلفة بشأن المصل، وقيادات نسوية عالمية، وملذّات حميمية، ويتطرّق إلى والديه في هذا العرض الحيّ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcn2kOBGQvS6uSYA6xJVf36S2-hLSrZRtolBPlLHr_go3X_pVkrTYJJPfl7SgioyHQL5jUsCMtyQ4H13CacNf1rYUgk0jfOUnCjuTLXCNKic2TKVctoTzNhN.jpg?r=4e7",
+     "url": "https://www.netflix.com/watch/81435755",
+     "duration_sec": 3551,
+     "air_date": "2021-12-14"
+    },
+    {
+     "number": 2,
+     "id": "81435756",
+     "title": "راسل هاورد: حتّى النهاية",
+     "description": "فيما يتأهّب \"راسل\" لينطلق في جولة عالمية، كانت للعالم خطط أخرى… فالأمور انقلبت رأسًا على عقب بالنسبة له ولزوجته الطبيبة وحياتهما المشتركة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRjENflI09UunwDunIflu8z07aPp2jL0AvCCbdPUNcD9lH3SDiFhJ5ID6K5VxVd8HTV5mMBAcpGJAcC8bEneGeVon3-aAsgb5JJM0iqNjVn9c0z45f2DmePg.jpg?r=e99",
+     "url": "https://www.netflix.com/watch/81435756",
+     "duration_sec": 3985,
+     "air_date": "2021-12-14"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:05:39+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "راسل هاورد"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:38:08+00:00"
 }

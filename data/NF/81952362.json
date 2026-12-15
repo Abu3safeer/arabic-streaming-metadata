@@ -1,27 +1,55 @@
 {
-  "platform": "NF",
-  "id": "81952362",
-  "url": "https://www.netflix.com/sa/title/81952362",
-  "type": "movie",
-  "title": {
-    "ar": null,
-    "en": null
+ "platform": "NF",
+ "id": "81952362",
+ "url": "https://www.netflix.com/sa/title/81952362",
+ "type": "movie",
+ "title": {
+  "ar": "أنورا",
+  "en": "Anora"
+ },
+ "description": {
+  "ar": "تنشأ قصة حب عاصفة بين فتاة ليل حاذقة وابن رجل أعمال واسع نفوذ، لكنها تتحول من حلم وردي إلى كابوس مرعب عندما تكتشف عائلته علاقتهما.",
+  "en": "A street-smart sex worker's whirlwind romance with an oligarch's son turns from fairy tale to nightmare when his parents discover the relationship."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXZTIENM1FtutUPfEepwcw8rYSe2pmNGyXgy5A74ls2fnZ_tRV5NTpkuDbjSKPxAOEY91c6Fxq4bpYwW_H0WZmpCE-FQf0j4urcr.jpg?r=3b0",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABajrc99MN4Js8okSC2Ohuv7cBTb3ZXbBwtkDvi7Oys6llmXdkWlV21jLCbpzUC0Zsl_xRXI3HIAyqKFeKfEOtA8ElS8470LPnV5l.jpg?r=a6c",
+ "year": 2026,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "مايكي ماديسون"
   },
-  "description": {
-    "ar": null,
-    "en": null
+  {
+   "name": "مارك إيديلشتين"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXZTIENM1FtutUPfEepwcw8rYSe2pmNGyXgy5A74ls2fnZ_tRV5NTpkuDbjSKPxAOEY91c6Fxq4bpYwW_H0WZmpCE-FQf0j4urcr.jpg?r=3b0",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:09:28+00:00"
+  {
+   "name": "يوري بوريسوف"
+  },
+  {
+   "name": "كارين كاراغوليان"
+  },
+  {
+   "name": "أليكسي سيريبريكوف"
+  },
+  {
+   "name": "فاتشا توفماسيان"
+  },
+  {
+   "name": "لونا صوفيا ميراندا"
+  },
+  {
+   "name": "ليندسي نورمينغتون"
+  },
+  {
+   "name": "داريا إيكاماسوفا"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:39:00+00:00"
 }

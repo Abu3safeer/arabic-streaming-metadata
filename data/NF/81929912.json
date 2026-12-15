@@ -1,27 +1,232 @@
 {
-  "platform": "NF",
-  "id": "81929912",
-  "url": "https://www.netflix.com/sa/title/81929912",
-  "type": "series",
-  "title": {
-    "ar": "WWE No Mercy",
-    "en": "WWE No Mercy"
+ "platform": "NF",
+ "id": "81929912",
+ "url": "https://www.netflix.com/sa/title/81929912",
+ "type": "series",
+ "title": {
+  "ar": "WWE No Mercy",
+  "en": "WWE No Mercy"
+ },
+ "description": {
+  "ar": "عندما تشتد حدة المنافسة بين اثنين من \"أبرز نجوم\" WWE، تنتهي بهما الحال داخل الحلبة في معارك لا يُظهر فيها أي الخصمَين هوادة نحو الآخر.",
+  "en": "When the rivalry between two WWE Superstars grows too intense, it culminates in the ring in battles where opponents show no remorse."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdT71WMgm0ajl3_0s7ZFk4y2AxpW7o7qgFUcZF3RSMSv4IZ2CzlmntWrbOqefXUinfB4kcWiUkTVxgjO-mFrefk-yMy0pSOWICUh.jpg?r=434",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWiz0u2p0uECC1xdCayHebc7-vLyNKTVFnHF8ZgCJEBm4RKLVZPf0PSdiuEGsxjMIO3brT8h4_z4vhm5Cvv18VNSqd17dobZqsMb.jpg?r=4f5",
+ "year": 2025,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": 12,
+ "episodes_count": 12,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81929924",
+   "title": "‎2017‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81929936",
+     "title": "No Mercy 2017",
+     "description": "Brock Lesnar, Braun Strowman, Roman Reigns, John Cena, Alexa Bliss. (متاح بلغات محدودة)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ4comOz5hBnjUbQbLJmBZ6Uvj6nkwrzX97bU25RYQSwQyNTq34YMygTnBnEInj1aajA9K7qsNl0HpaZyh7w97_HcxnNtfZnV0RfLfdP7iDk_hN6V5nkourP.jpg?r=f24",
+     "url": "https://www.netflix.com/watch/81929936",
+     "duration_sec": 10277,
+     "air_date": "2025-01-01"
+    }
+   ]
   },
-  "description": {
-    "ar": "عندما تشتد حدة المنافسة بين اثنين من \"أبرز نجوم\" WWE، تنتهي بهما الحال داخل الحلبة في معارك لا يُظهر فيها أي الخصمَين هوادة نحو الآخر.",
-    "en": "When the rivalry between two WWE Superstars grows too intense, it culminates in the ring in battles where opponents show no remorse."
+  {
+   "number": 2,
+   "id": "81929923",
+   "title": "‎2016‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81929935",
+     "title": "No Mercy 2016",
+     "description": "AJ Styles, Dean Ambrose, John Cena, Heath Slater, Rhyno. (متاح بلغات محدودة)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXFGqepo0UJHgJV_XFoKzp3oBCx9YUgeprEPg9a55mqk7JJb3Jk7Ziw_SOIsw3f_0IDCXXnj2QInKAM3IYFVuX9u-FAccDjCOAMdse4uN3utD3bZK7ZbTIpd.jpg?r=451",
+     "url": "https://www.netflix.com/watch/81929935",
+     "duration_sec": 9324,
+     "air_date": "2025-01-01"
+    }
+   ]
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdT71WMgm0ajl3_0s7ZFk4y2AxpW7o7qgFUcZF3RSMSv4IZ2CzlmntWrbOqefXUinfB4kcWiUkTVxgjO-mFrefk-yMy0pSOWICUh.jpg?r=434",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWiz0u2p0uECC1xdCayHebc7-vLyNKTVFnHF8ZgCJEBm4RKLVZPf0PSdiuEGsxjMIO3brT8h4_z4vhm5Cvv18VNSqd17dobZqsMb.jpg?r=4f5",
-  "year": 2017,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:08:36+00:00"
+  {
+   "number": 3,
+   "id": "81929922",
+   "title": "‎2008‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81929934",
+     "title": "No Mercy 2008",
+     "description": "Chris Jericho, Shawn Michaels, Triple H, Jeff Hardy, Undertaker. (متاح بلغات محدودة)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUAJLqq3seg23YyWA6mSdZ1512_wzE3RlODnsiyG89xDgp7RDYAN04jki793fPVxjYFvDajSX_l4osL29OwDnotHgHHgkvONiBeiT2Zng19cPlFN8pyyva6o.jpg?r=1b4",
+     "url": "https://www.netflix.com/watch/81929934",
+     "duration_sec": 9690,
+     "air_date": "2025-01-01"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "id": "81929921",
+   "title": "‎2007‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81929933",
+     "title": "No Mercy 2007",
+     "description": "Triple H, Randy Orton, The Great Khali, Batista. (متاح بلغات محدودة)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABY8pZLt9ELpBT_V7rzXeTKDAXI9B1M97UWDpGQHvwksR6RwG87prxtgFud3r5E3i3FV0ao68aUnMsMTSbIHDZEfEwM3HK2cQixX6X4oWSE92RNztiYZpTxU9.jpg?r=919",
+     "url": "https://www.netflix.com/watch/81929933",
+     "duration_sec": 10284,
+     "air_date": "2025-01-01"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "id": "81929920",
+   "title": "‎2006‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81929932",
+     "title": "No Mercy 2006",
+     "description": "King Booker, Bobby Lashley, Finlay, Batista, Undertaker. (متاح بلغات محدودة)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXKGgeMJBrVFZk51WPWR2yyXSGUU2Ubg2hYNlQJBVAQT6omyVCV6dh0zboD6BN8KXkLmGFfHBwruZ6bGkbheC8AMyYY9voNu9rWlbsCJ7qtS1dEiPDFnMfHJ.jpg?r=210",
+     "url": "https://www.netflix.com/watch/81929932",
+     "duration_sec": 9079,
+     "air_date": "2025-01-01"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "id": "81929919",
+   "title": "‎2005‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81929931",
+     "title": "No Mercy 2005",
+     "description": "Batista, Eddie Guerrero, Randy Orton, \"Cowboy\" Bob Orton, Undertaker. (متاح بلغات محدودة)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABec4k1HBnCEHcDEISE5FeuwrPG0Q3zG_8sA3_PHL1SVLFHizA0aMfKbrgIlUdJRA7sn9pfiGkBTs0kDljaePvK4i_kFMk8jLk9XaeaHa_C2Bf2Q09HI056ZC.jpg?r=e97",
+     "url": "https://www.netflix.com/watch/81929931",
+     "duration_sec": 9677,
+     "air_date": "2025-01-01"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "id": "81929918",
+   "title": "‎2004‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81929930",
+     "title": "No Mercy 2004",
+     "description": "Big Show, Kurt Angle, John Bradshaw Layfield, Undertaker, John Cena. (متاح بلغات محدودة)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVafIywCg60UYefq6aiNhDfJmwAEoh-fJ4aiAB7XTK7rirQexQEVFxPX_Am00htppIleQt1uuHlLP5eP9uvhRQMxO6vvY2spAjXFGMFqB06JnPsz_vEw6HWy.jpg?r=8b1",
+     "url": "https://www.netflix.com/watch/81929930",
+     "duration_sec": 9728,
+     "air_date": "2025-01-01"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "id": "81929917",
+   "title": "‎2003‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81929929",
+     "title": "No Mercy 2003",
+     "description": "Undertaker, Brock Lesnar, Kurt Angle, John Cena, Stephanie McMahon. (متاح بلغات محدودة)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcvmRoK9J-DVl5x_5S1cJsrL1at2DC9UMx09YCXFs3FmTzwpZkx5Gg0ePL9nXRCw9XH-sgNAjKRHv0AG665Ox3nai3SnlNlidVwLbyHh0Zl7wnLq0y87FEXL.jpg?r=98e",
+     "url": "https://www.netflix.com/watch/81929929",
+     "duration_sec": 9750,
+     "air_date": "2025-01-01"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "id": "81929916",
+   "title": "‎2002‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81929928",
+     "title": "No Mercy 2002",
+     "description": "Brock Lesnar, Undertaker, Triple H, Kane, Rob Van Dam. (متاح بلغات محدودة)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbBzRt3XYis7fVtKIX3lcquXWMa-rvh8idoNGWsngYtSp9sNAoivq1UcZQD24CXJexk0R1ZBeZ1Gp7U-i8h2gqifgeUHtMdiD1g7C5k5TCSdPUIMQ9xu_y2M.jpg?r=92f",
+     "url": "https://www.netflix.com/watch/81929928",
+     "duration_sec": 9975,
+     "air_date": "2025-01-01"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "id": "81929915",
+   "title": "‎2001‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81929927",
+     "title": "No Mercy 2001",
+     "description": "\"Stone Cold\" Steve Austin, Kurt Angle, Rob Van Dam, Chris Jericho, The Rock. (متاح بلغات محدودة)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaXyDJ_yiDZXAjdayPpMZD5c38bAMjHaAPpyruLhgnojRmKv5OzrUbgkOoi3eWwKL-Jjb5SO0swmYLtq0h_-4pmP-vAZFqyon8IGw2KN5AdcLM65H_o9AlxY.jpg?r=6a3",
+     "url": "https://www.netflix.com/watch/81929927",
+     "duration_sec": 9500,
+     "air_date": "2025-01-01"
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "id": "81929914",
+   "title": "‎2000‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81929926",
+     "title": "No Mercy 2000",
+     "description": "\"Stone Cold\" Steve Austin, Rikishi, Kurt Angle, The Rock, X-Pac. (متاح بلغات محدودة)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZeGAqPlFSs5UW8-ECWv4Oeu-wp7-U-HttibeZkl13BJfJjncWpkGAKLTnjtdO2TOjxtWUgtYY68OlvNp1GnTfwz7lGfwOufXfiSWZb_S63GigkyhAvLMRkU.jpg?r=171",
+     "url": "https://www.netflix.com/watch/81929926",
+     "duration_sec": 9846,
+     "air_date": "2025-01-01"
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "id": "81929913",
+   "title": "‎1999‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81929925",
+     "title": "No Mercy 1999",
+     "description": "Triple H, \"Stone Cold\" Steve Austin, X-Pac, Bradshaw, Kane. (متاح بلغات محدودة)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWxTZ__FvDqjChFVzrLC3Eis2yg-eSMR7ORiTj7dRgf4SPJOvDJg9VIQuwXn2H63sddeSPvJOk-n3QHmD-MLJ7pe0ZY7wEctKdePrdDSF2WhkiS87xslcwrP.jpg?r=540",
+     "url": "https://www.netflix.com/watch/81929925",
+     "duration_sec": 9847,
+     "air_date": "2025-01-01"
+    }
+   ]
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:38:48+00:00"
 }

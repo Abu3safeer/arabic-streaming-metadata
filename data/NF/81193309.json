@@ -1,58 +1,226 @@
 {
-  "platform": "NF",
-  "id": "81193309",
-  "url": "https://www.netflix.com/sa/title/81193309",
-  "type": "series",
-  "title": {
-    "ar": "Itaewon Class",
-    "en": "Itaewon Class"
-  },
-  "description": {
-    "ar": "في أحد أحياء \"سيول\" النابضة بالحياة، يواجه سجين سابق وأصدقاؤه خصمًا قويًا في سبيل تحقيق حلمه بامتلاك حانة في الشارع.",
-    "en": "In a colorful Seoul neighborhood, an ex-con and his friends fight a mighty foe to make their ambitious dreams for their street bar a reality."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdVW0URpK2sXG94QGKQQqbKNbBE0d5Lm2NNsXDyZi_d5qCQcMCb9VBrdOc6ypyTH7JFHi-dxMNnzPTY4maWHpEzu2OXPViALE_9mylzgpQOw2SAn47bAVG2gVo59aGTavoT6Yg.jpg?r=ffa",
-  "backdrop": null,
-  "year": 2020,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "81193309",
+ "url": "https://www.netflix.com/sa/title/81193309",
+ "type": "series",
+ "title": {
+  "ar": "Itaewon Class",
+  "en": "Itaewon Class"
+ },
+ "description": {
+  "ar": "في أحد أحياء \"سيول\" النابضة بالحياة، يواجه سجين سابق وأصدقاؤه خصمًا قويًا في سبيل تحقيق حلمه بامتلاك حانة في الشارع.",
+  "en": "In a colorful Seoul neighborhood, an ex-con and his friends fight a mighty foe to make their ambitious dreams for their street bar a reality."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdVW0URpK2sXG94QGKQQqbKNbBE0d5Lm2NNsXDyZi_d5qCQcMCb9VBrdOc6ypyTH7JFHi-dxMNnzPTY4maWHpEzu2OXPViALE_9mylzgpQOw2SAn47bAVG2gVo59aGTavoT6Yg.jpg?r=ffa",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbP5Tut4wk75gCBFgeFVmaUp2TfPNRF0C0Mm8Cy-VZ87hmBJMvGzCjHepRWnSERdbnIMStE5-Yi0KSpy4t985sKkrTVvuTYQ405i.jpg?r=9b7",
+ "year": 2020,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 16,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81193314",
+   "title": "Itaewon Class",
+   "episodes": [
     {
-      "name": "بارك سيو جون"
+     "number": 1,
+     "id": "81229275",
+     "title": "حلقة 1",
+     "description": "في يومه الأول في مدرسة ثانوية جديدة، يتمسّك \"بارك سايروي\" بمبادئه في مواجهة متنمّرين أشدّاء، بينما تعمل \"أوه سو آه\" على الالتحاق بالجامعة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVYqlSvJ5S64kpDu7vWr2BCHQYkNH1ExzXA6MiHZ-JxBKhwFN5eewwclz113BG59z2m52aOmKibAxMOLnoUiH9Nrs8j92JxgdPe7LFMJu2PU-zF_O0qikmjT.jpg?r=5e0",
+     "url": "https://www.netflix.com/watch/81229275",
+     "duration_sec": 4433,
+     "air_date": "2020-03-28"
     },
     {
-      "name": "كيم دا مي"
+     "number": 2,
+     "id": "81229276",
+     "title": "حلقة 2",
+     "description": "بينما يقضي عقوبته في السجن، يرسم \"سايروي\" خطّة طموحة لمستقبله، في حين يتعذّر على \"سو آه\" رفض عرض سخيّ من \"جانغ داي هي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSuFiYqlIUXw9wciBR0-ksLosslmmsU1KV2yclIrIgCyKPC9dwIBEDL3PjEoYAevjYMTS9uBNBGkGkLQQbUNguOuCu97M8ZSCw3Agx8cNiumhhjicYlQW4Qh.jpg?r=641",
+     "url": "https://www.netflix.com/watch/81229276",
+     "duration_sec": 4046,
+     "air_date": "2020-03-28"
     },
     {
-      "name": "يو ميونغ تشيا"
+     "number": 3,
+     "id": "81229277",
+     "title": "حلقة 3",
+     "description": "يتقاطع دربا \"سايروي\" و\"جو يي سيو\"، التي يبدو أنها بارعة في إقحامه في المشاكل، في حين تحاول حانة \"دانبام\" اجتذاب الزبائن بشتّى الطرق الممكنة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABS23GQTwVa3NUTedHwnNkfWc43-lPeUv97_8bjFWLu6v03xEprsWshIf7lUVP9thZAsaIkupa-EFp8LfCEZXb-w68vHYSuQJbvDnwwdcqe3tTmO4EtAI7PDR.jpg?r=3cd",
+     "url": "https://www.netflix.com/watch/81229277",
+     "duration_sec": 3977,
+     "air_date": "2020-03-28"
     },
     {
-      "name": "كوون نا را"
+     "number": 4,
+     "id": "81229278",
+     "title": "حلقة 4",
+     "description": "يندم \"تشوي سيونغ كوون\" على عودته إلى أساليبه القديمة، وتتخذ أمسية \"يي سيو\" في الخارج منعطفًا سيئًا، لكن لحسن الحظ \"سايروي\" موجود للمساعدة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQN8c8XOmahSBWWdL2AGQvGDAMuOJ7qQK_ervgr4yp0psbZnRwSHFRIIiX79vIAhkEXP6z31oe0hdUeU3bIC1YAdU7BRwz64pKwkB59UFs2aE40U1Ebn4Eg1.jpg?r=682",
+     "url": "https://www.netflix.com/watch/81229278",
+     "duration_sec": 3824,
+     "air_date": "2020-03-28"
     },
     {
-      "name": "كيم دونغ هي"
+     "number": 5,
+     "id": "81229279",
+     "title": "حلقة 5",
+     "description": "تخضع حانة \"دانبام\" قبل إعادة افتتاحها إلى بعض التحسينات، وتتعرّض \"يي سيو\" و\"سيونغ كوون\" و\"جانغ غيون سو\" لمفاجأة في ملهًى ليلي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUK_oxfWrqPd8DTjDQ_X62kLO92h95e3nW8hIv4KkvEXg-_yzxf1jqgmqx5EJiaga9tMJTcRW7kiFh1FznwzSE4jHKPvRqAaLBRUGqI25JMwphRqRZ16iVm9.jpg?r=a1b",
+     "url": "https://www.netflix.com/watch/81229279",
+     "duration_sec": 4079,
+     "air_date": "2020-03-28"
     },
     {
-      "name": "آن بو هيون"
+     "number": 6,
+     "id": "81229280",
+     "title": "حلقة 6",
+     "description": "يواصل \"داي هي\" مراقبة تطوّر حانة \"دانبام\"، ويلتقي \"سايروي\" مصادفة بـ\"جانغ غيون وون\" في مقرّ محطة التلفزيون، وتواجه \"يي سيو\" خيبة أمل أمّها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYqwVsBf3yG1qREVNz2JZ1ncEIqQQbHl8-CuYEDvuZ72yhfuh84mwriaTwWeCHgKKZIgqPLcTEFRSzX-KMU0iD0MYJ6lb2R8m3-n3LQI5hBdJCCaV3FHNot_.jpg?r=a51",
+     "url": "https://www.netflix.com/watch/81229280",
+     "duration_sec": 4090,
+     "air_date": "2020-03-28"
     },
     {
-      "name": "كيم هاي-يون"
+     "number": 7,
+     "id": "81229281",
+     "title": "حلقة 7",
+     "description": "يفد إلى حانة \"دانبام\" زائر غير مرحّب به، ويتقدّم \"سايروي\" إلى \"كانغ مين جونغ\" بعرض مغرٍ، ثم يروي لـ\"يي سيو\" قصّته الكاملة... فما حكايته؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWwyKMDnm1f4MJZ-z9HZ99CbzXynGQxB7ToXRLC0Netg5qkMOekwCJoWHY3YBq0IL_sZZgSxRr5OuUEzV9fHgqHkX_PSX-jxJShLr_uygcszcyjObCqlCkiV.jpg?r=2ba",
+     "url": "https://www.netflix.com/watch/81229281",
+     "duration_sec": 4200,
+     "air_date": "2020-03-28"
     },
     {
-      "name": "ريو كيونغ سو"
+     "number": 8,
+     "id": "81229282",
+     "title": "حلقة 8",
+     "description": "تحلّ أخبار سيئة على حانة \"دانبام\"، لكن \"سايروي\" لا يرضخ للضغوط، بينما يعلم \"غيون سو\" بحقيقة مفجعة، ويتعرّض \"كيم توني\" لمعاملة سيئة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABebibs9NbQhOQqWNMofoiGY7hBp71siWJYaOr-VoXD81-OtALphjFHFmY5Q46r4Gf25JOalag_5l2jiF06XorfRIpy8XLKAiOo99j6AxWukhHRPw_ogUqgn4.jpg?r=5c7",
+     "url": "https://www.netflix.com/watch/81229282",
+     "duration_sec": 3946,
+     "air_date": "2020-03-28"
     },
     {
-      "name": "لي جو يونغ"
+     "number": 9,
+     "id": "81229283",
+     "title": "حلقة 9",
+     "description": "تطرح مسألة نقل الحانة إلى شارع أكثر هدوءًا مشاكل جديدة تواجه المجموعة، فيما يبدي \"داي هي\" اهتمامًا بطاقم \"سايروي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcYITob-iwTJ6I1LbBF4GcV40UasrGpOaFvh2enllX2K7JRRkPNzgDrw1uYWiciZIa81v4JNCbge2ScqOqGbXm6GLEz8GoHZgAZoc05kCWWGCo2lKOe-jebf.jpg?r=1c1",
+     "url": "https://www.netflix.com/watch/81229283",
+     "duration_sec": 4028,
+     "air_date": "2020-03-28"
     },
     {
-      "name": "كريس ليون"
+     "number": 10,
+     "id": "81229284",
+     "title": "حلقة 10",
+     "description": "تتدهور صورة شركة \"جانغا\" في عيون المجتمع. وفيما يصبح مستقبل الشركة في مهبّ الريح، يتعيّن على \"داي هي\" اتخاذ قراره.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdd-JXdlq6sZ-ypdmXgeX_VSO5ERiKv2If3gFOMUJIy3zHJPwdCD8lj7eX4KVeA0seYcQRxofYQnf-7THUI3bo81dJcTugOPZW3fExi9XOuOOT7rqUVbPxat.jpg?r=7ba",
+     "url": "https://www.netflix.com/watch/81229284",
+     "duration_sec": 4271,
+     "air_date": "2020-03-28"
+    },
+    {
+     "number": 11,
+     "id": "81229285",
+     "title": "حلقة 11",
+     "description": "بعد ظهور \"ما هيون يي\" المدوّي في التلفزيون، تطرق فرصة رائعة أبواب حانة \"دانبام\"، في حين يسعى \"غيون سو\" خلف ما يريده... فهل يحقّق مبتغاه؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABccmGNV56X-L0gGcqtvBwybBYPk9i2T_lfSkmJzo742Xe5qIMO1JVOPzbuUKN3qCjjYIZANhuDAvNgs3U0yfiEepOexKNxWjq1JdZuhTZTt_NmE94dUnzrAB.jpg?r=523",
+     "url": "https://www.netflix.com/watch/81229285",
+     "duration_sec": 4261,
+     "air_date": "2020-03-28"
+    },
+    {
+     "number": 12,
+     "id": "81229286",
+     "title": "حلقة 12",
+     "description": "يعثر \"سايروي\" و\"يي سيو\" على مستثمرة محتملة أثناء محاولة اجتياز أحدث أزمة لحقت بهما، في حين تستعدّ \"هيون يي\" للجولة الختامية في المنافسة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV1WC6THGb1V-AGG8_EyyrRQwgNBX68POMMpueHmwuckOEi_DIztKjWAfRbH-sv5eCZNuomfOlIEmlw9m0v2SvlubGFW_ccf2VLvHDGdU8_c_kqzl25qa20g.jpg?r=b0c",
+     "url": "https://www.netflix.com/watch/81229286",
+     "duration_sec": 4223,
+     "air_date": "2020-03-28"
+    },
+    {
+     "number": 13,
+     "id": "81229287",
+     "title": "حلقة 13",
+     "description": "يقترب \"غيون سو\" من هدفه، فيما يعمل \"سايروي\" وفريقه على تطوير النشاط التجاري والارتقاء به، مدفوعين برغبة الوصول بطموحاتهم إلى عنان السماء.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZTsRWJfAGq1pc3BFK5vnT5s4NZicscTFICUZ-6IpgHsx2ddSXUW8zr4a1AylGbeGw3SNQgpmaowPzObOwQ7ajuR8YOjdfqR8FVb0Q5BIlTferFbiiLxUJL6.jpg?r=310",
+     "url": "https://www.netflix.com/watch/81229287",
+     "duration_sec": 4182,
+     "air_date": "2020-03-28"
+    },
+    {
+     "number": 14,
+     "id": "81229288",
+     "title": "حلقة 14",
+     "description": "تجهد \"يي سيو\" نفسها في العمل حين تتقلّد دورًا مهمًّا في إطار الاستراتيجية الجديدة للفريق لمواجهة شركة \"جانغا\"، فيثير ذلك قلق \"سايروي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcQKRKF9VZr0HktiUX8agwbQeIxx_XhcXgvEJCd_mQpaHHd2p4LPUEQdDgs1rGFF5ntBxNXXUj4emJxwzV0YUqWkPbckQAHLp_E9Px94BBEsI3cfdg_Ihu9e.jpg?r=0b0",
+     "url": "https://www.netflix.com/watch/81229288",
+     "duration_sec": 3977,
+     "air_date": "2020-03-28"
+    },
+    {
+     "number": 15,
+     "id": "81229289",
+     "title": "حلقة 15",
+     "description": "يزور \"سيونغ كوون\" رئيسه السابق خلال بحثه عن \"يي سيو\"، ويتلقّى \"داي هي\" تحذيرًا من \"سو آه\" ومكالمة مربكة من \"غيون وون\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYErn96ljwPRg6rqS2sfYUJSY4gTEjpZbaQg348TCcWye2rT9jCe-CeG9_oZkJ9V_LohiRMyRiz1BIY1NryURkVILl_uQHOP1412zYJPGIDo_BMktkE_kiG4.jpg?r=6ee",
+     "url": "https://www.netflix.com/watch/81229289",
+     "duration_sec": 3973,
+     "air_date": "2020-03-28"
+    },
+    {
+     "number": 16,
+     "id": "81229290",
+     "title": "حلقة 16",
+     "description": "تهرب \"يي سيو\" من \"غيون وون\" الذي ينطلق لوضع حدٍّ لكلّ شيء. أمّا \"داي هي\"، فيتوجّه إلى \"دانبام\" في محاولة يائسة منه لإنقاذ إرثه المتداعي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQ2SupGwQKCvHtm-neLS--nvVAXO1q7vYPcqZVQHk87x0ZH6aykyQtupdN1p29g9xZq722ny9zGQ07rPCZGsu0h3RKd8svjh0wK53-Rv95XDtV6-N8HYY9B0.jpg?r=c3b",
+     "url": "https://www.netflix.com/watch/81229290",
+     "duration_sec": 5301,
+     "air_date": "2020-03-28"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:09:14+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "بارك سيو جون"
+  },
+  {
+   "name": "كيم دا مي"
+  },
+  {
+   "name": "يو ميونغ تشيا"
+  },
+  {
+   "name": "كوون نا را"
+  },
+  {
+   "name": "كيم دونغ هي"
+  },
+  {
+   "name": "آن بو هيون"
+  },
+  {
+   "name": "كيم هاي-يون"
+  },
+  {
+   "name": "ريو كيونغ سو"
+  },
+  {
+   "name": "لي جو يونغ"
+  },
+  {
+   "name": "كريس ليون"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:38:56+00:00"
 }

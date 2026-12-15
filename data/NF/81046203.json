@@ -1,27 +1,95 @@
 {
-  "platform": "NF",
-  "id": "81046203",
-  "url": "https://www.netflix.com/sa/title/81046203",
-  "type": "series",
-  "title": {
-    "ar": "مرشدة الزفاف",
-    "en": "The Wedding Coach"
-  },
-  "description": {
-    "ar": "تشارك العروس السابقة والفنانة الكوميدية بطبيعتها \"جيمي لي\" نصائح وحيلًا عملية لا تخلو من المُتعة عن تخطيط الزفاف مع عشّاق واقعين تحت الضغوط.",
-    "en": "Former bride and forever comedian Jamie Lee shares her irreverent yet practical tips and tricks for wedding planning with struggling lovebirds."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbwH7askG2mJ1R28UvPbzNemWRptUunqgOb1jK8rjyjjhzzopTUnnIH66I1E6pAGRC0lia3Df11sJ75uAYdFyWCXfSNTCWAiB1z4AFooHxL6_34AMyZcM4bheysRJEXfE-lxOA.jpg?r=2ec",
-  "backdrop": null,
-  "year": 2021,
-  "genres": [
-    "برامج تلفزيون الواقع"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:06:00+00:00"
+ "platform": "NF",
+ "id": "81046203",
+ "url": "https://www.netflix.com/sa/title/81046203",
+ "type": "series",
+ "title": {
+  "ar": "مرشدة الزفاف",
+  "en": "The Wedding Coach"
+ },
+ "description": {
+  "ar": "تشارك العروس السابقة والفنانة الكوميدية بطبيعتها \"جيمي لي\" نصائح وحيلًا عملية لا تخلو من المُتعة عن تخطيط الزفاف مع عشّاق واقعين تحت الضغوط.",
+  "en": "Former bride and forever comedian Jamie Lee shares her irreverent yet practical tips and tricks for wedding planning with struggling lovebirds."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbwH7askG2mJ1R28UvPbzNemWRptUunqgOb1jK8rjyjjhzzopTUnnIH66I1E6pAGRC0lia3Df11sJ75uAYdFyWCXfSNTCWAiB1z4AFooHxL6_34AMyZcM4bheysRJEXfE-lxOA.jpg?r=2ec",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfAnb9sCMhRWUGtiIS7SLGtUtMJdEKDaoauLfGnBCgEE1VrWKdNDLF4KKNvIfV28xIj7OlrwSUijx0p1EKScsik6hwCTfelii7Yu.jpg?r=c07",
+ "year": 2021,
+ "genres": [
+  "برامج تلفزيون الواقع"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 6,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81052719",
+   "title": "مرشدة الزفاف",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81076117",
+     "title": "ملكة اللياقة",
+     "description": "يغرق \"ترافيس\" و\"إرين\" في تفاصيل التحضير للزفاف عن بُعد… فهل تستطيع \"جيمي\" والمؤدية الكوميدية \"مامري هارت\" إعادة النظام، مع بعض المرح الجامح؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeG2Ckw7D0wnSOF2LvjB0pKQacf3SwlmGkg5jSyFj8Q80ugX-ucXOzZ95cUOcrGPmFAiECIzPSMJFHjoa1HV_clKLoToyhdwgXIvSxziQxVArRaKd-RuuS3O.jpg?r=197",
+     "url": "https://www.netflix.com/watch/81076117",
+     "duration_sec": 1893,
+     "air_date": "2021-04-07"
+    },
+    {
+     "number": 2,
+     "id": "81076121",
+     "title": "يا له من ضيف جامح!",
+     "description": "تتعاون \"جيمي\" مع المؤدي الكوميدي \"جون غابروس\" لإعطاء صديق العريس درسًا في آداب السلوك حين تهدّد تصرّفاته زفاف \"بري\" و\"بن\" النيجيري التقليدي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQOrdeIA96y7cKVfPfkac2qKgf0IJFOY-9JwZ-Iy-_CC3EmUVcM3NyJ5oj9KpNBH4Rs8RSGr7Tcs_g3ag_SmWNwqYZgcxBLbxZXKIy83R1YZJkDu7seAKbw6.jpg?r=16b",
+     "url": "https://www.netflix.com/watch/81076121",
+     "duration_sec": 1984,
+     "air_date": "2021-04-07"
+    },
+    {
+     "number": 3,
+     "id": "81076122",
+     "title": "ضيف آخر على مشارف الوصول",
+     "description": "تنتظر \"سافانا\" و\"سيزر\" مولودهما قريبًا ويتوقان إلى حفل ثنائي اللغة… فهل تضمن \"جيمي\" والمؤدي الكوميدي \"ماتيو لين\" أن الحمل هو العقبة الوحيدة؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQbdGKzczRFCj09NJcirrjT2aicXBR7KvlDXNxor8aoExmiHoma66sETzCBEUYCRdOqOAwohAJjbHxV2xAOsIagFKIsb3lE5QYT3HIYY2DmTMWLU06jbFBlQ.jpg?r=625",
+     "url": "https://www.netflix.com/watch/81076122",
+     "duration_sec": 1981,
+     "air_date": "2021-04-07"
+    },
+    {
+     "number": 4,
+     "id": "81076119",
+     "title": "قلق الزفاف الملكي",
+     "description": "تحقّق \"جيمي\" والممثلة \"أليشا رينيه\" توازنًا بين الفخامة والواقعية حين يفتقر حفل زفاف \"ماركيشا\" و\"براندون\" ذو الأجواء الملكية فجأة إلى الدعم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ6_l_e_IH4W21DZK5vPC-k8sD51ErQrdptrdZF6EZWSXVj9Q4_xLXspVnePBFGGB266pGKGyVpOzZxsOtvsG4AuzE-_YQjWmQht6b6Pvn8LsvBUmVX914SM.jpg?r=7bd",
+     "url": "https://www.netflix.com/watch/81076119",
+     "duration_sec": 1927,
+     "air_date": "2021-04-07"
+    },
+    {
+     "number": 5,
+     "id": "81076118",
+     "title": "مهرجان الشجار",
+     "description": "يخطط \"تشاد\" و\"أنطوني\" لإقامة حفل زفاف مُتقن ومرهق بطابع المهرجان… فهل تجد \"جيمي\" والمؤدية الكوميدية \"بانكي جونسون\" وسيلة للسيطرة على الفوضى؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbVdWmM8RZAcT8jqEzBUzMAzkEEaZ8zU59DmBI0NQZmV1htpfF8ffpaxIONRjbUYaH9sCoG38utk9Eeo9qxejcxi1OX8apGjZAg8woKd64GHKZTsv2C3Ftbg.jpg?r=88f",
+     "url": "https://www.netflix.com/watch/81076118",
+     "duration_sec": 1972,
+     "air_date": "2021-04-07"
+    },
+    {
+     "number": 6,
+     "id": "81076120",
+     "title": "قصّة الإشبينة",
+     "description": "تواجه \"تاهيس\" و\"جورج\" مشاكل أسرية قبل أيام من زفافهما اليوناني. ولحسن الحظ، تستعد \"جيمي\" والمؤدية الكوميدية \"فورتشن فيمستر\" للمّ شتات الأمر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbcyQEoRb_TkhJL-KyocYDYrq-keeKMty9QR8wt04O8hfiIDJYxcN9WvGwhAUyAsMlKkdn0_WBrhZR8UXpXi9inLzjlkg5Y5izvtCyG4N29rEjI927RF7aJt.jpg?r=d36",
+     "url": "https://www.netflix.com/watch/81076120",
+     "duration_sec": 1981,
+     "air_date": "2021-04-07"
+    }
+   ]
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:38:12+00:00"
 }

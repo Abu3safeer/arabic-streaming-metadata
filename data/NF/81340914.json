@@ -1,46 +1,114 @@
 {
-  "platform": "NF",
-  "id": "81340914",
-  "url": "https://www.netflix.com/sa/title/81340914",
-  "type": "series",
-  "title": {
-    "ar": "صغار في المدار",
-    "en": "The Orbital Children"
-  },
-  "description": {
-    "ar": "في عام 2045، يحاول طفلان وُلدا على سطح القمر وثلاثة صغار من الأرض النجاة بعدما تقطّعت بهم السبل بسبب تعرّض مركبتهم الفضائية لحادثة.",
-    "en": "In 2045, two children born on the moon and three kids from Earth try to survive after an accident on their space station leaves them stranded."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTwHIjY3pBB34Otm8Y6xacnyhwqWMGy-2Mk3HVw09E3uIHs8mD0TeFnpIeIfWpYElHEU-MsCkzZIn5QMmwqgdsTtRHjNluDrRAbLFr7BiN0EREaSEVrhmSh_8ZKCsRC-q6cCIg.jpg?r=142",
-  "backdrop": null,
-  "year": 2022,
-  "genres": [
-    "أنيمي"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "81340914",
+ "url": "https://www.netflix.com/sa/title/81340914",
+ "type": "series",
+ "title": {
+  "ar": "صغار في المدار",
+  "en": "The Orbital Children"
+ },
+ "description": {
+  "ar": "في عام 2045، يحاول طفلان وُلدا على سطح القمر وثلاثة صغار من الأرض النجاة بعدما تقطّعت بهم السبل بسبب تعرّض مركبتهم الفضائية لحادثة.",
+  "en": "In 2045, two children born on the moon and three kids from Earth try to survive after an accident on their space station leaves them stranded."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTwHIjY3pBB34Otm8Y6xacnyhwqWMGy-2Mk3HVw09E3uIHs8mD0TeFnpIeIfWpYElHEU-MsCkzZIn5QMmwqgdsTtRHjNluDrRAbLFr7BiN0EREaSEVrhmSh_8ZKCsRC-q6cCIg.jpg?r=142",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWS_75PSAEpt6HNWJEkuDTCxeOl3-ioEePOkx5-wxoGK7x-7WfpSprWPOlCHnhb-DgzgGve4hBRW9siCNYNcextRLnUEyTKY6OGX.jpg?r=172",
+ "year": 2022,
+ "genres": [
+  "أنيمي"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 6,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81340915",
+   "title": "صغار في المدار",
+   "episodes": [
     {
-      "name": "ناتسومي فوجيوارا"
+     "number": 1,
+     "id": "81340916",
+     "title": "بعثة خارج كوكب الأرض",
+     "description": "يستقبل \"تويا\" المولود على القمر ثلاثة أطفال من كوكب الأرض في موطنه الفضائي بفتور، ولكن خلال حفل الترحيب تقع حادثة مرعبة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUtemxgtqNS1wQQUPiGybmTZDJebyhc_zRxyRA-8uvDefLmKc1HGwizL2Ws3ftJxf9qHmh851GIMoGP-22wAYr2d2YgSA6bdjksdXl9C_DX9WoLVKSTZoC3P.jpg?r=fcb",
+     "url": "https://www.netflix.com/watch/81340916",
+     "duration_sec": 2304,
+     "air_date": "2022-01-28"
     },
     {
-      "name": "أزومي واكي"
+     "number": 2,
+     "id": "81340917",
+     "title": "ضباب وظلام",
+     "description": "يشقّ \"تويا\" و\"تايو\" طريقهما عبر المحطة للعثور على أصدقائهما بعدما تسبّبت حادثة الاصطدام بالمذنّب العابر في تناقص الأكسيجين وانقطاع الإنترنت.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeF1q1kLFrz2Pbr9notDMpeWxHfiLYWsc3blImxNgnZpiedom2SzqEeQyxFxCgZi0EEiZjpw3HdnyprRZEJNaPek1_HFLOaFFKwXO3X5etpgn65eEkzy4RaF.jpg?r=f6c",
+     "url": "https://www.netflix.com/watch/81340917",
+     "duration_sec": 1850,
+     "air_date": "2022-01-28"
     },
     {
-      "name": "كينشو أونو"
+     "number": 3,
+     "id": "81340918",
+     "title": "سيفين المجنون",
+     "description": "بحضور التميمة الأرنب يتلقّى الأطفال العالقون في غرفة يتسرّب منها الهواء المساعدة، ويتعيّن عليهم للهرب أن يسيروا في الفضاء للوصول إلى سفينة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTRc5XeavLHwoaZKC9lK-uw3twu718B2ik2qn3pduVwDvMU1PhNvT-PfuLjUxryiR9VRWbyRB5bDWDbECyAyWV5YqwICsNqbJtrwPSGcaIf4Rk0RZ097_do8.jpg?r=fe6",
+     "url": "https://www.netflix.com/watch/81340918",
+     "duration_sec": 1852,
+     "air_date": "2022-01-28"
     },
     {
-      "name": "تشيناتسو أكاساكي"
+     "number": 4,
+     "id": "81340919",
+     "title": "نمط سيفين",
+     "description": "يتواصل \"تويا\" مع عمّه القبطان، لكنّ كارثة أكبر تهدّد الأطفال والبشرية جمعاء حين تسيطر شخصية ما على المحطّة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSaXJDqmiNGfQmP_j0sta_FTDWXP9cyqjR1l0odjbr2-GY5A9uDmth_pv0EsSlLdRUoMI8H5HlN6aFkL3tFWNCDmjMYpHXrhL4UOu9i6SVUyuJPR0q7kQ80S.jpg?r=895",
+     "url": "https://www.netflix.com/watch/81340919",
+     "duration_sec": 1840,
+     "air_date": "2022-01-28"
     },
     {
-      "name": "يوميكو كوباياشي"
+     "number": 5,
+     "id": "81340920",
+     "title": "نهاية الحكاية",
+     "description": "يعرف الأطفال الحقيقة بشأن نبوءة \"سيفن\" المروّعة والمتطرّفين الذين يدعمونه، بينما تواصل مذنّبات تجاوز العقبات والاقتراب من كوكب الأرض.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb-LvOuHzAg-8VpV-vSt-fwL3amFh4A9gdKG5WG6Ujg8NP_QfZQv_1HiJR74Ddb-9kaQ_uU83e79Lh659pkSQezbUnZEUBZJ332tKQkIIzt1ECgk9lPz58Ko.jpg?r=33d",
+     "url": "https://www.netflix.com/watch/81340920",
+     "duration_sec": 1846,
+     "air_date": "2022-01-28"
     },
     {
-      "name": "ماريا إيسي"
+     "number": 6,
+     "id": "81340921",
+     "title": "بداية الحكاية",
+     "description": "تحاول \"مينا\" و\"دوك\" و\"تايو\" والطاقم إخلاء كلّ مَن في المحطّة الفضائية. وفي تلك الأثناء، يخوض \"تويا\" مواجهة أخيرة لإنقاذهم جميعًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYEeIQiqN8yznkNeoVRBsYCS9vG6UZNjMHxXmqaJyq-xuSuiz2mfWKDGBOHUbCu1KVIPmaZmDlXa-ge-v4yJ9gxdrRcbKTe713GXoD5AO36jzuMDZ4IeICAg.jpg?r=155",
+     "url": "https://www.netflix.com/watch/81340921",
+     "duration_sec": 1844,
+     "air_date": "2022-01-28"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:05:45+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "ناتسومي فوجيوارا"
+  },
+  {
+   "name": "أزومي واكي"
+  },
+  {
+   "name": "كينشو أونو"
+  },
+  {
+   "name": "تشيناتسو أكاساكي"
+  },
+  {
+   "name": "يوميكو كوباياشي"
+  },
+  {
+   "name": "ماريا إيسي"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:38:09+00:00"
 }

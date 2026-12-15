@@ -1,20 +1,18 @@
 {
  "platform": "NF",
  "name": "Netflix",
- "started_at": "2026-12-15T13:12:18+00:00",
+ "started_at": "2026-12-15T13:37:35+00:00",
  "runner": "local",
  "ok": true,
  "error": null,
  "catalog": 26614,
- "fetched": 1855,
- "changed": 1814,
- "unavailable": 742,
- "failed": 1,
- "errors_sample": [
-  "81747803: RuntimeError: title page without title/description"
- ],
+ "fetched": 123,
+ "changed": 123,
+ "unavailable": 31,
+ "failed": 0,
+ "errors_sample": [],
  "remaining": 0,
- "titles_total": 13281,
- "finished_at": "2026-12-15T13:37:23+00:00",
- "duration_s": 1504
+ "titles_total": 13283,
+ "finished_at": "2026-12-15T13:39:04+00:00",
+ "duration_s": 88
 }
