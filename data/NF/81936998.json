@@ -1,27 +1,58 @@
 {
-  "platform": "NF",
-  "id": "81936998",
-  "url": "https://www.netflix.com/sa/title/81936998",
-  "type": "movie",
-  "title": {
-    "ar": null,
-    "en": null
+ "platform": "NF",
+ "id": "81936998",
+ "url": "https://www.netflix.com/sa/title/81936998",
+ "type": "movie",
+ "title": {
+  "ar": "الحب مؤلم",
+  "en": "Love Hurts"
+ },
+ "description": {
+  "ar": "يظنّ قاتل مأجور معتزل أنه ترك عالم الجريمة وراءه، لكن حبيبته السابقة، التي تسعى إلى الانتقام، تعيده إلى أروقته وتطالبه باستهداف شقيقه زعيم العصابة في عيد الحب.",
+  "en": "A former assassin's vengeful ex-girlfriend pulls him back into the criminal underworld, demanding he target his own kingpin brother on Valentine's Day."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdMxw2vTE4ZHly9u7Be78PYdB6AX46awBjbds7UglcIGZufoLszSPhG2yWlPCl1fGBZyzb7CSUfYueGc6-jxkSpfI9TZ61YvsPf5.jpg?r=b41",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQflOeWyae2PeXA02jSHlJhgJTiKIXDmQhki9iqa-gmZ06Fmum_44wr234J-lhvPIhbGCjlQFr8qQFsfvdb7OME6ekW8tfD9BhNi.jpg?r=fe3",
+ "year": 2026,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كي هوي كوان"
   },
-  "description": {
-    "ar": null,
-    "en": null
+  {
+   "name": "أريانا ديبوس"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdMxw2vTE4ZHly9u7Be78PYdB6AX46awBjbds7UglcIGZufoLszSPhG2yWlPCl1fGBZyzb7CSUfYueGc6-jxkSpfI9TZ61YvsPf5.jpg?r=b41",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:39:47+00:00"
+  {
+   "name": "دانيال وو"
+  },
+  {
+   "name": "مارشاون لينش"
+  },
+  {
+   "name": "شون أستين"
+  },
+  {
+   "name": "مصطفى شاكر"
+  },
+  {
+   "name": "ليو تيبتون"
+  },
+  {
+   "name": "كام جيجنديت"
+  },
+  {
+   "name": "ريس داربي"
+  },
+  {
+   "name": "أندريه إريكسن"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:19:12+00:00"
 }

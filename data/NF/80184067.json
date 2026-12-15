@@ -1,27 +1,155 @@
 {
-  "platform": "NF",
-  "id": "80184067",
-  "url": "https://www.netflix.com/sa/title/80184067",
-  "type": "series",
-  "title": {
-    "ar": "Amazing Interiors",
-    "en": "Amazing Interiors"
-  },
-  "description": {
-    "ar": "تعرّف على مالكي المنازل غريبي الأطوار الذين تمتلئ المساحات العادية لديهم بالمفاجآت، بدءًا بأفعوانية في باحة خلفية وحتّى حديقة أسماك داخلية.",
-    "en": "Meet eccentric homeowners whose seemingly ordinary spaces are full of surprises, from a backyard roller coaster to an indoor aquarium."
-  },
-  "poster": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABU0O_OjqeYndUQy_M1d5TRjhHL-SjLFtQRdzbDUT-1WUcLc2vdeefw0v_8nCDcR0YAdEQLz_Byz4tl4nH5ijokw_qJjYpPQT6Hdzxk6EY0fUTqG2tlxWTEyujk3Gkr1bziPwug.jpg?r=a66",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABVcqbo7sUTUFTCatSRTvK9XW4xwjKiEUpQ6REhk6vrCQum-zKm99poQ83_pWJWOz2bhFVpDEOYv3Z0NjcjsNPo_2tSCTJgKhsSpK.jpg?r=957",
-  "year": 2018,
-  "genres": [
-    "برامج تلفزيون الواقع"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:54:55+00:00"
+ "platform": "NF",
+ "id": "80184067",
+ "url": "https://www.netflix.com/sa/title/80184067",
+ "type": "series",
+ "title": {
+  "ar": "Amazing Interiors",
+  "en": "Amazing Interiors"
+ },
+ "description": {
+  "ar": "تعرّف على مالكي المنازل غريبي الأطوار الذين تمتلئ المساحات العادية لديهم بالمفاجآت، بدءًا بأفعوانية في باحة خلفية وحتّى حديقة أسماك داخلية.",
+  "en": "Meet eccentric homeowners whose seemingly ordinary spaces are full of surprises, from a backyard roller coaster to an indoor aquarium."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABU0O_OjqeYndUQy_M1d5TRjhHL-SjLFtQRdzbDUT-1WUcLc2vdeefw0v_8nCDcR0YAdEQLz_Byz4tl4nH5ijokw_qJjYpPQT6Hdzxk6EY0fUTqG2tlxWTEyujk3Gkr1bziPwug.jpg?r=a66",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRUv_UgrUlk2AWK-zv_BkYdeZ5nCbDxrXahmVjuofeJDqNTtZ8aHc10jkP3kxykhXj_VSCpcybXaEasijYjbl6N1X7S-PXujdCqH.jpg?r=808",
+ "year": 2018,
+ "genres": [
+  "برامج تلفزيون الواقع"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 12,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "80184115",
+   "title": "Amazing Interiors",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80184126",
+     "title": "كهف شيكاغو كابز ومنزل حوض السّمك وقارب الحبّ",
+     "description": "يحقّق محبّ للرياضة هدف حياته في قبوه، ويتمكّن رجل مُتقاعد من مُمارسة الغطس في غرفة معيشته، فيما يجدّد زوجان قاربًا على نهر التايمز.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXwZ9mjEg6DtKU4NXVl6Y8XQLMRGqgiLn2DFTiw8bji6vICnnIfRYcV13bob2e4Iu7Yepk76g8F4FDtrEPRauauRZubxxIyQBLg6P1FBcT5YhZXArVTMnFsL.jpg?r=c78",
+     "url": "https://www.netflix.com/watch/80184126",
+     "duration_sec": 1649,
+     "air_date": "2018-07-20"
+    },
+    {
+     "number": 2,
+     "id": "80184118",
+     "title": "منزل الأهوال ومنزل التّاريخ ومنزل السّيّارات",
+     "description": "يحبّ مهووس بالأفلام العيش بين الموتى، ويبدو بيت كاتب قصص خيالية كأرض العجائب في الواقع، وينتقل محبّ سيّارات للعيش في ورشته لإصلاح السيّارات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABShyvnN3lKDKxgwKzXwEIU-aG6qgT4nsRpP0DaWx8lNz9BsvQgYwJ-_kWSPf--u925yQYxcM2MnskpPGzBgKsRHS9UXHnZ6iCKdQKX8nvDLLe2NP2WunpET7.jpg?r=06f",
+     "url": "https://www.netflix.com/watch/80184118",
+     "duration_sec": 1726,
+     "air_date": "2018-07-20"
+    },
+    {
+     "number": 3,
+     "id": "80184117",
+     "title": "منزل السّيرك ومنزل من موادّ مُعاد تدويرها ومتحف خيال علميّ",
+     "description": "يحوِّل رجل بيته إلى سيرك، ويبني زوجان مبتكران منزلهما كأكبر حاوية شحن في العالم، ويفتتح عاشق للخيال العلمي متحفًا في قبو منزله.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUu8nqWsgUy15Hxoy4JuCUiuf9kn8ok0mYDL7NkNEfkcZTZzDck3IPZWMk-mMH8LZhLa6Tz9b0gcmirlr4upPgxY2dtqfSoqM1MWyJfGLLel-YVPEn_WK2ua.jpg?r=58e",
+     "url": "https://www.netflix.com/watch/80184117",
+     "duration_sec": 1664,
+     "air_date": "2018-07-20"
+    },
+    {
+     "number": 4,
+     "id": "80184121",
+     "title": "السّقفيّة الفاخرة ومنزل القطط وحلم هواة الهوكي",
+     "description": "يحلم زوجان جريئان بشقّة تتمتّع بروح السبعينيّات، ويُحوّل مُقاول عامٌّ منزله إلى فردوس للقطط، وينشئ أب وابنه عاشقان للهوكي \"كهف الهواة\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVzpApzCg25uTXhnW2PicW_AYImWhHxoPEmoMGAjymyg_xRb7aQghpvINNrEAAoFY1MeyHMbG2H7XynECUhIssxcmCpU99QqSRAiVzLpvp2xUmSFA4PhkivB.jpg?r=fa5",
+     "url": "https://www.netflix.com/watch/80184121",
+     "duration_sec": 1639,
+     "air_date": "2018-07-20"
+    },
+    {
+     "number": 5,
+     "id": "80184122",
+     "title": "المخدع السرّيّ وأحدث كهف رجوليّ وملجأ نهاية العالم",
+     "description": "يبثّ فنّان الحياة في مصنع قديم، ويتألق مرأب أحد عاشقي السيّارات على نحو مذهل، ويبيع رجل أعمال ملاجئ نجاة فاخرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRstDzNp9cSN4R3kU4t0xArtoVnJr-x283ufxTERJKOmjMKuD5GhiPEJ7dmShnhqT-uUJh4H2F469mQOtvlObzo7vHVmbF8jBsbjE1fNccIav7RfPgIkaxyf.jpg?r=5f7",
+     "url": "https://www.netflix.com/watch/80184122",
+     "duration_sec": 1558,
+     "air_date": "2018-07-20"
+    },
+    {
+     "number": 6,
+     "id": "80184120",
+     "title": "بيت الدّمى ومنزل اللّوحات الجداريّة وشقّة مُتغيّرة الجدران",
+     "description": "تمتلك فنانة بيت دُمًى يناسب البشر في هوليوود، ويغطّي عاملا طلاء جدرانهما بلوحات ملوّنة، وتضمّ شقة مستوحاة من فن الأوريغامي جدرانًا متحركة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVqNtMXoSMTDqs1_ZVbScLEs0WSJDYSamcwi5VV6y0BNmYWQY1WoEn_aDo6z-0tZzXlc3674Uo-alsnRgy5ErSaAKQJ_HDckywM9egoadb70YE66shIwzxGy.jpg?r=5f8",
+     "url": "https://www.netflix.com/watch/80184120",
+     "duration_sec": 1545,
+     "air_date": "2018-07-20"
+    },
+    {
+     "number": 7,
+     "id": "80184119",
+     "title": "الكوخ الخفيّ ومنزل الألوان المتوهّجة وأفعوانيّة الباحة الخلفيّة",
+     "description": "يبني مهندس معماري حظيرة طائرات فوق منزله، وتتوهج شقّة فنانة بالألوان، ويبني أبٌ وابنه أفعوانية خاصة بهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbYI677ZsS3d24Jv1EbQ2P_uX1Yx5Y0DBeggp9R8vZj75doCwsb7DpL1Cj3A26CF-unfLJ1t7_6BOs87tjBgurtFjTzgezKFHgLmubGdRgsyzbCTPYvkNZhS.jpg?r=2a0",
+     "url": "https://www.netflix.com/watch/80184119",
+     "duration_sec": 1586,
+     "air_date": "2018-07-20"
+    },
+    {
+     "number": 8,
+     "id": "80184116",
+     "title": "منزل الدكتاتوريّين ومنزل مبنى البنك ومنزل عجائب السّتيمبانك",
+     "description": "يعيش مُخرج مع دكتاتوريين سيّئي السمعة، ويتحوّل بنكٌ إلى منزل بحانة في خزانته المركزيّة، ويحوّل زوج وزوجته كنيسة تاريخيّة إلى متحف.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRGUnXFOjfW-yyS0DuJp0Aq_aiSjBtq0yHbyvtH3WgTwdzi1_22DFiPuJ3x8ZDmCRvtIuMoyrADWBulxVfUxJXszqYNufQk3h8PctuETQaLtgNeqAIxJ83a8.jpg?r=af0",
+     "url": "https://www.netflix.com/watch/80184116",
+     "duration_sec": 1658,
+     "air_date": "2018-07-20"
+    },
+    {
+     "number": 9,
+     "id": "80184123",
+     "title": "منزل الأطلال ومنزل سيّارات السّباق ومنزل النّوادر",
+     "description": "يُضيف ناقد فنادق جدرانًا زجاجيّة لمنزل مزرعة متداعٍ، ويحتفظ مهندس معماري بالسيارات الفارهة داخل منزله، ويعيد زوجان منزلًا مخيفًا إلى الحياة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZnHPGVwvHAwcZR7W90I_46L_Eg1ALNUuSKSuYlLqa5WFX3xX5Nbf2RMCXsE4VJur5439r5AeAGJsoa0G6dNU28omo356mTqZm07fo9SRCH98sklFBhHC0pE.jpg?r=c70",
+     "url": "https://www.netflix.com/watch/80184123",
+     "duration_sec": 1280,
+     "air_date": "2018-07-20"
+    },
+    {
+     "number": 10,
+     "id": "80184125",
+     "title": "القصر الورديّ وغرفة نوم الشّلّال ومنزل الرّسومات التّوقيعيّة",
+     "description": "تحيط امرأة نفسها بلونها المفضل، ويضمّ منزل مهندس معماري شلالًا داخليًّا، ويحوّل فنان مبنًى مكتبيًّا مُملًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbzwIjB1-0RT3q12zkBZasCGylb1w2Oq6Y8ToksZkr3XZeYylIRePLzGUcrseJx8A3DnUcyC8x_vEaatr6XCYm40Y0rEyEVYTJIZugOMBXVXJ0vQGpuqJBHD.jpg?r=d31",
+     "url": "https://www.netflix.com/watch/80184125",
+     "duration_sec": 1404,
+     "air_date": "2018-07-20"
+    },
+    {
+     "number": 11,
+     "id": "80184127",
+     "title": "غرفة طعام من العصور الوسطى وقطار القبو ومنزل النّيون",
+     "description": "يحتضن منزل متواضع صالة ولائم مُترفة، ويبني رجل مهووس بالقطارات قطارًا في قبوه، وتُغرِق امرأة منزلها بأضواء النيون.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSf1cl2OIn7NC6CmMV-OKLu7bdUlZykH-aNVeNFEAUWhlu7AJW8uN5EfP6Q3SW5PrBdPIMX4Ve72wNfSOiQhxYmD9-22kxgO4XSm5SSSJ7fHzQy0bCdrx-iQ.jpg?r=8d8",
+     "url": "https://www.netflix.com/watch/80184127",
+     "duration_sec": 1288,
+     "air_date": "2018-07-20"
+    },
+    {
+     "number": 12,
+     "id": "80184124",
+     "title": "أحدث بيت صوبة وساحة تزلّج في غرفة الجلوس وغرفة الشّراب",
+     "description": "تضمّ دفيئة كوخًا خشبيًّا خياليًا، بينما تصبح ساحة متزلج على الألواح هي ملعبه الشخصي، ويجلب زوجان \"هاواي\" معهما إلى منزلهما في \"واشنطن\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeeh-l5z4_0RPMkxAGD767OCSHdhDHi4C0CoIQ9TzZ0XeOUSsbhwsCK0Gtsft6RvJjWDK8GWstY5vXYOvHMz2XfupZ-Adwp4kwOz2tia4r3qJuRGqCtbUQVL.jpg?r=f17",
+     "url": "https://www.netflix.com/watch/80184124",
+     "duration_sec": 1454,
+     "air_date": "2018-07-20"
+    }
+   ]
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:15:14+00:00"
 }

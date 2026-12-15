@@ -1,31 +1,59 @@
 {
-  "platform": "NF",
-  "id": "80171965",
-  "url": "https://www.netflix.com/sa/title/80171965",
-  "type": "series",
-  "title": {
-    "ar": "Dave Chappelle",
-    "en": "Dave Chappelle"
-  },
-  "description": {
-    "ar": "تشهد العودة الكبرى لنجم الكوميديا \"ديف تشابيل\" إلى الشاشة تقديمه لعرضي كوميديا ارتجالية لاذعة جديدين تمامًا.",
-    "en": "Comedy icon Dave Chappelle makes his triumphant return to the screen with a pair of blistering, fresh stand-up specials."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABT4yoL6oZy1Yc7FpciFqnOy5r_bcMU_A40PAfBq_2gWGjXdMQs0pMDTaR1BqC2Y0R4pdUZnUTa0yJHGOJT65h6NPDvaFdjsMlyAew4arzR23b-MzWnzzXJ6IuFmBEJtX6EXfeA.jpg?r=f59",
-  "backdrop": null,
-  "year": 2017,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "80171965",
+ "url": "https://www.netflix.com/sa/title/80171965",
+ "type": "series",
+ "title": {
+  "ar": "Dave Chappelle",
+  "en": "Dave Chappelle"
+ },
+ "description": {
+  "ar": "تشهد العودة الكبرى لنجم الكوميديا \"ديف تشابيل\" إلى الشاشة تقديمه لعرضي كوميديا ارتجالية لاذعة جديدين تمامًا.",
+  "en": "Comedy icon Dave Chappelle makes his triumphant return to the screen with a pair of blistering, fresh stand-up specials."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABT4yoL6oZy1Yc7FpciFqnOy5r_bcMU_A40PAfBq_2gWGjXdMQs0pMDTaR1BqC2Y0R4pdUZnUTa0yJHGOJT65h6NPDvaFdjsMlyAew4arzR23b-MzWnzzXJ6IuFmBEJtX6EXfeA.jpg?r=f59",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABY1VFBX7zjjjTQWSVAlx-ZI_4-hH6uQ28v9aOv9WSCMgKazYInsbeY-_poRQqdEBuHvbPXQmDTFQslY1IBCiqlOK4cMrt2e2ppGZ.jpg?r=576",
+ "year": 2017,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 2,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "80171747",
+   "title": "باقة",
+   "episodes": [
     {
-      "name": "ديف تشابيل"
+     "number": 1,
+     "id": "80161055",
+     "title": "زمن الخداع: عرض ديف تشابيل المباشر في هوليوود بلاديوم",
+     "description": "في أول عرض له في لوس أنجلوس منذ 10 سنوات، ينطلق \"تشابيل\" نحو عشّ الدبابير بسخريته من \"بيل كوزبي\" و \"أو جيه سيمبسون\" وصراعه مع ما يثير الجدل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaxLkhovo5iozH7qNFny6F-nhqbHFLGLAbUfhTaNxSXsLikknLrXaJSa-_byTUYHQEQO9f7a3yWd7SjhPQaqnxelQHSo7aariqnqZateq5OBmeZj8D3IZ-9V.jpg?r=08e",
+     "url": "https://www.netflix.com/watch/80161055",
+     "duration_sec": 4039,
+     "air_date": "2017-03-21"
+    },
+    {
+     "number": 2,
+     "id": "80161054",
+     "title": "في قلب \"تكساس\": عرض ديف تشابيل المباشر في أوستن سيتي ليمتس",
+     "description": "يتحدث \"تشابيل\" بصراحة عن مجادلاته المشوبة بالعنصرية وفضائح المشاهير والمعضلات الأبوية في كوميديا ارتجالية لاذعة على مسرح \"مودي\" في أوستن.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaYj4Q-GepLvjtGeJa5S98mG-t-aUTjn8X7PVZLTKydVQ4VD6DvUn6jFo98Vtk0DYRA23uwnm7bE7addcyJLaXzYJMAfrTt_5i_3r--DbUV12LED6bTj_2Nd.jpg?r=ec0",
+     "url": "https://www.netflix.com/watch/80161054",
+     "duration_sec": 3972,
+     "air_date": "2017-03-21"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:55:04+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "ديف تشابيل"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:21:45+00:00"
 }

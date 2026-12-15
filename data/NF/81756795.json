@@ -1,27 +1,85 @@
 {
-  "platform": "NF",
-  "id": "81756795",
-  "url": "https://www.netflix.com/sa/title/81756795",
-  "type": "series",
-  "title": {
-    "ar": "نقطة التحوّل: حرب فيتنام",
-    "en": "Turning Point: The Vietnam War"
-  },
-  "description": {
-    "ar": "يتناول هذا المسلسل الوثائقي المحفّز على التفكير التداعيات المروعة لحرب \"فيتنام\"، من حادثة \"خليج تونكين\" إلى سقوط \"سايغون\".",
-    "en": "This thought-provoking documentary series examines the harrowing consequences of the Vietnam War, from the Gulf of Tonkin incident to the fall of Saigon."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcKuf-JiVDI5yIK5cXbz0l4j8SXwTJAprmCIV2SUKlinTtPAfhQo77nXlwUzz7vRC8bdw3rXOYC30KZQv71PaHuZSWpk1hDsLERBl3CAkQ0I-sMz1oPu4-8zzTo5Ow9kKi2aNQ.jpg?r=de2",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRGpSS4PMn7wfJ4KNSyaTihzLjQjIpQ3yh3f6K74_mreMRUEEbvQ8KmtMPlxTOtg_wC6H_bMPsNST0mW5-AeHvQ9d09mUI-hoXlw.jpg?r=36a",
-  "year": 2025,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:44:57+00:00"
+ "platform": "NF",
+ "id": "81756795",
+ "url": "https://www.netflix.com/sa/title/81756795",
+ "type": "series",
+ "title": {
+  "ar": "نقطة التحوّل: حرب فيتنام",
+  "en": "Turning Point: The Vietnam War"
+ },
+ "description": {
+  "ar": "يتناول هذا المسلسل الوثائقي المحفّز على التفكير التداعيات المروعة لحرب \"فيتنام\"، من حادثة \"خليج تونكين\" إلى سقوط \"سايغون\".",
+  "en": "This thought-provoking documentary series examines the harrowing consequences of the Vietnam War, from the Gulf of Tonkin incident to the fall of Saigon."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcKuf-JiVDI5yIK5cXbz0l4j8SXwTJAprmCIV2SUKlinTtPAfhQo77nXlwUzz7vRC8bdw3rXOYC30KZQv71PaHuZSWpk1hDsLERBl3CAkQ0I-sMz1oPu4-8zzTo5Ow9kKi2aNQ.jpg?r=de2",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRGpSS4PMn7wfJ4KNSyaTihzLjQjIpQ3yh3f6K74_mreMRUEEbvQ8KmtMPlxTOtg_wC6H_bMPsNST0mW5-AeHvQ9d09mUI-hoXlw.jpg?r=36a",
+ "year": 2025,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 5,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81756796",
+   "title": "نقطة التحوّل: حرب فيتنام",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81764755",
+     "title": "أمريكا تخوض الحرب",
+     "description": "مع تصاعد توترات الحرب الباردة، تدخل الولايات المتحدة سرًّا المعركة ضد فيتنام الشمالية، بينما تثير الاحتجاجات الواسعة النطاق اضطرابات شديدة في جنوب فيتنام.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYOdscoGw7radNW9vwSWS91r-8vcnv8sHiBQXl_kKVVPv2lVU4kTWvMFDhnSCDsHk3niA6j0xTcNF3B_KSHLu7lmRDCiCWMJX5h0d0nOPceeGF6ayNaI6fVX.jpg?r=10f",
+     "url": "https://www.netflix.com/watch/81764755",
+     "duration_sec": 4372,
+     "air_date": "2025-04-30"
+    },
+    {
+     "number": 2,
+     "id": "81764756",
+     "title": "الحرب الأهلية",
+     "description": "يستذكر الجنود الفيتناميون جذور مسببات صراعهم الوحشي عند خط العرض الـ17، حيث تُلهم حركة الحقوق المدنية الأمريكية موجة جديدة من النشطاء.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQrXDCeIDsEPh7l8gVynZ2CcjCUnSloR1woixfFmP5T8Jr3Ro3A62oh_XmMFSbby0tKaZNNK0uMxD2KaGqqvtbI8pylz_0slh6mtfIuyN-88b73o-hJR9O2s.jpg?r=d3f",
+     "url": "https://www.netflix.com/watch/81764756",
+     "duration_sec": 4392,
+     "air_date": "2025-04-30"
+    },
+    {
+     "number": 3,
+     "id": "81764757",
+     "title": "الحياة رخيصة",
+     "description": "تُبدّد الهجمة العسكرية المفاجئة \"تيت\" خرافة النصر الأمريكي الوشيك، فيما يتذكر شهود عيان وناجون فظاعات مذبحة \"ماي لاي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABalxCoj178srdhS31FYnt9jlgw4BISVoulJhy0kxWXG9zKVdwc4pN9q5IRnub700LT30ES03XYaR9_DPij487QWmKt0xL6JppY83U_6Autz1UM96Su31Amue.jpg?r=b06",
+     "url": "https://www.netflix.com/watch/81764757",
+     "duration_sec": 4365,
+     "air_date": "2025-04-30"
+    },
+    {
+     "number": 4,
+     "id": "81764758",
+     "title": "لماذا نحن هنا من الأساس؟",
+     "description": "تتزامن حملة القصف السرية الشرسة التي يقودها \"نيكسون\" و\"كيسنجر\" مع رفض متزايد للحرب من قدامى المحاربين، بينما تؤجج حادثة جامعة \"كينت\" غضب الملايين وتثير سخطهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa_afmMEx3Wfo59GedaVCSZr6GauARa8G584l16PKNLMoTJix0kss8LVodkqr1S1uhryPIdpGblcMAL2gqjOGzP-a-SOUU-TwqGWn1kD7W9zEZh0debZHkpI.jpg?r=f72",
+     "url": "https://www.netflix.com/watch/81764758",
+     "duration_sec": 4846,
+     "air_date": "2025-04-30"
+    },
+    {
+     "number": 5,
+     "id": "81764759",
+     "title": "نهاية الطريق",
+     "description": "\"وفي النهاية، كانت الخسائر البشرية هائلة\". تمتد تبعات الحرب إلى ما هو أبعد من سقوط \"سايغون\"، ويعيد التاريخ نفسه في العراق وأفغانستان.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcr6LNsS7aFGToUQYDm30ejWWvpWl-WFENweYhw-5ygsp9r4TA2cjiE-2Z44xb2DCBTrEwdKTM4-a6BXBKoYny9yYqWhUD1rhuCxiZGDjNO1rBeHjLERF2qq.jpg?r=ca4",
+     "url": "https://www.netflix.com/watch/81764759",
+     "duration_sec": 5066,
+     "air_date": "2025-04-30"
+    }
+   ]
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:32:20+00:00"
 }

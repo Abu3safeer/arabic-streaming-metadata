@@ -1,58 +1,126 @@
 {
- "platform": "NF",
- "id": "81059942",
- "url": "https://www.netflix.com/sa/title/81059942",
- "type": "series",
- "title": {
-  "ar": "مهد الأحقاد",
-  "en": "JU-ON: Origins"
- },
- "description": {
-  "ar": "يسيطر الهوس على باحث في خوارق الطبيعة، فيدفعه إلى الاستقصاء عن منزل ملعون شهد حادثًة مروّعةً لأمّ وطفلها قبل زمن طويل.",
-  "en": "A paranormal researcher searches obsessively for a cursed home where something terrible happened to a mother and her child long ago."
- },
- "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABRxifqsjzr5lCSN0bw9PQmRsXqF0XgXjeZehw2fyN938CyArirF9iVGgHK3krBQaxdTo1ggLNRVsBbgYZwnoQszoKqVxI11r09fc.jpg?r=67e",
- "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABRxifqsjzr5lCSN0bw9PQmRsXqF0XgXjeZehw2fyN938CyArirF9iVGgHK3krBQaxdTo1ggLNRVsBbgYZwnoQszoKqVxI11r09fc.jpg?r=67e",
- "year": 2020,
- "genres": [
-  "رعب"
- ],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
- "cast": [
-  {
-   "name": "يوشي يوشي أراكاوا"
+  "platform": "NF",
+  "id": "81059942",
+  "url": "https://www.netflix.com/sa/title/81059942",
+  "type": "series",
+  "title": {
+    "ar": "مهد الأحقاد",
+    "en": "JU-ON: Origins"
   },
-  {
-   "name": "يينا كيروشيما"
+  "description": {
+    "ar": "يسيطر الهوس على باحث في خوارق الطبيعة، فيدفعه إلى الاستقصاء عن منزل ملعون شهد حادثًة مروّعةً لأمّ وطفلها قبل زمن طويل.",
+    "en": "A paranormal researcher searches obsessively for a cursed home where something terrible happened to a mother and her child long ago."
   },
-  {
-   "name": "ريريكا"
-  },
-  {
-   "name": "كوكي أوساميرا"
-  },
-  {
-   "name": "سيكو إوايدو"
-  },
-  {
-   "name": "كاي إنواكي"
-  },
-  {
-   "name": "رياشين تي"
-  },
-  {
-   "name": "يويا ماتسورا"
-  },
-  {
-   "name": "كاهو تسوتشيمورا"
-  },
-  {
-   "name": "تاكيمي فوجي"
-  }
- ],
- "crew": [],
- "source": "netflix-web+graphql",
- "fetched_at": "2026-12-15T06:40:28+00:00"
+  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRHbTF9Y0a8qq04-KRcEdxLEMXekZ3P78LRv2uJzdzSy5qRPVeShF23jn0kViwuCX00IChgjDJM2oAnw_pu9weXkLsleHnuWmgnvydvN88DVelv-1zy4xaCC5OgPewWi5kkjbw.jpg?r=cd4",
+  "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdoHIzIDod0fBJWDxSJfGB0ouiKJZlLWEIYICXm6jf2V8f7JVJreomtO5ZN--kEP_wf26Fdr9RJRua05tbibY6DuFCHBwdyAFc4B.jpg?r=3f6",
+  "year": 2020,
+  "genres": [
+    "رعب"
+  ],
+  "seasons_count": 1,
+  "episodes_count": 6,
+  "seasons": [
+    {
+      "number": 1,
+      "id": "81059945",
+      "title": "مهد الأحقاد",
+      "episodes": [
+        {
+          "number": 1,
+          "id": "81155991",
+          "title": "حلقة 1",
+          "description": "تضطرب ممثّلة شابّة حين تسمع وقع أقدام غامضًا في شقتها، الأمر الذي يثير اهتمام باحث الخوارق \"ياساو\" ويطلب منها تسجيل الأصوات.",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX4-eEFysE9BdpuFyxj2rzQpK7RJatrl_9Nb5hWXeihwz_lplPt-1hC0xZYwtT-8cb9m4H0DoMXj2Nmnc_uECOYtI_5CGjUHtHoAv8KCFvKYG_OJqO4p0uYS.jpg?r=d4e",
+          "url": "https://www.netflix.com/watch/81155991",
+          "duration_sec": 1700,
+          "air_date": "2020-07-03"
+        },
+        {
+          "number": 2,
+          "id": "81155992",
+          "title": "حلقة 2",
+          "description": "تتغير الأمور بالنسبة لـ\"كيومي\" ومهاجميها عقب الحادثة التي وقعت في المنزل المهجور، فيما تتواصل والدة \"تيتسويا\" الوسيطة الروحانية مع \"هاروكا\".",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfSdv9SMDcG26tHhh_4XW8YDUhUxSKwTRjA18DA6t3XsKS4dqGCY6D7Z2Z3aUhG7VKXCn9K50MZf3iL3UrqluS9ihvfDRYcGkOGtRdWFxfZIEEnrbcQNjX1k.jpg?r=20e",
+          "url": "https://www.netflix.com/watch/81155992",
+          "duration_sec": 1782,
+          "air_date": "2020-07-03"
+        },
+        {
+          "number": 3,
+          "id": "81155993",
+          "title": "حلقة 3",
+          "description": "أصبحت \"كيومي\" والدةً، ولكن حياتها الصعبة تتحوّل من سيّئة إلى أسوأ. وفي خضمّ كل هذا العناء، لا تزال تطاردها رؤى المرأة ذات الرداء الأبيض.",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTn2ml1fIb441b5Prj4q1EGwZR693kKtVoJkdWV2db8S9Lq3lDpcyL3mryGD_tASAWqgpp73sgGyH9lHMJjQ07TxMU85UrUNmXRoIzI2F9Qs3wy1oCVHWt1W.jpg?r=6d3",
+          "url": "https://www.netflix.com/watch/81155993",
+          "duration_sec": 1741,
+          "air_date": "2020-07-03"
+        },
+        {
+          "number": 4,
+          "id": "81155994",
+          "title": "حلقة 4",
+          "description": "يقود بحث \"ياساو\" المحموم عن المنزل الملعون إلى \"إم\"، قاتل الفتيات المحتجَز خلف القضبان، في حين تستجلب امرأة حُبلى غضب زوجها عليها.",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV0IfM69EIhwJd_6-HXV9YwxoFT0Bo5a4UZ2Ae5F53e8TlN-SzGiH6QG1ZUL6IMJEYoagjb4weWYMn3p6XMo6sk-J9CPD9BeN9v3krXBZrOfd1OvzgVM7UcW.jpg?r=4c1",
+          "url": "https://www.netflix.com/watch/81155994",
+          "duration_sec": 1656,
+          "air_date": "2020-07-03"
+        },
+        {
+          "number": 5,
+          "id": "81155995",
+          "title": "حلقة 5",
+          "description": "يدرك \"ياساو\" أن ثمّة صلة عميقة تربطه بالمنزل الملعون، ويخرج باحثًا عن \"كيومي\" بعد أن خُيّل إليه رؤيتها.",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZAx128CnAgqzOMeglWXG6nnsGf3-dmoA2V0LB4xbacdAVimSwxJvqZIp0uFE6D6MzUwdyBfHzpK4CHdLCX5f4FgL1TN1rBgg7pWoyeMoF8WRYlgj0GVvyDq.jpg?r=2ef",
+          "url": "https://www.netflix.com/watch/81155995",
+          "duration_sec": 1881,
+          "air_date": "2020-07-03"
+        },
+        {
+          "number": 6,
+          "id": "81155996",
+          "title": "حلقة 6",
+          "description": "ينتقل زوجان شابّان ينتظران مولودًا للعيش في منزل جديد، ويأتي \"ياساو\" و\"هاروكا\" و\"ميتشيكو\" لزيارة المنزل الملعون بحثًا عن إجابات.",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSEPIjSjjdChZF1CruD__y8fFAghUFsbIiFIqw3qA1odVfZQz06I8tsPH2lUI0Q-_9YleVbL94fp560l4W6ElEJEnBlIN_zs_iNxwfxkdZ6FPI2jct1u9yN9.jpg?r=29c",
+          "url": "https://www.netflix.com/watch/81155996",
+          "duration_sec": 1609,
+          "air_date": "2020-07-03"
+        }
+      ]
+    }
+  ],
+  "cast": [
+    {
+      "name": "يوشي يوشي أراكاوا"
+    },
+    {
+      "name": "يينا كيروشيما"
+    },
+    {
+      "name": "ريريكا"
+    },
+    {
+      "name": "كوكي أوساميرا"
+    },
+    {
+      "name": "سيكو إوايدو"
+    },
+    {
+      "name": "كاي إنواكي"
+    },
+    {
+      "name": "رياشين تي"
+    },
+    {
+      "name": "يويا ماتسورا"
+    },
+    {
+      "name": "كاهو تسوتشيمورا"
+    },
+    {
+      "name": "تاكيمي فوجي"
+    }
+  ],
+  "crew": [],
+  "source": "netflix-web+graphql",
+  "fetched_at": "2026-12-15T13:19:19+00:00"
 }

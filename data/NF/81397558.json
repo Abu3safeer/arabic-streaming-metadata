@@ -1,58 +1,226 @@
 {
-  "platform": "NF",
-  "id": "81397558",
-  "url": "https://www.netflix.com/sa/title/81397558",
-  "type": "series",
-  "title": {
-    "ar": "سيزيف: الأسطورة",
-    "en": "Sisyphus"
-  },
-  "description": {
-    "ar": "بعد وقوع حادثة غامضة يصعب تفسيرها، يكتشف مهندس عبقري أسرار العالم الخطيرة، ويلتقي بامرأة من المستقبل جاءت للبحث عنه.",
-    "en": "An unfathomable incident introduces a genius engineer to dangerous secrets of the world — and to a woman from the future who's come looking for him."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZ1sm5e-cXGqYGWnM-dizQo2-iGcwY8jwigeJn75QTdtTq1XUFK5M6YP-XFMoCwgILGvIJzKtb3jBm7KnI2dA_Af6-5h-iyhEHKZSP4LuMUG0ayJkFKpntpwR5fIbTrIQI_6HQ.jpg?r=19b",
-  "backdrop": null,
-  "year": 2021,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "81397558",
+ "url": "https://www.netflix.com/sa/title/81397558",
+ "type": "series",
+ "title": {
+  "ar": "سيزيف: الأسطورة",
+  "en": "Sisyphus"
+ },
+ "description": {
+  "ar": "بعد وقوع حادثة غامضة يصعب تفسيرها، يكتشف مهندس عبقري أسرار العالم الخطيرة، ويلتقي بامرأة من المستقبل جاءت للبحث عنه.",
+  "en": "An unfathomable incident introduces a genius engineer to dangerous secrets of the world — and to a woman from the future who's come looking for him."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZ1sm5e-cXGqYGWnM-dizQo2-iGcwY8jwigeJn75QTdtTq1XUFK5M6YP-XFMoCwgILGvIJzKtb3jBm7KnI2dA_Af6-5h-iyhEHKZSP4LuMUG0ayJkFKpntpwR5fIbTrIQI_6HQ.jpg?r=19b",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXF_7DesYsZAa0URf_NRQtB-ZrYoGkOWD_EhXZAIkiwSujip8Zznx8GXY0soEa-Xzk9i-ifl6vsYaYWeLUsScVUD1LCsjb4gHb1W.jpg?r=046",
+ "year": 2021,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 16,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81397559",
+   "title": "سيزيف: الأسطورة",
+   "episodes": [
     {
-      "name": "تشو سونغ-وو"
+     "number": 1,
+     "id": "81397574",
+     "title": "حلقة 1",
+     "description": "على متن طائرة تتهاوى ولا يفصلها عن الارتطام سوى القليل، يستخدم \"هان تاي سول\" براعته لإنقاذها بمَن فيها، وتصل \"غانغ سيو هاي\" إلى العام 2020.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYYS_vSo1Fq_D6_fB_ZUesTqvNNDFarE_tcnVkppzLbAzbw1Xxc5IoA0dTnqhhikj25PuwScejFegKwHzjvhY5hcECUbdUev8VqDJClhmswbCsfDXghFI-az.jpg?r=237",
+     "url": "https://www.netflix.com/watch/81397574",
+     "duration_sec": 4383,
+     "air_date": "2021-02-17"
     },
     {
-      "name": "بارك شين هاي"
+     "number": 2,
+     "id": "81403830",
+     "title": "حلقة 2",
+     "description": "تثير محتويات حقيبة غامضة التساؤلات في رأس \"تاي سول\" أكثر ممّا تقوده لإجابات حولها، ويوافق \"سون\" على مساعدة \"سيو هاي\" مقابل أرقام اليانصيب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbXExS-2u8h6RjCQsmqQ-QtC07GvVYKjT-Ll1A7YZxsdeY8E3Fw33o96LRCMsOpewCQtwdvq4Fj7uwLtJlgWoMEXoi88X2cQdrhZbVUVALEQil26WOstwZY8.jpg?r=9f3",
+     "url": "https://www.netflix.com/watch/81403830",
+     "duration_sec": 4238,
+     "air_date": "2021-02-18"
     },
     {
-      "name": "كيم بيونغ تشول"
+     "number": 3,
+     "id": "81403831",
+     "title": "حلقة 3",
+     "description": "يقاطع حدث عنيف عرض \"تاي سول\" التقديمي، ويتمكّن هو و\"سيو هاي\" من الهروب بصعوبة… ولكن سرعان ما يشهدان المزيد من المتاعب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeGePgQB6sHqgYcnXTlOrq9NRd9Ds8WodcP-1qRAmSS1UHyxywLiOquUaN2qh-SAJwNpHJlYHMky3vIIMnQousTsFefLo8U-kQjKR0jkPn-P9bX9a1qzQc2V.jpg?r=285",
+     "url": "https://www.netflix.com/watch/81403831",
+     "duration_sec": 3805,
+     "air_date": "2021-02-24"
     },
     {
-      "name": "سونغ دونغ-إل"
+     "number": 4,
+     "id": "81403832",
+     "title": "حلقة 4",
+     "description": "أثناء الهرب من وكالة تطبيق القانون، يرضخ \"تاي سول\" و\"سيو هاي\" لطلب مسافر عبر الزمن بأن يزورا بيت والدته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbUMiaQMuhIYjHLQibc7zidk2lE1jI1SYQI6JxNgduKTy-nEz-fQ5kuAFTFiwLCwm4Cwk_UoNY3stRW6QjHisx8LEVU9CWFxW0N4DrMpcPjKc89VXg-73kMv.jpg?r=b1e",
+     "url": "https://www.netflix.com/watch/81403832",
+     "duration_sec": 4197,
+     "air_date": "2021-02-25"
     },
     {
-      "name": "تاي إن-هو"
+     "number": 5,
+     "id": "81403833",
+     "title": "حلقة 5",
+     "description": "حين تمسك به وهو يتسلّل إلى عيادتها، يحاول \"تاي سول\" أن يشرح الموقف إلى \"كيم سيو جين\"، وتكشف \"سيو هاي\" عن تفاصيل مؤرّقة حول المستقبل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXveB4CpM73_nVknVZFME-aCSWJ4C3oB0MNCc2PN0Mov6m6TGdz3ANuISjKxJRwChhwJKyubrcKucE4FmBfOgRC5n0fAOrKTt8fzfeSzj7zKYjKddcELwWKp.jpg?r=129",
+     "url": "https://www.netflix.com/watch/81403833",
+     "duration_sec": 4427,
+     "air_date": "2021-03-03"
     },
     {
-      "name": "تشاي جونغ هيوب"
+     "number": 6,
+     "id": "81403834",
+     "title": "حلقة 6",
+     "description": "تقتحم \"سيو هاي\" حفل \"إيدي كيم\" في مهمّة. وبعد سلسلة من الأحداث العصيبة، يدرك \"تاي سول\" أنّ جميع من حوله غير جديرين بالثقة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSAU_PiKfGAVStpniJMt-jHJBh9ynv1XkSYdIo5Ms9mL55KPlrUC6vekSEasor_NAXcHmY-7esG9F4OYTDC8Cber1-4fVh6pjfAZ39bqDH0yrGAbuzE-g7HT.jpg?r=9a1",
+     "url": "https://www.netflix.com/watch/81403834",
+     "duration_sec": 3988,
+     "air_date": "2021-03-04"
     },
     {
-      "name": "جيون هي إن"
+     "number": 7,
+     "id": "81403835",
+     "title": "حلقة 7",
+     "description": "تحثّ \"سيو هاي\" \"صن\" على الهروب إلى خارج البلاد، وتطلب من السيّد \"بارك\" أن يسدي لها معروفًا مقابل غرض يتلهّف للحصول عليه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa8ypH2nT9OQ90QKnFbCvv64yRTfa-SU6aSv_NHkN7Dj9D6--5HRaf41har6iaI1T51SrcnzPCJ9lYwahvYtV23CJMD9L3wvWqKfNcDfa9vQrXyx1ZwkYu6-.jpg?r=efb",
+     "url": "https://www.netflix.com/watch/81403835",
+     "duration_sec": 4110,
+     "air_date": "2021-03-10"
     },
     {
-      "name": "كيم جونغ تاي"
+     "number": 8,
+     "id": "81403836",
+     "title": "حلقة 8",
+     "description": "رغم إصرار \"سيو هاي\" على أن يتوارى \"تاي سول\" عن الأنظار، يصبّ تركيزه على تعقّب شخص غامض يبدو أنّه على صلة بكلّ شيء.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeA3om8i1tCuKSNIPqgFLzFhSjoKq8HCerChNq5Gp3_DZU0OeFFbokoKSCBCTQbWv_n6wWagFlEM1_URwaUaepqCEL7acmJ9FTPHLHuHU9Olze9ByEdAuVcq.jpg?r=d8f",
+     "url": "https://www.netflix.com/watch/81403836",
+     "duration_sec": 4492,
+     "air_date": "2021-03-11"
     },
     {
-      "name": "تشوي جونغ وو"
+     "number": 9,
+     "id": "81403837",
+     "title": "حلقة 9",
+     "description": "تذهب \"سيو هاي\" إلى مدينة الملاهي مع \"تاي سول\" في عيد ميلادها، فتصادف هناك شخصًا غير متوقّع، ويعاود تهديد مألوف الظهور من جديد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABW2uybEC_fnlwaK6sGzqkBL06FAjb0-chcs7Xluc5-saOiTrwZO71jtbL5QbSWeZUXGJK85VGMO6LieLJ12dd6FzpREiMBVH-N0fVYcrRk7yZ59aRv2tn9Pt.jpg?r=86c",
+     "url": "https://www.netflix.com/watch/81403837",
+     "duration_sec": 4286,
+     "air_date": "2021-03-17"
     },
     {
-      "name": "غو يون"
+     "number": 10,
+     "id": "81403838",
+     "title": "حلقة 10",
+     "description": "يدخل \"تاي سول\" مقرّ العدوّ لإنقاذ \"سيو هاي\". وحين يعلم أنّها احتُجزت تحت ظروف قاسية، يلجأ إلى السيد \"بارك\" الذي يقدّم المساعدة مكرهًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVdh771pArnghC7egyWGbJPV6vvd08k6aZhrFJ7x755xRx3OD-38dPU0LTzbn-Uofvax2F2aCkZNW6JiG9j2qnvGWeUAr9WbWa71uPFFV8vo3GLPDJ1tcvzb.jpg?r=67a",
+     "url": "https://www.netflix.com/watch/81403838",
+     "duration_sec": 4118,
+     "air_date": "2021-03-18"
+    },
+    {
+     "number": 11,
+     "id": "81403839",
+     "title": "حلقة 11",
+     "description": "يلتقي \"تاي سول\" بـ\"سيغما\" وجهًا لوجه، ويتعيّن عليه خوض رحلة مؤثّرة عبر ماضيه من أجل إنقاذ \"سيو هاي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYKLiTVkwd2Cmm4u5PcYtKw-ckMi7zr_N4FXq8dfY0eg2-740DfKAhAECLTmhl-jTi9nUn27qbq38SbwyqpIe1MBQUDOdETJF2r7zhPR9CqfIZO9GYgbiQTs.jpg?r=c3e",
+     "url": "https://www.netflix.com/watch/81403839",
+     "duration_sec": 4466,
+     "air_date": "2021-03-24"
+    },
+    {
+     "number": 12,
+     "id": "81403840",
+     "title": "حلقة 12",
+     "description": "عندما تفيق \"سيو هاي\" تجد في انتظارها شخصًا تفتقده، فيما يستعيد \"تاي سول\" إحدى ذكريات طفولته التي نسيها منذ فترة طويلة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVaCwo5YCaC3zFiD-b7_t2utKVejPU4D9mGR6-ibVVurFNr6tdv1pCSMsoBeYcNf0pifckBTzSVxVzRfCHfUWWhwP2AukChYnOzoQsNnXOykgb3KUIIGxOdr.jpg?r=c87",
+     "url": "https://www.netflix.com/watch/81403840",
+     "duration_sec": 4471,
+     "air_date": "2021-03-25"
+    },
+    {
+     "number": 13,
+     "id": "81403841",
+     "title": "حلقة 13",
+     "description": "يجتمع \"تاي سول\" مجدّدًا بصديق جدير بالثقة يحمل إليه تحذيرًا، وتصل حقيبة تحوي أشياء مُثيرة للقلق والخوف إلى \"آسيا مارت\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV547A0XOgYK1d3EHaZdfU4nwIbgy05_O5Ug2dgnTCHxqz8LwMpTlUwkSJR2NA725ihU_If0QSbc0iRP275sn71qpCF7hWPMRS-DzP0AUrzIkx5Uwh9qG4Zl.jpg?r=47e",
+     "url": "https://www.netflix.com/watch/81403841",
+     "duration_sec": 4816,
+     "air_date": "2021-03-31"
+    },
+    {
+     "number": 14,
+     "id": "81403842",
+     "title": "حلقة 14",
+     "description": "بينما تلوح الحرب في الأفق، يتعيّن على الجميع اتخاذ قراراتهم. وحين تتوجّه \"سيو هاي\" إلى المكان الوحيد الذي تعرفه، يعثر \"تاي سول\" عليها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfjA8LuUUjxV-olD8frqpHaVsixIcHcDX8exeN_38kMp0zCAzxwkGND4aIowrK-gKjbbWZdhuXDQwY9UMNLwajAdWZbBnQco31SzOC0y2aLR1TRhV8_6qpKM.jpg?r=2fb",
+     "url": "https://www.netflix.com/watch/81403842",
+     "duration_sec": 4175,
+     "air_date": "2021-04-01"
+    },
+    {
+     "number": 15,
+     "id": "81403843",
+     "title": "حلقة 15",
+     "description": "يكشف \"سيغما\" مزيدًا من التفاصيل عن نفسه بينما يحاول \"تاي سول\" تحديد مكانه، ويُحرّر \"صن\" \"سيو هاي\" من الملجأ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABe7wcwbu8eZ3_biaG4hBTTkQVSKsanKjBRCch2K-qyb45VWlI47igFfcoROS1l_-u05Zs4pl8B87y66Rll0IIdkWnolQsHQhLf6H8vqGIbVIjHWrxlH6gjVg.jpg?r=ff0",
+     "url": "https://www.netflix.com/watch/81403843",
+     "duration_sec": 4288,
+     "air_date": "2021-04-07"
+    },
+    {
+     "number": 16,
+     "id": "81403844",
+     "title": "حلقة 16",
+     "description": "يطلب \"تاي سول\" من \"سيو هاي\" أن تثق به مهما حدث، ويوضح لها أنّه ليس هناك من شيء ثابت حين يتعلّق الأمر بشؤون المستقبل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWrUdQ_SvPlJZ8Ke40H82z4BQHNjvA3nB_NAFUpdofoXBsHxMsOsAuBsJtPAjxwysmQJ_ARM-VqtD0YCWG9lvLZUTrPVmbrNKS8CjEpdA3KyH96w1sBjzWXU.jpg?r=9de",
+     "url": "https://www.netflix.com/watch/81403844",
+     "duration_sec": 4545,
+     "air_date": "2021-04-08"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:55:58+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "تشو سونغ-وو"
+  },
+  {
+   "name": "بارك شين هاي"
+  },
+  {
+   "name": "كيم بيونغ تشول"
+  },
+  {
+   "name": "سونغ دونغ-إل"
+  },
+  {
+   "name": "تاي إن-هو"
+  },
+  {
+   "name": "تشاي جونغ هيوب"
+  },
+  {
+   "name": "جيون هي إن"
+  },
+  {
+   "name": "كيم جونغ تاي"
+  },
+  {
+   "name": "تشوي جونغ وو"
+  },
+  {
+   "name": "غو يون"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:21:53+00:00"
 }

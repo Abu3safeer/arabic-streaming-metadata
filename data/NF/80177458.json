@@ -1,58 +1,380 @@
 {
-  "platform": "NF",
-  "id": "80177458",
-  "url": "https://www.netflix.com/sa/title/80177458",
-  "type": "series",
-  "title": {
-    "ar": "قطار الحياة",
-    "en": "Snowpiercer"
-  },
-  "description": {
-    "ar": "مع تجمّد الأرض حتى نواتها، يلجأ آخر البشر الناجين إلى قطار عملاق يدور حول العالم، لكنهم يعانون من التعايش معًا تحت رحمة توازن دقيق على متنه.",
-    "en": "Earth has frozen over and the last surviving humans live on a giant train circling the globe, struggling to coexist amid the delicate balance onboard."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdRjhrDixyqOruYgthTZJweLtELO0iRFhNlSVDP3bFm5EZpPmxctdZMQ6Rh_M6FO1DVACjaEG2Ro8CXtHGY2F98Eck4fOaoqIGCYINlPQWpAHyIU5Gg8PM_yoNep3E-95_5lnQ.jpg?r=456",
-  "backdrop": null,
-  "year": 2020,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "80177458",
+ "url": "https://www.netflix.com/sa/title/80177458",
+ "type": "series",
+ "title": {
+  "ar": "قطار الحياة",
+  "en": "Snowpiercer"
+ },
+ "description": {
+  "ar": "مع تجمّد الأرض حتى نواتها، يلجأ آخر البشر الناجين إلى قطار عملاق يدور حول العالم، لكنهم يعانون من التعايش معًا تحت رحمة توازن دقيق على متنه.",
+  "en": "Earth has frozen over and the last surviving humans live on a giant train circling the globe, struggling to coexist amid the delicate balance onboard."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdRjhrDixyqOruYgthTZJweLtELO0iRFhNlSVDP3bFm5EZpPmxctdZMQ6Rh_M6FO1DVACjaEG2Ro8CXtHGY2F98Eck4fOaoqIGCYINlPQWpAHyIU5Gg8PM_yoNep3E-95_5lnQ.jpg?r=456",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbM5wKQ38gdncHwwXVZ2BX4vba6BGx7swWHQlKwiIJtuMgcBU65Nzou60STojL1JBcods19Ed4MbUcWap1JtQLGN05l9tSxIsESf.jpg?r=9e8",
+ "year": 2020,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": 3,
+ "episodes_count": 30,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "80177377",
+   "title": "موسم 1",
+   "episodes": [
     {
-      "name": "جينفر كونلي"
+     "number": 1,
+     "id": "80177378",
+     "title": "بداية، تغيّر الطقس",
+     "description": "يُخطّط قاطنو عربة \"المؤخرة\" لتمرّدهم القادم، وتستعين \"ميلاني\" رئيسة \"قسم الضيافة\" بـ\"لايتون\" زعيم \"سكان المؤخرة\" ليساعدها في إجراء تحقيق ما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRoT93RLpEmbqiOAF5H0UbLrC6UShR5ngeIw0nqKWT4G3dSanCmsKgRmB0zBQSnTsRVDm-vCNErtDZiBP8VmsqsZihNk3fet7Ep51F-qGH8S60bY9_9ITIsB.jpg?r=603",
+     "url": "https://www.netflix.com/watch/80177378",
+     "duration_sec": 3167,
+     "air_date": "2020-05-25"
     },
     {
-      "name": "ديفيد ديغز"
+     "number": 2,
+     "id": "80245136",
+     "title": "استعدادًا للاصطدام",
+     "description": "يُعاقَب العديد من \"سكان المؤخرة\" لمحاولتهم التمرّد، فيما يحقّق \"لايتون\" ومسؤولة المكابح \"تيل\" في تفاصيل الجريمة الأولى، ويقع حادث مدمّر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaXLG81B6b9wazUEirHYD01172n0yUsNc35_FukinOfmFg9WCWtIf4ytzhVL7ajOqOVZMTrtoA1J9StqMJh3x9mLPQ0IHF5faDSR1pIWwbSkOwfRpt9XjJFk.jpg?r=e92",
+     "url": "https://www.netflix.com/watch/80245136",
+     "duration_sec": 2816,
+     "air_date": "2020-05-25"
     },
     {
-      "name": "ميكي سومنر"
+     "number": 3,
+     "id": "80245137",
+     "title": "الوصول هو القوّة",
+     "description": "يسعى \"لايتون\" للتحدّث مع \"نيكي\" والتنقيب في ماضي \"شون\"، بينما تعلم \"ميلاني\" و\"روش\" بأمر الـ\"كرونول\"، وتُوضع خطّة لإلهاء الركّاب المتوتّرين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABS_8YFQCNYH7gc7q4EpIcz4_Kwu5iagdmAOIEarKctowycd5eWC7T_WqTrk9566qJYdoNrIyGDXobf_kHGjobVFSGnqx2jcSMlvt-Mp0XX_ASkcmXxMmegbC.jpg?r=96f",
+     "url": "https://www.netflix.com/watch/80245137",
+     "duration_sec": 2762,
+     "air_date": "2020-06-01"
     },
     {
-      "name": "أليسون رايت"
+     "number": 4,
+     "id": "80245138",
+     "title": "من دون الصانع",
+     "description": "يُكثَّف البحث عن المشتبه به بعد وقوع جريمة أخرى، ويتوجّه \"لايتون\" و\"ميلاني\" إلى مقدمة القطار للتحقيق، ويستطلع \"سكان المؤخرة\" أخبار \"لايتون\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXsADA0VRwA1xPz0BTTv2if2Ocq_gSKrwbPrGczniosei5Ib9ZF7dIizDJRSJINg4xjrtWOr34lWrire2q_wE3no5h8IjWtspTjTK_QK72Uig_eR6raNgsB6.jpg?r=eba",
+     "url": "https://www.netflix.com/watch/80245138",
+     "duration_sec": 2796,
+     "air_date": "2020-06-08"
     },
     {
-      "name": "لينا هول"
+     "number": 5,
+     "id": "80245139",
+     "title": "غياب العدالة",
+     "description": "تكشف محاكمة لمشتبه بها في جريمتي قتل عن مفاجأة مُدوّية، بينما تحتفل \"تيل\" بحدث مهمّ، وتتسلّل \"جوزي\" للبحث عن \"لايتون\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABalC-kTvJjHIU22G2bsbvt_1wvy03fkVt-_VC6MyN85vs_vj6PiXZaa4_1oQXztsZ7xZSRONX29gD1KIaEhkx4mbSykBYVWcmTKelNlUqgM62e_-9gWfBCbL.jpg?r=0cb",
+     "url": "https://www.netflix.com/watch/80245139",
+     "duration_sec": 2879,
+     "air_date": "2020-06-15"
     },
     {
-      "name": "إيدو غولدبرغ"
+     "number": 6,
+     "id": "80245140",
+     "title": "متاعب غير متوقعة",
+     "description": "فيما تخطّط الدرجة الثالثة للاحتجاج على القرار ويجاهد \"لايتون\" للتعافي، يتعيّن على \"ميلاني\" التعامل مع حالة طارئة غير مسبوقة على متن القطار.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU40AWAcPfCDSb7_OBEROp9CifeTPcgXnwtPgMqVJcW4ZQbbB6795v_ZybVzsN14UiB_Q2NFIg2-ehFIZjR0YdOMb8lhn3QHABtHCDp2hrtpljZQkSg92sZO.jpg?r=7b0",
+     "url": "https://www.netflix.com/watch/80245140",
+     "duration_sec": 2811,
+     "air_date": "2020-06-22"
     },
     {
-      "name": "سوزان بارك"
+     "number": 7,
+     "id": "80245141",
+     "title": "الكون غير مُبالٍ",
+     "description": "تشرع \"ميلاني\" في البحث عن \"لايتون\" حين تخشى من انكشاف سرّ خفيّ يخصّ القطار، وتحاول \"جوزي\" رؤية \"مايلز\"، في حين تحظى \"روث\" بموعد غير متوقّع.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXlFu1LDL-d_pzMTMIg94vFR1igbWKBjCanS-gzQ_5FmjmYnCl_WzB_iczmJPngaMSqzPhdhvHpVUqwX69F3UtyXCMGYa-4wLqEccQ4tUKRMqTAjLEKDCpI_.jpg?r=8de",
+     "url": "https://www.netflix.com/watch/80245141",
+     "duration_sec": 2829,
+     "air_date": "2020-06-29"
     },
     {
-      "name": "كيتي ماكغينيس"
+     "number": 8,
+     "id": "80245142",
+     "title": "هذه هي ثوارته",
+     "description": "بينما يواجه ركّاب الدرجة الأولى \"ميلاني\" بشأن هويّة قائد القطار، يقوم \"لايتون\" وتابعوه المتآمرون بأكبر محاولة لهم للتوجّه نحو \"المحرك\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ4JmJTCsZP7ZwnF95nWZt1tyR82wkhnKxnQpXStG03VWoCN6DxPOF6cXw_pNUyVx0vdMUJsD-eCB1Rj3WzCTh98QjfzhSX2V_qE9-uQzRKZsqJBS7lSxx70.jpg?r=eef",
+     "url": "https://www.netflix.com/watch/80245142",
+     "duration_sec": 2920,
+     "air_date": "2020-07-06"
     },
     {
-      "name": "سام أوتو"
+     "number": 9,
+     "id": "80245143",
+     "title": "القطار طلب الدماء",
+     "description": "يخطّط القائد \"غراي\" و\"روث\" وآل \"فولجر\" لشنّ هجوم ضدّ المتمرّدين، ويكتشف \"لايتون\" حقيقة صادمة، بينما تنتظر \"ميلاني\" مصيرها وهي في السجن.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR1fbjiy5SKceY8BLzwUsceGMA6Uu-4rfq45y9P6yXEQgWeydXoL0O3Wy4idg7C2i-fzhD16Cu0cao2JKTIUaIuo_XYchijLTyHI3cARcQW4OTyfqvbbrq7s.jpg?r=cef",
+     "url": "https://www.netflix.com/watch/80245143",
+     "duration_sec": 2643,
+     "air_date": "2020-07-13"
     },
     {
-      "name": "شيلا فاند"
+     "number": 10,
+     "id": "80245144",
+     "title": "بطول 994 عربة",
+     "description": "تَعُم الفوضى أنحاء القطار عند حدوث تغيّر في القيادة، ويبثّ ظهور مفاجئ لشخص ما الأمل في نفوس البعض، بينما يُشعِر آخرين بالخوف.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ1Eq31DrPu_vCEPzoIPWmq4QZ2oOwuPIcyPJHyTOqPthNrMyNjE-kIaOJ2laKdEB6d6iJD_1Q_AG3ioaOC2SyGH3eJTqbyRF46derzVDHrEKYAtJfV7s5-0.jpg?r=cc6",
+     "url": "https://www.netflix.com/watch/80245144",
+     "duration_sec": 2720,
+     "air_date": "2020-07-13"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:40:22+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "80235799",
+   "title": "موسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81297443",
+     "title": "قصة مُحرّكين",
+     "description": "مع تحكّم \"بيغ أليس\" في مصير \"سنوبيرسر\"، يخطّط \"لايتون\" للمقاومة. وعلى متن \"بيغ أليس\"، تواجه \"ميلاني\" السيد \"ويلفورد\" ويلتئم شملها مع ابنتها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdU-9YOTLnN_IvHhHTalFQlymdi6oGq71p6CZyaXZZ6xk8-D9wNqpYs7Ekl5GXBK0344-fnSdq_7W8zJXE3KvU3O6psWD1lvcWDpAvhRmjdiCAzCedo-JQE3.jpg?r=74a",
+     "url": "https://www.netflix.com/watch/81297443",
+     "duration_sec": 2869,
+     "air_date": "2021-01-26"
+    },
+    {
+     "number": 2,
+     "id": "81297444",
+     "title": "احترار",
+     "description": "يلتقي \"لايتون\" و\"ويلفورد\" في ضوء اكتشاف \"ميلاني\" العلمي، بينما تحقّق \"تيل\" في هجوم على سكان المؤخرة، وتكتشف \"زارا\" أمرًا صادمًا في العيادة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYmL7YKC2CIKny8Rfmr7HZQXVW5GExUWsgP1aJ3Xrjx0hoL0kq2sh80BVx4PF_UkDU5pUufaCH3d_krGWmJ9JFnk_LAVVuDKqZ-q9ZUUr0qc_RiBikglRUSX.jpg?r=028",
+     "url": "https://www.netflix.com/watch/81297444",
+     "duration_sec": 2922,
+     "air_date": "2021-02-02"
+    },
+    {
+     "number": 3,
+     "id": "81297445",
+     "title": "رحلة ملحميّة",
+     "description": "يتعيّن على \"بيغ أليس\" مساعدة \"سنوبيرسر\" لتجاوز منعطف جديد غير آمن، ثمّ تستعدّ \"ميلاني\" لمهمّة خطيرة خارج القطار من شأنها تغيير مصير الجميع.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeISi5MgUcPuyeKSPBK55lJ1VwpmlWfuRsr0zdv-spU-CIweOeynRzLBOdzGfkyS0n43TqZeNuf1zK5hB7FkBFxhjP5jH5O8NStmb53QxpnnZ2e2SrurBMpY.jpg?r=e37",
+     "url": "https://www.netflix.com/watch/81297445",
+     "duration_sec": 2711,
+     "air_date": "2021-02-09"
+    },
+    {
+     "number": 4,
+     "id": "81297446",
+     "title": "مُتاجرة",
+     "description": "يستضيف \"سنوبيرسر\" \"ويلفورد\" لقضاء سهرة فاخرة وسط المنتظرين للاتصال بـ\"ميلاني\"، فتزلزل زيارته كيان \"أودري\"، وتُنقل \"جوزي\" على متن \"بيغ أليس\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbtAWu_TuM4UqiYjMPjKFfCmDFYI_gX82m9fIqPAqqysxUAXFTq8eySbsxQuikgjTmyZE_QUMnMx5bpGDxGrRPpCfVdpQyCoFC9BXnE0_tS4XtF80ub2TXxA.jpg?r=181",
+     "url": "https://www.netflix.com/watch/81297446",
+     "duration_sec": 2873,
+     "air_date": "2021-02-16"
+    },
+    {
+     "number": 5,
+     "id": "81297447",
+     "title": "إحياء الأمل",
+     "description": "يدعو \"ويلفورد\" \"أودري\" إلى \"بيغ أليس\" بينما يخطّط لخطوته التالية، ويواجه \"لايتون\" معضلة قاسية، وتحاول \"جوزي\" تسريب المعلومات إلى \"سنوبيرسر\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSmUC3kst3XB-mPna1U9Z8bCQkbVxE2lcrUwsViPCWosUfCbNcuDxSbzNI7Uw2WZkgqSTCbQn8yjVcnetBPX-8fuztzbLtArB9WC4el9vcdm27EWzz6eEn8j.jpg?r=00a",
+     "url": "https://www.netflix.com/watch/81297447",
+     "duration_sec": 2869,
+     "air_date": "2021-02-23"
+    },
+    {
+     "number": 6,
+     "id": "81297448",
+     "title": "بعيدًا عن سنوبيرسر",
+     "description": "تصل \"ميل\" إلى محطّة الأبحاث، فتقع على بعض الاكتشافات الصادمة وسط معاناتها في سبيل النجاة واستحضارها لذكريات الأيّام التي سبقت \"التجمّد\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdjep6KFQMXtJp9IWw-W5iL_wV1xhfDV7nFy0a4fDKUwkGTWZg8mojTPEXtvSZsrJrKPvym6j_coSLCIEI3bnv9n3WxPaJIYysRf6sIHJGYLJqZSFG69Fxw0.jpg?r=f1c",
+     "url": "https://www.netflix.com/watch/81297448",
+     "duration_sec": 2777,
+     "air_date": "2021-03-02"
+    },
+    {
+     "number": 7,
+     "id": "81297449",
+     "title": "الحلّ لكلّ مشاكلنا",
+     "description": "تصوّب \"تيل\" هدفها نحو كلّ من كانت له يد في المذبحة الأخيرة، ويختبر \"ويلفورد\" ولاء \"أودري\" له، ويستيقظ ضمير \"روث\" لحظة تعرّض \"لايتون\" لهجوم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUhyekxe5Zz7hmcqfjCLtTZjuKHj_hTK3IYidoIMQU2jJi5xfouwAbytrnqFeHA1jY0uOmkOR2yZFF2eezL--2qNoCxKXL1FwiAmoylAFDbI_7sBFdrhXhtw.jpg?r=458",
+     "url": "https://www.netflix.com/watch/81297449",
+     "duration_sec": 2865,
+     "air_date": "2021-03-09"
+    },
+    {
+     "number": 8,
+     "id": "81297450",
+     "title": "المدبّر الأبدي",
+     "description": "بينما يخسر \"لايتون\" المزيد من دعم سكّان \"سنوبيرسر\"، يجبره عطل طارئ في المحرّك على طلب المساعدة من أحد الأشخاص، وهو آخر مَن يضع ثقته فيه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfLnwlTAGSIk9fvnb7ZR-LoK5BVZinG-XhxeA1GIP0IZp7A1c39LMpAeki7wLZUXKxJIvonk46dx67WQA696BSsHJoYohIIFGV9OiRqwCmE9EFFSzSko7PgQ.jpg?r=898",
+     "url": "https://www.netflix.com/watch/81297450",
+     "duration_sec": 2880,
+     "air_date": "2021-03-16"
+    },
+    {
+     "number": 9,
+     "id": "81297451",
+     "title": "لا بدّ للعرض أن يستمرّ",
+     "description": "يُحكم \"ويلفورد\" سيطرته على \"سنوبيرسر\"، بينما يتزايد قلق المقرّبين من \"لايتون\" بشأن معرفة مصائرهم، وتختبر \"جوزي\" قدرتها التي اكتسبتها حديثًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf3fe2_EkkExvNPoRmlOqu73xxt2LjsItoqd1QjccvK35vvYjBnC7g9_iX9OpSVcx3PN80BKlmlSr6owMKMNlfgYZ2U72_wjd4Reeo3tTtt_SFpOrF0Ah56T.jpg?r=954",
+     "url": "https://www.netflix.com/watch/81297451",
+     "duration_sec": 2847,
+     "air_date": "2021-03-30"
+    },
+    {
+     "number": 10,
+     "id": "81297452",
+     "title": "مُهمّة نحو المجهول",
+     "description": "فيما يقترب القطار من نقطة الالتقاء بـ\"ميلاني\" لاستعادتها على متنه، يترأس \"لايتون\" مبادرة جنونية لمحاولة إنقاذها… لكن ذلك لن يتمّ دون تضحيات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZeZk2atTnyxmTfYnMeQlAnuUfM7692GELDludht4eWuOwTl8NhFrFvQ6860DirpYr9dD3GUfyM9-SRJb7nrzQupnlHdwQPmtFqlSBU-Ib-_EGzPZYvge7-Q.jpg?r=1f8",
+     "url": "https://www.netflix.com/watch/81297452",
+     "duration_sec": 2854,
+     "air_date": "2021-03-30"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "id": "80240800",
+   "title": "موسم 3",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81438100",
+     "title": "السلحفاة والأرنب",
+     "description": "ينطلق \"بن\" من قطار \"سنوبيرسر\" في أحدث مهمّة لجمع عيّنات من الجليد. وعلى متن \"بيغ أليس\"، يسعى \"كيفين\" لكشف هويّة المسؤول عن حركة المقاومة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdR0xGzln59Ojs1VdSW69NqXJB9XdaVctCKaJiRPGT3DgewEIX_S4Y9lh7XfMFU_SBe83X12V4kbzIz98B56LTT2P6RENn_26V9OGK8W6RHaw7k5uj33rXGB.jpg?r=aae",
+     "url": "https://www.netflix.com/watch/81438100",
+     "duration_sec": 2867,
+     "air_date": "2022-01-25"
+    },
+    {
+     "number": 2,
+     "id": "81438101",
+     "title": "آخر من يرحل",
+     "description": "يرحّب قطار \"سنوبيرسر\" بناجٍ جديد فيما يحاول \"لايتون\" معرفة تأويل رؤياه. وعلى متن \"بيغ أليس\"، تخطّط \"روث\" والمقاومة لعمل تخريبي في حفل زفاف.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeK1OY0bUo-R1d3gjWH5sYjtx8cnbd9zoyGbl_D17hwpTBiI5KEEKFqug8ktFhpq2BbBbmRC1Vk6rxdWZEHdTKyn_tZ_NgT-do_G26ht_CrxrIdXVTyuVD8t.jpg?r=80b",
+     "url": "https://www.netflix.com/watch/81438101",
+     "duration_sec": 2854,
+     "air_date": "2022-02-01"
+    },
+    {
+     "number": 3,
+     "id": "81438102",
+     "title": "اللكمة الأولى",
+     "description": "يلعب \"لايتون\" و\"ويلفورد\" لعبة القطّ والفأر بينما يحاول كلا القطارين التغلّب على الآخر، ويطلب \"لايتون\" معروفًا من \"آشا\"، الناجية التي وجدها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABegZE_Seg1sA-JjRqeH1oDok8f6DgAyUMWVSL-A_5cQIeTgCX8w2gHy7pSyLoax8UY5bxNSuYxvB8YuDOLuE0pJreB49xo0wgqb-5RodF1uqpBFyfNAGLtLe.jpg?r=7b5",
+     "url": "https://www.netflix.com/watch/81438102",
+     "duration_sec": 2816,
+     "air_date": "2022-02-08"
+    },
+    {
+     "number": 4,
+     "id": "81438103",
+     "title": "مرتبطان على سكّة واحدة",
+     "description": "يحاول كل من \"أليكس\" و\"آشا\" و\"روش\" و\"خافي\" التصالح مع صدمات شخصية من الماضي فيما يعمل \"لايتون\" والمهندسون لتجاوز عائق على السكّة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABekqpF7_Ep1QVIjQ8FZunmngfHYbPS-2EeZhBzhlohUti8CnTTq8FBf4aMqGUjfgKo1-IDsVZoVwzEoqcxl_HqTNTirz-OFyay4FQkQqVZV7ipuXc-ARbvUW.jpg?r=8c7",
+     "url": "https://www.netflix.com/watch/81438103",
+     "duration_sec": 2860,
+     "air_date": "2022-02-15"
+    },
+    {
+     "number": 5,
+     "id": "81438104",
+     "title": "حياة جديدة",
+     "description": "فيما تواجه \"زارا\" المخاض، يحقّق \"لايتون\" و\"تيل\" في حريق وتزور \"أليكس\" \"ويلفورد\" الخاضع لتعليق الحياة ويطلب \"بن\" مساعدة \"سايكس\" لشفاء \"خافي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYg5RRd6S6e288kxGoo5kevi7ciCc_5tiNg6mQq-mKFj5ZwiLzw9CFdOSNWIceVMTQ55gflOj3Ebmh1ZrkftTmOEY5fJhZlQIvoFQT3mZQtZWgU1U93O9irL.jpg?r=8f7",
+     "url": "https://www.netflix.com/watch/81438104",
+     "duration_sec": 2666,
+     "air_date": "2022-02-22"
+    },
+    {
+     "number": 6,
+     "id": "81438105",
+     "title": "وُلدت لأعاني",
+     "description": "يؤدّي البحث عن الشخص الذي حاول قتل \"لايتون\" إلى مواجهة مميتة، فيما تستمرّ معاناة \"روش\" في احتواء غضبه تجاه \"ويلفورد\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUgLH_Q7C9BNv8v0UWDe4tcNV8reg-FSgt884BHSxsLjatLGd5r8nbMKFgA9yd1fJlyx1u9qPjl133pxptPyUhFbgBeZDV4C07Irls28C_Z2GvjfubhWtH5_.jpg?r=500",
+     "url": "https://www.netflix.com/watch/81438105",
+     "duration_sec": 2860,
+     "air_date": "2022-03-01"
+    },
+    {
+     "number": 7,
+     "id": "81438106",
+     "title": "أوروبوروس",
+     "description": "يحلم \"لايتون\" بواقع بديل خيالي بعد إصابته بالمرض. أمّا \"ويلفورد\"، فتُشعل الأحداث التي يتذكّرها فجأة شرارة نظرية غير عادية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWBAHWpfWJjYHopN0Lkj5aH9nWcruRTgJCxeFuouf7ljkHvBNffutuuwD3SgJR2Ct2OwQALknai-NmJbms4fyFWwBWppthaQsagDsROHstNBM0QuxQXrwpaH.jpg?r=ad9",
+     "url": "https://www.netflix.com/watch/81438106",
+     "duration_sec": 2749,
+     "air_date": "2022-03-08"
+    },
+    {
+     "number": 8,
+     "id": "81438107",
+     "title": "رُبّ ضارة نافعة",
+     "description": "يأخذ القطار منعطفًا مغايرًا أملًا في العثور على \"ميلاني\" وهي على قيد الحياة، ولكن سرعان ما يلوح خطر وشيك في الأفق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYw7MHi4rVcFqE4qwpkUlWrOQpD_PZc8BrdR-chbAuI_WnqgRkheE9pzWzY6tUUZE99gujUuzJDVAyYTfEo22tUTyhx4PlJGAlfKt4K5QqNfaoEK7-_56eBT.jpg?r=6d4",
+     "url": "https://www.netflix.com/watch/81438107",
+     "duration_sec": 2861,
+     "air_date": "2022-03-15"
+    },
+    {
+     "number": 9,
+     "id": "81438108",
+     "title": "أملٌ لنا جميعًا",
+     "description": "يهدّد تطوّر مفاجئ في الأحداث بعرقلة خطّة \"لايتون\" ليصل إلى \"جنّة عدن\"، ويشكّ \"أوز\" في تورّط \"إل جاي\" في تعاملات مشبوهة حين تسعى لاستبعاده.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTKX0bWmR_GPLmKrfaPlBgSr3OC_dT7iuGHSLTpR3tHQYrvY7X32xNec1mdPxGIjdtqRFyH2kutJ4UC1pkP--mINIMfzUkcINED5Yvdzqnlac6vAF-xr1ZJM.jpg?r=32b",
+     "url": "https://www.netflix.com/watch/81438108",
+     "duration_sec": 2858,
+     "air_date": "2022-03-22"
+    },
+    {
+     "number": 10,
+     "id": "81438109",
+     "title": "الخاطئان الأصليان",
+     "description": "يعقد \"لايتون\" العزم على إيصال \"سنوبيرسر\" إلى \"جنّة عدن\"، فيهدّد بشنّ حرب ليتحكّم في المحرّك، الخطوة التي تجبر \"ميلاني\" على تشكيل تحالف جديد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYwGBL_0HPwE4V1MQjaY1S8xFo_lervfvnhX5L9wcLWzgOmoMhNfMLu-bX4Spr26FFySNJ2L4tYtzP5gp2zyy2PglSZzTQmcVBPcpgkvJgV5qqysKtwFzpoN.jpg?r=09c",
+     "url": "https://www.netflix.com/watch/81438109",
+     "duration_sec": 2980,
+     "air_date": "2022-03-29"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "جينفر كونلي"
+  },
+  {
+   "name": "ديفيد ديغز"
+  },
+  {
+   "name": "ميكي سومنر"
+  },
+  {
+   "name": "أليسون رايت"
+  },
+  {
+   "name": "لينا هول"
+  },
+  {
+   "name": "إيدو غولدبرغ"
+  },
+  {
+   "name": "سوزان بارك"
+  },
+  {
+   "name": "كيتي ماكغينيس"
+  },
+  {
+   "name": "سام أوتو"
+  },
+  {
+   "name": "شيلا فاند"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:30:56+00:00"
 }

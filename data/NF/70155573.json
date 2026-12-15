@@ -1,52 +1,2186 @@
 {
-  "platform": "NF",
-  "id": "70155573",
-  "url": "https://www.netflix.com/sa/title/70155573",
-  "type": "series",
-  "title": {
-    "ar": "The King of Queens",
-    "en": "The King of Queens"
-  },
-  "description": {
-    "ar": "يخوض زوجان من الطبقة العاملة تقلبات الحياة في حيّ \"كوينز\" في \"نيويورك\"، حيث يتشاركان منزلهما مع والد الزوجة غريب الأطوار.",
-    "en": "A blue-collar couple navigates the ups and downs of life in Queens, New York, while sharing their home with her eccentric father."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABT4PhzLuOZRCYRKxQ4D3szHR3zlImGUB1HBSpYqMAm14HzNv9YnHf7w0Xvwd_SEiY5hCjEwtOYZlTfbAQnAP4b60IWszrLdmU5hA.jpg?r=0f9",
-  "backdrop": null,
-  "year": 1998,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "70155573",
+ "url": "https://www.netflix.com/sa/title/70155573",
+ "type": "series",
+ "title": {
+  "ar": "The King of Queens",
+  "en": "The King of Queens"
+ },
+ "description": {
+  "ar": "يخوض زوجان من الطبقة العاملة تقلبات الحياة في حيّ \"كوينز\" في \"نيويورك\"، حيث يتشاركان منزلهما مع والد الزوجة غريب الأطوار.",
+  "en": "A blue-collar couple navigates the ups and downs of life in Queens, New York, while sharing their home with her eccentric father."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABT4PhzLuOZRCYRKxQ4D3szHR3zlImGUB1HBSpYqMAm14HzNv9YnHf7w0Xvwd_SEiY5hCjEwtOYZlTfbAQnAP4b60IWszrLdmU5hA.jpg?r=0f9",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYyO8JUi1eAE6R9wm_Z4PUDVMjxCLKxgNwsKqwhWhiVrpM41iITiRs2Wl7hBifr4qS-2XLP-NA3KkzxOQG_P-hrBsLOQTowy62RB.jpg?r=86b",
+ "year": 2026,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": 9,
+ "episodes_count": 207,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "82622032",
+   "title": "موسم 1",
+   "episodes": [
     {
-      "name": "كيفن جيمس"
+     "number": 1,
+     "id": "82622033",
+     "title": "حلقة تجريبية",
+     "description": "بعد انتهائهما من تحضير قبوهما المجهز بكل وسائل الترفيه، يتراجع الزوجان \"دوغ هيفيرنان\" و\"كاري هيفيرنان\"، المقيمان في جادة \"كوينز\"، عن استخدامه حين يأتي والدها حاملًا أخبارًا مقلقة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa7wyoddOr8RQu3wlHcwHq1bFerBnOtDp-R0hYvqqJOM2AQmof3UALsL1p5fbIIZrI8eXccNtdq0Gq1KZo7mXIO6aynRAzyrkNiHwwK3-5CHpFXLxEdviLoW.jpg?r=289",
+     "url": "https://www.netflix.com/watch/82622033",
+     "duration_sec": 1352,
+     "air_date": "2026-06-03"
     },
     {
-      "name": "ليا ريميني"
+     "number": 2,
+     "id": "82622035",
+     "title": "مدينة السُمنة",
+     "description": "يسترجع والد \"كاري\"، \"آرثر\"، ذكريات زوجته الراحلة، بينما يشعر \"دوغ\" بالقلق حول صحة زوجته مستقبلًا، ما يدفعه للإصرار على أن يبدآ معًا باتباع حمية غذائية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVilzEk7JrvpGvA_McWx3wwvEYJ458aAJc1W0QRoXB-pdoXlp6TTH_C4wMMwy2Zi7NEIG2gUiwnW83GEulwm4S30jwsZPWXTzBH1nit57hAZlfmfkhnWBzm5.jpg?r=718",
+     "url": "https://www.netflix.com/watch/82622035",
+     "duration_sec": 1353,
+     "air_date": "2026-06-03"
     },
     {
-      "name": "جيري ستيلر"
+     "number": 3,
+     "id": "82622037",
+     "title": "حفل الوداع",
+     "description": "عندما تبدأ \"كاري\" بقضاء أمسياتها حتى ساعات متأخرة برفقة زملائها، يجد \"دوغ\" نفسه غارقًا في مقارنة مستمرة بينه وبين زملائها الجدد، الأكثر نجاحًا وإثارةً للاهتمام.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTqRN1DZD843VPjKNS9rH_M0374xzkvlcmsZpLhQi-UaMzT2rieULsBm7EDbb4PNRlXnIA3ed8gOfpNC9nnZ5FqWHv1NwIgdsRtGbgVTETRfpeiHzuKujsqS.jpg?r=1fa",
+     "url": "https://www.netflix.com/watch/82622037",
+     "duration_sec": 1353,
+     "air_date": "2026-06-03"
     },
     {
-      "name": "فيكتور وليامز"
+     "number": 4,
+     "id": "82622036",
+     "title": "أغنية ريتشي",
+     "description": "عندما يقيم \"دوغ\" عشاءً للأزواج، يكتشف أثناء ذلك أنّ زوجة \"ريتشي\" كانت تخونه، ويدخل في صراع نفسي حول ما إذا كان يجب إخبار صديقه بالحقيقة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdiv4dgQN3DEwSsrVw1YQpGJiMxjZw0PHssE2rievF8bxGE9A76p9fWYPTewNKHDsg20l-M1r7zNCyPJ11MpOxczzK-T9GWCaRCXnj4Vji2e9_-iN9ecahfS.jpg?r=7d1",
+     "url": "https://www.netflix.com/watch/82622036",
+     "duration_sec": 1293,
+     "air_date": "2026-06-03"
     },
     {
-      "name": "باتون أوزوالت"
+     "number": 5,
+     "id": "82622038",
+     "title": "علاقات أبوية",
+     "description": "تسود أجواء من التوتر والإحراج في المنزل عندما يبدأ \"آرثر\" بمواعدة عمّة \"دوغ\"، \"شيلا\"، عقب لقائهما في حفل ذكرى زواج عائلة \"هيفرنان\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdkln9TNYrS4clEGJ-8TWWS-F0ARi0mScu9BMN_V7ljvjK4eDU5ikqb-g_fIOfKy2FHgnHzyWHCIhSCPn3LDsKLM2NRogJzSqyMqSjvKWKsXEx9yT-ApEhtq.jpg?r=8b5",
+     "url": "https://www.netflix.com/watch/82622038",
+     "duration_sec": 1344,
+     "air_date": "2026-06-03"
     },
     {
-      "name": "غاري فالنتين"
+     "number": 6,
+     "id": "82622034",
+     "title": "الرأس أولًا",
+     "description": "عندما تقدّم \"كاري\" هدية مميزة للغاية إلى \"دوغ\" تقديرًا لرعايته \"آرثر\"، يحاول إيجاد طرق أكثر للمساعدة حتى يستمر في الحصول على المكافآت.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaVDkryJlURvODN30aWn1gQvQO0pxcuY9JWUL918ZfXcFjY4hSPHWLkCWQbdgDrfn6FBVCFtMBPNAoIB2HDdQArlZ4d8aEWgulUH3tWq5gbRhTPb25_lcCZ3.jpg?r=2af",
+     "url": "https://www.netflix.com/watch/82622034",
+     "duration_sec": 1261,
+     "air_date": "2026-06-03"
     },
     {
-      "name": "ليسا ريفل"
+     "number": 7,
+     "id": "82622039",
+     "title": "الصخر",
+     "description": "بعد علمهما بالقيمة الحقيقية لخاتم زواجهما، يتحيّر \"دوغ\" و\"كاري\" في اتخاذ قرار حيال ما إذا كان يجب عليهما بيعه أو الاحتفاظ به.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQeP6ZHyb1rs71IYOBRLQ_OQpwjxtH_JxgP4naKyMjcZh3cODh80qNA2JySLQtfIjozaPVc-4_IVh6PjvuKNMj_j8rpTF4u-xpY3O6qBRHoZR3X-RgbzrrTL.jpg?r=088",
+     "url": "https://www.netflix.com/watch/82622039",
+     "duration_sec": 1353,
+     "air_date": "2026-06-03"
     },
     {
-      "name": "لاري رومانو"
+     "number": 8,
+     "id": "82622041",
+     "title": "تعليم دوغ",
+     "description": "تسجّل \"كاري\" نفسها و\"دوغ\" في نادٍ مسائي للكتاب، بعدما يبدأ القلق يساورها بشأن تراجع مستواهما الثقافي نتيجة إفراطهما في مشاهدة التلفزيون.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQUwkI3gMaYzSxvu9TR8FO3PQX8xTMAalN8c1I8uo41VhuaMM-3oBgGRRrpLjLpY9Uipds4wyBI1MTKOYq2QNyj7ybRFFFcuGSl9Y15qU0RYhVo_cU2ecYWR.jpg?r=652",
+     "url": "https://www.netflix.com/watch/82622041",
+     "duration_sec": 1352,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 9,
+     "id": "82622040",
+     "title": "غضب على الطريق",
+     "description": "تُعلَّق رخصة قيادة \"دوغ\" مؤقتًا بعد أن ساعد سائقًا آخر على الغش في الاختبار، بينما تنشغل \"كاري\" عن الدراسة لامتحاناتها بسبب \"آرثر\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRMXxMRHJo-399gmupoRiQUVhegG3VHhsiS9elkjjxIwpWmBpJSBFOk23RfGv1SWeYgj9ZU95ihZaGPabG9hRVSUATFQnyi7N3oMQ4oK_999xQasYN_poCki.jpg?r=3b7",
+     "url": "https://www.netflix.com/watch/82622040",
+     "duration_sec": 1352,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 10,
+     "id": "82622042",
+     "title": "قصة متجر البقالة",
+     "description": "مع اقتراب عيد الشكر، يُصرّ \"آرثر\" على أن تتولى \"كاري\" إعداد عشاء العيد بالكامل بيديها. ويُصادف \"دوغ\" في المتجر الكبير غريبًا يبدو أنه يعرفه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVHu6utkofIEq7_MDLL0dmEABzco6vak7VKWD86FGoVfO5n-rrUpHb4mM_npYvbmuGIYDavsGP3uLqdUaHMHB4DQ4tZOOR31S2yH4WNqK-1PkBNfe-N83XLC.jpg?r=440",
+     "url": "https://www.netflix.com/watch/82622042",
+     "duration_sec": 1352,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 11,
+     "id": "82622045",
+     "title": "جبناء عيد الميلاد",
+     "description": "تبدأ عائلة \"هيفرنان\" رحلة البحث عن سيارة جديدة بعد تعطّل سيارتهما. وخلال وجودهما في معرض السيارات، يحاول \"دوغ\" استغلال سحره الشخصي للحصول على سعر مخفّض.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXPEpd6-_DLSdkOgA5czWFqwBtgNkcO8xtGzjLCqJwoDaFnLdwp_Jw1Y17XNkTCFnxEAd9xV27fvXkep5bOEWksfJbHrGTGhJ6GdHY6aecjRFY1mK8SET0Jc.jpg?r=6a3",
+     "url": "https://www.netflix.com/watch/82622045",
+     "duration_sec": 1316,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 12,
+     "id": "82622043",
+     "title": "إصلاح وتهذيب",
+     "description": "تتحول \"كاري\" إلى وسيطة علاقات بعدما ترى \"سبينس\" يشاهد فيلمًا بمفرده، فتنجح في ترتيب موعد غرامي له مع إحدى زميلاتها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc4QLSdf-oxS5-aCJv3fkaJDiOiqoxUbg4M_XYL9nSiiJjRrNGoNLYFw7nggvJElMT8clN0iei2o3eva40cNdeelZMal49VssVLKRVWCFX1Kkqa4cgTUje0k.jpg?r=ada",
+     "url": "https://www.netflix.com/watch/82622043",
+     "duration_sec": 1352,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 13,
+     "id": "82622046",
+     "title": "رجل من الماضي",
+     "description": "أثناء ارتداء \"دوغ\" ملابسه لحضور حفل زفاف، يدرك أنّ بدلة المناسبات لم تعد تناسب مقاسه. ويكشف \"ديكن\" عن سرّ يخص \"كاري\" والعريس عن غير قصد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUxSmbmobWQlh1oBmqKDiVuVgK0B9s0Cx9skE0UUGPe4-MG93G2Mky4HGt3q7OIScZe0_z6vUXIyyTHP587lMIblt9kECpW0olB6lKi4HFLKY7VRETHChJ9T.jpg?r=f52",
+     "url": "https://www.netflix.com/watch/82622046",
+     "duration_sec": 1352,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 14,
+     "id": "82622047",
+     "title": "الكلب المزعج",
+     "description": "يحاول \"آرثر\" الكشف عن خيوط مؤامرة في الرسوم المتحركة، بينما تحاول \"كاري\" و\"دوغ\" التكيّف مع جاريهما الجديدين... إلى جانب كلبهما المزعج للغاية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcuso8eO31LkEp_Aff3SPwveBjTHvS6cJW3r6UzVrxSoUGHT9Q8JecrlMuge_SucQhSBDxnHrQ1j_6VNzw5ZYXChyHlgyfv1M96TYO1sLn1Lhoci562LPDz7.jpg?r=ef0",
+     "url": "https://www.netflix.com/watch/82622047",
+     "duration_sec": 1342,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 15,
+     "id": "82622044",
+     "title": "عيد ميلاد غير سعيد",
+     "description": "بينما يساور \"كاري\" القلق بشأن تقدمها في العمر، يسعى \"دوغ\" إلى تنظيم حفلة عيد ميلاد مفاجئة لها، في قرار يتخذه في اللحظة الأخيرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfyzzwcDcy7AtE6y4dYSVtroYWVuGBiP60x2K3Tng3Hjiy3CwQs_XU2_TfUE4bvc3ZFukW-6VQB-bvBXVhJL4vKyW-CikVxKa0UVxcplpdSMAsROPbccLUA1.jpg?r=8bd",
+     "url": "https://www.netflix.com/watch/82622044",
+     "duration_sec": 1353,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 16,
+     "id": "82622050",
+     "title": "يوم حب غير رومانسي",
+     "description": "يُجبر \"آرثر\" على حضور حفلة راقصة في دار رعاية للمسنين بمناسبة يوم الحب، بينما تتسبب حفلة \"سبينس\" المفاجئة في تأخير \"دوغ\" و\"كاري\" عن موعد عشاء رومانسي بينهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQsWvO6R2Fd0W-CDcaJ7FY16CyVACiPFmw3JXbKq0rdr4y4rbYvduCdWxYC9chc_G8JoD5kTXQrnJDMztSuHA8UBbld244LXGx3ZHn3w1JyFLsLwaz9rHLAG.jpg?r=276",
+     "url": "https://www.netflix.com/watch/82622050",
+     "duration_sec": 1354,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 17,
+     "id": "82622049",
+     "title": "موعد المحكمة",
+     "description": "بعد حصول \"كاري\" على مخالفة مرورية، يتصل بها شرطي المرور ويدعوها للخروج في موعد. ويشجّعها \"دوغ\" على الموافقة، معتقدًا أنّ ذلك قد يساهم في إلغاء الغرامة المفروضة عليها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcwqfLm_NdOGn85uel5ItRDLuRx_gTckQfNdzFuZdP0wU6iOHdksm5JZj63-3rh3rZ2IUmpNS8FwWGJx5BXIAFUYF-ILmpMNksHMYej-QC6HINH8LL2Xc_9t.jpg?r=368",
+     "url": "https://www.netflix.com/watch/82622049",
+     "duration_sec": 1353,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 18,
+     "id": "82622051",
+     "title": "صاحب الياقة البيضاء",
+     "description": "يساور \"دوغ\" القلق بشأن الترقية المفاجئة التي حصل عليها، لعدم شعوره بأنه مؤهل لها، خاصة بعد اكتشافه أنّ \"ديكن\" كان يرغب في شَغل الوظيفة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTTxi_c1cBSkWyUbaQQyOnkz1aTTXhm4IU3moWYaJSIsCHUdfK5lI5J0awVFT6l5hmtIOf6OQT_xhG7gMRUB1RxfPxV1Bf20sHGU8RUe6-a0rKvoDxofYDJZ.jpg?r=9f9",
+     "url": "https://www.netflix.com/watch/82622051",
+     "duration_sec": 1354,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 19,
+     "id": "82622052",
+     "title": "يوم ممطر",
+     "description": "بينما يحاول \"دوغ\" مواساة \"ريتشي\" بعد طلاقه، يتلقى عرضًا للعب الغولف مع \"راي بارون\"، فيسارع إلى وضع خطة لقبوله والمشاركة في المباراة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZO1vufChIvGLJqs8YKioBxmAwFsZu2VSX67V-hIcdj7nbuTnNrOz9sNI0690eXHTeAmtVyLATB3ZlpV1ISy-PE08HiYMtuyVO1Haloeq_CK6NmEZ52DLFqA.jpg?r=c11",
+     "url": "https://www.netflix.com/watch/82622052",
+     "duration_sec": 1353,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 20,
+     "id": "82622053",
+     "title": "حطام قطار",
+     "description": "يبدأ \"دوغ\" بتدريب زميلة جديدة جذابة، ويساوره القلق حيال ردة فعل \"كاري\" عند اكتشافها الأمر. ويقع \"آرثر\" في مأزق يتعلّق بالشاهد الذي سيوضع على قبره.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQSuMJB9avF3p-7ppBiWiFPiugspXz0FKNLjC1cyIvPlkYoi0xC6uGdVsZI4OLPtMIKACKQ2payVNwuOSfTP1A7QlrY3kkfIYSx0tD6nQaRxSYkcEJJeo5me.jpg?r=571",
+     "url": "https://www.netflix.com/watch/82622053",
+     "duration_sec": 1352,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 21,
+     "id": "82622048",
+     "title": "رجل جائع",
+     "description": "تتلقى \"كاري\" و\"دوغ\" دعوة إلى شقة رئيسها لتناول العشاء مع أحد العملاء، بينما ينشغل \"سبينس\" و\"آرثر\" بابتكار فكرة عمل أثناء لعبة شطرنج.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXxONi9SNjj3pQ1BARwZgmzzyWPI2hepJNf2Z-2WZ-dCmzNJelP3DX5ixv1S_9zW1vh76U8CwpMgKz2w___tQjSLsMlVVLClyjprGw3JmnUe-tbzujn2KCpU.jpg?r=80f",
+     "url": "https://www.netflix.com/watch/82622048",
+     "duration_sec": 1354,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 22,
+     "id": "82622055",
+     "title": "منزل العطلة المشترك",
+     "description": "يتحوّل مساء هادئ إلى فوضى عارمة بعد زيارة جارَي \"كاري\" و\"دوغ\" لهما حاملَين خبرًا جديدًا عن حياتهما... إلى جانب عرض مغرٍ للبقاء في \"هامبتونز\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR_rxYaWccFl1ThvD8GjJPLRqTsblldfxZSEEhLHyGqAv0T-EYHoCEiR_CZLTQTLLlmVAPKR2JZ81lYZlcGNlnKVGKDZ3ocxmc-164sYkqTjJBLcKp5dGoeQ.jpg?r=2ed",
+     "url": "https://www.netflix.com/watch/82622055",
+     "duration_sec": 1322,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 23,
+     "id": "82622054",
+     "title": "أين أبي؟",
+     "description": "يدفع استياء \"كاري\" و\"دوغ\" من غياب الخصوصية إلى التخطيط لإبعاد \"آرثر\" عن المنزل لبضعة أيام، بحثًا عن بعض الهدوء.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTOYMy9qE9IyJbYOyfDof_U067fH8t2_x2VIQULrfjk94KflgNZ1yqsKkq06x9D_eFgRuTRpgapke47qQJgoEAtPoFGYfZQFY3rNsHCWOo_yQ7w-z_IpSFCE.jpg?r=8f2",
+     "url": "https://www.netflix.com/watch/82622054",
+     "duration_sec": 1335,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 24,
+     "id": "82622057",
+     "title": "منزل آرت",
+     "description": "يهدد \"آرثر\" بمغادرة المنزل عقب مواجهة غاضبة مع \"دوغ\" حول رسوم توصيل الأثاث.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdl6R3qdwV9nvq0PPaioLkRHLLKQAFzdCcTkgoQwckVuuGAY4HksuUriqIEFTYjS7YAiWwWyv1m9at9CSTHntqFo2Zx7Vnvp65NEdaReVooGRr8tfoEzkaKx.jpg?r=f8e",
+     "url": "https://www.netflix.com/watch/82622057",
+     "duration_sec": 1332,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 25,
+     "id": "82622056",
+     "title": "التفكير في الإنجاب",
+     "description": "يُعلن \"ديكن\" و\"كيلي\" عن حملها بطفل جديد، ما يفتح نقاشًا بين \"دوغ\" و\"كاري\" حول إيجابيات وسلبيات التفكير في تكوين أسرة لهما أيضًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSgv2vSdAQA8_0zDVqK3PN67pOsnGqMCuHQNQ60eax9pDjgD8JcU1SrK9BXZlLBIEUAkrVXs-mya0vIVMz3guGrlgEvuwFIutaKOrgIyZZQdWgjDHkepWgR4.jpg?r=9a6",
+     "url": "https://www.netflix.com/watch/82622056",
+     "duration_sec": 1352,
+     "air_date": "2026-06-03"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:56:06+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "82622058",
+   "title": "موسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "82622059",
+     "title": "توصيل مزعج",
+     "description": "بعد أن يجرّب \"دوغ\" قيادة دراجة \"ريتشي\" النارية الجديدة، ينطلق لشراء واحدة لنفسه دون موافقة \"كاري\". وفي الأثناء، يقرر \"آرثر\" أنّ الوقت قد حان للبحث عن وظيفة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX84qS4Cnde50IXqAODTikndbI77meLDykI7jnj9Hdvleogn0u3Sj-gQw6cahHBZEM7WrzL6wppV1CEfhkLC_Svqu3kxLSOIlUAE7pZxtqjUIFT-EHg8Tz8A.jpg?r=664",
+     "url": "https://www.netflix.com/watch/82622059",
+     "duration_sec": 1349,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 2,
+     "id": "82622060",
+     "title": "مشاكل أنثوية",
+     "description": "يخرج \"دوغ\" مع رفاقه لمشاهدة مباراة بيسبول. ومن جهتها، تحاول \"كاري\" قضاء الوقت مع إحدى صديقاتها... لكنها سرعان ما تكتشف أنّه لا أحد حولها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTcF2VG0SYdFW1k3hFoMpMDrqyrkL_DuCJCt45TI4HSarp5f5BIY5yOsIYiW3brbx1rIa-NWWbHukQnY1qSimqVq3SosbvCGdOibhUmRmf7FBCu5Ui2AqwSB.jpg?r=9e7",
+     "url": "https://www.netflix.com/watch/82622060",
+     "duration_sec": 1346,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 3,
+     "id": "82622061",
+     "title": "ضربة موجعة",
+     "description": "بعد تعرضه لحادث محرج في العمل، يتحامل \"دوغ\" على ألمه ليحضر مع \"كاري\" مقابلة في المصرف للحصول على قرض... بدلًا من الذهاب إلى المستشفى.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUBbZQwLn7MUxNV9OV0jhmErAhKaXmfGdz5mWjeCaz2ZdoVNe73LZrrSz6VHOknIx1tQvakZp6bbGsf6XvfV14pTUhyRuBl9aWiB2eIICo0wdxZSbWnysyfm.jpg?r=a3a",
+     "url": "https://www.netflix.com/watch/82622061",
+     "duration_sec": 1340,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 4,
+     "id": "82622062",
+     "title": "والدان عالقان",
+     "description": "حين يطلب منهما آل \"بالمر\" أن يكونا عرّابين لطفلهما، يتردد \"دوغ\" و\"كاري\" في تحمّل هذه المسؤولية. وعلى صعيد آخر، يحصل \"آرثر\" على ترقية في عمله بمتجر \"البريتزل\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeqQosectzmx5_sMCst8XpjJJ4sOAlVUjK0785CDTK2HmS-dziNFBTGiKnqTT6CqZNOL-OSGvg5_B97XsXsrapcdw_a0Vhd_ClWUXr5kPvCb-diqsOmG2KgG.jpg?r=4d9",
+     "url": "https://www.netflix.com/watch/82622062",
+     "duration_sec": 1345,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 5,
+     "id": "82622065",
+     "title": "خسارة التلفزيون",
+     "description": " تنسى \"كاري\" إغلاق باب المرآب عند عودتها إلى المنزل في وقت متأخر. وفي صباح اليوم التالي، يُفاجأ \"دوغ\" باختفاء تلفازه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb5EE1KeUzammbab3NJAmYLBjP8UoAXdqCZ1I3ePz65vJa8kxFF-zLhgZ-nbdKcpwcBcxw3XGeL8BOOR8xMaBqLhSdtITwEltudCZDbjFenS_rr4jb7eVpE8.jpg?r=5af",
+     "url": "https://www.netflix.com/watch/82622065",
+     "duration_sec": 1288,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 6,
+     "id": "82622064",
+     "title": "دوغ المطرود",
+     "description": "يخشى \"دوغ\" و\"كاري\" أن يكونا قد جرحا مشاعر \"آرثر\" بعد أن يدركا أنّه سمعهما يتذمران منه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZNVHqYFHwQNmysBC0J8ojOaTGGaYZkOdmxjGRzxuSOKrqONRAjSbSpbPVtWPUVIPkcQN5cVxqfruWggu_LCqUZlPwRO6rUk6Meq3Fv5KZtC98FqurVRoP5z.jpg?r=0b4",
+     "url": "https://www.netflix.com/watch/82622064",
+     "duration_sec": 1326,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 7,
+     "id": "82622066",
+     "title": "الرحلة",
+     "description": "احتفالًا بذكرى زواجهما، ينضم \"دوغ\" و\"كاري\" إلى آل \"بالمر\" في رحلة تجعلهما يكتشفان على مضض تفاصيل الحياة الخاصة الصاخبة لـ\"ديكون\" و\"كيلي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUlZIo_bZcRdN3ZW72k0u9ms7Ysj0i5deLXExxsUWiJyb5tIu5yx84_L4S_MtsHZh7BtHOVybb3G1jjLg_1FQJfbXyU3G9rvJk-JGcK8-YL_VzJIcSPUgQ27.jpg?r=5ac",
+     "url": "https://www.netflix.com/watch/82622066",
+     "duration_sec": 1353,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 8,
+     "id": "82622063",
+     "title": "مأزق",
+     "description": "عندما تتزامن مباراة فريق \"جيتس\" مع ليلة خروجه في موعد غرامي مع \"كاري\"، يدعو \"دوغ\" \"راي\" وزوجته \"ديبرا\" إلى العشاء، آملًا أن تنسجم الزوجتان ليتسنى له ولصديقه الاستمتاع بكرة القدم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRf9ceW9mjoICZIdwdRdM4XRqtZbLr1yasN970nthPCegWDWWzJJyLl5aqn3bgC2WAwQ4q1Wrg4YexY8ZEF-rqMCX_CeWr2FttCXxsUI1AU23hSX9Zh2aTz6.jpg?r=7a3",
+     "url": "https://www.netflix.com/watch/82622063",
+     "duration_sec": 1322,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 9,
+     "id": "82622068",
+     "title": "الحلوى",
+     "description": "تصل ثقة \"دوغ\" بنفسه إلى عنان السماء حين تغازله نادلة. وفي الأثناء، ينضم \"آرثر\" إلى آل \"بالمر\" وآل \"هيفرنان\" لمشاهدة فيلم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU7eBUVsvZbgDFskoJ_QcZRn81t6ogQ899dbHuW48N-PvZcZZrIc85vIBdgJNtTlQVtPkzCxLQvCWvdXUDPHJ73JTh37LziHQlw-xQHDsqrdXzZAwPvEmmdx.jpg?r=955",
+     "url": "https://www.netflix.com/watch/82622068",
+     "duration_sec": 1351,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 10,
+     "id": "82622067",
+     "title": "عطلة جوّالة",
+     "description": "حين تدعو \"كاري\" صديقتها \"سوزي\" وزوجها غريب الأطوار للمبيت معهما خلال عطلة عيد الشكر، يدبر \"دوغ\" خطة لإفساد هذه الاستضافة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABY41GHDtGy0udMzaDDOL98yRZyLOwPSSObzxYRxGNBoTjE5cJ4tVV7y86fOBTAuQItZj4UnTqhJXwWva5acU_jQQbThDA2E2kGJj5TNgPerdCIN7P3Q2D0iY.jpg?r=1d5",
+     "url": "https://www.netflix.com/watch/82622067",
+     "duration_sec": 1349,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 11,
+     "id": "82622069",
+     "title": "الاستغناء عن كاري",
+     "description": "تهدد الحانة المحلية بوقف رعايتها لفريق \"دوغ\" للبولينغ إذا استمرت الهزائم، ما يدفعه إلى محاولة إصلاح الحلقة الأضعف… \"كاري\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUKWLMKkVP_NR_zUnZz6UmWCdHgrhMTPknmdmLxQ9eU1vdv6yKhf8GM6fgGZ4ay548cAzT2hf0m5fybVWMJeaa7e-ELabWLUL5a5MWKo_fdDbyzIyrdeeNIT.jpg?r=ce5",
+     "url": "https://www.netflix.com/watch/82622069",
+     "duration_sec": 1329,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 12,
+     "id": "82622070",
+     "title": "أرباح وهمية",
+     "description": "عندما يحصل \"دوغ\" على مكافأة ضخمة في عيد الميلاد، تحاول \"كاري\" إقناعه باستثمارها في الأسهم، بينما يدخل \"آرثر\" في حرب الزينة مع الجيران.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTVVcnRXNPZby3HjnTbyxniJcgq7yzvdxTIMPnko2bjoYgxiKv90uypcs7Wjl3-eBZac-ZgXTivRcVHeHsxCIolHy68MPl7-DDGHu47THffq3f5I44e57kIy.jpg?r=09a",
+     "url": "https://www.netflix.com/watch/82622070",
+     "duration_sec": 1346,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 13,
+     "id": "82622073",
+     "title": "معروف الحفل",
+     "description": "يصل \"داني\"، قريب \"دوغ\" المزعج، إلى المنزل ليعلن اقتراب موعد زفافه، فتتبادر إلى ذهن \"كاري\" فكرة بشأن الشخص الأنسب ليكون إشبين العريس.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQ3GygeuX-x3gFXM9yoTE6JMXjnir5hL3SQDl8j_IU97pxAu4Wli1eWnXKWTxubN54HWRDbzvEFJqttZtupFDQNaDZVJ8yC0T8E4RWQFphV1BAEbyKpd61bf.jpg?r=1de",
+     "url": "https://www.netflix.com/watch/82622073",
+     "duration_sec": 1346,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 14,
+     "id": "82622071",
+     "title": "حجز باستر",
+     "description": "يشعر \"دوغ\" بالإهانة عندما لا يتذكر فريق كرة القدم في مدرسته الثانوية لعبته الشهيرة المزعومة، بينما يسعى \"سبينس\" للحصول على اعتذار.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdB8KF2vJ2MPvzSsLnbPWERtqA-CUKTp9NjYA2cs1T0L32jV_uWRlXuiSByhQlubLCVN0dvfbcdEEHEzh6ZzmJ_Mu-JPKg-vlwKwF_C5yj3kPy4-2bu4tI0D.jpg?r=5c2",
+     "url": "https://www.netflix.com/watch/82622071",
+     "duration_sec": 1285,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 15,
+     "id": "82622072",
+     "title": "أبي المتجمد",
+     "description": "عندما تضرب موجة صقيع منطقة \"كوينز\"، ينتقل \"آرثر\" إلى الطابق العلوي هربًا من البرد، ما يجبر \"كاري\" و\"دوغ\" على التأقلم مع تصرفاته الغريبة والمزعجة في الغرفة المقابلة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWxSXcldAT1sNViNacRlKam77T8LsjOSeefBKNDQk8oesY5zWicB_1LAQULLhWiBF00kFG2pKgehWCcOMzB-lF4AByLuNwhh7Iv5Uwp0OrXC_MQnqhyFXsqW.jpg?r=640",
+     "url": "https://www.netflix.com/watch/82622072",
+     "duration_sec": 1255,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 16,
+     "id": "82622074",
+     "title": "لعبة عادلة",
+     "description": "يدعو \"ديكون\" و\"كيلي\" عائلة \"هيفرنان\" لقضاء ليلة ألعاب، لكن \"دوغ\" يُفاجأ بمدى إصرار \"كاري\" الشديد على الفوز.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQ6E4Uzr168KhFlt3ZZaf8gNiDyf-XKiBkKx3ID2ccLxsPdtN5mMU_CEjRQIeGroNHLpG09YlivU5rg8P7oKS7Wt2LdmXHFWmtfPD7QtMYvrzBr0nnlPb9vt.jpg?r=b55",
+     "url": "https://www.netflix.com/watch/82622074",
+     "duration_sec": 1279,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 17,
+     "id": "82622076",
+     "title": "النتيجة لقاء",
+     "description": "في عيد الحب، يسترجع \"دوغ\" و\"كاري\" ذكرياتهما معًا، ويتأملان لقاءهما الأول يوم كانت حياتهما مختلفة تمامًا عمّا أصبحت عليه الآن.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUSLKcfrF4mR8ZT-HRbCCIjF6mlXzB0Rt2H4sEIxPf-OVxAm3ogFUFwVwLqoazCxJaIp15C23vWCPhzJMIcuFpuli7ndX3zukeokQy_1MXvHEs74rqeCwTGU.jpg?r=226",
+     "url": "https://www.netflix.com/watch/82622076",
+     "duration_sec": 1354,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 18,
+     "id": "82622075",
+     "title": "عائلة شمينكمان",
+     "description": "تشعر عائلة \"هيفرنان\" بالغيرة بعدما يُبدي صديقاهما الجديدان إعجابًا كبيرًا بـ\"ديكون\" و\"كيلي\"، بينما يعثر \"آرثر\" على قسيمة شراء لرقائق الحبوب المفضلة لديه في طفولته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZqDcEuZUWxjVviboPsHt9zUQO8VHkTSxlM6MUBqubYRM7GtetsPRPW5fLW4KX_uAAibAu4UByrBwbhlIst2BQwzK4_n61jVu2a5HReO3SYXOAhFiKGqwFfa.jpg?r=844",
+     "url": "https://www.netflix.com/watch/82622075",
+     "duration_sec": 1353,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 19,
+     "id": "82622078",
+     "title": "مفاجأة أرتي",
+     "description": "بمناسبة عيد ميلاد \"آرثر\" الخامس والسبعين، تُحضّر \"كاري\" حفلة مفاجئة وتطلب من \"دوغ\" إبقاءه بعيدًا عن المنزل إلى حين اكتمال الاستعدادات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTrDTTIGy-rE4J4y3g-yEeX4iCTJqwEbeeIIvid1V8m5ziRkK5lV4bazOiT2EnhuaUZJJlAfnWLiDvJQD-ZvMzWgwRYgZ6UqhCIIsG2s6C7IOJLRPo_iZNU4.jpg?r=65f",
+     "url": "https://www.netflix.com/watch/82622078",
+     "duration_sec": 1333,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 20,
+     "id": "82622077",
+     "title": "جنون الخسارة",
+     "description": "بعد موافقته على حضور عرض برفقة \"كاري\"، يكذب \"دوغ\" بشأن اضطراره إلى توصيل شحنة أخرى، ثم يتسلل مع \"ديكون\" إلى \"أتلانتيك سيتي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbpUjTYV0JudalJRqo8i7KcITHcBuxEF8Ny37iAl_uXN1uMMAizUaRoS1tcBTzO_wZWZd81975vJ4kCB5yVABKj0Vt-GZqxPpUcwepYOQVKB4AtIPzWjKaln.jpg?r=814",
+     "url": "https://www.netflix.com/watch/82622077",
+     "duration_sec": 1327,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 21,
+     "id": "82622079",
+     "title": "غلطة كبيرة",
+     "description": "عندما يكتشف \"دوغ\" أنّ \"ديكون\" يشارك في أعمال تطوعية، يقرر أنه بحاجة إلى بذل المزيد من الجهد لمساعدة الناس، بينما ترتكب \"كاري\" زلّة فادحة خلال مكالمة هاتفية مع رئيسها في العمل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABT5_sg1HUejQ5HevOcrSHExPpGoKFI2mlOhyNduI6Qn-u2wSdLGx38sLhqGyLKlQPOxyNoL4IrZe4A7K9go0kY4ag1Ls65MEkRvcKoab9-ZV-DctsGbihcO7.jpg?r=c95",
+     "url": "https://www.netflix.com/watch/82622079",
+     "duration_sec": 1319,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 22,
+     "id": "82622080",
+     "title": "سهل الخداع",
+     "description": "أثناء اضطراره إلى تناول العشاء مع عائلة \"ساكسكي\"، يتورط \"دوغ\" في مخطط احتيالي هرمي لبيع فلاتر المياه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdofTSIWFuGNLm4S2E-kO6dmYx4f9_3hCaFpo_Wg3MUx39ARmjY96xy9CoE7-DBs8PpbpeBCjcjjRrbD9KKZdhUoBKWQebPYPBh2ck4eBWFyHVjoym3yUnt-.jpg?r=1a0",
+     "url": "https://www.netflix.com/watch/82622080",
+     "duration_sec": 1316,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 23,
+     "id": "82622081",
+     "title": "طابور المطعم",
+     "description": "يتحمس \"دوغ\" لاصطحاب \"كاري\" إلى مطعمه المفضل الجديد، لكن الأجواء تنقلب رأسًا على عقب عندما يخطئ المطعم في تلبية طلبها، بينما يسعى \"آرثر\" جاهدًا للحصول على حقيبة قماشية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYM93ZEPLGqGkveU3ooQJv3E3I5KstYovqiAs6QdAuFQ9Vs-rTFnyEvnuPKFvmCyKvY5_eGAEu7yvm74j5YlBjMGGvltS2paOJXWlA0i_8LA5VBofksxj1MN.jpg?r=02e",
+     "url": "https://www.netflix.com/watch/82622081",
+     "duration_sec": 1320,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 24,
+     "id": "82622083",
+     "title": "أثر الزهور",
+     "description": "تصبح العدالة على المحك حين يقع الاختيار على \"آرثر\" لأداء الخدمة في هيئة المحلفين، بينما ينفد صبر \"كاري\" بسبب افتقار \"دوغ\" المستمر إلى الرومانسية وعدم رغبته في بذل أي جهد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV16viKp_wpAt7HFv8aNyZFZP7w49zkzn7qObb93v7SODzMaMfsqv9_auxfWpHI3OxPG61eCq0xaoATf9l4qad6POkwz7m-aIhZSyuzBc6_rVLSEJAb7XRso.jpg?r=494",
+     "url": "https://www.netflix.com/watch/82622083",
+     "duration_sec": 1349,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 25,
+     "id": "82622082",
+     "title": "بلد التأنيب",
+     "description": "عندما يتحدث \"دوغ\" مع سائق مقطورة سفر، يحاول إقناع \"كاري\" بتغيير خطة عطلتهما من رحلة رومانسية إلى \"باريس\" وجعلها رحلة برّية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV7tpbHPdoX_nUog_ftkexz7-Bn3BuWPYUfbEFHRU7tjp9A9pnCoFVrUqavzl38uPz4ew5coDUlO40zUb7rJuy3zSCegBPxiAWp253LLh2pepvPUDBKS1jdY.jpg?r=701",
+     "url": "https://www.netflix.com/watch/82622082",
+     "duration_sec": 1342,
+     "air_date": "2026-06-03"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "id": "82622085",
+   "title": "موسم 3",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "82622088",
+     "title": "تقليد ريكو",
+     "description": "يبدأ \"آرثر\" بالبحث عن شخص يساعده في كتابة سيرته الذاتية، بينما يساور \"دوغ\" القلق حيال استمتاع \"كاري\" بشخصيته البديلة أكثر من اللازم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX0tTdzFFbwG-UDVLUbAZbTrVL-Ati0Ngp6XHd1jJAXCUg87HQXrSS8UvBmkXM1fIBnjfcU37veMam40faG3UlwkHjNbTRYSr1phl67MQl7XwvhQBcP2GcUB.jpg?r=989",
+     "url": "https://www.netflix.com/watch/82622088",
+     "duration_sec": 1246,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 2,
+     "id": "82622087",
+     "title": "الساخر الجبان",
+     "description": "تنجح \"كاري\" في إقناع \"دوغ\" بتقديم بطاقة تهنئة لرئيسه، مما يؤدي إلى طلب الشركة منه تنظيم حفل كوميدي ساخر في احتفالية قادمة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU_cprU3osWEmkDezF9B5AdpDif2ZuWKlTV6yJAZDiYsdh3X2UrHVD1PbTqqSVZj4Ae_BA9x6PfYR7oLWF9bpfIX7LZSZ82zwp-jZnEVRjI_PVONdHjLkNQd.jpg?r=630",
+     "url": "https://www.netflix.com/watch/82622087",
+     "duration_sec": 1249,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 3,
+     "id": "82622086",
+     "title": "فاتي مكباتربانتس",
+     "description": "يعلم \"دوغ\" أن \"كاري\" كانت تشتري ملابسه من متجر المقاسات الكبيرة والطويلة، ويبذل \"آرثر\" جهدًا كبيرًا للحفاظ على سلامة العائلة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZibbJQezXmevmbuv9QJfTYaUwol9lsMAHs_xVzzRzYqqAJ_tMzmhlAf5NV0Dsq61C054olI5xXecD6MrdJpRb5GT4XlnkGf4vQqvavvq3g_6OUN85XJ7iSj.jpg?r=367",
+     "url": "https://www.netflix.com/watch/82622086",
+     "duration_sec": 1246,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 4,
+     "id": "82622092",
+     "title": "معاناة على مقاعد الدراسة",
+     "description": "تخطط \"كاري\" للعودة إلى مقاعد الدراسة بعد شعورها بفقدان الثقة بالذات أثناء خروجها لتناول العشاء مع زملائها، مما يضطر \"دوغ\" للبحث عن طريقة ليُسلّي بها نفسه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQHjDFaWr-NSF7pa3nXML9x3m2A-Id1q7aE5un3tOkmFYmB0Gz6TUfg8uXdB9FSTTwemNmEgPVJUbNZ51sQqOtfz0hPSDnDMLArlmNMDJB-nw-w5hX3D8cuF.jpg?r=7ee",
+     "url": "https://www.netflix.com/watch/82622092",
+     "duration_sec": 1247,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 5,
+     "id": "82622089",
+     "title": "إضراب",
+     "description": "بعد تعطل سيارتهما أثناء ذهابهما لشراء وجبة خفيفة في وقت متأخر من الليل، يشتري \"دوغ\" سيارة \"جيب\" جديدة بشكل متهور دون أن يخبر \"كاري\"... تزامنًا مع إضراب نقابته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVzEuO4hezRg407vFKw5EXO210BM7IMyRZOnpbNUhTAW8NwfOb1oe3hxrqHawSQdevkkHsDRHaWrj8UE0BCmN5ZUedU2ZWJSyjdn4esGsatG3BdoQ7xbwmCM.jpg?r=a9d",
+     "url": "https://www.netflix.com/watch/82622089",
+     "duration_sec": 1247,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 6,
+     "id": "82622090",
+     "title": "الإضراب الثاني",
+     "description": "بعد مُضي أسبوعين من إضراب نقابة \"آي بي إس\"، يزور \"دوغ\" أخته \"ستيفاني\" إثر شعوره بالملل الشديد، والتي تقترح عليه بدورها أن يصبح معلمًا بديلًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZGMrQ9OhFS-76V-wC0lyKfPW7mYukYOVlC2vj6IyYz4KXcMVgLafQpGPNCD3nvsLw9EwRDKiyr5NDQ0S-BOB-zjESmAJyenH8ku7DFof3dGGMkWGD67Smp-.jpg?r=ea6",
+     "url": "https://www.netflix.com/watch/82622090",
+     "duration_sec": 1344,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 7,
+     "id": "82622091",
+     "title": "إضراب بلا نتيجة",
+     "description": "مع استمرار إضراب نقابة \"آي بي إس\"، تشعر \"كيلي\" و\"كاري\" باليأس، فتضعان خطة لمنع \"ديكون\" و\"دوغ\" من قضاء الوقت بكسل في المنزل والنوم طوال النهار.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf_-lOwyYQXdDyVmlTuZpTqiPSKoWa-Td7SWLXIy4_RC8rmY4FEx9PAEZlh7aEwSQVh9pywv1tbjE3UcJFnQPDEncvRrsoAvL3nHiG0AbZiJGkB-g2Dbr2ya.jpg?r=fde",
+     "url": "https://www.netflix.com/watch/82622091",
+     "duration_sec": 1249,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 8,
+     "id": "82622093",
+     "title": "لقاء سوداوي",
+     "description": "أثناء إقامتهما لعشاء احتفالي، يتذكر \"دوغ\" و\"كاري\" أول عيد شكر لهما معًا، ويختلفان حول من اعترف منهما بحبه للآخر أولًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTlUlo7Ar_CbL-70VcKSVu0RtCd6QECvJPbOpxE9iqJb-Ohkaj-BLXzMYbEK7Z7kyLtcG_VdM_QhQ_AGpzASZPTiKXjdG6dsC6YOy5mDTEH1K2eEUi7nl4DP.jpg?r=991",
+     "url": "https://www.netflix.com/watch/82622093",
+     "duration_sec": 1246,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 9,
+     "id": "82622095",
+     "title": "مجالسة الأطفال",
+     "description": "حين يضطر \"ديكون\" و\"كيلي\" للسفر بشكل عاجل إلى \"شيكاغو\" لحضور جنازة، تتطوع عائلة \"هيفرنان\" لرعاية أبنائهم، الأمر الذي يثير إعجاب \"دوغ\" بغريزة الأمومة التي تتمتع بها \"كاري\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbyCf_plv0bhtdxMRBvfa1TGMtZ3YAMC67FbZo1ND7SbTua7eNOJxnRr0_bBSgNBVivFLG6mb4nxVeWeBhIYHAKy_xrnv0k_MPLaHleQxdQgFhC5BndhZa6o.jpg?r=582",
+     "url": "https://www.netflix.com/watch/82622095",
+     "duration_sec": 1247,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 10,
+     "id": "82622094",
+     "title": "مشاكل خاصة بالعمل",
+     "description": "يُضيف \"دوغ\" رقم \"ديكون\" لاشتراك في مجلة للبالغين ضمن آخر تطورات حرب المقالب القائمة بينهما، فيما تجد \"كاري\" نفسها أمام مشاعر متضاربة حين يعرض رئيسها وظيفة على \"أرثر\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeUgEkA8ztwth4F83cxGqvLyY6jT6XUUFajuXrIwjdZmMTPGKcMo5fA1AZ_Qjmvovvqckb8ZOnns_Ptzr4XV4ZAoZVpMbRCA6noLg1t4QKTufdfxhaLDoIbn.jpg?r=f8f",
+     "url": "https://www.netflix.com/watch/82622094",
+     "duration_sec": 1247,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 11,
+     "id": "82622096",
+     "title": "كاميرا أفضل",
+     "description": "مع اقتراب حلول عيد الميلاد المجيد، يقرر \"دوغ\" شراء كاميرا لـ\"كاري\"، لكنها تحصل على واحدة أفضل منها في عملها. ويتعرف \"آرثر\" جارهم الجديد المشهور.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYnVaRRRg1aJD7iVlxfZOUHzKWU3fYtoLffhvF-G1gcfK3MmMHjHzzUJ2E6xtTkjWqIqST0EH4Z-Qtly8CsaBNwlQnVjdRLoJGDWhZjInrhYVU5LUgvBdHdD.jpg?r=525",
+     "url": "https://www.netflix.com/watch/82622096",
+     "duration_sec": 1248,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 12,
+     "id": "82622097",
+     "title": "حضور حفل الزفاف",
+     "description": "يتفق \"دوغ\" و\"كاري\" على حضور زفاف صديقتهما، دون أن يدركا أن الحفل سيُقام على بُعد مسافة خمس ساعات بالسيارة. ويجرّب \"آرثر\" و\"سبينس\" بعض الأحذية المخفّضة ويشتريانها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRca8VU6CF3ELQIrtLn_N-tyPtHTIchLJn9MmC1h9BIFwzBcfW-WYSsF7NrOfvUZzWOpsuXxc_4IDmP86_1Wuy1NYsG67AbIt2WZHXE2L3ffawfrn8xjp_Ex.jpg?r=1a6",
+     "url": "https://www.netflix.com/watch/82622097",
+     "duration_sec": 1248,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 13,
+     "id": "82622100",
+     "title": "جودة وضوح عالية",
+     "description": "مع اقتراب موسم \"سوبر بول\"، يحاول \"دوغ\" إيجاد طريقة للحصول على تلفزيون عالي الدقة لمشاهدته، ويجذب \"كاري\" ورئيسها إلى اتباع خطته المهمة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUZed4uGpe9oe9Q5hZvgO_2fh03Nd3rkJFOALy9G2U4j5mAfU9xmdAqs6IVYFE-lBkp2AGhb6KNsHxpqe_WxMn2KxV7BKPkBAm3ahPDNBgZTb0U44CpxLUth.jpg?r=f46",
+     "url": "https://www.netflix.com/watch/82622100",
+     "duration_sec": 1247,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 14,
+     "id": "82622099",
+     "title": "معركة كرات الطلاء",
+     "description": "بعد ذهابهم للعب \"كرات الطلاء\"، تصبح الأجواء محرجة بعد اعتراف \"كاري\" بأنها تجد \"ديكون\" جذابًا، فيما يكتشف \"سبينس\" أنه لم يُدعَ للخروج معهم. أما \"ستيفاني\"، فتعمد إلى مواجهة \"ريتشي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYy7VbWoqhfv1UwS7jKiN3lqb_OpHcml9VKcCNa1TPILEJnPlQ9K8F67mXMEt6VatKN4VfqbBAZPNZ44Mgj6kSZ9dzrtG_6G2ANy2bsocbe0WYT1BapXswIb.jpg?r=eb3",
+     "url": "https://www.netflix.com/watch/82622099",
+     "duration_sec": 1249,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 15,
+     "id": "82622101",
+     "title": "متاعب ديكون",
+     "description": "أثناء شرائه طعامًا جاهزًا، يرى \"دوغ\" صدفة \"ديكون\" وهو في موعد غرامي مع امرأة أخرى، ويجد صعوبة في إخفاء هذا السرّ عن \"كاري\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWjldW1s1HeLE1HMZO45CWXAL5ixppwbtqbrKpypuN792xmuO9yhJn2T2VZNwkJkfZwFsJR5wBGZOCPkQm1FMophGE5lVJZw1jNHE4h3Th8pEkJ_6_h8Qo6B.jpg?r=331",
+     "url": "https://www.netflix.com/watch/82622101",
+     "duration_sec": 1247,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 16,
+     "id": "82622102",
+     "title": "وقت مستقطع",
+     "description": "لتحسين أسلوب تواصلهما معًا، تقرر \"كاري\" أنه يجب عليها و\"دوغ\" الامتناع عن العلاقة الحميمية لمدة أسبوعين، بينما يدعو \"آرثر\" امرأة يواعدها لتناول العشاء معهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaGbBgI_1kPsdRoJdn0vzYyIPbgZZzxC8WaUdhTskWRdaFma0HM9cd9MZvLsLrClSNEzq8-ShUsqM9up49ONIYGuC3dGZP0GvpgZhc2S0D-TGjM_Hx88OkZb.jpg?r=a33",
+     "url": "https://www.netflix.com/watch/82622102",
+     "duration_sec": 1246,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 17,
+     "id": "82622105",
+     "title": "أحلام تلفزيونية",
+     "description": "بعد موافقة \"دوغ\" على حضور ندوة \"كاري\"، يقرر الذهاب للعب كرة القدم مع أصدقائه بدلًا من ذلك، ويكذب عليها بأنه يجب عليه العمل حتى وقت متأخر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABba8ZxzJ51cdht4H6Sdq_dIXTJeboGI979M3WviH5zQTQ5bmfYigWaPbcNr3A91d4kgj_z6uaNpBH0xFEzDk-KZ2po1lan3rcYNIaQHdn9x-MbYhpwO1FmOV.jpg?r=c1d",
+     "url": "https://www.netflix.com/watch/82622105",
+     "duration_sec": 1247,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 18,
+     "id": "82622098",
+     "title": "دواء الأب",
+     "description": "يترجّى \"آرثر\" \"دوغ\" كي يسمح له بالتملص خفية من حفلة مركز المسنّين، مما يوقع كلاهما في مشكلة عندما تكتشف \"كاري\" أن والدها مفقود.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdXbSQ8FaYg4dONC2Xm2p9IrPCdjFoGBW_owRTq_l7ZII1N_Q6V_t6HjqMmh2QR3bkYVcyB9anRRnzOp4DS8Nc2LnIrp2KCUziOz917QDM5ULUyo--5S_TMC.jpg?r=e57",
+     "url": "https://www.netflix.com/watch/82622098",
+     "duration_sec": 1247,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 19,
+     "id": "82622103",
+     "title": "صفقة رابحة",
+     "description": "بعد مصادفته لأحد زملائه السابقين من الذين عمل معهم في \"فيديكس\"، يشعر \"دوغ\" بالإحباط من بطء تقدمه الوظيفي في \"آي بس إس\"، فيما تساعد \"كاري\" \"لو\" في زيادة سُمرة بشرته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeZ1hfk0gAvpuSebl2rppvOaUsHcLbpc_RDbiXE3cVrObRdEjMf9qkj2wDQBMp8CopUe2ijPVegxz-qb7sMyDFHGl_C2s7arhf3MqvktYkTW-J5ARifpVSAo.jpg?r=133",
+     "url": "https://www.netflix.com/watch/82622103",
+     "duration_sec": 1248,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 20,
+     "id": "82622104",
+     "title": "قلق الانفصال",
+     "description": "تنضم \"كيلي\" إلى عائلة \"هيفرنان\" في الذهاب لمشاهدة فيلم، حيث تنسجم منذ الوهلة الأولى مع أحد أصدقاء \"كاري\" من العمل. ويتأقلم \"سبينس\" و\"ديكون\" مع حياة السكن المشترك.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQ-DiRqPRjBTuakfplKrbNBA78m2DVPN64UIMdG8XGakstA8igjubtl0jOwFDxeiKoUbnTPtDv82oe6t8XVaBMUe45R9WjUyK2yrtjT3TuJmQVhtKNGIImqT.jpg?r=42e",
+     "url": "https://www.netflix.com/watch/82622104",
+     "duration_sec": 1247,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 21,
+     "id": "82622106",
+     "title": "وقت المغادرة",
+     "description": "يذهب \"دوغ\" لزيارة والديه أثناء توقفهما المؤقت خلال رحلة لهما، ويطلبان منه التوقيع على وصيتهما. ويحاول \"آرثر\" أن يحصل لهما على هدية فاخرة من متجر السوق الحرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUoLjwFaXhCtvvP5iVV1LxzSxJrpXxEc-x7iADaO3GgjyU3buZaW1dWr9nZ9h3Mk81YS9i0cK8GndspH0dQA-oqWp2PEMRwelhTLqklgavqlWJYgWK9ZAN7y.jpg?r=02f",
+     "url": "https://www.netflix.com/watch/82622106",
+     "duration_sec": 1247,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 22,
+     "id": "82622107",
+     "title": "جيران المسبح",
+     "description": "بعد أن تدمر العاصفة سياج فناء منزلهما، يُذعر \"دوغ\" و\"كاري\" من اقتراح جيرانهما المزعجين من عائلة \"ساكسكي\" على الحصول على فناء جديد مشترك بتصميم مفتوح.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTEXut-8iJm9DAgLi4Ndzb4KWHPHDsuq6ajjA8NbuHQusuih1lqxUrih_L6crkMAVBtWffgOQ0BD55Guh_6tYfkma9G8FbZuV58oXOhJbBgf-83vsYOFK5C0.jpg?r=4fa",
+     "url": "https://www.netflix.com/watch/82622107",
+     "duration_sec": 1247,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 23,
+     "id": "82622108",
+     "title": "مقابلة عمل شكلية",
+     "description": "يغضب \"دوغ من \"كاري\" حين تقترح إمكانية انضمام ابن عمه \"داني\" إلى فريق \"آي بي إس\"، لذلك يطلب من رئيسه أن يمنحه فرصة لحضور مقابلة شخصية دون الحصول على وظيفة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeb5C0irnFhe8RUrVGd8YGyyTgvl6Bg-bqoMJgfwlplTkLEDSAsTuG9TI8LG0OTCOxJ3M_MuRtsMz85BafVcfrhu9EgZ5FFXlqudajENGQv8IQPYKFjHXlLn.jpg?r=42c",
+     "url": "https://www.netflix.com/watch/82622108",
+     "duration_sec": 1247,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 24,
+     "id": "82622109",
+     "title": "توتر الحمل، جزء 1",
+     "description": "بعد أن يستولي \"آرثر\" على الحمام لاستخدامه الشخصي، يبني \"دوغ\" له مرحاضًا في الطابق السفلي على مضض. وتُجري \"كاري\" اختبار حمل بعد أن شعورها بالإعياء.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfK-BjM-qVnQkqEs91L9KfSxm4bchNbKxrjqJmVQAcXHp5YrwWW4TiwfUauTs7FrjEQwy972nuABFDvHWLdQGSCiqTFv6Rr5szzwwvKmBgnB2bhK_oJeYVpS.jpg?r=07a",
+     "url": "https://www.netflix.com/watch/82622109",
+     "duration_sec": 1250,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 25,
+     "id": "82622110",
+     "title": "على أبواب الأبوة، جزء 2",
+     "description": "في محاولة لتحسين وضعهما المالي، يبدأ \"دوغ\" العمل في وظيفة ليلية كسائق ليموزين. ويتوجه \"سبينس\" إلى \"ديكون\" لمناقشة ترتيبات معيشتهما معًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbuKbU6iz3bUfioarNTNz1D6knBf-kI1vP_tYXtJp3uCBDPjtN43uxa-oZcDvF2Fctsnf2lu_6Gy9M_5avRAFmrnd4wk22ijltpdQYNCRC4Uq-bT5bG7H53-.jpg?r=8ff",
+     "url": "https://www.netflix.com/watch/82622110",
+     "duration_sec": 1248,
+     "air_date": "2026-06-03"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "id": "82622111",
+   "title": "موسم 4",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "82622113",
+     "title": "تمشّي رجل",
+     "description": "ترغب \"كاري\" البدء بمحاولة الحمل مرة أخرى، لكن \"آرثر\" ولعبة الطاولة الجديدة التي أحضرها معه تقف حائلًا دون تنفيذ خططها وخطط \"دوغ\" لقضاء ليلة حميمية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABegHtnNvmbLWY862VJLjqzLHvrgzc7HOG10zTNefZg5w8b-LTawIjzWW9eoMaAjZn5nbKxKs4dh_aa6KH5gIN97bmq0NrOoNXGaUYV360dUDfPI707hZyozv.jpg?r=ddf",
+     "url": "https://www.netflix.com/watch/82622113",
+     "duration_sec": 1345,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 2,
+     "id": "82622112",
+     "title": "حجاب الرؤية",
+     "description": "بعد علم \"كاري\" عن حاجتها إلى نظارات طبية للقيادة، يُفاجئها \"دوغ\" بهدية عملية تصحيح النظر بالليزر تعويضًا لها عن السنوات التي قدّم لها فيها هدايا سيئة لأعياد ميلادها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTV6i_MaIczxGVb7xZbQf15nq1MpavviTlKAFXpCKMzfWeFhUIeIdS_GMhaF22_hdYNFXCdv2YCqSaXdyzi0R1uSQfxXj5YTIfM-sVZFoD0w35CbZSddY2Kk.jpg?r=c87",
+     "url": "https://www.netflix.com/watch/82622112",
+     "duration_sec": 1346,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 3,
+     "id": "82622115",
+     "title": "سجل قاسٍ",
+     "description": "يحاول \"دوغ\" تحطيم رقم قياسي للشركة، الأمر الذي يتسبب في خلق توتر مع زملائه. ويجد \"آرثر\" زميلة جديدة لفريقه في بطولة الـ\"سكرابل\" بعد رفض \"كاري\" المشاركة معه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQXoLdekpZxz2Y8WXysW9ixun8ix58PkXAVbz1fV86sv4swhNsZbkFhmsHc23dSQQyUBMfTijp7wtGDcu812u-oJaUuKgLFlwHk1FEsXBv0wi8Vd1fzaCC2A.jpg?r=e64",
+     "url": "https://www.netflix.com/watch/82622115",
+     "duration_sec": 1345,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 4,
+     "id": "82622114",
+     "title": "أزمة أصدقاء",
+     "description": "أثناء قيادته إلى السينما، يصطدم \"دوغ\" بسيارة عائلة \"بالمر\" من الخلف ويحصل على فاتورة باهظة لإصلاح الأضرار. ويوافق \"سبينس\" على مهمة لرعاية الأطفال.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa0G8WoeB5JUwe5keXaSnvCPLlHyc2O_K-cQLP1hRVxtUxVh_56b1Lq_D3sFg-uGvDPcvn4qKzkDErTYUQ6Zc9oUAJB8tC9_ZHe8YzFYVAVYxCR86CGHV7Ja.jpg?r=356",
+     "url": "https://www.netflix.com/watch/82622114",
+     "duration_sec": 1345,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 5,
+     "id": "82622116",
+     "title": "المنتجع",
+     "description": "تحضر عائلة \"هيفرنان\" الحفل الذي يقيمه عمل \"كاري\"، حيث يجد \"دوغ\" صعوبة في إخفاء شعوره بالملل. بينما يقوم \"آرثر\" بأمور سيئة أثناء وجوده في المنزل بمفرده.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTT6IEYUp4FLPle_MtxBWdY8_bLWe2WKxAfOh5GUf4PVkrelV-SJzCnUEfleetFA1lo-xgJFv4kx9U3pD9oBZbjPnrQV2Kxmki-RHfGziFYd2WaGS38DR203.jpg?r=814",
+     "url": "https://www.netflix.com/watch/82622116",
+     "duration_sec": 1344,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 6,
+     "id": "82622118",
+     "title": "حلوى القلب المريض",
+     "description": "رغم مطالب والد زوجته غير المعقولة، يقوم \"دوغ\" بوضع زينة الهالوين المخيفة، مما يُصيب \"آرثر\" برعب شديد لينتهي به المطاف في قسم الطوارئ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQKNVktR2JKv3QSJlNw-2olDt3M5gukdZraKoPdxKfSb4umugW9EN1Atq07EVHUjn-Y-YdTooLYNTnqloIMmfs22W43482u8IoyabI2UqOtE82PmtOEA3Cva.jpg?r=e6e",
+     "url": "https://www.netflix.com/watch/82622118",
+     "duration_sec": 1345,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 7,
+     "id": "82622119",
+     "title": "بقلب كاذب",
+     "description": "بينما يستعد \"آرثر\" للخضوع لجراحة في القلب، تذهب \"كاري\" إلى المنزل لجمع أغراضها... وتكتشف رسالة قبولها في الجامعة التي أخفاها عنها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfVURUe8v9v9sB2RKlq_xWhDXYw8SuMRnbXiBnXoo900pcFzxcv_6SrfilfhSIJhh_N4mFIljbAwQ13NOLHlVFLCgDCsV3KH5V6BTsU2-DpsMqEEt_WqvfkX.jpg?r=ec2",
+     "url": "https://www.netflix.com/watch/82622119",
+     "duration_sec": 1346,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 8,
+     "id": "82622121",
+     "title": "حكم مؤبد",
+     "description": "مع عودة \"آرثر\" من المستشفى إلى المنزل، يساور \"كاري\" القلق حيال الآثار الجانبية للأدوية التي يتناولها وتقوم خفية بتركيب جهاز مراقبة للرضع في غرفته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUUUuYEvt2kJAZ0Oqc8dTeKKs_VfRbJK5uZFwFAt6qvm0FEMXReBw1M6_WAU5_06vnNUX4zdCmaIIvkkyxbzQGCZVpESJPqHtLbmdawTmsfNWODaInaX-gaY.jpg?r=964",
+     "url": "https://www.netflix.com/watch/82622121",
+     "duration_sec": 1345,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 9,
+     "id": "82622122",
+     "title": "تهديد زفاف",
+     "description": "حين تجد \"كاري\" بعضًا من كعكة زفافهما في الثلاجة، تسترجع ذكريات الماضي وتتذكر التوتر الذي مرّت به قبل يوم زفافها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV5N7TVO5_S4Xw32qlSqJR_-xG5kuN6CJtv6m2uIynkW4B2ZkjbOIbX4EEN-hl5mH__RDR2X0Uv4VY-tKpXEpTNocmISkZJsovkf42KtgzZhMeSYzEQM-eCf.jpg?r=399",
+     "url": "https://www.netflix.com/watch/82622122",
+     "duration_sec": 1375,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 10,
+     "id": "82622117",
+     "title": "حياتي أولًا",
+     "description": "يأخذ \"دوغ\" قناع الأكسجين لنفسه بعد إطلاقه أثناء هبوط طائرتهما، مما يثير تساؤلات لدى \"كاري\" عمّا إذا كان سينقذها في حالة الطوارئ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUsL5VFXQQKu5APrx4D7L19cJBPD5jVT8o3y0ah2ShElNOxVy0D9QdF29YHMph0G05dL6ZXOOv4Maq-kcK0WwXgMfEAVQOZ7eQpcprUnVQ--qAUwoUyQCtxW.jpg?r=dfe",
+     "url": "https://www.netflix.com/watch/82622117",
+     "duration_sec": 1286,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 11,
+     "id": "82622120",
+     "title": "شهادة خبير",
+     "description": "يُقيم زملاء السكن الجدد \"داني\" و\"سبينس\" حفلة استقبال في منزلهما، وتتردد \"كاري\" في الطلب من \"دوغ\" أن يكون شاهدًا خبيرًا لإدلاء شهادته لصالح رئيسها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQXk0H8HtGzfmWU8tnUS38BUkUMqcFZYwaHxMn11pFa-YPb7Qhsr2a6aVsOWM60vekKG_DrLjKGBWML3zkFPMN9for34PkuuNqK-iLzLD3JiNYfCXORjb02O.jpg?r=eb3",
+     "url": "https://www.netflix.com/watch/82622120",
+     "duration_sec": 1346,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 12,
+     "id": "82622124",
+     "title": "حركة البويضة",
+     "description": "بعد الذهاب لرؤية طبيب الخصوبة، تكتشف \"كاري\" أنها في فترة مناسبة للحمل... تزامنًا مع وصول والدي \"دوغ\" لقضاء عطلة عيد الميلاد المجيد معهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQCUU7YJEzOHfmoXnZ5GCCSMlAsBRQlmJwMZ-0pLyD_eD6-c5L3FCVYE4DrC129GakqTy7Fvp_vvdgQFlNcw1v796emYTsVqqNtSjxi2RnK3jw9BWFfM9IC0.jpg?r=6ff",
+     "url": "https://www.netflix.com/watch/82622124",
+     "duration_sec": 1345,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 13,
+     "id": "82622125",
+     "title": "صراع الطعام",
+     "description": "تستاء \"كاري\" من \"دوغ\" بعد قضائه وقتًا طويلًا مع صديقة \"سبينس\" الجديدة، والتي تتدرب لتصبح طاهية وتحتاج إلى شخص يتذوق الطعام الذي تحضّره.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeiRIzC3-1ev6jWxyGAfP1DAjpurb6XCnbQ7XSXATn6jCCwKDq1bZvbGVo7iAUcF7s2qfonckseYrgxIQAaI2-IQhXIUP19QSnxsx5PYv6spD_dgTL4CnECn.jpg?r=cd7",
+     "url": "https://www.netflix.com/watch/82622125",
+     "duration_sec": 1345,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 14,
+     "id": "82622123",
+     "title": "كآبة مزدوجة",
+     "description": " للاحتفال بذكرى موعدهما الأول، تحجز \"كاري\" دروسًا لرقصة السالسا، لكن \"دوغ\" يجعلها تنضم إلى عائلة \"بالمر\" في رحلة إلى \"أتلانتيك سيتي\" بدلًا من ذلك. ",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZrwBGaKeVzysbUs2Ceo4_VkuZFOzGmWVRQ9CSUn8RTdRHBglRHOdVX4SVCUyaeeVC_0Px5aAlWpDBmkNDUQjq9DJuMDRgRQehHXSdLPVfulHqG3t7z-abRA.jpg?r=f03",
+     "url": "https://www.netflix.com/watch/82622123",
+     "duration_sec": 1265,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 15,
+     "id": "82622126",
+     "title": "ليالي السهر",
+     "description": "يستمتع \"دوغ\" أكثر مما ينبغي أثناء محاولته رفع معنويات \"ديكون\" بأخذه إلى النادي الليلي، بينما تحظى \"كاري\" بزميلة لها في المكتب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYZQatGLsUYHMSwiMieTZ2gdUcJ-EIAWOc9D4xJL6DfDtQ81UKiAhKq22Vb93xSTsPDOJWs3mPsKvMrOrqCXexrjOUvfPOZzv9eEft_wLmfXRAfgYbLD8aGv.jpg?r=fec",
+     "url": "https://www.netflix.com/watch/82622126",
+     "duration_sec": 1321,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 16,
+     "id": "82622127",
+     "title": "نو أورلينز",
+     "description": "تعثر \"كاري\" أثناء التنظيف على شيك منتهي الصلاحية من قريب \"دوغ\"، فتضع خطة للحصول على آخر جديد، بينما يحاول \"آرثر\" رسم كاريكاتور جريء لمجلة \"بلاي بوي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeeexdDMWhG18kxia35QPcr0vHZuWyevyal5k6h6C6Tsah_X2Bfm4W_BYqmj9TIwUVilJeXqiF1LcCDncbXhBxYU4EJX55bxoO3IZ7m4jaY1Q4NIHcWZDooa.jpg?r=680",
+     "url": "https://www.netflix.com/watch/82622127",
+     "duration_sec": 1335,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 17,
+     "id": "82622128",
+     "title": "روابط مفقودة",
+     "description": "تتلقى \"كاري\" و\"دوغ\" دعوة لرحلة سنوية تتضمن منتجعًا صحيًا ولعب الغولف، لكنهما يواجهان صعوبة في العثور على زوجين للذهاب معهما... إلى أن يهبّ \"ديكون\" لإنقاذ الموقف.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf_eSTepWncWyMnDRPMrucr_rp0oZNNuREiEQ4vtbeEi4MlinQMVFpvUUR2SAhUgSfX6-o8xguBwHwaRFtMm9Lj6wgIoRMR6V2VvAhuG3M1OyXM4KUDAgorw.jpg?r=0f0",
+     "url": "https://www.netflix.com/watch/82622128",
+     "duration_sec": 1351,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 18,
+     "id": "82622129",
+     "title": "إعجاب مفرط",
+     "description": "يتحقق حلم \"دوغ\" في فتح متجر شطائر حينما يعرض عليه عمّه الدعم، بينما تحاول \"كاري\" أن تتقبّل الفكرة بعقلانية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXn0FZJDsaDZLAWtIwyCcpQxa0dtowXLQuF8CCKObAc2zohff9wovHj8u1egrZwwBnQpg6bfBmLP-AHTVw09t2lhgMd3CZ_es3RlZPbV6CAmuAo-nTplhXaN.jpg?r=195",
+     "url": "https://www.netflix.com/watch/82622129",
+     "duration_sec": 1349,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 19,
+     "id": "82622130",
+     "title": "سائق في مأزق",
+     "description": "تتوجه \"كاري\" إلى شيكاغو في رحلة عمل، تزامنًا مع زيارة والدي \"دوغ\" للمدينة، وتخطر لـ\"آرثر\" فكرة بمليون دولار لابتكار نوع جديد من المفكات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbos5FqWj7FUmPe17idRZF9i5MC_17Sc8bbOp_HX1RYyMfvLiKGVCUCE2Db37GNcbPyyQooJcwaUAyuVbc3DIyj3xfA1hoEFYFg5uryWpScSggBKqTiCQzvt.jpg?r=d0c",
+     "url": "https://www.netflix.com/watch/82622130",
+     "duration_sec": 1351,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 20,
+     "id": "82622131",
+     "title": "حياة اللهو والشراب",
+     "description": " بعد إدراكهما أن تناول المشروب بعد العمل يساهم في تهدئة توتر \"كاري\"، يحوّل \"دوغ\" و\"آرثر\" كل ليلة إلى أمسية جماعية لشرب الـ\"كوكتيل\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTjBF828eodtWy3DmQKoTerOQhZu4PLtmNIWwmsMPWVm1sbtUk3HTZBGtL6f2fcNgs_faQU1Aex8ufGbXzGEDD6vU1klRInWkCcR5k11e4Vqv0Krp_M9H1XJ.jpg?r=f59",
+     "url": "https://www.netflix.com/watch/82622131",
+     "duration_sec": 1351,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 21,
+     "id": "82622133",
+     "title": "تسريحة الكعكة",
+     "description": "حين تبدأ \"كاري\" بتسريح شعرها على شكل كعكة، يحاول \"دوغ\" إيجاد طريقة لإخبارها بأنه لا يحب هذه التسريحة، ويعرض على \"هولي\" المال لتخبرها بذلك بدلًا عنه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABW2_NeDo7gzXDIJ2d2xs2DLUogpReIJIbnfYtyPCELRAxJbr2AQMt6VFZVpyd4RQp0aof5CTgas_KQAuLkY0lrSLFSIKSopjzdTyf4_LiBv1uU1KhS2dYwsj.jpg?r=de4",
+     "url": "https://www.netflix.com/watch/82622133",
+     "duration_sec": 1281,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 22,
+     "id": "82622132",
+     "title": "أصحاب العطايا الزاهية",
+     "description": "في محاولة للمساهمة في المزيد من الأعمال الخيرية، يقوم \"دوغ\" و\"كاري\" بالتبرع لمدرسة \"كيربي\"، لكنهما يُحبطان حين تُفسّر نواياهما الحسنة بصورة غير لائقة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU63P8f5ONGqfAahdbnnvDSIVzh4G9DA_R4Ut-vgN0vyvU18TuvUniMgW4ZABex0KYg3CahPDyMIvVq25tuuaacaE6VBrEpQblYHH4E549jAilFoIDtaxMUb.jpg?r=75f",
+     "url": "https://www.netflix.com/watch/82622132",
+     "duration_sec": 1350,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 23,
+     "id": "82622135",
+     "title": "إيدي موني",
+     "description": "يحقق \"دوغ\" و\"ديكون\" فوزًا ضخمًا في رهان سرّي، ويخططان للخروج يومًا لإنفاق الأرباح على نفسيهما. فيما تفكر \"كاري\" في قبول ترقية مغرية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZxhQ2cEGzqskXcrWl9teSoemM--_imXJzb5W6U8auAzheRspp0SJyW4u0tMfK95ry3CPOuGBt_LdPhbWWCeeXAbXBxtPaR7WJWo-tjSgkH5h6N7pn4F876Q.jpg?r=2fa",
+     "url": "https://www.netflix.com/watch/82622135",
+     "duration_sec": 1352,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 24,
+     "id": "82622136",
+     "title": "آلام الأسنان",
+     "description": "على الرغم من عدم قدرته على عزف أي نوتة، يبدأ \"آرثر\" بتعليم البيانو، فيما يضطرّ \"دوغ\" للذهاب إلى طبيب الأسنان ليتفاجأ بأنه بحاجة إلى خطة علاج كبيرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRwJyEPs2DFteu2L7xNVw0eNpeGzRIr4C288qyFhRVFl5OydZhwSslghfWOVUhxUcEeAjJJQnFZJ9RM2QiMepTPYZR8oKDrzVx9KjJUMbf1T6TY_N8f8J9tb.jpg?r=7d8",
+     "url": "https://www.netflix.com/watch/82622136",
+     "duration_sec": 1311,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 25,
+     "id": "82622134",
+     "title": "جلسة علاج نفسي",
+     "description": "يبوح \"آرثر\" لطبيب نفسي عن حياته خلال مرحلة الطفولة، وينشغل \"دوغ\" و\"كاري\" بمعالجة مشاكلهما الخاصة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa9AELzz9G277zc3u1WONCK4du224ywh3aKU7bNa_eSLAqMOfV8nMV8UthKwqUw_uYPGbx1G7EbHEQIRBNrRlRZ7oH42pnwcNl6bcs9AMLCEJetPin2i8tWf.jpg?r=90e",
+     "url": "https://www.netflix.com/watch/82622134",
+     "duration_sec": 1352,
+     "air_date": "2026-06-03"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "id": "82622137",
+   "title": "موسم 5",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "82622139",
+     "title": "آرثر سبونر",
+     "description": "بعد أن تتولى \"كاري\" زمام المبادرة في مشروع نوبة العمل الليلي، تدرك أن الوظيفة لم تكن بالمستوى الذي تبدو عليه. ويكتشف \"دوغ\" أنه لا يستطيع النوم من دونها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUrBRH7gNdf_X1Fy54TV_mIsslbRXRBTmhlEIUom4uWSCCF4_sWePQoGzFaFpITzU-ypPGuoim0DQrBYhE_lHs9BxRQ9FsrsDrPJLceIu6ptyqnSGlUqZ3nq.jpg?r=656",
+     "url": "https://www.netflix.com/watch/82622139",
+     "duration_sec": 1352,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 2,
+     "id": "82622138",
+     "title": "نافذة محرجة",
+     "description": "يساور \"كاري\" القلق بشأن الانطباع الأول السيئ الذي تركته هي و\"دوغ\" لدى جاريهما المثاليين الجديدين، فيما يضغط \"آرثر\" على \"سبينس\" ليسمح له باستخدام مترو الأنفاق مجانًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQUGb3geFa8s7WrttgAyzHzJGqFxMNRvx9wTNIgTOzlcrPJTXjJE-KiMT_FPdgns4tTbi5jbELufolzYy1QvQhIGljaFVpm9xATtlcO1YpXL0KHHrkEzUCjt.jpg?r=643",
+     "url": "https://www.netflix.com/watch/82622138",
+     "duration_sec": 1351,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 3,
+     "id": "82622141",
+     "title": "يا إلهي",
+     "description": "يُفضي لقاء عابر ومُحرج مع القسّ في المنطقة إلى دفع \"دوغ\" و\"كاري\" للالتزام بالذهاب إلى الكنيسة، فيما يُنظّم \"آرثر\" عرضًا مفتوحًا للمنزل على أمل الهروب من الطابق السفلي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXAp1yXuabRfS_rLfi9fDse7i3pJ7rAYOhg3TnrPNBHYMr7S9WuqqYGyo8RZHoIlb8vQT4gkcRlKePyNb_P0RbF6n_-JC9GRQmFIMTSDSXNzQT699SDSHM5T.jpg?r=c56",
+     "url": "https://www.netflix.com/watch/82622141",
+     "duration_sec": 1271,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 4,
+     "id": "82622140",
+     "title": "حماس كيربي",
+     "description": "في محاولة لمنع \"كيربي\" من التخلي عن كرة القدم، يضطرّ \"دوغ\" للعودة إلى الملعب والمنافسة مع فريق من ماضيه لإثبات أنه شخص لا ينسحب ولا يستسلم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTtdpa7V6AH3UP6XVt0DxS_srTNuagKwGjpHCE-5WoQmvqotZpT9ngG4AjhpGeIXvjhtJwrw_-vP4UqaCcsF5YbMeBvTRnidfHVYkig2_UHs3TL6LngOdnc_.jpg?r=88e",
+     "url": "https://www.netflix.com/watch/82622140",
+     "duration_sec": 1351,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 5,
+     "id": "82622143",
+     "title": "مناطق محظورة",
+     "description": "تجد \"كاري\" نفسها في موقف صعب عند رعايتها لابن رئيسها، بينما تأتي محاولة \"دوغ\" في مغازلة عاملة في صالة البولينغ بنتائج عكسية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTNlX9ugHZhTcUk1LWJIN5dfvQH3BYuH7AJmcXNQBPAGVR2Ebj212pMvYeSp_Qu-ieIkm4rMZikbEgYtOa-Eub8lS92N1wgBUdO-F-qkgunt3tci8TEW3WJS.jpg?r=819",
+     "url": "https://www.netflix.com/watch/82622143",
+     "duration_sec": 1326,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 6,
+     "id": "82622144",
+     "title": "شؤون العمل",
+     "description": "يشعر \"دوغ\" بالغيرة حين يلتقي بزوج \"كاري\" في العمل، فيما يعثر \"آرثر\" على منافَسة جديدة وظريفة تشدّ انتباه \"هولي\" أثناء نزهاتهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWr0k-pJI2BMj2Ld6v85Oebfv6nLYgMVDxMQfOubNICB4xz7nZa0QWemQRt6FtNefSi4tde5Cf6LlJ9xxF8BSXuQWpqv9ji2lDpSWGzB9_CqUeXMTdjsGCRK.jpg?r=e27",
+     "url": "https://www.netflix.com/watch/82622144",
+     "duration_sec": 1350,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 7,
+     "id": "82622146",
+     "title": "مقاومة عاطفية",
+     "description": "بعد أن تكتشف \"كاري\" أن والدة \"دوغ\" ما زالت على علاقة مقرّبة من حبيبته السابقة، تصرّ على قضاء وقت أطول معها بدافع الغيرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWdUhcp-It9x7gRWID6nBPuG14TLPXnoGj3undnAMcmhwkx5iF9dnzMZPeUaYXRzDJ7m8e7R1zdhjoAJ8HNbpxY1yIVHWT5rW8QMdbeR6TjtyVDbUUDRTfHU.jpg?r=057",
+     "url": "https://www.netflix.com/watch/82622146",
+     "duration_sec": 1351,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 8,
+     "id": "82622145",
+     "title": "تصوير فاضح",
+     "description": "يشعر \"دوغ\" بالملل في زفاف صديقة \"كاري\"، فيلتقط صورة جريئة وهو يرتدي قبعة صغيرة... ويُذعَر حين تنكشف الصورة علنًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV2bCCyBme3F0OaRe_7T2Lz8AolL_5cmWIpAKqaiGz5RwYwmS-TI5l2T0anzYMuoGwulQcMP5NQL0NIFY9bgRzUCJiUsUZWaEiGjLmcOP-6f-Cq6Lzo4TDXZ.jpg?r=80b",
+     "url": "https://www.netflix.com/watch/82622145",
+     "duration_sec": 1336,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 9,
+     "id": "82622147",
+     "title": "أربعة بهذا الاسم",
+     "description": "حين تفوز \"كاري\" بتذاكر كرة السلة الشهرية، تبحث هي و\"دوغ\" عن الزوجين المناسبين لمرافقتهما. ويحاول \"آرثر\" تسوية مخالفة الركن التي تلقاها \"ديكون\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU1mFxcBMTjxvbbgwHDm-ibrxDAV3Wh0a8oR0zAiu25mqOYngRYPdIDPA3aDJo72IPM88IuWOsGrmdeyni1fxE_moWNAPohjoFxcNp-sAFJHgHgw-2JvEcv3.jpg?r=af5",
+     "url": "https://www.netflix.com/watch/82622147",
+     "duration_sec": 1299,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 10,
+     "id": "82622149",
+     "title": "زوجة مستعارة",
+     "description": "يقنع \"دوغ\" زوجته \"كاري\" بمساعدة \"ديكون\" في التحضير لعيد الشكر مع أطفاله، لكن النتيجة تأتي على عكس ما كان يتمناه تمامًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfl6fue59hopCRN48iWNNEdqgW8HjXYeuqS5-do5AqRcp-Se2MaDMCaXvImK3FzoMGQ4zToIjl4yECVh3Bnf3X_IUupEMKbd60TEEi21bVKoBjWWADPi883H.jpg?r=d25",
+     "url": "https://www.netflix.com/watch/82622149",
+     "duration_sec": 1324,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 11,
+     "id": "82622148",
+     "title": "قضية مينتالو",
+     "description": "يُلهم \"سبينس\" \"دوغ\" لشراء لعبة بحالة ممتازة من طفولته، لكن \"كاري\" تقلق بشأن التكلفة عند تحديد ميزانية لهدية \"آرثر\" في عيد الميلاد المجيد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaq7re0qaM2dXioL7C1eRHu_iq9eYhQk8XKlw2dbogaopTQr27_44yZwSAMR1v4bVFLwFu8FBJzMr3bRZNXbXEY9hBEHcFSwZfw-ppn2YlmChu5vIsR0K087.jpg?r=02b",
+     "url": "https://www.netflix.com/watch/82622148",
+     "duration_sec": 1349,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 12,
+     "id": "82622142",
+     "title": "يونغ فرانكشتاين",
+     "description": "تسير خطة \"كاري\" لحمل \"دوغ\" على زيارة معالج نفسي بشكل أفضل مما ينبغي، فيما يحاول \"آرثر\" تجنب عيوبه ونقائصه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeq45yO4nYVaABUV2h7dYolo_vNntu6Ti8DgTtZtbPIpJxSfCEQ-LdD7tXY1i22Nm3ZyKr7jOsHR8JhBaZP_Iirf8QCer2-9CQExe_sgm3jfeW22VJMZyOyO.jpg?r=f2c",
+     "url": "https://www.netflix.com/watch/82622142",
+     "duration_sec": 1352,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 13,
+     "id": "82622152",
+     "title": "مشكلة اهتمام",
+     "description": "ينهمك \"دوغ\" في التحضير لحفلة \"سوبر بول\" التي يُقيمها سنويًا ويهتمّ كثيرًا بنجاحها، مما يجعل \"كاري\" تشعر بالإهمال حين يقصّر في تفقّد أحوالها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYNE44npjpvGBHeZhU60DWlLx3qtHYfSOw62Vh7veE9Z9F9WfnsyKnpIf_qbfgH6C6k_qaIc-d7vs_iAouU6hdwblzndjpa3HXST7yfjc06d2l_yMPTi0Zca.jpg?r=b2f",
+     "url": "https://www.netflix.com/watch/82622152",
+     "duration_sec": 1345,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 14,
+     "id": "82622155",
+     "title": "صور مثالية",
+     "description": "تحصل عائلة \"هيفرنان\" على صور زوجين آخرين بالخطأ، فتُلهم صور أسلوب حياتهما \"كاري\" لدفع \"دوغ\" للقيام بالمزيد من الأنشطة معًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABem1zmZh-owmY-EqWlLxweyBDRTfmpTKz-dCgR8kzaV9EemonKxzFmrnBVaz8tYkYQhH3RP2W9Ik1fbwHcsJ_SLMg-5bTz-PuVXg2Bu_HZNIOKP1tnFL1fPS.jpg?r=ccf",
+     "url": "https://www.netflix.com/watch/82622155",
+     "duration_sec": 1320,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 15,
+     "id": "82622154",
+     "title": "جاذبية غريزية",
+     "description": "ينجح \"آرثر\" في إقناع \"سبينس\" بمساعدته للخروج في موعد غرامي، بينما تقضي \"كاري\" عيد الحب مع \"هولي\" بعدما يتولى \"دوغ\" و\"ديكون\" عملية توصيل خاصة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeMSViLYMY4aSVEOO-JJxNYE5Wi8pzhviApQa9S5SQRfA-xL7e7EUr4wp0Y6TFGZQTG0O8bIiqEc64qDNbB1csIGeMm9KwzsTxAIWtbEBXAqt1tiVxQ9zekv.jpg?r=fe0",
+     "url": "https://www.netflix.com/watch/82622154",
+     "duration_sec": 1336,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 16,
+     "id": "82622150",
+     "title": "عفن ذهبي",
+     "description": "يتلقى \"دوغ\" و\"كاري\" دعوة إلى عطلة فاخرة مفاجئة من \"مايك\" و\"ديبي\"، لكن \"آرثر\" يكتشف مشكلة في القبو.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf8bIRfuNvTtcDbkowecnp8aEFsMLHrZtH5L-1GlrqPmKpq5uK6n5v17hKSvMS2Imeyd2HX4C0VHzT1UgbnKgmvRE6sxTzGECKG4_zo1V_xQt0U0QszyYMHa.jpg?r=423",
+     "url": "https://www.netflix.com/watch/82622150",
+     "duration_sec": 1344,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 17,
+     "id": "82622151",
+     "title": "بيت الفقر",
+     "description": "بعد أن تسبب إصلاحات المنزل أزمة مالية، تعمل \"كاري\" على حث \"دوغ\" لطلب المساعدة من والديه، مما يدفع \"آرثر\" للبحث عن المال وتعزيز موقفه كوالد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUWQm6SvrpeUJINiNWK57wIMjccc4GOymC2-M7HEIfonTMA2E2-XKI0cVR6fTUgmETU2ij3UEAmY77BtffHdeJNrFptISc6xC_nE9peb39izqgwVEmixa_mA.jpg?r=bcd",
+     "url": "https://www.netflix.com/watch/82622151",
+     "duration_sec": 1349,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 18,
+     "id": "82622153",
+     "title": "ستيف موسكو",
+     "description": "بعد إقناع الشركة المتخصصة في إزالة العفن بإصلاح منزلهما على الفور، يشعر \"دوغ\" و\"كاري\" بأنه قد تم نسيانهما حين يتوقف العمال عن الحضور للعمل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcN6L9JsKL3oEUqftWt7AopDqAkv7RQILBMyc1hHcq70Yj9y-dhHtZdGOjDOARDv8USNlx4tHbzpqY8Yhd08Qqm9U9fI7-VUwtj8qpZa0k0vhR6SmBH7eUgc.jpg?r=be7",
+     "url": "https://www.netflix.com/watch/82622153",
+     "duration_sec": 1324,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 19,
+     "id": "82622156",
+     "title": "الكذب ضعفًا",
+     "description": "تكتشف \"كاري\" خطة \"دوغ\" المعقدة للتملص من الذهاب إلى الأوبرا، مما يُفضي به للبوح عن مخاوفه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU7pld3sUHBANZTnU89cg0sYR2Meg7kYFRkmREqQ1hpgA5xsGBz7UVZm7N5FaEZlklTUiV8sNLwX97rEkq9or1rtfa2VJnshpSC3cKArldHaLmpC8pZGEfpv.jpg?r=f11",
+     "url": "https://www.netflix.com/watch/82622156",
+     "duration_sec": 1350,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 20,
+     "id": "82622158",
+     "title": "سيد الطريق",
+     "description": "يتقدم \"داني\" للعمل كسائق توصيل في شركة \"آي بي إس\"، لكن \"دوغ\" لا يرى أنه مؤهل لتلك الوظيفة. وفي الوقت نفسه، يحاول \"آرثر\" أن يلعب دور الأب لـ\"هولي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUKZqci0nXju9frZ1n0FZy_AyvJFgwKiNqO3Hzj1l1XtZM-h-5r_g7i_789H2Ay0WsJp88KKeOWe5VnUFJ73w1LwxL2f0sD6JdFjLNF5jUz2etmcB1yX2u1w.jpg?r=b89",
+     "url": "https://www.netflix.com/watch/82622158",
+     "duration_sec": 1335,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 21,
+     "id": "82622159",
+     "title": "سياسة ترجيع الملابس",
+     "description": "تبدأ \"كاري\" في شراء الملابس وإعادتها لتجنب إنفاق المال، فيما تتأثر علاقة \"سبينس\" العاطفية بسبب خوف حبيبته من كلبه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa2qxaSGW6hR3X2lSR80bCIxAQR5kac9gO7DHZ_EmJBI3vCgW8V7pZuybXr0HbvjchndsN4avyv_w2cGLUY2FI2APlgBnx5AuNnJKCRu6xsSpR1eyV2rb668.jpg?r=bd8",
+     "url": "https://www.netflix.com/watch/82622159",
+     "duration_sec": 1277,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 22,
+     "id": "82622157",
+     "title": "جسر كوينزبورو",
+     "description": "عندما يكتشف \"دوغ\" أن \"آرثر\" يُخفي أمر امتلاكه منزلًا مع أخيه غير الشقيق المُجافي له، يحاول إعادة التواصل بينهما حتى يتمكنا من العيش فيه معًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXFGquK7e_5CxuEhshxKujmFT_jaaJdMZmwFH_nbXJ2lzBLrarX6HYISAs58KvjIU05PfT4Te8bn-GNgwm7hVKz9viflZ7dspO8Bwl2XFoa4dzCl42xJv3kn.jpg?r=a6b",
+     "url": "https://www.netflix.com/watch/82622157",
+     "duration_sec": 1295,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 23,
+     "id": "82622162",
+     "title": "مأوى الكلاب",
+     "description": "يطلب \"سبينس\" من \"آرثر\" أن يساعده في تقديم \"دينيس\" إلى والدته، وتكتشف \"كاري\" أن والدي \"دوغ\" يُخفيان عنه سرًا لحماية مشاعره.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRRVm_d2vRaGMeMQ65mYQT5adOJYoWRRVO3wpB4JyOL0AVdO9ohjLuAYRx0etTXG-fQELuqNBVPPcuQRXHE33_dMMGs4VnqRBupfqooF9yUSqRfBqCdLraAL.jpg?r=659",
+     "url": "https://www.netflix.com/watch/82622162",
+     "duration_sec": 1321,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 24,
+     "id": "82622161",
+     "title": "مسألة ذوق",
+     "description": "يعمد \"دوغ\" لاستغلال \"آرثر\" بخبث للحصول على ما يريد من \"كاري\"، مدركًا أنها لا ترفض للأخير طلبًا. ويذهب \"سبينس\" للتخييم لمشاهدة فيلم خيالي يُعرض لأول مرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfSXXnZsygYbXEG5AI0WGkV2RBQd96nsqL6-izhViRillwEXbnjtdG4bU6mF7kpFYjqfmvQEpirgh_3ecAbOtOl_WhsbS3bXMUcwa-OccCX5FqmCeyNd761i.jpg?r=8ad",
+     "url": "https://www.netflix.com/watch/82622161",
+     "duration_sec": 1225,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 25,
+     "id": "82622160",
+     "title": "شائعة السرير",
+     "description": "يسترق \"آرثر\" السمع لثرثرة أهل المنطقة من خلال نافذة يجدها في الطابق السفلي، فيما يتأقلم \"دوغ\" و\"كاري\" مع فكرة النوم بشكل منفصل بعد تحطّم سريرهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf4dfeHDkcBtenYCFEaCGTtMwFYPrc7kap0Bs0_yNPZ9Wdjy44Cw7nj0iT8_Lq4oRQKg1LmPSZVPiI8KT6uvWnHn8iRga3ZPB3aiDbsJBl4eA6UA9QNgSBDc.jpg?r=682",
+     "url": "https://www.netflix.com/watch/82622160",
+     "duration_sec": 1351,
+     "air_date": "2026-06-03"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "id": "82622163",
+   "title": "موسم 6",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "82622167",
+     "title": "دوغ بعد التخسيس، جزء 1",
+     "description": "في احتفاء بإنجازاته، يحاول \"دوغ\" مفاجأة \"كاري\" عبر استرجاع ذكرياتهما معًا، فيما يتكفل \"سبينس\" و\"داني\" بالعناية بـ\"آرثر\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABehK04E4lu6ryN5F7uChhrI7LYdaUhh5FhI6rt_kf4mB-rfiOgBsZeGbCBC3bwtKMkvY1d2q7VctJGrsfq-u7YQ40EmfQ2GwU5dk6LwuznzOqKHmib-Renlr.jpg?r=29b",
+     "url": "https://www.netflix.com/watch/82622167",
+     "duration_sec": 1302,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 2,
+     "id": "82622166",
+     "title": "دوغ بعد التخسيس، جزء 2",
+     "description": "تتحول عطلة \"دوغ\" و\"كاري\" من سيئة إلى أسوأ عندما تتقطع بهما السبل في الغابة، فيستغل \"آرثر\" وضعهما لخرق حظر القيادة المفروض عليه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABReHkdv82-qladCdA4TM9TiAh2sZvOXCV9xvOYcU0yU8Ue0NHCJmHMwDILeGWW10TA6lFJctStTSg63q7pXcnriSgfGzjw6TXdZ4T4I11a2EA8_jKWO7xSZ-.jpg?r=b0a",
+     "url": "https://www.netflix.com/watch/82622166",
+     "duration_sec": 1320,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 3,
+     "id": "82622164",
+     "title": "ملك كرة الطاولة",
+     "description": "يشتري \"آرثر\" كرة طاولة ليضعها في المرآب، لكن \"دوغ\" لا يحتملها بعد اكتشافه أنه أسوأ لاعب في المنزل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbv1o1ciLU14LgS1H__0uQAih9WnJZTff_Fdpz8Grf6lhau70N1KBZD7i8NI1cA8LKAHSlGaDl6Lb6J9yNwJAK0RA8AqlniRfOtvy7gvZ_Ne_9CjLtVXvC8s.jpg?r=73c",
+     "url": "https://www.netflix.com/watch/82622164",
+     "duration_sec": 1295,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 4,
+     "id": "82622165",
+     "title": "عهود مرهبة",
+     "description": "تدفع سهرة رومانسية \"كاري\" و\"دوغ\" إلى التخطيط لحفل تجديد النذور، لكن سرعان ما تتحول التحضيرات إلى عبء عليهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVsVFf9XQmjJNfwXxL6KhGape_KObK9ZMJj1IjZmJRqzwQ3GdF7SdgAjtaplcJKhkc0CnOfYEnjrMov_gMwHhe3YKAOWHkyHmAwu0IXxoNq9J91X0E83Qxl6.jpg?r=e1c",
+     "url": "https://www.netflix.com/watch/82622165",
+     "duration_sec": 1320,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 5,
+     "id": "82622168",
+     "title": "إغفال ليلي",
+     "description": "تكشف \"كيلي\" لـ\"كاري\" عن رغبتها في إعطاء زواجها فرصة أخرى، لكن \"دوغ\" يريد أن يخرج \"ديكون\" في موعد غرامي مع مضيفة طيران قبل أن يخبره بالأمر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQqL-bbbJA-d02o8t2PRGsnMh2MnhySh4g2IaTECdq2HNSXsYwc9KiizwCCPaSy6SNFmg8wljyP2FJqOi0JMiw3iD_PU_11mLNn4tKOALDUVoVSYv8yoRWC4.jpg?r=964",
+     "url": "https://www.netflix.com/watch/82622168",
+     "duration_sec": 1315,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 6,
+     "id": "82622170",
+     "title": "عدالة بالإقرار",
+     "description": "يحاول \"آرثر\" التكفير عن خطايا أسلافه، فيما تقوم شركة \"كاري\" بتعيين \"دوغ\" للعب السوفتبول... شرط أن يتظاهر بأنه محامٍ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTw4iT9G9Xg-oC1kIXgR_KA61Ai0GBQQ67P8GRr1g92WAH77s2HuGCeKN8s2mg_MLbEbXfAlQ6YVaac97e6olfPIkIZGWHkPqGcbl3EsEkLMjgI_pC5ieaHv.jpg?r=f64",
+     "url": "https://www.netflix.com/watch/82622170",
+     "duration_sec": 1287,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 7,
+     "id": "82622169",
+     "title": "الحديقة السرية",
+     "description": "توصي \"كاري\" طبيبتها النسائية المرموقة الخاصة بـ\"داني\" لأعمال تنسيق الحدائق، لكن سوء تفاهم يهدد مكانتها كمريضة لديها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABULH3JLGHSJCj66Di3YoVGr7TYhobrvKoVNPzSKEFpjqmO9lngRKNOJzQ5-iQAW3QSvIbDQkIaA280mfOv_lhNst3g4PXt6D6x7_ENmHqcXKLRGCCLnTRay7.jpg?r=fc0",
+     "url": "https://www.netflix.com/watch/82622169",
+     "duration_sec": 1310,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 8,
+     "id": "82622172",
+     "title": "الهروب وحفلة البيض",
+     "description": "يحاول \"دوغ\" استعادة كرة \"ديكون\" ذات القيمة المعنوية بعد أن يأخذها رئيسه أثناء لعبه الكرة معه، فيما تشعر \"كاري\" بالذعر من تسريح الموظفين في مكتب المحاماة لديها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQmPCnpCzpvtfGPBPcOr6OcLWqNGQv7pV_0rihpA9lXrqWY6BzfBivTb-k3CSiFpj_19EjLVZv2Uly5fS0Xan5tsBxCLv0Wf0-dNdvFQdM7KRlBa_S_hfhVF.jpg?r=299",
+     "url": "https://www.netflix.com/watch/82622172",
+     "duration_sec": 1320,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 9,
+     "id": "82622175",
+     "title": "رجل الشكر",
+     "description": "حين يلجأ شخص غريب إلى منزل عائلة \"هيفرنان\" في عيد الشكر بعد تعطّل سيارته، يتشاجر \"دوغ\" و\"كاري\" حول ما إذا كان يجب أن يسمحا له بالانتظار داخل المنزل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU0aXfmgBlWQ4ldYIQbBjC6W4D6gxzjmfgRo4lcpw5NNG2oYunR9GKXfuo6TDfoLLY8vHFzmGPsEGXAuRvVNNpVEULsmCKEeMrcmlPP_icqbJNQGUBA6imKW.jpg?r=080",
+     "url": "https://www.netflix.com/watch/82622175",
+     "duration_sec": 1320,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 10,
+     "id": "82622173",
+     "title": "نجمة البطالة الأمريكية",
+     "description": "بينما تقرر \"كاري\" التركيز على مشاريع العمل الشخصية بدلًا من العثور على وظيفة جديدة، يلاحظ \"دوغ\" سريعًا أنها لا تنجز الكثير أثناء وجوده في العمل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeyrzzF9FngoL89mSm0p2lM9CDHkWw4uNFOwzqC7GdQv_0NmXYBU9ZjNZUnY9J_0XXq0JEg3XmS2swysJ9PWi3n18_KFsOaXUZBQv4Vl3hh4K3o3caaV3iLt.jpg?r=fe3",
+     "url": "https://www.netflix.com/watch/82622173",
+     "duration_sec": 1320,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 11,
+     "id": "82622174",
+     "title": "سانتا كلوستروفوبيا",
+     "description": "تسمح \"هولي\" مترددة لـ\"آرثر\" بالتقاط صورة لبطاقة عطلتها، بينما يجد \"دوغ\" صعوبة في وجود \"كاري\" دائمًا حوله، بعد أن تأخذ وظيفة مؤقتة في \"آي بي إس\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZlL9ENwhUDoed09beuivej-ISDpisRgnquF8sUODucJacMV4BiVQXdxG8Wnz9BD36cz4AGK40v0C8iISG9SpXrAab87AcrebkDvW7RUjR7V9DmovWgZQiTM.jpg?r=1ef",
+     "url": "https://www.netflix.com/watch/82622174",
+     "duration_sec": 1320,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 12,
+     "id": "82622171",
+     "title": "دوغي هاوزر",
+     "description": "بعد محاولة \"دوغ\" القيام بعملية شراء متهورة، يحاول هو و\"كاري\" استرجاع الأمور بينهما قبل 10 سنوات لمعرفة السبب الذي جعلها تتولى مسؤولية اتخاذ القرارات لديهما في البداية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABe1OJ3eumupCl5MM2RXCeTrG557cljh7PpPvbFWZuO7jMRvKP_XoeOnl45Q1eIAVY8B_6GyJU_sfRace1bOS8YkYKbuUPXk_UHHut4FVif1zdM57NLFw2FOH.jpg?r=b94",
+     "url": "https://www.netflix.com/watch/82622171",
+     "duration_sec": 1285,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 13,
+     "id": "82622176",
+     "title": "الورثة الباردون",
+     "description": "عندما يفوز \"آرثر\" بمبلغ كبير في لعبة البينغو، يحاول \"دوغ\" و\"كاري\" إقناعه بتقديم المال لهما حتى يتمكنا من تدليل نفسيهما بدلًا من استبدال ثلاجتهما القديمة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSYDWcXTL7YReYtPONXyd1FUSAtkWAQZ9VGHjiQBPNDQcm3aiRP46TA_CF2_Hl5cSGqPfXKHKbvVd9le7PvQAklrsGArGv1fCo6TGaXL92vLe7Mf4fB2wH46.jpg?r=f86",
+     "url": "https://www.netflix.com/watch/82622176",
+     "duration_sec": 1270,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 14,
+     "id": "82622177",
+     "title": "تبديل المجالسة",
+     "description": "بعد أن اعتنى \"دوغ\" و\"كاري\" بـ\"كيربي\" و\"ميجور\"، يحوك الاثنان مؤامرة جريئة لحمل \"ديكون\" و\"كيلي\" على تولي رعاية \"آرثر\" لفترة من الوقت.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABe3IwOiPz-wzGVVf1PrqvINWXXKLHg2I-Ac4S9C794npJfjUrEjzHjLhNW0Ewq41WaTyOoY9U7G-XAiFYRqhE-DibDsNOtGU9TeqNjujTlioaER89kdAO-zx.jpg?r=311",
+     "url": "https://www.netflix.com/watch/82622177",
+     "duration_sec": 1320,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 15,
+     "id": "82622178",
+     "title": "ساكس رخيص",
+     "description": "تتقرب \"كاري\" من حبيبة \"دوغ\" السابقة التي هجرها بسبب طريقتها المزعجة في الحديث، وسرعان ما تبدأ في مواجهة المشكلة ذاتها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQHB1hRTUvQkkOnECFaoiqJCDjIk7shGD1XXNuvQyrCxW2nv0UPZWir-UZNiMu1leZOJoGvbc6UmTyeWKQt5KJDk28yP5d9nS-t9RjpdEyfOMq4ZhUNjRJsZ.jpg?r=1dc",
+     "url": "https://www.netflix.com/watch/82622178",
+     "duration_sec": 1310,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 16,
+     "id": "82622179",
+     "title": "يانكي لعين",
+     "description": "بعد دخول \"دوغ\" إلى المستشفى إثر معاناته من التهاب الزائدة الدودية، تستاء \"كاري\" عندما تعلم أنه يتخيل نساء أخريات أثناء نومه بعد التخدير.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSqurRYQhvxTU_AEjycKy0nuqaDKzfbhZKw-7SFdyfGnchAXihDz1O1_xkowYeR3AI8_gvbVTUsvudqw0ayHG0IE8cjLxJXlGlWov5cVkgNRxtkbTkHDOflN.jpg?r=647",
+     "url": "https://www.netflix.com/watch/82622179",
+     "duration_sec": 1318,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 17,
+     "id": "82622180",
+     "title": "أراضٍ عديدة",
+     "description": "ينزعج \"دوغ\" من زبون يكتفي بلفّ نفسه بمنشفة في مساره الجديد للتوصيل، بينما يحاول \"آرثر\" بيع قطعة أرض للدفن. أما \"كاري\"، فتقبل بوظيفة جديدة بدافع اليأس.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSGIgcdtBV3K6gh4WK1PnqGc1jWcmp_AkWAlZL9YGmk7N252dVEnup5tVF5ac1a24oxis4XO6nx0n7Nt-0I4xm36-bc0SHjgqrwgQIpLF40vLE47-y2PP0e1.jpg?r=065",
+     "url": "https://www.netflix.com/watch/82622180",
+     "duration_sec": 1312,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 18,
+     "id": "82622181",
+     "title": "متحدث القمامة",
+     "description": "يغضب \"دوغ\" حين يعلم أن \"ديكون\" صديق عدوه اللدود في الطفولة \"شون\"، الذي نشر شائعة مُحرجة عنه في المدرسة الإعدادية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXzgIqnL7RgVNZ5aBM04w3MtPJcFZ46P8CQ3khhope1iFJ0jKpe5up42enY5aL1DL3JjfIgDITGhkDXGo8cBfU7jbrb7-TyWlem1JNRas9ecJI52Pp_PuwBr.jpg?r=428",
+     "url": "https://www.netflix.com/watch/82622181",
+     "duration_sec": 1303,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 19,
+     "id": "82622182",
+     "title": "سابقة ملغية",
+     "description": "لتجنب جرح مشاعر والدة \"دوغ\"، تُحضِر \"كاري\" كلًا من \"ديكون\" و\"كيلي\" إلى \"فلوريدا\" كذريعة للإقامة في فندق بدلًا من شقة والديه التقاعدية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa8O5tkX692-pR7tNvFU2wB8Nap4HmYvsvXpgeDeR_Cs4ivUrjpOPcPh0zy-97GR_eU2ydu_BzFEFJknlqqzh2r8KdAxlIBAMB14z7WNSuksg4-0I-XxxyZ5.jpg?r=469",
+     "url": "https://www.netflix.com/watch/82622182",
+     "duration_sec": 1317,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 20,
+     "id": "82622183",
+     "title": "تصرف محرج",
+     "description": "تنفجر \"كاري\" في وجه \"آرثر\" بعد أن أحرجها خلال مقابلة عمل في شركة محاماة جديدة، في حين يكافح \"دوغ\" لتدبّر أمره من دون اشتراك التلفزيون.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABebPJX-R8NfD_LFKaDhNItab9yZDTJEJOdV3ldLGMtQt6f0alt67rzlOMel_Fr5ZHs03VyG7Cxg7B-7DL0jEP9zw3YZKIJZjKIGlLMvAPfS2xZf9581Xse0l.jpg?r=b42",
+     "url": "https://www.netflix.com/watch/82622183",
+     "duration_sec": 1323,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 21,
+     "id": "82622184",
+     "title": "عند طفولي",
+     "description": "يُفسد \"دوغ\" سهرة مع زملاء \"كاري\" الجدد لأنه لا يريد أي أصدقاء جدد، فيما يجد \"سبينس\" طريقة لاستغلال \"آرثر\" في جذب النساء.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABW-nsiDoDwnvIsewd-nEd-YAhscu3vG60IFkZrCIVFEvv35c8Pp0N9vL9vLogSoOGIcPVScCduutUZdzJgMIokHR_yszXUiqn8_5A4Vw3yF-KVkCV8Ny6JBl.jpg?r=a69",
+     "url": "https://www.netflix.com/watch/82622184",
+     "duration_sec": 1293,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 22,
+     "id": "82622185",
+     "title": "شخصية بديلة",
+     "description": "بينما يتولى \"آرثر\" منصبًا في الإدارة في مركز المسنّين، يقرر \"دوغ\" الخروج في رحلة جماعية متهورة بالسيارة إلى \"ممفيس\" لإنقاذ حياة \"سبينس\" العاطفية المتعثرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUEB808AXNCcZoc6xD7FlE5hhmQK29INpl49quT7zAVEgF2Wd1YcYDPc2FAvLgT4VNJovlHiFQniHy0ZaOfB9atCb1WZHLTyIMpYnIM-qy0u5doyN0g6su70.jpg?r=4ce",
+     "url": "https://www.netflix.com/watch/82622185",
+     "duration_sec": 1323,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 23,
+     "id": "82622186",
+     "title": "خلط بغيض",
+     "description": "يوافق \"دوغ\" على الاشتراك مع \"آرثر\" في بطولة \"شفل بورد\" لهزيمة منافس متبجح، وتستغل \"كاري\" المريضة طيبة قلب \"هولي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcYreBHgZZd1NWg_pj5A4e8l9ANE6E7-l1hLX78NzOXtKTTrG-bSTIkOKLEg3ScaVrNMaJGoa2amhS9fHf8c8JQZEFM1GE8an5EFOojRmDyZU2S24r118cHR.jpg?r=d48",
+     "url": "https://www.netflix.com/watch/82622186",
+     "duration_sec": 1323,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 24,
+     "id": "82622187",
+     "title": "تعدّد زوجات",
+     "description": "تُقيم \"هولي\" مع عائلة \"هيفرنان\" بعد طردها من شقتها، وسرعان ما يدرك \"دوغ\" فوائد وجودها هي و\"كاري\" في المنزل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZPXFgV-en_2LzplgFEVQEkaU7LXwwl2idVq93ZIvWdfKt45licfTtAVLwRhiKGYjdu66XMTUyGZV8N4DJ6DuzWM8u-OLd__rjlNv6h5xYZY-Am3k5ON655e.jpg?r=5a7",
+     "url": "https://www.netflix.com/watch/82622187",
+     "duration_sec": 1303,
+     "air_date": "2026-06-03"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "id": "82622188",
+   "title": "موسم 7",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "82622190",
+     "title": "فيغاس المفقودة",
+     "description": "بعد توقف سريع عند مطعم الوجبات السريعة، تقل فرص \"دوغ\" في إقناع \"كاري\" بالسماح له بالذهاب مع الأصدقاء إلى \"فيغاس\"، لذا يلجأ إلى وضع خطة لكسب رضاها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUhG-yebi8bJN44XC5bJjBACiupi_AmyGmE4hy3w0tb2rHh3sDvv3rRksOAmp6DzM9onB0gvjOC1o9LP9K7mDatVCBLYBEUZUmIlREva3BZdXYzJ0aoLPJo2.jpg?r=04b",
+     "url": "https://www.netflix.com/watch/82622190",
+     "duration_sec": 1322,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 2,
+     "id": "82622189",
+     "title": "مجتهدة دوغان",
+     "description": "تتظاهر \"كاري\" بأنها تكره عملها حين يتضايق \"دوغ\" من عملها المتأخر بشكل مستمر، فيما يشكو \"آرثر\" من فقدانه لامتيازاته في المنزل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQ0vssU1odmwJS_J0xA5Yc-ryllqfx-UtVcWgGME9rZX0QrJA1E_8_as7Y1afT3zT_ZJPgUkBNL9xhAYA7eDLS2d2pAwbfFT0IKKBdEL_9tWJCWh7cKzANco.jpg?r=14e",
+     "url": "https://www.netflix.com/watch/82622189",
+     "duration_sec": 1323,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 3,
+     "id": "82622191",
+     "title": "غضب الشراهة",
+     "description": "يلتزم \"دوغ\" بالخطأ بحضور مجموعة دعم خاطئة، ويبدأ هناك في إلقاء اللوم على \"كاري\" بسبب عاداته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV2wRKHAPE8tC47zA-1gZYgqq6HqazvtaT6wWau4584lrCUdiFsTd30lBbE88E8BWcY02YeY743KSLtazCQ15AGIWSsKOi0UkJXfc-fWAM7rzI0SUr3Dtdxv.jpg?r=4c7",
+     "url": "https://www.netflix.com/watch/82622191",
+     "duration_sec": 1312,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 4,
+     "id": "82622192",
+     "title": "ترفيه بلا فائدة",
+     "description": "يهدد متدرّب بارع في تقليد الأصوات مكانة \"دوغ\" بوصفه صاحب حسّ الدعابة في العمل، بينما تبدأ \"كاري\" في الاعتماد على مساعدتها الجديدة بشكل مفرط.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUHTNd4bKOMQ5Yr67TMnDOcNXFI_6WhfuY5cQia2ZI_aR2u7KlF8_0ICvb9-JL2WMQcHYI5c_pwY4RyyEIggOjYdUUKgXSLDEqyhN0o7DC-1i5tz-I9z8lzG.jpg?r=697",
+     "url": "https://www.netflix.com/watch/82622192",
+     "duration_sec": 1322,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 5,
+     "id": "82622193",
+     "title": "نسيّ الأسماء",
+     "description": "يظن \"داني\" أن والدة \"سبينس\" تغازله أثناء إقامتها في شقتهما، بينما يتخذ \"دوغ\" خطوة صارمة بعد أن ينسى اسم زميلة \"كاري\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWIn9731HqE2kqEzCmsduE0mbwYc3AD1L0iTes0Ga5T8AQSKgg1DuvoGPmcTdfkLC5PxVubUykIN0Te-b_9HZWzu0PeBbmNqRaOMHkHHOn_egRFgCoiwS_d_.jpg?r=e88",
+     "url": "https://www.netflix.com/watch/82622193",
+     "duration_sec": 1323,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 6,
+     "id": "82622194",
+     "title": "الحياد عن المسار",
+     "description": "يساور \"دوغ\" القلق بشأن زواج والديه حين تبدأ والدته و\"آرثر\" في قضاء الوقت معًا... فيما يركز والده على مؤتمر للسكك الحديدية النموذجية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTp-7nJvZlSyTe2mHK7j4qrqrombjrFYKGRxuOh0yX1dbh5tQ1xp_WLmaux2z4CBkXagYC_gCJx7M2brZjsm5uo-odkgOfIGBhNvt4pGKCHoH7_KXM48o8-h.jpg?r=9e7",
+     "url": "https://www.netflix.com/watch/82622194",
+     "duration_sec": 1317,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 7,
+     "id": "82622195",
+     "title": "المشاكس الصغير",
+     "description": "يعود \"دوغ\" لتتبع خطواته بعدما فقد محفظته أثناء التسوق لعيد الميلاد المجيد، ويشتبه في رجل التقى به هو و\"كاري\" في المركز التجاري، قد يكون السبب في ضياعها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVWspef51gAXTAX4e4neA1s7gKM3C3yWEb2ye2L3lnJhPLa6-1D1kw4BVRri3z5CFhUqzMMQSWFj2kwG8u9d9f5-YkYmEaPP3Viyg90kl9hNdTmUfjpWFZn9.jpg?r=c07",
+     "url": "https://www.netflix.com/watch/82622195",
+     "duration_sec": 1313,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 8,
+     "id": "82622196",
+     "title": "زوجان مذهلان",
+     "description": "بعد أن أخبرهما \"ديكون\" و\"كيلي\" عن عثورهما على زوجين آخرين للخروج معهما، يسارع \"دوغ\" و\"كاري\" للبحث عن أصدقاء جدد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABd7bBpNPSfHXUp8j1gg1EX0OlBScEu2S5QPNvLCRWHPmE-I-QL3kuzs1mZO8Xfut6VnI3NymHcVXSUnXcFH0kXDwZ_CKRoUkvkOvmvx4Tlqy9Kf7q_Q69Qbn.jpg?r=bc4",
+     "url": "https://www.netflix.com/watch/82622196",
+     "duration_sec": 1318,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 9,
+     "id": "82622197",
+     "title": "حارس العطور",
+     "description": "يحاول \"آرثر\" سداد دينه من المقامرة لـ\"سبينس\" عن طريق تهريبه إلى السينما، فيما يجرب \"دوغ\" عطرًا جديدًا ويحبّه الجميع... ما عدا \"كاري\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABerI-dGZKBCLtDn1LMMGKMbWCkBGWZNKlMud23QP0QR-ubwZYN5tMi_aMuRfibh9UweKL-6h8-dEsUswUT5pD5Kg7Ni_SWvrylWjonBYmCtsFK_m-eaWp_OW.jpg?r=770",
+     "url": "https://www.netflix.com/watch/82622197",
+     "duration_sec": 1318,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 10,
+     "id": "82622198",
+     "title": "نزاع أسري",
+     "description": "تحصل \"كاري\" على زيادة في الراتب وتوظف مدبرة منزل لهم، لكن سرعان ما يمقتها \"دوغ\". ويبحث \"سبينس\" عن طريقة ليجعل والدته تشعر بأن لحياتها هدفًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABURsyn5wVxBxtlhEHL5mD3yNi8x54pqkRF3hRVJjueXGDvHLzzeeOjFiGPx6ZzmsR2IUVx-M29XSrstq231MD7hR0qt6aj1V0IqEDJkH2EXz43XQrQvWNQG1.jpg?r=ce0",
+     "url": "https://www.netflix.com/watch/82622198",
+     "duration_sec": 1274,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 11,
+     "id": "82622199",
+     "title": "سوء تقدير",
+     "description": "تعمل \"كاري\" على رفع طموحات \"دوغ\" في العمل، لكنه عوضًا عن ذلك يبدأ بملاحقة حلمه الضائع بأن يصبح نادلًا. فيما يقوم \"آرثر\" بالترشّح لمنصب في مركز المسنّين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaZt6umpRsDffSXNTVhKC669kG08BxKt3Ha0GHfPuXKL5kt99aSozcYsCrMUgABdcpSfY_Rvkym26SNEkvx7RBE0_4hfGameEbT9dJBSQYg7P7GFLLvBwMvk.jpg?r=9e3",
+     "url": "https://www.netflix.com/watch/82622199",
+     "duration_sec": 1314,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 12,
+     "id": "82622200",
+     "title": "الرياضة مع الجيران",
+     "description": "بعد أن يقنع \"كاري\" بضرورة بدء ممارسة الرياضة مع جارتهم \"لو\"، يجد \"دوغ\" بسرعة طرقًا للتملّص من تمارينه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUAtR6RU1DgxlO6TYYeYLH75YoZ-EeTP7OyJ75VkLphgMlxuhZOLpNqa_OW9mQcs9GhZMlsBUVLnvsU4nmznxyPFIegTcL-bDWa3DqWuBFDu-1oNf6iNfgY4.jpg?r=ec0",
+     "url": "https://www.netflix.com/watch/82622200",
+     "duration_sec": 1322,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 13,
+     "id": "82622201",
+     "title": "حرب الجملة المسروقة",
+     "description": "يتقارب \"داني\" و\"هولي\" بسبب انفصالهما مؤخرًا، وتكتشف \"كاري\" أن العبارة الرومانسية التي استخدمها \"دوغ\" معها عند لقائهما الأول لم تكن من ابتكاره.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUmMbcqE1d05z9cz3FpuV1-du1Kwm9bZozv0AZQmYUyGKkMcxMROOw1bYVy9iJL1mOtnskEWzEp16Zvs-x3pobtDRLyKmZ4JOGyD_vz77szqWEDhuW3fkumy.jpg?r=2eb",
+     "url": "https://www.netflix.com/watch/82622201",
+     "duration_sec": 1263,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 14,
+     "id": "82622202",
+     "title": "أهلًا يا مدرسة",
+     "description": "يعتمد \"آرثر\" على \"هولي\" حين يفقد بصره وسمعه بالخطأ، ويعيد \"دوغ\" عيش أيام مجده حين يتودّد إلى فتاة درست معه في مدرسته الثانوية سابقًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRWXJKsvhuRsvBHIlQeZxh5ybOShLUmoE2LVtzBy9L0OAtEMGUoJOfLCB_LtEjoLAiXfIYl_qgd5R6WVeuaShPmKrhFOddeSK6ys47XkaBP3H4ho0bPPNb93.jpg?r=884",
+     "url": "https://www.netflix.com/watch/82622202",
+     "duration_sec": 1309,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 15,
+     "id": "82622203",
+     "title": "هدم هواجس كاري",
+     "description": "مع اقتراب عيد ميلاد \"كاري\" الخامس والثلاثين، يحاول \"دوغ\" أن يُحسّن نظرتها تجاه التقدم في العمر. أما \"آرثر\"، فيبحث عن المال لشراء هدية لها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdrlB6ZrELCTOKAaFh1tSVBr1-7ErUAIwA4UQUMjIH6wQMdRMUFVnr5JNc-xRw7T_t1K-yykKozZiPEeeK8vlVbqvsnHrOhq3-PL6rouewkLaUq-cRhFvF8Q.jpg?r=fbe",
+     "url": "https://www.netflix.com/watch/82622203",
+     "duration_sec": 1279,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 16,
+     "id": "82622205",
+     "title": "القائمة السوداء",
+     "description": "يشعر \"دوغ\" بالغيرة عندما يقضي \"ديكون\" وقته مع صديق جديد بدلًا منه، فيما تحتار \"كاري\" حين تعجز عن حجز موعد في صالون الأظافر المفضل لديها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRyE-_Hc002j21IUglWMiseY6W-OayT0VIByZ672wuhl7VOvUVFf_yr99TA4feyfpYXbkmKj3n5wVCFrbWG9gPzK4LvdNuMZSMfMiJ5imfXsk8HhqErpk8PO.jpg?r=070",
+     "url": "https://www.netflix.com/watch/82622205",
+     "duration_sec": 1263,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 17,
+     "id": "82622208",
+     "title": "أمنية بالإكراه",
+     "description": "عندما يفوز \"دوغ\" برحلة كرة السلة إلى \"سانت لويس\"، تعقد \"كاري\" صفقة معه لأخذ \"آرثر\"، الذي يرغب في قضاء مزيد من الوقت مع صهره.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRbEgA_ZG5PmK9Gpw7h-_3fih4abhETL_YkE7i2YWv-d12DWBaLKYpBOC9ImprlPRdoUaYQSTsnHU6GS9OUN6-w4cqSvAfeLuMF6_WHeC-4k7Q-z4tTRHduD.jpg?r=33c",
+     "url": "https://www.netflix.com/watch/82622208",
+     "duration_sec": 1303,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 18,
+     "id": "82622204",
+     "title": "فان غو!",
+     "description": "تقوم \"كاري\" بالتحايل على \"هولي\" من أجل استخدام سيارتها لتجهيز مستلزمات الزينة، ويثير \"دوغ\" شجارًا مع نادلة عندما يضطر للانتظار للحصول على أجنحة الدجاج التي طلبها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR5UIJM_C22wvQXIIwXwHSVbGyl_XVh1T8Gk59UNoDsXzniQvX0hHiB-AZAmTbCFb4flvgakW1gKRvm86zgdVWE1DAq39evr6J-ooCFLCs_qkYnvxM8izduI.jpg?r=406",
+     "url": "https://www.netflix.com/watch/82622204",
+     "duration_sec": 1265,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 19,
+     "id": "82622207",
+     "title": "عاصفة ثلجية",
+     "description": "حين تهبّ عاصفة ثلجية على منطقة \"كوينز\"، يشعر \"دوغ\" بالراحة في منزل أحد العملاء أكثر مما ينبغي. وتشعر \"كاري\" بالذنب بعد حصولها بالخطأ على غرض باهظ الثمن مجانًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdznFOLKyVWPAlqE_GBKRTzSwVXqYmF5tbHkJG9vAqtlBSFbMDUs9q-U8SYWEGnqzoIO84-PldCKdVV_SmIM8tv1HbhhrCf8jGeIudEs-0mP3VpzuCb_3zoR.jpg?r=61c",
+     "url": "https://www.netflix.com/watch/82622207",
+     "duration_sec": 1234,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 20,
+     "id": "82622206",
+     "title": "ورطة في الملعب",
+     "description": "تتظاهر \"كاري\" بأن \"سبينس\" زوجها بعد أن يسبب \"دوغ\" المشاكل مع عميلة لها في مباراة البيسبول. ويُقيم \"آرثر\" حفلة عشاء مخططة بعناية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWsNMQTotGgdGH2QmDnYYXm9yVz17pLC5fOAYrPxckdK1LgDg-odvsLiKeE_fm85xWoYnj0yn0ZNXgyZwlKVV2wF4kgPcA-iqjZh4y1RiKpt3z-mta9Oyu8R.jpg?r=6f3",
+     "url": "https://www.netflix.com/watch/82622206",
+     "duration_sec": 1326,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 21,
+     "id": "82622209",
+     "title": "منحدر زلِق",
+     "description": "يخرج \"دوغ\" مع \"كاري\" في عطلة نهاية الأسبوع للتزلج في محاولة منه للحصول على تلفزيون بلازما مجاني. ويضع \"داني\" و\"سبينس\" خطتهما الماكرة الخاصة للحصول على الصفقة نفسها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYNEMz1Ir1eboXDIHGcKIrkL1FkmhoWZuSvrXH-UGUMgPYw1RdPWREA2EqSTwzMsDirlIWiQoV2nOkL0KgcsXu2m6RJXIAgA7a5F2RI_2z6B_FXTMIDRBs98.jpg?r=b38",
+     "url": "https://www.netflix.com/watch/82622209",
+     "duration_sec": 1253,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 22,
+     "id": "82622210",
+     "title": "مجرد فضول",
+     "description": "تحاول \"كاري\" و\"دوغ\" شراء منزل جارهما بعد موته حتى يتمكنا من تجديده وبيعه، فيما يستخدم \"آرثر\" والدة \"سبينس\" لاختبار الدواء الجديد الذي يجربه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTcy0HosW2pRVHzYT0sp0Ixr0xMtKWLEIvF4Cyk22UJakjhm5YfaCgmvYEHWHFbjjv62o9QpkQ_3_msCv5x0eKprHvWYvBvv33dbNXf84GiCgdgT1gwzTTKz.jpg?r=663",
+     "url": "https://www.netflix.com/watch/82622210",
+     "duration_sec": 1323,
+     "air_date": "2026-06-03"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "id": "82622211",
+   "title": "موسم 8",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "82622215",
+     "title": "كارثة عمودية",
+     "description": "يرى \"دوغ\" درسًا في الرقص على العمود في صالة الألعاب الرياضية، فيقنع \"كاري\" بتجربته، لكنه سرعان ما يجد صعوبة في التعامل مع ثقتها المكتسبة… وقلة مهارتها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV74jlFXbX5NJLiM6hDVYmGGwYfpFhjx0HUx5ubgBkH_r00T_vCDUu0bIFqhekrvpVMi8P8oozf87F3nu8wdcCKaoyoBfJ4_4wX_938ri2nUJjV3BC1lqYzj.jpg?r=09c",
+     "url": "https://www.netflix.com/watch/82622215",
+     "duration_sec": 1308,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 2,
+     "id": "82622212",
+     "title": "شجار مسجل",
+     "description": "حين يسجّل حاسوب \"كاري\" شجارها مع \"دوغ\"، يدفعهما نصّه الصادم إلى تجربة الاستشارات الزوجية. وعلى صعيد آخر، يتولى \"آرثر\" إخراج مسرحية في مركز كبار السن.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTwbiEywEfLRHJqUPpQFWSPmGwV8LlNTY7xaK0QJVCBM0o1BkA8sprrSZ6nHiZoVorEJ1_Q6IQTpYx8hQfckixJZ5iBXU1kBXj9Ke2S0_lC7z9zHHRsxDXAF.jpg?r=ccd",
+     "url": "https://www.netflix.com/watch/82622212",
+     "duration_sec": 1302,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 3,
+     "id": "82622214",
+     "title": "كذبة الحب",
+     "description": "بعد التباس بشأن ذكرى مرور عشر سنوات على بدء عمله في شركة \"آي بي إس\"، يُجبَر \"دوغ\" على إخبار \"كاري\" بحقيقة قصة تزييفه للنجاح في مسيرته المهنية... ونيل رضاها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSYs4F778U83wTOF9THZA3GwzUO7lmZcMJ2Y0-WLob6dHEKD89hgh4n01X6paZRc5Xnawu-UkB_0f4pvMiiPIh-Ejd1Ody-25OSUDUQjHySylcqVN0rjAlfd.jpg?r=c51",
+     "url": "https://www.netflix.com/watch/82622214",
+     "duration_sec": 1302,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 4,
+     "id": "82622213",
+     "title": "رفض تام",
+     "description": "بعد نجاح مهمة \"دوغ\" للحصول على دعوة لحفل الشواء المُقام من أجل سائق التوصيل الجديد، تحاول \"كاري\" اتباع استراتيجية جريئة لكسب زملائها في العمل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABac7acgtOjS3WvYgahJsyhuFW4TJgteScYRJivRwOBzNSGdSKCajDs-EEeFWyImV_9dTgtIalz2HIKi3gnJCpcxdslW8T8jCmXKBnBYUac-pXvveXOiEoSP8.jpg?r=381",
+     "url": "https://www.netflix.com/watch/82622213",
+     "duration_sec": 1302,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 5,
+     "id": "82622216",
+     "title": "شطيرة ديكن",
+     "description": "تقرر \"هولي\" تغيير حياتها من أجل حبيبها الجديد، لكن \"كاري\" تنصحها بتوخي الحذر من وعوده الكبيرة. ويشعر \"دوغ\" بالغيرة من شهرة شطائر \"ديكون\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdAmD-5wZEQ88utnSuluCoFy35POvM6kLC2VLwOh2vjNBcc8wxw3y3LuwPORpitJ81wWaGooA4n5XcU6WuwciydsQPLaZIhTa4Cozj8oQKDsV10LjYR2_8qT.jpg?r=dd7",
+     "url": "https://www.netflix.com/watch/82622216",
+     "duration_sec": 1162,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 6,
+     "id": "82622217",
+     "title": "مصففة الشعر الحسناء",
+     "description": "يعترف \"داني\" لـ\"كاري\" عن مصففة الشعر الجذابة التي يذهب إليها \"دوغ\"... فتقرر أن تفاجئه في موعده القادم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSdKqE4nKjG1DHdC5aaliVLaAgNoPQvTaP5dA409cDD_QWwDAhu9A9-s1jfIjjEYuhX9qVRYe__OwLBUVHcw6HUHdmoMdGu03gxVmFCCzBioLDUfTMQ5EdNu.jpg?r=daf",
+     "url": "https://www.netflix.com/watch/82622217",
+     "duration_sec": 1272,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 7,
+     "id": "82622218",
+     "title": "محاولات هروب من النزل",
+     "description": "أملًا بإحياء الرومانسية بينهما، يقرر \"دوغ\" اصطحاب \"كاري\" في رحلة إلى نُزل تعجّ به القطط خارج المدينة، ما يمنح \"آرثر\" حرية التصرف في المنزل ليستخدمه في موعد غرامي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUgi4-wDm3CatCmyhD5akb9NrXym51YpzQtZugzaeoaQMx_xYVMRni9pZ_ZwXO2ij3LjftofDWMy3NVBOpuuGDkQr8CPq1qqksJf9fvGZarGF_87X9ArOcyC.jpg?r=bcf",
+     "url": "https://www.netflix.com/watch/82622218",
+     "duration_sec": 1293,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 8,
+     "id": "82622221",
+     "title": "حيرة الانتقال",
+     "description": "يحاول \"دوغ\" و\"كاري\" إقناع \"ديكون\" و\"كيلي\" بالانتقال إلى المنزل المجاور بعد مغادرة جيرانهما منه، ويتنافس \"سبينس\" و\"داني\" للفت انتباه امرأة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRen7JZRKiggW5WpiGeS_mPEbYaYLwtlboY4F6uYqYc29CWI_XJon1449kb35iDd7cDMtmvq2cxMIlaq0rlTqKQKbHiosXAJbZWuHtmSopdN0CcleIU9IteF.jpg?r=87f",
+     "url": "https://www.netflix.com/watch/82622221",
+     "duration_sec": 1308,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 9,
+     "id": "82622220",
+     "title": "المترصدة",
+     "description": "بعد أن تقدّم المجموعة عرض كاريوكي في إحدى الحانات، يتلقى \"دوغ\" رسالة بريد إلكتروني غزلية من معجب سري...مما يجعله مهووسًا بمعرفة هوية المرسل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUzDa_qDxg0_yEwdJz6koiBdsSynDdRAzBwWnZN1IZX9wEIYr_DjBs6Y-MOMgNSm8MWE2m3YZLTa-wUeNOmpOs7L4m3pJX_RbffpYRIOJGC90Twt7gb_h8gT.jpg?r=1ca",
+     "url": "https://www.netflix.com/watch/82622220",
+     "duration_sec": 1307,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 10,
+     "id": "82622224",
+     "title": "ثيران هائجة",
+     "description": "في عطلة نهاية الأسبوع، تكشف \"كاري\" عن سرّ كان يُخفيه \"آرثر\" منذ سنوات خلال زيارة قبر والدتها. ويذهب \"دوغ\" و\"راي\" إلى المدينة من دون زوجتيهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV4fBGyzHYtRdQuSfRObIMUnoXe102Z6K9LfQFnbV3sc0snKIiaK0st2KuZRoCWDstTFv50wKY4Lq3-JOyAZ-252MtNT6_Vrde5HvDE4RMzYjgx3Zk_Me4V1.jpg?r=e53",
+     "url": "https://www.netflix.com/watch/82622224",
+     "duration_sec": 1232,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 11,
+     "id": "82622226",
+     "title": "الخبازة الفاشلة",
+     "description": "يتعاون \"آرثر\" و\"سبينس\" لتأليف أغنية ناجحة لأجل العيد، بينما ينجح قسيس في إثارة شعور الذنب لدى \"دوغ\" و\"كاري\"، ما يدفعهما لحراسة مجسّم الميلاد والمشاركة في معرض المخبوزات في كنيسته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSJiUj0NAAe8QxAhqZpzJLldjYkZfZsl2HjDxYu56_qWI0Xx519N3ivhvCPwAxxe7oXQXAjXwP1BxT3DlmtLkSnSVxGnvYX_wN_tqp4tb0HECAMm_SnbUQcv.jpg?r=716",
+     "url": "https://www.netflix.com/watch/82622226",
+     "duration_sec": 1302,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 12,
+     "id": "82622219",
+     "title": "رعاية جديدة",
+     "description": "يأخذ \"دوغ\" الطفل الرضيع الذي يعتني به \"داني\" حتى يثبت لـ\"كاري\" أنه مستعد لإنجاب الأطفال، فيما يتنافس \"آرثر\" للحصول على التقدير في المقهى الذي يتردد عليه دائمًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABagIq8nKEvFLeWiu9mxb8SZR8Ro6tgo72EsQrz2C0v1Fqb7KZ1etFf2Qq7ZVUMI5VQtAnRj7vtyMXnvvpF5dykkQ9m7MrpqDCZSaGnlOq1oacGPRPwojcGuz.jpg?r=664",
+     "url": "https://www.netflix.com/watch/82622219",
+     "duration_sec": 1273,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 13,
+     "id": "82622222",
+     "title": "القمار وفن اختيار الألفاظ",
+     "description": "يقدم \"سبينس\" المساعدة لـ\"كاري\" في تغيير لهجتها حتى تبدو أكثر مهنية في العمل، وتحقق والدة \"دوغ\" نجاحًا في ليلة للعب البوكر... مما يعطيه فكرة لكسب المال.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbrdUq7COQMB5QvtD0QJTD7r8DIqHKkOFYhadKZcon92vevbORm0VajD6_woOto74tBdHNQ8Qo4g-T50tQqVveR_UGVtrCc3EKP1-ERPbiniH4XQjqqEq3s_.jpg?r=582",
+     "url": "https://www.netflix.com/watch/82622222",
+     "duration_sec": 1307,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 14,
+     "id": "82622223",
+     "title": "تعقيدات عقارية",
+     "description": "حين يتسبب جدول \"كاري\" المزدحم بالعمل في الحيلولة دون إقامة سهرة للرجال في المنزل، يستأجر \"دوغ\" والمجموعة شقة زهيدة الثمن لتوفير مكان مناسب يلتقون فيه دائمًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcHf_21Sb6BxyRVceGYyIghGPOeCE5ek5yZIRVOGWQ4QWVJUvlMZ9dJkTx0eOzrBpUg0BJG5CgdKceLSAlXlPccabyDtPYomcsov_AZV8Ohb_SH7aTYBaR-y.jpg?r=3d9",
+     "url": "https://www.netflix.com/watch/82622223",
+     "duration_sec": 1308,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 15,
+     "id": "82622228",
+     "title": "ليالي البق",
+     "description": "حين ينتشر بقّ الفراش في جميع أنحاء المنزل، يحاول \"دوغ\" إقناع \"كاري\" باتخاذ إجراءات منزلية بنفسيهما لمكافحتها، بينما يخطط \"سبينس\" و\"داني\" للخروج في رحلة معًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTkGN3D1biFSYpBf-JVNBDB0j21mMpfOt0OzA8QdKMzU_-iZd0bBJZqqQ_GUkWeZ5LB-wbC_9kc5kCxE6cV51JSz79sOF24wMgEDoe2ffDAdUsVH6IXhva-Q.jpg?r=31b",
+     "url": "https://www.netflix.com/watch/82622228",
+     "duration_sec": 1307,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 16,
+     "id": "82622225",
+     "title": "إصابة في الركبة",
+     "description": "بعد أن تسببت \"كاري\" في إصابته من دون قصد، يُدرك \"دوغ\" سريعًا أنها مستعدة لفعل كل ما يطلبه تعويضًا له عن ذلك...ما دام لا يزال بحاجة إلى جبيرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaeVHJ9L3MS83zG_Wc1qIrbpg8kfoXnSp6LdoShKd-wk7OqUae_bbPieqtVPDwsKIR9sbw-TCzBgTOCCF4WF05FjRIMITlfAevmnpaEKOd1oixl2ziKTmnCM.jpg?r=fb0",
+     "url": "https://www.netflix.com/watch/82622225",
+     "duration_sec": 1273,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 17,
+     "id": "82622227",
+     "title": "هدية غير لائقة",
+     "description": "حين يتورط \"دوغ\" و\"كاري\" في لوحة فظيعة لهما من \"ديكون\" و\"كيلي\"، يضعان خطة للتخلص من هذه الهدية الضخمة والمزعجة بمناسبة ذكرى زواجهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWrbAkllXJRU95XDSXDT6o4wQgKwyfLK9YBCZEUv3ctvgmSQWmCp0MeE1H6NeutKgG5QA3XLyUWEjYsGUbMDhGt_rj9K9UCbM1szzvyoxTp2y8pTOJRJl8bJ.jpg?r=aa4",
+     "url": "https://www.netflix.com/watch/82622227",
+     "duration_sec": 1208,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 18,
+     "id": "82622229",
+     "title": "بيع الضفائر",
+     "description": "تبيع \"كاري\" شعرها لصانع شعر مستعار حتى تتمكن هي و\"دوغ\" من التباهي في الإنفاق على رحلة بحرية للأزواج مع \"ديكون\" و\"كيلي\"، غير أن قصَّة شعرها الجديدة تسبب مشكلة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRhocbmK4SHPmuxK1k78T6ZTUmfcg12Pmmsbxr4bF_Kks60tE3obxbStSooJDiLXeeM0m5hQ7E3tSXo-sra4SVXVX_jXFp7P2fGbf8xxLFaMG_Umzvwfe0uR.jpg?r=e55",
+     "url": "https://www.netflix.com/watch/82622229",
+     "duration_sec": 1307,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 19,
+     "id": "82622230",
+     "title": "أفعوانية عاطفية",
+     "description": "يبدو أن بلوغ سنّ الأربعين لا يخيف \"دوغ\"، لذا تشجعه \"كاري\" على النظر في حياته وما إذا كان لديه أي حلم لم يحققه بعد... خاصة لو كانت هي المستفيدة من ذلك بالدرجة الأولى.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR7yvNMKzSpH6RAubkVCx0ecZLLkoRSE6XuqUhSmwQAGTDJF_1DhKzNCj2bRq2yTZVaU84h-_1msv_0MGT1v7v_sKwCTngXOP-wm-VXjKMSAAvPxYGdD9oGP.jpg?r=c5e",
+     "url": "https://www.netflix.com/watch/82622230",
+     "duration_sec": 1307,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 20,
+     "id": "82622231",
+     "title": "الزوجة المثالية",
+     "description": "تبدّل \"كيلي\" و\"كاري\" زوجيهما حين تعجزان عن الاتفاق معهما على فيلم لمشاهدته، فتُدركان بعدها أن الجميع منسجم بهذا. ويقدّم \"آرثر\" نصائح عن الحياة للغرباء في أحد المقاهي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ690ZSyayGuGejWZP4jxwiQ0-FTzkVLaLaNWJrLklznUoeB6g_sIx_FkNwhEG95PyxEIIezYRWkYNVxxgtzkc0ETj4apjBsB9lku-au9j4FnoafTgBdNrxF.jpg?r=50a",
+     "url": "https://www.netflix.com/watch/82622231",
+     "duration_sec": 1163,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 21,
+     "id": "82622232",
+     "title": "دراما في هارتفورد",
+     "description": "تحاول \"كاري\" تحويل رحلة عمل إلى عطلة مع الفتيات، غير أن وصول \"دوغ\" المفاجئ يفسد خططها. ويحاول \"سبينس\" و\"داني\" التسلل إلى حفل موسيقي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRsfCo-svCqgxjWpMpgSv9g8jHWMDpIMcX9fh3TsyVD8NdHzuPlNL35D6sb4VyPO4Ncu7YgQF85r9NG_UELDcsAXLSf3s6hMKlChDOWExBOVjfqtP121cRLN.jpg?r=fc3",
+     "url": "https://www.netflix.com/watch/82622232",
+     "duration_sec": 1308,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 22,
+     "id": "82622234",
+     "title": "نادي البلهاء السري",
+     "description": "تحاول \"كاري\" تقديم النصح لفتاة مراهقة... لينتهي بها المطاف بتعليمها جميع حيلها القديمة للتملّص من المشاكل. ويكوّن \"دوغ\" صداقة مع سائق توصيل منافس أنقذه عند خدمة السيارات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfVeHAanMHSexKWplA5GGmiKOAk4BUGUFL62oHG0UdoGOwb7B0J95h-4KCHuyqC0-DBnvCMZKLPPVK_AAht2lB87gU3CJed-1-4Vpon5NvW0T1tx9RxprfJO.jpg?r=a90",
+     "url": "https://www.netflix.com/watch/82622234",
+     "duration_sec": 1303,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 23,
+     "id": "82622233",
+     "title": "الممثل السابق",
+     "description": "يتشاجر \"داني\" و\"سبينس\" على غرفة النوم الكبيرة في شقتهما، ويفكر \"دوغ\" و\"كاري\" في نقل \"آرثر\" إلى دار للتقاعد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQDPzdgDADpRd0gTK5PQThx9bd_ufbOw-fO7eaCwNL5a3y765HleBzz9KnbdJoVM4OrxR056SB-LMkpz8wcYYmYTVhkriKkRYLa_qnShOtetu9u0F3TnOhJi.jpg?r=304",
+     "url": "https://www.netflix.com/watch/82622233",
+     "duration_sec": 1303,
+     "air_date": "2026-06-03"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "id": "82622235",
+   "title": "موسم 9",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "82622240",
+     "title": "طاقم من الأمهات",
+     "description": "يقوم \"دوغ\" بعملية شراء متسرعة عندما تطلب منه \"كاري\" استثمار المبلغ المسترد من الضرائب، فيما تتقمص دورًا غير متوقع في عرض منزل نموذجي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABei3rJXQGdmp4fx1NOUHWYJHHMGh1UfV3DLc2_K0cNkJghjFwDMq8Dw0_ooaAA11DWgzzblRN0QkzKndCoqjTEHvfqX5IN88fkwlFr1gdnewpbgDYlM7613M.jpg?r=c38",
+     "url": "https://www.netflix.com/watch/82622240",
+     "duration_sec": 1277,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 2,
+     "id": "82622242",
+     "title": "ملابسات العلاقة",
+     "description": "يحاول \"سبينس\" أن يثير إعجاب نادلة يتراءى له أنها مهتمة به، فيما يبدأ \"دوغ\" في تلقّي مكالمات رومانسية من معجبة تبحث عن شخص يحمل اسمه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSqcQh5DiKjyTxWYz0oWGkEejAGoMvmWFRR391HgcUUTHVotAbSUX_AOtHvmOXB1KLHGEU9p4E9TGO0YiZqCtHEcXMMX-GC6F_ltoioGGI6LEKvHIkQiPS8u.jpg?r=8a7",
+     "url": "https://www.netflix.com/watch/82622242",
+     "duration_sec": 1278,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 3,
+     "id": "82622236",
+     "title": "إزعاج ميجور",
+     "description": "يرفض \"ميجور\" البقاء مع عائلة \"هيفرنان\" بعد أن يخيفه \"دوغ\"، ويؤجّر \"آرثر\" خدماته للسائقين الراغبين في استخدام مسار السيارات المشتركة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfHG5_bqr5MWx2xmvucPQE1wTugCEJt-axYdgbxvsEp-sdeBG8My5d8Zpt5LRFuRE7n5bPifRtIXUMuibMl3wXVTZu7VIOG50QY8IIspUTdgmZWulUw4RXCO.jpg?r=9bc",
+     "url": "https://www.netflix.com/watch/82622236",
+     "duration_sec": 1278,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 4,
+     "id": "82622238",
+     "title": "مهنتي أولًا",
+     "description": "تشعر \"كاري\" بالإحباط حين يستخدم زميل شكاواها للحصول على ترقية، بينما يحاول \"دوغ\" استعادة منصب مشرف كان قد تنازل عنه لـ\"ديكون\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXPY2b04JkXXI_C2KIMtp3pekJxHM0FZy5hKnl1dAckYWuURMkntK743GSwsMcKw7o-5O3pEQflvQx5QdG3cMpZYHrpeYgqivpC7nspCpx2sUjVpuUza4ovR.jpg?r=7cc",
+     "url": "https://www.netflix.com/watch/82622238",
+     "duration_sec": 1277,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 5,
+     "id": "82622239",
+     "title": "طوق المسؤولية",
+     "description": "تخطر على بال \"آرثر\" فكرة لكسب المال حين يساعد \"داني\" في التخلّص من إدمانه على المقامرة، فيما يُقدِم \"دوغ\" على التزام كبير لكسب رضا الجيران.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYLcfcw935URlSFHVjx8seoM9mlCXU4OvkJpj3S2e77lS9tMlPgK7LTmDnCKqrYtWfOkRme91k8rQF3Kt4B0bqQYkjbZdwCdilUPf2Hz7otzIZoJFtgRjyt5.jpg?r=16b",
+     "url": "https://www.netflix.com/watch/82622239",
+     "duration_sec": 1277,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 6,
+     "id": "82622237",
+     "title": "ادعم نفسك",
+     "description": "عندما يفقد \"سبينس\" عمله، يوظّفه \"ديكون\" و\"كيلي\" كمدبّر منزل لهما. بينما تدفع لوحة غير جذابة \"آرثر\" إلى التفكير في تركيب تقويم للأسنان.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRT5ZthQaK6L5jGhIpkj9YI9tjWUhmb9WYRBHyidpERYmzaPLB-97MnuHZfk0-j3OpRAt3Y2AohY7VZO6ZkYy4_aem12ORfGIdQXVFQhqGpaSqYReEQTgYG5.jpg?r=da3",
+     "url": "https://www.netflix.com/watch/82622237",
+     "duration_sec": 1278,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 7,
+     "id": "82622241",
+     "title": "تجديد رخيص للمنزل",
+     "description": "يتساءل \"كاري\" و\"دوغ\" بحسد عن منزل \"ديكون\" و\"كيلي\" الجديد لقضاء العطلات، بينما يحاول \"آرثر\" مساعدة \"سبينس\" في التقديم لبعض الوظائف.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQBRhBIppbtHtQzZ0VL1yGwKcDCNZKZYtr0kHkEjMVYa1npv6ufR70bVILyxO6u3EgaqSCAk1YO3Nh2iO5aQBovm-a7vYIQljqPdTUXGEboI9-saFQBJhf3o.jpg?r=fd0",
+     "url": "https://www.netflix.com/watch/82622241",
+     "duration_sec": 1263,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 8,
+     "id": "82622243",
+     "title": "جريمة دجاجة",
+     "description": "تتغير نظرة \"دوغ\" للحياة بعد إنقاذه لدجاجة كانت على وشك أن تُدهَس، بينما تلتزم \"كاري\" بقراءة كتاب ممل عن غير قصد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb1FsLitMz4T9gs6jQDFrtHQyC1G7f6bJk_uyoT8AHvExpTQk8VJD1Oy_Z5TQ9goQdDml2HDbN6yhJxKixmAiehhLdisHDGYYpqtactvok7YE0-rssCqSd8B.jpg?r=e69",
+     "url": "https://www.netflix.com/watch/82622243",
+     "duration_sec": 1278,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 9,
+     "id": "82622245",
+     "title": "العصابة الوديعة",
+     "description": "حين يحضر \"دوغ\" حفل لمّ الشمل الذي تقيمه مدرسته الثانوية، يتبيّن له أن أصدقاءه القدامى لم يعودوا مثيرين للاهتمام كما كانوا في الماضي. وتحاول \"كاري\" مشاهدة فيلم مع \"آرثر\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRqhJC3w7_P43CnsVxVdi_JIEr0ItrLY_NWA7UL4XoCdMuCnFz4k87BdnZ-iNuc7i_EomdWhDiVanx6oExNCJ5hlpZDqWXHDm_FHsVWWgSqzv8jvZ1_Mp83m.jpg?r=3a8",
+     "url": "https://www.netflix.com/watch/82622245",
+     "duration_sec": 1278,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 10,
+     "id": "82622246",
+     "title": "مشروع مانهاتن",
+     "description": "تصبح شقة أحلام \"كاري\" في \"مانهاتن\" متاحة للإيجار، لكن \"دوغ\" يريد البقاء في \"كوينز\". وفي هذه الأثناء، يحصل \"آرثر\" على وظيفة في مجال عروض البرامج.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWcISfDFrPUJeHhsEIk3Qru1T9xNwjcKM9XC4nfw3Y-XrzEVGkMqFe_RoiDVrY-6_L3cRQa_dSzguJQeDaOa0ZcbjKdACy8pgX8SpMN7LjU1-nbI7aPft4kq.jpg?r=b75",
+     "url": "https://www.netflix.com/watch/82622246",
+     "duration_sec": 1277,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 11,
+     "id": "82622247",
+     "title": "مساحة لفرد واحد",
+     "description": "بينما تستقر \"كاري\" في شقتها الجديدة في المدينة، يقوم والدا \"دوغ\" بزيارة مفاجئة لـ\"كوينز\" حيث يرفض هو الانتقال من المنزل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbEstsCrKgHGJKQflXOOjL-W54SCs74CoaFOnQbAqaJ5cXakj0fZ5JscWeKdozHzVb3M0rVaHfK2W43DNn0aEoO663n6LQM_qXQlhpvSd3uAfR0h_DCqdvdq.jpg?r=5fa",
+     "url": "https://www.netflix.com/watch/82622247",
+     "duration_sec": 1267,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 12,
+     "id": "82622248",
+     "title": "متلازمة الصين، جزء 1",
+     "description": "تكتشف \"كاري\" في يوم زفاف \"آرثر\" أن هناك سوء تفاهم كبير بين العروسين، بينما يجرّ \"ديكون\" برفقته \"دوغ\" المكتئب لحضور المراسم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdQasLxHGbK3B06tFyuo4N74CSbhsqU4mXrjOvcTT4hV4K1pWrv8aOOm-GYsq4-BCKe3NFN0d9LByKsMVhUSQCyaJmPBgNe8ahSLh_JjA3dwDbJqaOfttsCh.jpg?r=a89",
+     "url": "https://www.netflix.com/watch/82622248",
+     "duration_sec": 1237,
+     "air_date": "2026-06-03"
+    },
+    {
+     "number": 13,
+     "id": "82622249",
+     "title": "متلازمة الصين، جزء 2",
+     "description": "بينما يتحول حفل زفاف \"آرثر\" إلى فوضى عارمة، يُجبر \"دوغ\" و\"كاري\" على مواجهة مستقبلهما معًا كعائلة... وكزوجين أيضًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRc1V1isClXZmlnTadrPU7wFbKYfbZsMdNQT2U-Mcb_tuD2-nexH75j7_Xat5fozb3Srt7ZCyh4lmRuQVXbkh5yGn-okWO9JZVci3qX0NWvZlZTRLQhvaqf3.jpg?r=c00",
+     "url": "https://www.netflix.com/watch/82622249",
+     "duration_sec": 1313,
+     "air_date": "2026-06-03"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "كيفن جيمس"
+  },
+  {
+   "name": "ليا ريميني"
+  },
+  {
+   "name": "جيري ستيلر"
+  },
+  {
+   "name": "فيكتور وليامز"
+  },
+  {
+   "name": "باتون أوزوالت"
+  },
+  {
+   "name": "غاري فالنتين"
+  },
+  {
+   "name": "ليسا ريفل"
+  },
+  {
+   "name": "لاري رومانو"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:21:57+00:00"
 }

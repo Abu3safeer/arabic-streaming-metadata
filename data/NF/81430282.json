@@ -1,55 +1,263 @@
 {
-  "platform": "NF",
-  "id": "81430282",
-  "url": "https://www.netflix.com/sa/title/81430282",
-  "type": "series",
-  "title": {
-    "ar": "عاطفة الملك",
-    "en": "The King's Affection"
-  },
-  "description": {
-    "ar": "حين يُقتل وليّ العهد، تتولّى شقيقته التوأم الحكم وتحاول الحفاظ على سرّية هويّتها… وإخفاء مشاعرها تجاه حبّها الأوّل كسرّ ملكي.",
-    "en": "When the crown prince is killed, his twin sister assumes the throne while trying to keep her identity and affection for her first love a royal secret."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRml6UzQBuQeMRvC6PLmouewY0aTyNrAdpIteYf7Y4Oon8mmtgWy4X-nOUWwHDVJrwpp-nwcBGHnJReYmaH0vHPSYEp1dLcxD3P6wZrnE9RE8K60bVuyjkKdrbXwoXYBzqCqdA.jpg?r=a8f",
-  "backdrop": null,
-  "year": 2021,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "81430282",
+ "url": "https://www.netflix.com/sa/title/81430282",
+ "type": "series",
+ "title": {
+  "ar": "عاطفة الملك",
+  "en": "The King's Affection"
+ },
+ "description": {
+  "ar": "حين يُقتل وليّ العهد، تتولّى شقيقته التوأم الحكم وتحاول الحفاظ على سرّية هويّتها… وإخفاء مشاعرها تجاه حبّها الأوّل كسرّ ملكي.",
+  "en": "When the crown prince is killed, his twin sister assumes the throne while trying to keep her identity and affection for her first love a royal secret."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRml6UzQBuQeMRvC6PLmouewY0aTyNrAdpIteYf7Y4Oon8mmtgWy4X-nOUWwHDVJrwpp-nwcBGHnJReYmaH0vHPSYEp1dLcxD3P6wZrnE9RE8K60bVuyjkKdrbXwoXYBzqCqdA.jpg?r=a8f",
+ "backdrop": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfOJc_dlG5dV8kCiuh5MG7fl7nxbuDqJWK0i10x6xs71TvWfqDQL0fhgdMi_3Eh9dgJOl-deSu7V-bI9PkmXN1MYFhlEe3tvu6XP.jpg?r=79f",
+ "year": 2021,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 20,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81430283",
+   "title": "مسلسل محدود",
+   "episodes": [
     {
-      "name": "بارك أون بين"
+     "number": 1,
+     "id": "81430285",
+     "title": "حلقة 1",
+     "description": "بعد سنوات على إنجاب زوجة وليّ العهد لتوأم محظور، يلتقي \"يي هوي\" بخادمة في البلاط ويتعجّب من التشابه بينهما، وهو خبر أثار خوف والدته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR0-AMpI8YDdLIyItHE_O7wEo4ltrxGEexSmLB9rJpLZINJ4MzGdTzHvxrOO8j03uAiEsT1PTFCEN47bKG2NvDCFy1dWOns6oAgQNbVGkRHxLa5VHYwSoZaC.jpg?r=035",
+     "url": "https://www.netflix.com/watch/81430285",
+     "duration_sec": 4213,
+     "air_date": "2021-10-11"
     },
     {
-      "name": "روون"
+     "number": 2,
+     "id": "81430286",
+     "title": "حلقة 2",
+     "description": "تتحمّل \"دامي\" عبء التاج الملكي وهي متنكّرة في هيئة أخيها بعينين دامعتين، فيما يسابق \"جونغ جي أون\" الزمن للعثور على علاج عشبي لمريضة غاضبة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXRUp3Qjs_B-CGEhh4Zyrq0eIlocIEvoCdwKWNrbyfiHRE2yhQiVFgmrO97kndLpMxoeVCLjsAH0tQeLNBdkX1tM48eJZFXhpoft6tvMRsjRslMctUSqowQ8.jpg?r=cf9",
+     "url": "https://www.netflix.com/watch/81430286",
+     "duration_sec": 4269,
+     "air_date": "2021-10-12"
     },
     {
-      "name": "نام يون سو"
+     "number": 3,
+     "id": "81430287",
+     "title": "حلقة 3",
+     "description": "تعفو \"هوي\" عن حياة \"جي أون\" اعتقادًا منها بأنّهما لن يلتقيا مجدّدًا على الإطلاق. ولاحقًا، تندهش حين تراه يقبع داخل جدران القصر متربّصًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABe0567drNENi76FiPbcajHNKe_q8RunTv8Pl0CuqA5N9otqrNg6c99TfxqGbfN8DfF3txXzwjGEkUDhp33foMJ6CZkq7bEtjs167cxTnNRnYaDod0jDMu8t8.jpg?r=3d6",
+     "url": "https://www.netflix.com/watch/81430287",
+     "duration_sec": 4262,
+     "air_date": "2021-10-18"
     },
     {
-      "name": "تشوي بيونغ تشان"
+     "number": 4,
+     "id": "81430288",
+     "title": "حلقة 4",
+     "description": "يثبت \"جي أون\" أنّه خصم قويّ لـ\"هوي\" التي تعتزم جعل معلّمها الملكي الجديد يستسلم، فيما يصطحب \"يي هيون\" \"هوي\" في جولة حول المدينة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX7iZfc5GoOG5FPG7YmN7Pz7Uv1_9RR5WqnHxfo-m66NQYMjPFR5QwKCxjwbocztrdaYNB-EFQRmmJyyjxwm-I3252WkLliM5VwYRY6SUgxF4a9rUfO72Yr1.jpg?r=cd4",
+     "url": "https://www.netflix.com/watch/81430288",
+     "duration_sec": 4261,
+     "air_date": "2021-10-19"
     },
     {
-      "name": "باي يون-كيونغ"
+     "number": 5,
+     "id": "81430289",
+     "title": "حلقة 5",
+     "description": "تبوء محاولة \"جي أون\" الصادقة لتدريب تلميذه على التأقلم مع مَن حوله في القصر بالفشل، بينما يختبر اللورد \"تشانغون\" \"هوي\" بمفاجأة مُثيرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXmLXMcBPS69L5ASrHkxqUPN5cr6dy3uPV1P6DHOJUNQ60w4fNhb0nEt3sHw4KbC9jDDlT1dbXhb7X2PZHgPsTISeUeUeVkv7o4SrhbUrttzIJRdAktyEf9G.jpg?r=e93",
+     "url": "https://www.netflix.com/watch/81430289",
+     "duration_sec": 3920,
+     "air_date": "2021-10-25"
     },
     {
-      "name": "جونغ تشاي-يون"
+     "number": 6,
+     "id": "81479737",
+     "title": "حلقة 6",
+     "description": "يُذهل \"جي أون\" من وجود كتاب مألوف بالنسبة إليه على مكتب ولي العهد، ويطلب المساعدة من \"هوي\" حين ينفد الوقت وتنعدم الوسائل لإنقاذ أصدقائه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABak1MdQHQt8265-jboP_p4OkeRwVzALb2OpmNFxzDD33ZqZySfiEavDcafGM5U46yJg6Q4PK6DHrLkU0PZ6pr9jOzynCtGTHHjWbb7kUNo9AcNbaa-3JgmfJ.jpg?r=fe0",
+     "url": "https://www.netflix.com/watch/81479737",
+     "duration_sec": 3914,
+     "air_date": "2021-10-26"
     },
     {
-      "name": "يون جي-مون"
+     "number": 7,
+     "id": "81479738",
+     "title": "حلقة 7",
+     "description": "تحظى \"هوي\" بفرصة لتكسب ثقة الملك أثناء زيارة المبعوثَين من \"مينغ\"، لكنّ ضيفًا حادّ الطباع يختبر حدود تحمّلها ومدى صبرها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfvia5KHve6m8atlWzzAg6IghNPuwvI87ChP-G6yl4xufKdJ4VWHwqw3Yd44q_M3vypxxu44emsvFnAWLLi1OiJ7IA1SQ8QlfcYTgZmSFd7oNwBS6zIStI5m.jpg?r=b0b",
+     "url": "https://www.netflix.com/watch/81479738",
+     "duration_sec": 3891,
+     "air_date": "2021-11-01"
     },
     {
-      "name": "باي سو-بين"
+     "number": 8,
+     "id": "81430292",
+     "title": "حلقة 8",
+     "description": "وسط حالة حزن وبكاء \"هوي\"، تأتي المواساة بين ذراعي \"جي أون\". ولاحقًا، يتّحد \"هيون\" و\"جي أون\" لمعرفة سرّ المفوّض بعد زيارة رجل مُريب لجناحه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdZPpagFgtEm_QQwXNNPS3CzQ8DIY8nI8Ka4tN876C-bEFnmCMQf7pvrrEQqBjpMP0gENC_rTonIDh6ieOjIlEW0F-_bkaJfDPVOAYA3O4jx5CqIlpT9fV4n.jpg?r=6f6",
+     "url": "https://www.netflix.com/watch/81430292",
+     "duration_sec": 3919,
+     "air_date": "2021-11-02"
     },
     {
-      "name": "لي بيل مو"
+     "number": 9,
+     "id": "81430293",
+     "title": "حلقة 9",
+     "description": "تطلب الملكة الأرملة من وليّ العهد المباشرة في مشروع زواجه. وبينما يتذكّر \"جي أون\" أحداث الليلة الماضية، يدرك السبب وراء مشاعره المتقلّبة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZuTVquzNPsf743H5MUoD3BKUY6EuEMK7qVeKrZhaucQH1OKdprazRlBihWbVF86VeQeSq_5yceu4BRxCF_r5wdAsJSAbqWKWaBc_HJR6PqfWzl3rXGPoUiS.jpg?r=f88",
+     "url": "https://www.netflix.com/watch/81430293",
+     "duration_sec": 3913,
+     "air_date": "2021-11-08"
+    },
+    {
+     "number": 10,
+     "id": "81479736",
+     "title": "حلقة 10",
+     "description": "بعد قضاء يوم مبهج معًا، تعطي \"هوي\" إجابتها لـ\"جي أون\". وتزور \"شين سو إيون\" و\"نو ها غيونغ\" القصر ضمن المرشّحات لمنصب زوجة وليّ العهد التالية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcP1a4k8p69WtgAvmXHlp4NsP1bHsbX0TBlEr0FbyjbkgXGhM0H6sjgJw5wLncvYwN9s9X13f8T3fxHCvLHC4XFW3d2FI3hxqz-gzVJTQ_iG4FwERPoI6oAS.jpg?r=739",
+     "url": "https://www.netflix.com/watch/81479736",
+     "duration_sec": 3912,
+     "air_date": "2021-11-09"
+    },
+    {
+     "number": 11,
+     "id": "81430295",
+     "title": "حلقة 11",
+     "description": "يزور \"هيون\" \"جي أون\" في عيادته الجديدة، ويدفع الغضب \"هوي\" إلى تحميل الأمير \"تشانغون\" مسؤولية خطيئته، ثم تواجه ردّ فعل صادمًا نتيجة لذلك.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaaSkAOAYLU2U4TuRF3ZkHH6aMIyG1aDSP5PJc8Ma1RL5Ijide83d8U2xvitcTQ8RZJEV50TJ4Vu7MBvqprMZVlx76onRZG8LCc1gV39-87BFkS7ziF0WpUC.jpg?r=956",
+     "url": "https://www.netflix.com/watch/81430295",
+     "duration_sec": 3920,
+     "air_date": "2021-11-15"
+    },
+    {
+     "number": 12,
+     "id": "81430887",
+     "title": "حلقة 12",
+     "description": "يُسأل الملك عن ردّه على مطالب لا مفرّ منها بإزالة وليّ العهد من المنصب. ومع رجوع \"جي أون\" إلى القصر، يتعهّد بحماية \"هوي\" مهما حدث.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZOeSD7m_DtFQ9QDtrsmqfwlMyG7ZiOj9iw7gleZUcMZVzD5DmL-QBfTNu_FQWugt2nuyXG9zYTZNG8XI5MiqMoHLqI0YzTrCXuL8_q78-8Fo3rwVfJTmHDQ.jpg?r=ecc",
+     "url": "https://www.netflix.com/watch/81430887",
+     "duration_sec": 3916,
+     "air_date": "2021-11-16"
+    },
+    {
+     "number": 13,
+     "id": "81430297",
+     "title": "حلقة 13",
+     "description": "تكشف \"هوي\" عن سرّها لـ\"جي أون\" بكلّ حذر، ويطلق اللورد \"سانغهيون\" العنان لطموحه الملكي عازمًا على إفساح الطريق للملك المستقبلي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR__ik1jNTzm2QNhOeMyNfvKn-q18xSYhX0QI2dfKaqbe40KgZGKuZZVJsL1fVA7D7s7zlskRjJ2sgsDc7YWXH4t0-Xay2tCy4TqTq4Ulr1491vFZMDqM5ql.jpg?r=e79",
+     "url": "https://www.netflix.com/watch/81430297",
+     "duration_sec": 3918,
+     "air_date": "2021-11-22"
+    },
+    {
+     "number": 14,
+     "id": "81430298",
+     "title": "حلقة 14",
+     "description": "تقضي \"هوي\" و\"ها غيونغ\" ليلتهما الأولى معًا، ويُخفي \"جي أون\" عنايته بالملك الجريح بعد أن أُعيد تعيينه في قصر يخضع لسيطرة اللورد \"سانغهيون\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcCUujy3X7W0lKssCTA6m4QN2As4fc60K6qTw1pSEOXYLhS0P8IfV2IszMJPCdHdOStNslFn-XA__ppKWFw8Dsn4sG6RjHQ19Arow8xgQg7VXsjE9YajZujk.jpg?r=16c",
+     "url": "https://www.netflix.com/watch/81430298",
+     "duration_sec": 3938,
+     "air_date": "2021-11-23"
+    },
+    {
+     "number": 15,
+     "id": "81479740",
+     "title": "حلقة 15",
+     "description": "تتحرّك \"هوي\" بخطًى يحفّها التكتّم حيث تخطّط للانتقام من جدّها، ويعاود \"كيم غا أون\" الظهور أمام الملك وهو يحمل في جعبته اعترافًا صادمًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVfBBHCn2yzMTG0CmiwruBnIMtWq4O5LbGX9a3f2hT3Hy_n_UTYCBvlO4WavVRtIkepI2Y9BzJvJlX6LesQDiXolkH2f3A85zYRt5UZHoHKTCYj5_SqRuRbC.jpg?r=9d2",
+     "url": "https://www.netflix.com/watch/81479740",
+     "duration_sec": 3924,
+     "air_date": "2021-11-29"
+    },
+    {
+     "number": 16,
+     "id": "81430300",
+     "title": "حلقة 16",
+     "description": "يسعى \"يون هيونغ سيول\" لإيجاد السجلّ الدامغ والوفاء بوعده للملك، فيما يتوصّل الأمير \"وونسان\" لاستنتاجات بشأن هويّة \"هوي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUbBjAOiierl1v7P4P3ZIuEket0Nb-47bZYDtQPHr4DZKu8OijCitPKTotKOrlceQfIpjEtE8PkdKmdM8RqQ2K2OKEeYYw4OlpmNVT9Xt863CSQzdvxc7RQv.jpg?r=b4b",
+     "url": "https://www.netflix.com/watch/81430300",
+     "duration_sec": 3812,
+     "air_date": "2021-11-30"
+    },
+    {
+     "number": 17,
+     "id": "81430886",
+     "title": "حلقة 17",
+     "description": "تنتشر الشائعات بين العاملين في القصر حول علاقة \"هوي\" و\"جي أون\" الوثيقة، ويأخذ \"جونغ سيوك جو\" زمام الأمور بنفسه لأجل حماية ابنه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYUJPJ1QkiZFg0dOsqohiHT84m6luV9gPVZDIYSUI-TmlEMdkpQh88rmMCPpjNtC6efCqM9oNvRUE8BbI71mLvrZGvGGAp5fsHxpXJoavKk0SFt1DbWXp5fs.jpg?r=52c",
+     "url": "https://www.netflix.com/watch/81430886",
+     "duration_sec": 3829,
+     "air_date": "2021-12-06"
+    },
+    {
+     "number": 18,
+     "id": "81430889",
+     "title": "حلقة 18",
+     "description": "يكتشف \"هيون\" واللورد \"سانغهيون\" حيلة الأمير \"وونسان\" السرّية لخلع الملك عن العرش، فيما تحضّر \"هوي\" للإيقاع بجدّها… وبمفردها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZwK0Vo1W-PJTeR5rXdU6wyNRB_Dv2RM-2QvaaLiZShzh6TFRjSfkoPGX04tMevaeEjZkm6vIE124KlAoOsgSoeNGbvEBm8392KxKhiyVNZIG6qRZiK_cZnK.jpg?r=563",
+     "url": "https://www.netflix.com/watch/81430889",
+     "duration_sec": 3914,
+     "air_date": "2021-12-07"
+    },
+    {
+     "number": 19,
+     "id": "81479741",
+     "title": "حلقة 19",
+     "description": "يُظهِر الأمير \"وونسان\" بلا هوادة طموحاته أمام اللورد \"سانغهيون\" ويُثبت استحقاقه ليصبح ملكًا، بينما تستعدّ \"هوي\" للتنازل عن العرش.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX4OPHQFcgexz-Y4TnpMVXjw6KY3uuOGYI1_Q0wzoqj_EWBLHazbpFSttOIHh5d2ZAK-MylOyk7vA3ZOMMpKX7Fwlveim2bBQaR0JDluUHeQWQULKnu0RiYE.jpg?r=6a3",
+     "url": "https://www.netflix.com/watch/81479741",
+     "duration_sec": 4004,
+     "air_date": "2021-12-13"
+    },
+    {
+     "number": 20,
+     "id": "81479742",
+     "title": "حلقة 20",
+     "description": "يعود اللورد \"سانغهيون\" والأمير \"وونسان\" إلى القصر مسلّحَين بجيش ورغبة شرسة في الانتقام… وفي طريقهما الدموي نحو التاج، لا يسلم أحد من أذاهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQjjsy0KWlWIDgll-CQk4LD7KIynycbyIYDLyJc2WF4ZD6Sz-N-Crjl6XRGu03Y7OkXjRD21AU0WM_6wxLk_84JVB3Vq_ztYpSA_FcOKPeFYyeiOa44q3Dvl.jpg?r=7e2",
+     "url": "https://www.netflix.com/watch/81479742",
+     "duration_sec": 4058,
+     "air_date": "2021-12-14"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:51:06+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "بارك أون بين"
+  },
+  {
+   "name": "روون"
+  },
+  {
+   "name": "نام يون سو"
+  },
+  {
+   "name": "تشوي بيونغ تشان"
+  },
+  {
+   "name": "باي يون-كيونغ"
+  },
+  {
+   "name": "جونغ تشاي-يون"
+  },
+  {
+   "name": "يون جي-مون"
+  },
+  {
+   "name": "باي سو-بين"
+  },
+  {
+   "name": "لي بيل مو"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:20:59+00:00"
 }

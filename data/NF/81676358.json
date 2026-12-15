@@ -1,34 +1,426 @@
 {
-  "platform": "NF",
-  "id": "81676358",
-  "url": "https://www.netflix.com/sa/title/81676358",
-  "type": "series",
-  "title": {
-    "ar": "مرآة الحب: المملكة المتحدة",
-    "en": "Love Is Blind: UK"
-  },
-  "description": {
-    "ar": "تستضيف \"إيما\" و\"مات ويليس\" تجربة اجتماعية يبحث خلالها العزاب البريطانيون عن الحب والارتباط، وكل ذلك قبل رؤية الطرف الآخر وجهًا لوجه. لكن من منهم سينجح في ذلك؟",
-    "en": "Emma and Matt Willis host a social experiment where British singles look for love and get engaged before meeting in person. But who will say \"I do\"?"
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVhYDl0HTSW7ftDgdpBx-T3zzcnh4lG_33cnsZheYQO3YRU7c4SCGMjiaO7nMyPvZ3cAN2hp32R-katXHVC_tvqZZETnHHJNvABUrUir993NQrHy6JKmPa6L2WDBpcAN1l6Jzw.jpg?r=563",
-  "backdrop": "https://occ-0-989-1360.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQWhpwW_OM1dTm7mEGkWJQLe0i9tpKGuqjZXW7dReDqy123m4E4vdvG5p-PGGFVmLDU0qXKl3tTowoV7ZhbK_N1Kkxcy7WCs_xgc.jpg?r=c0c",
-  "year": 2026,
-  "genres": [
-    "برامج تلفزيون الواقع"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "81676358",
+ "url": "https://www.netflix.com/sa/title/81676358",
+ "type": "series",
+ "title": {
+  "ar": "مرآة الحب: المملكة المتحدة",
+  "en": "Love Is Blind: UK"
+ },
+ "description": {
+  "ar": "تستضيف \"إيما\" و\"مات ويليس\" تجربة اجتماعية يبحث خلالها العزاب البريطانيون عن الحب والارتباط، وكل ذلك قبل رؤية الطرف الآخر وجهًا لوجه. لكن من منهم سينجح في ذلك؟",
+  "en": "Emma and Matt Willis host a social experiment where British singles look for love and get engaged before meeting in person. But who will say \"I do\"?"
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVhYDl0HTSW7ftDgdpBx-T3zzcnh4lG_33cnsZheYQO3YRU7c4SCGMjiaO7nMyPvZ3cAN2hp32R-katXHVC_tvqZZETnHHJNvABUrUir993NQrHy6JKmPa6L2WDBpcAN1l6Jzw.jpg?r=563",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVzjw7Y92pW9kVmRCohIYsiIrDwDB3GlmiQpWv6FgxXToliLkQOgPGxKry5LYNNtUM-UbIg35A_gkoHZMbsCRqWTePbvqdKHhAt3.jpg?r=fac",
+ "year": 2024,
+ "genres": [
+  "برامج تلفزيون الواقع"
+ ],
+ "seasons_count": 3,
+ "episodes_count": 37,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81676359",
+   "title": "موسم 1",
+   "episodes": [
     {
-      "name": "إيما ويليس"
+     "number": 1,
+     "id": "81691491",
+     "title": "الحجيرات مفتوحة",
+     "description": "تُفتح الحجيرات لعزاب هذا الموسم، حيث يتروى بعضهم في اختيار شريكه ونسج العلاقات، في حين يسارع البعض الآخر للجثو على ركبته طالبًا الزواج.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbPYFURmAhjH02pd61heAMCGt9AuI_LZ5GTDOQ4JqedaEUAMwNw43H6BPGMFUFyG_X2GZpVomvNryt_k2l-VEKWbuLaG9KMWUaK_jDGqYUQ5rtdgjUeqqkWi.jpg?r=061",
+     "url": "https://www.netflix.com/watch/81691491",
+     "duration_sec": 3408,
+     "air_date": "2024-08-07"
     },
     {
-      "name": "مات ويليس"
+     "number": 2,
+     "id": "81691492",
+     "title": "مثلثات الحب",
+     "description": "في الوقت الذي تتعمق فيه العلاقات، يبدأ العزاب بمصارحة بعضهم بعضًا والكشف عن نقاط ضعفهم، لكن أتُرى جميعهم صادقون؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdWpdeDKzASok6R6-f7kpFp9DIjmfqrCV3G4MndI6MvA8dZ3M7vJZznc85gpo1eVZkmD8QoN9wO_AhSymyqmiuX8DlwbYLtfuwuhPHCYx5BiFYr4RQKC76kA.jpg?r=22a",
+     "url": "https://www.netflix.com/watch/81691492",
+     "duration_sec": 3898,
+     "air_date": "2024-08-07"
+    },
+    {
+     "number": 3,
+     "id": "81691493",
+     "title": "السعي وراء الشهرة",
+     "description": "يستعد ثنائيان آخران للمقابلة وجهًا لوجه، وتواجه إحدى المتسابقات أصعب قرار في حياتها، بينما تُصعَق من وقع اتهام صادم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQb8-rOEGBZVmlJmvbHt8TgZbMGb0eBhP1h5M9TlLrNHyw-84qRAaMV2s2yxWWvHUJ2arquIedN0mSIjcTHR4fH50oPPloy4qBji266ccTJu-BxosVltk9VE.jpg?r=821",
+     "url": "https://www.netflix.com/watch/81691493",
+     "duration_sec": 3721,
+     "air_date": "2024-08-07"
+    },
+    {
+     "number": 4,
+     "id": "81691494",
+     "title": "وقت حميم",
+     "description": "تتم تسوية الأمور بين مثلثي حب متشابكين، لكن بعد أن تسللت الشكوك إلى قلب إحدى المخطوبات الجدد. تسافر الثنائيات إلى جزيرة \"كورفو\"، حيث تخضع علاقاتهم للاختبار.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABerep94ei7xXQvL07hd_BuDmLrl9_AgyG2kqCBUPxwyqcF-WdxgjxKs7VYF7Rm7qyNbb1bzuOACep20HWGjVYYAl-voHykLJwFYaNWnjC9yb76GE1q0BsN58.jpg?r=d4c",
+     "url": "https://www.netflix.com/watch/81691494",
+     "duration_sec": 3469,
+     "air_date": "2024-08-07"
+    },
+    {
+     "number": 5,
+     "id": "81691495",
+     "title": "ارتكبت خطأً",
+     "description": "بينما تلتقي الثنائيات لأول مرة، تبدو شرارة الحب وكأنها اندلعت من جديد بين متسابقين، ما يُشعر خطيبة أحدهم بالعزلة والتجاهل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeEqkrwibqLwgN04R9OxQHRIY6dAmZZuzJwKhF6UOvq6_3mwR2THMaRNrkBvSwMkJGvy8IlPaEx2PHiy9MF3nYkQ8yR4XIo_x0cAwzKFe5lR4L7jZx3-lmdL.jpg?r=39c",
+     "url": "https://www.netflix.com/watch/81691495",
+     "duration_sec": 2490,
+     "air_date": "2024-08-14"
+    },
+    {
+     "number": 6,
+     "id": "81691496",
+     "title": "من خان مرة سيخون دائمًا",
+     "description": "في اليوم الأخير على جزيرة \"كورفو\"، تناقش الثنائيات مستقبلها... وماضيها. لكن لواحد من هذه الثنائيات، فإن ضغوط الحاضر هي ما توشك على سحق علاقتهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcIc5jCi_DAPbTTVSMXfluQGnY0Kh7zIExkQsJy82lrZ5fLQBFPxZ1a7mkMnSsKLp14I4jxG7yJekfwTa9twqmOb51EqE5xhDglBNu9eMPzSnK_ER8eRNjfW.jpg?r=3de",
+     "url": "https://www.netflix.com/watch/81691496",
+     "duration_sec": 2831,
+     "air_date": "2024-08-14"
+    },
+    {
+     "number": 7,
+     "id": "81691497",
+     "title": "هل هي مناسبة لك؟",
+     "description": "بالعودة إلى المملكة المتحدة، يستقر كل طرف من الثنائيات في عالم الآخر، فيقابل أفراد عائلته وأصدقاءه. وبينما يتخذ بعض هؤلاء موقفًا داعمًا، يطرح البعض الآخر مجموعة من الأسئلة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWFg6uipTs-D6sLbXuT4yu7ZyMRFJe9B46zq4OqlhjADK641utFmIaz5wkRc0jlVvZPtepRQIGQLbuhR4TzVJmzTdcyXt_1koK58HiIG7_fGYoOgD_pO669R.jpg?r=903",
+     "url": "https://www.netflix.com/watch/81691497",
+     "duration_sec": 3119,
+     "air_date": "2024-08-14"
+    },
+    {
+     "number": 8,
+     "id": "81691498",
+     "title": "عودة مفاجئة",
+     "description": "تجتمع الثنائيات مع فريق \"الحجيرات\"، فيرون وجوهًا لم يروها منذ أسابيع... ووجوهًا أخرى لم يروها قطّ. من جهة أخرى، تسبب عودة أحد المتسابقين المشاكل لأكثر من ثنائي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcwX3Dlm0oa1yW4OqmOz3E5G3moxaDjUTmXsPcRfCQPC-5Nc0JNPgtgIHHB0CN9Jq-5vOzA2aHi5oDlhpU-nOQFISrxB9Ix9-O90IlsdVrhhV3S-OFueVDQQ.jpg?r=857",
+     "url": "https://www.netflix.com/watch/81691498",
+     "duration_sec": 3549,
+     "air_date": "2024-08-14"
+    },
+    {
+     "number": 9,
+     "id": "81691499",
+     "title": "اتفاق ما قبل الزواج",
+     "description": "قبيل أيام من اليوم الموعود، تأخذ الأمور منحًى جدّيًا. لكن حتى أثناء تجربة بدلات الزفاف، ما تزال الشكوك تتزايد في أذهان البعض.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbdR4EpBBh7nJOWwWRRMOGgzQ3Sa_niGqmhM1hPMdM_wI0qtjFbOELhkuLAk0uwbF-skqd33UE5e4EzeJmf6jLkxi_7Pdjk2qpySzXlfE1PknJSmCqaEdKGw.jpg?r=aca",
+     "url": "https://www.netflix.com/watch/81691499",
+     "duration_sec": 4351,
+     "air_date": "2024-08-14"
+    },
+    {
+     "number": 10,
+     "id": "81691500",
+     "title": "اللقاء القادم في حفل الزفاف",
+     "description": "بعد حفلات العزوبية للثنائيات، يتحتم على الأزواج المستقبليين تحديد ما إذا كانت رحلتهم معًا تتجه نحو نهايتها... أو أنها قد بدأت للتوّ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABe13pY8hrRGVwUFkUmDfC2IHcHqh2q21knqanE6UmpnR4Dk_tip8GX2jEwtgt6oyeLVN8KcTOIyenzT83IYqD13GU8dsQ2hA7Ha6h9_-0gy66YOOUihYEUBD.jpg?r=804",
+     "url": "https://www.netflix.com/watch/81691500",
+     "duration_sec": 4164,
+     "air_date": "2024-08-21"
+    },
+    {
+     "number": 11,
+     "id": "81745021",
+     "title": "لسنا مستعدين",
+     "description": "يواجه الأزواج المُتبقون قرارًا مصيريًا عند مذبح الكنيسة... فأما أن يقبل كل شريك بشريكه، أو يذهب كل منهما في طريقه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUMKJPcbwEO7QTPWtbV5T_ZesueeLCBF4O5YTMsKIk6FDBTi8Vs7ls-ypShOuSmaoxi6QJT5Bf-KUjBcxfe62wxoK73yiQ4cJlYif1eq0_ysRA4QzqOv3YqT.jpg?r=06b",
+     "url": "https://www.netflix.com/watch/81745021",
+     "duration_sec": 4001,
+     "air_date": "2024-08-21"
+    },
+    {
+     "number": 12,
+     "id": "81766715",
+     "title": "لمّ الشمل",
+     "description": "بعد مرور عام على حفلات الزفاف، تستضيف \"إيما\" و\"مات\" الثنائيات الستة وضيفًا واحدًا مفاجئًا، للكشف عن كل الأحداث الدرامية بدءًا من دخولهم إلى الحجيرات وحتى الوقت الراهن.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX3uIY8cwiEPMQuGBwDKefbOrViAUw2M5aYjdJ0hyHlQdpTfHW089kiii7PYGtgU0u0__swkCapPLggN1gWl6iMT7CsRSy_95UepVD9qYrwlFP0H8JOGL1De.jpg?r=44f",
+     "url": "https://www.netflix.com/watch/81766715",
+     "duration_sec": 3534,
+     "air_date": "2024-08-26"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-14T18:53:16+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "81702890",
+   "title": "موسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81768952",
+     "title": "كُل ونم وواعد ثم كرر",
+     "description": "تدخل مجموعة جديدة من العزّاب إلى الحجيرات، حيث يجد اثنان منهما ترابطًا روحيًا فريدًا يقربهما من بعضهما على الفور، بينما يتحفظ أحد المشاركين بشأن طبيعة عمل شريكه المحتمل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc0JqWZXrHNcoYl5sR5WY3Wzx4OTEOz8Pu8PpF3uUW2wa2f9BnJWYqhyWEUDA-1ZdIfoT87eeCz83pS-WcCTEYF4gTSwkBVh9rDCpH-XIN74re0aJFIrEnXu.jpg?r=32e",
+     "url": "https://www.netflix.com/watch/81768952",
+     "duration_sec": 3456,
+     "air_date": "2025-08-13"
+    },
+    {
+     "number": 2,
+     "id": "81768953",
+     "title": "هكذا تنشأ مثلثات الحب",
+     "description": "تفضي المحادثات الصادقة إلى تعمّق العلاقات أكثر، بل وحتى إلى عرض للزواج، وسرعان ما تنشأ مثلثات الحب، لكن أحدها ينكسر بنفس السرعة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUA7Qh_RxrWFnq619K7hrczuJJMvoZeKrV5Lj6mveOp8sekqvohBYEJB4QP6HP9E2QRb1jpK2kUa6WULY3OxQE9qOaXL0bWkKy67oaP1T97V3zdzVsFRjW69.jpg?r=96e",
+     "url": "https://www.netflix.com/watch/81768953",
+     "duration_sec": 3970,
+     "air_date": "2025-08-13"
+    },
+    {
+     "number": 3,
+     "id": "81768954",
+     "title": "أثق بحدسي الداخلي",
+     "description": "ينفطر قلب عزباء مشتتًا بين علاقتين جدّيتين، في حين يقطع أعزب حيرته باليقين حاسمًا قراره، ويساور آخر الشك تجاه حدسه الداخلي المرتاب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaBQlMNwuZ-LXDfdDh4NCqdH0QVw6Rd0K9ATl6eInog0RfLWB6rJHMmz8d9JF_C2rZCfyttxRHHKeZW2dOZR8261S4HN43DcBkXESPgCNFSKRs49npHXSZqi.jpg?r=c21",
+     "url": "https://www.netflix.com/watch/81768954",
+     "duration_sec": 3903,
+     "air_date": "2025-08-13"
+    },
+    {
+     "number": 4,
+     "id": "81768955",
+     "title": "غيرت رأيها بين عشية وضحاها",
+     "description": "تُثار الدهشة وتنفطر القلوب في ظل اتخاذ قرارات مؤثرة. وتنطلق خمسة ثنائيات جرت خطبتهم حديثًا إلى \"قبرص\" ويقضون أول ليلة لهم معًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf7EDxlZPmtQyctI9krpaEDzlD7VfIvXL5FFJa0tizXGw-u1F59nq7ZKOl6SH8CYbsW-ZBeDuAWeNdii_XvTaSFIQkRnSH9OrhsKMFhHiKYbVooxAr0pMh64.jpg?r=b21",
+     "url": "https://www.netflix.com/watch/81768955",
+     "duration_sec": 3866,
+     "air_date": "2025-08-13"
+    },
+    {
+     "number": 5,
+     "id": "81768956",
+     "title": "لا أريد أن أكون شريرة",
+     "description": "إنه اليوم الأخير في الفردوس قبل العودة إلى العالم الواقعي. وبينما تبدأ إحدى الخطيبات بالتشكيك في قرارها، لا يستطيع آخرون الانتظار لخوض الخطوة التالية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYPXMLIIoTMs17yGTCaDMcRyHSK7QeSEPdo5Hy-bkcXlFkOBY-BZSHtzEBR6P8Bus6EtUMl1r7iMqSMr3bgcPetiE0ypm_u5GoWA6fxKE2gKsH0RFuRAwuOi.jpg?r=ac8",
+     "url": "https://www.netflix.com/watch/81768956",
+     "duration_sec": 2383,
+     "air_date": "2025-08-20"
+    },
+    {
+     "number": 6,
+     "id": "81768957",
+     "title": "يحلّ الأخيار في المركز الأخير",
+     "description": "تستكشف الثنائيات كيف تبدو الحياة مع الشركاء، في السراء والضراء. وتلتقي إحدى المشاركات بشخص كان يجمعهما رابط عاطفي في الماضي لمناقشة ما حدث في الحجيرات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZhR6Or6xt0j9ErX8_Y1LyHjl6Cz9xWLimw5G0Xg2-p1fFGkkhEXwsJdFFj0eh_vwbuSHV2eV_zFL4gWL5YV2XopyWnPSkE64VqxclpBsKlSMurqX_qd3yKP.jpg?r=38b",
+     "url": "https://www.netflix.com/watch/81768957",
+     "duration_sec": 3229,
+     "air_date": "2025-08-20"
+    },
+    {
+     "number": 7,
+     "id": "81768958",
+     "title": "تحاولين إيقاعي في المتاعب",
+     "description": "بينما تبقّى أربعة عشر يومًا على حفلات الزفاف، تعاني علاقة ثنائي من ضغوط شديدة… ويهدد لقاء مع رفقة الحجيرات بتدميرها بالكامل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR6p8Fjyxn05_TMOQACmzAFh2OBX0fshGIPXUuAaZnlBXtKJI7N11zssNmiTLUb9Qfr-CiOXU8RZuokvjMeaMkT_QkhVulewdGi8Dg_nhv9Jlr6svvPdQ0x5.jpg?r=cd2",
+     "url": "https://www.netflix.com/watch/81768958",
+     "duration_sec": 3236,
+     "air_date": "2025-08-20"
+    },
+    {
+     "number": 8,
+     "id": "81768959",
+     "title": "مفترق طرق",
+     "description": "تتسلل ضغوط الأشخاص المقربين حتى إلى أقوى العلاقات، وتنقلب أفعال خاطب معسول اللسان على شريكته وتتسبب في انتكاسة درامية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb1gCeX-ro1RWD5NtY9uHc3VhX4gJXZYZMYL7pUzj0q07j_hqH-VbR2s3RL3g7imkHQvtKqXa_YPbWgU2X-90fCBsrm9Sg7z6FjJ-uZLTRHMZc1ldWUvI1Ac.jpg?r=721",
+     "url": "https://www.netflix.com/watch/81768959",
+     "duration_sec": 3465,
+     "air_date": "2025-08-20"
+    },
+    {
+     "number": 9,
+     "id": "81768960",
+     "title": "لا تسمحي لأي شخص بإطفاء بريقك",
+     "description": "بينما تقيم الثنائيات احتفالات لتوديع العزوبية، يصارع عريس مستقبلي الشكوك وتبدأ التصدعات بالظهور في علاقة ثنائي آخر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaIwmx2oEaM1OHfw0xaRUVCLZaOXcoK5W71WM7z0rtYCCh-1hM-zT4WbAQvgzkHF4UrMnuj0-o00n_4h2mKs0q5SvXW6Ve5Z2ixmzMF4kKNVRIkEJIs9dBzK.jpg?r=a10",
+     "url": "https://www.netflix.com/watch/81768960",
+     "duration_sec": 3104,
+     "air_date": "2025-08-27"
+    },
+    {
+     "number": 10,
+     "id": "81768961",
+     "title": "مخاطرة تستحق المجازفة؟",
+     "description": "بينما تستعدّ الثنائيات المتبقية لأهم يوم في حياة كل واحد منهم، يحين الوقت لاتخاذ قرارهم النهائي بشأن إذا ما كانت مرآة الحب حقًّا عمياء.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWBM_uoofTcx059lH5MKf8-8ICrND9MT987jfWHz7QJgdAE7queInN294TnnCsx5am9lMgiImikjN5DMJ1g1rG8A4KSaSE7zZ81SXjvfz_GugU-VCSx6A-UG.jpg?r=4ab",
+     "url": "https://www.netflix.com/watch/81768961",
+     "duration_sec": 4196,
+     "air_date": "2025-08-27"
+    },
+    {
+     "number": 11,
+     "id": "83077090",
+     "title": "لمّ الشمل",
+     "description": "مَن سيتمسّك بقراره ويقول \"ما زلت أقبل الزواج\"؟ تستضيف \"إيما\" و\"مات\" ثنائيات هذا الموسم مع ضيوف مميزين في ظل القيل والقال وكشف الأسرار ضمن لمّ شمل مشتعل الأجواء.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWWH9puqcoLTFge_w1yqb8Nr1NSRR52poNM_j6LG2Cc7vMixmNi4Bisf9DSUR_LCFMaME18zpdI-LPqZBrAU5A-k9PLyuRe148u8K1YCXkaT1PR6-O4Wrk_u.jpg?r=d67",
+     "url": "https://www.netflix.com/watch/83077090",
+     "duration_sec": 3870,
+     "air_date": "2025-08-31"
+    },
+    {
+     "number": 12,
+     "id": "82187345",
+     "title": "بعد حفل الزفاف: ما زلتما متزوجين!",
+     "description": "قبل حفل عيد ميلاد \"كيران\" الثلاثين، يطّلع المشاركون السابقون على آخر أخبار الأحداث المثيرة أثناء تناول العشاء والشراب. وفي الأثناء، تستضيف \"جاسمين\" و\"بوبي\" حفل استقبال مولود.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdl_QKqaxIzok_oM9nZSHk_BUruCt46xoT8QGkCiaIXm19yNTBEsGUN1wbuVVeZvtT72L4XZqIEpRm9EQo_sE95uyf0L14JnVIKk1X4sRJdNpZIzt-dQERGY.jpg?r=b93",
+     "url": "https://www.netflix.com/watch/82187345",
+     "duration_sec": 2849,
+     "air_date": "2026-07-12"
+    },
+    {
+     "number": 13,
+     "id": "82187346",
+     "title": "بعد حفل الزفاف: جئت لأثير بعض الفوضى",
+     "description": "\"كيران\" و\"ميغان\" هما أول الواصلين، لكن الدراما تشتعل حين يفتح الحبيبان السابقان \"كاتيشا\" و\"جافين\" ملفات قديمة، بينما تدير \"ساروفر\" ظهرها لـ\"كال\" وتتجاهله.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRIy-UJc_XILD1bQsXwNN59KFSPRkOAEVYJI56_A9YrPn59lGJJkQY_ElKnbb7cbGifgoDhnrsFBXctP8qPG1xzy_TosHJAHrqh93Ah1qXMkUVp6XJkf4URV.jpg?r=ee5",
+     "url": "https://www.netflix.com/watch/82187346",
+     "duration_sec": 2054,
+     "air_date": "2026-07-12"
+    },
+    {
+     "number": 14,
+     "id": "82187347",
+     "title": "بعد حفل الزفاف: أُغرم بحبك أكثر فأكثر",
+     "description": "بينما تستعدّ \"جاسمين\" و\"بوبي\" لاستقبال مولودهما الأول، يسعى \"بيلي\" و\"آشلي\" إلى طيّ صفحة الماضي في الليلة الأخيرة من الخلوة… بينما يشتعل صراع جديد في مكان آخر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa2A5jgYCU_aWH68NAvLUOkn_7oVoziE9kqBySmsnycNoV2s81aHWyREd-iRemwfQ3qmWsmKVFBBczgQ-1_VBqfvBz4rQ00-rIi1OTQoNl9c6E4ZAAqhovxI.jpg?r=0b2",
+     "url": "https://www.netflix.com/watch/82187347",
+     "duration_sec": 2160,
+     "air_date": "2026-07-12"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "id": "81776302",
+   "title": "موسم 3",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "82022877",
+     "title": "عليّ التوقف عن قول \"أحبك\"\nلهؤلاء الفتيات!",
+     "description": "تفتتح \"إيما ويليس\" و\"مات ويليس\" بوابات الحُجيرات لعزّاب جُدد. ومع انطلاق المواعيد الغرامية، يتقارب عدد منهم سريعًا... ويبدأ مثلثا حبّ بالتشكّل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVqZ5Yxxe-kUnXNd_JnnYKRq6h8t4TCGi21cGfuvE3MPAc7s7OlTO_UHxMy4TYoptr7g_7BxstbAQdkCqYp4fbOAdLKaAdXg3iYosBh5rbnbY-_Q6S0s34PT.jpg?r=60b",
+     "url": "https://www.netflix.com/watch/82022877",
+     "duration_sec": 3954,
+     "air_date": "2026-08-19"
+    },
+    {
+     "number": 2,
+     "id": "82022878",
+     "title": "لا يمكنك تذكّر اسمها حتى!",
+     "description": "تزداد المحادثات جُرأة، وتتشكّل روابط روحية، تبدأ الحواجز في الانهيار، بينما تفضي سلسلة من اللفتات العاطفية الرقيقة إلى أول عرض زواج في الحُجيرات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRaGQA_Ac5fDZIfQ04JnpYTdnXUe3uNNjGdIZw1aIwALu0ufbS5AgF5ZOquy-COqSuCcmH_cRnLJUUVyDGO7aScm66j045Y3V2Y3YaMWX9oywSNv6L02tDrY.jpg?r=3a3",
+     "url": "https://www.netflix.com/watch/82022878",
+     "duration_sec": 4016,
+     "air_date": "2026-08-19"
+    },
+    {
+     "number": 3,
+     "id": "82022879",
+     "title": "هل هذا أفضل من أن يُصدّق؟",
+     "description": "يتقدّم مزيد من العزّاب بطلب الزواج، ويستعدّ المخطوبون للقاء بعضهم. وبينما تثير إحدى المشاركات الأحداث في مكان المعيشة، يجد عازب آخر نفسه متحيّرًا بين خيارين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbpBdSpH1zFQGAGlmZtXkH-DlCwt61_xbpFyu6AseHAH3HnoUN0ucaVURP2x-8_sIB4bY0tk78WBGt-OCPAGLIz3ZRrEv7QAytYM0-QadlboliWb7LUX-UXu.jpg?r=d98",
+     "url": "https://www.netflix.com/watch/82022879",
+     "duration_sec": 3995,
+     "air_date": "2026-08-19"
+    },
+    {
+     "number": 4,
+     "id": "82022880",
+     "title": "يا للروعة!",
+     "description": "تثير القرارات الصعبة مشاعر الفرح والانكسار، قبل أن يُقلع الشركاء المخطوبون إلى خلوة في \"إيبيزا\"، حيث يعيش بعضهم في جنة حقيقية... بينما تلوح بوادر خلاف لدى أحد الثنائيات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcy64Pgpi8CuVx0JX7aYNJWVE_uFoaEMGFomi1Rxg-_iw0wM6NPbiI-xarqk4T51TMqBfPfNCe09Q8DWeCZUQt69tsWO0i3kxo2qAUqhbDim-BgsFSo1ZTxl.jpg?r=786",
+     "url": "https://www.netflix.com/watch/82022880",
+     "duration_sec": 3818,
+     "air_date": "2026-08-19"
+    },
+    {
+     "number": 5,
+     "id": "82022881",
+     "title": "لست مملة على الإطلاق",
+     "description": "خلال حفلة على المسبح، يختلط الشركاء المخطوبون حديثًا مع الأشخاص الذين تحدّثوا معهم مسبقًا في الحُجيرات، ما يُفضي إلى نشوب خلاف بين شخصين منهم حول ما دار بينهما هناك.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVXU65zgeKqGxEWSdSBeQorCtmWBqY1NBQ6z9-mQnIU11f0l6zBtiWBjFUTbdjcpsH8-j2dpqpwLSwO8ROm9PDYL2tnptDz242Vnn9a02hQAn-RIUMZZF8HV.jpg?r=7ad",
+     "url": "https://www.netflix.com/watch/82022881",
+     "duration_sec": 3805,
+     "air_date": "2026-08-19"
+    },
+    {
+     "number": 6,
+     "id": "82022882",
+     "title": "إن أردت أن تنسحبي، فانسحبي",
+     "description": "بينما تحاول الثنائيات التأقلم مع العيش معًا في \"لندن\"، تشعر إحدى الفتيات المخطوبات بالإهمال من خطيبها، بينما يضع أهل خطيبة أخرى شريكها في موقف حرج.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSaf1nZSVgwDgHE6B79M52vthvZ_8H4vXDwxCmaE-v_Km31jJsximnD48tanNp2U9EfH1I2m-0-NeWPN5jCgw1gBxu0q_xZQRjZiBnWqgBayMJZZgV2SF9BS.jpg?r=8ce",
+     "url": "https://www.netflix.com/watch/82022882",
+     "duration_sec": 3107,
+     "air_date": "2026-08-19"
+    },
+    {
+     "number": 7,
+     "id": "82022883",
+     "title": "لم ينزعج أحد",
+     "description": "تواجه الثنائيات قسوة الواقع، مع بلوغ التحمّل حدّه الأقصى وتراجع طاقة بعضهم. وخلال حفلة عيد ميلاد، يعيد وجه مألوف من الحُجيرات فتح التوترات عندما يصل برفقة ضيف غير مدعو.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfozKDrw5lQUKcBWrPpoghz-QsL0O4xSP3-ouovY1-w691x37VjtpIbkCrZrb38mgHl6Ch0EBSINtfLABs_kBUgN1dwR8xo6VL-3OSdhfdpJKN_dt3TgY1bP.jpg?r=90f",
+     "url": "https://www.netflix.com/watch/82022883",
+     "duration_sec": 3698,
+     "air_date": "2026-08-19"
+    },
+    {
+     "number": 8,
+     "id": "82022884",
+     "title": "أبدو كأنني مهرجة",
+     "description": "بينما يتعرّف المزيد من المخطوبين على أقارب ومعارف الطرف الآخر، تتجه الأمور لدى آخرين إلى نهايات حزينة... إذ يختفي أحد الخُطّاب في جنح الليل، بينما يكشف آخر حقائق قاسية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABff4JwPI7fFwgPHpsRiO0bBGzKddcsZ3izTyj4-ulFoYcveezWxr0JtJK0pThaZC6ZgqH-NPz9D2C1eX2ORXLWPA6esk4mF8Kx_fOMqj7-JIyjjnfsaTO7QC.jpg?r=a77",
+     "url": "https://www.netflix.com/watch/82022884",
+     "duration_sec": 3437,
+     "air_date": "2026-08-19"
+    },
+    {
+     "number": 9,
+     "id": "82022885",
+     "title": "هل أنت مستعدة للعالم الحقيقي؟",
+     "description": "مع تبقّي أيام قلائل على إتمام مراسم الزواج، يجرب المخطوبون ملابس الزفاف... ويبدو أنّ وقت الاسترخاء قد حان بعد انفصالهم لحضور حفلات العزوبية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRKKIIrkg3IqwQDcOHyTnzNJHMU6Wm1PRUmPxCn-sZUbt5-UG1nyBdl2XkoFJf1MqhczHXZQ5rDhB9SymFst8fCiggE63eNxjShrtF4RrdiaTPZG3xCflFSP.jpg?r=6f5",
+     "url": "https://www.netflix.com/watch/82022885",
+     "duration_sec": 3606,
+     "air_date": "2026-08-26"
+    },
+    {
+     "number": 10,
+     "id": "82022886",
+     "title": "هل أحظى بمباركتك؟",
+     "description": "يستعدّ مَن تبقى من المخطوبين للّقاء عند المذبح لاتخاذ قرار سيغيّر حياتهم إلى الأبد، فهل يكتشفون أنّ الحب أعمى حقًا... أم يغادرون قبل إتمام الزواج؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbAJWSqOHdAlbc2FKgwnnygmrGktbxLeMDsutoR3akfpvP4b0h0M7FQQoFIkEPlxaFzbKDRcjMDwnsL8W_aq5P6A4zS9fy4GAjEEkU_bX3x0DUSvKTa4U1U8.jpg?r=72e",
+     "url": "https://www.netflix.com/watch/82022886",
+     "duration_sec": 4325,
+     "air_date": "2026-08-26"
+    },
+    {
+     "number": 11,
+     "id": "82971266",
+     "title": "لمّ الشمل",
+     "description": "البراهين حاضرة والنميمة تشعل الجو إثارة. يجمع المضيفان \"إيما\" و\"مات\" ثنائيات هذا الموسم من جديد، فهل يتجه الجميع نحو الانفصال أم أن حكاياتهم جميعًا ستكلل بالنهايات السعيدة؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVxollljEFnPzT3R8pvCBBCkSGUlJndHVCybzugNRqgFKQ99G9fK31VzsbnTqQwpy_otkPWOgSfduGLZjXy80AHGochT5lzVhwjuzV7ZkHiSsbhl7IDa3ZsQ.jpg?r=5bb",
+     "url": "https://www.netflix.com/watch/82971266",
+     "duration_sec": 3477,
+     "air_date": "2026-08-30"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "إيما ويليس"
+  },
+  {
+   "name": "مات ويليس"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:12:22+00:00"
 }

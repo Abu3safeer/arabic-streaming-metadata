@@ -11,15 +11,50 @@
   "ar": "يتلاعب ظاهرة الكوميديا الفرنسي \"فاري\" بإجاباته عن أسئلة تتعلّق بالهويّة والثقافة والوطنية والمزيد في عرض ارتجالي خاص متنوع الأفكار من جزأين.",
   "en": "French comedy phenom Fary puts a playful spin on questions of identity, culture, patriotism and more in a wide-ranging, two-part stand-up special."
  },
- "poster": null,
- "backdrop": null,
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABY6Za5oNaQakncSylKBhZDBAVBzn2zTKi9Gl9D_R0vGXrm3qctUTofyMlioUK1jeLuDQcqbXlPaq9SRy9sTwVFumEA-kkzTney0o.jpg?r=c6e",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABY6Za5oNaQakncSylKBhZDBAVBzn2zTKi9Gl9D_R0vGXrm3qctUTofyMlioUK1jeLuDQcqbXlPaq9SRy9sTwVFumEA-kkzTney0o.jpg?r=c6e",
  "year": 2020,
  "genres": [
   "أعمال كوميدية"
  ],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 2,
+ "episodes_count": 2,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81169816",
+   "title": "موسم 1",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81235241",
+     "title": "جزء 1",
+     "description": "تعجّ الأجواء بالمرح والأفكار حين يسخر \"فاري\" من نشأته في كنف ثقافتين وسفره إلى الخارج بصفته فرنسيًّا وإفساده للأجواء في حفل جوائز \"موليير\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTTQeR1pPvHPoOyh5H30Q2XZ0FfSml_AKqAVTWSHcCc5X3yAEK_mNvVe_7F1tO5IPYF_PKJIMIoezuI0uSNupOPv2lVB7sZDsnLm_A6IxT990SsLIrOUvrme.jpg?r=e12",
+     "url": "https://www.netflix.com/watch/81235241",
+     "duration_sec": 3015,
+     "air_date": "2020-03-12"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "id": "81085267",
+   "title": "موسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81235242",
+     "title": "جزء 2",
+     "description": "يعود \"فاري\" إلى المسرح للإدلاء بمشاعره المعقدة حول مفهوم الإيمان، والشخصيات المؤثرة على وسائل التواصل الاجتماعي، و\"بيت بوكس\"، وبلده \"فرنسا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYd1RQLInY3qX-DSMhqH_PjSvYJ7u9_yTFiqlnL-WdNHLlhKOOLX4NkVyfePQ8E7WozQ2TeYeFQZQggFGxKT-44hmfkMmhBxdBM_FNM0fTi_WgwqLKIZFx2e.jpg?r=29f",
+     "url": "https://www.netflix.com/watch/81235242",
+     "duration_sec": 3449,
+     "air_date": "2020-04-16"
+    }
+   ]
+  }
+ ],
  "cast": [
   {
    "name": "فاري"
@@ -27,5 +62,5 @@
  ],
  "crew": [],
  "source": "netflix-web+graphql",
- "fetched_at": "2026-12-15T07:42:31+00:00"
+ "fetched_at": "2026-12-15T13:31:23+00:00"
 }

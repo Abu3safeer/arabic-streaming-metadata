@@ -1,58 +1,333 @@
 {
-  "platform": "NF",
-  "id": "82036361",
-  "url": "https://www.netflix.com/sa/title/82036361",
-  "type": "series",
-  "title": {
-    "ar": "أكاديمية الأبطال: الحراس",
-    "en": "My Hero Academia: Vigilantes"
-  },
-  "description": {
-    "ar": "بعد حادثة غيّرت مجرى حياته، يقبل الطالب الجامعي الخجول \"كويتشي هايماواري\" عرض المقتصّ الموقر المُلقب بـ\"ناكلداستر\"، ليصبح تلميذه ويتدرّب على يديه.",
-    "en": "After a life-changing incident, timid college student Koichi Haimawari accepts an offer from revered vigilante Knuckleduster to train as his protégé."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABairnmiN88Ypyqkp310I-pOMfHwz40kbE_URRamZZUdiv6BjnjQUEOC6jOopkhaxmRSoiwTbkQoBzYD3t_knCJRIyQSFFvogeHqd.jpg?r=ab7",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABequoD91uoeftvoIQErgohHTbsaA5YGxRZXfnfJ9_vMojqlKJFjC1rHYfXzrUnYzHMMg9StSr7sUWY36EzXdz1DM6_-yG2D4BL-q.jpg?r=554",
-  "year": 2026,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "82036361",
+ "url": "https://www.netflix.com/sa/title/82036361",
+ "type": "series",
+ "title": {
+  "ar": "أكاديمية الأبطال: الحراس",
+  "en": "My Hero Academia: Vigilantes"
+ },
+ "description": {
+  "ar": "بعد حادثة غيّرت مجرى حياته، يقبل الطالب الجامعي الخجول \"كويتشي هايماواري\" عرض المقتصّ الموقر المُلقب بـ\"ناكلداستر\"، ليصبح تلميذه ويتدرّب على يديه.",
+  "en": "After a life-changing incident, timid college student Koichi Haimawari accepts an offer from revered vigilante Knuckleduster to train as his protégé."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABairnmiN88Ypyqkp310I-pOMfHwz40kbE_URRamZZUdiv6BjnjQUEOC6jOopkhaxmRSoiwTbkQoBzYD3t_knCJRIyQSFFvogeHqd.jpg?r=ab7",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABequoD91uoeftvoIQErgohHTbsaA5YGxRZXfnfJ9_vMojqlKJFjC1rHYfXzrUnYzHMMg9StSr7sUWY36EzXdz1DM6_-yG2D4BL-q.jpg?r=554",
+ "year": 2026,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": 2,
+ "episodes_count": 26,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "82036362",
+   "title": "موسم 1",
+   "episodes": [
     {
-      "name": "شويتشيرو أوميدا"
+     "number": 1,
+     "id": "82036366",
+     "title": "أنا هنا",
+     "description": "Ordinary college student Koichi Haimawari enjoys helping people as the masked pseudo-Hero Nice Guy. One day, he encounters some dangerous ruffians.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcO2ohrYgZJ-wGURf5w204aawIzt13cO8LrgpJXeS1LhsIMFYYLUWgn4Y9M6U67hEm90FgaNaP__gC4SflCHnTCUk_ukS3DpPa0sE22YEwu7QRI2eTzVIZlg.jpg?r=26f",
+     "url": "https://www.netflix.com/watch/82036366",
+     "duration_sec": 1422,
+     "air_date": "2026-10-06"
     },
     {
-      "name": "إيكومي هاسيغاوا"
+     "number": 2,
+     "id": "82036367",
+     "title": "الإقلاع",
+     "description": "As Pop Step realizes the toy seller is suspicious, the powered-up bullies confront Koichi. Eraser Head notices something strange about Knuckleduster.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWZVaVsDxgw-8YnD-xeqc4x6u1u12bUOAY_Qf5mC_dmdnnL0WmIXhViCq4_PLJwi6BdoSG3G0iLQnzjfxb8Oc8IBkCATaJ35d9qsCH8Rk5YdVv2MY42iMPp0.jpg?r=34b",
+     "url": "https://www.netflix.com/watch/82036367",
+     "duration_sec": 1422,
+     "air_date": "2026-10-06"
     },
     {
-      "name": "ياسوهيرو ماميا"
+     "number": 3,
+     "id": "82036368",
+     "title": "النحلة",
+     "description": "To Koichi's chagrin, Knuckle and Pop show up at his home unannounced. During one of Pop's performances, a fan uses Trigger and goes on a rampage.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaa_1D49qfG9mUn9FSzec6jhCWA0BvSroxuitD0xPGDvCBvmQUn2E1yMCdElfrjkvomygnmc3nfRYUTmOV_X35V-6JiCDSpWlFn7r_I7bohR06ES_GEvhgrD.jpg?r=fa9",
+     "url": "https://www.netflix.com/watch/82036368",
+     "duration_sec": 1422,
+     "air_date": "2026-10-06"
     },
     {
-      "name": "جونيتشي سوويب"
+     "number": 4,
+     "id": "82036369",
+     "title": "العدّاء الأوّل",
+     "description": "Hachisuka injects a man with Trigger, turning him into a monstrous, rampaging brute. Later, while training, Koichi encounters the Pro Hero Ingenium.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWA-qC1CBh9wfGWVTrNpSlBDav72u9Vuyrimd4wU76_Ye8-1cEhPJJFqoIv-03LyCn9Sb_xi9k3vfxRmw3MAunzArsAMsg7Kp3Od5gitZF29Tw63V2YcSP9F.jpg?r=266",
+     "url": "https://www.netflix.com/watch/82036369",
+     "duration_sec": 1422,
+     "air_date": "2026-10-06"
     },
     {
-      "name": "ماساميتشي كيتادا"
+     "number": 5,
+     "id": "82036370",
+     "title": "الحُكم",
+     "description": "Pop storms off after Koichi tells her about the time he rescued a child. They later try to stop a familiar villain who is causing chaos in town again.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABThv8n6fhhlA1INRzVbVdfj6afOe59ykZpkJa70MhHngeBICFjuvtfruOxgw6YwqnY-4H_59rZlyHmMN2qDfTEZlIvfMZmCqV-Ye2aKcP8POEegc42cJsr9y.jpg?r=3c9",
+     "url": "https://www.netflix.com/watch/82036370",
+     "duration_sec": 1422,
+     "air_date": "2026-10-06"
     },
     {
-      "name": "هيرويوكي يوشينو"
+     "number": 6,
+     "id": "82036371",
+     "title": "تجاوز الحدود",
+     "description": "Hachisuka manipulates Stendhal — a dangerous vigilante with a twisted sense of justice — into targeting three familiar troublemakers.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUGq77lhBNARJzyyrSVIuMIFfTQR0rep9Mj8eObm5z4CKEY0V6nLKx0zwlhaWqbibgMpWYLdTPiheA-S-ja1ZsbY0jGTNO3CPGi9SbXp6b5C6iDOfZlls9_x.jpg?r=d95",
+     "url": "https://www.netflix.com/watch/82036371",
+     "duration_sec": 1422,
+     "air_date": "2026-10-06"
     },
     {
-      "name": "أكينو واتنابي"
+     "number": 7,
+     "id": "82036372",
+     "title": "ماكوتو\\الحقيقة",
+     "description": "With Koichi in danger of failing his classes, a bright upper-level student offers to help him if he agrees to be her bodyguard during her research.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABW4x599AxLBbw4VUXwXxTw5xMnJz-oqerzS8mOMB8WCS0sFMmnSCKO5RNq85icqwIyPIZg1LOh0a91LBScQ1FjcfxWKnN6yqXbRA4-r6zLzs4LJadLYpSK8u.jpg?r=09e",
+     "url": "https://www.netflix.com/watch/82036372",
+     "duration_sec": 1422,
+     "air_date": "2026-10-06"
     },
     {
-      "name": "كينتا مياكي"
+     "number": 8,
+     "id": "82036373",
+     "title": "حدث رئيسي",
+     "description": "Top-ranked American pro hero Captain \"Catastrophe\" Celebrity rescues Koichi from a close call, but Koichi isn't impressed with his demeanor.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfh-nacpaXYYXy7YJ7AHHmMCa7nDmyO0kSpScTGyyyGVyqEp7N4wUd5t-HMjZjdHANYYTqhRbSx92BZgEYBtqGKJkIzSQ3lctvSzMEO2AToa0OHz83BCRwTJ.jpg?r=baf",
+     "url": "https://www.netflix.com/watch/82036373",
+     "duration_sec": 1422,
+     "air_date": "2026-10-06"
     },
     {
-      "name": "ساياكا سينبونغي"
+     "number": 9,
+     "id": "82036374",
+     "title": "حضور الأم!",
+     "description": "When Koichi's strict mother Shoko comes to visit, Makoto suggests they all go sightseeing. However, their tour bus suddenly goes out of control.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQwy0_RvDodnht-yLGNh-rDtri3ZoLNjY3rdG27TH7U89czWwNdyfPcr76cNujzTlCjB8rtgETlrvzf_4yjG4QQvb9FJJC5_WoUTAAl67_KdPViIBFdVd3jz.jpg?r=3df",
+     "url": "https://www.netflix.com/watch/82036374",
+     "duration_sec": 1422,
+     "air_date": "2026-10-06"
     },
     {
-      "name": "كاوسكي توريمي"
+     "number": 10,
+     "id": "82036375",
+     "title": "إعلان الحدث!",
+     "description": "Encouraged by Koichi and Knuckle, Pop agrees to perform at a department store's reopening event. Knuckle tries to uncover Hachisuka's true identity.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABW82SgWVPkpxekvQA1RObKi3o18Uuo7QTmkpiDqu9wX4R3TsggkVOGXLVx0KDrTJnKmscXgLg3XYhz_JqDaeOrv3n6aCowzNhany9j9iXzUEpvVVy7RD_izV.jpg?r=ecf",
+     "url": "https://www.netflix.com/watch/82036375",
+     "duration_sec": 1422,
+     "air_date": "2026-10-06"
+    },
+    {
+     "number": 11,
+     "id": "82036376",
+     "title": "يوم الحدث",
+     "description": "Amid preparations for Narufest, an idol group member gets injured. Although everyone is shaken, Pop has a suggestion to make the event a success.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV1QP--10mECy9kJUdBHFkKenEduEADpSkL1md5iN5jPl3sJF3ZHzYc10t1zRnoJu9h5eZwE5D16XyvPbxU_dL3412HCt-VTl3Cpyjd-3-47sw1I6Mkztt0p.jpg?r=feb",
+     "url": "https://www.netflix.com/watch/82036376",
+     "duration_sec": 1422,
+     "air_date": "2026-10-06"
+    },
+    {
+     "number": 12,
+     "id": "82036377",
+     "title": "الوداع يا أبي",
+     "description": "With her true identity revealed, Hachisuka turns her pent-up rage toward Knuckle. Meanwhile, a power outage throws the department store into chaos.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaumX3zGkELR56ziW8A781GAAfW5sbcFmEzqhdOvSJxEWX2meiXFaRaL0qLeubZNoFTGcXmFx63rJdCSXl6Tq47eAKedW-ygjWQobhkD9BQjh63BO2UmUyMs.jpg?r=e95",
+     "url": "https://www.netflix.com/watch/82036377",
+     "duration_sec": 1422,
+     "air_date": "2026-10-06"
+    },
+    {
+     "number": 13,
+     "id": "82036378",
+     "title": "ما يحمله المرء معه",
+     "description": "In the wake of a successful Narufest, Pop gains self-confidence while Koichi continues his activities as a vigilante. Knuckle comes to a decision.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXSeL7I1UOjuqTGnNmJcZBy2te_7FA9Tzd64A0KjdNCKNDDZX3dxyaAa1kel11zds5ASSUXoFRomYcK-5Q4noNQbQzxhWqgscgJsuq1DE61G-CwiR_Gf_K58.jpg?r=5ab",
+     "url": "https://www.netflix.com/watch/82036378",
+     "duration_sec": 1407,
+     "air_date": "2026-10-06"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:52:04+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "82041453",
+   "title": "موسم 2",
+   "episodes": [
+    {
+     "number": 14,
+     "id": "82036379",
+     "title": "رحلة إلى نانيوا!",
+     "description": "Koichi and Pop go to Osaka for a collaboration project with local idols. After arriving, they meet the BMI Hero, Fatgum, and the peppy idol, Kaniko.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZF5rm_KPU5qhCeTbqFSmN-EGQbnxqpSTyR1Xx-ioQz6j2e11KsK0cJF9-mv-nL97GhODOARe8rBs9D7EvcZlxFfQ5yR-xMLXi-kBEtMs9Ye41BiYajWPsKf.jpg?r=b4a",
+     "url": "https://www.netflix.com/watch/82036379",
+     "duration_sec": 1422,
+     "air_date": "2026-10-06"
+    },
+    {
+     "number": 15,
+     "id": "82036380",
+     "title": "فوضى السلطعون!",
+     "description": "Kaniko has been working undercover at Kanidouke to investigate a drug-trafficking route. At the show, the crab mech that Pop is riding goes haywire.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbPhka6tfR2vfZaG4tLC8cl1oBW3QHDwc3ThBQ7_gZRXw2spKTCaqgWQtrCd9zrDKxyRcFLiJ0BmcJrvlgho-l8fD-eOJNmsWKV8QoBPpgJyM0fwdvQ9MMQd.jpg?r=169",
+     "url": "https://www.netflix.com/watch/82036380",
+     "duration_sec": 1422,
+     "air_date": "2026-10-06"
+    },
+    {
+     "number": 16,
+     "id": "82036381",
+     "title": "عامّ وخاصّ",
+     "description": "Eraser Head and Tsukauchi realize that the scarred man's Quirk resembles that of a former Hero. Koichi feels that his abilities are improving.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcH7nSJJCJJmNAJwmP8z9e4ld1NxbP-ToYOMQBDt2RngMOg_ccK4ugofJgwZSCKfRz7G4SqTn4zaqzkUAkim1mscO8XREGeTlUe-ea0necWzvszvoKqC0jEB.jpg?r=5cb",
+     "url": "https://www.netflix.com/watch/82036381",
+     "duration_sec": 1422,
+     "air_date": "2026-10-06"
+    },
+    {
+     "number": 17,
+     "id": "82036382",
+     "title": "رجل عقلاني",
+     "description": "Koichi encounters Eraser Head while fighting a villain. As Koichi tries to avoid reprimand for misuse of a Quirk, the villain attacks Eraser Head.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfVpb5in9NTZF4FesijbSmVXnPXMbLKhbU8oTyolYkfG-oR8kTxIcd8lz6ir4wSex_I5vrHR1gRjgRPafnjQUhAdPrJcrFpxPq_apGnZr31Bc2Oi2cP4WOjO.jpg?r=c2f",
+     "url": "https://www.netflix.com/watch/82036382",
+     "duration_sec": 1422,
+     "air_date": "2026-10-06"
+    },
+    {
+     "number": 18,
+     "id": "82036383",
+     "title": "عودة الرجل",
+     "description": "Amid an outbreak of Trigger incidents, Midnight and Pop infiltrate a group date. Meanwhile, Knuckle meets with a shady dealer in Hong Kong.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWUpMdPrZzo5x6S_e_zvC-cKQzQPBQccC4EAH-T2U7rkz5F_KCaaC2cDuW9Xd3iYXwo3KvD0uP_zRIBuI5DtMIskmIXXxwBs0GMTrMPaTmwNR2w6PhKIuNPW.jpg?r=f59",
+     "url": "https://www.netflix.com/watch/82036383",
+     "duration_sec": 1422,
+     "air_date": "2026-10-06"
+    },
+    {
+     "number": 19,
+     "id": "82036384",
+     "title": "مطر وسُحُب",
+     "description": "Koichi and Eraser Head save a girl and a cat from a villain. Watching the rain fall around him, Eraser suddenly thinks back to his student days.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSk68oBy9HfMhPJu5CpquiCaLDmbPCoUs5L7b5RldpX-MfAMoi6ETLnxOptbTZoBZcxOSivKn8MFLPYPvM95W_wpo_LJdsOU-1RpGWOoZyvoygGEw0RgR_RH.jpg?r=ebf",
+     "url": "https://www.netflix.com/watch/82036384",
+     "duration_sec": 1422,
+     "air_date": "2026-10-06"
+    },
+    {
+     "number": 20,
+     "id": "82036385",
+     "title": "سماء زجاجية",
+     "description": "Aizawa gets a chance to focus on his own Quirk when he and Shirakumo are invited to intern at the Purple Revolution Agency under His Purple Highness.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRV1CaJW2eJ8HVI2uxU6Mm3exOG3tiTtm01_Hm51rEqw3AThV-Y3N3QeMaBwAGZvfQbOP4tYj81eqWZaVwJwwwuqM9LqidPp_EacR3TMwrgdldAc8eOQE3OZ.jpg?r=02b",
+     "url": "https://www.netflix.com/watch/82036385",
+     "duration_sec": 1422,
+     "air_date": "2026-10-06"
+    },
+    {
+     "number": 21,
+     "id": "82036386",
+     "title": "سماء صافية",
+     "description": "Aizawa and Shirakumo join His Purple Highness in a struggle against rampaging villains. Shirakumo makes a desperate move to save some children.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeDMGxQlC9lcCNInC1NrFa6k1yr4QIBnD_R-5pNNAT0JCf9IyGIoejlHKRrsM8U6CEqAGPGuRSteasPXN8wO8t-QJGPNNrO8Spprxh1QCFt32tIZyT_4807c.jpg?r=b72",
+     "url": "https://www.netflix.com/watch/82036386",
+     "duration_sec": 1422,
+     "air_date": "2026-10-06"
+    },
+    {
+     "number": 22,
+     "id": "82036387",
+     "title": "حفلة وداعيّة!",
+     "description": "A farewell event is planned for Captain Celebrity before he returns home. However, lurking in the shadows, the Scarred Man plans an explosive strike.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZesIqTTVpwLZqr5Q3ee_qxRqD6bKrwMaAowr15MQ4rcNXDVpw6eaVioxODVSOlH0s5C2gb81HwlArQh8mpCgKIRBXXT-78BwS2fecggeRvKKMn2e64VXZWh.jpg?r=e98",
+     "url": "https://www.netflix.com/watch/82036387",
+     "duration_sec": 1422,
+     "air_date": "2026-10-06"
+    },
+    {
+     "number": 23,
+     "id": "82036388",
+     "title": "ساعة الصفر",
+     "description": "Kaniko and Eraser Head team up to investigate the Trigger distribution network. The Scarred Man lurks near the venue of Captain Celebrity's event.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbbfyh0IowLQ3LSY2qDKrZedn-Unj-6MGiPBdxIkJTNtqzqe7-pBXKI_l70ZgW8AvZEer62rrL8uRHXEo9ZwNCiLBkSsFudsJiAyaDp0kMfnTSO61_oT2bCj.jpg?r=82d",
+     "url": "https://www.netflix.com/watch/82036388",
+     "duration_sec": 1421,
+     "air_date": "2026-10-06"
+    },
+    {
+     "number": 24,
+     "id": "82036389",
+     "title": "روح كالبالون",
+     "description": "The Scarred Man bombards Tokyo Sky Egg with self-destructing villains. Captain Celebrity puts his body on the line to stop the tower from collapsing.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUIcTY1YlGBlzd5XP3SEP331SKVwePa4CRNcR5l4Y28YzryqW57iMxpn2hcKz_z068FZzM3aQlvUAQLs4H8qAle0HvULGGwiI0Xqg-vbhLQKquUd5N__ywxe.jpg?r=535",
+     "url": "https://www.netflix.com/watch/82036389",
+     "duration_sec": 1421,
+     "air_date": "2026-10-06"
+    },
+    {
+     "number": 25,
+     "id": "82036390",
+     "title": "هذا بطل!!",
+     "description": "With Sky Egg about to collapse, a hero arrives to fight alongside Kochi and Captain Celebrity. Meanwhile, someone appears before the Scarred Man.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc6QLrDcWsB_rbo6tZsWcuIJ-n9MsW6bhPjVCXYerTSz5nfdU9sLWBORx901X2K3JnUfEisBCA9B1La9e40Qqoxl09hWs1mPzThOCN-uNWmTJfoiWDWPR4At.jpg?r=340",
+     "url": "https://www.netflix.com/watch/82036390",
+     "duration_sec": 1422,
+     "air_date": "2026-10-06"
+    },
+    {
+     "number": 26,
+     "id": "82036391",
+     "title": "التخرّج والمسار المهنيّ",
+     "description": "With the Sky Egg incident resolved and peace restored to Naruhata, the time comes to part ways with Captain Celebrity. Koichi considers his future.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeUVsnbwrLRBUPNQEBEcHpKNOVmHgEV10IB4z63Lz6MPQgp74w8fgRrFTdSuT3AS8wVLp2Mu8JXIteGOGCZJRZV43Jnk_NWLDioFKyqrKOS-WzFb3KrUaFxp.jpg?r=cfb",
+     "url": "https://www.netflix.com/watch/82036391",
+     "duration_sec": 1407,
+     "air_date": "2026-10-06"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "شويتشيرو أوميدا"
+  },
+  {
+   "name": "إيكومي هاسيغاوا"
+  },
+  {
+   "name": "ياسوهيرو ماميا"
+  },
+  {
+   "name": "جونيتشي سوويب"
+  },
+  {
+   "name": "ماساميتشي كيتادا"
+  },
+  {
+   "name": "هيرويوكي يوشينو"
+  },
+  {
+   "name": "أكينو واتنابي"
+  },
+  {
+   "name": "كينتا مياكي"
+  },
+  {
+   "name": "ساياكا سينبونغي"
+  },
+  {
+   "name": "كاوسكي توريمي"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:21:07+00:00"
 }

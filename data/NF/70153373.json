@@ -1,52 +1,1826 @@
 {
-  "platform": "NF",
-  "id": "70153373",
-  "url": "https://www.netflix.com/sa/title/70153373",
-  "type": "series",
-  "title": {
-    "ar": "ساينفيلد",
-    "en": "Seinfeld"
-  },
-  "description": {
-    "ar": "يعد هذا المسلسل الرائع علامة فارقة في عالم مسلسلات الكوميديا العائلية ويقوم ببطولته الفنان الكوميدي \"جيري\" وأصدقاؤه الثلاثة الساخرين.",
-    "en": "The \"show about nothing\" is a sitcom landmark, with comic Jerry and his three sardonic friends finding laughs in both the mundane and the ridiculous."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYe5QtEkij7H3YOBGzGC4fZvsnQKkRj0jHDOOvxfB-D9HopKBGGEtloQR9EwGNCB-hsi1Q6dHro7BbGVjLhxFUDKArBMsbFwjTax.jpg?r=846",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWKQzZ5s0vyLoqnx-kdlXUxtG-8yrSeVU_uZ5h-ITw5aymN_6uiEqxnv60_1n4L_JgDFkMLA2B6SHuL1ljGK79kfgiHEVnMAv62Q.jpg?r=a11",
-  "year": 1997,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "70153373",
+ "url": "https://www.netflix.com/sa/title/70153373",
+ "type": "series",
+ "title": {
+  "ar": "ساينفيلد",
+  "en": "Seinfeld"
+ },
+ "description": {
+  "ar": "يعد هذا المسلسل الرائع علامة فارقة في عالم مسلسلات الكوميديا العائلية ويقوم ببطولته الفنان الكوميدي \"جيري\" وأصدقاؤه الثلاثة الساخرين.",
+  "en": "The \"show about nothing\" is a sitcom landmark, with comic Jerry and his three sardonic friends finding laughs in both the mundane and the ridiculous."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYe5QtEkij7H3YOBGzGC4fZvsnQKkRj0jHDOOvxfB-D9HopKBGGEtloQR9EwGNCB-hsi1Q6dHro7BbGVjLhxFUDKArBMsbFwjTax.jpg?r=846",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWKQzZ5s0vyLoqnx-kdlXUxtG-8yrSeVU_uZ5h-ITw5aymN_6uiEqxnv60_1n4L_JgDFkMLA2B6SHuL1ljGK79kfgiHEVnMAv62Q.jpg?r=a11",
+ "year": 2026,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": 9,
+ "episodes_count": 171,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "70002726",
+   "title": "موسم 1",
+   "episodes": [
     {
-      "name": "جيري ساينفيلد"
+     "number": 1,
+     "id": "80132845",
+     "title": "ساينفيلد",
+     "description": "تأتي امرأة التقاها \"جيري\" في \"ميتشغين\" إلى \"نيويورك\" وتطلب منه الإقامة معه، لكنّه غير متأكّد إن كانت تضمر نوايا عاطفية تجاهه أم لا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeOfsS9OoQmPhmg90aaZ7Nhg5-brRBMWASlebUZu62pfc2_uEzEKT2cLBOzClZRzr732oeJqBecaxP4QKkzCZR0EmcliVH8m4Ds.jpg?r=0e7",
+     "url": "https://www.netflix.com/watch/80132845",
+     "duration_sec": 1394,
+     "air_date": "2026-09-30"
     },
     {
-      "name": "جوليا لويس دريفوس"
+     "number": 2,
+     "id": "80132847",
+     "title": "المراقبة",
+     "description": "بعد الانفصال عن \"إيلين\" مؤخّرًا، يقابل \"جيري\" امرأة في حفلة لكنّه لا يعلم عنها سوى مكان عملها، ما يقوده إلى مراقبة مكتبها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABajsV5J65p2XiMeb5C1LnvyudVu1rJPQzfcqSQwQMnG83qDa1NXdaQ7w3cztFKGnh2BuORe4mVSXOp8ZqLwCHW15nXF25gfX4pFzwRI69H4tE6CyLeJzCKTu.jpg?r=78d",
+     "url": "https://www.netflix.com/watch/80132847",
+     "duration_sec": 1388,
+     "air_date": "2026-09-30"
     },
     {
-      "name": "جيسون ألكسندر"
+     "number": 3,
+     "id": "80132848",
+     "title": "السرقة",
+     "description": "في هذه الحلقة، تتعرّض شقّة \"جيري\" للسرقة، ما يجعله يريد الانتقال إلى مكان آخر وإعطاء شقّته الحالية إلى \"إيلين\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbAiCLX1UB1xVYXPtt77OMYLKsA5dyVOCV049UwZXQbIKBKXZ6LQ_tvQc022Dd_B01AkZaCi2LVY8eruMD4uyfvPKZ13DA2hQ09S5d2w1jnsLGn8vNX5fuwk.jpg?r=e17",
+     "url": "https://www.netflix.com/watch/80132848",
+     "duration_sec": 1389,
+     "air_date": "2026-09-30"
     },
     {
-      "name": "مايكل ريتشاردز"
+     "number": 4,
+     "id": "80132846",
+     "title": "انفصال الرجال",
+     "description": "يحاول \"جيري\" \"الانفصال\" عن صديق طفولة قديم يتسبّب في إزعاجه، فيما يقلق \"جورج\" من أن تتركه المرأة التي تنال إعجابه بسبب خيط تنظيف الأسنان.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABS02a58G_ZooyLxLMFm86XJY-5gbtfQhY5X8VsoEFbBgIkyQtQpsMr1X5qcbU7Hd5Ae84bkIjPajN7xvJhyDAV1g7ASHNSwyfYSLwv1ia33D0WlR-ePMOzzq.jpg?r=6e6",
+     "url": "https://www.netflix.com/watch/80132846",
+     "duration_sec": 1389,
+     "air_date": "2026-09-30"
     },
     {
-      "name": "واين نايت"
-    },
-    {
-      "name": "هايدي سويدبيرغ"
-    },
-    {
-      "name": "إستيل هاريس"
-    },
-    {
-      "name": "جيري ستيلر"
+     "number": 5,
+     "id": "80132849",
+     "title": "نصيحة المتاجرة في البورصة",
+     "description": "يقنع \"جورج\" \"جيري\" بالاستثمار في البورصة، ولا تسير عطلة \"جيري\" في \"فيرمونت\" مع امرأة كما توقّع، وتعاني \"إيلين\" من حساسية بسبب قطّتي صديقها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXdV8xDkpeul8RM6y5nKvgXLcyD7yg_Sub8BZNtgpCUgTgP0dbGz8h4PvOGYjO6uTdTbrw11_Azt9DPZtmIx7TDAPsMWjb-JB6Tb7qBP1K-292CrkGVDk0NJ.jpg?r=9ad",
+     "url": "https://www.netflix.com/watch/80132849",
+     "duration_sec": 1387,
+     "air_date": "2026-09-30"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:20:41+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "81513926",
+   "title": "موسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80132850",
+     "title": "الحبيبة السابقة",
+     "description": "بعد انفصال \"جورج\" عن امرأة تسبّب له الإزعاج، يواعدها \"جيري\" ويجدها أيضًا مزعجة… ومع ذلك لا يمكنه إنهاء علاقته بها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABe7oxxDkKzBr29eEedx77OwhMs6sb6FKsYyUdVRZHAmf0uEyaIiNNzQLvRUJYCpOi_7LP7WVGPyccN5lYfOsI31DPi1TpLC7a1lzTepD28oTNMqkWgEONvIh.jpg?r=77c",
+     "url": "https://www.netflix.com/watch/80132850",
+     "duration_sec": 1386,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 2,
+     "id": "80132851",
+     "title": "ملحوظة حول أصحاب الأمهار",
+     "description": "عندما يزور والدا \"جيري\" \"نيويورك\"، يتسبّب \"جيري\" في إزعاج إحدى قريباته بسبب حديثه عن الأمهار، بينما يريد \"كريمر\" بناء \"مستويات\" في شقّته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUM70wmRBah2C-8kGlQVJkESFpUVvv9uzBJEl2GRsIJ60oKdeUu-knhPlAteztwbo0wdI_XFVAHhBH0Wy0E9YvnDsSWPxg3_V4z7GIdth79KJ0kMkmBLkyOA.jpg?r=782",
+     "url": "https://www.netflix.com/watch/80132851",
+     "duration_sec": 1388,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 3,
+     "id": "80132854",
+     "title": "السُترة",
+     "description": "يشتري \"جيري\" سترة جلدية باهظة الثمن ولكنّ بطانتها غريبة، ويعلق هو و\"جورج\" بمفردهما مع والد \"إيلين\" المرعب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcA7XL6iws7FRLOjjbXmS73ufkhMKWy1eYzZiw-WvaHPN4mPILXL-OkKGZU6o6exa9nVxWCyhytM4FHlWhX_MSH2DcjCglM16mM0PiPPhJCyeunlTRlPteoT.jpg?r=70a",
+     "url": "https://www.netflix.com/watch/80132854",
+     "duration_sec": 1388,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 4,
+     "id": "80132856",
+     "title": "الرسالة الهاتفية",
+     "description": "يبذل \"جورج\" قصارى جهده ليمنع الفتاة التي يواعدها من سماع رسالة على المجيب الآلي. أمّا المرأة التي يواعدها \"جيري\"، فتحبّ إعلانًا يكرهه هو.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXEUfFdqwxtQYFvoBcYM3gNOU8l93Sl7Xh51nDrBAo3Hg0EWD133mrcI_Vgu4v3t4Fi9XtqV8B27gsdYIvjtWj6alDs5czRrJy6PVWWOwoeg9uyq7N373nZS.jpg?r=f60",
+     "url": "https://www.netflix.com/watch/80132856",
+     "duration_sec": 1385,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 5,
+     "id": "80132857",
+     "title": "الشقّة",
+     "description": "يخبر \"جيري\" \"إيلين\" عن وجود شقّة شاغرة في المبنى الذي يسكن فيه، لكنّه سرعان ما يندم على ذلك، بينما يرتدي \"جورج\" خاتم زواج كي يجذب النساء.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfmAON8IykXuwbgEs913Ezp1DvMR6l87e8fAT4K3iB0YAru25vrnl-HIe3I6Lo8gUTjuLWT9l6pzJv68iJZJmyNdj-EYptpBf0VfSlTbppHBBEiapkNP8G1S.jpg?r=f99",
+     "url": "https://www.netflix.com/watch/80132857",
+     "duration_sec": 1388,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 6,
+     "id": "80132859",
+     "title": "التمثال",
+     "description": "يقتنع \"جيري\" بأنّ منظّف المنازل قد سرق تمثالًا من شقّته، ما يهدّد اتفاق \"إيلين\" مع إحدى العميلات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXKb-KegWrZVYlfR5BcnMPxWnPsUuZxugbQTAwVw8eSUz38U8zXvcE_0WB7Hvkx-BtjwX7x0LiZG5NA_5MCjt1h_jVZTMG-tgaSe80_Wt-iAG9s-pd84rgBN.jpg?r=b55",
+     "url": "https://www.netflix.com/watch/80132859",
+     "duration_sec": 1390,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 7,
+     "id": "80132861",
+     "title": "الانتقام",
+     "description": "يسعى \"جورج\" للانتقام من مديره بعدما استقال من العمل ثمّ يحاول استعادة وظيفته، ويعتقد \"جيري\" و\"كريمر\" أنّ مالك المغسلة سرق مالًا من \"جيري\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVaAz8HGKnnwhrVI_0c4bILZ1M8zwn5ZDwVWuzJigb7FdlfZVCkRBBQf_QU3z5_VA_SeBQ77An7XMGJV3OVpB4ttBN9XoeJZTXs_Z1wrWGfevhJtOPPTiQHg.jpg?r=444",
+     "url": "https://www.netflix.com/watch/80132861",
+     "duration_sec": 1388,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 8,
+     "id": "80132860",
+     "title": "الأزمة القلبية",
+     "description": "يحاول \"جيري\" قراءة ملاحظات غير مفهومة كتبها في منتصف الليل، ويزور \"جورج\" مُعالجًا شاملًا لعلاج مشكلة طبّية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf7Bithm9973jIF4HH-wnOCQzhgr6cbOvkXcvO5gZuf1tgtF-gsjqCYZAnHVpaWmqOGT4_JdiAuhmYQfFQ6eaabzMmfNaMFAQkjgKwb0X9kTEYOJHmEgIslP.jpg?r=df1",
+     "url": "https://www.netflix.com/watch/80132860",
+     "duration_sec": 1388,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 9,
+     "id": "80132914",
+     "title": "الاتفاق",
+     "description": "يحاول \"جيري\" و\"إيلين\" استعادة علاقتهما الجنسية، على أن تخضع لقواعد صارمة… إلّا أنّ عيد ميلاد \"إيلين\" يهدّد بفشل هذا الاتفاق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZVLakQ66KW4BWfT__Siuv9Kerb9ntU9HDT8Q96XJvTXswhV4VZh1y5y2PlOSolH8MV_bvnUSoyS6V_7pC5Qntk391tZuFxKd6YrKe4mKpbqZJ1ZQiadpxXq.jpg?r=e95",
+     "url": "https://www.netflix.com/watch/80132914",
+     "duration_sec": 1388,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 10,
+     "id": "80132853",
+     "title": "حفل المولود",
+     "description": "تقيم \"إيلين\" حفلًا لمولود صديقتها في شقّة \"جيري\" ويأمل \"جورج\" بمواجهة صديقته السابقة، ويقنع \"كريمر\" \"جيري\" في الحصول على اشتراك غير قانوني.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZvRdsYgnRk8-3f8ez_ydc4L5lT_vnhCU7HCuf49Xoj244AE7c5QlRV_2QMjiCxYgAAY2MDvMRJ056WINk_QK1Cuy42OdSxWDQ2NEsu4KptIqPpLCW3zswKZ.jpg?r=ef1",
+     "url": "https://www.netflix.com/watch/80132853",
+     "duration_sec": 1388,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 11,
+     "id": "80132855",
+     "title": "المطعم الصيني",
+     "description": "ينتظر \"جيري\" و\"إيلين\" و\"جورج\" للجلوس على طاولة في مطعم صيني لوقت طويل جدًّا، بالرغم من إخبارهم بأنهم سيحصلون عليها خلال \"خمس أو عشر دقائق\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSMCr9_rdld3exzdtsFsJNyDdQo44WkePal7pPgcSKWgbRN4Dbgg6qhOaVKmhl6-K0Ic0QouwVtmh5Jc9LyzYb5C_N2BI8B2xzcSZcX-QPAVBJJ9KMmZj4nu.jpg?r=e13",
+     "url": "https://www.netflix.com/watch/80132855",
+     "duration_sec": 1387,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 12,
+     "id": "80132852",
+     "title": "النادل",
+     "description": "تخشى \"إيلين\" و\"جورج\" أن يكونا قد تسبّبا في طرد النادل دون قصد، وتدرك \"إيلين\" أنّها تكره صديقها الذي أتى من خارج البلدة للإقامة معها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR350i4g70sqTQthLRqjk9-CqoPiG6FoBcX5LkJi_JmSBNa4L9vsBFCI608sptOxF1tq-BOF-d5qc9VCDExyOGqUmd2fVgKFSmhTf9qsshu4_eGAVLxrpzp1.jpg?r=46d",
+     "url": "https://www.netflix.com/watch/80132852",
+     "duration_sec": 1388,
+     "air_date": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "id": "70002731",
+   "title": "موسم 3",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80132793",
+     "title": "الإحالة",
+     "description": "بعد جلستي التدليك، يثير \"جيري\" فزع معالجته بينما يتساءل \"جورج\" عن ميوله الجنسية، ويصرّ \"كريمر\" أنّه رأى \"جو ديماجيو\" في متجر للكعك المُحلّى.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYKLmn-MfvGvFQHH3g0qHVRW7aAi0PUt6n9hs2-RKV6mu2RxDwAP7naWOq4T_fXtVa0a_bqMy7dc2ienHtenpssJ89_jBXgzvmf1ur8Zl3P7M9-yBzWt114s.jpg?r=88f",
+     "url": "https://www.netflix.com/watch/80132793",
+     "duration_sec": 1355,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 2,
+     "id": "80132794",
+     "title": "الحقيقة",
+     "description": "ينفصل \"جورج\" عن حبيبته ويشاء القدر حدوث ذلك خلال فترة مساعدتها لـ\"جيري\" في مراجعة حساباته الضريبية، ويواعد \"كريمر\" شريكة سكن \"إيلين\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaYzkxKjSqvIMXRpaQ2qxi3eKRp4Tw0Jkw-pgxesr8fuSynU1Fe13ASdA_8D_LnS1X8vJaYRz8ZVgc3i7HZ1wnQ6vzqxqi7LjoklUK9XAVR6fG6MbrZzVNNk.jpg?r=a47",
+     "url": "https://www.netflix.com/watch/80132794",
+     "duration_sec": 1355,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 3,
+     "id": "80132795",
+     "title": "القلم",
+     "description": "يزور \"جيري\" بصحبة \"إيلين\" \"فلوريدا\" لحضور حفل تكريم والده، ويعطي \"جاك كلومبس\" قلمًا لـ\"جيري\"، ويُصاب ظهر \"إيلين\" بسبب فراش غير مريح.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVXH_DxXD7ihSj6ugtGBf3zYRWGNpmevPk516RYHGdItw-a0j3AGm3YksxdGZB4OGMg7Inw8z9xtoMWSbs7M8w68ODF9_F2x_3mGTbsdnGI93GMu1mQd8SEl.jpg?r=70b",
+     "url": "https://www.netflix.com/watch/80132795",
+     "duration_sec": 1356,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 4,
+     "id": "80132796",
+     "title": "الكلب",
+     "description": "يطلب راكب ثمل في الطائرة من \"جيري\" أن يعتني بكلبه، ويستصعب \"جورج\" و\"إيلين\" قضاء الوقت معًا وحدهما دون رفقة \"جيري\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRDYTsR5Sr7NdXz3GsDc9I36BJSnjELonKVPbCdq8-cAI_2JKticyz5jW-CWRtn08xwC8RveaX57lL7Tsbv9F4tcrnu13necuFfmk_DMmXMJbyTFj3gN8pJf.jpg?r=2fb",
+     "url": "https://www.netflix.com/watch/80132796",
+     "duration_sec": 1356,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 5,
+     "id": "80132798",
+     "title": "المكتبة",
+     "description": "يلاحق مفتّش مكتبة صارم \"جيري\" بسبب كتاب تأخّر في إعادته، ويظنّ \"جورج\" أنّ رجلًا مشرّدًا هو معلّمه السابق الذي عذّبه أيّام المدرسة الثانوية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWXhL_RJb_PrBFreFSjZ8tBbYJwaIKdpjPSbzHNMRnyLLtH1RhzZsYqYIP92obCbkaLROxILP6QMdU_1LKLid23UL6q6GFJrPiWEZ45XvEJD0PRWbsLjqmYJ.jpg?r=4bb",
+     "url": "https://www.netflix.com/watch/80132798",
+     "duration_sec": 1355,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 6,
+     "id": "80132797",
+     "title": "ساحة الوقوف",
+     "description": "يفقد الرباعي سيّارتهم في مرأب انتظار، ممّا يهدّد سمكة \"إيلين\" الذهبية الجديدة، وسهرة \"جورج\" مع والديه، ومثانة \"جيري\" الممتلئة التي تؤلمه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVqSN4KlywMUjboYD6UMdlf45uNLqXnMhdNMT1VoDfBXx9_2sGSWj8cSeePZQR8CFCrGqang3wbqu_yR8HAnSQ2mKls0rkGkO7GT-v1wq56LQ_T-_g9KyA-Z.jpg?r=844",
+     "url": "https://www.netflix.com/watch/80132797",
+     "duration_sec": 1356,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 7,
+     "id": "80132799",
+     "title": "المقهى",
+     "description": "يُصادق \"جيري\" مالكَ مقهًى باكستانيًّا ويقنعه بإجراء بعض التغييرات، وتطلب حبيبة \"جورج\" منه الخضوع لاختبار ذكاء.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeP1jAdCW5af73fJbPbqETvGc5RIKWrd7PzhSelQxSmbBKVs8ZT4MLRnH9e6qGSzzwIpJJeIlywQ_4LNVBgO-fgwKMN9tC1iU2sl7LULgsGbH-2Nc0H4sPWI.jpg?r=07e",
+     "url": "https://www.netflix.com/watch/80132799",
+     "duration_sec": 1355,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 8,
+     "id": "80132900",
+     "title": "الشريط",
+     "description": "تسجّل \"إيلين\" تعليقًا صوتيًّا مثيرًا دون الكشف عن هويتها مُمازحةً \"جيري\" ممّا يسبب انجذاب \"جورج\" إليها، في حين يطلب دهانًا للصلع من \"الصين\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeKXg_m3mYbMCuSEVYuPyx0JkSHwG9LyuKHWklDE7VbkuYfaBHb1uZroCaBS93GmcKbjYGTSoEN6Fg1Fe4Pv3f5xUZ2nJPV8VCuQQkTDuQSFqBwa8uAwdb4J.jpg?r=705",
+     "url": "https://www.netflix.com/watch/80132900",
+     "duration_sec": 1354,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 9,
+     "id": "80132901",
+     "title": "جراحة تجميل الأنف",
+     "description": "تخضع حبيبة \"جورج\" لجراحة تجميلية، ويواعد \"جيري\" امرأة يجدها جذّابة ولكنّه لا يحبّ قضاء الوقت معها، ويريد \"كريمر\" سترة لها مواصفات خاصّة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABceQ986uLYJs3j0PIp5NZgVEKLHQHk2QYjMob639DpJSyNJyd93l7YlDlUQVAUH5M8gwK1SQRLTM7gQEJYIBGUmJb-IylpOfoHBKGpcz6Fa9Bb4jnHSQopjk.jpg?r=da3",
+     "url": "https://www.netflix.com/watch/80132901",
+     "duration_sec": 1356,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 10,
+     "id": "80132858",
+     "title": "العالقان",
+     "description": "يَعلق \"جورج\" و\"إيلين\" و\"جيري\" داخل حفل في \"لونغ آيلند\". ولاحقًا، يأتي المضيف بشكل مفاجئ إلى شقّة \"جيري\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbnq5jl5vDTwdgL9KtUMHyHqENehwbOa-9PmHjG2lFvL8ym6OuCADL_kMfApD5vreEYzJbODw5pwN47ni24ioHCJw6ST_4mJdC_fr16mCySxUwHsiQCdBrb9.jpg?r=99e",
+     "url": "https://www.netflix.com/watch/80132858",
+     "duration_sec": 1388,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 11,
+     "id": "80132902",
+     "title": "الجانب الآخر",
+     "description": "يعمل \"جورج\" مؤقتًا في رَكن السيارات، ويحظى \"كريمر\" بدور في فيلم لـ\"وودي آلان\"، ويتورّط \"جيري\" في سيارة مستأجرة، وتواعد \"إيلين\" رجلًا مسنًّا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaicZgZI1WgaBQ4oQFBjHAigc2Zf6lev6iOUtpvmdxWBM4nPglItbJIOmDFWDWrBHE_geIyGLS8REuvAcNzBsEdyF4n36d-_ljMA8ICwi_5oAAa3b_bLACNW.jpg?r=7b5",
+     "url": "https://www.netflix.com/watch/80132902",
+     "duration_sec": 1386,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 12,
+     "id": "80132903",
+     "title": "النقطة الحمراء",
+     "description": "يشتري \"جورج\" سترة من الكشمير لـ\"إيلين\" بها عيب طفيف، ويخوض نزوة حميمية في العمل، ويعود حبيب \"إيلين\" إلى تناول المشروبات الكحولية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABT3GRZwTAOXd_a-hCYDRTdWTVgloHTAEPdnJ4t2n-VI4wn5o2eH4WTXiMMev3RsiVhwwMTf3o3W2-Kjib1bVpb8Kbx7TXqQ4sY9DavxBRQn7sNH4u88Fg38d.jpg?r=c25",
+     "url": "https://www.netflix.com/watch/80132903",
+     "duration_sec": 1356,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 13,
+     "id": "80132905",
+     "title": "قطار الأنفاق",
+     "description": "في قطار الأنفاق، يصادق \"جيري\" رجلًا عاريًا، ويقابل \"جورج\" امرأة، ويتلقّى \"كريمر\" معلومة عن سباقات الخيول، وتحاول \"إيلين\" أن تصل إلى زفاف.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX1LzjuGIBItaYmItulOBIfbUsu08CtFX6BET5_DzQ_Bx8hxT9FomSzBO1eAF6vMbgGA6B_xN7WOSfi7LBq7sdUaW-VHdlDFNNJFc46_EtWnuwnP-OVKbRSK.jpg?r=569",
+     "url": "https://www.netflix.com/watch/80132905",
+     "duration_sec": 1394,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 14,
+     "id": "80132906",
+     "title": "علبة الحلوى",
+     "description": "تتسبّب علبة حلوًى في إعاقة حبيبة \"جورج\" عن عزفها المنفرد على البيانو، ويبتكر \"كريمر\" عطرًا عبيره كالشاطئ، ويستضيف \"جيري\" اجتماع تدخّل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaGMI4908nL1t9MyTylLl37b4MDDFFqI_F9eJpng7X3TYzCe-Sqp4XRmNCIRK9vyH2hxrsFhV1LQqQCEcKDge3ikoMyoNHwZbWf5gtAD0A7uQX9L00pBRRCz.jpg?r=940",
+     "url": "https://www.netflix.com/watch/80132906",
+     "duration_sec": 1416,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 15,
+     "id": "80132904",
+     "title": "الانتحار",
+     "description": "يتقرّب \"جيري\" من امرأة حاول حبيبها قتل نفسه، ويتلقّى \"جورج\" تحذيرًا غامضًا من وسيطة روحانية، وتصوم \"إيلين\" لإجراء اختبار طبّي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUfSMMx6zoZ6JN0-rckXm3fm8rI8054AmcuI0a_kqUvOim5qnPeFfxEtyAtjzf5bguNL7audSQQEskagM7WohduHt00sGm2gJtJbQ2sV5UnDMD3jIBo0dPh6.jpg?r=9ec",
+     "url": "https://www.netflix.com/watch/80132904",
+     "duration_sec": 1415,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 16,
+     "id": "80132907",
+     "title": "ترتيب المواعيد الغرامية",
+     "description": "يرتّب \"جيري\" و\"إيلين\" لقاءً بين \"جورج\" و\"سينثيا\"، صديقة \"إيلين\". وبعد الموعد الغرامي الأوّل بفترة قصيرة، يكتشف \"جورج\" أنّها قد تكون حُبلى.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUPUV57kj2n7UnhQSJzVxOatlsPdZ8faPu9GZQMdFOwnZeOY5c-69T-fGaK7kcmwfx7wSM2QsTXdbJoaq7_Gqz9pz20snXQBBslN-WXAmDfVloPwfX-nxgpV.jpg?r=797",
+     "url": "https://www.netflix.com/watch/80132907",
+     "duration_sec": 1412,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 17,
+     "id": "80132913",
+     "title": "الصديق، جزء 1 و2",
+     "description": "يصادق \"جيري\" نجم البيسبول \"كيث هيرنانديز\" الذي يُبدي اهتمامه بـ\"إيلين\"، وينظّم \"جورج\" خطّة بطالة تتضمّن شركة \"فاندلاي إندستريز\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeLnc1B_GGJdd9MiPGeWVYWr8RqCCKV_1y-xcTUYSX2dS2lCCNAkxD75YW7vGeRyQgdf54qGaWQqRQMdwgAODAp0c85CcTy9Bs8iPEuzfGwKqa52lvbFfMG-.jpg?r=5dc",
+     "url": "https://www.netflix.com/watch/80132913",
+     "duration_sec": 2797,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 18,
+     "id": "80132908",
+     "title": "الليموزين",
+     "description": "نظرًا لكونهما عالقين في المطار، يقرّر \"جورج\"، بالاتّفاق مع \"جيري\"، أن ينتحل شخصية رجل يُدعى \"أوبراين\" للعودة بسيّارة ليموزين إلى المدينة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdOBckS8j3B5xPqA1qpWx3gutQ2cPCr1gwM5nykZsPKS292NCQcXrOeWKmGKOBOpvSILp3P2TlwEyo-ZcdYPPtgzDUaPZUasX_ySUd0AFnRZ3rhwWbSSsJEY.jpg?r=8e6",
+     "url": "https://www.netflix.com/watch/80132908",
+     "duration_sec": 1415,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 19,
+     "id": "80132909",
+     "title": "فاعل خير",
+     "description": "يواعد \"جيري\" سائقة مستهترة، ويشعر \"جورج\" بالإهانة ممّن لا يقولون \"عافاك الله\" بعد العطس، ويسبّب صوت \"ماري هارت\" مشاكل صحّية لدى \"كريمر\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABT27ZhiTxlAvKf_njhqIaWOMyNEWJKbbEzPjDnLmFVGmcrkcnd1KOUWP-7OpmsRYsAHUrs6OCT1VDeNoSQvalVqEAHf1bukKD-5PuKgz0-lO0xKPRzYbntEO.jpg?r=d09",
+     "url": "https://www.netflix.com/watch/80132909",
+     "duration_sec": 1416,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 20,
+     "id": "80132910",
+     "title": "الرسالة",
+     "description": "يواعد \"جيري\" فنّانة ترسم لوحة لـ\"كريمر\"، ويشعر \"جورج\" بأنّه مُلزَم بشراء أعمال فنّية، وترتدي \"إيلين\" قبّعة \"بالتيمور\" لمباراة الـ\"يانكيز\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABauIH3tJQ3_0iwJvKt_Rj4KGguvERoYMXQiqZymjNglq4C2cFWTbgrcDtCL9A5uUpM_iHUAU6nL2-91zJytZMawONbUEEJ4IGD_alh9iiIQmAN-1TmJ8KBiM.jpg?r=9b4",
+     "url": "https://www.netflix.com/watch/80132910",
+     "duration_sec": 1416,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 21,
+     "id": "80132911",
+     "title": "بقعة ركن السيّارة",
+     "description": "\"مايك\"، صديق \"كريمر\"، يصف \"جيري\" بأنّه مخادع، ويتشاجر مع \"جورج\" على رقعة ركن سيّارة بالتوازي، وينقل \"جيري\" خبرًا سيّئًا لطفل دون قصد منه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaSoxje_fLU8owjCOQXTROhYkcTsynJ4nBeovQ73Br_5G6Ua3IP9h2lS2Efr9M1ZkXjMy8o9ZwfyGBXk0Ci7WguLew0tEwgQ4BRwCETp8YKj8Ntso3f0BSGh.jpg?r=890",
+     "url": "https://www.netflix.com/watch/80132911",
+     "duration_sec": 1415,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 22,
+     "id": "80132912",
+     "title": "المفاتيح",
+     "description": "يطلب \"جيري\" مفاتيحه الاحتياطية من \"كريمر\" الذي ينتقل إلى \"كاليفورنيا\"، ويكتشف \"جورج\" و\"جيري\" أنّ \"إيلين\" كتبت نصًّا لأحد عروض \"مورفي براون\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZAtOpteMRmW5QOaewQ8XvbVurq7aODnbl9jsaDc7osp3kGehbVkIE9yOyRO7fVoQwLOVWLxa85trwZVg4nPZ2nqd7B1fAr-ZfP-iR9NmBGxj0AEfnDAlGz2.jpg?r=507",
+     "url": "https://www.netflix.com/watch/80132912",
+     "duration_sec": 1416,
+     "air_date": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "id": "70031772",
+   "title": "موسم 4",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80132862",
+     "title": "الرحلة، جزء 1",
+     "description": "يزور \"جورج\" و\"جيري\" \"لوس أنجلوس\" ليظهر \"جيري\" في \"ذا تونايت شو\"، ويصارع \"كريمر\" لأجل أدوار تمثيل، ويزعج \"جورج\" المشاهير في الكواليس.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABe6V9Wb7o1tk7w1-9WSbx7YRFiccaiZddRGzxOfgwOZfeozP289zEfaqxAi92aXyfEWjao7_1U3E-HfxfzC6QXPz635AYhLHwVM.jpg?r=81f",
+     "url": "https://www.netflix.com/watch/80132862",
+     "duration_sec": 1416,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 2,
+     "id": "80132863",
+     "title": "الرحلة، جزء 2",
+     "description": "بعد احتجاز \"كريمر\" في \"لوس أنجلوس\" كمشتبه به في سلسلة من جرائم القتل، يحاول \"جورج\" و\"جيري\" تبرئة اسمه ولمّ شملهما بصديقهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaCz_bbb92tE6T5p_eHO9lKklKhKk29FY-vDlJvyDwQfZ7XSJKI2hWWWEKUsjxX-Ei7CI3sO2tFisWTWS18EM3elhW_AvY8oU6rVhqOhRCNNcGl33cjnrJl5.jpg?r=dfd",
+     "url": "https://www.netflix.com/watch/80132863",
+     "duration_sec": 1410,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 3,
+     "id": "80132864",
+     "title": "المسلسل \\ المخالفة",
+     "description": "يقدّم \"جيري\" و\"جورج\" عرض مسلسل هزلي لـ\"إن بي سي\"، ويواعد \"جورج\" مديرة شبكة تلفزيونية، ويتعرّض \"كريمر\" لانتكاسة ويتلقّى \"نيومان\" مخالفة سرعة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUSI7OB5QxoPp0za9BhXFBqP0BJjMCJG00NEeBjzGMoO-1IST6D55QGHUL2UQyjKsIeYKrRdQ-PusBz1J3xg87Tbg4aCnH6CqK_jLFfnBu90shLA41fxfjBC.jpg?r=401",
+     "url": "https://www.netflix.com/watch/80132864",
+     "duration_sec": 2823,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 4,
+     "id": "80132866",
+     "title": "المحفظة",
+     "description": "يزعم \"مورتي\" أنّ طبيبًا سرق محفظته، وتحاول \"إيلين\" الانفصال عن حبيبها الطبيب النفسي، فيما يتفاوض \"جورج\" على عقد تجريبي مع \"إن بي سي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWlY3aVQGK3xMhyOGgHSXJqN0pJyZ7mF8t0gtYN7axAREJj-cZP_FvnpCrtXt815YTqGZ-Jtyx65oBfqLAbYTCJcwTKXKq9YYlYaE9UJR-CvVCmXbwaKeyhd.jpg?r=079",
+     "url": "https://www.netflix.com/watch/80132866",
+     "duration_sec": 1411,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 5,
+     "id": "80132867",
+     "title": "الساعة",
+     "description": "يحاول \"جيري\" إعادة شراء ساعته القديمة من خاله \"ليو\"، فيما يتوسّل \"جورج\" باستماتة لـ\"راسل دالريمبل\"، ويتظاهر \"كريمر\" بأنّه حبيب \"إيلين\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUjTRbGHAU31ETZ5DxCd4_kodP_zTYHUM_R7ZmH1W_I3Sg3A0lj04RKeWJrd9yZMZejDaUq288qLdQ4AT4bOhfLV3RNgEfRlhC7mwW7TOgGm7AqesyLesqVU.jpg?r=7e7",
+     "url": "https://www.netflix.com/watch/80132867",
+     "duration_sec": 1391,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 6,
+     "id": "80132868",
+     "title": "فتى الفقاعة",
+     "description": "يزور \"جيري\" و\"جورج\" و\"إيلين\" و\"سوزان\" فتًى يعيش في فقاعة بلاستيكية، ويجادل \"جورج\" الفتى بشأن لعبة المعلومات العامّة، ويندم \"جيري\" على توقيع.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeZVFjqy4uC2Kfir9ey_2gWrQG2pjd8ev8TnWxwdNhnzdmr9UXSArDvBYmrVkUp-FYuvPsAW6hR0UoBhnTIS4S8UkTWnIqyrMNc9Zw3fiETd-62Qq47Gjv_G.jpg?r=b6a",
+     "url": "https://www.netflix.com/watch/80132868",
+     "duration_sec": 1406,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 7,
+     "id": "80132869",
+     "title": "رسائل شيفر",
+     "description": "تكتشف \"سوزان\" حقيقة مزعجة بشأن والدها بعد إخباره عن الكوخ. أمّا \"جيري\"، فيهين حديثه الجريء امرأةً يواعدها، ويبحث \"كريمر\" عن السيجار الكوبي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABey2cGwJ-9mKfUuJWewp3pm15-rH_HNsxLfsebdo3REiCuRc6ZCcxjvqpqRTDY0ATA3fUZBrtFWfBMFeop8qBrg8LmS6sfkFmsBV2wAavHH4DU2zvp96NTiY.jpg?r=ddc",
+     "url": "https://www.netflix.com/watch/80132869",
+     "duration_sec": 1416,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 8,
+     "id": "80132870",
+     "title": "الأوبرا",
+     "description": "يحاول \"جورج\" و\"كريمر\" بيع تذاكر إضافية لعرض \"بالياتشي\" في الشارع، وتكتشف \"إيلين\" و\"جيري\" الرابطة التي تجمع كلًّا منهما على حدة بـ\"جو دفولا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdfVCOlF_KOsk2N_UOhqgIeDtmgcxdFJGrMqAecGefMF0VQzA7UPTIgTy0RSgYPzzWCOH-u4odDIP7lEg9FlpV9fnbbG_juhpPdb53bv7M_sbiN31BL5LQHf.jpg?r=16a",
+     "url": "https://www.netflix.com/watch/80132870",
+     "duration_sec": 1416,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 9,
+     "id": "80132871",
+     "title": "العذراء",
+     "description": "لا تزال حبيبة \"جيري\" الجديدة عذراء، ويسرد \"جيري\" قصّة الخادم المرتجلة الخاصّة بـ\"جورج\" لـ\"إن بي سي\"، وتتسبّب \"إيلين\" في تعرّض \"بينغ\" لحادثة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdOtW3Iokk6Vat7pGGnRqrXWp-MjMt1LxSgcV_W1z1IWz_yu0u12NI3yWTeDIqI_SchbUUK51fsKZCK4BRfer3NVxMY1yY4r08uE5_jV4INZuJLxsckf7SBV.jpg?r=5f4",
+     "url": "https://www.netflix.com/watch/80132871",
+     "duration_sec": 1416,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 10,
+     "id": "80132872",
+     "title": "المسابقة",
+     "description": "تمسك والدة \"جورج\" به في موقف مساومة، ممّا يؤدّي بالأربعة إلى التراهن على مَن منهم يستطيع أن يصبح \"مسيطرًا في مجاله\" لأطول مدّة ممكنة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbUjiqOfOtM-WrO8hbSuWC3IAGJXQjuBaLF-f1JMeN7gKiSptMgvfH_knKLQOC3Wn_XJyxb7foIu54mGtmWtf0Zvj-yqhtHCZbHGZBK88mnsmLm9kcdLumsT.jpg?r=bd1",
+     "url": "https://www.netflix.com/watch/80132872",
+     "duration_sec": 1410,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 11,
+     "id": "80132873",
+     "title": "المطار",
+     "description": "يشغل \"جيري\" مقعد درجة أولى في رحلة تاركًا \"إيلين\" تعاني في الدرجة السياحية، ويهرع \"جورج\" و\"كريمر\" من \"جي إف كي\" إلى \"لاغوارديا\" لاصطحابهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQEizydElGB00h-dKIGmxskZmVsVY7-4HfjBPefGogcxZITtFz8lhh-oFfPX5wrpVyYToQGl30Y-NPRlOlYjED3M2rGTrlgtvCnKfKE6hvjqphc3BmG-57CN.jpg?r=d4c",
+     "url": "https://www.netflix.com/watch/80132873",
+     "duration_sec": 1416,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 12,
+     "id": "80132874",
+     "title": "إصبع في الأنف",
+     "description": "ترسل \"إيلين\" بطاقة الميلاد بصورة كاشفة، وتظنّ مَن يواعدها \"جيري\" أنّه يعبث بأنفه، ويزور \"جورج\" طبيبة نفسية، ويواجه \"كريمر\" \"كالفن كلاين\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZFVRGOoM0rVmnZZ8ybM9rEpVVShZSvJiBhb-bKnv-aTM_iVLXqPpkDKjgoBdKTQtcrRo0sFUgmns1dq0HPyju-R-5BtDTz093y3Uw12oNsoukY9Nwqyb88u.jpg?r=742",
+     "url": "https://www.netflix.com/watch/80132874",
+     "duration_sec": 1415,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 13,
+     "id": "80132876",
+     "title": "الفيلم",
+     "description": "تتّفق المجموعة على اللقاء لمشاهدة فيلم، ويَعلق \"جيري\" في سيّارة أجرة مع فنّان كوميدي لا يحبه. أمّا \"جورج\"، فيتشاجر مع مرشد قاعة السينما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZegWgBG7WDBODD8GEzh-6lJwldLf3i_Ru7MOOaXtNs5RtYrC3xAl02LOzKcaN8qLIcNoNrH9-9ShNHwir0UfkXPdDjDFydIECrA9Ujcb-OvdYoPIDJiSwgF.jpg?r=3ab",
+     "url": "https://www.netflix.com/watch/80132876",
+     "duration_sec": 1370,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 14,
+     "id": "80132875",
+     "title": "تأشيرة الدخول",
+     "description": "يواعد \"جورج\" محامية تمثّل \"بينغ\" في قضية ضدّ \"إيلين\"، وتحتجز دائرة الهجرة والتجنيس \"بابو\" بسبب اختلاط البريد، ويلكم \"كريمر\" \"ميكي مانتل\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRBQG1QZKSfHrrlXw67M-Xz9wxcsWaDT1Bun5PBL7E4JsNOnMqa9TrXIYcPeQb8WQSad56ChROyeqeHcH3DJ3tlKOGS2WCNU_MdNhwQvDEe8ZZaj9MTc1Mex.jpg?r=b14",
+     "url": "https://www.netflix.com/watch/80132875",
+     "duration_sec": 1416,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 15,
+     "id": "80132878",
+     "title": "الحذاء",
+     "description": "تتشاجر \"إيلين\" مع طاهية بسبب زوج من الأحذية، ويزور \"جيري\" و\"جورج\" \"راسل\" المُصاب بوعكة صحّية ويُمسك بهما وهما يختلسان النظر إلى ابنته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTjoTPTyhu7j7VCD3xn6dCqGtjuv28OK-vPLWWfP5Td5nw3SHMIFKouQ2aLeyxAdm76XFvbVcC0Qzc_nZ-LLguf4rajxW1AXCOnkCU0d0G-F2zgUogKQL-HC.jpg?r=1f3",
+     "url": "https://www.netflix.com/watch/80132878",
+     "duration_sec": 1351,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 16,
+     "id": "80132877",
+     "title": "الفضيحة",
+     "description": "تصف طالبة تعمل مراسلة في صحيفة \"جورج\" و\"جيري\" عن طريق الخطأ بأنّهما ثنائي، فتتولّد لديهما مشاعر متضاربة حول النظر إليهما كمثليّين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQLgov7eeSbuX12AOuxFtEeI_gJKi4LZmTFMwHbxP-S37xhtFESLzPrgeFDq1rDi98qW8bzkDE_19-2oXyYEu1FoJD-0M6u3mWuHbBbxSHqU7itO8VdWD-iG.jpg?r=315",
+     "url": "https://www.netflix.com/watch/80132877",
+     "duration_sec": 1346,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 17,
+     "id": "80132879",
+     "title": "الرجل العجوز",
+     "description": "تتطوّع \"إيلين\" و\"جيري\" و\"جورج\" لرعاية مسنين، ويحاول \"كريمر\" و\"نيومان\" بيع مجموعة ألبومات رجل عجوز، وتضخّم الغدة الدرقية لامرأة يصدم \"إيلين\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdFvw2HG0NQjSfeORJAra8T5Lx9ckzl4cVPHJGxwSLyzNONCW2iD2oyTYHWij5KPuv4ayAfoc5HXadRbXHQZWJmHTfRFQmqRCCeAXle2E3sv2NADAaNud20Y.jpg?r=a9b",
+     "url": "https://www.netflix.com/watch/80132879",
+     "duration_sec": 1346,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 18,
+     "id": "80132880",
+     "title": "زراعة صدر",
+     "description": "تعتقد \"إيلين\" أنّ ثديي حبيبة \"جيري\" مزيّفان، ويحاول \"جورج\" أن يحظى بخصم على تذكرة الطائرة للحالات الفاجعة ويُتّهم بغمس الرقاقة مرّتين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdBaxLjySNQWOcQYbxxm-kUOdEAo1JvddlN0OlyYz3Aql4hHLlL3QKBVFXk07fTlD2iekYe3nWy778NAoK28UJOco4Y8XC57BJaXuw7vUYR6LsY5mjDepk-d.jpg?r=bab",
+     "url": "https://www.netflix.com/watch/80132880",
+     "duration_sec": 1351,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 19,
+     "id": "80132882",
+     "title": "حلوى النعناع الصغيرة",
+     "description": "لا يتذكّر \"جيري\" اسم حبيبته لكنه يتناغم في قافيته مع اسم عضو من جسد الأنثى، ويراقب \"كريمر\" و\"جيري\" جراحة، ويشتري \"جورج\" عملًا فنيًّا باهظًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWa6pucLb63AbeCv-zF7XF3GR26b6_i9G5HgXhlgn0x10isqNk7QkRn0BZhxwoMiTbBjDR-Y-RqBtWeMbw7ema87SNvdZMGpnGgxFEWr_bLgRl1ML-Y0ZaUh.jpg?r=c36",
+     "url": "https://www.netflix.com/watch/80132882",
+     "duration_sec": 1351,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 20,
+     "id": "80132883",
+     "title": "سيّارة كريهة الرائحة",
+     "description": "تستحوذ رائحة كريهة غير محتملة على سيّارة \"جيري\" ولا يمكنه التخلّص منها، ويعلم \"جورج\" أنّ \"سوزان\" تواعد امرأة تنجذب لاحقًا إلى \"كريمر\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQS-Fmy-Xuhsk4k6dnsyGdFtwbzJ3sGgzLQrF5FVioFgrl_xDq-Sw9FZac27UBbW-MJiyOwLjbaVOpvQwcKp6N7FkgoXDycCDVVdu0cei6qqZuYbII3_n7tY.jpg?r=f1d",
+     "url": "https://www.netflix.com/watch/80132883",
+     "duration_sec": 1356,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 21,
+     "id": "80132881",
+     "title": "مكان لذوي الإعاقة",
+     "description": "يقنع \"كريمر\" \"جورج\" بأن يتّخذ قرارًا مشؤومًا بشأن ركن السيارة، ويواعد \"كريمر\" امرأة على كرسي متحرّك، وتشتري المجموعة تلفازًا لحبيبين انفصلا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeMzDPpFARk3qsPkiwcYzRxE-fWeaE4E4Kv9-pZmulTRU0CN8I0oHvsz-uabUZOkRNfhuC6LX11kqhYrCPZjQ_ODAokubfjMEKwVytMSUguMo3lmqfPs8lih.jpg?r=7cb",
+     "url": "https://www.netflix.com/watch/80132881",
+     "duration_sec": 1349,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 22,
+     "id": "80132865",
+     "title": "الحلقة التجريبية، جزء 1 و2",
+     "description": "ينتج \"جورج\" و\"جيري\" حلقة تجريبية من مسلسلهما الهزلي، ويستاء \"جورج\" من بقعة على شفته وتعتقد \"إيلين\" أنّ \"مونكس\" يوظّف فقط نادلات صدرهنّ كبير.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVWlpqj1fk6yvGOn4TlmyGRjO-9UM4zIP-2sH6vOCdsz5MhLnFDnKHt3Xut9w5AfCfRiKKTCzuRa4SD0nx4O6kefIL1NWLD4epQs_KvCbOAHm1BVZ1L-W3yo.jpg?r=032",
+     "url": "https://www.netflix.com/watch/80132865",
+     "duration_sec": 2731,
+     "air_date": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "id": "70041729",
+   "title": "موسم 5",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80132672",
+     "title": "المانغو",
+     "description": "يحاول \"جورج\" جاهدًا إرضاء صديقته الجديدة، وتعترف \"إيلين\" بأنّها كانت \"تتظاهر\" بإشباع رغبتها مع \"جيري\"، ويُمنع \"كريمر\" من دخول متجر الفاكهة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb5_uOB3rFsJfIG73rVzxGFQTY9Vk2av9H2VoHfRMyoBpMYiQbLexdXvMjxEqfe-vkehjNP7ezQ_g7jXOwyR5fJ3qgj3NifurkAuDrQswpHNDynZa2lO1c3-.jpg?r=b67",
+     "url": "https://www.netflix.com/watch/80132672",
+     "duration_sec": 1380,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 2,
+     "id": "80132674",
+     "title": "القميص المنتفخ",
+     "description": "يواعد \"كريمر\" امرأة \"منخفضة الصوت\"، ما يقود \"جيري\" إلى لحظة محرجة على شاشات التلفزيون أثناء تقديم عرض أزياء، فيما يكتشف \"جورج\" جمال يديه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWq-vbY3XT4hEOz37XQMbLofa9ytEEtWyAoIcXuqveRro0B0p1zLqc30i1998p61o0q0e98xbg9QcV4JnwTUwq8P5AL4UTgSqnihe47UhjlRKfCevdwkzhSP.jpg?r=e63",
+     "url": "https://www.netflix.com/watch/80132674",
+     "duration_sec": 1375,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 3,
+     "id": "80132673",
+     "title": "النظّارات",
+     "description": "يشعر \"جورج\" بخيبة أمل بسبب طبيب عيون مدمن على السكّريات، ونظّارة سيّدات، وحبيبة \"جيري\"… فيما تعتقد \"إيلين\" أنّ عضة الكلب تصيبها بداء الكلب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUpqzdlGnLY8m1YmceZeIcfga06ydxwuJ-WWRiTygjfR8ZPVc164A_x6OaG5RTusGmx5TRd9LnrzWVGldGyJ1_KabkTaENtJ9-Mn-caEaD6GcTH7qNP5MK6m.jpg?r=181",
+     "url": "https://www.netflix.com/watch/80132673",
+     "duration_sec": 1375,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 4,
+     "id": "80132675",
+     "title": "محاسب التشمّم",
+     "description": "يعتقد \"جيري\" و\"كريمر\" أنّ المحاسب يتعاطى المخدرات، وتتشاجر \"إيلين\" مع صديقها بسبب علامات الترقيم، ويعقد \"جورج\" مقابلة عمل ليصبح بائع صدريات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABe5WT3JENxIi-xxbItBciW2aHl0FD497YTFqxeSP5ZA_vpYrLy3EnWRE9_BmWcWz1NYI05Rt6WpHBBBpyekOfOLgHR_CtQkLzpXVvkxnXYvZsKa17J8Wjcgc.jpg?r=5fb",
+     "url": "https://www.netflix.com/watch/80132675",
+     "duration_sec": 1375,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 5,
+     "id": "80132676",
+     "title": "الختان",
+     "description": "يقيم \"جيري\" و\"إيلين\" مراسم ختان مشؤومة، وتنتهي بسرعة فرحة \"جورج\" بموقف السيارة الرائع الذي ظفر به أمام المستشفى، ويرى \"كريمر\" الرجل الخنزير.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV3BJZWM9cJLqpIglHLfdEJsPuslny4eHqdE0cmQmh-3PmIYKRRImf7WUDFjJ4xQvAg6GjFwt_MI11VMvNXwM-LXocpSQibQBXIbJXshjpXEwHSMwEGzlmMt.jpg?r=0f7",
+     "url": "https://www.netflix.com/watch/80132676",
+     "duration_sec": 1345,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 6,
+     "id": "80132677",
+     "title": "قارئة الشفاه",
+     "description": "يظهر \"جورج\" على التلفاز وهو يأكل مثلّجات بفوضوية، ويواعد \"جيري\" مراقبة خطّ تنس صماء، ويجرب \"كريمر\" جمع الكرات، وتتظاهر \"إيلين\" بفقدان السمع.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcWSMxwWT6b9AxDBNSf1aHWFirxB793W3ym4KogprwqBdcmdY_GAO4rJpyQ3dLyByQ9oR9NiNXnq6jsIJqIoxKrzvjrxju52qeiYj-z6mqFtNJB_FczL20C_.jpg?r=558",
+     "url": "https://www.netflix.com/watch/80132677",
+     "duration_sec": 1376,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 7,
+     "id": "80132679",
+     "title": "الزبادي الخالي من الدهون",
+     "description": "تشكّ المجموعة في مقهًى للزبادي المثلّج \"خالٍ من الدسم\"، بينما تواعد \"إيلين\" خصم \"جورج\"، \"لويد برون\"، ويتفوّه \"جيري\" بإحدى الشتائم أمام طفل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSL3XkO81kLI_-l1AeLE33VAKiqqlwl_qrUPdlIK5yKj9yLEgb5QOj2CPi0OPRhWMQOW3WP6S3TlVQXv3UyoSU1QolA0ylAAmpwFjDHISRB3tDDLH3MZgE1d.jpg?r=142",
+     "url": "https://www.netflix.com/watch/80132679",
+     "duration_sec": 1370,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 8,
+     "id": "80132678",
+     "title": "الحلّاق",
+     "description": "يبدأ \"جورج\" وظيفة جديدة لا يعرف عنها شيئًا وربما لم تُعرض عليه مطلقًا، فيما يحاول \"جيري\" تبديل الحلاق، وتستضيف \"إيلين\" مزاد العزوبية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQndch8xy0D1mEAgfUHHNTdVxfthltY77gllU9Y_PO3zBs3GhNdgiRr0fxStFsYIFX7CrRbEfRI_WtAJTI77emZDNFWbQ_2H_uY4nx_uZqoSCFzZFrYUBMa_.jpg?r=bca",
+     "url": "https://www.netflix.com/watch/80132678",
+     "duration_sec": 1376,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 9,
+     "id": "80132680",
+     "title": "خبيرة التدليك",
+     "description": "تواعد \"إيلين\" رجلًا يتشابه اسمه مع اسم قاتل سفّاح، بينما ينجذب \"جورج\" بشكل غريب إلى صديقة \"جيري\" خبيرة التدليك التي ترفض تدليك \"جيري\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb_K910U4BcWG4L_XSJCgV4e9hwA-eW5g6M9KmjmoBYC-o65C9w7-6gK5jEX73LjsH2aelst625YdW9WbMTdW6z7SS6Y7hZHfjDNEQ6gbEi9wzURSqZH9gtU.jpg?r=174",
+     "url": "https://www.netflix.com/watch/80132680",
+     "duration_sec": 1375,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 10,
+     "id": "80132681",
+     "title": "تمثال دعائي لهندي",
+     "description": "يعطي \"جيري\" هدية مسيئة لـ\"إيلين\"، فيما يغضب \"فرانك\" منها بسبب \"دليل التلفاز\"، ويقدّم \"كريمر\" كتابًا عن مناضد القهوة، ويواجه \"جورج\" عقابًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQIxGrkKD_FKTveygqNjytDgl9rhjKjxLJBs989mND5HNTkxY0Vp-GwGpY4_nsgxMm4RhwsFnHRI7C2pOUxbT4YOsaskEgD9Q-1-uXkA4Mo9i1JPortcmFJk.jpg?r=bab",
+     "url": "https://www.netflix.com/watch/80132681",
+     "duration_sec": 1375,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 11,
+     "id": "80132682",
+     "title": "تغيير الديانة",
+     "description": "يريد \"جورج\" تغيير ديانته إلى الكنيسة الأرثوذكسية اللاتفية، وتشعر راهبة الكنيسة أنّ \"كريمر\" لا يقاوم، ويجد \"جيري\" مبيد فطريات في شقّة حبيبته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABctFtW8DuPlNNr2akxAROR8GFGdP8RmH7Xjogf0OtlWBjkrvuQyykre0D26A2jhMRZpCqNFgccsYxWS1aZAkWodmZt39dmCS732zW_1S2fNuJxBRInPTGjt5.jpg?r=cd8",
+     "url": "https://www.netflix.com/watch/80132682",
+     "duration_sec": 1370,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 12,
+     "id": "80132683",
+     "title": "مقعد المرحاض",
+     "description": "تحجب امرأة ورق المرحاض عن \"إيلين\"، بينما يُفتن \"جورج\" بشخصية رفيق \"إيلين\" \"الرائعة\"، ويستمرّ \"كريمر\" في الاتصال بخطّ الجنس الهاتفي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABd-15RlNBFGL0KZMfKkWxldPq8rjWRxwdNaWxoFZVne80gynXsJ-OMwVVcs1m-s7zKBDD9OntO01zRUgDQuBC0ApZaCPh_O0-03CIFcM3Bn52VI8SdAPklji.jpg?r=14f",
+     "url": "https://www.netflix.com/watch/80132683",
+     "duration_sec": 1375,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 13,
+     "id": "80132685",
+     "title": "حفل العشاء",
+     "description": "يسبّب \"كريمر\" و\"جورج\" وسترته الفوضى في متجر النبيذ، وتتسبّب الكعكة والبسكويت الأبيض والأسود في مشكلة لـ\"جيري\" و\"إيلين\" في أحد المخابز.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABboXgt4CmwpcQmC-kDLQH7tRMk_R_fpVRbZlImvzX_QbY81AsUaKh6dC8EMdIy3TRiugRc18vchkl2gcMKMNuaBmqI8A1VzuT98JQJAV_qxWyukinyvSeUd2.jpg?r=58a",
+     "url": "https://www.netflix.com/watch/80132685",
+     "duration_sec": 1375,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 14,
+     "id": "80132684",
+     "title": "عالم الأحياء البحريّة",
+     "description": "يخبر \"جيري\" حبيبة \"جورج\" السابقة أنّ \"جورج\" أصبح عالم أحياء بحريّة، بينما تتشاجر \"إيلين\" مع كاتب روسي، ويضرب \"كريمر\" كرات الغولف في المحيط.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRaeyZOqrbux0zD1JoLkHBq7lTttuvamjFgqc2AwQ-VsAV1KZXbl8wccq4VXCM_tNB-wvKWr50e8Ank276C4Yb-fLD6cGEFJTGJN3f2NxHZR3ArSfkVDVOgl.jpg?r=225",
+     "url": "https://www.netflix.com/watch/80132684",
+     "duration_sec": 1371,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 15,
+     "id": "80132686",
+     "title": "الفطيرة",
+     "description": "يتّضح أنّ \"بوبي\" والد حبيبة \"جيري\" مهمل بعض الشيء، ويلاحظ \"كريمر\" دمية عرض أزياء تشبه \"إيلين\" تمامًا، ويشتري \"جورج\" بدلة تصدر صوت الحفيف.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABST4AOjRL4iifRUUPlFsze0dR4jUmycSh2FWqJh5hAzSu9k2LGZrOwqTV_ZOT496OpRCgwqnyP9ul3NoEYZtyDmKUvHsfxfDyByCIYV6YavFcX3DdIz10MsM.jpg?r=e9a",
+     "url": "https://www.netflix.com/watch/80132686",
+     "duration_sec": 1375,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 16,
+     "id": "80132687",
+     "title": "البديل",
+     "description": "يسدي \"كريمر\" نصيحة مثيرة للجدل لصديقه \"ميكي\"، ويحاول \"جيري\" إسعاد صديقه المحتجز في المستشفى، وتواعد \"إيلين\" رجلًا ارتكب فعلة \"تخدش الحياء\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUVaFST0woTusCHWaJ1ZnlpOI9wze-lJRGPnBEkDtCkV8iCCMDvIodwKuwvtFE7280U7Hso0oZOCR1L24HWqJq1eBCvBMCPJ_cshZc1Sv3Y4mIBzO9PLPJxx.jpg?r=1da",
+     "url": "https://www.netflix.com/watch/80132687",
+     "duration_sec": 1375,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 17,
+     "id": "80132688",
+     "title": "الزوجة",
+     "description": "تتظاهر حبيبة \"جيري\" أنّها زوجته لتنال خصم التنظيف الجاف، وتتلقّى \"إيلين\" تلميحات متضاربة من رجل في النادي الصحّي، ويتبوّل \"جورج\" وهو يستحمّ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbquwdQAaxNjXlWE2YTCbK2882qB2JrRouf9IhqRVcjFf_8rBa9ZY-K2vMyRjYlmBLX1_MpWUtMXmd2reEeL2DSvUNxrJXNoN2zZg1d0Jsc1QYpYp-EVC0zv.jpg?r=400",
+     "url": "https://www.netflix.com/watch/80132688",
+     "duration_sec": 1375,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 18,
+     "id": "80132692",
+     "title": "المعاطف المطرية، جزء 1 و2",
+     "description": "تواعد \"إيلين\" شخصًا يتكلّم عن قرب، ويبيع \"جورج\" ملابس \"فرانك\" القديمة و\"كريمر\" و\"مورتي\" المعاطف، ويشاهد \"جيري\" وحبيبته Schindler's List.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTTlzv36n7G1GyI-0EAjzT2ynOxCD90EYO5eJAD2wvsFxpmV0tnjA7MBdHXrTHbFzD_qE3sO-KZO9MrQFelMFMCvjbAZJGW0n6PNlH3rr9kITc670FEO6ITQ.jpg?r=f87",
+     "url": "https://www.netflix.com/watch/80132692",
+     "duration_sec": 2564,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 19,
+     "id": "80132689",
+     "title": "الحريق",
+     "description": "يكافح \"جورج\" للحفاظ على رباطة جأشه أثناء حريق، وتزعج زميلة \"إيلين\" في العمل \"جيري\" وتقاطعه بينما يقدّم العرض، ويسفر انتقام \"جيري\" عن حادثة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXEWbe9m6J6waE6AoNnIPufBc4Txzf-LPmH35kyvbQVb64TnYdz8gcvVlrtlTgWY8WeNn14Ml0DjI4MHt29VRyFELSU5xxJ0xdg-KH_1WERX58h7PZ7yeVWJ.jpg?r=281",
+     "url": "https://www.netflix.com/watch/80132689",
+     "duration_sec": 1316,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 20,
+     "id": "80132691",
+     "title": "الهامبتونز",
+     "description": "تقصد المجموعة \"هامبتونز\" لرؤية مولود جديد لصديق، وتظهر حبيبة \"جورج\" عارية الصدر، وتحتار \"إيلين\" في كلام الطبيب، ويواجه \"جورج\" \"الانكماش\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABddXHNgF07oEHuPGwtI08CG-vDG23-x3nq_QlyMNWur8YcJzgXOfJnIXG-Q4FdtHfDG3634S4m_Nt-FTdecPpry0gDA1iDYsZwPM2JMELHFMc9Vt_68_Hxfm.jpg?r=dd9",
+     "url": "https://www.netflix.com/watch/80132691",
+     "duration_sec": 1377,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 21,
+     "id": "80132690",
+     "title": "النقيض",
+     "description": "يخالف \"جورج\" هواه، ويبدو \"جيري\" كأنّه \"إيفين ستيفن\"، ويروّج \"كريمر\" لكتاب طاولات القهوة، وتمرّ \"إيلين\" بأوقات عصيبة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXSmnehBEgxTXbaf4hft0VDSgkGlg82VMheQf9UXvWzT_LPd6vK_nwjpngZ9pU_XwDQU5SqiLvOT0D4xGImWSpJ7GYTF2LjggDn1UDYQm5FeGiqdFEYze4hb.jpg?r=1a7",
+     "url": "https://www.netflix.com/watch/80132690",
+     "duration_sec": 1406,
+     "air_date": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "id": "70041734",
+   "title": "موسم 6",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80132916",
+     "title": "المرافقة",
+     "description": "يواعد \"جيري\" مرشّحة للقب ملكة جمال \"أمريكا\" ويخرجان بصحبة \"كريمر\" كمرافق متطفّل، ويقترح \"جورج\" زيًّا جديدًا \"لليانكيز\" وتحظى \"إيلين\" بوظيفة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABes-reAaq6occSbwxnNgShnhN6kzZ-2PxJp4hmjUR2GcO54CoxlTClAt_2AXNrWR1NH-uJqvOEd3D1r__-SUlx8GXzgQtuLVFfdDnuQVbPGKR8oZT4YmzOhT.jpg?r=2d6",
+     "url": "https://www.netflix.com/watch/80132916",
+     "duration_sec": 1374,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 2,
+     "id": "80132917",
+     "title": "طبق السلطة الكبير",
+     "description": "يطلب \"جورج\" أن يُنسب له فضل شراء طبق سلطة، وتبحث \"إيلين\" عن قلم نادر، ويواعد \"جيري\" امرأة واعدت \"نيومان\"، وتجلب مباراة غولف متاعب لـ\"كريمر\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfUWVKsjoF79TKLcDSchnijXiWh9Tb95zfrZZ0ozO2GmK_Cw51Xd7UinHq01lftTPFfgU2dmoQFkBa0SdKnLopG39dzv2k4ZL8dGv6SOWvsPAIQ4uziP-uLf.jpg?r=b13",
+     "url": "https://www.netflix.com/watch/80132917",
+     "duration_sec": 1379,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 3,
+     "id": "80132918",
+     "title": "حملة التبرّع",
+     "description": "يتطوّع \"جيري\" لجمع تبرعات \"دمة البث العامة، وتنزعج \"إيلين\" من صاحب الصوت المرتفع، ويقبض \"جيري\" شيكات جدته، ويأكل السيّد \"بيت\" الحلوى بغرابة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcl2qhP8gqma2FPTfI3phPKB3xggEpee-s_seC9V9vJ1IidG3kSxeNJ8yuuhHJKAq_t4EwNpPJN9FPMjEOArStfQVinz7pfx8trouZ5uffv1Smp2AeWk0GMj.jpg?r=889",
+     "url": "https://www.netflix.com/watch/80132918",
+     "duration_sec": 1375,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 4,
+     "id": "80132919",
+     "title": "المرأة الصينية",
+     "description": "يواعد \"جيري\" امرأة تحمل اسم عائلة محيّرًا وتقدّم نصيحة لـ\"إستيل\"، فيما يحصل \"كريمر\" على ملابس داخلية واسعة، ويرتدي محامي \"فرانك\" رداءً.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU3k5-BcJu6vzJnXMpE05hhdWu0pq5wCUuFOcw9ZYMO5NSQGkQvq-n8Tcu6wdQGTrWM9wy8uWmmgW4_YUnixPMkfQxPSmC93w4xzXbLqdcQWhce2WKhZhSyf.jpg?r=871",
+     "url": "https://www.netflix.com/watch/80132919",
+     "duration_sec": 1375,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 5,
+     "id": "80132920",
+     "title": "الأريكة",
+     "description": "يلجأ \"جورج\" لطرق ملتوية في مهمة نادي الكتاب ويبدأ \"كريمر\" و\"بوبي\" مشروع بيتزا، وتشوّه سمعة أريكة \"جيري\" وتخضع آراء \"إيلين\" الشخصية للاختبار.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRH9ypKQvAeCXYP6JGR_MmKo7qabNmsWc8Oqcu2V1-XwL9aa3WjlRdAeyNVJ9gO_2pzSm-N1NY5EZTIoWoUPBBZp2Rx_GKfftk42ksnjzernDrwL5onI58_7.jpg?r=2f5",
+     "url": "https://www.netflix.com/watch/80132920",
+     "duration_sec": 1379,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 6,
+     "id": "80132921",
+     "title": "لاعبة الجمباز",
+     "description": "يواعد \"جيري\" رياضية، ويندهش السيّد \"بيت\" من صورة ثلاثية الأبعاد، ويأكل \"جورج\" قمامة ويكشف عادة غريبة في الحمام، ويعاني \"كريمر\" من حصى الكلى.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbMY9QfTNPM2Nf9JtYJVIb7kHWV-SpIP8saLEoDHjXbTAYfnGD2u4QpnkLSa0RLmuAaNKVghY-wMr_saHLxhaSFY7bjBO138WdK-4jTkP-n2WoZIHX09Gh5A.jpg?r=629",
+     "url": "https://www.netflix.com/watch/80132921",
+     "duration_sec": 1363,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 7,
+     "id": "80132923",
+     "title": "الحساء",
+     "description": "يتشاجر \"جيري\" مع \"بانيا\" بشأن ما يشكّل \"وجبة\"، ويمدّد زائر \"إيلين\" الإنجليزي إقامته غير المرحّب بها، ويحظى \"جورج\" بموعد غرامي محرج مع نادلة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTltatXaoVwHf9_8fJIlmITaFw8cMcK0hV0QGXU86BZe4oVBRtdK-d1gWCsXui_kZESSAwQKJGCG6ZSgzGg62ihPuxyp5HRjCsiaIffRam8e8B-NmlymV-Ga.jpg?r=723",
+     "url": "https://www.netflix.com/watch/80132923",
+     "duration_sec": 1381,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 8,
+     "id": "80132922",
+     "title": "المتاجر العائلية",
+     "description": "يأخذ \"كريمر\" كل أحذية \"جيري\" لتنظيفها ويتباهى \"جورج\" بشراء سيارة \"جون فويت\"، فيما تذهب المجموعة إلى حفل \"تيم واتلي\" لعيد الشكر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUdQv1aCFW0EDBkHR6DY7V923cdaRuwKPR-LRWJUcVAX4yhoeicEdCvSULQD2RJakO2kS6jv33FKJ1R1b-iKIHaOsLvQpfdxaFg.jpg?r=bd7",
+     "url": "https://www.netflix.com/watch/80132922",
+     "duration_sec": 1380,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 9,
+     "id": "80132924",
+     "title": "السكرتيرة",
+     "description": "يتقرّب \"جورج\" من مساعدته الجديدة ويتعامل \"جيري\" مع أصحاب مغسلة ملابس غير أخلاقيين، فيما تخوض \"إيلين\" و\"كريمر\" مغامرة في متجر \"بارني\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABakvayNfDccOEnH4ff3sy8ZPeiX__N1bQDwPB0AHRIVQ-Z2c5Yz0pxKh3_AgGOPlfa-FcGvrl5mRLhnlyEPUfaKqJVXisIU5Bpuk85txhjgomxGH0TxxBab2.jpg?r=c9e",
+     "url": "https://www.netflix.com/watch/80132924",
+     "duration_sec": 1370,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 10,
+     "id": "80132927",
+     "title": "السباق",
+     "description": "يتّهم منافس قديم \"جيري\" بالغشّ في سباق منذ سنوات، فيما تواعد \"إيلين\" شيوعيًا ويحظرها مطعم، ويؤدّي \"كريمر\" دور \"سانتا\" في مركز تجاري.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfsLFyb-IBVuR7A-OCTj3nfROdVWCB9Cwt0hCX-X-wu2ee1IpR2L19EAIG97LQPJPnqyjs9W_IPYIg-qD8VFV4wHTT7CLW-rNHJXns7jj2NY8NVHxQ6B7jrZ.jpg?r=4d2",
+     "url": "https://www.netflix.com/watch/80132927",
+     "duration_sec": 1439,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 11,
+     "id": "80132925",
+     "title": "الاستبدال",
+     "description": "يريد \"جيري\" قطع علاقته بامرأة لمواعدة رفيقتها في السكن، فيما يعتقد \"جورج\" أنّ صديقته تعاني من اضطراب الأكل، وينكشف اسم \"كريمر\" الأوّل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZY9oq2wdxZWhluCC9oXQ6JRFf6MhbUSZk4yFbbSqMsE6Qtb-lhpEZIpoSa76HO9R_h-4MpRDbs6WgQQpl8y1MLjsxnwjpmFiBvuuRriPHaWbNJQYo504hYw.jpg?r=c7f",
+     "url": "https://www.netflix.com/watch/80132925",
+     "duration_sec": 1378,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 12,
+     "id": "80132926",
+     "title": "جهاز الملصقات",
+     "description": "يعيد \"واتلي\" إهداء جهاز ملصقات لشكر \"جيري\" على تذاكر \"سوبر بول\" ويلعب \"كريمر\" و\"نيومان\" \"ريسك\"، ويبدو أن رفيق سكن صديقة \"جورج\" يشبهه تمامًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZtSXyVuuWi5jcroZWYL3GkDz4Z2YbXjpb08a5N12jzzCUjSM2I0_gNqSuvAGqzQXYHlp92MqwgS8B8mB4gMt3QRS-GpRPZ1XLaH_BAMXDxMd73iDmfeGE_O.jpg?r=75c",
+     "url": "https://www.netflix.com/watch/80132926",
+     "duration_sec": 1379,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 13,
+     "id": "80132928",
+     "title": "الخارج عن القانون",
+     "description": "يكذب صديق على \"جيري\" و\"جورج\" بشأن مرضه بالسرطان، وتسعى \"إيلين\" للانتقام من حبيبها السابق، ويساعد \"كريمر\" في تعقّب أحد الخارجين عن القانون.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSawDrW7QuP9QoeO0GaCBaLl7qtf04M-0MdbFsm_N6sk6dD8y4IJdmwPdSQlbzfBMKou_upuwZ7600afzn6nNSlpnp9HH3CPVX09o8XdJvT-YYLiAyow1Z2s.jpg?r=b6d",
+     "url": "https://www.netflix.com/watch/80132928",
+     "duration_sec": 1369,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 14,
+     "id": "80132938",
+     "title": "الحلقة المائة الخاصّة",
+     "description": "يسترجع هذا العرض المميّز أطرف اللحظات التي عُرِضت في أوّل تسع وتسعين حلقة من المسلسل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf6x3S0pZibN_ix-c2D5vVs76Zi1N1ATR_esuTnWpdo0tVrdAEIyh5oe1L-r8217lxQo_9gmIVjLb0rqtpYChw-QTf613gUGu-ClPWEWYRsXRZFwX0bQNa3p.jpg?r=c08",
+     "url": "https://www.netflix.com/watch/80132938",
+     "duration_sec": 2697,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 15,
+     "id": "80132930",
+     "title": "الغطاء",
+     "description": "تُعجب \"إيلين\" برجل مثليّ ويحاول \"جيري\" إثبات أنه لا يشاهد \"ميلروس بليس\"، ويواعد \"جورج\" صلعاء ويقف \"كريمر\" في اصطفاف المشتبه بهم مقابل المال.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdXbHUpWowddoLIBIVkWyg7Ir4xbU18SqPMHYnNz7UjqyGveG84Le0TFQr8jyxjSIfHx4q8MAJGZArwWH0RTc0h0h-7qWAoYb3AhuZW3mvlL1IIBs_uGFs-Q.jpg?r=1ad",
+     "url": "https://www.netflix.com/watch/80132930",
+     "duration_sec": 1415,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 16,
+     "id": "80132929",
+     "title": "التحيّة بقبلة",
+     "description": "تثير سياسة إلغاء غضب \"جورج\"، وينزعج \"جيري\" من خطّة \"كريمر\" لتحويل مبناهما إلى بيئة أكثر ودّية، ويتشاجر \"مورتي\" والخال \"ليو\" بسبب 50 دولارًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXGlGozDY8qGfWZsMkdqUXioVUwCU6cWYcCbRJ6nYW7r7AqLzcdVAhh0h7ZBe1gg0-2HTEgzZW4EaiD0_OEYnMAFRVhUQL-KofFupItmR0SkiD17CaJ6tZ1b.jpg?r=1fc",
+     "url": "https://www.netflix.com/watch/80132929",
+     "duration_sec": 1380,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 17,
+     "id": "80132931",
+     "title": "البواب",
+     "description": "يتجادل \"جيري\" و\"إيلين\" مع بواب مبنى السيّد \"بيت\"، فيما يبتكر \"فرانك\" و\"كريمر\" قطعة جديدة من الملابس الداخلية الرجالية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABe4mJBTk26YNctEu1cxwCpqT6O0FNTlmAgfoeV5AQhmpMs5JR3vWg_0dUMmbu3KUDBHfwgSNUbh5W-hYSUEorxeKObQoEs-s3fHFPzpu4dioZHmCF6FDR19P.jpg?r=b9b",
+     "url": "https://www.netflix.com/watch/80132931",
+     "duration_sec": 1376,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 18,
+     "id": "80132932",
+     "title": "جيمي",
+     "description": "يشير صديق مشترك لنفسه بشكل غريب، ويشكّ \"جيري\" في \"واتلي\"، ويتناول \"جورج\" طعامًا حارًّا، وتؤدّي زيارة \"كريمر\" لطبيب الأسنان للخلط في شخصيته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABe4EdSgqe81vAvyPRL85sNaug8bvXSDC1zmuR2xLr-83WkXqjOdWharmIVBHp1nWiGDAad_tErhiX_gH7SWfiIH9PnJ6NuaAqt4.jpg?r=ab6",
+     "url": "https://www.netflix.com/watch/80132932",
+     "duration_sec": 1434,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 19,
+     "id": "80132933",
+     "title": "الخربشة",
+     "description": "تجتاح البراغيث شقّة \"جيري\"، ويغطي \"جورج\" نفسه بقماش المخمل، ويشتهي \"كريمر\" نوعًا خاصًّا من الخوخ، وتنغمس عائلة \"جيري\" في ترف فندق \"بلازا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABce677n_WfEe1gytXnLh5Dcb7D4Y_UYS6h3K_RCJDngLkotSW4qKwPd2wXrAtvtXdTm_Kf-hsbc6hyJwn6_s_UjdQ-WXxOy6tU0b5EWXSBrDyiXW63USPJsP.jpg?r=0a9",
+     "url": "https://www.netflix.com/watch/80132933",
+     "duration_sec": 1383,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 20,
+     "id": "80132934",
+     "title": "جيري الفوسيلي",
+     "description": "يصنع \"كريمر\" تمثالًا من المعكرونة لـ\"جيري\"، ويستخدم \"بادي\" حركة \"جيري\" مع \"إيلين\"، ويتمّ خلط لوحة سيارة \"كريمر\"، وتخضع \"إستيل\" لعملية تجميل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUhQThKAEMinjY6bsiKXyD9m3_R1Ch_4BFaN36kyK5Hcnv8FjbB6VfIro7BK2mLhtiQL4hNqUiifW9GFxBxhrM0XmzRa700ZQkjdFXwrK0ZozORQvEWAyH7S.jpg?r=4ac",
+     "url": "https://www.netflix.com/watch/80132934",
+     "duration_sec": 1379,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 21,
+     "id": "80132935",
+     "title": "النادي الدبلوماسي",
+     "description": "يظنّ السيّد \"بيت\" أنّ \"إيلين\" تحاول قتله، ويُخرج طيّار في الخطوط الجوّية عرض \"جيري\" عن مساره، ويتراهن \"كريمر\" مع رجل من \"تكساس\" في المطار.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQBYFd1U-tuut-ks1nrEPH3bwdbGpUTP0p6AJaIHNJGAeC0aroFNf8szswS1gwk_XWCjRSFDdLQsskRFbFtB13hJSVNtjfDX_7Kg7ylduuYWrPf_KhL0q6Wp.jpg?r=8d9",
+     "url": "https://www.netflix.com/watch/80132935",
+     "duration_sec": 1368,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 22,
+     "id": "80132937",
+     "title": "شخص يطلي وجهه",
+     "description": "يزعج هوس \"بادي\" الشديد بالهوكي \"إيلين\" وقسًّا ساذجًا، فيما يحاول \"جورج\" أن يخبر حبيبته بأنّه واقع في غرامها، ويعادي \"كريمر\" حيوان شمبانزي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbGj3WkQ_N4PYqryTse420YC3VYGpBpd07o0Dq6UoBTV7MykYq6BtDs-v3FJMACWh2Q9iN6pJLX14bD6dBB-TBk4Id_JQsOENAR8XxFOPBKPiRcFYEiCGFOo.jpg?r=984",
+     "url": "https://www.netflix.com/watch/80132937",
+     "duration_sec": 1378,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 23,
+     "id": "80132936",
+     "title": "البديلة",
+     "description": "يصطدم \"جورج\" بـ\"بيت ميدلر\" أثناء مباراة سوفتبول، وتبكي حبيبة \"جيري\" بسهولة وعلى كل شيء، وتظنّ \"إيلين\" أنّ أخصائيات تقليم الأظافر يسخرن منها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZssGCyYpGAB9JGKTT1m1pUX78UnRFnMeAgMKchMHNCCH_0WvlBVJzM_lGrMlAYh8_xqMNDeUiTIS2GBU6BGuTzeia3TUxKTeP0Oy1ehXrVavNyzqXJVG_Pn.jpg?r=8fd",
+     "url": "https://www.netflix.com/watch/80132936",
+     "duration_sec": 1438,
+     "air_date": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "id": "70057040",
+   "title": "موسم 7",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80132939",
+     "title": "الخطوبة",
+     "description": "يشكو \"جورج\" و\"جيري\" افتقارهما للهدف في الحياة، فيعرض \"جورج\" الزواج على حبيبته السابقة \"سوزان\"، وتلجأ \"إيلين\" لـ\"نيومان\" ليساعدها في خطف كلب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaB01tnMzqDpneMr_tiMSMe4XICsEZDGNQlak_rPb0xslNy08tOvF5UtnOf8sEQ5gvt_5TtFFHSYsMYSF1-u9srjiI5pPW1FaT8fUAbWBs5-FTTZk2upe4Xn.jpg?r=6dd",
+     "url": "https://www.netflix.com/watch/80132939",
+     "duration_sec": 1423,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 2,
+     "id": "80132940",
+     "title": "التأجيل",
+     "description": "يشعر \"جورج\" بالتوتّر بشأن خطوبته، ويسكب \"كريمر\" قهوة ساخنة على نفسه أثناء مشاهدة فيلم مع \"جيري\". أمّا الحاخام جار \"إيلين\"، فمن طبعه الثرثرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfm5GRWdQUljzWftgXCc4IQA2xMe8foi7bKJPOLvhJLNZH6-UGRag3aluJ-BSqfAJXY0_0qZZYeM4TVM7_cWt2c_IPhvuLIWh3AhMINRtG2bkiNgppuz8ixV.jpg?r=f7d",
+     "url": "https://www.netflix.com/watch/80132940",
+     "duration_sec": 1374,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 3,
+     "id": "80132941",
+     "title": "المايسترو",
+     "description": "يصرّ حبيب \"إيلين\" على أن يدعوه الجميع \"مايسترو\"، ويجلب \"جورج\" مقعدًا لحارس أمني، ويستعين \"كريمر\" بمحامٍ، ويبحث \"جيري\" عن منازل في \"توسكانا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZQAl7uWXZxOlmwTtjXthVWv1NfnJ0eH7lsEWXTQs9VA6JdhrIGoG66FPh7hiyEmSKZ0zhyjdXzsnVOveXjCBVeEZbPn_py5JscL__ffze5R-laPGKrwi9Gr.jpg?r=f46",
+     "url": "https://www.netflix.com/watch/80132941",
+     "duration_sec": 1373,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 4,
+     "id": "80132942",
+     "title": "غمزة العين",
+     "description": "يوقع الزنباع \"جورج\" في مشكلات، ويخفي \"جيري\" كراهيته للحم، وتواعد \"إيلين\" أحد متّصلي خدمة الإيقاظ، ويحتاج \"كريمر\" إلى معروف من \"بول أونيل\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQqkAW0tNeI0bhyjDwbal_OqX2LSMHimLW8YUKwQ3S8zozPc-w9LwmevaflNW_VLSqDkOortbGhFnP5ZgfOQQIQrRp6XnSH8Oeh7xWXOlNtKjpJHina20UMj.jpg?r=3b1",
+     "url": "https://www.netflix.com/watch/80132942",
+     "duration_sec": 1368,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 5,
+     "id": "80132943",
+     "title": "الجاكوزي",
+     "description": "يساعد \"جيري\" \"جان بول\"، عدّاء ماراثون تأخّر عن آخر سباق له، ويعمل \"جورج\" مع موظّفين من \"تيكسانس\" يشتمون كثيرًا، ويحصل \"كريمر\" على جاكوزي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABReg6k-xLNqKqEB0tvaNyu_API6OIOHeMhI6HJsR7ScoGKoxf0vjXqLc2F5GAIj5DFmpiNvuMa5DcWDO0ouSQ0D-AF3NLLZSD83wmlz0BPHWqHw4lVzU4I_p.jpg?r=d29",
+     "url": "https://www.netflix.com/watch/80132943",
+     "duration_sec": 1374,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 6,
+     "id": "80132944",
+     "title": "نازي الحساء",
+     "description": "تتسبّب قواعد الطلب الصارمة لصاحب كشك حساء في فوضًى للرفاق، وينادي \"جيري\" وحبيبته بعضهما بـ\"الجميل\" و\"الجميلة\"، وتُسرَق خزانة ثياب \"إيلين\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR65c6iWlrcztEQzDRHxLrHlDhbjKVheRdEQejMpDoy18xHMHeQgTujdCJXZJKOyVPQYvNHU6pLVLYNbo5NnQoV-AwRaRATEkzcXO-Li3hHm_hpwYFnc7dbM.jpg?r=39b",
+     "url": "https://www.netflix.com/watch/80132944",
+     "duration_sec": 1374,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 7,
+     "id": "80132945",
+     "title": "الرمز السرّي",
+     "description": "يرفض \"جورج\" كشف رقم الصراف الآلي السري، ويشعر \"جيري\" بتخدّر قدمه وتواعد \"إيلين\" رجلًا لا يتذكرها، ويساعد \"كريمر\" دائرة المطافئ في \"نيويورك\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTMxdaHS85UJNhe977bUxEJRWXJFtmvJEAwxCe4gDbyVXN_ZVjrjN2GHnmblgCFNBbW2EDvQd2BB8K583vtAIAaA_hpkfL209hMQL3YYFGTN-WXG1AmH_MWC.jpg?r=d6a",
+     "url": "https://www.netflix.com/watch/80132945",
+     "duration_sec": 1384,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 8,
+     "id": "80132946",
+     "title": "عامل حمّام السباحة",
+     "description": "يحاول عامل حمّام السباحة لدى \"جيري\" أن يصادقه، وتبدأ \"إيلين\" التسكّع مع \"سوزان\" ممّا يثير غضب \"جورج\"، ويختلط رقم هاتف \"كريمر\" مع \"موفيفون\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeGcXXEEqPw20SpFgGid5sHHLK-HTY8-TeLY6w4ZVzr7lOmu4UPp9O55penOlMYv3wlAUTt1iD5gVvr2OWuWumrHf4BhVskBb9yzrcTx8itH0Z1iuV2HytWg.jpg?r=9d4",
+     "url": "https://www.netflix.com/watch/80132946",
+     "duration_sec": 1374,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 9,
+     "id": "80132947",
+     "title": "الإسفنجة",
+     "description": "تُسحب من السوق وسيلة \"إيلين\" المفضّلة لمنع الحمل، وينضمّ \"كريمر\" لسباق المشي ضدّ الإيدز دون وضع الشريط، ويخبر \"جورج\" \"سوزان\" بسرّ عن \"جيري\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX12JaH9sm6LEbnTn9HT6iyb2QB0XpHMG26P26OY_Jy0dHAE3jz7dDw6ZHiA069S3VUnddfmGmO4LR8_QpLNuq4jYR5wSjHSRcmPkEG0xfUP_qPoyD95qHhT.jpg?r=4b9",
+     "url": "https://www.netflix.com/watch/80132947",
+     "duration_sec": 1374,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 10,
+     "id": "80132948",
+     "title": "العلكة",
+     "description": "يعمل \"كريمر\" مع \"لويد برون\" لترميم صالة سينمائية من جديد، وينفق \"جيري\" أموالًا طائلة على علكة صينية، وتظنّ صديقة قديمة أنّ \"جورج\" مريض عقلي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABStNm85TF7_tcl624U9YqkbBNbKCC9BpxhydM8A7tpEkMFBQf8qY8lQgjn5GDYWnR6A0El76L0BCxW4d92BfZzXXhOfx2-yR_j_dukEZXlCvfVP4yvOqLL-t.jpg?r=6d1",
+     "url": "https://www.netflix.com/watch/80132948",
+     "duration_sec": 1375,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 11,
+     "id": "80132949",
+     "title": "خبز الجاودار",
+     "description": "يلتقى \"فرانك\" و\"إستيل\" بوالدي \"سوزان\" لأوّل مرّة، ويخطئ \"كريمر\" في علف حصان، ويذهب \"جيري\" لشراء خبز جاودار، وتواعد \"إيلين\" عازف ساكسفون.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSZXYpNeGBwGDKcOnIRbu-jLX_rpzxPm4rLE7M1uGmfANBy5Ok4e7KA2BCUV6yv-kw1IaPqfTNwsVzf804NFGNHhoJ-9tvCrpLpzKiBJLiR6zXh_n68gr_yB.jpg?r=f92",
+     "url": "https://www.netflix.com/watch/80132949",
+     "duration_sec": 1371,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 12,
+     "id": "80132950",
+     "title": "مساعد اللاعبين",
+     "description": "يظنّ \"ستاينبرنر\" أنّ \"جورج\" ميت، وتشتّت \"سو إلين ميشكي\"، صديقة \"إيلين\"، \"جيري\" ممّا يسبّب في رفع دعوًى، ويطلب \"كريمر\" مشورة مساعد لاعب غولف.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXQIXV7yNl9ZQ4Yksk5iFvRjLLfC62eiumqWkyDm3Uij0Uu0pbtC2HgmNmp0I3ZcL_0K1qgS7hCqs9NttWDkpaAIPQfNHL25p7o.jpg?r=8a5",
+     "url": "https://www.netflix.com/watch/80132950",
+     "duration_sec": 1374,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 13,
+     "id": "80132951",
+     "title": "سيفين",
+     "description": "يريد \"جورج\" أن يسمّي ابنه \"سيفين\"، وتستعين \"إيلين\" و\"كريمر\" بـ\"نيومان\" للمساعدة في حلّ نزاع، ويواعد \"جيري\" امرأة ترتدي الفستان نفسه دائمًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQQzeA7iIHE248BKKX7Ba5DiE2sWPd132FuKVKb_lRHw45gb4GIcjqSVupbSON6U9TKusPYbwz-Eb4i0beGEtbklE33wTvn0xoriKZHR0laaqaWCPgGKlQAS.jpg?r=170",
+     "url": "https://www.netflix.com/watch/80132951",
+     "duration_sec": 1374,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 14,
+     "id": "80132959",
+     "title": "كاديلاك، جزء 1 و2",
+     "description": "يشتري \"جيري\" سيارة كاديلاك لوالديه تورّطهما مع الجيران المتقاعدين، ويتشاجر \"كريمر\" مع فنّي قنوات مدفوعة، ويريد \"جورج\" مواعدة \"ماريسا توماي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbxHFsddj1IDuhAd9Qr8RE9jmEIM8jdEC3SKQfmOEKaOVMSmIVLjrADmhs-tS8UjMFHzffeGuG4m6zRUH6guV7Q-KV1YOrTWdVSdYUekrfjVM4NtbF-2ItW8.jpg?r=664",
+     "url": "https://www.netflix.com/watch/80132959",
+     "duration_sec": 2647,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 15,
+     "id": "80132952",
+     "title": "رأس رشاش حوض الاستحمام",
+     "description": "يحثّ \"جيري\" و\"جورج\" آباءهما على الانتقال إلى \"فلوريدا\"، وتُركّب رؤوس دوش جديدة موفّرة ومزعجة في مبنى \"جيري\"، ويظهر أفيون في تحاليل \"إيلين\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV1WCa7xcVDa97FyPbk6SHUQqBuVhFdR_C7rNsbf-MrX8l6mI-tBm6NAqcBkWwCtlWtDJqQpd9i7kdvq6GYz2WgsmENzcmDyFP1kaDJ3qzEb4y2AV14wUlMU.jpg?r=807",
+     "url": "https://www.netflix.com/watch/80132952",
+     "duration_sec": 1372,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 16,
+     "id": "80132953",
+     "title": "الدمية",
+     "description": "ينزعج \"جورج\" من إحدى دمى \"سوزان\"، وترغب \"إيلين\" في التصالح مع \"المايسترو\"، ويلتقي \"جيري\" بـ\"سالي ويفر\"، ويبني \"فرانك\" صالة بلياردو.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABS5MScOQzblT-tbSUAcgTRDrSpZIlKGdryUSyzMAtWkwGKD1R5NrRtg-AraB7c-3NK7i9g8hD-VeHW_oyF47sp7MrXRPrD0z90s.jpg?r=346",
+     "url": "https://www.netflix.com/watch/80132953",
+     "duration_sec": 1376,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 17,
+     "id": "80132954",
+     "title": "مطعم فرايرز كلوب",
+     "description": "يفقد \"جيري\" سترة \"فرايرز كلوب\"، ويريد \"جورج\" التوفيق بين \"جيري\" وصديقة \"سوزان\"، وتشكّ \"إيلين\" في زميلها، وينام \"كريمر\" 20 دقيقة كلّ مرّة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYkMTP-HFHsq_W4PPpvWeDhsG6Hfd02EBo1-Ne9Bt-Vqyrb45Z5xwogqBpQIejt6UOdi3VFCWgNu-U5FLYPpyg36uEMmgJE94qJPRuxxuxTs2XkZWWM1WVwj.jpg?r=a97",
+     "url": "https://www.netflix.com/watch/80132954",
+     "duration_sec": 1374,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 18,
+     "id": "80132955",
+     "title": "مدير الشعر المستعار",
+     "description": "يواجه \"جورج\" و\"كريمر\" مشكلات مع موقف سيّارات مثير للريبة، ويعيد \"جيري\" سترة بدافع الغيظ، ويمكث مدير شعر مستعار مع \"جورج\" و\"سوزان\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbuwNfql1qne1xjb-a_JjvRsHSSWLATRVwRhVjGEv7V8-m3ChEMnRqMYyW_bURnqG4OtCC42eTeKlgUb0s6flTP8RrGLwm-dbif_b4usEc3ky0ioXoiLIVrl.jpg?r=fc0",
+     "url": "https://www.netflix.com/watch/80132955",
+     "duration_sec": 1374,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 19,
+     "id": "80132956",
+     "title": "شطائر الكالزون",
+     "description": "يطلب \"ستاينبرنر\" من \"جورج\" أن يحضر له شطائر الكالزون يوميًّا، وتواعد \"إيلين\" رجلًا لم يدعُها للخروج معه قطّ، ويدفئ \"كريمر\" ملابسه في فرن.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXEa-hqm-7mhN-dJrFVlIvO26B2ut3V-lNRbNM-PwqaPrikf27eoR4rr9ZUrw-z-hpwbJ-j7NGDne7JWxE-fvB5ZSuah1OTJIcSU5ldzygXDptSZ0UwpAhi2.jpg?r=0e3",
+     "url": "https://www.netflix.com/watch/80132956",
+     "duration_sec": 1374,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 20,
+     "id": "80132960",
+     "title": "استرجاع العبوات، جزء 1 و2",
+     "description": "يضع \"كريمر\" و\"نيومان\" خطّة لاسترجاع العبوات، وتشتري \"إيلين\" مضارب غولف شهيرة، ويسرق فنّي سيارة \"جيري\". أمّا \"جورج\"، فتربكه مهمّة في العمل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcntKbfncI5Rn2m52avVsUOL7grcom8LLFMZPQOLCcZ89mBP-BK7L1s1xScK7gSoz1D-M5PVjR3u-L-AR_QFMkHUeCR-sXgZb2hRRZcm3Ky_zQW0Eq9JBHTd.jpg?r=31c",
+     "url": "https://www.netflix.com/watch/80132960",
+     "duration_sec": 2517,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 21,
+     "id": "80132957",
+     "title": "انتظار النهاية",
+     "description": "يواعد \"جيري\" و\"إيلين\" شخصين انفصلا بسبب تعليق \"جورج\"، ويرتدي \"كريمر\" سروال جينز ضيقًا للغاية، ويُجري \"ميكي\" تجربة أداء في استوديو للممثّلين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRdNXZKSJDCBFdGj4YmpBilmY7ygPs1qJU_iclG0xxyBuVa19Gc-eluhxVXEVMhXlR4JV9UcHqoHb_blNDVtzrqoqQ3qiW6mEYAx0a7DwPFldDzeiFOz7ezX.jpg?r=f2b",
+     "url": "https://www.netflix.com/watch/80132957",
+     "duration_sec": 1374,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 22,
+     "id": "80132958",
+     "title": "الدعوات",
+     "description": "ينتهز \"جورج\" فرصة أخيرة لإنهاء خطوبته، ويقع \"جيري\" في غرام امرأة تشبهه تمامًا، ويصارع \"كريمر\" أحد البنوك من أجل كلمة \"مرحبًا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABceYtvfftw652bOx1HDa4BTYlESwf4NW8_mi3CZtI0x9OOF5SjwVCU8yFqhTuFfoeWJ_oSpm84EjoLJhc1rb2xpT7K2yLrKnMscSaFRe6ofWqaxMymceURlc.jpg?r=f90",
+     "url": "https://www.netflix.com/watch/80132958",
+     "duration_sec": 1415,
+     "air_date": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "id": "70059064",
+   "title": "موسم 8",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80132693",
+     "title": "الجمعية",
+     "description": "بينما تُسند إلى \"جورج\" إدارة جمعية لتخليد ذكرى \"سوزان\"، تتولّى \"إيلين\" إدارة دليل \"بيترمان\"، ويدرك \"جيري\" أمرًا بخصوص خطبته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc8myVXJ-YQAHblLeu4zyQ-Px68AzhMtl6dgrx7yL2-X1uuIfB6MkcmBRcbjIV-Rbg3HBMRb5ckkFIp36Gy1kN27rBR8qBJ2yDePzN2EzIwRCy6B9Bfn5Qvr.jpg?r=d93",
+     "url": "https://www.netflix.com/watch/80132693",
+     "duration_sec": 1379,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 2,
+     "id": "80132694",
+     "title": "توأم الروح",
+     "description": "يتجسّس \"جورج\" على اجتماع مجلس إدارة المؤسّسة من خلال حقيبته، فيما يقع \"كريمر\" في حبّ حبيبة \"جيري\"، وتواعد \"إيلين\" رجلًا لا يرغب في الإنجاب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdr2eZmQgOUQnFrDNU9Or0pUfXADp4pWEX3v3SCjq28MEavDXWWaBrVTBS9W0U_SWtYOCFZysgHt9tkAar4koHHPypNeyRvvN2f0xluAzbpJ5UltZjUMx0fE.jpg?r=f00",
+     "url": "https://www.netflix.com/watch/80132694",
+     "duration_sec": 1375,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 3,
+     "id": "80132695",
+     "title": "جيري المعكوس",
+     "description": "تتسكّع \"إيلين\" مع النسخة المعكوسة لكلّ من \"جيري\" و\"جورج\" و\"كريمر\"، ويتظاهر \"كريمر\" بأنّ لديه عملًا. أمّا حبيبة \"جيري\"، فلديها يدا رجل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfYnl2FuWhIl6MOlZhp7D4cT9IbygNlqHVC1E004iEtOpVhQHZMI2eg-HkFgnHc-H75vfldmRbeQUqkRxBsaJZsS79uMctyynlsrGSWSzSfdcTVUjpg9BLOS.jpg?r=9bd",
+     "url": "https://www.netflix.com/watch/80132695",
+     "duration_sec": 1419,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 4,
+     "id": "80132696",
+     "title": "الركلات الصغيرة",
+     "description": "تستعرض \"إيلين\" مهاراتها المثيرة للخجل في الرقص، ويتورّط \"جيري\" في قرصنة الأفلام، ويتبنّى \"جورج\" سلوك شخص شقي ليثير إعجاب موظّفة لدى \"إيلين\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcraFt6pUPy3hDjexOe4RPoWgT2LPluGUBkThBUKM8tY-B7vMLr7svKkzhMvb99FRkfTHvE59xBnK8YSmQ0PjwvCyc3hWtctutxHRqmaBKjAysrePKze4C4F.jpg?r=76e",
+     "url": "https://www.netflix.com/watch/80132696",
+     "duration_sec": 1370,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 5,
+     "id": "80132697",
+     "title": "الطرد",
+     "description": "يضع \"كريمر\" خطّة ليستردّ \"جيري\" نقود مسجّله، ويمنع الأطباء \"إيلين\" من الاطّلاع على ملفّها الطبّي، وتغازل عاملة في معمل تحميض الصور \"جورج\" .",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABe4YN056Hh8_81XMfaaQzSUl-2AM2ki10HeM67_2DRk0ovN-x7PdOsJbwpV9sisZ4AUqAH0nOVq8vrFL9tpIgDTSISHml7hfN55n5ofIYgfPu1QwEtJrNQ42.jpg?r=463",
+     "url": "https://www.netflix.com/watch/80132697",
+     "duration_sec": 1374,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 6,
+     "id": "80132698",
+     "title": "الإرهاق",
+     "description": "بينما يصبح \"جيري\" مرشدًا لـ\"بانيا\"، تعاني \"إيلين\" من موظّف مخيف، ويقيم \"كريمر\" أمسية يهود عزّاب، فيما ينزعج \"جورج\" من كتاب مسجّل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdz9n5zOFl2ppingTnVq-9HozwNe5u76SWE6S3kEF_8gbY43UtDJHrxQizfR0UishS1PMCC5Qn_9-1PsSUM6xwWah8EID2n-0eNPtfG8EDtYaxIfDYHX43pe.jpg?r=5d1",
+     "url": "https://www.netflix.com/watch/80132698",
+     "duration_sec": 1375,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 7,
+     "id": "80132699",
+     "title": "الشيكات",
+     "description": "يحصل \"جيري\" على شيكات بقيمة 12 سنتًا، ويظن حبيب \"إيلين\" أنه فقير، ويستضيف \"كريمر\" رجال أعمال يابانيين، ويقابل \"جورج\" طائفة من منظّفي السجاد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeM3ZtfmLEqNV1-uPJaYolKSTJOcIFCbSeRZloBwtNjcbfhGJy_HQcARTbTVsDuv5voq9SXsPHRmeaNg6SPLqKQ9lZ5XGwMaCs7CZ383cOz2tQqWPGdB-c7g.jpg?r=61c",
+     "url": "https://www.netflix.com/watch/80132699",
+     "duration_sec": 1376,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 8,
+     "id": "80133000",
+     "title": "لافتة شواء الدجاج",
+     "description": "يفتح مطعم الشواء \"كيني روجرز\" في المنطقة، وتخضع \"إيلين\" للمحاسبة من شركة \"بيترمان\" بسبب الإنفاق المفرط، ويحاول \"جورج\" استعادة قبّعة روسية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVAs-VqMqUZ0LCQQvE3ZeUbHR4RhwLGmvLtfKTOq-xoTQj1BUMNhFgQBcrw_J9bomlQAfuTakbExoM-fek0umzt9c4U74_poOgkYNqF5-QNTYFLfs939ZC4C.jpg?r=0cb",
+     "url": "https://www.netflix.com/watch/80133000",
+     "duration_sec": 1385,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 9,
+     "id": "80133001",
+     "title": "كبح جماح النفس",
+     "description": "يعود الامتناع عن الجنس بنتائج عكسية على \"إيلين\" و\"جورج\"، ويتغيّر موعد \"جيري\" في يوم المهن في مدرسته الإعدادية، ويفتح \"كريمر\" صالة مدخّنين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfJJ8z0EusDtJHH_wN5jNbSc-KGqpQj5IVl0V6v0WPVk9Iytb8ro2eo6IRJzcn2PSQj87ZFtQL-mmloXCYHmCMfCZHnpbhmQU0AbCyo8_IkqDy1GOES5-jAQ.jpg?r=b80",
+     "url": "https://www.netflix.com/watch/80133001",
+     "duration_sec": 1373,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 10,
+     "id": "80133002",
+     "title": "أندريا دوريا",
+     "description": "يتنافس \"جورج\" وأحد الناجين من غرق سفينة على شقّة، ويطلب \"كريمر\" المساعدة الطبّية من طبيب بيطري، ويساعد \"جيري\" \"نيومان\" ليُنقل إلى \"هاواي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdbhqaO3hhXLag20KULepFgAGHRnoZfck9Xye_oW04DomgKbZrFOniJbyPONj8zlboiMs47H9EeUQK6zYux3-Vur9BycVUcU01zwLh9k0ShZtGSza490U0IM.jpg?r=ec4",
+     "url": "https://www.netflix.com/watch/80133002",
+     "duration_sec": 1374,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 11,
+     "id": "80133003",
+     "title": "جيري الصغير",
+     "description": "يواعد \"جورج\" نزيلة في السجن، ويعرض مالك البقالة شيك \"جيري\" المحرّر دون رصيد، ويشتري \"كريمر\" ديكًا، وتريد \"إيلين\" من حبيبها إطالة شعره.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTZHv0uNX-Y2yTB5dRJbZ232vs2Mh2WeOucKJglQgPxWw61BSIsh1JbbAZ3FL06ACnrjOUUAnUmuC2uI4LuwYyuUuU4pzoN518HOb4l1-BvVDAZ8Fo9yMPYG.jpg?r=c4f",
+     "url": "https://www.netflix.com/watch/80133003",
+     "duration_sec": 1374,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 12,
+     "id": "80133005",
+     "title": "المال",
+     "description": "يبيع والدا \"جيري\" السيارة \"الكاديلاك\" لـ\"جاك كلومبوس\" ويقرر والدا \"جورج\" إنفاق مدخراتهما، وتوظف \"إيلين\" \"مورتي\" ليعمل في شركة \"جاي بيترمان\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdyttUAoEWAJQlZ8oKvhdPadk1AtEjRbILMgZSHMx84wHZ3CPXF03d3hNXCsm9Wj1naueU3SJkWX8uv-bLKEg0DtMzAG7r20WhmQd12YDR7ztRZJ5BmGySUX.jpg?r=a30",
+     "url": "https://www.netflix.com/watch/80133005",
+     "duration_sec": 1388,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 13,
+     "id": "80133004",
+     "title": "الردّ",
+     "description": "يبذل \"جورج\" قصارى جهده للردّ على نكتة ألقاها زميل العمل، ويدرك \"جيري\" بشاعة أحد محترفي التنس، وتغرم \"إيلين\" بموظّف في متجر فيديو مرهف الحسّ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQMKmb6QIb9M8jkhda8oOajPtyDR33EZrtmZRfSQBR-9s0Tm2oZCCIt9q-aCrRIEIXacjiBBUR87dfpvU8t4rE0rMy8DxmxTD5K5ZD9rzJqFNGJw5bsrRtAS.jpg?r=063",
+     "url": "https://www.netflix.com/watch/80133004",
+     "duration_sec": 1434,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 14,
+     "id": "80133006",
+     "title": "عصابة فان بيورين",
+     "description": "يتورّط \"كريمر\" مع إحدى عصابات الشارع، ويقدّم \"جورج\" منحة دراسية، وتتولّى \"إيلين\" تدوين سيرة \"بيترمان\" الذاتية، وتبدو حبيبة \"جيري\" مثالية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUbcMy2czA_-sgPrwfroD6WaYgkVJFsqmjT8So2HqrU2cKCapAkyQlwFFCKxfSYwBbSSARXBVoCGdT2EzpeOR3LM6GydF63MFZvgKaL8DSPXttH8KW4XZ6NC.jpg?r=c04",
+     "url": "https://www.netflix.com/watch/80133006",
+     "duration_sec": 1394,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 15,
+     "id": "80133007",
+     "title": "سوزي",
+     "description": "تظنّ زميلة \"إيلين\" في العمل أنّ اسمها \"سوزي\" ممّا يسفر عن سوء تفاهم شديد، ويعجز صديق \"كريمر\" وكيل المراهنات عن السداد حين يفوز \"جيري\" برهان.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ4hvK3Pqx9Uw9gJLvDd6BQfHZF67-2EIrSVAK99-SEKklli_0WXeeLzFaWUhFens1PELNCtZ7nCg9rByVlIIQgG8lJxuLzsOwRv4puNxQLhEA6aE4CJ5tpj.jpg?r=2d6",
+     "url": "https://www.netflix.com/watch/80133007",
+     "duration_sec": 1375,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 16,
+     "id": "80133008",
+     "title": "الحفرة",
+     "description": "تضيع مفاتيح \"جورج\" في حفرة، ويسقط \"جيري\" فرشاة أسنان حبيبته في مرحاض، وتطلب \"إيلين\" توصيل الطعام إلى عنوان مغاير، ويعتني \"كريمر\" بطريق سريع.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQYAcYCjrSyyaNHhwhJYlGdY1QiquhCabdJlNuWrRCPNjFRUiHm6bpNjwo9qbPnnHdw83JcVsZgSghRmyHVQoiHViFo5iIXJFYD_oSMxp5JQbcCra89wqBps.jpg?r=719",
+     "url": "https://www.netflix.com/watch/80133008",
+     "duration_sec": 1375,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 17,
+     "id": "80133009",
+     "title": "ذي إنغلش بايشنت",
+     "description": "لا يروق فيلم The English Patient لـ\"إيلين\"، وتظنّ امرأة جميلة خطأً أنّ \"جورج\" هو حبيبها، ويتحدّى رجل عجوز \"جيري\" كي ينافسه في رفع الأوزان.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZnhN3AEQo6k-Uq1vMMF43ykbo4QFPRxzAwBhNp4JgH86dctcPoUrZnZDbcJXZ7EOpz029v5iVyqWsymj9gUW-OpyK2FdV8GIgeAUI3j10FDyj1qBuoOBty5.jpg?r=e31",
+     "url": "https://www.netflix.com/watch/80133009",
+     "duration_sec": 1374,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 18,
+     "id": "80133010",
+     "title": "الغفوة",
+     "description": "يجدّد \"جيري\" مطبخه، ويأخذ \"جورج\" بعض القيلولة تحت مكتبه، ويسبح \"كريمر\" في \"نهر إيست\"، وتُسيء \"إيلين\" فهم أمر المرتبة… تُرى ما الغرض منها؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRctcXmzzQ7t4Aa_OcOvy-b27f1qpczhXaviM3boWOJmeiuEN-oIX3bztQKW8y5vCFnvCnbU38eEg9DzrE453QFUQkTnkWhHWYyrnw77Z9Bcgmg_uVBJSZFU.jpg?r=b3b",
+     "url": "https://www.netflix.com/watch/80133010",
+     "duration_sec": 1374,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 19,
+     "id": "80133011",
+     "title": "إلخ إلخ",
+     "description": "يعتنق \"تيم واتلي\" اليهودية، ويواعد \"كريمر\" و\"ميكي\" فتاتين، وتفرط حبيبة \"جورج\" في استعمال كلمة \"إلخ\"، ويُتّهم \"جيري\" بمعاداته لطبّ الأسنان.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaCjDvBsP3sT-UGROrSlKasxidPOTZile69nHQCMMVCNDDG0QhTTE8pBtPi_KndLr4GFZPX91zD1Z53N0v55r-hpN97EmPx_75W9EfJo_p0au6A1Y-Uf5pii.jpg?r=6f3",
+     "url": "https://www.netflix.com/watch/80133011",
+     "duration_sec": 1595,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 20,
+     "id": "80133012",
+     "title": "الألفية",
+     "description": "يسعى \"جورج\" كي يُطرد، وتتلقّى \"إيلين\" خدمة سيّئة، ويعدّ \"كريمر\" و\"نيومان\" حفلتين تنافسيتين، وحبيبة \"جيري\" تنقله لأسفل قائمة اتّصالها السريع.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUJzMo1NWskaBc_wXPI4NmpBjGh6LAzFr8rpUwd8A-d3if2sFSqFI8x_5gIVF5jrnoJW-v86mrWP4cE7PVThRgJ6_zVfEa-B1u3KU7rzQDszWbkhomjukXsJ.jpg?r=d83",
+     "url": "https://www.netflix.com/watch/80133012",
+     "duration_sec": 1374,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 21,
+     "id": "80133013",
+     "title": "قمم الكعك",
+     "description": "يتظاهر \"جورج\" بأنه سائح من \"أركنساس\"، ويبدأ \"كريمر\" جولة \"بيترمان\" الواقعية، وتساعد \"إيلين\" \"ليبمان\" في متجر الكعك، ويحلق \"جيري\" شعر صدره.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf68_JD7TYjd1R8EybTaatzegvwXl0Sw4U4hDZ960JmFBNxU6JddWN1rYg6XyF7xRebQC0U_BT2w5RJQxNfZIraDQzfpIpOwKy38O3ENnMBYooAhs8ebhPjv.jpg?r=bcc",
+     "url": "https://www.netflix.com/watch/80133013",
+     "duration_sec": 1405,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 22,
+     "id": "80133014",
+     "title": "صيف جورج",
+     "description": "خلال إجازة \"جورج\" الصيفية، يعمل كمتدرّب مواعدة مع \"جيري\"، وزميلة \"إيلين\" لا تؤرجح ذراعيها، ويشغل \"كريمر\" المقاعد الشاغرة في حفل جوائز توني.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZmPbX-MNoB6ABdjfsbnu733Y_rCpb7qTlRRyTHS_oJZrFyTl8a41g0Ha4nRV3MTHr-dgf13gb8ZL-K4reqw8dOpiXeIL_0xc3oYzfUEImMNwUVa2hnKmCIi.jpg?r=329",
+     "url": "https://www.netflix.com/watch/80133014",
+     "duration_sec": 1375,
+     "air_date": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "id": "70059065",
+   "title": "موسم 9",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80133015",
+     "title": "الحلاقة بالزبد",
+     "description": "يعتقد زملاء \"جورج\" في العمل أنّه مُصاب بإعاقة، ويدهن \"كريمر\" جسده بالزبد، وتنفصل \"إيلين\" و\"بادي\" أثناء رحلة، وينجح \"بانيا\" على أكتاف \"جيري\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWownUkRe-7XD2siHjMcinOLF3CfzB9-ptOwlzrBANT-83ceOIdxCz2jHpaH6zOraoELsPcyDG-P_LJrCA5ZwQMbwioA3TQPMqSBS9qB9NbjZoC8vR5HV8-1.jpg?r=b45",
+     "url": "https://www.netflix.com/watch/80133015",
+     "duration_sec": 1370,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 2,
+     "id": "80133016",
+     "title": "الصوت",
+     "description": "يقلّد \"جيري\" معدة حبيبته بأصوات طريفة، ويوظّف \"كريمر\" متدرّبًا، وتعود \"إيلين\" إلى \"بادي\"، في حين يرفض \"جورج\" ترك وظيفته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcTZevwRPSFvcM7Qg36uYa6XlFss0QrM57xOB1ohbpqLE3q_d4jn26hlVI03QtK78XIPvw9I5xNmbzjvy4FIwnt2GWgSNizT5GzJos_KRZg1R1TA-3i4_onI.jpg?r=0c9",
+     "url": "https://www.netflix.com/watch/80133016",
+     "duration_sec": 1371,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 3,
+     "id": "80133017",
+     "title": "السَكينة الآن",
+     "description": "يطبّق \"فرانك\" استراتيجية جديدة لإدارة الغضب، ويبيع \"جورج\" و\"لويد برون\" الحواسيب، وتحضر \"إيلين\" حفلة بلوغ، ويعبّر \"جيري\" عن مشاعره.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaSuom5NpDhmmqT9guvJoKzjsPos77f43p7PWkOxG9RpDfqtLYVS8Tn62V0b3UBOcfUSpVeOzjA8MAMtLg1RvMx3gf1aqTG9YMrX6Comk78hhM8U7cYAbJJ5.jpg?r=d26",
+     "url": "https://www.netflix.com/watch/80133017",
+     "duration_sec": 1369,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 4,
+     "id": "80133018",
+     "title": "الدم",
+     "description": "يتدرّب \"جيري\" مع \"إزي ماندلبوم\"، وتصبح \"إيلين\" جليسة أطفال، ويضيف \"جورج\" الطعام إلى حياته الجنسية، ويخزّن \"كريمر\" الدم في شقّته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRGaAb-VZ8U0smXuiyMy_uGcHKSkfPzcWlJ-vNHCypT4zOK5RbI-tGkR3k9Qn_X3eAvDIVGk1_SOMaL-bxmDi7kqH8peURJ7Ma2lX1NkQXiUw1nl00RJf9x4.jpg?r=1d3",
+     "url": "https://www.netflix.com/watch/80133018",
+     "duration_sec": 1370,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 5,
+     "id": "80133019",
+     "title": "البريد الدعائي المزعج",
+     "description": "يطالب \"كريمر\" بإلغاء بريده، وتحبّ \"إيلين\" ممثّل إعلانات تلفزيونية دون قصد، ويمنح صديق قديم \"جيري\" شاحنة، ويريد والدا \"جورج\" رؤيته بصورة أقل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYaaNpRcRfhSnLAbq8aMpSGmGvxEmqH1u8vcQ3cI1gt8h3K2n8am1SotMoCfxuV3JD15Pg8dIeor9ra4sd_FlvSJQSEeovFva3OI1cuVXbCB16XZfiUg7zxU.jpg?r=279",
+     "url": "https://www.netflix.com/watch/80133019",
+     "duration_sec": 1407,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 6,
+     "id": "80133020",
+     "title": "استعراض ميرف غريفين",
+     "description": "يبدأ \"كريمر\" برنامجه الحواري في شقّته، ويتعيّن على \"جورج\" رعاية سنجاب، ويواعد \"جيري\" امرأة لأجل مجموعة ألعابها، وتعمل \"إيلين\" مع \"متسلّل\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa231Gv3lKyoOOLD58UHAcjRmki5qyvKjkfrpSDFqIOlPEB_1o_pn0Xh9GGBIWPwLagH5t2MRISxGql0MQ1j-GU-FJRIUZQIkX-8IGsUtNfXmqg323o2T7vk.jpg?r=8ba",
+     "url": "https://www.netflix.com/watch/80133020",
+     "duration_sec": 1370,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 7,
+     "id": "80133021",
+     "title": "قطّاعة الشرائح",
+     "description": "يحاول \"جورج\" تعديل صورة تدينه في مكتب مديره، ويشتري \"كريمر\" قطّاعة لحوم، ويُبقي المنبّه \"إيلين\" مستيقظة، ويواعد \"جيري\" طبيبة أمراض جلدية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbUoAttx7ncIzhNKiuuWaKT-UYAPhgEuR9u1vBQ2ziIO1Q5rbdRxH0eS-ScrrK3IDnBzyltSZr3beYR6WPY-G05gWFAkZcv0g5mbc4X9RR6iFDH1u9aLXeUF.jpg?r=a4f",
+     "url": "https://www.netflix.com/watch/80133021",
+     "duration_sec": 1431,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 8,
+     "id": "80133022",
+     "title": "الخيانة",
+     "description": "تذهب \"إيلين\" و\"جورج\" و\"جيري\" إلى \"الهند\" لحضور حفل زفاف \"سو إلين ميشكي\"، ويتمنّى \"إف دي آر\" صديق \"كريمر\" أمنية عيد ميلاد مشؤومة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXU4cXrU83CyLabbP6wCcMk1kk680t2evwOj49CWFQ4WWNGWJVbVcBiOTo3SoYIXZ073qpc-HeOnJg4X8e8fZsLfRhDtCDPfsacWFkSU3UjhXyUEJVWUoWHz.jpg?r=3c3",
+     "url": "https://www.netflix.com/watch/80133022",
+     "duration_sec": 1429,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 9,
+     "id": "80133023",
+     "title": "الاعتذار",
+     "description": "تظل حبيبة \"جيري\" عارية طوال اليوم، ويتشاجر \"جورج\" وصديقه الذي يتعافى من الإدمان، ويغير \"كريمر\" عادات استحمامه، وتكره زميلة \"إيلين\" الجراثيم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRX9nLFt8rOdnyMlsfO2t7Iq1t6Q6G6epc3oi1XJA8PTgIkSaLOwYTjsUni6j5JTSi-18xhFQPWzmG_Gr93xo906WAAQbmDZg5_xh1GnTVt9ATpHOOo86-0n.jpg?r=7a6",
+     "url": "https://www.netflix.com/watch/80133023",
+     "duration_sec": 1370,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 10,
+     "id": "80133024",
+     "title": "الإضراب",
+     "description": "يُحيي \"فرانك\" الاحتفال بـ\"فيستيفوس\"، وهو بديل عيد الميلاد المجيد الذي اخترعه، وينشئ \"جورج\" جمعية خيرية فيما ينهي \"كريمر\" إضرابه عن العمل في متجر الكعك، وتلاحق \"إيلين\" شطيرة مجانية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfkdcr5oW0YjXrsVdxp6QLWZWovgI9EoP9Pxc1x6Y8EqsVSiqxGQxbiiYxiRwtAlL3nHJcUeC_O6u14LhYqNLXmtYx1LqhYMWffm5mSSLeGkWJAunlnpXydp.jpg?r=982",
+     "url": "https://www.netflix.com/watch/80133024",
+     "duration_sec": 1371,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 11,
+     "id": "80133025",
+     "title": "المخزن",
+     "description": "يتفاوض \"جيري\" لشراء سيّارة من \"بادي\"، ولا يتمكّن \"جورج\" من الحصول على حلوى \"تويكس\" من آلة البيع، ويصطحب \"كريمر\" بائعًا في اختبار قيادة مثير.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeVO6_YR24Vw-Jqz7bZNBCV9ZhnTszmK_guBSOj_tAhZ1X8B-h3wbLIpV18kuBWHG95QFKsMCblbwSJvrsy6i86dLeVEI_Rha5zDBoWQr3LXMzG4oUIfrhwj.jpg?r=da0",
+     "url": "https://www.netflix.com/watch/80133025",
+     "duration_sec": 1369,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 12,
+     "id": "80133026",
+     "title": "ثقب الباب المعكوس",
+     "description": "يحظى \"جيري\" بحقيبة تشبه حقيبة اليد، ويرتدي \"بادي\" معطفًا من الفرو، فيما تمتلئ محفظة \"جورج\" عن آخرها، ويقيم \"نيومان\" علاقة مع زوجة المُشرف.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbvNQMxPh55QKYNXTD3Jf8wtJaburQj7793U4p11wNJDwSyU-9TyBoxIIo1G37s1VAKFlmIq9wsWZ0-Scj-SUWIf4jGw0g137ZlOUWih1t44JYXQObM_7Ysb.jpg?r=09e",
+     "url": "https://www.netflix.com/watch/80133026",
+     "duration_sec": 1370,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 13,
+     "id": "80133027",
+     "title": "الرسومات",
+     "description": "ينجح عرض \"سالي ويفر\" المنفرد حول \"جيري\"، في حين تشبه حبيبة \"جورج\" \"جيري\"، وتربك رسمة جريدة \"ذا نيويوركر\" \"إيلين\"، ويتوقّف \"كريمر\" عن الكلام.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQHc6kssWFHiey4V2Gs3LUYr8_vDXeuv7365ZC6El6Qe29jXlZN6e8JkEQ0rcV0a5_VccmdsQuFnaS96-F0HMbprsijLkq0B7nEY5ND_KuCJ-_rIs0wpwV33.jpg?r=637",
+     "url": "https://www.netflix.com/watch/80133027",
+     "duration_sec": 1400,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 14,
+     "id": "80133028",
+     "title": "الصندوق الحديدي",
+     "description": "يواعد \"جورج\" امرأتين في آن واحد، وتواعد \"إيلين\" رجلًا فقيرًا، ولا يتعرّف \"جيري\" على جاره، ويشتري \"كريمر\" صندوقًا حديديًّا لمقتنياته الثمينة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfKR3Wya8yuBxGWqRp0RWBOz5ziXQXA4MFHOSE2GqwcBv3qVfp2Erxty3CESqEzBu6KnL4dbYCTpHiWYu4zPyH6gzvbyndkREfxCBiFCUj77KytXuvCV8-ir.jpg?r=dad",
+     "url": "https://www.netflix.com/watch/80133028",
+     "duration_sec": 1400,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 15,
+     "id": "80133029",
+     "title": "مفكّرات ويزارد",
+     "description": "\"يتقاعد\" \"كريمر\" في \"فلوريدا\"، ويشتري \"جيري\" جهازًا لـ\"مورتي\"، فيما يكذب \"جورج\" حول منزل في \"هامبتونز\"، وتتساءل \"إيلين\" إذا كان حبيبها أسود.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABezxMeZq6N1muSYKks9dJ_GU_bHYwsNbPsxtVl03EUUjWyiznS6mNhaicfXEvOrtSnU3JeZGv8Kxdwx1RLCBtofG-FNIJzwPddkVmHsbGATE0ao3nKnlGHf_.jpg?r=1b7",
+     "url": "https://www.netflix.com/watch/80133029",
+     "duration_sec": 1386,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 16,
+     "id": "80133030",
+     "title": "الحرق",
+     "description": "يمثّل \"كريمر\" و\"ميكي\" مشاهد طبّية، ويخبر \"بادي\" \"إيلين\" أنّه متديّن، في حين تقول حبيبة \"جيري\" \"هذه أنا\"، ويحاول \"جورج\" إلقاء دعابة ناجحة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWxguiuMIZDDZMhUffyyHCkhviD6fl25hLVk36nXHfsNjxbojVleyfmkXPl1FIwUTl0Qt4DA6AKEZbQu5uMDUEJRWqy5J0T54uXEBurVNu6g_aFm1VHhBqhj.jpg?r=d70",
+     "url": "https://www.netflix.com/watch/80133030",
+     "duration_sec": 1372,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 17,
+     "id": "80133031",
+     "title": "المكتبة",
+     "description": "يأخذ \"جورج\" كتابًا إلى حمّام متجر، فيما يبدأ \"كريمر\" و\"نيومان\" مشروع عربات، ويرتكب الخال \"ليو\" سرقة، وتُقبّل \"إيلين\" الثملة زميل عمل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfOBEbInekp0qlulE_q7xguGd5pyJQROMOr2mzHrYxhi5sbopUNc4NchvjfGCIEGdS9GEWW3yRJUug39V1pMZL2wg5qEOLOZ70x1lIvajxcFn965OeL_ncss.jpg?r=019",
+     "url": "https://www.netflix.com/watch/80133031",
+     "duration_sec": 1370,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 18,
+     "id": "80133032",
+     "title": "لعبة الضفدع",
+     "description": "يريد \"جورج\" الحفاظ على رقمه القياسي في لعبة \"الضفدع\"، بينما تأكل \"إيلين\" كعكة عتيقة، ويؤدّي خوف \"جيري\" من قاتل إلى امتناعه عن إنهاء علاقة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSeUYvzur_RH7Rd3Y1qc0QmPGw5HTGXkLRNAzT_yVOxDRKhW3Mpc6z7g8d8HMn4mZ8Q9DfUzM5SNBttgifU8Scjh9LuJmyH70mi9Jea9WTW3VfJThrU_EGN-.jpg?r=cfe",
+     "url": "https://www.netflix.com/watch/80133032",
+     "duration_sec": 1331,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 19,
+     "id": "80133033",
+     "title": "الخادمة",
+     "description": "يقيم \"جيري\" علاقة مع خادمته ويحظى \"جورج\" بلقب لا يحبه من رئيسه، وتكره \"إيلين\" رقم هاتفها الجديد البادئ بـ 646، ويتوه \"كريمر\" في وسط المدينة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVvfB_1to22oswLI1ui-rzVC8liaVZiMbj1Hj_QocNC8YoR02AJh8uH2I5lNoUTIQpIkN2r9Rpf4dKMhGaKQ-HpW9ppTtXdMT6kh34pQRvWvr8-2coM5dnXH.jpg?r=20b",
+     "url": "https://www.netflix.com/watch/80133033",
+     "duration_sec": 1370,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 20,
+     "id": "80133034",
+     "title": "اليوم البورتوريكي",
+     "description": "تَعلق المجموعة في الزحام بسبب استعراض اليوم البورتوريكي، ويوجّه أحدهم الليزر إلى \"جورج\"، ويقتحم هو و\"جيري و\"كريمر\" شقّة معروضة للبيع.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaSppTbpfrNYSzNcg2PexZRj5hqKghs_u0tefhqB4tllLR-oQgn51YNwl_caPsbOwYv9cEY-u-02jeq7yAQRhfLvXbc62K0ujBR-Xm7UzAIUqk4jOr66vyAr.jpg?r=3f8",
+     "url": "https://www.netflix.com/watch/80133034",
+     "duration_sec": 1372,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 21,
+     "id": "80133035",
+     "title": "عرض مقتطفات، جزء 1 و 2",
+     "description": "شاهدوا أطرف المقاطع، وأكثر الاقتباسات التي لا تُنسى، مع لقطات تُعرض لأوّل مرّة في هذه الاستعادة للأحداث الماضية من المسلسل البارز بأكامله.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeZMBXvxsjaYcKca231dB_NaAjs4wSRIR5_Wmkx1P0w1gOXdkWk0aKtfYMNs2TpQNA5P64SnZ6NJq0qEx3vZvE4Ym0PhdhgVqudkpP_i_LUDgjmluOSpmU8h.jpg?r=fb2",
+     "url": "https://www.netflix.com/watch/80133035",
+     "duration_sec": 2628,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 22,
+     "id": "80133036",
+     "title": "الخاتمة، جزء 1 و 2",
+     "description": "يتمّ القبض على \"جيري\" و\"جورج\" و\"إيلين\" و\"كريمر\" لمخالفتهم قانون \"السامري الصالح\"، ويترتّب على ذلك محاكمة تضمّ شخصيّات من ماضي العرض.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWkg85KnpEAFlQRx_u0c4jy5rLRvlLoGSZ9MYCiHQ61XTV3xUOigw9gJPpPyXElNuphUCOI_yd2a_5VJnhxGJDE1KAgflSuTYAgiRxwUn2gPhUgEEaanGKCn.jpg?r=6bf",
+     "url": "https://www.netflix.com/watch/80133036",
+     "duration_sec": 3360,
+     "air_date": "2026-09-30"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "جيري ساينفيلد"
+  },
+  {
+   "name": "جوليا لويس دريفوس"
+  },
+  {
+   "name": "جيسون ألكسندر"
+  },
+  {
+   "name": "مايكل ريتشاردز"
+  },
+  {
+   "name": "واين نايت"
+  },
+  {
+   "name": "هايدي سويدبيرغ"
+  },
+  {
+   "name": "إستيل هاريس"
+  },
+  {
+   "name": "جيري ستيلر"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:27:01+00:00"
 }

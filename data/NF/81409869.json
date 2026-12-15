@@ -1,58 +1,806 @@
 {
-  "platform": "NF",
-  "id": "81409869",
-  "url": "https://www.netflix.com/sa/title/81409869",
-  "type": "series",
-  "title": {
-    "ar": "الوحش",
-    "en": "Monster"
-  },
-  "description": {
-    "ar": "ينجرف جرّاح أعصاب ياباني لامع في عالم الظلام حين يحاول حلّ ألغاز سلسلة من جرائم القتل تتضمّن مريضًا قد عالجه ذات يوم وأنقذ حياته.",
-    "en": "A brilliant Japanese neurosurgeon is drawn into darkness when he tries to solve a series of murders involving a patient whose life he once saved."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYH3JSJgM0TpJS11X5xYZSQY-BXSDMAahVtUGwPe53S0UDMKR9WD35j152iapV_ERFg9-geAoZRfsaIPhfQLESMibk8UVbrHVaqU.jpg?r=46e",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVK6B88RD3VZgX1T75HHSScrLImiKrpwFJIyCDJ-1A8JoZkS3eqJkc5h_utjs4OrOF41EXhNZJNj4vljs3QQDtyk3iS4qDcYR94N.jpg?r=bce",
-  "year": 2004,
-  "genres": [
-    "أنيمي"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "81409869",
+ "url": "https://www.netflix.com/sa/title/81409869",
+ "type": "series",
+ "title": {
+  "ar": "الوحش",
+  "en": "Monster"
+ },
+ "description": {
+  "ar": "ينجرف جرّاح أعصاب ياباني لامع في عالم الظلام حين يحاول حلّ ألغاز سلسلة من جرائم القتل تتضمّن مريضًا قد عالجه ذات يوم وأنقذ حياته.",
+  "en": "A brilliant Japanese neurosurgeon is drawn into darkness when he tries to solve a series of murders involving a patient whose life he once saved."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYH3JSJgM0TpJS11X5xYZSQY-BXSDMAahVtUGwPe53S0UDMKR9WD35j152iapV_ERFg9-geAoZRfsaIPhfQLESMibk8UVbrHVaqU.jpg?r=46e",
+ "backdrop": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVK6B88RD3VZgX1T75HHSScrLImiKrpwFJIyCDJ-1A8JoZkS3eqJkc5h_utjs4OrOF41EXhNZJNj4vljs3QQDtyk3iS4qDcYR94N.jpg?r=bce",
+ "year": 2022,
+ "genres": [
+  "أنيمي"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 74,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81409870",
+   "title": "الوحش",
+   "episodes": [
     {
-      "name": "هيدينوبو كيوتشي"
+     "number": 1,
+     "id": "81409871",
+     "title": "فصل 1",
+     "description": "حين يسأم جرّاح الأعصاب الشهير \"كينزو تينما\" من سياسة المستشفى، يواجه قرارًا عصيبًا يحمل في طيّاته عواقب وخيمة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeH3sjQyPEfCpDtZPfa1Lu_ZPmurY3RQ65-qnHv-1nyQ73ix5Uo3IM3TuUWV2kEoO0nR6DPowAfT28xgsq7FN8EtAANAM8KfNgS2z4n2F11A-ejmH-BubzdG.jpg?r=fd3",
+     "url": "https://www.netflix.com/watch/81409871",
+     "duration_sec": 1435,
+     "air_date": "2022-12-31"
     },
     {
-      "name": "مامي كوياما"
+     "number": 2,
+     "id": "81409872",
+     "title": "فصل 2",
+     "description": "تنجح عملية الفتى لكنّ العمدة لا يكون محظوظًا بالقدر نفسه، ويرى \"تينما\" أنّ مستقبله المهني في المستشفى ينهار أمام عينيه وتُلغى خطبته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdhweHPLro2KBAumDx9s3OXWYJ-clWvMPTHpulmhpqFXqSdB5WSXHzFPnly_kRDujjtM7trgYDqTzQd-MLscTzlTu9It7V_D88ix50x7bxp2fIyTllDwOwlo.jpg?r=b23",
+     "url": "https://www.netflix.com/watch/81409872",
+     "duration_sec": 1435,
+     "air_date": "2022-12-31"
     },
     {
-      "name": "كازو كوماكورا"
+     "number": 3,
+     "id": "81409873",
+     "title": "فصل 3",
+     "description": "يعرف \"تينما\" بوفاة المسؤولين عن سقوطه المروّع. ورغم أنه المشتبه به الرئيسي، تبدأ مسيرته المهنية في الازدهار مجدّدًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb-g1Ly9DpCQZ0eGgCtmoU3kkUQ-6ObdHscsZSQu3XnbbgHHcDAv55YDtLDfDBxWUOAH0L3MkLOhEv3cL5WDfOaBtbcr8GCo-NNe_E3f1NOI39WlAwSQZYyl.jpg?r=aba",
+     "url": "https://www.netflix.com/watch/81409873",
+     "duration_sec": 1435,
+     "air_date": "2022-12-31"
     },
     {
-      "name": "نوبوو تاناكا"
+     "number": 4,
+     "id": "81409874",
+     "title": "فصل 4",
+     "description": "يستجوب \"لونغيه\" السيّد \"يونكرز\" بعد عمليته الجراحية لكنه يفشل في الحصول على نتائج. وبعد نجاح \"تينما\" في جعله يتحدّث بصراحة، تقع جريمة قتل يكتنفها الغموض.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABe-n_Qa6XE0fTy733aNh4OFzT3bVyWyIxf2RdPxG5z9dH1S0_htqekJisDyb_xVlqz5_qVhw4IV8vOta_yhrU-XKQsVxMFQC6McUQ9VYCV2s6rDnxDoF-wrJ.jpg?r=55a",
+     "url": "https://www.netflix.com/watch/81409874",
+     "duration_sec": 1435,
+     "air_date": "2022-12-31"
     },
     {
-      "name": "شويتشي أيكيدا"
+     "number": 5,
+     "id": "81409875",
+     "title": "فصل 5",
+     "description": "تبدأ الطالبة الجامعية اللامعة \"نينا فورتنر\" في تلقّي رسائل إلكترونية غريبة ومجهولة المصدر، وتقود تحقيقات \"تينما\" إلى شقة رجل عجوز.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABamI2gSrBWSUKB4vYxX9r1T-E5MVhcrqmAeOEfE0bimrDax82kDZqcfTb2TXkVU-YOKruQvEX8eyjg-smXaqqdGBw_jUwPBPU9cwPG-LnaSsjL3ppkFLyvbR.jpg?r=711",
+     "url": "https://www.netflix.com/watch/81409875",
+     "duration_sec": 1436,
+     "air_date": "2022-12-31"
     },
     {
-      "name": "نوزومو ساساكي"
+     "number": 6,
+     "id": "81409876",
+     "title": "فصل 6",
+     "description": "يتعاون \"تينما\" والصحفي \"ماورر\" معًا لإبعاد \"نينا\" عن طرق الأذى، وتتّخذ هي بدورها قرارًا بمقابلة المرسل المجهول على أمل أن يساعدها ذلك في تنشيط ذاكرتها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSKFP97X7GN-6J9u1InF8AuSHaHNPnZBsk7R8acRo9k1exYeoNr2X79MwkuYotUWJYns2fdbIVkD-HnnlX03oxqBNVRwxlPWBhIfMKueUJMaaSDtwVolyzlG.jpg?r=f51",
+     "url": "https://www.netflix.com/watch/81409876",
+     "duration_sec": 1436,
+     "air_date": "2022-12-31"
     },
     {
-      "name": "ماميكو نوتو"
+     "number": 7,
+     "id": "81409877",
+     "title": "فصل 7",
+     "description": "يكتشف \"تينما\" و\"نينا\" أمرًا صادمًا في منزل عائلة \"فورتنر\". وحين يصل محققان لاصطحابهما إلى قسم الشرطة، يشكّ \"تينما\" في أنهما يكذبان.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaBZjH3G5m7DoV12SBzGMMjyKXToWJqHGPu2Pic4I13juSuURgrnZJRSDTCee27EbypeLUG56Rz7f96iVn_8MQ9R6vwxt8s9YOSfe4DeiGl59SC-jHosloi2.jpg?r=290",
+     "url": "https://www.netflix.com/watch/81409877",
+     "duration_sec": 1435,
+     "air_date": "2022-12-31"
     },
     {
-      "name": "تسوتومو إيزوب"
+     "number": 8,
+     "id": "81409878",
+     "title": "فصل 8",
+     "description": "يعود \"تينما\" إلى العمل بعد أن تترك له \"نينا\" رسالة وتختفي، ويزور المفتّش \"لونغيه\" الآنسة \"إيفا\" كي يسألها عن ربطة العنق التي عُثر عليها في مسرح الجريمة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVg-6W-cE9L5PSUWl-G527p0aXkhhbsIfBDk5ZFvo2kpHChKcgHAXqtltsw3jsq9LdXlIYH_e7j4TFAaDvVnOHf7-OGFM77Lbw_ezGXx3Nsp8AsnirfQuaUG.jpg?r=55b",
+     "url": "https://www.netflix.com/watch/81409878",
+     "duration_sec": 1435,
+     "air_date": "2022-12-31"
     },
     {
-      "name": "هيدوكي تاناكا"
+     "number": 9,
+     "id": "81409879",
+     "title": "فصل 9",
+     "description": "يستجوب \"لونغيه\" الجندي السابق \"بيرنهارد\" لمعرفة مكان \"تينما\". وقبل خمسة أشهر، يتعلّم \"تينما\" كيفية إطلاق النار ويحسّن من لياقته البدنية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb_7zPAGGQjvJKXTol6VXSd0iyrHdEc5lZ35xoxuI5wWNx_YLco9UxGJokb8wli8Ho8eoigNSI8ko3L0Ey5Lo6eswGZwRxrzMQD-w2iNzuX4vWaAI7lqAgzi.jpg?r=c68",
+     "url": "https://www.netflix.com/watch/81409879",
+     "duration_sec": 1435,
+     "air_date": "2022-12-31"
     },
     {
-      "name": "إتشيرو ناغاي"
+     "number": 10,
+     "id": "81409880",
+     "title": "فصل 10",
+     "description": "فيما البحث جارٍ عن \"يوهان\"، يصادف \"تينما\" اللص المخضرم \"هيكيل\"، الذي يُصرّح بأنه يستطيع المساعدة إذا وافق \"تينما\" على إجراء بعض الأعمال الطبّية المريبة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABafu5ovhOGknkDefGIIA-OqZxq_HWP2sOwg9aqdBuHA4BxqjcCkU8XSeklmw2ep7K0Sp19jwWtg3trAVh_dJLOaKYtjxyHQG4YvZG_-Dh3GrXsAk0_OL-qNV.jpg?r=0af",
+     "url": "https://www.netflix.com/watch/81409880",
+     "duration_sec": 1435,
+     "air_date": "2022-12-31"
+    },
+    {
+     "number": 11,
+     "id": "81409881",
+     "title": "فصل 11",
+     "description": "يقصد \"تينما\" مسكن آل \"ليبرت\" في \"برلين\" الذي نشأ وترعرع فيه \"يوهان\" و\"آنا\"، ويتنامى إلى علمه من أحد السكّان المحلّيين أنّ الطفلين قدِما من ميتم أصبح الآن مهجورًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQpMEC7ZkIiE7yVDqfvnu0DBgXx2Ed777HAFEmUR2S7Os3em0JB11n2tLs_1MeEaOA5pyAt-MwyG_zooDVCnVxZQTc13NyO2FG9mLaXFrnew9Ino0eF9U3zD.jpg?r=0f4",
+     "url": "https://www.netflix.com/watch/81409881",
+     "duration_sec": 1435,
+     "air_date": "2022-12-31"
+    },
+    {
+     "number": 12,
+     "id": "81409882",
+     "title": "CHAPTER 12",
+     "description": "تبوح \"إرنا\" بالتاريخ المظلم لميتم \"كيندرهايم 511\" والغرض الأساسي منه لـ\"تينما\" الذي يساوره القلق، ويستقبل \"ديتر\" زائرًا غير مرغوب فيه داخل المستشفى.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcPYQXLAtP6PAFdXwkV7dhnvZvCUhMu1uWNFEtzfv7nnbizCSXBQqHvbJtziaR2oyGuwPBCKxbhS1pYhJEjzHGyVzrbGCV0BVYRZmHMHDj8Fsbw9bPd3HHwb.jpg?r=90d",
+     "url": "https://www.netflix.com/watch/81409882",
+     "duration_sec": 1435,
+     "air_date": "2022-12-31"
+    },
+    {
+     "number": 13,
+     "id": "81409883",
+     "title": "فصل 13",
+     "description": "يجوب \"تينما\" و\"ديتر\" قرية صغيرة، وهناك يجذب \"تينما\" اهتمام أحد الأطباء المحلّيين بما لديه من خبرة طبّية وبمدى حبّه للمساعدة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf9nFedlezxbQhgIs_zkh5chWhClP1Yci5dkX07fw2u_jzT4turfV8h0NbPaXoa4zdr47tcpJwoDmYDqCx7U1G7LBpPHH1-yI-9sPOrvqMd4_9gdxTu0t0XM.jpg?r=8b2",
+     "url": "https://www.netflix.com/watch/81409883",
+     "duration_sec": 1435,
+     "air_date": "2022-12-31"
+    },
+    {
+     "number": 14,
+     "id": "81409884",
+     "title": "فصل 14",
+     "description": "بينما يحقق \"لونغيه\" في مقتل بائعة هوًى تربطها بأحد السياسيين صلة ما، تزوره \"إيفا\" في مكتبه لتسأله عن سير التحقيق بشأن قضية \"تينما\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaFGhBmdUXDInrtsrLADWhJKiufvGwn1TZdHfC7-XdeqPRpt6UAsp4zbBeP1te1EoPPkddBB6PAAH7EiaIVjvKGL2Ixcv-CoN0t3h742nDGGuNxyI_sRSK7n.jpg?r=dab",
+     "url": "https://www.netflix.com/watch/81409884",
+     "duration_sec": 1435,
+     "air_date": "2022-12-31"
+    },
+    {
+     "number": 15,
+     "id": "81409885",
+     "title": "فصل 15",
+     "description": "تدخل \"نينا\" وهي متنكّرة إلى حانة في \"فرانكفورت\" للعثور على مكان \"يوهان\"، وسرعان ما يتبعها \"تينما\" مباشرة بناءً على معلومات وردت إليه من أحد مصادر \"نينا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcELOA3J1OHEdJ-JRqyQHyRWdWGlAvOJVl_g1camfaZfaZJY7inih_kfvAkJJObTNkbysjc4L3QKoaq21fiyrnpMbZTihdcF_33ouBiTAbCuiLMBKibtm1Kj.jpg?r=061",
+     "url": "https://www.netflix.com/watch/81409885",
+     "duration_sec": 1435,
+     "air_date": "2022-12-31"
+    },
+    {
+     "number": 16,
+     "id": "81409886",
+     "title": "فصل 16",
+     "description": "تتنامى إلى علم \"نينا\" مؤامرة إحراق الحيّ التركي في \"فرانكفورت\"، ويعلم \"ديتر\" بأمر السيارة التي صدمت \"تينما\" الذي يتعرّض للضرب في الأسر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXuwlkEbWOkZIpwnTM8v6QLPhrTmwdfF9XG_XL_0HA5BWb-pgcor-up-R_DsnOLyKNb9l_cNl7gRpMkelKEJpJnbUt6YCwNEsqm1eeTAPVlX-8T0B1QzxYig.jpg?r=ccf",
+     "url": "https://www.netflix.com/watch/81409886",
+     "duration_sec": 1435,
+     "air_date": "2022-12-31"
+    },
+    {
+     "number": 17,
+     "id": "81409887",
+     "title": "فصل 17",
+     "description": "يتحدى \"تينما\" إرادة \"وولف\" ويعود إلى \"فرانكفورت\" أملًا في إحباط مخطط الحريق. من جهتها، تستخدم \"نينا\" مسدسًا لتجبر \"الطفل\" على إخبارها بموقع الحريق الرئيسي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfcnLuasGpSIDIuHUJ7maXvUPQdo1AQhtrcoYI7wATy3ST43tu4eNGLutp6JpNI6-YQBCWi18V5R7MOWrVhYLvpbTuj9ABEYBasCn2gkwdZalC_Zrx7Fc8Os.jpg?r=233",
+     "url": "https://www.netflix.com/watch/81409887",
+     "duration_sec": 1435,
+     "air_date": "2022-12-31"
+    },
+    {
+     "number": 18,
+     "id": "81409888",
+     "title": "فصل 18",
+     "description": "تتحدث الشرطة إلى \"نينا\" بشأن الحريق قبل أن تجتمع مجددًا بـ\"روسو\"، أحد معارفها القدامى. وفي هذا الصدد، تستذكر \"نينا\" الوقت الذي قضته في العمل بمطعمه الإيطالي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWcm0yngEHGJcAwZy5-oqr_8SCAK8xjhamPsbHFqrMKQfojGpuGH8C0wHVKxu-V4gYYFjpHKwpFEQd0hl9zmS4spVq9zuMRXp4Ioz0NTuG-4C8WNzH7balUi.jpg?r=a9f",
+     "url": "https://www.netflix.com/watch/81409888",
+     "duration_sec": 1435,
+     "air_date": "2022-12-31"
+    },
+    {
+     "number": 19,
+     "id": "81409889",
+     "title": "فصل 19",
+     "description": "يزور \"تينما\" \"غيلن\"، صديقه القديم وإخصائي علم النفس الجنائي، للحديث عن \"يوهان\"، غير أن الاجتماع يفضي إلى نتائج عكسية عندما يساور \"غيلن\" الشك بأن \"تينما\" هو القاتل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXcA3l4P3JKoasW12rDde4ly5HBS1ozNWRyB4TechoOAhrgh6w6fB7JbOv_8ju4KGJ2RoLsg6HhDrOHf5sLlNpH0XXoZC_eN7O8q8r7CCzxLofotnH0hovs5.jpg?r=4dd",
+     "url": "https://www.netflix.com/watch/81409889",
+     "duration_sec": 1436,
+     "air_date": "2022-12-31"
+    },
+    {
+     "number": 20,
+     "id": "81409890",
+     "title": "فصل 20",
+     "description": "في طريقهما إلى \"فرايهام\"، يستقل \"تينما\" و\"ديتر\" سيارة زوجين إنجليزيين مسنين توقفا لهما، غير أن الزوج، وهو شرطي سابق، يُصاب بالريبة من \"تينما\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTqM-BCgsZwKqBJrgJ5mswuQzdrYa_NnY6qvxlvQC35rkv0_iBCPOJrw4lPcncj1PAS5hzSwIGyG5ovS1qSS5AkcTGhEeGEO7SM2vV2iNBoZYjlUMIu_8MZw.jpg?r=aff",
+     "url": "https://www.netflix.com/watch/81409890",
+     "duration_sec": 1435,
+     "air_date": "2022-12-31"
+    },
+    {
+     "number": 21,
+     "id": "81409891",
+     "title": "فصل 21",
+     "description": "يوظف المحقق \"مولر\"، المتقاعد حاليًا، متحريًا ليحيطه بالمستجدات المتعلقة بـ\"تينما\" و\"نينا\" و\"ميسنر\"... ويصارح حارسه الشخصي بشأن آل \"فورتنر\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeHQyZ4ZiHnRAytBrGlqxdNzDfmlu5ievnwrxUAyfBqzet9La9oP1OfH8RZYv4SyGLOeolJpuaOMLaXa-Q_XqCQqIAZ8lWYsRCmMe3tqEY9bUv-YPR1qwZ4V.jpg?r=e0e",
+     "url": "https://www.netflix.com/watch/81409891",
+     "duration_sec": 1436,
+     "air_date": "2022-12-31"
+    },
+    {
+     "number": 22,
+     "id": "81409892",
+     "title": "فصل 22",
+     "description": "يحقق \"لونغيه\" في جريمة قتل زوجين بمنتصف العمر، وقعت في هامبورغ، ويتخذ من هذه القضية فرصة لمحاولة استدراج \"تينما\" إلى فخ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTtHA9JLgkZLudcOmayfX0V38JnJfcaALl5uroVtN7bdPB4tPTbuEwKvTEzhNxI4sogKnlN1x7ivPRycjMg3otTmMI5KmX52likMSJogC3tgq5fC2ZoRnII-.jpg?r=ae2",
+     "url": "https://www.netflix.com/watch/81409892",
+     "duration_sec": 1436,
+     "air_date": "2022-12-31"
+    },
+    {
+     "number": 23,
+     "id": "81409893",
+     "title": "فصل 23",
+     "description": "تستيقظ \"إيفا\" في زنزانة حجز بأحد مراكز الشرطة بعد ليلة من الإفراط في شرب الكحول، لتدرك أن حقيبتها مفقودة... ثم سرعان ما تتعرف على \"روبيرتو\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABY254RUePqxIg_vXADGDt8lQStxfn39rkfbNwCQJHp1C7-_kFvKVsQzhrqHkaWERKU3lWMDIfkKh126fvuGcn4D7YYkq69zxxbwoMS3d_GDfSw3u_V7lCvDM.jpg?r=e04",
+     "url": "https://www.netflix.com/watch/81409893",
+     "duration_sec": 1436,
+     "air_date": "2022-12-31"
+    },
+    {
+     "number": 24,
+     "id": "81409894",
+     "title": "فصل 24",
+     "description": "يعالج \"تينما\" رجلًا في \"فيوسن\"، تربطه علاقات سابقة مع عالم الجريمة، فيسمع منه أن \"يوهان\" قد يكون ضالعًا في منظمته الإجرامية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb9vUXYAJx7Py4fLaIfoPLaFkg7KY9_hidz9eAT6puR97eHEztNEqkoeWYvuyvLt3O33SiZAJhYEQXdVrRWKi60rQc_0iUA99gjCQQ4BuSGLJyAd9_ugnewz.jpg?r=89d",
+     "url": "https://www.netflix.com/watch/81409894",
+     "duration_sec": 1436,
+     "air_date": "2022-12-31"
+    },
+    {
+     "number": 25,
+     "id": "81409895",
+     "title": "فصل 25",
+     "description": "يوظّف \"شوفالد\"، العجوز الثري، طلّابًا جامعيين ليقرؤوا له في كل ليلة. ويحقّق \"كارل\"، أحد هؤلاء، في أنشطة \"شوفالد\" المريبة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVOJGJCoGH7Uryj6nGZb-mXG8ispWKlbd1tSeXK-jXcCPxzfNgcxD0hDvydj4UMMxtwJxUwobNmwF3HBawZfb0GzVs8bd_CcznCl2q0JlTUQsTjWLYhpV_zc.jpg?r=2fd",
+     "url": "https://www.netflix.com/watch/81409895",
+     "duration_sec": 1436,
+     "air_date": "2022-12-31"
+    },
+    {
+     "number": 26,
+     "id": "81409896",
+     "title": "فصل 26",
+     "description": "يتحرّى محقّق خاص في حادثة انتحار \"فاهرن\" بطلب من \"شوفالد\". ومن جهة أخرى، يجتمع \"كارل\" بـ\"يوهان\" ويصارحه حول تجربته الخاصة وهو طفل في دور التبني.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYKMbwp78o5sVBdd5ijEa1FrA5x1TfkcK6KaK_gOL-mw-e9VcpVCabII8TK3XrYLI6c5KuDj9e4ri_r4DRYsUMBt2BGq2WjcC4g1ht0-Gmk3gqLy4IxWQOj5.jpg?r=9e2",
+     "url": "https://www.netflix.com/watch/81409896",
+     "duration_sec": 1436,
+     "air_date": "2022-12-31"
+    },
+    {
+     "number": 27,
+     "id": "81409897",
+     "title": "فصل 27",
+     "description": "يأمل \"ريتشارد\" في أن يلتم شمله مع عائلته، ويحاول تجنب إغراء معاقرة الشرب من جديد. من جهته، يواجه \"كارل\" قرارات صعبة تتعلق بعائلته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfwG7ClssSSa134fjtnpajxmywc_QUyXD-E2OsYXL2G4rSLKI_hQVNcdX1zslOTAZxNZJDSzmKqsgO6OYfw11Rqc-z1N0Ap755-_z_cvrrsMublQ1CztFVLr.jpg?r=ad0",
+     "url": "https://www.netflix.com/watch/81409897",
+     "duration_sec": 1435,
+     "air_date": "2022-12-31"
+    },
+    {
+     "number": 28,
+     "id": "81409898",
+     "title": "فصل 28",
+     "description": "بعد أن يملي عليه \"شوفالد\" بالتوقف عن التحرّي حول وفاة \"فاهرن\"، يضطلع \"ريتشارد\" بمراجعة قضايا جرائم قتل قديمة لا زالت مفتوحة، ويلاحظ رابطًا يجمع بينها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQBBciDPMtaipa73KA9mJ03UjYXWSP1GduIqM6yR0QQTUQICTYlpukTS-Gdk4ncv8NvM_SOLdH5Ru5Xqk08LFvKT1RLigJqqYjPj7Tv6WZU73l80QJxBXP5t.jpg?r=358",
+     "url": "https://www.netflix.com/watch/81409898",
+     "duration_sec": 1436,
+     "air_date": "2022-12-31"
+    },
+    {
+     "number": 29,
+     "id": "81409899",
+     "title": "فصل 29",
+     "description": "ضمن تحرياته، يتعقب \"ريتشارد\" تحركات \"يوهان\"، ولاحقًأ يذهب لمقابلة زوجين قد يكونان والديه. في سياق آخر، يتحدث \"رايخوين\" مع \"غيلن\" بشأن \"يوهان\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc1GzjeM85TCbvSTtfPNAfIYOnwixMH19w7-99TLz61UgF-soArpukMMOg3AydwzwCJKCS4FJNMRD3N7P6B-l9QN64wvzM1RCKrS5w0bX4_wmRAGmqYKfWWv.jpg?r=169",
+     "url": "https://www.netflix.com/watch/81409899",
+     "duration_sec": 1436,
+     "air_date": "2022-12-31"
+    },
+    {
+     "number": 30,
+     "id": "81409900",
+     "title": "فصل 30",
+     "description": "يشكك \"رايخوين\" فيما يسمعه حول ما حدث لـ\"ريتشارد\"، ويبدأ تحرياته الخاصة، ما يقوده إلى بعض المواقف الخطرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcWPBWHvyO6wmiyNvL3UAUHPy792VGuY9Md3Es7UwfzLmLB5WpiBg68ian_XPebv1Me8TVR7ONIXP_vNnPBbhUGGjSlKjysgp0hNBGSdkCdmUK_5W7a1ocqE.jpg?r=c79",
+     "url": "https://www.netflix.com/watch/81409900",
+     "duration_sec": 1435,
+     "air_date": "2022-12-31"
+    },
+    {
+     "number": 31,
+     "id": "81409901",
+     "title": "فصل 31",
+     "description": "خلال حديثه إلى \"تينما\" وتبادله معلومات معه، يصرّح \"رايخوين\" بأنه سيسهم في إثبات براءته، ثمّ يتوجّهان إلى إحدى شركات مجموعة \"شوفالد\" حيث يلمحان \"يوهان\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdHNYHpztptbjsmRJOw8jiteDi2bHZXRBBm7BAp1TgD0MVenZxqpUhnHuJM7X6W8vG6iHE7p6R513SChKhZHEaHwy1ec-jg3KGZGvkXZwxAkeNKTLac77iEc.jpg?r=45a",
+     "url": "https://www.netflix.com/watch/81409901",
+     "duration_sec": 1436,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 32,
+     "id": "81409902",
+     "title": "فصل 32",
+     "description": "تحاول \"لوتي\" التقرّب من \"نينا\" ومصادقتها في المكتبة وتلاحظ مدى تشابهها مع \"يوهان\"، ويتدرّب \"تينما\" على استخدام بندقية قنص ويبحث عن البقعة المناسبة للتصويب على \"يوهان\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXmWY8TUXdn55zsCtYfbfHXwDYf-ansQzRw_l4-UymIrpE0Mbhb23-6TzaIq3X3pyxdeVHwBadnKdomFnwCW4N72l3SmIjQks9LasuhpKijs3qi18Zr3JNOf.jpg?r=122",
+     "url": "https://www.netflix.com/watch/81409902",
+     "duration_sec": 1435,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 33,
+     "id": "81409903",
+     "title": "فصل 33",
+     "description": "بعدما يَلقى العديد من الأطفال حتفهم، يوضح أحد الناجين علاقة الحوادث التي وقعت بـ\"يوهان\" الذي على ما يبدو يعرف أنّ \"تينما\" يخطّط لقتله.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ8mqC8umrWaWweUN9wj97weuppVLVfTN-ofSh-99ZVf4jUp6U9h583HB54Ly9_JI2PA-Am9abCWW9mv3N1w4xLlu6EapjRZ0pDa79-U7KFNRDB599S5pRW0.jpg?r=452",
+     "url": "https://www.netflix.com/watch/81409903",
+     "duration_sec": 1435,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 34,
+     "id": "81409904",
+     "title": "فصل 34",
+     "description": "تعرف \"لوتي\" السبب وراء فقدان \"يوهان\" لوعيه. ويتلقّى \"يوهان\" لاحقًا رسالة بتوقيع \"ريد هيندنبورغ\"، فيقصد حيًّا يشتهر بأنشطة الدعارة ليتقصّى الأمر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVbr9_LDB1Z_ulnnAUrBtg7XOCIp_EhrCYh6Ph1EUt8KZ8lIcAl8dgol9ZkvuWSeq7jY41ozuBc10l7EqZJieZHgjD_yU6YehMkuaGLoRJJ4pD-rL_g4r9mC.jpg?r=079",
+     "url": "https://www.netflix.com/watch/81409904",
+     "duration_sec": 1436,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 35,
+     "id": "81409905",
+     "title": "فصل 35",
+     "description": "بدلًا من تمضية بعض الوقت مع ابنته، يتحرّى \"لونغي\" عن شخصية \"تينما\" بمقابلة بعض رجال الأعمال اليابانيين الذين هم على معرفة جيّدة به.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeNJcT514TwurhpDl1z3DBgKeMphqMznqzHWCjazD31FN9esxSIkp46ShyBduFh2kMdmp9l-1oKE36B6w5ZBmWEKaugJhb6yagzvFASSVA6dnfivhIssQaJZ.jpg?r=cd7",
+     "url": "https://www.netflix.com/watch/81409905",
+     "duration_sec": 1435,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 36,
+     "id": "81409906",
+     "title": "فصل 36",
+     "description": "يأتي \"رايخوين\" لزيارة \"شوفالد\" ليحكي عن تاريخ \"يوهان\" المروّع. وعندما يحين يوم حفل التبرّع بالكتب، يتوارى \"تينما\" عن الأعين ويتربّص انتظارًا لبدء الفعالية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXfEjGJ9bjfpsI5Ri3LxuRcE0hZm4xSSChggzslGo4Dogr7WNjUCdz5L8Cy-p1kxpfedqG4tL722UHmkZqRLkqAddie6PW2ozU90y5VU6DCAXkhZLd2wnHSr.jpg?r=8c0",
+     "url": "https://www.netflix.com/watch/81409906",
+     "duration_sec": 1435,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 37,
+     "id": "81409907",
+     "title": "فصل 37",
+     "description": "تهرع \"نينا\" إلى المكتبة بعد قراءة الكتاب الذي تسبّب في فقدان \"يوهان\" لوعيه، ويستعدّ \"تينما\" للضغط على الزناد واضعًا الهدف نصب عينيه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa8EU7rrR2LhJVyhPSc9MDg32ST_s4F25WLqDFOxrBNQ4kKmvE6ciRNWe11ZZRcKipEmSzBB5I22NQIdQ4m0oAXcPSmiTGnSAWJSWzLV6kN0_fkJ3tECCjJX.jpg?r=5ff",
+     "url": "https://www.netflix.com/watch/81409907",
+     "duration_sec": 1436,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 38,
+     "id": "81409908",
+     "title": "فصل 38",
+     "description": "تقع مواجهة بين \"تينما\" و\"روبيرتو\" في الشرفة خلال اشتعال الحريق في المكتبة. ووسط ألسنة اللهب المتأججة، يصف \"يوهان\" المشهد بهدوء لـ\"شوفالد\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQsFipZL-t4t_VJLhZYJe8V21mVkfEKM1WhEKdoEn2vmG_JJ3FXqN8a4Sk_B3Siqaomh2UnOccOEACkg3locEUIp344Xnw5GUPdNBfVUdkyTecEDNBdRvgOX.jpg?r=661",
+     "url": "https://www.netflix.com/watch/81409908",
+     "duration_sec": 1435,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 39,
+     "id": "81409909",
+     "title": "فصل 39",
+     "description": "في أعقاب اندلاع الحريق، يلتقي \"لونغي\" بـ\"كارل\" في المستشفى وتساوره شكوك تجعله يصدّق احتمالية وجود \"يوهان\" بالفعل، ولكن يصعب عليه العثور على أدلّة تثبت ذلك.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbHOcEx5a6XSiopriEAmJNklQ5Rh1N-CDcsBQBboMHJviKGdliH31ChEEoKiZOVrwStqO0dSWmMNlOtyO4qvEeyNhk3n3B711k_9u26pgh21CJHAHwMKGYEE.jpg?r=470",
+     "url": "https://www.netflix.com/watch/81409909",
+     "duration_sec": 1435,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 40,
+     "id": "81409910",
+     "title": "فصل 40",
+     "description": "على متن قطار متّجه إلى \"براغ\"، يلتقي الصحفي \"غريمر\"، الذي يحقق بشأن الممارسات غير الأخلاقية التي مورست في \"كيندرهايم 511\"، بـ\"تينما\" ويساعده على الهرب من السُّلطات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWO6WvA0yLcB8sWBQJh8_bHGIGk6M7r8fSF80iAiKoymueZpNSxiqgVxTnEFSt8PPeV27bbMfJoXhX5gsLXhclel3G3HNV96clH9bYuX_MczR_miC9typ4R3.jpg?r=98e",
+     "url": "https://www.netflix.com/watch/81409910",
+     "duration_sec": 1435,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 41,
+     "id": "81409911",
+     "title": "فصل 41",
+     "description": "يثير \"غريمر\" غضب مدير \"كيندرهايم\" السابق، \"بتروف\"، عندما يتتبّعه في جميع أنحاء \"براغ\" محاولًا الحصول على أدلّة تؤكّد ممارسته لتجارب غير أخلاقية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb96AvBbAmEbxv4EWjxQBohQ9KOz-iFg9IpY-ZzybpgLeobFPDvVqHGfrkP1r-xhCtk09-uETS3ljNb9UC5hyIpQscJZPWV496y_CzM3QOmHFS2_8o2SC1bk.jpg?r=490",
+     "url": "https://www.netflix.com/watch/81409911",
+     "duration_sec": 1435,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 42,
+     "id": "81409912",
+     "title": "فصل 42",
+     "description": "يسأل مفتّش شرطة \"غريمر\" عن موت \"بتروف\" وكلماته الأخيرة، ويحاول \"غريمر\" لاحقًا منع وقوع المفتاح في الأيدي الخطأ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYfxN70x9Oyi-4NcRPWdeSeUejwCHXM96BcDiZv3nrPIUotDZvMTcSao8zICI5bvQ35rrrope_5A2s09pMkSRXFT3TJwAQpr5rpgSrUPra8xhBt0GAQnlXyH.jpg?r=05c",
+     "url": "https://www.netflix.com/watch/81409912",
+     "duration_sec": 1435,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 43,
+     "id": "81409913",
+     "title": "فصل 43",
+     "description": "يعثر المحقّق \"سوك\" على جثث مرشده واثنين من شركائه في مسرح جريمة. وبينما يغرق في أحزانه، يرى فتاة يبدو وجهها مألوفًا لديه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYth6x3EFKtnZ4eSMtJTn06tDhpZ2Ksi9dtOuV3MZLjvAdJZJaDHj74mDqtLOHEnOTZt9eBbHi7wKtEy4CdEtbwuSubKFNljXdyo_9MynYw45C2ELlH4T2Y_.jpg?r=eb4",
+     "url": "https://www.netflix.com/watch/81409913",
+     "duration_sec": 1435,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 44,
+     "id": "81409914",
+     "title": "فصل 44",
+     "description": "يستجوب \"سوك\" أطفال ميتم \"بتروف\" بشأن \"غريمر\"، ولكن كل ما يصرّحون به يصبّ في صالحه. ويكتشف \"تينما\" المزيد عن والدة التوأم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ_lPEcQvdo5G5ECtTk1mYHG2reXuR_C5eY_oaF6dfNOTPnRsc3hvGWNDJMwp71jrfCK-gGsxZvKaNkvw5HY8ISP4e59SuWFi6Iiv-dYKrrbNpQAepglqyaa.jpg?r=df1",
+     "url": "https://www.netflix.com/watch/81409914",
+     "duration_sec": 1435,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 45,
+     "id": "81409915",
+     "title": "فصل 45",
+     "description": "تراود مفتّش الشرطة الجديد شكوك حول تورّط \"سوك\" في قضية فساد حديثة ويطلب وضعه تحت المراقبة، فيما يلتقي \"سوك\" و\"غريمر\" ويستخدمان أخيرًا مفتاح \"بتروف\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf7E1G9OdUt5cz4ESnANDT2jSKroB9eTny11am3fR8u3TdWp-zouO-_VKWHsHCSYbQGNwhIQcZ2oNiRzLBt46BLqkHjkq9yIUPbHNF-CRAfVXg2HbByjMjoj.jpg?r=aff",
+     "url": "https://www.netflix.com/watch/81409915",
+     "duration_sec": 1435,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 46,
+     "id": "81409916",
+     "title": "فصل 46",
+     "description": "يقرأ \"تينما\" عن قضية \"سوك\" وعصابة الشرطة السرّية في \"تشيكوسلوفاكيا\"، ويذهب لزيارة والدة \"سوك\" التي تكشف عن مكان مخبئه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf_mGC4nT4EPpvOvgQn08U9f8MTjHAr_Ky3DpSgumBD478SzwdHikfDv72DHZYtxOuYPoIQXluCao9MYaT8ZxNCrkIc2GnzH_bzthP35TadPWIPPKKpbMP44.jpg?r=99e",
+     "url": "https://www.netflix.com/watch/81409916",
+     "duration_sec": 1436,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 47,
+     "id": "81409917",
+     "title": "فصل 47",
+     "description": "بعد وصولها إلى \"براغ\" مع \"ديتر\"، تُفاجأ \"نينا\" عندما يناديها عدّة أشخاص باسم \"آنا\". ويبحث \"غريمر\" و\"تينما\" عن \"سوك\"، ولكن يصعب عليهما العثور عليه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYTnmDTt9xVrevMhHdumzzgGTGXoFzEjy43hT8zCHp31bjyUF0JP9UsMvxiroOG4rSFyR7xDP0Se4cxvFYxTGQfggE1ly-XxjwqxXpNuITaDijnIa2xHcy87.jpg?r=ba8",
+     "url": "https://www.netflix.com/watch/81409917",
+     "duration_sec": 1435,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 48,
+     "id": "81409918",
+     "title": "فصل 48",
+     "description": "يصل \"تينما\" و\"غريمر\" إلى المستشفى لاستعادة الشريط من والدة \"سوك\"، ليجدا أنّ \"يوهان\" قد سبقهما في زيارتها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUFS4o1va1iSuDoLtf7afXNxE_1ZgAFP_BuxbaXUmAPbyKgI_W_9YF3PRSx0tgMya2WjVxoj1EtLKrBz1v51aCxahmUO3W2-_-4N6Zc184LHloe-kHkXpyPn.jpg?r=487",
+     "url": "https://www.netflix.com/watch/81409918",
+     "duration_sec": 1436,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 49,
+     "id": "81409919",
+     "title": "فصل 49",
+     "description": "من أجل إثبات براءة \"غريمر\"، يعتزم فتيان الميتم العثور على الفتاة الشقراء التي قتلت \"بتروف\". ويذهب \"غريمر\" مع \"تينما\" لزيارتهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABT9IABZ9L32j68Q7WpGlKDEY3lbborMLd8fTdKqrkoAs09yVdn-IGhQaHnK9UBmQJkDG4jF1vmkszlrw5zq7rKKfm2g8E3L5z4DiPivaQ9OdZPB9GvXJsOY0.jpg?r=486",
+     "url": "https://www.netflix.com/watch/81409919",
+     "duration_sec": 1436,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 50,
+     "id": "81409920",
+     "title": "فصل 50",
+     "description": "يحاول \"لونغي\" استجواب \"سوك\" في المستشفى، ويحصل لاحقًا على إذن من \"رانكي\" لهدم الجدار والدخول إلى غرفة سرّية في قصر \"الوردة الحمراء\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdOFEUMHri-yAy5JNUQtWJvVQNgd6rHOnTi9I_pBuitQkN99aPOnLJuE3uVOCnctIsrnUcH3vOY0wngF4s4WQShimUpqoB4dQgVPiLnCcPYG3tQw68sjvlEy.jpg?r=919",
+     "url": "https://www.netflix.com/watch/81409920",
+     "duration_sec": 1435,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 51,
+     "id": "81409921",
+     "title": "فصل 51",
+     "description": "يتحدّث الدكتور \"رايخوين\" إلى \"شوفالد\" عن زيارته لـ\"الضفادع الثلاثة\"، ممّا يذكّره بالوقت الذي قضاه هناك. وتنتشر أنباء اعتقال \"تينما\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVYwavK-4DnJyu3R3iZcsTb34ENP4-O4170CoiqOJapIY7dBgE5wZFOyGHKywhUojmio8YhD8fCbweEiYaflUGAIbs3iKeWOqky-MuAM7mIzVROYbV8K5h-_.jpg?r=ded",
+     "url": "https://www.netflix.com/watch/81409921",
+     "duration_sec": 1435,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 52,
+     "id": "81409922",
+     "title": "فصل 52",
+     "description": "بعد سجنه في \"ألمانيا\"، يطلب الحرّاس منه علاج سجين آخر يُدعى \"ميلش\"، وهو محتال يتمتّع بتاريخ طويل من عمليات الهروب الناجحة من السجن.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcHO5AtCbqvJZ7JRDRWMftCaloMQD_t5lQVMsoB6tlTeJHb8Ph2PDCddaFAL9lG8j0oLF2XtVS5FbgpRtXnKAShLV4xyF00TONQ4-wX-3eQ2EI2SFJvN-nKk.jpg?r=7eb",
+     "url": "https://www.netflix.com/watch/81409922",
+     "duration_sec": 1436,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 53,
+     "id": "81409923",
+     "title": "فصل 53",
+     "description": "بعد أن يكتشف هويّة محاميه والخطط التي تهدف إلى إنهاء حياة \"إيفا\" بسبب ما تعرفه، يفكّر \"تينما\" في الهروب من السجن مع \"ميلش\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcLoJuA8-ECoOaPf7Z3sknQkDCVMh_k91JmY9zE3uZKCJLQd2hlxESVtMd-ngr729jYFNzmTMCw_DYvtT8oOmuHm3yAx7HddQsjgaKze1mR4FGuhHU1BGFOm.jpg?r=43d",
+     "url": "https://www.netflix.com/watch/81409923",
+     "duration_sec": 1436,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 54,
+     "id": "81409924",
+     "title": "فصل 54",
+     "description": "بينما تقلّل \"إيف\" من توخي الحذر، يستغلّ \"روبيرتو\" الأمر ويقترب منها. ويستعدّ \"غوستاف\" لتحرير \"تينما\" و\"ميلش\" من شاحنة السجن بحيلة خطرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdPanviywexZSxS1GyX4c2XMCnCTURGXpo70zH6-qS1nmOmAjk5g887zZcjjPnG6dtrXPoYUwiuHLd7Mxdtu7KBBnJzDLGnzre99Ig3Z6UAXZF1-gGPzQ2Cp.jpg?r=fcc",
+     "url": "https://www.netflix.com/watch/81409924",
+     "duration_sec": 1435,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 55,
+     "id": "81409925",
+     "title": "فصل 55",
+     "description": "يبحث \"تينما\" عن غرفة فندق \"إيفا\" في محاولة للوصول إليها قبل \"روبيرتو\"، ويستقبل \"فيردمان\" زائرًا مفاجئًا يسأله عن والده.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABT5cdl3_PjTltbdiwIlYqGl-3g4gjWn5CP4XngUpPpLmvm9sYnITW6YHKBn63kjqTBv8f_7ZOf9f_-TUhAsD9WxMrBfs69nZ7vZdceNjtSLMBKuDgcN0fT-Q.jpg?r=f11",
+     "url": "https://www.netflix.com/watch/81409925",
+     "duration_sec": 1436,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 56,
+     "id": "81409926",
+     "title": "فصل 56",
+     "description": "يبدأ \"تينما\" رحلته الطويلة إلى قصر \"الوردة الحمراء\". وتتجوّل \"نينا\" و\"ديتر\" في أرجاء \"براغ\" بحثًا عن المبنى نفسه، مسترشدَين بذكريات \"نينا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYzJoR1NXKyAkOJa6Mbr_mxoej885vJhfJn5HybHRj6rEf0HDSjkcoV104O0LHYx-vXjGu527rzpAo5qcio2wGMvIoO2MV5VXwbmw_bChUUeeKYX_KpOtBIg.jpg?r=270",
+     "url": "https://www.netflix.com/watch/81409926",
+     "duration_sec": 1435,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 57,
+     "id": "81409927",
+     "title": "فصل 57",
+     "description": "تتذكّر \"نينا\" حين تمّ تبنيها هي و\"يوهان\"، ولعبهما معًا في طفولتهما، والليلة التي قتل فيها والديهما وطلبه منها إطلاق النار عليه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVcetx9g_ER6zGNk_1gsCBSOLdP6vhq9Oc0UaK0fRaybVn71SHY7fEa_bE3u4IRZRKJI4dp1wW69KQ65E56t8MA3dqLK3eOTDHogpvSirw47kZc9FwnTAXUI.jpg?r=67b",
+     "url": "https://www.netflix.com/watch/81409927",
+     "duration_sec": 1435,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 58,
+     "id": "81409928",
+     "title": "فصل 58",
+     "description": "بعد أن أصيب بطلقة نارية يطلب \"مارتن\"، حارس \"إيفا\" الشخصي الذي تولّى على مضض دور حمايتها قبل شهرين، رؤية \"تينما\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTRIX8T1_Xl_mCWH3HI7qR8ja66x9akZgaZXL__q4MLTwj0LwV-pwNm388Nk2NMVU85EXjRIiE1avA_hvI87ro-fwZn3sxI8h4EWLr-rGKHe3SMEczVBpcyb.jpg?r=374",
+     "url": "https://www.netflix.com/watch/81409928",
+     "duration_sec": 1436,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 59,
+     "id": "81409929",
+     "title": "فصل 59",
+     "description": "يلتقي \"مارتن\" بـ\"تينما\" صدفةً في أحد المطاعم ويوسعه ضربًا. وبعد أن يحضر حفلًا مع \"إيفا\"، يلتقي \"مارتن\" مرّة أخرى بـ\"تينما\" الذي يطلب منه الإدلاء بمعلومات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUykCqcyEkEOQbvCF3pJTc_sLM3ayLvbG04e07Kko_hHoR2MsKeaMXnEywMmNJH8OpIfJu_oQjkwK-Dhet1qhbVhlqTZOpA-3AkSTZOdWxG-qkWKxGkAggxL.jpg?r=f4f",
+     "url": "https://www.netflix.com/watch/81409929",
+     "duration_sec": 1436,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 60,
+     "id": "81409930",
+     "title": "فصل 60",
+     "description": "يذهب \"مارتن\" لقتل \"إيفا\"، لكنه لا يستطيع إطلاق النار عليها بل يساعدها في الهروب. وحين يعثر عليه رجال المنظمة، تندلع معركة شرسة بالأسلحة النارية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfJZw_h-IR_cE1iK75OmnNjJosuBffcqOYQupAX6yMozDreKDNA-DZOVzW4nd8-9GDMVGm08m_g0bfGiJJWm095Q4ttSIDY5CuW5fpdi1fFIOuwMhMuj5saq.jpg?r=e2f",
+     "url": "https://www.netflix.com/watch/81409930",
+     "duration_sec": 1436,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 61,
+     "id": "81409931",
+     "title": "فصل 61",
+     "description": "تزور \"نينا\" المواقع الرئيسية في \"براغ\" لمحاولة إثارة ذكرياتها. ويستجوب \"سوك\" و\"فيردمان\" الأشخاص الذين زاروا قصر \"الوردة الحمراء\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXfr7jUi_KzG6qp6RAAAgAjCRfUHwGRKXliKo5X4miYgYfZ2EJwXpI3hcRkKqLgMX69jdNREWax2TyjKXFs3G2UBAcpr1VvbavHvLi6ClHpymFdIEI3s138b.jpg?r=ed9",
+     "url": "https://www.netflix.com/watch/81409931",
+     "duration_sec": 1436,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 62,
+     "id": "81409932",
+     "title": "فصل 62",
+     "description": "تعثر الشرطة على \"تينما\"، لكنّ شاحنة تصدمه خلال المطاردة. ويستيقظ لاحقًا في منزل طبيب يحمل ضغينة ضدّ \"تشابك\"، ويُدعى \"ميلان\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABex0MbFC990aaEBl9h2MBXt9_3fSaFU68M38nxoumxM1dHR77D5kDcYobyNA3Cbezqr0xYjPc-8_RxQOc5xu2ABQRJQgdTTBlJzFZDn4eOjkSEcRj9IH9Q1I.jpg?r=cd8",
+     "url": "https://www.netflix.com/watch/81409932",
+     "duration_sec": 1436,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 63,
+     "id": "81409933",
+     "title": "فصل 63",
+     "description": "قبل يوم من تقاعده، يرافق المفتّش \"فايسباخ\" سفّاحًا يتحدّث عن دوافعه وصلته بالشابّ \"يوهان\" و\"آنا ليبرت\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc_Qli0_FhiUyb1GZ_2JMQlsQl_K0A8q0rBTzEKoz-2CEwuzgfTj-fP6-ZpEZ0bgLOwAAXhF1_-pGrtImrdULZxjYGvqGfQJVy9msp0qjwIGHq-1Xch55l_9.jpg?r=b2e",
+     "url": "https://www.netflix.com/watch/81409933",
+     "duration_sec": 1436,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 64,
+     "id": "81409934",
+     "title": "فصل 64",
+     "description": "يتناول \"ذا بيبي\" العشاء برفقة راقصة بعد أن أظهر اهتمامًا خاصًّا بها، ويتحدّث إلى \"تشابك\" عن مخاوفه بشأن \"يوهان\" وجرائم القتل التي ارتُكبت مؤخّرًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVqgz3jRmjKE6x_mwQ9eYVEe-PvIPSK6PoHGAwzU7PFygEXxLuHeFRp7u_P6HS_Jyv9_UxaZ5a17MWVMFx9Mx2u1l9L1Cr1NyeUxh9xjTTSdYy8gLm1GR2nH.jpg?r=391",
+     "url": "https://www.netflix.com/watch/81409934",
+     "duration_sec": 1435,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 65,
+     "id": "81409935",
+     "title": "فصل 65",
+     "description": "أثناء زيارة \"يوهان\" المفاجئة لـ\"تشابك\"، تحدث بينهما مواجهة مشحونة بالتوتّر. وحين يذهب رجال \"تشابك\" لإحضار \"نينا\" من غرفتها في الفندق، يجدون أنها تنتظرهم وهي متسلّحة بمسدس.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZgxXvh9yo0CWxhCgjQFal44dzehsXc9S1aYvUpKmU0ASIo17BnpdHF_qprS39VwTpRzlBqPSKdzTWl-BJ7UJvrzwQOLkpQxWQTSSe8BX9EJSYGrgJ5NvYgt.jpg?r=81b",
+     "url": "https://www.netflix.com/watch/81409935",
+     "duration_sec": 1435,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 66,
+     "id": "81409936",
+     "title": "فصل 66",
+     "description": "يشرح \"تشابك\" لـ\"نينا\" كيف تَقابل والداها نتيجةً لإحدى التجارب، وظروف ولادتها، والعقل المدبّر الحقيقي خلف كل ذلك.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXGgwMweDdCLqHflcxMe2yuD5fKbzwdGPje97r7rR4RRdppxOI-Lje7QZn0FrSooCSeUbJC8k8olTEYt8OGki5gvlgat_p4uwo3ZvEsbvRi6Ah5mg5OP-tRj.jpg?r=309",
+     "url": "https://www.netflix.com/watch/81409936",
+     "duration_sec": 1435,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 67,
+     "id": "81409937",
+     "title": "فصل 67",
+     "description": "على أطلال قصر \"الوردة الحمراء\" المحترقة، يروي \"يوهان\" لـ\"نينا\" حادثة اختطافه في طفولته من مبنى \"الضفادع الثلاثة\" ويوم المذبحة التي شهدها القصر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX1y-mm4VgNLfKxSuIas7zONwgJC9teSUUDMMLIRl3GUayQ8YYUYRLmMnbnINb-waEHDPkexmwZ0fkNTY6oYdDnpyqcEW12PbkFJXx_xxAeZ4KuJSkN-GxmL.jpg?r=8e8",
+     "url": "https://www.netflix.com/watch/81409937",
+     "duration_sec": 1435,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 68,
+     "id": "81409938",
+     "title": "فصل 68",
+     "description": "يزور \"لونغي\" بلدة \"روهينهايم\" الهادئة ويقترح أن تكون الشرطة في حالة تأهّب. وفي وقت لاحق، يلتقي \"لونغي\" صدفةً بـ\"غريمر\" الذي يستخدم اسمًا مستعارًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXvtXxPF6IJ72lD0wVyCo49dBPiAsguopYVSb6zClOlNb2XEcBWTV908TeX5XJV7enbcmiu63AcF_8-KPI0yHBEUmngcJlPa_nP1js2HoDvcsYJq-_OM3Rgk.jpg?r=8c3",
+     "url": "https://www.netflix.com/watch/81409938",
+     "duration_sec": 1435,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 69,
+     "id": "81409939",
+     "title": "فصل 69",
+     "description": "يصاب الزوجان \"هينيش\" بالارتياب بعد العثور على جثّة السيّد \"كونراد\". وبعد أن يخبر \"نينا\" بما لديه من معلومات عن \"بونابارتا\"، يلتقي \"تينما\" بـ\"ليبسكي\" في \"براغ\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeVso4-74BztYxtzTRutycamKK94XNIs7JcshsfiMUxs6AREz-jB1zq0paap72k0zUR8cEbK9KzKBmAN-k2Ot9p6qgDsd7VyICKE3MgrPtn9tIyJAazb7DwT.jpg?r=e46",
+     "url": "https://www.netflix.com/watch/81409939",
+     "duration_sec": 1436,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 70,
+     "id": "81409940",
+     "title": "فصل 70",
+     "description": "أثناء هطول الأمطار بغزارة، تظهر الجثث في جميع أنحاء البلدة. ويحاول \"غريمر\" مواساة \"ويم\" قبل أن يعلن هو و\"لونغي\" حقيقة صادمة عن مالك الفندق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSHZTOV1rfmtwQRg7zVk3qb2xaOsXwA7Yv7WMk8hnL70ckQhjE1KQkQNwmfFq4QEjIgk6euekdujeU437c5kpbEvXHnhcjrgfSM2OArVfCs7x2ytLje9NgVb.jpg?r=7ba",
+     "url": "https://www.netflix.com/watch/81409940",
+     "duration_sec": 1436,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 71,
+     "id": "81409941",
+     "title": "فصل 71",
+     "description": "يستعدّ \"غريمر\" للدفاع عن الفندق. وأثناء مساعدة \"تينما\" لبعض سكّان \"روهينهايم\" في الهروب وبحث \"لونغي\" عن إجابات، يتقابل الاثنان وجهًا لوجه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABawFEcVampWf39A9wQOzWFEEkFtMMZI9mGucpxRkSRupNtd0M1KFvBrA1o0Qxrya7EMT9r9ib_BIwCM10MNnL9-mxAXMRUTI0A_jEU7zqnb6MMWhssYDTsHf.jpg?r=ecf",
+     "url": "https://www.netflix.com/watch/81409941",
+     "duration_sec": 1436,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 72,
+     "id": "81409942",
+     "title": "فصل 72",
+     "description": "يمشّط \"لونغي\" الفندق بحثًا عن \"روبيرتو\". وحين يعلم \"بونابارتا\" من \"تينما\" عن الرسالة التي عُثر عليها في قصر \"الوردة الحمراء\"، يدلي باعتراف.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaB-uLF_mhmqHHGglczKNQQhuj3yja-hbFeqKbwsH1xJSP_pCF4VwfnScDjRBBEqy1bGIstdcr26CZnSlZa8zNq6khRXJW-rPE-mkZ2ffz09h8G43vglOxoU.jpg?r=85c",
+     "url": "https://www.netflix.com/watch/81409942",
+     "duration_sec": 1435,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 73,
+     "id": "81409943",
+     "title": "فصل 73",
+     "description": "تهرع \"نينا\" و\"غيلن\" إلى قلب الحدث بينما يلتقي \"تينما\" وجهًا لوجه أخيرًا بـ\"يوهان\" الذي يحثّ \"تينما\" على قتله من خلال تهديده لـ\"ويم\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWXtvRyZCpiqxoZ7_7WVoEMjyhB-xIHz_RHZMduA3QzAbs_qqQrBcY19tWg-2Y-hd-syxMr1cOOWZzMYck2aW2hCFn8trzmLKPSgpBWqXpmBLB2ByarwzAF5.jpg?r=b39",
+     "url": "https://www.netflix.com/watch/81409943",
+     "duration_sec": 1436,
+     "air_date": "2023-01-31"
+    },
+    {
+     "number": 74,
+     "id": "81409944",
+     "title": "فصل 74",
+     "description": "يتناول \"كارل\" أمام \"شوفالد\" ما جرى لـ\"تينما\"، وتتحدّث \"إيفا\" إلى \"رايخوين\" عن تحسّن حالتها، ويقدّم \"سوك\" و\"فيردمان\" و\"لونغي\" التعازي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABccCZaXazhfvlue0mgyElPkB49CJfbeY-Vw6BxYnFrXUDxEz8Y3CzqiIavpG2af0qotXBlBxUvPcTDmoYEDznQR5Hp1ds_UxQD22St9VyaOE8ILJJ-ZqLyJS.jpg?r=89c",
+     "url": "https://www.netflix.com/watch/81409944",
+     "duration_sec": 1419,
+     "air_date": "2023-01-31"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:54:17+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "هيدينوبو كيوتشي"
+  },
+  {
+   "name": "مامي كوياما"
+  },
+  {
+   "name": "كازو كوماكورا"
+  },
+  {
+   "name": "نوبوو تاناكا"
+  },
+  {
+   "name": "شويتشي أيكيدا"
+  },
+  {
+   "name": "نوزومو ساساكي"
+  },
+  {
+   "name": "ماميكو نوتو"
+  },
+  {
+   "name": "تسوتومو إيزوب"
+  },
+  {
+   "name": "هيدوكي تاناكا"
+  },
+  {
+   "name": "إتشيرو ناغاي"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:21:36+00:00"
 }

@@ -1,58 +1,226 @@
 {
-  "platform": "NF",
-  "id": "82024855",
-  "url": "https://www.netflix.com/sa/title/82024855",
-  "type": "series",
-  "title": {
-    "ar": "أسرة تيبون",
-    "en": "Typhoon Family"
-  },
-  "description": {
-    "ar": "وسط أزمة عام 1997 المالية، يرث ابن لا مبالٍ تجارة والده المتعثّرة… فيتحول من شاب جامح إلى رئيس مبتدئ، خلال رحلة يتعرّف فيها على ملامح النضوج.",
-    "en": "Amid the 1997 financial crisis, a carefree son inherits his father's struggling business — growing from wild youth to rookie boss as he learns adulthood."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQNlAiqZZocbIarW9CEiOo-xBREEOhqwDoZ7Lr4t5HAtmnfUIK5Kiyp8cUVpI_RgAMyTkI047cXSmpj1PkFfR44ZKkk0vhf9pul1Vjmx99-KBCVgSaG3rQnEektEXnPyoEr02Q.jpg?r=0c0",
-  "backdrop": null,
-  "year": 2025,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "82024855",
+ "url": "https://www.netflix.com/sa/title/82024855",
+ "type": "series",
+ "title": {
+  "ar": "أسرة تيبون",
+  "en": "Typhoon Family"
+ },
+ "description": {
+  "ar": "وسط أزمة عام 1997 المالية، يرث ابن لا مبالٍ تجارة والده المتعثّرة… فيتحول من شاب جامح إلى رئيس مبتدئ، خلال رحلة يتعرّف فيها على ملامح النضوج.",
+  "en": "Amid the 1997 financial crisis, a carefree son inherits his father's struggling business — growing from wild youth to rookie boss as he learns adulthood."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQNlAiqZZocbIarW9CEiOo-xBREEOhqwDoZ7Lr4t5HAtmnfUIK5Kiyp8cUVpI_RgAMyTkI047cXSmpj1PkFfR44ZKkk0vhf9pul1Vjmx99-KBCVgSaG3rQnEektEXnPyoEr02Q.jpg?r=0c0",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYDnyxMYCU4a7E3MHffFgUQTWGizTg02csaniRfURJvr5VmxCX45xqcINZqaPTUr2gQFlhE6A1Dzo9PsoRBMf6owlj0RUjlNGiA6.jpg?r=afd",
+ "year": 2025,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 16,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "82024856",
+   "title": "مسلسل محدود",
+   "episodes": [
     {
-      "name": "لي جون هو"
+     "number": 1,
+     "id": "82111973",
+     "title": "موسم من \"إعصار\"",
+     "description": "غير عابئ بخيبة أمل والده، يعيش \"كانغ تاي بونغ\" حياة مزدوجة يقضيها بين السهرات الطائشة والبستنة في هدوء، إلى أن يتلقّى خبرًا مفاجئًا في أحد الأيام.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYA9sTsKmGGyCzlRy1P8t9o2tgyC7j37Gzzp9xW6pZCSpK9n8tUXE4TBMEQ9EQWINOa8X_ML-9QsJoLkr_JkS5prFY4Ns8finEacfJiZIkbj4rAhxBFW7xJy.jpg?r=89d",
+     "url": "https://www.netflix.com/watch/82111973",
+     "duration_sec": 4584,
+     "air_date": "2025-10-11"
     },
     {
-      "name": "كيم مين ها"
+     "number": 2,
+     "id": "82111974",
+     "title": "رجل الأسفلت",
+     "description": "في خضم الأزمة المالية الآسيوية، وبينما يتجرّع ألم خسارة جسيمة، يعاني \"تاي بونغ\" في إدارة شركة والده، لكنه سرعان ما يستعين بـ\"أوه مي سيون في تعلّم أسرار المهنة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ--8-VctbETuRxMct0COJG6fzQqyp4JzZ0HTBXdq46o8qy3-HyCedb6FngXrPfPZHwM6YGmnztTg25OTD3NH-fGlmPQtWVw8gqZ6Z-5upPxbrSKUAX1qxJm.jpg?r=586",
+     "url": "https://www.netflix.com/watch/82111974",
+     "duration_sec": 4324,
+     "air_date": "2025-10-12"
     },
     {
-      "name": "كيم مين سوك"
+     "number": 3,
+     "id": "82111975",
+     "title": "ضوء القمر في سيول",
+     "description": "بعد نجاتهما من الأزمة بأعجوبة، يواجه \"تاي بونغ\" و\"مي سون\" صعوبة في العثور على مكان لتخزين الأقمشة… غير أن الحل الذي توصّلا إليه لا يجلب سوى مشكلات جديدة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTM0A1XHiNc22U6utg55LTZjsDMraBq-Mb22z1LB-UtUdlXGiyVqDozzy4QbEEqEH63Z2wl8wL3I7hXpxIQ4SLjW-5_g6DyMj5I.jpg?r=126",
+     "url": "https://www.netflix.com/watch/82111975",
+     "duration_sec": 4766,
+     "air_date": "2025-10-18"
     },
     {
-      "name": "كوون هان سول"
+     "number": 4,
+     "id": "82111976",
+     "title": "  لا يمكن للريح أن توقفني",
+     "description": "يتقدّم \"تاي بونغ\" ليصبح الرئيس، ويشرع في بناء شراكة جديدة مع \"مي سون\"، ثم يتوجه إلى \"بوسان\" سعيًا وراء الفرص غير مدرك أن معاناة أخرى بانتظاره في الديار.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXKnuSNeHuqTWbNR0Dt3oowduYsLv28eZVAbAM5bwM58yjeKFB5fs6W39mgfdtPyUnIdoAFxCeXm60yQPdXOtdLDDR1GT4AyJsNF2qeVPdSI69IuOjdplrAT.jpg?r=8bc",
+     "url": "https://www.netflix.com/watch/82111976",
+     "duration_sec": 4010,
+     "air_date": "2025-10-19"
     },
     {
-      "name": "لي تشانغ هون"
+     "number": 5,
+     "id": "82111977",
+     "title": "الجنة حيث نحن",
+     "description": "ينجو \"تاي بونغ\" ووالدته من المحنة التي ألمّت بهما بمساعدة \"مي سون\". وسرعان ما تقع حادثة في \"بوسان\"، لم تكن في الحسبان، تثير ذعر \"تاي بونغ\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcUEvVIfkE_LW45rKD7ot1p19QPNWWXpJIdxxEmGTGbnREeXnr1Ghfyvn74ac3VJaQWUb9cd_i_0ad5kM8DG_EwGMh8S0opjRUYr1yEWzJypIs0kyTimUVbl.jpg?r=072",
+     "url": "https://www.netflix.com/watch/82111977",
+     "duration_sec": 3779,
+     "air_date": "2025-10-25"
     },
     {
-      "name": "كيم جاي هوا"
+     "number": 6,
+     "id": "82111978",
+     "title": "أسطورة الطموح",
+     "description": "بعدما يتخذ \"تاي بونغ\" خطوة جريئة في \"بوسان\"، تصبّ \"مي سون\" جام غضبها عليه، لكن سرعان ما يجتهدان معًا لتحسين الوضع، فينخرطان في مجال تصدير الأحذية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfxuPYM6oGNmPtblQDEkVJbgSttj-EVn0OnWCfZEHAWbTTDFA6lo4C8zPj8tJUOScqDhsxCW7v9UUH2eYSzUAI2Rk_oQjL1HY3yE0yZC_q7heyoyUeexWpIz.jpg?r=6af",
+     "url": "https://www.netflix.com/watch/82111978",
+     "duration_sec": 4179,
+     "air_date": "2025-10-26"
     },
     {
-      "name": "كيم سونغ إل"
+     "number": 7,
+     "id": "82111979",
+     "title": "معنى الحياة",
+     "description": "بعدما يتجاوز \"تاي بونغ\" و\"مي سون\" عقبة تواجههما أثناء تصدير أحذية السلامة، سرعان ما يتعرّضان لأخرى غيرها. وفي وقتٍ لاحق، يستلهم \"تاي بونغ\" فكرته المبتكرة التالية من لقائه بصديق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRp_VnvG1mnJkue7W29rynh5-Gxg004BHEYwlUZ_a_vVoENlwP-pmrtood7W6VKm8ySddvetkFTPoKLeXAZHY-DcPZ1vFZORGYc.jpg?r=f08",
+     "url": "https://www.netflix.com/watch/82111979",
+     "duration_sec": 3858,
+     "air_date": "2025-11-01"
     },
     {
-      "name": "لي سانغ جين"
+     "number": 8,
+     "id": "82111980",
+     "title": "  أيام الشباب المشرقة",
+     "description": "تتعرّض \"مي سون\" للتمييز في عملها مما يجعلها تخاطر وتضاعف جهودها لتحقيق أحلامها، في حين يتّجه \"تاي بونغ\" وفريقه إلى \"تايلاند\" لدراسة أوضاع السوق وتقييم الفرص المتاحة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQ_9Gx3lL382enylbjAdmY6uWgahXISr6Zxazkm91Z5j0rOdzHHlL1UB7kBxQsDkoLYlNLd70pQ44CAEPGNnjOBDKW0ewYbvbyY.jpg?r=9bd",
+     "url": "https://www.netflix.com/watch/82111980",
+     "duration_sec": 3988,
+     "air_date": "2025-11-02"
     },
     {
-      "name": "كيم جي يونغ"
+     "number": 9,
+     "id": "82111981",
+     "title": "  المشي نحو السماء",
+     "description": "حين يجد \"ما جين كو\" نفسه متورطًا في \"تايلاند\"، يسارع \"تاي بونغ\" و\"مي سون\" للبحث عن حل… بينما يحاولان أيضًا إنقاذ أعمالهما التجارية من الخسارة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZPs8jTd10bmzILsLDqruebF-fuCMounjA60PRSn02W0MxYyfZFp7er_BdInGxDEL_BHTD-JSMMfHZjqHTgEAuyIEA_u9fejab4.jpg?r=fe2",
+     "url": "https://www.netflix.com/watch/82111981",
+     "duration_sec": 3811,
+     "air_date": "2025-11-08"
     },
     {
-      "name": "كيم سانغ هو"
+     "number": 10,
+     "id": "82111982",
+     "title": "  أنت وأنا",
+     "description": "في \"سيول\"، يواجه الموظفون في شركة \"تيبون\" للتجارة خيبة مريرة. ومن ناحية أخرى، يخوض \"تاي بونغ\" و\"مي سون\" غمار علاقتهما التي تزداد قُربًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXDZ0u5KO3dH9DmbmzOw6K-KoghDPHDBy63jGtNGXcfYhGkJGEsy965vmDGnk5dJkV33G3ALSIXelU4pi_6y3vYzdPjBGWXTHQw.jpg?r=369",
+     "url": "https://www.netflix.com/watch/82111982",
+     "duration_sec": 3829,
+     "air_date": "2025-11-09"
+    },
+    {
+     "number": 11,
+     "id": "82111983",
+     "title": "سيأتي الحب غدًا",
+     "description": "يسعى \"تاي بونغ\" لإيجاد وسيلة تضمن له عقد شراكة تجارية مضمونة مع \"خدمة المشتريات العامة\"، فيما تكافح \"مي سون\" لكبح مشاعرها ورسم حدود لقلبها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbw2RUejDW-3nAvlWakuqbrTZEUE99-gbXcpK1Mz2S0MnITSWuIMNrGUsulWQ6HO0dmG_6h9G59wyTNesuxw1AHobEnKat2sNaEKHjdpsGYGb4tGgboonvu7.jpg?r=d3a",
+     "url": "https://www.netflix.com/watch/82111983",
+     "duration_sec": 4542,
+     "air_date": "2025-11-15"
+    },
+    {
+     "number": 12,
+     "id": "82111984",
+     "title": "سبب حياتي",
+     "description": "مع اشتداد المنافسة في المناقصة، يعمل \"تاي بونغ\" وفريقه لضمان عقد الصفقة، غير أن تصاعد التوتر يقلب مجرى الأمور رأسًا على عقب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVuPSA5lSxsnO125Zrq3GRe5uLYYzCWgCTB1nM0-pYZYGHhHYwkn6EUJadxC2wKv0-qA0iZxedNzUxrljMqbVZt24r1rl6PAnCmrNHLcL6rKyUh2z4QqAo9Y.jpg?r=119",
+     "url": "https://www.netflix.com/watch/82111984",
+     "duration_sec": 4197,
+     "air_date": "2025-11-16"
+    },
+    {
+     "number": 13,
+     "id": "82111985",
+     "title": "الحب يتجاوز الخوف",
+     "description": "بعد نجاتها من الموت بأعجوبة، تتغير مشاعر \"مي سيون\". وبينما تكافح شركة \"تيبون\" التجارية للالتزام بمواعيد التسليم، يغرق \"تاي بونغ\" في اليأس.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVSAbwR0A3wlcMI87jJYmrwc-gsJHhXwmu6kfmHoGy9hIiAnygzpQarqNxUuNAODfMxVkSbssNvvDP_BKVsTPivSAUEkPs4fycixxJEZEmdySxnp9d3Uc__Q.jpg?r=6a2",
+     "url": "https://www.netflix.com/watch/82111985",
+     "duration_sec": 4137,
+     "air_date": "2025-11-22"
+    },
+    {
+     "number": 14,
+     "id": "82111986",
+     "title": "  مولود في الريح",
+     "description": "بعدما يبرم \"تاي بونغ\" صفقة مع \"باك هو بيو\"، يشتعل غضب \"هيون جون بيو\". وفي تلك الأثناء، يذهب \"تاي بونغ\" و\"مي سيون\" في رحلة ترفيهية قصيرة مع المقرّبين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdVwB1Qafd9LJCWrS8miu7kr_pVRFj0rYdBu5rpkFm03m9gNlz456xO4isB5irgFD9O4darXoYn7tVlPW13CBVK4ZxKAFt64aLC22gdUQ6qCzUZnZ6ds71OT.jpg?r=14b",
+     "url": "https://www.netflix.com/watch/82111986",
+     "duration_sec": 4494,
+     "air_date": "2025-11-23"
+    },
+    {
+     "number": 15,
+     "id": "82111987",
+     "title": "  المباراة الأخيرة",
+     "description": "يهرع \"تاي بونغ\" وموظفوه لمساعدة والد \"سونغ جونغ باي\" في لحظة حرجة، لكن يبدو أن ما ينتظرهم لاحقًا هو أسوأ موقف يواجهونه على الإطلاق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdxqfD9kaTrI0ygX_iHAdR0-3L1k_kSwxcxPj6gD0YfxvHKRNyFdasXIyJdYijRa9znuoa-dEFQgGxYC2J8vrRGypeNircvDiSA.jpg?r=14f",
+     "url": "https://www.netflix.com/watch/82111987",
+     "duration_sec": 4639,
+     "air_date": "2025-11-29"
+    },
+    {
+     "number": 16,
+     "id": "82111988",
+     "title": "  التقينا بالطائر الأزرق، وتستمر الحياة",
+     "description": "يُقدِم \"تاي بونغ\" وزملاؤه على محاولة أخيرة لوضع حد لخلافهم مع عائلة \"بيو\"، فهل ينجحون ويستعيدون أعمالهم؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTpwzWhitI1NKoL4-atBef8a83_Lnd4HzjQ46JhEc_U1kicTk2DHCSde7nmEU7EzSUQoKoTfiBLxbZrggzZ_U1jQ6LfNP_MoAeg.jpg?r=b2f",
+     "url": "https://www.netflix.com/watch/82111988",
+     "duration_sec": 5193,
+     "air_date": "2025-11-30"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:02:13+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "لي جون هو"
+  },
+  {
+   "name": "كيم مين ها"
+  },
+  {
+   "name": "كيم مين سوك"
+  },
+  {
+   "name": "كوون هان سول"
+  },
+  {
+   "name": "لي تشانغ هون"
+  },
+  {
+   "name": "كيم جاي هوا"
+  },
+  {
+   "name": "كيم سونغ إل"
+  },
+  {
+   "name": "لي سانغ جين"
+  },
+  {
+   "name": "كيم جي يونغ"
+  },
+  {
+   "name": "كيم سانغ هو"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:23:16+00:00"
 }

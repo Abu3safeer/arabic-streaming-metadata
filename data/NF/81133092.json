@@ -1,55 +1,143 @@
 {
-  "platform": "NF",
-  "id": "81133092",
-  "url": "https://www.netflix.com/sa/title/81133092",
-  "type": "series",
-  "title": {
-    "ar": "لعبة الشهرة",
-    "en": "The Fame Game"
-  },
-  "description": {
-    "ar": "حين تختفي أشهر ممثلة في الهند، تؤدّي رحلة البحث عنها إلى الكشف عن حقائق مؤلمة تتوارى خلف زيف الواجهة البرّاقة لحياتها وعائلتها.",
-    "en": "When India’s most famous actress goes missing, the search for her chips away at the flawless facade of her life and family, revealing painful truths."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABb0-WL5ayptWO8LeVrHg_7N-hecOrLxAArRlFQBzcBW1ehuUQyV8b2D52SLjz6ceeED250ZKYw9JufzmrX-Mb6IF6iEwJhW5Fp14o0F23PZ85T8YpXxQkyrHmLsFxAoR-bdvRw.jpg?r=11e",
-  "backdrop": null,
-  "year": 2022,
-  "genres": [
-    "أعمال غموض"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "81133092",
+ "url": "https://www.netflix.com/sa/title/81133092",
+ "type": "series",
+ "title": {
+  "ar": "لعبة الشهرة",
+  "en": "The Fame Game"
+ },
+ "description": {
+  "ar": "حين تختفي أشهر ممثلة في الهند، تؤدّي رحلة البحث عنها إلى الكشف عن حقائق مؤلمة تتوارى خلف زيف الواجهة البرّاقة لحياتها وعائلتها.",
+  "en": "When India’s most famous actress goes missing, the search for her chips away at the flawless facade of her life and family, revealing painful truths."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABb0-WL5ayptWO8LeVrHg_7N-hecOrLxAArRlFQBzcBW1ehuUQyV8b2D52SLjz6ceeED250ZKYw9JufzmrX-Mb6IF6iEwJhW5Fp14o0F23PZ85T8YpXxQkyrHmLsFxAoR-bdvRw.jpg?r=11e",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABf6nDbwy8n6PKTWoIp2t_DDs-fy8GeXoVsgQBODgxkzmoZmoyWc37s9G2z65SVjAw_QKktdfWjK6AChMnzde4zTl4G3QeePHNZwZ.jpg?r=2d2",
+ "year": 2022,
+ "genres": [
+  "أعمال غموض"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 8,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81133093",
+   "title": "لعبة الشهرة",
+   "episodes": [
     {
-      "name": "مادهوري ديكسيت"
+     "number": 1,
+     "id": "81171287",
+     "title": "حلقة 1",
+     "description": "يطلق اختفاء \"أناميكا\" المفاجئ تحقيقًا في الأمر، وتكشف لمحات من الأسابيع التي سبقته عن التوتر في علاقتها الزوجية وعن حادثة مقلقة في المنزل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQ_ohyAowauLmxNW0gLsx-_8CsFmJQUtKWVpFdPOfSdF4s-4_z5Ey9JyAq_8gF3K95VR4wrTunEZ2XMLkS9Wv74E8hVfy4u7ZR2opeFQhEaTEAilWTm5B_6c.jpg?r=397",
+     "url": "https://www.netflix.com/watch/81171287",
+     "duration_sec": 2759,
+     "air_date": "2022-02-25"
     },
     {
-      "name": "سانجي كابور"
+     "number": 2,
+     "id": "81183500",
+     "title": "حلقة 2",
+     "description": "يقلق الجمهور على \"أناميكا\"، ويشكّ \"آفي\" في \"نيخيل\"، وتنعدم ثقة \"شوبها\" في \"مانيش\". أما \"أمارا\" فتستذكر توجّسات \"أناميكا\" من تطلّعها للتمثيل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSWXmKnpO9Yg8i_Z_5oZXTeNFKBiSvq6QdROp0Wj0ckQ7vPL44WSeZJV1Ih9RT1kh8qL1Cv2DpvRqaOiznvk9W-4ztYL2QnjCWQED50RBjcfT0xNyEsyJxap.jpg?r=f80",
+     "url": "https://www.netflix.com/watch/81183500",
+     "duration_sec": 2754,
+     "air_date": "2022-02-25"
     },
     {
-      "name": "ماناب كول"
+     "number": 3,
+     "id": "81183501",
+     "title": "حلقة 3",
+     "description": "تستجوب \"شوبها\" ممول فيلم \"نيخيل\" وتظهر حقائق حول ثروة \"أناميكا\" ومشكلة \"مانيش\" الصحية عبر لمحة من الماضي، وتتساءل \"أناميكا\" عما يخفيه \"آفي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcBqFFrpurOD4MrQDzNkvc10Xuzk9CPR-F0VG3exQbI3USPD9lSfb6L2J1tHVVUFpdLMr8uWrfrcXe7XLs3FLLybDnGqLbIASvyrhlanmQRicWOe-i_I1WIv.jpg?r=772",
+     "url": "https://www.netflix.com/watch/81183501",
+     "duration_sec": 2639,
+     "air_date": "2022-02-25"
     },
     {
-      "name": "راجشري ديشباندي"
+     "number": 4,
+     "id": "81183502",
+     "title": "حلقة 4",
+     "description": "تكشف الأسابيع الأولى عن جموح \"أناميكا\" المتزايد وعن مشادة تركت \"آفي\" في حالة اضطراب. وحاليًا، ينطلق \"بيلي\" في محاولته للعثور على \"أناميكا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfnOx6j7gVT5MDUmAT1Lw14CxuzzpkibyYv7P2XdlT7Bxeya3yTxDgUg50MB04GwDAGxqby6FfRsjwCaho6z3c7nUEKXkF9p1TQxfT0RYCGZHRhQ0IBgWREZ.jpg?r=1d0",
+     "url": "https://www.netflix.com/watch/81183502",
+     "duration_sec": 2755,
+     "air_date": "2022-02-25"
     },
     {
-      "name": "موسكان جافري"
+     "number": 5,
+     "id": "81183503",
+     "title": "حلقة 5",
+     "description": "يسبب اكتشاف \"شوبها\" الخطير المزيد من الجدل داخل العائلة. وفي الماضي، يدفع الضغط \"أمارا\" إلى حافة الانهيار، وتواجه \"أناميكا\" خطرًا ما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABW6IMcw6AXXWAK2sJqve28rByP0IoYub1cnQ-JH3ZOXr-f7wdTp3fevT1cvkjB2aokyqJl7rdrMgWf51BtgPqLiu36Fv8MQECsK4Ec8ilUyUv-OFoxG2kDEp.jpg?r=0ad",
+     "url": "https://www.netflix.com/watch/81183503",
+     "duration_sec": 2628,
+     "air_date": "2022-02-25"
     },
     {
-      "name": "لاكشفير سينغ ساران"
+     "number": 6,
+     "id": "81183504",
+     "title": "حلقة 6",
+     "description": "توضح زيارة مزرعة \"مانيش\" الأمور لـ\"أناميكا\". وفي الحاضر، يخيّم التوتّر على الإطلاق الموسيقي لفيلم \"أناميكا\" و\"مانيش\" وسط أنباء عن جريمة قتل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABS811IlqMPyy6jvzlhejESBR880uRl_GN8EsRtZu5J95vwGJxsn6wB6the6NErLv0vcpZw9YhG7CWURj973g62D7xmlKb0esQymEqZS-HGTfa_K7H2xY2WEJ.jpg?r=da2",
+     "url": "https://www.netflix.com/watch/81183504",
+     "duration_sec": 2679,
+     "air_date": "2022-02-25"
     },
     {
-      "name": "غاغان أرورا"
+     "number": 7,
+     "id": "81183505",
+     "title": "حلقة 7",
+     "description": "يهرع فريق الشرطة لتعقّب موقع دليل مثير للقلق، في حين تحثّ \"شوبها\" \"آفي\" على إخبارها بما يعرفه… فيفشي لها أسرار عائلته المدمّرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRrdgOBwD8ikcFH5j6qtc-M-qCxUfi5mJgtdCWwwJRwCFZBQ2AgNU-_vhuBibdtmQG-CLNQFURPRVQgRqSybphwCh7dmZKOZmXwdWvlLKVL3b5f7GC8wrThb.jpg?r=593",
+     "url": "https://www.netflix.com/watch/81183505",
+     "duration_sec": 3276,
+     "air_date": "2022-02-25"
     },
     {
-      "name": "سوهاسيني مولاي"
-    },
-    {
-      "name": "شوبهانجي لاتكار"
+     "number": 8,
+     "id": "81183506",
+     "title": "حلقة 8",
+     "description": "تُشعل واقعة أليمة غضب الجمهور. وفي حين لا تستطيع \"شوبها\" التخلّص من حدسها بشأن مكان وجود \"أناميكا\"، هناك شخص آخر يعلم أكثر ممّا يبديه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABe2k467eGz_ZaomV0Of4bLXJMh4hidM84BHgfzu06nSG4J3IAzcl1gpTWzxjRNE-59jqsBDWw1pUSsPfo1OXUfA42O04eQV9QzIpJu1ftuaUWWaQ8NWPypjQ.jpg?r=9dd",
+     "url": "https://www.netflix.com/watch/81183506",
+     "duration_sec": 3013,
+     "air_date": "2022-02-25"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:49:59+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "مادهوري ديكسيت"
+  },
+  {
+   "name": "سانجي كابور"
+  },
+  {
+   "name": "ماناب كول"
+  },
+  {
+   "name": "راجشري ديشباندي"
+  },
+  {
+   "name": "موسكان جافري"
+  },
+  {
+   "name": "لاكشفير سينغ ساران"
+  },
+  {
+   "name": "غاغان أرورا"
+  },
+  {
+   "name": "سوهاسيني مولاي"
+  },
+  {
+   "name": "شوبهانجي لاتكار"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:14:40+00:00"
 }

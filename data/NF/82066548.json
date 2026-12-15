@@ -11,17 +11,55 @@
   "ar": "عِش تجربة تأخذك إلى قلب أحدث المهمات الفضائية لحظة بلحظة عبر البث المباشر لوكالة \"ناسا\". (حدث مباشر باللغة الإنجليزية).",
   "en": "Experience the latest space missions in real-time through NASA's live feed. (Live event in English.)"
  },
- "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABdQW864TQW2xDWfMuIgm_gAvOC_8KzifRTOndhJ1GfuZnhGwHUxKJ86ue50EIBgwOHCzoXOy54f3eOJoVj10ofCrzZHaHzmsHhRT.jpg?r=eb0",
- "backdrop": null,
- "year": 2025,
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABdQW864TQW2xDWfMuIgm_gAvOC_8KzifRTOndhJ1GfuZnhGwHUxKJ86ue50EIBgwOHCzoXOy54f3eOJoVj10ofCrzZHaHzmsHhRT.jpg?r=eb0",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABdQW864TQW2xDWfMuIgm_gAvOC_8KzifRTOndhJ1GfuZnhGwHUxKJ86ue50EIBgwOHCzoXOy54f3eOJoVj10ofCrzZHaHzmsHhRT.jpg?r=eb0",
+ "year": 2026,
  "genres": [
   "ذو اهتمام خاص"
  ],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 3,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "82066549",
+   "title": "‫ناسا+ بث مباشر على Netflix",
+   "episodes": [
+    {
+     "number": 6,
+     "id": "82077651",
+     "title": "مهمة ناسا أرتميس 2: عودة الطاقم إلى الأرض",
+     "description": "بعد رحلة تاريخية حول القمر، يعود طاقم مهمة \"أرتميس 2\" إلى الأرض بالهبوط في مياه المحيط الهادئ. (تسجيل مباشر باللغة الإنجليزية).",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/IECxc9nytJid-9KctTBNxVBdjj0/AAAABewVaLpBduIa7s0nKrkvXcaBqF1j7_vgzb1LG7OFhGuL9Xx2UGujwrVML7YQNTCJKdyYwhQ2jyzFAbW6vjH0Q94WvrjsTnEOQfE.jpg?r=891",
+     "url": "https://www.netflix.com/watch/82077651",
+     "duration_sec": 14032,
+     "air_date": "2026-05-20"
+    },
+    {
+     "number": 5,
+     "id": "83073919",
+     "title": "مهمة ناسا أرتميس 2: التحليق نحو القمر",
+     "description": "يدور أربعة رواد فضاء حول الجانب البعيد من القمر ويبثّون تفاصيل ما يشاهدونه على سطحه لحظة بلحظة. (تسجيل مباشر باللغة الإنجليزية). ",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/IECxc9nytJid-9KctTBNxVBdjj0/AAAABewVaLpBduIa7s0nKrkvXcaBqF1j7_vgzb1LG7OFhGuL9Xx2UGujwrVML7YQNTCJKdyYwhQ2jyzFAbW6vjH0Q94WvrjsTnEOQfE.jpg?r=891",
+     "url": "https://www.netflix.com/watch/83073919",
+     "duration_sec": 36611,
+     "air_date": "2026-05-20"
+    },
+    {
+     "number": 1,
+     "id": "83073915",
+     "title": "انطلاق مهمة ناسا كرو-11 بالتعاون مع شركة سبيس إكس",
+     "description": "تُطلق \"ناسا\" مهمتها الفضائية \"كرو-11\" بالتعاون مع شركة \"سبيس إكس\" نحو محطة الفضاء الدولية. (تسجيل مباشر باللغة الإنجليزية)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXCrCPLWO-waBM_XnXyXIGuUOWW8O2z4PSpLcLPS2WInH1HazPWlc3rQjG4_DMec7l7h9rNhEAsIUvFWk4UNdF-lTb5MVRuYOXeyEKhKnIKE3Dkc1I8cyB6N.jpg?r=379",
+     "url": "https://www.netflix.com/watch/83073915",
+     "duration_sec": 22119,
+     "air_date": "2026-05-20"
+    }
+   ]
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "netflix-web+graphql",
- "fetched_at": "2026-12-15T06:11:46+00:00"
+ "fetched_at": "2026-12-15T13:17:14+00:00"
 }

@@ -1,58 +1,1311 @@
 {
-  "platform": "NF",
-  "id": "70143811",
-  "url": "https://www.netflix.com/sa/title/70143811",
-  "type": "series",
-  "title": {
-    "ar": "الفتاة النمّامّة",
-    "en": "Gossip Girl"
-  },
-  "description": {
-    "ar": "يبدو أن هؤلاء الطلاب المرفّهين بإحدى المدارس الخاصة في \"مانهاتن\" ينجحون في الإفلات بأفعالهم دائمًا، لكن ثمة مدونة غامضة تراقب كل تحركاتهم وتكشفهم.",
-    "en": "These hyperprivileged Manhattan private-school kids seem to get away with everything. Except an anonymous blogger is watching their every move."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVouUZnRTbs5UHaP8HhYa1U8E8GpBG4QClpbvvkxYmLGXNKAIfADoQ7CHe1QbZXgRgGCJIenHjv0ieNE4S_hhpDe9Bu3lToQR3E3.jpg?r=9f4",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABY8p9OE-MLw9je6d6NqGh2_ex0WJjPgFNuR5XU5nsrfTt1XjNlv2Q8J--Mme4JOOZu1o8ZlVHUv329f4H5wRuZJE_YOHs9bprdVc.jpg?r=fe9",
-  "year": 2012,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "70143811",
+ "url": "https://www.netflix.com/sa/title/70143811",
+ "type": "series",
+ "title": {
+  "ar": "الفتاة النمّامّة",
+  "en": "Gossip Girl"
+ },
+ "description": {
+  "ar": "يبدو أن هؤلاء الطلاب المرفّهين بإحدى المدارس الخاصة في \"مانهاتن\" ينجحون في الإفلات بأفعالهم دائمًا، لكن ثمة مدونة غامضة تراقب كل تحركاتهم وتكشفهم.",
+  "en": "These hyperprivileged Manhattan private-school kids seem to get away with everything. Except an anonymous blogger is watching their every move."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVouUZnRTbs5UHaP8HhYa1U8E8GpBG4QClpbvvkxYmLGXNKAIfADoQ7CHe1QbZXgRgGCJIenHjv0ieNE4S_hhpDe9Bu3lToQR3E3.jpg?r=9f4",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABY8p9OE-MLw9je6d6NqGh2_ex0WJjPgFNuR5XU5nsrfTt1XjNlv2Q8J--Mme4JOOZu1o8ZlVHUv329f4H5wRuZJE_YOHs9bprdVc.jpg?r=fe9",
+ "year": 2026,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": 6,
+ "episodes_count": 121,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "70079096",
+   "title": "موسم 1",
+   "episodes": [
     {
-      "name": "بليك ليفلي"
+     "number": 1,
+     "id": "70212576",
+     "title": "حلقة تجريبيّة",
+     "description": "يعلم المراهقون المميزون في المدرسة الإعدادية في \"الناحية الشرقية العليا\" لمنهاتن أن \"سيرينا فان دير وودسن\" قد عادت.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRykVIxVOirYSt0U9PB7le0lTSjCuVg36U0yLk-x0R8yBAI6vqpV17wNbN7o1levzPPYK0MMz6eKVgdUQ6iumYRSMdp6JtCF-eQ.jpg?r=324",
+     "url": "https://www.netflix.com/watch/70212576",
+     "duration_sec": 2554,
+     "air_date": "2026-07-16"
     },
     {
-      "name": "لايتن ميستر"
+     "number": 2,
+     "id": "70212577",
+     "title": "الفطور الصاخب",
+     "description": "في أعقاب فضيحة حفلة \"قبلة على الشفاه\"، تحظى \"سيرينا\" باستقبال بارد من صديقتها المفضلة \"بلير\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbKkjZ4b4nx7M00cwlp6fPCB1eVIDl_qg70Pj4i9LCDc2OfVhyunNLLWIZMfVt0RlYaIOnWTIoBGKu41iFPDMbS3h8kpxvYxviQJqalpebgc6fNPQ8lmRPdf.jpg?r=8ce",
+     "url": "https://www.netflix.com/watch/70212577",
+     "duration_sec": 2221,
+     "air_date": "2026-07-16"
     },
     {
-      "name": "بين باجلي"
+     "number": 3,
+     "id": "70212578",
+     "title": "آيفي السامة",
+     "description": "تكتشف \"بلير\" أسرارًا فاضحة حول \"سيرينا\" قد لا تظل مجهولة بعد الآن.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcg-_fafS52Rtim3CMVOmv9Px3vJK9FGB-oiG9JTjUqJYf31W0r9iERsAr6POmgkxFzg-Jb3zqdl_0oxZU0bQqlGO4NwPBLFs3YnIv6lAc6uBavkuzQ8e2hB.jpg?r=97c",
+     "url": "https://www.netflix.com/watch/70212578",
+     "duration_sec": 2386,
+     "air_date": "2026-07-16"
     },
     {
-      "name": "تشيس كراوفورد"
+     "number": 4,
+     "id": "70212579",
+     "title": "أخبار سيئة يا بلير",
+     "description": "تتحمس \"بلير\" جدًا عندما تختارها والدتها لتكون الوجه الجديد لخط الأزياء.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSjNOCwcrToARYW0df1lCQXh1oJozxEzKrdN2kDAFirtbdeZdXK9lcYewP7kzRcZsolr_e9HX0TpF-ao9MmlytQYMYmoijMBqvAfAD8SmTOlay0LUMOSUM1U.jpg?r=faf",
+     "url": "https://www.netflix.com/watch/70212579",
+     "duration_sec": 2447,
+     "air_date": "2026-07-16"
     },
     {
-      "name": "إد وستويك"
+     "number": 5,
+     "id": "70212580",
+     "title": "تحدّي الشيطان",
+     "description": "يضع \"دان\" خططًا مُحكمة لاستهواء \"سيرينا\" في أول موعد رسمي لهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABepkjWEZLNE8uCCHvHikrr4f9iIMFsKLNlsLBTa3PVA9nOAIv65GBctR-hBf_IM57cg8M7IIY08cdYvNTIvQu2voeHEKXFy6Xc-SQfP3-G47pHO91MkrvWoA.jpg?r=523",
+     "url": "https://www.netflix.com/watch/70212580",
+     "duration_sec": 2319,
+     "air_date": "2026-07-16"
     },
     {
-      "name": "كيلي راذرفورد"
+     "number": 6,
+     "id": "70212581",
+     "title": "حكاية الوصيفة",
+     "description": "يشعر \"دان\" بالحيرة في مشاعره بين فتاتين بعد عودة صديقة الطفولة \"فانيسا\" والتي تعرب عن مشاعرها تجاهه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbK3-yGC-SYRpsO5gWqUlgMGC5n0RsBh5B9e6w12AAKtpVNW5Xc6NYsILA4Wc96C1U_s9Rp3spKvFSCXKFcCs9mENhADlglvS5Iw6hvWoboD_o8_HvfgPIpT.jpg?r=444",
+     "url": "https://www.netflix.com/watch/70212581",
+     "duration_sec": 2493,
+     "air_date": "2026-07-16"
     },
     {
-      "name": "ماثيو سيتل"
+     "number": 7,
+     "id": "70212582",
+     "title": "فيكتور، فكترولا",
+     "description": "تبوح \"سيرينا\" و\"دان\" بمشاعرهما أخيرًا، فيما تنتشر الخيانات في أنحاء \"نيويورك\" في ظل انكشاف سرٍ لكل من \"بلير\" و\"جيني\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSc-NnkTX2vlCuuwVksdyH4cUc5ih7zpkOR6Hak8cK59wzF8JgWEF7M0SxF1DY-NG6wwkwFgOWyPwwD9RY-FFEENjUJStmzz_Rga0yoCdP_eEdZ2VwuXrsPF.jpg?r=a54",
+     "url": "https://www.netflix.com/watch/70212582",
+     "duration_sec": 2468,
+     "air_date": "2026-07-16"
     },
     {
-      "name": "تايلور مومسن"
+     "number": 8,
+     "id": "70212583",
+     "title": "سبع عشرة شمعة",
+     "description": "ترسم \"بلير\" البسمة على وجهها في حفل عيد ميلادها الـ 17 وتحاول إخفاء الحقيقة عن أصدقائها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUXYBIMtbQ4Pz5skoFDOdHfJwFmCrY0gahJy1qogvoCXDeTh8N7RVrswg-hNJxg0n3lJkGfzGERCGAjDc1XaumSisCaxYYULXVXc9X7dKeof4Fhi8Ye4KVao.jpg?r=06c",
+     "url": "https://www.netflix.com/watch/70212583",
+     "duration_sec": 2355,
+     "air_date": "2026-07-16"
     },
     {
-      "name": "جيسيكا زور"
+     "number": 9,
+     "id": "70212584",
+     "title": "فطيرة بلير والدورف",
+     "description": "عندما يكتشف \"دان\" أن \"سيرينا\" وعائلتها يحتفلون بـ \"عيد الشكر\" بمفردهم، يدعوهم بعفوية لقضاء العطلة مع عائلته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeHpLthQQwfooRMsuran1LmREjStBkDfG-QpgQ8SaGLYpplKY3aLr9TDwywqV089VG25WjyhTO0FWR7kW64r687xQUVxQGu0-Is.jpg?r=e84",
+     "url": "https://www.netflix.com/watch/70212584",
+     "duration_sec": 2455,
+     "air_date": "2026-07-16"
     },
     {
-      "name": "زوزانا شادکافسکی"
+     "number": 10,
+     "id": "70212585",
+     "title": "أهلًا أيها المجتمع",
+     "description": "لا تنوي \"سيرينا\" مطلقًا حضور حفل التعارف المقبل... وذلك حتى تخبرها جدتها \"سيسي\" بأنه يجب عليها الحضور.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWTyBXtE7MC0BsnsNK1awaI18ZURV1VBF9rlKs5RmGlHthsd_JiIVQGqsYm3Bqe2ufwQjhes3vU80OSPMW7L72_pN2EjDDD2dC4irWQ6Uzln63ve5eD3lHNu.jpg?r=f48",
+     "url": "https://www.netflix.com/watch/70212585",
+     "duration_sec": 2484,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 11,
+     "id": "70212586",
+     "title": "عيد رومان",
+     "description": "عندما يصل والدها إلى المنزل لقضاء العطلة بصحبة ضيف غير متوقع، تجد \"بلير\" صعوبة في إخفاء خيبة أملها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZykBIdL0tPH8QBV-I9jqT0un22ZvzkEEpwZp2CcdqBjNNTjdCGdkGALyYO0sd4gNB3aXrw1b8c-WZChJZSEkjwDVfnO-QunXtI.jpg?r=50e",
+     "url": "https://www.netflix.com/watch/70212586",
+     "duration_sec": 2511,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 12,
+     "id": "70212587",
+     "title": "أكاذيب المدرسة",
+     "description": "تقتحم المجموعة مسبح المدرسة لقضاء ليلة ممتعة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYyoYTzqyd5BDNRBeh79-5oxlm5U5PItMNAcuD_TWqUL5oKPZB_xejpssZ00Hfyr2jFHa5hUhYXpllcfRnkm0O8XpylyizbedDsC1QM5Z5bEh4P_v9TW8Pr-.jpg?r=001",
+     "url": "https://www.netflix.com/watch/70212587",
+     "duration_sec": 2506,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 13,
+     "id": "70212588",
+     "title": "خيط رفيع بين تشاك ونايت",
+     "description": "تستمتع \"فتاة النميمة\" بنشر خبر رؤية \"سيرينا فان دير وودسن\" وهي تشتري اختبار حمل، والخبر ينتشر كالنار في الهشيم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbu1KUXrfnFoFzx7znDnmNf0hQyT9nkmDrkGafpaFPTpvil9cmkABObGu9edo8zj9LCFCntzHvR8k7bC4rDVrpjfs_n8930kelF3DUHFnpttCGgGRXZ68F6p.jpg?r=b13",
+     "url": "https://www.netflix.com/watch/70212588",
+     "duration_sec": 2489,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 14,
+     "id": "70212589",
+     "title": "مشروع بلير الساقط",
+     "description": "تعود \"بلير\" إلى المدرسة بعد خسارتها منصب \"كوين بي\"، وتجد \"سيرينا\" صعوبة في العيش مع أخيها غير الشقيق \"تشاك\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR7rD7oiCkm4wwxdvTTSbX9kjKg-OH35tvc6xPp_oNnb2431F9yHq5ASwNe3JOgdr3cdU5i47x6qEzXLfpM8a7U0wfaLrx6oBw4L3hFq0dlROn6xZ9op7A2K.jpg?r=41e",
+     "url": "https://www.netflix.com/watch/70212589",
+     "duration_sec": 2321,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 15,
+     "id": "70212590",
+     "title": "بحثٌ يائس عن سيرينا",
+     "description": "ينقلب عالم \"سيرينا\" رأسًا على عقب عندما تعود شريكتها السابقة في الجريمة \"جورجينا سباركس\" إلى مانهاتن لإثارة المتاعب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQv2G02tl9bPVO6di6R-ApTQZodR1sZWFdHGwSZTUW8L7MdR2_DPX_bwdFkq3EvkyHVhtxuUdfgGVhTRco5et2jNJk2friUcmowPTePZbkse3p4hlbb4Xsm0.jpg?r=8ff",
+     "url": "https://www.netflix.com/watch/70212590",
+     "duration_sec": 2439,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 16,
+     "id": "70212591",
+     "title": "كلّ شيءٍ عن أخي",
+     "description": "تصعّد \"بلير\" و \"جيني\" حرب الشهرة عن طريق نشر إشاعات فاضحة عن بعضهما من خلال \"فتاة النميمة\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZIBo3MQT0nyebnxGJtasUGjaSiiA3cRVZlmdP2sfeXdHvMhv5wO99OTBhPa_M-cSJldGzPS7UeMNmhthbYeDp33kHIr4QXalT6CsZfVgPUlXvs6Sop4cxDy.jpg?r=15c",
+     "url": "https://www.netflix.com/watch/70212591",
+     "duration_sec": 2500,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 17,
+     "id": "70212592",
+     "title": "امرأة على الحافّة",
+     "description": "تكشف \"جورجينا\" السبب الحقيقي وراء فرار \"سيرينا\" إلى مدرسة داخلية في مانهاتن، وسرعان ما تعود \"سيرينا\" إلى عاداتها القديمة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTgCzJSkxG6SSTPTzxmLSENucJGFNrRHkVVKdpF_GNr_d-hg1gUziDyLEuFTZIw63WOBYA6gXqlY9apkV6YvWbxlMok_bxfCVAZF6pCnE1sPOowFw8wY8FyM.jpg?r=c6b",
+     "url": "https://www.netflix.com/watch/70212592",
+     "duration_sec": 2492,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 18,
+     "id": "70212593",
+     "title": "أفعل الكثير من أجل لا شيء",
+     "description": "مع وضع سمعة \"سيرينا\" على المحك، تتولى \"بلير\" الأمور بنفسها للتعامل مع \"جورجينا\" المتلاعبة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRive1HEhWJ6urfXjpEjmzvkfwOKI3o9XirAVhgWyQ4NzTW49rPI7e_OQUg0tjgbxzT_sfl35gY8zTdX2HMXuJIsBpx9OG3tfFbS5FdcOdJtL6ZKaro98wSS.jpg?r=e14",
+     "url": "https://www.netflix.com/watch/70212593",
+     "duration_sec": 2511,
+     "air_date": "2026-07-16"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:18:56+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "70096958",
+   "title": "موسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "70212594",
+     "title": "صيفٌ رائعٌ نوعًا ما",
+     "description": "تذهب \"فتاة النميمة\" إلى شرق \"همبتونز\" بينما تقترب نهاية الصيف. تتظاهر \"سيرينا\" و\"نايت\" بعلاقة وهمية لإخفاء علاقته بامرأة متزوجة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbyjfmLr5hno5pbWui0aaFNz0novuMlnJUGZmdCtyKuUI9oig2HSQU6STcyyeWF3iIYAGWLKLOhTidhQmIXI-bfsi79GamWoMlkLjJmq70FUpLWg41OJO9CA.jpg?r=ed6",
+     "url": "https://www.netflix.com/watch/70212594",
+     "duration_sec": 2462,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 2,
+     "id": "70212595",
+     "title": "لم يسبق لي أن أكون مع ماركوس",
+     "description": "تشعر \"بلير\" بسعادة لمواعدة شخصٍ من العائلة الملكية، ولكن لدى \"تشاك\" الماكر خطط أخرى لها. وتوافق \"سيرينا\" و \"دان\" على سرية ارتباطاتهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTX3SVzF4Dp5EwbUNIZQs394k86u7fSjz_G3uvwOGn3sIpkoBdQRwX9vaFoRiMouSSEtcKQnAYbokSw3JATZLpKIJMg05wXfSGF6j1T-VtIialRitm0WLGEh.jpg?r=213",
+     "url": "https://www.netflix.com/watch/70212595",
+     "duration_sec": 2475,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 3,
+     "id": "70212596",
+     "title": "الليلة المظلمة",
+     "description": "يجب على \"سيرينا\" و \"دان\" حل مشاكلهما عندما يعلقان في المصعد. تتساءل \"بلير\" و\"تشاك\" عن سبب غياب العاطفة في علاقتهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf5JVQIXagnLOTuDgahAVUJh8DyXy0XwBw3qirEXwYP-S3i1RTPyprvuwesFsHq25PPYybr2H69DuQAeDrHhLV_hi1WUAVe0jRBuTWpyUfbss04IzNz3jlRr.jpg?r=889",
+     "url": "https://www.netflix.com/watch/70212596",
+     "duration_sec": 2482,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 4,
+     "id": "70212597",
+     "title": "الملفات السابقة",
+     "description": "عندما تلاحظ \"سيرينا\" تودد \"دان\" إلى الفتاة الجديدة في المدرسة، تقرر \"بلير\" المخلصة ورفاقها إحباط محاولات \"أماندا\" الرومانسية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWUVSWC8X-6hNn9W9IORYqAsKpSDbNCemUmmi1jGnNqk_PMlmXMzFPT1lfzCX5g26q7qlcUEWNjd5e2eDcmcZO1_Y-avb8UkD7E_sR8ijh31VXo3u0-9cQ89.jpg?r=72f",
+     "url": "https://www.netflix.com/watch/70212597",
+     "duration_sec": 2482,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 5,
+     "id": "70212598",
+     "title": "سيرينا تسطع أيضًا",
+     "description": "تفسد \"بلير\" العرض الخاص بوالدتها في أسبوع الموضة، فيما يبدأ \"دان\" الخروج مع \"تشاك\" ويدرك أن التصرف بطريقة سيئة يسبب المخاطر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXa-uE7Q_tJ0yR4lUUYEkBeCjcQ1f6y-OnghoS0L8yFoszE-PPt37_O2tEei1z5RlTsLBdnDZ45It9_zncPTlhUDaCzzLzwsbHdX-Ca2AVAUmdj8bw_An7Q1.jpg?r=d32",
+     "url": "https://www.netflix.com/watch/70212598",
+     "duration_sec": 2512,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 6,
+     "id": "70212599",
+     "title": "نيو هايفن يمكنها الانتظار",
+     "description": "بعد خوض مشاحنة، تقرر \"سيرينا\" عدم التصالح مع\"بلير\"، فيما يحصل \"تشاك\" على ترحيب خاص أثناء زيارته لجامعة \"ييل\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABec2lHE5sn2gpTEUF5svWoGpJ4Pk0m9a6xJ7bgnF3tbZdccq-VJEddkqBT3b0TDO7AmUag0iXnaJWykQPORj-GJk4d4rY87EuOeqqouZo-sTRQ9YKi1s0d6l.jpg?r=25b",
+     "url": "https://www.netflix.com/watch/70212599",
+     "duration_sec": 2515,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 7,
+     "id": "70212600",
+     "title": "تشاك في الحياة الواقعية",
+     "description": "تسعى \"بلير\" للانتقام من خلال تحريض \"تشاك\" لإغواء \"فانيسا\". وتثور \"سيرينا\" في حفل \"ليلي\". ويكتشف \"دان\" و \"جيني\" سرًا كان يُخبئه \"نايت\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfMoPnfHc-_eLSMzrTv2i0A2XOMYJGPrrsM9k7G2DBhctXtdf1b0cgjFpE0I8Isxd8qnI-JVQO-S4nr1rfAa8QcaRgsUKBr3Z6NDd3aPiEbt6GGQ86mpYruY.jpg?r=4bb",
+     "url": "https://www.netflix.com/watch/70212600",
+     "duration_sec": 2514,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 8,
+     "id": "70212601",
+     "title": "مجموعة ملابس جاي",
+     "description": "تصادق \"جيني\" إحدى عارضات الأزياء التي تشجعها على التعبير عن الجانب الجامح من شخصيتها، وتكتشف \"سيرينا\" التوافق بينها و بين أحد الفنانين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQREX8wyeWGHuprKqm3QNav4mvVvD3dWN5sbxOtSHhX3tLjRVqj4bfANL69pS7lp7tt5WuMvySTqkTEdsq2NLdX4TDrJUAB97mmsVNINvMYJnTzFagzc18uo.jpg?r=734",
+     "url": "https://www.netflix.com/watch/70212601",
+     "duration_sec": 2513,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 9,
+     "id": "70212602",
+     "title": "قد تسيل الدماء",
+     "description": "تدرك \"سيرينا\" أن \"آرون\" قد أخفى عنها سرًا، وتخطط \"جيني\" و\"أغنيس\" لعرض أزياء جنوني. أما \"بلير\"، فترافق ابنة متبرعَيْن لـ\"ييل\"",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbz546HgDAAMNACyQYrAdmjjY5kKFrTVeDS1Yl6fFCTFeuFAfrYk5GE9Ms1WHmt0h9gYgAsuVoCNCH3JFsI2N3hmYYb-Jtw4eu-DyWA0TCGty2u_cQ0RyHqE.jpg?r=47f",
+     "url": "https://www.netflix.com/watch/70212602",
+     "duration_sec": 2507,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 10,
+     "id": "70212603",
+     "title": "نارٌ من الغرور",
+     "description": "يحاول \"دان\" التقرب من \"بارت باس\" على أمل كتابة مقالة لفضحه، ولكن تسوء الأمور عندما يكتشف \"تشاك\" ذلك.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXCXBRzGJdSA2r_Kj7h_m-IeB4n0KHgBC9zndYWHtrB2DHjSxuKg2W8HlU5YO6Eg35XQcCoSbOcXGyujScJsaE2bnZT2mD7jd-PgNGgpYT4uhV1JAjB6fAc0.jpg?r=531",
+     "url": "https://www.netflix.com/watch/70212603",
+     "duration_sec": 2515,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 11,
+     "id": "70212604",
+     "title": "أرتشيبالد الرائع",
+     "description": "يُدمر حبيب والدة \"بلير\" الجديد عادات عيد الشكر المفضّلة لديها، فيما تُخفي \"سيرينا\" ماضيها عن \"آرون\"... ليعمد \"دان\" إلى كشفه لاحقًا. ",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdkmg8QqXE4J4iCx_i3ECLEy1vWNKERbAAuxtduHh1oI2ofXFKvOv1L2u7mgMwK9HBZKE-O8akiVjAgR9NTmuvj_uBkwNDYRa86kBXL3DPm4fMWwb_FI5pkZ.jpg?r=0de",
+     "url": "https://www.netflix.com/watch/70212604",
+     "duration_sec": 2526,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 12,
+     "id": "70212605",
+     "title": "إنها كذبةٌ رائعة",
+     "description": "خلال \"حفل ندفة الثلج\" السنوي، تتراهن \"بلير\" و\"تشاك\" على من يستطيع العثور على موعد مثالي للآخر. تُبدي حبيبة \"آرون\" اهتمامها بـ \"دان\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQNvdHoCxS-m9IUtft_G5Lgzt5fu5MFwh00iRsz3BTECe3ThhHghW5vhBU6x5fbAgfJLZnCJ1P3i4XJu8zL78WgluCf1SBshsm9gOaTzb6FTHtAKBFXBG25W.jpg?r=300",
+     "url": "https://www.netflix.com/watch/70212605",
+     "duration_sec": 2502,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 13,
+     "id": "70212606",
+     "title": "يا أخي، أين أنت يا بارت؟",
+     "description": "تؤثر أحداث مفاجئة ومأساوية على حياة جميع من في \"الناحية الشرقية العليا\" وخصوصًا على \"تشاك\" وعائلة \"فان دير وودسن\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWdKrYBh_vSdsGJgpINac5fhao3EX7KZqoPn82DrzPPJWowQFVxqVVMt50WOKHFRiYENc3f0ZHXHiMpC77oe1iWdlth5_hXKBOZ4RT5wsYakMoAtV5TINNFc.jpg?r=9e6",
+     "url": "https://www.netflix.com/watch/70212606",
+     "duration_sec": 2527,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 14,
+     "id": "70212607",
+     "title": "في عالم من آل باس",
+     "description": "يظهر \"جاك باس\" عم \"تشاك\" على الساحة. في الوقت نفسه، تعود \"جيني\" إلى المدرسة وتتحدى الفتيات اللئيمات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXtPx56nl6soTTSWSK7JMvI3mlqBwkwag4E_avME_nvki5J86RwVLPKGSW1y7F2zivzr9zLqmLoqyTkfN8xiA87sHZpReq5xR_coDqq-kOryzdJFIYovgWYN.jpg?r=67f",
+     "url": "https://www.netflix.com/watch/70212607",
+     "duration_sec": 2479,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 15,
+     "id": "70212608",
+     "title": "ذهب مع الرغبة",
+     "description": "يعلم الجميع عن مصير إمبراطورية عائلة \"باس\" بعد قراءة الوصية، فيما يكتشف \"دان\" السر الخفي بين \"روفس\" و\"ليلي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABd6wh9W6kVkji5sFST39clcqvbP6-GkRd4LjppXPvq1velpd4Ua5KLPX6ydEWoXxbaP_8Hh9GymQutQpiOJG3dJNxkGYYIYWbC6mTkUyTNDtag8rl_D9WJJN.jpg?r=a91",
+     "url": "https://www.netflix.com/watch/70212608",
+     "duration_sec": 2512,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 16,
+     "id": "70212609",
+     "title": "قُبِلتُ في يال",
+     "description": "مَن مِن الطلاب سيتم قبوله في جامعة \"يال\"؟ يتحد \"تشاك\" مع حليف غير متوقع في حربه مع \"جاك\" للسيطرة على شركة \"باس للصناعات\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABazOfe462tk4ainBGE000Kz_mhIRbrlRxUrPFBuuEDcULCA7ADtbyDMg4Ntp38nwRt4odEFxl8xUVKWKD9RF1TO_ri7R_CTj0u5kHNFwb5NIqVgh3V1G_BXi.jpg?r=861",
+     "url": "https://www.netflix.com/watch/70212609",
+     "duration_sec": 2508,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 17,
+     "id": "70212610",
+     "title": "علاقه جنسية",
+     "description": "تُعد \"بلير\" خطة للانتقام من معلمتها. يستيقظ \"تشاك\" في أحد الفنادق ويحاول تذكر ما حدث في الليلة الماضية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVoFjCtxlCXL7MrI4YvDCNxsDXqGXM9Do_W1CpR8yDd0rQJwgxWleEH3zFmxj88dTv4CUNVS_px0AniqXLHcvP2vwJC6KuN13JjxTohBbueUwvOTEK08ctcO.jpg?r=837",
+     "url": "https://www.netflix.com/watch/70212610",
+     "duration_sec": 2500,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 18,
+     "id": "70212611",
+     "title": "سنّ عدم الانسجام",
+     "description": "يخطط طلاب السنة الأخيرة مسرحية \"سنّ البراءة\"، فيما يحصل \"تشاك\" على مساعدة من شخص غير متوقع إطلاقًا... وهو خصمه \"كارتر بايزن\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU8X4-HPY4Yn1tbj271pRADEB9JycaRHphY5TGilpu6pJBzpdKICz6VCwGpbkYtm8YZ0lJYruLvm43kSwnph-NUsZMn3rQ1JuZ0Y8Q52nIXV9llYQ75R_skf.jpg?r=29f",
+     "url": "https://www.netflix.com/watch/70212611",
+     "duration_sec": 2517,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 19,
+     "id": "70212612",
+     "title": "الجد",
+     "description": "بعد أن حطمتها المؤامرة الأخيرة التي غيرت مجرى حياتها، تخرج \"بلير\" عن النمط المتوقع لحياتها إلى حياة أكثر جموحًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRbqzxHTGRna6T2rjO-AR2QkqOlAxvG1O1AruhzUut9NtE5a5SaGLw7ZCgWApp2qCH2CZfLVrc-XFgWZvG1z8PP2QN2tPlQqONn2EOIp04DM9Gq0TmqILCOJ.jpg?r=de0",
+     "url": "https://www.netflix.com/watch/70212612",
+     "duration_sec": 2519,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 20,
+     "id": "70212613",
+     "title": "بقايا جاي",
+     "description": "تقيم \"سيرينا\" حفلاً لـ \"جيني\" في عيد ميلادها السادس عشر، لكن الأمورتسوء عندما يحول \"بوبي ليفتون\" الحفل الصغير إلى حدث اجتماعي كبير.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbgv0DD2cW4Ix-tHlQ-ZLlbqcT3Pdt5aYodVqkCF3B68Alrlfq4MtEDKWSGpL85FftTbt7yBLz8JZyUDHyDwvdInKsAtUAYsQ4MTo-g7GzjM79QPLYdSSFk8.jpg?r=f1f",
+     "url": "https://www.netflix.com/watch/70212613",
+     "duration_sec": 2508,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 21,
+     "id": "70212614",
+     "title": "سيدر أي شيء",
+     "description": "تعود \"سيرينا\" من رحلتها الى إسبانيا مع \"بوبي\" و \"غابريل\". تعقد \"بلير\" اتفاقًا سريًا مع جد \"نايت\"، ويحصل \"دان\" على وظيفة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABefZnhC-bHfhYbNLuUENro3cJp7_ZEPbXFvj3ssFS4ibPu_S_YF6CQNVKEvz_eOMUVjrH9YPLwIhDSmY6Sl0pUNAWVUbSAtd_rJ7Fo7iff1qGbI8uU7ZAMJx.jpg?r=ea8",
+     "url": "https://www.netflix.com/watch/70212614",
+     "duration_sec": 2508,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 22,
+     "id": "70212615",
+     "title": "السادة الجنوبيون يفضّلون الشقراوات",
+     "description": "مع عودة \"جورجينا\"، تصل صداقة \"تشاك\" و\"نيت\" إلى مفترق طرق... نتيجة لإعجاب كليهما بـ\"بلير\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRaLfokJ-ksElBNRvYhXGuIZUN10GHikLRku5b0JXNbGwWxnuGdd7s8fjszUvCCW4U3JYXUPGW6TTQGZwJwB0-CssJDiD03rO1yz1AFCwaNMcyHIL_AtenhX.jpg?r=172",
+     "url": "https://www.netflix.com/watch/70212615",
+     "duration_sec": 2513,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 23,
+     "id": "70212616",
+     "title": "غضب المحتال",
+     "description": "تضغط \"بلير\" على \"جورجينا\" لمساعدتها في صنع مؤامرة. وتتفاقم منافسة \"نايت\" و \"تشاك\" على \"بلير\". وتحيك \"ليلي\" مخطط سري لمساعدة \"روفس\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYPhVMhniGmbO4xMJZZaJgM1UxHtN1yh6QhhzxLRWw9JLj1MojIXjht3M5aAlW-fOIYU-wLlIdGUBrm3G77_KQFyB0DDkie1rn2Ye1ogMhhVoVlXxfLMU5cY.jpg?r=e8b",
+     "url": "https://www.netflix.com/watch/70212616",
+     "duration_sec": 2508,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 24,
+     "id": "70212617",
+     "title": "فتيات الوادي",
+     "description": "لإثبات استقلاليتها ترفض \"سيرينا\" مغادرة السجن مع أمها أو جدتها. و \"روفس\" غاضب من \"ليلي\" بسبب إلقاء القبض على \"سيرينا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdIOCa_evbMaadAnelPnuVR83JIcvGANeUXqt2WmQBw7cC946kb_X1tAl8sDoKbMHvFxgk8C1hcYPvXVL0oR7JuzA_DCAfbmCljr1yTXYaydNeDDzXE9481I.jpg?r=ef0",
+     "url": "https://www.netflix.com/watch/70212617",
+     "duration_sec": 2558,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 25,
+     "id": "70212618",
+     "title": "فتاة النميمة المودِّعة",
+     "description": "تثير \"فتاة النميمة\" المشاكل عندما ترسل بريدًا إلكترونيًا صادمًا أثناء حفل التخرج.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRGblAZ1ZG9yca4M7TtRX12PH7ACA0yWn3OlSEmMv2BRMaIsIVLNzBHSLsjLg55jYvINuWGbSgjlX-NRaO9uIDKEmZ1IkBR7OoRg9qkBi4xqFt-9J3pJcqoo.jpg?r=0f2",
+     "url": "https://www.netflix.com/watch/70212618",
+     "duration_sec": 2496,
+     "air_date": "2026-07-16"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "id": "70117376",
+   "title": "موسم 3",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "70212619",
+     "title": "انعكاسات الثروة",
+     "description": "تتكيف \"بلير\" و \"تشاك\" مع الوضع الجديد كزوجين. تعود \"سيرينا\" من أوروبا بالكثير من الأسرار وعلاقة معقدة مع \"كارتر\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXAZUkgpRjGIYcpDPUcHQy-PF5L-MKrtDemHA1Zd7BbLePEztqx4PB4eaUtE9wNe8V3K6q99Avc6yR7oTfR4VQHnZd5nKnExQEtCpdEFdOg26xoBdGYu7U5p.jpg?r=67b",
+     "url": "https://www.netflix.com/watch/70212619",
+     "duration_sec": 2436,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 2,
+     "id": "70212620",
+     "title": "طلاب السنة الأولى",
+     "description": "تبدأ \"بلير\" سنتها الأولى في \"جامعة نيويورك\" وهي مصممة على الاحتفاظ بتمثال \"كوين بي\"، لكن \"جورجينا\" تضمر مخططًا آخر. أما \"سيرينا\"، فتستغل \"كارتر\" للانتقام من \"تشاك\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRRnjspMWRHKeamDWWlBXp_Le6w3ehxdb9GKwdoi0YRHOpyEl_xuQkufxM46ifuwJqmaUHd_r6AvEr_qivfxFv1RIb2h74bN9NLsgWFm3Q9nXVyUaMU6tJXq.jpg?r=a2a",
+     "url": "https://www.netflix.com/watch/70212620",
+     "duration_sec": 2471,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 3,
+     "id": "70212621",
+     "title": "الفتى الضائع",
+     "description": "تتنافس \"بلير\" و\"تشاك\" على غرض معين وقعت أنظارهما عليه في مزاد في دار \"سوثبي\"، فيما يبدو أن \"جورجينا\" معجبة بـ\"دان\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUNS7CU7ibBT2wNWAKWiysYrI-0AuowZl1KIbsZlCwi-MK_WNLrejGLH7ADMr3jmqj-zwlO0dGyI2_hWE5SE7-y_nZ_FAHzeTmUhE7LB5SxoiNPhXzrz6Be3.jpg?r=544",
+     "url": "https://www.netflix.com/watch/70212621",
+     "duration_sec": 2497,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 4,
+     "id": "70212622",
+     "title": "دان دي فليوريت",
+     "description": "إنه يوم \"جيني\" الأول في منصب \"كوين بي\"، وتصبح الممثلة المشهورة \"أوليفيا بيرك\" شريكة \"فانيسا\" في الغرفة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR2wKDl7jI56li7WOu5Y0QBrmwtZkNADho7Bi5T3Wc1T_9FjQSCIO9bMlY7UI7JD7_xcHpmMm4igiv2MWQXeArdhj2o9VeLD3ja0fvKLFTN4Cq31VesruU1O.jpg?r=53c",
+     "url": "https://www.netflix.com/watch/70212622",
+     "duration_sec": 2506,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 5,
+     "id": "70212623",
+     "title": "روفس يتزوّج",
+     "description": "أتُرى \"ليلي\" و\"روفس\" يقيمان حفل زفافهما المخطط له؟ يُزجّ بـ\"دان\" و\"فانيسا\" في أحد مخططات \"جورجينا\"، فيما تقدم فرقة \"سونيك يوث\" حفلًا غنائيًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWGIcppmk41qXO0ZTYjrrjSAps39ZDclp5SB2-jMkNPAc1JjCPEcm6O-YIx4sD6fhs5VWAig86Wza0sOGalWwGXL9jjRe1WBweihnIgv0GHwHy1XiyYMLobb.jpg?r=d42",
+     "url": "https://www.netflix.com/watch/70212623",
+     "duration_sec": 2469,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 6,
+     "id": "70212624",
+     "title": "كفى كلامًا عن إيف",
+     "description": "يدعو \"دان\" \"أوليفيا\" لمقابلة \"روفس\" و \"ليلي\" مما يثير المشاكل للزوجين الجديدين. تتعاون \"سرينا\" و \"نايت\" لمساعدة \"كارتر بايزن\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYmbS1IQgRjibm5LQPby9PIz2aO-656Ev_aPa9hsBPNgACgwKDHkMlatWd05tNxjJ41AzvdMDBcn_XN2oS2WP3xSZcsVKlMMs1LW25BOfnVZ3EH03HXMoJDu.jpg?r=2e2",
+     "url": "https://www.netflix.com/watch/70212624",
+     "duration_sec": 2495,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 7,
+     "id": "70212625",
+     "title": "كيفيّة النجاح في أعمال باس",
+     "description": "تساعد \"سيرينا\" \"تشاك\" ليفتح ناديه، وتشعر \"بلير\" بالإهمال. يفقد \"دان\" أعصابه عندما يرى مشهدًا فاضحًا لـ \"أوليفيا\" مع ممثل سابق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRh7zmy3PalTf1DuJ00b_wEiihNXgbXFTsfOASnjT3pt2OUfsiOzZYdgY874FzQmuTVMEpw9ydqNu1bWkRZj7SIDeck5St-ljON-1BkEzfCTXkoMGVFsQEQx.jpg?r=d2c",
+     "url": "https://www.netflix.com/watch/70212625",
+     "duration_sec": 2488,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 8,
+     "id": "70212626",
+     "title": "الجد - جزء 2",
+     "description": "تبوح \"أوليفيا\" بأمرٍ خلال ظهورها في برنامج حواري، لكنها تندم عليه لاحقًا وتحاول منع \"دان\" من اكتشاف ذلك.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXF_oLgEJegQ5Z04WlN9oQJpkhdRbnS2xWF8e1zOqjaeZxr57h3RphgIg8vMEKl_bdeuFneFfr3BwGxQ8N0ZTIjKrAE-Q3wJf6KQFNRPrBqbgPvXZ_P_RwGQ.jpg?r=e08",
+     "url": "https://www.netflix.com/watch/70212626",
+     "duration_sec": 2471,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 9,
+     "id": "70212627",
+     "title": "لقد أطلقوا النار على هيمفري، ألم يفعلوا؟",
+     "description": "تتطلع \"جيني\" للحصول على مرافق معين لحفل \"كوتيليون\"، وينزعج \"دان\" حين تفكر \"أوليفيا\" في ترك المدرسة، فيما تقدم فرقة \"بلاستسين\" حفلًا غنائيًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVkr4nDNJ2cZIH8-EKdPNMRUh2ngty2vEm95njj64dW3NZ14jH2FFs8Fbs5DOU6OgAqfAWWM15-Wqh4RWxDSvhTTiFkRxcQAUvKyJTet8estx_22z7AYjwr_.jpg?r=fe9",
+     "url": "https://www.netflix.com/watch/70212627",
+     "duration_sec": 2493,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 10,
+     "id": "70212628",
+     "title": "آخر أيام عصا الديسكو",
+     "description": "يشترك \"دان\" و\"أوليفيا\" في كتابة مسرحية وأداء دوري البطولة فيها بالمدرسة، فيما تحاول \"بلير\" حجز حفل خاص لـ\"ليدي جاجا\" لإبهار زملائها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeKXgDMuv3r-_i4odjoR-0M__cu0Eij4-YHx3tPDzhEEY0Pq5_iplLS0uv3XBCDOR6SFEMq1yZXU2gAyfAWizWSnoHx99fvhfZXlhIeOuwJqfTbC3AznKMBJ.jpg?r=b08",
+     "url": "https://www.netflix.com/watch/70212628",
+     "duration_sec": 2509,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 11,
+     "id": "70212629",
+     "title": "كنز سيرينا مادري",
+     "description": "ماذا عن حصة إضافية من دراما عيد الشكر؟ تقع \"سيرينا\" في موقف حرج حين تدعو \"ليلى\" \"تريب\" و\"مورين\" للانضمام إليهن لتناول العشاء.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABW_wBFxrNiOuy37pFP8JYBmMzeXeGWfUIWnbK5X3Nl0QTbVrXWIfkJ7QTgBZna4_8OdDHqVhoHTS8VlYP91bkvDIUN9rJv-VyX8.jpg?r=9f4",
+     "url": "https://www.netflix.com/watch/70212629",
+     "duration_sec": 2490,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 12,
+     "id": "70212630",
+     "title": "المتيّم",
+     "description": "يجد \"تشاك\" صعوبة في مواجهة مخاوفه، ويقع حادث سير خطير يهزّ \"أبر إيست سايد\". فيما يسعى \"دان\" و\"فينيسا\" إلى رسم مسار لصداقتهما المعقدة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWV2z1nxxQUonIcteMM2jWMnNnu4SrU4HwAOYvuqCN2CBxvJ0j-a6ZN8JkgXNidpRfJg_omPkX2rkjpESeGhj-sV8akgQUGNZY67CkTDv9K3HMiGPTlp3U5q.jpg?r=910",
+     "url": "https://www.netflix.com/watch/70212630",
+     "duration_sec": 2507,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 13,
+     "id": "70212631",
+     "title": "القلادة المؤلمة",
+     "description": "يتعقب \"تشاك\" امرأة رآها في مقبرة والده. توافق \"جيني\" على مساعدة \"داميان\". يصبح \"نايت\" و \"سيرينا\" حبيبين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaXWZssrlwAnIXhKZGI6Xs_uBvXau3Bh-4ugZ31X8BER_gOfYtDFOE8TA7V0TuA5GpEuadMIEnM6bBQVmyT3eMJZFamXVnbth5Gd3-oiYyYi0OJKfmVLjClS.jpg?r=4a7",
+     "url": "https://www.netflix.com/watch/70212631",
+     "duration_sec": 2466,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 14,
+     "id": "70212632",
+     "title": "اختفاء السيدة",
+     "description": "يشك \"روفس\" و \"ليلي\" في وجود علاقة بين \"جيني\" و \"داميان\". ويعلم \"تشاك\" الكثير عن المرأة الغامضة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVCNtjHo4qVSCgh775oiH4gUwdcD5Kainm7umsnvqKpQTFT96LkKCstzH9KLubQ0WaGyLUbcdE_ecrQbdV9w_Re4w08-o23KFlzZrmxqTL0f7_96873O038p.jpg?r=4ed",
+     "url": "https://www.netflix.com/watch/70212632",
+     "duration_sec": 2485,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 15,
+     "id": "70212633",
+     "title": "العذراء ذات الستة عشر عامًا",
+     "description": "تفكر \"جيني\" بما يمكنها فعله بـ\"دامين\"، ويحاول \"دان\" و\"فانيسا\" تحديد \"الجوانب\" المختلفة لعلاقتهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaExJ6tg5DF0mL_3-VY5WezrFOHA6KCI9ocPmRP4oX1y9OENuOarjPGmcVe-jNp2-cCLlTnF3n69i_yr5L_9BoxIb8Jsv_E67icfHZm9TH1tUk9KXxrQt8MV.jpg?r=f78",
+     "url": "https://www.netflix.com/watch/70212633",
+     "duration_sec": 2499,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 16,
+     "id": "70212634",
+     "title": "الإمبراطورية تضرب جاك",
+     "description": "يرسل \"روفس\" \"جيني\" لمساعدة \"إلينور\" في عرض الأزياء، ولكن تسوء الأمور عندما تعلم \"جيني\" أن \"آغنس\" من ضمن العارضات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZzyJKvq9hXVcXbUMwCwir50Z5M1o-4CAQXp43Q9K5ymPCNttMTd2R9PQyrAzkUJSI1GAZLpd5q8G0iYFndWxq5Gc6M7T8BFzpY4pFWkk0NCz-lYDV5jRcHl.jpg?r=4c2",
+     "url": "https://www.netflix.com/watch/70212634",
+     "duration_sec": 2492,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 17,
+     "id": "70212635",
+     "title": "أوغاد مجهولون",
+     "description": "يواجه \"تشاك\" و \"بلير\" قرارًا صعبًا كزوجين. تخطط \"سيرينا\" لإقامة حفلة عيد ميلاد لـ \"نايت\"، لكن \"جيني\" تحاول تخريب جهود \"سيرينا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWfHVAx2fR0bXOO9DxdxU2vZvX6-7IPFTpfKx7oD5ctS98im6RnuoIhd6gOifcbv9grsSBNrEcmC1TYi3OF3bliiLV1MUV0W4oaSLWvE69FgAKweu4NAgVgC.jpg?r=996",
+     "url": "https://www.netflix.com/watch/70212635",
+     "duration_sec": 2507,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 18,
+     "id": "70212636",
+     "title": "كائن لا تحتمل خفته",
+     "description": "يعرض \"تشاك\" إقامة حفل زفاف لـ\"دوروتا\" الحامل. ولا تخبر \"سيرينا\" \"نايت\" بأنها تقابل \"كارتر بايزن\" سرًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX2S7AmN0uezXmuC2ZhKoXqYJj5I79EUV8eU_pOnwlSgrXKWdYjSa7glYLeTrZcEnsdTRrf7gtDK8zqzRBwyfdNejbSzcKpipC7wWzPOzuc5dPH_vDq9QNd3.jpg?r=f20",
+     "url": "https://www.netflix.com/watch/70212636",
+     "duration_sec": 2501,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 19,
+     "id": "70212637",
+     "title": "الزوج السابق طبيب الحب",
+     "description": "يظهر زوج \"ليلي\" السابق فجأة، وتجتمع \"سيرينا\" مع والدها في لمّ شمل لطالما تاقت له بشدة... أتُرى ذلك ما تريده حقًا؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdiv183vVLzwAlEXZCrzB4TfhdJPhjj9DDWSsRyluhqH1puraAia8g1lN1jXUGJPRqL2sNDKHFQ7z4Sflt6wFcqHNvh_bjzTaClSgquOFBZjk7J-H4DN17n8.jpg?r=94b",
+     "url": "https://www.netflix.com/watch/70212637",
+     "duration_sec": 2499,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 20,
+     "id": "70212638",
+     "title": "عالم أبي أبي أبي أبي",
+     "description": "تستمر عودة \"ويل\" إلى \"أبر إيست سايد\" في إثارة المشاكل لـ\"سيرينا\" و\"ليلي\"، وخصمه القديم \"روفس\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf5YYwEgffdD6HRLkojOELOdHMtYTsDnP0xkIKHbu-sHFA0Niq2BFmHct8GLYsvwYS4rP1mO9gW1psYYIaxkmTUpuFOiEwdOaG9YB0QxeKNMwwDddaEaz-FY.jpg?r=732",
+     "url": "https://www.netflix.com/watch/70212638",
+     "duration_sec": 2489,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 21,
+     "id": "70212639",
+     "title": "أزواج وزوجات سابقون",
+     "description": "عند نشوب نزاع بين \"روفس\" و\"ويل\"، تختار \"سيرينا\" الوقوف في صف والدها، الأمر الذي يُشعر \"روفس\" بالعزلة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcnFe5SfwtQlURoFwLeZsSTaHO--TW0z4ZXjpHaQTPYVZceYz0TWCI624STKVtqDD1dOI9jinyrwAeMGeZdbx1ZXtLSHTiNQqvEF0GZEwrABQvUmuq3QAAbc.jpg?r=01d",
+     "url": "https://www.netflix.com/watch/70212639",
+     "duration_sec": 2500,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 22,
+     "id": "70212640",
+     "title": "آخر رقصة تانغو ،ومن ثمّ باريس",
+     "description": "على \"بلير\" أن تقرر ما إذا كانت ستقابل \"تشاك\" على أعلى مبنى \"إمباير ستيت\" أم لا. تفجّر \"فتاة النميمة\" خبرًا عاجلاً عن \"دان\". وتعود \"جورجينا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSj8tTvu7PsFgcr1VZKV-xLuYayDft-rhMJp0IXXTP_5FujXRDBp_d2T7K2oMWrM2YPDbzAQobK3mQFsRziynaDA6XAgQvCNhBPif5sGyCgo1svH5jyUmHMy.jpg?r=8f3",
+     "url": "https://www.netflix.com/watch/70212640",
+     "duration_sec": 2512,
+     "air_date": "2026-07-16"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "id": "70135208",
+   "title": "موسم 4",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "70212641",
+     "title": "يوم جميل",
+     "description": "بينما تحاول \"سيرينا\" و\"بلير\" الاستفادة من وقتهما في \"باريس\" حتى آخر لحظة، يعجّل تواصل فرنسي من نوع مختلف بتعافي \"تشاك\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbmn0RTHOLYJCEKzLhdaNU8eZSvBPBhzZTb2I2RwdoDv8zjtTFgOGwnJbN03FdTltr4f_wYhpToiFka9MoYWKw4bLHjQNapGbLfjkWj69sD94HbHjeU04W9Z.jpg?r=075",
+     "url": "https://www.netflix.com/watch/70212641",
+     "duration_sec": 2429,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 2,
+     "id": "70212642",
+     "title": "هويّة مزدوجة",
+     "description": "يُلاحق شاب \"بلير\" تشكّ بأنه من العائلة الملكية في \"موناكو\". ويتأقلم \"تشاك\" مع وضعه في باريس مع امرأة غامضة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbLmldeaD1KnDRUXN2j6rsHGCESomYCCNyqghf8TkDlFGcHjOunWXbl4EzOb8As3W-0Pavy7PfIvhh7fbDYQ55SvYPE7sKLTtgWmDdE8_FTDj7s4PHGptSjO.jpg?r=546",
+     "url": "https://www.netflix.com/watch/70212642",
+     "duration_sec": 2480,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 3,
+     "id": "70212643",
+     "title": "طلبة الجامعة",
+     "description": "مع عودة من جديد إلى \"أبر إيست سايد\"، تبدأ \"بلير\" أول يوم لها في جامعة \"كولومبيا\"، وتراود \"سيرينا\" شكوكًا حول سعي \"جوليت\" لتدمير حياتها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABats_SWEC__1zPFoHVXb9BFwNlZtHwPoI6BzH9dQ2SuRYaixUUceFVilnr0y04gNKi0BmekdnGNiFHu94QEgeAVjXYaWwjYx_Pz2G3u1YbS8Sn8EebeA5-ZM.jpg?r=389",
+     "url": "https://www.netflix.com/watch/70212643",
+     "duration_sec": 2490,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 4,
+     "id": "70212644",
+     "title": "لمسة إيفا",
+     "description": "يشتبه \"نايت\" في أن \"جولييت\" تخفي سرًا عنه، ويقرر مواجهتها. تخطط \"بلير\" لتدمير السعادة التي يعيشها \"تشاك\" مؤخرًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfyas9mFIG1kWxCYisY7R0IqnolCkscaIgegppN4J5gJQ7MoBDpdj-_kNv8GSGy6xCwP0mJLC205JfCd6CPr5BzZz4ho56Qv1toKpAqbb6ZI_YefKfb9IECb.jpg?r=cc4",
+     "url": "https://www.netflix.com/watch/70212644",
+     "duration_sec": 2494,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 5,
+     "id": "70212645",
+     "title": "وداعًا كولومبيا",
+     "description": "تفجّر \"فتاة النميمة\" شائعة مدمرة عن \"سيرينا\"، وتقرر \"بلير\" أن تأخذ دروسًا مع سيدة أعمال قوية، غير أن خططها تبوء بالفشل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQM2DMo1LeboAYoNzE8jb5gkLLVky-BbbzZcyi0rSFDxsQd-xhP7Z9t4kZaTLAGBeFJxZB_E44v5vixQ_d5v4HX5t3PUqIdlMoh1PAp3er3Z9SfinloAbI55.jpg?r=3ee",
+     "url": "https://www.netflix.com/watch/70212645",
+     "duration_sec": 2492,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 6,
+     "id": "70212646",
+     "title": "هوّني عليك يا جاي",
+     "description": "بالرغم من توضيح \"بلير\" أن \"جيني\" لم يكن مرحبًا بها في مانهاتن بعدما حدث مع \"تشاك\"، تنتظر \"جيني\" الفرصة لمقابلة \"تيم جون\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdTsNiTfb7joyY_cM6rwYETN_1uO0pJ0goxLPpqbuwp1av0AvHtewA9CZHPIOLtjarcDZJvi-xvukeVSAeVBFR2JOOrXo4FTu3YKHXGeO1vbaf-aLxEDKP0V.jpg?r=097",
+     "url": "https://www.netflix.com/watch/70212646",
+     "duration_sec": 2486,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 7,
+     "id": "70212647",
+     "title": "حرب الورود",
+     "description": "يتم مفاجأة \"بلير\" على حين غرّة  بواسطة أحد ضيوف حفل عيد ميلادها. بعد الاكتفاء من ألاعيب \"تشاك\" و\"بلير\"، تخطط \"سيرينا\" و\"نايت\" للتدخل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTJQYVJeJp-fzNXsuvI-oy7o1QeXE4L6uFkBsTSjXNWdTT7F6OSHq4U9s67o92a9zOK_cUFoOCFtA9ERpiapddgzuMstcRpb5sW0CYA8-xM0UW4DUqKGEdUe.jpg?r=943",
+     "url": "https://www.netflix.com/watch/70212647",
+     "duration_sec": 2494,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 8,
+     "id": "70212648",
+     "title": "جولييت لا تعيش هنا حاليّا",
+     "description": "يرى \"تشاك\" و\"بلير\" أنه من الأفضل فتح صفحة جديدة والتخلي عن الانتقام. و\"يواجه \"نايت\" \"جولييت\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSCeZpi6IlWuS0OP6cvo3KG-Z3lY1-vnflxzQvso41qgj1TvP9eE1wJ9Zr58XV8--n0ujQWxGaIsHuMQV48TOcnKZxLJTjPMhFivh4bQvp8jgNkFgP6osi86.jpg?r=990",
+     "url": "https://www.netflix.com/watch/70212648",
+     "duration_sec": 2494,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 9,
+     "id": "70212649",
+     "title": "سحرة بوشويك",
+     "description": "ينظم \"تشاك\" حفلة \"القديسين والآثمين\" التنكرية . تتطلع \"بلير\" إلى أن تصبح الوجه الجديد لمؤسسة \"آن أرتشيبالد\" للفتيات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZVAvCqteAyW_BVMm2nOiC53EfC0lw8nlrfOKJA03WI2ImR0GTAyJ9pL_RnycHW_nNUSZHEGeRPeLOwDNt7bpcDeVOOTh2VUjTsN8JyxZNReyLqb2WAe6qpf.jpg?r=0c4",
+     "url": "https://www.netflix.com/watch/70212649",
+     "duration_sec": 2489,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 10,
+     "id": "70212650",
+     "title": "ضعيفة الأعصاب",
+     "description": "يواجه \"أبر إيست سايد\" أزمة عندما يُنقَل أحدهم إلى المستشفى، وتهرب \"جولييت\" من المدينة حين تتعرض للتهديد بافتضاح أمرها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABd3Ktn8rBjpEyWoOQZBZGIT-8qPv5iPgDjGos4Nt7Q7rj6DJUIvBngBnXI4vux8n2yxWkOkGvL3hS--ovfDFQRdQuxrowbfgVINHTaXTYpLqAA-n6tx-dT1-.jpg?r=c11",
+     "url": "https://www.netflix.com/watch/70212650",
+     "duration_sec": 2476,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 11,
+     "id": "70212651",
+     "title": "أهل المدينة",
+     "description": "توحّد \"بلير\" و \"دان\" قواهما لتعقب \"جولييت\" المفقودة. يشك \"تشاك\" في أن \"ليلي\" لا تخبره الحقيقة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRFy0PW6izGxDr1jUzl4PiWdaNl_pw2naIt5dKMzJuDijX76Ec3XydhAzMmdleoYCZNdOul1gXti1RtfmGaEVw_8JP3WWk5ltneiBKezJlcrKCoWTsh7MV96.jpg?r=072",
+     "url": "https://www.netflix.com/watch/70212651",
+     "duration_sec": 2478,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 12,
+     "id": "70212652",
+     "title": "الولدان ليسا بخير",
+     "description": "يعود \"راسل ثورب\"، مساعد سابق لوالد \"تشاك\"، وابنته \"رينا\" إلى مانهاتن للاهتمام ببعض الأعمال التي لم تنته بعد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABW7T954OuAF2qPA0Fp8YehY_ZXaTitXMAA322wbWThc2UzvYdJAjNnXGfEYjrI1gsi1Ym35CkcCwK4FVN4yohbLHLBKmN7HWcVm2SV8-fXRs0OcChn2UP5Sb.jpg?r=29f",
+     "url": "https://www.netflix.com/watch/70212652",
+     "duration_sec": 2492,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 13,
+     "id": "70212653",
+     "title": "دامين داركو",
+     "description": "تواجه \"بلير\" \"دان\" عندما يبدآن فترة تدريبية في مجلة \"دبليو\". ربما يجد \"تشاك\" الشخص المناسب له مع عودة \"راسل ثورب\" وابنته إلى المدينة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdr1Pv3MvyWj_spz3bM5f3gtlSN6alXts1HpU9xh5Jj9UvtrSfy3tY2bJly02Az2fug9HxztuXXdvXYbhz8i4Hv9VhOQaId3XNjLxSrXuXqbRjyOZgrsaGl9.jpg?r=485",
+     "url": "https://www.netflix.com/watch/70212653",
+     "duration_sec": 2486,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 14,
+     "id": "70212654",
+     "title": "الفزع من رفيق السكن",
+     "description": "تطلب \"بلير\" مساعدة \"نايت\" في استمالة رئيستها سريعة الغضب في مجلة \"دابليو\". ويثير \"داميان\" المزيد من الدراما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX2pC_a_cI0zD0RdYmScZH-hgc-47_MfTsIm4yRpeJ_t4_NPvI1XnaOAZ9RJImsNj5S09Rf7CcYQOwbp8tp2tA4ZWZTiAvj_xUQYXkpaJ9viX9WAwTLVrxBv.jpg?r=ab5",
+     "url": "https://www.netflix.com/watch/70212654",
+     "duration_sec": 2452,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 15,
+     "id": "70212655",
+     "title": "تتبع الفتاة الأنيقة لليلة واحدة",
+     "description": "يبذل \"تشاك\" محاولة أخيرة لإنقاذ شركة \"باس إندستريز\". توكل إلى \"بلير\" مهمة صعبة، وتعاني \"سيرينا\" بسبب مشاعرها نحو \"بن\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQ4iLVKV9fRdDufukt5YX6eYjRwXYQ62t9fjTUQt80c1zFBgrHC7rSWiBY9dswDIo1-R0sUNYE-yP4VGGBioSgLZVh61JhPb3g_2z9frZtcuYOZo572lpQP0.jpg?r=621",
+     "url": "https://www.netflix.com/watch/70212655",
+     "duration_sec": 2482,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 16,
+     "id": "70212656",
+     "title": "بينما لم تكوني نائمة",
+     "description": "أثناء الاحتفال بعيد ميلاد \"إيريك\" الثامن عشر، تقع الكثير من المشاكل والمشاحنات. فيما تضطر \"سيرينا\" للاختيار ما بين عائلتها و\"بن\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABanu6RrTpsm18rrLK2hOKcPW7JvJVfa8IMifbYG8ycAlb7lcgO_l2w1XOzl8HIjVoP7xM_hTcwGal-Ke_oR0VxdntqfI1KTb9oPYJxjuXfEbWFDOwohjgeVe.jpg?r=f6d",
+     "url": "https://www.netflix.com/watch/70212656",
+     "duration_sec": 2488,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 17,
+     "id": "70212657",
+     "title": "امبراطوريّة الابن",
+     "description": "تأتي أم \"بن\" إلى المدينة، وتتسبب في مشكلات بين \"بن\" و \"سيرينا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABawwhxILoL2ulJdNPL1Hj7De3P3avUbdkxSruP6CvRj__0piwY3e_1sZ9BDOJx5bcayLbMVkuM_gIlYsJKy4V8SDxOuEw9DcBJV0G6GcwP8JNxxILKile0Xz.jpg?r=9da",
+     "url": "https://www.netflix.com/watch/70212657",
+     "duration_sec": 2485,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 18,
+     "id": "70212658",
+     "title": "سيبقى الأبناء في الصورة",
+     "description": "تعرض عائلة \"ليلي\" المساعدة وتشارك في التقاط صورة لكتاب \"تاسشين\" بعنوان \"الملكية العصرية\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSi0S-v4KbOj2G-in-MvezJdsWutcV0EmsO2DFkoBnR0qJ53qblIqbIlWdWZjFFEFyHR3X0uRtC8lzjGb3091KnntihAnIflQo4Rsx1AEagHUnOoGSBU_f7q.jpg?r=51f",
+     "url": "https://www.netflix.com/watch/70212658",
+     "duration_sec": 2498,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 19,
+     "id": "70212659",
+     "title": "مثيرة للشفقة في اللون الزهري",
+     "description": "تستعين \"سيرينا\" بـ \"تشارلي\" لتتخفى وتكتشف لماذا يقضي \"دان\" و \"بلير\" الكثير من الوقت معًا. تقرر \"رينا\" البحث عن والدتها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABS98ghoq7nGLcMVPian4rYvc-XRzWNxoxjPubOFrT_d4gCh8zhDB7Hx_lnFMvCwc4yq4FRzYacT49OPbg1vkucvvgO0SqVCdLQ-1Tn4RWohwDiDQM2croZI4.jpg?r=66e",
+     "url": "https://www.netflix.com/watch/70212659",
+     "duration_sec": 2481,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 20,
+     "id": "70212660",
+     "title": "الأميرة والضفدع",
+     "description": "يبدو أن أحلام بلير تتحقق ولكن \"سيرينا\" قد تعرض كل شيء للخطر. \"نايت\" في حيرة بين علاقته بـ \"رينا\" وولائه لـ \"تشاك\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWCIOor-yK-efhDSpJoq3U8kYWSooY3Ksv-_AuD6K6pRiVvbzPIL62Cn266MjeBtV7C_kD7YkF2Sp-O8Sbi1bZmYmaCPx2fd8YRj3TAOFmFUFXX_aBQhpkFh.jpg?r=461",
+     "url": "https://www.netflix.com/watch/70212660",
+     "duration_sec": 2487,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 21,
+     "id": "70212661",
+     "title": "باس المحطّم",
+     "description": "عند اختيار \"شريك حياتها\"، تجد \"بلير\" نفسها في حيرة شديدة بين الرجال في حياتها. ويعود \"جاك باس\" إلى \"الناحية الشرقية العليا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABepDIl4G1OaFuHBwYPDzX7RU9YWB9KYOLZ0RbokwBrhxfPvvZCnGs4K2YslOvv1vtu2lZrB9c3KA5ttjACYxAj45fAG6pHsVCaYLhV9A_Uy5yL60gtheNIPC.jpg?r=027",
+     "url": "https://www.netflix.com/watch/70212661",
+     "duration_sec": 2486,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 22,
+     "id": "70212662",
+     "title": "الوداع الخاطئ",
+     "description": "الجميع يبحث عن شخص ما… \"تشاك\" في مهمة لتحديد مكان \"بلير\" المفقودة، في حين يحاول \"دان\" و\"سيرينا\" و\"فانيسا\" الوصول إلى إجابات بخصوص \"تشارلي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSmzgKmip3cbnbVSJD6m89nrnxGnNWpImm6h_xe0ziZV9BIMhPIxJZtmegDpAiWmTrqaLZ8pOyvq_oim6oBAo954BxkjN20ap8MevPMYBYkAIqGJYPwNN_7u.jpg?r=97d",
+     "url": "https://www.netflix.com/watch/70212662",
+     "duration_sec": 2485,
+     "air_date": "2026-07-16"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "id": "70190778",
+   "title": "موسم 5",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "70245799",
+     "title": "نعم ومن ثمّ لا شيء",
+     "description": "يزور \"تشاك\" و\"نايت\" \"سيرينا\" في \"لوس أنجلوس\"، ويحضران حفلاً رائعًا في \"هوليوود هيلز\"، حيث يلتقي \"نايت\" امرأة مثيرة للاهتمام تكبره سنًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZuKDxsnKkT3lR-h8b3pwxTlBbaAoqOdqLwsZ3ZorQNJMkIL6ZrkG6LiuL2RTid784DueTPn0CBbCin1alBGeAH1NsjcHmZaX40cfz2uZim13LeLbl0Hka0Y.jpg?r=228",
+     "url": "https://www.netflix.com/watch/70245799",
+     "duration_sec": 2436,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 2,
+     "id": "70245800",
+     "title": "الحسناء والوليمة",
+     "description": "يعود \"نايت\" إلى \"ديانا\" بشكل غير متوقع، والتي تعطيه فرصة ذهبية. تصل \"بياتريس\"، أخت زوج \"بلير\" المستقبلية، من موناكو.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRKeW7YXPWpdtSZuPyZ8Rh-n15NZPk2SLejjcAocnDh50Pha6myRneIOsLqnrlsXAPufULT8XLtpWHkuTnK0qBfczPXlvQnpd7z10_xmmI_cvavH5zx5-uCt.jpg?r=3cf",
+     "url": "https://www.netflix.com/watch/70245800",
+     "duration_sec": 2491,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 3,
+     "id": "70245801",
+     "title": "جوهرة الإنكار",
+     "description": "يكوّن \"نايت\" علاقة مهنية هشّة مع \"ديانا\"، ويحاول \"تشاك\" مساعدة \"دان\" على تقبل قدره.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSkXLiOBtljUYXOvTafMX9PlvRRPIejvk3ZzZcfuXzu1chp4IpXe9KRliuJA6rQc9PbEDkKr_F49bIA_bwFqjRySz9ClPtEKUCx6SG2yNXzhTAjZgzO2wCia.jpg?r=8bd",
+     "url": "https://www.netflix.com/watch/70245801",
+     "duration_sec": 2480,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 4,
+     "id": "70245802",
+     "title": "ذكريات دان المتخفّي",
+     "description": "يقرر \"دان\" أن يجمع عائلته وأصدقاءه ليفصح عن الحقيقة حول كتابه أملاً في الحصول على دعمهم في حفل إصدار الكتاب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaH-lEt3_5jAjR2sP-nhFRhba3S2OKiEK-G62fAlONH24mEzFVWN7WSPu7CtKYBQ935HpovG9hPmivbRQwSu9yN1QdpvaCqQ2ug-zf7nPHeItnWyw3_9zoHB.jpg?r=fda",
+     "url": "https://www.netflix.com/watch/70245802",
+     "duration_sec": 2487,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 5,
+     "id": "70245803",
+     "title": "الممتنع والغاضب",
+     "description": "يتعين على \"سيرينا\" الاختيار بين وظيفتها الجديدة وعلاقتها مع \"دان\". من جهتها، تتوقع \"ديانا\" أن يمد لها \"نايت\" يد العون عندما يؤخر أمر مفاجئ إطلاق الموقع.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABasvogpif0vD7UUn2VxPqaeM2KCLbl-vurXwrSSG0TJPvkoZHLgUF2GGyRtaCpmG0VEjGMqNvzT-KziBhIz9tqcPT1Qg9lSdXc18G2Z9MDnDQLVdOnCB0SFU.jpg?r=e86",
+     "url": "https://www.netflix.com/watch/70245803",
+     "duration_sec": 2488,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 6,
+     "id": "70245804",
+     "title": "أنا رقم تسعة",
+     "description": "تجعل \"بلير\" مساعداتها السابقات و \"تشارلي\" يتنافسن لكي يصبحن إشبينات العروس في حفل زفافها. يستغل \"نايت\" \"تشارلي\" لإثارة غيرة \"ديانا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeV3NB0FEVUlNYP4P_ZrOkMhkKaHrEqa-X8Pd08Rux6v1XcXLdjWHyJ-LapFJeIVl5S_ga6SqYh8ukcxv_eEhCdKeyR1j7bYyc8qwLIa4LqDUC6mxFB62nRz.jpg?r=aa3",
+     "url": "https://www.netflix.com/watch/70245804",
+     "duration_sec": 2469,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 7,
+     "id": "70245805",
+     "title": "مسرحية سليب نو مور الكبيرة",
+     "description": "قد يعني حضور عرض \"لا مزيد من النوم\" المسرحي الاستفزازي ارتداء الأقنعة وعدم الكشف عن الهوية والتعرض لبعض التقلبات الرومانسية المفاجئة، ولكن بالنسبة لمن؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX2iZ44Ra57ZDHjjad9fcZakRuVkiKXsRnrkMchhBiftiSKvpcdDxMrqoTxF6IBnfBcffo2uXtm6H8JAQ9MBqW4DBhPGkGNcLdLJ0K6Hb7vKsdcsztp-Ed8m.jpg?r=3d2",
+     "url": "https://www.netflix.com/watch/70245805",
+     "duration_sec": 2480,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 8,
+     "id": "70245806",
+     "title": "كل المصادر الجميلة",
+     "description": "تجهز \"سيرينا\" حفلة رائعة لـ \"بلير\"، ولكن \"تشاك\" و \"دان\" ليسا مدعوين إليها. يكتشف \"نايت\" و \"سيرينا\" أمرًا في حرب \"ديانا\" ضد \"فتاة النميمة\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWCrmm3sNOzn2RErCdHwjGnDPB93vV0wy227EA5BpXE-P2GCPRuaJxJw1xUfZq6jzwInI6biyhHAjY-0FqhYZImt33pX-3Et0RHNyNIjnefxQ_wW_DAmPRIX.jpg?r=bcf",
+     "url": "https://www.netflix.com/watch/70245806",
+     "duration_sec": 2489,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 9,
+     "id": "70245807",
+     "title": "إلى الجحيم يا رودس",
+     "description": "تتشوّق \"ليلى\" و\"تشارلي\" و\"سيرينا\" حضور حفلة الاستوديو 54 التي تقام على شرف \"سي سي\". فيما يتولى \"نايت\" منصبًا جديدًا في موقع \"ذا سبكتيتور\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUO_SdFPbG7U8uB56OGrZtNhYPvVNbZIsrDiCTiE35SWflLWZHs334Iv5nlQ0mHTk5dklWtwIk5RaEeeYTWJqcyH3r3lcBt3pvBLAbOXQuboitSHryZd7q2W.jpg?r=d8c",
+     "url": "https://www.netflix.com/watch/70245807",
+     "duration_sec": 2485,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 10,
+     "id": "70245808",
+     "title": "ركوب سيارات فارهة مع الأصدقاء",
+     "description": "\"ليلي\" تقدم \"تشارلي\" رسميًا إلى مجتمع نيويورك خلال حفل. بينما يفسد \"ماكس\"، صديق \"تشارلي\" السابق، خططها المستقبلية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX_5hL89x8qpMQO7PQtpbu4PD7-Ct7j2o09iHJKicjf_-Umid7VDzQCJDwr4y-AVG5hd_hO-fCoM1sOu7Io4ecIDxF0yV7etMZQplwSsI4GUpGR_1jBS201c.jpg?r=41b",
+     "url": "https://www.netflix.com/watch/70245808",
+     "duration_sec": 2483,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 11,
+     "id": "70245809",
+     "title": "نهاية العلاقة الغراميّة",
+     "description": "سلسلة ذكريات عاطفية من الماضي تكشف \"بلير\"من خلالها  لـ \"سيرينا\" حقيقة ما حدث عقب حادث السيارة المأساوي الذي تعرضت له مع \"تشاك\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcZsm2EJFP9jEzFkOiCxV_b_OKo7OM_jtmXfBTCIFUsoiesk5yvu9NIVzPwo1SrUAtrPsN9tVgAeTPPrQq34CP9scBD_lM4HFdiP6ePwrsxnbnWTAmJphJnj.jpg?r=c56",
+     "url": "https://www.netflix.com/watch/70245809",
+     "duration_sec": 2490,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 12,
+     "id": "70245810",
+     "title": "الأب و العروس",
+     "description": "تتجهز \"بلير\" لحفل نهاية العزوبية. يتحد \"نايت\" مع حليف مفاجئ لجمع أدلة حول حادث سيارة \"تشاك\" و \"بلير\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTQpj5T_xdltVDX1cblfDLeWxMQL-p29Ms_bjelwEDEBvGFX5HBJf0xSOBwJJsfQdUPA0gapL3wNK71KwLO8yO1dnhPqMu4XwY0fTU22Dxu_t0nB_TA_8Oyt.jpg?r=ae6",
+     "url": "https://www.netflix.com/watch/70245810",
+     "duration_sec": 2482,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 13,
+     "id": "70245811",
+     "title": "جي جي",
+     "description": "يقترب زواج \"بلير\" من \"الأمير لوي\" وقد تجعل عودة \"جورجينا سباركس\" الشؤون الملكية كارثة ملكية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXqKdji0eipsJN0dBXyh3m0kNqyvQgjkeaWG6utME1niZCEG_wEXwt2IyXYmK9ybISPg4C_N-hJYSAiUrKmBBqZKP6boV-RkOstUOmKS2Amvm2s-XLjVLP9R.jpg?r=033",
+     "url": "https://www.netflix.com/watch/70245811",
+     "duration_sec": 2480,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 14,
+     "id": "70245812",
+     "title": "دان المساند",
+     "description": "تُناضل \"بلير\" لتقرر أمورًا عن مستقبلها و\"سيرينا\" تتحمل اللوم عن حادثة وقعت مع \"فتاة النميمة\" من أجل حماية شخص تحبه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXV3L9E_EtP5F_ZgEN1p8RF_pK6YWMCOarFCgZwP874IGXA8HsHJS7_QpokwJVCBTxBlBrPvW9aWYwdcvTV2_hifot_Ac6VIW584iEs0LUAZjIKWQbdaYSyt.jpg?r=e5c",
+     "url": "https://www.netflix.com/watch/70245812",
+     "duration_sec": 2450,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 15,
+     "id": "70245813",
+     "title": "جنون، كيوبيد، حب",
+     "description": "تقرر \"جورجينا\" في يوم الحب حضور حفلة \"نايت\" دون دعوة، وهي تضمر نوايا لافتعال المشاكل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf_48MsCPI1XrogePNpydpdxdou-O44vRtqB9cy33NL-GZ5GHoF0jxL5W1z3_9ltjoHSTDvzwtVR18OP_YcbEn6QNmYaDWGob0Y.jpg?r=bfe",
+     "url": "https://www.netflix.com/watch/70245813",
+     "duration_sec": 2466,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 16,
+     "id": "70245814",
+     "title": "تخطّي رودز",
+     "description": "تعرض الفرقة الكوميدية \"أبرايت سيتيزينز بريغيد\" كتاب \"دان\"، وتحاول \"بلير\" إثبات عدم صحة شكوك \"سيرينا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYWKNMQM15Y9OPHws6ag2hhRlgFv3hfhO9olbbrJ37DjZ3I1E1DOO7grZFYiiSYkcyNXX_omLs7OtVHVR_ORTNnDMyIP4CHjXzt2_o0Oua5hU1Hdzky-Kuoq.jpg?r=7f0",
+     "url": "https://www.netflix.com/watch/70245814",
+     "duration_sec": 2453,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 17,
+     "id": "70245815",
+     "title": "مهر الأميرة",
+     "description": "يتعاون \"تشاك\" و\"جورجينا\" لتنفيذ مخطط لا يمكن التنبؤ بنتائجه، ويعود \"ويليام فان دير وودسن\" إلى المدينة بسبب أزمة عائلية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUh9RHzv7in50WZU5Z3ymb9a44g6V9K-VJ81CP2Q0KZTZImbgJJCAqCjs4C-nyHUfkCEIcFWNKrXUvexgN7Pr6U30_BjZaE3Ymnfqk7KSP4QkM5XoBNLU9Tr.jpg?r=9b9",
+     "url": "https://www.netflix.com/watch/70245815",
+     "duration_sec": 2437,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 18,
+     "id": "70245816",
+     "title": "الوريثة المخادعة",
+     "description": "يعمد \"تشاك\" إلى دعوة \"جاك\" إلى البلدة، وتجد \"آيفي\" في \"ويليام\" شريكًا غير متوقع. أما \"بلير\" و\"دان\"، فيعانيان في العثور على وقت يختليان فيه بنفسيهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUPb6RZfrwPFm2sBNH7HP2rgCA85Zt5MLp-utoGAiv93uPYlrJx3cpGmahPUsx0gygVhsW2EIdWSxK_73OeDHikeIB5Hlg4AYvvpve_UDTI35wVI-M1S3u0G.jpg?r=f41",
+     "url": "https://www.netflix.com/watch/70245816",
+     "duration_sec": 2487,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 19,
+     "id": "70245817",
+     "title": "مقاطعة الفتاة المرغوبة",
+     "description": "تحاول \"سيرينا\" جعل \"لولا\"، المترددة حيال الأمر، فاتنة \"أبر إيست سايد\" المقبلة، مستهلةً بدفعها للعمل كعارضة في عرض \"كيكي دي مونتبارناس\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbod8V7fND2k9Axd7X6wJtV0338wLcHft3RhcjVDlTorTaOdnPrR1x92nvHwtGBI02A8FBVpXYZ5FoxNxKgid2FlccO3GzBiESm3xWZUf6qxav1lUASKVIbp.jpg?r=85a",
+     "url": "https://www.netflix.com/watch/70245817",
+     "duration_sec": 2479,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 20,
+     "id": "70245818",
+     "title": "حفل استقبال الميت",
+     "description": "احتفالًا بارتباطهما، تستضيف \"بلير\" و\"دان\" صالونًا فاخرًا على الطراز البريطاني. وعلى صعيد آخر، تنشب مواجهة بين \"سيرينا\" و\"ديانا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTbKC2kZBKii9e058fbLam0WGMVrSVcTXcpYtaOZB4MwLawi68rugcF7--POstJ3MeWadEuBXN0kkwaXP8mFgjdooTZRSe3iql4PUi5uxnPjVFQHsfoS8x5V.jpg?r=4b4",
+     "url": "https://www.netflix.com/watch/70245818",
+     "duration_sec": 2441,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 21,
+     "id": "70245819",
+     "title": "بي الدنيئة",
+     "description": "لدى \"ليلي\" اجتماع عائلي مع \"ويليام\" و \"كارول\" و \"لولا\". يحاول \"نايت\" اكتشاف ماضي \"ديانا\". تقلق \"بلير\" من حالتها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdsbK3coGbqAH9DLeRKIMnVWQ0TNKqnphLepV8lBcrmINs8tRrV-XP9Ol9UNOaQwq_Sbh2FVkgOhn6SIhfr9WTGDUd5QPETTBSG0aMf4JS2b13y3M_P5dUz4.jpg?r=db4",
+     "url": "https://www.netflix.com/watch/70245819",
+     "duration_sec": 2471,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 22,
+     "id": "70245820",
+     "title": "مداهمو الفن المفقود",
+     "description": "يتعاون \"تشاك\" و \"نايت\" و \"بلير\" و \"سيرينا\" و \"لولا\" للكشف عما يعتقدون بأنه سر مثير بين \"ديانا\" و \"جاك\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeLTroO-b3nLvLPQDvZtAjbCFL77jAt7qNn9vgLt3Laeq_--cv_5Uqj5pJgn7crj-UyqUKc5RkC4OPzGj0A2wwBS2_J75ybZ8Z6re89wbd2ap63aGPrWXfcM.jpg?r=968",
+     "url": "https://www.netflix.com/watch/70245820",
+     "duration_sec": 2439,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 23,
+     "id": "70245821",
+     "title": "الهاربون",
+     "description": "تنتحل \"سيرينا\" شخصية \"بلير\" في اجتماع مهم. تتحد \"آيفي\" و \"لولا\" لمساعدة \"تشاك\". يتخذ \"نايت\" قرارًا بشأن مستقبله مع \"ديانا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQzmpttXKVJ2EetSaPakmu_msuEZEMpcLItgei0uOQFHlDc9tVk7BtlsNx-mP7yVL2rPDbv1Q3uCxARHwdv4NIng1kU2_VU5LcnNCAvTDvF8AGRuMRbYWdZS.jpg?r=0d4",
+     "url": "https://www.netflix.com/watch/70245821",
+     "duration_sec": 2414,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 24,
+     "id": "70245822",
+     "title": "إعادة الخاتم",
+     "description": "عندما تطارد \"فتاة النميمة\" \"بلير\"، تعترف \"سيرينا\" بمشاركتها في كابوس \"بلير\" الأخير. وهل تختار \"بلير\" \"تشاك\" أم \"دان\"؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbBNEmJ2Y6PjvWRKa58RUe9QChhVRQhSxRP7A8GLUuQ3OS5yRN-KTg7Q2W9UXwZe0J1URd5q4VVP8R_bNu9MSpWh6Igsrw9pqDPi5tcbYskvaOabaLqrqiqW.jpg?r=97e",
+     "url": "https://www.netflix.com/watch/70245822",
+     "duration_sec": 2484,
+     "air_date": "2026-07-16"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "id": "70242059",
+   "title": "موسم 6",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "70264495",
+     "title": "ذهبَ ربما ذهبَ",
+     "description": "حينما كانت \"سيرينا\" مفقودة، يقطع \"تشاك\" و\"بلير\" وعدًا خاصًا بعلاقتهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTzgEtR9bzxOYiasACWunPNxIOESklt-I9RVYaFlBFTvM8oJTx-uHavnCCVSjHW_CnqdBuukJoZboYUnixiSOS-bMKgRv8K7bO1_76JJWNoNyrvWft9PcIGi.jpg?r=308",
+     "url": "https://www.netflix.com/watch/70264495",
+     "duration_sec": 2469,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 2,
+     "id": "70264496",
+     "title": "خيانة عالية",
+     "description": "تستضيف \"سيرينا\" حفلاً، وتجهز \"بلير\" لعرض مجموعة أزياء جديدة لأول مرة، ويقرر \"دان\" ما إذا كان عنده الاستعداد للتضحية بنزاهته لنشر عمل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdxSka3gbI_crYYSt0hQ0-HBGWjjPM0YkykmSLgtIKQ-pWY8AT83RfT1ilaRs3qXqawWnHP6Z03_HHezLXHtyL-E4eFlpoR6eLpLhVRVvQ8qZASBYBCJtfPE.jpg?r=836",
+     "url": "https://www.netflix.com/watch/70264496",
+     "duration_sec": 2491,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 3,
+     "id": "70264497",
+     "title": "فضائح فاسدة قذرة",
+     "description": "تعتمد \"بلير\" على مساعدة من مصدر غير متوقع لإنجاح أول عرض أزياء لتصاميم \"والدورف\"، ولكن ثمة مكيدة تسبب فضيحة على الطريق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSG3r17zVEXNaj6IuQR0l_07sUPL2871fwHDqcz9bEsoVab67-lpboLwj1Hqeg2KcS7l4rVjdQxzTVjlF_FN-gWCFyLMlhHHNrpycuEpOuyoX3Pwumlblqnj.jpg?r=89c",
+     "url": "https://www.netflix.com/watch/70264497",
+     "duration_sec": 2491,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 4,
+     "id": "70264498",
+     "title": "لوحة للسيدة أليكساندر",
+     "description": "يُفضي تقصّي \"تشاك\" عن والده إلى مناوشة مع النخبة الدولية، فيما يفصح كل من \"سيرينا\" و\"ستيفن\" عن علاقاتهما الرومانسية السابقة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVSWXo_yT06M974lvfWQD_X8C99YLUaTM6o3FT7tvOBchLDLpO3ZG0rL_4wMrQQbAtUtBcuZ1oYo9ExXEpZqABBbxzfBjro-F_4yqXtQWvFP19iIUqnyLFU2.jpg?r=a40",
+     "url": "https://www.netflix.com/watch/70264498",
+     "duration_sec": 2456,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 5,
+     "id": "70264499",
+     "title": "حفلٌ قبيح",
+     "description": "تعطي \"إليانور\" \"بلير\" تحذيرًا أخيرًا، و\"سيرينا\" قلقة إزاء موقف \"ستيفن\" نحوها، وينشر \"دان\" مقالاً آخر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYYBNKBlkP_B1SZLf-mE1Cet5UclWXzRAZ-SDW9e1GKXLAvhPpLsJ-Dx1j5Rdfj2sIdTydORdxcqGGGjp6x_NxcJARPzTUliH6SSOObldXX7O-e8akxPMm-h.jpg?r=bb1",
+     "url": "https://www.netflix.com/watch/70264499",
+     "duration_sec": 2485,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 6,
+     "id": "70264500",
+     "title": "حيث توجد الأشياء الحقيرة",
+     "description": "بمساعدة \"آيفي\" يكتشف \"تشاك\" وجود أدلة تدين والده ويستعين بـ\"نايت\" ليساعده في الحصول عليها. وتتطوع \"سيرينا\" لمساعدة \"دان\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABW-NI3Vur5tO_3yQwhNUoEUiV7uzy-6KyZ4rUHT_xI8OmwnceUB2nJzbl5tkLK1bcAphXcoSpaOf0k6xHDuPwFDnOlmsm_YbzcDmsJ9Ut67Cl13QfbRFMPGF.jpg?r=889",
+     "url": "https://www.netflix.com/watch/70264500",
+     "duration_sec": 2494,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 7,
+     "id": "70264501",
+     "title": "حافظ على الفرصة الأخيرة",
+     "description": "تتفق \"سيرينا\" و \"دان\" للتعويض على  كل من أساؤوا إليهم. يوشك \"تشاك\" على الوصول إلى الأدلة التي يحتاج إليها ضد والده.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZDypqEjj4N6ITqjYJbruR2GT3l_aGD0zugkA2N-DYBBvsOd9k5dVbsw8prqrK8QX-SLH2D-7qwRSqO0aBHc0f89uzCEoC4XbTMPD2dMZ8RGK0fE4J6oSyvS.jpg?r=dd4",
+     "url": "https://www.netflix.com/watch/70264501",
+     "duration_sec": 2446,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 8,
+     "id": "70264502",
+     "title": "إنها حقًّا معقّدة",
+     "description": "كيف يكون \"عيد الشكر\" بدون عنصر الدراما؟ تقضي \"سيرينا\" و \"دان\" أول عيد لهما معًا، ولكن يبدو أن للجميع خططهم الخاصة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcpbaky-BAhtDzV7h4WfJALUcIoi59dZ68P_i9ocYinm4DIDM0aQ61F7Ke5A8OXqLueDC2_KSwcvg1ELk85jbWlQQ8oQ1DEHa-S6pavigF-DMnvrIc25OtS6.jpg?r=038",
+     "url": "https://www.netflix.com/watch/70264502",
+     "duration_sec": 2470,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 9,
+     "id": "70264503",
+     "title": "الانتقاميون",
+     "description": "بعد العمل مع \"بارت\"، تقلق \"بلير\" على سلامة \"تشاك\" وتضع خطة مع \"سيرينا\" و \"جورجينا\" و \"ساج\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQf07hJ7e243zlX1ZRW4XM6eLTtPNciMknupO9KiRSMWAgHsUD4MDxKZZlQQHny3qRZlO0u1WlcFMt5nYCP_4iSZOtSHjtbXrPTx0a3AS8vy0BeV9igPr3_0.jpg?r=eb3",
+     "url": "https://www.netflix.com/watch/70264503",
+     "duration_sec": 2462,
+     "air_date": "2026-07-16"
+    },
+    {
+     "number": 10,
+     "id": "70264504",
+     "title": "أحبك يا نيويورك، قبلات و عناق",
+     "description": "يُشكل سكان حيّ \"أبر إيست\" قوة عصرية لسهرة أخرى، وتكشف \"غوسيب غيرل\" أخيرًا عن هويتها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYMRVDNkXiX39Jk8fw1zOuP8PPvt5MLtbPVn9g4D4qhM2cU0AGJyzDXasrFivXkT4XiUSoZJLPawdzAUEEs-UG-q20Wf5Jy_p8kY7WWEKV5Cxnz5zZueyOFP.jpg?r=33f",
+     "url": "https://www.netflix.com/watch/70264504",
+     "duration_sec": 2329,
+     "air_date": "2026-07-16"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "بليك ليفلي"
+  },
+  {
+   "name": "لايتن ميستر"
+  },
+  {
+   "name": "بين باجلي"
+  },
+  {
+   "name": "تشيس كراوفورد"
+  },
+  {
+   "name": "إد وستويك"
+  },
+  {
+   "name": "كيلي راذرفورد"
+  },
+  {
+   "name": "ماثيو سيتل"
+  },
+  {
+   "name": "تايلور مومسن"
+  },
+  {
+   "name": "جيسيكا زور"
+  },
+  {
+   "name": "زوزانا شادکافسکی"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:26:37+00:00"
 }

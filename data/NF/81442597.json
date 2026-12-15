@@ -1,58 +1,166 @@
 {
-  "platform": "NF",
-  "id": "81442597",
-  "url": "https://www.netflix.com/sa/title/81442597",
-  "type": "series",
-  "title": {
-    "ar": "الحبّ الحزين: المسلسل",
-    "en": "More than Blue: The Series"
-  },
-  "description": {
-    "ar": "في هذا المسلسل المستوحى من فيلم بالاسم نفسه، يسعى رجل مصاب بمرض عضال لمساعدة حبيبته في العثور على شريك يرافقها حتّى النهاية.",
-    "en": "In this series based on the movie, a man with a terminal illness seeks to help his beloved find a long-term partner."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdtQr2xRDKTFzmXEaXPDdFDFH8eGn_wLtjHAzJPrsEdKLAjqJETNWkNXq9T6bbUMGX2rYRz_B625NnNTX2GHwX4nAB17fL1MdhZTI-dcamuIT0qO1vDYezHo7HsttZlWqPPWEg.jpg?r=713",
-  "backdrop": null,
-  "year": 2021,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "81442597",
+ "url": "https://www.netflix.com/sa/title/81442597",
+ "type": "series",
+ "title": {
+  "ar": "الحبّ الحزين: المسلسل",
+  "en": "More than Blue: The Series"
+ },
+ "description": {
+  "ar": "في هذا المسلسل المستوحى من فيلم بالاسم نفسه، يسعى رجل مصاب بمرض عضال لمساعدة حبيبته في العثور على شريك يرافقها حتّى النهاية.",
+  "en": "In this series based on the movie, a man with a terminal illness seeks to help his beloved find a long-term partner."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdtQr2xRDKTFzmXEaXPDdFDFH8eGn_wLtjHAzJPrsEdKLAjqJETNWkNXq9T6bbUMGX2rYRz_B625NnNTX2GHwX4nAB17fL1MdhZTI-dcamuIT0qO1vDYezHo7HsttZlWqPPWEg.jpg?r=713",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABclVzuBEVA3SpHmAq5rOz7AVTHWTIEG0Yn-md4tcTkOxizlGmiqzSo1gs-OruXFYrHfiF25SySi80uM7kcgMDjKy6hcF2zUPemBT.jpg?r=43b",
+ "year": 2021,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 10,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81442598",
+   "title": "الحبّ الحزين: المسلسل",
+   "episodes": [
     {
-      "name": "غلينغ وانغ"
+     "number": 1,
+     "id": "81447298",
+     "title": "المفكّرة",
+     "description": "تمزّق حادثة مأساوية حياة طالب المرحلة الثانوية \"كيه\". وفي تلك اللحظات المؤلمة، تبدأ \"كريم\"، الفتاة الجديدة في المدرسة، بالتنمّر عليه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWqZ2xUpyfYQf4nEnLEJInGOxKzqZMeKkkWtsNo_ZPS6nk_bdfDUsA30_IffhwGW80cSeh25jyUROcIfNxoXQlCZmDaMnyQhmCZdoI16Pyy9-0ehfgZPWgGF.jpg?r=ae6",
+     "url": "https://www.netflix.com/watch/81447298",
+     "duration_sec": 2843,
+     "air_date": "2021-10-22"
     },
     {
-      "name": "فاندي فان"
+     "number": 2,
+     "id": "81447299",
+     "title": "من تمّ التخلّي عنهما",
+     "description": "بعد موت والده، يتلقّى \"كيه\" تشخيصًا غير سارّ، ويكتشف الحقيقة بشأن ماضي \"كريم\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRFMkfG_mSArU4_RcPvscG2qDcFSaWtIzYb3jfEBqiffYpWG14HK4zZESsB-xn1DRTbFetEj8Jih0YS0snEm5ObEXGrQt0tSgHF5fZBv4vrv5_xRvfjljvVC.jpg?r=c83",
+     "url": "https://www.netflix.com/watch/81447299",
+     "duration_sec": 2588,
+     "air_date": "2021-10-22"
     },
     {
-      "name": "إيفي شاو"
+     "number": 3,
+     "id": "81447300",
+     "title": "كيه وكريم",
+     "description": "تنتقل \"كريم\" للعيش مع \"كيه\" بعد التواصل معه في إحدى الحفلات، ثمّ ينطلقان في رحلة إلى الشاطئ، لكنّ الأمور لا تسير وفقًا للخطّة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSE8QBfuohcX00847NoLjfjUTSkFZt4WIw-yccERrP6skLss5r7z8ehAxjHQ1u_OR-rWOLyA6GFm1HOMbijmjvnnWsQ4LKzY9VH3aFoOjSdVMKv5LPyHNLaF.jpg?r=c63",
+     "url": "https://www.netflix.com/watch/81447300",
+     "duration_sec": 2761,
+     "air_date": "2021-10-22"
     },
     {
-      "name": "وانغ بو-تشييه"
+     "number": 4,
+     "id": "81447301",
+     "title": "للأبد",
+     "description": "بينما تستمرّ صحّته في التدهور، يقرّر \"كيه\" العثور على شريك مناسب لـ\"كريم\" كي يرافقها مدى الحياة. أمّا هي، فتحظى بوظيفة كمؤلّفة أغانٍ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb4-94U3PwJLNfDNmG-ucf5l_8NdYQDEwX-75S-gmOABQxZUQAa3XzBHcAGlBfLaCAXkaetpjzorcUNT_SIxI_tGKnEtug2BXwg0zrbQLv8Hdn7CTgXg5X22.jpg?r=af6",
+     "url": "https://www.netflix.com/watch/81447301",
+     "duration_sec": 2573,
+     "air_date": "2021-10-22"
     },
     {
-      "name": "فيغارو تسنغ"
+     "number": 5,
+     "id": "81447302",
+     "title": "من أجل سعادتك",
+     "description": "يبذل \"كيه\" قصارى جهده ليدبّر موعدًا غراميًّا لـ\"كريم\" مع شريك مناسب، ثمّ يذهب \"كيه\" معها إلى الشاطئ أخيرًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVslKdzotHI8_IEKgJQgRvpFpA09kCQQH45O364hNvylv8lwlNm1Gw6J18HgFfZv4g6y1rH02-5GCCwtEn3ug8VsUFyjCLi94p6uuh_AbrvyD_-Fs9jA6-x_.jpg?r=1f6",
+     "url": "https://www.netflix.com/watch/81447302",
+     "duration_sec": 2859,
+     "air_date": "2021-10-22"
     },
     {
-      "name": "إيليفين ياو"
+     "number": 6,
+     "id": "81447303",
+     "title": "علاقتان معلّقتان",
+     "description": "يبدأ \"كيه\" في جني ثمار خطّته. وبعد مرور أعوام على موته، يسعى مدير شركة تسجيلات ومساعِدته للحصول على حقوق نشر أغنية \"كيه\" و\"كريم\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfY8x77YLn3qxmAIThyePvyYVgCR9OQQQ5MID_33goUobuQhpf1chOZ6A6m6GZgWVesUcytPFyLwtbpnlr7SXB9M5OuYMHTdGXysd7dF7sAXNnHuimcd0Pj9.jpg?r=ac1",
+     "url": "https://www.netflix.com/watch/81447303",
+     "duration_sec": 2706,
+     "air_date": "2021-10-22"
     },
     {
-      "name": "فيبي يوان"
+     "number": 7,
+     "id": "81447304",
+     "title": "تقلّبات",
+     "description": "يستقيل \"كيه\" من وظيفته بينما تستعدّ \"كريم\" لأجل حفل زفافها، ثمّ تكتشف غرضًا من ماضيهما يثير ذكريات تدمي القلب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVMPWslLhHGogoe74ZZTm39LtuqFGYl2PgBpvLibmGR5AlEju4h3m4MMBYE3iIH8wJ73vbD8w781B3pkYowCxUGVr6caEC94jRvPxFE9YyHtRhdzDWU2a4iu.jpg?r=00b",
+     "url": "https://www.netflix.com/watch/81447304",
+     "duration_sec": 3029,
+     "air_date": "2021-10-22"
     },
     {
-      "name": "باي ران ين"
+     "number": 8,
+     "id": "81447305",
+     "title": "كريم وكيه",
+     "description": "بينما يتتبّع \"وانغ بو هان\" و\"آن يي تشي\" المسار الذي سلكه \"كيه\" و\"كريم\" لحماية حقوق نشر الأغنية، يكتشفان سرًّا مفجعًا… فما هو يا تُرى؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVsWG8EhpXXfAWYSeFgFVr120uo58bVjS0R2MSIY2xgGt-kz0EYTBLohRf6ZWPFUeUB9WPLzYvIRAzgRilixGdxJnKFT1XqOLZdlFaM0XltvJOrDpAtLnlXU.jpg?r=94f",
+     "url": "https://www.netflix.com/watch/81447305",
+     "duration_sec": 2541,
+     "air_date": "2021-10-22"
     },
     {
-      "name": "تساي جيا ين"
+     "number": 9,
+     "id": "81447306",
+     "title": "ضلال",
+     "description": "تحاول \"آن يي تشي\" التعافي من خسارة فادحة. وفي تلك الأثناء، يزاح الستار عن مصير \"كريم\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbjzhjJukMpxTBaiZxA1ac4rO_1tNSzlurvoWSLEzV7-7-_MYvRhKpMGDygq-cn_Bm-4OtM9TemvLRa4C8H5cz7smZjFAs8X0VC08H0FvdOU-5U7YQzS002i.jpg?r=964",
+     "url": "https://www.netflix.com/watch/81447306",
+     "duration_sec": 2676,
+     "air_date": "2021-10-22"
     },
     {
-      "name": "ما ناين شيان"
+     "number": 10,
+     "id": "81447307",
+     "title": "على الجانب الآخر من الشاطئ",
+     "description": "يحتفل \"كيه\" و\"كريم\" بعيد ميلادها معًا… ولمرّة أخيرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdznnUN7BSEP6nLjF5nubYxpH8XVi3jLDkoaCdinuTi5ucifcUGaHdjAAMd-j2qHm7z_5P5YdAxXBTpi9j5AWPplSSawbXWlYLRxKXg-cfhWBWpGHZNnz8Km.jpg?r=d1e",
+     "url": "https://www.netflix.com/watch/81447307",
+     "duration_sec": 2685,
+     "air_date": "2021-10-22"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:38:21+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "غلينغ وانغ"
+  },
+  {
+   "name": "فاندي فان"
+  },
+  {
+   "name": "إيفي شاو"
+  },
+  {
+   "name": "وانغ بو-تشييه"
+  },
+  {
+   "name": "فيغارو تسنغ"
+  },
+  {
+   "name": "إيليفين ياو"
+  },
+  {
+   "name": "فيبي يوان"
+  },
+  {
+   "name": "باي ران ين"
+  },
+  {
+   "name": "تساي جيا ين"
+  },
+  {
+   "name": "ما ناين شيان"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:18:46+00:00"
 }

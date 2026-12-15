@@ -1,27 +1,96 @@
 {
-  "platform": "NF",
-  "id": "81930380",
-  "url": "https://www.netflix.com/sa/title/81930380",
-  "type": "series",
-  "title": {
-    "ar": "WWE Rebellion",
-    "en": "WWE Rebellion"
+ "platform": "NF",
+ "id": "81930380",
+ "url": "https://www.netflix.com/sa/title/81930380",
+ "type": "series",
+ "title": {
+  "ar": "WWE Rebellion",
+  "en": "WWE Rebellion"
+ },
+ "description": {
+  "ar": "تغزو WWE \"المملكة المتحدة\" بصحبة النخبة من \"أبرز نجوم\" The Attitude Era الذين يتنافسون على الجانب الآخر من المحيط.",
+  "en": "WWE invades the United Kingdom as the top Superstars of The Attitude Era fight it out across the pond."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfZzMCTkXQnGpu8IAB5q9ce_FX3LaS-gYgYHbEbCDXn4aVXAZl6G05oZMbrBUS_DAOOtamVo2mkbU4rF6FYTAbyH0yg4YbuLNbt6.jpg?r=660",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZ3Z2UeE82ydeEOQH8WxYWiTyIUrmgymBahjJ0cK7ZXpfLN8rzjwt3_ygsLAdG-FPv8qcC56bjL71-zAA5qkbwyJ5dnv0N975JvJ.jpg?r=ea6",
+ "year": 2025,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": 4,
+ "episodes_count": 4,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81930384",
+   "title": "‎2002‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81930388",
+     "title": "WWE Rebellion UK 2002",
+     "description": "Edge, Brock Lesnar, Paul Heyman, Booker T, Matt Hardy. (متاح بلغات محدودة)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXY_yjyau3e-61fEPTZblDWd9rvrQvCWLoCRM0HPQJsejChn1tMtQVRKVLXcnNZGgqNVpz-y4oMhxSb62e2zvZIhGKSrvlJfDFiJtMxQnGgzkcguz2X9yGZY.jpg?r=36e",
+     "url": "https://www.netflix.com/watch/81930388",
+     "duration_sec": 8778,
+     "air_date": "2025-01-01"
+    }
+   ]
   },
-  "description": {
-    "ar": "تغزو WWE \"المملكة المتحدة\" بصحبة النخبة من \"أبرز نجوم\" The Attitude Era الذين يتنافسون على الجانب الآخر من المحيط.",
-    "en": "WWE invades the United Kingdom as the top Superstars of The Attitude Era fight it out across the pond."
+  {
+   "number": 2,
+   "id": "81930383",
+   "title": "‎2001‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81930387",
+     "title": "WWE Rebellion UK 2001",
+     "description": "Edge, Christian, \"Stone Cold\" Steve Austin, The Rock, Kurt Angle. (متاح بلغات محدودة)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTfUlEgBSvhHK_u3_tAJeEpIC6Ki63TZXlbAoVQ9-RXnD75blpdGk4kHIGx0CaqvpQQgPldGQdq6b9x4u6ya2ap2QcIr9ipEVv4yheEf38Ra-84DLKKCvgHQ.jpg?r=8cb",
+     "url": "https://www.netflix.com/watch/81930387",
+     "duration_sec": 8112,
+     "air_date": "2025-01-01"
+    }
+   ]
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfZzMCTkXQnGpu8IAB5q9ce_FX3LaS-gYgYHbEbCDXn4aVXAZl6G05oZMbrBUS_DAOOtamVo2mkbU4rF6FYTAbyH0yg4YbuLNbt6.jpg?r=660",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZ3Z2UeE82ydeEOQH8WxYWiTyIUrmgymBahjJ0cK7ZXpfLN8rzjwt3_ygsLAdG-FPv8qcC56bjL71-zAA5qkbwyJ5dnv0N975JvJ.jpg?r=ea6",
-  "year": 2002,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:19:32+00:00"
+  {
+   "number": 3,
+   "id": "81930382",
+   "title": "‎2000‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81930386",
+     "title": "WWE Rebellion UK 2000",
+     "description": "Kurt Angle, \"Stone Cold\" Steve Austin, The Rock, Rikishi, Kane. (متاح بلغات محدودة)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABedpwQ4ZKjG5LtL3I6-gjTMZnRvKUxt1Be4iBPYl5fTkyQz2IOS1MS4StZHasoFWWvu5P9eqOnr0Zc4AiURmAaMTZrwixrcLnD5kVFHFL8VQEiWrUJdInxVW.jpg?r=3ba",
+     "url": "https://www.netflix.com/watch/81930386",
+     "duration_sec": 8405,
+     "air_date": "2025-01-01"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "id": "81930381",
+   "title": "‎1999‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81930385",
+     "title": "WWE Rebellion UK 1999",
+     "description": "The Rock, Triple H, Edge, Christian, Kane. (متاح بلغات محدودة)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYvlS8sU3WdmldHARXTcvakFwHH8_fA5GxUO00gjVRpuEcYdbEMl6oRWyDWoGh36O3Tcufb3rXHmfZGZwe4YDsCJT72QZzABUHKvxanFD9F229aWk1IVPl5G.jpg?r=1e7",
+     "url": "https://www.netflix.com/watch/81930385",
+     "duration_sec": 8610,
+     "air_date": "2025-01-01"
+    }
+   ]
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:26:50+00:00"
 }

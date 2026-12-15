@@ -1,27 +1,75 @@
 {
-  "platform": "NF",
-  "id": "80229847",
-  "url": "https://www.netflix.com/sa/title/80229847",
-  "type": "series",
-  "title": {
-    "ar": "ثورة ذهنية",
-    "en": "How to Change Your Mind"
-  },
-  "description": {
-    "ar": "يأخذنا المؤلّف \"مايكل بولان\" في مسلسل وثائقي يبحر في تاريخ المهلوسات واستخدامها، مثل \"إل أس دي\" و\"سيلوسيبين\" و\"إم دي إم آي\".",
-    "en": "Author Michael Pollan leads the way in this documentary series exploring the history and use of psychedelics, including LSD, psilocybin and MDMA."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVdIWXTMLD-aBYNDdwYtRaRMiJQF0J0hl0urTj99BdvCCFPd9YEt8bOFFMyRyei3pS7p_2v2LJqDKiwcg0PT6ejJzLVO0Uzq4Mlm2EPzDWgz9XcKPqprP8DM4WSSXxDOR4vV8w.jpg?r=c46",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcAnMltsF_1rTxs3B0I_LyKOnB2jqlWk5NiX2NbJapef9y55iq90mCL_p-A__wbQCGti2lTwI6s9ZF61GoESnFkx1FrCO9YyAugD.jpg?r=152",
-  "year": 2022,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:55:31+00:00"
+ "platform": "NF",
+ "id": "80229847",
+ "url": "https://www.netflix.com/sa/title/80229847",
+ "type": "series",
+ "title": {
+  "ar": "ثورة ذهنية",
+  "en": "How to Change Your Mind"
+ },
+ "description": {
+  "ar": "يأخذنا المؤلّف \"مايكل بولان\" في مسلسل وثائقي يبحر في تاريخ المهلوسات واستخدامها، مثل \"إل أس دي\" و\"سيلوسيبين\" و\"إم دي إم آي\".",
+  "en": "Author Michael Pollan leads the way in this documentary series exploring the history and use of psychedelics, including LSD, psilocybin and MDMA."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVdIWXTMLD-aBYNDdwYtRaRMiJQF0J0hl0urTj99BdvCCFPd9YEt8bOFFMyRyei3pS7p_2v2LJqDKiwcg0PT6ejJzLVO0Uzq4Mlm2EPzDWgz9XcKPqprP8DM4WSSXxDOR4vV8w.jpg?r=c46",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcAnMltsF_1rTxs3B0I_LyKOnB2jqlWk5NiX2NbJapef9y55iq90mCL_p-A__wbQCGti2lTwI6s9ZF61GoESnFkx1FrCO9YyAugD.jpg?r=152",
+ "year": 2022,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 4,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81157780",
+   "title": "مسلسل محدود",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81164524",
+     "title": "فصل 1: مخدّر إل إس دي",
+     "description": "منذ ظهوره عام 1943 إلى موجة الجرعات المنخفضة الحديثة، يوسّع عقار \"إل إس دي\" الوعي ويغيّر الحياة بمساعدة رواد ثقافة التحرّر… والاستخبارات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZTKA3AskWPVIJDxnHXlMv1yoXUFwwj7dpsjXYloWpgrVhiPA2eeP4wb98cPa0U-fSQY5aX7_jF7fP9TxcsMA8YPjCDwskhQK4sjslQCXUenc7KN-wxLN5Wf.jpg?r=283",
+     "url": "https://www.netflix.com/watch/81164524",
+     "duration_sec": 3340,
+     "air_date": "2022-07-12"
+    },
+    {
+     "number": 2,
+     "id": "81164525",
+     "title": "فصل 2: الفطر السحري",
+     "description": "أصبح الفطر السحري، الذي لطالما قدّسته شعوب \"المازاتيك\" الأصلية في \"المكسيك\"، موضوعًا لدراسات علميّة تقيس تأثيراته الشديدة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX9ry-eUh-lEZKDTABDvfNG1xfplhlfWsUq0YiUcY0JlyOqd1r8W5vRqcTrI0-g6qftbC_ePfi_EeAZCgqnkyODBRQIt-dP0-qE.jpg?r=be1",
+     "url": "https://www.netflix.com/watch/81164525",
+     "duration_sec": 3212,
+     "air_date": "2022-07-12"
+    },
+    {
+     "number": 3,
+     "id": "81164526",
+     "title": "فصل 3: مخدّر الاكستاسي",
+     "description": "بمناصرة المعالجين ومحبّي الحفلات، يبرز عقار \"الإكستاسي\" ويوشك أن يصبح أوّل مخدّر يُشرّع القانون استخدامه، وذلك بفضل الداعمين الشغوفين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQxp_tk3JOYNVg2dFufrV2OW7r6X8ONLYUJsbQ2Xm3DurDufclI6wnqCWOxIQLq6i8EU9x5lUpCE-sKP8Vk2NAu_jHjAu8eInmyonfpK8_nZFBqkIXbxP8Vg.jpg?r=f13",
+     "url": "https://www.netflix.com/watch/81164526",
+     "duration_sec": 3093,
+     "air_date": "2022-07-12"
+    },
+    {
+     "number": 4,
+     "id": "81164527",
+     "title": "فصل 4: المسكالين",
+     "description": "\"المسكالين\"، جزيء مخدّر ينتجه صبّار البيّوت وصبّار \"سان بيدرو\"، هو علاج مقدّس اضطرّ الأمريكيون الأصليون للقتال دفاعًا عن حقهم في استخدامه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTZ0eKtJD_46q_zKpGbkw6jDdMR10oIDQ0o7Kc9i92rWvLqba-zCVolRV_0ae9V5dgWdzUTT0pxL4O4YDr2j85q0BZZ2LrTnG8hzic_bY83hc6OsKcrRp1ZW.jpg?r=331",
+     "url": "https://www.netflix.com/watch/81164527",
+     "duration_sec": 3196,
+     "air_date": "2022-07-12"
+    }
+   ]
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:21:51+00:00"
 }

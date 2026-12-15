@@ -1,27 +1,99 @@
 {
-  "platform": "NF",
-  "id": "81312532",
-  "url": "https://www.netflix.com/sa/title/81312532",
-  "type": "series",
-  "title": {
-    "ar": "الطهي مع باريس هيلتون",
-    "en": "Cooking With Paris"
-  },
-  "description": {
-    "ar": null,
-    "en": null
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVn18uu0u1c3Y94WFfpX_shd_FsWfH-UVZbFQ2e6hhfTkNBN1PbfIH67xAtQdrt3xKu5AnDycDPZdrbDx7cVhgh2tmnLPwtEOsu5-Ok71pyvK2Ux56jHhx5CglqO4UlBs7t73g.jpg?r=df9",
-  "backdrop": null,
-  "year": 2021,
-  "genres": [
-    "برامج تلفزيون الواقع"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:53:30+00:00"
+ "platform": "NF",
+ "id": "81312532",
+ "url": "https://www.netflix.com/sa/title/81312532",
+ "type": "series",
+ "title": {
+  "ar": "الطهي مع باريس هيلتون",
+  "en": "Cooking With Paris"
+ },
+ "description": {
+  "ar": "في وقت أصبح الجميع فيه قادرًا على الطبخ، تُضفي \"باريس هيلتون\" لمستها على كلّ طبق في عرض طهي مميّز تتذوّق فيه المتعة بنكهات لذيذة وشهيّة.",
+  "en": "With an anyone-can-cook attitude, Paris Hilton adds her own flair to every dish. Fun is just one edible glitter bomb away on this unique cooking show."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVn18uu0u1c3Y94WFfpX_shd_FsWfH-UVZbFQ2e6hhfTkNBN1PbfIH67xAtQdrt3xKu5AnDycDPZdrbDx7cVhgh2tmnLPwtEOsu5-Ok71pyvK2Ux56jHhx5CglqO4UlBs7t73g.jpg?r=df9",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABW-Xhfzih7_KQGxxCPY_j0AuBTL21bF5mZVmv1WIKYsUiwSRDpSz-PnJJleYp0e6oWTEhRuNxA_U4s446ikD3NqNe1q8TVRljuYA.jpg?r=13c",
+ "year": 2021,
+ "genres": [
+  "برامج تلفزيون الواقع"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 6,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81312533",
+   "title": "الطهي مع باريس هيلتون",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81329716",
+     "title": "فطور خيالي مع كيم كارداشيان ويست",
+     "description": "تأتي \"كيم كارداشيان ويست\"، الصديقة المقرّبة منذ زمن، لفطور متأخّر خيالي من الحبوب الكلاسيكية فتعيد النظام لمطبخ \"باريس\" وتستعيدان ذكرياتهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdqk73dW3-QHzggJtmq1-DYxpVkMB9S-1mZ9eycMzsqfvWpdZx2Ya1CpP8GZ0cC2pBQ-uROF2lJTXZadTIO5C-fpsE-N5eNlPQ9_HMRIiuJaeFpPUeDQLPQK.jpg?r=a5e",
+     "url": "https://www.netflix.com/watch/81329716",
+     "duration_sec": 1549,
+     "air_date": "2021-08-04"
+    },
+    {
+     "number": 2,
+     "id": "81329717",
+     "title": "ليلة التاكو مع ساويتي",
+     "description": "تحفل أمسية مع مغنّية الراب \"ساويتي\" بالمارغريتا والتاكو بالجمبري وكعكة كريم الكراميل، وتسلّط الضوء على مخاطر استخدام الخلّاط أثناء الشراب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABawxmRNsP5NoNwV62OeekcyyZ7UhRI-HYg87NuVKUsvep47AV0lAB301V2VkIpMRNa-xQ5ax42sBh19DCHQFzpY3MsLskZEqD9RW2REKxJQB7uuZoYJLf9UG.jpg?r=f28",
+     "url": "https://www.netflix.com/watch/81329717",
+     "duration_sec": 1356,
+     "air_date": "2021-08-04"
+    },
+    {
+     "number": 3,
+     "id": "81329714",
+     "title": "برجر وبطاطس مقلية على الطريقة النباتية مع نيكي غلاسر",
+     "description": "تشمّر \"باريس\" والكوميدية \"نيكي غلاسر\" سواعدهما لتحضير برغر خالٍ من اللحم، وبطاطس مقلية نباتية ومخفوق لبن نباتي، من أجل تجربة مطعم لا تُنسى.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABW_ZURlxlKeYyu52xAMu3edEjw81f9H5DCEhXpJQzg5qKeS493ZkG5CKe92q7BzV_OmOWhQ6t5D2dSjtub70fopaCd23pyCVPHnkVmI3hCwvaCdbVbgGtmLa.jpg?r=cd6",
+     "url": "https://www.netflix.com/watch/81329714",
+     "duration_sec": 1498,
+     "air_date": "2021-08-04"
+    },
+    {
+     "number": 4,
+     "id": "81329715",
+     "title": "ليلة إيطالية مع ديمي لوفاتو",
+     "description": "تساعد المغنّية \"ديمي لوفاتو\" \"باريس\" في ابتكار طبق إيطالي مميّز، فيما تنقذ حلوى \"كانولي وحيد القرن\" الوردية البرّاقة الموقف عند وقوع كارثة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTX5m974UobUmrQ3JTr8k1t6TYfGkbQpSZLVSS0JM_IpBzzwBpIVksTlh_bsbq2w9mpJHpBBJixcjEBiBpGoRJjrDpZhW1ejrBU5v1PP8kwvMzFufqrFPa32.jpg?r=9ab",
+     "url": "https://www.netflix.com/watch/81329715",
+     "duration_sec": 1608,
+     "air_date": "2021-08-04"
+    },
+    {
+     "number": 5,
+     "id": "81329718",
+     "title": "تخطّي المخاوف في وليمة العطلة مع ليلي بونز",
+     "description": "يبدو أنّ تتبيل الديك الرومي التقليدي وحشوه أمرًا مقيتًا للغاية، لكن النتيجة في الختام برّاقة وأكثر من مُرضية بالنسبة لـ\"ليلي بونز\" وصديقيها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXy7gZRg_zIhPpQoJZ_CasJUkYBtu6cKR7-kfQJNJ-VI2LNoPG_aT-8UJodgw-aHwMVdvZJv0Sype-QoZ6GPStQtEqtWgrRcQUZglWYFk7iYmLCxAsjAYiko.jpg?r=b56",
+     "url": "https://www.netflix.com/watch/81329718",
+     "duration_sec": 1501,
+     "air_date": "2021-08-04"
+    },
+    {
+     "number": 6,
+     "id": "81329719",
+     "title": "ليلة شرائح اللحم العائلية مع كاثي ونيكي هيلتون",
+     "description": "كمأ ورقائق ذهبية وكافيار… تبذل \"باريس\" قصارى جهدها لتحضير عشاء يتضمّن شرائح لحم فاخرة وحلقات بصل برقائق الذهب بصحبة \"كاثي\" و\"نيكي هيلتون\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQ9qV42HnRJxadm64LkxlIsrigxAJfiGqSj9BZd7uiVpVhLLmHJE1CndViueeGoOJQv3Nvih8-NpMv5EjqWC9KlXXR-1blw5X988fSPbYN-tll7SfGmgv_DH.jpg?r=603",
+     "url": "https://www.netflix.com/watch/81329719",
+     "duration_sec": 1349,
+     "air_date": "2021-08-04"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "باريس هيلتون"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:21:25+00:00"
 }

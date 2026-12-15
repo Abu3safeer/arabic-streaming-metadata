@@ -4,15 +4,15 @@
  "url": "https://www.netflix.com/sa/title/81664442",
  "type": "movie",
  "title": {
-  "ar": null,
-  "en": null
+  "ar": "مدينة الكويكب",
+  "en": "Asteroid City"
  },
  "description": {
-  "ar": null,
-  "en": null
+  "ar": "في برنامج تلفزيوني يدور حول مسرحية كُتبت عن إحدى البلدات، تحضر مجموعة من المراهقين الأذكياء وأولياء أمورهم الذين أنهكتهم الحياة حدثًا لمراقبة النجوم في موقع هبوط نيزك.",
+  "en": "In a TV show about a play about a town, a group of brainy teens and their world-weary parents attend a stargazing event at an asteroid landing site."
  },
- "poster": null,
- "backdrop": null,
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZTTWS48gB6J7QNm-w-2AyU9hNku_Pj_P-9Xy5xMKt5k7SPvuQCNc6fub9Ple_HwqCov4wlUk22MBaY0wZPpxBHWeg4Gznj6FRd4.jpg?r=287",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZTTWS48gB6J7QNm-w-2AyU9hNku_Pj_P-9Xy5xMKt5k7SPvuQCNc6fub9Ple_HwqCov4wlUk22MBaY0wZPpxBHWeg4Gznj6FRd4.jpg?r=287",
  "year": null,
  "genres": [
   "أعمال كوميدية"
@@ -20,8 +20,39 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
+ "cast": [
+  {
+   "name": "جيسون شوارتزمان"
+  },
+  {
+   "name": "سكارليت جوهانسون"
+  },
+  {
+   "name": "توم هانكس"
+  },
+  {
+   "name": "جيفري رايت"
+  },
+  {
+   "name": "تيلدا سوينتون"
+  },
+  {
+   "name": "براين كرانستون"
+  },
+  {
+   "name": "إدوارد نورتون"
+  },
+  {
+   "name": "أدريان برودي"
+  },
+  {
+   "name": "ليف شرايبر"
+  },
+  {
+   "name": "هوب ديفيس"
+  }
+ ],
  "crew": [],
  "source": "netflix-web+graphql",
- "fetched_at": "2026-12-15T05:31:30+00:00"
+ "fetched_at": "2026-12-15T13:12:45+00:00"
 }

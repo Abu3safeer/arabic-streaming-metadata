@@ -1,31 +1,69 @@
 {
-  "platform": "NF",
-  "id": "81036559",
-  "url": "https://www.netflix.com/sa/title/81036559",
-  "type": "series",
-  "title": {
-    "ar": "الحياة بالألوان مع ديفيد أتينبارا",
-    "en": "Life in Color with David Attenborough"
-  },
-  "description": {
-    "ar": "بتقنية مبتكرة، يستكشف هذا المسلسل الوثائقي الطبيعة من منظور جديد يلقي الضوء على استخدام الحيوانات للألوان بهدف البقاء والازدهار في البرّية.",
-    "en": "Using innovative technology, this documentary series explores nature from a fresh perspective as animals use color to survive and thrive in the wild."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZS2oDReO2fpom74hx7ZIcRVT7nSL5rOVw_B7SK7oTBRFWA6B2udHk7bbHrTRLVT0A1WfIwNrEC6GJmlNLrqT2jQPV8O2j11WwF7r4PEj8XQcM381S35bg_-DrgwdA1nA7Xnaw.jpg?r=829",
-  "backdrop": null,
-  "year": 2021,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "81036559",
+ "url": "https://www.netflix.com/sa/title/81036559",
+ "type": "series",
+ "title": {
+  "ar": "الحياة بالألوان مع ديفيد أتينبارا",
+  "en": "Life in Colour with David Attenborough"
+ },
+ "description": {
+  "ar": "بتقنية مبتكرة، يستكشف هذا المسلسل الوثائقي الطبيعة من منظور جديد يلقي الضوء على استخدام الحيوانات للألوان بهدف البقاء والازدهار في البرّية.",
+  "en": "Using innovative technology, this documentary series explores nature from a fresh perspective as animals use color to survive and thrive in the wild."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZS2oDReO2fpom74hx7ZIcRVT7nSL5rOVw_B7SK7oTBRFWA6B2udHk7bbHrTRLVT0A1WfIwNrEC6GJmlNLrqT2jQPV8O2j11WwF7r4PEj8XQcM381S35bg_-DrgwdA1nA7Xnaw.jpg?r=829",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQPQPItnjKBvGzUAUpkLcJfZL38mEkMKoC8PvIY-YLEH9Kem6vgmWWWa9WexSRbNvgeeKrQzItUx1gVXlPiEgnf-ds1M3ZYlBMJ7.jpg?r=517",
+ "year": 2021,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 3,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81090114",
+   "title": "مسلسل محدود",
+   "episodes": [
     {
-      "name": "ديفيد أتينبارا"
+     "number": 1,
+     "id": "81094026",
+     "title": "الرؤية بالألوان",
+     "description": "يتباهى قرد الميمون بألوانه فيما تفتن الطيور والفراشات الأنظار، وبينما يسدّد قريدس السرعوف الطاووسي لكمةً، يتقاتل ضفدعان أحمران.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABftOOgezdOroHNI9WvlLNgC57GSFsAC4xu2mi2G5nCuVt82mZrDvv65YEzHjg1TdfQweZUUS78sjHB3EDvukGVBHKuYwR79l5x-nl5mSgoGbL-8_0Xxt9l4T.jpg?r=d7f",
+     "url": "https://www.netflix.com/watch/81094026",
+     "duration_sec": 2982,
+     "air_date": "2021-04-22"
+    },
+    {
+     "number": 2,
+     "id": "81094027",
+     "title": "الاختباء بالألوان",
+     "description": "سواء بالاختفاء أم التباهي أم ممارسة الحيل والخدع، فهذه الكائنات الخبيرة بالتنكّر تبدّل أشكالها لتختبئ من الصيادين أو لتؤمّن وجبتها التالية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbkGBWNuPiQg3enndLjXC049n-WxiGeu7vAVSJ5MtJz6qom-A6HaOUfH99ouZkQ47uUQ7i3ceXmZ_HH1veWzTD-hTWXiVPs6iq8hXisLldXu11C9TVnK8UoJ.jpg?r=66c",
+     "url": "https://www.netflix.com/watch/81094027",
+     "duration_sec": 3019,
+     "air_date": "2021-04-22"
+    },
+    {
+     "number": 3,
+     "id": "81094028",
+     "title": "مطاردة الألوان",
+     "description": "في هذه الحلقة، يستعرض الطاقم طريقة التقاط المناظر لعالَم خفيّ داخل بيئات متنوّعة وظروف صعبة باستخدام أنظمة تصوير مُبتكرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfbnsgGIGQKZg6dR57jw1IHmUgPHhzk6Z05Zuj7Aos11vfE1fp3NB5L-Bkw3xUC8TGWZbFVLEcycBx5GxGLonu2HY8iy_HT7uXiOdHOJF88rAGNEJXVLdown.jpg?r=b19",
+     "url": "https://www.netflix.com/watch/81094028",
+     "duration_sec": 2653,
+     "air_date": "2021-04-22"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:55:30+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "ديفيد أتينبارا"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:34:32+00:00"
 }

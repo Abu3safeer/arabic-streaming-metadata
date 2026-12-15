@@ -1,27 +1,62 @@
 {
-  "platform": "NF",
-  "id": "81930533",
-  "url": "https://www.netflix.com/sa/title/81930533",
-  "type": "series",
-  "title": {
-    "ar": "WWE Over the Edge",
-    "en": "WWE Over the Edge"
+ "platform": "NF",
+ "id": "81930533",
+ "url": "https://www.netflix.com/sa/title/81930533",
+ "type": "series",
+ "title": {
+  "ar": "WWE Over the Edge",
+  "en": "WWE Over the Edge"
+ },
+ "description": {
+  "ar": "يقدّم نجوم WWE من The Attitude Era أفضل أدائهم في الحلبة لمواجهة أشرس منافسيهم.",
+  "en": "WWE Superstars of The Attitude Era bring their best to the ring to battle their fiercest rivals."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdA8m9j0pt_RskLdhRM2or7qOLGfgshPxvC5EsRXB2FTZ2CaM0KDKC2EwZ8BZmPZktAmitzlyRkr3VsOE0tIXKK_ozDc1O7O1Pvr.jpg?r=ec4",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVejZlFV_FODoz0OyChlpZmm65_B9Z7qd4eFNTuX9sGV4jue_1k6phIlRrmuhRzIKDiB1HeU_Ku04dq4a-bxthsUHeJxfBXWFQHn.jpg?r=6f3",
+ "year": 2025,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": 2,
+ "episodes_count": 2,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81930537",
+   "title": "‎1999‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81930539",
+     "title": "Over the Edge 1999",
+     "description": "\"Stone Cold\" Steve Austin, Undertaker, The Rock, Triple H, Kane. (متاح بلغات محدودة)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdrfEFYwT4Nb3BKdqQXPMzvUBWErzHfGwDyhQ4bCD8IuBejyrWQEPZ6aTTsmnLNLF1rBwuWocZiOykk2JNCjf1pNeKRXiG-JlLndRctEJDAT1YiiZ-aWqN_w.jpg?r=b28",
+     "url": "https://www.netflix.com/watch/81930539",
+     "duration_sec": 8534,
+     "air_date": "2025-01-01"
+    }
+   ]
   },
-  "description": {
-    "ar": "يقدّم نجوم WWE من The Attitude Era أفضل أدائهم في الحلبة لمواجهة أشرس منافسيهم.",
-    "en": "WWE Superstars of The Attitude Era bring their best to the ring to battle their fiercest rivals."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdA8m9j0pt_RskLdhRM2or7qOLGfgshPxvC5EsRXB2FTZ2CaM0KDKC2EwZ8BZmPZktAmitzlyRkr3VsOE0tIXKK_ozDc1O7O1Pvr.jpg?r=ec4",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVejZlFV_FODoz0OyChlpZmm65_B9Z7qd4eFNTuX9sGV4jue_1k6phIlRrmuhRzIKDiB1HeU_Ku04dq4a-bxthsUHeJxfBXWFQHn.jpg?r=6f3",
-  "year": 1999,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:14:17+00:00"
+  {
+   "number": 2,
+   "id": "81930536",
+   "title": "‎1998‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81930538",
+     "title": "Over the Edge 1998",
+     "description": "\"Stone Cold\" Steve Austin, Dude Love, The Rock, Faarooq, Kane. (متاح بلغات محدودة)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaxud4TZpLno11uwHUZc1XBLUY0mu595U6KBeASYmSh8hRWKCEWXtRSDWfJZmJS1jrOp7oEqBF2AkdPi-jJjReDrGan3FZ--exT-eTPHGNgivLKSbmFL8iR6.jpg?r=619",
+     "url": "https://www.netflix.com/watch/81930538",
+     "duration_sec": 10044,
+     "air_date": "2025-01-01"
+    }
+   ]
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:25:40+00:00"
 }

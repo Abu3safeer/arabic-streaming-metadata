@@ -1,27 +1,115 @@
 {
-  "platform": "NF",
-  "id": "81444148",
-  "url": "https://www.netflix.com/sa/title/81444148",
-  "type": "series",
-  "title": {
-    "ar": "قدر الضغط: مسابقة للطهاة",
-    "en": "Pressure Cooker"
-  },
-  "description": {
-    "ar": "يستخدم أحد عشر طاهيًا يعيشون تحت سقف واحد مهاراتهم في الطبخ وحيلهم الاستراتيجية في مسابقة طهي محتدمة يقررون من خلالها من سيفوز بمبلغ مائة ألف دولار.",
-    "en": "Living under one roof, eleven chefs use culinary skills and strategic plays in a tense cooking contest where they decide who will win $100,000."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYwr7VY6R9eRYQfnE1R87zgMGSkVXeFBdYDrE18UIXjlnomZzvNnkOge9HGLXiS-7NmZHtZOHcUvxcrY1JvXWjGOLP_EMxTjTmCHQ70x_e2h4k67dg06f6Qww1jfQjrAKgWvQg.jpg?r=a50",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaedy4zYSRN9O76NDQtK3tmWxWAjLz7327-pWxSnxU45LWk4gxEXBV2KsXqpwzBxGqOghSu45OsEvxyfqaNEcQN-OjClVZ4BUCXb.jpg?r=7d8",
-  "year": 2023,
-  "genres": [
-    "برامج تلفزيون الواقع"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:54:03+00:00"
+ "platform": "NF",
+ "id": "81444148",
+ "url": "https://www.netflix.com/sa/title/81444148",
+ "type": "series",
+ "title": {
+  "ar": "قدر الضغط: مسابقة للطهاة",
+  "en": "Pressure Cooker"
+ },
+ "description": {
+  "ar": "يستخدم أحد عشر طاهيًا يعيشون تحت سقف واحد مهاراتهم في الطبخ وحيلهم الاستراتيجية في مسابقة طهي محتدمة يقررون من خلالها من سيفوز بمبلغ مائة ألف دولار.",
+  "en": "Living under one roof, eleven chefs use culinary skills and strategic plays in a tense cooking contest where they decide who will win $100,000."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYwr7VY6R9eRYQfnE1R87zgMGSkVXeFBdYDrE18UIXjlnomZzvNnkOge9HGLXiS-7NmZHtZOHcUvxcrY1JvXWjGOLP_EMxTjTmCHQ70x_e2h4k67dg06f6Qww1jfQjrAKgWvQg.jpg?r=a50",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaedy4zYSRN9O76NDQtK3tmWxWAjLz7327-pWxSnxU45LWk4gxEXBV2KsXqpwzBxGqOghSu45OsEvxyfqaNEcQN-OjClVZ4BUCXb.jpg?r=7d8",
+ "year": 2023,
+ "genres": [
+  "برامج تلفزيون الواقع"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 8,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81444149",
+   "title": "قدر الضغط: مسابقة للطهاة",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81450535",
+     "title": "اترك غرورك خارجًا",
+     "description": "أمام أحد عشر طاهيًا تسعون دقيقة ليعرضوا أطباقهم المميّزة في التحدّي الأوّل من المنافسة، ثم يتعيّن عليهم تقييم طعام بعضهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABahwlXfM4ce2C8pVFuA0gy7R0CgvtH1Zu1KwgLo3CSZ4aBq6iObDLKznDvwfMnV62f4feABAoN4lxYBGE5k63rmm6vRq3BqFybAUwIIx9dmUDXoLOgJGCpjp.jpg?r=021",
+     "url": "https://www.netflix.com/watch/81450535",
+     "duration_sec": 2935,
+     "air_date": "2023-01-06"
+    },
+    {
+     "number": 2,
+     "id": "81450536",
+     "title": "أحدهم يكذب",
+     "description": "يُكلّف فريقان بإعداد قائمة طعام من خمسة أطباق تمثّل نكهات الحلاوة والملوحة والمرارة والحموضة والأومامي، ويشهد التصويت للإقصاء تحرّكات مُخطّط لها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXGNueem2OjgiPuoeWbRQL1GdE7grtI0mqb00BZBXUZKo7GmP_reB_WtGnVIewdlRyvectXN0yK5Hb-Lk_WpV-tye4mEiAFl3eSDdfBa5UyAIxf7UkcOo2jG.jpg?r=d31",
+     "url": "https://www.netflix.com/watch/81450536",
+     "duration_sec": 2673,
+     "air_date": "2023-01-06"
+    },
+    {
+     "number": 3,
+     "id": "81450537",
+     "title": "ثمانية مراييل وتسعة طهاة",
+     "description": "يشكّل المتسابقون ثنائيات من أجل تحدّي \"المأكولات البحرية والأرضية\" بطريقة غير تقليدية حيث تحتدّ أجواء التوتر… ومَن ليس له شريك، يتولّى دورًا جوهريًّا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRiithGK52LBVuWVFNb0wBbSlRnhxVfi6HnAe-GcIaJ5t7bqLXB7fD5eGRxHpjb3vKhKUp-698kv5nfa6gfODcDxjqehNnoy2RgPgOB06_LVMiCd3CmzjNL5.jpg?r=f65",
+     "url": "https://www.netflix.com/watch/81450537",
+     "duration_sec": 2749,
+     "air_date": "2023-01-06"
+    },
+    {
+     "number": 4,
+     "id": "81450538",
+     "title": "خائنتان",
+     "description": "تتشكّل تحالفات جديدة وتنهدم علاقات عند اختيار الفريقين، ويقيم الطهاة بعد ذلك حفل عشاء يضمّ خمسة أطباق مستوحاة من الفصول الأربعة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaHrsUuR7tD1ahN9Er0AGqj3W14zhRbwFgOtUu2zg_gpWP57I4F5_3JjJwm2euN4Ty7YxvdVJhM7wzcGOOYXxZIikWwQZ_MNJK6Ly3ID064ca_m05LGNKMcH.jpg?r=91d",
+     "url": "https://www.netflix.com/watch/81450538",
+     "duration_sec": 2661,
+     "air_date": "2023-01-06"
+    },
+    {
+     "number": 5,
+     "id": "81450539",
+     "title": "فسخ التحالف",
+     "description": "قرار بالإقصاء مبني على المشاعر يتسبب في انقسام بين الطهاة داخل المنزل، بينما يحدد الحكم في تحدّي تحليات أساسها يعتمد على الجبن وقت الطهي المسموح به لكل طاهٍ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABch9Oi7Npfw9zWUVyysGn0Xac99qstgUCzuJEsTazEsp03DlIYrC2VtKNZw64CqHEo6tBd1ABtwkWNHQFepuAZvc6HuMye5S-Z4fHQgJDPeJUaT1GlrwxKBI.jpg?r=a10",
+     "url": "https://www.netflix.com/watch/81450539",
+     "duration_sec": 2644,
+     "air_date": "2023-01-06"
+    },
+    {
+     "number": 6,
+     "id": "81450540",
+     "title": "لا تأخذوا الأمر على محمل شخصي",
+     "description": "يعود طاهيان إلى ديارهما في أول إقصاء مزدوج تشهده المسابقة حيث يجب تحضير أطباق مالحة تحتوي على الشوكولاتة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcr-cAhDBHVjz8_3Rx-yaew04uL4SIQrR4vSbCHXLGTXx6h_VE2YFF4_hImSGrDlGMuFZVFn-2xzUfc9IpPEtSYE1WgBqB38bGFpTBiGYSUaJ_qRGIABnmm-.jpg?r=78d",
+     "url": "https://www.netflix.com/watch/81450540",
+     "duration_sec": 2472,
+     "air_date": "2023-01-06"
+    },
+    {
+     "number": 7,
+     "id": "81450541",
+     "title": "مراجعات يلب لا تجعل منك ناقد طعام",
+     "description": "يخوض الطهاة منافسة شرسة بالنكهات القوية، مستخدمين مكونات من مختلف المطابخ العالمية... ويتعاون الأربعة المتأهلون للنهائي من أجل إقامة حفل لنقّاد الطعام.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUs97Pe9z_CPBazUvdtT22nLP-OUJJ1GH9wXtxZnHSakvk6lJBwS7OJQ3_ic7DQLYaMKSUGEQE41Ja1uVFz_U3KnYS07vLYBgbHizH1BPVPiuHEB79s4wrx6.jpg?r=f19",
+     "url": "https://www.netflix.com/watch/81450541",
+     "duration_sec": 3466,
+     "air_date": "2023-01-06"
+    },
+    {
+     "number": 8,
+     "id": "81450542",
+     "title": "معًا من البداية حتى النهاية",
+     "description": "في التحدي الأخير، يتعين على الطهاة استلهام قائمة الطعام المثالية من قصصهم الشخصية، ثم يعرضونها أخيرًا أمام لجنة التحكيم سعيًا وراء الفوز.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYSpq8y0-y49SaftnfKVNMUFUIKXRYSpTAVM8wykVVkKw3gjqR9nsG3nqqcBgAoe3BsHRw7LWuTnzGEUS23zqB6UrLSFX6w_EwAjYJgG1W9dF7koYgmGT1-n.jpg?r=a93",
+     "url": "https://www.netflix.com/watch/81450542",
+     "duration_sec": 3097,
+     "air_date": "2023-01-06"
+    }
+   ]
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:21:34+00:00"
 }

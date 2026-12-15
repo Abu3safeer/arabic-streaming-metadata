@@ -1,58 +1,186 @@
 {
-  "platform": "NF",
-  "id": "82682404",
-  "url": "https://www.netflix.com/sa/title/82682404",
-  "type": "series",
-  "title": {
-    "ar": "أربع أيادٍ وسوناتتان",
-    "en": "Four Hands, Two Sonatas"
-  },
-  "description": {
-    "ar": "حين يلتقي عازفا بيانو شابان من عالمين مختلفين تمامًا في مدرسة ثانوية مرموقة للموسيقى، تتشابك مسارات حياتهما وتتأثر ألحان كل منهما بالآخر.",
-    "en": "When two young pianists from completely different worlds meet at an elite music high school, the melodies of their lives become intimately intertwined."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABa3RFJsI3ks2B_qcnqCbW4yPL6Y0NLK5mUqLzj58M3MJuniSUZqfw9Y8ibj9rP6s7i4lTteCRgXFZJeq7DvbKEeMuNss6317kB7rWxc59D18W34rJ2xCF6nxlwDkRAK_acqoVA.jpg?r=6ff",
-  "backdrop": null,
-  "year": 2026,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "82682404",
+ "url": "https://www.netflix.com/sa/title/82682404",
+ "type": "series",
+ "title": {
+  "ar": "أربع أيادٍ وسوناتتان",
+  "en": "Four Hands, Two Sonatas"
+ },
+ "description": {
+  "ar": "حين يلتقي عازفا بيانو شابان من عالمين مختلفين تمامًا في مدرسة ثانوية مرموقة للموسيقى، تتشابك مسارات حياتهما وتتأثر ألحان كل منهما بالآخر.",
+  "en": "When two young pianists from completely different worlds meet at an elite music high school, the melodies of their lives become intimately intertwined."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABa3RFJsI3ks2B_qcnqCbW4yPL6Y0NLK5mUqLzj58M3MJuniSUZqfw9Y8ibj9rP6s7i4lTteCRgXFZJeq7DvbKEeMuNss6317kB7rWxc59D18W34rJ2xCF6nxlwDkRAK_acqoVA.jpg?r=6ff",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRRS7X--WXoMjp2xlmxpaSjC1PUPyxO3qzu7jbwJOUj9_YVaS9JONpeqS6Zjojy3wLl_xaU8gCpT5eqsq5M1LEWx-mGRlQvnxY5r.jpg?r=101",
+ "year": 2026,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 12,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "82682405",
+   "title": "مسلسل محدود",
+   "episodes": [
     {
-      "name": "سونغ كانغ"
+     "number": 1,
+     "id": "82682418",
+     "title": "حلقة 1",
+     "description": "يُعرف \"كانغ بي أو\" في المدرسة بموهبته التي لا تُضاهى، حتى يلتقي \"تشوي جيونغ يو\" الغامض ويدرك أنه ربما وجد أخيرًا من يضاهيه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa3Z9zgGhSeb_LmWVzqj6YABjTrqZ4P4kc5Otnhw47qw5eTFJRViK-bDgxKprd4WovTEpfPKDHa0Gv4iHcpGNZG4NTVRAOvrKKg.jpg?r=e1c",
+     "url": "https://www.netflix.com/watch/82682418",
+     "duration_sec": 4103,
+     "air_date": "2026-08-29"
     },
     {
-      "name": "لي جون يونغ"
+     "number": 2,
+     "id": "82682419",
+     "title": "حلقة 2",
+     "description": "بعد أن يصبح \"جيونغ يو\" زميل \"بي أو\" في الصف، يبتعد عنه \"بي أو\" ساخطًا، لكن حين يُكلفان بأداء موسيقي مشترك، يبدأ موقفه منه في التغيّر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQjB1padBYBO8-6g3t1kWklp4b5QzkI4JPG4qKYBk141rvq8bTv1aKaaYcidxTmDWy_I17Ez24m4GWMosx0lqvutKoDWEve9O_dm4Vxs6SP6yr1TyfihEKV7.jpg?r=7ce",
+     "url": "https://www.netflix.com/watch/82682419",
+     "duration_sec": 3588,
+     "air_date": "2026-08-30"
     },
     {
-      "name": "جانغ غيو ري"
+     "number": 3,
+     "id": "82682420",
+     "title": "حلقة 3",
+     "description": "عندما تقع أزمة قبيل العرض المشترك، يرتجل \"بي أو\" حلًّا، لكنه سرعان ما يتساءل عمّا إذا كان قد أخطأ عندما تتألّق مهارات \"جيونغ يو\" وتتفوق على مهاراته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSZ5bAilfxj13ySXIaV2dq2Bx65tutIBb5LgCvvtifoF_YAC3gOJCfNP47afIK7cqZU_60PaJa_4xqf_stVWaVtqov1VyREa2ck04GwiVvI_AsRmmRWJUX_n.jpg?r=ef0",
+     "url": "https://www.netflix.com/watch/82682420",
+     "duration_sec": 3645,
+     "air_date": "2026-09-05"
     },
     {
-      "name": "يون سي آه"
+     "number": 4,
+     "id": "82682421",
+     "title": "حلقة 4",
+     "description": "بينما يسعى \"بي أو\" لاستعادة شغفه بالموسيقى، يعلّمه \"جيونغ يو\" كيف يستمتع بالعزف على البيانو، لكن متاعب عائلية تعاود مطاردة \"جيونغ يو\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbaQuQjXMpJWahEbJG7mcbuniVgISbP0R4h78xj6Gi0haqvn2mwjUwdQ_uOUrPkEQBzVVG0K7DcMpA5IqvD28tgQ2eJ-n0G0PYQ.jpg?r=d0d",
+     "url": "https://www.netflix.com/watch/82682421",
+     "duration_sec": 3799,
+     "air_date": "2026-09-06"
     },
     {
-      "name": "كيم جو هون"
+     "number": 5,
+     "id": "82682422",
+     "title": "حلقة 5",
+     "description": "عازمًا على إثبات نفسه، يخوض \"بي أو\" مسابقة \"براغ هارموني\" الدولية، ويطلب من \"جيونغ يو\" الانضمام كذلك، لكن تفرّغه المفرط للتدريب يبدأ في استنزافه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWcaXjL5oNhY-beyExoS7K0f_nJWUmPnza63tJffEtMhWcCcYvTRWfJ8fRZkEbxXhf3uGExof3hxlMUSmdncGZcyZzRqHrKW7HQ.jpg?r=630",
+     "url": "https://www.netflix.com/watch/82682422",
+     "duration_sec": 3734,
+     "air_date": "2026-09-12"
     },
     {
-      "name": "جونغ جين-يونغ"
+     "number": 6,
+     "id": "82682423",
+     "title": "حلقة 6",
+     "description": "بعد سنوات، يبلغ \"بي أو\" قمة النجاح والشهرة العالمية، لكنه يعيش حياةً تعيسة. وفي حين تحاول \"جاي إن هونغ\" البوح له بمشاعرها، يبحث \"بي أو\" عن أي أخبار تخص \"جيونغ يو\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABS2HpUvKnBBwY27m3V5yQ9TZbQPs5WEqTYW7P1cpZe4xwFDsou0nyG9eh0ZNbGby6gSvTOezvlPTLQKmqola_X98yH3WrRvaUJU.jpg?r=6ed",
+     "url": "https://www.netflix.com/watch/82682423",
+     "duration_sec": 3597,
+     "air_date": "2026-09-13"
     },
     {
-      "name": "سيو جاي هي"
+     "number": 7,
+     "id": "82682424",
+     "title": "حلقة 7",
+     "description": "يجد \"بي أو\" نفسه غارقًا في حالة من الفتور وعاجزًا عن مواجهة مخاوفه وحده، إلى أن يلتقي بوجه مألوف يقترح عليه التعاون في أحد العروض.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVMUcM2mQ7m8Oa47M7fS550tLhh8rZN_5NEux2JSVaXsFu5m6Q1WHMXSf3VxFbYOkQPzarJtBXVeu1Tw6_7EWqIzUIoYTC1Fe8g_DQBSMK0pkCql2S8vXIwX.jpg?r=9d6",
+     "url": "https://www.netflix.com/watch/82682424",
+     "duration_sec": 3626,
+     "air_date": "2026-09-19"
     },
     {
-      "name": "كيم هاي هوا"
+     "number": 8,
+     "id": "82682425",
+     "title": "حلقة 8",
+     "description": "يتعرض \"بي أو\" لضغوط متزايدة للموافقة على العرض المشترك، غير أن عقدته مع البيانو تزداد سوءًا، لكنّ تدخّل \"جيونغ يو\" يساعده أخيرًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVc2eg7_8C0HvfKr8gOny-cxFpRqg61WGZVIS0NSklydQpJC7TjOnHQAFnu3p3DWBgqdp4xjEvUgJTneuR9Zi_Zk9L2I2yCDoTI.jpg?r=1b8",
+     "url": "https://www.netflix.com/watch/82682425",
+     "duration_sec": 3702,
+     "air_date": "2026-09-20"
     },
     {
-      "name": "كيم مين"
+     "number": 9,
+     "id": "82682426",
+     "title": "حلقة 9",
+     "description": "يكتشف \"بي أو\" الحقيقة الصادمة وراء اختطاف \"جيونغ يو\". وعندما يطلب منه \"جيونغ يو\" المساعدة في قطعة موسيقية على البيانو، تتركه كلماته القاسية في حالة من الذهول والارتباك.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR0ahr_6kPQX5S9ikCr2kAxO0_3igYcL78pD4OutvOt25EMbfcGiNXG9jZj-aFbvamKtD__q87gTt0Bb-0DN4Uu6qL0TRrHE4lY.jpg?r=21f",
+     "url": "https://www.netflix.com/watch/82682426",
+     "duration_sec": 3748,
+     "air_date": "2026-09-26"
     },
     {
-      "name": "لي ميونغ رو"
+     "number": 10,
+     "id": "82682427",
+     "title": "حلقة 10",
+     "description": "يدرك \"بي أو\" أنّ \"جيونغ يو\" يخفي سرًّا خطيرًا. ومع انجلاء الحقيقة، يزداد \"جيونغ يو\" قسوة وشراسة، ليغرق \"بي أو\" في ظلمات اليأس.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSq0Cy3ikQmhINDubWQv-0umBpUOLJiBRROq5qVtOQSIJMUo-gqhNRR9Hi5M4Nd1RRQ0h1p-BcrgKZkrMluoTCD5JXX3iMauWFQ.jpg?r=427",
+     "url": "https://www.netflix.com/watch/82682427",
+     "duration_sec": 3705,
+     "air_date": "2026-09-27"
+    },
+    {
+     "number": 11,
+     "id": "82682428",
+     "title": "حلقة 11",
+     "description": "يندهش \"جيونغ يو\" من التغير المفاجئ في سلوك \"بيو\". ولاحقًا، مع اقتراب حفل الذكرى السنوية من نهايته، يقرر شخص أن يخطف الأضواء.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXT4BuOWhuK34fCNaEXSOeDKp5qTpz723-rkN3XOKm4Sy6hlenKHjmJnVpujSZtgF0A286GwP_WO8ThpVO0YnymRw4J8dkoG-0Rbbwq4RznZr_TLYpbzWNjW.jpg?r=807",
+     "url": "https://www.netflix.com/watch/82682428",
+     "duration_sec": 3704,
+     "air_date": "2026-10-03"
+    },
+    {
+     "number": 12,
+     "id": "82682429",
+     "title": "حلقة 12",
+     "description": "يضع \"بيو\" حدًا لمسيرته الموسيقية، لكن \"جيونغ يو\" يقدّم له هدية أخيرة على أمل أن يغيّر رأيه… فكيف ستُسدل الستارة على قصتهما؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfospEuRVHblNqIvlq1eY_PDcAKytymzE8HnbXFJtGsdvXAczn85ewmX_7pzpH8Itrlb35XR6seV4z-f11my7iKDefT-lXyNtGl3rdqPxQR5n5DpFzIRpcf5.jpg?r=14d",
+     "url": "https://www.netflix.com/watch/82682429",
+     "duration_sec": 3707,
+     "air_date": "2026-10-04"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:47:19+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "سونغ كانغ"
+  },
+  {
+   "name": "لي جون يونغ"
+  },
+  {
+   "name": "جانغ غيو ري"
+  },
+  {
+   "name": "يون سي آه"
+  },
+  {
+   "name": "كيم جو هون"
+  },
+  {
+   "name": "جونغ جين-يونغ"
+  },
+  {
+   "name": "سيو جاي هي"
+  },
+  {
+   "name": "كيم هاي هوا"
+  },
+  {
+   "name": "كيم مين"
+  },
+  {
+   "name": "لي ميونغ رو"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:33:06+00:00"
 }

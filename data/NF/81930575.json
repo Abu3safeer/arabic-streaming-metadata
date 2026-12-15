@@ -1,27 +1,62 @@
 {
-  "platform": "NF",
-  "id": "81930575",
-  "url": "https://www.netflix.com/sa/title/81930575",
-  "type": "series",
-  "title": {
-    "ar": "WWE Taboo Tuesday",
-    "en": "WWE Taboo Tuesday"
+ "platform": "NF",
+ "id": "81930575",
+ "url": "https://www.netflix.com/sa/title/81930575",
+ "type": "series",
+ "title": {
+  "ar": "WWE Taboo Tuesday",
+  "en": "WWE Taboo Tuesday"
+ },
+ "description": {
+  "ar": "يتولّى اتحاد WWE اختيار المتنافسين ووضع شروط المباريات وتعيين الحكام الضيوف من خلال التصويت الإلكتروني عبر الإنترنت.",
+  "en": "The WWE Universe chooses opponents, match stipulations and even guest referees through online voting."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcD2RGU5glNbz6WK-cpDxWBjOYnspoVCqPf7gzajj7SD-FFE7UzxfprdYuEVuv9Pd7A7Zmt5s37x2ZnHDYIrQ_xh4znXsLQcuSh9.jpg?r=0ea",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABckh06zewh4SVItnciITUAKzyp4lkdejBrEM3M-8QdLnpaHyu6R-TLE33EpSvoQSM9XavHXNxQ7NmWE5T88TS2gieMoCtJgjOIKO.jpg?r=de2",
+ "year": 2025,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": 2,
+ "episodes_count": 2,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81930578",
+   "title": "‎2005‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81930579",
+     "title": "Taboo Tuesday 2005",
+     "description": "John Cena, Kurt Angle, Ric Flair, Triple H, Mick Foley. (متاح بلغات محدودة)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdgbQZs44yci3ZKkTNAwy6UGjng0k4MzLt6_o8eTlqOK_0aFLlLYEN9zCs25EXRDELDmWB_eFQ-_KPHDvMgVpbxfbrjde8OztN08wCTbM0teppN8puBG9jIB.jpg?r=852",
+     "url": "https://www.netflix.com/watch/81930579",
+     "duration_sec": 9498,
+     "air_date": "2025-01-01"
+    }
+   ]
   },
-  "description": {
-    "ar": "يتولّى اتحاد WWE اختيار المتنافسين ووضع شروط المباريات وتعيين الحكام الضيوف من خلال التصويت الإلكتروني عبر الإنترنت.",
-    "en": "The WWE Universe chooses opponents, match stipulations and even guest referees through online voting."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcD2RGU5glNbz6WK-cpDxWBjOYnspoVCqPf7gzajj7SD-FFE7UzxfprdYuEVuv9Pd7A7Zmt5s37x2ZnHDYIrQ_xh4znXsLQcuSh9.jpg?r=0ea",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABckh06zewh4SVItnciITUAKzyp4lkdejBrEM3M-8QdLnpaHyu6R-TLE33EpSvoQSM9XavHXNxQ7NmWE5T88TS2gieMoCtJgjOIKO.jpg?r=de2",
-  "year": 2005,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:14:28+00:00"
+  {
+   "number": 2,
+   "id": "81930576",
+   "title": "‎2004‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81930577",
+     "title": "Taboo Tuesday 2004",
+     "description": "Ric Flair, Randy Orton, Shawn Michaels, Triple H, Kane. (متاح بلغات محدودة)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUNameJhlK8c6pfOMzisLjyieZ2fbydhzZqq8w0rA4h3ABZ8VsuMna-ppgeIi0reEmQZRwIA9jHEfM6AoHpHcxsQ2YIo_nFjBRzlU4RALVxMAYQYE1hPimSJ.jpg?r=821",
+     "url": "https://www.netflix.com/watch/81930577",
+     "duration_sec": 10192,
+     "air_date": "2025-01-01"
+    }
+   ]
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:25:42+00:00"
 }

@@ -1,58 +1,257 @@
 {
-  "platform": "NF",
-  "id": "83075543",
-  "url": "https://www.netflix.com/sa/title/83075543",
-  "type": "series",
-  "title": {
-    "ar": "شارع سمسم",
-    "en": "Sesame Street"
-  },
-  "description": {
-    "ar": "ها هي أيام الدفء قد حلّت! تتميز هذه النسخة الحديثة، المعاد تصوّرها من مسلسل \"شارع سمسم\"، بذات الشخصيات التي تحبونها والفقرات المفضلة لدى المعجبين... وطرق جديدة للعب.",
-    "en": "Sunny days are here! This freshly reimagined \"Sesame Street\" series features characters you love, fan-favorite segments — and new ways to play."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZpm7J8NKUnfVUdn0y277KGBELS-wq4_qs5he0Hwq8mwjdbN1k9KNbMhta8wfV_0u0PXrgV6gF1eqNqGdJPh4F16sYOXRL0F8KJi3svK-qfe1vrIHCBkUPcS2pMEXvqZHK_qU6VkvDFkfUV_obozfDbWMAM880KCHa-OgqdZ3zNJTtS-n2deiOqYCjt5IMMZI4CqOLusumuutQ.jpg?r=165",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWTiTMqghPvdx_Ja5ityImawlccAGPfO08m_4lKUM1g8t1MGV1-gI7S5bjK2X4uKB4XdnAyyhu9VeKYQV1guD-y8sbOzuI1ZsX8I.jpg?r=d77",
-  "year": 2026,
-  "genres": [
-    "أطفال"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "83075543",
+ "url": "https://www.netflix.com/sa/title/83075543",
+ "type": "series",
+ "title": {
+  "ar": "شارع سمسم",
+  "en": "Sesame Street"
+ },
+ "description": {
+  "ar": "ها هي أيام الدفء قد حلّت! تتميز هذه النسخة الحديثة، المعاد تصوّرها من مسلسل \"شارع سمسم\"، بذات الشخصيات التي تحبونها والفقرات المفضلة لدى المعجبين... وطرق جديدة للعب.",
+  "en": "Sunny days are here! This freshly reimagined \"Sesame Street\" series features characters you love, fan-favorite segments — and new ways to play."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZpm7J8NKUnfVUdn0y277KGBELS-wq4_qs5he0Hwq8mwjdbN1k9KNbMhta8wfV_0u0PXrgV6gF1eqNqGdJPh4F16sYOXRL0F8KJi3svK-qfe1vrIHCBkUPcS2pMEXvqZHK_qU6VkvDFkfUV_obozfDbWMAM880KCHa-OgqdZ3zNJTtS-n2deiOqYCjt5IMMZI4CqOLusumuutQ.jpg?r=165",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABT0kXrizeaKjFy8mBjTfAeiaUG2h_7PbT8ahVSL1_g4c0nY_RKmjSn9cGNXm1uolxFgU7_RfV4AsB-zFnWmOgC87TFxzbU7vGsPD.jpg?r=0a4",
+ "year": 2025,
+ "genres": [
+  "أطفال"
+ ],
+ "seasons_count": 4,
+ "episodes_count": 17,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "83075544",
+   "title": "مجلد 1",
+   "episodes": [
     {
-      "name": "كريس نونغز"
+     "number": 1,
+     "id": "83078464",
+     "title": "إلمو يقود السباق",
+     "description": "ها هي مسابقات شارع سمسم على وشك البدء! حيث سيحصل الفائز فيها على ميدالية ذهبية لامعة، لكن \"إلمو\" تحمّس جدًا لذلك، حتى أنه نسي تناول طعامًا صحيًا.. يا للهول.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa1bXZZtmwJ82YiBtdorQeogV1-L-FRpG7Q0UW67soEV0kw03dINlFo6IzVRQcKPIpouSMrcENlBTHUHYBqhNWSrIqlSkkH6rg_lk8S4fdvkWj_fVZMWLSHy.jpg?r=7c8",
+     "url": "https://www.netflix.com/watch/83078464",
+     "duration_sec": 1843,
+     "air_date": "2025-11-10"
     },
     {
-      "name": "سوكي لوبيز"
+     "number": 2,
+     "id": "83078465",
+     "title": "كعكي واللغز الكبير",
+     "description": "حان وقت تناول الكعك... لكن \"إلمو\" لا يريد أي منها ويجهل \"كعكي\" و\"تامر\" السبب! أما \"آبي\"، فتساعد \"غروفر\" على فهم أهمية التحلّي بالصبر لحل الأحجيات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZa-4LzwvojXPa-rLvc1_fQ6W3igz3bMTeIsIqIa4ab4S9ZU9Nr112f-2tWR5hNFvL11g2DXH8J5rezJ2YpM5g3xhqrTbriRbuvteiOfN4wUWaz7I4GYuIgh.jpg?r=db9",
+     "url": "https://www.netflix.com/watch/83078465",
+     "duration_sec": 1831,
+     "air_date": "2025-11-10"
     },
     {
-      "name": "آلان موراوكا"
+     "number": 3,
+     "id": "83078466",
+     "title": "وحوش آبي السحرية",
+     "description": "بينما تخرج \"آبي\" و\"إلمو\" معًا للبحث عن \"حشرة الفقاعات\" المفقودة، يبقى \"غروفر\" و\"كعكي\" للعناية بـ\"الوحوش السحرية\" في \"حديقة الجنيات\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV1OzxxHTI9sEB6MTFRkQBj5kaNiw8B518t9qziLgol9qyE5uR9aDscugixLJKScc0DZKAc06aEqbKFTVNlpAKoSDZoUknCHOdgHiWOEAtjmfBMtldd4oF13.jpg?r=59d",
+     "url": "https://www.netflix.com/watch/83078466",
+     "duration_sec": 1829,
+     "air_date": "2025-11-10"
     },
     {
-      "name": "فايوليت تينيريلو"
-    },
-    {
-      "name": "لاتوريا ألكسندر"
-    },
-    {
-      "name": "بام أرسييرو"
-    },
-    {
-      "name": "جينيفر بارنهارت"
-    },
-    {
-      "name": "لينزي ”زي“ بريغز"
-    },
-    {
-      "name": "تايلر بانش"
-    },
-    {
-      "name": "أندرو إيه كانو"
+     "number": 4,
+     "id": "83078467",
+     "title": "حقيبة غروفر الخارقة",
+     "description": "يستاء \"إلمو\" حين يذهب والده في رحلة عمل، ويحمل \"غروفر\" على عاتقه مهمة إسعاده... لكنه يفشل في ذلك. يبدو أنها مهمة لا تتقنها إلا \"جنّية المساعدة\"!",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWmEaBMAQ8L0m82cHn5e9KdrJGZ_w-2-VSb-F-G30T-UyQ3Gk8YvUlmFHpgVnTpqE3IBbGqE6bzgQNvR36mS0wJO5aKjvOHjkP5uWF6arsiM7l4tz4p9hsxi.jpg?r=f63",
+     "url": "https://www.netflix.com/watch/83078467",
+     "duration_sec": 1827,
+     "air_date": "2025-11-10"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:35:03+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "82085068",
+   "title": "مجلد 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "82107897",
+     "title": "مبادلة ألعاب إلمو",
+     "description": "بعدما يتبادل \"إلمو\" ألعابه القديمة مع أصدقائه، يكتشف أن هناك طرقًا عديدة للّعب التخيلي. ولاحقًا تساعد \"مايلي سايرس\" أفراد المجموعة على إطلاق العنان لمخيلاتهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcEtqMClJ397AyD5w535MBQxmJ2B9RKRUaDlKgMvwbKAJkwwqFEBo8iSR_rGRwLULMfgHmRGrW3fP0W9glUh7kDuAaCpW42VMVJrXnUUOo9uI9n6W5yx9xsu.jpg?r=82c",
+     "url": "https://www.netflix.com/watch/82107897",
+     "duration_sec": 1827,
+     "air_date": "2026-03-09"
+    },
+    {
+     "number": 2,
+     "id": "82107898",
+     "title": "تنانين آبي السحرية",
+     "description": "أثناء الاعتناء بصغار التنانين لأول مرة، تشدو \"آبي\" و\"إلمو\" والمجموعة بأغانٍ هادئة ومريحة معًا لمساعدة تلك الوحوش الصغيرة على الخلود إلى النوم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZZF3_M-7tuULZde2cIhmKkdu0hPbIpffTuTy1hfLj21mKzailGVKxjp9DPI4vXCjdsrFFFhje79vQTSCi8hkntAVSMsOqtC0pPb1J0RG1MDSOs7Ty8SfF-A.jpg?r=834",
+     "url": "https://www.netflix.com/watch/82107898",
+     "duration_sec": 1827,
+     "air_date": "2026-03-09"
+    },
+    {
+     "number": 3,
+     "id": "82107899",
+     "title": "دراجة إلمو الرائعة",
+     "description": "دراجة \"إلمو\" رائعة… لكن أليست دراجة \"آبي\" أروع منها؟ حسنًا، يساعد \"تامر\" \"إلمو\" في التغلب على شعور الغيرة والامتنان لما يملكه والاستمتاع به.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbBFxfd_2pQfx-H8zNX9opOQENIwLBpCk2gvyMck3XvRhsn3wLn8NKK2GIQIp0WTTSAUe_xk4H_E6PBjJyo2uDwI14QFA0YH6dAYB74EFwirEYF-zHv4WZRU.jpg?r=d97",
+     "url": "https://www.netflix.com/watch/82107899",
+     "duration_sec": 1813,
+     "air_date": "2026-03-09"
+    },
+    {
+     "number": 4,
+     "id": "82107901",
+     "title": "إلمو وكومة الكعك العظيمة",
+     "description": "يُمنح \"إلمو\" وأصدقاؤه مهلة حتى نهاية اليوم لتحطيم الرقم القياسي بتشييد أطول برج كعك على الإطلاق! فهل يتمكّنون من العمل معًا كفريق واحد لتحقيق ذلك؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABepRm_mUYbH6PTbUeqWgsxjKsUrv_H2kpPi4f6wbhyXFCIoqbZc3JrUnaN7f4rrDu8pJ5c4JT0Wm3tSDj21yckVoqdpEixXGwbiGHhYMxI8WNA-CnbdLjwxZ.jpg?r=43d",
+     "url": "https://www.netflix.com/watch/82107901",
+     "duration_sec": 1831,
+     "air_date": "2026-03-09"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "id": "82085069",
+   "title": "مجلد 3",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "82107902",
+     "title": "مدينة \"إلمو\" المصغّرة المذهلة",
+     "description": "في يوم شديد الحرارة، يقرر \"إلمو\" والرفاق البقاء في الداخل والتغلب على الملل معًا، إذ يستخدمون أغراضًا بسيطة من المتجر لبناء مدينة صغيرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWHSE642LsdM8neTvOg9bsuZ5cHUDx8Js5vVlJ1jNX8k4L_VSZXZBA4CcBwsuNq_fQiIMst8X3OcJo5yn4rAHQmKiS20XflWBlFA-nAXOCn07ZIOIVQcmElt.jpg?r=7c0",
+     "url": "https://www.netflix.com/watch/82107902",
+     "duration_sec": 1835,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 2,
+     "id": "82107903",
+     "title": "عربة الكعك الخاصة بـ\"كعكي\"",
+     "description": "افتتح \"كعكي\" عربة الكعك الخاصة به، وها هي والدته تأتي للمساعدة! فهل يجد \"كعكي\" طريقة لإخبارها بأنه لا يحتاج منها أن تقوم بكل شيء بدلًا عنه؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfVQ_ZRfNMWvUfArzUV0jsELC9pv9RdEdNXdfFJ2nVc8MZ9ZNvIDA1peoQkTf9zq-GaqRvCWPDgRhBrT69lqWWGYKUNBzLCwr9-2oURwNHI05MR08SBt1BLM.jpg?r=8b6",
+     "url": "https://www.netflix.com/watch/82107903",
+     "duration_sec": 1831,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 3,
+     "id": "82107904",
+     "title": "مغامرة \"إلمو\" الفضائي",
+     "description": "انطلِق في رحلة فضائية خاطفة، حيث يقود كابتن الفضاء \"إلمو\" رفاقه \"آبي\" و\"كعكي\" و\"غرغور\" و\"رودي\" في مهمة مذهلة إلى كوكب \"المشتري\"، مستعينين بقوة خيالهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABY6sj3dUn2kJ6q_YUrIpWEDME1U8kt2YC1YEJ7QqaGVApSlOzZPOIC6Wpb8Li7vY6eunRuI1oo7aElFcOJ7sOGebKU8QsQxmrP_pLKPKaH_2PXYbdn6ZqR1K.jpg?r=913",
+     "url": "https://www.netflix.com/watch/82107904",
+     "duration_sec": 1831,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 4,
+     "id": "82107905",
+     "title": "مسرحية \"غرغور\"",
+     "description": "العالم كله مسرح كبير، خصوصًا في \"شارع سمسم\"! يتولى \"غرغور\" إخراج مسرحية من بطولة رفاقه، لكن يجب على الجميع العمل معًا لإقامة العرض.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbwpyBCiXhmvOEh_mQH1mIvVOKi5ilo4iXiiiUxli3_TmlKifii6nqfl3ExjQ0oGQkB2PQl1eA0Af7nXKrkjjCHftsvfeHlaOOwWJRiXuSbXtL6unZeggXfR.jpg?r=93c",
+     "url": "https://www.netflix.com/watch/82107905",
+     "duration_sec": 1829,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 5,
+     "id": "82666624",
+     "title": "عربة \"كعكي\" السحرية",
+     "description": "التجول بعربة الكعك ينهك \"كعكي\"، فهل ينجح سحر جنيات \"آبي\" في جعل العربة سهلة التحريك، دون التسبب في الكثير من المتاعب؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTntFkeJOuWWRfHP-kZJm1_nhi2OnvHVaNfgwM5G5fa7e_WQjOx5JxDZpc9dUbXbEccrQ0FNYkXC1uoHxmFbSFsWawqWnECu-5s.jpg?r=52a",
+     "url": "https://www.netflix.com/watch/82666624",
+     "duration_sec": 1827,
+     "air_date": "2026-06-08"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "id": "82641828",
+   "title": "مجلد 4",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "82641836",
+     "title": "\"إلمو\" و\"تانغو\" وموعد لعب للجراء",
+     "description": "بينما يستعد \"إلمو\" و\"تانغو\" لموعد لعب للجراء مع \"مامبو\" ابن عمّ \"تانغو\"، تضيع هديتهما المفاجئة، فيتعاون الجميع للعثور عليها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWv0FLoSrcRVlKYfve449e5qRp1G5J1GNMH-a7zZQzRfgaQ_ljk_6QAI4NOsrUhtxePH88P6zC0CJSUsRfWz-AcaPVZLKv34z4JDTyzKJMW1bunMlT6-Fvwn.jpg?r=200",
+     "url": "https://www.netflix.com/watch/82641836",
+     "duration_sec": 1819,
+     "air_date": "2026-11-23"
+    },
+    {
+     "number": 2,
+     "id": "82641837",
+     "title": "\"إلمو\" والبحث عن الكنوز",
+     "description": "يشعر \"رودي\" و\"كريس\" و\"جي يونغ\" بالتجاهل والاستبعاد من لعبة \"إلمو\" و\"آبي\" للبحث عن كنز خيالي، لكن سرعان ما يتعلم الجميع أن تناوب الأدوار يجعل اللعب أكثر متعة!",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZnIURpwoxHzTKazfWG5HuUuajxnk9HvYqb9QExpWseAUiNnyxDdKWWL4HY_fM-5pYiUy-XN3J7K_VWQzgJgyThl0pQQjdsesPs.jpg?r=9d4",
+     "url": "https://www.netflix.com/watch/82641837",
+     "duration_sec": 1821,
+     "air_date": "2026-11-23"
+    },
+    {
+     "number": 3,
+     "id": "82641838",
+     "title": "أعزّ صديقات \"آبي\" من الوحوش",
+     "description": "تساعد \"آبي\" عصفورتها، وهي من الوحوش السحرية، على تعلّم الطيران، لكنها تحزن حين ترحل العصفورة إلى غابة \"أرض الجنّيات\"، فهل يساعدها \"إلمو\" و\"نينا\" على التشبث بذكرياتها السعيدة معها؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZVlMSRL25CQisM6ThSGNpbuuA9vXY2P1RuVf52fmsslJrJoxK_VBGVtgNjqv719pxM_UnV-SVhI0CNchnQeZi6MuuwqAwHdtQJdUAFDBY8-ur6vtI0wTm-D.jpg?r=fa4",
+     "url": "https://www.netflix.com/watch/82641838",
+     "duration_sec": 1807,
+     "air_date": "2026-11-23"
+    },
+    {
+     "number": 4,
+     "id": "82641839",
+     "title": "ليلة لعب \"إلمو\"",
+     "description": "حين تشكّل والدته فريقًا مع \"آبي\" في ليلة اللعب، يتعلّم \"إلمو\" تمرين تنفّس يساعده على تهدئة مشاعر الغيرة لديه والعودة إلى المرح.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ3aWXor1RYe0PVDVP8vUmyI1nqpf4yfS7a9waSW0cqe9vUIrCuXWOfM3e8bt0jVlalQAdXvCh02ECW9kAp9oCgrzGJA6YYBBm_QSEX7lAVkQeS0bs6WxOUp.jpg?r=f0b",
+     "url": "https://www.netflix.com/watch/82641839",
+     "duration_sec": 1815,
+     "air_date": "2026-11-23"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "كريس نونغز"
+  },
+  {
+   "name": "سوكي لوبيز"
+  },
+  {
+   "name": "آلان موراوكا"
+  },
+  {
+   "name": "فايوليت تينيريلو"
+  },
+  {
+   "name": "لاتوريا ألكسندر"
+  },
+  {
+   "name": "بام أرسييرو"
+  },
+  {
+   "name": "جينيفر بارنهارت"
+  },
+  {
+   "name": "لينزي ”زي“ بريغز"
+  },
+  {
+   "name": "تايلر بانش"
+  },
+  {
+   "name": "أندرو إيه كانو"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:29:49+00:00"
 }

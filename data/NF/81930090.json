@@ -1,27 +1,96 @@
 {
-  "platform": "NF",
-  "id": "81930090",
-  "url": "https://www.netflix.com/sa/title/81930090",
-  "type": "series",
-  "title": {
-    "ar": "WWE Insurrextion",
-    "en": "WWE Insurrextion"
+ "platform": "NF",
+ "id": "81930090",
+ "url": "https://www.netflix.com/sa/title/81930090",
+ "type": "series",
+ "title": {
+  "ar": "WWE Insurrextion",
+  "en": "WWE Insurrextion"
+ },
+ "description": {
+  "ar": "يأخذكم عالم WWE إلى \"المملكة المتحدة\" حيث يطلق \"أبرز نجوم\" المصارعة العنان لعدوانهم الشرس في مواجهة عبر المحيط الأطلسي.",
+  "en": "WWE travels to the United Kingdom as Superstars put their ruthless aggression on display in a transatlantic showdown."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTwSNPhnNzr-9h54Lt_JhmRsAraP_GfWVnhZlsmAarMm0OHjXvw9tJJ6ji-v3WK4oWAn1DkbYW8A9giRUqRReBYzPqrCYlYAr6Je.jpg?r=d1e",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbkyoInaInXP7QEqBOWjD44DrsnwYjE3KWPKB34eb4NFOPjShh7l_qcifwZEbWZabZzUwYgPHahflflDzl11dvYqYj9Fk9EMne1_.jpg?r=6a1",
+ "year": 2025,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": 4,
+ "episodes_count": 4,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81930094",
+   "title": "‎2003‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81930098",
+     "title": "Insurrextion UK 2003",
+     "description": "Triple H, Kevin Nash, Kane, Rob Van Dam, Scott Steiner. (متاح بلغات محدودة)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbI3DsxQsUqsDcNNyA0W7mS38WGChYBDwcOGrwxnMKnazO-tIUiXpIAMbmPJUiIA5jujX-iFDDRt-r55fjRC7z5AGnn-aK6TLr2HA0uzenrUiQZjVjQ4R6tj.jpg?r=8b4",
+     "url": "https://www.netflix.com/watch/81930098",
+     "duration_sec": 8866,
+     "air_date": "2025-02-06"
+    }
+   ]
   },
-  "description": {
-    "ar": "يأخذكم عالم WWE إلى \"المملكة المتحدة\" حيث يطلق \"أبرز نجوم\" المصارعة العنان لعدوانهم الشرس في مواجهة عبر المحيط الأطلسي.",
-    "en": "WWE travels to the United Kingdom as Superstars put their ruthless aggression on display in a transatlantic showdown."
+  {
+   "number": 2,
+   "id": "81930093",
+   "title": "‎2002‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81930097",
+     "title": "Insurrextion UK 2002",
+     "description": "Triple H, Undertaker, \"Stone Cold\" Steve Austin, Big Show, Ric Flair. (متاح بلغات محدودة)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdHz_94aXHaaP3zSmYFIXP9oG8jo2u_LVAOoJ6JMV2NAcNthDdxrcHydr6QmpXRP9zvWIa9P39lpZkhfam7Pp7dBtHgvw3OTmRR2e_9o630h6o4SFNb5pJE-.jpg?r=927",
+     "url": "https://www.netflix.com/watch/81930097",
+     "duration_sec": 8634,
+     "air_date": "2025-02-06"
+    }
+   ]
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTwSNPhnNzr-9h54Lt_JhmRsAraP_GfWVnhZlsmAarMm0OHjXvw9tJJ6ji-v3WK4oWAn1DkbYW8A9giRUqRReBYzPqrCYlYAr6Je.jpg?r=d1e",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbkyoInaInXP7QEqBOWjD44DrsnwYjE3KWPKB34eb4NFOPjShh7l_qcifwZEbWZabZzUwYgPHahflflDzl11dvYqYj9Fk9EMne1_.jpg?r=6a1",
-  "year": 2003,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:26:41+00:00"
+  {
+   "number": 3,
+   "id": "81930092",
+   "title": "‎2001‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81930096",
+     "title": "Insurrextion UK 2001",
+     "description": "Undertaker, \"Stone Cold\" Steve Austin, Triple H, Chris Jericho, William Regal. (متاح بلغات محدودة)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXE2Pq2jWrEdtJhPp7UeFIWxiNzTTe9LyALmeCbBnULHiu8SxvJ-by-yF97LxEG5iaxwipfirczBHCbXVWwG6cPL4v8UWJp0JD3JFecC07mr50nttpp_JL93.jpg?r=d19",
+     "url": "https://www.netflix.com/watch/81930096",
+     "duration_sec": 8645,
+     "air_date": "2025-02-06"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "id": "81930091",
+   "title": "‎2000‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81930095",
+     "title": "Insurrextion UK 2000",
+     "description": "The Rock, Triple H, Shane McMahon, Edge, Christian. (متاح بلغات محدودة)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABe4-pcyifKPiUhgw7iZ_gHLfKPh8N15-o05UMXP8wdGuLJieo_DiZTwF2Yoo89cT16puckgnyPENAAdgBnPjeZQxGlbDXQ6qtpfA9MUBGF1Aob9tE4AfvDvo.jpg?r=178",
+     "url": "https://www.netflix.com/watch/81930095",
+     "duration_sec": 8512,
+     "air_date": "2025-02-06"
+    }
+   ]
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:28:16+00:00"
 }

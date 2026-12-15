@@ -1,31 +1,904 @@
 {
-  "platform": "NF",
-  "id": "80171362",
-  "url": "https://www.netflix.com/sa/title/80171362",
-  "type": "series",
-  "title": {
-    "ar": "Comedians in Cars Getting Coffee",
-    "en": "Comedians in Cars Getting Coffee"
-  },
-  "description": {
-    "ar": "يجمع برنامج \"جيري ساينفيلد\" الحواري بين شرب القهوة والضحك والسيارات الكلاسيكية في مغامرة وقودها الكافيين مع ألمع العقول في عالم الكوميديا.",
-    "en": "Jerry Seinfeld's roving talk show combines coffee, laughs and vintage cars into quirky, caffeine-fueled adventures with the sharpest minds in comedy."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWrDJKkJEL3i92KhPUR-0Ip0MBmJra-WgXqclGeWEM0Z02q7GizbWh0WOViRhTFraX54JwlqNy0e5ExHrzqjxcxVVLasIz36NUh_-XDLK2E57ZLenvW_fL4WZS2UceSnklJPsA.jpg?r=84b",
-  "backdrop": null,
-  "year": 2019,
-  "genres": [
-    "برامج حوارية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "80171362",
+ "url": "https://www.netflix.com/sa/title/80171362",
+ "type": "series",
+ "title": {
+  "ar": "Comedians in Cars Getting Coffee",
+  "en": "Comedians in Cars Getting Coffee"
+ },
+ "description": {
+  "ar": "يجمع برنامج \"جيري ساينفيلد\" الحواري بين شرب القهوة والضحك والسيارات الكلاسيكية في مغامرة وقودها الكافيين مع ألمع العقول في عالم الكوميديا.",
+  "en": "Jerry Seinfeld's roving talk show combines coffee, laughs and vintage cars into quirky, caffeine-fueled adventures with the sharpest minds in comedy."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWrDJKkJEL3i92KhPUR-0Ip0MBmJra-WgXqclGeWEM0Z02q7GizbWh0WOViRhTFraX54JwlqNy0e5ExHrzqjxcxVVLasIz36NUh_-XDLK2E57ZLenvW_fL4WZS2UceSnklJPsA.jpg?r=84b",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZQ7Fx6kGIxwlJYdHr33nZAtjlpdQ3wQTZDfUES9vSTcaF_lwWvHITeJOkkyz_MZVxONjyt19WITaK96ImhjE9Aqa78h4XqmTV-k.jpg?r=b52",
+ "year": 2018,
+ "genres": [
+  "برامج حوارية"
+ ],
+ "seasons_count": 6,
+ "episodes_count": 83,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "80181965",
+   "title": "الفنجان الأول",
+   "episodes": [
     {
-      "name": "جيري ساينفيلد"
+     "number": 1,
+     "id": "80181577",
+     "title": "جيم كاري: نعشق تنفس ما تحرقه يا عزيزي",
+     "description": "يعرب \"جيم كاري\" عن ثنائه لقدوته من الكوميديين ويتباهى بشغفه الجديد: الرسم، بينما يتجول مع \"جيري\" في سيارة \"لامبورغيني كونتاش 1976\" زرقاء.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXWUO44XQetWW1-hwiHzMDHAhfMlCwiobbGNhd6v3u6sUxR4K__eBlL1lFehfCoobxeFHSwMjAfacvO2RRZwD1a19y_VLP_DUso83vFWthinYx99enwnJGM5.jpg?r=eb2",
+     "url": "https://www.netflix.com/watch/80181577",
+     "duration_sec": 992,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 2,
+     "id": "80181573",
+     "title": "جيمي فالون: الأسطورة غير القابلة للغرق - الجزء 1",
+     "description": "يُقلّ \"جيري\" \"جيمي فالون\" صعب المراس في سيارة \"كورفيت\" طراز 1956 مكشوفة أنيقة ويفاجئه بالذهاب في رحلة مائية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbBTOfoMASqs0Im3NBt_vYNL1FRcVlomEJ8ENko0m37p15sVmBl6HmD5vGXQdA3wcRvLEW0T1Cv8ba44wwUTkKtNSfTe7UYJt2Rp_-6n0oePREp2IiiStq8X.jpg?r=6de",
+     "url": "https://www.netflix.com/watch/80181573",
+     "duration_sec": 749,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 3,
+     "id": "80208982",
+     "title": "جيمي فالون: الأسطورة غير القابلة للغرق - الجزء 2",
+     "description": "يتحدث \"جيمي\" عن \"ساترداي نايت لايف\" ودخوله \"ذا تونايت شو\" بعد مغامرة الزورق المائي، ويحصل \"جيري\" على بعض النصائح التطفلية للقيادة من غرباء.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdCLfvwD0vd8AeUhhSbQQOynVUSGGCOc9H3eHCsZpIZgYV1D126QU2wq0aRE14a440yPx50LZ5uy7k1i04OThsAos_XQYB800WTmXb4w_f5H8p2d28vW8Egs.jpg?r=931",
+     "url": "https://www.netflix.com/watch/80208982",
+     "duration_sec": 1056,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 4,
+     "id": "80181886",
+     "title": "أليك بالدوين: مجرد حقير كسول عديم الحيلة",
+     "description": "يتبادل \"جيري\" و\"أليك بالدوين\" قصص هوليوود القديمة وليالي الميكروفون المفتوح والمزيد وهما يجوبان شوارع مدينة نيويورك في سيارة مرسيدس 1970.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVVFK5MZyamARK0epeLNYp6a_f8qs3Y6XxnWgFREutC7Gn3rQJPwsbyQWlmsy91i3-WPZJw0yDuaTBUXLFe--jpbnQ00DWfMW9J1pH2-jcM4AhIWAiXL3z3Y.jpg?r=00a",
+     "url": "https://www.netflix.com/watch/80181886",
+     "duration_sec": 826,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 5,
+     "id": "80181580",
+     "title": "ستيفن كولبير: جريح وينزف ولكن وسيم",
+     "description": "يتبادل \"جيري\" ومقدم البرامج الحوارية الليلية \"ستيفن كولبير\" النكات عن الذكورة والموسيقى ويقودان سيارة \"مورغان بلاس 4\" طراز 1964.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZgiohYkP5gje1mLgVuPZ52G75pkAX_mvSEA269z3ABndpMTQ9Bto2yW6i4-maJJE9J1SGEMDV2iePZKgRGixsH1_egD64igW9RnlxjwJ3j7QEB0xT_gZgZA.jpg?r=58b",
+     "url": "https://www.netflix.com/watch/80181580",
+     "duration_sec": 992,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 6,
+     "id": "80181981",
+     "title": "سارة جيسيكا باركر: كلانا مدرك تمامًا لما حولنا",
+     "description": "يبتعد \"جيري\" كثيرا عن منطقة راحته داخل سيارة \"فورد ستيشن واغون\" طراز 1976 ذات كسوة خشبية، سيارة لها مكانة خاصة داخل قلب \"سارة جيسيكا باركر\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWydgkWFUnVLl8LYM5EeWld6VaMLfhf3ATo48Gwr3KONADd_Up0xi8rZsnS2bN6t1EkLJv4P4_4C-9QRkkvqF9lpdbcrlLDxvTJj2aer74eM9zjU8CE14ozn.jpg?r=96d",
+     "url": "https://www.netflix.com/watch/80181981",
+     "duration_sec": 1191,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 7,
+     "id": "80181579",
+     "title": "تريفور نواه: ذلك هو جوهر الفصل العنصري يا جيري",
+     "description": "يُطلع \"تريفور نواه\" مذيع \"ذا دايلي شو\" \"جيري\" على تاريخ أفريقيا الجنوبية وكرة القدم فيما يتجهان إلى بروكلين داخل \"فيراري 308 جي تي بي\" 1985.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWpbmzD57VbBCmGR2J-9nUHbVxmsm4xW1nmZrWgBeQN28_WsSM6AbQAReOHtvw8vmbhnDCsa9tGXhE5Mf-koJRpboeBjG9e1ycUBSFZrr7siZ7Mf9yQZeDI7.jpg?r=f3e",
+     "url": "https://www.netflix.com/watch/80181579",
+     "duration_sec": 1258,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 8,
+     "id": "80181899",
+     "title": "كريستن ويغ: إحساس سيارة الفولفو",
+     "description": "يذهل \"جيري\" الكوميدية متعددة المواهب \"كريستن ويغ\" بسيارة \"فولفو أمازون\" طراز 1964، واستحضار الماضي بزيارة مطعم \"هاوس أوف بايز\" الأيقوني.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUmxGYvYb7MghSSTszLOR_zSy1cnuaOF6zPBfVZsV4sNrilnV6frAkaJXBijatumlUL_xnD9625fYXqBLFo1_YX_L2DSWWmIm1yNILI7l_sjSOzNlRDVCnJi.jpg?r=d01",
+     "url": "https://www.netflix.com/watch/80181899",
+     "duration_sec": 1053,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 9,
+     "id": "80181898",
+     "title": "جون أوليفر: من هذا الحيوان البشري الذي قد يفعل هذا؟",
+     "description": "يمضي \"جيري\" يومًا بريطانيًا بامتياز عندما يُقل \"جون أوليفر\" مذيع \"لاست ويك تونايت\" في سيارة \"تريومف تي آر ثري إي\" في يوم ماطر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABT8F0XDLc7LMTGknVHSAkw6LEBhhVBAmp2uXx0ZT6C5XIBm4BLxnqfaYR9lPFW638OTt8VhrGzzi6xqaoYyjXDwqgmmytc1Um3asIZO17nlUKI9Uew5ZDb2m.jpg?r=0e8",
+     "url": "https://www.netflix.com/watch/80181898",
+     "duration_sec": 1090,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 10,
+     "id": "80181973",
+     "title": "كريس روك: يحتاج الأولاد إلى التنمر",
+     "description": "يختار \"جيري\" واحدة من أنعم السيارات تصميمًا لجولته مع \"كريس روك\": \"لامبورغيني ميورا\" طراز 1969... لكن توقعُه سرعتها في مشكلة عويصة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVvOd7vNUEWF0eDCPEUYon83W-6IBPfZJM4mNJLS-FJXlY5unOsx1XiiRU4tVJMXZr4zGIlF8ZI3qli7QNoXnisXCmOnEhpaCla7zRZuGEIyEn8RPh07bWMx.jpg?r=91b",
+     "url": "https://www.netflix.com/watch/80181973",
+     "duration_sec": 944,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 11,
+     "id": "80182003",
+     "title": "كريستوف فالتز: شمبانيا والسيجار وعجينة الفطائر المحلاة",
+     "description": "يصطحب \"جيري\" نجم Inglourious Basterds، \"كريستوف فالتز\" إلى وليمة عالمية على طريقة \"آي هوب\" في سيارة \"بي إم دبليو 507 رودستر\" طراز 1957.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWCVyS9M45juLtOh5JCDDslHpzzAFz8YNqBMEyznz59Z3TeA2hZiiuacseG5fn2qcke4SN04P9PbvVg0b29FA_H5lX8FPt_lOQgk5RtQ8OUkQViigLKoRwpb.jpg?r=124",
+     "url": "https://www.netflix.com/watch/80182003",
+     "duration_sec": 851,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 12,
+     "id": "80181978",
+     "title": "تينا فاي: البراز هو اختصاصي",
+     "description": "تجرب \"تينا فاي\" أول حلوى \"كرونوت\" وتتحدث عن حياتها بعد مسلسل \"30 روك\" وتجوب مع \"جيري\" منطقة \"مانهاتن\" في سيارة \"فولفو 1800 إس\" حمراء 1967.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABabwn8R6Tn1sqNHPjkFZfZIoun6LNut-imtrjIfXQ6bhid_ztXdNgHTWaCVZs6-r-TeP5XLxKtIMLlNnIfFo1oQyzdlFfsRfJsTqZu1RfGR8e_tp7zkhOQdZ.jpg?r=9df",
+     "url": "https://www.netflix.com/watch/80181978",
+     "duration_sec": 991,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 13,
+     "id": "80181984",
+     "title": "عزيز أنصاري: كأنك في مبنًى تمّ دفعه من فوق منحدر",
+     "description": "يستغل \"جيري\" فرصة قيادة حافلة \"عزيز أنصاري\"، \"بريفوست\" المعدلة إلى مطعم على جانب الطريق... حيث يتسنى لكليهما تجربة حافلة أكبر حجمًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWSgyvzVNrLdVLmUztjN6oRZTEsqLq3cEf-ZgIEAOvwlyUu6PmX_n24n5SBhrAs27_vGGz2bfh1EbrjFoR1DjQZ_fJ2v3sO5Dtu2P44ftn9wCzcgQ10sQtK_.jpg?r=1b7",
+     "url": "https://www.netflix.com/watch/80181984",
+     "duration_sec": 1039,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 14,
+     "id": "80181884",
+     "title": "ريكي غيرافيز: رجل مجنون في سيارة مميتة",
+     "description": "يعذب \"جيري\" المرح \"ريكي جيرفيه\" بجولة سريعة تقشعر لها الأبدان إلى جزيرة في حي \"برونكس\" داخل سيارة \"أوستن هايلي 3000\" طراز 1967.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWxZo8MZqQXcfarLZsBn-MQiQ7CDurWOtCrGtzptyzHW8oyDR5CMInHN118vNyTjhPD555dSUQzYYrQRPDTv108Nr_5-FhtR5D3d7MEJCYx00vdYw9k0oCC4.jpg?r=9f0",
+     "url": "https://www.netflix.com/watch/80181884",
+     "duration_sec": 839,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 15,
+     "id": "80181972",
+     "title": "سيث مايرز: حقًا؟!",
+     "description": "يتذكر \"سيث مايرز\" مسيرته الطويلة مع برنامج \"ساترداي نايت لايف\"، ويخبر \"جيري\" عن نصائح والده حول الكوميديا وهما في سيارة \"بورش 911 كاريرا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfzIqERHUE8NXWjg83OksjiTnu5zkNFjAnyOUCsjImU7LrFToSox8vqQIAre62Dh6_cqr4raP3PcLYmEc__5q4JMD9XhuTQvT-VowJL5AyNZiakOHGigb8oq.jpg?r=df0",
+     "url": "https://www.netflix.com/watch/80181972",
+     "duration_sec": 907,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 16,
+     "id": "80182000",
+     "title": "نورم ماكدونالد: سيارة صدئة في المطر",
+     "description": "يحشر \"نورم ماكدونالد\" نفسه داخل سيارة \"جيري\"، الصغيرة الصدئة من طراز \"بورش سبيدستر\" 1958 في يوم ماطر ليتحدثا عن الكوميديا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYXvOG5krNhLXo1nT7E0a07-GkT1IX3SzNmCYeh_W9fJa7rtAe1xOPL_O-rCOvBccSXI1RHwdVCE6UEO5YqjI1EM7Y-tMnAUjmK6NRo8ONde3feWxtOnyeY8.jpg?r=1ea",
+     "url": "https://www.netflix.com/watch/80182000",
+     "duration_sec": 1339,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 17,
+     "id": "80181892",
+     "title": "مايكل ريتشاردز: وسينهار، يا جيري",
+     "description": "يعود \"مايكل ريتشاردز\" إلى دور مساعد \"جيري\" داخل حافلة \"فولكس فاغن\" كسيحة طراز 1962 تقوم بأخذهما إلى مكان للصراحة المفاجئة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABY0GUO1m6YBA_SLS06O09M56OTDUjO-Xas45kqWmuvXk4esTwM4q80qRVtUREgQXUvufVLqZ5oG6WuX7NlbsbaLvs_RrYHXkRuZ05hi-lzbyrSa7v4KxtJdP.jpg?r=065",
+     "url": "https://www.netflix.com/watch/80181892",
+     "duration_sec": 1103,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 18,
+     "id": "80181896",
+     "title": "جاي بي سموف: يحترم الجميع الأنف الدامي",
+     "description": "يوطد \"جاي بي سموف\" علاقته مع \"جيري\" بالحديث عن آكلي البشر وربطات العنق والإعجاب بالنفس داخل \"ستودا بيكر أفانتي\" 64 أحب سيارة إلى قلب \"سموف\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXA5VoYxvy4xYLg2igsJw_exf-wngkltDm5cYapvKlLDg6dJ6rXgAYNeePoayoZxsdz5DfFuRKSe2e7pQVZ_zUuys5b7wZWXZieFsIKX63f0cCvE6KBPT_3J.jpg?r=9a1",
+     "url": "https://www.netflix.com/watch/80181896",
+     "duration_sec": 902,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 19,
+     "id": "80181887",
+     "title": "جويل هادجسون: صبّ نار جهنم على أحدهم من العلاء",
+     "description": "في سيارة \"فولكس فاغن غيا 63\" يتساءل \"جيري\" عن تصميم زجاجة الكاتشب وكوميديا الأفلام مع \"جويل هادجسون\" مبتكر مسلسل \"ميستري ساينس ثايتر 3000\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABePdMOyiKgPh4YkeacLHYN6w50DwYLvHQBl2-782klHLQVsKTQGsa7JdxOVgNt4YPf268b-SHvd9U6oKjCGOdQzEfNxz9LX7671jCww6eQr_FeYYbuCyoxsj.jpg?r=d43",
+     "url": "https://www.netflix.com/watch/80181887",
+     "duration_sec": 690,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 20,
+     "id": "80181572",
+     "title": "آلي وينتورث: سأتناول بيركوسيت وأتجاهل ذلك التعليق",
+     "description": "تطلع \"آلي وينتورث\" \"جيري\" على أفضل خواص المنحدرين من طبقة الـ\"واسب\" وفن فوز المشاحنات، فيما يقودان مرسيدس مكشوفة طراز 1970 ذات شبكة أمامية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbzforrxrFxFmcWjLwDYJOPUJR1s5nPD0_0WYclCroTrMx1oZq0FZDHLq5nYcwiMWEc6Mt_JMFwCBCcF7DIvE4n-pqsv4dGeizxG8QGfqreMwszqh1UngzBy.jpg?r=b95",
+     "url": "https://www.netflix.com/watch/80181572",
+     "duration_sec": 1087,
+     "air_date": "2018-01-05"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:11:36+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "80181966",
+   "title": "خفيفة وحلوة",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80181986",
+     "title": "باراك أوباما: فقط قل أنا الرئيس",
+     "description": "يذهب \"جيري\" في سيارة \"كورفيت ستينغاري\" طراز 1963 لاصطحاب الرئيس \"باراك أوباما\" لاحتساء القهوة، لكنه يضطر لصنعها واحتسائها في البيت الأبيض.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABepPEjnYyK5eKlvl4UJKCS1-e0wKuAb-mpS0SvHVqK_-JTbtHvCbELKFY9r42cr6ZiQvgtrn6a0fQADRYMTa9gZd0tqz2VBrEuLY_KbI2941YODYKJUWQx8w.jpg?r=7ec",
+     "url": "https://www.netflix.com/watch/80181986",
+     "duration_sec": 1145,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 2,
+     "id": "80181567",
+     "title": "كيفن هارت: تبدو مذهلًا في مواجهة الريح",
+     "description": "ينضم \"كيفن هارت\" إلى \"جيري\" من أجل \"موعد ذكوري غريب\" داخل سيارة \"بورش آر إس كي سبايدر\" طراز 1959 والتسوق لشراء الأحذية واحتساء شراب أخضر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbnM-zfsgIEbSa8bcBr4Ff7jIEJmz5jfNbRxPPx9W_6Ik5Udd9qU1aAg0zH5-gMoIXaJ_LC_FpGSwHTAx2PVgJp3VPJgcD5e9k0dmZh_ttl2x7ElvslMq8Se.jpg?r=7be",
+     "url": "https://www.netflix.com/watch/80181567",
+     "duration_sec": 1178,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 3,
+     "id": "80181991",
+     "title": "ويل فيريل: سيد فيريل، سأطلب منك للمرة الأخيرة أن ترمي السيغار",
+     "description": "تأخذ سيارة \"بلايموث رود رانر سوبربيرد\" 1970 المستلهمة من الرسوم المتحركة \"جيري\" و\"ويل فيريل\" إلى مقهى شاطئي له قائمة كبيرة وبقلاوة لذيذة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQRton9JA7magZGrff2k9UI6zGgMhhRKPY-Hqjx8m0tJsQM9NOxZSN3ZwXDXcgb0yFGsVYU294PeQZD3AFqVs91hDyi23pMhbZvTaiYwMnBj3WfBwzFgmxBf.jpg?r=2c7",
+     "url": "https://www.netflix.com/watch/80181991",
+     "duration_sec": 1092,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 4,
+     "id": "80181980",
+     "title": "هوارد ستيرن: آخر أيام هوارد ستيرن",
+     "description": "يصطحب \"جيري\" \"هاورد ستيرن\" إلى مطعم في حي \"كوينز\" داخل سيارة \"بونتياك جي تي أو\" باسم \"ذا جادج\" من أجل نقاش قوي عن الثقة بالنفس والعلاج.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVyFBEKRz8IFmaaA4B6EYt0nlGLGilQgocqcEUTkEtjCzGExKovF4mdiHzsmDqCVtHILFD2xWSUFAjaSuxEdK3LHZbGlwuSkZHMzZ8jxzZWDMXJtofhiupd6.jpg?r=a0b",
+     "url": "https://www.netflix.com/watch/80181980",
+     "duration_sec": 853,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 5,
+     "id": "80181891",
+     "title": "ميل بروكس وكارل راينر: أريد شطائر، أريد دجاجًا",
+     "description": "بعد جولة مع \"كارل راينر\" داخل \"رولز رويس\" 1960، يستقل \"جيري\" سيارة \"بورش 911 إس\" 1970 إلى منزل \"راينر\" للقاء أيقونة الكوميديا \"ميل بروكس\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbJwgeWTWJPNoVlbLKQPNeT_JYmgO5_rRYoHNU688trkwh0mOUy9zDtDrs7r5tbFayCmSGe15sp_zmYuSjapXhYuwOUHvL2bnH0i-84c2DdbMt6OjdZaV-TP.jpg?r=fca",
+     "url": "https://www.netflix.com/watch/80181891",
+     "duration_sec": 1040,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 6,
+     "id": "80181575",
+     "title": "جوليا لويس درايفوس: سأذهب طالما لست مضطرة للتحدث",
+     "description": "يصطحب \"جيري\" \"جوليا لويس درايفوس\" في جولة استذكار للماضي بسيارة \"أستون مارتن دي بي 5\" 1964، حيث يتبادلان الضحكات أثناء تناول كابتشينو فاتر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbCTm9n8-ISbVfE5P_Hegl2G8aRPfNOHDU-vVDD6Bc5zHRgGktECmzybp5IQJlWjHQFA45UKIWINHPbd-xly8QHBqf39k6aCCXZtTy8DQ7vggq1Z0w34BJ1d.jpg?r=217",
+     "url": "https://www.netflix.com/watch/80181575",
+     "duration_sec": 1025,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 7,
+     "id": "80181971",
+     "title": "دون ريكلز: لن تعملَ في نادي الكوبا الليلي",
+     "description": "ينضم \"دون ريكلز\" إلى \"جيري\" في جولة داخل \"كاديلاك إلدورادو\" 1958 للحديث عن البيسبول والكوميديا والعمل في فيغاس في مطعم \"فاكتورز فيموس ديلي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUXHZh9ba1PO2Co31_R3j4p2XJGnQUc2qJt8SAPawyCVnDZRAx3evNauNwGOkiRF0Ne_ZQoZLRunkYzGkxiq4jkqbV4aHOPUMbQS-lqUUvNc4YxNzdsrP48l.jpg?r=68d",
+     "url": "https://www.netflix.com/watch/80181971",
+     "duration_sec": 920,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 8,
+     "id": "80181895",
+     "title": "جاد أباتاو: الهروب من سيوسيت",
+     "description": "يركب \"جاد أباتاو\" و\"جيري\" \"فايربيرد 400\" مكشوفة 1968 لتبادل القصص عن \"غاري شاندلينغ\" والارتجال أثناء تناول شطائر البيرغر ومخفوق الشوكولاتة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZzOd2Z03lH2dSmUiwXf7uSaVt6I98V4_S6PWvtuSDqUyabqFHw6obBTL7LN3LRRHm5W1Xx28qA5qhU4jD1DmeYiTZBbZMcRKyTV940PQ9DpCyY9oiuDsVR2.jpg?r=40a",
+     "url": "https://www.netflix.com/watch/80181895",
+     "duration_sec": 955,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 9,
+     "id": "80181969",
+     "title": "دافيد ليتيرمان: أحب الفيشار",
+     "description": "يقل \"جيري\" أسطورة البرامج الحوارية \"دافيد ليتيرمان\" بسيارة الأخير، وهي \"فولفو ستيشن واغون\" 1995 أهداه إياها أيقونة الشاشة \"بول نيومان\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQw2AwIx1tRvQqXlBCqfgiBbw2TSZJgwPshUjs0ib7NJ-OZzji2Nhzoxt4vg1Cka4GBW83ZETIrb7rBal5_0RZK6JFLksS6pAWi433-wKvXNibL6oafkRoot.jpg?r=ddc",
+     "url": "https://www.netflix.com/watch/80181969",
+     "duration_sec": 1178,
+     "air_date": "2018-01-05"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "id": "80181882",
+   "title": "قهوة خاصّة",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80181568",
+     "title": "إيمي شومر: أتساءل كيف سيكون الأمر لو تواعدني",
+     "description": "يذهب \"جيري\" و\"إيمي شومر\" إلى مطعم متواضع في حي \"برونكس\" بينما تواجه \"فيراري دايتونا 365 جي تي بي/4\" 1971 بعض المشاكل الميكانيكية على الطريق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRdqZt8tw1_ps2hD8NEtijT4dbPI4U9dGPIV8684uiKtOXxcIZticMDh_MxWG4Zp_mayxkTEEIqEUT3it25IHwr3Y3EWmoiZax2CYVl9WocY49EmHgrxJHO5.jpg?r=8ea",
+     "url": "https://www.netflix.com/watch/80181568",
+     "duration_sec": 962,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 2,
+     "id": "80181576",
+     "title": "ستيف هارفي: دائمًا ألقِ نكتة الموزة أولًا",
+     "description": "يتجه \"جيري\" إلى شيكاغو في سيارة \"شيفي بيل إير\" 1957 مكشوفة للتحدث مع الأسطورة المحلية \"ستيف هارفي\" عمّا يتطلبه الأمر للنجاح في الكوميديا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWNT35Rew-a8SrAn1LD-z3Px95-0mfXe9erkK3Eue1nB9z2PKLN8tTIuOGrdcCl4Jk4R9Czfarc1fr-iv-cmaZdFNhwGqwnuzMXhoc9-TWGmo1jUYIwqih-D.jpg?r=4f0",
+     "url": "https://www.netflix.com/watch/80181576",
+     "duration_sec": 1097,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 3,
+     "id": "80181987",
+     "title": "ستيف مارتن: إن رأيتم هذه على مقعد المرحاض، فلا تجلسوا",
+     "description": "ينضم \"ستيف مارتن\" إلى \"جيري\" في جولة داخل مقاطعة \"ويستشستر\" في \"سياتا 8 في\" 1954، ويتحدثان على الطريق عن كوميديا \"ستيف\" الكلاسيكية الحية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUsb08pAJTbnKc8E2f8Swdo676T3Z5AnTdZlHz7wS4k1-nOKAAYtxW4foWNXoDJulZKqrwqbXkcp4rcVyBM3Ejq3UhZJsBLxdRPn4uuA3O5cOSNrdOijYfg5.jpg?r=169",
+     "url": "https://www.netflix.com/watch/80181987",
+     "duration_sec": 1434,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 4,
+     "id": "80181985",
+     "title": "جون ستيوارت: صوت العذرية",
+     "description": "يسعد \"جيري\" لأخذ \"جون ستيوارت\" في أول سيارة يمتلكها \"جون\" على الإطلاق، لكن الأمور تسوء حين يتضح أنها \"إيه إم سي غريملين\" لذا يقوم بتبديلها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSK3FGzM8u4tw0ungsW6kuQO-23J9orA1i_kG9aFT24uXrZC9fL50smzdDuV3rSNohdqia1ixxT5Ixep9aCLCYfbrq3vOwt7432pXdPoglMDpwWssqrdgPYg.jpg?r=e03",
+     "url": "https://www.netflix.com/watch/80181985",
+     "duration_sec": 1102,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 5,
+     "id": "80181975",
+     "title": "باتون أوزوالت: كيف ستقتل سوبرمان؟",
+     "description": "لا تمر جولة \"جيري\" و\"باتون أوزوالت\" في سيارة \"ديلوريان\" على خير، لذا يجدان طريقة بديلة للوصول إلى مقهى عصري في أحد أحياء لوس أنجلوس الجديدة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTvJySUd6hHL2aYW8zeW6j1rGMFMu0VAEmIjPvenAYmLvJ0KYxpTTDOBlVol1OJLzyGZaTgCS7r62lV0mtytPRGAat5RWEJCaZPVqWZ7hslOvnZt--gimIKZ.jpg?r=45d",
+     "url": "https://www.netflix.com/watch/80181975",
+     "duration_sec": 798,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 6,
+     "id": "80181976",
+     "title": "جاي لينو: الكوميديا سلاح خفي",
+     "description": "يحتسي \"جاي لينو\" أول كوب قهوة له على الإطلاق بينما يحاول مع \"جيري\" استرجاع ذكريات عروضهما الكوميدية الارتجالية داخل \"بورش 356-2\" طراز 1949.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU98CT4_gCefB72QPy7Y2bX8vfrkMZ_Z8dezNpLk9ah9_uMXABfsx6GmrkvxZAHVjxLIGxO4Mt6FqTuhBJRwEZdn0AHbIFk5KDa5hlSEd5KyZaSdVjDzwYD_.jpg?r=7e2",
+     "url": "https://www.netflix.com/watch/80181976",
+     "duration_sec": 1254,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 7,
+     "id": "80181893",
+     "title": "جيم غافيغان: لا ترحلوا البابا قادم",
+     "description": "يقل \"جيري\" رب العائلة \"جيم غافيغان\" في حافلة \"فولكس فاغن\" طراز 1977، ويجوبان أنحاء مانهاتن ويأكلان اللحم المقدد في مطعم \"سكند أفينيو ديلي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRpkQ4sEWzhJkBlLQW811xxC7ImlwXVMOv5Xqs-9y2fbY1yacePSGXXGCxbL_MQ_ORdINjHRVebHoyoeSkiEiKtXnGEGqQmWsYVa6ITGRSdbs59ethx-r8cV.jpg?r=b94",
+     "url": "https://www.netflix.com/watch/80181893",
+     "duration_sec": 1153,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 8,
+     "id": "80181571",
+     "title": "فريد أرميسين: لم يتمّ إخباري بهذا",
+     "description": "يتجول \"فريد آرميسين\" و\"جيري\" في \"بورتلاند\" في ولاية أوريغون في سيارة \"ساب 96 مونتي كارلو 850\"، ويجربان \"خدمة الزبائن\" في مدينة تعشق القهوة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWpmv3Aj9vqXT4Uzq_l5MF131_-HzrVacmcQ-AD0nmVbrNfg659NPfnIzPiWSPnYfhrGWiNQ0U6p1W7611jQhYWXaq4KeiWrRkUXPO6IQkAdKgRNL3y8pLkE.jpg?r=96a",
+     "url": "https://www.netflix.com/watch/80181571",
+     "duration_sec": 1096,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 9,
+     "id": "80181989",
+     "title": "غاري شاندلينغ: إنه لأمر رائع أن غاري شاندلينغ ما زال حيًا",
+     "description": "يتجه \"جيري\" و\"غاري شاندلينغ\" إلى \"كوميدي ستور\" في لوس أنجلوس في سيارة بورش 911 تربو 1979 ويتبادلان قصصًا قديمة ويتذكران الكوميديين الراحلين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVaZ9ySB9nMsX8VNXcGuDpNIQII2uixJpoy08PGyfEI2sTUcyD0CiTbMRjcT-VirAc0FChHClmOXRfjfePlolsJav2503922I6RnTGJhjL4jGOxufaVP07Ap.jpg?r=02a",
+     "url": "https://www.netflix.com/watch/80181989",
+     "duration_sec": 1300,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 10,
+     "id": "80182001",
+     "title": "سيدريك ذا انترتينر: الطغاة والكوميديا والوعاظ",
+     "description": "ينضم \"سيدريك ذا إنترتينر\" إلى \"جيري\" داخل سيارة \"بينتلي إس وان\" طراز 1958، ويناقشان \"الضحك الاستباقي\" وعقلية فناني الكوميديا والمزيد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABS2CyuHaMKbEiNT7IxpH_8xbKq8fj6MEg_RvEmuOlaTD-VBWmKnXMjoUzlBKiw4YvvNkzh3c_MukhNGub7sMyZ4MJQDrFQl9031ZDAbyqgutaTOGAjA1vSxw.jpg?r=d9b",
+     "url": "https://www.netflix.com/watch/80182001",
+     "duration_sec": 906,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 11,
+     "id": "80181894",
+     "title": "مارغريت شو: يمكنك البدء مجددًا يا شو",
+     "description": "تتجه \"مارغريت شو\" و\"جيري\" إلى مقهى \"هايلاند\" بسيارة \"مازدا كوزمو سبورت\" 1967، ثم يساعدها \"جيري\" في التعويض عن عرض كوميدي اتخذ منحًى خاطئًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb_W__9Hm0iIthheVV1Ml8uwsV_T0lj8TYEj5ghQ-4jQ7RS3E47i4U8fgrtCXC8JZGI3cD3GkG1fo-DAsd0cPis4OP6wve4Ol4BxP2OhmNTQEQXq5RHvtbks.jpg?r=810",
+     "url": "https://www.netflix.com/watch/80181894",
+     "duration_sec": 1083,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 12,
+     "id": "80181897",
+     "title": "لورن مايكلز: الجميع يحبون رؤية القردة",
+     "description": "يصطحب \"جيري\" \"لورن مايكلز\" مبتكر Saturday Night Live في جولة في سيارة \"مرسيدس 300 إس إل غالوينغ\" طراز 1955، ويتحدثان عن تاريخ البرنامج.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRTzJ4Ls4M0VEnN06zaf3e9L2lkCPcnZQcOfsYBBRBJs4t4HYzSZCGw-ukXvfpnRX8v_P28GR07F2-qovuEPsuLX69o8ix_U48xq6V3LQ_5PluWVqOdjSW7L.jpg?r=be9",
+     "url": "https://www.netflix.com/watch/80181897",
+     "duration_sec": 969,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 13,
+     "id": "80181885",
+     "title": "بريان ريغان: قرد ومصباح حمم",
+     "description": "يتجه \"جيري\" و\"بريان ريغان\" إلى مدينة \"سانتا مونيكا\" في سيارة \"دودج تشالنجر ترانس آم\" طراز 1970 لاحتساء بعض القهوة والسخرية من شتى المواضيع.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaNXTZ6TlTpKPfGgfdJpiCcYlVzLiB4sP3047B6JQE62ZB6swC-X1gNHiMX-4_BW2IDKuBek_SazAwEvIVFeySbUdT2sALzvDqYphFCJsYjeRth2VoWP4zBm.jpg?r=1a8",
+     "url": "https://www.netflix.com/watch/80181885",
+     "duration_sec": 925,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 14,
+     "id": "80181983",
+     "title": "روبرت كلاين: قواد الأوبرا",
+     "description": "يتجه \"جيري\" إلى مقاطعة \"وستشستر\" داخل \"جاغوار مارك تو\" طراز 1967 لمقابلة أيقونة الكوميديا الحية \"روبرت كلاين\" ولمناقشة أساطير كوميدية أخرى.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUauaVYSEh0aPsR-JQai6CHgvEujdHqRS3ru1gIGgTyGNSJHgFZGJI28ycmMd3R6E8QGtcAoOS9mTHVWLYSR5oLmunVDS5ERYXgBwsA3HnevRT58a_9MLsxv.jpg?r=47b",
+     "url": "https://www.netflix.com/watch/80181983",
+     "duration_sec": 974,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 15,
+     "id": "80181977",
+     "title": "تود باري: أنت لا تظهر توترك إذن؟",
+     "description": "يركب \"تود باري\" أول سيارة رياضية على الإطلاق عندما يقله \"جيري\" داخل \"إم جي بي رودستر\" طراز 1966 ويتجهان إلى مطعم \"ناثان\" في \"كوني آيلاند\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABS747U8ODKeD7cDJIdP8leZWBQ5inXrJNe5Q7nS4-mAlW_sSr0_IZZW3E-mx1yNJnXhkejbRZEc7DyBo-WQwi-WhYSL6fcYtYEi-wlRa0yMCwgI-5BKrfZUf.jpg?r=af2",
+     "url": "https://www.netflix.com/watch/80181977",
+     "duration_sec": 901,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 16,
+     "id": "80181889",
+     "title": "تيد ل. نانسي: لا تريد أن تهين آكل لحوم بشر",
+     "description": "يتجه \"جيري\" و\"باري ماردر\" المعروف باسم \"تيد ل. نانسي\" إلى مطعم \"بينديكس\" داخل \"بورش 356 إس سي\" مكشوفة كانت تُستخدم كسيارة للشرطة الهولندية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeh9H3EdMqeVuN8FdvtmGIQyHL6b25PU9TXp5hCej7_7-VkKlD05kKD0M0HtVjWZwt3Z58v870wienKl93Wal5HTFqkbgigGsMyXfAPkf_Rp1-iUt_tlm-KW.jpg?r=3a0",
+     "url": "https://www.netflix.com/watch/80181889",
+     "duration_sec": 552,
+     "air_date": "2018-01-05"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "id": "80181562",
+   "title": "فنجان إسبريسو آخر الليل",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80181578",
+     "title": "بيل مار: فريق كوميدي مؤلف من المغرور والمتعجرف",
+     "description": "يجوب \"جيري\" وصديقه القديم \"بيل مار\" حول أنحاء لوس أنجلوس ويناقشان بداياتهما في الكوميديا والسياسة والموسيقى داخل سيارة شرطة \"فولكس فاغن باغ\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXC_UCuSgZdH4mxOLEAoeYt--NgLal3B5Z9OnpVeSCMRLtvxMx0nniStwFjIJUvilrDbosF9QNePHwoFx11UbthDJGKG_1mWSYPl3cWa75D03tkneTM5EhwO.jpg?r=df5",
+     "url": "https://www.netflix.com/watch/80181578",
+     "duration_sec": 1134,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 2,
+     "id": "80181968",
+     "title": "ساره سيلفرمان: سأغير حياتك إلى الأبد",
+     "description": "تتحدث \"سارة سيلفرمان\" إلى \"جيري\" عن عائلتها وديانتها ونظافة الكوميديين الشخصية والمزيد، وهما يتجولان داخل \"جاغوار إي تايب الفئة الثانية\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf73WMUu2qtVJjf9vb7frya10sm2DH2ltoj_NHXdNS4mW4-MVTgkBAZfzD3YH46MmSCsZ00ZlztB8S8khv4P7Fe-PKmin5COQKAhPu7WllN-jxB_C-G-8S7Q.jpg?r=611",
+     "url": "https://www.netflix.com/watch/80181968",
+     "duration_sec": 1122,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 3,
+     "id": "80181569",
+     "title": "بيل بير: التدخين حتى ملصق السيجار",
+     "description": "يأخذ \"جيري\" ومهووس سيارات \"فورد\" \"بيل بير\" جولة إلى سانتا مونيكا داخل \"موستانغ بوس 302\" حمراء طراز 1970 ويناقشان الغضب المكبوت في الكوميديا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbwy9CLJEiJ6miJ3XvL68wgIkr0ssl9RBTqoWj0ZUXCFrLoHKmG3BbkuuX5ytoWz_Blx4-NLUNz7afEkvdECbt6yOoFP9ZEtAJgHQe708MoZ-6hJZStcmhWo.jpg?r=741",
+     "url": "https://www.netflix.com/watch/80181569",
+     "duration_sec": 1091,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 4,
+     "id": "80181970",
+     "title": "جاد المالح: لا تضع الراهبات أحمر الشفاه",
+     "description": "يُقل \"جيري\" الكوميدي الفرنسي \"جاد المالح\" داخل السيارة الفرنسية \"سيتروين 2 سي في\" طراز 1950 في جولة قصيرة حول مدينة \"نيويورك\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRewSxewhsEz8NefCUrRAhwkZL5akn-ldgzwlwSN6sG2e4P8_jBEGH3gjrqq-VFhJrR1G1glxB16xhdkY8Xbz38i0tdhUh_pFr3cwAel5fLvXtzxrxkyeaNS.jpg?r=41c",
+     "url": "https://www.netflix.com/watch/80181970",
+     "duration_sec": 1092,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 5,
+     "id": "80181570",
+     "title": "كولين بالينغر: عيد شكر سعيد يا ميراندا",
+     "description": "ينطلق \"جيري\" على الطريق داخل \"أوستن-هيلي سبرايت\" طراز 1960 ويقل الغاضبة دائمًا \"ميراندا سينغس\" إلى مطعم في لوس أنجلوس من أجل طعام عيد الشكر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRcFduWpg1kMkzwYw485hREWPi5pHerLFFdoDmmEFadhjxbUxX4Hv2wGIijRcfBDBSR-nqDiOzbFscYGba7w7XHmrRjJjx9SMTJ0pK4uhQnYmT8auupY6Xd_.jpg?r=9d0",
+     "url": "https://www.netflix.com/watch/80181570",
+     "duration_sec": 1280,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 6,
+     "id": "80181883",
+     "title": "لاري ديفيد: لاري يأكل فطيرة محلاة",
+     "description": "يأخذ \"جيري\" وصديقه القديم \"لاري ديفيد\" سيارة \"فولكس فاغن باغ\" 1952 في جولة ويناقشان علاقة عملهما الكسولة وعادات طعام \"لاري\" غير العادية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXcF0ZvYyybZfSMTt3v-NnH3_laK4P_SPmllIAtybxh_i2PSZDsRxZV75RfWEi9G9d468b_0bVXrVRyAhZT35Y5w0bfpCfl51TM8WqwcE7ZYD5MyYmQ-wwH_.jpg?r=2b6",
+     "url": "https://www.netflix.com/watch/80181883",
+     "duration_sec": 983,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 7,
+     "id": "80181990",
+     "title": "سيباستيان مانيسكالكو: لا أظن أن ذلك وحشية",
+     "description": "يتحدث \"جيري\" و\"سيباستيان مانيسكالكو\" عن البيئات مفرطة العفوية ووجه \"سيباستيان\" الشرير الهادئ والمزيد داخل الكلاسيكية \"كامارو زد 28\" 1969.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYhUfGOikN5rBadQy7-JjX7vlPT_pPMYD3sOC-3cbpIe1Pkh4GrMUnVT8QgBLM3wNfZHNdz8QMbP_MYdBUJS4SGWwlo5Z5bncHlAWooYaKO9N_vHeNQnFzaj.jpg?r=8d3",
+     "url": "https://www.netflix.com/watch/80181990",
+     "duration_sec": 957,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 8,
+     "id": "80182002",
+     "title": "لويس بلاك: متى ستكتفين بالهدايا؟",
+     "description": "يقلّ \"جيري\" الساخط دائمًا وأبدًا \"لويس بلاك\" في سيارة \"كاديلاك إلدورادو\" سوداء بشكل ملائم من أجل جولة إلى مقهى \"جونيور\" الأسطوري في بروكلين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV6jp_DYpO2Q7V4zyw67tW6u6OPR5eZEoBhkT1o6JE5kMY4ci4x1piOJzg9Zv0bA_wX7jgSeT0I5WqtCot_OOfGuY6JSjeoxEPos1vtrdbgjuKZ_Qv_fD5cc.jpg?r=ec5",
+     "url": "https://www.netflix.com/watch/80182002",
+     "duration_sec": 968,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 9,
+     "id": "80181890",
+     "title": "كولن كوين وماريو جوينر: سمعت أن داونتون آبي مميز جدًا",
+     "description": "ينضم \"كولن كوين\" إلى \"جيري\" في جولة إلى \"بروكلين\" داخل سيارة \"تريامف تي آر 6\" طراز 1976، حيث يقابلان صديقهما الكوميدي \"ماريو جوينر\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVvfxVuajZjYIKkCPKSMNHv3XLUklebnvO6bqzjA1sr-FkBd6Rv-k2Y-AeOjiMtIIVDsp1q-bkYNidANceWMNDelA9z7OfnpNon0JKYPfixrZfXP8s8T7aQ8.jpg?r=252",
+     "url": "https://www.netflix.com/watch/80181890",
+     "duration_sec": 748,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 10,
+     "id": "80181888",
+     "title": "بوب أينستاين: غير قابل للاستغلال على الإنترنت",
+     "description": "يتجه \"جيري\" و\"بوب أينستاين\" إلى صالة البولينغ داخل سيارة \"مرسيدس بنز 300 إس إي إل\" 1970 ثم يذهبان إلى مطعمين مختلفين بحثًا عن الغداء المثالي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABew5j-2oOTQKr7-5LR_CDLtE2MX9itbr3gr3_jK48xJk11RXcAuLBwGShisCCHijUInOcrC2lSu3rqVV9y3u5kgokgMU8ar1aXaQDrcX2U45QOzsV-E6uEaH.jpg?r=83e",
+     "url": "https://www.netflix.com/watch/80181888",
+     "duration_sec": 947,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 11,
+     "id": "80181974",
+     "title": "لوي سي كاي: الكوميديا والجنس والأرقام الزرقاء",
+     "description": "بعد جولة غريبة داخل سيارة \"فيات جولي\" 1959، يصطحب \"لوي سي كي\" \"جيري\" في جولة على متن قاربه ويتذكر المرة التي ارتطم فيها وهو بصحبة ابنتيه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABW5xiEBSHSohdC1OSX6xQrfP56O7trXkLXL3suiMegsC-dOnkwuVd4oG2oN4-HePm-3G4UfYr46Jpzq7I3y_BL3mWoBJu42Vn7neHuRaUWjYrgRDn7v7-RZj.jpg?r=778",
+     "url": "https://www.netflix.com/watch/80181974",
+     "duration_sec": 1403,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 12,
+     "id": "80181988",
+     "title": "كاثلين ماديغان: سكتة قلبية أمام آلة تدر المال",
+     "description": "يقود \"جيري\" \"بي إم دبيلو 2002\" طراز 1972 ليقل \"كاثلين ماديغان\" و\"تشاك مارتن\" ويناقشون عوالم الكوميديا الحية والمتلفزة المختلفة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcZWH4bhvUks383DL9e9utccSl_22fToCposGCRGRnfPFxYFtc0iLuPU51XDtltE6KqzzvglmG8jm_G7dHdg5BzLzqDt6-56lkX5ajgEun_ciJxIXh9OXvnH.jpg?r=bef",
+     "url": "https://www.netflix.com/watch/80181988",
+     "duration_sec": 1055,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 13,
+     "id": "80181982",
+     "title": "جورج والاس: الطياران البولنديان",
+     "description": "ينضم \"جيري\" إلى صديقه القديم \"جورج والاس\" على مسرح فندق \"فلامينغو\" في لاس فيغاس ويتجولان على طريق \"ستريب\" داخل \"بيويك ريفييرا\" طراز 1965.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRZp8l4zsQGFGwxVsDoiCM-V_0gft6rfCc3DH3RaM_1s_7p702pupJfx5Z118qrmdPH58RyV14nCyEV2D2JhNzrNm_Ro4jt93MWQTD5sO2EFaPfE21ipQRFQ.jpg?r=4c9",
+     "url": "https://www.netflix.com/watch/80181982",
+     "duration_sec": 1007,
+     "air_date": "2018-01-05"
+    },
+    {
+     "number": 14,
+     "id": "80182004",
+     "title": "بوب أينستاين: ليس مضحكًا أن يفعل شخص ذلك مع أمك، صحيح؟",
+     "description": "عندما يحصل أخيرًا على سيارة \"أكيورا إن إس إكس\" طراز 2017، يقرر \"جيري\" إهداءها إلى \"بوب أينستاين\"... إذا مرت هذه الحلقة على خير.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRkE_QqYZ0xskqeRCvXKcIh-9tFwZXC-Jfnk6mLX-gUqL7--xEeK4RVc1nL1GdYmXSVGAem3xag3IH46GS_gFRS2Z_dkDHkwchyGFyiTs10p7_ZgdvC5jaVr.jpg?r=ab2",
+     "url": "https://www.netflix.com/watch/80182004",
+     "duration_sec": 1380,
+     "air_date": "2018-01-05"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "id": "80171363",
+   "title": "جديد 2018: قهوة طازجة",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80171370",
+     "title": "زاك غاليفياناكيس: من الرايخ الثالث إليك",
+     "description": "ينضمّ \"زاك غاليفياناكيس\" لـ\"جيري\" لشراء دراجة وتناول الكعك المحلّى في \"فولكس فاغن ثينغ\" قبل قلب الأدوار واستضافته لـ \"جيري\" بين نبتتي سرخس.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaLR987knlQY54SAwFjVMrpdzQhXiYOi8LuA79tVH4Tv4pKV1ORAfMER-LL594DfRjbwLnxo9Iwu_Iu9-kqtUXb_03gXAFkgF9lTy9VVdXn4QmLt-mfQdpw-.jpg?r=e28",
+     "url": "https://www.netflix.com/watch/80171370",
+     "duration_sec": 1407,
+     "air_date": "2018-07-06"
+    },
+    {
+     "number": 2,
+     "id": "80171372",
+     "title": "ديف تشابيل: لا أحد يقول: يا ليت كان لديّ كاميرا",
+     "description": "في العاصمة واشنطن، يأخذ \"جيري\" و\"ديف تشابيل\" جولة في \"سيترون مازيراتي إس إم\" طراز 1973، ويزوران مدرسة \"ديف\" الثانويّة القديمة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRE4MlN5rkCQc7QlznN_yXH-MSVmjkQUhuidHSPb_Wc5CHERW3SloHYlnsrfCCFs7mOmjozHYgdZuUZtqdtQ5r6hEHy6u-KLz8c4TCwf4PQo26C7Lmr4y7Fr.jpg?r=fdc",
+     "url": "https://www.netflix.com/watch/80171372",
+     "duration_sec": 997,
+     "air_date": "2018-07-06"
+    },
+    {
+     "number": 3,
+     "id": "80171369",
+     "title": "إيلين ديجينيرس: قلت إن هذا ليس مضحكًا",
+     "description": "يُقلّ \"جيري\" \"إيلين ديجينيرس\" في \"تويوتا إف جاي 40 لاند كروزر\" طراز 1977، ويناقشان بدايتها في الكوميديا، ثمّ تُلقّن \"إيلين\" \"جيري\" درسًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYMPZDqGVP0tpHAUmTF56YkRpx4rk0TK0BK63J0SzQeuc4kH_JoBj0R5Jcj3Ain-WYY8XDYZ6VWwC-3C2_8-yWRP1dYeqWZE152a7_Tj1-nGMpkQ6RLj58fe.jpg?r=cd2",
+     "url": "https://www.netflix.com/watch/80171369",
+     "duration_sec": 1099,
+     "air_date": "2018-07-06"
+    },
+    {
+     "number": 4,
+     "id": "80171374",
+     "title": "تريسي مورغان: لزانيا بـ 6 أنواع مختلفة من الجبن",
+     "description": "في سيارة \"فيراري 288 جي تي أو\" طراز 1984، يتسوّق \"جيري\" و\"تريسي مورغان\" في بقالة ويتحدّثان عن الزبيب ويزوران مطعمًا في \"ريدجوود\"، نيوجيرسي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbBpkmbaO4L42-YBJni8U1MSmOldkGxszynDDId2lq3ntZbqvAClBxZfld5fD0Vzv5f0A8v1Unz56JGUbbxcgYyBcKVOTwDntdNzT8u1BPqYIGmImK48YNA0.jpg?r=908",
+     "url": "https://www.netflix.com/watch/80171374",
+     "duration_sec": 1011,
+     "air_date": "2018-07-06"
+    },
+    {
+     "number": 5,
+     "id": "80171368",
+     "title": "بريان ريغان: هل ثمة ملاعق للأياسر؟",
+     "description": "يصطحب \"جيري\" \"بريان ريغان\" في سيارته المفضلة، \"كاديلاك إكس إل آر\" المكشوفة، ويشربان القهوة ويزوران متجر جولف (لمضايقة \"جيري\").",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdWywrArYn2auosCzW3mpGBLG-q0e80UnGGa91OGv7vAN6cck6BhKFoCG_EU_yagmwvoQ3IteOXV1Gn4azu547xnJXMnH3_nqouvTTUYX0EGLbpdy7F8zR_K.jpg?r=2b8",
+     "url": "https://www.netflix.com/watch/80171368",
+     "duration_sec": 1068,
+     "air_date": "2018-07-06"
+    },
+    {
+     "number": 6,
+     "id": "80171365",
+     "title": "دانا كارفي: ل ن.. أ ق و م.. بـ.. ذ ل ك",
+     "description": "يتجوّل \"دانا كارفي\" و\"جيري\" في \"باغي مايرز مانكس\" للكثبان الرملية ويصلان إلى فندق \"بيفرلي هيلز\" لشرب القهوة ثم يعزف \"دانا\" الغيتار لـ\"جيري\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABW7d0GYglWuivedIJEP-HgzORuqVtHLFJkYb6VMTs9Ovu4cPEMgEKkr0G0h3g5MavprXNemhQeSLUT0pI589_esBLhk7e87tm6BHruWefUl_3HNJNnUb3WOM.jpg?r=8bf",
+     "url": "https://www.netflix.com/watch/80171365",
+     "duration_sec": 1139,
+     "air_date": "2018-07-06"
+    },
+    {
+     "number": 7,
+     "id": "80171375",
+     "title": "حسن منهاج: لا أحد يبكي حين سماع دعابة",
+     "description": "يصطحب \"جيري\" محب كرة السلة \"حسن منهاج\" في \"فيراري 512 تي آر\" طراز 1992 ويحاول شرح سبب أفضلية البيسبول وهما يتناولان القهوة والفطائر المحلاة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfO-ifroqyZ1itSB40N1V05zTJkCnNhRPwcM12UGuEsE1dk4UNPK9hcGbvMNmknx-1rDbgBQ9OkoXD4XslTRoaFagmMSTRLVSpStO4kDQ9-SMdSDhnTJbTkT.jpg?r=157",
+     "url": "https://www.netflix.com/watch/80171375",
+     "duration_sec": 868,
+     "air_date": "2018-07-06"
+    },
+    {
+     "number": 8,
+     "id": "80171373",
+     "title": "نيل برينان: الأحذية ذات النعال الحمراء تعني أنك ستحظى بأطفال رائعين",
+     "description": "يصحب \"جيري\" \"نيل برينان\" إلى \"هيرموسا بيتش\" في \"بورش 356 سي كوب\" طراز 1965 لمناقشة الفلسفات الكوميديّة وسبب عدم مشاهدتهما لبرامج بعضهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSPzJIX_GNCajyKwuhjn9bzGMNLP5FKOaSprvrwhiwPiRO1GfJLTTP_dQculbjo91UDYuBJebwksE_WzCxPInAjvWvqo_VvqgHkfRjH35Im7qQj8tKeQ3ERO.jpg?r=3b4",
+     "url": "https://www.netflix.com/watch/80171373",
+     "duration_sec": 886,
+     "air_date": "2018-07-06"
+    },
+    {
+     "number": 9,
+     "id": "80171371",
+     "title": "جون مولاني: عاهرة تحت الأمطار",
+     "description": "في \"ألفا روميو جوليا سوبر\" طراز 1969، يتسوق \"جيري\" و\"جون مولاني\" لشراء السجاجيد لشقة \"جون\" ويتجهان إلى جزيرة \"ستاتن\" لتناول البيتزا والقهوة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfvbgV2AE3-1xm9cBSEUUEpKgPa_8KQK9MmzRANBhBT3XU06Zy51iQOtIJvDfsuyT9O1uCTQdmCx4u5y5tNgeARExREgFbAHW-fNcrgQJDoMbVKXU0FKQytw.jpg?r=f74",
+     "url": "https://www.netflix.com/watch/80171371",
+     "duration_sec": 1090,
+     "air_date": "2018-07-06"
+    },
+    {
+     "number": 10,
+     "id": "80171366",
+     "title": "كايت ماكينون: دماغ في إناء",
+     "description": "تنضمّ \"كايت ماكينون\" لـ\"جيري\" في نزهة حول \"مانهاتن\" في \"فيات 600 مولتيبلا\" طراز 1962، ويتعمّقان في موضوعات كتأثير \"كوريوليس\" مع فنجان قهوة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABT9Bofj30KbE-e_HQnmuJ5EsbHEa7hR4lwCSDee3S87yn_xxvmXzpHELdr0KgrcH3teFU3gluscdAM1ccFcvgjoPrkXsCBnqljd2Ffxr9k_5WW6BLY7CaE1k.jpg?r=b68",
+     "url": "https://www.netflix.com/watch/80171366",
+     "duration_sec": 1070,
+     "air_date": "2018-07-06"
+    },
+    {
+     "number": 11,
+     "id": "80171367",
+     "title": "أليك بالدوين: الرقص بحركة دائرية ولعبة الإعصار العاري",
+     "description": "يصحب \"جيري\" \"أليك بالدوين\" في \"بي أم دبليو 3.0 سي إس\" كوبيه طراز 1974، ويتّجهان إلى مسقط رأسهما \"ماسابيكوا\" في نيويورك لتبادل القصص القديمة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYiRLWcACuitSsUEZmPlicOtXpP-Wl22k1Z3zsRKLHCUhwsmlhrSxfPRZTzJTgH2oFo9HCJx_N6AiHcq3ivxjFfDONEDr9p-z9Z4RZGu3LpRGCzIBfj8tbR8.jpg?r=959",
+     "url": "https://www.netflix.com/watch/80171367",
+     "duration_sec": 1237,
+     "air_date": "2018-07-06"
+    },
+    {
+     "number": 12,
+     "id": "80171364",
+     "title": "جيري لويس: ها هو جيري!",
+     "description": "يسافر \"جيري\" إلى لاس فيغاس في \"جاغوار إي تايب\" طراز 1966 مع بطله \"جيري لويس\"، فيما قد يكون آخر ظهور لـ\"لويس\" على الشاشة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb8RJZMuRItUZTmx7NN-p-aNGVsCd8g7pS0wXhPVf1dP2vA4q3ISAX1hCgDwLKbyDkd-KR2Oo0XQvVOdvEiD8oZqOiYlWgZ9BNe7T5KjFQTVJpd1Mg1IW8aS.jpg?r=557",
+     "url": "https://www.netflix.com/watch/80171364",
+     "duration_sec": 1173,
+     "air_date": "2018-07-06"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "id": "80171426",
+   "title": "جديد 2019: قهوة طازجة",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80171379",
+     "title": "إيدي ميرفي: أودّ قتل الناس ضحكًا",
+     "description": "يصطحب \"جيري\" \"إيدي ميرفي\" في سيارة بورش كاريرا جي تي ويناقشان مواضيع بشأن مسيرة \"إيدي\" المهنية وظهورهما معًا في أواخر السبعينيات في نيويورك.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaby5SFg7aDsDuXfT-ULKMGnGLAtsluzX1p4ui-A9nWRI6K_m5GC92Mya704ztTZ0_DVdaafPHCzeh4jTgbp0bHuYvpzfGxpWn1-iqezJOWDSMTMcXzSO_Pc.jpg?r=4bb",
+     "url": "https://www.netflix.com/watch/80171379",
+     "duration_sec": 2514,
+     "air_date": "2019-07-19"
+    },
+    {
+     "number": 2,
+     "id": "80171378",
+     "title": "سيث روغن: لدينا اللحوم!",
+     "description": "خلال التجول في دودج موناكو طراز 1976، يشرب \"جيري\" و\"سيث روغن\" القهوة ويتجولان في \"آربيز\" ويتحدثان عن الشهرة والمشاعر والجوائز واللحى وغيرها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWYdmyY4gXsPflwR_y9KX15HLzxZRuc74-qByCuGfawCMd8lBrug13JFJtHHrbqAfk4L_FQrKctUWh26dP5KqB5iYpi46ff_wAxeBtKyGpEO-_T7-I_MkAsT.jpg?r=77c",
+     "url": "https://www.netflix.com/watch/80171378",
+     "duration_sec": 990,
+     "air_date": "2019-07-19"
+    },
+    {
+     "number": 3,
+     "id": "80171380",
+     "title": "ريكي جيرفيز: ربما الصين؟ جزء 1",
+     "description": "يصطحب \"جيري\" \"ريكي جيرفيز\" في سيارة رولز رويس كشف طراز 2018 ويتناقشان حول إبقاء النكات النمطيَّة ضمن الحلقة أم لا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTaTQ5uXrjHnogp0NwAJBjsHjYEtlqub5-GkTPB7YNBKRUl6EdaSE7DAUigLfiflNKj7CWDYxQGsKvNE07iAAImsonbndLPzWNV1tqRhgmYmuMLRR3zSR-JM.jpg?r=aa4",
+     "url": "https://www.netflix.com/watch/80171380",
+     "duration_sec": 994,
+     "air_date": "2019-07-19"
+    },
+    {
+     "number": 4,
+     "id": "80171387",
+     "title": "ريكي جيرفيز: ربما الصين؟ جزء 2",
+     "description": "يتوقف \"جيري\" و\"ريكي\" عند مخبز، ويتأملان الكوميديّين السخفاء والنكات عن الهولوكوست ويحاولان ألا ينضب منهما الحديث وهما عالقان في زحمة السير.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABW3awwsLboRRxPeLFjFimx49a-svM-GTYdcd7gG6fhImes1lH-6QQSv6b4utN6chtVwwg36GGPTHVaNsYsAzy7rw9rJ5yvYxUoM2xhwTWgIcmo1ErINpssVW.jpg?r=9a9",
+     "url": "https://www.netflix.com/watch/80171387",
+     "duration_sec": 874,
+     "air_date": "2019-07-19"
+    },
+    {
+     "number": 5,
+     "id": "80171381",
+     "title": "ماثيو برودريك: من يقوم بهكذا عمل هو فاشل!",
+     "description": "يتجول \"جيري\" و\"ماثيو برودريك\" حول منزل \"ماثيو\" القديم بسيارة لامبورغيني هوراكان، ويواجهان متاعب في \"باتاغونيا\" ويعيشان مباراة بيسبول خيالية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeMbXVlSMooD9BfMgH32p3ZYlfJIbmgs_bSPsYHVtHMDXvAU_mUWLRDFF6HBkjeNE5j1mrtxDqqAQCtGyEzVpyvXmkUqNR_6xAhLiNuAHKDAut9zkmyxvAKb.jpg?r=b63",
+     "url": "https://www.netflix.com/watch/80171381",
+     "duration_sec": 1212,
+     "air_date": "2019-07-19"
+    },
+    {
+     "number": 6,
+     "id": "80171386",
+     "title": "جايمي فوكس: عليك إحضار عرق التمساح",
+     "description": "يسوق \"جيري\" سيارة مازيراتي ميسترال طراز 1969 إلى \"نيو أورلينز\" للقاء \"جايمي فوكس\" ويتحدث \"جايمي\" عن إلهامه الكوميدي وكيف يظل متواضعًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfI6Ae20b02xE4j_9ybw0Bp0Qa2kam0KnbVX-8gQwHW7kjpuMY6fmScONQF0_m6W6yfQFZ7R71a2X6OyA0sNomIc5-tazA7TouFpogdP0F0pp5MQbzaPzMGE.jpg?r=ac7",
+     "url": "https://www.netflix.com/watch/80171386",
+     "duration_sec": 1096,
+     "air_date": "2019-07-19"
+    },
+    {
+     "number": 7,
+     "id": "80171377",
+     "title": "سيباستيان مانيسكالكو: لم تكن زوجتي تعلم مدى سوء الوضع",
+     "description": "يتجول \"جيري\" و\"سيباستيان مانيسكالكو\" على دراجات نارية إيطالية صغيرة ويناقشان ما يحبان وما يكرهان وكيف يتصرف الكوميديون في المجتمع \"الطبيعي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWDUNUYFkjGk_mbIxpK_l6tbr74blFhgSWcvDI22jsrCSFXbgkK0TXUsAR77M3s_jG0t_U9Ix3R0QtWAklutsrjUNZjl2nGPktooggfaAZdEifHDvuddx_7C.jpg?r=b8d",
+     "url": "https://www.netflix.com/watch/80171377",
+     "duration_sec": 973,
+     "air_date": "2019-07-19"
+    },
+    {
+     "number": 8,
+     "id": "80171382",
+     "title": "مارتن شورت: عالم خيالي من الأرباح التراكمية",
+     "description": "يتحدث \"مارتن شورت\" عن كوميديا تورونتو في السبعينيات وأن تكون مضحكًا عند الطلب خلال تجواله مع جيري في لوس أنجلوس في مرسيدس ستيشن فاجون 1983.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVFapQiSGXBIa8IrDjRCShjExGPg6f4X8ko35rota4HNzQ98Dpg8UwwkOBVIg0Tzb_w9o4YjLfR0083qIVhaGlVUrme3pFZzpKmxyZNVfHfJR-BC3ySw8b1P.jpg?r=df6",
+     "url": "https://www.netflix.com/watch/80171382",
+     "duration_sec": 1130,
+     "air_date": "2019-07-19"
+    },
+    {
+     "number": 9,
+     "id": "80171384",
+     "title": "ماريو جوينر: كان عليه أن يفعل فعل ذلك",
+     "description": "يتوجه جيري وصديقه القديم \"ماريو جوينر\" في فولكس فاغن ثينغ 1974 إلى صالون حلاقة ويأكلان الدجاج والوافل ويتحدثان عن كونه فنانًا هزليًا شاملًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRQIfdKdAe9_IEau2OTCqRPvk67HzVNauXywXbfXAARpS9JvD7fwUGnt5rqzuONaa0AtNCvhm5e8jl7omrRuIFTVfHQgK9fgUOoUu7FSXI05dpHSaVCd-SBs.jpg?r=544",
+     "url": "https://www.netflix.com/watch/80171384",
+     "duration_sec": 1024,
+     "air_date": "2019-07-19"
+    },
+    {
+     "number": 10,
+     "id": "80171376",
+     "title": "ميليسا فياسينيور",
+     "description": "يزور \"جيري\" والمقلّدة \"ميليسا فياسينيور\" متحف الطعام في بروكلين في سيارة نيسان فيغارو طراز 1991 ويتحدثان عن الأصوات الطريفة والمعجون السحري.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf3Oj16IjcGaMjVsrcmbr-_3PbN4TFrY1qoWCdQlvXJ0y9oHy4WGqwy5f__JphUZYNyjaQhkyD1_iQ8oUzpxuYCDR2e3e58erIglgm-g3UCEVt-spvCV7hO_.jpg?r=81e",
+     "url": "https://www.netflix.com/watch/80171376",
+     "duration_sec": 772,
+     "air_date": "2019-07-19"
+    },
+    {
+     "number": 11,
+     "id": "80171383",
+     "title": "بريدجت إفرت: لا تزال دافئة",
+     "description": "تكتشف عارضة الملهى \"بريدجت إفرت\" بعض الغضب المكبوت لدى \"جيري\" ويحظى الاثنان بقراءة للطالع فيما يتجولان بسيارة كاديلاك مكشوفة طراز 1961.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbm5tv0t2BhJTigfNn274p94yihJss2w-JrzLdyG3FZS7sbr4UoLMChoNdcQ-Dmgu9W68PztZN7BxHGp5QtsFEN0DKHGI8n2vy8bJPx9ppe2NGFU2IW0L_gZ.jpg?r=fa4",
+     "url": "https://www.netflix.com/watch/80171383",
+     "duration_sec": 970,
+     "air_date": "2019-07-19"
+    },
+    {
+     "number": 12,
+     "id": "80171385",
+     "title": "باري ماردر: متجر بيغ لاتس ومتجر بيفمو!",
+     "description": "يصطحب \"جيري\" صديقه القديم \"باري ماردر\" في \"بورش 356 إس سي\" مكشوفة طراز 1966، ويقومان بترتيب وظائف الجسم ويتسوّقان ويأكلان \"توينكيز\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABW7GeZAzmTua0BoaZFGowIi7oHJ9qT79g2A1x0SjrSHoRvU4d2hvqCOASA5a-eeyaWtPuFNyN3nt0DAfxRuqY3svXOFGGXWtCd-rNPexNXqUEo1WSclzkees.jpg?r=5a4",
+     "url": "https://www.netflix.com/watch/80171385",
+     "duration_sec": 1011,
+     "air_date": "2019-07-19"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "جيري ساينفيلد"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:24:57+00:00"
 }

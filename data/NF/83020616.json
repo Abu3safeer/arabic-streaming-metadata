@@ -1,27 +1,487 @@
 {
-  "platform": "NF",
-  "id": "83020616",
-  "url": "https://www.netflix.com/sa/title/83020616",
-  "type": "series",
-  "title": {
-    "ar": null,
-    "en": null
+ "platform": "NF",
+ "id": "83020616",
+ "url": "https://www.netflix.com/sa/title/83020616",
+ "type": "series",
+ "title": {
+  "ar": "كتاب القوة 2: الشبح",
+  "en": "Power Book II: Ghost"
+ },
+ "description": {
+  "ar": "ينخرط طالب في عالم تجارة المخدرات لتأمين تكاليف الدفاع القانوني عن والدته، لكن حياته المزدوجة تجرّه أكثر فأكثر إلى الإرث الإجرامي الذي يسعى إلى التخلص منه.",
+  "en": "A student enters the drug trade to pay for his mother's legal defense, but his double life draws him deeper into the criminal legacy he wants to shed."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYsHGUGP20n-yvqi4QFIjLZ-W7VfjK1bVoLlP0yhZ5nch1DxEzoXOTwnNEn_rtahSoeR8HcWpgY7yyAvSb_QZtQUToN-QVv6sASp.jpg?r=722",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQZeYyFz9l-0QvfYR0LKDB1GcwknVkwzX077fo5G0Oo0bac9089CR1KO0nM6oxJUBKnvFwW0hHCf_A4MqVhyvzgLKlapSXIsMRvU.jpg?r=d87",
+ "year": 2026,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": 4,
+ "episodes_count": 40,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81330005",
+   "title": "موسم 1",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "83020745",
+     "title": "الغريب",
+     "description": "بينما يحاول \"طارق سانت باتريك\" التأقلم مع الحياة الجامعية، يلجأ إلى تجارة المخدرات لتأمين نفقات الدفاع القانوني عن والدته، معرّضًا دراسته وحرّيته للخطر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWamznQG3odlooT-GQfOvwHnqo2so7XDux7GPWts2_WgnEVImzzxWcOP4foIW3xFg7OHuVABrcasvFXJFqx_r8HhEe0KFNGJTe5uHkTb88x7_wBNBe0KH8Lz.jpg?r=7e2",
+     "url": "https://www.netflix.com/watch/83020745",
+     "duration_sec": 4006,
+     "air_date": "2026-11-08"
+    },
+    {
+     "number": 2,
+     "id": "83020746",
+     "title": "تجاوز الآمال",
+     "description": "يستعدّ \"طارق\" لإلقاء كلمة تأبين والده، بينما يصارع إرث عائلته وأثره في تشكيل ملامح الرجل الذي يصبو إليه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQRGkav43tqyvD_-omsxv4U3oPpjeQHrqUddPohw9QFO0bqgi3kzuFfKhwnB9U4xUoUAwNWt4W4ka21rnRA_REDgx7E7c51Z-cxryDj3msObivxyW5gi1E_U.jpg?r=fd1",
+     "url": "https://www.netflix.com/watch/83020746",
+     "duration_sec": 3434,
+     "air_date": "2026-11-08"
+    },
+    {
+     "number": 3,
+     "id": "83020747",
+     "title": "مجاراة الأمور",
+     "description": "مع تزايد تكاليف الدفاع القانوني عن والدته، يسارع \"طارق\" للعثور على مورّد جديد للمخدرات، بينما يواجه ضغوط الحياة في إحدى جامعات رابطة \"اللبلاب\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWzA5CjNedDeXMR7aEFvmCq2L5uzEhK0vZbPYVtCn8C467yXET4QLELSCruci6gR5Wer6kX_9g1Rz85OnNv17WDhw0faHjwhEGXSXNUfqtzumXGRfhFeb0l5.jpg?r=8dc",
+     "url": "https://www.netflix.com/watch/83020747",
+     "duration_sec": 3454,
+     "air_date": "2026-11-08"
+    },
+    {
+     "number": 4,
+     "id": "83020748",
+     "title": "الأمير",
+     "description": "بعد تأمين مورّدة جديدة، يطلق \"طارق\" و\"برايدن\" عملية لتوصيل المخدرات داخل الحرم الجامعي، لكن سرعان ما يهدد النجاح السريع لهذا النشاط باستنزافهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZIGHuGVxdUl9PTYdtSRLjRHRSm_WbE5U3_KN5JasElZ79LZqjWVdQR1YhaoxOvFqNg2ALX5MocAAJ_ETS6gku_4bDsgW4FUrmvwA1wHZU_Kgh3LBhx1ry7U.jpg?r=f9c",
+     "url": "https://www.netflix.com/watch/83020748",
+     "duration_sec": 3545,
+     "air_date": "2026-11-08"
+    },
+    {
+     "number": 5,
+     "id": "83020749",
+     "title": "هدية المجوس",
+     "description": "بينما يحاول \"طارق\" إثبات ولائه لـ\"مونيه\"، يهدد لقاء غير متوقع مع \"ساكس\" قضية والدته. وفي الأثناء، تعرّض علاقة \"برايدن\" العاطفية الجديدة تجارة المخدرات للخطر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTxw0UD_YxJqyei2Pv0jNviLvBqADr2mGuNwuxXv8ToauY7HagoR4jqgeev_dm288Z1nVsuCJGYRHI_VOZW41UkOqjyLs3JfQjYv6eFBkCNaN3XQdNdxHlJf.jpg?r=3af",
+     "url": "https://www.netflix.com/watch/83020749",
+     "duration_sec": 3542,
+     "air_date": "2026-11-08"
+    },
+    {
+     "number": 6,
+     "id": "83020750",
+     "title": "بين الخير والشر",
+     "description": "يُعرّض ارتباط \"طارق\" التجاري بعائلة \"تيهادا\" الإجرامية \"برايدن\" وشقيقه للخطر، عندما يختطفهما \"كاين\" ويجبرهما على بيع المخدرات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZStzi6VgGQ-gw-4zs30n36p_lwdFW60N_nPkXmIVxoUNpE9L0USQaK361ZB_t66y6-WR84QvqsDQ7FiroIa3pCA3ZtAx51R7d73-baBVfX180jz6zvjxctX.jpg?r=2d3",
+     "url": "https://www.netflix.com/watch/83020750",
+     "duration_sec": 3538,
+     "air_date": "2026-11-08"
+    },
+    {
+     "number": 7,
+     "id": "83020751",
+     "title": "أسبوع الجنس",
+     "description": "يزداد تورّط \"طارق\" مع آل \"تيهادا\"، بالتزامن مع تصاعد التوترات داخل العائلة الإجرامية. وفي الوقت نفسه، تزداد علاقته بكل من \"لورين\" و\"ديانا\" تعقيدًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABW82TpeSgN5gCl0YNku-y3IeES124g-AI3okpwGG-RnZyDebxIBcfchC_AHQZXQLS6SXS9DowplZQIbZclUUNFTYVakPvr541-RMID0nLFaIvZqfVzztYw5Q.jpg?r=d00",
+     "url": "https://www.netflix.com/watch/83020751",
+     "duration_sec": 3541,
+     "air_date": "2026-11-08"
+    },
+    {
+     "number": 8,
+     "id": "83020752",
+     "title": "العائلة قبل كل شيء",
+     "description": "يعقد \"طارق\" صفقة مع \"إيفي\" عندما يطالبه \"توبيت\" بالمال، الأمر الذي يتسبب في توتّر شراكته مع \"برايدن\". وفي الأثناء، يأمر \"كاين\" سرًّا بتصفية \"طارق\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSALzTvYmfCb-XJHCdfHxGRBTqmH5cJtMgACelQ_OiZdJYVCdFL1I5n3IHhW6JE-KFlRJDtC94Jp_CKh6riNNITYqG49OQEgjRtqrlrMVtfzdYZVMXVx2qq4.jpg?r=a81",
+     "url": "https://www.netflix.com/watch/83020752",
+     "duration_sec": 3531,
+     "air_date": "2026-11-08"
+    },
+    {
+     "number": 9,
+     "id": "83020753",
+     "title": "الوحش",
+     "description": "مع تشديد الرقابة في الحرم الجامعي، يسابق \"طارق\" الزمن لمنع شاهدة من كشف أسراره. وفي الأثناء، يخطط \"ساكس\" لاستدعاء \"طارق\" للإدلاء بشهادته في محاكمة والدته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb-vzkApbhNNuaQ3cySGS9SF5z0NRKBNO3NoZgcitzPD1sObHA_lEd6KUa1-Uls6LA9ZsHwpOvbWyA3_y0Al5huuJggQ68YoEfJS7fHOM_m7CXeEiqgWY3oO.jpg?r=a3f",
+     "url": "https://www.netflix.com/watch/83020753",
+     "duration_sec": 3539,
+     "air_date": "2026-11-08"
+    },
+    {
+     "number": 10,
+     "id": "83020754",
+     "title": "قلب الظلام",
+     "description": "بينما يكافح \"طارق\" لإطلاق سراح والدته وتسوية ديونه مع آل \"تيهادا\"، تعود شخصية خطيرة من ماضي عائلته إلى الواجهة، لتقلب خططه رأسًا على عقب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWT1W7HbDPcEWZ5VX4lFOZTy7yvEqgfZ1ozz2Z3pRTxvm9IWLXpjl0xqik_0tE2zpbS-m1_aBk06g9zrLAhcRmIpQRj2fGE5bEivKPF4u3S924offihSVsoj.jpg?r=fe1",
+     "url": "https://www.netflix.com/watch/83020754",
+     "duration_sec": 3965,
+     "air_date": "2026-11-08"
+    }
+   ]
   },
-  "description": {
-    "ar": null,
-    "en": null
+  {
+   "number": 2,
+   "id": "81522445",
+   "title": "موسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "83021037",
+     "title": "حتى الإرادة الحرّة لها ثمن",
+     "description": "يحاول \"طارق\" ألّا يثير الشبهات مع اقتراب خيوط تحقيق في جريمة قتل منه، وتخطط \"مونيه\" لمستقبل جديد لعائلتها، بينما يعقد \"كاين\" صفقة مع مورّد جديد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVpgBzetsO0YoE-fXHM27PwCED28Uq8y6NDDyIjJMZnUDLPByS9As3hfFTD24BWOQXZEAY2xMoiVek90TwWdHh1GknNjC3bv3xCdeT4ATDdsNQufrv_awWwh.jpg?r=7c9",
+     "url": "https://www.netflix.com/watch/83021037",
+     "duration_sec": 3809,
+     "air_date": "2026-11-08"
+    },
+    {
+     "number": 2,
+     "id": "83021038",
+     "title": "تصرفات غير أنانية",
+     "description": "بينما يحاول \"طارق\" تجاوز الماضي، تعيده أزمة عائلية إلى دوّامته… وتسعى \"ديانا\" للاستقلال، ويخطط \"كاين\" لكسب ودّ \"مونيه\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZwGiML8ZlwA6jWhdaxpeoofAGQIN1lNF80KnDuw4SBXabZ9u8eX6YwKrNqGtQVDUxWw2K4xIRPy6F_Z1jt3I56-gkQQwVR-WbOYhHuscBr2UjKIh2JBItP5.jpg?r=963",
+     "url": "https://www.netflix.com/watch/83021038",
+     "duration_sec": 3576,
+     "air_date": "2026-11-08"
+    },
+    {
+     "number": 3,
+     "id": "83021039",
+     "title": "الصالح العام",
+     "description": "يجد \"طارق\" و\"برايدن\" سبلًا لمواصلة نشاطهما بينما يخطط \"كاين\" للتفريق بينهما، في حين يهدد التحقيق في جريمة القتل مستقبل \"زيكي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZOz0WQwefCCqoJJyngDbDdPC2difuV2E-ZSpemVX7d9zA-zHe1WZMjFeGdoD74jXY-pt6AvLhGCDZ-3mzbU5uC9JR1zEq9TV_0H8_wQZTeucaPu-yNbqnLb.jpg?r=131",
+     "url": "https://www.netflix.com/watch/83021039",
+     "duration_sec": 3563,
+     "air_date": "2026-11-08"
+    },
+    {
+     "number": 4,
+     "id": "83021040",
+     "title": "الوصول إلى تلك الغايات",
+     "description": "يستغل \"كاين\" رغبة \"برايدن\" في إثبات نفسه بينما يتآمر ضد \"طارق\". وفي الأثناء، تسعى عائلة \"تيهادا\" جاهدة لحماية مستقبل \"زيكي\" في كرة السلة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYiW1elit9fTOpXdgFsPJ0AypOqVgQt5liPW18WS8LlwcyDprVO7kVHZTvuUYWZKQsjyJZaCbQndT60z4wuZeNo3sqf8drmTxLO4UCsOKtc-1F3rgxKIhtfl.jpg?r=e11",
+     "url": "https://www.netflix.com/watch/83021040",
+     "duration_sec": 3550,
+     "air_date": "2026-11-08"
+    },
+    {
+     "number": 5,
+     "id": "83021041",
+     "title": "كما تدين تُدان",
+     "description": "يكافح \"طارق\" لنيل حضانة \"ياسمين\"، لكن مشكلاته مع عائلة \"تيهادا\" تعرقل خططه، وتعيد \"مونيه\" التفكير في مستقبلها مع تراجع نفوذها داخل العائلة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdhtswHJTKi8x5KZemcREVnjiP1fPWv4S6jzivoREG-JwBtxrVYQ2tiB7WAEFAyE3H052Ulv3PvVolObJ0u0E64sWf4WPSLg2W-0OFGuVaTfWTu3W32mSZqE.jpg?r=20e",
+     "url": "https://www.netflix.com/watch/83021041",
+     "duration_sec": 3650,
+     "air_date": "2026-11-08"
+    },
+    {
+     "number": 6,
+     "id": "83021042",
+     "title": "ما هي الحرية أصلًا؟",
+     "description": "يحاول \"طارق\" تبرئة نفسه بعدما يدفعه اعتقاله للتساؤل عمّن يمكنه الوثوق به حقًّا، فيما تهدد عودة \"لورينزو\" سيطرة \"مونيه\" على عائلة \"تيهادا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfdjl4_H_VdtvTit8UpcYXZXNs0TnPtrWLBpbQF0Le8VOBJCRx6k1iWO1CVqDF5QGfK92_p0bTFZ9Dlz4trhcirZRtD3qbux4B10mkBxLTKceGSKi4ZX-lub.jpg?r=820",
+     "url": "https://www.netflix.com/watch/83021042",
+     "duration_sec": 3567,
+     "air_date": "2026-11-08"
+    },
+    {
+     "number": 7,
+     "id": "83021043",
+     "title": "إجبار",
+     "description": "يحاول \"طارق\" استئناف حياته الجامعية، ويبحث عن دليل ينقذه من السجن في حين يتعمق \"ديفيس\" و\"ساكس\" في القضية لتعزيز دفاعه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWqUsaMRibqhNuxLGHgY0I00zk1-c3rWxo5QlucdJlPE1QuOLxRS34Zl1axk5uF-BkybKUj5ZRffrCbn0WdWZ_XQER-rkiHNIJyq79L2oq3blXSyaITXvQ2Z.jpg?r=6d5",
+     "url": "https://www.netflix.com/watch/83021043",
+     "duration_sec": 3657,
+     "air_date": "2026-11-08"
+    },
+    {
+     "number": 8,
+     "id": "83021044",
+     "title": "عالم المخدرات",
+     "description": "يتجاوز \"ديفيس\" القواعد لمساعدة \"طارق\" في القضية، مما يدفع \"ساكس\" للتساؤل عن مدى استعداده للتمادي، بينما تدرك \"كاري\" أن أفعالها عرّضت طلابها للخطر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWWBERkqOSFe79vGgk8V8-CO2Xzreu4Ko3RWIIvgcUUTbRE0-5DYOs5ZfHNsp2CYVWccDzOZcwnXVXMYiUkfxHkis97ySrYdvHXytp7-gFfhnUlsT03GSqDo.jpg?r=09a",
+     "url": "https://www.netflix.com/watch/83021044",
+     "duration_sec": 3447,
+     "air_date": "2026-11-08"
+    },
+    {
+     "number": 9,
+     "id": "83021045",
+     "title": "أهذه مواجهة عادلة؟",
+     "description": "يستعين \"طارق\" بمساعدة \"تايت\" مع وصول قضيته إلى منعطف حاسم، بينما يستغل غريم أزمة عائلة \"مونيه\" ليثبت أنه لا غنى عنه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbz9jS_fGpvDMcvE5KzM-llfzyXuSjrinmMT48_Qt3RtxrZTXdtPR-yMvfYYX7N7qwHyFBlxroyT7NTGvqMOMke-gdKZSt0g6cJROpEHVFEPpMsAn37eQjZ2.jpg?r=fef",
+     "url": "https://www.netflix.com/watch/83021045",
+     "duration_sec": 3605,
+     "air_date": "2026-11-08"
+    },
+    {
+     "number": 10,
+     "id": "83021046",
+     "title": "الحبّ والحرب",
+     "description": "بعد اتخاذ قرار مؤلم لحماية عائلته، ينضم \"طارق\" إلى \"مونيه\" في خطة محكمة للتفوق على منافسهما وضمان سلامة عائلة \"تيهادا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSsKhgG-FnIdJfAy1GDetaE-ZSbkMdOwU8vUMw-oEc4DWcFDJ7keBz6BYPwUtNinFJH1MSjYGaULlg-Mtl6E7H3Wajjd-Ms70VLogDX0PzJlfiKCAnp2ntBs.jpg?r=aa2",
+     "url": "https://www.netflix.com/watch/83021046",
+     "duration_sec": 4503,
+     "air_date": "2026-11-08"
+    }
+   ]
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYsHGUGP20n-yvqi4QFIjLZ-W7VfjK1bVoLlP0yhZ5nch1DxEzoXOTwnNEn_rtahSoeR8HcWpgY7yyAvSb_QZtQUToN-QVv6sASp.jpg?r=722",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:56:04+00:00"
+  {
+   "number": 3,
+   "id": "83021100",
+   "title": "موسم 3",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "83021104",
+     "title": "تصوّرك هو واقعك",
+     "description": "تنهار آمال \"طارق\" في بداية جديدة حين تجبره مورّدة جديدة لا ترحم على العودة إلى تجارة المخدرات، وتتعهد \"مونيه\" المكلومة بكشف قاتل \"زيكي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABT42ByYdCImR9I6NKEe_x34xP5TST4KwhRxAQFyQm-LGWbrTIKdLHna0M02XPbB2RiSMHfL9QEMcmJhmsIFW7X4tW71agnyTRRO28EjFyLA--NYqayzCar90.jpg?r=640",
+     "url": "https://www.netflix.com/watch/83021104",
+     "duration_sec": 3852,
+     "air_date": "2026-11-08"
+    },
+    {
+     "number": 2,
+     "id": "83021105",
+     "title": "بين الحاجة والجشع",
+     "description": "يتقاسم فريق \"طارق\" بضاعة \"نوما\" ويقرّر كيفية ترويجها، ويبحث \"كاين\" عن حقيقة مقتل \"زيكي\"، بينما يُخفي \"لورينزو\" تورطه في الخطة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQft8foGpZJmGkCAQdo3Z5n9ugNRZrJew8Bf44loHcNwSPNXw3jZmZRbESakNWrZIiFDUsjBbbDDaOsWlqmSE_Bmc43pEJUqmvs505Kkw6rmS1tmft6rmKWI.jpg?r=08d",
+     "url": "https://www.netflix.com/watch/83021105",
+     "duration_sec": 3578,
+     "air_date": "2026-11-08"
+    },
+    {
+     "number": 3,
+     "id": "83021106",
+     "title": "رأس المال البشري",
+     "description": "تحت وطأة الضغط لترويج المزيد من البضائع، يوسّع فريق \"طارق\" نطاق عملياته… ويتولى \"كاين\" إدارة أعمال عائلة \"تيهادا\"، مما يؤجج الصراع داخلها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ_3XaK3HoBQujV2Uep5S313qgdDHwQEIOBAT-ChT8Wgo_3oZfIUjU0ROzFSoloc631r6Cg5EWuUh9P0hxWpOgAmuDbmj782NlUzIYKeF_aP-lQEo1oqQxr7.jpg?r=934",
+     "url": "https://www.netflix.com/watch/83021106",
+     "duration_sec": 3570,
+     "air_date": "2026-11-08"
+    },
+    {
+     "number": 4,
+     "id": "83021107",
+     "title": "أرض الفرص",
+     "description": "تزجّ \"مونيه\" بـ\"ديانا\" في مخطط محفوف بالمخاطر لإبعاد شكوك الشرطة. في هذه الأثناء، يرتب \"درو\" وحليفه صفقة أسلحة خطيرة تنتهي بتبادل لإطلاق النار.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVzT_OozL38NR8LqoT1ogsgYzqo-jf5Iy2iTNzBMd1UDGQzISUIOLKqZA3xKHpar4azaaXdiE_cbpSfEkoKiocvBhEwMqmAlwqTHhvb1-yTq9Qym4hT1bs8u.jpg?r=2a3",
+     "url": "https://www.netflix.com/watch/83021107",
+     "duration_sec": 3573,
+     "air_date": "2026-11-08"
+    },
+    {
+     "number": 5,
+     "id": "83021108",
+     "title": "لا مزيد من الفرص الثانية",
+     "description": "تقود رحلة عمل إلى ميلانو \"طارق\" و\"برايدن\" و\"إيفي\" في مهمة خطرة لصالح \"نوما\"، بينما يدفع دليل جديد \"مونيه\" إلى إعادة النظر في هوية قاتل \"زيكي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUMxlbFEt-tI5XHsI_rCyvP5BSBwhOmO6sflUHSumKi0VTJ_taD_6KF5In5IeiJU0HgbwqRS5Jvy33CXerG_MJT18SGgSH1ndIAqv81FpfHfebP80RrKQcZ2.jpg?r=c59",
+     "url": "https://www.netflix.com/watch/83021108",
+     "duration_sec": 3845,
+     "air_date": "2026-11-08"
+    },
+    {
+     "number": 6,
+     "id": "83021109",
+     "title": "أرض الأكاذيب",
+     "description": "تنهار ثقة \"طارق\" في \"إيفي\" و\"برايدن\" حين يكتشف خيانة مؤلمة، وتدفع مأساةٌ \"درو\" إلى ملاحقة عصابة منافسة، ما يضع عائلة \"تيهادا\" على شفا حرب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX66lGOYvYtPoh7XTr7RQ84tUQJyMZsNHL1CT9yvMAW6tpP9OliXwRp5pEeQpQc22Zi_11aBWcj0XxtBoDjFjjJQOF-X5vtk4nsaoyYkYPsJjpA9tO-VPRQP.jpg?r=288",
+     "url": "https://www.netflix.com/watch/83021109",
+     "duration_sec": 3553,
+     "air_date": "2026-11-08"
+    },
+    {
+     "number": 7,
+     "id": "83021110",
+     "title": "هل تتم الصفقة أم لا؟",
+     "description": "خيانة جديدة تدفع \"طارق\" للردّ فيما تعزز الشرطة الأدلة ضده، وتسعى \"مونيه\" لإنهاء حرب العصابات واستعادة سيطرتها على الأعمال.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdwaW0ilZd0iHuslcReB8GrifQ_8RYXc4ngDaxdXOSKXlHlUDphs9NXBfbQWwDimNBvW8tghU6WwddkPVxdBt0qZ_dvlQlZRgzG0jgj7RF3EMkf1arsCgqmi.jpg?r=8ff",
+     "url": "https://www.netflix.com/watch/83021110",
+     "duration_sec": 3570,
+     "air_date": "2026-11-08"
+    },
+    {
+     "number": 8,
+     "id": "83021111",
+     "title": "تضحية",
+     "description": "تضغط الشرطة على المشتبه بها للوشاية بعائلتها، فيما يثير انفعال \"درو\" أمام الملأ شكوك عائلة \"كاستيلو\" بشأن اختفاء \"غوردو\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVJ60vVZgSSYXpRXlsQpEooctYrz5bAR7LHYao1KVXxvefZSV9LM9nKCRcGNnMj4BCF-RZhMVzl1BjNndyO7Epw5Fn1rrjS4xCDFHMK5SddYtNV0Su8zr1Gl.jpg?r=d67",
+     "url": "https://www.netflix.com/watch/83021111",
+     "duration_sec": 3571,
+     "air_date": "2026-11-08"
+    },
+    {
+     "number": 9,
+     "id": "83021112",
+     "title": "هدية أخيرة",
+     "description": "يحاول \"طارق\" احتواء تداعيات أسرار \"ساكس\" التي تُهدد عائلته ونشاطه، فيما تبدأ الشرطة بالضغط على شخص جديد لانتزاع معلومات منه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWUkD9AA6zy8_kKNFIS9csVZcCkuWaftsO0J36L0opzxfqoMs4qaBqb-0Mva9RVw2orJGZ2UGDmIphR2ToS9zEL7RIzqnjYrwwv12uRXfeJXIq8gM0EBCfd3.jpg?r=555",
+     "url": "https://www.netflix.com/watch/83021112",
+     "duration_sec": 3531,
+     "air_date": "2026-11-08"
+    },
+    {
+     "number": 10,
+     "id": "83021113",
+     "title": "منقسمون لكننا صامدون",
+     "description": "مع تصاعد التهديدات ضد عائلته، يتحالف \"طارق\" على مضض مع من خانوه… وتتشبث \"مونيه\" بزمام السيطرة حين ينقلب أبناؤها ضدها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV9hA3CHu2fq3KpC5hvKGHOzpBQyH_G2vJRRggKCF5JCQsz0xrCDpd5qdJKUnt_hGRckjd3JrX5U0b2uUUA5T19yFsj1OGMnnPlaQViJR_HcvmDv-BF1PJRb.jpg?r=f86",
+     "url": "https://www.netflix.com/watch/83021113",
+     "duration_sec": 3710,
+     "air_date": "2026-11-08"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "id": "83021193",
+   "title": "موسم 4",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "83021203",
+     "title": "لا أموت بسهولة",
+     "description": "يراوغ \"طارق\" و\"برايدن\" القتلة بعد أن رصدت \"نوما\" وعائلة \"تيهادا\" مكافأة لرأسيهما. ويجد \"طارق\" نفسه تحت المجهر من جديد إثر مواجهة دامية مع عميل فيدرالي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRv93LTSgzZZNpYgg_HI0R-gfC6Kh9xiUABSMVBRj0hUrhLOpJLFYUnOMDTDzNSyTlmWcwbJiCcQ-eWeAKxyIwQmRRG6q1ZqIeQ8uGUrI8OHZ7mFDvMx3kf9.jpg?r=3aa",
+     "url": "https://www.netflix.com/watch/83021203",
+     "duration_sec": 3516,
+     "air_date": "2026-11-08"
+    },
+    {
+     "number": 2,
+     "id": "83021204",
+     "title": "كن صادقًا مع نفسك",
+     "description": "سرعان ما يُنهَك \"برايدن\" و\"طارق\" من وظيفتيهما العاديتين، فيخططان للعودة إلى تجارة المخدرات، غير أنّ المحققين يهرعون إلى تضييق الخناق عليهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVivFfK2OeiD65vxgzTk-Gls9XVxFozjrJkRNAWOvMWXMTS2SxKupGE41jw3H7HhOs41lV17efJjWulk9FkQp5PzcfEgQD3ergPhkv3NXCzwt1KSeZFblesa.jpg?r=409",
+     "url": "https://www.netflix.com/watch/83021204",
+     "duration_sec": 3257,
+     "air_date": "2026-11-08"
+    },
+    {
+     "number": 3,
+     "id": "83021205",
+     "title": "حق مُكتسب بالولادة",
+     "description": "تكتشف \"مونيه\" خيانة أبنائها، بينما يناور \"طارق\" و\"برايدن\" لتأمين مُورّد جديد، ويتقصّى المحقق \"كارتر\" شبكة \"نوما\" الإجرامية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABemulzjsywl0LUI-eyacQk-mWgVVsZqYrF980_Uxhp2rXRhttnfR0j8loQ_Tsm51X0w1TUiO452JzVuLjHHUcSM-0YXJL3Mt3V8NclQhldBp8TCz78dv3Utq.jpg?r=759",
+     "url": "https://www.netflix.com/watch/83021205",
+     "duration_sec": 3377,
+     "air_date": "2026-11-08"
+    },
+    {
+     "number": 4,
+     "id": "83021206",
+     "title": "تصفية الحساب",
+     "description": "يفرّ \"درو\" و\"ديانا\" من بطش \"مونيه\" بعد أن تكتشف خيانتهما. وفي الأثناء، تبدأ الشرطة بالربط بين جرائم القتل الأخيرة وتجارة المخدرات في المدينة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSNxudJ6xr4P_JNooAL2-Jr60BTdeGEeAgEpZTILgTsd0OjNMY_xRuGreWXsUomKtcsxhXTFUVz1dqlsiVcqqNJCjHpEyOeHW-h2nJs-1KClEPoNDYUDPhnf.jpg?r=651",
+     "url": "https://www.netflix.com/watch/83021206",
+     "duration_sec": 3453,
+     "air_date": "2026-11-08"
+    },
+    {
+     "number": 5,
+     "id": "83021207",
+     "title": "موت الأنا",
+     "description": "بينما يواجه \"طارق\" إرث والده ويرسم مساره المستقبلي، تحاول \"مونيه\" لمّ شمل عائلتها... لكن فرقة \"كارتر\" الخاصة تضيّق الخناق على الجميع.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdih6rZsuBJL86YsEvsMBmLL-EwPJ7FkKpykQd3qGYILTHYDhiQTawFwV5bpBhUTvOC5DOcQ1IOyuqwMFQUhnerT9rpkpi8vB1Vf_eQgd-SAD5B9vfZx1sDb.jpg?r=5b7",
+     "url": "https://www.netflix.com/watch/83021207",
+     "duration_sec": 3429,
+     "air_date": "2026-11-08"
+    },
+    {
+     "number": 6,
+     "id": "83021208",
+     "title": "ملعب الشيطان",
+     "description": "أملًا في إعادة بناء تجارتهما، يسعى \"طارق\" و\"برايدن\" إلى استعادة رضا \"نوما\"، بينما تواجه \"ديانا\" خيارًا قد يورطها في المزيد من المتاعب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSUYnXiaI0PZife9JVP2RTrIBwg9Dlm8d60CxEwDMq2igmTm29DsI-mKfBFF-C-kT0RdWHTj_aWKlsSllXp6yPbEEKrRF-h_9eV09Q6JAsQ1IzZ-VKxXEGU1.jpg?r=08c",
+     "url": "https://www.netflix.com/watch/83021208",
+     "duration_sec": 3529,
+     "air_date": "2026-11-08"
+    },
+    {
+     "number": 7,
+     "id": "83021209",
+     "title": "لا أستطيع إصلاح هذا",
+     "description": "بعد خسارة مفجعة، يتحرك \"طارق\" وآل \"تيهادا\" لمعاقبة المسؤولين عنها، بينما يحمي \"درو\" عائلته بالتخلص من خطر يهدد عملية \"كارتر\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXGQ5cYefV71uprTAX6NpxQIcvVHJ_ns_iGoyRV6QHRHrGvewaPFB8qCt5HP4gRuJGodxHJC-gVxFA_cxhT2-MPz92LCwSuOS4YS_ILqq3h33MhcXG7ryprj.jpg?r=561",
+     "url": "https://www.netflix.com/watch/83021209",
+     "duration_sec": 3553,
+     "air_date": "2026-11-08"
+    },
+    {
+     "number": 8,
+     "id": "83021210",
+     "title": "رسالة أسمى",
+     "description": "يخطط \"طارق\" و\"مونيه\" لتأليب \"نوما\" على الشرطة والإفلات من قبضة \"كارتر\"، بينما يضطر \"برايدن\" إلى اتخاذ خطوة جذرية للتعامل مع حالة طارئة تخص \"إيل\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVem5-wvciH4qDFC6Ms9EHX-q1DPw66oriKYY6TF4cyUYHljHWug1gHGPNRULA4n9B8p64kEkYt4acmD1uXVU0flruRN09BAx6b8qPsZ8KXWmqGfTaGowSIc.jpg?r=d39",
+     "url": "https://www.netflix.com/watch/83021210",
+     "duration_sec": 3289,
+     "air_date": "2026-11-08"
+    },
+    {
+     "number": 9,
+     "id": "83021211",
+     "title": "لا فكاك من اللعبة",
+     "description": "خلال مهمة تبدو بسيطة، يكتشف \"طارق\" و\"مونيه\" فخًا مميتًا. وفي هذه الأثناء، تزداد شكوك آل \"تيهادا\" حيال دوافع \"نوما\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa2M32mi_19lEr_JbKg45Wm_w2wwZS5aKxiPkW-yLY7xX19GqUEOFFtRndqa4E2NrIFhmkW6J2VR2sQL4BJYnvOcKImGM1Nws5UVn6J7yr-92kX6FzxKhBE1.jpg?r=c7f",
+     "url": "https://www.netflix.com/watch/83021211",
+     "duration_sec": 3456,
+     "air_date": "2026-11-08"
+    },
+    {
+     "number": 10,
+     "id": "83021212",
+     "title": "شبح في الآلة",
+     "description": "يخطط \"طارق\" لاستعادة زمام الأمور بعدما بات \"كارتر\" يملك ورقة ضغط ضده، بينما يصلح آل \"تيهادا\" خلافاتهم، ويتولون رسم مستقبل عائلتهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABarCcWFUN0ZSnrV8KwMm1zzlWeX-PWUqWq7AWAAOZVlV7QvIg2D6Yr4KKoxdDv-ZvfQZP-YfbndJ1hpBvLctFxJAmW1ngjFT_YVDdYY2SdqLr-Sus3HT4_va.jpg?r=dcb",
+     "url": "https://www.netflix.com/watch/83021212",
+     "duration_sec": 3681,
+     "air_date": "2026-11-08"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "مايكل ريني الابن"
+  },
+  {
+   "name": "ماري جي. بليج"
+  },
+  {
+   "name": "جياني باولو"
+  },
+  {
+   "name": "مثود مان"
+  },
+  {
+   "name": "لوفيل آدمز-غري"
+  },
+  {
+   "name": "وودي ماكلين"
+  },
+  {
+   "name": "لاتويا تونوديو"
+  },
+  {
+   "name": "شين جونسون"
+  },
+  {
+   "name": "أليكس لابري"
+  },
+  {
+   "name": "بيج هيرد"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:34:44+00:00"
 }

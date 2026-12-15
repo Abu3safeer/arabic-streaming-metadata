@@ -1,52 +1,374 @@
 {
-  "platform": "NF",
-  "id": "80095702",
-  "url": "https://www.netflix.com/sa/title/80095702",
-  "type": "series",
-  "title": {
-    "ar": "بيت الماكر",
-    "en": "Sneaky Pete"
-  },
-  "description": {
-    "ar": "يهرب محتال من أخطاء ماضيه بانتحال هوية رفيق زنزانته السابق، فيخدع عائلة تجهل أنّه ليس الرجل الذي فقدته قبل سنوات.",
-    "en": "A con artist hides from his past mistakes by posing as his former cellmate, deceiving a family that has no idea he's not the man they lost years ago."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXHvG_j1NF9U1-TBkmOIZDJcP4w7IXTOEouRGSO8FMGR_IDDPhd2GgI6hXR1BloTY53Qd5ulUeQgY6uYxG9Tnuplc-Z5yTOcA1wy.jpg?r=3ad",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRRsua0qgdPZnO7T3v6lBmsA7heL1EVttrgA6gLWJII9xpJU6uuR0Dx_-VaKHSO4-Ky4KYAKrhThbh_blKWhlDaWBLgN7qM9UO59.jpg?r=6bb",
-  "year": 2019,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "80095702",
+ "url": "https://www.netflix.com/sa/title/80095702",
+ "type": "series",
+ "title": {
+  "ar": "بيت الماكر",
+  "en": "Sneaky Pete"
+ },
+ "description": {
+  "ar": "يهرب محتال من أخطاء ماضيه بانتحال هوية رفيق زنزانته السابق، فيخدع عائلة تجهل أنّه ليس الرجل الذي فقدته قبل سنوات.",
+  "en": "A con artist hides from his past mistakes by posing as his former cellmate, deceiving a family that has no idea he's not the man they lost years ago."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXHvG_j1NF9U1-TBkmOIZDJcP4w7IXTOEouRGSO8FMGR_IDDPhd2GgI6hXR1BloTY53Qd5ulUeQgY6uYxG9Tnuplc-Z5yTOcA1wy.jpg?r=3ad",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRRsua0qgdPZnO7T3v6lBmsA7heL1EVttrgA6gLWJII9xpJU6uuR0Dx_-VaKHSO4-Ky4KYAKrhThbh_blKWhlDaWBLgN7qM9UO59.jpg?r=6bb",
+ "year": 2026,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": 3,
+ "episodes_count": 30,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "82078656",
+   "title": "موسم 1",
+   "episodes": [
     {
-      "name": "جيوفاني ريبيسي"
+     "number": 1,
+     "id": "82078657",
+     "title": "حلقة تجريبية",
+     "description": "بعد إطلاق سراحه من السجن، يتقمّص \"ماريوس\" هوية زميله في الزنزانة هربًا من أحد رجال العصابات، لكن عشاءً مع عائلته المزيفة الجديدة يهدد بفضح حقيقته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABe26kyTzxWMrPADX-nAT8PSgJRKd0aVfO9jzN0UqbgvtQsyd1m8hpGCigSR6yfy9f8dgEpUxZEYdjY38fuwFSgoZEA1TysFBSwGegozXWuoMDcjKSnZeiA_G.jpg?r=e2e",
+     "url": "https://www.netflix.com/watch/82078657",
+     "duration_sec": 3275,
+     "air_date": "2026-09-08"
     },
     {
-      "name": "مارين أيرلندا"
+     "number": 2,
+     "id": "82078658",
+     "title": "خزنة",
+     "description": "يلجأ \"ماريوس\" إلى حبيبتيه السابقتين طلبًا للمساعدة بينما يحاول التوصل إلى طريقة يسدد بها دينه لـ\"فينس\"، في حين تتفاقم شكوك \"أودري\" حوله.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQMzM62YdKQV9aLytuFCc7QNOBdkNId91v46Q22Fd0GO-Z20H1G5ar9O4rIm86tuzT2WwQc_iao7HKWaDXQTUtF25Gp0YtNM-DH32tICTjAQcLfhV7XNAcbR.jpg?r=1f8",
+     "url": "https://www.netflix.com/watch/82078658",
+     "duration_sec": 3415,
+     "air_date": "2026-09-08"
     },
     {
-      "name": "شين ماكراي"
+     "number": 3,
+     "id": "82078659",
+     "title": "السيد نجاح",
+     "description": "يحاول \"ماريوس\" الموازنة بين لقائه مع الضابط المسؤول عن إطلاق سراحه المشروط والتهرب من محقق والمساعدة في أعمال مكتب سندات الكفالة، لكن \"أودري\" تضرب بخططه عرض الحائط.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRIpTFFzf9oQ7RidRidgMPGSI5lpeUwt8MbGNHy-ZuxtLz21N7p0LTa89L2J5hxWtUtxATxBhxeyhLBVeg7cqTexio4iv6D998VJMUE87CM7gAqo4oDkkZn0.jpg?r=749",
+     "url": "https://www.netflix.com/watch/82078659",
+     "duration_sec": 3002,
+     "air_date": "2026-09-08"
     },
     {
-      "name": "ليبي بارير"
+     "number": 4,
+     "id": "82078660",
+     "title": "الغضب",
+     "description": "يسعى \"ماريوس\" إلى إصلاح الأمور بينه وبين قريب \"بيت\"، لكن محاولته تبوء بالفشل حين يعتدي \"تايلور\" بالضرب على شابّ خارج حانة، ويستدعي ذلك انتباه الشرطة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeOTmnMQwKsk6Kxkq7gtYs4QZpDlIkTrcLEc7SlGSaBOld9HMuCfxOQSqA8YygLAoEzLdU0_u111_Dkxidx3IAEXUt8maKRGBU05vg7A1pFR6rB00GnzBKjG.jpg?r=49c",
+     "url": "https://www.netflix.com/watch/82078660",
+     "duration_sec": 3043,
+     "air_date": "2026-09-08"
     },
     {
-      "name": "بيتر غيريتي"
+     "number": 5,
+     "id": "82078661",
+     "title": "سام",
+     "description": "بينما تقرر حبيبته السابقة مساعدته بالتحدث إلى زميلة قديمة، يتعاون \"ماريوس\" مع \"أوتو\" لتعقب تحركات \"أودري\" حين تتصرف بغرابة بخصوص خزنة سندات الكفالة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR9fKqHupC-NwhA1NjtnkNtsyMeDwmdU3cU8CAvy3eF0VmdfE9vkiREr3p17PTjP5yqDDJCePeILWPBV3eLO5JK5zudDZhW4JaArlHqwwHILlrUXRN25-X4Q.jpg?r=427",
+     "url": "https://www.netflix.com/watch/82078661",
+     "duration_sec": 3043,
+     "air_date": "2026-09-08"
     },
     {
-      "name": "مارغو مارتنديل"
+     "number": 6,
+     "id": "82078662",
+     "title": "القيوط لا يشبع",
+     "description": "بينما تحاول \"أودري\" و\"أوتو\" اكتشاف طريقة لاستبدال مال قضية \"دوكري\"، يستعين \"ماريوس\" بثنائي من محترفي النشل لمساعدتهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcgVG002fIPmZWEgqhNa8wGa2wCrGqr9zsPEhROowDv04ujA9BO3RNUEY-Jmo6f2Wb7NJON7Bpr-2dBi3ROUxhsGg1lnCq3xPmuM_S3ex-Wq_EzmCVYYXMSm.jpg?r=4b6",
+     "url": "https://www.netflix.com/watch/82078662",
+     "duration_sec": 3060,
+     "air_date": "2026-09-08"
     },
     {
-      "name": "مايكل دراير"
+     "number": 7,
+     "id": "82078663",
+     "title": "الملازم بيرنهارت",
+     "description": "عندما تنكشف الحقيقة بشأن أموال سندات الكفالة المفقودة، يزور \"ماريوس\" معلّمه القديم لوضع خطة احتيال مُحكمة. وفي تلك الأثناء، يطلب \"أوتو\" معروفًا من صديق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUm0o0NyuNGOTRhRAhfUCfOkFOWVybz4vrR1v01P3R-bmpZFztAroG_i-XytkKOh1u-9cq-7Yftoa3xCF8JwJA6kCXCey7vLmvvro6XdySFqDSZHuAIhTip6.jpg?r=026",
+     "url": "https://www.netflix.com/watch/82078663",
+     "duration_sec": 3187,
+     "air_date": "2026-09-08"
     },
     {
-      "name": "جين آدامز"
+     "number": 8,
+     "id": "82078664",
+     "title": "الانقلاب",
+     "description": "يحاول \"ماريوس\" ضم بقية أفراد عائلة \"بيت\" إلى مخططه لاستعادة أموال \"دوكري\"، في حين يرسل \"تشيتون\" شخصًا ما لمراقبة \"أوتو\" عن كثب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABS7BOJgZEPeVghKJnIEY4-_oiNNFZaOEPdnzMMlyWnxikusMzMsMSdr_32_HXijckOYzM_D0QRPCwenvfwMCnOR2xMjYdSWCtbtDBcJhSg3EegaEiKHXjNuc.jpg?r=500",
+     "url": "https://www.netflix.com/watch/82078664",
+     "duration_sec": 3258,
+     "air_date": "2026-09-08"
+    },
+    {
+     "number": 9,
+     "id": "82078665",
+     "title": "التحوّل",
+     "description": "بينما يتورط \"ماريوس\" و\"أوتو\" وحبيب \"جوليا\" السابق في موقف يضع حياتهم على المحك، تواجه \"كارلي\" محققًا جاء لتفتيش منزل عائلة \"بيرنهارت\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUv27im6XAQEe3d_aOENLStnr10928ZeGUOV07Y8AgXL0RH4914SiTvTJv3963Y24mwbVOe4InI_HeDGD0-liZlUQMQ35jtx0sTR6tHyEwqHD1sdBqPVL0H8.jpg?r=f2b",
+     "url": "https://www.netflix.com/watch/82078665",
+     "duration_sec": 2717,
+     "air_date": "2026-09-08"
+    },
+    {
+     "number": 10,
+     "id": "82078666",
+     "title": "اليوم الأطول",
+     "description": "تطلب \"أودري\"، تحت تأثير الدوار والصدمة، المساعدة من \"أوتو\" و\"تايلور\" بعدما تجد نفسها متورطة في مسرح جريمة مروعة، ويعقد \"ماريوس\" اتفاقًا أخيرًا مع \"فينس\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcOxU3-cSvr38NLN3MswbvP2vvoWYO9buHFKyDMl-hRM2qq2yxACFgQRhKeY1fBMIV7nDIxs27Pyl7Wa1Wl_n-Cx-T7LCna48WzzA-V6kCdnHp3n-VkUrtoj.jpg?r=5d7",
+     "url": "https://www.netflix.com/watch/82078666",
+     "duration_sec": 3152,
+     "air_date": "2026-09-08"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:42:23+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "82078667",
+   "title": "موسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "82078668",
+     "title": "لغز غرفة الفندق المشؤومة",
+     "description": "عقب مواجهة مع اثنين من المرتزقة، يهرع \"ماريوس\" لدفع 11 مليون دولار على مضض. وفي الأثناء، تعاني \"جوليا\" من مشكلاتها الخاصة حين يطالبها \"تشيتون\" بالإيفاء بصفقته معها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZYNqTRSqaTpsGEgAr1G1KoCvQlq6gkIe4BmR9TDWK9Lu4hfmF4-eFMT3Xxd-7xx5onYGb67msa3_ghnann5NfEq_Fy0svPlyTgeEqxH7OKr3haBxFfxABFx.jpg?r=c96",
+     "url": "https://www.netflix.com/watch/82078668",
+     "duration_sec": 3261,
+     "air_date": "2026-09-08"
+    },
+    {
+     "number": 2,
+     "id": "82078669",
+     "title": "من الداخل إلى الخارج",
+     "description": "بينما تحاول \"مارجوري\" و\"ماريوس\" تخليص \"بيت\" من السجن كي يبحث عن والدته، يساعد \"تايلور\" \"أودري\" لتجنب التوقيف بسبب جثة الرجل التي وُجدت في سيارتها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYcpAt88kQM62PMS0tQItFLqshF8sxTBGBIk9YTGvwT6HaDRJ3De-8IFo7lrGjfGvdzusRf0pW3lyl2C-lhdcAuJY0aEvUcTzuT5qO4zyEsXtHDQyhxio8o2.jpg?r=349",
+     "url": "https://www.netflix.com/watch/82078669",
+     "duration_sec": 2536,
+     "air_date": "2026-09-08"
+    },
+    {
+     "number": 3,
+     "id": "82078670",
+     "title": "رجل هارب",
+     "description": "يخفي \"ماريوس\" \"بيت\" في نُزل حفاظًا على هويته السرّية، ويسعى لاستدراج المزيد من المعلومات منه. وعلى صعيد آخر، يحاول \"تايلور\" تضليل محققة تتعقب أثر \"أودري\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWT8QNaD5zG2ZdKGvqFNtdGBonyxbJYU2isX8iWehq_9dtpqMmPHhG3PsCltM07BXE-3HiYjqnewvE74tGrCoQU_xiC3pqddQv-XudNcOkH4RJoUK87AAraO.jpg?r=86e",
+     "url": "https://www.netflix.com/watch/82078670",
+     "duration_sec": 2810,
+     "air_date": "2026-09-08"
+    },
+    {
+     "number": 4,
+     "id": "82078671",
+     "title": "ماغي",
+     "description": "توشك تحقيقات \"كارلي\" على إحباط خطّة \"ماريوس\"، لكنّه ينجح في إعادة جهود البحث عن والدة \"بيت\" إلى مسارها الصحيح. ومن جهة أخرى، يُكره \"أوتو\" على مساعدة ابن أحد القتلة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQCRam63OYHNcSvr-mx1DoP1cyPzdNxHUWA9fwJ8UQKIudJlA1gFHUEvbRcjHuleSWkYl6MgmUAX7Zks6SxOUL4s7wokq__sVFB59Uw-RJFasoQB2YPQcW57.jpg?r=97b",
+     "url": "https://www.netflix.com/watch/82078671",
+     "duration_sec": 3058,
+     "air_date": "2026-09-08"
+    },
+    {
+     "number": 5,
+     "id": "82078672",
+     "title": "البرج",
+     "description": "يطلب \"تشيتون\" من \"جوليا\" تولّي مهمة أخرى لصالحه. أمّا \"ماريوس\" فيحاول الإفلات من خاطفيه، ليصادف ضابط الإفراج المشروط المسؤول عنه، والذي يسعى لتفنيد حجّة غيابه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcPFF_W2r76ndxZQoQ1-zI2AF8LZ9sxdRVLUAey0RNXf4b8BLmivl9IBYAIO1dPe27qAphBTFkclawcWDOHzkdhQAwV4K2TkVwjbB7bs3bvuKAe5cEAuJB3w.jpg?r=70b",
+     "url": "https://www.netflix.com/watch/82078672",
+     "duration_sec": 3103,
+     "air_date": "2026-09-08"
+    },
+    {
+     "number": 6,
+     "id": "82078673",
+     "title": "11 مليون سبب يمنع من العودة إلى الديار مجددًا",
+     "description": "بينما يلتمّ شمل \"ماغي\" بآل \"بيرنهارت\"، يضغط زعيم \"فرانك\" و\"جو\" عليهما لاستعادة أمواله. أمّا \"ماريوس\" فيكتشف تفاصيل جديدة حول عملية السطو على المخزن.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeRfgUJY9xlPHBTPCVXJPkzMBog9fVRZ7PFM33Od8_T5v5UUNrKA-_NMQ62ipOVVuo0kDg9j59H4HI-EdbiWhPvaAAbPLvCxJTi0eAIDQ0CpUPUpBAU--X7q.jpg?r=a6a",
+     "url": "https://www.netflix.com/watch/82078673",
+     "duration_sec": 3325,
+     "air_date": "2026-09-08"
+    },
+    {
+     "number": 7,
+     "id": "82078674",
+     "title": "محنط الحيوانات المتردد",
+     "description": "يعقد \"ماريوس\" صفقة مع \"لوكا\" تسمح له ولشريكته بالبحث عن الأموال المفقودة. وفي الأثناء، تساعد \"جوليا\" إحدى عميلاتها على التواري عن أنظار رجل عصابة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQM8g8YxFPJ_1tgTpou5Jx-mQUVOnKYtthguRdlVrfC6ZsUXBkxFIAoZx6ScWUDJzd44dnkS-ZXkpyRYJJzHnB9O0YcmSj_BItYHECh1IQjou0MmLKH5I9Md.jpg?r=975",
+     "url": "https://www.netflix.com/watch/82078674",
+     "duration_sec": 3311,
+     "air_date": "2026-09-08"
+    },
+    {
+     "number": 8,
+     "id": "82078675",
+     "title": "ماريوس جوزيبوفيك",
+     "description": "هادفًا لاستعادة أموال \"لوكا\"، يستعين \"ماريوس\" بـ\"بورتر\" في عملية السطو. وعلى صعيد آخر، تحاول \"أودري\" و\"أوتو\" و\"سام\" مساعدة \"جوليا\" على الخروج من مأزق حرج.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABW-KH93SDA2zKh-mAgtDujE07vhEVsMgz7OijfFzJFj99PVIFAQn5ElBiLPOzQREDQdZ4sZgpuCPb75ZK8UpKZcMVDwU-TZ5hyW7ZCfiTCi8WWvHuUduz2RY.jpg?r=a35",
+     "url": "https://www.netflix.com/watch/82078675",
+     "duration_sec": 3192,
+     "air_date": "2026-09-08"
+    },
+    {
+     "number": 9,
+     "id": "82078676",
+     "title": "جاموسة روزفلت",
+     "description": "يلفق \"تايلور\" التهمة لـ\"كولين\" لإبعاد الشبهات عن \"أودري\". وبينما يستعد فريق \"ماريوس\" للاستيلاء على الغنيمة، يدفعهم تطور غير متوقع إلى التحرك بسرعة أكبر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaOellr6bjHbED2CCQmn1YcxmcZOI8blJ-gJb3HYU4YeT0FFzhUPqzHuQb1_Coa7SjonozCZHv8ClIU1p5_Pg2G4s6CrSy2oU_Pk9WLRfn17UAftmRPkyVI7.jpg?r=0f8",
+     "url": "https://www.netflix.com/watch/82078676",
+     "duration_sec": 2773,
+     "air_date": "2026-09-08"
+    },
+    {
+     "number": 10,
+     "id": "82078677",
+     "title": "خداع",
+     "description": "بعد أن يضللوا \"لوكا\"، يجتمع \"ماريوس\" و\"جوليا\" و\"أوتو\" و\"فاليري\" مع \"كولين\" وأحد رجال \"تشيتون\" في منشأة التخزين، لتنشب بينهم مواجهة متوترة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVgi0geQ_JjPNUJdnVa594P43cT3wtlFq2ynDF7V3rQGN-y7zRE-S4rpsq7fEO2fp2ojJWg1k0JyG-yF5B0TtY4oHlPTidAYPy3-LW4hOzX3et0puuAKxU8q.jpg?r=7d6",
+     "url": "https://www.netflix.com/watch/82078677",
+     "duration_sec": 3545,
+     "air_date": "2026-09-08"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "id": "82078678",
+   "title": "موسم 3",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "82078679",
+     "title": "العودة إلى نقطة البداية",
+     "description": "يتصادم \"ماريوس\" مع \"جوليا\" بسبب هويته الحقيقية عندما يحاول العودة إلى آل \"بيرنهارت\". وعلى صعيد آخر، تشعل تساؤلات \"كارلي\" عن والديها شجارًا عائليًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfUZNjL29QbJ6hZVT8nptSdrl7VMQk2ORz9iQ1BoGoCFjGfpAa__PdRd9BHIp5towd8jsD-iUk9zCijZShdNRKzCWWxx7Ke2ZzLUOLOP0p02wV7USHbkaI4m.jpg?r=072",
+     "url": "https://www.netflix.com/watch/82078679",
+     "duration_sec": 2945,
+     "air_date": "2026-09-08"
+    },
+    {
+     "number": 2,
+     "id": "82078680",
+     "title": "خدعة هاكلبيري جونز",
+     "description": "يلتقي \"ماريوس\" بحبيبة سابقة سرعان ما تجرّه إلى حياته القديمة. وفي الأثناء، تسعى \"أودري\" إلى دفع \"جوليا\" للإقرار بالذنب في الاتهامات الموجهة إليها لإنقاذ أعمال العائلة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc24OQ2ef_vKB-GyLjI6u3VROvrI2UKXa7IO2aIC7CbW8mnUZih5xHWrCM-tq7Uhk00VPUNEg8ZRD24txd5XjNlStRi5dYdYGjEg4EnE1z0Lq_55IOg4daqj.jpg?r=265",
+     "url": "https://www.netflix.com/watch/82078680",
+     "duration_sec": 3039,
+     "air_date": "2026-09-08"
+    },
+    {
+     "number": 3,
+     "id": "82078681",
+     "title": "اختبار الثقة في ستامفورد",
+     "description": "بينما ينفذ \"ماريوس\" عملية احتيال مع \"ليزي\"، يجد \"جوليا\" أمامه لتطلب مساعدته في أحدث مخططات قريبها. أمّا \"كارلي\"، فتواصل البحث في ماضي والديها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABShD3B_fDYEFil-ITJZmAn_dmrkNCKLUPKoWrhIPe_Q0T9YvoipGpBrkO6wP3V_VhjXDts0D6ypn5zmdgC78xK0l21DLf2wyQfFz-hqOdNZb3y65Ty1aoZsu.jpg?r=99b",
+     "url": "https://www.netflix.com/watch/82078681",
+     "duration_sec": 3060,
+     "air_date": "2026-09-08"
+    },
+    {
+     "number": 4,
+     "id": "82078682",
+     "title": "ضحية فيرمونت واحتيال في بيكرسفيلد",
+     "description": "يحاول \"ماريوس\" و\"جوليا\" استدراج مزوّرة أعمال فنية للعودة إلى العمل. ومن جهة أخرى، يدفع بحث \"كارلي\" عن إجابات لأسئلتها \"أودري\" إلى مواجهة والدها بعد طول قطيعة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQSu_MuxBl4lEjirrNSxxLgtvDzL3dRjy_HL4CXPb0NCy70ptFnSGKQbscaD4ynD1iQjJRiLK89ISowwvsFKpvmTVeRoizsaEa5aeimlyDomKRBAGf1E-J2P.jpg?r=f42",
+     "url": "https://www.netflix.com/watch/82078682",
+     "duration_sec": 2945,
+     "air_date": "2026-09-08"
+    },
+    {
+     "number": 5,
+     "id": "82078683",
+     "title": "الرجل الخفي",
+     "description": "بينما تكشف \"كارلي\" لـ\"جوليا\" معلومات صادمة عرفتها عن والدتهما، تزور \"ليزي\" مقرّ عمل آل \"بيرنهارت\" لابتزاز \"ماريوس\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUmqf0YOfK-tNCh6aFY7WMd4xaPVKOanCZ5d_Qxu7cpXmdYOynLB_l0z61P1gGHUn1RNcw14_azirOSPQUaDqs6g0Hlxyz-wIovGkLSyTPkXTYD1e4_jP2kJ.jpg?r=e65",
+     "url": "https://www.netflix.com/watch/82078683",
+     "duration_sec": 2960,
+     "air_date": "2026-09-08"
+    },
+    {
+     "number": 6,
+     "id": "82078684",
+     "title": "كاليفورنيا ومفترق الطرق",
+     "description": "بينما يستمر البحث عن \"ليلا\"، تكتشف \"كارلي\" و\"أودري\" و\"تكس\" المزيد عن حياتها. وفي الأثناء، يتعين على \"أوتو\" و\"تايلور\" تفادي دفع تعويض ضخم قد يتسبب في انهيار أعمالهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABea8ml23MsWCPiWiCWtZMoMOXPzHc2ACVBGyc7caktu1ff3IxEAueGnQFC8HXt7OY0iky-jw4l9FTYW7qzcHbxJR3Ucn_dIm4bv4X_iH64ntJSg1hOkzk1wq.jpg?r=97c",
+     "url": "https://www.netflix.com/watch/82078684",
+     "duration_sec": 2975,
+     "air_date": "2026-09-08"
+    },
+    {
+     "number": 7,
+     "id": "82078685",
+     "title": "الأخت الصغيرة",
+     "description": "في خضم وقت عصيب تمرّ به العائلة، تشكّ \"أودري\" في أن \"تكس\" يخفي معلومات مهمة تتعلق بـ\"ليلا\". وعلى صعيد آخر، يضطرّ \"ماريوس\" و\"جوليا\" إلى المضي قدمًا في خطتهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABS_6kNBwmmThgtyINwKnarPf_UBMjnY5xz_5LHViy1RPGUPiIlhV374ExOfM6nDqppZc3JwTEDWbGiHwouqK5p3Up0cm5yiahXwKq1eGAM3WD8aWcIYNG42M.jpg?r=4fc",
+     "url": "https://www.netflix.com/watch/82078685",
+     "duration_sec": 2663,
+     "air_date": "2026-09-08"
+    },
+    {
+     "number": 8,
+     "id": "82078686",
+     "title": "تغييرات مفاجئة",
+     "description": "يقع \"ماريوس\" في مأزق عندما تُختطف \"جوليا\" على يد غريم لآل \"بيرنهارت\"، ويهدده محتال منافس بإنذار أخير يحمل عواقب وخيمة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUT5UYDmydos8xNI0hN8T2IOguKXTuqMFJXLi4G3LKVB1PZ6BQkH5vL0BX0oyP137aoGuIm4xeVUti6sBBJtkod1dQTWfUBtkz6XU45ycvNsv7HgfbxQP1ND.jpg?r=a4d",
+     "url": "https://www.netflix.com/watch/82078686",
+     "duration_sec": 2523,
+     "air_date": "2026-09-08"
+    },
+    {
+     "number": 9,
+     "id": "82078687",
+     "title": "وسقط القناع",
+     "description": "بعد أن يكتشف \"ماريوس\" صلة بين شريكته القديمة والرجل الذي يدين له \"تكس\"، يستعين بـ\"تايلور\" و\"أوتو\" في مسعاه لتأمين المال اللازم لإنقاذ \"جوليا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUBQnndO0TiwggpQv31soYtnEOxjqLolyM_SPN5hYfjNFuLIFs-bL3hdlF2yimzQruxEfG41T5zNFlM2syympEO9D-5DvBlsxTi5gIolEnFdyeT_bX6rMmzN.jpg?r=ba4",
+     "url": "https://www.netflix.com/watch/82078687",
+     "duration_sec": 2271,
+     "air_date": "2026-09-08"
+    },
+    {
+     "number": 10,
+     "id": "82078688",
+     "title": "نجم من بروكلين",
+     "description": "في ظلّ الخطر المحدق بـ\"جوليا\"، يُشرك \"ماريوس\" كلًّا من \"تايلور\" و\"أوتو\" و\"كارلي\" في عملية الاحتيال الفني لدفع الفدية لخاطفها. أمّا \"أودري\"، فتحاول إسقاط \"تشاك\" بالطرق القانونية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXhXEoQrnqwhsdeprp7BS_13YueEWTbnsWA-ZS9X4O319D_Zy8Yix97ENduvmTjbGv15IfGGegfzAA9n0sspkTWRNTArG_INIIefM2lsWXul1KeD2ip9FIU9.jpg?r=4a2",
+     "url": "https://www.netflix.com/watch/82078688",
+     "duration_sec": 2438,
+     "air_date": "2026-09-08"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "جيوفاني ريبيسي"
+  },
+  {
+   "name": "مارين أيرلندا"
+  },
+  {
+   "name": "شين ماكراي"
+  },
+  {
+   "name": "ليبي بارير"
+  },
+  {
+   "name": "بيتر غيريتي"
+  },
+  {
+   "name": "مارغو مارتنديل"
+  },
+  {
+   "name": "مايكل دراير"
+  },
+  {
+   "name": "جين آدامز"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:19:43+00:00"
 }

@@ -1,27 +1,45 @@
 {
-  "platform": "NF",
-  "id": "81930597",
-  "url": "https://www.netflix.com/sa/title/81930597",
-  "type": "series",
-  "title": {
-    "ar": "WWE Greatest Royal Rumble",
-    "en": "WWE Greatest Royal Rumble"
-  },
-  "description": {
-    "ar": "في واحدة من أكبر المواجهات العالمية في تاريخ WWE، يتنافس النجوم في مباراة تُعدّ الأولى من نوعها في Royal Rumble Match التي تضم خمسين رجلًا.",
-    "en": "In one of the biggest international events in WWE history, Superstars compete in the first-ever 50-man Royal Rumble Match."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbu8j7khMpJsS9U14kCEqGepweabRPDbnaKHhI7pZveeek9LoBJqkTckyjYK6KhYbwvj-K1ghVnIOCadQBDl0qz0qG-igYeU5dwA.jpg?r=9d2",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdtjLc6i-I389Y1aayTZc05bHCp7ahBZgjRslBC3IoLe1fTwFPqGGLfGOHJXw9qqHONd1r3wrb47MYEfSdiJ36C8lnn8C2iol0Ie.jpg?r=6c3",
-  "year": 2018,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:15:33+00:00"
+ "platform": "NF",
+ "id": "81930597",
+ "url": "https://www.netflix.com/sa/title/81930597",
+ "type": "series",
+ "title": {
+  "ar": "WWE Greatest Royal Rumble",
+  "en": "WWE Greatest Royal Rumble"
+ },
+ "description": {
+  "ar": "في واحدة من أكبر المواجهات العالمية في تاريخ WWE، يتنافس النجوم في مباراة تُعدّ الأولى من نوعها في Royal Rumble Match التي تضم خمسين رجلًا.",
+  "en": "In one of the biggest international events in WWE history, Superstars compete in the first-ever 50-man Royal Rumble Match."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbu8j7khMpJsS9U14kCEqGepweabRPDbnaKHhI7pZveeek9LoBJqkTckyjYK6KhYbwvj-K1ghVnIOCadQBDl0qz0qG-igYeU5dwA.jpg?r=9d2",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdtjLc6i-I389Y1aayTZc05bHCp7ahBZgjRslBC3IoLe1fTwFPqGGLfGOHJXw9qqHONd1r3wrb47MYEfSdiJ36C8lnn8C2iol0Ie.jpg?r=6c3",
+ "year": 2025,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 1,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81930598",
+   "title": "‎2018‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81930599",
+     "title": "Greatest Royal Rumble 2018",
+     "description": "Brock Lesnar, Roman Reigns, Undertaker, Triple H, John Cena. (متاح بلغات محدودة)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZEStdhg_5CYTmaFiaSBvTCr5gfEzeffg6X979Afqvnk9T9QK7eZbIcu_x6MPaAOeq_c8VK6MYdEdclb_2QgWxtKFutML8iwuYhHspAWuhXatMYb__2zY1Ao.jpg?r=54f",
+     "url": "https://www.netflix.com/watch/81930599",
+     "duration_sec": 17915,
+     "air_date": "2025-03-20"
+    }
+   ]
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:25:56+00:00"
 }

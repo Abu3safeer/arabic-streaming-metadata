@@ -1,27 +1,155 @@
 {
-  "platform": "NF",
-  "id": "81269298",
-  "url": "https://www.netflix.com/sa/title/81269298",
-  "type": "series",
-  "title": {
-    "ar": "Country Ever After",
-    "en": "Country Ever After"
-  },
-  "description": {
-    "ar": "مسلسل واقعي عن الفنان \"كوفي أندرسون\" وزوجته راقصة الهيب هوب \"كريسيلا\" وهما يوفقان بين الحياة العائلية والأهداف المهنية وما يحمله لهما القدر.",
-    "en": "Country artist Coffey Anderson and his wife, hip-hop dancer Criscilla, juggle family life, career goals and tests of faith in this reality series."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUZkOr_AAKHdd6FedKejwfktd3orUHujyunhTlQEnLuy6k_F9Xz30RtNGuEzcTFQgFhqcX9J-R10TijObJch-KvWK4UjUNpDfJfjeKN0hQ5Nzz6XOmswzj0o73Qm7NSdKdOahQ.jpg?r=b1f",
-  "backdrop": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUZkOr_AAKHdd6FedKejwfktd3orUHujyunhTlQEnLuy6k_F9Xz30RtNGuEzcTFQgFhqcX9J-R10TijObJch-KvWK4UjUNpDfJfjeKN0hQ5Nzz6XOmswzj0o73Qm7NSdKdOahQ.jpg?r=b1f",
-  "year": 2020,
-  "genres": [
-    "برامج تلفزيون الواقع"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:04:29+00:00"
+ "platform": "NF",
+ "id": "81269298",
+ "url": "https://www.netflix.com/sa/title/81269298",
+ "type": "series",
+ "title": {
+  "ar": "Country Ever After",
+  "en": "Country Ever After"
+ },
+ "description": {
+  "ar": "مسلسل واقعي عن الفنان \"كوفي أندرسون\" وزوجته راقصة الهيب هوب \"كريسيلا\" وهما يوفقان بين الحياة العائلية والأهداف المهنية وما يحمله لهما القدر.",
+  "en": "Country artist Coffey Anderson and his wife, hip-hop dancer Criscilla, juggle family life, career goals and tests of faith in this reality series."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUZkOr_AAKHdd6FedKejwfktd3orUHujyunhTlQEnLuy6k_F9Xz30RtNGuEzcTFQgFhqcX9J-R10TijObJch-KvWK4UjUNpDfJfjeKN0hQ5Nzz6XOmswzj0o73Qm7NSdKdOahQ.jpg?r=b1f",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXYskns3NCX1k02EG6Dk4OxbRrrR34EyoMmdTN-qQbSKaa7o7VJW8JNeHoZMFfmiVJ7DB6uC073RmgpgKfmuxllGfTmxLOSAF5DJ.jpg?r=fe5",
+ "year": 2020,
+ "genres": [
+  "برامج تلفزيون الواقع"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 12,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81269299",
+   "title": "Country Ever After",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81272383",
+     "title": "إليكم آل أندرسون",
+     "description": "في \"لوس أنجلوس\"، يتحلّى \"كوفي\" و\"كريسيلا\" بالإيمان فيما يوازنان بين مهنته الموسيقية المستقلّة المضنية، وصراعها مع السرطان، والحياة العائلية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZkJqrjFs3Rs-ByPV_EgUiU0bm0BwRe8ltE8u_K0WlQePdXZxSY5uDDrA-LfKfwAakKzhl4Glj5OzxoA6YVSbLGFXSnx2rOEocAfzswkB1fHyM7b0hFFANod.jpg?r=e6f",
+     "url": "https://www.netflix.com/watch/81272383",
+     "duration_sec": 1610,
+     "air_date": "2020-11-06"
+    },
+    {
+     "number": 2,
+     "id": "81272384",
+     "title": "نهاية العلاج الكيميائي",
+     "description": "تستعدّ \"كريسيلا\" لجلستها الأخيرة من العلاج الكيميائي، ثم تخطّط لإقامة حفل مفاجئ في عيد ميلاد \"كوفي\" الأربعين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSmTLxdGp3eE2KXjI0-8WF45F8sT0zCESdVHksM718I0NxGG3RqNaylFAL9cOh3GJQsCKfd_orJdb3dkEc5OcNZdYJ0dk4uWKdYEOmjibS2g13IDnm8eD7xG.jpg?r=4a9",
+     "url": "https://www.netflix.com/watch/81272384",
+     "duration_sec": 1409,
+     "air_date": "2020-11-06"
+    },
+    {
+     "number": 3,
+     "id": "81272385",
+     "title": "معجزة عيد الميلاد",
+     "description": "في ذروة الاحتفالات بالأعياد، يرد \"كوفي\" و\"كريسيلا\" المعروف للآخرين عن طريق مساعدة أسرة محتاجة، ويعلّمان أبناءهما روح العطاء.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXfZu1xvtCCyheJrzxkD_5jTyoeLFpbrcn6H8xCABIzFOQ4mH7ApSUydglLDAUVDRm3PbP3wJR58IIp67hOoBnoD_KIFi1nQhG9jRFK9C1kHbxCprH2S1rpo.jpg?r=256",
+     "url": "https://www.netflix.com/watch/81272385",
+     "duration_sec": 1603,
+     "air_date": "2020-11-06"
+    },
+    {
+     "number": 4,
+     "id": "81272386",
+     "title": "كوفي ضمن السباق",
+     "description": "أصبح سرطان \"كريسيلا\" في مرحلة تعافٍ رسميًّا… فتعطي هي و\"كوفي\" الأولوية لصحّتهما، ويبدآن تحدي لياقة بدنية لإضفاء الإثارة على حياتهما الرتيبة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbBYr2ri5U5e-BXDccP8LBj3WkiyG7Z-FgaN8JlkYrjON9epVGQIn_nTRiJntoVXacrFWhnY5RL4ow_DC_scpMS-VTw1uMwl4_ziHfyFoR7ilVB9qhCDaiGz.jpg?r=46c",
+     "url": "https://www.netflix.com/watch/81272386",
+     "duration_sec": 1434,
+     "air_date": "2020-11-06"
+    },
+    {
+     "number": 5,
+     "id": "81272387",
+     "title": "لنذهب ونعزف!",
+     "description": "يتعيّن على \"كريسيلا\" أن تخضع لجراحة لتتخلص من السرطان نهائيًّا، ويحجز \"كوفي\" عرضًا محليًّا في \"هوليوود\"، ويعود إلى سابق عهده في عزف الغيتار.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABW8geghzEKUNm_15bRLEFOTMZRc_1e5Y_wVvMBtB6AOOvZaZbDe1v70JqbINzBqvDV9-e-O9G-vGM0DUglL3_xVouQrdvmetN_Cj_KpuRpSIKw_L1imp09mt.jpg?r=587",
+     "url": "https://www.netflix.com/watch/81272387",
+     "duration_sec": 1393,
+     "air_date": "2020-11-06"
+    },
+    {
+     "number": 6,
+     "id": "81272388",
+     "title": "حفل موسيقى الكانتري",
+     "description": "يتّجه \"كوفي\" إلى \"رينو\" برفقة \"باو باو\" و\"بيغ ريد\" من أجل مؤتمر \"ويسترن فيرز\". وفي منزل آل \"أندرسون\"، يدلّل الأطفال \"كريسيلا\" في منتجع الأم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTvWLobIJllIvJc9tsfSGC_u6HNO8MlmRbsItIfn5vkiRUhOIqVz9ZbKKBfpIqlH-CXsxVTHmIbuhSsQ3bHX22cQgfcZhQHugmLAVTnlcEdOFftdiP5FhAhj.jpg?r=c05",
+     "url": "https://www.netflix.com/watch/81272388",
+     "duration_sec": 1374,
+     "air_date": "2020-11-06"
+    },
+    {
+     "number": 7,
+     "id": "81272389",
+     "title": "اشتياق ومرح",
+     "description": "في \"رينو\"، يؤدي \"باو باو\" دور المروّج فيما يستعدّ \"كوفي\" لعرض جديد. وفي \"لوس أنجلوس\"، تستمتع \"كريسيلا\" بقضاء وقت منفرد مع الأطفال.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb08mhYk6ar1JtVxfZBmt_ZLXLdTLQR3eThttQnL85D55plO4X0lkuBklogCO2YQsQfFCSYrnRWoepvVl_3mENgtD4BhZ836GRWfFT1LHALw_SwT_EHn_dDT.jpg?r=034",
+     "url": "https://www.netflix.com/watch/81272389",
+     "duration_sec": 1389,
+     "air_date": "2020-11-06"
+    },
+    {
+     "number": 8,
+     "id": "81272390",
+     "title": "كالسمكة خارج الماء",
+     "description": "يستمتع \"إيثان\" بالهواء الطلق في أوّل رحلة تخييم له مع \"كوفي\" و\"باو باو\". وفي المدينة، تذهب \"كريسيلا\" إلى أوّل صفّ رقص لها بعد الجراحة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUX7iYze-e06fc_g_HwXZVC3Kt7Lvsh7hQHGC2rXnbMahsitz7Ue9in2q2ObNVf-VuG0JdcTwDTQCuhHzWQeh5j8vz3v_OSUIZUsU3ui153n6_JIBDM0Z1LW.jpg?r=64f",
+     "url": "https://www.netflix.com/watch/81272390",
+     "duration_sec": 1379,
+     "air_date": "2020-11-06"
+    },
+    {
+     "number": 9,
+     "id": "81272391",
+     "title": "ذكرى الزواج العاشرة",
+     "description": "يسعى \"كوفي\" إلى التكفير عن ذكرى الزواج، فيقيم حفلًا كبيرًا في الذكرى السنوية العاشرة، ويشمل البرنامج العودة إلى حيث بدأت قصّة حبّ الزوجين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZaR7vFddN37q-C_kBd8t8sEVqE3N9VEhcwd0pHFgS9yNZGOiuSarivq0JRh9chXqHwUwyMOPN2vE79m0L2RQwHy-ZflO0zhUk7Hk8W_fNRW2M7kMcH56fRV.jpg?r=178",
+     "url": "https://www.netflix.com/watch/81272391",
+     "duration_sec": 1403,
+     "air_date": "2020-11-06"
+    },
+    {
+     "number": 10,
+     "id": "81272392",
+     "title": "أبي، أيمكنك أن تعطيني 300 دولار؟",
+     "description": "حين يطلب \"إيثان\" المال لشراء جهاز \"إكسبوكس\"، يعلّمه \"كوفي\" أساسيات بدء مشروع تجاري، فيما تحتفل العائلة بتخرّج الطفلة الوسطى \"إيماري\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRgtDfRj0l3xVr_fRiV6zrxsva48vkSdKS32HDfD3gBOx4whGTsC5Xo3WRi2bViySd5UQA7mAFDWFBYE9cBIiGQdSYX_3JpcblUZFF9JvyjdDSKJ9rO2GimN.jpg?r=de4",
+     "url": "https://www.netflix.com/watch/81272392",
+     "duration_sec": 1419,
+     "air_date": "2020-11-06"
+    },
+    {
+     "number": 11,
+     "id": "81272393",
+     "title": "حان وقت الرقص!",
+     "description": "يتعاون \"كوفي\" مع \"كريسيلا\" لتصوير فيديو موسيقي لأغنية \"مشهورة\"… فهل تستطيع دمج مهاراتها في مجال الهيب هوب مع أسلوب الكانتري المبهج خاصته؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWLKazQ03YZphPpTOe-gh8yBEYsxWkT49PchM19xOHeAGwUFQNAlIBiP3WKFO5Yxw80L6qvTMZ7-Z7Q8-Jq6AAozDdUIr93eU8bD95qURoNTBKAoh9y0PxKA.jpg?r=1d1",
+     "url": "https://www.netflix.com/watch/81272393",
+     "duration_sec": 1410,
+     "air_date": "2020-11-06"
+    },
+    {
+     "number": 12,
+     "id": "81272394",
+     "title": "رحلة طريق عائلية",
+     "description": "بعد أكثر من عقد على بدء مسيرته المهنية، يتألّق \"كوفي\" في أول حفل كبير له كمغنٍّ رئيسي وتخوض \"كريسيلا\" أول ماراثون لها مع تعافيها من السرطان.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXmCouSCl_JYJWeVtBzvwUuNHarZ1YOrqnsydZWAa_c3nFEy6_-lZGTA7EGKbvfjX9WrNG-6XhGh6tU9k6SJmy-AD0OfqcJobUPY4fgMHQ8nXIPlIihFkPp2.jpg?r=337",
+     "url": "https://www.netflix.com/watch/81272394",
+     "duration_sec": 1430,
+     "air_date": "2020-11-06"
+    }
+   ]
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:16:24+00:00"
 }

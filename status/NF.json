@@ -1,21 +1,20 @@
 {
  "platform": "NF",
  "name": "Netflix",
- "started_at": "2026-12-15T08:11:57+00:00",
- "runner": "github-actions",
+ "started_at": "2026-12-15T13:12:18+00:00",
+ "runner": "local",
  "ok": true,
  "error": null,
  "catalog": 26614,
- "fetched": 12,
- "changed": 12,
- "unavailable": 9,
- "failed": 2,
+ "fetched": 1855,
+ "changed": 1814,
+ "unavailable": 742,
+ "failed": 1,
  "errors_sample": [
-  "81276119: IncompleteRead: IncompleteRead(162932 bytes read)",
-  "81349547: IncompleteRead: IncompleteRead(277620 bytes read)"
+  "81747803: RuntimeError: title page without title/description"
  ],
  "remaining": 0,
- "titles_total": 13171,
- "finished_at": "2026-12-15T08:12:05+00:00",
- "duration_s": 8
+ "titles_total": 13281,
+ "finished_at": "2026-12-15T13:37:23+00:00",
+ "duration_s": 1504
 }

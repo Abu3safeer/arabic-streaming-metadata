@@ -1,27 +1,113 @@
 {
-  "platform": "NF",
-  "id": "81929843",
-  "url": "https://www.netflix.com/sa/title/81929843",
-  "type": "series",
-  "title": {
-    "ar": "WWE Great American Bash",
-    "en": "WWE Great American Bash"
+ "platform": "NF",
+ "id": "81929843",
+ "url": "https://www.netflix.com/sa/title/81929843",
+ "type": "series",
+ "title": {
+  "ar": "WWE Great American Bash",
+  "en": "WWE Great American Bash"
+ },
+ "description": {
+  "ar": "يستعرض \"أبرز نجوم\" المصارعة أصالتهم الوطنية عندما يتنافسون في معارك من أجل تحقيق المجد خلال هذا العرض المبهر الحافل بالنجوم.",
+  "en": "Superstars put their patriotic pedigrees on display when they engage in battle for the right to stand tall in this star-studded spectacular."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWKc_XitE0Glq-33J_LEl4977uY_AHSj1s2FsymKhFYdTiWJLBT0_q9KAr4xUo5hnfRoxDTO2pK0MmsMyQuqbBXNlbCOe4Rh_Lu3.jpg?r=9bf",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABde1z-fho4_IU1M6cXHczYl_jMk4RzIKx_iDJ1mtRMVebDqQxvNiPBZtb3XUvNR9KcOWQbKMiMpJskGB8ZIW-RrywEIrXAqjB_j7.jpg?r=bdc",
+ "year": 2025,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": 5,
+ "episodes_count": 5,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81929848",
+   "title": "‎2008‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81929853",
+     "title": "WWE Great American Bash 2008",
+     "description": "Triple H, Edge, CM Punk, Batista, John Cena. (متاح بلغات محدودة)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUntQn2ODttOU552Uw7Ile8Kqd_WYX0qvm4PbjtZ-9hUMF64UYfzSNjBZDLSxmxQuJiBRNePpyet9-s1JCb3ZD2M3zjVoRFWcj5v5JsvDMrgBZw48Mj107oA.jpg?r=9a7",
+     "url": "https://www.netflix.com/watch/81929853",
+     "duration_sec": 9736,
+     "air_date": "2025-02-06"
+    }
+   ]
   },
-  "description": {
-    "ar": "يستعرض \"أبرز نجوم\" المصارعة أصالتهم الوطنية عندما يتنافسون في معارك من أجل تحقيق المجد خلال هذا العرض المبهر الحافل بالنجوم.",
-    "en": "Superstars put their patriotic pedigrees on display when they engage in battle for the right to stand tall in this star-studded spectacular."
+  {
+   "number": 2,
+   "id": "81929847",
+   "title": "‎2007‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81929852",
+     "title": "WWE Great American Bash 2007",
+     "description": "John Cena, Bobby Lashley, Batista, Kane, The Great Khali. (متاح بلغات محدودة)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYJJ1cDtQ02l2y6Po-gdhRuSLxTgzNqYY7zWOjxbxQ5LayX1RaWxl7QWAu2eb7UhUcAY9g7L28-UM9JjpHmqOSmXrZ6nbiD1j0_mxkFG26V3HMZ6WPQ2EQe6.jpg?r=3c5",
+     "url": "https://www.netflix.com/watch/81929852",
+     "duration_sec": 9899,
+     "air_date": "2025-02-06"
+    }
+   ]
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWKc_XitE0Glq-33J_LEl4977uY_AHSj1s2FsymKhFYdTiWJLBT0_q9KAr4xUo5hnfRoxDTO2pK0MmsMyQuqbBXNlbCOe4Rh_Lu3.jpg?r=9bf",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABde1z-fho4_IU1M6cXHczYl_jMk4RzIKx_iDJ1mtRMVebDqQxvNiPBZtb3XUvNR9KcOWQbKMiMpJskGB8ZIW-RrywEIrXAqjB_j7.jpg?r=bdc",
-  "year": 2008,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:08:40+00:00"
+  {
+   "number": 3,
+   "id": "81929846",
+   "title": "‎2006‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81929851",
+     "title": "WWE Great American Bash 2006",
+     "description": "King Booker, Rey Mysterio, Undertaker, Big Show, Batista. (متاح بلغات محدودة)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSLqVjpvyE_7zevd75RBumu4D5X1sTR6DI-qZF1N2CRHHuU3DOqugk-MtSrYOiUq62hp0hwZqx0dM9_2Yd_aj63YlQsXSI--zRXMLLX9GClwg36bJQnAZVHD.jpg?r=132",
+     "url": "https://www.netflix.com/watch/81929851",
+     "duration_sec": 9615,
+     "air_date": "2025-02-06"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "id": "81929845",
+   "title": "‎2005‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81929850",
+     "title": "WWE Great American Bash 2005",
+     "description": "Batista, John Bradshaw Layfield, Eddie Guerrero, Rey Mysterio. (متاح بلغات محدودة)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcA3ofD5elR-FLmg8j7XkcE7joVGJITF7qdv-1j3IXeZWk0RIIrTciAdf11R0-mfHU9I96xPVS5oMsZIKKmbQ3jbsvPZUcUB99SmyPTO7HdY7LKWHq5hw86W.jpg?r=21c",
+     "url": "https://www.netflix.com/watch/81929850",
+     "duration_sec": 9963,
+     "air_date": "2025-02-06"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "id": "81929844",
+   "title": "‎2004‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81929849",
+     "title": "WWE Great American Bash 2004",
+     "description": "John Cena, Rob Van Dam, Booker T, Rene Dupree, Rey Mysterio. (متاح بلغات محدودة)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTJiPVxaRQ1O9ShTKX6q-h3g-iVQnCzaVajWQzFJ2tMxbEBrUD9Tx9b_3zMQvv47V8E6Jci5DFM7OpwUnkfUKFnT3TSPctuRYcaXlGLEFZ0kAa4rIEtSnMrS.jpg?r=b8f",
+     "url": "https://www.netflix.com/watch/81929849",
+     "duration_sec": 9928,
+     "air_date": "2025-02-06"
+    }
+   ]
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:24:27+00:00"
 }

@@ -1,58 +1,273 @@
 {
-  "platform": "NF",
-  "id": "81453839",
-  "url": "https://www.netflix.com/sa/title/81453839",
-  "type": "series",
-  "title": {
-    "ar": "حياة عاطفية",
-    "en": "Love Life"
-  },
-  "description": {
-    "ar": "من الانطباعات الأولى إلى العلاقات طويلة الأمد، تخوض مجموعة من سكان \"نيويورك\" تقلبات الحب ومفاجآته في هذا المسلسل الكوميدي الرومانسي بأسلوب المختارات.",
-    "en": "From first impressions to lasting connections, New Yorkers navigate the twists and turns of love in this romantic comedy anthology series."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZFiwvrXH0hcQsn1k_sV0fRZFbejvgTmnrIpdLrr6gxiL0I-1B7yIxYLheCklcvqUS0KNYAirlxgot-o2axaE2rOVWkw3Uj1E5Ai.jpg?r=9bb",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABVu3K7W8arbRKNuHclJLMU7JqQjSD5GxGxHDhZCU8DiBbZg_PmqvvY3ClIKyLr4wzTxhwbihu0OGqhoE6-pvaPuYDovvff79WkK9.jpg?r=5e5",
-  "year": 2021,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "81453839",
+ "url": "https://www.netflix.com/sa/title/81453839",
+ "type": "series",
+ "title": {
+  "ar": "حياة عاطفية",
+  "en": "Love Life"
+ },
+ "description": {
+  "ar": "من الانطباعات الأولى إلى العلاقات طويلة الأمد، تخوض مجموعة من سكان \"نيويورك\" تقلبات الحب ومفاجآته في هذا المسلسل الكوميدي الرومانسي بأسلوب المختارات.",
+  "en": "From first impressions to lasting connections, New Yorkers navigate the twists and turns of love in this romantic comedy anthology series."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZFiwvrXH0hcQsn1k_sV0fRZFbejvgTmnrIpdLrr6gxiL0I-1B7yIxYLheCklcvqUS0KNYAirlxgot-o2axaE2rOVWkw3Uj1E5Ai.jpg?r=9bb",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXosjEmJO1GOWG9nzrg3_-wj2iKAZawvdDgzhAYy9l29Z5XCv4WHmFyDfy4MW7YHmmxhvClVsl9X0Ij8BiOLr2QrdLJYeqTvHmua.jpg?r=5d4",
+ "year": 2026,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": 2,
+ "episodes_count": 20,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81576451",
+   "title": "موسم 1",
+   "episodes": [
     {
-      "name": "آنا كيندرك"
+     "number": 1,
+     "id": "81578015",
+     "title": "أوغي جونغ",
+     "description": "تواجه \"داربي كارتر\" صعوبة في بناء علاقة عاطفية مستقرة، إلى أن تلتقي بشخص جذاب في حفلة كاريوكي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfVZOIp1CiUZHg31Tv1hKz1q4v7TJH8Od__xT0x2Ei775gKi1OZ_lmZwNO61erPRLNk5b3pCHs7TB7E0qIRHx0ZSpa364KBPILvzBwrNBt4BZBbsETb27aOC.jpg?r=b14",
+     "url": "https://www.netflix.com/watch/81578015",
+     "duration_sec": 1868,
+     "air_date": "2026-02-19"
     },
     {
-      "name": "زوي تشاو"
+     "number": 2,
+     "id": "81578016",
+     "title": "برادلي فيلد",
+     "description": "بعد مضي عام على علاقتها السابقة المعقدة، تقع \"داربي\" في غرام مديرها المطلّق حديثًا، ما يجرّها إلى موجة جديدة من التعقيدات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQyVdv9XIp_jMJtfAoCJLUkLF9m43lr1A88xu8gcqeOS91kzb4Y7Fl3PPAwA1SpNECnq70tDiNfo0gHbuQdzN2jxcbwdqm2A0ecSsY1x1ZvoAV_LGs750ZJO.jpg?r=604",
+     "url": "https://www.netflix.com/watch/81578016",
+     "duration_sec": 2096,
+     "air_date": "2026-02-19"
     },
     {
-      "name": "بيتر فاك"
+     "number": 3,
+     "id": "81578017",
+     "title": "داني صاحب الهاتفين",
+     "description": "تصادف \"داربي\" حبيبًا سابقًا، فتغرق في دوامة من التساؤلات حول مصير علاقتهما لو استمرت وتبحث عن مشتّت يبعدها عن هذه الأفكار. وفي المقابل، تشكّك \"سارا\" في مستقبلها مع \"جيم\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdRtaN8MJKY5WMVK7-jz1k04zYAYDFEDRuqWmgbCh7kDcLXUeerwCb4L91ddGSG1KbCufxZIWRQ0341Xn2Jnt9CQBKzURLkSEhAr6tBS-NK1L0B9zLe1hC_h.jpg?r=c0b",
+     "url": "https://www.netflix.com/watch/81578017",
+     "duration_sec": 1668,
+     "air_date": "2026-02-19"
     },
     {
-      "name": "ساشا كومبير"
+     "number": 4,
+     "id": "81578018",
+     "title": "ماغنوس لوند",
+     "description": "بعد عدّة علاقات عابرة، تبدأ \"داربي\" علاقة جدية مع الطاهي الصاعد \"ماغنوس\"، لكن حياتها العاطفية معه تسلك منعطفًا غير متوقع حين يواجه انتكاسة مهنية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXvS1g4RLMKJ7faN0fMVN1fMR3rd0UU4jjv2VybZ_Po8gA1mbfHzKzrydkuG9285oLkIistteK6feQ9MnOZuVfFmCct8Qlz1QPSthSRVRc29B4fUiO2c0tXS.jpg?r=07d",
+     "url": "https://www.netflix.com/watch/81578018",
+     "duration_sec": 1942,
+     "air_date": "2026-02-19"
     },
     {
-      "name": "ليزلي مانفيل"
+     "number": 5,
+     "id": "81578019",
+     "title": "لوك دوشارم",
+     "description": "تلجأ \"داربي\" إلى الجلسات العلاجية وتتأمل في كيفية تعاملها مع الرفض، وتعيد النظر في أول تجربة لانكسار قلبها حين كانت مراهقة في مرحلة الدراسة الثانوية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABST0eO2azQzkp3FeSMlI4r3On8UnzRnKopfM37jlf-WqE5tWoY4bTc5n7pSYFHZbomMop2Bcw-UWstgiR3UrS3hgZq5rQXSopaTclhB7kFh3w8DnW1DYfy9X.jpg?r=b68",
+     "url": "https://www.netflix.com/watch/81578019",
+     "duration_sec": 1717,
+     "air_date": "2026-02-19"
     },
     {
-      "name": "وليام جاكسون هاربر"
+     "number": 6,
+     "id": "81578020",
+     "title": "ماغنوس لوند - جزء 2",
+     "description": "بينما تمرّ \"داربي\" بفترة عصيبة مع \"ماغنوس\"، تُعيد إشعال فتيل الصداقة مع شخص من ماضيها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVk3QGHsKKRubjuF5dSrQymBhi86xQxpvnfw9HS9MBGhTx2F4wCgiId4i1EeMB_Bxh9PXQVIP1bFyQOuJiKAJs8ovx1dSzsyJLtdEe2bpJOgYvsupqeuIswE.jpg?r=072",
+     "url": "https://www.netflix.com/watch/81578020",
+     "duration_sec": 2043,
+     "air_date": "2026-02-19"
     },
     {
-      "name": "جيسيكا ويليامز"
+     "number": 7,
+     "id": "81578021",
+     "title": "كلوديا هوفمان",
+     "description": "يلتئم شمل \"داربي\" مع والدتها بسبب حالة طبية طارئة، لكن تواجدهما معًا في نفس المكان يجبرهما على مواجهة حقائق قاسية حول علاقتهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABedQw8kvZgg4icqA8B4bNXawWpMCwV25Wdc-Dx48j3u0ExaC6kvvSw8KaQ4wDt1qqcMv70YQ4ipmnEPxiHEvkW6r01bHwzALBBBzkkZsIHs74-I6CqGQKFZQ.jpg?r=425",
+     "url": "https://www.netflix.com/watch/81578021",
+     "duration_sec": 1840,
+     "air_date": "2026-02-19"
     },
     {
-      "name": "كوميديان سي بي"
+     "number": 8,
+     "id": "81578022",
+     "title": "سارا يانغ",
+     "description": "عندما تذهب الفتيات إلى خارج المدينة لحضور حفل خطوبة \"مالوري\"، تواجه \"داربي\" صعوبة في التفاهم مع \"سارا\" التي تحاول الاستمتاع بحرّية، لكن الأمور تخرج عن السيطرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZcju19nSdYCdkfsW6rWYyqTByQucnUymZp5W8LBNQIkpwIlybPA7LBenMLDsZC0VLZTjmyXmXkySLELd4UxOXqL1KyH4aVKrj0N3edR0JMAI47UMg1tcCLG.jpg?r=e5b",
+     "url": "https://www.netflix.com/watch/81578022",
+     "duration_sec": 1797,
+     "air_date": "2026-02-19"
     },
     {
-      "name": "بانكي جونسون"
+     "number": 9,
+     "id": "81578023",
+     "title": "أوغي من جديد",
+     "description": "عندما تعيد \"داربي\" التواصل مع شخص من ماضيها، تشرق أمامها فرصة ثانية لتجربة الحب بكل ألوانه من جديد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcGQ_wpNo6Kcc5lXWnb5H_sXLs6AoW7ujhay9radWeKWt5gEpmoL0aK1n4-EbltfWp9o-l-_RZwDTnuxMpdoegHraBLdMEhf13n0AXQGkfNdbmoa3kNPHpHe.jpg?r=e9a",
+     "url": "https://www.netflix.com/watch/81578023",
+     "duration_sec": 1597,
+     "air_date": "2026-02-19"
     },
     {
-      "name": "كيث ديفيد"
+     "number": 10,
+     "id": "81578024",
+     "title": "الشخص المناسب",
+     "description": "تستمتع \"داربي\"، المرهقة من مسؤولياتها كبالغة، بالاختلاء بنفسها خلال حفل زفاف أحد أصدقائها، وهو ما كانت في أمسّ الحاجة إليه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZhPxxfoWIFy4U_UTKTwbqz0Hvwnn8nfQdK082x9lhIOxp3_90_oJDE6co35jxnepU8p2hNfVrn12tJfAuiALjLopyj82vVBfzfvUkDp13vBVxXZXQxiPpQd.jpg?r=371",
+     "url": "https://www.netflix.com/watch/81578024",
+     "duration_sec": 2216,
+     "air_date": "2026-02-19"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:16:00+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "81576452",
+   "title": "موسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81578025",
+     "title": "ميا هاينز",
+     "description": "يهتز عالَم محرر الكتب \"ماركوس واتكينز\" عندما يصادف امرأة جذابة في حفل زفاف \"داربي\" الذي أُقيم عام 2016… لقاء يهدد زواجه في نهاية المطاف.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWwGZu49y0-nAVL4tp-IoeTXN6m1WkTkUTQclXIHrBP-8iaduxAeAgeSHlk0lNTdu5qjc00PC5HItVM7KGidaaNXzxtYtlGjCHuDtMDMDBcFtM5V3u4JmcOK.jpg?r=fed",
+     "url": "https://www.netflix.com/watch/81578025",
+     "duration_sec": 2093,
+     "air_date": "2026-02-19"
+    },
+    {
+     "number": 2,
+     "id": "81578026",
+     "title": "بالوما",
+     "description": "يطيل \"ماركوس\"، الغارق في أزمته، إقامته في منزل شقيقته \"إيدا\" إثر معاناته في تقبّل واقعه الجديد. وبعد صدام مع \"ميا\"، يُقدِم على خطوة جريئة إلى الأمام.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbYNR7l7W1VOwzvvzM7D7Oz9QaVuTutxgXThHYvI4yC56MHoojpJongVwP_MaNppyneyc2QWC42dlFtOskMBNtrEFgPEvsddlI_7o5_pOaw6PhSae5y6BEVO.jpg?r=a7b",
+     "url": "https://www.netflix.com/watch/81578026",
+     "duration_sec": 1816,
+     "air_date": "2026-02-19"
+    },
+    {
+     "number": 3,
+     "id": "81578027",
+     "title": "ديستيني ماثيس",
+     "description": "تمنح الصدف \"ماركوس\" فرصة مواعدة فتاة يصطحبها إلى احتفال الذكرى السنوية لزواج والديه في \"ميشيغان\"، بينما تنزعج \"إيدا\" من حبيبتها \"كيكو\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWjLNH_XfqhzP05_jiiTSf9oMQaB09dv9xNVAihZVY7GG0R4gltLmrliTDT92foFu6wZtrAQKj05oFhFrDU_bH7U_v24n--jXz4DvxHWBOQ43HFLZiUGghw0.jpg?r=b84",
+     "url": "https://www.netflix.com/watch/81578027",
+     "duration_sec": 1617,
+     "air_date": "2026-02-19"
+    },
+    {
+     "number": 4,
+     "id": "81578028",
+     "title": "أولا أديبايو",
+     "description": "ينجرف \"ماركوس\" في علاقة مع الكاتبة المسرحية الصاعدة \"أولا\"، لكنه سرعان ما يبدأ بالتساؤل عمّا إذا كانت الأمور بينهما تسير بشكل أسرع من اللازم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQCsUZ75SnLxwdiv4NBQ_W7qyeEQgK12OY6hKLzOFUiy4vHlgFsDIIqyy2MGxs8TNhFnVGhCw7ic9_RXhiTjSdY-8PgHXuoxDxGHPAelko9UJEAeclV7EG0Z.jpg?r=da1",
+     "url": "https://www.netflix.com/watch/81578028",
+     "duration_sec": 1870,
+     "air_date": "2026-02-19"
+    },
+    {
+     "number": 5,
+     "id": "81578029",
+     "title": "بيكا إيفانز",
+     "description": "يحاول \"ماركوس\" الحفاظ على علاقة غير رسمية مع \"بيكا\"، الأمّ العزباء والناجحة... إلى أن يتلقى خبرًا يهدد بقلب حياة العزوبية المستقرة التي عاد إليها مؤخرًا رأسًا على عقب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQlURoBJxjoviE36GCcZNOk6TwcaLqTDS6zxGpNNJebMnyFgi6Tqm3f3JvTbtFA6EalTO1oREbl_gJA5e0kSx-E7FvUVG_5DmuTTDj35jt48viwiTiGgzV_5.jpg?r=5c7",
+     "url": "https://www.netflix.com/watch/81578029",
+     "duration_sec": 1547,
+     "air_date": "2026-02-19"
+    },
+    {
+     "number": 6,
+     "id": "81578030",
+     "title": "بيكا إيفانز جزء 2",
+     "description": "يلجأ \"ماركوس\" إلى أصدقائه وأفراد عائلته طلبًا للدعم بعد تلقيه الخبر الصادم من \"بيكا\"، ويتهيأ لمواجهة التغييرات الكبيرة التي قد تطرأ على حياته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYxetQ6jHLyisq772JP-BapxVvrAagzwxbrengAIeeIdb27BN85ljbk6uoQFVs3hbyfKdT3IJa8HdwdjhSed7KJ3QI994RD0R8N0ahTjSLnwk0WQuzFt0qF7.jpg?r=4d4",
+     "url": "https://www.netflix.com/watch/81578030",
+     "duration_sec": 1706,
+     "air_date": "2026-02-19"
+    },
+    {
+     "number": 7,
+     "id": "81578031",
+     "title": "سوزاني هايوارد وليون هاينز",
+     "description": "بعد أكثر من ستة أشهر من المواعدة، يستعدّ \"ماركوس\" و\"ميا\" للانتقال إلى المرحلة التالية في علاقتهما… إلى أن تعصف بـ\"ميا\" مشاعر معقدة عند زيارتها لمسقط رأسها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWRCVbjysBqqucStcxFMEYZurL1X-PH-abd0Rs4qSeN28Mv8Jmp7PDK3JQdYsNvyWZq8QZpBWOAE32eMdjd5vLqlauIRmbroewnaT90qbHISf9wUDkLAerXO.jpg?r=f81",
+     "url": "https://www.netflix.com/watch/81578031",
+     "duration_sec": 1781,
+     "air_date": "2026-02-19"
+    },
+    {
+     "number": 8,
+     "id": "81578032",
+     "title": "أوغي وكيان",
+     "description": "يقضي \"ماركوس\" عطلة نهاية الأسبوع في مخيم فاخر برفقة \"يوغي\" و\"كيان\"، لكن اكتشافًا صادمًا، إلى جانب تعثّر الرحلة، يتركه غارقًا في الخوف ويُزعزع ثقته بنفسه على نحوٍ عميق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbdDCyvB_RUJNupCMPRm7H16G7UPUY5HU5pLA7_96OmtI_EIz3vC0dVkNFwzy6PoOXiWoJ3Zh04Vc-TXKtIk0O3O1fxpUcONj0L09HxSnpF9XDfWuQlJxp4Y.jpg?r=93a",
+     "url": "https://www.netflix.com/watch/81578032",
+     "duration_sec": 1825,
+     "air_date": "2026-02-19"
+    },
+    {
+     "number": 9,
+     "id": "81578033",
+     "title": "ماركوس واتكينز",
+     "description": "يَعِد \"ماركوس\" نفسه بأن يكون عام 2020 مميزًا، لكنه يستقبل عامًا مليئًا بالأحداث والتقلبات. ووسط الفوضى، ينجح في تحقيق إنجازات شخصية عظيمة ويعيد تواصله مع \"ميا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABctjCs_vEY9YLLfmoDO4sKO_fESTHzQquTVCe8YHVuclMLHHfklJxM75DT7ToqwV9wmDTktvHrOAEf56N91PeVRJ8bUvGWLUWCcsXgqQ1tpKoeiMJKl2x6qg.jpg?r=a8d",
+     "url": "https://www.netflix.com/watch/81578033",
+     "duration_sec": 1522,
+     "air_date": "2026-02-19"
+    },
+    {
+     "number": 10,
+     "id": "81578034",
+     "title": "الخاتمة",
+     "description": "بينما يبحث \"ماركوس\" عن مهنة جديدة ويشهد تغييرات كبيرة في حياته، تمنحه سهرة نادرة خارج المنزل فرصة للتأمل في التقدّم الذي أحرزه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZYHL-tB5kAuxQqFpVBuEHiaEpmdpwiYan5z860F1Cp8znEPdurzjVQKkOzQuKHRKt5431neIfLGuReZmEjw5kMoBtoEbltRmpTZV4dhMA4Haxl3PzhP9akj.jpg?r=8e5",
+     "url": "https://www.netflix.com/watch/81578034",
+     "duration_sec": 1812,
+     "air_date": "2026-02-19"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "آنا كيندرك"
+  },
+  {
+   "name": "زوي تشاو"
+  },
+  {
+   "name": "بيتر فاك"
+  },
+  {
+   "name": "ساشا كومبير"
+  },
+  {
+   "name": "ليزلي مانفيل"
+  },
+  {
+   "name": "وليام جاكسون هاربر"
+  },
+  {
+   "name": "جيسيكا ويليامز"
+  },
+  {
+   "name": "كوميديان سي بي"
+  },
+  {
+   "name": "بانكي جونسون"
+  },
+  {
+   "name": "كيث ديفيد"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:17:47+00:00"
 }

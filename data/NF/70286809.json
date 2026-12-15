@@ -1,27 +1,815 @@
 {
-  "platform": "NF",
-  "id": "70286809",
-  "url": "https://www.netflix.com/sa/title/70286809",
-  "type": "series",
-  "title": {
-    "ar": "زيغ وشاركو",
-    "en": "Zig et Sharko"
-  },
-  "description": {
-    "ar": "يواصل الضبع الجائع \"زيغ\" محاولاته لالتهام حورية البحر \"مارينا\" على الغداء، لكنّ صديقها المخلص \"شاركو\" يهبّ دائمًا لإنقاذها في الوقت المناسب.",
-    "en": "Hungry hyena Zig keeps trying to eat Marina the mermaid for lunch, but her devoted pal Sharko always comes to the rescue in time."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSw3qQ3_zyL6_AFNdUmwuTeeFWim9nj2mV__GLWy3KtJfed5VZbvvLLTF4Cpa69KLMBWHoEG3OzQqrMpJ85gj82D8EU97AUimX2q.jpg?r=41e",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXoHwa4L8I1U7VpxY9N0WPwQvw9xBIwDM8GLpiPEieHk-8qk0pHT5-qRkEVc5VUfcT6I7hjAY-Iom_UgQ0K4mWgBrprFP9ICXVcj.jpg?r=81f",
-  "year": 2019,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:30:41+00:00"
+ "platform": "NF",
+ "id": "70286809",
+ "url": "https://www.netflix.com/sa/title/70286809",
+ "type": "series",
+ "title": {
+  "ar": "زيغ وشاركو",
+  "en": "Zig et Sharko"
+ },
+ "description": {
+  "ar": "يواصل الضبع الجائع \"زيغ\" محاولاته لالتهام حورية البحر \"مارينا\" على الغداء، لكنّ صديقها المخلص \"شاركو\" يهبّ دائمًا لإنقاذها في الوقت المناسب.",
+  "en": "Hungry hyena Zig keeps trying to eat Marina the mermaid for lunch, but her devoted pal Sharko always comes to the rescue in time."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSw3qQ3_zyL6_AFNdUmwuTeeFWim9nj2mV__GLWy3KtJfed5VZbvvLLTF4Cpa69KLMBWHoEG3OzQqrMpJ85gj82D8EU97AUimX2q.jpg?r=41e",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXoHwa4L8I1U7VpxY9N0WPwQvw9xBIwDM8GLpiPEieHk-8qk0pHT5-qRkEVc5VUfcT6I7hjAY-Iom_UgQ0K4mWgBrprFP9ICXVcj.jpg?r=81f",
+ "year": 2024,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 78,
+ "seasons": [
+  {
+   "number": 3,
+   "id": "81377087",
+   "title": "موسم 3",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81377090",
+     "title": "Welcome on Board",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUHvEmvJfvP6xEujrh3SPQJrOAo9MWfkg3vY3QDEAWXaFn3ZmKAYh0pOuAWByEPIbFrt9Zkm01XdrJYQAJbyFIIj4gr-LCCsd1IMo_Pzv96H8ExSrpfFw4IG.jpg?r=584",
+     "url": "https://www.netflix.com/watch/81377090",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 2,
+     "id": "81377091",
+     "title": "Daddy Cool",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb5yLMxkrNpInKtTgRA3mfJuCMN1KGLnmNMjrnSq988zy5jpv1jyckAD3MXNPeJ36LiD1wW93CG0oGnjq-kdZo7bvGhWHsuN-G9HA2bA_sXjsJeCd7z49J41.jpg?r=801",
+     "url": "https://www.netflix.com/watch/81377091",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 3,
+     "id": "81377092",
+     "title": "Nurse Marina",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWd_CYWs7hbjj2vI85wRSmRDy_kVT5H13UWfkpxy_2FProx6HChXPWvbtGhOWVxBughQy4bm6Ecsue31TnPyruT4Oy_X0a_yVyGY7vrQePtSuTxKhFyOJDd6.jpg?r=16d",
+     "url": "https://www.netflix.com/watch/81377092",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 4,
+     "id": "81377093",
+     "title": "Safety First",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYVHZTBv9rrNOEP8p9sMGZ8iB11BG2HkM8O83-o2SqEUT_3_PubDzTs4Yu2H7G94yhzXexxAOG1CQprZ0yQx5kWpkNYh4hkW3nZKnKqlrW6OYRteIe35A7QV.jpg?r=448",
+     "url": "https://www.netflix.com/watch/81377093",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 5,
+     "id": "81377094",
+     "title": "The Storm",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVYF3gi4RaOCNEv7nRuLuS6c6ClaiQpqjmIbxSiOuznKUmG78b_sYWgJcpM7Cw6XiRNr-th9eUaWCOH5-GaBnlwExBwAVwAiFdMPCTJs70kutKyIqE6P5ccQ.jpg?r=469",
+     "url": "https://www.netflix.com/watch/81377094",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 6,
+     "id": "81377095",
+     "title": "The Treasure Hunt",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABezb6swimsQ6xqjaS9CEHON-V0KdU_bqWh8pSeHP_gGGrjiHcUJed5P3NjoRNpkiFupHySFz0kTEde2PUIvX3-bXboYXwloFkimoeZeF42LDxV17OoPdhLx1.jpg?r=c47",
+     "url": "https://www.netflix.com/watch/81377095",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 7,
+     "id": "81377096",
+     "title": "Sharko My Hero",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfEQbbu_8ShM97WTU5xskLCvVlTwhXE-gopk1fkt81qKwwOPMEE5a5hU6zZ57vZq989184MM8pQ6m0wNSO9557tURlAbjl_woBpJBfk3HRd-etkyhrXGjUYI.jpg?r=3e8",
+     "url": "https://www.netflix.com/watch/81377096",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 8,
+     "id": "81377097",
+     "title": "Under the Sea",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUKnYdUgBcRgBtQVwRwAkgJfo2KXRzYsp0e0SPv9mVQEa9OVe75uwH0YtdRRMxYkBgudS7NLW6rIc7d-Uc95wgTJPUjUqrPS-aGHgGd12NvxGjG-YM1VJj_T.jpg?r=61d",
+     "url": "https://www.netflix.com/watch/81377097",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 9,
+     "id": "81377098",
+     "title": "Do Not Disturb",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdPmQCdFssPMe7plVvSIzlPg6HPhX6iNTyZBMeGWxY4MTHx8xZUCLdsYo89-SoyrjWQCMQ76ehN0uvEe9PAg__2Ucd1vzozbHHDI1iPBSh6S_kBBAhhcFayo.jpg?r=cb9",
+     "url": "https://www.netflix.com/watch/81377098",
+     "duration_sec": 467,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 10,
+     "id": "81377099",
+     "title": "Blindman’s Buff",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeLd2eX-BmiVaQtxcQcasFw-RTfqsbtx4hzZVMRyySUbJRMDIAY-lVT4jJUv8E8A_ouAt3GBOEALJ_EJtmNCsnprkjnKucC7vWQRmnaXkhxUYFaAKdrW1TYm.jpg?r=0e2",
+     "url": "https://www.netflix.com/watch/81377099",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 11,
+     "id": "81377100",
+     "title": "Zig the Gardener",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQbTQWuRnLKKKM4CWT5FumNKYhaJWDH7VLNVds5GCN82mmQa_B7UTNrgaC2APT173JWae5yCpy68ihiGHFdxydbXrsE7nxMG75tNd7NweuA0k0Nn_QsTM_RL.jpg?r=831",
+     "url": "https://www.netflix.com/watch/81377100",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 12,
+     "id": "81377101",
+     "title": "Garbage Galore",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeIw-dXhkZ_dUhXGkKrx6tOAoyrave7rInKZ-Unh19g3BBjLDziZ3ZKXF-1H8bVsmkiLVj-H4zL9R8bam1Kx_Hlm5i8dLuqoEGv7bq22OTadd18_mLlXcvQq.jpg?r=170",
+     "url": "https://www.netflix.com/watch/81377101",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 13,
+     "id": "81377102",
+     "title": "Freezing Buddies",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa0MwPHo5XQsCRjbc9UxPsQGx1bhHojmaeXBg7g2R5o8JViHnb4H6wEDYypHnV1ddjbxIO7HRUxeXYgF3uV_x9SUY7LBV8RejLzHBqgW3e-RHAK84n-OYGoC.jpg?r=0d2",
+     "url": "https://www.netflix.com/watch/81377102",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 14,
+     "id": "81377103",
+     "title": "Frosty Friendship",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQYP9M4tpo3YeRR1XJdm0xW17P-IHYAbhdWMGIhxEiXLvr7cRbHCrwiJSflDhij_fp2sboHtxHGmQ82EjGgBUqJwxMRHmIEv3te_4MmMA2v8ixYxIUhC2tOY.jpg?r=f60",
+     "url": "https://www.netflix.com/watch/81377103",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 15,
+     "id": "81377104",
+     "title": "The Maze",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSgTAOguKjhWd1e_cIzfLbsE89HaDJ3Ip2TOO6SGumcSA-GKN8_Qf7ilZ7BiGMc1SVYvxIP5CLZWJU7Bwy0OW5F0Is2fPkZId46cJc4c6vemIJ7uhftoZbnH.jpg?r=a05",
+     "url": "https://www.netflix.com/watch/81377104",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 16,
+     "id": "81377105",
+     "title": "The Parsley",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUlel_6MqvKsZciZY_O_CY8xKlgS93GXbNrGadZhXNxqtWFjLHDK-qNy-lVpghMtHT_3Vf8w_SdBTfHP_by4Iiz4M2m-YzZ5L4a8Q8z_WTHF4LQka81cZwFt.jpg?r=a78",
+     "url": "https://www.netflix.com/watch/81377105",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 17,
+     "id": "81377106",
+     "title": "Viking Love",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABewG6uUGNML5-vqxQoB7YX0_i7W0m4z-zxswOE-KQJt8h6qYQn75cpZy9Mks70tlGmm0JffUfIiXZYoZtMtZJwPihwP5TfgQ_AkLGsRNs5sWWY-92WnvHlBG.jpg?r=5c8",
+     "url": "https://www.netflix.com/watch/81377106",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 18,
+     "id": "81377107",
+     "title": "Hide and Squeek",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXBGmJt0EviPw4coK5n7dMf0P2XDIETQ34245URcmPrQp9hrrcRVb0oDiALDAse4KfAolvRl0TUfoftYgC-SZTDAyTal9zwGjYVAijWCkJtbO8EvrUH3l2mt.jpg?r=253",
+     "url": "https://www.netflix.com/watch/81377107",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 19,
+     "id": "81377108",
+     "title": "The Invaders",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABThWUu6jcE89lF4p3wOMt7HsuAoXVLDr_p7ZUB5uo8RdJQyWMBoD1s6dK3owXCXcQUod2THwXGDgYr4jrkgWiFSsf8GT38qCZukrfxj0Um4YQrYnKjqymN5r.jpg?r=15b",
+     "url": "https://www.netflix.com/watch/81377108",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 20,
+     "id": "81377109",
+     "title": "The Pranksters",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXSup4T6HMz_H7QZkh6-I4IQh_45dTek8_jjHT-UY4Uyp74ldWY0B6urZiCHTD6hjjXVUeyySL6jjVraXrKbCArTam5DRmspVAvP43PkU9-VcOpHzVnpM7yx.jpg?r=b41",
+     "url": "https://www.netflix.com/watch/81377109",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 21,
+     "id": "81377110",
+     "title": "Synchronized Swimming",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQn52qMq3CNcqgJSCqByHgoiRvhCtMOiqaQeNIP6CLehuA0Jn_hFfhNGXA4wyKPbJbtFF3UtdiuTAVp49E4fd41k5y1G6rAu0kTu_0c4_tNI5hG0rHxKlqio.jpg?r=7a7",
+     "url": "https://www.netflix.com/watch/81377110",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 22,
+     "id": "81377111",
+     "title": "Spotless",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdp486z2CLjoL1z6KgyEiq7-XuXb7LwqyEngYgQJva6JURIDoloYH32TPKtbFaqmOtiymzQjto9IltVFvvbRmnWG73AtGTA5Gul4L0D6AdQz6BT9z9BMkTuZ.jpg?r=0c6",
+     "url": "https://www.netflix.com/watch/81377111",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 23,
+     "id": "81377112",
+     "title": "Old Buddies",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRlG-Jwc8uXs6fl3uqqFV6p_ckv4h5IZewtUrwFOqKiakZx9liUROftbcMKIc0Xrf9ZxeJVrUBqM6h7VpGYfsPjKlg8oKVTsai2e7PcUR1Jo8ISE8nX9PGMW.jpg?r=4e1",
+     "url": "https://www.netflix.com/watch/81377112",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 24,
+     "id": "81377113",
+     "title": "A Hell of a Friend",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYk7mBztnfJpgWtrkpPRBsSTnyv8ocBrd20LnFFg1H4Z9lAZlTHheGBXAXwG_yi7TYBpr_9Jyei-TCPCJOxN3yNEIdEua5vslef7dxnR3R9DB1mxN_W7BulQ.jpg?r=191",
+     "url": "https://www.netflix.com/watch/81377113",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 25,
+     "id": "81377114",
+     "title": "Robot Craze",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYSdskh73xpksYSw30ynTtuZwph5c2V165U7JbTLHr0f_gLHtJ4jbI6D7ED4L909OGzjk6KPnkeEbU6ZPgnKW-7u77f4WS-29aaK63zQQWSB4Lw_wB8k4uaC.jpg?r=adb",
+     "url": "https://www.netflix.com/watch/81377114",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 26,
+     "id": "81377115",
+     "title": "Bionic Butler",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXEfUKLa8e0e5GfOHUsq8Q2AUESDD1I7O9LNZmdHCHzDVeUtifJLXv8glK2jEFd6pxjSXrLZfn2cJTOS6PqZBSmyJEQ6M3B_eypLSeiROnt-b8JlnB8y0RgE.jpg?r=279",
+     "url": "https://www.netflix.com/watch/81377115",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 27,
+     "id": "81377116",
+     "title": "Grounded!",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUs7h8QjmCOfTmbIEEHkc34ZfRvdNxHbdrK6UuWEBMmi9oRxE1gMPYrWuuv6xm7VxlHhjgSMcncBX_aTEQUwFhbRyqDshIRXsPe1sJ2Nz223i5dY-r0XDgSb.jpg?r=ded",
+     "url": "https://www.netflix.com/watch/81377116",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 28,
+     "id": "81377117",
+     "title": "The Kiss",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTnCs0Z0WpdFYC6ta3SONULn5LhnhjzykobDarIOJbbTdUlzi7IeTqv88ZHWpIxQTxDIFBXGvfk-FxCQinaiKh-r__FxYRFG0nNsGH7a7mHREXe9KqsUsyUv.jpg?r=5c3",
+     "url": "https://www.netflix.com/watch/81377117",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 29,
+     "id": "81377118",
+     "title": "A Beautiful Shell",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcCbFk2b3KhLfJN0Ezh3v8fWHl245k_tMh-T9KTjIiY51Nt-9PbScsgPr32u8sOEYyeOARNWDCqWznOmnWuklx6EYvhy2ZL6VmErHBm5eSaWyrAOP5AmEUlB.jpg?r=747",
+     "url": "https://www.netflix.com/watch/81377118",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 30,
+     "id": "81377119",
+     "title": "The Song of the Sirens",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfHAZKsVTMR8hOQx4I3BK4UJo6IvCdczvSRql7nardW1A2o_vKMgkacXHbu0xHB-Ebey0hoT_QT2S0PDyKkJ0oVkJTRoFHxApdkqYhVTw_5xZnh8GAtpKwcb.jpg?r=349",
+     "url": "https://www.netflix.com/watch/81377119",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 31,
+     "id": "81377120",
+     "title": "Hats Off to the Artist",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVGJHjzgzCmqBVtO17Tw8tCrt8fIXOccazt5okYqHxWNTD61V63BUAiGm4BhHjYwsmJksi4HueI2rFJv8nKE54ZIO01bcKIHwsPJM-m6A8SwC7qZ9WSDSxPU.jpg?r=4b5",
+     "url": "https://www.netflix.com/watch/81377120",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 32,
+     "id": "81377121",
+     "title": "A Star on Board!",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABT5Kof2F6vG6B5UJt2uAYqDmCPfXznK4mMOaLLYa-FL_PU1j8fVXcocHpi41Ln0YFOr8_8o1OKWHjN2NeQTyrpYB_8T5UylLLpHf960Srh0EkEq_bzoIJJzM.jpg?r=a77",
+     "url": "https://www.netflix.com/watch/81377121",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 33,
+     "id": "81377122",
+     "title": "Operation Santa Claus",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ0bp4iPtvsNQXewTxwHTRqjaUHqOouVgG58dAHMJQcXhlgHUaz8t6WlC4WTiF9J4iCW4hOGE1mug8PlxamZba8lqnhJfT2bLBJSgl1aOu6eAWwf9auirzE8.jpg?r=ecd",
+     "url": "https://www.netflix.com/watch/81377122",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 34,
+     "id": "81377123",
+     "title": "The Mermaid’s Feast",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWjjcWVQQKv8DtwX3KGCzYueBjU8oEaUOaEb22-EGqojpRAsQLfdEQyrIBWgdYUcVobno9oZEpI9ytNeoFhVbU-YccUNHVCCgq_BWLto_IfW1bhWmj0PUEfq.jpg?r=cd2",
+     "url": "https://www.netflix.com/watch/81377123",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 35,
+     "id": "81377124",
+     "title": "Atchoo!",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcnHB_QeOiYhNHtJoyMNsvEVM3N-sJxBDOcsmoy4O1760bUQ7uUx4FN0INgbk2A6v3xYTl_qqfKi7fzqCljHLzWtO8noZiCUmNcHjQdN4P1gTFX71Tij8JZs.jpg?r=77e",
+     "url": "https://www.netflix.com/watch/81377124",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 36,
+     "id": "81377125",
+     "title": "Virtual Attraction",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYyZOWlv7MJeSODoy-fE6XALJzhlEaExtbicNPX41pDjJQl1jDtdB-VeXpG9YcuHgzBhpU8R9XloNyHMVe3Hlcm5jt4X4VcEQ7xAd638hFG9alaMWAbr80OG.jpg?r=379",
+     "url": "https://www.netflix.com/watch/81377125",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 37,
+     "id": "81377126",
+     "title": "Rockstar Marina",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRCyctXAEQuFzr4PTRzQmAJPWESuCo0VZubCl6Z0QVLVZxcQpbYlGkaXXWnmnvS7fLR_-SiyeBzqJRaaP1Z3w1TuwjiU4M4dPU7eXoE4j18dlDWSoqDq6Ph-.jpg?r=d11",
+     "url": "https://www.netflix.com/watch/81377126",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 38,
+     "id": "81377127",
+     "title": "The Fitness Session",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRYN5kAuvBJF8yD_9Zi8QN3-10Itb4_ioQ_gwcU0B7N4C3jKd9Lz7QnPdfOe-Tk5F1et0WDhm3SpgjAJaDEOuN4g1tPvpQY00PfkVXThr9sKksUB7xKQK8_g.jpg?r=9cb",
+     "url": "https://www.netflix.com/watch/81377127",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 39,
+     "id": "81377128",
+     "title": "Sharko’s Best Friend",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaoJ-LmUw0FC3xp2P9b1HfttnTlnJ2h2fjt4C9IJumXbTzin06E7MZExEZY9f2EZN8x0dvITGeXZqLbiw1bUj9uStLyEs_Xksu5GzaIdGbgP0EvGa0S11nik.jpg?r=4bc",
+     "url": "https://www.netflix.com/watch/81377128",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 40,
+     "id": "81377129",
+     "title": "Zig’s Shadow",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbRnIuBENG5MVd5gVBE26-Tke_oeGZDF6QL-F1hA0NsyvVD6TiUR79_79Ose2v4pL6d9VYXO-UCkN7ReYujByn0Di5PDGVZ9dsoKkHk9G-f1BCdZwk6q11yL.jpg?r=f03",
+     "url": "https://www.netflix.com/watch/81377129",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 41,
+     "id": "81377130",
+     "title": "The Nap",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQYM0TajHuOlUEsJt_6akZ5IeKseUzrtoXipkHpJwTPo2C-eFEEOtZ9h6d1Q7TSwWg-HFybRulKQnmcqA7Op7Q1MIyqQ_9LnYzXJxz4UavuJLJ3V4wGDPsep.jpg?r=294",
+     "url": "https://www.netflix.com/watch/81377130",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 42,
+     "id": "81377131",
+     "title": "Sink or Swim",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYY9pcfZOM5j_5GEyXCm5-sJOp_ynyOo2Pl1yCoX8MNt0ZG1VJhK6L9SjFoduZ7L0QMytmPh6fNWCQmpJ7tPrvBlr5aZKpOd6TQubAF782u_5r0wn4G6CCP3.jpg?r=f5f",
+     "url": "https://www.netflix.com/watch/81377131",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 43,
+     "id": "81377132",
+     "title": "A Ball on the Loose",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABd7NJqpRixrdpVYvXkrAdkNix4EYWHMWJ1Sv8fCPjd33bqUm4mtHOksiDMMByHhwTOGuceGSvm3VYeRdP1eFThsGlHVpArmNGnP8yOu1xJvTHd9vd-Zm_dR_.jpg?r=368",
+     "url": "https://www.netflix.com/watch/81377132",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 44,
+     "id": "81377133",
+     "title": "A Castle Built for Two",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfGJ9v7l4rv5QShh5hMFq9rJ4WtYWdsMpM7hrfhQxh9JuvqFAqYtj5z5XusYD8jJtJqqadoTpp3PzbJ9QrDKQpaNwGnP3JFAoiHfLxoS-0wUK4P4WxSXBJQu.jpg?r=b61",
+     "url": "https://www.netflix.com/watch/81377133",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 45,
+     "id": "81377134",
+     "title": "The Serenade",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQlu_1yYplBpXZPJXN7JG5Sn0aYzyTEm1o19As-vV06QtFVbXZTCA9PSScMkux3psLfwsaqj1fq-DvPmPKy5XJJ66YtMhGBZLVVawaqsYClltSksMLixgCfl.jpg?r=a06",
+     "url": "https://www.netflix.com/watch/81377134",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 46,
+     "id": "81377135",
+     "title": "Best Girlfriends",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZnI07oY0HsSI0WEpD9wpekaU2RvTQWIZBXTAgSsi_WUsOnsopn_9ZV3dLR0DVWlwqyEIa_Q13bPSAJ69hN0crXRTkj0qwsCToNM52zfKG_sB6HQfXxLlvIr.jpg?r=830",
+     "url": "https://www.netflix.com/watch/81377135",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 47,
+     "id": "81377136",
+     "title": "My Buddy Bigfoot",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUK1N6YB0gRQh_pk1Ym0A5wHMl5NrBFn2P3hvGvigVgL1EcLvI_a4dF2qR5-Hk_P_SgsgTuM8cnNXmR86LoiYEedGzPFWtZuh6nf0PfdWHnvLfMeoPf8xSrg.jpg?r=663",
+     "url": "https://www.netflix.com/watch/81377136",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 48,
+     "id": "81377137",
+     "title": "A Brother’s TIFF",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABT1hevkh4f4RrHtl2gutHFmey_8OMbPGSL63of8AmBlzgOUTbqyTwOoOmKmKVaxy-L01tN33JQGE__C-ByUsBJtN0ttcWBl2Ykrmc6ouZs1fkKYGs7dtRPyy.jpg?r=177",
+     "url": "https://www.netflix.com/watch/81377137",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 49,
+     "id": "81377138",
+     "title": "The Diving Contest",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWwG2UKvGg9SlXv4W9uXFbK065BO2y98-zZGXwQ7rwWMdiIfLCx8hCu_ETi7rc87578LqSv7V6aaxSsTNgCdfVHKdpzofXOxcGg-AShl3vyT9xdeUDBYZZXr.jpg?r=d64",
+     "url": "https://www.netflix.com/watch/81377138",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 50,
+     "id": "81377139",
+     "title": "The Elevator Trip",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUymAi791BgH-D34fMiV5Bb1h0BzK543Nau0vS8S00uENs3ox-cFRMCy_0Ht458cRzKTHMUl-rGIrotuWk3uEIZyRHWtBH549y2A_UcIsrHHBy078IV2B98Z.jpg?r=961",
+     "url": "https://www.netflix.com/watch/81377139",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 51,
+     "id": "81377140",
+     "title": "Childhood Treasure",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYJHJTu874q_mYTCItTvXLRGBVpjQ-L59JhmlStU00xlGID_GRRq3p1JAUqrsKb6ajFJLRqkd8b-aM5Ii6xwIz10KNEUhsfBX-GkIjOqUxY0o4GSI4kSn0AD.jpg?r=05a",
+     "url": "https://www.netflix.com/watch/81377140",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 52,
+     "id": "81377141",
+     "title": "Foggy Day",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQu7IOWqWxxnt2vI-I60Wa1IfT1sPDWdhkKo9c356zRGSweCJdMblRpbzg7SP43T80C_L7CMLKOgdcQy-NMsf_Dbs8LX1_1gYQAMolFf5hx8nzQR7MRWTnjs.jpg?r=793",
+     "url": "https://www.netflix.com/watch/81377141",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 53,
+     "id": "81377142",
+     "title": "The Rival",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb8Fe7ruUiYRL2YyFfzzQ3O7KYz6H-cwv5844jwNtGm0t8sUvUNoUGvittaLhNkLr8OytnMgiX37Y7-kK7bs7W8crzTcY8QaGI_LA3_HTsouNB5fDPQGAa3l.jpg?r=d2d",
+     "url": "https://www.netflix.com/watch/81377142",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 54,
+     "id": "81377143",
+     "title": "Sharko on Ice",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcwWbnCYrcwoF36dKWKE_xxRHIrThnQ-UIpzpHfwKnoPkR5G_eEQxS5sCNQ-g7WOGgoj9s9_T5i9vmqPDCeRm55-fdXNSSI7wFe_ogEDTKEP9fh_HWkVpGRs.jpg?r=1e3",
+     "url": "https://www.netflix.com/watch/81377143",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 55,
+     "id": "81377144",
+     "title": "The Mime",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaAkafHSrC1JU2T5XJNksXfaaBOT2s7WTwf-SI5MS6u2BbnZA_yo09wRizv32r2KVqpUbxi37to7d78lGuLpRJ6F1w-dOEn9uxW0W7Ob9D3o9nuH8YTesZrA.jpg?r=903",
+     "url": "https://www.netflix.com/watch/81377144",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 56,
+     "id": "81377145",
+     "title": "Mobilemania",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABezcsPoEYGxjkSwLRGkRimAsXDFIA3VYmu8vlHvmWHRQEknzwg_ms1cdZsa3lA_YNBza5Sdz4MD7TVkRlFB6ZwmFQ1V6srFh0v3ucRgXyD7fOEky4pvnT0Qw.jpg?r=d02",
+     "url": "https://www.netflix.com/watch/81377145",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 57,
+     "id": "81377146",
+     "title": "Banana Peel",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSynbQRYQa_isviQT4G_sXc4lRl4BZRMeznYsRP_CyOamqa71MrqDwYFU3xliLD24nVKhL2cYSnyLfxYOAWlRaB0kcgdBOoybQuwQ71GlGACs9CFj-e2ALhu.jpg?r=066",
+     "url": "https://www.netflix.com/watch/81377146",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 58,
+     "id": "81377147",
+     "title": "Saturday Night Dance",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXzW6u35aX24CyVOz7o-4MxPDIqd80r7-LV-ZvXqBGaNZ9gcromfw28t6lErTAKDdij__UhtmZm3OKK7qKEZwKmLh8HKYx3a7FCzVcVfwjHrQfxHSvL_fjAU.jpg?r=25b",
+     "url": "https://www.netflix.com/watch/81377147",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 59,
+     "id": "81377148",
+     "title": "The Clairvoyant",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeuNvjJ14N638ZfCRqhRVUHCtjqIspYD0ajqFRXXxJ7Ef147DCURdtN0vbkt3S--LtoXVzE7zbR6dM0l7mxCM6IR2gnktnjNha7QWGG7CH3bhDLp8jGiyOG8.jpg?r=cbd",
+     "url": "https://www.netflix.com/watch/81377148",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 60,
+     "id": "81377149",
+     "title": "Lost at Sea",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWS_cIuguRBZ47vBuMJKlwSEGnbGIsiRhlH4y-KmKls9IFuYlcrPvTlYjmRXRJeU_wpq2e8IYOMmdnuigj54OTdo6F5CIdEBHzjf_qU8TWhrHTTZFoBNBOdH.jpg?r=a95",
+     "url": "https://www.netflix.com/watch/81377149",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 61,
+     "id": "81377150",
+     "title": "The Power of the Cape",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABROpi_EPQZ2kxpGCpH4uOOt7kkOVermOh_scG6Y8jEELOJ2_un6ayrt-qTyGdUoZr4V3AFuW5A75gEZVtG36_tjvbeOkVk1sXmDaNtJPx-UEiQDSUnezoBjA.jpg?r=8fc",
+     "url": "https://www.netflix.com/watch/81377150",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 62,
+     "id": "81377151",
+     "title": "The Rare Bird",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSeh3NHsW4zBqMYA1Y7RvAs2XeLCvFUav5yvaVmlTWo0L2bz9bATKiO6YZdNAmJmJIqXJAOd7_DYJoKs6-gIgfvggmJyzXSsG_rJwtL_UFVVv8qwQpMJ4tgk.jpg?r=a82",
+     "url": "https://www.netflix.com/watch/81377151",
+     "duration_sec": 469,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 63,
+     "id": "81377152",
+     "title": "Deafening Noise",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV5F82yPoNuAebNWhWDkPkaA73g6evAp01Gfdrici0jHrbn2Uds_VXVANp-t7mxxBXHRAlWWyAlB-pCQa8gJs6DiOXxAWz1EadgK1Bfgm3_c-R4Suq_m26zz.jpg?r=0dd",
+     "url": "https://www.netflix.com/watch/81377152",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 64,
+     "id": "81377153",
+     "title": "Daddy Bernie",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZHL3DDkuP7V-UziNFfSx2S4aogcNcPsGQlBx3iDJw7YAqfx48ti_TUk7_uhU1TiYiME0MBnOM1zQhFBEZqzgChhJUJPv6S_ZWjPDjxCUjA_sXcjMI4wOzgO.jpg?r=d7e",
+     "url": "https://www.netflix.com/watch/81377153",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 65,
+     "id": "81377154",
+     "title": "A Pearl for My Girl",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbXzfU65l1M_aKFrdv0gqNkiq8-bpn2fa3LvfE7_nTC0t5tiYxKR7N-TssN1WCaeF70ZZq7ANENIRVLZoDm3rtfal2cA29NCp-7On_RckLd-s0b26DOmRRwV.jpg?r=4cc",
+     "url": "https://www.netflix.com/watch/81377154",
+     "duration_sec": 469,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 66,
+     "id": "81377155",
+     "title": "The Boating Licence",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdnm_q_YPOzlPRv7BwPVGc4GnKH3wLRfZoKYfX7HHFFxHrE6kNna6fn9Dvur_UFZiP7mM6FaCDCZDCbTsWStqgAFkm-0dFtuvW2g9JlMO4qz4elUMd4NDZ2q.jpg?r=0ac",
+     "url": "https://www.netflix.com/watch/81377155",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 67,
+     "id": "81377156",
+     "title": "North Pole Movie",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRQbsUjgMY13uMobhBn0DeNHtHRYTtKiOEj2hVdsRGzNsYSYlHOP-IWGk6kq-Pmt8j9wwGUz9M-N-JBSyY9aJ2n6yFSMOmMO_ftt1YAJsRjMDYgDqye1obpP.jpg?r=2e9",
+     "url": "https://www.netflix.com/watch/81377156",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 68,
+     "id": "81377157",
+     "title": "A Pie Dream",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTyDRvFneDcmtsX1TtqxbXbRYIlPqjPO0AJLl-kAQu81R-uOzNP2NsiMsucQaoPBfGZ40AUfqSPprCcQEjlU9UB92m3JbqhLEtQF-wgtTLwSQ-swgOJ32lgN.jpg?r=9c9",
+     "url": "https://www.netflix.com/watch/81377157",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 69,
+     "id": "81377158",
+     "title": "Wide Awake",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUAefl1wm6uMIlNQrh_gnVu-O6HT47HUSzsRuiwJMa9x5HLuv4Pe_CkXohaSQvXg9PCQ2u4t9IOQz0Zz4KU2JOW23eWIsEZqt_YqRwWyeo6pLT3F12wVKyKb.jpg?r=f71",
+     "url": "https://www.netflix.com/watch/81377158",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 70,
+     "id": "81377159",
+     "title": "A Heroic Tale",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU-AUMjzq3rsYQW8feiDCjakjG4gOLM8hhAC0gUDUjAVovYXJHtESEKrJ-9OT6JPz5ncmgXaU_-9grF2diy36Xkfv6lIc5iNg4VY2AkBJsnbE7VttRN_cLJU.jpg?r=efd",
+     "url": "https://www.netflix.com/watch/81377159",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 71,
+     "id": "81377160",
+     "title": "Replicas",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABY2kr8srr72CsFk9lDw8UnMSyYSvFFi9nZkHs-9czkzjUegy7rJAUbYhaY8TP8n_2c-vz8fvKAQCXiFjbcX1iOGJipRiJKnyAjiD2kxR7mMbQ67r06AxpCWy.jpg?r=072",
+     "url": "https://www.netflix.com/watch/81377160",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 72,
+     "id": "81377161",
+     "title": "Mechanical Jaws",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbPdfKpuuFcxxYjCVla8EdVnvvF02xQ8tR7pxY_E0-Rc4pwXe0CVvKBinL-NfzXB0Qv0Zx5k7kHdQkTd1c781_7cyPrvqJVlTeusI3unO0X-RRWp9_34BZex.jpg?r=1e4",
+     "url": "https://www.netflix.com/watch/81377161",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 73,
+     "id": "81377162",
+     "title": "The Crosswalk",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABatYUIISRj45EyV0qP68V3H0somv1q1yxGY_nBPg_VfrfPQEO_JhRXW0wJWMsTjm1rcmSX_WjkNPhSLKpM2nN829eI8LIDB-Qld9vF218BATFrmkVQWUwS0Y.jpg?r=528",
+     "url": "https://www.netflix.com/watch/81377162",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 74,
+     "id": "81377163",
+     "title": "The Cloud",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRPA4WpQbvLd31Zf0F6TIf9ePXmluKx9XCOx0PHdSwGHJQ5Ll0AJZ8yUQG19ZU-l2BlQEON-m4-O7tnA1HNeTG3PKY3Mk0poOFohdQ8YLERkHKAiO24k10rG.jpg?r=e66",
+     "url": "https://www.netflix.com/watch/81377163",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 75,
+     "id": "81377164",
+     "title": "The Captain’s Evening",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABd2xDLFVgvIKBHgK5Qc-uMjMUjpqfWXJ8fTAp8bKWkzZm5H5tSdJ468SNVBP2-qx7GcWTyVp5ZYCVaYXFptZPUYh9_88cU3aCjtYFYgwre7h4_G_g0csoh3-.jpg?r=aae",
+     "url": "https://www.netflix.com/watch/81377164",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 76,
+     "id": "81377165",
+     "title": "Game Over",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcrpwk3EOuG60rBZKVSJ1BPoYhzyGhSD4JWX7HgvEy2lcOGz5Z8G_trpF73Z_eWak9t7tJs1Cqsy3Ec5gnJSi98jEqQaMR3uCK7Lz_42znXRM5ATExbMku3n.jpg?r=d2e",
+     "url": "https://www.netflix.com/watch/81377165",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 77,
+     "id": "81377166",
+     "title": "Titazig",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABd7yL8zsSzm3ivztReSX28dEDc3BdfTDUTMscvCQcVnsVJw5zXV-FMQfDH8Rx1Nqu-k5YnkWLOWoNEQCRXEGgqNJ8ykQNk5PBGkU731Hm-LM0tjuE8yAfZpO.jpg?r=382",
+     "url": "https://www.netflix.com/watch/81377166",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    },
+    {
+     "number": 78,
+     "id": "81377167",
+     "title": "Poseidon’s Visit",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSfk7Ag-6uGrq8W4D4DvU8sf84VyRHZ7YNVDnSx6W_XYYIVBg_ZU-KgKB-NtNe7Y-_ez3fctVuoUdxxFw--MydWWSR_oFpPfmU9e-CYu6eJe9iI_Gtj6Djo_.jpg?r=94f",
+     "url": "https://www.netflix.com/watch/81377167",
+     "duration_sec": 468,
+     "air_date": "2024-01-31"
+    }
+   ]
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:12:37+00:00"
 }

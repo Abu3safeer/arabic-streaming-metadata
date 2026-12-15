@@ -1,58 +1,553 @@
 {
-  "platform": "NF",
-  "id": "81249833",
-  "url": "https://www.netflix.com/sa/title/81249833",
-  "type": "series",
-  "title": {
-    "ar": "ملحمة فينلاند",
-    "en": "VINLAND SAGA"
-  },
-  "description": {
-    "ar": "بعد مقتل والده، ينضم الشاب \"ثورفين\" إلى العصابة المرتزقة التي قتلته، ويتحيّن فرصته للانتقام.",
-    "en": "After his father is killed, young Thorfinn joins the murderer's mercenary band and waits for his chance to enact revenge."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRBY-nSAGL_Ayk2zY9UqwtS_7ySl068qEUYrFpc2CBO2lDIp8Q1QBE1SwWSjYmd90PBBCwafBFuMdQnJWx3_P3AtRoR4qBT1ymLu.jpg?r=749",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABcqEhBpKBQioP6FGVItdD6qWfp0F45hJiA6RBAQynTLD3GGY2X9nFWngAz0N51GrcKg6ZRWALU2tLRb-iYAH5SLOOQ6NhBuGfqgC.jpg?r=5dd",
-  "year": 2023,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "81249833",
+ "url": "https://www.netflix.com/sa/title/81249833",
+ "type": "series",
+ "title": {
+  "ar": "ملحمة فينلاند",
+  "en": "VINLAND SAGA"
+ },
+ "description": {
+  "ar": "بعد مقتل والده، ينضم الشاب \"ثورفين\" إلى العصابة المرتزقة التي قتلته، ويتحيّن فرصته للانتقام.",
+  "en": "After his father is killed, young Thorfinn joins the murderer's mercenary band and waits for his chance to enact revenge."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRBY-nSAGL_Ayk2zY9UqwtS_7ySl068qEUYrFpc2CBO2lDIp8Q1QBE1SwWSjYmd90PBBCwafBFuMdQnJWx3_P3AtRoR4qBT1ymLu.jpg?r=749",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfF5o4KoPPDZwsTCSv0m27yUNBRrbsJNRycrOICzszIys_jWDGxcEi_ONls0ZwZ6V0DD_CiUXRlQSTBahFUcY6wHBceAk5nWUDR8.jpg?r=b06",
+ "year": 2023,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": 2,
+ "episodes_count": 48,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81249834",
+   "title": "موسم 1",
+   "episodes": [
     {
-      "name": "شيزوكا إشيغامي"
+     "number": 1,
+     "id": "81249835",
+     "title": "حلقة 1",
+     "description": "يتوق \"ثورفين\" الصغير لخوض مغامرة بمنأًى عن دياره في \"أيسلندا\". وذات يوم، ينقذ والده حياة شابّ مُستعبَد هارب عُثر عليه وهو مدفون وسط الثلوج.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVfwZ3BXXWwn85q2-zMdGCeZSTuwKV8_m86TtK8qnmqvT8ofsWZSSUZrByE-qnIYqpQZfJc38AJQTpFtHH7CEvJv5Jyphgrt4jfyBn6fXDgmgDJCmpE0YN48.jpg?r=e94",
+     "url": "https://www.netflix.com/watch/81249835",
+     "duration_sec": 1747,
+     "air_date": "2022-07-06"
     },
     {
-      "name": "يوتو إيمورا"
+     "number": 2,
+     "id": "81249836",
+     "title": "حلقة 2",
+     "description": "بينما تحتدم الحرب بين \"إنجلترا\" و\"الدنمارك\" عام 1002، يصل \"محاربو يوم\" إلى قرية \"ثورفين\" ويرغمون \"ثورز\" كي يعود إلى ساحة المعركة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR8HwKYB_iwc-K5TI6SUDUTxtv1ZsPdt7NaU0zaac89owFfYp2MMRl9ZVovgAvoeS2wrK_pY_pZoicMTdmPpRynWfo3gyCXdkfcx0Vgc69RDhu-5T8arDA9C.jpg?r=d9b",
+     "url": "https://www.netflix.com/watch/81249836",
+     "duration_sec": 1506,
+     "air_date": "2022-07-06"
     },
     {
-      "name": "كانيتشيرو ماتسودا"
+     "number": 3,
+     "id": "81249837",
+     "title": "حلقة 3",
+     "description": "يوافق قائد الفايكينغ المرتزقة \"آشيلاد\" على تنفيذ أوامر \"فلوكي\" بقتل \"ثورز\"، فيما ينطلق الأخير في رحلة بحرية مع جيش من الشباب متّقدي الحماسة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTPtpvoSnsbLO5wteBKTjFEfK61ypZS8qV8VCeyayWuyNo_B3bUJ_wsG2eyIqFZ4OsEjiczsuJBl3HEgErFEmdPmi3PwQb7wdg0kjjH3NrLzZxupJY4OLOOW.jpg?r=cde",
+     "url": "https://www.netflix.com/watch/81249837",
+     "duration_sec": 1506,
+     "air_date": "2022-07-06"
     },
     {
-      "name": "ناويا أوتشيدا"
+     "number": 4,
+     "id": "81249838",
+     "title": "حلقة 4",
+     "description": "خلال استعراض للقوّة الهائلة، يهزم \"ثورز\" وحده رجال \"آشيلاد\" ويعرض عليه عقد اتّفاق أملًا في إنقاذ جميع سكّان القرية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeHC4c1n8iMw5HzdIoA-6ukTRuwXxO_-9vYXL4v_lXWFjNfijPKJoq-amziJnTaHc8acx6UK7K-EU9NCVKmCfMaspyt_opQdfM9zq_O1jf02NAfcVlYjV-aB.jpg?r=a7a",
+     "url": "https://www.netflix.com/watch/81249838",
+     "duration_sec": 1506,
+     "air_date": "2022-07-06"
     },
     {
-      "name": "كينشو أونو"
+     "number": 5,
+     "id": "81249839",
+     "title": "حلقة 5",
+     "description": "يتسلّل \"ثورفين\" إلى فراش \"آشيلاد\" مدفوعًا برغبة عارمة في الانتقام وعازمًا على قتله أثناء نومه، بينما ينقل \"ليف\" الأخبار إلى \"هيلغا\" و\"إلفا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWBOQ_SmQ2hA5bjrFIqvLIy4JJb27faR75GfdqCCBU0Gy_8RAzFcr520XnEuXm0d9CI8xNExIl9KCV5t6vEULsS3D8jwVxstlAVno8CRJuY9QSjTc3K78J3n.jpg?r=d1c",
+     "url": "https://www.netflix.com/watch/81249839",
+     "duration_sec": 1506,
+     "air_date": "2022-07-06"
     },
     {
-      "name": "اكيو اوتسوكا"
+     "number": 6,
+     "id": "81249840",
+     "title": "حلقة 6",
+     "description": "يكتشف \"ثورفين\" معنى الحرب لأوّل مرّة وهو يقاتل إلى جانب رجال \"آشيلاد\"، ويصبح محاربًا قويًّا بدافع كراهيته لـ\"آشيلاد\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRFJAOztAOcEgIU2mdwGiPuwOPHUkYCngN_dJpYC4skLQ27dAr657d-AdUpqehOpZ0Roz57sGjVd3jGyrDEml94erXotxa3N4giMa2bHOkBrGZT_go5ZAs7w.jpg?r=d52",
+     "url": "https://www.netflix.com/watch/81249840",
+     "duration_sec": 1506,
+     "air_date": "2022-07-06"
     },
     {
-      "name": "هيروكي ياسوموتو"
+     "number": 7,
+     "id": "81249841",
+     "title": "حلقة 7",
+     "description": "تسنح لـ\"آشيلاد\" فرصة للحصول على كنز، فيقرّر الانضمام إلى مناوشات بين الفرنجة، ويرسل \"ثورفين\" البالغ ستّة عشر عامًا للتفاوض نيابة عنه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABT9OJ3nW0IaE_FhJL1e0S1URe6b4mByld-PFYRyLLCrlmpECN-nHMxd0J7yIs-O-PYlqIgf9gpqamarYjTfTGIkRABmd7ZCijRB-HNx9eZ7A29JYwSckhVMl.jpg?r=997",
+     "url": "https://www.netflix.com/watch/81249841",
+     "duration_sec": 1508,
+     "air_date": "2022-07-06"
     },
     {
-      "name": "شونسوكي تاكوشي"
+     "number": 8,
+     "id": "81249842",
+     "title": "حلقة 8",
+     "description": "يعود رجال \"آشيلاد\" إلى قريتهم للراحة خلال الشتاء. وبعد فترة وجيزة من وصولهم، يتيح \"آشيلاد\" لـ\"ثورفين\" أخيرًا المبارزة التي طال انتظاره لها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcRxXln3caa9dG3pZOwXIEHOxaOdVR1U178EJWyWv8SsQW5hvCrocu9-6Et67I_tYIOSBBZ6Bv5jn8rF2JsJEtOKyAHfnFVvv01VOAsffmbPVqBDtES2KQzr.jpg?r=597",
+     "url": "https://www.netflix.com/watch/81249842",
+     "duration_sec": 1506,
+     "air_date": "2022-07-06"
     },
     {
-      "name": "مايومي ساكو"
+     "number": 9,
+     "id": "81249843",
+     "title": "حلقة 9",
+     "description": "يهاجم الدنماركيون \"لندن\"، فيعرض \"آشيلاد\" على \"ثورفين\" مبارزةً أخرى إن استطاع قتل \"ثوركيل العملاق\"، وهو محارب عظيم هرب إلى \"إنجلترا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeRx32xVOiD_nGX_nq6zCil1BNMNHLBKZpsalvsbfpxrYhKBjMQUMKoiOAe30db-s5FNVXBn97AhaTVl-0azH-YD7bV4ZR9rXLRBNsyenTDADn2Tt3pi2Lao.jpg?r=b7d",
+     "url": "https://www.netflix.com/watch/81249843",
+     "duration_sec": 1506,
+     "air_date": "2022-07-06"
     },
     {
-      "name": "يو هاياشي"
+     "number": 10,
+     "id": "81249844",
+     "title": "حلقة 10",
+     "description": "يفكّر \"ثورفين\" في الوطن بعد رؤية والده في الحلم. وفي وقت لاحق، ينضمّ إليه \"آشيلاد\" ويتحدّث عن \"راغناروك\" وحالة تقدّم العالم نحو النهاية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABW-CN62sl4I5RLXqIK2I-zT0ZJDaH3LerybAom7ti2Ic2FTiTtOhlzha426Cg7jQgVj6EVQW6CAAelMzK2gSXYyPQC-6mGqvNVHwB2BOszuzrztqIKd8WzCQ.jpg?r=98f",
+     "url": "https://www.netflix.com/watch/81249844",
+     "duration_sec": 1506,
+     "air_date": "2022-07-06"
+    },
+    {
+     "number": 11,
+     "id": "81249878",
+     "title": "حلقة 11",
+     "description": "يتوق \"ثوركيل\" إلى القتال، فيبذل قصارى جهده لاستفزاز الجيش الدنماركي، ويصنع رجال \"آشيلاد\" ستارًا دخانيًّا كي يُنقذ \"ثورفين\" الأمير \"كانوت\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeDmKWYb7HE4u3K64vI8gILn-aceP2cWhksfmxZTL_Q4Sp3f-bWtTaMtK4YEagp0sZ_uyOklwVbdxos-LdygqAC75Zp6LscG5pRu3RORlfbEhHR4VggyQROo.jpg?r=b17",
+     "url": "https://www.netflix.com/watch/81249878",
+     "duration_sec": 1508,
+     "air_date": "2022-07-06"
+    },
+    {
+     "number": 12,
+     "id": "81249879",
+     "title": "حلقة 12",
+     "description": "يستمرّ \"آشيلاد\" ورجاله في الفرار من \"ثوركيل\". وعندما يتوقّف عند نهر \"سيفرن\"، يطلب من رجل عجوز تسليم رسالة بأقصى سرعة ممكنة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABabsn3Z8XwMh9603easRdiXAGlOch2zuEpf2VTltnKPO4I4vE-vCUVAEac5Nn96kOhnhlkUr3wzKnNHYm8M5tUxvu8SzD1bSoL9-dKHDvrUhNVHaw0-JetPF.jpg?r=29b",
+     "url": "https://www.netflix.com/watch/81249879",
+     "duration_sec": 1506,
+     "air_date": "2022-07-06"
+    },
+    {
+     "number": 13,
+     "id": "81249880",
+     "title": "حلقة 13",
+     "description": "يجد \"آشيلاد\" ورجاله أنفسهم مُحاصرين فجأةً عند وصولهم إلى مملكة \"بريكينيوغ\"، لكنّه يكشف عن نواياه الحقيقية حين يتفاوض مع مبعوث المملكة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbCG2rI1IvCW4qjNZKyj4lI3zwQuCCuxIpBtNQ65SwDlJoMPx3SDMIFwJh4P2g0kgBHA9Ym-ZoabDZkv2Ugi7eXwJcySz_gKZ65gIqFfm-oilnwwWCARBO7q.jpg?r=141",
+     "url": "https://www.netflix.com/watch/81249880",
+     "duration_sec": 1506,
+     "air_date": "2022-07-06"
+    },
+    {
+     "number": 14,
+     "id": "81249881",
+     "title": "حلقة 14",
+     "description": "تتسبّب عاصفة ثلجية في تعقيد الأمور أمام \"آشيلاد\" ورجاله وهم يعبرون \"مرسيا\"، ثمّ يعثرون في طريقهم على قرية تُخزّن المؤن لفصل الشتاء.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABY8HmPv_12oTM4chrO4rIcu1QCGIZMcbTP6REIoOPJ6xZJ20OMD0uFzW8UNLvfjEI62yJLtSOYszw3R_8B1oEcIQgwHb0-20RDbvxFPq1-Wa8NpWBQG0xmpA.jpg?r=b8d",
+     "url": "https://www.netflix.com/watch/81249881",
+     "duration_sec": 1506,
+     "air_date": "2022-07-06"
+    },
+    {
+     "number": 15,
+     "id": "81249882",
+     "title": "حلقة 15",
+     "description": "يسمع \"ثوركيل\" أنّ النبلاء من الإنجليز يرغبون في الاستسلام. وبينما هو يعيش حالة حزن على نهاية الحرب، يتلقّى معلومة تُثير اهتمامه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeR0MtY5o55enwPQYFjmvKxZG75iGHarujGC-VMEpSqjQqD573aVPcsDh54VOSKRuzWFnT66jiUjEdBC2m7TglFUr0ZCjgrNUcN9Q_XBSNkBtVCuBdK7QA4Q.jpg?r=add",
+     "url": "https://www.netflix.com/watch/81249882",
+     "duration_sec": 1506,
+     "air_date": "2022-07-06"
+    },
+    {
+     "number": 16,
+     "id": "81249883",
+     "title": "حلقة 16",
+     "description": "يعذّب \"آشيلاد\" ورجاله قائدًا إنجليزيًا للحصول منه على معلومات، فيما يسيطر القلق على المجموعة بعدما تعلم باقتراب \"ثوركيل\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf1NVpBdtDyJ-lcT9HAMpwUvw49rXnp1_SLPb9X4WXAMzP2HG5c9MnhUuGGKxEcwyOg2iqfR-QfUisCZxTE_-v_CAKeyuTpO8WFXcRAPqny-NG_TMpzZhhlD.jpg?r=ee8",
+     "url": "https://www.netflix.com/watch/81249883",
+     "duration_sec": 1506,
+     "air_date": "2022-07-06"
+    },
+    {
+     "number": 17,
+     "id": "81249895",
+     "title": "حلقة 17",
+     "description": "يتمرّد عدد كبير من رجال \"آشيلاد\" ويعقدون العزم على تسليم الأمير إلى \"ثوركيل\" لإنقاذ أنفسهم، فيما يصل \"ثوركيل\" أخيرًا في غمرة الفوضى.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdJ56Msr3IvbnH0X1IQA-nSqUzVgkCAQUDLYwsRvO5UgYCP83hZmr4SvpFVLft1dhLA7GWIs8thmiBe9Z_CjgTCHWyYtCfDS7tatofXct4p7sx48kx5Xr2ci.jpg?r=679",
+     "url": "https://www.netflix.com/watch/81249895",
+     "duration_sec": 1506,
+     "air_date": "2022-07-06"
+    },
+    {
+     "number": 18,
+     "id": "81249896",
+     "title": "حلقة 18",
+     "description": "أثناء مبارزتهما الشرسة، يكتشف \"ثورفين\" أنّ \"ثوركيل\" على معرفة بمن هو والده. وفي الوقت ذاته، يراود \"كانوت\" حلم ويتمنّى ألّا يستيقظ منه أبدًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRKF6VPcFfoKHm6c9NNmy0KECKk_jawPySqpmx7BnsH7CpmytsOZAEk_MuKFO3Bykgzxn604BN8ZxhogHB6H1u_IyBYEBaq7ANqo9FeBYHFb3DZX9445Znfs.jpg?r=56c",
+     "url": "https://www.netflix.com/watch/81249896",
+     "duration_sec": 1508,
+     "air_date": "2022-07-06"
+    },
+    {
+     "number": 19,
+     "id": "81249897",
+     "title": "حلقة 19",
+     "description": "يقوم \"آشيلاد\" بعلاج \"ثورفين\" المصاب بجروح بالغة ويقدّم له النصيحة بشأن المبارزة، ويروي \"ثوركيل\" أحداث الليلة الماضية التي رأى فيها \"ثورز\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVRjkTJXs9xhUsQPyKp9ngOu3ONEyw4s05g8d2bkvOwMgrjZovd__jnj1SlSY5OP2YVlTNjrXDcfJH8uhly6LCbbRhr2adSLkHiWbx5axeUeaCyvdckSHVWY.jpg?r=110",
+     "url": "https://www.netflix.com/watch/81249897",
+     "duration_sec": 1506,
+     "air_date": "2022-07-06"
+    },
+    {
+     "number": 20,
+     "id": "81249898",
+     "title": "حلقة 20",
+     "description": "يعود \"كانوت\" وأتباعه الجدد إلى \"غينزبورو\" لمقابلة الملك \"سوين\"، بينما يضع \"آشيلاد\" و\"كانوت\" خطّة لاغتيال الملك.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABY9cmHhoSyfrGKbI8H3hJi2igwoZZaan23jpDDOanVqtxVISU4CwGbkF5izy3zP5mRPA3SyERxIj-cOYT4a3nlHGa2kz4QJeRmRvgPuVIfS5KmeQJMFCXTXW.jpg?r=7f8",
+     "url": "https://www.netflix.com/watch/81249898",
+     "duration_sec": 1506,
+     "air_date": "2022-07-06"
+    },
+    {
+     "number": 21,
+     "id": "81249899",
+     "title": "حلقة 21",
+     "description": "يرسو أتباع \"كانوت\" في بلدة \"يورك\"، حيث ينفّذ \"آشيلاد\" مخطّطات متعدّدة، ويصادف \"ثورفين\" شخصًا يعرفه منذ الطفولة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbqNLLVdLD0BXCjpQGFnJlEgycxPtE1j7Vgn9KbZmtZkYYhhVHL7W17CTKBFi2UPQyGyhSjPaFojJXl0HGTyL0ql_YIuaUcMEy4w25FniwmFtD_hOimE-IJT.jpg?r=10d",
+     "url": "https://www.netflix.com/watch/81249899",
+     "duration_sec": 1508,
+     "air_date": "2022-07-06"
+    },
+    {
+     "number": 22,
+     "id": "81249900",
+     "title": "حلقة 22",
+     "description": "يتقاتل الثنائي \"ثورفين\" و\"آشيلاد\" مجدّدًا. وبعد تردّد \"ثورفين\" في الهجوم، يلقي \"آشيلاد\" سيفه بعيدًا ويتحدّاه بيديه العاريتين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYpd5Y8IR-GqxQiBHow7QWE8zL0j9C4C1PDmi_IfLBuGmVpqxrJheHqBHEMHAiRNV491law3Cnd2d3MlAm3f8GvG-O5xU695GMrxY6cKMt7tZwoR-8eyy0ht.jpg?r=136",
+     "url": "https://www.netflix.com/watch/81249900",
+     "duration_sec": 1506,
+     "air_date": "2022-07-06"
+    },
+    {
+     "number": 23,
+     "id": "81249901",
+     "title": "حلقة 23",
+     "description": "يباغت تصريح للملك \"سوين\" المقاتل \"آشيلاد\" في \"المجلس الملكي\"، ويُلقَى القبض على \"ثورفين\" بسبب إثارة الشغب في البلدة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUrxgo1T3GUQ3QqRqPsG7iDuFAmDbszk6TxSNBrG0zBg8ykb2K55l39T19ASWtkuMQWz1bnRqODo4Dh_AWf4Iqbo5tDMzq7ZBV7N6UOEp08MIuqxLujEg0sP.jpg?r=f80",
+     "url": "https://www.netflix.com/watch/81249901",
+     "duration_sec": 1506,
+     "air_date": "2022-07-06"
+    },
+    {
+     "number": 24,
+     "id": "81249902",
+     "title": "حلقة 24",
+     "description": "يجثو \"آشيلاد\" أمام الملك محاولًا إثناءه عن قراره بغزو \"ويلز\"، ويستعدّ \"ثورفين\" المهزوم للعودة إلى وطنه \"أيسلندا\" مع \"ليف\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSrJ9gd7hC1kOa2C01v7Gckm7pEOpjjbwBJU1H8xM03QgBglE_i9IaeCqlQ9fLl3MtLVNG2AfEnVZom9R3LJ-p2NYrUivC0ITelgfAfxuYt4hSrbolB_QUcO.jpg?r=d5d",
+     "url": "https://www.netflix.com/watch/81249902",
+     "duration_sec": 1506,
+     "air_date": "2022-07-06"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:46:15+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "81278466",
+   "title": "موسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81310455",
+     "title": "عبد",
+     "description": "يعيش \"أينار\" بسلام في شمال \"إنجلترا\" مع أمّه وشقيقته، لكنّ قريتهم تتعرض لهجوم في أحد الأيام.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQMhK-cVDe-TUrrv7mfnRyl671rTDQ2_GIMu4n7eXKiSZ7t0PJ3VT8D6NBCfzMo-AA7N_PfuVVOGMvcPZE3H9DgFJ2QSLK27NRQc_J_dhD5fkf7Hx0mqM3kh.jpg?r=9dd",
+     "url": "https://www.netflix.com/watch/81310455",
+     "duration_sec": 1587,
+     "air_date": "2023-01-09"
+    },
+    {
+     "number": 2,
+     "id": "81310471",
+     "title": "مزرعة كتيل",
+     "description": "يُؤمر \"إينار\" و\"ثورفين\" بتحويل غابة برية إلى حقل قمح. وفي حال نجاحهما، ستتاح لهما الفرصة لشراء حريتهما بنفسيهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTNgiHCpFHXr3X248vHlYkB-J3uY-c7sQPE-kWbUcjPI2_i2VUgbd_lFGt_TGtMMPcjBVaNYMY5sSo89vJjDTkZU4RjP449nhwzWDfzGq3yYXu04ICwreYmy.jpg?r=e48",
+     "url": "https://www.netflix.com/watch/81310471",
+     "duration_sec": 1589,
+     "air_date": "2023-01-16"
+    },
+    {
+     "number": 3,
+     "id": "81310472",
+     "title": "الثعبان",
+     "description": "يُقنع حارسا المزرعة ابن \"كتيل\" البالغ من العمر سبعة عشر عامًا بأنّ عليه أن يقتل أولى ضحاياه ليصبح رجلًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVuH6bbPuK89N_J71S1BQUwfcu-typFb4GEKeYdWInBmE3Mzk-hvM6e51X1tSWpRmq3YuEE4dIiF4PAg9OKeG-qvKZs2sqaXVWrpBiJdmp3w2-krXn1KF-Q4.jpg?r=474",
+     "url": "https://www.netflix.com/watch/81310472",
+     "duration_sec": 1587,
+     "air_date": "2023-01-23"
+    },
+    {
+     "number": 4,
+     "id": "81310473",
+     "title": "الصحوة",
+     "description": "عقب كل ما حدث، يستفسر \"أينار\" من \"ثورفين\" عمّا إذا كان قد خاض قتالًا في أحد الحروب… أو إن قتل شخصًا في يوم من الأيام.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWJPsnm18h2CrwIL7gUtM4jgpweQDGyEvtgJpB4iMWwFL6hqMcyqkaxb4aONQE6SwOddn9KP31i6Jt8_xAh6LNn9HopBePo1qdMfsqEhB1A4vMVtFCNRUETG.jpg?r=64e",
+     "url": "https://www.netflix.com/watch/81310473",
+     "duration_sec": 1587,
+     "air_date": "2023-01-30"
+    },
+    {
+     "number": 5,
+     "id": "81310474",
+     "title": "الدرب المُلطّخ بالدماء",
+     "description": "عقب التغير المفاجئ في الأحداث، يتعيّن على \"كانوت\" اليافع أن ينهض ليستعيد عرش المملكة التي تقلّصت رقعتها وتتعرض للهجوم باستمرار.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABS-jfOgDY_KC3-e-gHr2sT0tMVUhMQTHiRMG7-7WJLyEJbrs4Y_hc7Balcp9BPgWPfMHVyUzp4v3ajr5fogDXIUwl0A4vJrBRAcNQCwG2GcklaQmhHxeMmg5.jpg?r=2df",
+     "url": "https://www.netflix.com/watch/81310474",
+     "duration_sec": 1587,
+     "air_date": "2023-02-06"
+    },
+    {
+     "number": 6,
+     "id": "81310475",
+     "title": "أنا أحتاج حصانًا",
+     "description": "يعمل \"ثورفين\" و\"أينار\" بأقصى طاقتيهما لإزالة الغابة، لكنّ قدراتهما محدودة دون اللجوء للأحصنة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTwPIFzl5U4yEeoU5r_0KL-x1KviZq8gF0kfVVQyBq4cLfgRmGKwkoOWwokHJNWE79y3Qlg7--CD-iiBScsjTx70OtOBoVLKhOy9qUQo3qSmsNpHsqSAEsZP.jpg?r=add",
+     "url": "https://www.netflix.com/watch/81310475",
+     "duration_sec": 1587,
+     "air_date": "2023-02-13"
+    },
+    {
+     "number": 7,
+     "id": "81310476",
+     "title": "كتيل ذو القبضة الحديدية",
+     "description": "بينما يستمرّ اللصوص في سرقة الطعام من مزرعة \"كتيل\"، يعود \"ثورغيل\"، ابن \"كتيل\" الأكبر، إلى المنزل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYvUvZWdD9BAKl8BW2rONTtDti83JPUTgbZPxDziHs_Z_QWb-_6LhBDu-zujmF7vNV3V9h__195chIuzQ-RQJW3tGWX-ydmhg60xzjxhJJV-331WAXsEwXCG.jpg?r=592",
+     "url": "https://www.netflix.com/watch/81310476",
+     "duration_sec": 1587,
+     "air_date": "2023-02-20"
+    },
+    {
+     "number": 8,
+     "id": "81310477",
+     "title": "رجل بلا هدف",
+     "description": "تراود \"ثورفين\" الكوابيس كل ليلة تقريبًا، لكنه لا يستطيع أبدًا تذكّر ما حلم به... وهذا يزعجه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZgwIK637_TQiMnE5XISEKJMT6hCbVYEYn3G5eY-bH7NkoY9OXe6v5hEtWSLAB4fmXkgJp40xtBgqJdsZPU1OiNwQH_4XKQyfqyHiouFezq_pU8RDdGW36n-.jpg?r=4b8",
+     "url": "https://www.netflix.com/watch/81310477",
+     "duration_sec": 1585,
+     "air_date": "2023-02-27"
+    },
+    {
+     "number": 9,
+     "id": "81310478",
+     "title": "قَسَم",
+     "description": "يستيقظ \"ثورفين\" في مكان يعمّه الهدوء والسلام ويرى والده مرّة أخرى، ولكن سرعان ما تأخذ الأمور منعطفًا مظلمًا فيضطر إلى مواجهة ماضيه الأليم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABe1E2G28-lgtbsyb7d59kFd_2aP_deaYk8ZE5qzFl4WSSmw3vBy0YWnz4aTB81GrkQMOLOdGM8cVzgFVVQntrXkETnv-T81GbGBiPjAWCxtLl25clgWeaZt3.jpg?r=510",
+     "url": "https://www.netflix.com/watch/81310478",
+     "duration_sec": 1585,
+     "air_date": "2023-03-06"
+    },
+    {
+     "number": 10,
+     "id": "81310479",
+     "title": "رأس ملعونة",
+     "description": "أخيرًا وبعد ثلاث سنوات طوال، يقطع \"أينار\" و\"ثورفين\" الشجرة الأخيرة في الغابة. وبقلوب يسكنها الأمل، يتحدثان عن المستقبل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZlaWJ0NNbXMcwFq0thYmVldRhyzk1gLxcNu-jsmy_dCxDpBsxbqC7sUlu-Zhg3d52Ft34s6aryDpiauqjvXgZqRd-gg9UpBIVQS1pbn7FMucFf8Y2qQp8A7.jpg?r=a5b",
+     "url": "https://www.netflix.com/watch/81310479",
+     "duration_sec": 1585,
+     "air_date": "2023-03-13"
+    },
+    {
+     "number": 11,
+     "id": "81310480",
+     "title": "الملك والسيف",
+     "description": "في \"يلينغ\"، يلتقي \"كتيل\" و\"ثورغيل\" و\"أولمار\" رجلًا يُدعى \"ليف إيركسون\"، والذي يبحث عن \"ثورفين\"، ابن صديقه المقرّب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYvluUkAHjMwQZHFCLTphcMWE_X-7w1cFrsL0xeDNwcptB18CytrPbbI9fgQbcbSw1EDZesYIaNQdNQ2Xz0q51ZMibV2uTerPrZfSngZiRU0VQ6BOkgjzxMX.jpg?r=6c4",
+     "url": "https://www.netflix.com/watch/81310480",
+     "duration_sec": 1585,
+     "air_date": "2023-03-20"
+    },
+    {
+     "number": 12,
+     "id": "81310481",
+     "title": "من أجل المحبة الضائعة",
+     "description": "يشعر \"أولمار\" بإهانة من رسول \"كانوت\"، فيتولّى زمام الأمر بنفسه بعد تحريض من أخيه الأكبر \"ثورغيل\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeL7mTG3Ivd1Fb3HxVR7DLbQHbmfK20PaTlo8RWylsdRc96bgwDWXbaJzdDDyS2C_JHOaZRp6CJ2nipwEtlXhTMLBdXzxD--Bx4THXyhYL8kvy1V8SuF8Z0Y.jpg?r=239",
+     "url": "https://www.netflix.com/watch/81310481",
+     "duration_sec": 1585,
+     "air_date": "2023-03-27"
+    },
+    {
+     "number": 13,
+     "id": "81310483",
+     "title": "سُحُب سوداء",
+     "description": "يصرح \"أينار\" بأنه حتى إذا نال حريته، فهو يرغب في البقاء بالقرب من \"أرنيد\". وتتناهى إلى مسامع \"ثعبان\" أخبار عن عبد قتل أسياده ولاذ بالفرار.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbVvfSrWONqXKqtLzQXKEiGUjbaFBNzJF2O0HutIFNlLygEtJ2CuWHbmSPCY8WekqEXIBrpV123NqAZjwiVme4G9KAFP8EkONBgj9xGEVx39_L6WLjefcbWJ.jpg?r=a6a",
+     "url": "https://www.netflix.com/watch/81310483",
+     "duration_sec": 1583,
+     "air_date": "2023-04-03"
+    },
+    {
+     "number": 14,
+     "id": "81310484",
+     "title": "الحرّية",
+     "description": "يظهر عبد هارب في مزرعة \"كتيل\" ويزعم أنه زوج \"أرنيد\"… ولكنه يجد نفسه في مواجهة \"ثعبان\" قبل أن يتمكن من تحريرها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYNcuGFuAPp2FNLuo4b0MX8aVhWnGliYHm7KzXt2dMtMEg2aUcXWttri2UflcBU0Goarkkvqs58y7n1L6oViJQFkn11iR0HHjBi1NjdS0fStbL-k1HZ3t3rU.jpg?r=e34",
+     "url": "https://www.netflix.com/watch/81310484",
+     "duration_sec": 1585,
+     "air_date": "2023-04-10"
+    },
+    {
+     "number": 15,
+     "id": "81310486",
+     "title": "العاصفة",
+     "description": "تأتي \"أرنيد\" إلى الحصن حيث يُسجن \"غاردار\"، فهي تريد أن ترى زوجها وتداوي جروحه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbBSPDpehQy-cN1Kw0xaRy8Oi6AZXYdn71iy0gg13S6awQWFRPt_9AvC3aZaK5QcNtp-aED0Y70fOy10jlZ41uDRC-5drAkYyydaxrisz1CCCKK8ri9o8Tje.jpg?r=32b",
+     "url": "https://www.netflix.com/watch/81310486",
+     "duration_sec": 1585,
+     "air_date": "2023-04-17"
+    },
+    {
+     "number": 16,
+     "id": "81310487",
+     "title": "السبب",
+     "description": "بينما يكثف \"الثعبان\" مساعيه في البحث، تخبر \"أرنيد\" كلًا من \"أينار\" و\"ثورفين\" بكل ما فعلته، فيَعرِضان عليها المساعدة بالرغم من إدراكهما للمخاطر المحتملة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABacM7SDz3fOCFQW8CxDHPviJOQpYSStdhCd3mBlDoN2RxQMrohkdfaPwpIJ7OPX-g9LKeSY4gMoZtVrhB25G3GXJg5uDgmO_1WHvQhuiFEEdJ_EjCj0b43yK.jpg?r=7e4",
+     "url": "https://www.netflix.com/watch/81310487",
+     "duration_sec": 1582,
+     "air_date": "2023-04-24"
+    },
+    {
+     "number": 17,
+     "id": "81310488",
+     "title": "العودة إلى الديار",
+     "description": "يهجم الثعبان بسرعة ليفاجئ \"ثورفين\" بخفّته وسلاسة حركته، وفيما يصارع \"غاردار\" جراحه وهو مطروح أرضًا، يتذكر الحياة التي عاشها مع \"أرنيد\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVddaLgdQFTADIovWt0rhf_1Oi0B3zH0I0R0_Co_5dSxD9aaMEx65BnPVhfLWRqvaGQ31pni4NuLJ34-ueoRTcAkCBtwFxdU4oGOtcenFMAagnR7p7S4lYtP.jpg?r=b84",
+     "url": "https://www.netflix.com/watch/81310488",
+     "duration_sec": 1585,
+     "air_date": "2023-05-01"
+    },
+    {
+     "number": 18,
+     "id": "81310489",
+     "title": "الإجراء الأول",
+     "description": "بعد عودة \"كتيل\" المنهك إلى دياره حيث مزرعته، يبدأ البحث عن \"أرنيد\"، لكنه يكتشف ما حدث أثناء غيابه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTfcDpFLDd6rjl28xKoQc7xN-FvFS7GzPykIPHGzkkeP4CBfybInAjI80KaX5rzI_J2HKtBrtOwj724W2WTAT3EPZPW_dn0PU1_tLIKE4hMKPoOrkhV4d8HM.jpg?r=194",
+     "url": "https://www.netflix.com/watch/81310489",
+     "duration_sec": 1589,
+     "air_date": "2023-05-08"
+    },
+    {
+     "number": 19,
+     "id": "81310490",
+     "title": "حرب في مزرعة كتيل",
+     "description": "وسط الفوضى التي خلّفتها انتفاضة فلاحين، يحاول \"ثورفين\" والآخرون الهروب، حاملين \"أرنيد\" الحبلى وهي تعاني من إصابة شديدة الخطورة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaIJqzuCr7D0fDLcBHSM5jRnI_qd0WFKAzQdlvWQH0rrtdIeoqWSkvbW4tj8zXQlHDDM_Fc36i03YYXcmSTDCw-omjeDjFry1EK0SfY1GzfveCnyr13IbmmP.jpg?r=ded",
+     "url": "https://www.netflix.com/watch/81310490",
+     "duration_sec": 1591,
+     "air_date": "2023-05-15"
+    },
+    {
+     "number": 20,
+     "id": "81310491",
+     "title": "الألم",
+     "description": "بينما يستعد \"ثورفين\" و\"أينار\" للهروب، تستعيد \"أرنيد\" وعيها وتسأل عن وجهتهم وما إذا كان هناك عبيد وحروب أيضًا أم لا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf9bdmBQ070NCxdPPr2QbBwVPKRviloFnlxSD5r4WNT9JUTMd78VDaGz35uCHj7A6-10c51_BGrQpsinwYMYRaWtVkMWuHubPuwlcGuJGX-aSOxrahbyqRXT.jpg?r=146",
+     "url": "https://www.netflix.com/watch/81310491",
+     "duration_sec": 1587,
+     "air_date": "2023-05-22"
+    },
+    {
+     "number": 21,
+     "id": "81310492",
+     "title": "الشجاعة",
+     "description": "تخلّف المعركة في أعقابها خسائر مفجعة، وعلى الرغم من رغبة \"ثورغيل\" وزوجة \"كتيل\" في مواصلة القتال، إلا أن \"كانوت\" يطالبهما بالاستسلام.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUSGw1g6x9AopIusQ7vgKN75gt71J6jMZ1ZZ9wtpFUlqF-ylQ0qZXZ0_nXzxw4nikRw0eJ9RPy1DGQ5_ZOJwtdCeMBPxPw-MDNL6FrRQVDGTMjZ5oP8Wch0D.jpg?r=2b3",
+     "url": "https://www.netflix.com/watch/81310492",
+     "duration_sec": 1589,
+     "air_date": "2023-05-29"
+    },
+    {
+     "number": 22,
+     "id": "81310493",
+     "title": "إمبراطورية التمرد",
+     "description": "يحاول \"الثعبان\" إيقاف \"ثورفين\" من تلقّي الضربات المائة كلها من حارس \"كانوت\" الشرس \"دروت\"، لكنه يُصرّ على ذلك، الأمر الذي يصدم المتفرّجين الصاخبين والمشاغبين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWBR7UaxybcTmpEy0K7ZtFoFSakh-ejjmzBXp42AVodIAUsci0Rrfgw28vGYhA1DS_EOEZXSvLRbs5tft-5wZYhgelec6o_GNIIQQwQ34lL-KyvaMhDb9Bk9.jpg?r=7e0",
+     "url": "https://www.netflix.com/watch/81310493",
+     "duration_sec": 1587,
+     "air_date": "2023-06-05"
+    },
+    {
+     "number": 23,
+     "id": "81310494",
+     "title": "مفترق طرق",
+     "description": "يعبّر كل من \"ثورفين\" و\"أينار\" عمّا يجول في خاطره، لكن \"كانوت\" يرفض بعناد التخلي عن مزرعة \"كتيل\". وبعدها، ينهي \"ثورفين\" المواجهة متخذًا قرارًا يحسم الأمر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABft030VIYSp9CK6SpsynL8zPIBO3sdXp0FjqxqA3Z1vaIasn3kL1EDiD2Twm3mmLOdw-OtIKhvTjPRO8At-AUmlyqrZMaouw7fw3mr4hmqwEhoL7yzox9aUJ.jpg?r=173",
+     "url": "https://www.netflix.com/watch/81310494",
+     "duration_sec": 1589,
+     "air_date": "2023-06-12"
+    },
+    {
+     "number": 24,
+     "id": "81310495",
+     "title": "البلدة الأم",
+     "description": "بعد طول انتظار، يعود \"ثورفين\" إلى \"أيسلندا\" ويحظى بلحظات سعادة حين يلتئم شمله مع أحبائه… لكنه سرعان ما يتحدث عن خوض مغامرته التالية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbq1vRg9ee2x23J78YP_MqEKmFBS_fX6VWf6G-NXNeCWbM4S0W2YCkYELK9r6wsF7pityxCCKEomNlgvK_O1v16zJw2ma33IT0_KUE-2tNlE4cmf0bINtL2A.jpg?r=4c7",
+     "url": "https://www.netflix.com/watch/81310495",
+     "duration_sec": 1587,
+     "air_date": "2023-06-19"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "شيزوكا إشيغامي"
+  },
+  {
+   "name": "يوتو إيمورا"
+  },
+  {
+   "name": "كانيتشيرو ماتسودا"
+  },
+  {
+   "name": "ناويا أوتشيدا"
+  },
+  {
+   "name": "كينشو أونو"
+  },
+  {
+   "name": "اكيو اوتسوكا"
+  },
+  {
+   "name": "هيروكي ياسوموتو"
+  },
+  {
+   "name": "شونسوكي تاكوشي"
+  },
+  {
+   "name": "مايومي ساكو"
+  },
+  {
+   "name": "يو هاياشي"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:32:39+00:00"
 }

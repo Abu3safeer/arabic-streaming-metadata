@@ -1,27 +1,105 @@
 {
-  "platform": "NF",
-  "id": "81990239",
-  "url": "https://www.netflix.com/sa/title/81990239",
-  "type": "series",
-  "title": {
-    "ar": "Bling هندي",
-    "en": "Desi Bling"
-  },
-  "description": {
-    "ar": "تهيمن الحفلات البرّاقة والأسرار المثيرة على حياة المغتربين الهنود فاحشي الثراء، إذ ليس هناك حدّ للبذخ أو الإثارة في هذا المسلسل الواقعي.",
-    "en": "Glitzy parties and delicious secrets rule the lives of ultra-wealthy Indian expats as they spare no expense — or drama — in this reality series."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdo2Wfyp0v78xfikOw1D-KB5xgfvKTUAmKID4y61IpEI58nsLHlV0avEu96Hbifb1_AsqRbwYWuifIUy3bgfF_YOt9hYV0Ue1Wd8k4HJbtuf8atDihTEl_Yuf2407o_Y8m8ZyA.jpg?r=b2e",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUfUNYDK1iD8nC7_ul1009FosK2E0qlNVz4JrWILuJNvlm5UOQ7MIEXOKeeK98wtiI0YbIzqpvYGtWvAiYAuI8aGfkCM0jLeKNxX.jpg?r=c8c",
-  "year": 2026,
-  "genres": [
-    "برامج تلفزيون الواقع"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:42:09+00:00"
+ "platform": "NF",
+ "id": "81990239",
+ "url": "https://www.netflix.com/sa/title/81990239",
+ "type": "series",
+ "title": {
+  "ar": "Bling هندي",
+  "en": "Desi Bling"
+ },
+ "description": {
+  "ar": "تهيمن الحفلات البرّاقة والأسرار المثيرة على حياة المغتربين الهنود فاحشي الثراء، إذ ليس هناك حدّ للبذخ أو الإثارة في هذا المسلسل الواقعي.",
+  "en": "Glitzy parties and delicious secrets rule the lives of ultra-wealthy Indian expats as they spare no expense — or drama — in this reality series."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdo2Wfyp0v78xfikOw1D-KB5xgfvKTUAmKID4y61IpEI58nsLHlV0avEu96Hbifb1_AsqRbwYWuifIUy3bgfF_YOt9hYV0Ue1Wd8k4HJbtuf8atDihTEl_Yuf2407o_Y8m8ZyA.jpg?r=b2e",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUfUNYDK1iD8nC7_ul1009FosK2E0qlNVz4JrWILuJNvlm5UOQ7MIEXOKeeK98wtiI0YbIzqpvYGtWvAiYAuI8aGfkCM0jLeKNxX.jpg?r=c8c",
+ "year": 2026,
+ "genres": [
+  "برامج تلفزيون الواقع"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 7,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81990240",
+   "title": "Bling هندي",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "82041355",
+     "title": "عالم جديد مبهر",
+     "description": "يستكشف الوافدان الجديدان \"كاران\" و\"تيجاسوي\" حياة الترف في دبي. وفيما تتواصل \"بيندا\" مع صديقة قديمة، يحمل احتفال بمهرجان \"هولي\" لحظات من لمّ للشمل وكشف للمستور.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWio8_PgUtJ5_0C2xuyoHSSsJoGr10_kVlHIhenRQRjtt9qqzDOsUHOU1_WSI6_wLamnX5S_TBS4UxYFsrihus5jvGqPcWlSbQ4KdumHTLLnwB6jVp2FyYR6.jpg?r=db6",
+     "url": "https://www.netflix.com/watch/82041355",
+     "duration_sec": 2330,
+     "air_date": "2026-05-20"
+    },
+    {
+     "number": 2,
+     "id": "82041356",
+     "title": "قلوب على الصخور",
+     "description": "تجمع \"باميلا\" و\"لايلي\" لحظة عصيبة، ويدور سجال حاد بين \"أيزينا\" و\"ديوتي\" حول حياتهما الاجتماعية. وبينما يستضيف \"ساتيش\" الرجال على متن يخت، تقضي السيدات اليوم عند المسبح.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUfS5MkDLp2T2JbniSkBR8ru059hDiyFgktYsaeJJi-N5JkGCmDAkBDZclvK5Ef31enz6LfCnpMcJAn1nmH7uyts6bq3VcrhKtXogrC_IIw2sqbdQrMDj9Sq.jpg?r=a1e",
+     "url": "https://www.netflix.com/watch/82041356",
+     "duration_sec": 2784,
+     "air_date": "2026-05-20"
+    },
+    {
+     "number": 3,
+     "id": "82041357",
+     "title": "نهاية علاقتنا؟",
+     "description": "تُرسَم الحدود بوضوح بعد حفلة عيد الأب، فيما تسعى \"تيجاسوي\" وراء حلمها في امتلاك مطعم. أما \"لايلي\"، فتخطط ليوم صحي خالٍ من المشاحنات... لكن \"أليزي\" تفاجئها بما لم يكن في الحسبان.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZHkr7xBfsj4Vray8N83zf8zGyd5d0xIR8FSu8IyYFTqsbBFNMIZnRW95USGCUbbqxlz-FvCia5Y-PigLl2WI__QnVvpgu3y0ALMJvNIP98YLhi-QOzK3GrC.jpg?r=8d7",
+     "url": "https://www.netflix.com/watch/82041357",
+     "duration_sec": 2866,
+     "air_date": "2026-05-20"
+    },
+    {
+     "number": 4,
+     "id": "82041358",
+     "title": "عندما يخفت البريق",
+     "description": "يتأمل \"كاران\" في مستقبله بعد حديث نابع من القلب مع \"ديوتي\".، وتواجه \"بيندا\" \"ساتيش\" بالشائعات التي تحوم حوله. أما التوأمتان، فتحاولان مواساة \"إيرينا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWyNefSlaMLbIulXDJ6wpk9SsiUsESLmYDZ0WzS-ZUhZwRLxkLDwv58wLAcqVOe4KUpXWyw0bhbkZKlH4Spp65nqc00usHIpggHU3L-4rfbDFIN9ugzR_E5V.jpg?r=df1",
+     "url": "https://www.netflix.com/watch/82041358",
+     "duration_sec": 2836,
+     "air_date": "2026-05-20"
+    },
+    {
+     "number": 5,
+     "id": "82041359",
+     "title": "هذه الدائرة مشتعلة",
+     "description": "في حفل بطابع \"بوليوود\"، تُحدث مشادّة شرخًا في صفوف المجموعة. وفيما تنشد \"باميلا\" الوضوح في علاقتها مع \"إيه بي\"، ينتهي حفل عيد ميلاد بنهاية نارية بكل معنى الكلمة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWlrpL-b2p9x6LnEZGImWUzsc7t2rUGh12NG1WbEk1_sWVGRf_t0RzbjBhGddzmvgtc2xDthdrtmydzPg_S5TTfFhT3hpnfYTV2YXWADRwFOsd2Oc-aW8zqY.jpg?r=434",
+     "url": "https://www.netflix.com/watch/82041359",
+     "duration_sec": 2723,
+     "air_date": "2026-05-20"
+    },
+    {
+     "number": 6,
+     "id": "82041360",
+     "title": "الخيارات",
+     "description": "تُلهب محترفة التنس \"سانيا ميرزا\" أجواء مباراة \"بادل\". وبينما تشكك \"تيجاسوي\" في جدوى حياتها في دبي، يمضي \"كاران\" في خططه الخاصة. فيما تخلف هدية لأحدهم غصّة في النفوس.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdwW9fJ5W8_f_i1VnUScjnivVhJhFj4VgQQYQajF6qT5mx1gylNcsW21AuTiEdIewdoJBnF1a3-45eYi3WjY12flhGbdSGPyalAaf6xUCC1iD7J3smYQGZpV.jpg?r=b7c",
+     "url": "https://www.netflix.com/watch/82041360",
+     "duration_sec": 2258,
+     "air_date": "2026-05-20"
+    },
+    {
+     "number": 7,
+     "id": "82158238",
+     "title": "المستقبل لنا",
+     "description": "يتطلّع آل \"سانبال\" لتوسيع نطاق العائلة وتُطلق المجموعة لنفسها العنان خلال حفل افتتاح باذخ. وبينما يُحضّر \"كاران\" لمفاجأة كبيرة، تبوح \"بيندا\" بما يساورها من شكوك.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRPXhRjlEbRBPMTA5jqJt1TRYSSN3IjbuynnRlY73LzSbFH6whUYqrb8ecx0_HstsfesvTXGLVJOZiZxuWD4xUR5h4nQ5mGKURw.jpg?r=f28",
+     "url": "https://www.netflix.com/watch/82158238",
+     "duration_sec": 2393,
+     "air_date": "2026-05-20"
+    }
+   ]
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:13:44+00:00"
 }

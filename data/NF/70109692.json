@@ -1,27 +1,58 @@
 {
-  "platform": "NF",
-  "id": "70109692",
-  "url": "https://www.netflix.com/sa/title/70109692",
-  "type": "movie",
-  "title": {
-    "ar": null,
-    "en": null
+ "platform": "NF",
+ "id": "70109692",
+ "url": "https://www.netflix.com/sa/title/70109692",
+ "type": "movie",
+ "title": {
+  "ar": "خداع",
+  "en": "Duplicity"
+ },
+ "description": {
+  "ar": "تعرّفوا إلى قصّة عميلين سرّيين تربطهما علاقة عاطفية تتشابك حياتهما حين ينجرفان في منافسة شرسة بين شركتي أدوية ضخمتين.",
+  "en": "A pair of romantically involved corporate operatives are entangled in a bitter rivalry between two mammoth pharmaceutical companies."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABceqB6tVjPa_-DhPlb92guHaAOs8eBg5ZDFSkuPDc9pYm8-Go-OIVBTK-8AYiS4Dx-XBZIFSdn7VKDv-zgbVjJhZ6BM9WdPy70Jv.jpg?r=a55",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQcYP9sXOCYfZYItsXspFHSrPFckqBTbUVKs379AmkdZNKowN4l98czoQeRYaZgBdP27AtJIgvtjZ7efXVReE2i5TNwM4j3JqTSI.jpg?r=c93",
+ "year": 2026,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جوليا روبرتس"
   },
-  "description": {
-    "ar": null,
-    "en": null
+  {
+   "name": "كلايف أوين"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABceqB6tVjPa_-DhPlb92guHaAOs8eBg5ZDFSkuPDc9pYm8-Go-OIVBTK-8AYiS4Dx-XBZIFSdn7VKDv-zgbVjJhZ6BM9WdPy70Jv.jpg?r=a55",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:44:48+00:00"
+  {
+   "name": "توم ويلكينسون"
+  },
+  {
+   "name": "بول جياماتي"
+  },
+  {
+   "name": "دان ديلي"
+  },
+  {
+   "name": "ليسا روبرتس غيلن"
+  },
+  {
+   "name": "ديفيد شامريس"
+  },
+  {
+   "name": "ريك ورثي"
+  },
+  {
+   "name": "أوليغ ستيفان"
+  },
+  {
+   "name": "دنيس أوهير"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:32:20+00:00"
 }

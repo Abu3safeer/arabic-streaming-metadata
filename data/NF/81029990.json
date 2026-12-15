@@ -1,58 +1,226 @@
 {
-  "platform": "NF",
-  "id": "81029990",
-  "url": "https://www.netflix.com/sa/title/81029990",
-  "type": "series",
-  "title": {
-    "ar": "لم أعد أعرفني!",
-    "en": "Beauty Inside"
-  },
-  "description": {
-    "ar": "تُخفي ممثّلة شهيرة معروفة بأنها مُثيرة للمتاعب ومُحاطة دومًا بالشائعات سرًّا كبيرًا يُؤثّر في مظهرها الخارجيّ.",
-    "en": "A top actress notorious for being a troublemaker and plagued by rumors harbors a major secret that affects her physical appearance."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUS-gEdjQUNXKYI6_y-5JLczSmt57QqmWXowp1kz_TMUFuOigtiBniJ8l4pP1X4jO35su236ZkYyWff0AuC-Vj26YKIq7VS6e97F.jpg?r=a38",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABYZhOvopiT9eM5dhfbztUN2cIT0YMyPYrV0WEDKrgOKzwKSnqvRyIlf7BiDvdQjoG6nbXGdqZWbGDk63SPRPonCEhYride9wm25U.jpg?r=08a",
-  "year": 2018,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "81029990",
+ "url": "https://www.netflix.com/sa/title/81029990",
+ "type": "series",
+ "title": {
+  "ar": "لم أعد أعرفني!",
+  "en": "Beauty Inside"
+ },
+ "description": {
+  "ar": "تُخفي ممثّلة شهيرة معروفة بأنها مُثيرة للمتاعب ومُحاطة دومًا بالشائعات سرًّا كبيرًا يُؤثّر في مظهرها الخارجيّ.",
+  "en": "A top actress notorious for being a troublemaker and plagued by rumors harbors a major secret that affects her physical appearance."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUS-gEdjQUNXKYI6_y-5JLczSmt57QqmWXowp1kz_TMUFuOigtiBniJ8l4pP1X4jO35su236ZkYyWff0AuC-Vj26YKIq7VS6e97F.jpg?r=a38",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUBYfZkNOdhEL7OzadtKlpgaeb3tK4N9zLJ1N8Wg5nXsQs9dWcA5-D-IvIjrF1FzNiIJW8n3iLF7qWfPQI3I_R2_XgwqNdD09OAG.jpg?r=418",
+ "year": 2025,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 16,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81029991",
+   "title": "مسلسل محدود",
+   "episodes": [
     {
-      "name": "سيو هيون-جين"
+     "number": 1,
+     "id": "81029992",
+     "title": "حلقة 1",
+     "description": "تشعر \"هان سي جاي\" بخطب ما في حفل جوائز فتهرب، ممّا يدفع \"سيو دو جاي\"، مدير تنفيذي لشركة عائليّة، إلى البحث عن بطلة حملته الإعلانية المفقودة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWZ5HIa0CQtO1DnIGhwCur5HWVi6ZmgpN8W3ZkhjCE1QwWTPPtK7Q6eyYf-0GriI8-Zu_Li3n-R5EeC2vdRY6ejjtdGOIxmt5TheHyzcF5pPpVrkChSn6BOL.jpg?r=17f",
+     "url": "https://www.netflix.com/watch/81029992",
+     "duration_sec": 4224,
+     "air_date": "2025-02-15"
     },
     {
-      "name": "لي مين-كي"
+     "number": 2,
+     "id": "81029993",
+     "title": "حلقة 2",
+     "description": "بينما تتعامل \"هان سي جاي\" مع تداعيات تحوّلها الأخير، تزداد شكًا في \"سيو دو جاي\"، الذي يتصرّف بغرابة هو الآخر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTbA39pxrfj5fqmPzWXrMpg-KKZWdDPOKFePwvbZBy7EwGwq7R5weC3nn1_3PxmgNehXb98hUkov1wVOCjYBA34hL4RBgL1MV26uI5wJnvPfsh2nTMVH30Te.jpg?r=698",
+     "url": "https://www.netflix.com/watch/81029993",
+     "duration_sec": 4058,
+     "air_date": "2025-02-15"
     },
     {
-      "name": "لي دا هي"
+     "number": 3,
+     "id": "81029994",
+     "title": "حلقة 3",
+     "description": "في الوقت الذي بدأت فيه الشائعات تحوم حولهما، تتعجّب \"هان سي جاي\" من رغبة \"سيو دو جاي\" في مساعدتها... وتتساءل عمّا إن كان يخبرها بكلّ شيء.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcuD4oa7-va4UBekXe6e9a6H17xMT0hmN3L9do-R9pzRC0oDzkqTLLvVsx22URj6V912pZApbfjp-NFWCLQTdvTtpN-jXlhMiBapi67zBwuwA5QK_Jj5IPF-.jpg?r=e1b",
+     "url": "https://www.netflix.com/watch/81029994",
+     "duration_sec": 4227,
+     "air_date": "2025-02-15"
     },
     {
-      "name": "آن جاي هيون"
+     "number": 4,
+     "id": "81029995",
+     "title": "حلقة 4",
+     "description": "لا تعرف \"هان سي جاي\" ماذا تصنع حيال عرض \"سيو دو جاي\" الاستثنائي، لكنّ اقتراحه التالي يبدو أكثر غرابة وفضولًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQJ5qFRDjM6CpAiyu6sC8DzgtRA1u72QZ20Yt2RG9vdYGiHAdtIqJlsDmJikrwbrSWPKt1GQwmDu9ZYVBqGkgozpSjG3he8ZJ3sYH3luCqzXi1n4XucChosA.jpg?r=897",
+     "url": "https://www.netflix.com/watch/81029995",
+     "duration_sec": 4511,
+     "air_date": "2025-02-15"
     },
     {
-      "name": "لي تاي-ري"
+     "number": 5,
+     "id": "81029996",
+     "title": "حلقة 5",
+     "description": "رغم أنّ إعلان علاقتهما يُذهل جميع مَن حولهما، يدرك \"سو دو جاي\" و\"هان سي غاي\" أنّ لديهما الكثير من القواسم المشتركة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfbuaZ6_VDVub5DwqEv83d31rb08Sy3J9Csv0qTYiUzFVFm4VniXXsZp5zQVaayD7wyaau577BTH9luWPEoF6gSPZNhvVbI95cJyZvZno0gk3Rer9LdmbBFe.jpg?r=39b",
+     "url": "https://www.netflix.com/watch/81029996",
+     "duration_sec": 4052,
+     "air_date": "2025-02-15"
     },
     {
-      "name": "مون جي-إن"
+     "number": 6,
+     "id": "81029997",
+     "title": "حلقة 6",
+     "description": "يُعلّم \"سيو دو جاي\" \"هان سي جاي\" مهارة جديدة ولا يبدو أنّه منزعج من تحوّلها الأخير، إلّا أنّ والدته تجد صعوبة في التعامل مع الأمر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU6Wa2071Eoxsbn-xzfK398fT06gztmOI8CkGBK0YUaG1iVCeeleUMtsf8ZjNyYGpCl0QI0XtiTNexcf1UJGDoY86xNyW4rAjfBbp9z0ivk1Kkasf_KwN28L.jpg?r=5da",
+     "url": "https://www.netflix.com/watch/81029997",
+     "duration_sec": 4519,
+     "air_date": "2025-02-15"
     },
     {
-      "name": "نا يونغ هي"
+     "number": 7,
+     "id": "81029998",
+     "title": "حلقة 7",
+     "description": "تحزن \"هان سي جاي\" لعدم تلقّيها اتصالًا من \"سيو دو جاي\"، وتفكّر إذا ما كان الأمر كلّه مجرّد علاقة عمل... ولكنّه منشغل بمعالجة مشاكله الخاصة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcjwNaQ_7tV4flP-tEOF6ezmv-Qj0f9rTcqdGz46gLt8ZEZ-M9h3KA7cf4YYUV7UoCqHcRt06kYEKdmV8dBJ-07yObQhqNQGnQexDKU_MK68tyJLmuKfAR3j.jpg?r=5bb",
+     "url": "https://www.netflix.com/watch/81029998",
+     "duration_sec": 4035,
+     "air_date": "2025-02-15"
     },
     {
-      "name": "كيم هي جونغ"
+     "number": 8,
+     "id": "81029999",
+     "title": "حلقة 8",
+     "description": "تطرأ تأثيرات جانبيّة عميقة على حالة \"سيو دو جاي\". وبينما يعجّ العالم بأخبار انفصالها، ترغب \"هان سي جاي\" في التغيير لأوّل مرّة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXmvIih_faJ2H7RvhiYUijWCgYOFP20T6ZAo4iFApqHqVYe19gTTcq5P1jIm4bCgjBjlHhFETS4th8j2iKI7C6_hDg9Dp0OhtTVQ4SRt1lsobnGfii0A2EWy.jpg?r=1b1",
+     "url": "https://www.netflix.com/watch/81029999",
+     "duration_sec": 4378,
+     "air_date": "2025-02-15"
     },
     {
-      "name": "ريو هوا-يونغ"
+     "number": 9,
+     "id": "81030000",
+     "title": "حلقة 9",
+     "description": "يثير تحوّل \"هان سي جاي\" اهتمام \"سيو دو جاي\"، ولكن ذلك يضعها في مأزق حين تظهر والدتها التي ترغب لاحقًا في معرفة متى ستتزوج ابنتها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf_6U2P3lC6uR4LhO6iFJRhok7kmn76Em__Wu4woaMhCZQKITOa0yqESum6GRTSC1xtsWkKo_oiexBduuV8ROxxO4F3OU-JFkAlqarPp_k5NQ7W0gw0-3r08.jpg?r=69f",
+     "url": "https://www.netflix.com/watch/81030000",
+     "duration_sec": 4004,
+     "air_date": "2025-02-15"
     },
     {
-      "name": "لي مون سو"
+     "number": 10,
+     "id": "81030001",
+     "title": "حلقة 10",
+     "description": "تُغضِب مُلاحظة \"هان سي جاي\" العابرة حول إعلانها \"سيو دو جاي\"، الذي يشعر بالعجز عند حصول التغيير في وقت غير مناسب مُطلقًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABS6lu13BrDOnyKyv68StLAOKDKNV19t_e65xMWf1loncRwXia-4zvFULzbnLErvGnqXrm9cN-TSWMVCKrAsoEJnNCnY1Pd2mYeadRVM2m2veJ_siVoqrxrUH.jpg?r=0fb",
+     "url": "https://www.netflix.com/watch/81030001",
+     "duration_sec": 4168,
+     "air_date": "2025-02-15"
+    },
+    {
+     "number": 11,
+     "id": "81030002",
+     "title": "حلقة 11",
+     "description": "يتلقّى \"سيو دو جاي\" نصيحة غير متوقّعة من والدته، وينظّم لاحقًا عطلة مفاجئة لـ\"هان سي جاي\". وترى \"غانغ سا را\" أنّ أفعال \"ريو إيون هو\" محيّرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZHAGNnihJa2lYWzzWr3ySoR7O4CicjUBrypjmDNSzTjbYrUiQJNyZb5873gLtpjKteACRWYrytuFeqZaJTKnAZmh4oE59fHpS7H5-rUlUlmbGb9E1WIuRlQ.jpg?r=7d6",
+     "url": "https://www.netflix.com/watch/81030002",
+     "duration_sec": 4048,
+     "air_date": "2025-02-15"
+    },
+    {
+     "number": 12,
+     "id": "81030003",
+     "title": "حلقة 12",
+     "description": "يتعامل \"سيو دو جاي\" بهدوء مع وابل التساؤلات عنه، لكنّه يخشى من وقوع الأسوأ حين تختفي \"هان سي جاي\". وتعيد \"سا را\" النظر في أين يكمُن ولاؤها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU1sl_U4as1Twt-Nji9m1AgnMFf02GY4OlMUF9MIOcNHk8M2Wlaq_l3HrV4cPldmsaoM-sSLhnUF-ZijqOu2sarF4eGYskfPjHsuc3LDhvZYtM9DxyAw8oYS.jpg?r=d4d",
+     "url": "https://www.netflix.com/watch/81030003",
+     "duration_sec": 3659,
+     "air_date": "2025-02-15"
+    },
+    {
+     "number": 13,
+     "id": "81030004",
+     "title": "حلقة 13",
+     "description": "يجاهد \"سيو دو جاي\" و\"هان سي جاي\" لاستيعاب المعنى الحقيقيّ لمرافقة شخص ما بغض النظر عن الظروف، ثم يتوصّل \"سيو دو جاي\" إلى اكتشاف مفاجئ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRAeHmHVb1WCF-6mFnXoJLFQkNUAiMUa1dXphfnJRxasrARIaSrCbfQYEuw8CO6AEVjXCKrY0wKBhJmcoLCuucsF39t66ILobDaGTUhL9B6cbXmkA2phlM9M.jpg?r=341",
+     "url": "https://www.netflix.com/watch/81030004",
+     "duration_sec": 4029,
+     "air_date": "2025-02-15"
+    },
+    {
+     "number": 14,
+     "id": "81030005",
+     "title": "حلقة 14",
+     "description": "بينما يتعامل \"سيو دو جاي\" مع اعتراف \"هان سي جاي\" الصّادم، فإنّهما يُقاومان تداعيات القدر، فيما يحاول مخرّب في الشركة تقويضه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfh7y3ObXXEr8B_EPNrkH4xFPgPK0pQGYYMx6bB5BBEDmXeKTxSWhhUMbrO1bPsuErvmHWWnHdZyQ0JdQ4Wjft-xu1KI8Iilh3DLpE0EPmYxQ10z3fRxFted.jpg?r=9fd",
+     "url": "https://www.netflix.com/watch/81030005",
+     "duration_sec": 4052,
+     "air_date": "2025-02-15"
+    },
+    {
+     "number": 15,
+     "id": "81030006",
+     "title": "حلقة 15",
+     "description": "فيما تتوارى \"سي جاي\" قليلًا عن الأنظار، يتخذ \"سيو دو جاي\" خطوة كبيرة لإزالة العقبة الكبيرة بينهما، رغم المخاطرة الشخصية الضخمة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYzvUjFC23xClVX5iRVCIADirRQqIbnqI4XliuzqyA6fPONZ26TOlgH9vi6HjeE1h0r0vNYy5Z8v0aHoHH070bs9N9Qcm0vViuxzSH8w9W6Zan7pkj9BXPXf.jpg?r=c4a",
+     "url": "https://www.netflix.com/watch/81030006",
+     "duration_sec": 3707,
+     "air_date": "2025-02-15"
+    },
+    {
+     "number": 16,
+     "id": "81030007",
+     "title": "حلقة 16",
+     "description": "ينغمس \"سيو دو جاي\" في تعقيدات مواعدة شخصيّة مشهورة، ويلتقي \"جو هوان\" بـ\"يو مي\" لمناقشة فضيحة جديدة، وتقدّم \"سا را\" عرضًا لوالديّ \"أون هو\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABd8QadAYZ0ai2h_Pb8xD4K_Rth8zlGWS8FSM7N60OrNLmOxtf8saPo0OTiq1Vxy2chQ-nLi2gDh2E5RtxIopdPqxCeNHcgJlaC7T4dOxnspGg7YspU11lXi2.jpg?r=935",
+     "url": "https://www.netflix.com/watch/81030007",
+     "duration_sec": 3861,
+     "air_date": "2025-02-15"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:40:58+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "سيو هيون-جين"
+  },
+  {
+   "name": "لي مين-كي"
+  },
+  {
+   "name": "لي دا هي"
+  },
+  {
+   "name": "آن جاي هيون"
+  },
+  {
+   "name": "لي تاي-ري"
+  },
+  {
+   "name": "مون جي-إن"
+  },
+  {
+   "name": "نا يونغ هي"
+  },
+  {
+   "name": "كيم هي جونغ"
+  },
+  {
+   "name": "ريو هوا-يونغ"
+  },
+  {
+   "name": "لي مون سو"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:13:33+00:00"
 }

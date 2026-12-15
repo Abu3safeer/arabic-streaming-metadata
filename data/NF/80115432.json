@@ -1,55 +1,632 @@
 {
-  "platform": "NF",
-  "id": "80115432",
-  "url": "https://www.netflix.com/sa/title/80115432",
-  "type": "series",
-  "title": {
-    "ar": "لاكي وسبيريت",
-    "en": "Spirit Riding Free"
-  },
-  "description": {
-    "ar": "في بلدة غربيّة صغيرة، تُنشئ \"لاكي\" الجريئة والوافدة من المدينة علاقة وطيدة مع الحصان الجامح \"سبيريت\"، وتخوض المغامرات بصحبة \"برو\" و\"أبيغال\".",
-    "en": "In a small Western town, spunky ex-city girl Lucky forms a tight bond with wild horse Spirit while having adventures with best pals Pru and Abigail."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaoqqoS9YHRUI5KGIR24Hl7YV67sGP21agMim7JEgibpPkx_oDOfgtUuPkzeTl4F0fbbcvdTgGTAlQQ5C2JXgKCDR2WFdiYKrja_.jpg?r=eaa",
-  "backdrop": null,
-  "year": 2019,
-  "genres": [
-    "أطفال"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "80115432",
+ "url": "https://www.netflix.com/sa/title/80115432",
+ "type": "series",
+ "title": {
+  "ar": "لاكي وسبيريت",
+  "en": "Spirit Riding Free"
+ },
+ "description": {
+  "ar": "في بلدة غربيّة صغيرة، تُنشئ \"لاكي\" الجريئة والوافدة من المدينة علاقة وطيدة مع الحصان الجامح \"سبيريت\"، وتخوض المغامرات بصحبة \"برو\" و\"أبيغال\".",
+  "en": "In a small Western town, spunky ex-city girl Lucky forms a tight bond with wild horse Spirit while having adventures with best pals Pru and Abigail."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaoqqoS9YHRUI5KGIR24Hl7YV67sGP21agMim7JEgibpPkx_oDOfgtUuPkzeTl4F0fbbcvdTgGTAlQQ5C2JXgKCDR2WFdiYKrja_.jpg?r=eaa",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQ9UJxy0OLnSOuIZdF8IwhL_lfS_Q4ceabJrVwmoSj0cUG8QUAf7ARz_MypoIjvn_ejnO11vIZXuIbkgn4NhhTXO8xsKOmjAK3g-.jpg?r=ce3",
+ "year": 2020,
+ "genres": [
+  "أطفال"
+ ],
+ "seasons_count": 8,
+ "episodes_count": 52,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "80116938",
+   "title": "موسم 1",
+   "episodes": [
     {
-      "name": "آمبر فرانك"
+     "number": 1,
+     "id": "80116851",
+     "title": "لاكي وسبيريت الجامح",
+     "description": "بعد وصولها مؤخّرًا إلى بلدة \"ميراديرو\"، يصعُب على فتاة المدينة \"لاكي\" التأقلم مع أجواء المدرسة، فتصادق حصانًا جامحًا بعد عراكه مع مروّضيه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbsSUmmbvykz1W-VVCMtLCKMafv1PF060MLZTHTYLunzg9Po7sf0X_K9XjNjDH6A_c2JfzLcKboWFlG8yQ8iMRWr_o-zHhZ5KesgHAowkivso9d4mUuoPHWz.jpg?r=982",
+     "url": "https://www.netflix.com/watch/80116851",
+     "duration_sec": 1423,
+     "air_date": "2020-02-27"
     },
     {
-      "name": "سيدني بارك"
+     "number": 2,
+     "id": "80116852",
+     "title": "لاكي والطريق الخطير",
+     "description": "تقنع \"لاكي\" العنيدة \"برو\" أن تُدرّبها بشكل مكثّف على ركوب الخيل كي تتمكّن هي و\"سبيريت\" من المشاركة في نزهة نادي الـ\"سادل\" السنوية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR7c6Fm1Yt20UtQ8tRPxnhfAj8erL_0tPjLMQpBSy6UJLHu9bX3YxyGjZlV4s9WnB5nHvgtg7-jYEZzj8trIpx873S7zbsYGBeNb4fIQC9o-VHPNgP4P-3kz.jpg?r=75b",
+     "url": "https://www.netflix.com/watch/80116852",
+     "duration_sec": 1423,
+     "air_date": "2020-02-27"
     },
     {
-      "name": "بيلي غامبرتوليو"
+     "number": 3,
+     "id": "80116853",
+     "title": "لاكي والخريطة الغامضة",
+     "description": "في أوّل رحلة تخييم لها، تقرّر \"لاكي\" حلّ أحجية خريطة كنز قديمة بحوزة والدها، ثم تتسلّل مع \"أبيغال\" و\"برو\" و\"سبيريت\" للعثور على الكنز.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdrhc_ZFpqUMAwRCYr1Txyuod9ha8VG_D6t8SmXwLO1SZJWytaO197e5C9RJ3USTYGbIfcnBeabO06I_oS7LOiNV-PlqkTELLdkigL1Esb04iERqbzE38VTH.jpg?r=d3c",
+     "url": "https://www.netflix.com/watch/80116853",
+     "duration_sec": 1423,
+     "air_date": "2020-02-27"
     },
     {
-      "name": "دارسي روز بيرنز"
+     "number": 4,
+     "id": "80116854",
+     "title": "لاكي ومسابقة جمع التبرّعات",
+     "description": "تتوق \"لاكي\" بشدّة للفوز بلقب تلميذة الشهر، فتنضمّ إلى \"ماريسيلا\" لإقامة محلّ لجمع تبرّعات مدرسية، لكنها تدخل في منافسة مع \"برو\" و\"أبيغال\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWknPq4zZEOR4Nj7OrKyrPDtWtoAXuPpLe3qeQmCvw7PidKORLFlJWxVhrT_6Ln_W_NPYNWsxyPKi-olNZNmzHMDUevG7qnYAusVbQGUiGVoKji-WE66yzHb.jpg?r=361",
+     "url": "https://www.netflix.com/watch/80116854",
+     "duration_sec": 1423,
+     "air_date": "2020-02-27"
     },
     {
-      "name": "نولان نورث"
+     "number": 5,
+     "id": "80116855",
+     "title": "لاكي ومغامرة أبالوزا",
+     "description": "تخطّط \"لاكي\" وصانع السروج \"تورو\" لنجدة حصان لا يعتني به صاحبه شديد القسوة، في حين يجتهد والد \"لاكي\" لرأب صدع في السدّ قبل أن تحلّ كارثة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaiNbcRxRrPQ9sh0fKUxgrgyW6jn9RzVIUFYECVbTGVkMMkPmJEnZNFFLHxIex7TA3kCN-fDBFhkbvmtBkjbNjXJgW3l21hmRh46XjIajUQvt9mK_xoRb07A.jpg?r=ab4",
+     "url": "https://www.netflix.com/watch/80116855",
+     "duration_sec": 1423,
+     "air_date": "2020-02-27"
     },
     {
-      "name": "كاري والغرين"
-    },
-    {
-      "name": "اندي بيسوا"
-    },
-    {
-      "name": "تيا سيركار"
-    },
-    {
-      "name": "جوناثان كريغ ويليامز"
+     "number": 6,
+     "id": "80116856",
+     "title": "لاكي والمفاجأة غير السرّية",
+     "description": "تصرّ \"لاكي\" على إقامة أفضل حفل عيد ميلاد مفاجئ على الإطلاق لـ\"برو\" وتستعين بـ\"أبيغال\" للتخطيط له، ولكن سرعان ما يخرج كل شيء عن السيطرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSRC8rcIO07wnRAc_3VZ90wd9FnqrjL1BJoYvklMkPMvHMaeWAcBbaR_rVsGyeUzZbIqf0pg8gN7JRQrws3EKRopj-rs71o0a2IhcTBZspr8Qbmygu--Lgkb.jpg?r=493",
+     "url": "https://www.netflix.com/watch/80116856",
+     "duration_sec": 1423,
+     "air_date": "2020-02-27"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:36:19+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "80171174",
+   "title": "موسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80116857",
+     "title": "لاكي والجار راعي البقر",
+     "description": "تدفع الحماسة بـ\"لاكي\" لاقتفاء أثر والدتها، فتتلقّى دروسًا في الحيل على الحصان من الفتى الجذّاب \"خافيير\"، وهو أفضل منفّذ لتلك الحركات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbqaWRmreeuHZXROuexlhH9UH_3KrWXWT9mNU1JPgc8hJcahyD47n3mClNuiCL4LcTI98lxFyinEpnW_RAB6Sx36N7LMkFRLbWIpL4oi8-sIMxTqDZFFrR-5.jpg?r=425",
+     "url": "https://www.netflix.com/watch/80116857",
+     "duration_sec": 1423,
+     "air_date": "2020-02-27"
+    },
+    {
+     "number": 2,
+     "id": "80116858",
+     "title": "لاكي وسارقي الفطائر",
+     "description": "حين تختفي فطيرة الكرز الرائعة التي أعدّتها \"أبيغال\"، تستمدّ \"لاكي\" الإلهام من بطلة قصّتها المفضّلة وتتقمّص هي وصديقتاها أدوار المحقّقات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdpv5jCCy_9WtizbAfX5Epb9EHN0cIp3mZCu3m3MfwjeKJGMZxOWHhRoxX51nYX7MI31RLbyS88dAGyPAzsbZV_KX8vwd1QAp8DehOkZ6qVWlE1ki3REV6En.jpg?r=760",
+     "url": "https://www.netflix.com/watch/80116858",
+     "duration_sec": 1423,
+     "air_date": "2020-02-27"
+    },
+    {
+     "number": 3,
+     "id": "80116859",
+     "title": "لاكي وابن العم جوليان المسلي",
+     "description": "تتلقّى \"لاكي\" زيارة من ابن عمها \"جوليان\" الذي يبهر صديقتيها بمكائده المدهشة، إلا أنّ المخاوف تعتريها من نواياه التي لا تبعث على الراحة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV05TCdo-Qb-DRBS_aCLj32F5BwT8mQbD26wAgw5sqKVfLSBrJOVvAoi0TfT38ilhEoIFqrPreS3fE_WYLvbcOVVznqQ01ayRj_E7DhuCnz0XnhxQ4Rpo374.jpg?r=610",
+     "url": "https://www.netflix.com/watch/80116859",
+     "duration_sec": 1423,
+     "air_date": "2020-02-27"
+    },
+    {
+     "number": 4,
+     "id": "80116860",
+     "title": "لاكي وكنز الحصاد",
+     "description": "في رحلة بحث الحصاد، يراهن \"جوليان\" بعثور فريقه على الفزّاعة قبل \"لاكي\" والفتيات مقابل أن ينجز الخاسر واجبات الفائزين المنزلية لمدّة يوم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbVwezqikERJ9QkVTvXYfZU7YTh84mtmdhCyGbUM1C5FONC5DYP3CBcuuxgmeA8VVL-IV6ao6zQiyMQaE1em0iSDrAdsPaGaflLoQiFovPJrjZYCv_YU2XGs.jpg?r=da5",
+     "url": "https://www.netflix.com/watch/80116860",
+     "duration_sec": 1423,
+     "air_date": "2020-02-27"
+    },
+    {
+     "number": 5,
+     "id": "80116861",
+     "title": "لاكي وروح العيد",
+     "description": "تهدّد العاصفة الثلجية بتعطيل احتفالات يوم الميلاد في البلدة، فتنظّم \"لاكي\" ورفيقتاها حملةً سرّيةً يتقمّصن فيها دور \"مساعدات رجل الهدايا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb7AuaeT4xkQidy-GFWE-vPvOq_m9dBt3tnPYwJ_VyIwPzlHwJ7ek20On_QxtnY3E59g30Cs8TydAUNn1R_knwVGi8FSZlCG1d6FSKNfP4E3dsfoTfeqefpY.jpg?r=26b",
+     "url": "https://www.netflix.com/watch/80116861",
+     "duration_sec": 1423,
+     "air_date": "2020-02-27"
+    },
+    {
+     "number": 6,
+     "id": "80116862",
+     "title": "لاكي والعاصفة الثلجية الخطرة",
+     "description": "توحّد \"لاكي\" و\"ماريسيلا\" جهودهما حين يتعطّل قطار يحمل دواء الإنفلونزا أثناء عاصفة ثلجية، فهما الوحيدتان اللتان لم تصبهما العدوى.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABT8q9SmXAVKPzT8HdpU0baxYT3opQuuQvRL7_vjhfgzm9aQmgHZ8hDkZIff6GilWrUlMhH6lxv3_ubbW4ynaD06saJkSWBU42YLbLTpxsReaU5_aCxwT3tZ-.jpg?r=680",
+     "url": "https://www.netflix.com/watch/80116862",
+     "duration_sec": 1423,
+     "air_date": "2020-02-27"
+    },
+    {
+     "number": 7,
+     "id": "80116863",
+     "title": "لاكي وثمن الحرية",
+     "description": "تعزم \"لاكي\" على الانضمام إلى سباق أحصنة مخصّص للرجال مُتظاهرةً بأنها ذكر. ولكن مع منافسها الرئيسي الشرير \"غريسون\"، يأخذ السباق منحًى خطيرًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcJXgyLSJDQY9ryxYowkdVFFdxdyAxTV8Qnm2hxcqnyTJjjK8kjxx8_KcY-RnZAw5fYG0Ie1eLR1ieONijEOfWkqA9r8B6gmtGRC0vVnCGvFgyHxFC1--ZjQ.jpg?r=19e",
+     "url": "https://www.netflix.com/watch/80116863",
+     "duration_sec": 1423,
+     "air_date": "2020-02-27"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "id": "80178390",
+   "title": "موسم 3",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80171412",
+     "title": "لاكي وطريق العودة الطويل",
+     "description": "رغم أنّ \"سبيريت\" حصان برّي قوي، فهو لا يحتمل فكرة البقاء بعيدًا عن \"لاكي\"، ما يعني أنه سيفعل المستحيل ليعود إليها، فهل يلتئم شملهما من جديد؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYJ5MrXYqxnHuRZ3dIqyk2CWmwuVcdVQwVr83v285yXzrMWf6qQ74wzSNuSTy4Wxw5Z2qoJlnfTQK81F5kpXFIjdRMOaEs0fD2qgtlJzNRfwS7v98vxm1kpm.jpg?r=a38",
+     "url": "https://www.netflix.com/watch/80171412",
+     "duration_sec": 1420,
+     "air_date": "2020-11-22"
+    },
+    {
+     "number": 2,
+     "id": "80171408",
+     "title": "لاكي والمحافظ الجديد",
+     "description": "بينما تستعدّ فرس من قطيع \"سبيريت\" لوضع مولودها، تضمّ \"لاكي\" كلًا من \"برو\" و\"أبيغال\" إلى مدرسة \"بريسكوت\" للتهذيب استعدادًا لحفلة المحافظ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVkW7k6nS2I-yPWpJtxfEusPVIYQ-hWoBECVM2A_GjtFWqi2Ip7lfGQIxMa7J40h1tD952sKer-v6ct98tO0hntWn0MpJhKguIKRRaL5exwirSnD2W_-_0Te.jpg?r=78e",
+     "url": "https://www.netflix.com/watch/80171408",
+     "duration_sec": 1417,
+     "air_date": "2020-11-22"
+    },
+    {
+     "number": 3,
+     "id": "80171409",
+     "title": "لاكي وعملية الإنقاذ الخطرة",
+     "description": "تخطّط الفتيات لمهمّة خطيرة لتحرير فتًى من قبيلة \"تاكاباو\" احتُجز بالخطأ، من على متن قطار مسرع، ولمّ شمله مع حصانه الوفيّ من جديد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX2x_l7QSqMNJLfRdBGpAQxNNkbNoSxmBppPVkumJVZyQ38WRV1jibKPyGfxbXi4pFL08QJRWqdBxwBKmg3RVuPH2gDIf7totAb_Xh0mG7Ut7Ius5QqVck1o.jpg?r=fc2",
+     "url": "https://www.netflix.com/watch/80171409",
+     "duration_sec": 1420,
+     "air_date": "2020-11-22"
+    },
+    {
+     "number": 4,
+     "id": "80171406",
+     "title": "لاكي مُدلّلة المعلّمة",
+     "description": "يضايق الصغار في المدرسة \"لاكي\" مطلقين عليها لقب \"مدلّلة المعلّمة\"، فتحاول إثبات أنهم مخطئون بافتعال مشاكل في رحلة ميدانية تستمرّ حتى الصباح.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTlgrhSgE61R0UxdJeFk0uziKfWYXsnyvn7QK290vxGv36DqtfkDuS7l9lwm4U9x-yOptWpRffs8m8ec8zL3_lWUhW-liqUX6FULHIx8bq__bUxTTgCCwbAI.jpg?r=b1d",
+     "url": "https://www.netflix.com/watch/80171406",
+     "duration_sec": 1420,
+     "air_date": "2020-11-22"
+    },
+    {
+     "number": 5,
+     "id": "80171411",
+     "title": "لاكي واليوم المُتزلزل",
+     "description": "حين يُدمّر زلزال كبير جسر سكّة الحديد، يتعيّن على \"لاكي\" وصديقتيها إيجاد طريقة لتحذير الركاب على متن القطار الذي يقترب مسرعًا لعبوره.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR2NQ6xsgYF_uU84rdqeFtsrvvUFeyOKyqxoGmLQQMJpjoU17LvAR9-xDfIshjCoZMdI1LglF7P7JHF7SJHBVrwYDogvLXGhBOFUUavkFGNp2ZjKfvTCwKIp.jpg?r=66b",
+     "url": "https://www.netflix.com/watch/80171411",
+     "duration_sec": 1418,
+     "air_date": "2020-11-22"
+    },
+    {
+     "number": 6,
+     "id": "80171410",
+     "title": "لاكي والفرصة الذهبية",
+     "description": "تعثر \"لاكي\" ورفيقتاها على منجم مليء بالذهب فيطلبن مساعدة ابن عم \"لاكي\" المراوغ \"جوليان\"، لكنهنّ لا يحصلن على المكسب الكبير المتوقع من الكنز.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRKvTis3BROuCpn6M0PRX_RaFYQjq9tDKlwUhH0IUtRWYos1lj1uI3Ubd9dn54k2vWSqLJ1_UvMcebxW6kgC2iqLyYWmWHsGKf1OBAumrvdrbBmWMpxSIdlO.jpg?r=d06",
+     "url": "https://www.netflix.com/watch/80171410",
+     "duration_sec": 1416,
+     "air_date": "2020-11-22"
+    },
+    {
+     "number": 7,
+     "id": "80171413",
+     "title": "لاكي والأسد",
+     "description": "تساعد \"لاكي\" وصديقتاها العمّة \"كورا\" في ركوب الخيل كسابق عهدها لإعدادها لجولة قادمة، في حين ينقضّ أسد جبلي على قطيع \"سبيريت\"، فهل ينجو؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX1xkF-VEDmkIrSHYa3CIXazljWnEVpLrnvV0S_yDS2YiZRtN94YNZtD1NUob-iv2MCwYXFszJx13_fRP12djTgYqOfpArzPs7Kuw_YWaf2CLoNbpE6STVCj.jpg?r=e73",
+     "url": "https://www.netflix.com/watch/80171413",
+     "duration_sec": 1420,
+     "air_date": "2020-11-22"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "id": "80178429",
+   "title": "موسم 4",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80171407",
+     "title": "لاكي ومصاب غير صبور",
+     "description": "فيما يتماثل \"سبيريت\" من إصابة، تساعد \"لاكي\" السيّد \"وينثروب\" المُصاب في متجره بتقديم المثلّجات وإسداء النصائح، فتتلقّى ردود أفعال مختلفة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdULguqgatuDFx1up0RtGkk7EYsMhgMTIIylkpCUKqeV01LNmMz2WZtqvg2Twibnwfk9Xm2oilNMNubPoFo3_CfHwFYgjJgz_xpXByQ-dyVG2IzrihWtNyWW.jpg?r=126",
+     "url": "https://www.netflix.com/watch/80171407",
+     "duration_sec": 1420,
+     "air_date": "2020-11-22"
+    },
+    {
+     "number": 2,
+     "id": "80171416",
+     "title": "لاكي والجدّ الأرستقراطي",
+     "description": "تشعر \"لاكي\" بسعادة غامرة بشأن إقامة سباق فروسية في حفلة عيد ميلادها الثالث عشر، إلى أن يأتي جدّها الثري إلى البلدة جالبًا معه أفكاره الخاصة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR6v4wdMPRF2YAnSGfMUGZmDirgdKLexutJS_kN4BykdLgU0dvDt1mVbMcjrE84kDOoNHEkq_rp0VmnwBnTSkGfrK0YWNn_LaB4HroMQ4zhgjvE8T1Z8uidX.jpg?r=7a2",
+     "url": "https://www.netflix.com/watch/80171416",
+     "duration_sec": 1420,
+     "air_date": "2020-11-22"
+    },
+    {
+     "number": 3,
+     "id": "80171415",
+     "title": "لاكي وتبديل الأدوار",
+     "description": "تبذل \"لاكي\" ووالدها قصارى جهدهما لضمان سير الأمور بانتظام في المنزل، لكن كل شيء يتحوّل إلى كارثة دون وجود العمّة \"كورا\"، حتى مسرحية المدرسة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABe0HVoobWyGz8UbVVkaITRpQ_uugSE_xpwLzMPH7Y1ivZ50BOCsHhqSUbUiG77QtiIcXeXBaMD6ySdlGd2Z7g_xx4Mo5N-yjehI3vyy-Qa36XTE1djgMqYFM.jpg?r=3f1",
+     "url": "https://www.netflix.com/watch/80171415",
+     "duration_sec": 1420,
+     "air_date": "2020-11-22"
+    },
+    {
+     "number": 4,
+     "id": "80171414",
+     "title": "لاكي وخطة اللحاف المُرقّع",
+     "description": "تحاول \"لاكي\" جاهدة منع العمّة \"كورا\" من الرحيل عن \"ميراديرو\" وستُقدم على تصرّفات غريبة لإبقائها في البلدة، قد تصل إلى سرقة الإوزّة النائمة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbNWC1vS-5sPdZy0-QqX4ptlwY9Iztu1vqP6i8eCQXCarx_wOqbYRN6F7pE-zyc-12N_nYB0DKdnRLmyhbaQ81m6RPzGBxKn1ueEyXDc_sRmhl38qB8788J7.jpg?r=97c",
+     "url": "https://www.netflix.com/watch/80171414",
+     "duration_sec": 1420,
+     "air_date": "2020-11-22"
+    },
+    {
+     "number": 5,
+     "id": "80171417",
+     "title": "لاكي وعائلتها الجديدة، جزء 1",
+     "description": "تشعر الآنسة \"فلوريس\" أنها ليست محلّ ترحيب حين يُقرّب سيرك متنقّل \"لاكي\" من أمّها أكثر من أي وقت مضى، فيما يتقدّم حصان منافس لتحدّي \"سبيريت\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdeMjO1lnZgIouHFdve8EkSkI_OsE3V3jJT7rWc3pHj4kvFNMo8f6tXfpLaspONevzk64myHGopBAyzv1fAOW9-GJ-LPKNOUVpHXHsFON-B8NUOZTam4xjqj.jpg?r=230",
+     "url": "https://www.netflix.com/watch/80171417",
+     "duration_sec": 1420,
+     "air_date": "2020-11-22"
+    },
+    {
+     "number": 6,
+     "id": "80171418",
+     "title": "لاكي وعائلتها الجديدة، جزء 2",
+     "description": "تشعر \"لاكي\" بالفخر لاقتفاء أثر أمّها حين لا تستطيع نجمة شابّة في السيرك تأدية العرض، لكنها تنزعج من اهتمام والدها بالآنسة \"فلوريس\" وتجاهلها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRJCS8rqZEe2w8cszmI4ZlKVZ9P5vGR9UJ3U4BIduOm60w9zKZsV4qQfMhzehhKFpWPQ5xOQjHoqx5xcIIkazWpmw8h1CuSYAnL4hOJlSOvrzdwEcsLEKMxj.jpg?r=391",
+     "url": "https://www.netflix.com/watch/80171418",
+     "duration_sec": 1420,
+     "air_date": "2020-11-22"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "id": "80178282",
+   "title": "موسم 5",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80178285",
+     "title": "لاكي والشقلبة العنيفة",
+     "description": "بعد اكتشافهما لهروب \"لاكي\" وانضمامها إلى السيرك، تسعى \"برو\" و\"أبيغال\" إلى إيجاد صديقتهما وإعادتها إلى المنزل... فهل تُلبّي طلبهما؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSggLwzYz1e9s9DJtLwbGOoaVT06MP7gj3FYShMVHqm2pZ2KpbXQg4TDcpJP0rWBEBtaKnVQEBjRC9JC0k5iTgc8mY2h9Rj7Xr6yOEVRPcmAfnGl_TATGql8.jpg?r=b25",
+     "url": "https://www.netflix.com/watch/80178285",
+     "duration_sec": 1418,
+     "air_date": "2021-04-29"
+    },
+    {
+     "number": 2,
+     "id": "80178286",
+     "title": "لاكي والمُحتال بوتش لوبري",
+     "description": "تتعهّد \"لاكي\" بحماية عائلة السيرك من لصّ غامض طليق. وفي هذه الأثناء، تتغلّب \"برو\" على رهبة المسرح وتحقّق شغفها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdpKWGQWS_FzkrZdiUlPD-wDfhloyq2NVfH3UKrWt-MABJ3NiAGFoTpMoF13niBYl4cmd7mPIwAY2nx_AfWQfGg_5AhJps7bhb9jt9GEaeYWcdVF0FkiJ-TD.jpg?r=017",
+     "url": "https://www.netflix.com/watch/80178286",
+     "duration_sec": 1418,
+     "air_date": "2021-04-29"
+    },
+    {
+     "number": 3,
+     "id": "80178287",
+     "title": "لاكي والوداع الكبير",
+     "description": "عندما تتوقّف الفرقة في بلدة لا تثق عادةً في أفراد السيرك، تؤدّي \"لاكي\" وصديقتاها عرضًا سرّيًّا للأطفال الذين لا يمكنهم رؤية العرض.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYrxkXcrx0GxPj-akHBot0YqNPCyoGm1n-fTL4GEVIWvcioz-ShJ5KsLbqvAyHD7kV3yDOr4m19y2nRTxN8P5s7-8hYLeNynDN7ktE16tDUyklSEmzoIOk1A.jpg?r=ebd",
+     "url": "https://www.netflix.com/watch/80178287",
+     "duration_sec": 1418,
+     "air_date": "2021-04-29"
+    },
+    {
+     "number": 4,
+     "id": "80178288",
+     "title": "لاكي والرعب على عجلتين",
+     "description": "تكتشف الفتيات حدوث تغييرات كبيرة في \"ميراديرو\" عند عودتهن ومن أهمّها \"ماريسيلا\" ودراجتها، وتقدّم \"لاكي\" للآنسة \"فلوريس\" نصائح في ركوب الخيل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRnYBNBPISxUuSRk2ipwKzjNGvLPfsbn7R4A95og8w38YuJHLU0Oxskl_E-7fdarcYPSncVqpNT_D26AnnAfW8uxprWj-0z_0QrtbJuoT8pJCzfwq8rkc0Rv.jpg?r=545",
+     "url": "https://www.netflix.com/watch/80178288",
+     "duration_sec": 1418,
+     "air_date": "2021-04-29"
+    },
+    {
+     "number": 5,
+     "id": "80178289",
+     "title": "لاكي والرحلة العصيبة",
+     "description": "حين يدعو والد \"برو\" الفتيات لقيادة قطيع خيول برّية حقيقية، تتحرّق \"لاكي\" شوقًا إلى القليل من الإثارة، لكنّها تحظى بأكثر ممّا كانت ترغب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcRKKBaLdG-ZEz6b0R2OaD2X5vPGFT1_O_jW2UF7X4GZNPW7-tQlvmQzhBrjCcqHxbdwiqOmPIoulgpubt_5hqdkn0GtB-aja4ygc8Ep8hPsozp4sYeCWvds.jpg?r=a35",
+     "url": "https://www.netflix.com/watch/80178289",
+     "duration_sec": 1416,
+     "air_date": "2021-04-29"
+    },
+    {
+     "number": 6,
+     "id": "80178290",
+     "title": "لاكي ومقلب الأشباح",
+     "description": "تُفكّر \"لاكي\" وصديقتاها في خطّة متقنة لإثارة خوف \"سنيبس\" في الهالووين بدلًا من لعب \"خدعة أم حلوى\"، التي كبرن على ممارستها... فما هي خطّطهن؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR_q1IW8N_owfHVPVVbkrK7_1_vMrWcp0iCbFVMN6XqzdF6Rqq-YcPoUScFKMGIEfcdefKIh0lj_DqJ096yWAfnrkWLOvEtDAR6C-g7dbafJk6L0gRCTMqJO.jpg?r=1de",
+     "url": "https://www.netflix.com/watch/80178290",
+     "duration_sec": 1418,
+     "air_date": "2021-04-29"
+    },
+    {
+     "number": 7,
+     "id": "80178438",
+     "title": "لاكي والتوصيل المُهلك",
+     "description": "تأخذ مغامرة الفتيات منعطفًا خطيرًا حين يحاولن إيصال دعوة زفاف تعذّر تسليمها إلى دار الأيتام الذي نشأت فيه الآنسة \"فلوريس\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR6BGruWIErBYv0LV2E4mnmcr9q2I0l1ajVNyvTjgj4AN7I2L4kZ-mVzdy0InLgCZc2KcfJMbJy692dbIZoeMnFa7YN1dgdo13ixebTRezMN0mVCdyp9qbvU.jpg?r=304",
+     "url": "https://www.netflix.com/watch/80178438",
+     "duration_sec": 1416,
+     "air_date": "2021-04-29"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "id": "80178283",
+   "title": "موسم 6",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80178432",
+     "title": "لاكي والجفاف المريب",
+     "description": "يضرب طقس حارّ بلدة \"ميراديرو\"، فتجفّ كل آبارها إلا بئر \"غريسون\". تُرى من أين تحصل على مياهها؟ هيا لنضع خطة مع الفتيات لحلّ اللغز.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWrJQ5MBs6vzhtAmAKDtAY45go3qJaT-CoYxOTsifg6-l9QAHeJ4Jul5pHzYY5X62uKHboHmy32shNt_QdDdRuisOUhSEqey7OhvMzH5C1nxJGD-_OrJNsz3.jpg?r=3e8",
+     "url": "https://www.netflix.com/watch/80178432",
+     "duration_sec": 1418,
+     "air_date": "2021-04-29"
+    },
+    {
+     "number": 2,
+     "id": "80178433",
+     "title": "لاكي وكابوس الفرسات العربية",
+     "description": "تتولّى \"برو\" زمام الأمور في غياب والدها وتستميت لإثبات قدرتها على تحمّل المسؤولية، وتساعد العمّة \"كورا\" \"كايت\" في إيجاد فستان زفاف مثالي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQVYqcq8mhJwVqjBlX0tCi-J4UlczZg5VLFA5DtxAKK97Npavd_x5hRnmTM81t3fzzdWE0R_lzwEOrGEqGSnBaZhBojz8oqUN6qUECrSnzkBm-7eqFEbkiZS.jpg?r=c8a",
+     "url": "https://www.netflix.com/watch/80178433",
+     "duration_sec": 1418,
+     "air_date": "2021-04-29"
+    },
+    {
+     "number": 3,
+     "id": "80178434",
+     "title": "لاكي والمُهرات الباسلات",
+     "description": "تصمّم الفتيات على أن يصبحن عضوات في مخيّم \"مُهرات المناطق الحدودية\" رسميًّا، لكن \"سنيبس\" وعاصفة ترابية خطيرة يضعان مهاراتهنّ محلّ الاختبار.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcX_U79lSsCrOsL1EaindGeOCCat-LHpamxm6ML7SO9ZpwtU1mxYCNkXH7Jl5EX40_5s9-Se_mdh_EIIYSkhgtCs1NOWArTGTJjLUVsp8LsJFHUG2u-qgev1.jpg?r=725",
+     "url": "https://www.netflix.com/watch/80178434",
+     "duration_sec": 1416,
+     "air_date": "2021-04-29"
+    },
+    {
+     "number": 4,
+     "id": "80178435",
+     "title": "لاكي والإصرار على تنفيذ القرارات",
+     "description": "تحصل \"لاكي\" على قائمة قراراتها للعام، وليس أمامها سوى يوم واحد لإنجازها. ولحسن الحظّ، يتوجّه صديق قديم إلى البلدة حاملًا مفاجأة كبيرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbhKf7FWdkkUWh3n96-XaicWtdjAfDw9dZpua5fCang6nsPRXZCXd55zrxZoXYAyUdTTtys7ASB-FiAtvs6_bGLXZ3gDFuDN0L7x-Vzpc6FQVjqngVfJnvYj.jpg?r=d7d",
+     "url": "https://www.netflix.com/watch/80178435",
+     "duration_sec": 1418,
+     "air_date": "2021-04-29"
+    },
+    {
+     "number": 5,
+     "id": "80178436",
+     "title": "لاكي وحيلة ابن العم",
+     "description": "تُقنع \"لاكي\" صديقَي ابن عمها أنّ منزلها يحتوي على مجموعة رؤوس متقلّصة، وتمنح \"كايت\" \"لاكي\" هديّة مميّزة قبل الزفاف.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTGlSRwqb402-96C3XttX6SOOMpnMNNb-KC8bMpU16fCOYCreXeb3WohoyvGhvFyBghrIun4ku03KkikDqdOrjyj1RoPq_Mh2eR9WF-oKjkiMR-xUbRTGLyx.jpg?r=f8b",
+     "url": "https://www.netflix.com/watch/80178436",
+     "duration_sec": 1418,
+     "air_date": "2021-04-29"
+    },
+    {
+     "number": 6,
+     "id": "80178437",
+     "title": "لاكي والزفاف المعقّد",
+     "description": "لا تسير الأمور بسلاسة في يوم الزفاف، إذ يبدو أن هذا اليوم الحافل بالغ التعقيد. فهل تقدر \"لاكي\" وصديقتاها على إنقاذ \"جيم\" و\"كايت\" من الكارثة؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYWZ7uIPno09fo0QyHE5Duc7t7aN-hvlJJ-6hMcuketwKMY50F9wEjgPrYhNn8QZxehF-DxsvWMwLDWNTpETwowcP7cGmcU2elZFjCBNEw4YIEiz0q8Yil0E.jpg?r=0f2",
+     "url": "https://www.netflix.com/watch/80178437",
+     "duration_sec": 1418,
+     "air_date": "2021-04-29"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "id": "80178292",
+   "title": "موسم 7",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80178442",
+     "title": "لاكي ومكافأة السكّة الحديدية",
+     "description": "بينما تنتظر \"كايت\" عند المذبح بصبر، ينطلق \"سبيريت\" والفتيات لإيقاف قطار متسارع، وبدعم من حليف غير متوقّع.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcUZDYQOEyscK4CLJrQIuHgwZ-E7dPfsZoBQ38FkRHJ1CKsHft4-7DS1X_oQAMRVkKWs-innq5A8moemWYbLAVvrp3Tp2hP-zit3U2j71qKJ83yZxQEnQFD2.jpg?r=f1b",
+     "url": "https://www.netflix.com/watch/80178442",
+     "duration_sec": 1418,
+     "air_date": "2021-04-29"
+    },
+    {
+     "number": 2,
+     "id": "80178443",
+     "title": "لاكي والرحلة المذهلة",
+     "description": "يعود \"جوليان\" الانتهازي، ابن عمّ \"لاكي\"، إلى حيله القديمة حين يذهب إلى المدينة سعيًا وراء تأسيس مستقبله، ثم يرجع على متن منطاد هوائي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRpvdVuGplEon0XPxKvORM304FpCz4hhs9FeApLLW0sHx6J7bVeqqFheWBN2Zk1UnIKxDk0uO_Qdz2gBkF4C-fTsSO37heDx4jFZF7SClj_NQ62Fv8Uso3F3.jpg?r=b0a",
+     "url": "https://www.netflix.com/watch/80178443",
+     "duration_sec": 1416,
+     "air_date": "2021-04-29"
+    },
+    {
+     "number": 3,
+     "id": "80178444",
+     "title": "لاكي والخدعة المثالية",
+     "description": "يبدأ يوم الدُعابة بمقالب تمارسها \"لاكي\" وصديقتاها على زملائهنّ في الصفّ الدراسي، لكنّ اليوم ينتهي بمفاجأة كبيرة للغاية... تُرى ما هي؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb10FzyZ3JuHPPe_kjUsDLCV2EsGGKo3ZS5ZUWajWbl8TVXZhAZiImdHd7cu4yw9P5JPbhMYgw-NDd_R7AdxHHdVGdRf2dI-pRqcFunEAxV-M9BsvXs9zrFl.jpg?r=8e5",
+     "url": "https://www.netflix.com/watch/80178444",
+     "duration_sec": 1418,
+     "air_date": "2021-04-29"
+    },
+    {
+     "number": 4,
+     "id": "80178445",
+     "title": "لاكي ومحترف الهروب",
+     "description": "تتوق \"لاكي\" إلى إثبات قدرتها على تحمّل المسؤولية، فتتطوّع للاعتناء بـ\"سنيبس\" ليوم واحد... تُرى هل تقوى على تحمّل الأمر حتى النهاية؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbglepBUSi0J05mafaPSNDefiNHCiqX2v6u7sLbos9mBrbI3hVu2bJpxqbyJrK9Ti0wMajXcgiCYidJFAClK96mCjdb3oVgLwmXLl8GDVecpePGk8Bzp-aCY.jpg?r=dbc",
+     "url": "https://www.netflix.com/watch/80178445",
+     "duration_sec": 1418,
+     "air_date": "2021-04-29"
+    },
+    {
+     "number": 5,
+     "id": "80178446",
+     "title": "لاكي والجليد الرقيق",
+     "description": "تقود آثار العجلات في الجليد الفتيات إلى مسافر مصاب، ويكتشفن أنّه لم يكن وحده... فهل ينجحن في العثور على ابنته الصغيرة قبل فوات الأوان؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdZEaQDA1BgrrlCwtGV0-kqwJFUPkVLQ3iCbgTiGUHKp9Mc_tQhodCu-jbyZdlT-IaxsxDPqLDlY0qKs0594KNacpIi33DQyYeARm-HuXT_o9LoQdBh7VzC-.jpg?r=b88",
+     "url": "https://www.netflix.com/watch/80178446",
+     "duration_sec": 1418,
+     "air_date": "2021-04-29"
+    },
+    {
+     "number": 6,
+     "id": "80990732",
+     "title": "لاكي ومثيرة البهجة",
+     "description": "بعد أن حطّمت الفتيات نافذة \"غريسون\" عن طريق الخطأ، تُصرّ \"أبيغال\" على اكتسابه كصديق لهنّ، ولكن يبدو أنه لا يرغب في تكوين أيّ صداقات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWw11eaMLEzGBrhs5VVW1-tYqcztppwKUAZpOgc8Rv7h931gxnM4nQ4pMEtWl9NPx58qGYTVpMXUpzAPGrhCCm4jRxazrZ6UG4QVaUoTVdZzazuMvXV53C0q.jpg?r=29d",
+     "url": "https://www.netflix.com/watch/80990732",
+     "duration_sec": 1416,
+     "air_date": "2021-04-29"
+    },
+    {
+     "number": 7,
+     "id": "80178447",
+     "title": "لاكي ومسار النجاة الأبوي",
+     "description": "يصمّم \"جيم\" و\"أل\" مضمار عقبات واضعًا مهارات الفتيات تحت الاختبار لمساعدتهن في الحصول على العضوية الكاملة في مخيّم \"مُهرات المناطق الحدودية\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ_F51U3JwLgeKw3I3tuZM2gPYLgWPViUNTePTzg5ID56WZJAqnjEp_wtajhPmDsQ6cX5fuqzp04ocnFY46wbaxt1LEby2U5JAE37OHsAwSjJoWVev0lsLw1.jpg?r=127",
+     "url": "https://www.netflix.com/watch/80178447",
+     "duration_sec": 1416,
+     "air_date": "2021-04-29"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "id": "80225112",
+   "title": "موسم 8",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80178448",
+     "title": "لاكي والاستقبال الحارّ",
+     "description": "حين تهدّد عاصفة عاتية قطيعًا بريًّا بالخطر، ينطلق \"جيم\" و\"سبيريت\" لإنقاذه، تاركين \"كايت\"، التي توشك على الولادة، في رعاية \"لاكي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWJ7w04v8f0YYMgMV9qsg5iPTmlyBFvMZSTqrLalt59oAKVcU_BSsdQl_imVQzfUcbq_MPa8Pm6ruqCP0I8FOGQHhQdP07g_nGrAXxVgxIDmGVbjgq3dsRLj.jpg?r=51d",
+     "url": "https://www.netflix.com/watch/80178448",
+     "duration_sec": 1418,
+     "air_date": "2021-04-29"
+    },
+    {
+     "number": 2,
+     "id": "80990733",
+     "title": "لاكي ومواجهة عمل تخريبي في الفروسية",
+     "description": "تتحرّق \"برو\" الواثقة من نفسها شوقًا لإثبات جدارتها في حلبة مسابقة ركوب الخيل المرموقة، لكن \"لاكي\" توقن أنّ إحداهن ستوقع بها لتخسر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRE6l63DeisiqkPhULbWIHVY8UBUoEeNAStDEZfOjq_qBwvG22kAbds2cnOM2dUaDN7_cFqf-ZhwcfKIsqe8RRwSniU3laVuK_SIMDPCkX4AxXoYgLlU6leF.jpg?r=6ef",
+     "url": "https://www.netflix.com/watch/80990733",
+     "duration_sec": 1420,
+     "air_date": "2021-04-29"
+    },
+    {
+     "number": 3,
+     "id": "80990734",
+     "title": "لاكي ورعاية الطفلة والذئب",
+     "description": "تتّحد الفتيات للاعتناء بـ\"بولي\"، شقيقة \"لاكي\" المولودة حديثًا، وبصغير ذئب رائع عثرنَ عليه في الغابة... فما الذي يمكن أن يعكّر صفوهنّ؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcPr_ZODnoJwR_AnArWH1Ly6hcDvLf_VBQKbLV44McPhYZsows957tJ0Yrm1tE0fwRzWTiVAAuUDZ5xV8KH6_pKlvdy3DmdyU9kdUQLUsozL6MwGVy3crQae.jpg?r=45b",
+     "url": "https://www.netflix.com/watch/80990734",
+     "duration_sec": 1418,
+     "air_date": "2021-04-29"
+    },
+    {
+     "number": 4,
+     "id": "80990735",
+     "title": "لاكي وفرص لا حصر لها",
+     "description": "يسمح يوم المهن في المدرسة لـ\"لاكي\" وصديقتيها بالعمل مع البالغين في مِهن مثيرة، لكنّ اهتمامات \"لاكي\" الكثيرة تُصعّب عليها اختيار مهنة واحدة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYcr6wz5KjkwB0re2nqFvRFsJgeiWMSetpWW66sBqCuLC8IO0ljLaPV0Wgvkz7PiNN0RlfH2iwQ-HdqnMfp-N9UP6itlmDaKZxIrCjtNxo_fk1FO7--G-PmC.jpg?r=809",
+     "url": "https://www.netflix.com/watch/80990735",
+     "duration_sec": 1426,
+     "air_date": "2021-04-29"
+    },
+    {
+     "number": 5,
+     "id": "80990736",
+     "title": "لاكي والمناطق الحدودية الجديدة: جزء 1",
+     "description": "تمثل الانطباعات الأولى أهمّية كبرى بالنسبة لمقابلة في المدينة من شأنها أن تحسم نجاح \"لاكي\" أو فشلها في الالتحاق بمدرسة داخلية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV-Se6xv9YBBrmNTJoQxCKM1Y2QqkiBl3VP2UYp0F15aX5nWCz9bT699feoWFf36Z8QrjrT0uJMoXLovSpgf035zb69AdgeNmxzSD7QPJmkjVfBm0QnljmEQ.jpg?r=00b",
+     "url": "https://www.netflix.com/watch/80990736",
+     "duration_sec": 1420,
+     "air_date": "2021-04-29"
+    },
+    {
+     "number": 6,
+     "id": "80990737",
+     "title": "لاكي والمناطق الحدودية الجديدة: جزء 2",
+     "description": "تحزم الفتيات حقائبهنّ استعدادًا لمغادرة \"ميراديرو\"، ولكن هل يرافقهنّ \"سبيريت\" في رحلتهنّ، أم يبقى في البلدة؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaEJ8Q13L5zKGsJN0cdEvBb0D4y1j3o726mVoPfEdBRijYyackB3GUQbMHXPDZjHLswgpg4JX4IuyUXq91u2vpkeEKb61XGj0ex_OZdKEj4b6iEFWaD8ToyG.jpg?r=b8c",
+     "url": "https://www.netflix.com/watch/80990737",
+     "duration_sec": 1420,
+     "air_date": "2021-04-29"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "آمبر فرانك"
+  },
+  {
+   "name": "سيدني بارك"
+  },
+  {
+   "name": "بيلي غامبرتوليو"
+  },
+  {
+   "name": "دارسي روز بيرنز"
+  },
+  {
+   "name": "نولان نورث"
+  },
+  {
+   "name": "كاري والغرين"
+  },
+  {
+   "name": "اندي بيسوا"
+  },
+  {
+   "name": "تيا سيركار"
+  },
+  {
+   "name": "جوناثان كريغ ويليامز"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:18:22+00:00"
 }

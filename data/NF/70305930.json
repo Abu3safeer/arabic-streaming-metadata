@@ -1,27 +1,58 @@
 {
-  "platform": "NF",
-  "id": "70305930",
-  "url": "https://www.netflix.com/sa/title/70305930",
-  "type": "movie",
-  "title": {
-    "ar": null,
-    "en": null
+ "platform": "NF",
+ "id": "70305930",
+ "url": "https://www.netflix.com/sa/title/70305930",
+ "type": "movie",
+ "title": {
+  "ar": "الهوبيت: معركة الجيوش الخمسة",
+  "en": "The Hobbit: The Battle of the Five Armies"
+ },
+ "description": {
+  "ar": "يتعرّض \"بيلبو\" والأقزام لهجوم أخير حين تجتمع الجيوش من جميع أنحاء \"العالم الأوسط\" عند \"الجبل الوحيد\" للاستحواذ على مخزون \"سموغ\" من الذهب.",
+  "en": "Bilbo and the dwarves come under a final attack as armies from across Middle-earth converge on the Lonely Mountain to claim Smaug's hoard of gold."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABawjcCkkwN08yTqzy-SQ32UQIzTGb9VaYhAn8T7qyQM-Mh_VPgfvZz6pBXOCc0hmVm8W3G_1vrw8OyD6AWcm39FPAzMV5AkVRGip.jpg?r=54d",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABapLZ1TnsJyvJsX5V2U0kmmwhems5ClX9UIBxh-Li30IQGR4pKNdUBNV0VhScVZH2FhqSjJo2uLObyRdLbtM_kcVWBtUTdM3__7C.jpg?r=a08",
+ "year": 2026,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "إيان ماكيلين"
   },
-  "description": {
-    "ar": null,
-    "en": null
+  {
+   "name": "مارتن فريمان"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABawjcCkkwN08yTqzy-SQ32UQIzTGb9VaYhAn8T7qyQM-Mh_VPgfvZz6pBXOCc0hmVm8W3G_1vrw8OyD6AWcm39FPAzMV5AkVRGip.jpg?r=54d",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:49:48+00:00"
+  {
+   "name": "ريتشارد ارميتاج"
+  },
+  {
+   "name": "إيفانجلن ليلي"
+  },
+  {
+   "name": "لوك إيفانز"
+  },
+  {
+   "name": "لي بيس"
+  },
+  {
+   "name": "بيندكت كامبرباتش"
+  },
+  {
+   "name": "كين ستوت"
+  },
+  {
+   "name": "أيدان تورنر"
+  },
+  {
+   "name": "دين أوجورمان"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:33:41+00:00"
 }

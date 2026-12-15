@@ -1,58 +1,166 @@
 {
-  "platform": "NF",
-  "id": "81073424",
-  "url": "https://www.netflix.com/sa/title/81073424",
-  "type": "series",
-  "title": {
-    "ar": "لن تستطيع الاختباء",
-    "en": "You Cannot Hide"
-  },
-  "description": {
-    "ar": "تهرب ممرضة وابنتها من ماضي زوجها في الاتجار بالمخدرات في \"المكسيك\" وتنتحلان هويتين جديدتين في \"إسبانيا\"، لكن الخطر يظلّ يطاردهما.",
-    "en": "A nurse and her daughter flee her husband’s drug-trafficking past in Mexico and assume new identities in Spain, but danger is close behind."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaYtrcZ4LVVk8fv_mgd3ifp9kM6fVNtpwX7QNXuKiMDHlIyP7HLYv97iIBGQU1xf7Xt19MaPeuHtNUaSi4nUO87XLA0EyuiEmtS8ddKHZPtAbJKvMIL1XuFSK3HviUxcWbIz5Q.jpg?r=9be",
-  "backdrop": null,
-  "year": 2020,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "81073424",
+ "url": "https://www.netflix.com/sa/title/81073424",
+ "type": "series",
+ "title": {
+  "ar": "لن تستطيع الاختباء",
+  "en": "You Cannot Hide"
+ },
+ "description": {
+  "ar": "تهرب ممرضة وابنتها من ماضي زوجها في الاتجار بالمخدرات في \"المكسيك\" وتنتحلان هويتين جديدتين في \"إسبانيا\"، لكن الخطر يظلّ يطاردهما.",
+  "en": "A nurse and her daughter flee her husband’s drug-trafficking past in Mexico and assume new identities in Spain, but danger is close behind."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaYtrcZ4LVVk8fv_mgd3ifp9kM6fVNtpwX7QNXuKiMDHlIyP7HLYv97iIBGQU1xf7Xt19MaPeuHtNUaSi4nUO87XLA0EyuiEmtS8ddKHZPtAbJKvMIL1XuFSK3HviUxcWbIz5Q.jpg?r=9be",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABR0IbSpOSBSvQ8UtPFBWWYhas1tZoAMXexJ8aXr4YOmYZmBc6gCxCl3TMkojBLrE4E9L3UgaYhEWLeDZW8LaMya7hcq01ez1rhxM.jpg?r=759",
+ "year": 2020,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 10,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81073429",
+   "title": "لن تستطيع الاختباء",
+   "episodes": [
     {
-      "name": "بلانكا سوتو"
+     "number": 1,
+     "id": "81198197",
+     "title": "الهروب",
+     "description": "تهرب أمّ وابنتها من \"المكسيك\" وتنتحلان هويتين جديدتين في \"مدريد\"، فيما تحقّق الشرطة في جريمة قتل مروّعة، وتشهد \"إسبانيا\" هجومًا إرهابيًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXSnbOv2gLu72rMlxKNJUYSTswERArHr9KClVGEtkeq73acKp1FtQkzIpBcBldDo17DLsIzWbbszE3NBWI_mEEpxilVP48wH4tzGk93ngjzcLQGH3ab1QDkX.jpg?r=075",
+     "url": "https://www.netflix.com/watch/81198197",
+     "duration_sec": 2758,
+     "air_date": "2020-01-24"
     },
     {
-      "name": "إدواردو نورييغا"
+     "number": 2,
+     "id": "81198198",
+     "title": "التلميح",
+     "description": "تقلق \"مونيكا\" بشأن مكان \"ناتاليا\"، بينما تحاول ابنتها أن تعطيها دليلًا على أنّ هناك خطبًا ما يجري معها، فيما يفكّر \"دانييل\" في مهمّته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ5dwOyfNAHBmpBoFAbG4bVtLbKkGwZnJIbDJ30yn5v53fwqypQyS_Imv-O3Vpgt5q-SMAak_64TPaM-ahK8PJSGETJhwSczBm6WV4KAsl7Wa4vDS2AhgI1O.jpg?r=17c",
+     "url": "https://www.netflix.com/watch/81198198",
+     "duration_sec": 2838,
+     "air_date": "2020-01-24"
     },
     {
-      "name": "إيفان سانشيس"
+     "number": 3,
+     "id": "81198199",
+     "title": "الوشم",
+     "description": "في هذه الحلقة، تبوح \"إلي\" لـ\"أومبرتو\" بسبب شجارها مع \"ناتاليا\"، فيما يلجأ \"دانييل\" إلى شريكته السابقة لتساعده في إيجاد ابنة \"مونيكا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcKHv6MApAOXJPCwh6hjNk8u9P3xtpqd3YV8G5VVKM8RjsaSJo0uqhhln2r85Vc2Y1-gXQitoWjiXmx1SMqZFUSYWrsZU_2Rhw2AfeNa5XVb95QjadF4xXvw.jpg?r=427",
+     "url": "https://www.netflix.com/watch/81198199",
+     "duration_sec": 2638,
+     "air_date": "2020-01-24"
     },
     {
-      "name": "ماريبيل فيردو"
+     "number": 4,
+     "id": "81198200",
+     "title": "الدليل على الجريمة",
+     "description": "يشكّ \"أليكس\" في نوايا \"دانييل\"، فيما تباشر \"مونيكا\" التحقيق بمفردها، ويحاول \"ألبرتو\" طمأنة \"إلي\" بشأن اختفاء \"ناتاليا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQCzdmTS1If0J65dXQyIrEQW9X6xHBZKBp8eX40KKF2Zbpg48RkijFCSP7OL7e7BDmhheeffigV4Ee9XoZR4f8Gdo9TgVQChiuIZm-xSdtNROHpn0CkSBXPP.jpg?r=f1e",
+     "url": "https://www.netflix.com/watch/81198200",
+     "duration_sec": 2849,
+     "air_date": "2020-01-24"
     },
     {
-      "name": "سامانتا سيكيروس"
+     "number": 5,
+     "id": "81198201",
+     "title": "حياة في خطر",
+     "description": "تقع \"مونيكا\" في ورطة حقيقية أثناء بحثها عن الحقيقة وراء اختفاء \"ناتاليا\"، ويقلق \"ألبرتو\" بشأن خطوة \"إلي\" التالية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVSfxvA7FgZHpxcjnPszDIHnZXWY_xv_FKBU9BbP885Q5FhW3Lekix5X2cP00WcZyyhMa3eZH2U5fmF-a9EqTkMf7JNGzQyNJt2-r0O6BRkoEgDudNigs-vH.jpg?r=c91",
+     "url": "https://www.netflix.com/watch/81198201",
+     "duration_sec": 2599,
+     "air_date": "2020-01-24"
     },
     {
-      "name": "بيتر فيفيس"
+     "number": 6,
+     "id": "81198202",
+     "title": "الحقيقة",
+     "description": "تشعر \"إلي\" بالتهديد، ويضع أسلوب المحقّقَين في الاستجواب \"ألبرتو\" تحت مزيد من الضغط، وتقابل \"ناتاليا\" المزيد من خاطفيها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQotknseIKJb3UcRSf3KJkE8xilmFOKri3bAVElyVBeZHXvaynXTUKG3Ly02sWS4Uricqj8WXDEmXe9VT5uBMpJ1t_qmWK3DvTjEIZ5q5e5UoOWSDik2Pg5m.jpg?r=748",
+     "url": "https://www.netflix.com/watch/81198202",
+     "duration_sec": 2519,
+     "air_date": "2020-01-24"
     },
     {
-      "name": "باتريسيا غيرادو"
+     "number": 7,
+     "id": "81198203",
+     "title": "مشتبه به جديد",
+     "description": "تظهر مشتبه بها جديدة في مقتل \"بياتريس براتس\"، وتستلم \"أوروتيا\" ظرفًا أصفر يحتوي على معلومات صادمة، ويسعى \"هيوغو\" لمساعدة \"ناتاليا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQm0lSPzFjt477IoLjtxKiwOIMgG2VQ_OivS3aJCrKoJFENQAiV2-QiKfx-agCSsa3207au-73sCSeeFcvLFkO1tGKiyg2AaB0d5quVlxGgTjKzYz9tvYkiQ.jpg?r=688",
+     "url": "https://www.netflix.com/watch/81198203",
+     "duration_sec": 2605,
+     "air_date": "2020-01-24"
     },
     {
-      "name": "خورخيه بوش"
+     "number": 8,
+     "id": "81198204",
+     "title": "وجهة الاختطاف الأخيرة",
+     "description": "تكتشف \"مونيكا\" و\"دانييل\" المكان الذي أُرسلِت إليه \"ناتاليا\"، فيما يصعُب على \"أوروتيا\" أن تصدّق أقوال آخر مشتبه به في قضية \"براتس\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSsvolUAs2dEpBCqdS7QLarOJ4nkZ3K07wsctYlYsOXuHDhyCkY20ideSIgsNfeYzwtKsdyj-S0YXWJ7YXz5CJNfeVOsBT280V_FXRjMol5iICXFZmH8glKP.jpg?r=53a",
+     "url": "https://www.netflix.com/watch/81198204",
+     "duration_sec": 2634,
+     "air_date": "2020-01-24"
     },
     {
-      "name": "بيريه بونسيه"
+     "number": 9,
+     "id": "81198205",
+     "title": "الحدس",
+     "description": "يملأ الشك \"فيلاسكو\" نحو \"أوروتيا\" بعد حادثة تتعلق بـ\"أليكس\"، فيما تجد \"إلي\" سلواها في صحبة \"أومبرتو\" وتصل \"مونيكا\" و\"دانييل\" إلى \"المكسيك\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWoqKQxuBW2Tj_vMu0OWEjRmMmy2jfi85cbjoWlSh6q29GbsB0a445pTG46wqBX_kZNUjm5GCA2nKEeuvMyEflO5jgreF_6wxySFTTuGZzX3qyEg3xdtRtwY.jpg?r=6c6",
+     "url": "https://www.netflix.com/watch/81198205",
+     "duration_sec": 2671,
+     "air_date": "2020-01-24"
     },
     {
-      "name": "خوان كابايرو"
+     "number": 10,
+     "id": "81198206",
+     "title": "وجهًا لوجه",
+     "description": "تواجه \"مونيكا\" و\"دانييل\" مدبّر عملية خطف \"ناتاليا\"، فيما تكتشف \"أوروتيا\" أمرًا صادمًا، ويقاتل \"أليكس\" من أجل حياة ابنته، فهل ينقذها؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcwbl0ADOE1Os-bhY_UHkECBxJ0XbI28Rs5SaETupIJCSxRQq6xM3A8Y_Zsh6TTdfR2P6KJEQIe5odt0_zXD3UvYy0g-Nb-wPi2NvbAFZLkexiIl6M2C-Xyq.jpg?r=464",
+     "url": "https://www.netflix.com/watch/81198206",
+     "duration_sec": 3306,
+     "air_date": "2020-01-24"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:57:25+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "بلانكا سوتو"
+  },
+  {
+   "name": "إدواردو نورييغا"
+  },
+  {
+   "name": "إيفان سانشيس"
+  },
+  {
+   "name": "ماريبيل فيردو"
+  },
+  {
+   "name": "سامانتا سيكيروس"
+  },
+  {
+   "name": "بيتر فيفيس"
+  },
+  {
+   "name": "باتريسيا غيرادو"
+  },
+  {
+   "name": "خورخيه بوش"
+  },
+  {
+   "name": "بيريه بونسيه"
+  },
+  {
+   "name": "خوان كابايرو"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:35:37+00:00"
 }

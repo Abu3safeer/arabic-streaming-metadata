@@ -1,58 +1,126 @@
 {
-  "platform": "NF",
-  "id": "80223793",
-  "url": "https://www.netflix.com/sa/title/80223793",
-  "type": "series",
-  "title": {
-    "ar": "Traitors",
-    "en": "Traitors"
-  },
-  "description": {
-    "ar": "بالتزامن مع نهاية الحرب العالمية الثانية، توافق شابّة إنجليزية على مساعدة عميل أمريكي غامض في استئصال الاختراق الروسي للحكومة البريطانية.",
-    "en": "As World War II ends, a young English woman agrees to help an enigmatic American agent root out Russian infiltration of the British government."
-  },
-  "poster": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSGCQKFl9BqPl6Bv3E0ACWHpjLiv-8CY8LqZPA6pPFaxDssCpvIVrPkfACKgs-9rIVTvUVy3KhZsXunCKLMVv0kMNSWOuXP0gh3dVySmNZMe6JqLbCk49BdFmtuyKe_pbfFNzg.jpg?r=721",
-  "backdrop": null,
-  "year": 2019,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "80223793",
+ "url": "https://www.netflix.com/sa/title/80223793",
+ "type": "series",
+ "title": {
+  "ar": "Traitors",
+  "en": "Traitors"
+ },
+ "description": {
+  "ar": "بالتزامن مع نهاية الحرب العالمية الثانية، توافق شابّة إنجليزية على مساعدة عميل أمريكي غامض في استئصال الاختراق الروسي للحكومة البريطانية.",
+  "en": "As World War II ends, a young English woman agrees to help an enigmatic American agent root out Russian infiltration of the British government."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSGCQKFl9BqPl6Bv3E0ACWHpjLiv-8CY8LqZPA6pPFaxDssCpvIVrPkfACKgs-9rIVTvUVy3KhZsXunCKLMVv0kMNSWOuXP0gh3dVySmNZMe6JqLbCk49BdFmtuyKe_pbfFNzg.jpg?r=721",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaphwiXOM_zSC0LH0XTitCoIOZ15w5fCorsdb0B3ia6eVVKFSr0x9JiW0RE02z9SJIQB96znm1rxWRCVuiynSDr_1dNKLtN-j24y.jpg?r=7d4",
+ "year": 2019,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 6,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "80991072",
+   "title": "Traitors",
+   "episodes": [
     {
-      "name": "إيما أبلتون"
+     "number": 1,
+     "id": "80993055",
+     "title": "فيف",
+     "description": "فيما يخبو لهيب الحرب، يُجنّد عملاء الاستخبارات الأمريكية الموظفة الحكومية \"فيف سيموندس\" لكشف الجواسيس الروس داخل الحكومة البريطانية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUSRhXLaORkr_Drxc6wGqhK930ZMLGOFQfQ92LamPW8-YEv--qFrXLRcPmhwcxAoLBe6noAFlF5a7Ix0lwv7lVMt5LlBvQrHlQotIR8Qmx4qqg7zZCBXQQIm.jpg?r=cbb",
+     "url": "https://www.netflix.com/watch/80993055",
+     "duration_sec": 2834,
+     "air_date": "2019-03-29"
     },
     {
-      "name": "مايكل ستالبرغ"
+     "number": 2,
+     "id": "80993056",
+     "title": "هيو",
+     "description": "في غياب \"بيتر\"، يلعب \"روي\" دور مسؤول توجيه \"فيف\" خلال محاولاتها للتسلل إلى مكتب رئاسة الوزراء، في حين يصطدم \"هيو\" ببعض حقائق عالم السياسة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfyb2COGa8Fkj71LsNmzIP_EcckThNth_BJAw-EOlRb29UAZlpRH-LlNxButWfh9YDfwU0lysWSOvwo_sVEj21yGl5kxBnNod7Np_n0lNjEGhLb22JwjH0bf.jpg?r=8c1",
+     "url": "https://www.netflix.com/watch/80993056",
+     "duration_sec": 2827,
+     "air_date": "2019-03-29"
     },
     {
-      "name": "لوك تريدواي"
+     "number": 3,
+     "id": "80993057",
+     "title": "بريسكيلا",
+     "description": "يدفع \"روي\" \"فيف\" لاتباع أساليب خطيرة عندما تتنامى شكوك \"غاريك\" حولها، ويُلقى مزيد من الضوء على الأيام الأخيرة في حياة الراحل \"فيليب جارفيس\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR7DMe4a-xBSU6rb3lA5ZgFMR5mCytTZviR5RS1vrbVrVnoinn3kdqyxSh6Wjd8auaBuuNVaOWDJYQCtoI3oO0elH2nHQ90zOGAjOavDwHThkMXvbuf-mHcv.jpg?r=f3e",
+     "url": "https://www.netflix.com/watch/80993057",
+     "duration_sec": 2832,
+     "air_date": "2019-03-29"
     },
     {
-      "name": "كيلي هويس"
+     "number": 4,
+     "id": "80993058",
+     "title": "روي",
+     "description": "تظهر تحفّظات لدى \"فيف\" على طبيعة عملها، بينما يَعلَق \"هيو\" في جدال حول الشرق الأوسط، ويعتقد روي\" أنّه قد كشف عميلًا روسيًّا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbcZ2-J2BixGScudikTuuBxl4PWXb4OBnvcoeE6ACas3QyecFYuFYf5IvIGYJoVPT5Zul-m5Ol9ZTh-G6cCboKJqmGr9viHQJsUiUsmVGLGIzuwLOh70wA-w.jpg?r=b2a",
+     "url": "https://www.netflix.com/watch/80993058",
+     "duration_sec": 2763,
+     "air_date": "2019-03-29"
     },
     {
-      "name": "براندون بي بيل"
+     "number": 5,
+     "id": "80993059",
+     "title": "جاكسون",
+     "description": "تسعى \"فيف\" للوصول إلى معلومات حول \"بيتر\" بينما يبحث \"جاكسون\" عن بعض الأجوبة بنفسه، في حين يُلقي \"روي\" خطابًا مؤثّرًا عن العمليات الموسّعة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbH9yvg1bO4x0qAMt2_0VZPqQysKElH3Cj7jw7kPMOHxTrtyfw8ie0eFl3WEVPskpk7veDNJtsHGoJUyv4El_qrX3JfC3rAc2EueCYAPCuNGcsS59q5iA6wA.jpg?r=e43",
+     "url": "https://www.netflix.com/watch/80993059",
+     "duration_sec": 2837,
+     "air_date": "2019-03-29"
     },
     {
-      "name": "مات لوريا"
-    },
-    {
-      "name": "جيمي بلاكلي"
-    },
-    {
-      "name": "ديفيد هارغريفز"
-    },
-    {
-      "name": "سام هوار"
-    },
-    {
-      "name": "سيمون كونز"
+     "number": 6,
+     "id": "80993060",
+     "title": "هذه أنا",
+     "description": "تدفع مقابلة عاصفة مع أحد زملاء \"روي\" بكلّ من \"فيف\" و\"جاكسون\" إلى البحث عن مخرج، بينما يتصاعد التوتر بين \"غاريك\" و\"فيف\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWOoAb-FEDe7o7ZJK6S2pjoyNvkbw56qZCgIAvHfGy7HwoVrLZ19idv1ufS61zgKZc6dnlfbvVN7LEPz0WY3JySMHCfoQizfjuNLliy7eOhKrkTzACfvT35S.jpg?r=47c",
+     "url": "https://www.netflix.com/watch/80993060",
+     "duration_sec": 2808,
+     "air_date": "2019-03-29"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:05:50+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "إيما أبلتون"
+  },
+  {
+   "name": "مايكل ستالبرغ"
+  },
+  {
+   "name": "لوك تريدواي"
+  },
+  {
+   "name": "كيلي هويس"
+  },
+  {
+   "name": "براندون بي بيل"
+  },
+  {
+   "name": "مات لوريا"
+  },
+  {
+   "name": "جيمي بلاكلي"
+  },
+  {
+   "name": "ديفيد هارغريفز"
+  },
+  {
+   "name": "سام هوار"
+  },
+  {
+   "name": "سيمون كونز"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:16:36+00:00"
 }

@@ -1,27 +1,58 @@
 {
-  "platform": "NF",
-  "id": "81928701",
-  "url": "https://www.netflix.com/sa/title/81928701",
-  "type": "movie",
-  "title": {
-    "ar": null,
-    "en": null
+ "platform": "NF",
+ "id": "81928701",
+ "url": "https://www.netflix.com/sa/title/81928701",
+ "type": "movie",
+ "title": {
+  "ar": "نوسفيراتو",
+  "en": "Nosferatu"
+ },
+ "description": {
+  "ar": "خلال القرن الـ19 في ألمانيا، يتربص شر غابر بامرأة شابة وحيدة، ليمزّق واقعها بكوابيس مروعة، ويزرع الرعب في قلب زوجها المخلص.",
+  "en": "In 19th century Germany, an ancient evil sets its sights on a lonely young woman, haunting her with eerie visions and terrifying her devoted husband."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbwKpY_uZSR8lV4VCJ_qmoaMqCxQBrR6CtIIzRJR4AqHmHKsoWwynFtyAxSF6wimbzGViDft4BaYnLpEAJp4qERs4fTO9ItZ9mZ-.jpg?r=1b2",
+ "backdrop": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVlxddNT2wuakY2kQ9B8vnpig1jdJk7CNPQYQoTp2zKkvqu8-h4kKYCyX_KQoxb34H0NLlCGT9NbO-jXq2JwZlj9Gm9lmU1e09W3.jpg?r=22e",
+ "year": 2026,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ليلي-روز ديب"
   },
-  "description": {
-    "ar": null,
-    "en": null
+  {
+   "name": "نيكولاس هولت"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbwKpY_uZSR8lV4VCJ_qmoaMqCxQBrR6CtIIzRJR4AqHmHKsoWwynFtyAxSF6wimbzGViDft4BaYnLpEAJp4qERs4fTO9ItZ9mZ-.jpg?r=1b2",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:04:03+00:00"
+  {
+   "name": "بيل سكارسجارد"
+  },
+  {
+   "name": "آرون تايلور-جونسون"
+  },
+  {
+   "name": "ويليم دافو"
+  },
+  {
+   "name": "إيما كورين"
+  },
+  {
+   "name": "رالف انيسون"
+  },
+  {
+   "name": "سايمون ماكبرني"
+  },
+  {
+   "name": "أديلا هيسوفا"
+  },
+  {
+   "name": "ميلينا كونستانتينوفا"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:23:39+00:00"
 }

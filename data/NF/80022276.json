@@ -1,52 +1,587 @@
 {
-  "platform": "NF",
-  "id": "80022276",
-  "url": "https://www.netflix.com/sa/title/80022276",
-  "type": "series",
-  "title": {
-    "ar": "Bottersnikes & Gumbles",
-    "en": "Bottersnikes & Gumbles"
-  },
-  "description": {
-    "ar": "ترقص وتمرح كائنات الـ \"غامبل\" المحبة للمرح بحيث تتحاشى كائنات الـ \"بوترسنايكس\" كريهة الرائحة التي تعيش في ساحة خردة بالقرب منها.",
-    "en": "The fun-loving Gumbles bounce and play while staying away from the foul-smelling Bottersnikes who live in a nearby junkyard."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRKtg2ljhnICBdKK72JzobOQoTrm1C5GNijyJIvLqF-OPUOfsINfUEr0YPbBzShKaudHSC4OpeFeXlY1btSqXGVNARQuL2VhzPkp.jpg?r=567",
-  "backdrop": null,
-  "year": 2017,
-  "genres": [
-    "أطفال"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "80022276",
+ "url": "https://www.netflix.com/sa/title/80022276",
+ "type": "series",
+ "title": {
+  "ar": "Bottersnikes & Gumbles",
+  "en": "Bottersnikes & Gumbles"
+ },
+ "description": {
+  "ar": "ترقص وتمرح كائنات الـ \"غامبل\" المحبة للمرح بحيث تتحاشى كائنات الـ \"بوترسنايكس\" كريهة الرائحة التي تعيش في ساحة خردة بالقرب منها.",
+  "en": "The fun-loving Gumbles bounce and play while staying away from the foul-smelling Bottersnikes who live in a nearby junkyard."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRKtg2ljhnICBdKK72JzobOQoTrm1C5GNijyJIvLqF-OPUOfsINfUEr0YPbBzShKaudHSC4OpeFeXlY1btSqXGVNARQuL2VhzPkp.jpg?r=567",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABRe-Ojr129aSfu7tpL9Z122KwNLQHrYqOrGQgp3vZH-MqcRYuxjtK3MHdPxJbBFg5jEmbZDtxA0nYCp2YbBIlPQEqYYmCS4Gzo9D.jpg?r=cd3",
+ "year": 2020,
+ "genres": [
+  "أطفال"
+ ],
+ "seasons_count": 2,
+ "episodes_count": 52,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "80022280",
+   "title": "موسم 1",
+   "episodes": [
     {
-      "name": "جيسون كاليندر"
+     "number": 1,
+     "id": "80023104",
+     "title": "سجل عظماء \"الغامبل\"",
+     "description": "يدفع الإصرار \"تينك\" إلى محاولة تحطيم رقم قياسي في \"غامبلديكس\" بسحب ستّ شعيرات من أنوف مخلوقات \"بوترسنايك\" دون أن تشعر... فهل يتجرّأ؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQsZVtDE_x7Hqd-E_4M8IMP00f_XDy_dIAaanY-wC78IkqJDO0q4qTv2YqdPwD8DGx_K7hUSwoutXwZ8LzTKuBiLSAM9bv0Qx7S9Imf4EXdOV-oo6ZL8vAHN.jpg?r=ea1",
+     "url": "https://www.netflix.com/watch/80023104",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
     },
     {
-      "name": "كاثرين درايسديل"
+     "number": 2,
+     "id": "80023105",
+     "title": "محنة تليق بملك",
+     "description": "تبذل \"باونس\" قصارى جهدها كي تتهرّب من إخبار \"هابي\" بالحقيقة عندما تكسر مروحة طائرته دون قصد... فهل يفتضح أمرها؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYBabhX15XXzrdkw2E-Kz-th9ku9TZoUDCqSfhl4bHkBdWO_a9Pn0u_1yW42OPLIrrhNCYdBjWlJZfAw74vF-17efuAWfhKfvjtaNhjy33ZbHoiJ-vwAclho.jpg?r=129",
+     "url": "https://www.netflix.com/watch/80023105",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
     },
     {
-      "name": "أكيا هنري"
+     "number": 3,
+     "id": "80023106",
+     "title": "أغنية البوترسنايك",
+     "description": "يذهب \"ميري\" و\"جولي\" إلى الخلاء للغناء حين يزدري \"تينك\" أداءهما. وعلى غير المتوقّع، يحظيان باحتفاء جماهيري من مخلوقات \"بوترسنايك\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeQiZ3aSFfT0pYFS2xA-CCHpdnHxj3S6fPcoN6o8gPKcbPqWbUQCyAZgp8HybWMbpdfxkZ25LkrFhbp02VEFDE1jxopmgPDig5Hh8CKotPjcM0ykfcJqgZrg.jpg?r=20f",
+     "url": "https://www.netflix.com/watch/80023106",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
     },
     {
-      "name": "جيف رولي"
+     "number": 4,
+     "id": "80023107",
+     "title": "أداة التثبيت",
+     "description": "بعد أن تُبالغ \"باونس\" في التمدّد ولا تعود إلى طبيعتها، تكتشف أن الأطراف الطويلة للغاية قد تفيد في الأزمات على عكس ما هو متوقّع.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWWANXi83PrUAsHfsSS7Dcf0CjaMRSLJ3FNCOwu5_1fXpGWgeqUb1yGCBvlrdXWEqQArrKh_n6CRSo9F_SWrLhFLjj_T1Umy5yPKM0T9N0g-Td6Q6LqWLVQw.jpg?r=d8b",
+     "url": "https://www.netflix.com/watch/80023107",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
     },
     {
-      "name": "ريتشارد غريف"
+     "number": 5,
+     "id": "80023108",
+     "title": "غامبل متخفٍ",
+     "description": "يتنكّر \"تينك\" في زيّ مصنوع بإتقان لخداع صديقيه لدرجة أنّ مخلوقات \"بوترسنايك\" تظنّه واحدًا منها... تُرى هل يفلت من بين أيديها؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdmG2cqvuC7H2kAbfTyEjG7e4fUR3WQI7rXAvwa4az4-AUmrvNZQA8VDy5SyKswPc-2-xY1p306-M536JcU1LY1nwrCBc4C8TI1dqYpQvlxzt7sAbvXxbdlJ.jpg?r=c18",
+     "url": "https://www.netflix.com/watch/80023108",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
     },
     {
-      "name": "سيمون كرادوك"
+     "number": 6,
+     "id": "80023109",
+     "title": "إلى الأعلى وبعيدًا",
+     "description": "تساعد الغازات الكريهة المنبعثة من مخلوقات \"بوترسنايك\" في تحليق \"باونس\" عاليًا إلى قمّة جبل، لكنّ المهمّة لا تسير بسلاسة كما خطّطت لها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbLZ0iKQlPKUrF0OFa6cyIAeW2BkwRwyzuxTIVS8feDzgpT6cZ0qG1QSnY9Ntk51awuO4zrMh0CQxDEOVC4Su55l5NrfOFn3T6_Ntj4IsRdYvGZJLAhwv74s.jpg?r=819",
+     "url": "https://www.netflix.com/watch/80023109",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
     },
     {
-      "name": "آليكس بابيك"
+     "number": 7,
+     "id": "80023110",
+     "title": "عيد اليرقات",
+     "description": "حين يدفع الطمع \"باونس\" لتأكل حصّة \"ويلي\" من اليرقات في عيد \"غرابلوم\"، تبتكر خطّة لسرقة المزيد من الزهور من مخبأ مخلوقات \"بوترسنايك\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbumIieG26iSnJ8gqgNFOzYJl0xGBOdeQttM1IXO7MpRYhiYZCRsz_YGuT2QPY9_cXgpItDG_U3C_FDhXwEoromoaAw3yNmy9Mrt0pR9IedLzkuX9_u7_uw_.jpg?r=9fd",
+     "url": "https://www.netflix.com/watch/80023110",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
     },
     {
-      "name": "ميريام مارغوليس"
+     "number": 8,
+     "id": "80023111",
+     "title": "سباق الغامبل",
+     "description": "في يوم \"سباق غامبل\" السنوي، يقرّر المتناحران \"ميري\" و\"جولي\" أن يتّحد كل منهما مع شريك آخر، لكنّ شجارهما يؤدّي إلى نتائج كارثية... فمن سيربح؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYevd5m8g0k5F7gPUgu4pgR1LRTznDUpmDWvOBvDAh5FEF55jidUvwnabzYnURu-yswGX3vx1bt5qVnMr7xVJiQxx-oUhLqlB3SPXVB_u-gj4pVqjZ_tTHsC.jpg?r=529",
+     "url": "https://www.netflix.com/watch/80023111",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 9,
+     "id": "80023112",
+     "title": "مسؤولية \"تووت\"",
+     "description": "حين تُصاب مخلوقات \"الغامبل\" بالزكام، مع اشتباه في أعراض تشبه زكام مخلوقات \"سنايك\"، يتحمّل \"توت\" المصاب برهاب الجراثيم مسؤولية إنقاذ الموقف.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUvKw3TNq5kcT6RWp3jWY2ObWkt2pPMZlnZUJqae_kP-sGBfqsgRgFTe_sRwzOwwIiM9xut4McgrpqEWt8t0Y4naeyjSclax8M5Et0ECpqxDoPggKv6TyTQU.jpg?r=c00",
+     "url": "https://www.netflix.com/watch/80023112",
+     "duration_sec": 769,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 10,
+     "id": "80023113",
+     "title": "مغناطيسية الغامبل",
+     "description": "بعد وقوعه في الأسر وتعليقه في مغناطيس \"بوترسنايك\" لمرّات عديدة، يطفح الكيل بـ\"تينك\" ويضع خطّة للاستيلاء عليه... تُرى كيف ستسير الأمور؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcHhXLx24CvAR2vAwlcaIhN4GJQbjtcUQyf1QbLnPlvHRIvB_bFSOeBwJMURnhK4AfB-Hjh12atNkTzAlCMbzGKdK_UUjn9lIOOzZGN7yqVFJT__M9dQaySn.jpg?r=654",
+     "url": "https://www.netflix.com/watch/80023113",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 11,
+     "id": "80023115",
+     "title": "كرسي الملك",
+     "description": "تندلع حرب بين مخلوقات \"الغامبل\" ومخلوقات \"بوترسنايك\" للحصول على قاعدة مرحاض ذهبية يبدو أنّ لها قوًى سحرية... فما سرّ هذه القوى؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZQ8yNLb5OBRNK7HHpjCXkscNvRM3w0KzP4tQK-fykBRLThTZy7PdkQJ4NIE4dihLz9lz9tW544ssBooAltisSz0Mcy1yPZipZ5PAS4-3bLeZrZyU02PseQ5.jpg?r=bb1",
+     "url": "https://www.netflix.com/watch/80023115",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 12,
+     "id": "80023116",
+     "title": "الطفل الأرجواني",
+     "description": "تحلم \"سميغلز\" النائمة بعملاقة متوحّشة أرجوانية تُدعى \"بيربيلز\"، ويحاول \"ويلي\" الاحتفاظ بالمخلوقة ومعاملتها كحيوان أليف، فهل يستطيع ترويضها؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV8g2Ccgq-KCIP35tg-IyZyziIvm4nA9ejRQxXs0cgoDyi-zLdvf4F_wdIIXu0rQCX-sNbnHNnPI_VygXoLAPw9SA8R-uXm6i8ZH_n1xMakzuqc7_5SJyaQS.jpg?r=56f",
+     "url": "https://www.netflix.com/watch/80023116",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 13,
+     "id": "80092464",
+     "title": "الغامبل المقيت",
+     "description": "يستخدم \"تينك\" وأصدقاؤه أسطورة \"الغامبل المُروّع آكل السنايك\" لتحصين \"شجرة الغامبل\" من إحدى هجمات \"بوترسنايك\"... تُرى كيف ستسير خطتهم؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYR-EaSxm73yqhn6_xSXuqAcBLhtmM1ahfFciMA87BnRJhtuVvASdeIBUUSzKWx9ArEf_9C8vdpEDbOP30aRPXDAH6nOUHQqIxDpisNgafP5Kf-_04a2OM7A.jpg?r=956",
+     "url": "https://www.netflix.com/watch/80092464",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 14,
+     "id": "80092465",
+     "title": "هذا يعني السلام",
+     "description": "عندما يجد \"تينك\" و\"غلوب\" نفسيهما عالقين في إطار، يتعيّن على العدوّين اللدودين التعاون معًا لتحرير نفسيهما... فما الخطّة؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYCdVajXOOW617U3J6wZyMk6LTIxwvuN8mywzODq6j6Fk7GI3Yz1PifYT5Tb3xjqISaSecV8j36KvtPcRQaIcYZq0PclKKzRFf2TL-lpTyVX1tRdN7ZM92qZ.jpg?r=71e",
+     "url": "https://www.netflix.com/watch/80092465",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 15,
+     "id": "80092466",
+     "title": "الملك الأسير",
+     "description": "يقنع \"تينك\" مخلوقات \"الغامبل\" بالقبض على ملك مخلوقات \"بوترسنايك\" لكنّها سرعان ما تكتشف أنّه ضيف متذمّر لا يُطاق... تُرى ماذا يزعجه؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSJt8wRPJNpumYVIYPZPKDULvEvFd5rEP12p79Dvnl0uCMhS9A-6cP_0V3OSHBsvhG7V4pxNw8k3q_qKUL5f2Mgrgi1-65xjf7xC78gvKrC5KFni6iXc-O5p.jpg?r=7d4",
+     "url": "https://www.netflix.com/watch/80092466",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 16,
+     "id": "80092467",
+     "title": "الوحش في الخندق المائي",
+     "description": "يقتنع \"ويلي\" المرتعب بأنّه يرى وحشًا في الخندق المائي، فيما تصنع مخلوقات \"بوترسنايك\" غوّاصة لعبور الخندق والإمساك ببعض \"الغامبلز\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSm2j2uMf3S_gHeLDDWhaPYmKiL6MTaPZrG0BHNvFbQlUgsKQLNLEzMi6hvdq2iotkzdklwYvNcxJs91TbKa8DUfWMjSqPJSDDCIR6pCxFAZ9Z3PWPBU0CSB.jpg?r=896",
+     "url": "https://www.netflix.com/watch/80092467",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 17,
+     "id": "80092468",
+     "title": "لعبة اللوم",
+     "description": "عقب غزو مزعج من اليرقات، يجد \"تينك\" و\"باونس\" و\"ويلي\" أنفسهم عالقين على \"سنايك هيل\" حيث يتجادلون بشأن سبب وجودهم في ذلك المكان.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWA2SFlIL5SegXZ0w-J7s_o0jn_SuVdlJz9nVrDcQg0zXINy-jMLgIcLRJT_t8RtQZfiPELqye9JpcoolEd4yGItxIaEqmZf74ytTlTGjBHXvx_khyU0nGU7.jpg?r=c8a",
+     "url": "https://www.netflix.com/watch/80092468",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 18,
+     "id": "80092469",
+     "title": "حصار الغامبل",
+     "description": "يبدأ \"غوبو\" في استخدام أداة التقاط ميكانيكية للإمساك بـ\"الغامبلز\" الغافلين، فيتعيّن على \"فلوت\" أن تهبط إلى الأرض لإنقاذ أصدقائها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWwS0hyCdichW0y6kBfN42DjkJ534gpJDxQmNQpRTTeX4V_QI1ivPPyXYKLnXhN7BIjdkGm-WYqm5Dk3Bipx6X_PDLd1TEjt0FErvOll-3Edg3ItCU15jtrS.jpg?r=889",
+     "url": "https://www.netflix.com/watch/80092469",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 19,
+     "id": "80092472",
+     "title": "الغامبل \"سامي وامي\"",
+     "description": "يقرّر \"تينك\" الطموح أن يكون أوّل \"غامبل\" يصل إلى الفضاء، ولكنّ الأمر لا يطول حتى يروي \"هابي\" قصّة مليئة بالمغامرات نهايتها مأساوية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbJ0b-w2q3ygwbLBF6KkNZQ9qqanesvLkkiWK-mLAzra8gOMGAoli8k6RJLeYupSEjevxJoYNTksLEFU8yIXf-ZCnbpKfS--bP1As9HQ8Tdcow8wYYGc9SdH.jpg?r=a48",
+     "url": "https://www.netflix.com/watch/80092472",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 20,
+     "id": "80092476",
+     "title": "تلك الغامبل الرائعة",
+     "description": "تتمكّن \"فلوت\" الباحثة عن التنانين من إقناع التوأم بقذفهما في الهواء لأعلى مستوًى ممكن، فينتهي بهما الأمر في أعماق مخبأ مخلوقات \"بوترسنايك\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABe2yNbgTqnm28odeYjojCroCCShrTmyEv0eoMzJ3GtbQ5pkkmaQGdGRdHgfGDAHWTzyiIJtdTmiUemDWT3BsxOSybhYDXmbWT0aBlT_5I-Sq_1QC7Uselnh2.jpg?r=2e6",
+     "url": "https://www.netflix.com/watch/80092476",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 21,
+     "id": "80023117",
+     "title": "\"ويلي\" بطل شعبي",
+     "description": "حين تعلق رأس \"ويلي\" في مبشرة جبن معدنية، يعتقد \"هابي\" بالخطأ أنّه بطل \"الغامبل\" العظيم... وهو الكابتن ذو وجه المبشرة العظيم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcOEaCHkw7j8uh4uL_0eoi3STkVi__OPnEry6kwvoHEZI90X7ciBMUxTzrA0pTMW385GzoZOIiPY6YojrfhIqxs8Hrqj2D27LncJKUIxgPOsyZNHCrwUM1BU.jpg?r=180",
+     "url": "https://www.netflix.com/watch/80023117",
+     "duration_sec": 767,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 22,
+     "id": "80023118",
+     "title": "\"تينك\" والرائحة الكريهة",
+     "description": "يفتح \"تينك\" علبة مليئة باليرقات المخلّلة ذات الرائحة القذرة، فيضطرّ إلى العمل لوقت إضافي كي يقنع \"هابي\" بأنّه ناضج ومسؤول.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZgrYUPHFiCEMhw5OhnubHqcoFbNFdyNMwAra4MKRbFntGwox5L9GphXh6L00gdkw90Gq0H40IK2rie1zLlYORvjS1lQELheE7mxQXZLYWhREs4WeHzSGD49.jpg?r=0a1",
+     "url": "https://www.netflix.com/watch/80023118",
+     "duration_sec": 767,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 23,
+     "id": "80023119",
+     "title": "السنايك المتسللة",
+     "description": "حين تدمّر مخلوقات \"بوترسنايك\" ملعب كرة اليد الذي تحبّه مخلوقات \"الغامبل\"، يستعين \"هابي\" بمهاراته لوضع خطّة لإيقافها إلى الأبد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ4DVHzOrmjulV0u-OxOjQIiHGRozyjs9KK1m4Rnc5nIW7I7LSW9FrsHruIMxlwmwXiqazv85SfRKgsIOD_KgnNZJZJeJo6fqcWlk34Ge_lMSOOdjqsmhJnd.jpg?r=3ce",
+     "url": "https://www.netflix.com/watch/80023119",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 24,
+     "id": "80023121",
+     "title": "قمر اليرقات الأزرق",
+     "description": "يتجاهل \"ميري\" تحذيرات \"هابي\" بشأن \"قمر اليرقات الزرقاء\"، فيتحوّل إلى مستذئب عملاق وشرس لديه شهيّة غير طبيعيّة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc2U_hr268Whcy_ZgDE51f1hb7RbfPVhWURNKj0O3EJEax00rUIaoemZfCDXc-wlJDGmfUQDvu3EBTrcGIivSO5C28713jA9pXEt5sAWU737LMLiEBn9Dz0c.jpg?r=df9",
+     "url": "https://www.netflix.com/watch/80023121",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 25,
+     "id": "80023123",
+     "title": "فطيرة غامبل",
+     "description": "بينما يذهب \"الغامبل\" الآخرون لحصاد التوت الأخضر، تُسند مهمّة المراقبة إلى \"تينك\"، وهو عمل مهمّ لكنّه لا يفضّل الاضطلاع به.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcsoNLo6m9VP3iprcnT8EtuEQIksXZcsAi5M2IJ315sdIbVW3kpL6N9motfrOXA2gkkkv9-wuvLwyfHFsG1l3ZkmofD9KUpwZjcJzGzlBv_K91ynVW12q2el.jpg?r=8de",
+     "url": "https://www.netflix.com/watch/80023123",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 26,
+     "id": "80100234",
+     "title": "\"تينك\" والروبوت",
+     "description": "يرفض أصدقاء \"تينك\" المتسلّط مساعدته في تنفيذ مشاريعه، فيبتكر صديقة روبوتية تساعده في إتمام المهامّ... إنّها \"غامبلترون\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUO5RUkPxiv4UKksGRlKw_V6DqMDHY4M1o3kpFw7RAHPtKcPKv2gRpTAxOSrdMzJ7JZkGOm8nc2IhOEVNCn9z2U6P-WuGamiSPF2E6PQDiPo5rnF3VQfBYNA.jpg?r=1b4",
+     "url": "https://www.netflix.com/watch/80100234",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:54:21+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "80070183",
+   "title": "موسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80023114",
+     "title": "يوم قفز غامبل سعيد",
+     "description": "حين ينسى \"تينك\" أن يُحضر هدية لـ\"باونس\" في \"عيد غامبل\"، يتتبّعون جميعًا رائحة زكية تأتي من ساحة خردة \"البوترسنايك\"... معتقدين أنّها مفاجأة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQeQcZFXoACBVOMoFS36EkaXqrKIbnWID67W5l39OyeSbr3Vpnk5RWZD9GPLKBx-Wrw1ncAMOs8aE9yyhRhvju_gqqahixwLjuzBDaixIKnPJaHuA2YpeLdj.jpg?r=4cd",
+     "url": "https://www.netflix.com/watch/80023114",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 2,
+     "id": "80092470",
+     "title": "\"تووت\" والصافرة",
+     "description": "يبتلع \"توت\" صفّارة في ساحة الخردة، فيساعد صفيره على جذب الكثير من اليرقات. حتّى إنّه يجذب مجموعة يرقات عملاقة تمتصّ مخلوقات \"الغامبل\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXysTd24_XvQwZoz9J6rbVVpnIlZG5kX-yCPWyrMtua2CNV2xU7yy_Q6nDs1PZjihKPmcTAykwNgRWcc4RfE7Q_fA544WleELQew3EZhI0fUEcD3Tx5hP4_w.jpg?r=93d",
+     "url": "https://www.netflix.com/watch/80092470",
+     "duration_sec": 767,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 3,
+     "id": "80092471",
+     "title": "هدنة مع اليرقات",
+     "description": "يُصاب الملك بنوبات الفواق، والعلاج الوحيد هو ابتلاع اليرقات. ولكن لسوء الحظّ، تتنافس مخلوقات \"الغامبل\" لتناول أكبر قدر ممكن من اليرقات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfKJsCSwa1LFSKs0qyT_55-igXbmQkU5X0H8RW4kwATtY9snZcsA4CUeiLq7c9rGF275qcgDhS-I3GgqqTmeFgIlAuubn5iEsYjtFO-gIhIBNldSuVwDDunX.jpg?r=4be",
+     "url": "https://www.netflix.com/watch/80092471",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 4,
+     "id": "80092473",
+     "title": "غيوم مع توقع ظهور \"غامبل\"",
+     "description": "تحلّق \"فلوت\"، المتمدّدة بإفراط، بسلّة مليئة بـ\"الغامبل\" فوق \"سنايك هيل\"، فيظنّ \"البوترسنايك\" خطأً أنّ ذلك مؤشّر على قدوم غيمة ضخمة ماطرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYHHP4iWOlatBI6WMW8iO4X1S2di3jQawEAlSfInksneqhW_Dk4E3MZYo9-3Zt-AVGlt0I7XNg-opSmXwLBi4aEwoVYKbGG6YZnvSwUP0mXPPOmpQSQXdwIY.jpg?r=32b",
+     "url": "https://www.netflix.com/watch/80092473",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 5,
+     "id": "80092474",
+     "title": "غامبل بعيد للغاية",
+     "description": "يقضي \"ميري\" و\"جولي\" وقتًا ممتعًا حين يعثران على \"علبة لامعة\" تلتقط صورًا فوريّة، ممّا يثير انزعاج \"البوترسنايك\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTX3LNSOU9wGD3Q-cwpQapigk0FSpXDbgED2yfIB3wsF-xqkzpavf0SJ5FkWx4y1iUNh5voC9JH-aczeC43dNdBJ-vGqcDyl2BrZbPnTTC_i9TNJRGQmzKoi.jpg?r=116",
+     "url": "https://www.netflix.com/watch/80092474",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 6,
+     "id": "80092475",
+     "title": "الشعر اليوم",
+     "description": "عندما تُخبر مخلوقات \"الغامبل\" \"ويلي\" أنّ سنّه صغير جدًا للحصول على غنيمة من ساحة الخردة، يتعهّد بإثبات العكس لها عن طريق سرقة تاج \"الملك\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU_bJ7zrzXDpIXREZl54ZtW45xjw6kj14I7CY7p96v1nMRLHIgeLJ1qNy1r-MZvbhSHs6QnA5qtCJooJ5vOaj1VV0JaqpYbhcfj1EZP0i0BOMKOjhBJHit7x.jpg?r=121",
+     "url": "https://www.netflix.com/watch/80092475",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 7,
+     "id": "80023120",
+     "title": "حكيم",
+     "description": "أثناء بحث \"ويلي\" عن يرقات في ساحة الخردة، يجد دمية متكلّمة تدعى \"حكيم\"، ويبدو أن هذا الصديق الجديد لديه جواب لكلّ سؤال.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfLhM2EbgTIiI38gigFVbWrHULEFuDzMQsyvZabC48OQ5IHES0thXhDuuPM-Q0WRfNMroyDUe16mcVeqKjSKYP5QkoVgsREzhYDwBTCBKfZceR71Hy8paygs.jpg?r=f76",
+     "url": "https://www.netflix.com/watch/80023120",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 8,
+     "id": "80023122",
+     "title": "مشوّه!",
+     "description": "تظهر روح العمل الجماعي بشكل كبير حين يلتحم جسدا \"باونس\" و\"تينك\" عن طريق الخطأ، بينما يأمر الملك الجميع أن يدعوه وشأنه... لنرى ماذا سيحدث؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSXSclyeFW65pc87_sxY4cOceaLLqMCwNNUyUh4zVlLGvq9afc6meA55PY161zuw5nU4pvZ5EyF6wAISIK2c-WTgjssfkd1C5tmYGvd4FPYL1nOLKJx2NvFy.jpg?r=d18",
+     "url": "https://www.netflix.com/watch/80023122",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 9,
+     "id": "80023124",
+     "title": "عطر غامبل",
+     "description": "بعد التهامه يرقة فلفل حار أحمر، ينطلق \"ويلي\" مندفعًا نحو السماء إلى \"سنايك هيل\" حيث تصبح رائحته الكريهة الجديدة مثيرة للشهوة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABburJMrVPJTAKq7XidDpqU7CKQRazhXkNW-JCk-oYMYZaSFG1nq2qDNiQuDBNCwVsqDlfW6_yxhaRTB8HSTTVgRdaSkipyQMBaoi9b07eZSR1wkVwmWSTjJn.jpg?r=61d",
+     "url": "https://www.netflix.com/watch/80023124",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 10,
+     "id": "80023125",
+     "title": "\"هابي\" يُصبح محظوظًا",
+     "description": "بعدما يتناول الكثير من عصير توت الشباب، يتجاهل \"هابي\" المفعم بالحيوية قانون \"منع التجوّل\" وينطلق لإيجاد \"الحلقة الغامبلية\" المفقودة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVQMhBdA1HAxQSH2Cg-nnHzBuwwUn3_1KyHMowz8lC7Cac8NKt40Mup3aEhxUtr4l6woDQAvVePAXIkNMa8QU1m1U3qsUYMaB9T3w8KQXN5ERqV6GSQmRbFs.jpg?r=cfb",
+     "url": "https://www.netflix.com/watch/80023125",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 11,
+     "id": "80023126",
+     "title": "أصابتك اليرقات",
+     "description": "لا يستطيع المشاغبان \"ميري\" و\"جولي\" التوقف عن خداع أصدقائهما، ولكن حين يأمرهما \"هابي\" بالتوقّف، يقرّران ممارسة حيل على \"البوترسنايك\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaXJ0h23BF0jUv4D3s7fJj46WZ8gHrF1t2yfdBqBI7J0wsRcGS5_tukMANqejkbl_keK-nHO5zx1XSHjR-NHVzYcmpIxH2t0mHyJ3jb-YtFBikrJ-g9ycE_5.jpg?r=208",
+     "url": "https://www.netflix.com/watch/80023126",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 12,
+     "id": "80023127",
+     "title": "العاصفة المستحيلة",
+     "description": "يقنع \"تينك\" \"ويذرسنايك\" أنّ هناك عاصفة هوجاء قادمة في طريقها. ولتنفيذ الخدعة، سيحتاج إلى جميع المساعدات الممكنة... فهل تنجح الخطّة؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVlP8KPl-aBokcXyCuJ6qDkITP8j7QLwQ4K7m_M66TjBzzlHzlvkp8oqn5vWvOxvzYokM9YhGk__0FI0zjkDd0RHfWndrc-4AySGrmI2j-C1Y-sJlD6do4O3.jpg?r=6c1",
+     "url": "https://www.netflix.com/watch/80023127",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 13,
+     "id": "80023128",
+     "title": "أين \"ويلي\"؟",
+     "description": "ينطلق \"ويلي\" في مهمّة فردية لإيجاد \"الغامبل المجهول\"، وهو بطل استثنائي تعرّض للأسر على يد \"البوترسنايك\" ومسجون في زنزانة تحت الأرض.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABT6caa1OX0WwYrSWGJgKa9UXAAup3VhlOM2OYKlZefG3R9o7A8hvDxNvAnIYqCE-CZFLjlVKsohJWn6jJLFAj6nZ8P78NinDqrIQ3DbeFRNyQYg33LqkJqf7.jpg?r=40d",
+     "url": "https://www.netflix.com/watch/80023128",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 14,
+     "id": "80023129",
+     "title": "مسابقة القبح",
+     "description": "حين يؤدّي شجار مع مخلوقات \"الغامبل\" إلى جعل \"غلوب\" تبدو أقبح، يُنظّم الملك الغيور \"مسابقة أفضل قبيح\" ويعيّن نفسه كبير الحكّام.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQ1EN7q8rv1JsnEnFlXYv2R7ZhXRATQMoiBtHN0TI6SKDzU5YTMUnhNOh7QaxRqLm_oFkGF2vihwD8oUHL24y-HOO1a-8aHYEuH2WGm5vv0qS3SHZ57nu28N.jpg?r=2e3",
+     "url": "https://www.netflix.com/watch/80023129",
+     "duration_sec": 767,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 15,
+     "id": "80100222",
+     "title": "تحيا اليرقات!",
+     "description": "بعد فترة قصيرة من سجنها لدى اليرقات، تبدأ \"باونس\" في التصرّف مثلها، لكنّ عاداتها الجديدة تثبت جدواها حين تتعرّض مخلوقات \"الغامبل\" للاختطاف.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABe3rD6UqDSkWMxnCSeFRVW4mRaKQTVy8ge5FDpcjDeinClBXpP4wslky4FixA_R7-wtFY6pueSmcIAYszRtiVOS6ARY2uTl1cY5ZjlAWuAV-GYPFWA8NlmAO.jpg?r=85e",
+     "url": "https://www.netflix.com/watch/80100222",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 16,
+     "id": "80100223",
+     "title": "جامع يرقات \"غوبو\" العظيم",
+     "description": "يعتقد \"تينك\" أنه قد توصّل إلى أعظم أفكاره على الإطلاق حين يستولي على آلة \"غوبو\" لجمع اليرقات، التي اخترعها \"السنايك\" وأثبتت النجاح.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeQydf398_T3BiYhfBq3C0qw-74T0A2Jfxfu5V7UkSlqLct_7655t8JrAPVXPks05MezhWOyO9KErYm_ZI2hk9g4db532kf1VD3R9I6CsCjZIlPi5cD6S13b.jpg?r=bcf",
+     "url": "https://www.netflix.com/watch/80100223",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 17,
+     "id": "80100224",
+     "title": "في أحلامك",
+     "description": "بعد أن يغطّي \"تينك\" نفسه بالغبار الأرجواني دون قصد، يتظاهر بأنّه أحد أحلام \"سميغلز\" كي ينقذ \"ميري\" و\"جولي\" من ساحة الخردة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABT_Ds6NhCX33nAvY0L5m0Dk6MNCboejBm4_DmMEMZTdjnUSP1FWqAoncPgMb5I-tRu9qfWwFuGDMRaC_f0A-aSSbXtTsUIEwytNOmQWoofx3GwN6qttHsu-Z.jpg?r=1c2",
+     "url": "https://www.netflix.com/watch/80100224",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 18,
+     "id": "80100225",
+     "title": "عودة الغامبل \"سامي وامي\"",
+     "description": "يعود بطل الحركات الغامبلية المتطرفة \"سامي وامي غامبل\" من الفضاء الخارجي، ولكن بعد إفراطه في تناول الكثير من اليرقات، يفقد لياقته تمامًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVScVbiS9-sAv5JPRf3-TB7BVP3u_f3ETx3RUDfTHXbvWV2MNxv9J7dZmmU_1Ty5HMvAkJgaLfpRn3mGQobQDW1k5DEaEo9TVubYmJbcKHWp5fhv4BDL8SJM.jpg?r=c5e",
+     "url": "https://www.netflix.com/watch/80100225",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 19,
+     "id": "80100226",
+     "title": "قتال الغامبل",
+     "description": "يُعلّم \"هابي\" التوأمَ فنّ الـ\"غام فو\"، فينطلقان لاختبار مهارتهما على \"البوترسنايك\"... ولكن يتعيّن على معلّمهما بعد فترة وجيزة إنقاذ الموقف.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUJAib6Giru9Qz8-iUAGWeML_MN5IUb7me-hDnvAK6D4EJL2U3_thtppiW3HiipCFaHrSz9P4-pjjxHMHeNz2RveFp0FCSVtOyBohzGsJkDG-58QSouBKVBL.jpg?r=f2f",
+     "url": "https://www.netflix.com/watch/80100226",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 20,
+     "id": "80100227",
+     "title": "لحية بلون الصدأ",
+     "description": "بينما تتجوّل مخلوقات \"الغامبل\" في ساحة الخردة بعربة تسوّق مُعاد تشكيلها، تتورّط في مشكلة مع \"المركبة المتحرّكة\"، وهي أحدث اختراعات \"غوبو\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABW1Atb10OlYvBk_K9dZ1TlMrjQ0GmmS5ZqUebLE2RT99P7g_KGNVexMNeaLITYRWSIGuD_7ZwlrP_4IZvQ5OBhMMxDY6ML8BVSv8ZZg6Gjvnd4xjFHz-csi5.jpg?r=59d",
+     "url": "https://www.netflix.com/watch/80100227",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 21,
+     "id": "80100228",
+     "title": "مهرجان يرقات التوت",
+     "description": "تشعر \"الغامبل\" ببرودة حين يُطفئ \"ويلي\" نار \"مهرجان اليرقات\" دون قصد. والآن، تكمن الطريقة الوحيدة للتدفئة في إثارة غضب \"بوترسنايك\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbeTw_2ky6wp07BmbL5sDxeOWPTDw7ib4zxdV3t41314F3hYy1mktqIw-Rd_bR6smbGZ0SGApTCCko7JSZp9c1Lqibe_bGy9tntqUVboCrWkJa1wNjubghlj.jpg?r=30f",
+     "url": "https://www.netflix.com/watch/80100228",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 22,
+     "id": "80100229",
+     "title": "\"ويلي\" الثرثار",
+     "description": "يرتدي \"ويلي\" زيّ \"بوترسنايك\" لحفل \"الغامبل\" التنكّري، فيبدو مظهره مقنعًا للغاية لدرجة أنّ الملك يظنّه ضميره... تُرى هل يكتشف الحقيقة؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQsVXTaWuEqBtxo7L0kZafh97PHrK33ixEv7-fnJ6pxIfwGaUQGM5KvCjgeUnVFdcjaZF3UVxeKonLslaZLEtdlZapKYoIpNKbv-Xr_3mM8mkBmc4aCQCCt0.jpg?r=0e8",
+     "url": "https://www.netflix.com/watch/80100229",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 23,
+     "id": "80100230",
+     "title": "مفاجأة",
+     "description": "عندما تصاب \"الغامبل\" و\"السنايك\" بانتفاخ العينين، يدخل \"فلوت\" و\"ويذرسنايك\" في شراكة تجريبية محاولَين إيجاد علاج لذلك الانتفاخ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWiZNattshS_sN6Cp9IkHXayMnKzdWoUBmVE5TxjpaN-rWieN6jLtYoH1JP7DqVqXTleyaQ4FNoy_tF10N418yWgw0iKiBCBDiAXP3zB457JQje7P5l2cCU-.jpg?r=506",
+     "url": "https://www.netflix.com/watch/80100230",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 24,
+     "id": "80100231",
+     "title": "تجاوز الجفاف المعقول",
+     "description": "حين يتسبّب ارتفاع درجة الحرارة في جفاف خندق \"شجرة الغامبل\"، يجد \"تينك\" صعوبة في التوصّل إلى طريقة لحماية أصدقائه من غزو \"البوترسنايك\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSNThvpeYglcTZyIhpR9sIsAseY12kYRBEhgJtXbI-DvT7il3RvNE278yOADAbXByQwQGxkUIrGfxxF0ovy2Jyeh-erVrl9bnx-6MTBKSMKab6lTbhjdWlOM.jpg?r=a21",
+     "url": "https://www.netflix.com/watch/80100231",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 25,
+     "id": "80100232",
+     "title": "أفضل معًا",
+     "description": "تضع \"جولي\" الفوز في مسابقة أروع \"غامبل\" للعام نصب عينيها، فتتسلّل لتنفيذ عملية سرقة فردية... لكنّ عملها منفردة ليس بالأمر الجيد كما تعتقد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR-XpERJwXIJi3xdV6InOxkPKRdX6WXMrpala4CsaHME3W0K4FrP9WBaK8PQFdTh2SK-kF5lvoCYGpx0PJ12vR8IQuKKxUMpRZKcBvWtwfBvNfo5TVApIUuH.jpg?r=968",
+     "url": "https://www.netflix.com/watch/80100232",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    },
+    {
+     "number": 26,
+     "id": "80100233",
+     "title": "في الخارج أفضل من الداخل",
+     "description": "تأتي مخلوقات \"الغامبل\" في كلّ الأشكال والأحجام، لكنّ \"باونس\" سئمت من كونها الأكبر حجمًا بينها، فتدسّ جسدها داخل علبة صغيرة... فما هو شعورها؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWoRkiW5BnEwE37I3APGuEYaMQvPyDxJrUsGQCbIDBWBlPyqgkACLcheR1MLk6GuwLZs2zN_C9P9irlOAYBA84Vx1MSKqHOv79v1xcPNqDfvzjDFT5jb4hkf.jpg?r=7e3",
+     "url": "https://www.netflix.com/watch/80100233",
+     "duration_sec": 768,
+     "air_date": "2020-02-24"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "جيسون كاليندر"
+  },
+  {
+   "name": "كاثرين درايسديل"
+  },
+  {
+   "name": "أكيا هنري"
+  },
+  {
+   "name": "جيف رولي"
+  },
+  {
+   "name": "ريتشارد غريف"
+  },
+  {
+   "name": "سيمون كرادوك"
+  },
+  {
+   "name": "آليكس بابيك"
+  },
+  {
+   "name": "ميريام مارغوليس"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:21:37+00:00"
 }

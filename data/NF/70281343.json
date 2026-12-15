@@ -1,58 +1,463 @@
 {
-  "platform": "NF",
-  "id": "70281343",
-  "url": "https://www.netflix.com/sa/title/70281343",
-  "type": "series",
-  "title": {
-    "ar": "Mako Mermaids: An H2O Adventure",
-    "en": "Mako Mermaids: An H2O Adventure"
-  },
-  "description": {
-    "ar": "تدور أحداث هذا الجزء الثاني من \"H2O\" حول صبي يتحوّل فجأة إلى ذكر حورية بحر، ويهدد وجود الحوريات الثلاثة اللاتي يحرسن جزيرة \"ماكو\".",
-    "en": "This \"H2O\" sequel follows Zac, a boy who accidentally turns into a merman and threatens the existence of three young mermaids who guard Mako Island."
-  },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVOpKflLSrytBxghET39hV6b6RpQUM1Aa8om30OPoz-FcafGqI3_cAVmUeKfrr2-Ncv8iiYopxKo1DQp_WwyLt9c0-Ls7uYr56lrKgWtClzw1cp6NbHlKS_h3cpdKXzlAbketw.jpg?r=364",
-  "backdrop": null,
-  "year": 2016,
-  "genres": [
-    "أطفال"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "70281343",
+ "url": "https://www.netflix.com/sa/title/70281343",
+ "type": "series",
+ "title": {
+  "ar": "Mako Mermaids: An H2O Adventure",
+  "en": "Mako Mermaids: An H2O Adventure"
+ },
+ "description": {
+  "ar": "تدور أحداث هذا الجزء الثاني من \"H2O\" حول صبي يتحوّل فجأة إلى ذكر حورية بحر، ويهدد وجود الحوريات الثلاثة اللاتي يحرسن جزيرة \"ماكو\".",
+  "en": "This \"H2O\" sequel follows Zac, a boy who accidentally turns into a merman and threatens the existence of three young mermaids who guard Mako Island."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVOpKflLSrytBxghET39hV6b6RpQUM1Aa8om30OPoz-FcafGqI3_cAVmUeKfrr2-Ncv8iiYopxKo1DQp_WwyLt9c0-Ls7uYr56lrKgWtClzw1cp6NbHlKS_h3cpdKXzlAbketw.jpg?r=364",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaO7aasm659Gru5JRn-vrnT7A9xcSOp-WCcxz8RiS3Hh-AMW3wibPJvJiNcqYwot0LoFskdUERSuY-p85CmLeRoEmZajWmDGLRxA.jpg?r=4c7",
+ "year": 2024,
+ "genres": [
+  "أطفال"
+ ],
+ "seasons_count": 2,
+ "episodes_count": 39,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "70275671",
+   "title": "موسم 1",
+   "episodes": [
     {
-      "name": "لوسي فراي"
+     "number": 1,
+     "id": "70275672",
+     "title": "منبوذات",
+     "description": "خلال اكتمال القمر، يقع صبي أرضي يُدعى \"زاك\" في \"بركة القمر\" حيث تحوّله قوة القمر إلى حوري بحر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRXEewofY_0__s_I-OuFMoqP1NWmTApQ1rd1ZWcsBOHp5suVozYcaFgA_v2xiPZZtKmebOf4hoX7LWzkLLl_Q_JfBV0bga420kgbYpxXUfIZ8V5qy2Hqh_dl.jpg?r=ad8",
+     "url": "https://www.netflix.com/watch/70275672",
+     "duration_sec": 1445,
+     "air_date": "2024-05-26"
     },
     {
-      "name": "آيفي لاتيمر"
+     "number": 2,
+     "id": "70275673",
+     "title": "الحصول على سيقان",
+     "description": "يجب على \"سيرينا\" و \"ليلى\" و \"نيكسي\" تحويل \"زاك\" إلى صبي أرضي. وباستخدام \"خاتم القمر\"، يحصلن على سيقان للخروج على الشاطئ وبدء مهمتهن.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdnC1Fm0rPxXgR5FhQuuCAtXIXFuKOOgMDQbUoVoo9gNevDDbOJyaMeW7s1dCrWIaE5JAeXBZqiF1wgth1KVMGt9cRBFEG-Wz4dF6UxyI4cdmClq_fXLyEFf.jpg?r=9ab",
+     "url": "https://www.netflix.com/watch/70275673",
+     "duration_sec": 1473,
+     "air_date": "2024-05-26"
     },
     {
-      "name": "آيمي رافل"
+     "number": 3,
+     "id": "70275674",
+     "title": "مقابلة ريتا",
+     "description": "تتبع \"سيرينا\" و \"ليلى\" و \"نيكسي\" \"زاك\" إلى المدرسة، لكن مديرة المدرسة تواجههن وتأخذ \"خاتم القمر\" الخاص بـ \"سيرينا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfsQHw7s5L4OofUHdknS5b70htBsVBGG75i56NrBD5yBLrUXb3GgRiDwVD8w6m9W4MCbNI62PUarks0HI5eRuGTPvP9pFigcxeLKWBeNEozvXQC4Qxkrtv3w.jpg?r=ba8",
+     "url": "https://www.netflix.com/watch/70275674",
+     "duration_sec": 1440,
+     "air_date": "2024-05-26"
     },
     {
-      "name": "تشاي هانسن"
+     "number": 4,
+     "id": "70275675",
+     "title": "ليلا وحدها",
+     "description": "عندما تسكب النادلة الشراب على \"ليلى\"، تهرع إلى الغرفة الباردة... قبل التحوّل إلى حورية بحر في لحظات!",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRTtWvKsLjAlmCAayESQ-hDI6Z6603ebG5Ly84y1eFnSDf6AFjcEawrZ59NYvwGYGcaro_YgvIHn_Cag40jxuZU6R9hW-Y3x19eLse2-TUlYPETwV321aEIV.jpg?r=7fe",
+     "url": "https://www.netflix.com/watch/70275675",
+     "duration_sec": 1448,
+     "air_date": "2024-05-26"
     },
     {
-      "name": "إيزابيل دورانت"
+     "number": 5,
+     "id": "70275676",
+     "title": "عاصفة ثلجية",
+     "description": "يمنع المطر الحوريات من الخروج والبحث عن \"زاك\"، وتحاول \"ليلى\" و \"سيرينا\" استخدام \"خاتم القمر\" لإيقاف المطر، لكنهما تُسببان عاصفة ثلجية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYx-ZGFaQsJmEsJrbeZvIRSliaBvnbnBWiHV-sF_gCsh_t3xr5SkZxcU7Sdxn7RyMSt6_xpo5__o97jbFcCpurCLY6z6clV8Mo_tAWZThXAVyH1R2oKipcRU.jpg?r=1f1",
+     "url": "https://www.netflix.com/watch/70275676",
+     "duration_sec": 1440,
+     "air_date": "2024-05-26"
     },
     {
-      "name": "آلي بيرترام"
+     "number": 6,
+     "id": "70275677",
+     "title": "قصة دولفين",
+     "description": "يأخذ \"جو\" قاربه الجديد لتجربته في الماء، ويحدّد مستكشفُ السمك الخاص به موقعَ أحد الدلافين، لكنه يختلف عن أي دولفين رآه \"جو\" من قبل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUUW423XL0Q0Sx1inlukwYZMmTjWmdv1hOPvZJFUASzKKunHPve2sazNIuz0ofuodmgbIrADoQDf5NiUzSQ1pc1vactfqkzBc4T394NVwIwBSQDJ3RXQx0al.jpg?r=15b",
+     "url": "https://www.netflix.com/watch/70275677",
+     "duration_sec": 1462,
+     "air_date": "2024-05-26"
     },
     {
-      "name": "ليندا نغو"
+     "number": 7,
+     "id": "70275678",
+     "title": "حفل زاك قرب المسبح",
+     "description": "تشتدّ حدّة صراع \"زاك\" مع سرّه كحوري بحر عندما تقيم له حبيبته \"إيفي\" حفلًا على ضفاف حمام سباحة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfP9YgX7-QhCLeY8ULt1gti8_pgb4x2HaQcW-RVNccNoLBbriFd3DmGYUhvq10N83EkjGXBHuZzuYwhjkGPWkb8M12dXE8A7BVbEfWBaVFhclR1P5yZUBqN-.jpg?r=cc7",
+     "url": "https://www.netflix.com/watch/70275678",
+     "duration_sec": 1442,
+     "air_date": "2024-05-26"
     },
     {
-      "name": "جيما فورسيث"
+     "number": 8,
+     "id": "70275679",
+     "title": "عودة زاك إلى ماكو",
+     "description": "القمر مكتمل كالبدر وتظن حوريات البحر أنهن إذا أبعدن \"زاك\" عن ضوء القمر، فإنه سيخسر قواه ويعود إلى طبيعته الأرضية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUvkcoomVEWi6nwxCcieygRmLr-_dMoivrlEBoHWF_TLiY8Ojp4k616_fQ8vOQjqgCdZd-7KWgSfMMPRB0fg82Ag4C6YjW8etO4uFXXU_GtQI71dpXWb1WOE.jpg?r=772",
+     "url": "https://www.netflix.com/watch/70275679",
+     "duration_sec": 1445,
+     "air_date": "2024-05-26"
     },
     {
-      "name": "دومينيك ديوتشر"
+     "number": 9,
+     "id": "70275680",
+     "title": "الإغواء",
+     "description": "تنتاب \"ليلى\" فكرة أثناء استماعها إلى غناء \"سيرينا\": إذا غنت \"سيرينا\" \"أغنية السحر\" لـ \"زاك\"، فسوف يقع تحت تأثير سحرها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSP0NRqAbfG5qP_Xs1_LAB4unLWMeUtYVQY00iiS3tUAyBX2R9NxfoZEP6XN-W9QV7gAmHfW3jeyOaXSPrSqU5ajvDDKhWnYo9FnqXlw0_x0xNj3SJEPq32E.jpg?r=290",
+     "url": "https://www.netflix.com/watch/70275680",
+     "duration_sec": 1491,
+     "air_date": "2024-05-26"
     },
     {
-      "name": "كيريث أتكينسون"
+     "number": 10,
+     "id": "70275681",
+     "title": "زاك يعود إلى ماكو",
+     "description": "تخالف \"ليلى\" نصيحة \"نيكسي\" و \"سيرينا\" وتساعد \"زاك\" في الذهاب إلى \"حمام سباحة القمر\"، لكنهما يعلقان داخله عندما يُغلق المدخل فجأة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfaeZ00u22M6AqeDm37iRKlVZ48x5BHdU8zbL5w45Y4qb41KL9IabVAa3U87eWcl6kodzxvZ3Y3UftoHLa6jfTUMkrimb96CophUNV65P0dN0AUbBncLmS6f.jpg?r=a10",
+     "url": "https://www.netflix.com/watch/70275681",
+     "duration_sec": 1448,
+     "air_date": "2024-05-26"
+    },
+    {
+     "number": 11,
+     "id": "70275682",
+     "title": "لا أؤمن بحوريات البحر",
+     "description": "تخشى حوريات البحر من عدم قدرتهن على إقناع السرب بالعودة إلى \"ماكو\"، بينما تجد \"نيكسي\" المُحبطة نفسها على خلاف مع \"ليلى\" و \"سيرينا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYRqz0vQCAjUu4VV_IawGWAyb74e9dIq3GvxinJ1-OQs6DZO8-xjOagp8sd1KFjvDFCnzphrB_C1CxRiXvbeAZ6j3nl5sfL6xlmoMsekmcm5tggAaaVvhH6q.jpg?r=9a5",
+     "url": "https://www.netflix.com/watch/70275682",
+     "duration_sec": 1459,
+     "air_date": "2024-05-26"
+    },
+    {
+     "number": 12,
+     "id": "70275683",
+     "title": "نجاة بأعجوبة",
+     "description": "ترى \"سيرينا\" حوري البحر \"زاك\" وهي تجمع الصدفات على الشعاب المرجانية، لكنها لحسن الحظ تفرّ مسرعة قبل أن يتعرّف إليها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVZVThXwbASaIAMHvmZjM1CGd88hemOcOFEMwvjChr8zuFCbd8Ft7vkEa0ux6eINsZhNl_jFGgdVgKEO2TxxV-QuJAzATO7fwDfDVWArse_GPD1JKJ0kZOdK.jpg?r=d93",
+     "url": "https://www.netflix.com/watch/70275683",
+     "duration_sec": 1447,
+     "air_date": "2024-05-26"
+    },
+    {
+     "number": 13,
+     "id": "70275684",
+     "title": "خيانة",
+     "description": "يكتمل القمر مرة أخرى في \"ماكو\" ويجب على حوريات البحر منع \"زاك\" من الحصول على الرمح ثلاثي الشعب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSA438LxCYMMA6aYXvDb_m1EnkMvRFlNYXH7_n-idln322ltZ_NASPrKaR-ZHmEwx55iBOzrTaT8WFQoTawlngLmsfSNJLSBmjImK1eRQOiWAQjq3EptjW9V.jpg?r=51a",
+     "url": "https://www.netflix.com/watch/70275684",
+     "duration_sec": 1440,
+     "air_date": "2024-05-26"
+    },
+    {
+     "number": 14,
+     "id": "70275685",
+     "title": "خطوط المعركة",
+     "description": "بعد اكتشافه أن \"سيرينا\" و \"ليلى\" و \"نيكسي\" حوريات بحر، يبدأ \"زاك\" في التساؤل عن مديرة مدرسته \"ريتا\"، وعن سبب مساعتها له.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbkBNqtUYIK2WlaairW4eBBaLyuEGpnfVUsNy5xtBGE_6fswL3A-ktbDMJ2xkAX9G9k1RLiMm8Kg_fBlX1buViSGoX7fuCXyyIYTRYWl5FFRLgGoCaS2ZIID.jpg?r=c07",
+     "url": "https://www.netflix.com/watch/70275685",
+     "duration_sec": 1445,
+     "air_date": "2024-05-26"
+    },
+    {
+     "number": 15,
+     "id": "70275686",
+     "title": "سر سيرينا",
+     "description": "عندما يدعو \"ديفيد\" \"سيرينا\" إلى الغناء في المقهى، تتوطد العلاقة بينهما، وتخشى \"ليلى\" و \"نيكسي\" أنها قد لا تريد العودة إلى البحر مجددًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTqw87mxJC4cFbcZyE_Lu7rbmeXyD2Qhs8aXDsVFl2XlqYqwgetMWRdua79tCJvwM-MNVT7PmZQDiowANqdR2jGmARYR3KjoJj2XL_bVHtacLFLLTO5wrqs7.jpg?r=43d",
+     "url": "https://www.netflix.com/watch/70275686",
+     "duration_sec": 1462,
+     "air_date": "2024-05-26"
+    },
+    {
+     "number": 16,
+     "id": "70275687",
+     "title": "هدنة",
+     "description": "أثناء استعراضه لهاتفه الذكي الجديد، يصوّر \"كام\" \"زاك\" في مقطع فيديو وهو يسبح في هيئة حوري بحر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfdT0i7dtdwh-n6RrDXuazQaogB9mrw8a508o5oRgqWNzOIxUFoShAV9z5a8z5QDwIGgDORCziu9rv1lUrQMCk9mjrDuOIyivKtvgWxNqb7JWBx0b4jHkEHI.jpg?r=a79",
+     "url": "https://www.netflix.com/watch/70275687",
+     "duration_sec": 1448,
+     "air_date": "2024-05-26"
+    },
+    {
+     "number": 17,
+     "id": "70275688",
+     "title": "خاتم القمر 2",
+     "description": "يعثر \"زاك\" على \"خاتم القمر\" في أرض المحيط، وعندما يعطيه لـ \"إيفي\"، تدرك الحوريات أنه ليس خاتمًا عاديًا... ويجب عليهن استعادته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYIpg4pDTBo7GxLyEOU9UaO4LAxOOOG264htUfBdbCJOkOtgJ_zLQhV1V5aaKe6T9VBtcseQq89QH9WJCtdYyVqd4qcjvROKSlV17hArB39dG0N6D3Kaocdx.jpg?r=0c6",
+     "url": "https://www.netflix.com/watch/70275688",
+     "duration_sec": 1451,
+     "air_date": "2024-05-26"
+    },
+    {
+     "number": 18,
+     "id": "70275689",
+     "title": "مهمة الرمح الثلاثي",
+     "description": "تراقب الحوريات \"زاك\" عن كثب في حفل الهالووين، لكنه يتهرب منهن بمساعدة \"كام\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTe9D2gSoEd9IzJ7Tj_ACxMtEt26W9iov3TUKQ8Q4st0697f4eft7YdJcPzp2osdmTRWNB-LJ0uN2VIsmOKex_DbtIzhCjugjfcZ8E4P8-XRg6ekcwVL3GB0.jpg?r=53c",
+     "url": "https://www.netflix.com/watch/70275689",
+     "duration_sec": 1443,
+     "air_date": "2024-05-26"
+    },
+    {
+     "number": 19,
+     "id": "70275690",
+     "title": "أين مفتاح التشغيل؟",
+     "description": "يُثبت الرمح ثلاثي الشعب قوته كما توقع \"زاك\" بالضبط... لكنه لا يستطيع دفعه إلى العمل، ويتساءل ما إذا كان يحتاج إلى التفعيل بضوء القمر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSDqj6jNtwq4VZA76bZR3o8zqI9jSpuWrQG1Jka5h3N4fsF9M9rrDulR7UWIZLPeHnbAOTkWlXsgNzz4kZ9CYycze4eGerMsLuCOybVaG40qQ6FNdIW4mGL3.jpg?r=6bb",
+     "url": "https://www.netflix.com/watch/70275690",
+     "duration_sec": 1473,
+     "air_date": "2024-05-26"
+    },
+    {
+     "number": 20,
+     "id": "70275691",
+     "title": "لا مكان للاختباء",
+     "description": "الرمح ثلاثي الشعب فعّال وشديد الخطورة، ويجب على الحوريات انتزاعه من حوزة \"زاك\"، وهو ما يدفع \"زاك\" للبحث عن المكان الأمثل لإخفائه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaIQ9-2ETBJU7bMbQGuyTYry3xxRx0W75_OMddAj9AjgH9VQD4Bnaa2sLa9vYRM9Q6sosf3nvvpPVjoCIGqJoMtGj0iITPzIh1Zkxmzx9S1tfdbMwZAFFNkf.jpg?r=3c6",
+     "url": "https://www.netflix.com/watch/70275691",
+     "duration_sec": 1443,
+     "air_date": "2024-05-26"
+    },
+    {
+     "number": 21,
+     "id": "70275692",
+     "title": "أكواتا تعود",
+     "description": "تعود شقيقة \"سيرينا\"، \"أكواتا\"، إلى \"ماكو\" بأخبار سارة: السماح لـ \"سيرينا\" بالعودة إلى السرب لكن الدعوة غير موجهة إلى \"ليلى\" و \"نيكسي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTU3rw_BmPJuMcP58Bdmw5JnE58KuZk3Pm1VmRawp0DmwuL0284kfl5CoAE-SIO9MuIJpGYUYLMKsI_sci5JwhXebQiY6uf9XvdxcQOT3y69i3bJ_Nnztczy.jpg?r=f24",
+     "url": "https://www.netflix.com/watch/70275692",
+     "duration_sec": 1472,
+     "air_date": "2024-05-26"
+    },
+    {
+     "number": 22,
+     "id": "70275693",
+     "title": "إيفي مُكرّرة",
+     "description": "عندما يخطو قطّ \"ريتا\"، \"بوسايدون\"، في كومة من مسحوق حوريات البحر... يتحول إلى إنسان.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf30zJVFjErA1UEpyMucqXT87enBNyoT5Ee1T09e4tvxeDVZYJm_LJXbswnC0BIPQvCrnTQHYy30EIWQqElS3UbDwt8_N0Lt8F2wris1f3YZZilQwjUSVu6B.jpg?r=d0f",
+     "url": "https://www.netflix.com/watch/70275693",
+     "duration_sec": 1481,
+     "air_date": "2024-05-26"
+    },
+    {
+     "number": 23,
+     "id": "70275694",
+     "title": "خيار زاك",
+     "description": "ينجح \"زاك\" في العثور على الرمح ثلاثي الشعب لكن \"ليلى\" تلاحقه. وبينما هما يتعاركان سويًا للحصول عليه، تُفقد ومضة من الطاقة \"ليلى\" وعيها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTPwsX7FbUDrEy63UNDI-58usBhzHQCuRZ7HYLvswNoyW2T1sp7oRTdCo7A3Fy5Zenr5uQG3yKHyU_Epx7DchDEnIR0nyLPZ-DCnir2D9uuM_23pm3wMBXzr.jpg?r=042",
+     "url": "https://www.netflix.com/watch/70275694",
+     "duration_sec": 1464,
+     "air_date": "2024-05-26"
+    },
+    {
+     "number": 24,
+     "id": "70275695",
+     "title": "ثقة",
+     "description": "عندما تحاول \"ليلى\" إحاطة \"زاك\" بالمزيد عن المحيط وتاريخ حوريات البحر، ترفض \"نيكسي\" الثقة به.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfuIFbuZORdQ0oOu_CyVvhF8N5QzAFsvTm1v4jkPo_cL__hDPmPN8tieQHKQ3YD-g6gDx-pyvISSzDX7Upcf4aFpHHfNjGyHkxkGXka-t-JhQY_plVegbieq.jpg?r=15a",
+     "url": "https://www.netflix.com/watch/70275695",
+     "duration_sec": 1449,
+     "air_date": "2024-05-26"
+    },
+    {
+     "number": 25,
+     "id": "70275696",
+     "title": "ضحية الخيانة",
+     "description": "دون معرفة \"سيرينا\" و \"ليلى\"، تساعد \"نيكسي\" \"كام\" في النزول في \"حمام القمر\" لتحرير الرمح ثلاثي الشعب، لكن \"إيفي\" تصرّ على الذهاب معهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABazrJX2ZHILOQQkcK_Xjx8bHqJ8cZy4INAyIsOcrcMWY7Qvuo_KyiKzO51wMN8B4xgru0WQYQ7I-gezkHXrqBQZBdWa2JAoMFIDIYJENBr6ZiLfJcSHvhamL.jpg?r=68f",
+     "url": "https://www.netflix.com/watch/70275696",
+     "duration_sec": 1490,
+     "air_date": "2024-05-26"
+    },
+    {
+     "number": 26,
+     "id": "70275697",
+     "title": "وقت اتخاذ القرار",
+     "description": "عندما يأخذ \"كام\" الرمح ثلاثي الشعب إلى \"ماكو\" دون علم \"نيكسي\"، تدرك حوريات البحر نيّته في تحويل نفسه إلى حوري بحر ليحكم جزيرة \"ماكو\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRSoYi56-55PcHDN1MiwXeEITuxSyT6SDnLKiAalBMyuYcz3YJU1M_nDSoQdRqCT5673ux-C-FfP8M8JyRMACpw1EytcdsUE9j8PYodGP2iYoXQK_eozGKm9.jpg?r=121",
+     "url": "https://www.netflix.com/watch/70275697",
+     "duration_sec": 1462,
+     "air_date": "2024-05-26"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:30:03+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "80009586",
+   "title": "موسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80009492",
+     "title": "الدورة السابعة",
+     "description": "عندما يقرر السرب أن \"زاك\" يمثل تهديدًا ويجب عليه التخلي عن قواه، يتمّ إرسال حوريتين جديدتين، \"ميمي\" و \"أوندينا\" للتأكد من تنفيذه للأمر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXlm4LeAEPHIQE05SYz5SpdlvlbcgNyzCbcp6SEkvZcXk88dMYAq7ApaGwhOpXmajvjW1RkUFUIIo4ZfuZv1meRIvbE9bYHnJXLiQ9-baha7JhHG7m32Vcnp.jpg?r=de3",
+     "url": "https://www.netflix.com/watch/80009492",
+     "duration_sec": 1398,
+     "air_date": "2024-05-26"
+    },
+    {
+     "number": 2,
+     "id": "80009493",
+     "title": "موقف حرِج",
+     "description": "بعدما أصبحت \"إيفي\" حورية بحر، تجرّب \"ميمي\" و \"أوندينا\" تعويذة خطيرة لإعادتها إلى طبيعتها الأرضية مرة أخرى، لكن النتائج أقل من المرجوة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSF_hrRstc8zXsLryhPzYwfTzn-R9ZmTUngYy363DA2TAWd-Sq9Hrr403GEyjmRG9hjBgEfNPiUHBSQbMBA49PZMGVZeAT9tzOpBPDMDo4DQ-qRN858cvqol.jpg?r=a83",
+     "url": "https://www.netflix.com/watch/80009493",
+     "duration_sec": 1382,
+     "air_date": "2024-05-26"
+    },
+    {
+     "number": 3,
+     "id": "80009494",
+     "title": "اكتشاف",
+     "description": "عندما يرى \"زاك\" رؤيًا قوية حول صلته بجزيرة \"ماكو\"، يزور هو والحوريات الجزيرة للتحقيق في الأمر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTNW1xbwMqJeXhW7HHoyFSrch9jpcSmwTLz4MCTShEtscEf-MZiCwMdKZz7lqBfplURBZF4M9_GkSf6V-hLeXCydh--9raVhDNL_iaGYiH3AH-QrcVAF34KM.jpg?r=dee",
+     "url": "https://www.netflix.com/watch/80009494",
+     "duration_sec": 1383,
+     "air_date": "2024-05-26"
+    },
+    {
+     "number": 4,
+     "id": "80009495",
+     "title": "ذيل جديد",
+     "description": "يتحول  فضول \"إيريك\" حول الفتيات وجزيرة \"ماكو\" إلى مشكلة عندما يقرر التعمّق في التحقيق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABep-4hKZU8cHm7E4GsKb6sI7mVEiU0BNo6yDt4cQmkPOalV3HmIrQu6fi5cuLyAWl6ggcsKWau-NEUcP6MBkMj7cmxUPxoqCH8FV2HtJoLKsqoVKrV_0XZEC.jpg?r=6ee",
+     "url": "https://www.netflix.com/watch/80009495",
+     "duration_sec": 1393,
+     "air_date": "2024-05-26"
+    },
+    {
+     "number": 5,
+     "id": "80009496",
+     "title": "ضار بالأعمال",
+     "description": "عندما يقرر والد \"إيفي\" اصطحاب السياح في رحلة غوص في جزيرة \"ماكو\"، يجب على المجموعة إيجاد طريقة لتغيير رأيه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc7nObN2qK67O8JZ_BSauLKLdnN--bB0Zh5Byb5QS85frl4bZLt8Dd-vZzSMwpwTduyUyrt3w5_Km4KUzLbUXJdYJQR7rrDjCicA7jUou7FCUbRxB-Mh0AcR.jpg?r=671",
+     "url": "https://www.netflix.com/watch/80009496",
+     "duration_sec": 1392,
+     "air_date": "2024-05-26"
+    },
+    {
+     "number": 6,
+     "id": "80009497",
+     "title": "بحار عاصفة",
+     "description": "تعطي \"سيرينا\" \"إيفي\" دروسًا في حياة حورية البحر مما يثير ضيق \"أوندينا\"، بينما يحاول \"إيريك\" الوصول إلى سبب الخلاف بين \"زاك\" و \"كام\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQdZOEWcBxmtDT1q0L2BEibyXe_Ly8B91deTkpjC0rY4oskCMx4FHiVCodEvkPXDW7grJ-KpXdS3QCnwl4yyuvS-EtZYtu_ks0TG4kVM2WG_nLaLopG16MnU.jpg?r=379",
+     "url": "https://www.netflix.com/watch/80009497",
+     "duration_sec": 1389,
+     "air_date": "2024-05-26"
+    },
+    {
+     "number": 7,
+     "id": "80009498",
+     "title": "الصحوة",
+     "description": "مع اقتراب موعد اكتمال القمر، تتعرض خطة \"زاك\" لتجنب جزيرة \"ماكو\" لمشكلة عندما يصرّ والده على الذهاب في رحلة التخييم السنوية الخاصة بهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVAQthFKyZf0odmEK_fRa9xC1U7wd3FAO_cpUbOr98NoZO567HcSd0Qs9rmTEWoVzQ_NMA7Ef5gScq5hANfZg3NUqyfc2Hqnk83TK6YrEv2ia53p0c2pxqiK.jpg?r=ca7",
+     "url": "https://www.netflix.com/watch/80009498",
+     "duration_sec": 1396,
+     "air_date": "2024-05-26"
+    },
+    {
+     "number": 8,
+     "id": "80009499",
+     "title": "المدرسة البرية",
+     "description": "عندما تذهب \"ميمي\" إلى المدرسة في أول أيام العام الدراسي الجديد، تخرج الأمور عن السيطرة عندما تكسر قواعد معلّم العلوم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXmUleZBA2HMLuOKPD8c3ZF4cIzJ0X-gexVhzx0eXEzyTRNZg0hgacQWhZt-Ge8kS7bL_g-k7esEu8uyZvb0hz3dnAAB8T2aKrVCaU4uHpYjo5eDyZ019M1N.jpg?r=a0e",
+     "url": "https://www.netflix.com/watch/80009499",
+     "duration_sec": 1382,
+     "air_date": "2024-05-26"
+    },
+    {
+     "number": 9,
+     "id": "80009700",
+     "title": "المسافر خلسة",
+     "description": "تتبع حورية شابة \"أوندينا\" إلى جزيرة \"ماكو\" بعد اجتماع لمجلس الحوريات، وهو ما قد يتسبّب في مشكلة للسرب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb-o6kDxIJl3RJ4n3weVsgj8uJ7zf7rdobvbjPEHAAlmxbpwwgUVVI8S_4tW0XvLYDZDxbaTkcNcYirAnw8tJLXANMz43SXvgRO5RcPOkdU8V-De5mAjGa7J.jpg?r=597",
+     "url": "https://www.netflix.com/watch/80009700",
+     "duration_sec": 1393,
+     "air_date": "2024-05-26"
+    },
+    {
+     "number": 10,
+     "id": "80009701",
+     "title": "كتمان السر",
+     "description": "عندما يرى \"ديفيد\" \"إيفي\" في الماء كحورية بحر، يعرّض هذا سر \"زاك\" والفتيات إلى الخطر... إلا إذا أقنعوا \"ديفيد\" بأنه على خطأ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRRaoIn49FWjdO4N8gAcHx-Su2nBvCgMe6UUZmZFXNx-wrbA9NGDqjNyO2FBWK-bmacBLEkEWapZX5Vr6OAMceRhmdpqrgY_hPKnrE98lGDBW0OxTKl2L-iG.jpg?r=250",
+     "url": "https://www.netflix.com/watch/80009701",
+     "duration_sec": 1403,
+     "air_date": "2024-05-26"
+    },
+    {
+     "number": 11,
+     "id": "80009702",
+     "title": "حسب شعورك بالشباب فقط",
+     "description": "تضيف \"أوندينا\" الكثير من مستخلص قنديل البحر لغسول الجسم الخاص بـ \"ميمي\"، وتعرّض النتائج المدير \"سانتوس\" إلى مشاكل في الحديقة البحرية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa-2XzPG8qhIxMPbVg-l3HQje__r11X_3GEcgzKZPGplm7GnXPvEkebqBhnyvLMwzbXhlHSln7yFawKZOglGrQj9E-ccJqANRF6EX5UwSg8diSLfubAFMgFD.jpg?r=a3e",
+     "url": "https://www.netflix.com/watch/80009702",
+     "duration_sec": 1399,
+     "air_date": "2024-05-26"
+    },
+    {
+     "number": 12,
+     "id": "80009703",
+     "title": "حجم فائق",
+     "description": "عندما تفقد \"ميمي\" خاتم القمر الخاص بها في غرفة التبريد في مقهى \"أوشن\"، يثير هذا الفوضى في مشروع \"ديفيد\" وشقيقه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVbJlxjs3QHFHlS4FxIPeCYXIkj4bSztDN7kNZt5CVjfSeVx9pO2iW0h7L_LTrngex3Vk_2vUdXpgBX79uOpSAnMlWwFCJhEY_0GG6CBA71-bZaJPS19-vwd.jpg?r=2da",
+     "url": "https://www.netflix.com/watch/80009703",
+     "duration_sec": 1382,
+     "air_date": "2024-05-26"
+    },
+    {
+     "number": 13,
+     "id": "80009704",
+     "title": "لمّ الشمل",
+     "description": "يسبح \"زاك\" و \"إيريك\" في ليلة اكتمال القمر إلى جزيرة \"ماكو\" لفتح غرفة حوري البحر، وهو ما يكشف سرًا مروعًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfGHF4-Fitj048PgkoblIeHO2oeprV8GuTYQCTaL9FJFSW-OgxKWjvjRyGIP_JIBB-DVnwMNtvCOiJwb3PHsp052fRmcNQEsTLyxyQn7XFaGJgAySCFgAm7F.jpg?r=218",
+     "url": "https://www.netflix.com/watch/80009704",
+     "duration_sec": 1385,
+     "air_date": "2024-05-26"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "لوسي فراي"
+  },
+  {
+   "name": "آيفي لاتيمر"
+  },
+  {
+   "name": "آيمي رافل"
+  },
+  {
+   "name": "تشاي هانسن"
+  },
+  {
+   "name": "إيزابيل دورانت"
+  },
+  {
+   "name": "آلي بيرترام"
+  },
+  {
+   "name": "ليندا نغو"
+  },
+  {
+   "name": "جيما فورسيث"
+  },
+  {
+   "name": "دومينيك ديوتشر"
+  },
+  {
+   "name": "كيريث أتكينسون"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:29:00+00:00"
 }

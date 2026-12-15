@@ -1,27 +1,52 @@
 {
-  "platform": "NF",
-  "id": "26004747",
-  "url": "https://www.netflix.com/sa/title/26004747",
-  "type": "movie",
-  "title": {
-    "ar": null,
-    "en": null
+ "platform": "NF",
+ "id": "26004747",
+ "url": "https://www.netflix.com/sa/title/26004747",
+ "type": "movie",
+ "title": {
+  "ar": "نادي القتال",
+  "en": "Fight Club"
+ },
+ "description": {
+  "ar": "يعثر موظّف خائب الأمل على طريقة للتنفيس عن مشاعره المكبوتة، حين يؤسّس هو ورفيقه الجديد الغامض \"تايلر دوردن\" مجتمعًا سرّيًّا عنيفًا.",
+  "en": "A disillusioned office worker finds an outlet for his pent-up feelings when he and mysterious new pal Tyler Durden start a violent underground society."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSH8M2204J10oYNhzA6xYl9HSPWf3TakOvJeu49baZHSaflyLft8ujrCeUT5jpbNLn5KqtQYSOUNAIWvrBLfjQuX8IIX8ZTWBHw6.jpg?r=ddd",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABW_hqRmgaYAwlkUDypRHdzVE9PEdH6XcfgCypiMZ-EyoQGj50ZcsleatxOQk7GGvwMwflCan2zt4oJJtr04s0Abw5jz4c0Eahis6.jpg?r=ddc",
+ "year": 2026,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "براد بيت"
   },
-  "description": {
-    "ar": null,
-    "en": null
+  {
+   "name": "إدوارد نورتون"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSH8M2204J10oYNhzA6xYl9HSPWf3TakOvJeu49baZHSaflyLft8ujrCeUT5jpbNLn5KqtQYSOUNAIWvrBLfjQuX8IIX8ZTWBHw6.jpg?r=ddd",
-  "backdrop": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSH8M2204J10oYNhzA6xYl9HSPWf3TakOvJeu49baZHSaflyLft8ujrCeUT5jpbNLn5KqtQYSOUNAIWvrBLfjQuX8IIX8ZTWBHw6.jpg?r=ddd",
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:33:59+00:00"
+  {
+   "name": "هيلينا بونهام كارتر"
+  },
+  {
+   "name": "ميت لوف"
+  },
+  {
+   "name": "جاريد ليتو"
+  },
+  {
+   "name": "زاك جرينيير"
+  },
+  {
+   "name": "هولت مكالاني"
+  },
+  {
+   "name": "إيون بيلي"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:12:59+00:00"
 }

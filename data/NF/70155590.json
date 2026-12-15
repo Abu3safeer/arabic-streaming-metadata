@@ -1,49 +1,1609 @@
 {
-  "platform": "NF",
-  "id": "70155590",
-  "url": "https://www.netflix.com/sa/title/70155590",
-  "type": "series",
-  "title": {
-    "ar": "الوسيط الروحي",
-    "en": "The Mentalist"
-  },
-  "description": {
-    "ar": "بعد أن قضى قاتل متسلسل على عائلته، يتخلى \"باتريك جين\" عن حياته كوسيط روحي دجّال ويستخدم قوّة ملاحظته لمساعدة أجهزة إنفاذ القانون.",
-    "en": "After a serial killer murders his family, Patrick Jane gives up his life as a phony psychic and uses his powers of observation to aid law enforcement."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZZsnT1UjcvjwWYvUAUBVN70Of7iIuRZMMoWsbhOuuOSUOjlkRrJchzrMLnuU0cZpWhklShYoS0_2pcXcOceFQlWa0fEst0L86Vi.jpg?r=aa8",
-  "backdrop": null,
-  "year": 2008,
-  "genres": [
-    "أعمال غموض"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "70155590",
+ "url": "https://www.netflix.com/sa/title/70155590",
+ "type": "series",
+ "title": {
+  "ar": "الوسيط الروحي",
+  "en": "The Mentalist"
+ },
+ "description": {
+  "ar": "بعد أن قضى قاتل متسلسل على عائلته، يتخلى \"باتريك جين\" عن حياته كوسيط روحي دجّال ويستخدم قوّة ملاحظته لمساعدة أجهزة إنفاذ القانون.",
+  "en": "After a serial killer murders his family, Patrick Jane gives up his life as a phony psychic and uses his powers of observation to aid law enforcement."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZZsnT1UjcvjwWYvUAUBVN70Of7iIuRZMMoWsbhOuuOSUOjlkRrJchzrMLnuU0cZpWhklShYoS0_2pcXcOceFQlWa0fEst0L86Vi.jpg?r=aa8",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdf0SLOZqBWwwbJt-eMqWOzzmV_SLmQc8PXE0jcPai4AS-UQl2onRo_IrKHVlDIzDM71t3Nmcdpz7Udo8QDSlXFgLb0Vt7Xd7ISy.jpg?r=46a",
+ "year": 2026,
+ "genres": [
+  "أعمال غموض"
+ ],
+ "seasons_count": 7,
+ "episodes_count": 151,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "70101455",
+   "title": "موسم 1",
+   "episodes": [
     {
-      "name": "سايمون بيكر"
+     "number": 1,
+     "id": "80014298",
+     "title": "حلقة تجريبية",
+     "description": "ينضم الوسيط الروحاني السابق \"باتريك جين\" إلى مكتب التحقيقات في \"كاليفورنيا\" للكشف عن مجرم محتمل يبدو أنه يقلّد إحدى الجرائم، في ظل ظهور جريمة قتل شبيهة بأعمال قاتل متسلسل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABe0w1J0ZPYrRAErqXgWz6Nh_MFovq-eN8ICa07CnzmIPakzyanhYkRlRFiKSXXKB_4uKjSZN87r7f9bgsiGxrWT8UycnVul6huIQAZXgXTuANMav4seYo6Sv.jpg?r=5f5",
+     "url": "https://www.netflix.com/watch/80014298",
+     "duration_sec": 2698,
+     "air_date": "2026-02-28"
     },
     {
-      "name": "روبن توني"
+     "number": 2,
+     "id": "80014299",
+     "title": "شعر أحمر وشريط فضي",
+     "description": "يرى \"باتريك\" أنّ جريمة قتل فتاة مراهقة في \"نابا فالي\" ليست بالقضية السهلة كما يراها الفريق، ويبذل أقصى جهده للكشف عن القاتل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaM_my5uyTFktnWLdQWCGI0QvDN9PytzxN5f8NO2dkAw6hpgAiL0mc3BSJt16DFO752hKdqXOVqKd8jB1gPvVM7M4JofyWrGrwGfmamVwEIS_8_cm8hpl8GR.jpg?r=e66",
+     "url": "https://www.netflix.com/watch/80014299",
+     "duration_sec": 2601,
+     "air_date": "2026-02-28"
     },
     {
-      "name": "تيم كانغ"
+     "number": 3,
+     "id": "80014300",
+     "title": "المدّ الأحمر",
+     "description": "ينغمس \"باتريك\" في مجتمع منعزل لراكبي الأمواج ليتعقّب قاتل فتاة شابّة وُجدت جثتها ملقاة على إحدى شواطئ الولاية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXkim54d2FV8DA93s5hEuCHw_tNyKlVjFVODziWJemVZAVD3wypurutD-0jRUNrHyNMd3g5NE-ZHJ2NCQFprF1fDpQoIZjXvv3LxqYiu0j2f2cxn3GnQe9lq.jpg?r=024",
+     "url": "https://www.netflix.com/watch/80014300",
+     "duration_sec": 2602,
+     "air_date": "2026-02-28"
     },
     {
-      "name": "أواين يومان"
+     "number": 4,
+     "id": "80014301",
+     "title": "سيدات باللون الأحمر",
+     "description": "بعد العثور على جثة مصرفي تعرّض للتعذيب والقتل في غرفة الطوارئ داخل منزله، يبدأ \"باتريك\" والفريق في كشف الروابط التي تدلهم إلى حياته السرّية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbuZBBAz5ugHp70ILm0JJB60404rMMGfyCYuVA51p2Mc7L4bQfj17yeyWT0oxCuEzZzR_tBmyLwDexAo6HleiKVH7VUh6Z4hWukbIbkP3EA-jdPD0mrIdbRN.jpg?r=a48",
+     "url": "https://www.netflix.com/watch/80014301",
+     "duration_sec": 2594,
+     "air_date": "2026-02-28"
     },
     {
-      "name": "اماندا رايتى"
+     "number": 5,
+     "id": "80014302",
+     "title": "غابة ريدوود",
+     "description": "تساور \"باتريك\" الشكوك حول الشخصية الرئيسية المشتبه بها، والتي يصادف أنها الصديقة المقرّبة أيضًا للفتاة الشابة القتيلة، حين تدّعي أنها لا تتذكر ما حدث.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYFHaKI0OiGAp_efoPg5XMf1OUvlVRt5_6J3o6uPun4__hNyWcfejBqkOto4iddXIIjkjKy0fGV00P3hseJONDDNiYydWDQby6Kj189FJ0S02pXYjO8ysQtC.jpg?r=b7c",
+     "url": "https://www.netflix.com/watch/80014302",
+     "duration_sec": 2618,
+     "air_date": "2026-02-28"
     },
     {
-      "name": "روكموند دنبار"
+     "number": 6,
+     "id": "80014303",
+     "title": "الأيدي الملطخة بالدماء",
+     "description": "ثمة اكتشاف مروع يدفع الفريق للتحقيق في احتمال وجود عصابة جريمة منظمة في \"نيفادا\"، بينما يختبر \"باتريك\" مهاراته في الملهى.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUYgCcpFASNjhUYmc8dBlDyyC4mTt-txYnBPpdyOYNygyqdTBz9itUx8FkI0eGBZg31R8w9WSHYdRUyIDvU2UHScqYtpBAwAoxKVIXo1fneyq6wVb7Wd_EMR.jpg?r=fb4",
+     "url": "https://www.netflix.com/watch/80014303",
+     "duration_sec": 2630,
+     "air_date": "2026-02-28"
     },
     {
-      "name": "جو أدلر"
+     "number": 7,
+     "id": "80014304",
+     "title": "غضب عارم",
+     "description": "بعد مقتل أرملة ثرية في حادث اصطدام وهروب، يكشف \"باتريك\" والمكتب المركزي للتحقيقات عن أسرارها العائلية ويصطدمون مع وسيطتها الروحانية السابقة المثيرة للشبهات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVmhAk2E93euPv2wc2_Q1b4BffZ9YmiAujGhq-Ukma7yersQtsDPQiIbRM8edHodrCxZOUVqsXTgJHPcI_FWRxUrrWDIMHXm7GbB2B1prNpF-G21rSwssAjA.jpg?r=895",
+     "url": "https://www.netflix.com/watch/80014304",
+     "duration_sec": 2624,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 8,
+     "id": "80014305",
+     "title": "خط أحمر رفيع",
+     "description": "يساعد \"باتريك\" في الكشف عن تاجر مخدرات متوسط المستوى، في حين يتحرّى المكتب المركزي للتحقيقات في جريمة قتل شاهِد رئيسي في قضية مخدرات محاطة بشبهة تورط الشرطة المحلية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQ3fR3uk2soz6JwixMTUCT64WL__vZIOpwjojl8qpMtG47HXyRutxy2aqc3xyDRb3A0mi-e9ccwl8NoJ2v2E5l6iyyoynF2sDsldMp0587iGkc-iGB0M-RhY.jpg?r=438",
+     "url": "https://www.netflix.com/watch/80014305",
+     "duration_sec": 2519,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 9,
+     "id": "80014306",
+     "title": "جرائم حارقة",
+     "description": "بعد العثور على جثة ضابط متقاعد محترقة واكتشاف أنّ جميع الأدلة تشير إلى جناية حرق متعمد، يخاطر \"باتريك\" ويتخفى من أجل استدراج القاتل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfB8_vkEn_22Ikws4k76E7A7RynsdphnclO4A5LI8avB_uTI0pwmw4A4MzbYK42qDmQMLnqoKw_HH7HN-1NLA3Bw662xK62FYEghfYf7spW2lb0pXWz4-3r3.jpg?r=448",
+     "url": "https://www.netflix.com/watch/80014306",
+     "duration_sec": 2629,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 10,
+     "id": "80014307",
+     "title": "جرائم في الحرم الجامعي",
+     "description": "تطلب إحدى المعارف من \"باتريك\" التدخل للتحقيق في مقتل زوجها السابق، الباحث العلمي الشهير الذي وُجد مسمومًا في إحدى الجامعات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdGX0AfDmIoiepHANz_NXsSSu1bxDQBuSPauy82ICBl7LuXIGkHqwMlhxFrAHv8bwvEgA9St-fFKWkrYvFyL6nLNhq-qq5FCXRqsjApuqsZzUGjSrbPP0Tyh.jpg?r=43d",
+     "url": "https://www.netflix.com/watch/80014307",
+     "duration_sec": 2526,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 11,
+     "id": "80014308",
+     "title": "شبكة من المتواطئين",
+     "description": "في سبيل الحصول على معلومات قيّمة قد تقوده إلى \"ريد جون\"، يعقد \"باتريك\" صفقة مع سجين محكوم بالسجن المؤبد مقابل إثبات براءته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaWXDtBluS27eFHDaCEq4HCd5FuG27NOOwoftQUslmupEYW6NreDIo3LUoHqpPglg5sVYrKWeTXA3fBgmu14sVIn552ioJfmLBHZke0TQAqghHC-v_FiLb1J.jpg?r=af8",
+     "url": "https://www.netflix.com/watch/80014308",
+     "duration_sec": 2633,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 12,
+     "id": "80014309",
+     "title": "الموت الوشيك",
+     "description": "يحقق الفريق في مقتل نجم واعد في فريق المدرسة الثانوية لكرة القدم، وتكشف الجريمة المروعة عن طقوس مشبوهة وضلوع محتمل في أعمال السحر والشعوذة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdRdDllvDb_AZEmc32-zNkt-6SkG7-KEo-qnPeeGn61yCpytORrvMG7zIYDE8AGrTL89j7DcDu3mTqxu0tBdNlwFuA0UshNRtduAbI8rMReIKLJAzlugyzdh.jpg?r=be6",
+     "url": "https://www.netflix.com/watch/80014309",
+     "duration_sec": 2535,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 13,
+     "id": "80014310",
+     "title": "لوحة دموية",
+     "description": "بعد سرقة لوحة فنّية باهظة الثمن ومقتل مدير تنفيذي، تكشف تحقيقات المكتب المركزي عن وجود مؤامرة خيانة داخل الشركة، بينما يخوض \"باتريك\" مواجهة محفوفة بالمخاطر مع رجل عصابات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfnx2z-d6zKpKnr0esFUV-UiVq_xIA1n3pkf8LA85oKOzghD7N-zkkJtgLmmqD9UjNlmCysylq6ENDyH6vU4l0nBvgk_eBkesOwzhPDEmdguK9c_Fei6yh3e.jpg?r=281",
+     "url": "https://www.netflix.com/watch/80014310",
+     "duration_sec": 2558,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 14,
+     "id": "80014311",
+     "title": "اللعوب القرمزي",
+     "description": "سلسلة من عمليات الإغواء والخيانة والقتل تدفع الفريق إلى التحقيق مع رجل لعوب سيئ السمعة، بعد العثور على زوجة رجل ثري مقتولة في منتجع صحّي فاخر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYoYdiAp81a0SMI71r-MbRCTrKMNtM7QAnJ5y1U4nZ8JQNlp40bvyLFGr2EMjHDWTCKWP8J1qYFycIK3hu-oJuKmhrzhKehkg2FoSiCADOMTtAOabo5H1YH8.jpg?r=d8b",
+     "url": "https://www.netflix.com/watch/80014311",
+     "duration_sec": 2628,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 15,
+     "id": "80014312",
+     "title": "حمّى سكارليت",
+     "description": "عندما يحقق الفريق في قضية رجل لقي حتفه مسمومًا داخل نادٍ ريفي راقٍ، يكتشف \"باتريك\" أنّ الأعضاء يخفون خلف واجهاتهم الفاخرة أسرارًا من الخيانة والخصومات وجرائم قتل سابقة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUD1wMyZ0Y4UFEQq9XYFjWk8JLS0YTwKk_KIA08Oscy_M_pZBj4KwE2SdMfiX_G_yQ1IPAcSXktNAunkp89n7evXksW4SJ0McouvzZNClqRdti5SpLnSWpn9.jpg?r=244",
+     "url": "https://www.netflix.com/watch/80014312",
+     "duration_sec": 2613,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 16,
+     "id": "80014313",
+     "title": "محتقن بالدم",
+     "description": "يُصاب \"باتريك\" بالعمى المؤقت جراء انفجار، ما يضطره إلى الاعتماد على بصيرته النفسية لمساعدة مكتب التحقيقات في التفوق على المشتبه بهم… إلى حين يكتشف أنه هو الضحية التالية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABY6skrkNjGrK67LyGzRQ0rvdU1Rf_GCOhne3I7UsTRtxM3sAKRCXIUCAsE_pB5ELCrDJNCjdGqYjxwPogDrVzCitBQocaUTX8ZiAjJ5V2k7mPwLO7yWfNad5.jpg?r=d88",
+     "url": "https://www.netflix.com/watch/80014313",
+     "duration_sec": 2634,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 17,
+     "id": "80014314",
+     "title": "شركة كارنيليان",
+     "description": "على خلفية من الجشع والفساد المؤسسي، يتولى مكتب التحقيقات كشف ملابسات مقتل موظف خلال رحلة إلى سفوح جبال \"سييرا نيفادا\" لتقوية أواصر فريق العمل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbPJI5gt5LDmH27WXp4wbu6j1tuMFO2dAIiTU-Lrgffr3cmqmriL4fimFDe2NKhpg32_5QQBtR14I1bDKc_fuRWMIL3l1jm3SqsqjgLya0bxkOEDWeR7ledv.jpg?r=139",
+     "url": "https://www.netflix.com/watch/80014314",
+     "duration_sec": 2548,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 18,
+     "id": "80014315",
+     "title": "بطاطس روسيت",
+     "description": "يضطر \"باتريك\" والفريق لتتبع دليل غريب بعد دخول رجل يحمل جثة إلى مكتب التحقيقات، ليكشفوا في نهاية المطاف عن قاتل ماهر يستخدم التنويم والإقناع للتلاعب بضحاياه قبل قتلهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa1YoLbUp15gZevvIbmSZkHgSWkhbo-nT25SuElqVY0a971g7HOMfQ6SWGTDydJTz-hClAkVirEAMNU49YBLTQ0nvff1f9O3Sn-XIIZeIZAZJUwyBHrtMpq8.jpg?r=ef5",
+     "url": "https://www.netflix.com/watch/80014315",
+     "duration_sec": 2551,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 19,
+     "id": "80014316",
+     "title": "دزينة من الورد الأحمر",
+     "description": "يتوجّه \"باتريك\" والفريق إلى \"هوليوود\" في محاولة حلّ لغز جريمة قتل معقدة ضحيتها سياسي سابق أصبح منتجًا سينمائيًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVnmSgqx7ZT8JtLt3bV81h-SUm-hjGNv9-Dj2gBGZ22EcCFdYn-WRZeHGAybOs8bil5EeqxVoyhwH_cAlFFtR1SKg5PJnVS2PfQps2hrOkMuEJ2ENHUp_U_C.jpg?r=af4",
+     "url": "https://www.netflix.com/watch/80014316",
+     "duration_sec": 2550,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 20,
+     "id": "80014317",
+     "title": "الصلصة حمراء",
+     "description": "بعد مقتل مخبر سرّي كان يخضع لبرنامج حماية الشهود، يتوجّه \"باتريك\" والفريق إلى ملعب الغولف الخاص بنادٍ ريفي فاخر للتحقيق في جريمة قتل لها صلة بالجريمة المنظمة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdphKMZQK_NPCge657C50x8fN94DRUpF5RfO016sCpoi03hynkWr0d3HPuN1WbRiqSWYHMJzv3g9X1aSGgcJV2TZ-9RZbOQpGi_BpNLejcLYxv6Y-NJZOA69.jpg?r=44f",
+     "url": "https://www.netflix.com/watch/80014317",
+     "duration_sec": 2609,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 21,
+     "id": "80014318",
+     "title": "قراءة خاطئة",
+     "description": "بينما يتحرّى مكتب التحقيقات في مقتل مدير تنفيذي ثري، يدخل \"باتريك\" في مواجهة ذهنية مع صديقة الضحية المحتالة البارعة التي تسعى للاستيلاء على ثروة القتيل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYoCFlvvlS1ZvPe2FHv69uz9Ipmzj1130exNWSLLeI2dFP3nFPbZ5th9Z0o5kTUFiaTLTA0LOcCyUV9sWjYyq3NGmwj7KZoktIqiz3ulHrYGjzcIe5TjpSR9.jpg?r=cf5",
+     "url": "https://www.netflix.com/watch/80014318",
+     "duration_sec": 2628,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 22,
+     "id": "80014319",
+     "title": "إخوة الدم",
+     "description": "يتوجّه الفريق إلى برنامج تأهيلي في البرّية مخصص للشباب المعرّضين للخطر بعد مقتل مراهق، في حين يضع \"باتريك\" خطة بارعة لكشف القاتل وفضح جماعة سرّية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaPEtAws-wH2Q80-7dMOxY9HLuJL_ksVVSg1D6WR-JezFE59zXxurTgw0J8UgKSSIC8_IOFdDIFbTB5bl0KDP4H4h9HKJOMk7x5NY4BxA8J7v7A7dbJn2hAL.jpg?r=dc9",
+     "url": "https://www.netflix.com/watch/80014319",
+     "duration_sec": 2623,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 23,
+     "id": "80014320",
+     "title": "على خطى ريد جون",
+     "description": "يخشى الفريق أن يكون مقتل فتاة واختفاء شقيقتها مجرد طُعم وضعه \"ريد جون\" لاصطياد \"باتريك\"، الذي يندفع في سباق مع الزمن لمنعه من ارتكاب جريمته التالية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ1oKiR1g0-cVT5o1X_N-RZHNjVXHsFpcriY46ZomLx3tmbcJhV_fE9WaA3s4tWSQAsPVtj2Br-SQIsRGUSIbino00prEKYVyjABRsmouCkUDZWi-ng2Wpng.jpg?r=c92",
+     "url": "https://www.netflix.com/watch/80014320",
+     "duration_sec": 2632,
+     "air_date": "2026-02-28"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:56:11+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "70120903",
+   "title": "موسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80014321",
+     "title": "الخلاص",
+     "description": "يوافق \"باتريك\"، الذي يفكر في مغادرة مكتب تحقيقات \"كاليفورنيا\"، على التحقيق في قضية جديدة، تتمثل في جريمة قتل غامضة راح ضحيتها أحد الموظفين المتهمين بسرقة مليون دولار.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbWZzzBACaYTMMQgO3vjacPbx36u5XFwjE3tD4o7XgJfgCQ69MfShEez1d2wc8dUY1v6Bt8KnVwksygMrCsNDI3mQRK0f1BQKW9rtgOUjgbNzQ5cVU5TbQYU.jpg?r=513",
+     "url": "https://www.netflix.com/watch/80014321",
+     "duration_sec": 2588,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 2,
+     "id": "80014322",
+     "title": "الحرف القرمزي",
+     "description": "حين تسقط المساعِدة الخاصة لسيناتورة من أعلى جسر في \"ساكرامينتو\" وسط ظروف غامضة، يتباهى \"باتريك\" بأنه سيحل لغز الجريمة في أقل من أربع وعشرين ساعة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRHrkHw1q1pt8lEV1teowXmakBIDfxnQu0GaeyV_boaRHXI0Fc0XRoA5wiodz67ps4OKu0Y9L-c670FuHmkmShKV2nQaVUzn2Tvg7xEu5fgsn55jngwcKoR9.jpg?r=262",
+     "url": "https://www.netflix.com/watch/80014322",
+     "duration_sec": 2588,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 3,
+     "id": "80014323",
+     "title": "شارة حمراء",
+     "description": "تُصبح \"ليسبون\" موضع اشتباه عندما يُقتل مجرم كانت تعرفه من ماضيها برصاصة، لكنها لا تتذكر أين كانت في الليلة التي قُتل فيها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfis8Ryb6oR8dYLpvzUypGBWgiY8a06IEeBHW7f8r_rrd94DSUczH-64Pqh9H6TfdlOcx-9V6jky-YBmCrC8NehsAlGZi_GchXLqijSVab95BAebHX8-Wzo6.jpg?r=3fb",
+     "url": "https://www.netflix.com/watch/80014323",
+     "duration_sec": 2580,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 4,
+     "id": "80014324",
+     "title": "العُصاة القدّيسون",
+     "description": "بعد مقتل محامٍ جنائي كان يتولى الدفاع عن عصابة من راكبي الدراجات النارية، يبدأ فريق مكتب تحقيقات \"كاليفورنيا\" تحقيقًا متعمّقًا في جريمة قتل أخرى مرتبطة بالأولى وحول أفراد العصابة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXuGRBnQsHktSSaHE5UqhwMs0bp47y-XZxNQjpKT_3Pqbo_u7RsJ3wkz6m27Va4s-rsa4rVZlUHy4Stj8_RLvISgq5UFaMl7_x_KO175_ebFZLzBZdq_dlwh.jpg?r=8b7",
+     "url": "https://www.netflix.com/watch/80014324",
+     "duration_sec": 2546,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 5,
+     "id": "80014325",
+     "title": "الخوف الأحمر",
+     "description": "حين يتحوّل منزل مسكون، يُخبِّئ خلف جدرانه كنزًا خفيًا، إلى مسرح جريمة، يحقّق الفريق في مقتل مالكه الثري، في أحدث قضية يحقق فيها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQl9GWIX0pFcBrZMEKx5owXX-CCwv7loJyXZl0lY7SFxHKsw4iZNkNj9ZOHxHlE5JQj26SgmVHdSn95bQsMAZdc8ZmfeYf8Cv493dqaryd4cjMIU0egXIe9R.jpg?r=232",
+     "url": "https://www.netflix.com/watch/80014325",
+     "duration_sec": 2588,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 6,
+     "id": "80014326",
+     "title": "الذهب الأسود والدم الأحمر",
+     "description": "بعد التحرّك في سلسلة من الأحداث، يساعد \"باتريك\" أفراد الفريق على حل اللغز المرتبط بإحدى جرائم القتل وهو بعيد عنهم، وذلك بعد أن استبعده \"بوسكو\" بسبب تجسسه على قضية \"ريد جون\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdRgtZELkia02i4u1mzH70XK8cHaSf_-8ESyfY_l2t49qS0Bg8oI4Wm7ieJGp9sDs37yqN805jfgIDipqVQnic6_pigqBrpezy16BV-Qx7623oktha3Ca0TD.jpg?r=1fd",
+     "url": "https://www.netflix.com/watch/80014326",
+     "duration_sec": 2594,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 7,
+     "id": "80014327",
+     "title": "نطح الرؤوس",
+     "description": "حين تُدمج قضيتان، يجد \"باتريك\" و\"بوسكو\" صعوبة في العمل مع بعضهما نظرًا لأساليبهما المتباينة، إلا أنه لا خيار أمامهما سوى التعاون معًا للعثور على ضحية تعرضت لجريمة اختطاف.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXkCj74cavXIeH4DUwmqO92f728JFlJu9PLl8LmnnbJVAx7USMa4omahyQ5pEM0GQX9kmxG1XjU8cOJX9e-31HLREMeur4bJhtLTnLdMdMb82m219XmePyZO.jpg?r=fdc",
+     "url": "https://www.netflix.com/watch/80014327",
+     "duration_sec": 2561,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 8,
+     "id": "80014328",
+     "title": "نقطة تحول",
+     "description": "يُحدِث القاتل المتسلسل البارز \"ريد جون\" فوضى عارمة في مكتب تحقيقات \"كاليفورنيا\"، بعد أن يوشك \"بوسكو\" على كشف هويته خلال التحقيق في جريمة قتل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR4_r5s0QzXTd8IAhrOVuQ9uXIg5ol5N-thhNgMLiD00-kL7U4gG0eOP_6MBKkAqSUX92anHLq6p1PUttTv8Yk6A2xLiIhygoahTwFJHjRAudBxQdNMpMH4l.jpg?r=739",
+     "url": "https://www.netflix.com/watch/80014328",
+     "duration_sec": 2590,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 9,
+     "id": "80014329",
+     "title": "أغلى من الياقوت",
+     "description": "بعد أن تتسبب عملية سطو على متجر مجوهرات بجروح بالغة لزوج مالكته الثرية، سرعان ما يجد فريق التحقيق سببًا للاشتباه في كون العملية مدبرة من الداخل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU3Qhn39IseLg96l4VZPhXGu8-56YH6Q_CjLQRBqYq4J8G5eaB8jYzi_8BFwRsm_Q6uE1B4gcp5Rx1Lj5BI8LpGglfwexchk2PLcXEnmmenDoKe10H7K9CR9.jpg?r=749",
+     "url": "https://www.netflix.com/watch/80014329",
+     "duration_sec": 2443,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 10,
+     "id": "80014330",
+     "title": "استغلال المواهب",
+     "description": "يعيش \"باتريك\" مراهقته للمرة الثانية حين تضربه كرة طائشة على رأسه أثناء تحقيقه في وفاة لاعب بيسبول سابق والمؤسس لإحدى الأكاديميات المرموقة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABen76nNsqx8Rdjgu4QwzXozbytEqXnVMrSSFPebTnKjDZ_3BELXCgvvL8VpfKqSHFvvR53WgfYXnflJWJi-GK9CEYkha_3tuc8piFJxHlcoXARCjJmVFZDuc.jpg?r=25d",
+     "url": "https://www.netflix.com/watch/80014330",
+     "duration_sec": 2570,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 11,
+     "id": "80014331",
+     "title": "من خلال عدسات وردية اللون",
+     "description": "يتعيّن على \"ريغسبي\" التخفّي كخريج للتحقيق في جريمة قتل مزدوجة راح ضحية وحشيتها زوجان كانا في طريقهما إلى حفل لمّ شمل في مدرستهما الثانوية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcAoSGo2YvfvMaQZxKbv5vm-VzWPzVkuT8SRvp6hMj5H2YFVuxJdIn5bWQ1KCh2aOpgjFl7B3rZZAb6VBDlWV9Pm2fyuOxika8in00oqIYJoyGpXnbdE4NKx.jpg?r=8cd",
+     "url": "https://www.netflix.com/watch/80014331",
+     "duration_sec": 2551,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 12,
+     "id": "80014332",
+     "title": "قلب ينزف",
+     "description": "بينما يعمل الفريق أمام عدسات طاقم تصوير فيلم وثائقي، يقوم ناشط بيئي متطرّف، يشتبه في قتله المساعدة الإعلامية للعمدة، باختطاف \"باتريك\" فجأة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR7CQrW9U05fblmlKplbqqfbOiHEWfC0RjPICRgQ9POFhnEj6VNiqiD6puHuMBVURHbKTDSr-cr8HuWUbeDxe8CzImwBYFUbHhvrt_BWiF_PCryDHUmt3bRV.jpg?r=c45",
+     "url": "https://www.netflix.com/watch/80014332",
+     "duration_sec": 2489,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 13,
+     "id": "80014333",
+     "title": "أقصى سرعة آمنة",
+     "description": "حين يُعثر على جثة أحد الموظفين في وكالة لبيع السيارات الفاخرة، يتعرف \"باتريك\" على بيئة تسودها ثقافة التنافس الشرس على تحقيق المبيعات، وتقودها إدارة مصممة على الفوز مهما كان الثمن.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU41-APIFRAoCYo-MBc8JxYbVChmTh8Uuuxe5n4p3pYE3oexNU5OuYgzqv1Pw4vMIRVO6wYhF3T0F617XJ22nLZvSiL4X29cmPqGuNzIRdR7TBzpBksYCL_1.jpg?r=a1a",
+     "url": "https://www.netflix.com/watch/80014333",
+     "duration_sec": 2507,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 14,
+     "id": "80014334",
+     "title": "قاتل أو مقتول",
+     "description": "يبدأ \"باتريك\" في الخفاء تحقيقًا خارج نطاق عمله حول مقتل عضو سابق في عصابة \"إيفون بارك بلايبويز\" كان ذات يوم أقرب أصدقاء \"تشو\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZPR-OUwdgJW63Pnt8mI552HpO58uDlBktB2iujpgHh5f-Eei5s9QdFiwFS5DOInLNF0Hv-W7lOsG8PARaeWga8-fR_5MM3lm4aUToKxh7u1AR5zBk64fLZj.jpg?r=20d",
+     "url": "https://www.netflix.com/watch/80014334",
+     "duration_sec": 2591,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 15,
+     "id": "80014335",
+     "title": "دليل مضلل",
+     "description": "تتّخذ مسابقة طبخ في \"نابا فالي\" منعطفًا مميتًا بعد أن يتعرض أحد الطهاة للتسميم، وهو الأمر الذي يدفع \"باتريك\" وفريقه إلى البحث عن القاتل من بين المتنافسين الشرسين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTy6tGT1o08kyDPw3XDuJu8g9ztVi3B6HCXDMC8RPnkJyaH3_6Kzs5EmRmyQr9hvrd2ffBzJysxucynn0gpi7IKjnbznFbjL7HmygZnMxU9F88RVwocNoyoG.jpg?r=8cc",
+     "url": "https://www.netflix.com/watch/80014335",
+     "duration_sec": 2551,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 16,
+     "id": "80014336",
+     "title": "تصعيد التنبيه",
+     "description": "تتصادم \"ليسبون\" و\"جين\" مع سلطات الولاية في \"كاليفورنيا\" حين يُعرّض أحدهم عمدًا باحثة حكومية في الأسلحة البيولوجية لفيروس فتّاك.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQyjByJZmK7X4mw9BB0j8PijGwRfVhgSO5DCIvyt_jqXHlnANSp9c_Iautucf0ysOhA9BzWlgylODOlH1Hnwwg6BN7wdAvR4XfCTBv9mlOqidxupL8-g5dQ6.jpg?r=9bc",
+     "url": "https://www.netflix.com/watch/80014336",
+     "duration_sec": 2606,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 17,
+     "id": "80014337",
+     "title": "الصندوق الأحمر",
+     "description": "يشير التحقيق إلى أن مقتل أحد المُدرّسين قد يكون مرتبطًا باختفاء قطعة أثرية ثمينة من \"المتحف البريطاني\". وفي الوقت نفسه، يسعى الفريق للتأقلم مع رئيسته الجديدة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeECWXxcserliGuDJ543PVmR1Rg1H5qgTGf0kKj3frBicHEbm5R8qZfGdI9GIzDXIh6xKUvn1w4rSsi5k4i17H6JjMg6qRrizUqKsvWNZr0cysahunrDv1hk.jpg?r=a39",
+     "url": "https://www.netflix.com/watch/80014337",
+     "duration_sec": 2604,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 18,
+     "id": "80014338",
+     "title": "الماء الأحمر",
+     "description": "حين يجدها ملّطخة بالدماء وفاقدة للذاكرة، يهرع \"باتريك\" لمساعدة امرأة مجهولة على استعادة ذاكرتها لكي تتمكّن من تزويده بالقرائن المفقودة حول جريمة قتل ثلاثية وقعت في حظيرة مجاورة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb2SpUxgn51IhVSa4_0bxc-WupKQJ3DdEKD_3F_JZ6ch4hCzBl9Alopq6rlGRUltA8Un-Cg-h2DyyR-NX1uOPrpJH3X8IUUWV0_vKTfmNaEqeiXtkSofcW3-.jpg?r=e86",
+     "url": "https://www.netflix.com/watch/80014338",
+     "duration_sec": 2597,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 19,
+     "id": "80014339",
+     "title": "أموال ملطخة بالدماء",
+     "description": " يتعين على \"باتريك\" العثور سريعًا على طريقة للتكفير عن ذنبه، حين تضر تصرفاته قضية الفريق ضد قاتل مأجور خطير وتتسبب في إيقاف \"ليسبون\" عن العمل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU7su9hlbDCVng_9oDs_8-ctTfIilqrY8Gf_EqOHtthBRN9X9y3pfMJvNy7OX9CyaCB_SKcu_NkgWzDZsVOidVJcsDjQu1zMP6B8goU8q35VfzRvfMvXJzM9.jpg?r=a03",
+     "url": "https://www.netflix.com/watch/80014339",
+     "duration_sec": 2602,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 20,
+     "id": "80014340",
+     "title": "الأحمر في كل مكان",
+     "description": "يقود مقتل قطب إعلامي شهير الفريق إلى التحقيق في أمر الزعيم الغامض لطائفة سرّية ومثيرة للجدل، لكونه قد يملك دافعًا حقيقيًا لارتكاب الجريمة. ",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABezkzO55lRO6yhS8gjXio6R91vKA3gX40kXy4uUyNwNOClWu-XobCdik1Fyy8UDCaUamS4gZ2owEYK8OjxV94w1PoSqNRU4BTlMHwdE1ij6_GBM9kcJI0_qb.jpg?r=788",
+     "url": "https://www.netflix.com/watch/80014340",
+     "duration_sec": 2582,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 21,
+     "id": "80014341",
+     "title": "أحمر",
+     "description": "بعد أن يُقتل عالم رياضيات عبقري على يد مهرج مسلّح، يكتشف \"باتريك\" أن الضحية كان يعمل على جهاز ثمين لفك الشفرات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcmxk7MlnCSdRse_3uzSxTogzeMKkuO4Tq_76Q5iKpUHvEH79Q9z6oKbQMgDBAcGsb6XImjBZvIlXqCLNIWHzUJd1r-H0aTjBnxs1-endIxzSvPflGP5Bli4.jpg?r=21d",
+     "url": "https://www.netflix.com/watch/80014341",
+     "duration_sec": 2580,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 22,
+     "id": "80014342",
+     "title": "الرسالة الحمراء",
+     "description": "يبدي \"باتريك\" شكوكه عندما يستعين المكتب المركزي للتحقيقات بوسيط روحاني للمساعدة في الكشف عن قاتل رئيس منظمة غير ربحية تُعنى بمكافحة الاتجار بالبشر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABen2htxPjAwIl_pbCTnMM90r1nx-sNbQ5Jzc7Nc-1zccltBkCVtEmF6_ywNWLd4id0IkEYRvo1_UynTOgqjqKTMlDilJLa4pTmeOfPCr0jCjtuXZYkJYfDc3.jpg?r=ac0",
+     "url": "https://www.netflix.com/watch/80014342",
+     "duration_sec": 2562,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 23,
+     "id": "80014343",
+     "title": "خطر في الأفق",
+     "description": "بعد وقوع جريمة قتل مروعة راح ضحيتها أحد الطلبة، يواجه \"باتريك\" خصمه المراوغ \"ريد جون\" في موقف يضعه هو، والوسيطة الروحانية \"كريستينا\"، أمام خطر داهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfYDNeBFXtbnCpF_33rApSOeH8pHDMkNsNgrnjRVg9ZVx8L4yxJPdwOSyNR31KTYwPLpr2rTTtfd9ve1SzYxFmfe_FK8VCDI_niP5rL7n7xcoja-p81PKXOj.jpg?r=c68",
+     "url": "https://www.netflix.com/watch/80014343",
+     "duration_sec": 2606,
+     "air_date": "2026-02-28"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "id": "70149687",
+   "title": "موسم 3",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80014184",
+     "title": "أمل في الأفق",
+     "description": "بينما لا يزال متأثرًا بلقائه مع \"ريد جون\"، ينهمك \"باتريك\" في البحث عن \"كريستينا\". وفي الأثناء، تلحّ \"ليسبون\" في طلبها منه لمساعدتها في قضية اختطاف أخرى.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc0axRCNUD6XUojYp7GEaurc2aS3F311l_bcSrY5KJJrhZZ_3vFvwUQ4Wg_ZC9fm25T-crk66b88-O8lmSLuCqMUNWR4SXlMwES9Ieg5OUOZTrYHMy1b97vn.jpg?r=669",
+     "url": "https://www.netflix.com/watch/80014184",
+     "duration_sec": 2575,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 2,
+     "id": "80014185",
+     "title": "الموت الزائف",
+     "description": "يضطر \"باتريك\" إلى تجاهل مشاعره الحقيقية ومساعدة صهره حين يعود إلى البلدة ليصبح المشتبه به الرئيسي في جريمة قتل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABd14Ia1hGxzEFaM501ucdgNIGI8tIyEpSSKGk03ovz99idRhVWxXMuXXshOoQULOAHmRbQ6AwWNdOZ6mSO7YDsDt3owhUwWNKVZWhLXh-DJPbPorLJc3Odt6.jpg?r=5ab",
+     "url": "https://www.netflix.com/watch/80014185",
+     "duration_sec": 2576,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 3,
+     "id": "80014186",
+     "title": "يديه ملطخة بالدماء",
+     "description": "يعاود \"بريت ستايلز\"، قائد طائفة \"فيجوالايز\"، الظهور ليعرض على \"باتريك\" معلومات تتعلق بـ\"ريد جون\" و\"كريستينا فراي\"، محاولًا فتح صفحة جديدة في علاقتهما المضطربة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYisg8GZxrB8Zxt8s0tONbjrviJ_kZoBGK3vIQYrgqHNgpKHtZYhUxRe8t5gA25mKOZJXV4PrB6nv6LdgJxoBTuqitgdCKP6L4awjSjPaZFB3N7LDcK7LM3k.jpg?r=e6b",
+     "url": "https://www.netflix.com/watch/80014186",
+     "duration_sec": 2568,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 4,
+     "id": "80014187",
+     "title": "معاملة خاصة",
+     "description": "يتعقّب مكتب تحقيقات \"كاليفورنيا\" قاتل رجلٍ أُطلق سراحه من السجن مؤخرًا بسبب خطأ في أدلة الحمض النووي. وتُثير مقدّمة برنامج حواري حول القضاء عداء \"باتريك\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQONJBYRNqJ-pEBWpdK5cLmOQIOJZAwxJT3uQwpzM5SOVVQq1rHzYPLmEkckBVaH8QlJgpVWg0oTxAhT70urnlvdl_1dzG8UD49eUXhldv6xrTl5C2PNXHgn.jpg?r=fae",
+     "url": "https://www.netflix.com/watch/80014187",
+     "duration_sec": 2575,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 5,
+     "id": "80014188",
+     "title": "المهور الحمراء",
+     "description": "بعد مقتل فارس شهير في ظروف غير طبيعية، يتوجه \"باتريك\" إلى مضمار السباق بحثًا عن أجوبة، مستعينًا بمهاراته كـ\"مدرب خيول\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeKlKEPDoDOMza8BimkJkbghP4Zcn7LNWsS_eDSWKYqCCskvyYEidGt0LQedpo6T5Vp5u-IjrQvaAwLoGAq04GbLk7XUOXNL9zmdw1RwFc5mGRCg17ZkJR6j.jpg?r=45d",
+     "url": "https://www.netflix.com/watch/80014188",
+     "duration_sec": 2462,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 6,
+     "id": "80014189",
+     "title": "بدلة شانيل الوردية",
+     "description": "يحقق الفريق في اختفاء ابنة أحد القضاة الفيدراليين من مجمع عائلتها السكني الذي يخضع لحراسة مشددة... وفي تعرض حبيبها إلى الطعن بطريقة وحشية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfk1as_z-wGwBOU3S4fW0-ZuZ-Bila1wl2qRnEziA3gcZl_2fN-osuA2oyxfk6BxxcpWiM8aDrlJw-TJKkGecl8IeJExAxgXKOk352WE3H2KxKoUQtADXpJG.jpg?r=71f",
+     "url": "https://www.netflix.com/watch/80014189",
+     "duration_sec": 2569,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 7,
+     "id": "80014190",
+     "title": "لهيب أحمر",
+     "description": "ينجو \"باتريك\" و\"ليسبون\" بأعجوبة من انفجار يودي بحياة رجل أعمال، ويتضح أن المشتبه به الرئيسي شخص تعرفه \"ليسبون\" في الماضي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf6OWz0LNw_fUMTahCUHIUZ19F34DaIttZtGUNgeZ21vekVBojQtRRI5ASYAkxy7zDCUi7-7EQPYpEbtylqxQV2gh2XYH4Oj5F7Bz1H4Pc2ppMBDtspPOBqu.jpg?r=b6f",
+     "url": "https://www.netflix.com/watch/80014190",
+     "duration_sec": 2474,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 8,
+     "id": "80014191",
+     "title": "في قلب النار",
+     "description": "بعد أن يُختطف \"باتريك\" من سوق للمزارعين، يبحث مكتب تحقيقات \"كاليفورنيا\" في قائمة المشتبه بهم الذين قد يكون لهم دافع لإيذائه. ومن جهتها، تتتبع \"ليسبون\" دليلًا دامغًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbfBVDplPHROxvrxKw4Px3vZYa_LVFgj4YVl2LBcwN0yqsk2MZkOdx6CxhAX78mcy3ODXSOt26qURDF8kiFxCWE7Oz-XX7onL3TqnFIdze9amF7jojRJvr8a.jpg?r=44d",
+     "url": "https://www.netflix.com/watch/80014191",
+     "duration_sec": 2515,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 9,
+     "id": "80014192",
+     "title": "ليلة دامية",
+     "description": "يربط الفريق سلسلة من جرائم القتل التي وقعت في مزرعة زيتون بقاتل رجال شرطة معروف، فيما يعتقد أحد المُنجّمين أن القاتل يتتبع دورة القمر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABe1TqtL6bVoYnbxJcZZS1Q_P0oL3YHBjJ84ryOwXvcOXgHHunLS_FTbIbp8zzxzN0WmIGsN3lfAyIP3DDH6CSld0mOD0wh41BcaLK0gR-jyDhx9cJtwhACtS.jpg?r=1f6",
+     "url": "https://www.netflix.com/watch/80014192",
+     "duration_sec": 2567,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 10,
+     "id": "80014193",
+     "title": "القزم الأحمر المرح",
+     "description": "يحقق المكتب المركزي للتحقيقات في مقتل رجل يجسد \"سانتا كلوز\"، بينما يصبح \"باتريك\" مشتبهًا به في مقتل \"تود جونسون\"، لكنه يكشف أيضًا عن مفاجأة تقلب الموازين في قضية \"ريد جون\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfwgER0hCOb6Je3SiLqtET7QEtUGc5TVe507XELrdNKUKPmCDlDnzd9iWbE0Zoa_COwNSsIAls7pEVPyCATpxZiCsba4JGxDifBkn2zMxJrOD4oUJ82QE85a.jpg?r=34a",
+     "url": "https://www.netflix.com/watch/80014193",
+     "duration_sec": 2520,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 11,
+     "id": "80014194",
+     "title": "رياضة دموية",
+     "description": "بعد جريمة قتل صحفية داخل غرفة تبديل الملابس خلال نزال للفنون القتالية المختلطة، يكتشف المحققون أنّ كل واحد من المشتبه بهم يحمل ضغينة تجاهها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUeR4aCkMmx_gXgX4PvdlkYft7eslUimiIYoidihqWDipr3z6ssk75Au36YfEbHYxDdx9dXcn4sWgD5HSBUjXRkyTUfXaR-RN6i66et9AGdmOJU63zGs2IRc.jpg?r=0d3",
+     "url": "https://www.netflix.com/watch/80014194",
+     "duration_sec": 2573,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 12,
+     "id": "80014195",
+     "title": "كلاب الصيد",
+     "description": "يعمل \"باتريك\" مع محللة جنائية من مكتب التحقيقات الفيدرالي لتعقب قاتل متسلسل يُعرف باسم \"رجل الكهف\"، بعد عودته للظهور وتورطه الآن في جريمة قتل مزدوجة وحشية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTdWCV3qrmGyXwClqlCycqB2poVEIxTpk09I2BmkA-UfA9ZaOQBbHxtpNTdvw-J-KRQ25gdySqpLJGuK05SkMN-EjYJLVQ7ddpS90444mZP6z8K12NkzoL6E.jpg?r=4fb",
+     "url": "https://www.netflix.com/watch/80014195",
+     "duration_sec": 2542,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 13,
+     "id": "80014196",
+     "title": "إنذار أحمر",
+     "description": "يواجه \"باتريك\" والمكتب المركزي للتحقيقات أزمة رهائن عندما يؤكّد المشتبه به الرئيسي في قضية قتل جديدة أنّ الدولة لفّقت له تهمة قتل زوجته قبل سنوات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABd9TKt4pIDw3TLb1op5sAMngsOXfT_FWtltUk8leoRn03TaGHtUV-ANKoqjx64G8qf4gFkNmDCzQERBe6-N3rsQcz0k_bMKrZEKzbhZ5lJhHRYyoS25C3EZB.jpg?r=ac8",
+     "url": "https://www.netflix.com/watch/80014196",
+     "duration_sec": 2549,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 14,
+     "id": "80014197",
+     "title": "الدم بالدم",
+     "description": "عندما تفقد شاهدة حياتها على يد بعض القتلة لمنعها من الإدلاء بشهادتها ضد تاجر مخدرات، يساعد \"باتريك\" ابنة الضحية على تحرير ذكرياتها المكبوتة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRVQXxrZBq_myFmG8Rg1h2hkmjR_jwM_QG-xWycvd9KY0fo-rvNucIQsfEcdhB4KmuQjeVxIVioG7C8WhMFtSq42MNPPTh9S4LxwA3iks77a62PTj31jfnvF.jpg?r=c68",
+     "url": "https://www.netflix.com/watch/80014197",
+     "duration_sec": 2578,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 15,
+     "id": "80014198",
+     "title": "الذهب الأحمر",
+     "description": "بعد تعرض \"ليزبون\" لإصابة بالغة إثر التحقيق في مقتل منقّب في بلدة تشتهر بمناجم الذهب، تتعاون العميلة \"هايتاور\" مع \"باتريك\" للعثور على القاتل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSW6-HoobucWGeN8HTeFeADq-xrYYRM2H_4TkUGWMRcWvpU2I44Jy4y2eI7kbCQK1XABil7ygZyH-3jZZZmaKCtGar4JHgkt5tHwAiAq0--_KnyYFH6dV4v9.jpg?r=def",
+     "url": "https://www.netflix.com/watch/80014198",
+     "duration_sec": 2541,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 16,
+     "id": "80014199",
+     "title": "ملكة الدم",
+     "description": "عقب العثور على جثة تاجر تُحف داخل متحف الآثار وعلم الإنسان، تشير الأدلة إلى أحد أفراد فريق المكتب المركزي للتحقيقات كواحد من أبرز المشتبه بهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXylpOK-7UbIDIn50jC-zHGqYIFCgYlZsz8SwC37pWvht2Od5lH62cOH5BbjLLPVdWwYkSgLGQgDB-MWzjtbubx9ugvpdm-1lt9Htx7NuqxqL98A1qL3BO2W.jpg?r=530",
+     "url": "https://www.netflix.com/watch/80014199",
+     "duration_sec": 2571,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 17,
+     "id": "80014400",
+     "title": "في مجرى الدم",
+     "description": "يتولى \"تشو\" قيادة الفريق للتحقيق في مقتل طبيب أَلقاه القاتل في ملعب غولف، لكن وجود \"لاروش\" يزيد من توتر الأجواء.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVpy--duynaAZjFoSL42hbSGPal_zy8AznWI5oUBQWtB0W1by25NBXNw_lAoj_akMFPNYWr7Bzmyw7J0wb6d5zKMTqcjOFE8CENX0vNFGU7YLBXoLAWUgh4J.jpg?r=40f",
+     "url": "https://www.netflix.com/watch/80014400",
+     "duration_sec": 2540,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 18,
+     "id": "80014401",
+     "title": "الطريق الأحمر",
+     "description": "عندما يسرق رجلان مسلحان جثمان مجنيّ عليه أثناء نقله إلى المشرحة، يحقق الفريق في مزاعم تفيد بوقوع أحداث غريبة قبيل وفاته مباشرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYLSgOozjBW_0dcleKZVg_kxATsxt5GGUtTeaGSAz0pt29-HqgafQZUgMGley1tOXKH7pqB8e6eiAtqFwW3gZ_qlgLyLyTP6IU1W0lTPgGvCAHCG951Io_id.jpg?r=6c7",
+     "url": "https://www.netflix.com/watch/80014401",
+     "duration_sec": 2552,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 19,
+     "id": "80014402",
+     "title": "لكل وردة أشواكها",
+     "description": "عندما يطلق أحدهم النار على الرئيس التنفيذي لوكالة مواعدة بالقرب من قاربه في المرسى، يُصرّ \"باتريك\" على إثبات أنّ أرملة الضحية هي من ارتكبت الجريمة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYpWpQbS0u7moUHMFO7HRDGC2VLalXIYgUWf8uux1EtRLjmYqxALDsp-hqgdP63p7x5c6-JYsDdXwuDYIPUPxJ2XFN_VLQBDv8Db0lDdlNaFKdWrEqpY6tMc.jpg?r=ce8",
+     "url": "https://www.netflix.com/watch/80014402",
+     "duration_sec": 2573,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 20,
+     "id": "80014403",
+     "title": "حقائق مطموسة",
+     "description": "يحقق الفريق في جريمة القتل الغامضة لمالك متجر لإصلاح الإلكترونيات، بينما ينشغل بال \"باتريك\" بسِرّ خطير يكتمه ويشتت تركيزه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb1HrgIDlRdXJnvHZ3aVJnkbFRT483L70kZVvuQvEkucf3UDIfItYaIkwk2JTUjtjq8z6Jg4JQ4Nd_PJUz2JwNrDRVEkNcH-doycbZTYcAKriD11ucIMqy1R.jpg?r=5ba",
+     "url": "https://www.netflix.com/watch/80014403",
+     "duration_sec": 2538,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 21,
+     "id": "80014404",
+     "title": "غريب بين أهله",
+     "description": "بعد مقتل حارس سجن خارج متجر مجوهرات، يلجأ \"ريغسبي\" إلى والده، السجين السابق، طلبًا للمساعدة في فكّ خيوط هذه القضية المعقدة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf1VSMO6BFnRt4J2XniyVyQz_HNE6e1Vy4Mgg02TLmTIzrjxB29Fgkg3_hKeNrW3KFkn3_NAlKTaEFp3M3Y2nq1ziDFN7tzZ92IjpKUqUjlBuLPuNbgMUgJH.jpg?r=c19",
+     "url": "https://www.netflix.com/watch/80014404",
+     "duration_sec": 2570,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 22,
+     "id": "80014405",
+     "title": "سيمفونية الدم",
+     "description": "تصبح الأوركسترا السيمفونية لشمال \"كاليفورنيا\" محور التحقيق بعد مقتل إحدى عازفات الكمان، ويساعد \"تشو\" نشالًا صغير السنّ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQv6BLS_vFQpg-FwWikZwCkRS9zIUJHboRSx38JgaaFXFz6C351QpH1MvT0xN7IpAtOqvvMbrQmSVUbrhgmLKpBGGBxne53LU8nbSsWOXp8VzUmtnVwSBBIR.jpg?r=b41",
+     "url": "https://www.netflix.com/watch/80014405",
+     "duration_sec": 2571,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 23,
+     "id": "80014406",
+     "title": "فراولة بالقشدة: جزء 1",
+     "description": "يكتشف \"جين\" وجود صلة بـ\"ريد جون\" بعد انفجار في محطة وقود، ليتبين أنّ الفاعل الحقيقي هو في الواقع الضحية نفسها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWxf0kyNp_gIEXxpLqMjDeKabGZw120MnysMD_34JtMO5w_Hm2entetmIh9H9zvirUc0Hh7umD6LFDOg2L42H4hB6kGa4G3y8Ey1MYO6yI-E1HXzLk2cLRIA.jpg?r=386",
+     "url": "https://www.netflix.com/watch/80014406",
+     "duration_sec": 2527,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 24,
+     "id": "80014407",
+     "title": "فراولة بالقشدة: جزء 2",
+     "description": "ينطلق \"باتريك\" في مهمة استراتيجية لاستدراج مُخبر \"ريد جون\" وكشفه داخل مكتب تحقيقات \"كاليفورنيا\"، مما قد يفضي إلى مواجهة محتملة مع عدوه القاتل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABY57A6HwL-PJualGQ228f_724s0MXVfK1LHN7wMilTpUeyk5f0kh6jUVuurzwxzlFBwnlJoIIn3xZytkVNiVls6ULXwR75JCw2wVZCcuAHRm3O7YjiYWlPgy.jpg?r=a2c",
+     "url": "https://www.netflix.com/watch/80014407",
+     "duration_sec": 2555,
+     "air_date": "2026-02-28"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "id": "70190807",
+   "title": "موسم 4",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80014089",
+     "title": "أشرطة قرمزية",
+     "description": "يواجه \"باتريك\" أعضاء المحكمة وتحقيقًا صعبًا داخل السجن بعد مقتل الرجل الذي يعتقد أنه \"ريد جون\"… والذي قد يكون بريئًا في الواقع.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABY3uBVO4LmcAxtZzMpDD1FMyb04HOVEm52F40Dn0VV5RdeY5-BlJXHmaqRqI4EyYNx32wjZFYRTQGivnoWK3_45Wa0bdFyydZD1NRg7XRPgq5CDi1dE3bcY5.jpg?r=792",
+     "url": "https://www.netflix.com/watch/80014089",
+     "duration_sec": 2541,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 2,
+     "id": "80014090",
+     "title": "كتاب أحمر صغير",
+     "description": "يسعى \"باتريك\" إلى لمّ شمل فريقه القديم بعد عودته إلى مكتب التحقيقات، لكنه يُكلَّف بالعمل مع فريق جديد يحقق في مقتل مدرّب لياقة بدنية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWhcMo6KJaP1bAir0YzQ06rULHkzWa4mPpF5si9tu7WQ7pCbLHWqA4Jno0jBuiAjVUwEn9AIjIETPUNGv_kLRTt0TzQQ2Q6uogppwPbZ5Ar_DHZRAogsRYQV.jpg?r=53d",
+     "url": "https://www.netflix.com/watch/80014090",
+     "duration_sec": 2559,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 3,
+     "id": "80014091",
+     "title": "بالون أحمر جميل",
+     "description": "في سباق مع الزمن لإنقاذ فتًى خطفه \"رجل البالون\"، يجد \"باتريك\" نفسه أمام تحدٍّ شخصي، حيث عليه التعامل مع عميلة سابقة ساذجة تذكره بأيام عمله كوسيط روحاني محتال.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU-Xmtsp93r84Q5nu1LfGWZAVU-4TBngCoHJzpUv5DYsW93e844YO3Y6ntREu2g9crKl2wIAXDyqjZddWhyYi1Nps8la5znyrG51FHEB-dFYvaKKTfWciezi.jpg?r=d50",
+     "url": "https://www.netflix.com/watch/80014091",
+     "duration_sec": 2475,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 4,
+     "id": "80014092",
+     "title": "حلقة الموت",
+     "description": "يشتبه \"باتريك\" في أنّ رجلًا شاهده في تجمّع سياسي قد يكون قاتلًا، بينما تحقق \"ليسبون\" في مقتل مصوّر في التجمّع ذاته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcy5Xy320IirakzUgwvbrNJg308jrTlL3P-KqsZqfWG-g6DgHtGYvfpOrbFB0mmc2B7u4Pv9Wq0ZoK4WM3qRpvf2IuQ6AvP39RXaCaNbXDA9pK8-ceOUOcxC.jpg?r=38e",
+     "url": "https://www.netflix.com/watch/80014092",
+     "duration_sec": 2561,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 5,
+     "id": "80014093",
+     "title": "دماء على الرمل",
+     "description": " يركّز الفريق على جريمة مقتل امرأة جرفتها الأمواج إلى جزيرة قبالة سواحل \"كاليفورنيا\"، في حين يشعر \"ريغسبي\" بالقلق من ردة فعل \"فان بيلت\" تجاه علاقته الجديدة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbtODA0VxXrvjfGNfD0wOd8FoDCo04rFD2Qu1VscXzuDT0BzhR0UtTcRRY8J453Smm3ZVU8xNQhD2S9I4-B6N5Aj51jKZ3OZiNJJMGUDizG0X-KQ0JjcE79m.jpg?r=a81",
+     "url": "https://www.netflix.com/watch/80014093",
+     "duration_sec": 2460,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 6,
+     "id": "80014094",
+     "title": "أين يختبئ كارماين أوبراين؟",
+     "description": "يسافر الفريق للتحقيق في مقتل رئيس شرطة بلدة صغيرة، وهناك تلتقي \"ليسبون\" بأخيها صائد الجوائز وهو يتتبع خطى المشتبه به.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRNgpsRyI53kCbZwj2KTqNEScjH2O-FrrPCnLXYyWTSgFyMCNX6hwVQg2F6GYAUb19EH2JGBFepIE8bdNr3fOW-6A4YFN20i8s7eWiNFjjgmcxQ8DQFtm4d8.jpg?r=325",
+     "url": "https://www.netflix.com/watch/80014094",
+     "duration_sec": 2461,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 7,
+     "id": "80014095",
+     "title": "إنذار أحمر",
+     "description": "يساعد \"باتريك\" والفريق شرطة \"سان فرانسيسكو\" في البحث عن قاتل متسلسل أصبح محور اهتمام مدوّنة مهووسة به.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSdj5JbnkmvdICDBQuwigzPaSvL_p3gLW2gLy1AGdgb2eND1TpAa3Ko6q-Cs7hdowGgiiHw72UDOoIOWpzmaUXoEs72_Mz5wErQjtNnFCnG6UTnUUfMiuAAs.jpg?r=0e3",
+     "url": "https://www.netflix.com/watch/80014095",
+     "duration_sec": 2554,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 8,
+     "id": "80014096",
+     "title": "قمصان وردية",
+     "description": "عندما تُقتل شرطية متخفية في مكافحة المخدرات خارج نادٍ ليلي، يتوجّه الفريق إلى شوارع \"ساكرامنتو\" للعثور على قاتلها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa4cahz7tF_TSvRxLVnLzavYini9ei6vkIhwfF_nqdnUy4291Wa33vjiznlq4hShWdS7Ci0wD9sNwxapXnhBo-0SWUB5x7QdPNiv-2D9tftw7KtLGUtcA6oc.jpg?r=fae",
+     "url": "https://www.netflix.com/watch/80014096",
+     "duration_sec": 2538,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 9,
+     "id": "80014097",
+     "title": "اللاعب الاحتياطي",
+     "description": "يتحرّى مكتب التحقيقات في انفجار سيارة استهدف نجم كرة قدم متقاعد وكشفِ أسرار الدائرة المقربة منه، بينما يلجأ \"باتريك\" إلى خطة محكمة للتغلب على ذكاء القاتل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfKxugEXUCoLBC9NJszmzndvwWVkkSjVsa4cTKLb4coHIso0AFVGUzv6xL-d9RqT5EwS8QUY2KBpwWFR2YRRRIq7iieFIxcjD5cPKzfTH0elMSwtBVDNrNIR.jpg?r=e3f",
+     "url": "https://www.netflix.com/watch/80014097",
+     "duration_sec": 2529,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 10,
+     "id": "80014098",
+     "title": "لحن أحمر",
+     "description": "بينما يواجه \"باتريك\" خطر الغرق أثناء التحقيق في مقتل رجل الإطفاء، يفقد ذاكرته ويعود إلى ممارساته القديمة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcszkm47w5wi9D1DphA3KqNxZJ5bl1ZAW7ai3AchTXecZxtW-CqreAxzHIv1aqFQtwOGlOQK5tFm7A6cAaJrxqvurczM-fS5GHnPo3lUL4_8qxjK4Yd949J5.jpg?r=551",
+     "url": "https://www.netflix.com/watch/80014098",
+     "duration_sec": 2548,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 11,
+     "id": "80014099",
+     "title": "الرهان على الأحمر",
+     "description": "يحقق الفريق في جريمة قتل محامية طلاق على متن زورق سريع، بينما يشعر \"باتريك\" بالقلق من احتمال أن يكون \"ريد جون\" لا يزال على قيد الحياة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABer4VwHtsweVUb3Z8o-ncWSdUav9BqSc5yg8Tj1jgxkW8aF27MWag7tulA7cBaMpuXmL7m0W1bQDML2X3EwZ5tkbQLZ7LVtqlPzXB7KrbUUQuIgkBXukCUbT.jpg?r=fda",
+     "url": "https://www.netflix.com/watch/80014099",
+     "duration_sec": 2468,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 12,
+     "id": "80014500",
+     "title": "عيد حبي الدامي",
+     "description": "يحقق المكتب المركزي للتحقيقات في مقتل نجل زعيم مافيا رغم غياب الأدلة، في حين تكافح \"فان بيلت\" للتخلص من ذكريات حادثة إطلاق النار على \"أولافلين\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYjVS34o6r-aupZjoFRCnQOng_SuJVFw25OuoBIlGNSXhw_kblMBb0lcVNMwHoW4UJQ822sTwTQR1cUEKv84jkfJC6ZVpb13NXnHmHubhxtCS98Mg8PCWQvU.jpg?r=021",
+     "url": "https://www.netflix.com/watch/80014500",
+     "duration_sec": 2558,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 13,
+     "id": "80014501",
+     "title": "الأحمر هو الأسود الجديد",
+     "description": "قبل عودتها الوشيكة إلى عالم الأزياء، تُقتل مصممة أزياء مشينة السمعة، بينما تقترب العميلة \"دارسي\" من اكتشاف الحقيقة بشأن \"ريد جون\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ4v4Cl_83fuxyc6G1ThYWAm5-RYyHkSnW3wkjK8CLMRCV36Uq-yQtFHUwQzhxXmR0CxjMOY3A9ZxYCirLBNMefzWfTgagHyVhXHw-ipkpWyKek9v_veYj5R.jpg?r=296",
+     "url": "https://www.netflix.com/watch/80014501",
+     "duration_sec": 2445,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 14,
+     "id": "80014502",
+     "title": "الوهلة الأولى",
+     "description": "يحاول \"باتريك\" إثبات براءة امرأة تُحاكم بتهمة القتل عبر إقناع \"ليسبون\" بفتح تحقيق جديد في القضية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVAQBYgKiFd0S9XoP38j98kZqXweX41zMDrQxz3uAaVYg-hXa5pS-FL6ZkCcRX2wezmN9FWy00ge1W6GuQDu_I9E5R_r-DELq3LyQM8g1laErWfpbTqvqrXt.jpg?r=687",
+     "url": "https://www.netflix.com/watch/80014502",
+     "duration_sec": 2570,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 15,
+     "id": "80014503",
+     "title": "حرب الورود",
+     "description": "يعقد \"باتريك\" صفقة مع \"إيريكا فلين\"، القاتلة التي ساعد على سجنها، بعد أن تعرض عليه معلومات حول مقتل موظفة في جمعية خيرية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWrgz1Nx0AeHwTwm7Jq4kpFaS_L_UgeE3U66yeDWS8E4tIsk7vMLp5RbjeO0sZEJzd6sIwdW6kyaUGi33rg4xE9MP5d-hxilgsgL4JwGs6TE57FcakKszaHn.jpg?r=77b",
+     "url": "https://www.netflix.com/watch/80014503",
+     "duration_sec": 2492,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 16,
+     "id": "80014504",
+     "title": "أفكار دامية",
+     "description": "حين يُقتل أحد الناشطين المناهضين للعبادة، يعيد \"باتريك\" إشعال منافسة قديمة باشتباهه في زعيم طائفة غامض… ليكشف بذلك مخططًا أعمق يهدف إلى توريطه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYO1xNQmqnwn7NYV7SsfmUrCQHvXJYS_kPE4WIrBTgp3P8Oc5Ix6zjzYmjGLtOzfs_2btNBIs7kdhwtkICDV9gy5NPaQ2suCv6VMgKqXKmMljijDQI4vIxcP.jpg?r=200",
+     "url": "https://www.netflix.com/watch/80014504",
+     "duration_sec": 2552,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 17,
+     "id": "80014505",
+     "title": "أناقة زائفة",
+     "description": "يسعى الفريق لانتزاع اعتراف من قاتل مغرور وهو عضو في غرفة للدردشة مخصصة لعشاق \"شكسبير\"، في حين توقع العميلة \"دارسي\" بـ\"باتريك\" في خدعة للإفصاح عن أسرار \"ريد جون\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABexeTOwRbAzhHdGAWs6-nx32RSY_YBbhtv7RS5Jklnc-JFdxgwR08r2WSP0AjPJ39WvSBMmdhraLJpJ0WXWDNwW5oEE8094wRjc9koJwnOHUKkN4hSQx7f-_.jpg?r=1b6",
+     "url": "https://www.netflix.com/watch/80014505",
+     "duration_sec": 2571,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 18,
+     "id": "80014506",
+     "title": "حمرة الخدين",
+     "description": "في الوقت الذي يحاول فيه المكتب المركزي للتحقيقات حل لغز مقتل تاجر مصاب بمرض عضال، يتسبب إدمان \"تشو\" في حدوث خطأ ميداني فادح.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVn78T-ez21QKIEUC3NvFLEw2W4Nm5x_YO6lt8aX3uCJ-7TB5YKQdIEzIP2PpA2Zjg4JpdLalmTp9-DrRHDrG2veFwfh-3-HVQ819tdQDSJPg2Q2_jwOJcED.jpg?r=ea1",
+     "url": "https://www.netflix.com/watch/80014506",
+     "duration_sec": 2566,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 19,
+     "id": "80014507",
+     "title": "نبيذ وردي على الثلج",
+     "description": "يتواصل \"باتريك\" مع صديق قديم من عالَم السحر بعد مقتل موظف في كازينو، لكن يبدو أنّ جريمة ثانية ستقع قريبًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaJt6QXu_PzxbMjlHjAdS0E76mb3K5gie2cQSAvbCwYs61dCWoLu2g5z_QrXdmVm19i4R_myejrRQARJDE251HNvHXb_e_5vA3zvTYKYJOH6cfpUj6vtcwuk.jpg?r=e9b",
+     "url": "https://www.netflix.com/watch/80014507",
+     "duration_sec": 2456,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 20,
+     "id": "80014508",
+     "title": "فساد في ريدموند",
+     "description": "عندما يُقتل معلّم لغة إنجليزية محبوب في مدرسة ثانوية، يُظهر \"باتريك\" موهبته في التمثيل، وفي توجيه الاتهامات، في أداءٍ درامي لافت.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRe4MpffpFaqNK_Ro9MI0AfoX5NiFwTkUUpF18566PtASQhTgdmWxB3kLP3uJ06UKTxiWsLBPPZmHysMBM-G5e_QLZEh0dRTGN627NSQj7bmjPoVTAkA9fSv.jpg?r=974",
+     "url": "https://www.netflix.com/watch/80014508",
+     "duration_sec": 2545,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 21,
+     "id": "80014509",
+     "title": "الحذاء الياقوتي",
+     "description": " يغوص \"باتريك\" والفريق في عالم عروض \"الدراغ كوين\" بعد مقتل شابّ كان يتعرض للتنمر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf83YgeNehfEDkalS51-KVGhQX2qTOU_JM-p3Fnm1rrujcwTn6Vgo-lczh20ar0Ed1rPQPzTTvSVoK_rRuRAENQn_DXHC_p01j9NdAwwA2SAPAS1dmwNQsv-.jpg?r=494",
+     "url": "https://www.netflix.com/watch/80014509",
+     "duration_sec": 2494,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 22,
+     "id": "80014510",
+     "title": "وداعًا، وشكرًا على السمك الأحمر",
+     "description": "تلتقي \"ليسبون\" بخطيبها السابق بعد العثور على جثة راكب أمواج مدفونة في الرمال، بينما يشعر \"تشو\" بالارتباك حيال علاقته مع \"سمر\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb4fRfcvmFlm0ov3P5kbJ9Nj5_uT5-NXtbfeGKE9aJQdOEp-L_fNqgxGAOQJLvwKPTW5jmFWrTP9TDy5i28x9lym2C_LBLSquQ6JYcJHItdWR7513tvT5lzi.jpg?r=530",
+     "url": "https://www.netflix.com/watch/80014510",
+     "duration_sec": 2551,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 23,
+     "id": "80014511",
+     "title": "نداء أحمر، نداء أحمر!",
+     "description": "بينما يفكر \"باتريك\" بالتخلي عن مطاردته لـ\"ريد جون\"، تتسبب أساليبه المتجاوزة للحدود في الاستجواب بمشكلات خطيرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbEvTa0GfpZMUSGumQseVMV3FZMtYGlJ-z44C6oz17ChQWQ0zobdSfN0ftGXhFhv4MsTDtXcNqRafF6LR7OaNI02AOX7z9Mv7urFjqZtBya_3XFVU2xqBM8p.jpg?r=244",
+     "url": "https://www.netflix.com/watch/80014511",
+     "duration_sec": 2535,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 24,
+     "id": "80014512",
+     "title": "القبعة القرمزية",
+     "description": "يبدو أنّ \"باتريك\" قد وصل إلى نقطة الحضيض في حياته وهو في \"لاس فيغاس\". ومع ذلك، لا تزال مطاردته لـ\"ريد جون\" مستمرة وبعيدة عن نهايتها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXCBl3XmvrBZ1PZl-5EMlUT_vs7zBzb2LGnyFsBIXPlpu2kgwkBDfOC4DLk9T1qM0nPIHK-bMhBm0UyINd9RIgHhxxudlI58p0UvcI90wVUAwszhYR_0XItb.jpg?r=48b",
+     "url": "https://www.netflix.com/watch/80014512",
+     "duration_sec": 2561,
+     "air_date": "2026-02-28"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "id": "70242109",
+   "title": "موسم 5",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80014344",
+     "title": "الخرزة الزجاجية الحمراء",
+     "description": "يستمرّ الصدام ما بين المباحث الفيدرالية والمكتب المركزي للتحقيقات بعد محاولة \"جين\" الفاشلة للقبض على \"ريد جون\"، لكن لا بدّ لهما من التعاون معًا حتى لا ينكشف تخفّيهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTInlnNjcCuqVenC5vZr9U9Hpw56Ns_BqYPt860GD0-vOb34jIZvwtiCuhtgkMXiWjuSLQ0OGNSbUPRTQBv3hoVkcGLtF19UZbqx5MD_NidJ44-8c8D6hGRC.jpg?r=d08",
+     "url": "https://www.netflix.com/watch/80014344",
+     "duration_sec": 2476,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 2,
+     "id": "80014345",
+     "title": "كرز الشيطان",
+     "description": "يواجه \"جين\" موقفًا غريبًا أثناء إجرائه تحقيقات في جريمة قتل قاطع ألماس، يتمثل في لقاء فتاة تدّعي أنها ابنته المقتولة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbEs31tvycNYxoqYxD2zlLZ4zEQpa8PTXe3_qBnIEfXLBpJzlCWJx1XwU_3vHRMmEYquhLbNONT4liAUUWAYKl8HoNgMZs69KUxqUNUUrmXKlGncg8qet2ys.jpg?r=f3f",
+     "url": "https://www.netflix.com/watch/80014345",
+     "duration_sec": 2561,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 3,
+     "id": "80014346",
+     "title": "ولا فلس أحمر",
+     "description": "عندما يتعرّض موظف بنك لإطلاق نار أثناء تنفيذ عملية سطو، سرعان ما يظهر مشتبه به في الجريمة... لكن لسوء الحظ، يضطرّ الفريق لإطلاق سراحه بسبب نقص في الأدلة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfr_aosnrLXZRF8IeSQbtaBTJ2u-zXjuQuLK5TW20JJNDWjIyjuyNshIHARbj_zsqJq5xi0xgD9DS6OE1zQ9h5iWlnZnEyi1UveEHrQfo5omwRkD4VqXRQzw.jpg?r=187",
+     "url": "https://www.netflix.com/watch/80014346",
+     "duration_sec": 2564,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 4,
+     "id": "80014347",
+     "title": "ثأر دموي",
+     "description": "يخضع العميل \"ريغسبي\" للاستجواب من قبل \"جاي جاي لاروش\"، من \"وحدة المعايير المهنية\"، حول تورّطه في حادثة إطلاق نار مرتبطة بقضية عصابات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQEX0JmJftNxQXngimdO4CZ4WPRK8W8a3x9pOuuv-m--iaQfpMJtAt5fl4pHOQzCn2oKS-fuCL39zmfKdapTj9QpWyC6-sV4h9s6mnluVogSBcCOyU8cMHOl.jpg?r=f66",
+     "url": "https://www.netflix.com/watch/80014347",
+     "duration_sec": 2489,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 5,
+     "id": "80014348",
+     "title": "فجر أحمر",
+     "description": " تكشف مشاهد من الماضي كيف بدأ \"جين\" عمله مع المكتب المركزي للتحقيقات بعد أن تلاعب بهم ليحصل على ملفات قضية \"ريد جون\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZQC7k1TMIYf4bVCL08LllPWWgt90bz8Zlj2XFN-MksDNl-1707ioued6TwksVuFkV-ha0ytYBwydvvV0m1PQFi_kBVtVUG2xDb2_A18CqvqoLWFFszBNbXl.jpg?r=048",
+     "url": "https://www.netflix.com/watch/80014348",
+     "duration_sec": 2578,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 6,
+     "id": "80014349",
+     "title": "اختيار بعناية",
+     "description": "يعثر المكتب المركزي للتحقيقات صدفة على قضية اختطاف أثناء تحرياته في مقتل حارس أمن، لكن يبدو أنّ ظواهر الأمور لا تعكس باطنها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRmEu4ZG00JOOe6HTEJ6AzCj1dwaP4oPbzeQPUf1hIJlV3rXsGYqhngg7sJ1p70G7S9B3BbXF8Rr7FK81kclNgkSlFBkep5VUoKopa-7gQeZlqQGojQw_bbT.jpg?r=7be",
+     "url": "https://www.netflix.com/watch/80014349",
+     "duration_sec": 2435,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 7,
+     "id": "80014350",
+     "title": "مَن ينزف يتصدّر",
+     "description": "حين يُودي حادث سيارة بحياة مراسل تلفزيوني، يشتبه المكتب المركزي للتحقيقات في وجود جريمة قتل، ويحقق مع سيّدة ثريّة محبة للخير كانت تحقق في القضية أيضًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbIvGKY9xDcD96H--xSA1-0puQU30j9Hl05mFxwRN3XRt2mKgxsR5zTbv4THaJpDZ-Sy_9rBDSeGiAusEIh9jMkAUNw3XAUsoGqzXSa6W5MThhlYR7o2EWTL.jpg?r=192",
+     "url": "https://www.netflix.com/watch/80014350",
+     "duration_sec": 2487,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 8,
+     "id": "80014351",
+     "title": "أشرعة حمراء عند الغروب",
+     "description": "يقدّم \"بريت ستايلز\" المساعدة لـ\"جين\" على وضع خطة لتهريب \"لورلاي مارتنز\" من السجن، على أمل أن تقوده إلى \"ريد جون\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUZlsENp0CveL79ySrjjCTpovCjDnRTGI2ptmJH_GTY7cgGvsYyM29cv4HY5HhhVINpwfvYrzl3LPOmQ08jeM7hMQLF5tbRmzBLj-89P5nggqdbsR55i1NM-.jpg?r=9bb",
+     "url": "https://www.netflix.com/watch/80014351",
+     "duration_sec": 2577,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 9,
+     "id": "80014352",
+     "title": "الكرز الأسود",
+     "description": "بعد مقتل سمسار عقارات، يتحرى المكتب المركزي للتحقيقات في احتمال صلة الجريمة بإحدى العصابات، ويبدأ في التحقيق مع زملائه الذين تكثر بينهم المشاحنات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYLJp2ZpbVOCEWH6yKngfe71plYOpI2RkZzZLl02QgHuKmOYRSE3QFObWmGM04wjPOTPHzqwbImNOrAuAafkj6y2-dXyB7wxHVeEE6nFpFKaqRXFqqsfdiAb.jpg?r=280",
+     "url": "https://www.netflix.com/watch/80014352",
+     "duration_sec": 2570,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 10,
+     "id": "80014353",
+     "title": "الأحمر البنمي",
+     "description": "يبدأ \"جين\" والفريق بالتحقيق في مقتل مزارع ماريجوانا طبية. وفي هذه الأثناء، يلتقي \"تشو\" بـ\"سمر\" خلال مداهمة ينفّذها فريق الاستجابة السريعة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABftlC1sLudzHcQBmzCgHvsgHUuqTI-lZSOcHStZKsX8NySTCGU2zmjVfC7SeuVDoDadC1frnZOEgs9qURGqwTc8x_zGE7BH7PPWX_eWilLMaYxSpAUFxPkWQ.jpg?r=722",
+     "url": "https://www.netflix.com/watch/80014353",
+     "duration_sec": 2566,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 11,
+     "id": "80014354",
+     "title": "أيام النبيذ والورود",
+     "description": "يحقق فريق المكتب المركزي للتحقيقات في مقتل عارضة أزياء داخل مركز لإعادة تأهيل المدمنين، حيث كانت متورطة سرًّا في علاقة مع مريض آخر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUPRYeh6HYlc_b4RPoDDHFayrrBHCz1P_9vUscpfjZ4E-Tokxvh4HAAfH7diRjmUAAxqlQYCZtYtRfbDohxgsxOHvhCLCH0jWvkZgtmodkiSA5zffS4HsUYx.jpg?r=7b1",
+     "url": "https://www.netflix.com/watch/80014354",
+     "duration_sec": 2537,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 12,
+     "id": "80014355",
+     "title": "كورفيت حمراء صغيرة",
+     "description": "عندما يعثر أحدهم على جثة عالم جيولوجيا بعد شهرين من وفاته، تكتشف \"ليسبون\" رابطًا بين تلك الجريمة والرجل الثري \"تومي فولكر\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQtQ3zueqf-6mafprlodLfWhsYeGJCkJwVqoebihE85WiC7t9wNYSML8Yq8tB4rIqsStzVcn6dWr455jQoSheXfvPph0JlFMKhOH9rP0x17FCGxDAai325Ft.jpg?r=081",
+     "url": "https://www.netflix.com/watch/80014355",
+     "duration_sec": 2495,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 13,
+     "id": "80014356",
+     "title": "الحظيرة الحمراء",
+     "description": "بعد العثور على ثلاث جثث في حظيرة مهجورة، يتم الكشف عن جريمة قتل ثلاثية تعود إلى خمس وعشرين عامًا، وترتبط بطائفة \"فيجوالايز\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYX9fydyCgT_Vfr2QrorHMwSsjtK65evUxH1fFmN1hW9IlBl0ilb_qCfmzr5AOal_QsqUVNdyrrvOqbWQsEVIVtjZ6rVYddWZanH510bYbHpJ0kyDM2SC-W5.jpg?r=521",
+     "url": "https://www.netflix.com/watch/80014356",
+     "duration_sec": 2537,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 14,
+     "id": "80014357",
+     "title": "وحشية الدم",
+     "description": "بعد العثور على طالبة جامعية تدرس علم الأحياء مقتولة، يكتشف \"جين\" أنّ الغيرة المهنية قد تكون هي الدافع وراء تلك الجريمة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcE-BMY__8Q3sbvLMr_lmhLZ6HHplqWxJV2MhlsAnL5YdA8dYsNDhSS4YeUR6Rm6pWCQLsKTmKEuKB9Wb6WUHlHwMkyiGD2j1CRdNxOfM1VV4y8IA8mBQQTe.jpg?r=542",
+     "url": "https://www.netflix.com/watch/80014357",
+     "duration_sec": 2409,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 15,
+     "id": "80014358",
+     "title": "طلاء أظافر أحمر لامع",
+     "description": "عندما يبدأ \"باتريك\" والفريق التحقيق في مقتل وريثة مسنّة، تنكشف أمامهم قائمة طويلة من المشتبه بهم تضمّ قريبًا ماكرًا وطبيبًا مثيرًا للشبهات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcK0W_8-whTwPJmBUEq7YmjiKSNrq-FViDeKQZjg520i_6mjln1YVxZREST6VHNYCMKd-OfYhvOgxNoV13KGkPW05fkKWdl3xdDtoA62lPdAdLn2P3b0-jd5.jpg?r=916",
+     "url": "https://www.netflix.com/watch/80014358",
+     "duration_sec": 2497,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 16,
+     "id": "80014359",
+     "title": "الدماء ستسيل",
+     "description": "عندما تقتل \"لورالاي مارتينز\" امرأة كانت تدير مأوًى لضحايا العنف، يُضطرّ \"باتريك\" لإخبار \"ليسبون\" عن مساعدته لـ\"لورالاي\" على الهروب من السجن.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSVIo5ibWJrdLpyEnDm2fi4vfp9F_7A6YwXrWme7WHOY072TpitlEmBSq7HgDjDusMYTqi5j9v7HG9IDsR-ppP5LVF3NU7S5zATF6S9l6TXq_I-MlFEx5QGC.jpg?r=b08",
+     "url": "https://www.netflix.com/watch/80014359",
+     "duration_sec": 2571,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 17,
+     "id": "80014360",
+     "title": "ألوان الوطن",
+     "description": "أثناء تحقيق الفريق في مقتل مُسعفة في الجيش، يواجه شاهد يعاني من اضطراب ما بعد الصدمة صعوبة في تذكّر ما رآه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeZQZ2ZkNcSxBOGRNfDXk_IztC6CtCbXDT5qp06ya3LgvYjGrQkwYyJSrFMiSLaILsyLJjdAummOg3W8N2HjH5R1dEzSFoLYAC7sQW7CPvWpLP32TqBn7gjr.jpg?r=43e",
+     "url": "https://www.netflix.com/watch/80014360",
+     "duration_sec": 2579,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 18,
+     "id": "80014361",
+     "title": "في الكواليس",
+     "description": "عندما تُقتل إحدى الشخصيات من ممثلي المسرح الشباب أثناء فعالية لجمع التبرعات، يكتشف الفريق أنّ جميع المشاركين معها في العمل يخفون دوافع محتملة لارتكاب الجريمة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdu5xpzatDjek-sb0zo5a3rJ4jZL5N__0X3y7zcXU3ztr3cvMAFRvbvzJJ_BoZ2HITJ2DBNysJh31NnOzBZqil_JcPJs33MC5lyKFLRvKK842Y34vVPUkdkd.jpg?r=4e5",
+     "url": "https://www.netflix.com/watch/80014361",
+     "duration_sec": 2553,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 19,
+     "id": "80014362",
+     "title": "يوم مميز",
+     "description": "يُطلِق الفريق تحقيقاته في جريمة قتل رجل كان يدير مدينة سياحية على طراز الغرب القديم. وفي الوقت نفسه، يحاول \"كيركلاند\" الحصول على معلومات من \"جين\" عن \"ريد جون\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeD61rXSz9uYRI4MdktMyhvNAWvL6B2mjzJGJOeGPLqMZmaV3dq0fdabuM8fjGoC03vir-tlgLId4ZUAnoTUzk33ogESCRdyV_mKFL9rQDThApN2CvyVeFuZ.jpg?r=b50",
+     "url": "https://www.netflix.com/watch/80014362",
+     "duration_sec": 2547,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 20,
+     "id": "80014363",
+     "title": "كعكة مخملية حمراء",
+     "description": "عندما تُقتل امرأة كانت تعيش زواجًا مضطربًا، يضع \"جين\" خطة تضمّ \"ريغسبي\" و\"فان بيلت\" للكشف عن القاتل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcA501MNJf6Kb236RSWZVpcGXNy_nrgdS5kFqtAlZDhAc3Zp1JmFg_eupsKyqbSS30zvckKYqXESRSyFEzwMNL5SIBXUrnqeo3JSFrVkOlyJAmyUvHAbnD6G.jpg?r=b8e",
+     "url": "https://www.netflix.com/watch/80014363",
+     "duration_sec": 2575,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 21,
+     "id": "80014364",
+     "title": "ريد والطفح الجلدي",
+     "description": "بعد أن يُسرق منزله ويُؤخذ صندوق يتضمّن أسرارًا خطيرة، يلجأ \"جاي جاي لاروش\" إلى \"باتريك\" طلبًا لمساعدته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVUhqJR-z-xYEQ6hZDCfSrMbsED9p2mADhnBkpI9_mIEzhhJ-bszKmYEK71i2_OEZNNv0v4j8swIH1MGUHNMq7yGzbuIfIWhSPFOuKV62I1FB2i1Nqwe7iCP.jpg?r=e70",
+     "url": "https://www.netflix.com/watch/80014364",
+     "duration_sec": 2538,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 22,
+     "id": "80014365",
+     "title": "قواعد ريد جون",
+     "description": "في اللحظة التي قلّص فيها \"باتريك\" عدد المشتبه بهم في قضية \"ريد جون\" إلى سبعة، تبلغه \"ليسبون\" بوقوع جريمة قتل أخرى. ",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVvxdb3UFe0mPIkhF8nm7bPuSPtBqtp1TpYJ28wg97w7Tx_4fX51TK0Kv2ItAoV4sOg-oSmxx-ynAFOH3erXDz-2JtICi77NPSYNXTZ5Xpp-BW0mI9Gz42Ys.jpg?r=98b",
+     "url": "https://www.netflix.com/watch/80014365",
+     "duration_sec": 2561,
+     "air_date": "2026-02-28"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "id": "80020308",
+   "title": "موسم 6",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80020224",
+     "title": "الوردة الصحراوية",
+     "description": "يواصل \"جين\" و\"ليسبون\" تقليص قائمة المشتبه بهم في قضية \"ريد جون\" بينما يحققان في مقتل رجل كان مفقودًا منذ عامين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRLmXJxAyYhVA4Jpv0O3qWDx9CJVz2P7sd__1-tiZuow3zAIaYAUtkXI-rVdwzbpIwd1mU92OMTCQlmUoeYbufpknKnKmMdB3C2vPwMiJCdotlNcqfQWBHEk.jpg?r=097",
+     "url": "https://www.netflix.com/watch/80020224",
+     "duration_sec": 2498,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 2,
+     "id": "80020225",
+     "title": "الطائر الأحمر ذو الأجنحة السوداء",
+     "description": "يكتشف \"جين\" دليلًا مهمًا على أساليب \"ريد جون\" في القتل، بينما يلتقي الفريق بأربعة من المشتبه بهم الرئيسيين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQYVIWrNLmzlfCkVawA8dwpia-qJ0u5Sytid_vUeLvQD1le7FFbuHHssw9nxq1Cuwmc4JlH3J1fvGG9koLi9nE1ZFJ_u2uoOgeAqjbpWeUoUa3XPEjKbNtch.jpg?r=885",
+     "url": "https://www.netflix.com/watch/80020225",
+     "duration_sec": 2492,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 3,
+     "id": "80020226",
+     "title": "زفاف دموي",
+     "description": "يستدرج \"جين\" المكتب المركزي للتحقيقات للمشاركة في قضية مدينة \"نابا\" في ولاية \"كاليفورنيا\"، للتركيز على الشريف \"ماكاليستر\"، بينما يقرّر \"فان بيلت\" و\"ريغسبي\" أخيرًا الزواج.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWnCutjj1wVC-DBSUv4OUcmIlm1RtffPSh3TJWLbpnGC4-ifB5l4BCU-2IKT1adwYt-YjcRCNdWYuCzoqrC2OsJS6Fv4RSK56a9dAP45s-fVWdKT1kiHBFjS.jpg?r=012",
+     "url": "https://www.netflix.com/watch/80020226",
+     "duration_sec": 2511,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 4,
+     "id": "80020227",
+     "title": "قائمة ريد",
+     "description": "يكشف \"باتريك\" أنّ قائمة المشتبه بهم بصفتهم \"ريد جون\" المزيفين التي أخفاها قد سُرقت، ويدرك فريق مكتب تحقيقات \"كاليفورنيا\" أنّ هؤلاء الرجال الآن يواجهون خطرًا محدقًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABStlzeCkCBeEqDpaGSdJYihiM02qZ3jKPxpYlePi2VnZ2jnxVgpzWCdX3udXnxGuMB6mWBZL_PZJ_zWO2jCJ6mX1EyeGOOSMYr8c1SYobycXpIBr1nnWXUC0.jpg?r=012",
+     "url": "https://www.netflix.com/watch/80020227",
+     "duration_sec": 2575,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 5,
+     "id": "80020228",
+     "title": "الوشم الأحمر",
+     "description": "عندما يُقتل عضو بارز في طائفة \"فيجوالايز\" في ظروف غامضة، يحقق \"جين\" في القضية على أمل أن تقوده إلى \"ريد جون\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYc9kvzWJhVPHtHeC16yG9lvsZZo3UiVTtinJc-3DSUyCF5tnQZzg_YEv-_IrjADOKo1Z2SHLZh2R4yWyLcyWtgLXzgLZM-SYzB93HXo24u5xiO6wsiKLOtg.jpg?r=7bb",
+     "url": "https://www.netflix.com/watch/80020228",
+     "duration_sec": 2476,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 6,
+     "id": "80020229",
+     "title": "النار والحمم",
+     "description": "بعد حصوله على دليل دامغ، يحاول \"باتريك\" جمع المشتبه بهم المتبقين في مكان واحد، على أمل اكتشاف هوية القاتل المتسلسل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbXLZ3BUbzmWY7n-7LEJ8342iBm1tvtymiAGFr-XM8YWIw3022c8YW47v5whuJd-T6MkGG71JRFP-g7nbG3hBHRpkiw2aIgvvkj6yQRBs9GLFpdf1a44j2pg.jpg?r=889",
+     "url": "https://www.netflix.com/watch/80020229",
+     "duration_sec": 2569,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 7,
+     "id": "80020230",
+     "title": "التنين الأحمر الكبير",
+     "description": "عقب الأحداث الصادمة في منزل \"باتريك\"، يقلّص المكتب المركزي للتحقيقات من قائمة المشتبه بهم المعروفين بـ\"ريد جون\" ويصبّ تركيزه على مَن تبقى منهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWQfOAIM3-9SLHuR6QbT-z9ttt6EmQCKomPtEsZsy0dE0e9iMEIzxHFSzh46eTj8dgn0EoGJRXeoP92u3k1O9Zw64zNKAHNfq4h8kDSJG4cg9ZilAemgLfs9.jpg?r=5f3",
+     "url": "https://www.netflix.com/watch/80020230",
+     "duration_sec": 2439,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 8,
+     "id": "80020231",
+     "title": "ريد جون",
+     "description": "يواجه \"باتريك\" أخيرًا \"ريد جون\"، وهو القاتل المتسلسل الذي سلبه زوجته وابنته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXDRz8ktAObVZRQim8IbkiB4uVfJddHuMntWH4rkWyOPOuQn7nIraroxMvJQmB6yc0X-iV2WdDDjFAKZb8MeFcA61h-yOpUfaohw2H5qzTiGj13vXh3vQALB.jpg?r=8de",
+     "url": "https://www.netflix.com/watch/80020231",
+     "duration_sec": 2574,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 9,
+     "id": "80020232",
+     "title": "جنّتي الزرقاء",
+     "description": "بعد مرور عامين على قضية \"ريد جون\"، تنقطع حالة الهدوء التي يعيشها \"جين\" بعرض عمل مفاجئ قد يغيّر كل شيء في حياته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfS7lz2L5_IC9-OSN2CArsL2R9TcNg3CVnoa94zm3kntE30uLSlHC5koengd4RqzkikC16b0NmsC3suRb5EfA5ZOc3azfqKk3AioYtp5-P39bLK6IClBtWW9.jpg?r=07f",
+     "url": "https://www.netflix.com/watch/80020232",
+     "duration_sec": 2583,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 10,
+     "id": "80020233",
+     "title": "مهارة زراعة النباتات",
+     "description": "يستعين مكتب التحقيقات الفيدرالي بخبرة \"جين\" على مضض للمساعدة في تقفي أثر مبرمج حواسيب مفقود، لكنه يرفض التعاون ما لم تُضمّ \"ليسبون\" إلى الفريق. ",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbPLu4ybOYcZxBmQnQ8R2Dpyu0en117Opmoj-q8Yp9vy9Yw6jH_vyAo1cYLzbFdm1LUv2bRnu89D3RqJW0aIy-U6pyv1XZMBil_Qbah2zEj8zGi9HfRoy4xH.jpg?r=027",
+     "url": "https://www.netflix.com/watch/80020233",
+     "duration_sec": 2573,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 11,
+     "id": "80020234",
+     "title": "الخطوط البيضاء",
+     "description": "يلاحق مكتب التحقيقات الفيدرالي قاتلًا استهدف عددًا من عملاء إدارة مكافحة المخدرات في \"عيد القربان المقدّس\"، بينما يخرج \"جين\" في موعد مع امرأة غامضة على صلة بالقضية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRn2StaLZvHshAyeCfpTkv4mpfM8CIt-BvayVfBPYJ4QVuuq180YHjvDyWbisiLp_NImQX9jP3ZPrrPtPDv4uWGAaFkJNlI_-5JHYMnD95xYB-gUt04vZJoL.jpg?r=d44",
+     "url": "https://www.netflix.com/watch/80020234",
+     "duration_sec": 2564,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 12,
+     "id": "80020235",
+     "title": "المطرقة الذهبية",
+     "description": "يحقق \"جين\" ومكتب التحقيقات الفيدرالي في مقتل خبير خرائط تكنولوجية قد يكون اكتشف شبكة تجسس قبل موته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYnfE0RSyMVh-5lGsk1T7TWm_VhV6sW4YCk8lDtnXImwCbNVLdVbJPABCpEv-_8rDgG-2zzicsUMcnUOdptL7uSf7qTBz5p23E3WLnfDTrECLnR_--fiSTN9.jpg?r=b84",
+     "url": "https://www.netflix.com/watch/80020235",
+     "duration_sec": 2461,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 13,
+     "id": "80020236",
+     "title": "المروحية السوداء",
+     "description": "ينضم \"جين\" إلى طائفة انفصالية لمعرفة سبب العثور على جثة محامية فيدرالية في \"المكسيك\"، رغم عدم وجود أي سجل لدخولها الحدود.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVtWugVumcdJEX9TH1y0I90cn3jQilE3-5C0cL1oHTgvWGt4peoPGgqQOpOihmodQuu9Pd7iEYzjKH7zJGPRpgfRurotopLxXkQ0FcYcUX7vIYKCDebJW24g.jpg?r=0f7",
+     "url": "https://www.netflix.com/watch/80020236",
+     "duration_sec": 2568,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 14,
+     "id": "80020237",
+     "title": "مياه رمادية",
+     "description": "يحقق \"جين\" و\"فيشر\" في جريمة قتل في موقع لاستخراج النفط بطريقة التكسير الهيدروليكي، بينما يسافر \"ريغسبي\" و\"فان بيلت\" إلى \"أوستن\" للقاء الفريق من جديد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYiPIhvTDeGAUYniYMiiHHIuUtM1Ss23BGXUKZKaPVUyBzDsHh62r3H34yG7N3KSrZCDobL-4JAw1jttQtD9z8AUtNnyDtJXf-6nyE-60Al0NDFnLNmWG-NA.jpg?r=189",
+     "url": "https://www.netflix.com/watch/80020237",
+     "duration_sec": 2546,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 15,
+     "id": "80020238",
+     "title": "أبيض كالثلج النقي",
+     "description": "تتعرّض \"غريس\" للاختطاف من قبل القاتل الذي كان يلاحق أفرادًا سابقين في المكتب المركزي للتحقيقات، ويبدو أنّ المشتبه به الرئيسي في القضية لديه حجة غياب قوية لا يمكن نقضها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRTz-wdo2SfaLHNEWhEqO6aAHMzT7iwuaM3XQgG-r_Uwlzynb584c5Lep9_DOS1qvaSRYZ8aX3qlb7RCS0aoWRTIeYW5oelvzGejVzUeppXihXLbUjSybNaa.jpg?r=5ab",
+     "url": "https://www.netflix.com/watch/80020238",
+     "duration_sec": 2578,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 16,
+     "id": "80020239",
+     "title": "البنفسج",
+     "description": "يستعين \"جين\" بزملائه في عملية خطرة للإيقاع بعصابة من سارقي اللوحات الفنّية، في الوقت الذي تبدأ فيه مشاعر رومانسية بالتطور بين \"ليسبون\" وعميل من مكتب التحقيقات الفيدرالي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSbPZzn8oYec4rhT9usJQXWZIYeiHQPXf0qnZK3IIWGex4ZQGWsspUFa9Beu8VOKP6G5Rn0JLzz0z4LJBjfDWhAVBFQV6s7HMHJFRg7WBbx4nYCNEuhQVFdh.jpg?r=f11",
+     "url": "https://www.netflix.com/watch/80020239",
+     "duration_sec": 2453,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 17,
+     "id": "80020240",
+     "title": "أجنحة الزمن الفضية",
+     "description": "يكافح \"جين\" ومكتب التحقيقات الفيدرالي لإثبات براءة سجين محكوم عليه بالإعدام في \"تكساس\"، وليس لديه سوى يومين لإثبات براءته من قتل زوجة طبيب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRokX5RXfK821BYZ-WbxwwwFzLZhXfrM-8rL6r3-v37UVteB4uxE0H9QQ5Os5mFhComHK-VRSo5lxDeWSW4cZFU4KZ64nRBNsDyNFjRUVFbH3VMyKxlIGCMM.jpg?r=f32",
+     "url": "https://www.netflix.com/watch/80020240",
+     "duration_sec": 2535,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 18,
+     "id": "80020241",
+     "title": "الغابة الخضراء",
+     "description": "بعد العثور على امرأة مقتولة بالقرب من نادٍ اجتماعي للرجال، يقع على عاتق \"جين\" اكتشاف وسيلة لاختراق تلك المجموعة المنعزلة من الأثرياء وأصحاب النفوذ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeYLGwWl2lVvsXHlrSJzGe5b1osMHdZ_cTnSk-3wzjkwB53c4YqQhR20Ja_yMEqb4Y9hq_IsBBYvJQqPcDDu7I1VsCK33rhe5j1049GgRWRjENje5Y1p1Lfr.jpg?r=c00",
+     "url": "https://www.netflix.com/watch/80020241",
+     "duration_sec": 2576,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 19,
+     "id": "80020242",
+     "title": "الفتيات ذوات العيون البنية",
+     "description": "يقود لقاء عرضي مع شخص مريب \"جين\" و\"ليسبون\" إلى كشف شبكة ضخمة لتهريب البشر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABW2OIzb_GXw6YVJkOfDAW9bm6H87H4FaoWNjws4uZWb4e9dSzpn9r0WvGOJv-_8iu71WHRLUETYBLyAw5HKkFwM1Sh9q_gUY6q6-9bSTecHXtvNspGhna-N8.jpg?r=139",
+     "url": "https://www.netflix.com/watch/80020242",
+     "duration_sec": 2572,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 20,
+     "id": "80020243",
+     "title": "الطاولة البيضاء",
+     "description": "تتعلق حرّية \"جين\" باجتماع هيئة محلفين كبرى لتقرير ما إذا كان سيخضع للمحاكمة بتهمة قتل \"ريد جون\"... أو هذا ما يبدو.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTBwVaSsbpS-id7t8_iZycCrVI5gvFCfN1LPna9OehL-iUnGBzJ0-MV48FpSMRvtHJ8OiXWBNSD6u-LDEUWNRPshZp7ntWyNZmiz7oevflgJXeG3ooR08lyM.jpg?r=0d8",
+     "url": "https://www.netflix.com/watch/80020243",
+     "duration_sec": 2489,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 21,
+     "id": "80020244",
+     "title": "القلوب السوداء",
+     "description": "مع نفاد الوقت لإنقاذ ضحايا عصابة اختطاف، يضيّق \"جين\" و\"ليسبون\" الخناق على زعيم المنظمة الإجرامية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfWJDQ7DXe_-Mcb6hShWrljnqP741IEzvMeLZQSAxV-GKt6A9QPe_f78_PDnz0jDo5_e7ljQTJIUotPEw-eXYM1K7m-LkoA-d0VdYsURHupEmC-342yEoDjW.jpg?r=851",
+     "url": "https://www.netflix.com/watch/80020244",
+     "duration_sec": 2493,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 22,
+     "id": "80020245",
+     "title": "الطائر الأزرق",
+     "description": "تضطر \"ليسبون\" لتأجيل انتقالها إلى \"واشنطن\" العاصمة بسبب تطور جديد في قضية قديمة، ما يمنح \"جين\" وقتًا لاتخاذ قراره.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSRu6aKr1dlwydrxIIyqczVRpaWcGS_Ks1oOnWKOHp0lvd-ghPvrT_b93ywDbajdtBmKxHOYlbn2Sio9lRHQPhlA9YQINyuejEHM1mF7cjYGxyr8vT_vdaoc.jpg?r=d83",
+     "url": "https://www.netflix.com/watch/80020245",
+     "duration_sec": 2562,
+     "air_date": "2026-02-28"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "id": "80049731",
+   "title": "موسم 7",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80049603",
+     "title": "لا شيء سوى السماء الزرقاء",
+     "description": "يحاول \"جين\" و\"ليسبون\" إبقاء علاقتهما الرومانسية سرًّا أثناء تحقيقهما في مقتل عميل متخفٍّ، بينما ينضمّ مجند جديد إلى الفريق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZA21X-atJwLr6OYa030vJ5lpBNgsbIuux9Gppyd4mAo5vtY3dWVvWVGyxp5pBYXQGx2JTGvqxYMQPYn_31VdKiu4FhM4spc73yZZGmAJe-CtjQU4QmFaBoG.jpg?r=094",
+     "url": "https://www.netflix.com/watch/80049603",
+     "duration_sec": 2530,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 2,
+     "id": "80049604",
+     "title": "فندق غريبار",
+     "description": "تدخل \"ليسبون\" السجن متخفيةً بهدف التقرّب من حبيبة لصّ سيارات مطلوب من قبل مكتب التحقيقات الفيدرالي ووكالة الاستخبارات المركزية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeSUpYHy9nAbC1GvqZLE7y6WKwhvGWYuBD2Ak_wipw8FYaphqC7uVxZSK6jhB6pnPPi_S12Mt_7pEzfSygtXTbc2_vdEaCqfHsCNZFVz78qtlNIprCmLAvpy.jpg?r=0ac",
+     "url": "https://www.netflix.com/watch/80049604",
+     "duration_sec": 2465,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 3,
+     "id": "80049605",
+     "title": "مثلجات زهرة البرتقال",
+     "description": "يسافر \"جين\" و\"ليسبون\" إلى \"بيروت\" في مهمة محفوفة بالمخاطر للقبض على عصابات إجرامية... وبمساعدة منافستهما السابقة، \"إريكا فلين\". ",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTgfvimfEtI5w3QBNfXzGhlTqJsAiYOZiTuPQtvkXYkdlY9A34LVmyjxhT2TRjFxO5T4M07W5jILCExN5W6DsE5ymTv3MwxxnyO3td2_H-GVa6EcqEzvgeKP.jpg?r=212",
+     "url": "https://www.netflix.com/watch/80049605",
+     "duration_sec": 2532,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 4,
+     "id": "80049606",
+     "title": "السوق السوداء",
+     "description": "يحقق الفريق في جريمة قتل مرتبطة بمخبأ ألماس مسروق، بينما يعمل \"جين\" المتوعك على تدريب \"ليسبون\" عن بُعد عبر التواصل معها بقوًى روحانية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQ6jNY4mqQj4CWLG1RuKfyAF4J-YycQfbKa0ERBGU3rwqYLoAFFQK-aF71zdShlpdFlqmkZol3deD2zOal3hxn3eVYDXlt7sw-jzxWqAtFTBXj0fzXDBWQ6o.jpg?r=8f9",
+     "url": "https://www.netflix.com/watch/80049606",
+     "duration_sec": 2467,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 5,
+     "id": "80049607",
+     "title": "الحقيبة الفضية",
+     "description": "عندما يقابل \"جين\" عقيدًا يبدو عليه أنه يُخفي أمرًا ما، يبدأ في التحري عن الظروف المحيطة بمقتل زوجته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUeoH1k0Pzzce06VombgWOslQ8wWwWojlkW-U8xOExstyWmMEiIZTeMAf0JlEj8nJN3qOhHnnPsmLmoAr3u2mBF-XVDLd9QcsLoltJccy9pyAOr-vLyiIsNA.jpg?r=79d",
+     "url": "https://www.netflix.com/watch/80049607",
+     "duration_sec": 2432,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 6,
+     "id": "80049608",
+     "title": "الضوء الأخضر",
+     "description": "أثناء استشارته في عملية مداهمة فاشلة لإدارة مكافحة المخدرات، يتعرض \"أبوت\" للابتزاز من قبل مديره السابق ويُجبر على الاختيار ما بين مسيرته المهنية وأخلاقياته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfofZbBsmQpp-7OD3_Jawr9RDnkVO_5ZY0mDO08Lmz8aBORKmgb853ot36yRACsqAa6VgzldWfLcPJRPDE7_-hFWdYmUMQixFeUgUIPqjWdebMwZhusNGcb6.jpg?r=894",
+     "url": "https://www.netflix.com/watch/80049608",
+     "duration_sec": 2466,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 7,
+     "id": "80049609",
+     "title": "بيت أصفر صغير",
+     "description": "تذهب \"ليسبون\" مع \"جين\" إلى منزل طفولتها بعد علمها أنّ شقيقها الأصغر المهمل مطلوب كشاهد رئيسي في قضية قتل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX-Z6bK3Ib8rxfPc7Zem80qvmmF2g_iMG8R8mYwq7BY_JqoUr-vK5faAW9OoR6zQmF0nwicu4iAMQWoVD0Df9ghqOuCFi2tpswhZ1AfhdqNTRUeI3OCAR72W.jpg?r=70e",
+     "url": "https://www.netflix.com/watch/80049609",
+     "duration_sec": 2579,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 8,
+     "id": "80049610",
+     "title": "بياض عينيه",
+     "description": "يخشى \"جين\" على سلامة \"ليسبون\" عندما يضع الفريق نفسه في مرمى النيران لحماية امرأة من مغتال مأجور بارع يستهدفها لكونها شاهدة في تحقيق حول جريمة قتل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaKROKtC9TxPt08umo82ibBXIpbCYb2UiXN-ObECOBC_g5OLQP7Iqm1N6hvSvtOAlIzlAm2zrY099Bh36H_sknkG79IGkofnwNW1M3quqL_P2Y-7zw38obGi.jpg?r=842",
+     "url": "https://www.netflix.com/watch/80049610",
+     "duration_sec": 2522,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 9,
+     "id": "80049611",
+     "title": "الرصاصة النحاسية",
+     "description": "عندما يهدد رئيس \"آبوت\" السابق بتدمير مسيرة \"لينا\" المهنية في الحكومة، يضع \"جين\" خطة لحماية صديقه وكشف الفساد المستتر في الدوائر العليا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSsmQ1kmpIwk-xNqkGKNa9DbaAT5ku96iyITz79d1yesRz30mqTfhB93o0cAlSzwOKfc0oPqAk0wYcMjxA3XUSAw_lGcxtHKdYO8P4QUJVfrTWMW-RIcwutG.jpg?r=fbe",
+     "url": "https://www.netflix.com/watch/80049611",
+     "duration_sec": 2438,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 10,
+     "id": "80049612",
+     "title": "لا بريق يدوم للأبد",
+     "description": "يسعى الفريق وراء عصابة من لصوص السيارات المدرعة للقبض على أفرادها، لكن مهمتهم تأخذ منعطفًا خطيرًا. ويلجأ \"جين\" إلى أقصى الحدود لضمان سلامة \"ليسبون\" وإبعادها عن أي ضرر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf6iUTJyubc9NpGSjWAaTSnEHd5JSs2sH-vUwJaTFx4X25WWlcQ6A1M3X0U4s-3p3KvhlcpaWY6uuC2bubhh9DX5a5HD4A5ufRiv7l0uXx-gGC9aDak3a5Jo.jpg?r=fc5",
+     "url": "https://www.netflix.com/watch/80049612",
+     "duration_sec": 2474,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 11,
+     "id": "80049613",
+     "title": "بيزنطة",
+     "description": "يدّعي رجل أنه يتمتع بقدرات روحانية، ويعرض المساعدة في حلّ جريمتي قتل، ولكن الفريق يشكك في مزاعمه بعدما تتسبب مساعدته في زيادة عدد الضحايا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVKzXcrADo0H5lsQLaSq9VWAbtBM1HFeG-yDdW1lMgQaHKEDq1t-mL1iD6Qo9vWOsf9IIE9O6IvZ9GV2W9lvvn0PHrY6sFE5-FfeF68_JiGIR5SLKWoTpAn2.jpg?r=dd6",
+     "url": "https://www.netflix.com/watch/80049613",
+     "duration_sec": 2471,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 12,
+     "id": "80049614",
+     "title": "سجادة بنّية اللون",
+     "description": "يعود \"جين\" إلى عمله كوسيط روحاني مشهور ويشارك في برامج حوارية، في الوقت الذي يحاول فيه الفريق استدراج قاتل متسلسل للظهور علنًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABY7QsXV_0Tg-G6tg43jzcUFn9P1wgOAOtCFHiFuwSDR55uzMjNhKfkvX7gfuAQ3GnZj_mo_U5MpfHwi560cDZGGHqQGKRP2oqW7zoxB76NBWlkkvpGq3MULc.jpg?r=198",
+     "url": "https://www.netflix.com/watch/80049614",
+     "duration_sec": 2539,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 13,
+     "id": "80049615",
+     "title": "الأوركيد الأبيض",
+     "description": "في الحلقة الأخيرة للمسلسل، تستعدّ \"ليسبون\" و\"جين\" لاتخاذ خطوة مهمة، لكن ثمة قاتلًا مصممًا على الانتقام يُعرّض نهاية قصتهما السعيدة المنتظرة للخطر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbpNKaESsmN4LF1AloJYxdCURXd0aO4M-v_mKqH-MRAtTaata96_dGkDJCUi82ldcG_U9vdg1BeV-frf_Czh_zKvgaatPjCmL82hm5ArNnenBzP0ITbjPjOe.jpg?r=595",
+     "url": "https://www.netflix.com/watch/80049615",
+     "duration_sec": 2423,
+     "air_date": "2026-02-28"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "سايمون بيكر"
+  },
+  {
+   "name": "روبن توني"
+  },
+  {
+   "name": "تيم كانغ"
+  },
+  {
+   "name": "أواين يومان"
+  },
+  {
+   "name": "اماندا رايتى"
+  },
+  {
+   "name": "روكموند دنبار"
+  },
+  {
+   "name": "جو أدلر"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:22:02+00:00"
 }

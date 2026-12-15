@@ -1,34 +1,82 @@
 {
-  "platform": "NF",
-  "id": "83073030",
-  "url": "https://www.netflix.com/sa/title/83073030",
-  "type": "series",
-  "title": {
-    "ar": "نجوم وعهود: أنيل وبازا",
-    "en": "Stars and Vows: Anele & Buzza"
-  },
-  "description": {
-    "ar": "تابعوا نجمة الإعلام المحبوبة \"أنيل مدودا\" وخطيبها ذي الأصول الملكية \"بازا جيمس\"، من احتفالات ما قبل الزفاف واللحظات العائلية المتوترة وصولًا إلى يوم زفافهما المرتقب.",
-    "en": "Follow media darling Anele Mdoda and her royal fiance Buzza James from pre-wedding celebrations and tense family moments to their long-awaited \"I do.\""
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaSnHWkfKMtKaxwPvhgVcOUxdULNfpgQaNNn2m1ezYl_po-8SsSRVKz5x3VeI0Gb5JHeBPR9-IB2Y8yNjzxz86U3aQqpMDCi-C50_cjDTFNWkD0nVapM_WSTAclbvy4LTpaiSw.jpg?r=66e",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABY4k_N2vxjsnOWclnmytgTH9nO4stI68-8_slHWISAHiME9az3Mzm-jM_d8txqg7tIUfuLpolgLEH3pMQv-atZol55EgI6hqiPi7.jpg?r=1a4",
-  "year": 2026,
-  "genres": [
-    "برامج تلفزيون الواقع"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "83073030",
+ "url": "https://www.netflix.com/sa/title/83073030",
+ "type": "series",
+ "title": {
+  "ar": "نجوم وعهود: أنيل وبازا",
+  "en": "Stars and Vows: Anele & Buzza"
+ },
+ "description": {
+  "ar": "تابعوا نجمة الإعلام المحبوبة \"أنيل مدودا\" وخطيبها ذي الأصول الملكية \"بازا جيمس\"، من احتفالات ما قبل الزفاف واللحظات العائلية المتوترة وصولًا إلى يوم زفافهما المرتقب.",
+  "en": "Follow media darling Anele Mdoda and her royal fiance Buzza James from pre-wedding celebrations and tense family moments to their long-awaited \"I do.\""
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaSnHWkfKMtKaxwPvhgVcOUxdULNfpgQaNNn2m1ezYl_po-8SsSRVKz5x3VeI0Gb5JHeBPR9-IB2Y8yNjzxz86U3aQqpMDCi-C50_cjDTFNWkD0nVapM_WSTAclbvy4LTpaiSw.jpg?r=66e",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbIUSEmvxAhCGziG-enjXidL3AH8gVkA3OiBaRKRC4asVcvWLER2vv1eSIsgoIyNBSO8F6QotZ-Rm5BEDTK1kK3luOg5z8ffBt9T.jpg?r=f5c",
+ "year": 2026,
+ "genres": [
+  "برامج تلفزيون الواقع"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 4,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "83073031",
+   "title": "أنيل وبازا",
+   "episodes": [
     {
-      "name": "أنيل مدودا"
+     "number": 1,
+     "id": "82084902",
+     "title": "حفل الزفاف ليس لمّ شمل للعائلة",
+     "description": "فيما تدشّن \"أنيل مدودا\" و\"بازا جيمس\" احتفالات ما قبل الزفاف في \"كينيا\"، تنتظرهما خلافات عائلية عند العودة إلى أرض الوطن، وتثير خطط تجهيز موقع الحفل المذهل حالة من القلق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABayt6Dep76mXJWCIf41AZFMHuSoWcZ2gYfYK4lIw9o9cAA4P9VulherETFX8SB2Y4EdERCi1g8m2oaHmv-iRwHjXJ6O4riYBIfQiAwDZ--TvekitgZuGusRg.jpg?r=e0b",
+     "url": "https://www.netflix.com/watch/82084902",
+     "duration_sec": 2662,
+     "air_date": "2026-11-13"
     },
     {
-      "name": "برينس بونيليلا \"بازا جيمس\" مغودوا"
+     "number": 2,
+     "id": "82084903",
+     "title": "فوضى ملكية متمردة",
+     "description": "حفل هدايا زفاف باذخ للعروس، وحفل توديع عزوبية باهت للعريس، وميزانية ترتفع بسرعة. كل ذلك يزيد الضغوط مع اقتراب زفاف \"أنيل\" و\"بازا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXjlEiL6BPAlvzWFlwA69MQ8eWG4W1x_QEZp2VJIh4wzF6WvI1bpNmMRsbF7LTufuZajrO73CeInx4q0YcVppCFYcU_QLoIPfHpmJgIkLWjIMFjSksOzE59V.jpg?r=35c",
+     "url": "https://www.netflix.com/watch/82084903",
+     "duration_sec": 2701,
+     "air_date": "2026-11-13"
+    },
+    {
+     "number": 3,
+     "id": "82084904",
+     "title": "أريد قبّتي",
+     "description": "لم تجهز القبة بعد، وليس ثمة خطة بديلة! ومع تبقّي يومين على الزفاف، تصل \"أنيلي\" و\"بازا\" والمدعوون إلى \"ستيلينبوش\"، فهل يكتمل تجهيز المكان الذي طالما حلم به العريسان في الوقت المحدد؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXIGV2jf3O8WmvYSwYkMz3QXQ_prGUZJS42-aNFaM4CLARK2Oegw0GFJfjCy-_gzp3VSs8lhtCJ1mZt3uHfiHzKQTshYDsJEeJj21Z6ekOCIEw1Y33dCUcZj.jpg?r=05d",
+     "url": "https://www.netflix.com/watch/82084904",
+     "duration_sec": 3216,
+     "air_date": "2026-11-13"
+    },
+    {
+     "number": 4,
+     "id": "82084905",
+     "title": "فليأكلوا الكعك",
+     "description": "تبلغ احتفالات \"أنيل\" و\"بازا\" ذروتها في منزل أجداده، حيث تستقبل التقاليد العائلية والملكية العروسين المتألقين في بداية فصل جديد ومشرق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSpv1WMpcm5RpS-pvvuRINux04qWtKvbYoII_XJhGq3seRW7fbLLSC9OF49RkBdHCugyN6kYni62adWBxIOGV3WkCZP6ZVSpk0T2LY_af8sRoqPRRy97LWNr.jpg?r=1e6",
+     "url": "https://www.netflix.com/watch/82084905",
+     "duration_sec": 2443,
+     "air_date": "2026-11-13"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:30:05+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "أنيل مدودا"
+  },
+  {
+   "name": "برينس بونيليلا \"بازا جيمس\" مغودوا"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:29:01+00:00"
 }

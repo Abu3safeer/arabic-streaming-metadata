@@ -1,49 +1,524 @@
 {
-  "platform": "NF",
-  "id": "80067942",
-  "url": "https://www.netflix.com/sa/title/80067942",
-  "type": "series",
-  "title": {
-    "ar": "Terrace House: Boys & Girls in the City",
-    "en": "Terrace House: Boys & Girls in the City"
-  },
-  "description": {
-    "ar": "تبدأ مجموعة جديدة مكونة من ستة أفراد من الرجال والنساء حياتهم تحت سقف واحد ولا يملكون سوى منزل رائع وسيارة، ولا يوجد نص كالعادة.",
-    "en": "A new set of six men and women start their lives together under one roof. All they get is a fabulous home and a car. As always, there is no script."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQfCNPJIEdThqbpsSW5rWKH-zAAVABaHFvunuNGPVCQKho1o9nv4zk5cbU8wgXzz-WFaWtCP9KEu3rVB9yshezoi0wHFgrnXA0lAVB-2FRmtXmny1rqErbVl9cJ6pY9laVAgPg.jpg?r=e21",
-  "backdrop": null,
-  "year": 2016,
-  "genres": [
-    "برامج تلفزيون الواقع"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "80067942",
+ "url": "https://www.netflix.com/sa/title/80067942",
+ "type": "series",
+ "title": {
+  "ar": "Terrace House: Boys & Girls in the City",
+  "en": "Terrace House: Boys & Girls in the City"
+ },
+ "description": {
+  "ar": "تبدأ مجموعة جديدة مكونة من ستة أفراد من الرجال والنساء حياتهم تحت سقف واحد ولا يملكون سوى منزل رائع وسيارة، ولا يوجد نص كالعادة.",
+  "en": "A new set of six men and women start their lives together under one roof. All they get is a fabulous home and a car. As always, there is no script."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQfCNPJIEdThqbpsSW5rWKH-zAAVABaHFvunuNGPVCQKho1o9nv4zk5cbU8wgXzz-WFaWtCP9KEu3rVB9yshezoi0wHFgrnXA0lAVB-2FRmtXmny1rqErbVl9cJ6pY9laVAgPg.jpg?r=e21",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABey4fU4gJjFYQ9IF2dxpnFht8UNTmpGtv5PXCcGGjkGayD9dbJevdtzWFch8Kdz_TelLDIoTtqKj0rhpxQYamI6uP41fnFcCGLyw.jpg?r=d29",
+ "year": 2016,
+ "genres": [
+  "برامج تلفزيون الواقع"
+ ],
+ "seasons_count": 2,
+ "episodes_count": 46,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "80070172",
+   "title": "موسم 1: جزء 1",
+   "episodes": [
     {
-      "name": "يو"
+     "number": 1,
+     "id": "80070051",
+     "title": "أولاد جدد، بنات جديدات، مدينة جديدة",
+     "description": "في أحد أيام الصيف الحارقة، ينتقل ستة غرباء في ريعان الشباب معًا إلى أحد المنازل ويبدأون حياة درامية مُرتجلة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTUNJdd8sO1y8oc_v6ehLgrLeqNExsfl_Dk1bi4aU4OzWUx5LoXbNU-rG-rMU7Rqp3eOovcfnyuXN-XGM4EmlVKVTC6PK3j7dS2NpWOmoYiXqKfg4PRrGP3_.jpg?r=231",
+     "url": "https://www.netflix.com/watch/80070051",
+     "duration_sec": 1701,
+     "air_date": "2016-04-01"
     },
     {
-      "name": "رينا تيرندل"
+     "number": 2,
+     "id": "80070052",
+     "title": "ثلاث فِتَن",
+     "description": "يرتدي الجميع ملابس السباحة بعد تناول الغداء ويتوجهون إلى حمام السباحة. ويشعر الفتيان بالإثارة لارتداء الفتيات ملابس السباحة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUqP0VoQTMUZNY9gwbD2kyNl-VeKkVjMi_TtpXyWomnqTNBwX1Ah2nH_fJ4ShoIXDNWaUeINR2-VAl-9fGCwxnXlCcpcgyMdmFdR-DE3HDjfsa6yTXX8Sl6x.jpg?r=f7d",
+     "url": "https://www.netflix.com/watch/80070052",
+     "duration_sec": 1789,
+     "air_date": "2016-04-01"
     },
     {
-      "name": "ريوتا ياماساتو"
+     "number": 3,
+     "id": "80070053",
+     "title": "شرطة الأحلام",
+     "description": "يحتفل الشركاء في الغرفة للراقص النقري \"يوكي\" بعيد ميلاده. ومع ذلك، تتسبب كلماته القاسية في بكاء كلٍ من \"ميزوكي\" و \"يوريكو\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABY-EQCYGHN-atjrEQlZ4_fjSAkO4kCPpFk5QCBbO6Ei0i1DeDDPP3c3Xw_oB5HLvY7jbXRjPD6uTdHP1IgU9_dw2SQe7l-HwMeNtc01iQiyon4Diiz2gCBGL.jpg?r=43d",
+     "url": "https://www.netflix.com/watch/80070053",
+     "duration_sec": 1945,
+     "air_date": "2016-04-01"
     },
     {
-      "name": "يوشيمي توكوي"
+     "number": 4,
+     "id": "80070054",
+     "title": "في دموع من جديد",
+     "description": "يخرج \"ماكوتو\" و \"مينوري\" لتناول العشاء بمفردهما، وتطلب \"يوكي\" من \"يوريكو\" الخروج في موعد، لكنها احتست الكثير من النبيذ. فماذا ستقول؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVVU5a06R4vs6N902F85VQfhMndSoPSEnAk2ThIW-Bnss7WetFw8zegN6VZwYdpT0J43pkmWvH6e9KGWJ7PAqey5Sqt7ADCSE9fQHPvnwSv2LJv19USHx3Xh.jpg?r=bab",
+     "url": "https://www.netflix.com/watch/80070054",
+     "duration_sec": 1971,
+     "air_date": "2016-04-01"
     },
     {
-      "name": "أزوسا بابازونو"
+     "number": 5,
+     "id": "80070055",
+     "title": "إيني ميني مايني مو",
+     "description": "يزلزل المنزل بإعلان \"تاتسويا\" اصطحاب كل فتاة من الفتيات الثلاثة في موعد غرامي هذا الصيف، بينما يطرأ أمر ما لدى \"مينوري\" و \"ماكوتو\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeaWZ8JL_6gSBM6-g9Dk1TRNYk6rGus9_3CRztOtIWbB87GLmRdRMPN71Lk6xtGOE0yceVZQxTRsMKUKHrbkGO-YpqLgGoiZbA0U52q-UrS6W5_EoU8rFqUo.jpg?r=b77",
+     "url": "https://www.netflix.com/watch/80070055",
+     "duration_sec": 1624,
+     "air_date": "2016-04-01"
     },
     {
-      "name": "ايومو موتشيزوكي"
+     "number": 6,
+     "id": "80070056",
+     "title": "إخفاق كبير",
+     "description": "يعلن \"تاسويا\" أنه سيخرج مع الفتيات الثلاث جميعا.\"ميزوكي\" أولاً ثم \"يوريكو\" ولكن موعدها يثير الكثير من الأحداث.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWk6nJIxPnXvX6QcCw69GLB12-IM_fQA49q0M4eyDAr3tF7EJEmfy2NyKiz1kBOviBI9h3vsE9ntzXzKFQHPDKrHshzPz-Q85nVoZbJ6DeP1L-uIShqr4gFA.jpg?r=0a0",
+     "url": "https://www.netflix.com/watch/80070056",
+     "duration_sec": 1733,
+     "air_date": "2016-04-01"
     },
     {
-      "name": "كنتارو إيتو"
+     "number": 7,
+     "id": "80070057",
+     "title": "يظهر على حقيقتة",
+     "description": "يغضب \"ماكوتو\" من \"تاتسويا\" بسبب تصرفاته ولكنه لم يُظهر أي علامات ندم؛ مما ينتج عنه وضع ينذر بالخطر في غرفة الصبي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWJE-vIaNpvg4AF2m27Aw0qwm0j5lPmAv0MfaFOv_pcHKH9CYDh41fu3LwDtn2s8GAZExkaNuhPn-cZcwJASmfSS3F2vr20w9MuvPMbVE4plcYjb9Fw8-9Zv.jpg?r=28b",
+     "url": "https://www.netflix.com/watch/80070057",
+     "duration_sec": 1834,
+     "air_date": "2016-04-01"
+    },
+    {
+     "number": 8,
+     "id": "80070058",
+     "title": "بجانب المسبح في منتصف الليل",
+     "description": "تفقد \"مينوري\" اهتمامها عندما ترى تصرفات \"ماكوتو\". يفكر \"تاتسويا\" في ثلاث فتيات لاتخاذ قرار بشأن من ستصبح حبيبة له.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeKL4Wsx6eX4nn3afS_5-zxUBl6zYhRMKB7YaJIC5hOmfwW_67FRc9-DbYDyoJvyu5_jmNGFXu1eo5b3SlY45hyPQB30NRsaVg0O73To2aBNYNIhhdvOxZpx.jpg?r=281",
+     "url": "https://www.netflix.com/watch/80070058",
+     "duration_sec": 1652,
+     "air_date": "2016-04-01"
+    },
+    {
+     "number": 9,
+     "id": "80070059",
+     "title": "يا له من يومٍ جيد!",
+     "description": "يخرج \"تاتسويا\" مع \"مينوري\" في موعد ثانٍ ويبوح لها بمشاعره ويخبرها أنها ليست مضطرة للرد الآن، بينما يحمل \"ماكاتو\" هدية لـ\"مينوري\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYngFCetiDOHmtk7v71EMfxZpCVsvqaRVSnOfeSnZQWtDln3dvnj5pIgPhqrVz2DpcXo-XgZbqC_p-Qjh7IEKBXRw-ildtx-hA6-FW30gr0J3k9q-PfiK7Jb.jpg?r=143",
+     "url": "https://www.netflix.com/watch/80070059",
+     "duration_sec": 1534,
+     "air_date": "2016-04-01"
+    },
+    {
+     "number": 10,
+     "id": "80070060",
+     "title": "قبل أن يلفظ الكلمات...",
+     "description": "لم تتمكن \"يوريكو\" من نسيان صديقها السابق فاتصلت به لتقابله. في هذه الأثناء تبوح \"مينوري\" بمشاعرها لـ \"ماكاتو\" بعد أن قدم لها هدية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdJcZ9k47hlx-uC9F5FurEFc2OImNJu-Ufx2WRRGtQ5CBXCEeVZbpK9ykTHCnhtC_d8I0aKdrkAsOtnYUh8ISz0UzF1RzuKKz3zTwBSkeZn94YFqsrac5qo4.jpg?r=2d1",
+     "url": "https://www.netflix.com/watch/80070060",
+     "duration_sec": 1487,
+     "air_date": "2016-04-01"
+    },
+    {
+     "number": 11,
+     "id": "80070061",
+     "title": "وَلد من ولاية قوس قزح",
+     "description": "في حفل جوائز الفتيات، يقابل \"تاتسويا\" و\"مينوري\" العضوة السابقة \"سيينا\" التي تشجع علاقتهما الوليدة، ويصل عضو جديد من الخارج.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZV0S9rNNu_zm2WAcCSqo21sgZIgUXOueBjmLJlmq8bRPIM3Fvp89vu1leQdMWC7LgFPeHagPqXtwi6P48HBbXZIZ8yXaGGLUv7rxAZu4gHlQa0ORl1L8H-S.jpg?r=573",
+     "url": "https://www.netflix.com/watch/80070061",
+     "duration_sec": 1874,
+     "air_date": "2016-04-01"
+    },
+    {
+     "number": 12,
+     "id": "80070062",
+     "title": "هل هي فقط أفضل الثلاثة؟",
+     "description": "يطلب \"تاتسويا\" أخيرًا من \"مينوري\" أن تصبح صديقته الحميمة، فما سيكون ردّها؟ ويطلب المستجد \"أرمان\" من \"ميزوكي\" أن يخرج معها في موعد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYf_cNxKyi40NTh5HBDhiAdivGFyt5Dl7Uw2t8B5-Ne8FAOVa2uz26vzzql5MTKYY7AlSL7Dh54Qfk0kxXQ-t5tvDi9yoJYgBb2kUvSfj2v0-MZSp7LRD2Xy.jpg?r=d36",
+     "url": "https://www.netflix.com/watch/80070062",
+     "duration_sec": 1865,
+     "air_date": "2016-04-01"
+    },
+    {
+     "number": 13,
+     "id": "80070063",
+     "title": "من الذي سينجو؟",
+     "description": "تعترف \"يوريكو\" بمشاعرها لعشيقها السابق قبل مغادرة السكن، فماذا كان رد عشيقها السابق؟ ويتحمّس الفتية كثيرًا مع وصول عضوة جديدة للسكن.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcpzrVsO8An0x86STlAWC3db_Es_xfHx-Nepc4HcIy5_ZfFL5wLuJ1L48ZrWMgWqDMfGuSmkJUaUyqHTZOaLX-MFN1_vfc4hvLAjGcCwvNiCalJ-8qdbOA73.jpg?r=272",
+     "url": "https://www.netflix.com/watch/80070063",
+     "duration_sec": 1710,
+     "air_date": "2016-04-01"
+    },
+    {
+     "number": 14,
+     "id": "80070064",
+     "title": "الجبان",
+     "description": "يتحمّس \"أرمان\" و \"يوكي\" لوصول \"أريسا\" إلى السكن فهي من \"النوع الذي يفضلانه\"، وتجد \"تاتسويا\" و \"مينوري\" صعوبة في أخذ الخطوة التالية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbs6a49gZbcbAFBStweZcbeDitTGLhDBAqHAmsI918ll3sIEfZnLSbPe5455nzNCFQkb0y_xgey52J-zl7OjgtKHSa0BULeB1cCKc4zifDUW4g01HZ7nlGp6.jpg?r=127",
+     "url": "https://www.netflix.com/watch/80070064",
+     "duration_sec": 1738,
+     "air_date": "2016-04-01"
+    },
+    {
+     "number": 15,
+     "id": "80070065",
+     "title": "مثيرة من أجل غيري",
+     "description": "ترتقي قبلة بعلاقة \"تاتسويا\" و \"مينوري\" إلى المستوى التالي ويخرج \"أرمان\" و \"أريسا\" في موعد لكن \"ميزوكي\" تكن المشاعر لـ \"أرمان\" أيضًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeirpVU6dw728DWTViRizIKYbnYBz2GXcjvv9W5LMDh81nu791q8Uz1Ze4nGD5SSwPjklevoCBhVS6pshTeDKL-wFwpRR7xOF30mA31nvPDbHqv559OotXcf.jpg?r=2ae",
+     "url": "https://www.netflix.com/watch/80070065",
+     "duration_sec": 1478,
+     "air_date": "2016-04-01"
+    },
+    {
+     "number": 16,
+     "id": "80070066",
+     "title": "التعويذة السحرية \"كوسكو\"",
+     "description": "تتقرّب \"أريسا\" من \"أرمان\" بعد تجربة الكثير من المواعيد الغرامية. ويحاول \"يوكي\"، المتأمل في دعوة \"أريسا\" للخروج، جاهدًا جذب انتباهها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSXdTn1-p9O3lx1fo5BRQcZIqg7oP1eOg61a9qbN8o23XhYhAlqYwTtd-IdJWMIoH1W-jnQMMsZK9G_VQNezJjaiaHSO3bOU6xiVIQRkIaonkHf4f3XUMcBP.jpg?r=f2f",
+     "url": "https://www.netflix.com/watch/80070066",
+     "duration_sec": 1554,
+     "air_date": "2016-04-01"
+    },
+    {
+     "number": 17,
+     "id": "80070067",
+     "title": "أيّ مكان لأجلك",
+     "description": "يجهّز \"أرمان\" والآخرون غرفة يابانية الطراز لـ \"مينوري\" و \"تاتسويا\"، وتتعهد \"أريسا\" بأنها سترافق \"آرمان\" إلى أي مكان إن فاز في مباراته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdumgn1Kop05eUAACt6_oTf6Z1JMrH_i3jOT_0Mt1EiZAIa6jz1LOaCf1yWRAAhZwWq4_WxQyRyxgRUvR0u1xmyccZr-hCzyAlFBjq0O_isLA6u2Z5NqTywg.jpg?r=61a",
+     "url": "https://www.netflix.com/watch/80070067",
+     "duration_sec": 1620,
+     "air_date": "2016-04-01"
+    },
+    {
+     "number": 18,
+     "id": "80070068",
+     "title": "أسوأ موعد غراميّ على الإطلاق",
+     "description": "تعترف \"مينوري\" بمشاكل علاقتها مع \"تاتسويا\" لأختها الكبرى \"كورومي\"، والتي تستعلم من \"مينوري\" إذا كانا قد مارسا جنس المصالحة أم لا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRfqV8u5LEzmQ3HwAffmROMy2PpKza9h4tmsryrmfyYuN-aIqRSPXe6lBIMtPWVsseumZKccGvUnFFiQsN7Iha8Ck86k0m13WB1dKzdJ064yNA6CAB7ophMa.jpg?r=ecb",
+     "url": "https://www.netflix.com/watch/80070068",
+     "duration_sec": 1801,
+     "air_date": "2016-04-01"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:27:58+00:00"
+   ]
+  },
+  {
+   "number": 1,
+   "id": "80098302",
+   "title": "موسم 1: جزء 2",
+   "episodes": [
+    {
+     "number": 19,
+     "id": "80094988",
+     "title": "كابوس عيد الميلاد",
+     "description": "يخرج \"آرمان\" و \"أريسا\" في موعد عشاء في عيد الميلاد، ويمسكان بيد بعضهما ويستمتعان بأضواء العيد، ثم يعترف \"آرمان\" بمشاعره لـ \"أريسا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWYNPVU8SfB92rKmRn5HvkZjZ4LZdTs5s2ogXIQYerBcPVEQxVdHtEu7khunsGHeRFmJfF61Ux4tnxvH6gl-xotKrjI4KgHgrVQcFhSGq_oDXmUSybrjlUWY.jpg?r=de7",
+     "url": "https://www.netflix.com/watch/80094988",
+     "duration_sec": 2015,
+     "air_date": "2016-10-15"
+    },
+    {
+     "number": 20,
+     "id": "80094989",
+     "title": "ذو المقصات",
+     "description": "تشتعل الإثارة عندما يستقبل \"تيراس هاوس\" عضوين جديدين، لكن يتسبب حادث في نشوب صدام بين \"ناتسومي\" و \"مينوري\" عند وصول \"ناتسومي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfmdIlq6OV_gclWWrOiWws50XoDO-4sJEX0FaERMeFI-eIm8bZjyY8zW98E4yPcI9oUD3Y0sEzve8Id5mK8lJxyXDE7lvVJlsE8cV0fAV7FLM7_LD5A_uED3.jpg?r=a63",
+     "url": "https://www.netflix.com/watch/80094989",
+     "duration_sec": 1867,
+     "air_date": "2016-10-15"
+    },
+    {
+     "number": 21,
+     "id": "80094990",
+     "title": "قضية سلطانية الأعشاب",
+     "description": "تدعو العضوة الجديدة \"ناتسومي\" \"أرمان\" للخروج إلى الشاطئ في صباح أحد الأيام. ولاحقًا، يعد \"آرمان\" سلطة أسماك تُدعى \"بوكي\" لـ \"أريسا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXQpXPo1SUDBlxWsdj7meBg-XinRCMlsg9PjvyL9m1Uav0dW9DKl7udUb0bC7yI_Lby5j9r60615i-1Dd0ns5BlgXYmblxIfEhZk553ceN9dWefZ6JcK0xy4.jpg?r=4f3",
+     "url": "https://www.netflix.com/watch/80094990",
+     "duration_sec": 1988,
+     "air_date": "2016-10-15"
+    },
+    {
+     "number": 22,
+     "id": "80094991",
+     "title": "قضية اللحوم",
+     "description": "يكتشف النزلاء في إحدى الليالي أن الطعام في المنزل قد نفد، فتقترح \"مينوري\" تناول لحم \"واغيو\" البقري الفاخر الذي حصل عليه \"تاتسويا\" كهدية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSN3OtiTqnG5D0MmnlyOTVDnQfhbhdDqXZYwpwuap0Tq-FlvG8oVLRNGfIgZVdOIm1jJXpcpxINaaS8wEFIhYd04mpyfyj-uMZnl3GrFuT2C_waV9XQOhLbW.jpg?r=0c7",
+     "url": "https://www.netflix.com/watch/80094991",
+     "duration_sec": 2006,
+     "air_date": "2016-10-15"
+    },
+    {
+     "number": 23,
+     "id": "80094992",
+     "title": "لا فائدة من البكاء على اللحم",
+     "description": "يغضب \"تاتسويا\" من زملائه في المنزل لتناولهم قِطع اللحم الخاصة به دون استئذانه، وتأتي شقيقة \"مينوري\" الكبرى للزيارة وتتفاهم معه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc-zpEruDPQSjl-SM728LN-M_TOp1zYy7bHkEX_A6UPu8fgmzl39NYDj0Ec6oQAjRP1GKlU8B6B4TRz3NgNdRJbC8Gtg4lVrZoZXuBPcGwIQaMuutF8Ceet5.jpg?r=d4a",
+     "url": "https://www.netflix.com/watch/80094992",
+     "duration_sec": 2333,
+     "air_date": "2016-10-15"
+    },
+    {
+     "number": 24,
+     "id": "80094993",
+     "title": "فتاة جديدة في المدينة",
+     "description": "يغادر \"تاتسويا\" و \"مينوري\" المنزل كحبيبين بعد سبعة أشهر، وتكتشف الفتاة الجديدة بعد وصولها مباشرةً أنها صارت محور حبّ الشباب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABauN7dqN5z6GQl6NL6xRoXq3OOmFKQj3aqpgH3uengYWgYKhzeX6d_9sLqGQK2_WO24YuVZm29fWPPaVN6L9odx1Nnhbns7UvhRoRHM58C-7smBEnOhuQtVA.jpg?r=e9e",
+     "url": "https://www.netflix.com/watch/80094993",
+     "duration_sec": 1897,
+     "air_date": "2016-10-15"
+    },
+    {
+     "number": 25,
+     "id": "80094994",
+     "title": "الرجل المثالي في المدينة",
+     "description": "ينتقل طالب الهندسة المعمارية الطموح \"يوتو هاندا\" إلى المنزل بعد وصول \"ميساكي\"، وينوي إكمال دراسته في جامعة \"هارفارد\" ويجذب انتباه الفتيات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdzTFCg0A9AuSU5QfUc5wfKKpjYS9IJibR4BOkpKMBT3HLWZCLTZYQymX3RpWfCRLeES7-zeLoEFImSiyLEaPdA9diigBW3UgAvIX2mP9u52pEJxvdw9h6LH.jpg?r=1d8",
+     "url": "https://www.netflix.com/watch/80094994",
+     "duration_sec": 1868,
+     "air_date": "2016-10-15"
+    },
+    {
+     "number": 26,
+     "id": "80094995",
+     "title": "الحب في الأجواء",
+     "description": "يبدي \"هيكارو\" اهتمامه بزميلة السكن الجديدة \"ميساكي\"، ولا يخفي انزعاجه عندما تتحدث عن عشيقها السابق. ولاحقًا، عندما يكونان بمفردهما...",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZy57_05NcdtdGIZxz0FGhkmcyULTWlqp8IGsWuXxSkNSx-L1Z_a3wDpIMUx67KTt_QZSvzF7v6TIERmr2O86V4AGsTcPgUBEtucFZSYGhB0U2OvsOO-6eyq.jpg?r=136",
+     "url": "https://www.netflix.com/watch/80094995",
+     "duration_sec": 1821,
+     "air_date": "2016-10-15"
+    },
+    {
+     "number": 27,
+     "id": "80094996",
+     "title": "أبتسمُ دائمًا وأنا معك",
+     "description": "يصحب \"هيكارو\" \"ميساكي\" في جولة رومانسية على الدراجة النارية إلى الشاطئ، وتخبر \"ميساكي\" \"ناتسومي\" أنها تمنّت لو دام الموعد إلى الأبد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABViM60kpk_08UMKKNR8UGJkszy38gj3EbMvG3h3X22nUr-VBuXwfNZKZ2YmlY8jh726Yir5agVvv8XStSKNJPuuJnxE1Tly1Cy1DV1IX8GU4LDiFzT9fH1qR.jpg?r=c81",
+     "url": "https://www.netflix.com/watch/80094996",
+     "duration_sec": 1776,
+     "air_date": "2016-10-15"
+    },
+    {
+     "number": 28,
+     "id": "80094997",
+     "title": "بكاء، بكاء، بكاء",
+     "description": "يعِد \"يوتو\" بالذهاب إلى الصيد مع \"ناتسومي\" لكنه يغير رأيه ويصارحها بعدم إمكانه الذهاب بسبب صديقته الحميمة فتبدأ \"ناتسومي\" في البكاء.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYtFeYfW-hyvPAsmBtsfd07mA5qG0kwhqWtnCkKnskSJi6CLHy3ZCMGbvKpYnsi1NzZWcNln59ao025lviO_PxR019hHQ5hbPiNe_FFrYlGgLAEJT1Nft0Df.jpg?r=565",
+     "url": "https://www.netflix.com/watch/80094997",
+     "duration_sec": 2133,
+     "air_date": "2016-10-15"
+    },
+    {
+     "number": 29,
+     "id": "80094998",
+     "title": "كابوس رداء النوم",
+     "description": "تنضم طالبة المدرسة الثانوية \"ريكو\" الفائزة في مسابقة ملكة جمال وطنية إلى المجموعة، ثم تصادقها \"ميساكي\" وتتبادلان الحديث عن \"هيكارو\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZVBhr_arKXRn1zu6h8f-6LgBLFek_Xi34SaNI2a1mmsuNmWHcaymWqaq1Uzg4yjsEmgjMtkm--AAb-ZjiGK95GfwP7NCsy-0WUNZCCuMf_3126m1fU9piD6.jpg?r=ddb",
+     "url": "https://www.netflix.com/watch/80094998",
+     "duration_sec": 1919,
+     "air_date": "2016-10-15"
+    },
+    {
+     "number": 30,
+     "id": "80094999",
+     "title": "قرار الفتاة في الحب",
+     "description": "تعلّق \"ناتسومي\" على ملابس النوم التي اشترتها \"ميساكي\" تماشيًا مع ذوق \"هيكارو\" فيندلع بينهما شجار، وينحاز \"يوتو\" ضد \"ناتسومي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSrYNZgDJikhPZJVg3Dv0sfkIRbL8syh00OwHExdQUWON0AlWGR57Dpbcdmvw8uCZe00JDxVk1f-mZ6qPaRZ7cJk7Rqr4YtBop2OFjFk4AAjZZG6OKrSgMQ5.jpg?r=500",
+     "url": "https://www.netflix.com/watch/80094999",
+     "duration_sec": 1711,
+     "air_date": "2016-10-15"
+    },
+    {
+     "number": 31,
+     "id": "80095200",
+     "title": "ناتسومي وفويومي",
+     "description": "تعترف \"ميساكي\" بمشاعرها لـ \"هيكارو\"، وتقول شيئًا في تلك الليلة يُثير غضب \"ناتسومي\" بشكل لا يصدق، وتدفع ثمنًا باهظًا لذلك في النهاية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZeMcDe9kYwbooNpOmABPKR62Hq56lc5oBtzPIXj4JdM5p3knN5TxuTzjen4OY_2elXKJ0Wu50iCF7WF6U9eYgKPpEyOAXoiakOEnLOzwQOQvCUa0Oakl91-.jpg?r=540",
+     "url": "https://www.netflix.com/watch/80095200",
+     "duration_sec": 1936,
+     "air_date": "2016-10-15"
+    },
+    {
+     "number": 32,
+     "id": "80095201",
+     "title": "هلّا رقصنا \"رقصة لاثنين\"؟",
+     "description": "يُصدم بقية الأعضاء عندما يُعلن \"هيكارو\" فجأة أنه سيغادر المنزل برفقة \"ناتسومي\"، وتتحدث \"ميساكي\" معه على انفراد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZSNjjFkSQ-8zsAUqoumqvL1-fVOjBNMHVGsAfpWOKOevNWBmL53G8EBA1L-NMLHW0TwG4C4oAMKH8PJWkHqDiwd0d9lCOc6BsSq65ubZILnAXLthB_ml4JN.jpg?r=5ed",
+     "url": "https://www.netflix.com/watch/80095201",
+     "duration_sec": 1692,
+     "air_date": "2016-10-15"
+    },
+    {
+     "number": 33,
+     "id": "80095202",
+     "title": "الغطسة الأولى في المسبح",
+     "description": "يعِد \"هاياتو\" بالخروج في موعد غرامي مع \"ريكو\"، لكنها تقلق لأن سنّها صغير جدًا بالنسبة إليه، وتقع مفاجأة غير متوقعة في حفل الترحيب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVx1Wg4y0g3lkBXhHIQBY_dsYVGuZ0jQRaPKh-xhGp6mF7lAIJIbB8piRjrvMCQ59jkgtnFc0dLSdd_FuLK5keKw_kHLlnePayObzMRm5wpDGe_2XJ2wAIRf.jpg?r=e13",
+     "url": "https://www.netflix.com/watch/80095202",
+     "duration_sec": 1981,
+     "air_date": "2016-10-15"
+    },
+    {
+     "number": 34,
+     "id": "80095203",
+     "title": "هامبورغ × هامبورغ",
+     "description": "تسأل \"ريكو\" \"هاياتو\" إن كان يعتبرها غير ناضجة لكنه يطمئنُها ويقرران التوجه إلى \"تسوكيجي\" في موعد ثانٍ لهما ويشارك \"أرمان\" في مهرجان.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa-RrU9yR454KcJqdN8px-pGaiS5gQoIt12hC1oysMdtBtwWGpecmm379_Nn2usdaaPlW4YJFQZzouG-g6KqP9uoIsnap_T8dLDOTl-3wEVYiDAeVcuBsTKs.jpg?r=db1",
+     "url": "https://www.netflix.com/watch/80095203",
+     "duration_sec": 1814,
+     "air_date": "2016-10-15"
+    },
+    {
+     "number": 35,
+     "id": "80095204",
+     "title": "وداعًا أيها الرجل المثالي",
+     "description": "تحلّت \"موموكا\" بالشجاعة وسألت \"أرمان\" الخروج إلى الشاطئ، ويستمتع \"هاياتو\" و \"ريكو\" بموعدهما في \"تسوكيجي\"، بينما يتخذ \"يوتو\" قرارًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQcJgW2aCCWaAdKbRIcuR4axDxcj0u54RKRWq0fPjx0DzhkTS7bqLOy3oU-t2J31Yfbw-6nkyUF8oM5pfb3XdlYOTBrYFN-u8CkrlMd1ZrPvCG0OGyYNgLMd.jpg?r=259",
+     "url": "https://www.netflix.com/watch/80095204",
+     "duration_sec": 2235,
+     "air_date": "2016-10-15"
+    },
+    {
+     "number": 36,
+     "id": "80095205",
+     "title": "شطيرة بايرنز",
+     "description": "يصل \"يوكي\" إلى المنزل بعد مغادرة \"هاندا\" بقليل، وهو حسن المظهر وطويل القامة وعلى نمط \"ريكو\" من الرجال، لكنه يضع عينيه على فتاة أخرى.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXpUJfAsYLq_3UbpYK-aEgsKWN530Sgq1xQmF1BKCC_mRnmPasL5c6v6GHyf7QhEIZyLEXqp9jP_BmZz1HUhGmKg9p7WfBi4gD_6C6Ms3E1-PQ60ekuBJe2r.jpg?r=1e2",
+     "url": "https://www.netflix.com/watch/80095205",
+     "duration_sec": 1845,
+     "air_date": "2016-10-15"
+    },
+    {
+     "number": 37,
+     "id": "80116702",
+     "title": "تمهّلْ في وتيرة حبّك",
+     "description": "وضع \"يوكي\" عينه على \"ميساكي\" منذ انتقاله ويطلب منها الخروج في موعد، بينما تُفصح له \"ميساكي\" عن مشاعرها غير المتبادلة نحو \"هيكارو\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTjq_JQFw-KO6iYhgfD3IqKy_GQKVXZQWkB3H_zluVHbf7avwJ5NmfxWsYmn1_gK8FvUPMPvIhTA8XmwbIjV5tHwq55OiiDZQxPPtO_8Qr-2ZxGu0bUbOtaQ.jpg?r=48b",
+     "url": "https://www.netflix.com/watch/80116702",
+     "duration_sec": 1917,
+     "air_date": "2016-10-15"
+    },
+    {
+     "number": 38,
+     "id": "80116703",
+     "title": "السرعة في الاعتراف بالحب",
+     "description": "تحاول \"ريكو\" تصفية الأجواء مع \"هاياتو\" بعد انتهاء موعدهما الغرامي بشكلٍ محرج، بينما تواجه \"موموكا\" منافسة مصيرية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV03YHAhPuATZ_sqQR6Csu6UwJ5WYlrxCQanCD8p3zVR6zvg-1-UMU572OyFghxA3kJZFfxgTL315vgb_2uXs6wHGrSUo4ETWGtXd1cel4-sDSWKE5h_CdRH.jpg?r=b55",
+     "url": "https://www.netflix.com/watch/80116703",
+     "duration_sec": 1963,
+     "air_date": "2016-10-15"
+    },
+    {
+     "number": 39,
+     "id": "80116704",
+     "title": "فتاة الصواريخ تنغمس في الحب",
+     "description": "لا يستطيع \"يوكي\" تمالك نفسه ويعترف بحبه لـ \"ميساكي\" في حفل عيد ميلادها، وتسأله في الصباح التالي ما إذا كان يتذكّر ما فعله.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABceWJ9JzMAigPC5PFexLVdSXT2O9DsluPW-75GVM9CugPZYQ5_iLNXIqzibyC63iRJ8Ez4LnoDA17iheuSVVlg0gkMv8pYCDgJsM5NscrNciPAVcytOcxiqB.jpg?r=9ec",
+     "url": "https://www.netflix.com/watch/80116704",
+     "duration_sec": 1725,
+     "air_date": "2016-10-15"
+    },
+    {
+     "number": 40,
+     "id": "80116705",
+     "title": "حميمية منتصف الصيف",
+     "description": "سرعان ما تعترف الوافدة الجديدة \"ماساكو\" بحبها لـ \"هاياتو\" وتعِد بالطبخ معه، ويمضيان ذات ليلة بعض الوقت بمفردهما في المسبح.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcY2RXekpm29P8_vzk_5s09tAGXK6wLSOeYqAGDcvixOBO-ST6VDZ4MLlmlOQY6ViBKcfzHWsvxz2gB0a24OaebqDVF5819mFniLG9LTx-Xa6MeAL4fu4tUO.jpg?r=9c4",
+     "url": "https://www.netflix.com/watch/80116705",
+     "duration_sec": 2269,
+     "air_date": "2016-10-15"
+    },
+    {
+     "number": 41,
+     "id": "80116706",
+     "title": "حظ أوفر هذه المرة",
+     "description": "يبدأ \"يوكي\" رحلته الأولى مع \"ميساكي\" متجهين إلى \"يوكوهاما\"، حيثما انتهت قصة حبها فيما مضى... ويخبرها أخيرًا بما يشعر به تجاهها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTYFr1HYAvlxqZZyJvxiz-NSymrZILkHUG4zPC8v0_rVJcnguU9A_4X5KqWp1tk0p6u28q7Vavp3lOncWNgKs6RbWC6TS7exLBrgJTjeSWFpr2on3g1-pNMX.jpg?r=7c9",
+     "url": "https://www.netflix.com/watch/80116706",
+     "duration_sec": 1867,
+     "air_date": "2016-10-15"
+    },
+    {
+     "number": 42,
+     "id": "80116707",
+     "title": "فتًى هشّ، فتاة هشّة",
+     "description": "تشعر \"ماساكو\" بمشاعر أكبر تجاه \"هاياتو\"، وبعدما رأته مع \"ريكو\"، دعته للخروج في موعد، ويذهب \"أرمان\" للتزلج ليلًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRIhU4zigL-qUzDRzdul8WrJO0FTXPCff1p5kz9csLRirgOUAg-yfw0OXIHEwXnQLg6ZJAHd2lVtsKzV7ybtwFwZpDJhF22D8pKfny54a7AJFV0sE9YSVXFo.jpg?r=efc",
+     "url": "https://www.netflix.com/watch/80116707",
+     "duration_sec": 2135,
+     "air_date": "2016-10-15"
+    },
+    {
+     "number": 43,
+     "id": "80116708",
+     "title": "تبادَل القُبل وأخبِر",
+     "description": "ينتهي موعد \"ريكو\" و \"هاياتو\" لمشاهدة الألعاب النارية بشكل هادئ. ويقول أنه لا يراها كامرأة، ولكن هذا التصريح يبدو نتيجة طبيعية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQwtcZLsx1GO1-MTvJ_nZ7n-f-uXZe4NvTAgw7AEWeoxpWm9IBZnveR6bMuRJsT-Wq4OR7Wv3OmlpfUEqpn37ApsPe_ZuoBYri2FFWDx84X-cBRS4m8IHses.jpg?r=d7d",
+     "url": "https://www.netflix.com/watch/80116708",
+     "duration_sec": 2043,
+     "air_date": "2016-10-15"
+    },
+    {
+     "number": 44,
+     "id": "80116709",
+     "title": "ثمن الكذبة",
+     "description": "بالرغم من عدم تطور العلاقة بين \"ريكو\" و \"هاياتو\"، إلا أن زملاءهما في السكن يسألونهما لدى علمهم بأنهما تبادلا القبل بالفعل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaKqQx1HhvsXD0SX-WdncYVA7IrU8eSDGVRGZt2fd9mHbNc3hzxLuLDyh-sIZH0fruWtvJm_eyPhQ5L4jk1VylUINHPM28RncOJdiNDTQuMaoobCWIxsdLWF.jpg?r=8ce",
+     "url": "https://www.netflix.com/watch/80116709",
+     "duration_sec": 2171,
+     "air_date": "2016-10-15"
+    },
+    {
+     "number": 45,
+     "id": "80116710",
+     "title": "يومٌ خاص بريكو",
+     "description": "يواجه رفاق السكن \"هاياتو\" و \"ريكو\" بشأن الأكاذيب التي ذكراها عن علاقتهما، وتلتزم \"هاياتو\" الصمت في حين تتجه كل الأنظار إلى \"ريكو\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf2FQ9bC6E8aCSTOi9WoQH41du0jPCh6QQawrs8BCbvBwSpUsvDXdlG-R6gbA8fBqjnuIg8V8AcA41ZpQ6Mf2P4a0cYcMkENlPfR4keI17z6cYgTbkP5m-UE.jpg?r=536",
+     "url": "https://www.netflix.com/watch/80116710",
+     "duration_sec": 1768,
+     "air_date": "2016-10-15"
+    },
+    {
+     "number": 46,
+     "id": "80116711",
+     "title": "وداعًا للمنزل المصفوف في المدينة",
+     "description": "في حلقة الموسم الختامية وبعد أن حل المساء الذي سيشهد موعدهما، تستعد \"هاياتو\" لـلقاء \"ريكو\" في مطعمه، لكنها قد تتجه إلى مكانٍ آخر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABddmZnYObIGjNGlVlmyifrYHDfin29xMA73JqkwiRMvNukCi0ez9xu9FM8Ui7uaz25Q4fw-4cmYkWLSfkv4ovJh0_ofatpeIzEvGtI8S5eK0_3PLwDJsU6YF.jpg?r=a90",
+     "url": "https://www.netflix.com/watch/80116711",
+     "duration_sec": 1915,
+     "air_date": "2016-10-15"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "يو"
+  },
+  {
+   "name": "رينا تيرندل"
+  },
+  {
+   "name": "ريوتا ياماساتو"
+  },
+  {
+   "name": "يوشيمي توكوي"
+  },
+  {
+   "name": "أزوسا بابازونو"
+  },
+  {
+   "name": "ايومو موتشيزوكي"
+  },
+  {
+   "name": "كنتارو إيتو"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:28:28+00:00"
 }

@@ -1,58 +1,166 @@
 {
-  "platform": "NF",
-  "id": "82682338",
-  "url": "https://www.netflix.com/sa/title/82682338",
-  "type": "series",
-  "title": {
-    "ar": "عودة العميل كيم",
-    "en": "Agent Kim Reactivated"
-  },
-  "description": {
-    "ar": "عندما تُختطَف ابنة شخص يبدو عاديًا، يستعين بمهاراته القديمة في العمليات السرية للعثور عليها، ليجد نفسه في مواجهة أخطار لم يكن يتوقعها.",
-    "en": "When an unassuming dad's daughter goes missing, he dusts off his old black-ops skills to track her down — only to attract the wrong kind of attention."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABS_1Xm5FSyk0QMoQT25MOjZcxBRwU_UPSh0I3tAwNEnbMnLQkJXDQHbs4Uq6aNkaym28LPZiw_ltBxbrTn4W13aB33FOkS6m-sV8NTeLpmvoVD9sK5EpaQnsMfy2AoDAqrYGOA.jpg?r=624",
-  "backdrop": null,
-  "year": 2026,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "82682338",
+ "url": "https://www.netflix.com/sa/title/82682338",
+ "type": "series",
+ "title": {
+  "ar": "عودة العميل كيم",
+  "en": "Agent Kim Reactivated"
+ },
+ "description": {
+  "ar": "عندما تُختطَف ابنة شخص يبدو عاديًا، يستعين بمهاراته القديمة في العمليات السرية للعثور عليها، ليجد نفسه في مواجهة أخطار لم يكن يتوقعها.",
+  "en": "When an unassuming dad's daughter goes missing, he dusts off his old black-ops skills to track her down — only to attract the wrong kind of attention."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABS_1Xm5FSyk0QMoQT25MOjZcxBRwU_UPSh0I3tAwNEnbMnLQkJXDQHbs4Uq6aNkaym28LPZiw_ltBxbrTn4W13aB33FOkS6m-sV8NTeLpmvoVD9sK5EpaQnsMfy2AoDAqrYGOA.jpg?r=624",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYfJvbGNrSR4inOWLTv141lv-VFy5_gWvsN4HsMTvUBW3EqCjxtY4eW9YU75hRJuJ6Qu9iwJMkTLjKWoxB3P26ckP1SLGPVTbXtd.jpg?r=e51",
+ "year": 2026,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 10,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "82682339",
+   "title": "عودة العميل كيم",
+   "episodes": [
     {
-      "name": "سو جي-سوب"
+     "number": 1,
+     "id": "82682360",
+     "title": "حلقة 1",
+     "description": "\"المدير كيم\" هو موظف عادي يشغل باله أكثر من أي شيء آخر إصلاح علاقته بابنته \"كيم مين جي\"، إلى أن تختفي فجأة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZTAnaup9ak7b0qIixlCO3Urs7L8Kzj3ME0QGMuB9lifp-5m4uc6VTcwftNMNTaB4nc67lq-w9_GCIDEBpRD7RdnpUOPi3EkvzmvzjkuAHVTBav8V0Z-hjVP.jpg?r=378",
+     "url": "https://www.netflix.com/watch/82682360",
+     "duration_sec": 4117,
+     "air_date": "2026-06-26"
     },
     {
-      "name": "تشوي داي هون"
+     "number": 2,
+     "id": "82682361",
+     "title": "حلقة 2",
+     "description": "في سعيه المحموم للعثور على \"مين جي\"، يستعين \"المدير كيم\" بالمهارات التي اكتسبها عندما كان عميلًا سريًا متخصصًا في الإطاحة بأخطر الأعداء يُعرف باسم \"العميل كيم\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXmEgnPKPwx7FCgyrCRbj2a_AztsdN0LhPNyxtju6GsXv8wRBUFSJmfnlGf4KSf5bq5FXl4cVsqHKQDd4KuxKQBNHCGSck4m3ZKK3Qvo9iOdLin6ngUHngaW.jpg?r=797",
+     "url": "https://www.netflix.com/watch/82682361",
+     "duration_sec": 3796,
+     "air_date": "2026-06-27"
     },
     {
-      "name": "يون كيونغ هو"
+     "number": 3,
+     "id": "82682362",
+     "title": "حلقة 3",
+     "description": "في رحلة بحثه عن \"مين جي\"، يعيد المدير \"كيم\" التواصل مع صديقيه من الآباء والعملاء السرّيين السابقين، \"سونغ هان سو\" و\"بارك جين تشول\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABceTwljsvEjAmCh4GoPwak_9uDh8vAzAJ34FPtm9pMqBzB0ZH5MdigCJ5vSh9uU3oEgUQx3cNO6HrxcEFzE4-rR7GSyBd6gGhWLoDia4dDYhQNzTJEwPjcMa.jpg?r=56b",
+     "url": "https://www.netflix.com/watch/82682362",
+     "duration_sec": 3817,
+     "air_date": "2026-07-03"
     },
     {
-      "name": "جو سانغ يوك"
+     "number": 4,
+     "id": "82682363",
+     "title": "حلقة 4",
+     "description": "بسبب مجازفاته المتهورة، يصبح المدير \"كيم\" هدفًا لأعدائه القدامى والجدد. وعندما يشتدّ الخطر، يتدخل \"هان سو\" و\"جين تشول\" لإنقاذ الموقف.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXe0WCHChr9su4gkGLUtRv5JVYQmB-MCa77OeL-NEGTwDmPb9u8GJPzjetHVs9iF0qOSng73uUxjGETjEW8l3TNJW5VM3xCG1kmk3t9GlLiwmbZWOyMex9_K.jpg?r=a1f",
+     "url": "https://www.netflix.com/watch/82682363",
+     "duration_sec": 3760,
+     "air_date": "2026-07-04"
     },
     {
-      "name": "سون نا يون"
+     "number": 5,
+     "id": "82682364",
+     "title": "حلقة 5",
+     "description": "يتبادل \"المدير كيم\" اللكمات مع عميل معادٍ يلاحقه، قبل أن يكتشف أنه صديق قديم. وفي هذه الأثناء، تحاول \"مين جي\" الهروب بمفردها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABd2Wzrlxi46bPi17_A4ORn6KoMjO3FWm7ni7VS8FDDiC7gA3b_mHcNLvQCq__TtVGhACyzG34Kbbkommps10CysYu1j3iJ3sfCzIY7z4xJdpUUAEjB5nOjcW.jpg?r=842",
+     "url": "https://www.netflix.com/watch/82682364",
+     "duration_sec": 4127,
+     "air_date": "2026-07-10"
     },
     {
-      "name": "كيم سونغ-كيو"
+     "number": 6,
+     "id": "82682365",
+     "title": "حلقة 6",
+     "description": "تجد \"مين جي\" نفسها في مأزق صعب، حتى تتدخل العميلة الخاصة \"جونغ سانغ إيه\" في الوقت المناسب. وفي هذه الأثناء، تحاول \"مديرية المهام الخاصة\" استدراج \"المدير كيم\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQOI_C76YoQerGUR4qzi8Z_twQK3h4XAF99ltwU2UqAe51BUxNtgWLhtsfaDZ_4_VusM0m17Ezvp1VpwZZB_feLyDZZtbS1AyVbMU-Sc5b1ZlFDP85oiZ0tI.jpg?r=115",
+     "url": "https://www.netflix.com/watch/82682365",
+     "duration_sec": 4139,
+     "air_date": "2026-07-11"
     },
     {
-      "name": "لي جاي يونغ"
+     "number": 7,
+     "id": "82682366",
+     "title": "حلقة 7",
+     "description": "يلتقي المدير \"كيم\" و\"مين جي\" أخيرًا، لكن طريقهما إلى برّ الأمان لا يخلو من العقبات. وفي وقت لاحق، يجد المدير \"كيم\" نفسه مضطرًّا إلى اتخاذ قرار صعب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUcdS6-dMt0TPkon5goCahDGWkYjFBa_NIPJLplxQQn4chlykq-CBRkqC965ka1A8jWIKQ6yDrX0ZWZ-IY8oGO8AueFRMqE2JQ93jO5F3YyUrRUQFy3KaK32.jpg?r=ac3",
+     "url": "https://www.netflix.com/watch/82682366",
+     "duration_sec": 4147,
+     "air_date": "2026-07-17"
     },
     {
-      "name": "وون هيون جون"
+     "number": 8,
+     "id": "82682367",
+     "title": "حلقة 8",
+     "description": "يقع المدير \"كيم\" في الأسر ويتعرض للتعذيب، إلى أن تتدخل \"مديرية المهام الخاصة\" لتنفيذ مهمة أخيرة، بينما يضع \"غانغ تشان جو\" خطة للانتقام.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZCzrmesKUEqvn9Aec1S_GlmEOm7E9r5IjZ5S0yCIswhoPFvYMPEowPP-GDg_3cJ_1PCEs_ncXnFIUnVbi6VKw8ubwWWSjyIuy3SVY1mwpekJOPHEzU5_Br5.jpg?r=9aa",
+     "url": "https://www.netflix.com/watch/82682367",
+     "duration_sec": 4134,
+     "air_date": "2026-07-18"
     },
     {
-      "name": "بارك جين وو"
+     "number": 9,
+     "id": "82682368",
+     "title": "حلقة 9",
+     "description": "إثر فشل مهمة \"المدير كيم\"، يتحد الآباء العملاء الثلاثة مع \"سانغ إيه\" لتحدي الصعاب وشق طريق للنجاة من مأزقهم، لكن \"غانغ تشان\" يخفي في جعبته حيلة أخرى.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZOq2Gjx-Zht0Kvwd4ZByuSo_gX34M9Bp9RgsnBuWufhh2FrZakiCQ_vjcMGipGgUWvh4EM_rre7wwD0Bi47brOhqhzDy2Qe3nmeNaT8toTnfJ0FqNbH1E3O.jpg?r=421",
+     "url": "https://www.netflix.com/watch/82682368",
+     "duration_sec": 3699,
+     "air_date": "2026-07-24"
     },
     {
-      "name": "جو بوك راي"
+     "number": 10,
+     "id": "82682369",
+     "title": "حلقة 10",
+     "description": "بعدما يدفع \"غانغ تشان\" المدير \"كيم\" إلى حافة الانهيار، يجد نفسه مضطرًا إلى اتخاذ قرار حاسم مع \"هان سو\" و\"جين تشول\"... فهل يتمكن \"كيم\" من حماية \"مين جي\"؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSQZa4hDX6WMjv6CF5uStSQAxqNr1RHwCVOaJad29Qy9n-1BQSgCHLhg9EbBVOaq8aJDrAcSNgCBv2iPtKdWEnxoVQJLrpQDbUcHfbXMKYtXgv7kMJ7agLvr.jpg?r=c81",
+     "url": "https://www.netflix.com/watch/82682369",
+     "duration_sec": 4457,
+     "air_date": "2026-07-25"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:48:54+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "سو جي-سوب"
+  },
+  {
+   "name": "تشوي داي هون"
+  },
+  {
+   "name": "يون كيونغ هو"
+  },
+  {
+   "name": "جو سانغ يوك"
+  },
+  {
+   "name": "سون نا يون"
+  },
+  {
+   "name": "كيم سونغ-كيو"
+  },
+  {
+   "name": "لي جاي يونغ"
+  },
+  {
+   "name": "وون هيون جون"
+  },
+  {
+   "name": "بارك جين وو"
+  },
+  {
+   "name": "جو بوك راي"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:33:28+00:00"
 }

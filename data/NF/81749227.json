@@ -1,27 +1,55 @@
 {
-  "platform": "NF",
-  "id": "81749227",
-  "url": "https://www.netflix.com/sa/title/81749227",
-  "type": "series",
-  "title": {
-    "ar": "في حب نودلز الفاصوليا السوداء",
-    "en": "Jjajangmyeon Rhapsody"
-  },
-  "description": {
-    "ar": "تواكب هذه السلسلة اللذيذة التطور الشهي لـ\"نودلز الفاصولياء السوداء\" من أصولها الصينية إلى مكانتها في \"كوريا الجنوبية\" لكونها واحدة من أكثر الأطعمة المحببة والممتعة.",
-    "en": "This tasty series traces Jjajangmyeon's flavorful evolution from its Chinese origins to its status as one of South Korea's most beloved comfort foods."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABf6ViWVSK3KpL50pyOdrceJw5YTa-GH2y9Ts0EehACIbZx29KkmXK0isyR0_EGmMKucf2nmni0f-r0dvAOW8cj_gZLmfffiM1qQo.jpg?r=d67",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABW4vmQdwmMfJqQoyD2y1KeU3mf6044SEJ6e3CscCIY9pO3dAq2NqaxYOikj6wkJHE2nF84sgfLUFu0Wzbhw2mNgccHIL_AfSuQ6m.jpg?r=e74",
-  "year": 2024,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:50:41+00:00"
+ "platform": "NF",
+ "id": "81749227",
+ "url": "https://www.netflix.com/sa/title/81749227",
+ "type": "series",
+ "title": {
+  "ar": "في حب نودلز الفاصوليا السوداء",
+  "en": "Jjajangmyeon Rhapsody"
+ },
+ "description": {
+  "ar": "تواكب هذه السلسلة اللذيذة التطور الشهي لـ\"نودلز الفاصولياء السوداء\" من أصولها الصينية إلى مكانتها في \"كوريا الجنوبية\" لكونها واحدة من أكثر الأطعمة المحببة والممتعة.",
+  "en": "This tasty series traces Jjajangmyeon's flavorful evolution from its Chinese origins to its status as one of South Korea's most beloved comfort foods."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABf6ViWVSK3KpL50pyOdrceJw5YTa-GH2y9Ts0EehACIbZx29KkmXK0isyR0_EGmMKucf2nmni0f-r0dvAOW8cj_gZLmfffiM1qQo.jpg?r=d67",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABW4vmQdwmMfJqQoyD2y1KeU3mf6044SEJ6e3CscCIY9pO3dAq2NqaxYOikj6wkJHE2nF84sgfLUFu0Wzbhw2mNgccHIL_AfSuQ6m.jpg?r=e74",
+ "year": 2024,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 2,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81749228",
+   "title": "موسم 1",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81749229",
+     "title": "حلقة 1",
+     "description": "مَن يستطيع مقاومة رائحة صلصة \"الجاجانغ\" الشهية؟ فحصص الكوريين الجنوبيين منها تبلغ ستة ملايين يوميًا… هيّا نتناول \"التشاجيانغميان\" ونتلذذ بهذا الطبق الكوري المحبوب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU1ntvUg7HYUqbb6JlRNEVzzUTc-I_bI7YjdsJgqKmPAEhsKStBlFcsDmo0HWeWDwt5trC64Zp3jMJTJB_hDNHUfb-kCSvE5MvXWuHhYulN5lv-GwGAPrLCl.jpg?r=52a",
+     "url": "https://www.netflix.com/watch/81749229",
+     "duration_sec": 2920,
+     "air_date": "2024-02-08"
+    },
+    {
+     "number": 2,
+     "id": "81749230",
+     "title": "حلقة 2",
+     "description": "يقف الكوريون حائرين بين الثنائي \"جاجانغ\" و\"جامبونغ\"، لكن الطبق الأخير قد اكتسب شعبيةً بسبب التوابل… وليس هناك سوى خبير واحد ليكشف لنا أسرار نكهته الحارة التي تشعل الحواس.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVpgWjgu_lzenS09spzCWlE2uVacmkzArcyjOvnqBTb2TzG5bbflGh9E7SQvFYD3aU4E2OMJ3fhXnvzsO3Be3gsx6EQT_tWkN6JYAnxOidtYQYiOmSe5d6N5.jpg?r=12b",
+     "url": "https://www.netflix.com/watch/81749230",
+     "duration_sec": 2916,
+     "air_date": "2024-02-15"
+    }
+   ]
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:14:47+00:00"
 }

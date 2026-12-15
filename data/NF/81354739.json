@@ -1,58 +1,306 @@
 {
-  "platform": "NF",
-  "id": "81354739",
-  "url": "https://www.netflix.com/sa/title/81354739",
-  "type": "series",
-  "title": {
-    "ar": "حب جميل",
-    "en": "A Love So Beautiful"
-  },
-  "description": {
-    "ar": "تختبر فتاة مراهقة مغرمة تحديات الحب، رغم وقعه اللطيف على القلوب، ويتغيّر شكل علاقتها بجارها مع بلوغهما مرحلة النضوج.",
-    "en": "Love is as challenging as it is sweet for a smitten teen, whose relationship with her next-door neighbor transforms as they grow into adulthood."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRLSaTvh1IVWylspXDU-_Uw8mmN17nCp86G_9ukBakkp9Ts_ACayWbtQrgIwI4MAf87RGKw41hXwKSvPCmg3eOEB7Eg-QxwR0dIFhEtR0uNiHNKfb2ujC3vO0n1_1d5F4AsqmA.jpg?r=9a5",
-  "backdrop": null,
-  "year": 2020,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "81354739",
+ "url": "https://www.netflix.com/sa/title/81354739",
+ "type": "series",
+ "title": {
+  "ar": "حب جميل",
+  "en": "A Love So Beautiful"
+ },
+ "description": {
+  "ar": "تختبر فتاة مراهقة مغرمة تحديات الحب، رغم وقعه اللطيف على القلوب، ويتغيّر شكل علاقتها بجارها مع بلوغهما مرحلة النضوج.",
+  "en": "Love is as challenging as it is sweet for a smitten teen, whose relationship with her next-door neighbor transforms as they grow into adulthood."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRLSaTvh1IVWylspXDU-_Uw8mmN17nCp86G_9ukBakkp9Ts_ACayWbtQrgIwI4MAf87RGKw41hXwKSvPCmg3eOEB7Eg-QxwR0dIFhEtR0uNiHNKfb2ujC3vO0n1_1d5F4AsqmA.jpg?r=9a5",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWzb5hTdhOZKmQdVSBoOlaKdTLB_J5FvYj0AW2l0L9j-ne-nB1Xgbfd9EVR99pnWSq9Cm6SAZ_nXIF7rqP1Hnsxkd9zP30cUOHD-.jpg?r=873",
+ "year": 2020,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 24,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81354740",
+   "title": "حب جميل",
+   "episodes": [
     {
-      "name": "كيم يو هان"
+     "number": 1,
+     "id": "81357239",
+     "title": "رسالة حب",
+     "description": "لا تخجل \"شين سول آي\" من إعجابها غير المتبادل بجارها \"تشا هيون\". وذات يوم، تُراودها فكرة كتابة خطاب تُعبّر له من خلاله عن حبّها المثالي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWdHxCpzGjRdU4dLY5wQqx4ES23gYSHswIYG878V_1_cDTZmX3k5UIdFXhEf-2gJ7KhZGNBoRzyKviM9g56bJSb6MSa5aCOcxc3RCraSye0kBdCU-l2DhbsY.jpg?r=6e8",
+     "url": "https://www.netflix.com/watch/81357239",
+     "duration_sec": 1518,
+     "air_date": "2020-12-28"
     },
     {
-      "name": "سو جو يون"
+     "number": 2,
+     "id": "81357240",
+     "title": "في الكاراوكي",
+     "description": "يفوّت \"وو داي سيونغ\" تدريب السباحة قبل إحدى المسابقات من أجل سهرة كاريوكي ممتعة. وحين ترى \"سول آي\" الحزن في عيني \"هيون\"، تأبى أن تتركه وحده.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABW14SmBedZmsbPvMSlyuh5UGI3iIzIvIYo5sJhuhZr-N0yjc8DxgeWVhcE9P1TxIOazGdvSpL9V7cvWdPfKinGfCwGhvaVRnNaW4hsh-q9uA-oPikeO4gnk3.jpg?r=05b",
+     "url": "https://www.netflix.com/watch/81357240",
+     "duration_sec": 1366,
+     "air_date": "2020-12-31"
     },
     {
-      "name": "يو هوي هيون"
+     "number": 3,
+     "id": "81357241",
+     "title": "اصطحبني!",
+     "description": "تعلن \"سول آي\" أنها ستترشّح لمنصب ممثّلة الصف، وهو أمر يفاجئ أصدقاءها. وبينما يقدّم \"داي سيونغ\" الدعم لها، يخيّب \"هيون\" أملها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSetBERo8t4jNeapWp-7jeiBi9n_ODU5OeTOuJzh-l_7iN-RhV-1b448yVs-BVAxLvua4FBNdTDXdFZdCcWPUrE43C-3JkeR783hK0cVP-XAtFjizT17ZuyM.jpg?r=e4f",
+     "url": "https://www.netflix.com/watch/81357241",
+     "duration_sec": 1370,
+     "air_date": "2021-01-02"
     },
     {
-      "name": "جيونغ جين هوان"
+     "number": 4,
+     "id": "81357242",
+     "title": "يوم ميداني",
+     "description": "سعيًا وراء الجائزة المالية التي ستمكّنها من شراء هديّة لـ\"هيون\" في عيد مولده، تُكرّس \"سول آي\" كل طاقتها للفوز في المسابقة الرياضية المدرسية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXKlichHCvf62h37G8C5ulzrKgMWULy9A15oiGcoDWO13WFv0DQwUwPKubkkJjXlOyVs2x3nh4IP-cqEkH9_KPTdaV6c_wBoMPhPysPEar9f4Dxja8kwVQq_.jpg?r=880",
+     "url": "https://www.netflix.com/watch/81357242",
+     "duration_sec": 1405,
+     "air_date": "2021-01-04"
     },
     {
-      "name": "جو هاي جو"
+     "number": 5,
+     "id": "81357243",
+     "title": "مهرجان الأداء (تتخلله عبارة هيا يا عزيزي)",
+     "description": "يستعدّ تلاميذ الصفّ لتجربة أداء من أجل مسرحية المدرسة، وتحاول \"سول آي\" تمثيل قصّة رومانسية مع \"هيون\"، ولكن ليس من السهل إقناعه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQpCIzF0B4GH1q3MtQyvG_ss2Prdm6Z9j4J7IUHPrpk0VGCeLb87_rS4-u-blWJ2HLxnGGQuzt1a9nOe50IKGU-7B88KYLXJO-DzTiweNffxpvq_BOgtWIa4.jpg?r=17d",
+     "url": "https://www.netflix.com/watch/81357243",
+     "duration_sec": 1356,
+     "air_date": "2021-01-07"
     },
     {
-      "name": "يون سو-هيون"
+     "number": 6,
+     "id": "81357244",
+     "title": "إياك الرحيل",
+     "description": "بعد واقعة المسرحية، تبدأ \"سول آي\" في تجنّب \"هيون\" وتفكّر في اتخاذ قرار مهمّ. وللترويح عنها، يُعدّ \"داي سيونغ\" لها شيئًا مميّزًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRiKBJl4Wml46QsfrDMTUOe-STmJbMcK6r3fWwUT1bCdvZcJ7CrwdE-DOoiRJCgReQjwSMIUwYXvH6xQuRKnLD22R_l0WqOthhOBsLAqQYZLha4cV9KICGaA.jpg?r=ced",
+     "url": "https://www.netflix.com/watch/81357244",
+     "duration_sec": 1367,
+     "air_date": "2021-01-09"
     },
     {
-      "name": "تشو ريون"
+     "number": 7,
+     "id": "81357245",
+     "title": "لعبة الحقيقة",
+     "description": "يتحمّس \"جيونغ جين هوان\" بشأن تجربة أداء لمسابقة غناء تلفزيونية، فيطلب من أصدقائه الحضور لدعمه، وتقلق \"سول آي\" حين يقع شجار بين والديها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUDfKYGfZE38MwStOHGRFh9gNcWz0fgfXdA8GTCcxWz3y6e3cZzVHTtxQ4KPPb1eFf0NX3ZjuBg_-uScMXCM3MxK9VGSPcGEto4oSgn33mO1SQiGDIxlGZrw.jpg?r=82c",
+     "url": "https://www.netflix.com/watch/81357245",
+     "duration_sec": 1420,
+     "air_date": "2021-01-11"
     },
     {
-      "name": "كيم سونغ غون"
+     "number": 8,
+     "id": "81357246",
+     "title": "عيد ميلاد سعيد",
+     "description": "يوافق \"هيون\" على قضاء يوم السبت مع \"سول آي\"، التي تريد اصطحابه لمشاهدة فريق كرة القدم المفضّل لديه، ولكن سرعان ما يتعكّر مزاجه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABe-94JLFyAeLyCulpjjTdsTcNLpujn7sDiJAM1VNWjuZEPq9mSbsJJW3PC7c81NZPak2qjhE3Hm4nJGZAAliR80bVzplhEjnTIul_BmYwRdPSdR0AiefZWEP.jpg?r=dee",
+     "url": "https://www.netflix.com/watch/81357246",
+     "duration_sec": 1475,
+     "air_date": "2021-01-14"
     },
     {
-      "name": "سيونغ هاي مين"
+     "number": 9,
+     "id": "81357247",
+     "title": "يجب أن نتحدث",
+     "description": "تتسبّب ورقة اعتراف في شعور \"سول آي\" بعدم ارتياح نحو \"داي سونغ\"، لكنه يؤكد على أنها مزحة، فيما يحصل \"جين هوان\" على مساعدة لمواجهة المتنمّرين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZOQni6tKIMIkHlEe3Hxy9enMiXBeqWLsUFhWzFyoVxcOrjAJtmQBkOenv-CmtaGUvyom0KrMk-8I3FLcZ5Y_4SB6btG9vakV3tF8ONK1N4lbN0MOfBg0bcs.jpg?r=8ef",
+     "url": "https://www.netflix.com/watch/81357247",
+     "duration_sec": 1363,
+     "air_date": "2021-01-16"
     },
     {
-      "name": "بارك جي وون"
+     "number": 10,
+     "id": "81357248",
+     "title": "لا داعي للقلق. إم بي 3",
+     "description": "تنتشر الإنفلونزا في الأرجاء، فتقلق \"سول آي\" حين تُصاب بالسعال وتُرسَل إلى عيادة التمريض في المدرسة، ويعتني \"هيون\" بها على طريقته الخاصّة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYCem7PjdsB0fZiJGlVuHED4V-GxNk6K5aCa0d0wj_tvWPabtZ6ZRoD0sUvRa9ORC7aLH4U7FDAa_Pu67qyDxjh2TMsKnfhpaNz4siKPupUMgd1qG8RGWP3E.jpg?r=32b",
+     "url": "https://www.netflix.com/watch/81357248",
+     "duration_sec": 1302,
+     "air_date": "2021-01-18"
+    },
+    {
+     "number": 11,
+     "id": "81357249",
+     "title": "عيد ميلاد مثلج",
+     "description": "يقترب موعد عيد الميلاد المجيد… وبينما تشغل \"سول آي\" تفكيرها في الهدية التي ترغب في تقديمها لـ\"هيون\"، يتساءل والداها عمّا إذا كانت معجبة بشخص ما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWL3mkJOSP7U9zQrwbgRnh5vG3dR6qWf4w7sXOuK9zOGuE7uD2NXLfawjWSisBhFA1LmZHU5c8IYT_95vbT3wnopbgdjX9_ZHQWfvvpkyeQZS2GtkkmLydlp.jpg?r=4cd",
+     "url": "https://www.netflix.com/watch/81357249",
+     "duration_sec": 1374,
+     "air_date": "2021-01-21"
+    },
+    {
+     "number": 12,
+     "id": "81357250",
+     "title": "اعتراف بالحب",
+     "description": "أثناء الرحلة التي يقوم بها الطلّاب في الهواء الطلق، ترتّب \"سول آي\" مفاجأة لأجل \"هيون\"، ويُفسد \"جين هوان\" ليلة \"كانغ ها يونغ\" في السينما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWZckG6Fy987behw2MUuv3eBRVH3JAIzdRX4jhVSxSc0jF0h8s5xtxQc_E0QJ_BgXwoIDq0erW7ofeGYLuYKyudrlgYLg_YSq7ErKWpt82KoAhTTbV4fyprg.jpg?r=3af",
+     "url": "https://www.netflix.com/watch/81357250",
+     "duration_sec": 1370,
+     "air_date": "2021-01-23"
+    },
+    {
+     "number": 13,
+     "id": "81357251",
+     "title": "قطرة مطر",
+     "description": "يُدرك \"هيون\" بأنّه جرح مشاعر \"سول آي\"، فيحاول تقديم اعتذاره، فيما تتصرّف \"أوه هوي جي\" على غير طبيعتها مع اضطرابها الملحوظ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVwxhvVrWtE1gEeFEW81lIUAjchXv6jTbdJzK1AQqLSyjpPMKbVd6q3kJ-1BhYkN9J7pnzAm8sK1Vw8LKXOw5Oeus1qnbXjjo86cG1xQAHkGmTdHHdepBq1S.jpg?r=62b",
+     "url": "https://www.netflix.com/watch/81357251",
+     "duration_sec": 1355,
+     "air_date": "2021-01-25"
+    },
+    {
+     "number": 14,
+     "id": "81357252",
+     "title": "برسيم رباعية الأوراق",
+     "description": "تُقدِم \"هوي جي\" على سرقة شيء من مكتب الممرّض، ويتوقّف \"جين هوان\" عن الذهاب إلى المدرسة حين يكتشف أنّ \"ها يونغ\" معجبة بشخص آخر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABd7sVeV4AUdCpe79vKZst6fscamNfqprHSTvvEU1ijXYt_6HcZV1oPGrV6mXTM5UFpJCCV8AeoYImwMrzGi13TUqRXRfERS_nvkdtCj_voONLsI4eN2aLtI4.jpg?r=9be",
+     "url": "https://www.netflix.com/watch/81357252",
+     "duration_sec": 1382,
+     "air_date": "2021-01-28"
+    },
+    {
+     "number": 15,
+     "id": "81357253",
+     "title": "الجامعة!",
+     "description": "تعلم \"سول آي\" بأنّ \"هيون\" يرغب في الالتحاق بجامعة مرموقة، وتهدّد إصابة ذراع \"داي سونغ\" المستفحلة مسيرته في السباحة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdYImLkqTZXmCt17XQ-u6w3KVjDDef_VPSPD4odsFXlaE_dKBt3NFSvMCFfYM42v6vGICuOpFUP8sZNUt1jHgb0pvkAvgJZCGVE8r1iJKV6YsET-393ImsTO.jpg?r=7a7",
+     "url": "https://www.netflix.com/watch/81357253",
+     "duration_sec": 1370,
+     "air_date": "2021-01-30"
+    },
+    {
+     "number": 16,
+     "id": "81357254",
+     "title": "جمع ذكرياتنا",
+     "description": "يخطّط \"هيون\" لمستقبله بشكل لا يتوافق مع ما تريده والدته، ويشترك مع \"سول آي\" في البحث عن جدّة \"داي سونغ\" التي غدت مفقودة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABT1s_O4QSxNFnYvSraxfYFijj4LEBzIRbffQcbLKItNNwvWFMaJuzUmPslusjNC1Bi344gOPd9KuSZA7JenzPZV-CcGhGudZ9rujgHtZjGt4FlnQU879j444.jpg?r=818",
+     "url": "https://www.netflix.com/watch/81357254",
+     "duration_sec": 1369,
+     "air_date": "2021-02-01"
+    },
+    {
+     "number": 17,
+     "id": "81357255",
+     "title": "أول قبلة",
+     "description": "بينما يتمّ قبول كلّ أصدقائها في الجامعة، تهتزّ ثقة \"سول آي\" بنفسها وتشعر بالإحباط، فيما يشجّعها \"هيون\" على عدم الاستسلام ويَعِد بمساعدتها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXuCOv6jojw4vbcc99vXLG1cRYbCn_1sUEK_WTG26-AiFj9Z3EbDUJG3GaRshdIRmVnvXzRqvMDh2Cp5Z7NtsLtYoI4M0R2R1jmK60fCysRnnD7xqs5EvKwY.jpg?r=839",
+     "url": "https://www.netflix.com/watch/81357255",
+     "duration_sec": 1372,
+     "air_date": "2021-02-04"
+    },
+    {
+     "number": 18,
+     "id": "81357256",
+     "title": "جيل الحب",
+     "description": "تشعر \"سول آي\" بفرحة عارمة حين يخبرها \"هيون\" بأنّ علاقتهما قد أصبحت رسمية، ويأبى \"جين هوان\" أن يثير قلق \"ها يونغ\"، فيخفي عنها سرًّا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTfcC63uJSDS2yzHIaKd0llI_So43GkzNEN5o-4KShbPsrs_t3JzAYg_BOcnNEsOzbneLg6OdLNN1Kv14vm9-6CzSim-q_gcp3a4lJesQcFDJTbhPZOCeV0V.jpg?r=6fa",
+     "url": "https://www.netflix.com/watch/81357256",
+     "duration_sec": 1435,
+     "air_date": "2021-02-06"
+    },
+    {
+     "number": 19,
+     "id": "81357257",
+     "title": "صيغة الوداع",
+     "description": "وسط معاناتها في البحث عن عمل وتحمّلها لانشغال \"هيون\" بجدول أعماله الحافل، تنفصل \"سول آي\" عنه حين تكتشف احتمال مغادرته إلى \"أمريكا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXrrUYRHEn-Vv5Gsq1r1-HPk6wQXIE3uY5ZAYAnqxGVLfeb7uVv1ZvIHedPY5Bi5ZKWzx2ux1_TSHvbehA9xHRc1vV2J0CWC6-f829_g5G0hSEn6Fw-bPlvn.jpg?r=f0a",
+     "url": "https://www.netflix.com/watch/81357257",
+     "duration_sec": 1376,
+     "air_date": "2021-02-08"
+    },
+    {
+     "number": 20,
+     "id": "81357258",
+     "title": "مضى وقت طويل",
+     "description": "حين تسمع \"سول آي\" بخبر توعّك أبيها، تسرع الخطى إلى المستشفى حيث تصادف \"هيون\" العائد إلى \"كوريا\"، ثم يجتمع الأصدقاء جميعهم للشراب والسمر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbNtYd1S-eRIyi2YbLlq-v1K_-HAxSOoyciXi2meErrxwx7syEsBuzxhY9nozu0aYW8KCGxMExk0gtcqQ-sENRI_YkF2MqZgQn_6j8Zviz9M5fq1FGmlTVAo.jpg?r=397",
+     "url": "https://www.netflix.com/watch/81357258",
+     "duration_sec": 1384,
+     "air_date": "2021-02-11"
+    },
+    {
+     "number": 21,
+     "id": "81357259",
+     "title": "زفافك",
+     "description": "تتصّل \"سول آي\" بـ\"هيون\" لتُحدِّثه بشأن تصرّفاته في الليلة السابقة، ثمّ يلتقي الجميع للاحتفال بزفاف \"ها يونغ\" و\"جين هوان\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUUDlFrqSjQPyc3s8bogmRTym6Q73VjCOMNX4RCk7EW7bUItazDvvTZ7wpPm5zMA6dn3kyiW1KAXjiTw8J8OwWMNMGDSeKRZ-JgJaOGZ-pgIq6EgDI5B8jEO.jpg?r=d8c",
+     "url": "https://www.netflix.com/watch/81357259",
+     "duration_sec": 1325,
+     "air_date": "2021-02-13"
+    },
+    {
+     "number": 22,
+     "id": "81357260",
+     "title": "البدء من جديد",
+     "description": "يذهب \"هيون\" إلى تجمّع مرتديًا زيّ مدرسته القديم ويكشف عن حقيقة مشاعره، ويجد \"داي سونغ\" أنّ الوقت قد حان ليعبّر عمّا يخالج قلبه نحو \"سول آي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABazJNG2jnwR5kYssWmgdIxDpdNjPBkiAhXgaVYh_B3qr3NpSJ-RlGIJfSA0kvbX8H7wZitB_FcfTsV0NxwsawbWA9x5D1_mugQMvYLYgHvP6UHqpIfXpNNWz.jpg?r=50a",
+     "url": "https://www.netflix.com/watch/81357260",
+     "duration_sec": 1359,
+     "air_date": "2021-02-15"
+    },
+    {
+     "number": 23,
+     "id": "81357261",
+     "title": "إلى من أحب",
+     "description": "يُعدّ أحدهم مفاجأة رائعة لـ\"سول آي\" خارج مستشفى \"هيون\". وفي اليوم التالي، يأتي والدا \"سول آي\" لزيارتها دون إخطارها مُسبقًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbq9yj9SSbeEBl54zZp_YvNCDJMfnj3BCxs7a0XZqd8jdi2f_vimnsUm-OVIA5kq6CdQhvCnFyUqSSHmiyT5l3PkiMwD9YLvz3HjoQN99lbBIhuCnm_BJL2X.jpg?r=319",
+     "url": "https://www.netflix.com/watch/81357261",
+     "duration_sec": 1366,
+     "air_date": "2021-02-18"
+    },
+    {
+     "number": 24,
+     "id": "81357262",
+     "title": "رسالة ممن أحب",
+     "description": "يسترجع \"هيون\" و\"سول آي\" ذكريات كلّ ما مرّا به وتحمّلاه معًا، ويروي \"هيون\" لها كيف وقع في غرامها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRTjmMAG3tCKhz4-C7FmFEkQ_Pb6WqnYjTBGpoZ5uVQOxuK7t36i2ccnVbqVGJbg1zWjt9FcC0Xtfxw3a-Zaib_Kr8jHZi-PwCG5oxHrBNDczU7jB7NXBEYi.jpg?r=fb5",
+     "url": "https://www.netflix.com/watch/81357262",
+     "duration_sec": 1520,
+     "air_date": "2021-02-20"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:18:43+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "كيم يو هان"
+  },
+  {
+   "name": "سو جو يون"
+  },
+  {
+   "name": "يو هوي هيون"
+  },
+  {
+   "name": "جيونغ جين هوان"
+  },
+  {
+   "name": "جو هاي جو"
+  },
+  {
+   "name": "يون سو-هيون"
+  },
+  {
+   "name": "تشو ريون"
+  },
+  {
+   "name": "كيم سونغ غون"
+  },
+  {
+   "name": "سيونغ هاي مين"
+  },
+  {
+   "name": "بارك جي وون"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:26:33+00:00"
 }

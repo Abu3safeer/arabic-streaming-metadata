@@ -1,58 +1,326 @@
 {
-  "platform": "NF",
-  "id": "80227186",
-  "url": "https://www.netflix.com/sa/title/80227186",
-  "type": "series",
-  "title": {
-    "ar": "Simon",
-    "en": "Simon"
-  },
-  "description": {
-    "ar": "من خلال خياله الواسع، يبحث \"سايمون\" الأرنب عن المرح أثناء رحلة نضوجه وإدراكه لأهمية تحمّل مسؤولية أفعاله والتواصل مع الآخرين.",
-    "en": "With his vivid imagination, Simon the rabbit searches for fun while learning about the importance of responsibility and communication."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYaSudp3EQ1ETxebnUoQ2nMxZHmuodevzV6FtFfG0nKDyyKPcaB-9V2GBzKfXwQ_AH52UTvLsEGQFvCMbJlHvO7eW0LBlz3If4ML.jpg?r=a3e",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABcGBUuxAPMlhr11MCNmEwvI8aCGLeFc4HYuE5tpgtXqXRbPR5_pLIXMEN_ulT2YLIulZxu9yNfPWmscbuAw1FC4TThpa6KD3M9wG.jpg?r=6d2",
-  "year": 2016,
-  "genres": [
-    "أطفال"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "80227186",
+ "url": "https://www.netflix.com/sa/title/80227186",
+ "type": "series",
+ "title": {
+  "ar": "Simon",
+  "en": "Simon"
+ },
+ "description": {
+  "ar": "من خلال خياله الواسع، يبحث \"سايمون\" الأرنب عن المرح أثناء رحلة نضوجه وإدراكه لأهمية تحمّل مسؤولية أفعاله والتواصل مع الآخرين.",
+  "en": "With his vivid imagination, Simon the rabbit searches for fun while learning about the importance of responsibility and communication."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYaSudp3EQ1ETxebnUoQ2nMxZHmuodevzV6FtFfG0nKDyyKPcaB-9V2GBzKfXwQ_AH52UTvLsEGQFvCMbJlHvO7eW0LBlz3If4ML.jpg?r=a3e",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZir0HUvXwX48Wm4-XxUqVsLgwBJzcpQ7GS2ZGT9Cq2ooCK2hWwEyhWtY4PWV-vbzndwqHjHHYvjZ6nWxuvlE9LQYvGCDOAVRel2.jpg?r=253",
+ "year": 2024,
+ "genres": [
+  "أطفال"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 26,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "80227187",
+   "title": "Simon",
+   "episodes": [
     {
-      "name": "لوتي بايلي"
+     "number": 1,
+     "id": "80227188",
+     "title": "الأرنب الخارق \\ الأرنب المقلّد",
+     "description": "يحاول \"سايمون\" إنقاذ بطانيّة \"غاسبارد\" مرتديًا زيّ \"الأرنب الخارق\"، ويتضايق \"سايمون\" من أساليب أخيه الصغير في تقليده.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVZJdq-aafl-F1ncQ5QsVKCQQ0sX6dYk-FOi4OER7qqUlcLFYQd822sohzJl6pbb36TM4-DX9PYCcWAIshd1pOo3xsPZaFhwfB5bNEJf9kH1xoqa4LaMANn6.jpg?r=c52",
+     "url": "https://www.netflix.com/watch/80227188",
+     "duration_sec": 648,
+     "air_date": "2024-04-30"
     },
     {
-      "name": "هايدن كانيت"
+     "number": 2,
+     "id": "80227189",
+     "title": "في الطائرة \\ الطماطم",
+     "description": "يستقلّ \"سايمون\" وأخوه الصغير طائرة في أوّل رحلة لهما، ويخبر الجدُّ \"سايمون\" و\"غاسبارد\" كلّ شيء عن جنِّيّ الطماطم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWTYHysbifkxajT3lMFFaSlzi-VoAs65Xkr3CNfGVufVHx7TWXRb_SzN-2HbgdlYD2PTRzawfzNT5PG-z70xv-G5tdqAZsPsaUhwFvhMZ8tx97IB2XMCkXp_.jpg?r=291",
+     "url": "https://www.netflix.com/watch/80227189",
+     "duration_sec": 650,
+     "air_date": "2024-04-30"
     },
     {
-      "name": "هاربر بيرنز"
+     "number": 3,
+     "id": "80227190",
+     "title": "عيد ميلاد مجيد \\ السباق",
+     "description": "يستعد \"سايمون\" و\"غاسبارد\" المتحمّسان للاحتفال بعيد الميلاد المجيد، ويشترك \"سايمون\" في سباق الزلّاجات مع أصدقائه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTxz-sNBgGpe-29LJrfWKsASTu2q4-ccDWB0EqzzyVZGY5AED47vlHVPYf2hpaP50VohvYQOwchCMPh30QpyZTQ5XPxX2217Zvv1NPxSyyUEOmMQXFNFXn6U.jpg?r=146",
+     "url": "https://www.netflix.com/watch/80227190",
+     "duration_sec": 651,
+     "air_date": "2024-04-30"
     },
     {
-      "name": "كيث فولكنر"
+     "number": 4,
+     "id": "80227191",
+     "title": "القمل \\ كرات الثلج",
+     "description": "يا للهول! لقد أصيب صديق \"سايمون\" بالحكاك في فروة رأسه في المدرسة، كما يبني \"سايمون\" و\"لو\" رجل ثلج في الباحة الخلفيّة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXjDxDS8ommUJqpoygtQAOFioqCpzs3S_eS8xYR1BXI9V0PIK0Clw_LpSVG_Z9tSWwkOKInd9dgMg_1jA7-rX0OGcPOcqyZQ4uZlLnM5WNRT4PKwkCztNj9n.jpg?r=c37",
+     "url": "https://www.netflix.com/watch/80227191",
+     "duration_sec": 656,
+     "air_date": "2024-04-30"
     },
     {
-      "name": "رودي غريتوريكس"
+     "number": 5,
+     "id": "80227192",
+     "title": "اللعب مع الحشرات \\ مَن يخاف مِن الظلام؟",
+     "description": "يلعب \"سايمون\" و\"لو\" و\"فرديناند\" و\"مامادو\" مع الحشرات، وتنقطع الكهرباء حين يستعدّ \"سايمون\" و\"غاسبارد\" للخلود إلى النوم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWjr4oXO72t5WFrMa9dfgoQN2dZh6uAl1RiunqnNQYpqA9W10SmFIT-R9WqtEpstqpezaDgrKIkcxsyAYoE-ofiCju5aI59OZYBxC8YmfxhExpyybf4QSGRT.jpg?r=e04",
+     "url": "https://www.netflix.com/watch/80227192",
+     "duration_sec": 656,
+     "air_date": "2024-04-30"
     },
     {
-      "name": "لوك هاليويل"
+     "number": 6,
+     "id": "80227193",
+     "title": "لا أشعر بالنعاس \\ أطفال كبار",
+     "description": "يحاول \"سايمون\" و\"لو\" إبعاد \"غاسبارد\" عن السيّارة الجديدة العاملة بالتحكّم عن بعد، ويرغب \"سايمون\" في لعب كرة القدم مع الأطفال الأكبر سنًّا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcoL4lZA6dnmBCXIHTDIwdzX7rmpHYnLh87s5RqYtV3qobcEo2eyqmKmpQv-kO3pY-AI0aU2ErJEOMjmDXWvKL1sdDDlO-ktAehWhoZfQrSNZBTPFGiWpO47.jpg?r=56b",
+     "url": "https://www.netflix.com/watch/80227193",
+     "duration_sec": 648,
+     "air_date": "2024-04-30"
     },
     {
-      "name": "جاكوب بريستون"
+     "number": 7,
+     "id": "80227194",
+     "title": "صيد السلطعون \\ إنقاذ كيرميت",
+     "description": "يخرج \"سايمون\" و\"غاسبارد\" في نزهة إلى الشاطئ تزخر بالمغامرات، ويعثر \"سايمون\" و\"غاسبارد\" على مخلوقات بحريّة أثناء اللعب على الشاطئ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSrppw_zCHpa1DbjeilMTI1NeRwnNqnLfUTd6sTkhMZlsheJ6YMVOC8wkLTaQ5m6sARIyyyChF5rDWg-i0pZZ0XxFv5IF3ZRRgCSRhQSWe_gpmDa7IUQGIRF.jpg?r=bfa",
+     "url": "https://www.netflix.com/watch/80227194",
+     "duration_sec": 648,
+     "air_date": "2024-04-30"
     },
     {
-      "name": "جوانا رويز"
+     "number": 8,
+     "id": "80227195",
+     "title": "دون عجلات التدريب \\ البطل الخارق",
+     "description": "يتجرّأ \"سايمون\" على ركوب دراجته دون عجلات التدريب، ويعرض \"سايمون\" المساعدة على أصدقائه مرتديًا زيّ \"الأرنب الخارق\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABccC_K84hoVWXlwl_uQsn8lvfRaYE7Fkkk7BNBSGt97RQWbzwHAwhHwGH1Fdv6AecLI4US4wW34a1Yo1NO1HcwXFpE7TPHwwuOxkT1gKHBDi7OD367fOF4wJ.jpg?r=0f3",
+     "url": "https://www.netflix.com/watch/80227195",
+     "duration_sec": 652,
+     "air_date": "2024-04-30"
     },
     {
-      "name": "اليكس ستارك"
+     "number": 9,
+     "id": "80227196",
+     "title": "ليلة في منزل الشجرة \\ الأخ الأكبر الخارق",
+     "description": "يرغب \"سايمون\" بشدّة في قضاء الليلة في منزل الشجرة الخاصّ به، ويضع \"غاسبارد\" \"سايمون\" موضع اختبار بصفته \"الأخ الأكبر الخارق\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfhEf5JsJe6CS7txTZ8Ep51ZnBJVwvEWfEUvHBOwHHhJZ_DfNHusdtFgiM_GmEfP6Qoj3O5S1BoCAcE1Ai-nAMiobksDTvrrPE8suDb-SNDdrxL6TSJlcxp5.jpg?r=a00",
+     "url": "https://www.netflix.com/watch/80227196",
+     "duration_sec": 650,
+     "air_date": "2024-04-30"
     },
     {
-      "name": "أوسكار هاركينز"
+     "number": 10,
+     "id": "80227197",
+     "title": "سرّ أبي \\ هذا الشبل من ذاك الأسد",
+     "description": "يعجز \"سايمون\" و\"غاسبارد\" عن معرفة ما يخطّط له والدهما. ويحاول \"سايمون\" القيام بأشياء كما يفعل والده... لكنّه يلقى نتائج متباينة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABY_CnqX_0UYEeubLecBX4rU76XM27pGcg-jkyC1s2NgtgOfIWglYEBG2A-P-5hJhWEmJ4kDcJkkt76G4GV0_frJ18MG80oNDOC6txvi4573tV4K2h76mHx5v.jpg?r=de2",
+     "url": "https://www.netflix.com/watch/80227197",
+     "duration_sec": 650,
+     "air_date": "2024-04-30"
+    },
+    {
+     "number": 11,
+     "id": "80227198",
+     "title": "أنا البطل \\ السيّد مُلتصق",
+     "description": "يتنافس \"سايمون\" و\"غاسبارد\" في مجموعة من الألعاب المتنوّعة، ويرغب \"غاسبارد\" في ملازمة أخيه الكبير طوال الوقت.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQ2z0hhPIHm1o-06Iv8fQqwooMyZTtE-7IZNKwFD_CDY9I_eS-c_EiZu5JGynOcmAGbjwD-a3KeyQf-Jh3jTPD6DK7Ud64aPDXgGwoCEs1Jx53NaFnvNh54e.jpg?r=01f",
+     "url": "https://www.netflix.com/watch/80227198",
+     "duration_sec": 648,
+     "air_date": "2024-04-30"
+    },
+    {
+     "number": 12,
+     "id": "80227199",
+     "title": "الطائر المصاب \\ شجار القطط والكلاب",
+     "description": "يعثر \"سايمون\" مصادفةً على طائر مُصاب في باحة منزلهم، ويجلب الجدّ كلبه المشاكس في زيارة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQETmmVEGFU1zhnKvVjvtesIZyAAknc-G2QVmNzyI5Dx0DPsFoPWQQpayDTsDcOmHjc-Xclu15zk4GLQJDg6vVPdd-_cqkAHZNE61JWW2PY5MVP0SuAUV86b.jpg?r=0b3",
+     "url": "https://www.netflix.com/watch/80227199",
+     "duration_sec": 650,
+     "air_date": "2024-04-30"
+    },
+    {
+     "number": 13,
+     "id": "80227400",
+     "title": "صديقان أخيرًا \\ قريبي الأكبر سنًا",
+     "description": "يزور صديق جديد \"سايمون\" للعب، ويقضي \"سايمون\" و\"غاسبارد\" وقتًا ممتعًا حين يزورهما قريبهما الأكبر سنًّا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ4pdnWYG0LTMW0wx133fYtK3Ko4mZlYr08ATEjao1GxBsskTJXWRIimHiFk6RBmIaJY6Auz1fsQe0oYiepFytBXF4yJ_FfphUMllsluqZ8vLGid6dQpwQkk.jpg?r=0c6",
+     "url": "https://www.netflix.com/watch/80227400",
+     "duration_sec": 648,
+     "air_date": "2024-04-30"
+    },
+    {
+     "number": 14,
+     "id": "80227401",
+     "title": "لا أريد الذهاب إلى المدرسة \\ مسرحية المدرسة",
+     "description": "يشعر \"سايمون\" بالاستياء عندما يدرك أنّ الذهاب إلى المدرسة أمر لا بدّ منه، وبالتوتّر حول أدائه في مسرحية المدرسة مع أصدقائه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTt2ITvcXnsSNQ1Ih18hDRS62gNAycAzDhQP71MLLrtYDHGjpsKD9-1Kctq60wdYjdwlzEnyylP2nPuvvs2BQOUjEXXXQwD5X9HzzlgkBxR0uetZsYz2qKNP.jpg?r=4e6",
+     "url": "https://www.netflix.com/watch/80227401",
+     "duration_sec": 658,
+     "air_date": "2024-04-30"
+    },
+    {
+     "number": 15,
+     "id": "80227402",
+     "title": "الهامستر ألبرت \\ البطل",
+     "description": "يفقد \"سايمون\" و\"غاسبارد\" آثار الهامستر \"ألبرت\"، ويتعلّم \"سايمون\" و\"غاسبارد\" و\"لو\" لعب كرة السلّة من جليسة الأطفال \"ماريون\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRjo4fdE4C0AmYABd6gJ0Ool8-VO9KZMbvh0guVxQwwS5oTqRIka90Odi_dghI2DTxN4Wy0aihsJYkTruK7dsP-y81n8ecVo7uyyajRjfk99Mkjkckv7j6L6.jpg?r=b1c",
+     "url": "https://www.netflix.com/watch/80227402",
+     "duration_sec": 648,
+     "air_date": "2024-04-30"
+    },
+    {
+     "number": 16,
+     "id": "80227403",
+     "title": "السرّ \\ وداعًا، أيتها البطانية!",
+     "description": "تطلب الأمّ من \"سايمون\" إبقاء هديّة عيد ميلاد \"غاسبارد\" سرًّا، ويحاول \"سايمون\" مساعدة أخيه في التخلِّي عن بطانيّته المفضّلة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSTCsS7F-7YoyPKlugsp7F_ctRR59y8E7gn3GeZBcRBlUosrPVC3hVbHx2It4mtlp6omXpSCIQnaXviKiyQMYRaFYOZ1tTsY6i-7xa-vow-YhFl11-grG1b3.jpg?r=bd2",
+     "url": "https://www.netflix.com/watch/80227403",
+     "duration_sec": 648,
+     "air_date": "2024-04-30"
+    },
+    {
+     "number": 17,
+     "id": "80227404",
+     "title": "السيّد فوضوي \\ لا نريد المغادرة",
+     "description": "يساعد \"سايمون\" جدّه في أعمال البستنة. وبعد رحلة ممتعة للغاية، لا يرغب \"سايمون\" و\"غاسبارد\" في مغادرة منزل جدّيهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXfKnOE78JFwB7kkPJyzwAKwUN-7Axpm_x2w8tnGvArV0zUIBqi4yNoRsdcEYVVHRVR5ZkMbfrynVpUPSVawE7CVRo5uYn292w8RZwhWjf2Rqjg-lS9hXT-L.jpg?r=a60",
+     "url": "https://www.netflix.com/watch/80227404",
+     "duration_sec": 650,
+     "air_date": "2024-04-30"
+    },
+    {
+     "number": 18,
+     "id": "80227405",
+     "title": "زيارة طبيب الأسنان \\ مساعد الطبيب",
+     "description": "يزور \"سايمون\" طبيب الأسنان بسبب ألمٍ في أسنانه، ويخشى \"سايمون\" و\"غاسبارد\" أخذ الحقن الخاصّة بهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV6x9gto2PZrDv5wxKzcdivD1FYqtllrYlCXWbW9Etz2rsDW9AcM7hSIhsiU31dxxEafXJUxKPO-XwKIbDyJbcpPvmXcjlENOHfeCt40dLd1qZnjIyAbvZwD.jpg?r=f2b",
+     "url": "https://www.netflix.com/watch/80227405",
+     "duration_sec": 650,
+     "air_date": "2024-04-30"
+    },
+    {
+     "number": 19,
+     "id": "80227406",
+     "title": "الذهاب إلى حمّام السباحة \\ لا للغش",
+     "description": "يشعر \"سايمون\" بالقلق من السباحة في المسبح مع زملائه في الفصل، وتتّهم \"لو\" \"سايمون\" بالغشّ أثناء لعبة الغمّيضة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABY3uPk3mwq-0UCzF5Ni06hhDx3QZsIsxWZ0pgWRTgY46O_WeuwLnnWBKfmhNrwHGJm2hrd3wHr24TCHS6L5kNEqwH7T19ws6tAgOVEjxF1YvSLusZYOFaTPz.jpg?r=53f",
+     "url": "https://www.netflix.com/watch/80227406",
+     "duration_sec": 656,
+     "air_date": "2024-04-30"
+    },
+    {
+     "number": 20,
+     "id": "80227407",
+     "title": "المقطوعة الموسيقية \\ لديّ تنين",
+     "description": "يوحّد \"سايمون\" و\"غاسبارد\" وأصدقاؤهما جهودهم لعزف مقطوعة موسيقيّة. ولرغبته في إبهار أصدقائه، يزعم \"سايمون\" أن تنّينًا يزور باحته الخلفيّة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTAGsmq1TmgsA6bLxLdJk41MMsE1c91ATOkHGHzFr686_EFlOldVzaI0woO5QhnPmdjzbR1gTkdNjlPbHubTCov68u8JZ5KGzuduCmq-NpQfxlA1weVBh2XH.jpg?r=0e5",
+     "url": "https://www.netflix.com/watch/80227407",
+     "duration_sec": 656,
+     "air_date": "2024-04-30"
+    },
+    {
+     "number": 21,
+     "id": "80227408",
+     "title": "اختفاء \\ الالتزام بالاتفاق",
+     "description": "يفقد \"سايمون\" بشكلٍ غامض السيارة اللعبة المفضّلة لديه، ويتبادل \"سايمون\" وصديقه \"فرديناند\" الألعاب والبطاقات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTS3E0UeWfXFYhclRGx8yGai1sQcAOsCYZJVgvJTm_pnu286LmaX7DCDD8Yu5Wux5oMcrAGSj8nvze5uMzoobTFPs_s2iiPspr_awgsWw_okaqZK-BUgQE94.jpg?r=0ee",
+     "url": "https://www.netflix.com/watch/80227408",
+     "duration_sec": 648,
+     "air_date": "2024-04-30"
+    },
+    {
+     "number": 22,
+     "id": "80227409",
+     "title": "حفل مبيت في منزل فرديناند \\ لست صديقك بعد الآن",
+     "description": "يبيت \"سايمون\" الليلة في منزل \"فرديناند\"، ويتجادل \"سايمون\" مع صديقه العزيز.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVuTbUNrqUtw1leeAqgAcBznudsccFL3-QDjuXwNyTU5EkIuJ2f0K0sUKU2Db1UdRS0pGr4BrLeVmwCksfJFNJ1UAMEBAmpgPFgG0D6_3x4P0d95y0QwS-tW.jpg?r=063",
+     "url": "https://www.netflix.com/watch/80227409",
+     "duration_sec": 650,
+     "air_date": "2024-04-30"
+    },
+    {
+     "number": 23,
+     "id": "80227410",
+     "title": "اللعب بالطائرات الورقية \\ المأزق الكبير",
+     "description": "في يومٍ عاصف، يساعد \"سايمون\" و\"غاسبارد\" \"فرديناند\" على اللعب بطائرة ورقيّة. كما يواجه \"سايمون\" قرارًا صعبًا، وهو الاختيار بين صديقيه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdvwBlqsD1j06cAVtGlia9kHZN_suCzqjSSChAzC70M5Z6a_ve__e9zxZacDJWwO2hrCf0swX3JXREqMshi506Tl89lTHFmscL2BO-Eq5NDnKuGOkOVdDEbD.jpg?r=8d8",
+     "url": "https://www.netflix.com/watch/80227410",
+     "duration_sec": 650,
+     "air_date": "2024-04-30"
+    },
+    {
+     "number": 24,
+     "id": "80227411",
+     "title": "عيد ميلاد سعيد، يا أمي! \\ جليسة الأطفال",
+     "description": "يُحضِّر \"سايمون\" و\"غاسبارد\" وأبوهما مفاجأة كبرى لعيد ميلاد الأم، وتأتي جليسة أطفال جديدة لرعاية \"سايمون\" و\"غاسبارد\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQnlJSr-xsr-qEXLS4HoKfXfo2Ex3IWJCN7eWxGEG-Jdu28uze-64pcXP7cBeEnbjgk5zrsLA1XPh4LEG8BC4UCoGTZ2vK1-IIWmNnoHlhBBdB7saps6hxiN.jpg?r=62d",
+     "url": "https://www.netflix.com/watch/80227411",
+     "duration_sec": 648,
+     "air_date": "2024-04-30"
+    },
+    {
+     "number": 25,
+     "id": "80227412",
+     "title": "التخييم \\ ملل الانتظار",
+     "description": "يخرج \"سايمون\" للتخييم مع أسرته ويرى الكثير من مخلوقات الغابة الرائعة، ويجد \"سايمون\" صعوبةً في انتظار والده للعب كرة القدم معه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYi1jWLcUw9V5AyB3Rvpw5e0FIvr9Fju1DWdle3zL5kcZB-SAHHbs49xS0knDx-GUA-e8rFKHKVauKOUtjWW4GRIYKVfcQ40dmFmU6gpsXdC0ngy0lgKoa3U.jpg?r=756",
+     "url": "https://www.netflix.com/watch/80227412",
+     "duration_sec": 648,
+     "air_date": "2024-04-30"
+    },
+    {
+     "number": 26,
+     "id": "80227413",
+     "title": "ليس ممتعًا أن تكون كبيرًا \\ أنا القائد",
+     "description": "يكتشف \"سايمون\" أنّ كونه الأكبر قد يُشكّل عبئًا عليه. ويرغب \"سايمون\" في ممارسة لعبة الفضاء، ولكنّ \"لو\" و\"فرديناند\" يفضلان لعبة أخرى.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVTIKE8kbCcfaqUq3YFYxWpk3pkKD_0qX4u_T6YJNbAIX-Kwmu0ayWA-eW8rGcUDgUw9VUmIsq_zNzH6WiI-L8NoZdZ9AbFEIhhgK0rDjp9Y_pzkXKKi38hf.jpg?r=f78",
+     "url": "https://www.netflix.com/watch/80227413",
+     "duration_sec": 656,
+     "air_date": "2024-04-30"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:57:32+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "لوتي بايلي"
+  },
+  {
+   "name": "هايدن كانيت"
+  },
+  {
+   "name": "هاربر بيرنز"
+  },
+  {
+   "name": "كيث فولكنر"
+  },
+  {
+   "name": "رودي غريتوريكس"
+  },
+  {
+   "name": "لوك هاليويل"
+  },
+  {
+   "name": "جاكوب بريستون"
+  },
+  {
+   "name": "جوانا رويز"
+  },
+  {
+   "name": "اليكس ستارك"
+  },
+  {
+   "name": "أوسكار هاركينز"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:22:27+00:00"
 }

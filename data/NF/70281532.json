@@ -1,27 +1,58 @@
 {
-  "platform": "NF",
-  "id": "70281532",
-  "url": "https://www.netflix.com/sa/title/70281532",
-  "type": "movie",
-  "title": {
-    "ar": null,
-    "en": null
+ "platform": "NF",
+ "id": "70281532",
+ "url": "https://www.netflix.com/sa/title/70281532",
+ "type": "movie",
+ "title": {
+  "ar": "الهوبيت: خراب سماغ",
+  "en": "The Hobbit: The Desolation of Smaug"
+ },
+ "description": {
+  "ar": "في الجزء الثاني من سلسلة الهوبيت الملحمية. يهرب \"ثورين\" والأقزام من \"الأوركس\"، ويدفعون \"بيلبو\" إلى مواجهة التنين \"سموغ\".",
+  "en": "Thorin and his band of dwarves flee the Orcs, pushing Bilbo toward a confrontation with the dragon Smaug in the second installment of the Hobbit saga."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbxbLRW8wnQQj7cn_u5kKAnP2ldVeWo6h19qV0zHNrnP3n8w_w_ozdzBmO8XIp8tzFDwXJyMkycE90UfauVmvrN9gQzAH5NJheHJ.jpg?r=3ff",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfaWe-0oErmEdBPVyv8RsuBdHid5iAavbkbSY9fs9MGwdexEHgN3uA0nu5FizTNZaFEcpUEWUtyYYJ9jtg_fgBTDBGT5MxenO7BY.jpg?r=8d3",
+ "year": 2026,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "إيان ماكيلين"
   },
-  "description": {
-    "ar": null,
-    "en": null
+  {
+   "name": "مارتن فريمان"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbxbLRW8wnQQj7cn_u5kKAnP2ldVeWo6h19qV0zHNrnP3n8w_w_ozdzBmO8XIp8tzFDwXJyMkycE90UfauVmvrN9gQzAH5NJheHJ.jpg?r=3ff",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:48:46+00:00"
+  {
+   "name": "ريتشارد ارميتاج"
+  },
+  {
+   "name": "بيندكت كامبرباتش"
+  },
+  {
+   "name": "إيفانجلن ليلي"
+  },
+  {
+   "name": "لي بيس"
+  },
+  {
+   "name": "لوك إيفانز"
+  },
+  {
+   "name": "ستيفن فراي"
+  },
+  {
+   "name": "كين ستوت"
+  },
+  {
+   "name": "جيمس نسبيت"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:33:24+00:00"
 }

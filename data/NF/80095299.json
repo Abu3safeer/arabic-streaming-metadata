@@ -1,58 +1,370 @@
 {
-  "platform": "NF",
-  "id": "80095299",
-  "url": "https://www.netflix.com/sa/title/80095299",
-  "type": "series",
-  "title": {
-    "ar": "Ultimate Beastmaster",
-    "en": "Ultimate Beastmaster"
-  },
-  "description": {
-    "ar": "في هذه السلسلة لسباق مضمار الحواجز العنيف، يتنافس نخبة رياضيي الولايات المتحدة ودول أخرى للفوز بالجوائز المالية والمجد الشخصي والفخر الوطني.",
-    "en": "In this intense obstacle course series, elite athletes from the U.S. and other countries compete for cash prizes, individual glory and national pride."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYwsPdxdGtIMeihyBFHcm5pHq4RZTnmMaeulPDxzPWEv0FTMxBnyj_Vi5iDNF7yFegFI8zNeDRp0KpsedHmEooKjDIra-bWNBy93dbYdf5gSaP6KSYIICdGHhWIgA_wHPNjq_g.jpg?r=0bb",
-  "backdrop": null,
-  "year": 2018,
-  "genres": [
-    "برامج تلفزيون الواقع"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "80095299",
+ "url": "https://www.netflix.com/sa/title/80095299",
+ "type": "series",
+ "title": {
+  "ar": "Ultimate Beastmaster",
+  "en": "Ultimate Beastmaster"
+ },
+ "description": {
+  "ar": "في هذه السلسلة لسباق مضمار الحواجز العنيف، يتنافس نخبة رياضيي الولايات المتحدة ودول أخرى للفوز بالجوائز المالية والمجد الشخصي والفخر الوطني.",
+  "en": "In this intense obstacle course series, elite athletes from the U.S. and other countries compete for cash prizes, individual glory and national pride."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYwsPdxdGtIMeihyBFHcm5pHq4RZTnmMaeulPDxzPWEv0FTMxBnyj_Vi5iDNF7yFegFI8zNeDRp0KpsedHmEooKjDIra-bWNBy93dbYdf5gSaP6KSYIICdGHhWIgA_wHPNjq_g.jpg?r=0bb",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXZCumxG03jxc71vgPo5efKugqv5jDITusTmMNzzETNfJNcP1ixcd_qz-irL9PSbF2YEk7ca-VTfTyPahu_67HU6Ewo4PmV4NryS.jpg?r=b80",
+ "year": 2017,
+ "genres": [
+  "برامج تلفزيون الواقع"
+ ],
+ "seasons_count": 3,
+ "episodes_count": 29,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "80119120",
+   "title": "لا رحمة",
+   "episodes": [
     {
-      "name": "تيكي باربر"
+     "number": 1,
+     "id": "80145058",
+     "title": "مسابقة الوحش",
+     "description": "يواجه أوّل اثني عشر متسابقًا مضمار \"الوحش\"، ومن يجمع أكبر عدد من النقاط سيربح عشرة آلاف دولار، ومركزًا في الجولة النهائية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfITijjz_c6jLwgCnuJXMnRYD2jNQ7NtrdXoRg7x_b5AyHy8YO2DXXfO4LmnbkII9tLALW-C6NbvD3Z1FzVjia6kIVUHICbGgavaq2M14ieWt76Yh73z8W7h.jpg?r=7ca",
+     "url": "https://www.netflix.com/watch/80145058",
+     "duration_sec": 3340,
+     "air_date": "2017-02-24"
     },
     {
-      "name": "سي إم بانك"
+     "number": 2,
+     "id": "80155923",
+     "title": "رحلة الفوز بالذهبية",
+     "description": "يتنافس أحد الفائزين بالميدالية الأولمبية الذهبية في المسابقة، بينما يخسر متسابق آخر شعره بالفعل أثناء التنافس لتخطّي مضمار \"الوحش\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQv-u3DmU4Ed6457Dhw0Hu1Y5bv2fZvLPta4AbKMJnFfr6OLWR9p0UXoGrbVLcjheuaKCtCDtdZsK8yx3xHOHwPFC-QvQqjgV4YHyP1tfdpxr3rZjHP18RoX.jpg?r=458",
+     "url": "https://www.netflix.com/watch/80155923",
+     "duration_sec": 3037,
+     "air_date": "2017-02-24"
     },
     {
-      "name": "تيري كروز"
+     "number": 3,
+     "id": "80155924",
+     "title": "الوحش يتطور",
+     "description": "تواجه آخر مجموعة من المتسابقين عقبات جديدة في المستوى الأول، ومَن يتخطاها إلى المستوى الثاني يواجه عقبة \"سباينال دسنت\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbiXtsIx124AsJ4J0qGytUGOOiAqEyLYClnlhPpVuypaYiSuotDytzchKHTjJxP535fXF9A6f0sROURal__Gw5ojVFn9QbQUY70va_tHKHEbKhxJY-Zpc-YE.jpg?r=797",
+     "url": "https://www.netflix.com/watch/80155924",
+     "duration_sec": 2644,
+     "air_date": "2017-02-24"
     },
     {
-      "name": "كريس ديستيفانو"
+     "number": 4,
+     "id": "80155925",
+     "title": "الوحش يواجه الأسطورة",
+     "description": "يؤدي تعديل جديد إلى جعل تحدّي \"فايسبلانت\" أكثر صعوبة، ويصبح متسابق واحد أول من ينهي المستوى الثاني، ويواجه بطل في \"الساسكي\" مضمار الوحش.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYeKs2SR8rtkDAI94DtNqHIta5r-ZBk5Bxm5H21FdPzo5aB6lI-cnuPjAGIsmxNUTwcY5TkzumfRC8hLL1g8M38ZCFnjk-ssz4K4gDE_5CBYiylXtqQVKcaz.jpg?r=718",
+     "url": "https://www.netflix.com/watch/80155925",
+     "duration_sec": 3327,
+     "air_date": "2017-02-24"
     },
     {
-      "name": "فرانشيسكو فاكينشيتي"
+     "number": 5,
+     "id": "80155926",
+     "title": "صراع الإرادات",
+     "description": "يهيمن أحد المتسابقين على المسابقة في المستوى الثالث، لكن المستوى الرابع يقف حائلًا دون فوزه بالعشرة آلاف دولار.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABY0F6VhrLrNdVlbLhk93zDH8Tna67CBrAwOrOfAG2aozEadFQHaDxfjiW6coAi2b4XEGFD1SZvORvO6NBLGC_wfkL9lPQCj5UTVtcC0EN93JKTFb1ZJeOYCo.jpg?r=2b2",
+     "url": "https://www.netflix.com/watch/80155926",
+     "duration_sec": 3162,
+     "air_date": "2017-02-24"
     },
     {
-      "name": "بيانكا بالتي"
+     "number": 6,
+     "id": "80155927",
+     "title": "الجميلة والوحش",
+     "description": "تظن طالبة في الثامنة عشرة أنها تمتلك من القدرات ما يمكّنها من التفوق على أية امرأة أخرى، ويفشل المزيد من المتسابقين في تحدّي \"فايسبلانت\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbaZwS9xAiuw6rtHL4YpmA_PSTepCTQHxY9hchPp7g1dAfXUQGaz-0AiKrD0Vj7ZwMKJn2Wo4lCGubB549V_0LEgRq3ZlD36lNQMUjr3-DOLmAnn3__Fc9EH.jpg?r=844",
+     "url": "https://www.netflix.com/watch/80155927",
+     "duration_sec": 3119,
+     "air_date": "2017-02-24"
     },
     {
-      "name": "فيدوت جاموال"
+     "number": 7,
+     "id": "80155928",
+     "title": "الاستعداد التام",
+     "description": "يزيد أحد المتسابقين من سخونة التنافس من خلال أدائه المحطّم للأرقام القياسية، بينما يتنافس آخر بكل جدّ على الرغم من إصابة ذراعه وساقه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYDQEGk5WL4Nj-9sU-Rtob_U8-Ql1yzBogsky1cUUk1Xdvdbrk432EtwNKnSVIps1fiS7gbV1ipUPfda_xl_9QMUsmd1YBB2xods0yyeBoU_wQLo9b_eBanB.jpg?r=316",
+     "url": "https://www.netflix.com/watch/80155928",
+     "duration_sec": 3033,
+     "air_date": "2017-02-24"
     },
     {
-      "name": "سارة جين دياس"
+     "number": 8,
+     "id": "80155929",
+     "title": "صراع الأشقاء",
+     "description": "يتنافس شقيقان كوريان ضدّ بعضهما البعض في \"بطن الوحش\"، بينما يكلّف خطأ جسيم أحد من وصلوا إلى النهائيات فرصة الفوز بالعشرة آلاف دولار.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYEVLLCMVlrPvysFjK0lgchMNb--pVWZO1_pKys9qSyvyKw0KqGB-zbguk6mgK5fxhuFF9N-t-IeV65UsaA_qZErrKsmuafYHxtKjoFiALXP9auVwWqcSAqx.jpg?r=688",
+     "url": "https://www.netflix.com/watch/80155929",
+     "duration_sec": 2858,
+     "air_date": "2017-02-24"
     },
     {
-      "name": "بن غو"
+     "number": 9,
+     "id": "80155930",
+     "title": "النداء الأخير",
+     "description": "في آخر جولة للتأهل، يخوض المتسابقون في الدماء في \"دايجزتيف تراك\"، بينما يتجاوز آخرون عقبات إضافية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcIAq1ry0D3n23HehHbUX5OPCZiebVaAz9pbDa83RL1MlSNZscXhy9aDVrKiD-5pB301ccP3zBMXMZVe9tbgEu5pfEed-V299ANKECqVCG_KqErRY2BjXN7R.jpg?r=01a",
+     "url": "https://www.netflix.com/watch/80155930",
+     "duration_sec": 3349,
+     "air_date": "2017-02-24"
     },
     {
-      "name": "كيناي دو"
+     "number": 10,
+     "id": "80155931",
+     "title": "الحلقة الأخيرة للموسم الأول",
+     "description": "في جولة البطولة الحاسمة، تختبرعوائق أشد قسوة ودوافع نقاط جديدة عزيمة وإصرار تسعة متسابقين يسعون للفوز بلقب \"أولتيمت بيستماستر\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABafNx-RzCse6xW2BudA5wmiZo1i9IJSZBVWF0xZQs65oHKSaMHrdXPVSqs-XJlNiAY9HWa8FOwmWiqQYu85hYscjQvokqSPQhfX9VCLHe7B3MuSaZKCK9Yml.jpg?r=ca7",
+     "url": "https://www.netflix.com/watch/80155931",
+     "duration_sec": 3622,
+     "air_date": "2017-02-24"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:48:35+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "80160727",
+   "title": "لا استسلام",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80160638",
+     "title": "الوحش داخلك",
+     "description": "ينضم للمرة الأولى رياضيون من الصين وفرنسا والهند وإيطاليا وإسبانيا إلى الأمريكيين لمواجهة \"الوحش\" من أجل الفوز بجائزة قيمتها 10 آلاف دولار.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWEhb2sPKMx7iKNBYr-3z2rr8wXICB2f8eHk_ZKPUGXXYuRA6VpCUqYnJHsotJI01nvBDPV7DMdgycaeMb3WPYmMa3IQb8w72AWGUsK1GQADiBJQlze5JdQ3.jpg?r=543",
+     "url": "https://www.netflix.com/watch/80160638",
+     "duration_sec": 4184,
+     "air_date": "2017-12-15"
+    },
+    {
+     "number": 2,
+     "id": "80160639",
+     "title": "سعيًا للانتقام",
+     "description": "تصارع متسابقة للوصول إثر سقطة قوية، مع بعض الغرز الجراحية، إلى نهاية المستوى الأول، بينما تضم كوكبة المتنافسين قائدًا للشباب وراقصة سارية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaTIru54thoZC7wv_5txHpyk89NIpwAQLxLbmZCZk3NCmA1oGQ928MrNJx9hFOyHrUf52e0BULhWWZ9bCJ7_-vJaPqXYDe70H_RiG4_eTB-S8J51hnx_ftIN.jpg?r=e7f",
+     "url": "https://www.netflix.com/watch/80160639",
+     "duration_sec": 3849,
+     "air_date": "2017-12-15"
+    },
+    {
+     "number": 3,
+     "id": "80160640",
+     "title": "ترويض الوحش",
+     "description": "يبتلع \"الوحش\" فوجًا جديدًا من الرياضيين والذي يضم طبيب طوارئ ومدرب رقص وعدّاء سباقات محترفًا وميكانيكيًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABarwZeRg6ygmODC7K6PgduILapx21zp-kDX6d2B4_16Nj8c2OBtvPCubmZfLbGw-z4rnM3kuP1bXD8qCSxTPXxtbi0IdouSgP2g7x6dRlqoeHprb2aq6uLt2.jpg?r=acd",
+     "url": "https://www.netflix.com/watch/80160640",
+     "duration_sec": 3644,
+     "air_date": "2017-12-15"
+    },
+    {
+     "number": 4,
+     "id": "80160641",
+     "title": "قلب الوحش",
+     "description": "تختبر عقبات جديدة في المستوى الأول فوجًا من مروضي \"الوحش\" الواعدين مثل متسلّقي الجبال ومعالجين طبيعيين ومدرب مصارعة ومهندس معماري.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZjNg4npY6LBhmnonqaRLaJOMuKp-h0toRxIrCD9HosJs0NzcS9cDR1XRY3UTDLM1C18WKW3zsT3RbHA9X1pYZJMdzg3sDOKMfVjBfpmEyICkUGkZm4-AqyZ.jpg?r=f5c",
+     "url": "https://www.netflix.com/watch/80160641",
+     "duration_sec": 3811,
+     "air_date": "2017-12-15"
+    },
+    {
+     "number": 5,
+     "id": "80160642",
+     "title": "الوحش يُلقَّن درسًا",
+     "description": "تضم كوكبة المتنافسين رسام وشوم من إيطاليا وصاحب مطعم للمعكرونة من الصين وملاكمًا هنديَا ومدرب مُشجعاتٍ أمريكيًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXmnOVn-JhaMjacauoRfjJI3MyoIeY_QPgB3ly8FRTrtVts-uOyT138y_Ul_C5GkhMtnbzS_E5GcKTAWKWvevK7_-vehjsQai_MBJkOe7Y8jPxmUjEByQtCg.jpg?r=721",
+     "url": "https://www.netflix.com/watch/80160642",
+     "duration_sec": 3713,
+     "air_date": "2017-12-15"
+    },
+    {
+     "number": 6,
+     "id": "80160643",
+     "title": "المعركة مُحتدمة",
+     "description": "يتنافس مصارع وراقصة سارية وصاحب مطعم ولاعب فنون قتال مختلطة ضمن العديد ممن يواجهون \"الوحش\"، وتزلزل حركة استراتيجية إبداعية المستوى الرابع.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUkLRbYU6jlTJcS8htf_9OrpgtweSddvSD5PqE08RIgFKjnDn-wLsACwV3KOP7creZqL3LalSPa89hqrzejcT_Lax8mahZb2xS7GgmL9Wy7DxGe6z04yn3wt.jpg?r=03f",
+     "url": "https://www.netflix.com/watch/80160643",
+     "duration_sec": 3625,
+     "air_date": "2017-12-15"
+    },
+    {
+     "number": 7,
+     "id": "80160644",
+     "title": "تسلّق الوحش",
+     "description": "يفتح \"الوحش\" نيرانه على زوج وزوجته من الصين يتنافسان إلى جانب سبّاح ومصمم أزياء ورئيس جماعة كنسية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa-Yc0MQ_7gjKvfWVtbEkzO0KYD8wgRfBhWMzVYQSbnl0xw_KANe_XTOOqLhACxWgrSjGy_MFxxaRht5OyhNgae9uLvqJjv4uQm7HDO2rtCdzPNCJ-h4bjqo.jpg?r=2bb",
+     "url": "https://www.netflix.com/watch/80160644",
+     "duration_sec": 3640,
+     "air_date": "2017-12-15"
+    },
+    {
+     "number": 8,
+     "id": "80160645",
+     "title": "نصب فخّ للوحش",
+     "description": "تصل نهاية المستوى الرابع إلى لعبة الـ\"هانغ مان\"، ومن ضمن الرياضيين راقص ومتزلجة سرعة ومصمم حيل للسينما ومسعف قوات جوية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWh9stZNLleIzViKHWnTqT8Mm9wSEGU0wAJE1CX1zIW2OoYWmABxtJbOvcz1LOyc2dKoPdfa3zKig0ndkHZiaYfhLLjIImk_wp2AlZ278DBi0gOCRb5L_eIC.jpg?r=5f1",
+     "url": "https://www.netflix.com/watch/80160645",
+     "duration_sec": 3787,
+     "air_date": "2017-12-15"
+    },
+    {
+     "number": 9,
+     "id": "80160646",
+     "title": "الوصول إلى الهدف",
+     "description": "يأمل توأم من فرنسا في هزيمة \"الوحش\"، إلى جانب ملاكمة وطالب هندسة وعارضة لياقة جسدية ومتحدث تحفيزي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZJYiVocCp4RhkRsMwoIRJKnAQTh0_N2X56m5A0S1JzCujrBswzjSJBP7ekC9m88jJ5_RQUFhe5Ex2BOl9kXN7PiNNt-SHPuOc9ccnDH8Ef5wUqYAS8o4PGc.jpg?r=4a9",
+     "url": "https://www.netflix.com/watch/80160646",
+     "duration_sec": 3893,
+     "air_date": "2017-12-15"
+    },
+    {
+     "number": 10,
+     "id": "80160647",
+     "title": "تتويج بيستماستر",
+     "description": "يجتمع الفائزون التسعة من جديد لخوض آخر جولة داخل مضمار \"الوحش\"، مع جائزة كبرى قيمتها 50 ألف دولار ولقب \"أولتيميت بيستماستر\" على المحك.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeoE2rGAuOC_tPBMf24swMtF4LtivpR86qb3S1CRINhlVKx-0RuT58Z5PkMng5XhAW8v-Ln6e21E1B_Oig_KxRRQf0CP8e49Su-JVqqnpst6rzZFe6rNtWQ7.jpg?r=0cc",
+     "url": "https://www.netflix.com/watch/80160647",
+     "duration_sec": 5014,
+     "air_date": "2017-12-15"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "id": "80198651",
+   "title": "البقاء للأقوى",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80198652",
+     "title": "الوحش يزداد شراسة",
+     "description": "يواجه تسعة متسابقين جدد \"الوحش\" الأكثر شراسة من ذي قبل، ولكنّ اثنين منهم فقط سيتأهلان لأوّل جولة في الدور نصف النهائي في تاريخ \"بيستماستر\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTMvOq0o_Hw4hsyOR1aI0L_t-bo82HU_Tmh3Nk1ea8hzQn0QVGIjCn-BcUajB-os7y0a2GdbpJjMJM4tAf4k81ML_f83RYWTVHEI76E-oqGkxJETxcYZ0uUh.jpg?r=025",
+     "url": "https://www.netflix.com/watch/80198652",
+     "duration_sec": 4085,
+     "air_date": "2018-08-31"
+    },
+    {
+     "number": 2,
+     "id": "80235879",
+     "title": "تصادم الأبطال",
+     "description": "للتنافس على حجز مقعدين في جولات الدور نصف النهائي، ينضمّ اثنان من أبطال التسلق إلى ملاكم ولاعبة رياضة القوة ومعلّم للرقص وراكب أمواج وآخرين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfqisb_aQ_oHQ49TD_7qUo5rTz6FpaQNSoXRnsiZjhFbm05_Ky1o7fmL-Jpb7tC8fE2e1ceYTEtvD-reCPJRQxbkD4Ooe4JzAfqeFV6XYIuc38N15t3ytD4l.jpg?r=4d1",
+     "url": "https://www.netflix.com/watch/80235879",
+     "duration_sec": 3344,
+     "air_date": "2018-08-31"
+    },
+    {
+     "number": 3,
+     "id": "80235880",
+     "title": "السعي للعظمة",
+     "description": "يتحدّى عائق جديد يطلق عليه اسم \"روب برن\" المجموعة الثالثة من الرياضيين، ويصبح اثنان من المتسابقين هما آخر ثنائيّ يتأهّل لأوّل دور نصف نهائي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWZnteNxjtUJQu_gQNpsqFKUMFsVvc4C29kZQb_ylMJqQW5vDvCtnhQpPKIf62QFcGtzubxaHceLEzVVLZG1s6p-_jmGACMV5fdoWBp-ycHLAjCbw7BbN1j8.jpg?r=fc4",
+     "url": "https://www.netflix.com/watch/80235880",
+     "duration_sec": 2898,
+     "air_date": "2018-08-31"
+    },
+    {
+     "number": 4,
+     "id": "80235881",
+     "title": "منافسة نصف النهائي #1",
+     "description": "يتنافس ستة مُتأهلين على ثلاثة مقاعد في الدور النهائي بالبطولة، مع وجود حيلة جديدة ستشعل التوتر، ويأمل كلّ رياضي منهم أن تؤتي مغامرته ثمارها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYZkBEv6-hvx5gVQFgb7SQQr0OLtgEKu0oC938t7B5Xv3iMtCqE8HwhHGCe61bESk_jzXQvzPx9CMpQ2evXDgXeeNnMM-pEhaLvsa1dGazSDDGFRlKdlAEwd.jpg?r=a5a",
+     "url": "https://www.netflix.com/watch/80235881",
+     "duration_sec": 3070,
+     "air_date": "2018-08-31"
+    },
+    {
+     "number": 5,
+     "id": "80235882",
+     "title": "وتبدأ معركة جديدة",
+     "description": "يشهد \"الوحش\" تطورًا مرّة أخرى مع عائق جديد يُطلق عليه \"ريب كيدج رو\"، وسيحجز اثنان من المتنافسين التسعة أوّل مقعدين في ثاني دور نصف نهائي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUHODl_8D-nPPuTnj5l65SYZhai5nKBdb3-9pXSn87VmmNau420Rdhy-aAPB8HtZi_tSDH5ByMTKMFRB9znYYSyQhCgt-frJGuOmvAfdpKLZkNr4tSIhbyxl.jpg?r=de6",
+     "url": "https://www.netflix.com/watch/80235882",
+     "duration_sec": 3167,
+     "air_date": "2018-08-31"
+    },
+    {
+     "number": 6,
+     "id": "80235883",
+     "title": "التغلّب على الصعاب",
+     "description": "تعود \"كراش باد\" من جديد، ويرحّب عائق جديد ملتوٍ بمجموعة تضمّ أصغر رياضيّة في المسابقة وأحد الناجين من مرض السرطان.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSr_Co-tXcTr9eJGVF2ieR18oRxk6zFuSg8OR6eLCzo6CWe9aLaNRGTPbaDzIJ6j5oPQoUwpcdSIli95RglctVZzCBmk65T9l4KMXgOKa0jhwQstlrTo8XGW.jpg?r=af2",
+     "url": "https://www.netflix.com/watch/80235883",
+     "duration_sec": 3251,
+     "air_date": "2018-08-31"
+    },
+    {
+     "number": 7,
+     "id": "80235884",
+     "title": "لأجل المجد",
+     "description": "تواجه مجموعة، تضمّ بطل حرب وناجيًا من الإبادة الجماعية في \"روندا\"، \"الوحش\" الجائع للتنافس المحموم على آخر مقعدين في دور نصف النهائي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfNKUfzVnMIUZ-7TGHAXwZLuvNmTDDURQCToMOFeyHECQFcOSZluxnTw4eJX0-qVoM9dH73_sp1qtn6tsG7NnlRB44RqkB1OU1h4CZz67lWVPvoqStDeSoLV.jpg?r=419",
+     "url": "https://www.netflix.com/watch/80235884",
+     "duration_sec": 2928,
+     "air_date": "2018-08-31"
+    },
+    {
+     "number": 8,
+     "id": "80235885",
+     "title": "منافسة نصف النهائي #2",
+     "description": "مع تبقي ثلاثة مقاعد في نهائي البطولة، تواجه المجموعة الثانية من المتأهلين لنصف النهائي أقسى مهمة لاجتياز مسابقات \"الوحش\" كلها بمحاولة واحدة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfqvMuT0R1afx4NaFHajHJjP9QG5cejzB5K44ZCRSVYbMTCnujqKWbbkzla1uAtDKmn9JXzyz41DE2tWcpEDypNKW9V7CINxgYmwMzcRP03F31dU2m0acjr6.jpg?r=278",
+     "url": "https://www.netflix.com/watch/80235885",
+     "duration_sec": 2443,
+     "air_date": "2018-08-31"
+    },
+    {
+     "number": 9,
+     "id": "80235886",
+     "title": "بطولة \"سيّد الوحش الأكبر\"",
+     "description": "من بين 54 متسابقًا تجرّأ على مواجهة \"الوحش\"، تبقّى ستة. وواحد منهم فقط هو الذي سيفوز بالمسابقة ويحظى بـ 50,000 $ وتاج \"أولتيمت بيستماستر\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABefysTYjKStqnCMm6EfO38D8E8EnBo6rBFRkttHCe3_NhlOPYOjMAll9KP_NxBIFHQyWc0zYHSIDYkuXV3MTWUHAS5q18cVhzudwTSF03p5DyaO6WVtTY0OM.jpg?r=21a",
+     "url": "https://www.netflix.com/watch/80235886",
+     "duration_sec": 4359,
+     "air_date": "2018-08-31"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "تيكي باربر"
+  },
+  {
+   "name": "سي إم بانك"
+  },
+  {
+   "name": "تيري كروز"
+  },
+  {
+   "name": "كريس ديستيفانو"
+  },
+  {
+   "name": "فرانشيسكو فاكينشيتي"
+  },
+  {
+   "name": "بيانكا بالتي"
+  },
+  {
+   "name": "فيدوت جاموال"
+  },
+  {
+   "name": "سارة جين دياس"
+  },
+  {
+   "name": "بن غو"
+  },
+  {
+   "name": "كيناي دو"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:20:32+00:00"
 }

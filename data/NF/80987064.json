@@ -1,58 +1,106 @@
 {
-  "platform": "NF",
-  "id": "80987064",
-  "url": "https://www.netflix.com/sa/title/80987064",
-  "type": "series",
-  "title": {
-    "ar": "RESIDENT EVIL: Infinite Darkness",
-    "en": "RESIDENT EVIL: Infinite Darkness"
-  },
-  "description": {
-    "ar": null,
-    "en": null
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbcDNUKvFANEazRzim2pjnQmSFXONLUZvyp-pa0u7sZnvZfXGhad_qX0A3PUyLD5Kak_MjdSB_hc609Gw12AN69-0X9aO2zUGnz3gnAlMBhT_W-pU34Ol5cRo_ZIDEzEP0lxFg.jpg?r=2c0",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABeB6cBeYD_uXh1K8eOXlubo1qscOE0OAFCvjgjWrRUT_QW-yY5IfYuw2u08vb-Nm7LeEtZmjx_OkR3sdlS4Tb6oHtgV7SLtvOw5V.jpg?r=bc1",
-  "year": 2021,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "80987064",
+ "url": "https://www.netflix.com/sa/title/80987064",
+ "type": "series",
+ "title": {
+  "ar": "RESIDENT EVIL: Infinite Darkness",
+  "en": "RESIDENT EVIL: Infinite Darkness"
+ },
+ "description": {
+  "ar": "بعد مرور سنوات على أهوال مدينة \"راكون\"، يجد \"ليون\" و\"كلير\" نفسهيما عالقين في شباك مؤامرة خطيرة حين يضرب هجوم فيروسي \"البيت الأبيض\".",
+  "en": "Years after the horrors of Raccoon City, Leon and Claire find themselves consumed by a dark conspiracy when a viral attack ravages the White House."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbcDNUKvFANEazRzim2pjnQmSFXONLUZvyp-pa0u7sZnvZfXGhad_qX0A3PUyLD5Kak_MjdSB_hc609Gw12AN69-0X9aO2zUGnz3gnAlMBhT_W-pU34Ol5cRo_ZIDEzEP0lxFg.jpg?r=2c0",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABedXw_yw2-OBtNxBgfKimdzZQGhsbjm5sX-_bzDRJD3sXpGb8AtyUDqGRxdw6pY_VtvRTGpQdc0QWJUFyqXhW-S73-uOeabPKcSv.jpg?r=ae7",
+ "year": 2021,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 4,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "80998724",
+   "title": "RESIDENT EVIL: Infinite Darkness",
+   "episodes": [
     {
-      "name": "نيك أبوستوليديس"
+     "number": 1,
+     "id": "81056619",
+     "title": "حلقة 1",
+     "description": "تعمل \"كلير\" في منظمة غير حكومية داخل \"بينامستان\" وتجد علامات تذكّرها بمدينة \"راكون\"، ويتّجه \"ليون\" إلى \"البيت الأبيض\" غير مدرك أنّه يُهاجَم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdm-KN64fAUGiAxffrtOK1VufTVR1LVc88WwFNMKQV4eSI5YMyZ_ET0YurK73U_zMOZBNNtBG4fbygIefOWzuqnNcPoOU8KWFjLPdm9jMksBZHurXz1hYMYH.jpg?r=e47",
+     "url": "https://www.netflix.com/watch/81056619",
+     "duration_sec": 1570,
+     "air_date": "2021-07-08"
     },
     {
-      "name": "ستيفاني بانيسيلو"
+     "number": 2,
+     "id": "81056620",
+     "title": "حلقة 2",
+     "description": "ينطلق \"ليون\" برفقة العميلين \"جايسون\" و\"شين ماي\" في مهمّة سرّية للتسلّل إلى منشأة أبحاث في \"شنغهاي\" على متن غوّاصة نووية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfYWqlYwMEYuiDJioKMwBZzhAy4bMmASkqVbB4-nke8BdwMo69KrW6smN8iQu-pUzmIFhsRbY-Fs_HvbtDj8RDEJm8oo6J4XwuKkYKGuGeBpzT6GwwShKF7Y.jpg?r=da3",
+     "url": "https://www.netflix.com/watch/81056620",
+     "duration_sec": 1588,
+     "air_date": "2021-07-08"
     },
     {
-      "name": "راي تشيس"
+     "number": 3,
+     "id": "81056621",
+     "title": "حلقة 3",
+     "description": "تكتشف \"كلير\" مشهدًا مروّعًا في منزل أحد آخر أعضاء وحدة \"ماد دوغز\" الأحياء، وتحذّر \"شين ماي\" \"ليون\" من مؤامرة مشؤومة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWgJbXjh8Sf8mw9dISBRGtk87yN6Cv7OYVeONDwPI2tWsCF7a4Xh-8rz9YVeMSn3Dy2BvwbCrG0rqCO31csPtrzi32UMB-jlATfAz2uDlhnohCSOe2iVE-k_.jpg?r=cdc",
+     "url": "https://www.netflix.com/watch/81056621",
+     "duration_sec": 1543,
+     "air_date": "2021-07-08"
     },
     {
-      "name": "جونا شاو"
-    },
-    {
-      "name": "بيلي كاميتس"
-    },
-    {
-      "name": "جو توماس"
-    },
-    {
-      "name": "دوغ ستون"
-    },
-    {
-      "name": "براد فينابل"
-    },
-    {
-      "name": "توشيوكي موريكاوا"
-    },
-    {
-      "name": "يوهكو كايدا"
+     "number": 4,
+     "id": "81056622",
+     "title": "حلقة 4",
+     "description": "يهدّد وزير الدفاع \"ويلسون\" حياة \"كلير\" ويطلب منها إيقاف تحقيقها، فيما يهرع \"ليون\" و\"شين ماي\" إلى مختبر الأسلحة البيولوجية الضخم تحت الأرض.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR3nq39fpCOirVYJy7ZiPrnDnJ-g1dh00JMil_8Cay08Vdmjb-mgpbGYGKO92_g82X3P6KS9ob6sEJbw2YAW13ojSNWvWI7FyMcXb6Ft2svnkgJztwZfITGd.jpg?r=662",
+     "url": "https://www.netflix.com/watch/81056622",
+     "duration_sec": 1727,
+     "air_date": "2021-07-08"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:42:32+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "نيك أبوستوليديس"
+  },
+  {
+   "name": "ستيفاني بانيسيلو"
+  },
+  {
+   "name": "راي تشيس"
+  },
+  {
+   "name": "جونا شاو"
+  },
+  {
+   "name": "بيلي كاميتس"
+  },
+  {
+   "name": "جو توماس"
+  },
+  {
+   "name": "دوغ ستون"
+  },
+  {
+   "name": "براد فينابل"
+  },
+  {
+   "name": "توشيوكي موريكاوا"
+  },
+  {
+   "name": "يوهكو كايدا"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:13:51+00:00"
 }

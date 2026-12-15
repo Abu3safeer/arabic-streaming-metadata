@@ -1,46 +1,134 @@
 {
-  "platform": "NF",
-  "id": "80996532",
-  "url": "https://www.netflix.com/sa/title/80996532",
-  "type": "series",
-  "title": {
-    "ar": "Resident Evil",
-    "en": "Resident Evil"
-  },
-  "description": {
-    "ar": "بعد مرور سنوات على تفشّي فيروس تسبّب في كارثة نهاية العالم، تتعهّد \"جايد ويسكر\" بالإطاحة بالمسؤولين عن ذلك بينما تقاتل المصابين لأجل النجاة.",
-    "en": "Years after a viral outbreak caused a global apocalypse, Jade Wesker vows to bring down those responsible while fighting to survive against the Infected."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWHMXHd11DD4vl3nuzWLpGRd0LYOf44m58WC7X8grU3Zt1LBTrhLOItuFwqa9iiUvIqh-jnM2BRb8cJvDAx_4jGPGNcmETIJv5inUiR9y0wJAYQAFnMZ-EKBPxuKtD2IKjPTnA.jpg?r=5fe",
-  "backdrop": null,
-  "year": 2022,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "80996532",
+ "url": "https://www.netflix.com/sa/title/80996532",
+ "type": "series",
+ "title": {
+  "ar": "Resident Evil",
+  "en": "Resident Evil"
+ },
+ "description": {
+  "ar": "بعد مرور سنوات على تفشّي فيروس تسبّب في كارثة نهاية العالم، تتعهّد \"جايد ويسكر\" بالإطاحة بالمسؤولين عن ذلك بينما تقاتل المصابين لأجل النجاة.",
+  "en": "Years after a viral outbreak caused a global apocalypse, Jade Wesker vows to bring down those responsible while fighting to survive against the Infected."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWHMXHd11DD4vl3nuzWLpGRd0LYOf44m58WC7X8grU3Zt1LBTrhLOItuFwqa9iiUvIqh-jnM2BRb8cJvDAx_4jGPGNcmETIJv5inUiR9y0wJAYQAFnMZ-EKBPxuKtD2IKjPTnA.jpg?r=5fe",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYG0JDIQKhbXJdac1vmPMhhIITNB5OqOrfxWU9Fcu3E0xsG9sY7G8B_EBt-Lh1roJnxcYAA9ymXfKF18N8pRo1YautY9VVGDDV-1.jpg?r=f51",
+ "year": 2022,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 8,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81010176",
+   "title": "Resident Evil",
+   "episodes": [
     {
-      "name": "إيلا بيلينسكا"
+     "number": 1,
+     "id": "81045441",
+     "title": "مرحبًا في مدينة راكون الجديدة",
+     "description": "خلال مهمة بحثية، تصادف \"جايد\" مجموعة من جامعي الخردة. وقبل ذلك بسنوات، تحاول \"جايد\" و\"بيلي\" فتح صفحة جديدة في مدينة \"راكون\" الجديدة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUroug47hid-UxNbsTKQFHWhR1fdAbqXd8Vjnzu5AdnApPj77b60-ckX8gGvbYN4KZh3gBp9WntZ_LzWMKl4YSlec4Fju6sVWIEgHfez7q6HKLzPDxZVKdAd.jpg?r=ea8",
+     "url": "https://www.netflix.com/watch/81045441",
+     "duration_sec": 3719,
+     "air_date": "2022-07-14"
     },
     {
-      "name": "تامارا سمارت"
+     "number": 2,
+     "id": "81045443",
+     "title": "الشرّ المألوف",
+     "description": "تطلب \"جايد\" المساعدة من مصدر غير متوقع للتملص من \"أمبريلا\". وبينما يحاول \"ألبيرت\" التغطية على ابنتيه، تبدأ \"بيلي\" في إظهار أعراض مقلقة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRXvaD9Q-ZMa0KaylYDtzXrKygLLnr8tDwlovYR9KlF5GBtT_cAg87RLGkYMLn6fyMrpEzGfzdg65quI8fGmLbDc12rIKnYaVC47sWdg2JdSWwNsLmNOXrNc.jpg?r=d4f",
+     "url": "https://www.netflix.com/watch/81045443",
+     "duration_sec": 3003,
+     "air_date": "2022-07-14"
     },
     {
-      "name": "سيينا اغودونغ"
+     "number": 3,
+     "id": "81045444",
+     "title": "الضوء",
+     "description": "تساعد \"جايد\" في توجيه بضعة ناجين عبر \"نفق القناة\"، لكن الذعر ينتظرهم... ويحذّر \"ألبيرت\" شركة \"أمبريلا\" من آثار جانبية مروّعة لعقار \"جوي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRBHLIbyNEG2eq8xWABGkXPOrdU1wE6tyrm3UR9n9m8eidaWA9kZvT1sqcL0T_yASfQddsiFk6pqC7y43NIGCjYoCdTPvChU-JLkMHviA_Z--UC85KfYrRIb.jpg?r=d4f",
+     "url": "https://www.netflix.com/watch/81045444",
+     "duration_sec": 3056,
+     "air_date": "2022-07-14"
     },
     {
-      "name": "أديلين رادولف"
+     "number": 4,
+     "id": "81045445",
+     "title": "التحوّل",
+     "description": "تجد \"جايد\" و\"باكستر\" نفسيهما تحت رحمة زعيم \"الأخوية\" المجنون... وتتلقى المراهقتان \"جايد\" و\"بيلي\" أخبارًا مؤلمة عن والدهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABY5SrbFMWou3gcawt1ZmBlJa4W6L1mX-D3q9iO3BUitaSBg4ASP1tPaN9BFJT2axBiIXacEcmREiDa1OTwOM3O34RepbFxDCbYsjowwpoGh_EudjbbxXMqo7.jpg?r=5af",
+     "url": "https://www.netflix.com/watch/81045445",
+     "duration_sec": 3320,
+     "air_date": "2022-07-14"
     },
     {
-      "name": "لانس ريديك"
+     "number": 5,
+     "id": "81045446",
+     "title": "أفلام منزلية",
+     "description": "بمساعدة تقنية من \"سايمون\"، تخترق \"جايد\" و \"بيلي\" الكمبيوتر المحمول الخاص بوالدهما، حيث تقودهما رسالة تقشعر لها الأبدان إلى اكتشاف مرعب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUJoCBaSTId39WklvjF_KO9l1e9d5BQO2ngoHuyzbwdxtiQ9VQOyerRpCPdAE2xmz_pLR3APzhtC8o7OvMGHDf9500AwwCKGzFdOeONLSsL7ckZp51Miu2uT.jpg?r=a41",
+     "url": "https://www.netflix.com/watch/81045446",
+     "duration_sec": 2964,
+     "air_date": "2022-07-14"
     },
     {
-      "name": "باولا نونييز"
+     "number": 6,
+     "id": "81045447",
+     "title": "كانت ذات يوم فتاة بريئة",
+     "description": "بعد لمّ شمل صادم، تجد \"جايد\" طريق العودة إلى عائلتها. وفي وقت لاحق، تتوصل هي و\"أمريتا\" إلى اكتشاف قد يغيّر مجرى الحياة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdSxN01IdLjx4_V1MdkhAe3SRUENqbjW37qa9PTJq6XCjFE2Wyb7Oi6dAOm2qHkXO5scOFyeNcuSfjwnEH4Mao-K9dfghDPKnGd0w9meg0l4N2tzwEl5aRxK.jpg?r=aa8",
+     "url": "https://www.netflix.com/watch/81045447",
+     "duration_sec": 2788,
+     "air_date": "2022-07-14"
+    },
+    {
+     "number": 7,
+     "id": "81045448",
+     "title": "الطفيلي",
+     "description": "عقب معاناتها من خسارة فادحة، تحسب \"جايد\" خطوتها التالية. وقبل ذلك بسنوات، تكتشف \"جايد\" و\"بيلي\" أن والدهما يخفي أكثر مما كانتا تتصوران.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUmL6kGzuE1GcP-_fJ-roxXkv5otUihmu40WJEj5NfKxrifp819OmMuprB5-rOlce0JyNCNW71Z_d6WZAeBUxQGW17YrxcY2pSMkuy76lglXtOFrDaX6LSyy.jpg?r=7e9",
+     "url": "https://www.netflix.com/watch/81045448",
+     "duration_sec": 3107,
+     "air_date": "2022-07-14"
+    },
+    {
+     "number": 8,
+     "id": "81045449",
+     "title": "اكتشافات",
+     "description": "مع اقتراب قوات شركة \"أمبريلا\"، تشجّع \"جايد\" على استخدام سلاح وحشي... وتستعين \"جايد\" المراهقة بـ\"سايمون\" لأداء مهمة مصيرية في مقرّ \"أمبريلا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZFoBcdSrEZpgyaArOwmiU78iGyXjuntdeRMW4pEJbFD9y7cDXAkYniG-yqsIR8iK5TpeZSUsTZEqXf6YtZHus6HRFdnTHGY6MJ3_dMJaF-F0hrLUqrVlRN8.jpg?r=ae0",
+     "url": "https://www.netflix.com/watch/81045449",
+     "duration_sec": 3816,
+     "air_date": "2022-07-14"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:34:50+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "إيلا بيلينسكا"
+  },
+  {
+   "name": "تامارا سمارت"
+  },
+  {
+   "name": "سيينا اغودونغ"
+  },
+  {
+   "name": "أديلين رادولف"
+  },
+  {
+   "name": "لانس ريديك"
+  },
+  {
+   "name": "باولا نونييز"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:29:43+00:00"
 }

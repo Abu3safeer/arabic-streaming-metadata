@@ -1,27 +1,75 @@
 {
-  "platform": "NF",
-  "id": "81161538",
-  "url": "https://www.netflix.com/sa/title/81161538",
-  "type": "series",
-  "title": {
-    "ar": "مهمة خارج المطبخ",
-    "en": "Lugar de Mulher"
-  },
-  "description": {
-    "ar": "تسخر أربع فنانات كوميديا برازيليات من الهويّة الجنسية والسياسة والدين والأمومة، ويحاولنَ إثبات أنّ مكان المرأة حيث تريد أن تكون.",
-    "en": "Four comedians from Brazil riff on sexuality, politics, religion and motherhood -- and set out to prove a woman's place is anywhere she wants it to be."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZXazupIcdmLAzrBj4j97zsoKFD6nsRejLN5LnbBKWk2XqnTF5IundPjwhVMbuszowkf1bXhJKMC_s8v0Lf0w4JUAlHSxOSZxol8ef-j_gA7EBjRZNGaVAwiTPPdGQAluHJ2nw.jpg?r=0b6",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABStHSsR1nnClsFL2NxteFmy-J4CySOwouHdjeqkFRWYAKFh2x64OIvKo4H8pwMdq476hGua1rlELacRpy-EZ2PRcxmhA6VC8Eudc.jpg?r=58b",
-  "year": 2019,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:19:05+00:00"
+ "platform": "NF",
+ "id": "81161538",
+ "url": "https://www.netflix.com/sa/title/81161538",
+ "type": "series",
+ "title": {
+  "ar": "مهمة خارج المطبخ",
+  "en": "Lugar de Mulher"
+ },
+ "description": {
+  "ar": "تسخر أربع فنانات كوميديا برازيليات من الهويّة الجنسية والسياسة والدين والأمومة، ويحاولنَ إثبات أنّ مكان المرأة حيث تريد أن تكون.",
+  "en": "Four comedians from Brazil riff on sexuality, politics, religion and motherhood -- and set out to prove a woman's place is anywhere she wants it to be."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZXazupIcdmLAzrBj4j97zsoKFD6nsRejLN5LnbBKWk2XqnTF5IundPjwhVMbuszowkf1bXhJKMC_s8v0Lf0w4JUAlHSxOSZxol8ef-j_gA7EBjRZNGaVAwiTPPdGQAluHJ2nw.jpg?r=0b6",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABeNYDmp1xJdhlIaQ_3YIxMZoSiZz8Kj2Qpr9OF9MkjmDFIiDK1MoZeqPsYNsDJsZx8vwGnoNKGEI4ZiXkwlMgBkCZRfYAz0RVyOt.jpg?r=5d7",
+ "year": 2019,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 4,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81173470",
+   "title": "مهمة خارج المطبخ",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81180448",
+     "title": "برونا لويز",
+     "description": "تتحدّث \"برونا لويز\" عن كونها عزباء، وقصة فتاة تعرّضت للتحرش، وقلق صديقاتها من أن تصبح عانسًا... لكن لمَ العجلة وهي تتمتع بحياة جنسية مثالية؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYhtLDf1b3aQDFnDcVh-B6K-mO6DiABZ0D7-mde5Kx-LaaM-rYsXzs9-e7LdMOJhDyqEZ8Sy7sSrXTo140iGe5HUNQPxXdzXD9v23MikDgrpA9I2ss2T8_gZ.jpg?r=810",
+     "url": "https://www.netflix.com/watch/81180448",
+     "duration_sec": 969,
+     "air_date": "2019-11-28"
+    },
+    {
+     "number": 2,
+     "id": "81180449",
+     "title": "ميشيلي ماتشادو",
+     "description": "تتناول \"ميشيلي ماتشادو\" بدايتها كطفلة مؤديّة في أحد البرامج، وموقف كُرات \"إل أو إل\"، وكيفية مواجهة مساوئ كبر الزوجين في السنّ معًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcbesi8oDjUP20KqiwQqjt8XqsOx53-jkuXzgmZ8TxYwOKE6zRi23DNYxO4VjfPDBMBkNI6dTeOZ4b23T88shIuwrfwjwI2tZkTgYc-gtKEoXA5xF9SEE9z0.jpg?r=fc0",
+     "url": "https://www.netflix.com/watch/81180449",
+     "duration_sec": 892,
+     "air_date": "2019-11-28"
+    },
+    {
+     "number": 3,
+     "id": "81180450",
+     "title": "سنتيا روزيني",
+     "description": "توضح \"سنتيا روزيني\" سبب صعوبة أن تكون ممثلة سحاقية في \"البرازيل\"، وأن السبب الوجيه لتعلمها التنجيم كان تحسين فرصة مواعدتها عبر تطبيق \"تندر\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZM7zEzO7ISeYLWGaB4Zd9Tv4dIVQK5DugvstvjzLW4PZXoqANK_ym0mwFQRmVo-gCl6l-suqmEAeJ_5T3Vn9N7GpvkupZQGZ3uy6cKSzJA_gGRYJ9q6Z13K.jpg?r=382",
+     "url": "https://www.netflix.com/watch/81180450",
+     "duration_sec": 907,
+     "air_date": "2019-11-28"
+    },
+    {
+     "number": 4,
+     "id": "81180451",
+     "title": "كارول زوغلي",
+     "description": "تخوض \"كارول زوغلي\"، تلك القصيرة المفعمة بالحيوية، في أعماق السياسة والمخدرات والدين وتقدم محاولة عملية للتوفيق بين اليسار واليمين المنقسمين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfTzopzlRSEFkpA5LExQnD3EE8iUmujgfDZgPErdm0h0pvv6EesbsEgWui6azCHM6iz_134SzVB15ILaxsF-sLVe5w0ft1sig7i6cEtprLQ-zxouE5eH5iXy.jpg?r=cae",
+     "url": "https://www.netflix.com/watch/81180451",
+     "duration_sec": 916,
+     "air_date": "2019-11-28"
+    }
+   ]
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:26:45+00:00"
 }

@@ -1,27 +1,52 @@
 {
-  "platform": "NF",
-  "id": "81919408",
-  "url": "https://www.netflix.com/sa/title/81919408",
-  "type": "movie",
-  "title": {
-    "ar": null,
-    "en": null
+ "platform": "NF",
+ "id": "81919408",
+ "url": "https://www.netflix.com/sa/title/81919408",
+ "type": "movie",
+ "title": {
+  "ar": "لا طريق للأعلى",
+  "en": "No Way Up"
+ },
+ "description": {
+  "ar": "بعد تحطّم الطائرة، يجد الناجون أنفسهم محاصرين في مقصورة تغرق ببطء تحت الماء، حيث يتشبّثون بحياتهم بين أسماك القرش التي تحوم فوقهم وهوّة سحيقة أسفلهم.",
+  "en": "Plane crash survivors find themselves trapped underwater in the slowly sinking cabin, clinging to their lives between sharks above and an abyss below."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABY2935bDSJbPH2PAI4tSe5ekCJVsw_13jaSooolBBHTNKz2JkTq2VC7C7zXNAISSCDCAFIFaf6GxgHqaPf6uHGW3ecAiWvyXDdnu.jpg?r=807",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABam_6_iOCZ_OCmYzYWYeIoqsYeeUyhAcUr3dlZkPRsHERJP2ypHtQ-7HOa-NCveI3fQNJVjs4klj21uITC6QGOvc-dDIAgspQAH8.jpg?r=5ec",
+ "year": 2026,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "صوفي ماكنتوش"
   },
-  "description": {
-    "ar": null,
-    "en": null
+  {
+   "name": "ويل أتينبورو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABY2935bDSJbPH2PAI4tSe5ekCJVsw_13jaSooolBBHTNKz2JkTq2VC7C7zXNAISSCDCAFIFaf6GxgHqaPf6uHGW3ecAiWvyXDdnu.jpg?r=807",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:29:14+00:00"
+  {
+   "name": "كولم مياني"
+  },
+  {
+   "name": "فيليس لوغن"
+  },
+  {
+   "name": "جيريماياس أمور"
+  },
+  {
+   "name": "مانويل باسيفيك"
+  },
+  {
+   "name": "غريس نيتل"
+  },
+  {
+   "name": "جيمس كارول جوردان"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:28:48+00:00"
 }

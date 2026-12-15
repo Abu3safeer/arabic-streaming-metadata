@@ -1,58 +1,857 @@
 {
-  "platform": "NF",
-  "id": "70136130",
-  "url": "https://www.netflix.com/sa/title/70136130",
-  "type": "series",
-  "title": {
-    "ar": "اﻷبطال",
-    "en": "Heroes"
-  },
-  "description": {
-    "ar": "يكتشف أشخاص عاديون حول العالم أنهم يمتلكون قدرات خارقة، ويسابقون الوقت لوقف كارثة وشيكة تهدّد بتدمير مدينة \"نيويورك\".",
-    "en": "Ordinary people around the world discover they possess extraordinary abilities and race to stop a catastrophe that threatens to destroy New York City."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXT_o6Pvlv3UBWoL3Lifi7W8SFImWM2sXSCpnDomjK_Sq46-Zzs4--0PQFyDXu3sKXHaxpPbz4tw2pUniAhZBFbLZ0zvTVkQt3AV.jpg?r=cef",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYuuae3MdnLRgs08SxSWRLM--lr88cMt81yJXcpqrUky0X6vMxQEHJN84VzjGry6lvzxv3ID2YUg_Fu_7DmYGtlLHwVPbx13frid.jpg?r=a30",
-  "year": 2009,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "70136130",
+ "url": "https://www.netflix.com/sa/title/70136130",
+ "type": "series",
+ "title": {
+  "ar": "اﻷبطال",
+  "en": "Heroes"
+ },
+ "description": {
+  "ar": "يكتشف أشخاص عاديون حول العالم أنهم يمتلكون قدرات خارقة، ويسابقون الوقت لوقف كارثة وشيكة تهدّد بتدمير مدينة \"نيويورك\".",
+  "en": "Ordinary people around the world discover they possess extraordinary abilities and race to stop a catastrophe that threatens to destroy New York City."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXT_o6Pvlv3UBWoL3Lifi7W8SFImWM2sXSCpnDomjK_Sq46-Zzs4--0PQFyDXu3sKXHaxpPbz4tw2pUniAhZBFbLZ0zvTVkQt3AV.jpg?r=cef",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYuuae3MdnLRgs08SxSWRLM--lr88cMt81yJXcpqrUky0X6vMxQEHJN84VzjGry6lvzxv3ID2YUg_Fu_7DmYGtlLHwVPbx13frid.jpg?r=a30",
+ "year": 2026,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": 4,
+ "episodes_count": 77,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "70057024",
+   "title": "موسم 1",
+   "episodes": [
     {
-      "name": "هايدن بانتير"
+     "number": 1,
+     "id": "70080178",
+     "title": "التكوين",
+     "description": "يواصل أستاذ في علم الجينات أبحاث والده السرّية لاكتشاف أشخاص يمتلكون قوى خارقة قد تمثّل الخطوة القادمة في تطور البشرية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbIeRC4PgnQGx1pqqQLK9wEtgjuepCdaUU8C_zzHLJwkeofXDOGHpB4C1TMetbDVsRoRBoSw3zfZhWeEYMLt2uUXbeFEo9TrWqKn18Uw0_AlA4HTGEQPPz4e.jpg?r=c42",
+     "url": "https://www.netflix.com/watch/70080178",
+     "duration_sec": 3207,
+     "air_date": "2026-06-30"
     },
     {
-      "name": "جاك كولمان"
+     "number": 2,
+     "id": "70080179",
+     "title": "لا تنظر إلى الوراء",
+     "description": "في \"لوس أنجلوس\"، يدرك الشرطي \"مات\" أنّ بمقدوره سماع أفكار الآخرين. أمّا في \"تكساس\"، فتوشك مشجعة الفرق الرياضية \"كلير\" أن تفضح أمر قدرتها الخارقة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABW2_9XHUL6xQDTsZWyig30wv7K_EJmc8H5DwsGevUhSJjaydRDXOPr5Huh7KnOwAoOb38zXCfGrtHydDxcwz1AV8wdMCg9TQdF9VYFu5KQmmO-AN_2ATOgX4.jpg?r=5de",
+     "url": "https://www.netflix.com/watch/70080179",
+     "duration_sec": 2582,
+     "air_date": "2026-06-30"
     },
     {
-      "name": "مايلو فينتميليا"
+     "number": 3,
+     "id": "70080180",
+     "title": "قفزة هائلة",
+     "description": "تُختبر قدرات \"كلير\" عندما يتحول لقاء رومانسي إلى صدام عنيف. وفي حين يطارد \"مات\" قاتلًا متسلسلًا، يتوجب على \"هيرو\" إقناع صديق بمصيرهما المحتوم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRVxyB-CjCCz1WzZ314Tml9OUTB2BpyikmwbgU7wwz-Tt7f8Kttjp_1dq7uwVNmqf3Wvkd__BYquJFUtzOsravGYURhuA3GHNYsPtBC8dutVRy1L-8r1_jCb.jpg?r=e63",
+     "url": "https://www.netflix.com/watch/70080180",
+     "duration_sec": 2622,
+     "air_date": "2026-06-30"
     },
     {
-      "name": "ماسي أوكا"
+     "number": 4,
+     "id": "70080181",
+     "title": "الصدام",
+     "description": "يتعقّب \"سوريش\" أحد الأبطال، ويستغل \"هيرو\" قدراته للغش في \"لاس فيغاس\"، بينما يزور \"نيثان\" متبرعًا ذا نفوذ لجمع تمويل لحملته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVRIsa5oZQaudrUBnqIGCUMF7t_ge0XQIgJ1ATz7-P_tjsXSsG-biNmD-UqBUQz9-YYtPIdCvfhol65olUvoFIAHKHTRgKLSayV315fqzN2t2PJMMQPkqHCg.jpg?r=1f8",
+     "url": "https://www.netflix.com/watch/70080181",
+     "duration_sec": 2616,
+     "air_date": "2026-06-30"
     },
     {
-      "name": "غريغ غرونبرغ"
+     "number": 5,
+     "id": "70080182",
+     "title": "هيروز",
+     "description": "تبوح \"كلير\" بسرّها لأبيها الذي لا تخلو حياته من الأسرار هو الآخر. وبينما يتلقّى \"بيتر\" رسالة من غريب، يخطط \"سوريش\" للتخلّي عن أبحاث والده.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWKTdOZ0bXnWR6yXA3EYnbIR4bzGDuaQdOYK3h6spwOhpzI7sySR7QSWwXpQ4qJcQC72W7goi8V7U4G3vsMYKvViXodd2octXk1Dh5FqtXXfSqM1v5mBnHyU.jpg?r=866",
+     "url": "https://www.netflix.com/watch/70080182",
+     "duration_sec": 2620,
+     "air_date": "2026-06-30"
     },
     {
-      "name": "سندهيل رامامورثي"
+     "number": 6,
+     "id": "70080183",
+     "title": "أفضل نصفين",
+     "description": "يدرك \"هيرو\"، حين يطلعه \"بيتر\" على الرسالة الغامضة، أنّ عليه \"إنقاذ المشجعة\". وعلى صعيد آخر، تتساءل \"نيكي\" كيف استطاع \"دي إل\" الهرب من السجن.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRen11HcnnrriTNdToh1R2QbJPWXkZycvMo6Z_N4PQxDy54vyFigm2mXU9Dpmd1E69M9s2X_8zNRcKmpuLQdkshrLTVis41LRQNyYlA4XD1ThdSVXuroy2h7.jpg?r=879",
+     "url": "https://www.netflix.com/watch/70080183",
+     "duration_sec": 2622,
+     "air_date": "2026-06-30"
     },
     {
-      "name": "جيمس كايسون"
+     "number": 7,
+     "id": "70080184",
+     "title": "لا شي لأخفيه",
+     "description": "يتعاون \"مات\" مع العميلة الفيدرالية \"أودري\" لتعقّب \"سيلار\" الغامض، لكنهما يكتشفان بدلًا من ذلك بطلًا جديدًا. أمّا \"نيكي\"، فتصاب بالذعر حين يختطف \"دي إل\" ابنهما \"ميكا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTndcMJZ_2egKAdgqaiCpypFiN98mWuaVHUytOrGYBzgpba1MjKIZ-5nvQqSoeDjHop141CP1Mxe9o4jOfYg3qOkLx20FLmlwwTA5YE46ASpWLzNPPpqoRUT.jpg?r=822",
+     "url": "https://www.netflix.com/watch/70080184",
+     "duration_sec": 2619,
+     "air_date": "2026-06-30"
     },
     {
-      "name": "أدريان باسدار"
+     "number": 8,
+     "id": "70080185",
+     "title": "سبع دقائق قبل منتصف الليل",
+     "description": "يعود \"سوريش\" إلى الهند ليقضي فترة الحداد على والده، لكنّ أحلامًا مقلقة تراوده هناك تدفعه لإعادة النظر في مسعاه لتتبع الأبطال. وعلى صعيد آخر، تستعد \"كلير\" لحفل لمّ الشمل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbZmPJzPSTUMwTvjno5OrmgYDwjx3-KtiRpCsxfNILiOAf1HseSTyOeszDj8lDAnIkBuRFoVrc5ywsh5PYeT6Eqam7KbGMSayr8mHpq3ge8Rb81hBlF92OOm.jpg?r=38d",
+     "url": "https://www.netflix.com/watch/70080185",
+     "duration_sec": 2618,
+     "air_date": "2026-06-30"
     },
     {
-      "name": "زاكري كينتو"
+     "number": 9,
+     "id": "70080186",
+     "title": "حفل العودة إلى المدرسة",
+     "description": "يخيم الرعب على حفل العودة الراقص فور وصول \"سيلار\"، فيما يسافر \"هيرو\" عبر الزمن لإنقاذ صديقته الجديدة، ويكشف \"ميكا\" و\"دي إل\" عن قدراتهما الخارقة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcpEesbf0wRJ8URawZ29li5QWYHwfuSf5Y3Iov8xWQu-TdGisBTFgFOLbmJc-ZsR717YGPQqHkHisfha9Dwa-JR2FHwn1Di1w5nqjpvbIw_xuv4817osRutw.jpg?r=a74",
+     "url": "https://www.netflix.com/watch/70080186",
+     "duration_sec": 2617,
+     "air_date": "2026-06-30"
     },
     {
-      "name": "ألي لارتر"
+     "number": 10,
+     "id": "70080187",
+     "title": "منذ ستة أشهر",
+     "description": "في نظرة على الماضي، يذهب والد \"سوريش\" إلى \"نيويورك\" للتأكد من حقيقة وجود الأبطال، بينما تنضم \"كلير\" إلى فرقة المشجعات وتكتشف قدراتها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABacTzDlguXaxrSQJI2pczYTLS7hnykBpeqXbhv1JfjqFbHA1n0s6sfg9wirOMVu-sGJvQEsuzpGNu3_3WpqebX8BtLTAxEn4ZeIBr2FS50fXlzktAfgLuE1z.jpg?r=859",
+     "url": "https://www.netflix.com/watch/70080187",
+     "duration_sec": 2619,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 11,
+     "id": "70080188",
+     "title": "التداعيات",
+     "description": "تلقي مأساة \"تكساس\" بظلالها على العديد من الأبطال، بينما تنكشف تفاصيل جديدة حول التفجير النووي الذي تنبأت به لوحة \"آيزك\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRkMvtruFbbBC-FltnKPjDjZ1nmkWOvVgdD6rZ_YNlRzhMJIxC9SX03k7L2eeaggAy_zbkELrD72uXDZbiAbh8utKBlfi_DMlJORN14DbZv6an4BojqhS_At.jpg?r=6c0",
+     "url": "https://www.netflix.com/watch/70080188",
+     "duration_sec": 2610,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 12,
+     "id": "70080189",
+     "title": "غودسند",
+     "description": "يطلب \"نيثان\" من \"سيمون\" المساعدة في التعامل مع \"بيتر\" الغارق في غيبوبة. وبينما يبحث \"هيرو\" عن سيف الساموراي المرسوم في لوحة \"إيزاك\"، يظهر بطل جديد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbKqSlIOW4xP8sZ-NjJEU4umPiiPWdGgemLB81pAT7LaRdIbNxAiUv_9XqoWVu1B8KVtsq5mfpzKht1F8wcCq1HynsWv_y_IikO-pT-T_Ki4gNem9_Zw25qy.jpg?r=e6d",
+     "url": "https://www.netflix.com/watch/70080189",
+     "duration_sec": 2616,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 13,
+     "id": "70080190",
+     "title": "العلاج",
+     "description": "يبحث \"نيثان\" و\"سوريش\" عن \"بيتر\" الذي يلتقي برجل قد يساعده على التحكم في قواه. وعلى صعيد آخر، يُختطف \"هيرو\" و\"آندو\" أثناء محاولتهما العثور على السيف.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYkXA6zgBlsfox66VxuBOqxegH4OY2wVNeQti6x2saOU-vT6d3EHhldEc3PhMq9Q-9VtBBZBaQg9IDO2haQoOH4vSqGdr11JilFLfSeWY0B2o7pHCNzG8Trg.jpg?r=d1d",
+     "url": "https://www.netflix.com/watch/70080190",
+     "duration_sec": 2615,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 14,
+     "id": "70080191",
+     "title": "أمور تشتت الانتباه",
+     "description": "يحاول \"هيرو\" شرح طبيعة حياته الجديدة لوالده الذي يُعدّ من أباطرة الأعمال وشقيقته واسعة النفوذ، بينما تكافح \"نيكي\" للمّ شملها مع \"دي إل\" و\"ميكا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABffcUoDZjFFnCgcmZywsabdBwZ9dI08EsaDGgeXw2HNnWsUaKlDdNJj8_RCCrJlw71Y_dxypXL8bXPrpjWhiHPH_fG4jog21_FMYmgRmrkILD3uqugbJT-BP.jpg?r=da6",
+     "url": "https://www.netflix.com/watch/70080191",
+     "duration_sec": 2601,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 15,
+     "id": "70080192",
+     "title": "الهروب",
+     "description": "تتعامل والدة \"كلير\" البيولوجية مع الحقيقة التي اكتشفتها عن والد \"كلير\" البيولوجي، ويجد \"سوريش\" شخصًا على القائمة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQJVo4k7tsm-YIa5zVNlvNiSleOwKW4Ixqk4tPfUxBWe2u3g-KSUQSR_4psJaRYWeNGbebGPI6SHcnRkaB1pfApsx1h5j7zdfP741DA8PIiyTllYwxFk9L3R.jpg?r=6eb",
+     "url": "https://www.netflix.com/watch/70080192",
+     "duration_sec": 2616,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 16,
+     "id": "70080193",
+     "title": "ما ليس في الحسبان",
+     "description": "يفضح \"بيتر\" أمر خيانة خفية، ويجد \"هيرو\" نفسه أمام قرار صعب، فيما يتفاقم غضب \"كلير\" على والدها. أمّا \"مات\"، فيواجه \"تيد سبراغ\" وبطلًا جديدًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZFL_U843DJsATSYosaAWFqtyprPchdsOLsRq5Fsa6QTEymxi6UpG42ZmHb5XLjn7DiAvvaWolyvqEmXAvQGWMXnoMRc_b2Ropyb6tx2htZ0gej6ZtgeBm82.jpg?r=30b",
+     "url": "https://www.netflix.com/watch/70080193",
+     "duration_sec": 2613,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 17,
+     "id": "70080194",
+     "title": "رجل الشركة",
+     "description": "يصل \"مات\" و\"تيد سبراغ\" إلى تكساس، حيث يختطفان \"إتش آر جيه\" وعائلته، ويجبرانه على مواجهة تكشف أسرارًا دفينة وخبايا ماضيه الغامض.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX9qeiir7AdBBdx33L18c1jLzUwuXTTc78SvRfMxYqSuxfUmE8lkWy-ss5Tno8laMiWnVkV1RoDoLGz7JbvIBZlTRcWzN-DWEbtvmJKrKzDZU4zLqpRuo_vI.jpg?r=68a",
+     "url": "https://www.netflix.com/watch/70080194",
+     "duration_sec": 2616,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 18,
+     "id": "70080195",
+     "title": "الطفيلي",
+     "description": "عشيّة الانتخابات، يلتقي \"نيثان\" أخيرًا \"ليندرمان\" وجهًَا لوجه. أمّا \"هيرو\"، فيحاول سرقة السيف إلا أنه يواجه عواقب وخيمة. وفي الأثناء، يظهر بطل جديد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX_q2kjjMBun5tG83CQ8EmNU0rcx1wec7pgIWe28KNikaOmF7b0iuKZAZZV8SfFWNqqWXH6GawtNmgi_3vITGjEvRVHBSCus8DAEaA2K1B85mPTfBlfPCDGj.jpg?r=fb1",
+     "url": "https://www.netflix.com/watch/70080195",
+     "duration_sec": 2616,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 19,
+     "id": "70080196",
+     "title": "‎.07%",
+     "description": "يواجه \"سيلار\" بطلين آخرين. من جهته، يتأمل \"نيثان\" في نصيحة \"ليندرمان\" وهو يقف أمام خيارات شائكة ستلقي بظلالها على أحبائه والبشرية جمعاء.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc2v8EicyPJ7l94HVDWEJuIZ-FoMu4tIWqRmgrcV_Do4NpicufWyFaPz6idMZZCFW6xwWFZtUA31d5JFboP8qBsyzphdwNhvTmKreMYGqKZ0ARv9aVUgQx4I.jpg?r=576",
+     "url": "https://www.netflix.com/watch/70080196",
+     "duration_sec": 2603,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 20,
+     "id": "70080197",
+     "title": "بعد خمس سنوات",
+     "description": "ينتقل \"هيرو\" و\"آندو\" خمس سنوات إلى المستقبل، حيث يعيش أصحاب القدرات الخارقة تحت المراقبة والخوف، بل ويُسجن بعضهم بسبب قدراتهم الاستثنائية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU_ugaWi3B8MuCun447yzDMxpf_d_tXIv98HVrUgl-MG2ye5GCmtjy4-AGJWvETF9rkZb8AhSCrqk2PZmrFsvpVi-FoBZ-dO7Qk7_cJFodLzNhw-ftKuv9V6.jpg?r=043",
+     "url": "https://www.netflix.com/watch/70080197",
+     "duration_sec": 2604,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 21,
+     "id": "70080198",
+     "title": "الجزء الصعب",
+     "description": "يواجه \"هيرو\" و\"أندو\" تحدي إنقاذ العالم بعزيمة وإصرار، بينما يبذل \"نيثان\" كل ما في وسعه لضمان فوزه بالانتخابات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVakr9bXIIGajk9Nr-pIQHUIfkR8gItqVChWvWmtoJ_af4ySZsN2ZQPhB9Nl9RKL2HcW1iB2nR2nT_gzzBfquJexExpftUA6_NnHXVs-trStIq06MjXa-vbR.jpg?r=59a",
+     "url": "https://www.netflix.com/watch/70080198",
+     "duration_sec": 2615,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 22,
+     "id": "70080199",
+     "title": "فوز ساحق",
+     "description": "مع فوزه بمقعد في الكونغرس، يبدأ \"نيثان\" بالتفكير في الثمن الذي قد يدفعه أحباؤه، بينما يتلقى \"هيرو\" خبرًا مصيريًا قبل مواجهته المرتقبة مع \"سيلار\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYIb0GQCQVDxM7PRzgaTMwr7rE1nKKSoaqyrfv1eQ8PJeNWI9Lh3hbYHwun5Jb1ewcSRijT8vj4eruizLv-af3EF4VuFgAXcwRmWFOUvLTal7CjQDwst5LIy.jpg?r=9b2",
+     "url": "https://www.netflix.com/watch/70080199",
+     "duration_sec": 2609,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 23,
+     "id": "70080200",
+     "title": "كيف تردع رجلًا منفجرًا",
+     "description": "مع بدء تحقّق تنبؤات \"إيزاك\" المروّعة المرسومة في لوحاته، يجتمع الأبطال في \"كيربي بلازا\" بمدينة \"نيويورك\" ويواجهون أسوأ كوابيسهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdlSiCWE3tE1FwnbPA8KCAu7vf-xjy52uLzJrWPwwuvebzTjfCKvSiIKVv02HwGO9Nmu_ntYkg44D0oSe-86lJ6MhF8s4YOcB1O8_m_yNUU4IFA4M36rBauF.jpg?r=ba1",
+     "url": "https://www.netflix.com/watch/70080200",
+     "duration_sec": 2702,
+     "air_date": "2026-06-30"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:37:39+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "70070300",
+   "title": "موسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "70080201",
+     "title": "بعد أربعة أشهر",
+     "description": "بينما تتكشّف نتيجة المواجهة التي جمعت \"نيثان\" و\"بيتر\" و\"مات\" ضد \"سايلار\"، يحاول آل \"بينيت\" العيش بصورة طبيعية في \"كاليفورنيا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV9xVqP-RwcjVIfRxYZl3s5Fx3oA7lDRiY4evs4j1_5FU15PAOtwmSUD2heeNG080CevghIfwyzqkvWDZh8nS31-ps7IHrDwv9FeGpqITsy78Tc4zzHwdO_C.jpg?r=994",
+     "url": "https://www.netflix.com/watch/70080201",
+     "duration_sec": 3153,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 2,
+     "id": "70080202",
+     "title": "الزواحف",
+     "description": "خلال تحقيقه في اغتيال \"كايتو ناكامورا\"، يعثر \"مات\" على صلة بين الواقعة وعائلة \"بيترلي\"، بينما يكشف \"نواه\" أنّ إحدى لوحات \"آيزك\" قد تنبأت بجريمة القتل. ",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfdUJAV9KRMw6H10ESc4aTeiOFEEft8gNARzthmIaUOqEf2_0ewV3mA7odlLCfXi3mj0jtB2EdbMkOY51PqTc1f_dt_g8taecYcedNF03aQnokdMIJ6BJJ0-.jpg?r=008",
+     "url": "https://www.netflix.com/watch/70080202",
+     "duration_sec": 2608,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 3,
+     "id": "70080203",
+     "title": "ذوو القربى",
+     "description": "يكشف \"ويست\" أنّ \"كلير\" ليست الوحيدة التي تمتلك قوى خارقة في بلدتها الجديدة، بينما يعود \"سوريش\" من خارج البلاد ليعثر على لوحة مريبة أخرى رسمها \"آيزك\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWXznPPNvVvdYxeijf4fou9k32-BWcWYqfcOXlKL5BxnSKcGSnWQp4xyaCaWJseEyjnR84Ep64M_DZu9naDNxt-RQGdRiiTBm1Pa8B5Txy9wC72rG37FY0Cg.jpg?r=555",
+     "url": "https://www.netflix.com/watch/70080203",
+     "duration_sec": 2612,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 4,
+     "id": "70080204",
+     "title": "كرم الغرباء",
+     "description": "يكشف \"باركمان\" عن خيط صادم يقود إلى هوية الرجل الذي يؤرق كوابيس \"مولي\"، بينما تتقاطع طرق \"مايا\" و\"أليخاندرو\" مع \"سايلار\"، وتوقظ حادثة قوى \"مونيكا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWScUayBfeOZnpgg7m7MZIhcjZD-4AATfwwb2i6YKLJaEqVhLcNh55HDF6J8K918-465VMVV0E71r0Iht_7WJujLhEQjkZfbVP8yDzB9vwtfo2W96vOzgHtb.jpg?r=b7f",
+     "url": "https://www.netflix.com/watch/70080204",
+     "duration_sec": 2605,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 5,
+     "id": "70080205",
+     "title": "مواجهة أم هروب",
+     "description": "عندما تسوء حالة \"مونيكا\"، يضطر \"موهيندر\" إلى اتخاذ قرار عصيب، بينما يتعقب \"باركمان\" و\"نيثان\" الرجل الذي يطاردها في أحلامها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcmaUKZ6HAr8HI3VOef1B3YKTKwqhzqQSp7hTPgme1vhypH5ElrG2rPjrRKKfWxzJGGissbTBDTzSj2qfBASebIXxnUN-cqcQhzA_yw6FK1YYpr1SMTNpvDX.jpg?r=41c",
+     "url": "https://www.netflix.com/watch/70080205",
+     "duration_sec": 2608,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 6,
+     "id": "70080206",
+     "title": "الحدّ الفاصل",
+     "description": "تضع \"كلير\" خطة للانتقام من قائدة فريق المشجعات، بينما يقود بحث \"إتش آر جي\" عن آخر لوحات \"آيزك\" إلى طريق محفوف بالمخاطر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTp5m8BnXLgjXnx97VtOVDv9NtIpg0vPmokgasw3n6AFLu-cr6JRa5CW7gJSuoG1p15V9gHI9DVgz4DTT5__rYqqEyUo98akVVF3eFYH8FgoDqegGYQL8Fqq.jpg?r=43e",
+     "url": "https://www.netflix.com/watch/70080206",
+     "duration_sec": 2524,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 7,
+     "id": "70080207",
+     "title": "انتهى الوقت",
+     "description": "تهبّ بعض الوجوه المألوفة لمساعدة \"مات\" في مواجهة \"رجل الكابوس\"، بينما يكتشف \"بيتر\" و\"كايتلن\" حجم الدمار الذي يسببه فيروس \"شانتي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb6ggee7u17XOwhePF2eC3Q708Men7NeKTFtC3UsDsYjN5WQxO2pgOWCVL1vpDspIUhErljHW91MM9H5lgrviG3Qy00ZxbWKsXhGV25hnJAmmDc3RettRzkd.jpg?r=c18",
+     "url": "https://www.netflix.com/watch/70080207",
+     "duration_sec": 2600,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 8,
+     "id": "70080208",
+     "title": "منذ أربعة أشهر",
+     "description": "يعود الزمن أربعة أشهر إلى الوراء، كاشفًا الثمن الباهظ الذي دفعه \"نيثان\" و\"دي إل\" والبقية في أعقاب مواجهتهم الحاسمة مع \"سيلار\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZvhtCa0jtJdFb3gpEPJBWYrIhTsoBiLepBva29GS2I6CR_GMpc0oNKs5anHo7KDm8NONEqbNF3TCQOCgACYsAeKtz1CKZXw0iYMjFDOTx-ECrr-laFzvFr1.jpg?r=e35",
+     "url": "https://www.netflix.com/watch/70080208",
+     "duration_sec": 2564,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 9,
+     "id": "70080209",
+     "title": "حكايات تحذيرية",
+     "description": "عندما تضيّق \"الشركة\" حصارها، يخطط \"نوح\" لتغيير مسكن عائلته، لكن \"كلير\" تعتزم البقاء مع \"ويست\"، بينما يلتقي \"سوريش\" بشريك جديد ومفاجئ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVTJk4qzlO5WdMc7cO9z5uPqDjW78iEET43KuZkMeeg8VzA8CEc6yn2AqLgAkBtM_Wi7E-1y6Yuo3Z11fo2yQmpp4Ewpx96S-25AWE8fFe2R8KO2Va2D_iyJ.jpg?r=23c",
+     "url": "https://www.netflix.com/watch/70080209",
+     "duration_sec": 2578,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 10,
+     "id": "70080210",
+     "title": "الحقيقة والعواقب",
+     "description": "يخرج \"بيتر\" في مهمة لتدمير فيروس \"شانتي\" القاتل، بينما يبحث \"هيرو\" عن قاتل والده، وتواجه \"كلير\" وفاة مأساوية في عائلتها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc3xOR31-bj81O15G4ace_NoEx9SS03ADl1J1TzZnj8MVnQMPkZ6pMyUeooGEAkCASaZJqyoxrlcrO_ZmXwFIGMrw6fzy7d7-gZtsSHT2OjbSfqGAqI2W__2.jpg?r=3f1",
+     "url": "https://www.netflix.com/watch/70080210",
+     "duration_sec": 2497,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 11,
+     "id": "70080211",
+     "title": "بلا قوى",
+     "description": "يتحوّل الأصدقاء إلى أعداء عندما يسعى \"آدم\" إلى التلاعب بـ\"بيتر\" ودفعه للانقلاب على حلفائه السابقين، في محاولة منه للحصول على فيروس \"شانتي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTU3FTvUbsLI3b_YxTlmBPgMU5myqodGNavt5JsL48KbbALh5lCMhoydCCqvVYU0DL9BrdDliua7D7PXyJRkuTEMz6GvC6pO-5QjOBfb-2mHUOqwlbD4qmWj.jpg?r=c6b",
+     "url": "https://www.netflix.com/watch/70080211",
+     "duration_sec": 2609,
+     "air_date": "2026-06-30"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "id": "70095077",
+   "title": "موسم 3",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "70107636",
+     "title": "المجيء الثاني",
+     "description": "بعد دقائق من الهجوم على \"نيثان\"، يُجبَر \"بيتر\" و\"مات\" على تقبل واقع جديد وقاسٍ عندما تنكشف لهما هوية مُطلق النار.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQVwRuBvCdHWlAk6a9NYDdIXCaWdbBFx5GoV9W9vZsuxArPgqhSTjxhh2Squ0ihrzaOaQKDj-OLgVuMV6BgxkqkdKYeXGpb_JELqXhl3VJ_yPB7wiSxX49qN.jpg?r=226",
+     "url": "https://www.netflix.com/watch/70107636",
+     "duration_sec": 2636,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 2,
+     "id": "70107637",
+     "title": "تأثير الفراشة",
+     "description": "يشنّ \"سيلار\" هجومًا على مقر الشركة ويكتشف \"المستوى الخامس\"، حيث يُحتجز أشرس المجرمين وأكثرهم عنفًا تحت المراقبة المشددة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfXI0qIq_D2R5ZDx7BJWi9jsfgH5la40xJ-VsUCG02-g9paDY2MbpaW-HxBkWoPemar9eEDDMHw3fwuBr3ocouFYn7oU3SHAiilVb2nFC8TsB38SVMsRiEcI.jpg?r=534",
+     "url": "https://www.netflix.com/watch/70107637",
+     "duration_sec": 2605,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 3,
+     "id": "70107638",
+     "title": "واحد منا، وواحد منهم",
+     "description": "تُرسل \"أنجيلا\" كلًا من \"إتش آر جي\" وشريكه الجديد والقوي لتهدئة الوضع، بعد احتجاز مجموعة من الأشرار كرهائن في أحد المصارف.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSz0bcQNNaHTaKDFxizxsMAs8U0qLspMo-5ZOFNJvnh84itq93l5t6NAT5OLEKctLIyiR5-w_MxF8_B16i7HOtvnMq5YGDa6DpDKLY81sxkg2sXk3OOqukjT.jpg?r=537",
+     "url": "https://www.netflix.com/watch/70107638",
+     "duration_sec": 2609,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 4,
+     "id": "70107639",
+     "title": "الآن أصبحت الموت",
+     "description": "يحاول \"بيتر\" منع رؤيته لمستقبل كارثي من أن تتحوّل إلى واقع حقيقي، مستخدمًا قدرة جديدة وخطيرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZfJcmtbkAMSCj-bpCwvwmOq3X_4MFvkBJXp2co9Xt9MZYYQv3BE5ADuwrPUM00jC3Uq9-UjWMccFDgsqQd_PDsGTfMS5-L9QPVujnHgSlYprZmfx6MREFrs.jpg?r=b50",
+     "url": "https://www.netflix.com/watch/70107639",
+     "duration_sec": 2602,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 5,
+     "id": "70108325",
+     "title": "الملائكة والوحوش",
+     "description": "تقترب \"كلير\" من هدفها الأول، وهو السجين \"ستيفن كانفيلد\" الفارّ من \"المستوى الخامس\"، الذي يمتلك القدرة على توليد ثقوب سوداء.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa_c_xh77bioGTu4EzUrsQJBLCH-_8dp6DXfHOcMQKnJ2RBm5wupX3PVNwGei1lN2QRz0DMV37ClSKOMAFzVBYVScebF9k_SzoxwXjv_RAPFCBzt6RpaXZnG.jpg?r=fcc",
+     "url": "https://www.netflix.com/watch/70108325",
+     "duration_sec": 2605,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 6,
+     "id": "70108326",
+     "title": "زوال النور",
+     "description": "يحاول \"نوكس\" و\"دافني\" استدراج \"هيرو\" وآخرين غيره إلى \"باينهيرست\"، بينما يُصعَق \"بيتر\" بما يكتشفه عند زيارته الشركة المنافسة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYjBgQS0-6IToMgX104hGYuE9FZMni4fpKd9S0uETJHFeZ5LzayXnrSnqY6oPTBf7nTQT52TkO_7quKuqAi3NiyqNKXmX69T7vgT72EwnAsQzt21Ij8zsQy8.jpg?r=f55",
+     "url": "https://www.netflix.com/watch/70108326",
+     "duration_sec": 2608,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 7,
+     "id": "70108327",
+     "title": "ستُصبح نسخة مني",
+     "description": "بعدما يُحاصرهم \"سوريش\" الذي يتفاقم خطره، يكافح \"نيثان\" و\"ترايسي\" لتحرير نفسيهما من القبضة القاتلة للطبيب المتحوّل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABalbiFS_re0v66hrpzOYlvP4VVALGNEbkXkfEXf2Z7-j8DJi44rdlVh2MGYAHNtFjWwRCNy3E2FKnftMKTa9oRGfYldcFer8xriioYlezu4fw-xpRX5hopOf.jpg?r=bba",
+     "url": "https://www.netflix.com/watch/70108327",
+     "duration_sec": 2488,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 8,
+     "id": "70108328",
+     "title": "الأشرار",
+     "description": "عندما يوشك \"سيلار\" أن يرتكب فعلًا متهورًا، تتدخل \"إيل\" و\"إتش آر جي\" لإيقافه. ويسافر \"هيرو\" عبر الزمن للتحقيق في مصير \"نيثان بترلي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaDvHhF-2rA0PNN5W0gWiGAaCdtwGmT_D9V7IVQ94v22bEPX_N5e6JlfpF_la7DZDlGnox0DijtQUIFzW6Wkhu1RjjMTxfimPC-o6EumKcO1LkBCGelcS3O9.jpg?r=3d2",
+     "url": "https://www.netflix.com/watch/70108328",
+     "duration_sec": 2578,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 9,
+     "id": "70108329",
+     "title": "إنه قادم",
+     "description": "يكتشف \"نيثان\" أنّ والده لا يزال على قيد الحياة، بل ويحاول تدمير العالم. أمّا \"آرثر\"، فيأمر \"نوكس\" و\"فلينت\" بالقبض على \"بيتر\" و\"كلير\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABT1pbAolmsNfE3vVqYF_dcqEiCKcdxUiX-o3urkiryhC8PR8HHiw56XCTayraeASnq3iW6q-9-bBbe5GAFMm4h7dSaOgTUvOxfhVmlizgk2s4wcvq4jEy84z.jpg?r=21b",
+     "url": "https://www.netflix.com/watch/70108329",
+     "duration_sec": 2576,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 10,
+     "id": "70108330",
+     "title": "الكسوف: الجزء 1",
+     "description": "يتوجّه \"نيثان\" و\"بيتر\" إلى \"هايتي\" لإحباط خطة والدهما، بينما يقرر \"مات\" و\"هيرو\" و\"أندو\" تعقّب \"دافني\" إلى \"لورانس\" في ولاية \"كانساس\" من أجل كشف سرّها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXoAGXgBT_lkMew23q6p-zNLsFs4NPrux-tHRRV5AonhEudIk4FHdYs1Nddz0QsVDUuDx8axRDKuowXW9CUyJHZGG8nhbQASF28r1Y0Ga_5oxyK5esdiTpMf.jpg?r=603",
+     "url": "https://www.netflix.com/watch/70108330",
+     "duration_sec": 2509,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 11,
+     "id": "70108331",
+     "title": "الكسوف: الجزء 2",
+     "description": "عندما يتسبب الكسوف في تعطيل قواهم، يواجه الأبطال صراعات منفصلة ضدّ أعداء فتّاكين، بينما يحاول \"سام\" و\"أندو\" و\"فراك\" استعادة ذاكرة \"هيرو\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUPrRYHXq18xlh6HJpB8ilQkGPygeUuQZX5IA8_LQEiRXsFSeYijCAkfTkuGQs1FFf4dUWO7JJkru0LwtZDqW-P3kugJ5S06oD3dgo8QkXhXNpAbtyJupihJ.jpg?r=d1a",
+     "url": "https://www.netflix.com/watch/70108331",
+     "duration_sec": 2535,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 12,
+     "id": "70108332",
+     "title": "والدنا",
+     "description": "بينما يتعاون \"بيتر\" و\"رينيه\" معًا لتجريد \"آرثر\" من قواه المتنامية، يظهر \"سيلار\" كورقة لعب خطيرة تهدد بإحباط مهمتهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaOOiSW-tEayHuk4sZICDe5bz37LG5heFMuNM8GsUqD9FAkjw9OwDe2DyY6gJ2tC2Q7WWoxEUVmzeeVwln_0KJaQsnKgBhe4WWWjJT7HoC9Zo5LUpXnz3E8S.jpg?r=3a4",
+     "url": "https://www.netflix.com/watch/70108332",
+     "duration_sec": 2608,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 13,
+     "id": "70111773",
+     "title": "الازدواجية",
+     "description": "بعد وقوفهما صفًا واحدًا ضدّ والدهما، يتحوّل التحالف بين \"بيتر\" و\"نيثان\" إلى مواجهة لا تخلو من عواقب وخيمة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdZsuX45Vo-s89UH8rHSqeoVoKlmbO3rI_G7wUDekdXXuG1Ie-FoVbCQd1VSRviDLU6ArqGl3ZgjbZ1K_qTtF_jHA3RWWAIqtDKPtLqHEtDXkATIYSH99Nap.jpg?r=d14",
+     "url": "https://www.netflix.com/watch/70111773",
+     "duration_sec": 2608,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 14,
+     "id": "70111774",
+     "title": "خطر واضح ومحدق",
+     "description": "يعقد الأبطال العزم على بدء صفحة جديدة، لكن سرعان ما تتهاوى مساعي \"كلير\" عندما تكتشف أنّ \"نيثان\" لا يزال يضمر الشرّ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZfdceEWNtojv-xcb2w21PCv2TJT4CSwZkoXwMvy10e8qI2hbwuLYsnH8IX5HgOLeN84dzZeaTLMHTlyCEFds7UWFz1KSDfvzPPE7VOqR16VABlmwgQHqlRZ.jpg?r=c6e",
+     "url": "https://www.netflix.com/watch/70111774",
+     "duration_sec": 2602,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 15,
+     "id": "70111775",
+     "title": "الثقة والدم",
+     "description": "يضطرّ الأبطال للاختباء بعد الحملة الصارمة التي شنّها \"نيثان\" لفرض النظام، بينما تكشف اللوحات التي رسمها \"مات\" مؤخرًا عن حدث مستقبلي مدمّر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaGas-Kv_ioWyZf7s71NP4GyxrnkkyGEgUICdMbOzGsTsO7cfkLiBv5Z411RAupSU-INiDwSy46zpafsQ6Mhh5lHg8s3MPPXWgUMb0HwfjsICJVjTK6ofUXd.jpg?r=f1e",
+     "url": "https://www.netflix.com/watch/70111775",
+     "duration_sec": 2498,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 16,
+     "id": "70111776",
+     "title": "المبنى 26",
+     "description": "ينطلق \"لوك\" و\"سيلار\" في رحلة برّية بحثًا عن والد الأخير، بينما يواصل عملاء \"نيثان\" مطاردتهما عن كثب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcQk28rV6iz3OTx7hn02SnGNXiWp0UO6CRjlOLhIv3PB-S_PxUTjThb59JGRqh9BHUHolDsc-JFfcdtivbEoG7fV-2dvRN9n5EvFM0h39wWBtmrNbK4yITMw.jpg?r=719",
+     "url": "https://www.netflix.com/watch/70111776",
+     "duration_sec": 2607,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 17,
+     "id": "70111777",
+     "title": "حروب باردة",
+     "description": "يعمد \"باركمان\" و\"بيتر\" و\"سوريش\" إلى احتجاز \"نواه\"، لكن تحالفهم الهشّ سرعان ما يتحوّل إلى شجار يهدد بتدمير خطتهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYZT9ud9IzLDhSrAZHqnKj1sHI0e5f9zrqH2dYF900Tm65LPinKEm2wrod_11hecCzboEIb3Vxqe-zvf_o1pbtCeYqHVhwdHJKNBRzUz1qddLvM4DWnG5DnJ.jpg?r=c2d",
+     "url": "https://www.netflix.com/watch/70111777",
+     "duration_sec": 2538,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 18,
+     "id": "70111778",
+     "title": "كشف المستور",
+     "description": "بعد تلقيهما معلومة من \"المتمرّد\"، يندفع \"مات\" و\"بيتر\" نحو \"البناية 26\" لإنقاذ \"دافني\" والاستيلاء على وثائق تكشف مخططات الحكومة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdnO6m4Q-q39soyToG7rkiAOmIYGNf8DNztAzZZWYt3yCBymSTfIMq9LWTE1ZMPWaHCOVhLvwnf3lAMYA6n6lUR9k76x51KhR5zMbGa21kJYBytmwz3kcPqw.jpg?r=757",
+     "url": "https://www.netflix.com/watch/70111778",
+     "duration_sec": 2595,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 19,
+     "id": "70111779",
+     "title": "وجوه متناقضة",
+     "description": "بينما يصل سعي \"سيلار\" للعثور على والده إلى نهايته أخيرًا، يضع \"دانكو\" خطة لفضح أسرار عائلة \"بيترلي\" والسيطرة على العمليات التي يقودها \"نيثان\". ",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZd6-6RfUionIQgsRDRqjitA7qp5TtYUfXAAByttYEFQltsYnG99S7Bcbp68fpoonF_J0xlWCOk5THZT0VYEOERz4K-9tQk3hPnHasj3quMGYNWkQNiO0d2C.jpg?r=41f",
+     "url": "https://www.netflix.com/watch/70111779",
+     "duration_sec": 2608,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 20,
+     "id": "70111780",
+     "title": "موجة صقيع",
+     "description": "يتناقش \"نواه\" و\"دانكو\" حول إخلاء سبيل \"تريسي\"، ظنًا منهما أنها قد تقودهما مباشرة إلى مكان \"المتمرّد\"، وتلجأ \"أنجيلا\" إلى صديق قديم طلبًا للمساعدة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfU0i1zUhemhWZ3gfniivXq0UTJDF2pht9-NYIiQkzeeVo_M6dQxJvzfbDz_WSBUkoIHm5FS1jPKTG2iMR8v0bRP3k49r8ud2CZvN6uNPKzQcR7ui2z9IOHe.jpg?r=741",
+     "url": "https://www.netflix.com/watch/70111780",
+     "duration_sec": 2605,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 21,
+     "id": "70111781",
+     "title": "نحو الملاذ",
+     "description": "بعد الكشف عن قدرة \"نيثان\"، يتوجّه هو و\"كلير\" فورًا إلى \"المكسيك\" طلبًا للحماية، ويتعاون \"دانكو\" مع شريك غير متوقع على الإطلاق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYVkA3rfGrPwhzXcTgEr-vc6vK4_xNj8Mu0Z-_oy6OxAlm6YDib_WGIuTDPexNwK8YAsFsNLNklfkrJaTTh-BL_5UvzuaoRZRhnwyOLG8kmt5LV542rV7S9W.jpg?r=f58",
+     "url": "https://www.netflix.com/watch/70111781",
+     "duration_sec": 2608,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 22,
+     "id": "70111782",
+     "title": "التفت لتواجه الغريب",
+     "description": "مع تصاعد حرب \"دانكو\" ضد أصحاب القدرات الخارقة، يضع إصراره الشديد شخصًا مقرّبًا منه في دائرة الخطر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXKudyfmWD-cfirvdqsVGlV-6UyZGIdOk3BnPArPTwxEMaDs1jrxkuqBZZ94zPwaeYy8cU8lOWvNODvMaF8av8t0NATvHw_bjqky4V8IKXVf6mOn5UD75k1_.jpg?r=ae5",
+     "url": "https://www.netflix.com/watch/70111782",
+     "duration_sec": 2608,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 23,
+     "id": "70111783",
+     "title": "1961",
+     "description": "تستعيد \"أنجيلا\" فيضًا من الذكريات المكبوتة بمساعدة أبنائها، ويكتشف \"موهيندر\" أسرارًا مدفونة منذ زمن طويل في ماضي والده الراحل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdpTc7vrJz_9rt3h_zvzfrcAGcxj-5XFNGdam9SIZGrmLs-A7-x1SQ_Sn60IzIrozuXAM7t0is3W37RKpCy1HE3DCFWum4IRjvvdh5Frv_AUGwlvbwEozyBF.jpg?r=635",
+     "url": "https://www.netflix.com/watch/70111783",
+     "duration_sec": 2608,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 24,
+     "id": "70111784",
+     "title": "أنا سيلار",
+     "description": "في الوقت الذي يخطط فيه \"هيرو\" و\"أندو\" للاستيلاء على مبنى 26، يعمل \"نيثان\" على تدارك الأضرار التي سببها مخططه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZsFPrHmG32GRxTN_8dW1hRDpTmUTqEEl0PEwA1uFCPuEaVhNd7kuJaUV9w42lbrqu0H8U67I4kzNaHLiL_qnQuU003MkZALx_LCGVcpy7jv0e011GjwXDqq.jpg?r=4ca",
+     "url": "https://www.netflix.com/watch/70111784",
+     "duration_sec": 2609,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 25,
+     "id": "70115378",
+     "title": "خيط مخفي",
+     "description": "يبذل \"نيثان\" أقصى جهده لمنع \"سيلار\" من مقابلة الرئيس والتسبب في إطلاق سلسلة كارثية من الأحداث.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVszkYFu2NDBs4raO4HG3W4eEVeD4A6q5cggj4M03Msv-6FYr2iS9NSEnIHPq45gEs1xZuSpQPtKU6n0hRdkHJcVQT6V1e6-Wa7Oo4_V9SQeybG2lgzffjP1.jpg?r=917",
+     "url": "https://www.netflix.com/watch/70115378",
+     "duration_sec": 2607,
+     "air_date": "2026-06-30"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "id": "70120889",
+   "title": "موسم 4",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "70125812",
+     "title": "توجيه/قفزة ودفعة وسقوط",
+     "description": "بينما تبدأ \"كلير\" حياتها الجامعية ويطلق \"هيرو\" مشروعًا جديدًا مع \"أندو\"، تصل إلى المدينة فرقة كرنفال غامضة تخفي نوايا مجهولة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeqWo5me8gInDgHSeH8MfvEu4F93AhrCHhW2x_v4c_g_nUJkkLWABtlbQ3P9-xEkgvMc2oZD6XhCPkFDbG8gpaPJq61BtnknVQqZ81RM_EdVDloXJc3NbwG3.jpg?r=48f",
+     "url": "https://www.netflix.com/watch/70125812",
+     "duration_sec": 5185,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 2,
+     "id": "70125813",
+     "title": "حِبر",
+     "description": "بينما تحاول \"كلير\" فهم طبيعة الحياة الجامعية وعبء حدود قدراتها، يلتقي \"بيتر\" ببطل جديد أثناء مواجهة نتائج أفعاله السابقة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcHucxBINuJnxs-T32ALiPmc_pM7bVeqh65cw4u0MpEMKkwy39zFxIERTL-BsuqdylzyDpj-OfPxVEhIAIYPagoXpW5z5-A5Ln58y8RIf9rRkKLzvppWB1Ow.jpg?r=372",
+     "url": "https://www.netflix.com/watch/70125813",
+     "duration_sec": 2585,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 3,
+     "id": "70125814",
+     "title": "قبول",
+     "description": "بينما تستمر حالة \"هيرو\" الصحية في التدهور، تخاطر \"أنجيلا\" بمساعدة \"نيثان\" الجديد على استعادة ذاكرته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSHrqR0EuXUqyxZOq6FUW_qJGUxHDQJk0k-TaYQpjvA1EpuVuVca9sxpRHEA0n0EoC5Iib5WqRtLjlFB6u_TOnrxc-uI5cJ-vOiEMsTr403_57toOlhLq91y.jpg?r=1d1",
+     "url": "https://www.netflix.com/watch/70125814",
+     "duration_sec": 2545,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 4,
+     "id": "70125815",
+     "title": "عمى هستيري",
+     "description": "بينما ينشغل \"سامويل\" في تكوين عائلته الجديدة، يكتشف \"بيتر\" رابطًا مع \"إيما\" يغيّر طريقة نظرته إلى قدراته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSdi4Dc8LFkcMoZajJa2VI_q5ifVYYZ-w9qevtYbBxGtsh8ecSNILd7fTo92SO4qZl0YC98qelNtBHzUEfdbSmnXRo_8kS1q746OcjulymXxik4h8NKrGHpM.jpg?r=fa7",
+     "url": "https://www.netflix.com/watch/70125815",
+     "duration_sec": 2586,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 5,
+     "id": "70125816",
+     "title": "صفحة بيضاء",
+     "description": "ينطلق \"سيلار\" لإعادة اكتشاف هويته تحت إشراف \"سامويل\"، بينما تصبح زميلة \"كلير\" الجديدة في السكن أكثر خطورة مع مرور الوقت.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABef23RGh4LHEaSy_d0VZ0PfrzM-GtARXy7dvbi8DFTR-U7V9TugnlcZUrmaLU19pGn_DUipTcBLgeHx9TRgn0e2pVKRVvVFq3hyXWm0v5GsJuQTB6g3zNsOi.jpg?r=79f",
+     "url": "https://www.netflix.com/watch/70125816",
+     "duration_sec": 2580,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 6,
+     "id": "70125817",
+     "title": "جاذبات غريبة",
+     "description": "يتخذ \"مات\" تدابير صارمة لمنع \"سيلار\" من تعذيبه. وفي الوقت نفسه، تتحمل \"كلير\" و\"غرتشن\" سلسلة من المقالب، ويتدخل \"نواه\" لمساعدة \"جيريمي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRnNY6pplB_mVB_UA-IUZCXfqiM2g5rV52DgdrfQi0w-uMidfJirm1KweBsYuWPJe1Q1J--1m3SDaEWru--ewCrkoR7nPWr1m0XszxKFix2BEkYFWMCrs9dQ.jpg?r=d77",
+     "url": "https://www.netflix.com/watch/70125817",
+     "duration_sec": 2585,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 7,
+     "id": "70125818",
+     "title": "ذات يوم في تكساس",
+     "description": "عندما يسافر \"هيرو\" عبر الزمن ثلاثة أعوام إلى الماضي، يحظى بفرصة ثانية لإنقاذ \"تشارلي\" من قبضة \"سيلار\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdagLaWtFmNacm0gYBhVxijrVh2Q0Xq_GgzyL7xfEcZrVO_TJ8hoEcs0HNYqfQol8-bnt6yULA7TrtSUif85Z5JXWJspmIRvh_BYiF3RGEKuVqy9POnXAtcm.jpg?r=9ea",
+     "url": "https://www.netflix.com/watch/70125818",
+     "duration_sec": 2581,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 8,
+     "id": "70125819",
+     "title": "مواجهة مخاوف وصراعات داخلية",
+     "description": "تعتزم \"كلير\" كشف حقيقة الهجمات التي استهدفت طالبات نادي الأخوية بمفردها، في حين تبدو قدرات \"بيتر\" الجديدة ملائمة تمامًا لطبيعة عمله.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXU0ASUw1W5xZGwiA1LWDm56ynK-DiXMn5mLDtrtfAz3OAqNlVo3QfEOt7wk1lqUQo6CnzdD4CYTk_lncbX4RqxrioQtCLXotv67tuCyEvMrrCthAU4J1hTR.jpg?r=7f9",
+     "url": "https://www.netflix.com/watch/70125819",
+     "duration_sec": 2551,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 9,
+     "id": "70125820",
+     "title": "حارس أخيه",
+     "description": "بينما يدفع \"سامويل\" بقدراته إلى مستويات قصوى جديدة، يواجه \"بيتر\" و\"نيثان\" حقائق مؤلمة عن عائلتهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZWKh65CdX6xKN6nlJjeTroFUuQRjX1hdlG4bFODqbJSBuJmMYcvryQ69okC1Nhm_B5dE_xsh3ZW_lYX10i9Mj-k_eetUiMLLZ-xoz-3Ofym22g2ucIRhwZP.jpg?r=8e0",
+     "url": "https://www.netflix.com/watch/70125820",
+     "duration_sec": 2515,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 10,
+     "id": "70125821",
+     "title": "عيد الشكر",
+     "description": "يجمع عيد الشكر شمل العائلات وتنكشف خلاله حقائق جديدة، فيما يقيم \"إتش آر جي\" حفل عشاء غير تقليدي بمناسبة العيد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUOYlq7iK9LXWHpREK24VBOkwsJ6bcsrBJ5A69YCB5uErxsvT3BQRIHBYOqHoXegDtNXKIpO5RUj4ChmxOLDPBrIiQGaUnHnyZ6_CjPCVsodkWLmgMM6Fd0P.jpg?r=039",
+     "url": "https://www.netflix.com/watch/70125821",
+     "duration_sec": 2585,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 11,
+     "id": "70125822",
+     "title": "المرحلة الخامسة",
+     "description": "بينما تتشكل خطة \"سامويل\"، يعيش \"بيتر\" و\"أنجيلا\" صراعًا مع رؤى المستقبل. وفي الأثناء، يتلقى \"إتش آر جي\" زيارات لم يكن يتوقعها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeZIjXt82k4pu_-OoMi3h5Ki2LJh1RDLuaCZ9D_JV7qJCMHoohRlfR1GYUU8rrndsStpqyuGYwStpfqqHGUWMrymrN-tYX_FV92d6TPKNiHVAolhWA5Fo9j-.jpg?r=5a7",
+     "url": "https://www.netflix.com/watch/70125822",
+     "duration_sec": 2572,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 12,
+     "id": "70125823",
+     "title": "فوق هذه الصخرة",
+     "description": "في ظل انغماس \"كلير\" في عالم الكرنفال، تتزايد شكوكها وريبتها حيال دوافع \"سامويل\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSZvj9h13nju4HwU4B4_eaudx5HTi2PqRpI4z_uKVPDctYGhh0wD62TPJICu_2dG9S_N-6bsmkYan788T1pHqJ-5BzJMcWVSy07RFaq3AzgoUH_qlwFQDHz5.jpg?r=460",
+     "url": "https://www.netflix.com/watch/70125823",
+     "duration_sec": 2534,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 13,
+     "id": "70125824",
+     "title": "دعه ينزف",
+     "description": "يعود \"سيلار\" إلى المهرجان بحثًا عن أجوبة، بينما تستمر معاناة \"بيتر\" في صراعه مع فقدان أخيه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfT7rS-4YPldAWsudjMzv_Og8Oo9G0u9A7DbclY8W28ftxcEkQoNkPgVhgy8rZkHHwljsQaLm9U7bRIphA0In10pBw-PpQJqk9o7T-1fI_FNjIf4t7eahiRI.jpg?r=78b",
+     "url": "https://www.netflix.com/watch/70125824",
+     "duration_sec": 2486,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 14,
+     "id": "70125825",
+     "title": "بالقرب منك",
+     "description": "يطلب \"إتش آر جي\" من \"مات\" التعاون للإطاحة بـ\"سامويل\"، ويستغلان حبيبته المفقودة \"فانيسا\" كطُعم لاستدراجه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUwxsex9kDg6kFO51nlSGQuT3iYowMyPP7MRpr0lJjBHkWD6_qDYB3mrh73FBqwDS0r6Y_1GmlMi6n7AQcNwsUiFgL1VIqJZS4C6KpQn-2UY2DoAIRkdM2qM.jpg?r=31f",
+     "url": "https://www.netflix.com/watch/70125825",
+     "duration_sec": 2483,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 15,
+     "id": "70125826",
+     "title": "بين النجاح والفشل",
+     "description": "تتأرجح حياة \"هيرو\" بين الحياة والموت مع تفاقم ورم الدماغ لديه، فيبدأ لا شعوريًا بمواجهة بعض قراراته الماضية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUIHol7txGCCRCo6oWuMItqqUI0IYEEI-tzSCtWkOMcqYFYlfvWLzYedgpyUv_ms8uJixiXm7K3R7iXOjejHsjzos0v4sqpN9Zs6NowWfnjugBujgMSEpTTX.jpg?r=d91",
+     "url": "https://www.netflix.com/watch/70125826",
+     "duration_sec": 2543,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 16,
+     "id": "70125827",
+     "title": "فن الخداع",
+     "description": "يحاول \"بيتر\" العثور على \"سيلار\". وفي محاولة للحدّ من تصاعد نفوذ \"سامويل\"، يعمد \"إتش آر جي\" إلى توظيف \"لورين\" كي تساعده في إغلاق المهرجان.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbITsMeR9v58by7nXNFhA6JMRZGTmOZQwxSlqeRy7hu2FJbXWtkzYocAiv7vXiFZ4M01QH0V2ttn2Ya0JIBHsHuATEtu-IpmI5b8BS83fH8422DnyfFgVTGC.jpg?r=268",
+     "url": "https://www.netflix.com/watch/70125827",
+     "duration_sec": 2573,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 17,
+     "id": "70125828",
+     "title": "الجدار",
+     "description": "بينما تطارده رؤية \"إيما\" وهي في خطر مميت، يجد \"بيتر\" نفسه في سباق لإنقاذ \"سيلار\" من أسوأ كوابيسه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZtzgJ4C2fvNtImyNqfraJpKvUfQXz1dt4xpqBjsc7fyxTtPlJMk8L14vuGIKgIMrcOj-61W9RtfPD_C7OWR9Hrg7mmKJSPe9Vu5mKJgcu0GTuYlnk_XxbVT.jpg?r=097",
+     "url": "https://www.netflix.com/watch/70125828",
+     "duration_sec": 2584,
+     "air_date": "2026-06-30"
+    },
+    {
+     "number": 18,
+     "id": "70125829",
+     "title": "عالم جديد شجاع",
+     "description": "يتكاتف الجميع في محاولة لمنع \"سامويل\" من إزهاق أرواح الآلاف، بينما يجد \"إتش آر جي\" و\"كلير\" نفسيهما محاصرين تحت الأرض.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQReUem6lD72uwLGflUymAV7nF6-41uVxgqMJYCMq5SIaOm2CAlhp5j2LPUngOowCxMoqdugO8Y9NiPwN4stVq1luAX3oz6lgXq19q6NMn3pt3puclwWmtqt.jpg?r=f94",
+     "url": "https://www.netflix.com/watch/70125829",
+     "duration_sec": 2556,
+     "air_date": "2026-06-30"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "هايدن بانتير"
+  },
+  {
+   "name": "جاك كولمان"
+  },
+  {
+   "name": "مايلو فينتميليا"
+  },
+  {
+   "name": "ماسي أوكا"
+  },
+  {
+   "name": "غريغ غرونبرغ"
+  },
+  {
+   "name": "سندهيل رامامورثي"
+  },
+  {
+   "name": "جيمس كايسون"
+  },
+  {
+   "name": "أدريان باسدار"
+  },
+  {
+   "name": "زاكري كينتو"
+  },
+  {
+   "name": "ألي لارتر"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:30:19+00:00"
 }

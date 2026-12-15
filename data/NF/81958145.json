@@ -1,27 +1,52 @@
 {
-  "platform": "NF",
-  "id": "81958145",
-  "url": "https://www.netflix.com/sa/title/81958145",
-  "type": "movie",
-  "title": {
-    "ar": null,
-    "en": null
+ "platform": "NF",
+ "id": "81958145",
+ "url": "https://www.netflix.com/sa/title/81958145",
+ "type": "movie",
+ "title": {
+  "ar": "عناية بالبشرة",
+  "en": "Skincare"
+ },
+ "description": {
+  "ar": "بينما توشك خبيرة عناية بالبشرة للمشاهير على توسيع إمبراطوريتها في عالم الجمال، تدرك أن شخصًا ما يسعى إلى تشويه صورتها، فتفعل كل ما يلزم لإيقافه.",
+  "en": "About to expand her beauty empire, a celebrity esthetician realizes someone is sabotaging her image — and she'll do whatever it takes to stop them."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeKEKtt0W6T-_2RSFMhDaXtWGbbO0Gc52NLIymgP1WmW5oxQuderLHPE249WQLqJX5IejVGRESRc3s7b3LWz47oSL_fD2FoF_g1i.jpg?r=ac7",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbaDkeEtw1mItgBahoMQ0H--94Y45QpH8ZV5iUCJLWbwhVroAbGZwlTVIUUs6nmO1PyaE2wZd0A2JSNClCSLwEUqDPDC4RcX-MUm.jpg?r=d4e",
+ "year": 2026,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "إليزابيث بانكس"
   },
-  "description": {
-    "ar": null,
-    "en": null
+  {
+   "name": "لويس بولمان"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeKEKtt0W6T-_2RSFMhDaXtWGbbO0Gc52NLIymgP1WmW5oxQuderLHPE249WQLqJX5IejVGRESRc3s7b3LWz47oSL_fD2FoF_g1i.jpg?r=ac7",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:41:27+00:00"
+  {
+   "name": "لويس جيراردو منديز"
+  },
+  {
+   "name": "ميكيلا جاي رودريغيز"
+  },
+  {
+   "name": "ناثان فيليون"
+  },
+  {
+   "name": "إريك بالادينو"
+  },
+  {
+   "name": "جون بيلينغسلي"
+  },
+  {
+   "name": "جيسون مانويل أولازابال"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:19:30+00:00"
 }

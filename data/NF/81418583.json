@@ -1,40 +1,88 @@
 {
-  "platform": "NF",
-  "id": "81418583",
-  "url": "https://www.netflix.com/sa/title/81418583",
-  "type": "series",
-  "title": {
-    "ar": "كوميديا كولومبية جامحة",
-    "en": "Locombianos"
-  },
-  "description": {
-    "ar": "يقدّم أربعة من فنّاني الكوميديا الكولومبيين المضحكين والجريئين في طرحهم عرضًا ارتجاليًّا بعد الحجر الصحّي أمام جمهور متعطّش لقصصهم المسلّية.",
-    "en": "Four of Colombia's funniest and bawdiest comedians perform before a post-quarantine audience hungry for their stories."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABU5O7gvUQSOUcoRVVr-dBVtC4J_DbhxR6M_dbXUHlQbd3qZmq_HrUnO4JA-chIsECoSueXN7j-vhP8MyUEZ6tn7hQeheqQjiv65yTgpFz07ZJjwE7SQMF2v6lZN30rQmStUagg.jpg?r=96d",
-  "backdrop": null,
-  "year": 2021,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "81418583",
+ "url": "https://www.netflix.com/sa/title/81418583",
+ "type": "series",
+ "title": {
+  "ar": "كوميديا كولومبية جامحة",
+  "en": "Locombianos"
+ },
+ "description": {
+  "ar": "يقدّم أربعة من فنّاني الكوميديا الكولومبيين المضحكين والجريئين في طرحهم عرضًا ارتجاليًّا بعد الحجر الصحّي أمام جمهور متعطّش لقصصهم المسلّية.",
+  "en": "Four of Colombia's funniest and bawdiest comedians perform before a post-quarantine audience hungry for their stories."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABU5O7gvUQSOUcoRVVr-dBVtC4J_DbhxR6M_dbXUHlQbd3qZmq_HrUnO4JA-chIsECoSueXN7j-vhP8MyUEZ6tn7hQeheqQjiv65yTgpFz07ZJjwE7SQMF2v6lZN30rQmStUagg.jpg?r=96d",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYUEAQzotSSqRufw7ZN1DP8VxcI8KRDMc0WAAY2e2Feo48UyS0CNQKUAlIsfdgOXfyJuFYL4BH3VF-xfGcNFYH9K7uHPJIKup_Yg.jpg?r=35c",
+ "year": 2021,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 4,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81284637",
+   "title": "كوميديا كولومبية جامحة",
+   "episodes": [
     {
-      "name": "فريدي بلتران"
+     "number": 1,
+     "id": "81418589",
+     "title": "فريدي بيلتران",
+     "description": "لا يعرف الكوميدي \"فريدي بيلتران\" سبب ابتكار رجال العصابات في \"كولومبيا\" لأسماء مستعارة مرتبطة بالطعام… في حين يُعرف هو باسم \"إمبانادا\"!",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb4PTSlmo5UKjtsRFM4voTfwsM4HZyAHmXGHmYw7gizJIBAJxcITQsE5-f3j700LvoIsjtNsS99g4MbKjZg4vj9QZV9YyywX9FqNF8eD4_yUaF-5E2Atifgm.jpg?r=8eb",
+     "url": "https://www.netflix.com/watch/81418589",
+     "duration_sec": 1852,
+     "air_date": "2021-06-10"
     },
     {
-      "name": "باميلا أوسبينا"
+     "number": 2,
+     "id": "81418590",
+     "title": "باميلا أوسبينا",
+     "description": "لا تملّ \"باميلا أوسبينا\" من الحديث عن الجنس باستمرار… فهي تعتقد أنّنا نحتاج إلى تواصل أعمق وثقافة جنسية أفضل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeZ8udC-GdQNTNmuvPNEPOHrcRHgCRrNQEtgy8lNYQjSjwRIT_-eN4hx4kSD-F_qVTG5hRs2DeJeHjbx1Q5CHNt8oVsZuRTSS7h6xMB4BvQ6NsJLe2gJkg0s.jpg?r=1b2",
+     "url": "https://www.netflix.com/watch/81418590",
+     "duration_sec": 1947,
+     "air_date": "2021-06-17"
     },
     {
-      "name": "دييغو كامارغو"
+     "number": 3,
+     "id": "81418591",
+     "title": "دييغو كامارغو",
+     "description": "لا يستطيع الفنّان الكوميدي \"دييغو كامارغو\" حتّى أن يتذكّر مدّة زواجه… ولكنّ هذه التجربة قد منحته معرفة وثيقة بالمرأة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcjvDLoGpVCTc-GU6cmnd1hJDrVyid9F0vYQscNhMo3Dl9hQnl6pFM4gFFVS-NRDZkXvWy-6rBNMvqHlqKjHrdGqB-Lcb06YxTU6ncWLEwvEO71auVf103FG.jpg?r=63c",
+     "url": "https://www.netflix.com/watch/81418591",
+     "duration_sec": 2099,
+     "air_date": "2021-06-24"
     },
     {
-      "name": "كاتالينا غوزمان"
+     "number": 4,
+     "id": "81418592",
+     "title": "كاتالينا غوزمان",
+     "description": "لم تكن \"كاتالينا غوزمان\" مولعة بالحجر الصحّي، فقد كانت وحيدة، وازداد وزنها… ويا للمفاجأة! لقد اكتشفت دُمًى للبالغين أيضًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfv869WeE_xdXeVmTQsb0-Ctn7kbNsCc61cgxKVXlVZVu86VVV3an91jK4Xb5cpOawuUJZrCfEnukuvJQr3PvxPSZDzbXecO6VHWyUwcdOMFIHM1CKFEqcOW.jpg?r=810",
+     "url": "https://www.netflix.com/watch/81418592",
+     "duration_sec": 1966,
+     "air_date": "2021-07-01"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:54:19+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "فريدي بلتران"
+  },
+  {
+   "name": "باميلا أوسبينا"
+  },
+  {
+   "name": "دييغو كامارغو"
+  },
+  {
+   "name": "كاتالينا غوزمان"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:34:24+00:00"
 }

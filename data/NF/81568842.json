@@ -1,58 +1,266 @@
 {
-  "platform": "NF",
-  "id": "81568842",
-  "url": "https://www.netflix.com/sa/title/81568842",
-  "type": "series",
-  "title": {
-    "ar": "الأزرق يجمعنا",
-    "en": "Our Blues"
-  },
-  "description": {
-    "ar": "الحبّ بحلوه ومرّه، والحياة المليئة بالتقلبات، في عدة قصص عن أشخاص يعيشون ويعملون في جزيرة \"جيجو\" الصاخبة.",
-    "en": "Romance is sweet and bitter — and life riddled with ups and downs — in multiple stories about people who live and work on bustling Jeju Island."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdYhMAIs267RVYPhuAFSkg4Jy2rpbC-r80ekZhZSJ1suAiKHgr3d4WFyawoJXaJmRrTcUZ13LpVdX7PVj_c6GBUxkxRV6AXTssyT_qqz4ZJkzxY_zWRtTBsRmZLJ81LE2fctdA.jpg?r=3f4",
-  "backdrop": null,
-  "year": 2022,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "81568842",
+ "url": "https://www.netflix.com/sa/title/81568842",
+ "type": "series",
+ "title": {
+  "ar": "الأزرق يجمعنا",
+  "en": "Our Blues"
+ },
+ "description": {
+  "ar": "الحبّ بحلوه ومرّه، والحياة المليئة بالتقلبات، في عدة قصص عن أشخاص يعيشون ويعملون في جزيرة \"جيجو\" الصاخبة.",
+  "en": "Romance is sweet and bitter — and life riddled with ups and downs — in multiple stories about people who live and work on bustling Jeju Island."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdYhMAIs267RVYPhuAFSkg4Jy2rpbC-r80ekZhZSJ1suAiKHgr3d4WFyawoJXaJmRrTcUZ13LpVdX7PVj_c6GBUxkxRV6AXTssyT_qqz4ZJkzxY_zWRtTBsRmZLJ81LE2fctdA.jpg?r=3f4",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZ-Q5r7Oo5IdIF0Z9vEp9e_JSC6D0rfmwyL9UaFqBl_aamCG4eArheVawtwFFK6nvnCJJLMqA1RckZlkNgs6U2hOJeGEB7k5lwU1.jpg?r=456",
+ "year": 2022,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 20,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81568843",
+   "title": "مسلسل محدود",
+   "episodes": [
     {
-      "name": "لي بيونغ هون"
+     "number": 1,
+     "id": "81572575",
+     "title": "هان سو وإيون هوي 1",
+     "description": "يقرّر \"تشوي هان سو\" الذي يواجه ضائقة مالية مغادرة المدينة والعودة إلى مسقط رأسه، وسرعان ما يلتقي صدفة بزميلة الدراسة السابقة \"جونغ أون هوي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQ_U1KB6rpabPbU7W0Eo3P1z5mHHcak1FK3jAz3jHNZ9YXWCQY4QmNI6_hyarH-GRq2lcKjITZzBcXUpNH97rxCb3tqEFQvGBfVC0DKF8YDtrNNKQKN0iwM2.jpg?r=33f",
+     "url": "https://www.netflix.com/watch/81572575",
+     "duration_sec": 3378,
+     "air_date": "2022-04-09"
     },
     {
-      "name": "شين مين آه"
+     "number": 2,
+     "id": "81572576",
+     "title": "هان سو وإيون هوي 2",
+     "description": "ينتهي لمّ شمل طلّاب الصفّ بشجار، وتفكّر \"إيون هوي\" في اقتراح مذهل من \"هان سو\"، لكنّها غير مدركة أنّ بعض المواقف التي يُبديها ليست كما تبدو.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABToPxsd0GwgyNh_htFm2MkJNS2Zf18wfdpDZsq5atSferkdkBhP5XfUQjo94ceBQVHzzRfei1scSAzdN8iDzViiTYGMLCWYOiQLmA1IrBOVchAn6sdHH-1UB.jpg?r=bc2",
+     "url": "https://www.netflix.com/watch/81572576",
+     "duration_sec": 4327,
+     "air_date": "2022-04-10"
     },
     {
-      "name": "تشا سونغ وون"
+     "number": 3,
+     "id": "81572577",
+     "title": "هان سو وإيون هوي 3",
+     "description": "عندما تذهب \"إيون هوي\" في خلوة ليلية مع \"هان سو\"، يكتشف أصدقاؤها القلقون الأسرار التي يخفيها \"هان سو\" عنهم جميعًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQ4WlyauSaM7ks_nwMM7wVuoXvqo9ufig0IQmD25S_833yUvu2lJDvUo0SqVV9DcQjhNUtSmm69LBr_nfcLF9IeZZrunWDJd53U.jpg?r=24f",
+     "url": "https://www.netflix.com/watch/81572577",
+     "duration_sec": 4556,
+     "air_date": "2022-04-16"
     },
     {
-      "name": "لي جونغ أون"
+     "number": 4,
+     "id": "81572578",
+     "title": "يونغ أوك وجيونغ جون 1",
+     "description": "تطلب \"لي يونغ أوك\" من \"بارك جيونغ جون\" الذهاب للتنزّه بعد محاولته إبعاد معجبها المزعج. وفي العمل، ترفض الغطّاسات الأخريات اتّباع أساليبها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRz0sFqUJkzowCfu8agAcT9ZRPqkl3rvMADHozgvkWubx-NaOdgc8UsgENpnqhlzoi7wFU3MQa3slY53Ceqwzgs4niU-gMPDf-PSdIW2--CpPumjOk9QXThM.jpg?r=502",
+     "url": "https://www.netflix.com/watch/81572578",
+     "duration_sec": 3676,
+     "air_date": "2022-04-17"
     },
     {
-      "name": "هان جي-مين"
+     "number": 5,
+     "id": "81572579",
+     "title": "يونغ جو وهيون",
+     "description": "تخطّط \"بانغ يونغ جو\" لترك الجزيرة وراءها بعد الدراسة الثانوية، لكن عقبة غير مرحّب بها تقف في الطريق وتهدّد كل شيء، ويقلق \"جونغ هيون\" بشأنها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUvnqagXrcJNz4vg-_H-B9omeSa2toqbePqWNvCbGa2Px5-3p7iwFhyoMQBePPbWlQD8jMk5ZWQp2ybxrg348m7kLKtbY_-FU5s.jpg?r=b0d",
+     "url": "https://www.netflix.com/watch/81572579",
+     "duration_sec": 3688,
+     "air_date": "2022-04-23"
     },
     {
-      "name": "كيم وو-بن"
+     "number": 6,
+     "id": "81572580",
+     "title": "دونغ سيوك وسيون آه 1",
+     "description": "في مرحلة سلبيّة من حياتها، تجد \"مين سيون آه\" نفسها متّجهة نحو \"جيجو\"، وتتسبّب رؤيتها مجدّدًا في استحضار \"لي دونغ سيوك\" لذكريات مزعجة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfVrvj7qwgNeTP1Ua2wniZ0HDseNiqWdbZAuyOsVpaBc9b_GBaktnNMCwfgZeNt7HqVjfT2hkcCLLpq9wmkSNnkGvUsMyW9AS9s.jpg?r=ccf",
+     "url": "https://www.netflix.com/watch/81572580",
+     "duration_sec": 3961,
+     "air_date": "2022-04-24"
     },
     {
-      "name": "أوم جونغ هوا"
+     "number": 7,
+     "id": "81572581",
+     "title": "إن غوون وهو سيك 1",
+     "description": "رغم الالتزام بقرارهما، يتّفق \"هيون\" و\"يونغ جو\" على عدم إخفاء حقيقة وضعهما، لكنّ الاعتراف بالأمر أمام والديهما هو أصعب محنة يمرّان بها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUiVTGrl-yy3mLCiAFg_XCc-9QrvZTX2OmKewgAFWpU8rwsp1mtN0mp5_sUH0-05xQYovIMZavlkxGdbEbr0d6IgFPafbkhxSVQ.jpg?r=9d4",
+     "url": "https://www.netflix.com/watch/81572581",
+     "duration_sec": 4165,
+     "air_date": "2022-04-30"
     },
     {
-      "name": "كيم هاي-جا"
+     "number": 8,
+     "id": "81572582",
+     "title": "إن غوون وهو سيك 2",
+     "description": "يختلف كلّ من \"هو سيك بانغ\" و\"إن غوون جونغ\" بشدّة مع رغبات ولديهما، وتغادر \"يونغ جو\"، التي ترفض التزحزح عن موقفها، المنزل وتذهب إلى نُزل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdNBOT-pBFJo19cmUxcnwS4StbaRMnamvZi8RR6Y3_PxNdJyhS-0E4kmjc9YzVVW0vuM3vY8yTNWGqn5WUbtR3YPMSI8b7vPPAI.jpg?r=9c5",
+     "url": "https://www.netflix.com/watch/81572582",
+     "duration_sec": 4014,
+     "air_date": "2022-05-01"
     },
     {
-      "name": "غوه دو شيم"
+     "number": 9,
+     "id": "81572583",
+     "title": "دونغ سيوك وسيون آه 2",
+     "description": "بعد اختفاء \"سيون آه\" عن الأنظار، يغادر \"دونغ سيوك\" بحثًا عنها. وحين يعثر عليها، تُجيبه عن الأسئلة التي لطالما راودته لكنّه لم يفصح عنها قطّ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbGnrf5HlZgQmogYZHcG_2LAV-krrfmQziP8JF6iGV4gUS-xBJ36y-vuULlqnUdo6F9oc4A2UiHlrUO2IWYNPp99XG4dF2BaZUIfFDQjrPC4kjjb-bbhfC0x.jpg?r=81c",
+     "url": "https://www.netflix.com/watch/81572583",
+     "duration_sec": 3943,
+     "air_date": "2022-05-07"
     },
     {
-      "name": "بارك جي هوان"
+     "number": 10,
+     "id": "81572584",
+     "title": "دونغ سيوك وسيون آه 3",
+     "description": "تعود \"سيون آه\" إلى \"سول\" للاحتفال بعيد ميلاد ابنها، قبيل قرار شديد الأهمية خارج عن إرادتها... ويرافقها \"دونغ سيوك\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZAu2vgj-djbM5AGhEeHzvLwWlDfH6y8Ph3nnOwbFKsMCfG7BR-hErOcPwIZt34zjX-uR4HJC7tz0Bvym90x_kQ9AZCgE00hzkE.jpg?r=dbe",
+     "url": "https://www.netflix.com/watch/81572584",
+     "duration_sec": 3624,
+     "air_date": "2022-05-08"
+    },
+    {
+     "number": 11,
+     "id": "81572585",
+     "title": "دونغ سيوك وسيون آه، يونغ أوك وجيونغ جون",
+     "description": "تفصح \"سيون آه\" عن خطواتها التالية لـ\"دونغ سيوك\" الداعم لها، بينما تتجاهل \"يونغ أوك\" نبذ الغطاسات الأخريات لها وتستمتع بموعد مع \"جيونغ جون\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABS4MBGUJlAZkXJLiR4fvi7jJzKAfCMU9hng6umI8zXNb5xl88g0bFrtVR8YXxHOkGUMABupP9_22ivrJdgAiLt4KCGSVbHfZIsSE50fPQ2IqwJ53wtHdO5Sr.jpg?r=4e2",
+     "url": "https://www.netflix.com/watch/81572585",
+     "duration_sec": 3978,
+     "air_date": "2022-05-14"
+    },
+    {
+     "number": 12,
+     "id": "81572586",
+     "title": "مي ران وإيون هوي 1",
+     "description": "توشك \"يونغ أوك\" أن تغرق، فيما يتجلّى شغف جميع أهل القرية أثناء الترحيب بعودة \"مي ران كو\"، لكنّ \"إيون هوي\" تبدو منفعلةً بشكل ملحوظ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTjyE8DPpLd0RTJEY172JSHIlI7GEYRZoZ56OumMi8NrUksdcVs1nBcuqeAI7aR4_uRPOlUBoD2Yaq2lz4QOenALh69-djS3TPoEVxPR_brelOONeVr5giTn.jpg?r=54e",
+     "url": "https://www.netflix.com/watch/81572586",
+     "duration_sec": 3589,
+     "air_date": "2022-05-15"
+    },
+    {
+     "number": 13,
+     "id": "81572587",
+     "title": "مي ران وإيون هوي 2",
+     "description": "بعد أن تُرِكَت بمفردها في منزل \"إيون هوي\"، لا تستطيع \"مي ران\" مقاومة رغبتها في قراءة يوميات صديقتها، فيعقب ذلك اكتشافات مؤلمة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeZC342eITVHpF5_zSyKyhwZfUFoIzJ5VoHbxTzAREpTn6phKar71f2xp0_O7XuR0BCL722iNT6752g1N7Buc1keWTO7eeyzyB0.jpg?r=f80",
+     "url": "https://www.netflix.com/watch/81572587",
+     "duration_sec": 3583,
+     "air_date": "2022-05-21"
+    },
+    {
+     "number": 14,
+     "id": "81572588",
+     "title": "يونغ أوك وجيونغ جون و... 1",
+     "description": "تدفع \"يونغ أوك\" \"جيونغ جون\" بعيدًا عنها بشكل مفاجئ، عندما يهدّد سرّها المُحاط بكتمان شديد بالظهور في الجزيرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRcdjrweukr0XNxJf0hS1PveJtxJGdeF3bEcpmKf9kIq4BBqVWd0vwtC2NHXFhXWCOt75wAE_lSkXkv5VLR357lbtDVlf3QoohHOPdfBDIQOQh9V_yEhyBDO.jpg?r=4d6",
+     "url": "https://www.netflix.com/watch/81572588",
+     "duration_sec": 4410,
+     "air_date": "2022-05-22"
+    },
+    {
+     "number": 15,
+     "id": "81572589",
+     "title": "يونغ أوك وجيونغ جون و... 2",
+     "description": "يبقى \"جيونغ جون\" إلى جانب \"يونغ أوك\" ويتعرّف إلى زائرتها التي لم تُطلِع أيّ شخص حتّى الآن على الرسومات الموجودة في دفاتر الرسم الخاصّة بها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYepPe790046ullfrnF0FKBuDX7vGmAdVU0GoECiTIogCwuZLlOdq-7vO-8LY9geh2aGP77MjT9CTevL5HlsHAtR1HUd-a5GcP3wDeY5CazQBFvtGjikUs8B.jpg?r=fdb",
+     "url": "https://www.netflix.com/watch/81572589",
+     "duration_sec": 4331,
+     "air_date": "2022-05-28"
+    },
+    {
+     "number": 16,
+     "id": "81572590",
+     "title": "تشون هوي وإيون غي 1",
+     "description": "حين تصل حفيدتها إلى منزلها لقضاء أسبوعين برفقتها، تنشغل \"تشون هوي هيون\" بشدّة... وتتساءل إن كان أمر مريب قد حدث.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcsnXW1ZC4rLmaS6jdgdN3Oq0Qg8hity2SOBJ0ITUPCAh-q1RPs-ZT0C7amvrEtd0lrWltCyG2INNe700QeDFVSQBAgFCe8Qf_MOYt5HvVjjvo2K0aV55KGL.jpg?r=391",
+     "url": "https://www.netflix.com/watch/81572590",
+     "duration_sec": 3671,
+     "air_date": "2022-05-29"
+    },
+    {
+     "number": 17,
+     "id": "81572591",
+     "title": "تشون هوي\" و\"إيون غي\" 2”",
+     "description": "ينفطر قلب \"تشون هوي\" حين تسمع بالصدفة محادثة ما، فيما تُخبر \"إيون غي سون\" سكّان القرية عن كل الأمنيات التي تريدها أن تتحقق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ-pfrT_tp8-LnKFGffNehfJC83gt6OtAZmXUT3rKxKVCZ9fIhmOgtsPzo0Me5cu39h5buMvFk9-LjvVQgE4OH1VuxcNQlNSJKzs1PdhndRmX-gybFVhWTNy.jpg?r=09d",
+     "url": "https://www.netflix.com/watch/81572591",
+     "duration_sec": 3885,
+     "air_date": "2022-06-04"
+    },
+    {
+     "number": 18,
+     "id": "81572592",
+     "title": "أوك دونغ ودونغ سيوك 1",
+     "description": "يحتار \"دونغ سيوك\" بشأن ما يجب أن يشعر به بالتحديد إثر تلقّيه خبرًا مصيريًا حول والدته... ويفكّر مليًا في أمر طلبته منه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcZFgrAY1qOv1rzdQE1vILIU_xeAO5v4_U_g3x9cm2xWj9cccRrysat9qA1q4kv7k3fcVlGpMOfjuGaxB9VC6cSSqJAYbAxzkHzy_012ghxYQgXmUYXuoB5B.jpg?r=0c1",
+     "url": "https://www.netflix.com/watch/81572592",
+     "duration_sec": 3831,
+     "air_date": "2022-06-05"
+    },
+    {
+     "number": 19,
+     "id": "81572593",
+     "title": "أوك دونغ ودونغ سيوك 2",
+     "description": "تتردّد \"يونغ أوك\" قبل لقاء والدي \"جيونغ جون\". أمّا \"دونغ سيوك\"، فيخبر \"أوك دونغ كانغ\" أنّه سيفعل كلّ ما تريده أثناء رحلتهما إلى \"موكبو\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfjNl_dVIn-w9W15MU7_N2GsaUgLPv9NX9ypZPyC6Z_4HJD-udcbHV3O2x2ui4Ob0woDHEMDi4CqSSSQUJRzXtFmJ4hXyl9zscgC2P2XBOEsB17LrTsBJTlp.jpg?r=12c",
+     "url": "https://www.netflix.com/watch/81572593",
+     "duration_sec": 3648,
+     "air_date": "2022-06-11"
+    },
+    {
+     "number": 20,
+     "id": "81572594",
+     "title": "أوك دونغ ودونغ سيوك 3",
+     "description": "يسلك \"دونغ سيوك\" و\"أوك دونغ\" سلسلة منعطفات غير مخطّط لها في طريق عودتهما إلى المنزل… فالوقت الذي يقضيانه معًا يتيح الفرصة لشفاء جروح قديمة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfpHbf03IJM7GPG50q1V4tUWhIqKu0x4x7HF9NOUbe78OYiRH9pMtdSWWuHqGD6B2d8M6j1f0tWm04EDXrAOD-hByC3afazAx9UvEkTcbdks6QkiNjI-9A_0.jpg?r=a57",
+     "url": "https://www.netflix.com/watch/81572594",
+     "duration_sec": 5502,
+     "air_date": "2022-06-12"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:01:27+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "لي بيونغ هون"
+  },
+  {
+   "name": "شين مين آه"
+  },
+  {
+   "name": "تشا سونغ وون"
+  },
+  {
+   "name": "لي جونغ أون"
+  },
+  {
+   "name": "هان جي-مين"
+  },
+  {
+   "name": "كيم وو-بن"
+  },
+  {
+   "name": "أوم جونغ هوا"
+  },
+  {
+   "name": "كيم هاي-جا"
+  },
+  {
+   "name": "غوه دو شيم"
+  },
+  {
+   "name": "بارك جي هوان"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:23:12+00:00"
 }

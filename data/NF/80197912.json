@@ -1,58 +1,136 @@
 {
-  "platform": "NF",
-  "id": "80197912",
-  "url": "https://www.netflix.com/sa/title/80197912",
-  "type": "series",
-  "title": {
-    "ar": "Beyond Stranger Things",
-    "en": "Beyond Stranger Things"
-  },
-  "description": {
-    "ar": "يُكشف النقاب عن أسرار الموسم 2 من Stranger Things حيث يناقش طاقم التمثيل والضيوف آخر الحلقات مع المذيع \"جيم راش\". تحذير: حرق للأحداث!",
-    "en": "Secrets from the \"Stranger Things 2\" universe are revealed as cast and guests discuss the latest episodes with host Jim Rash. Caution: spoilers ahead!"
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfq0SAEPXQPOtWsZ9c3H40lFls5TKJNHJM5fGkH_5Z6_a7_noBTBUDKYv8wuT9K13XRJ5C0UF5Qurh09A9XcFJU2OEVu0mpmAeJskQzlhSwiOxa0035OX7hz0gkInwT2U91glQ.jpg?r=8cc",
-  "backdrop": null,
-  "year": 2017,
-  "genres": [
-    "برامج حوارية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "80197912",
+ "url": "https://www.netflix.com/sa/title/80197912",
+ "type": "series",
+ "title": {
+  "ar": "Beyond Stranger Things",
+  "en": "Beyond Stranger Things"
+ },
+ "description": {
+  "ar": "يُكشف النقاب عن أسرار الموسم 2 من Stranger Things حيث يناقش طاقم التمثيل والضيوف آخر الحلقات مع المذيع \"جيم راش\". تحذير: حرق للأحداث!",
+  "en": "Secrets from the \"Stranger Things 2\" universe are revealed as cast and guests discuss the latest episodes with host Jim Rash. Caution: spoilers ahead!"
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfq0SAEPXQPOtWsZ9c3H40lFls5TKJNHJM5fGkH_5Z6_a7_noBTBUDKYv8wuT9K13XRJ5C0UF5Qurh09A9XcFJU2OEVu0mpmAeJskQzlhSwiOxa0035OX7hz0gkInwT2U91glQ.jpg?r=8cc",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYpqNZM4YBQQrckK52kDm-33WQnq19vfq9mainBdG_nvZ9HXHPMm108pwccUi4wFmRmIOBVH18oG9jxXfT23qbIpVaG4xG6LfMrT.jpg?r=13e",
+ "year": 2017,
+ "genres": [
+  "برامج حوارية"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 7,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "80197640",
+   "title": "ما بعد 2",
+   "episodes": [
     {
-      "name": "جيم راش"
+     "number": 1,
+     "id": "80197831",
+     "title": "حالة من الذهول",
+     "description": "تجتمع \"ميلي بوبي براون\" و\"فين وولفهارد\" و\"شون ليفي\" والأخوان \"دافر\" لمناقشة الشخصيات الجديدة وأهم موضوعات هذا الموسم الشيّق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTmgoS7-A35g41fUee_dDyYN4n1ZZWHRj6AJ8SD_HAlfuVhuGsz8hI2tbmMpITtOurlL5x3lORFJGn_H_UzpQyejxT8glC1sQArh-49CzCvwzv5KHgwMXX1o.jpg?r=aed",
+     "url": "https://www.netflix.com/watch/80197831",
+     "duration_sec": 1538,
+     "air_date": "2017-10-27"
     },
     {
-      "name": "مات دوفر"
+     "number": 2,
+     "id": "80197832",
+     "title": "الهوس بماكس",
+     "description": "يبقى \"شون ليفي\" والأخوان \"دافر\" للحديث عن تقنيات الثمانينيّات وثالوث حبّ المراهقين مع \"كيليب ماكلوفلين\" و\"غيتين ماتارازو\" و\"سيدي سينك\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABameugkIiRgTVDK-yl6ZU1ZgzEpE4gUAO9_8GA3OW03Lcq45VaxCWSkEzAmkrWB7o4UoZb-qqvkUgNoZTHWuOfCsWZTXtpDjbnVZ_9P0WG5a5Dm8vvqFNCit.jpg?r=52e",
+     "url": "https://www.netflix.com/watch/80197832",
+     "duration_sec": 1432,
+     "air_date": "2017-10-27"
     },
     {
-      "name": "روس دوفر"
+     "number": 3,
+     "id": "80197833",
+     "title": "حلفاء غير متوقعين",
+     "description": "ينضم \"جو كيري\" إلى \"شون ليفي\" و\"غيتين ماتارازو\" والأخوان \"دافر\" لتسليط الضوء على تطور شخصية \"ستيف\".. وشراكة الموسم الأكثر إثارة للدهشة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVFFRsv1FIrzAIk0VJYb3mCFLLgoULPx1JySj7IzOhoFACt48vWP64sHNGn_8nQi-swBjZfW5W0l0JVt7iNHbKgFwgGxYyXQurXpYHasF9k12ORWRiV5PJx9.jpg?r=7d0",
+     "url": "https://www.netflix.com/watch/80197833",
+     "duration_sec": 1484,
+     "air_date": "2017-10-27"
     },
     {
-      "name": "شون ليفي"
+     "number": 4,
+     "id": "80197834",
+     "title": "الحقيقة في هوكينز",
+     "description": "تحلل \"ناتاليا داير\" و\"تشارلي هيتين\" و\"جو كيري\" و\"بريت غيلمان\" تطورًا جديدًا كبيرًا في الأحداث مع لمحات من \"ديفيد هاربر\" و\"شانون بيرسر\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ-DYYmpTrKDwUaaSWOo3Z9gufurTScqp9LHJGJTzsFZXfLz6BEtKz00IrhCpIn_aEoHnWnDNjhP09rVWMeaxiyMN567PnH7mUjsu29GVgPvTnjkIJ9K40Vd.jpg?r=882",
+     "url": "https://www.netflix.com/watch/80197834",
+     "duration_sec": 1032,
+     "air_date": "2017-10-27"
     },
     {
-      "name": "ديفيد هاربر"
+     "number": 5,
+     "id": "80197835",
+     "title": "نادي إيه في",
+     "description": "يناقش \"كيليب ماكلوفلين\" و\"غيتين ماتارازو\" و\"نواه شناب\" و\"راندي هيفينز\" تأثير سيد \"كلارك\"، ويشارك \"رجل العلوم\" \"بيل ناي\" و\"شون أستين\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSg0Fa2JJE5cnYr9ms2_A8OYarHUyXR7d22t2zaQUNvAFcZByxxW2zsBQsz83MKbOz4caRwvCAAeYBnWn6jkmktxiRLYgdk5HvP6oTrhFpuD_fzWvQpyeWr5.jpg?r=80b",
+     "url": "https://www.netflix.com/watch/80197835",
+     "duration_sec": 1083,
+     "air_date": "2017-10-27"
     },
     {
-      "name": "فين وولفهارد"
+     "number": 6,
+     "id": "80197836",
+     "title": "الفصل الجديد",
+     "description": "تشارك \"سيدي سينك\" و\"بريت غيلمان\" و\"ديكر مونتغمري\" و\"لينيا بيرثيلسين\" تجاربهم في صنع شخصيات جديدة في مسلسل له قاعدة جماهيرية هائلة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABd4_x8r6OkfDi8lV1fNFPHaVXGmTsMdyrlP_DBVK_z8j-Q7cUUkF7fg9VjBVP67B3qz-957cNRydJa9w-cm9Oo9jXzLp6pSk55_mzFeNTS3gPkMtfPbs1_46.jpg?r=ad5",
+     "url": "https://www.netflix.com/watch/80197836",
+     "duration_sec": 926,
+     "air_date": "2017-10-27"
     },
     {
-      "name": "ميلي براون"
-    },
-    {
-      "name": "غايتن ماتارازو"
-    },
-    {
-      "name": "كالب مكلولين"
-    },
-    {
-      "name": "ناتاليا ديير"
+     "number": 7,
+     "id": "80212500",
+     "title": "إغلاق البوابة",
+     "description": "يوجّه \"جيم راش\" الممثلين وفريق العمل عبر مناقشة عميقة لنهاية الموسم وما تعنيه بالنسبة إلى مستقبل مدينة \"هوكينز\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZtP-xcE9Hvqbbnu-EG65SbJ3_D5nSoVNXflpqumWNcNeFH8ZdXoZ6wn_MGa0FllFzRUPpWAQ1xfp9A35Yg4fbNmCsSdGEDy4Xz8GYNZFOwaVpKbIiu4iuht.jpg?r=9e3",
+     "url": "https://www.netflix.com/watch/80212500",
+     "duration_sec": 1402,
+     "air_date": "2017-10-27"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:08:23+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "جيم راش"
+  },
+  {
+   "name": "مات دوفر"
+  },
+  {
+   "name": "روس دوفر"
+  },
+  {
+   "name": "شون ليفي"
+  },
+  {
+   "name": "ديفيد هاربر"
+  },
+  {
+   "name": "فين وولفهارد"
+  },
+  {
+   "name": "ميلي براون"
+  },
+  {
+   "name": "غايتن ماتارازو"
+  },
+  {
+   "name": "كالب مكلولين"
+  },
+  {
+   "name": "ناتاليا ديير"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:24:19+00:00"
 }

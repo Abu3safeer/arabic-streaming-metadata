@@ -1,27 +1,45 @@
 {
-  "platform": "NF",
-  "id": "81930623",
-  "url": "https://www.netflix.com/sa/title/81930623",
-  "type": "series",
-  "title": {
-    "ar": "WWE Invasion",
-    "en": "WWE Invasion"
-  },
-  "description": {
-    "ar": "تواجه WWE أصعب تحدياتها حين تعمل الشركتان المتنافستان WCW وECW معًا لإثبات دورهما كأفضل شركتين في مجال الترفيه الرياضي.",
-    "en": "WWE faces its toughest test when rival companies WCW and ECW team up to stake their claim as the best in sports-entertainment."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZAid5leqUdsw61T5YuWeF1rTa2nlOQIGkmi3bZJRRx0GpGXT-k-_a2kV0Yln3Pugl1Vp0OBMNYyCBzPomp1n_zm3His5-1AIpvk.jpg?r=23a",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRhCc2aIYrU_DRiwxz3eg0cdeoNhjj8Rr7rpDVYmkR24H6uX5iGaOBoVQ1hT5D8l9gA8gNzDeGCtdTQxsLNmGZwbNW5HFodSPRB9.jpg?r=4fc",
-  "year": 2001,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:12:24+00:00"
+ "platform": "NF",
+ "id": "81930623",
+ "url": "https://www.netflix.com/sa/title/81930623",
+ "type": "series",
+ "title": {
+  "ar": "WWE Invasion",
+  "en": "WWE Invasion"
+ },
+ "description": {
+  "ar": "تواجه WWE أصعب تحدياتها حين تعمل الشركتان المتنافستان WCW وECW معًا لإثبات دورهما كأفضل شركتين في مجال الترفيه الرياضي.",
+  "en": "WWE faces its toughest test when rival companies WCW and ECW team up to stake their claim as the best in sports-entertainment."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZAid5leqUdsw61T5YuWeF1rTa2nlOQIGkmi3bZJRRx0GpGXT-k-_a2kV0Yln3Pugl1Vp0OBMNYyCBzPomp1n_zm3His5-1AIpvk.jpg?r=23a",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRhCc2aIYrU_DRiwxz3eg0cdeoNhjj8Rr7rpDVYmkR24H6uX5iGaOBoVQ1hT5D8l9gA8gNzDeGCtdTQxsLNmGZwbNW5HFodSPRB9.jpg?r=4fc",
+ "year": 2025,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 1,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81930624",
+   "title": "‎2001‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81930625",
+     "title": "Invasion 2001",
+     "description": "\"Stone Cold\" Steve Austin, Kurt Angle, Chris Jericho, Undertaker, Kane. (متاح بلغات محدودة)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdZEDDrQ9cSFN4fOQUtyEtbDocdWqZcHZYjPuK7aiQYb2QBP5inbAWwYyAL11A8uyf7HomHVC3QNl36a9psSds74x-4oeE84Kx5BAE6F5WVWWE7gs7-xayOU.jpg?r=02f",
+     "url": "https://www.netflix.com/watch/81930625",
+     "duration_sec": 9612,
+     "air_date": "2025-01-01"
+    }
+   ]
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:25:04+00:00"
 }

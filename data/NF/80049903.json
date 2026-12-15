@@ -1,46 +1,602 @@
 {
-  "platform": "NF",
-  "id": "80049903",
-  "url": "https://www.netflix.com/sa/title/80049903",
-  "type": "series",
-  "title": {
-    "ar": "داينوتركس",
-    "en": "Dinotrux"
-  },
-  "description": {
-    "ar": "نصفه ديناصور، والنصف الآخر شاحنة، يا لها من إثارة! شاهد \"تاي راكس\" العملاق وصديقه \"ريفيت\" وفريقهما في مواجهة \"دي ستراكتس\" الشرير.",
-    "en": "Half dinosaur, half construction truck, full-on fun! Watch giant Ty Rux, his little buddy Revvit and the crew come face-to-face with evil D-Structs."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfa1kd1yAJVQVaKLEVvqPULHmloijQYbk4lNrywO43OlRz5kOpXdbspjdH5Ywkvqr72vWcT-Oxc5hr-X4Tn4HKIyJ8vFFFIRlWfH.jpg?r=6b8",
-  "backdrop": null,
-  "year": 2017,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "80049903",
+ "url": "https://www.netflix.com/sa/title/80049903",
+ "type": "series",
+ "title": {
+  "ar": "داينوتركس",
+  "en": "Dinotrux"
+ },
+ "description": {
+  "ar": "نصفه ديناصور، والنصف الآخر شاحنة، يا لها من إثارة! شاهد \"تاي راكس\" العملاق وصديقه \"ريفيت\" وفريقهما في مواجهة \"دي ستراكتس\" الشرير.",
+  "en": "Half dinosaur, half construction truck, full-on fun! Watch giant Ty Rux, his little buddy Revvit and the crew come face-to-face with evil D-Structs."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfa1kd1yAJVQVaKLEVvqPULHmloijQYbk4lNrywO43OlRz5kOpXdbspjdH5Ywkvqr72vWcT-Oxc5hr-X4Tn4HKIyJ8vFFFIRlWfH.jpg?r=6b8",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABeG8k9pG-byFq4qnTagLAJbwLQYJ-bUAKzBc5XlhBMqw0VWrKzVqu8oSMysQpFFUbvswfyPy9i-7MPyMfp7vV8q3q46SEkJLu3rK.jpg?r=765",
+ "year": 2018,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": 5,
+ "episodes_count": 52,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "80052711",
+   "title": "موسم 1",
+   "episodes": [
     {
-      "name": "أندرو فرانسيس"
+     "number": 1,
+     "id": "80052546",
+     "title": "تاي وريفيت",
+     "description": "قابِل \"تاي راكس\" وصديقه \"ريفيت\" اللذين يتّحدان مع فريق \"داينوتركس\" العملاق والذي يتكون من مزيج من الديناصورات والشاحنات.. والمرح التام!",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU5e4aUExiYH-OkIfV3MxXkyIBq5Z1HOjQdoO7qQHf1zxyF16q-Am8BWwjKs004m-GMr1cIjIz4PueCx9lR8gXWBjB3XsC9L5VGjZrDDe7MjRA-LvXuHvy40.jpg?r=772",
+     "url": "https://www.netflix.com/watch/80052546",
+     "duration_sec": 1407,
+     "air_date": "2018-03-10"
     },
     {
-      "name": "ريتشارد إيان كوكس"
+     "number": 2,
+     "id": "80052547",
+     "title": "كائنات الـسكرابادكتايل",
+     "description": "عندما يتجوّل \"ريفيت\" وأصدقاؤه من الـ \"ريبتول\" خارج الوادي، يتعيّن على فريق \"داينوتركس\" إنقاذ المجموعة من سرب طيور \"سكرابادكتايل\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdzRZrHXTHhJVp5SyFNcdRphKvKMy3TEzVQqdsmWBNRyAhWmwKj-Uei2PQh_xYr6pExGO_4OSl_geTQSxV9GxMZvgGcDTbMD-TuqdM-N5u2lGuhW1gqxRHAF.jpg?r=850",
+     "url": "https://www.netflix.com/watch/80052547",
+     "duration_sec": 1405,
+     "air_date": "2018-03-10"
     },
     {
-      "name": "آشلي بول"
+     "number": 3,
+     "id": "80052548",
+     "title": "مرأب",
+     "description": "يبني فريق \"داينوتركس\" مرآبًا للحفاظ على الـ \"ريبتول\"، لكن \"دي ستراكتس\" يحاول إفساد خطط الفريق عبر تأليب الأصدقاء ضدّ بعضهم البعض.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXNZNE9exE8WBASCtmNAbXPfAw-rUuC5jOkstGgniNK7nDgWdfExgMM7Ksl0VTfeXGrkXuH16sUiGdQHCUHg0ftqEVIS0wbfSHLUGuJicTCIJGkG7V7dCLhj.jpg?r=2e7",
+     "url": "https://www.netflix.com/watch/80052548",
+     "duration_sec": 1407,
+     "air_date": "2018-03-10"
     },
     {
-      "name": "مات هيل"
+     "number": 4,
+     "id": "80052549",
+     "title": "كائنات السكرابتور",
+     "description": "يقود \"تاي راكس\" فريق \"داينوتركس\" في مهمة ليلية لإنقاذ \"تون تون\" الذي اختطفته زمرة حيوانات الـ \"سكرابتور\" ثم اقتادته للعيش في واديها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUjZ53aRegzaboEYtxoz15LpQNZXz_KS1K9HU9gOB8OiWxM7zFtA11hf8UQpDy4zdi9ZZS03JuS9QUginsO2MEhrA9jXHcaTu7mflJmHbPzpT_VBDUzusP3P.jpg?r=556",
+     "url": "https://www.netflix.com/watch/80052549",
+     "duration_sec": 1405,
+     "air_date": "2018-03-10"
     },
     {
-      "name": "برايان دراموند"
+     "number": 5,
+     "id": "80052550",
+     "title": "حفرة",
+     "description": "يوقع \"دي ستراكتس\" فريق \"داينوتركس\" في بالوعة عميقة... لكنه ينسى أمر \"ريفيت\" الصغير الذي يرسم خطة لمساعدة أصدقائه الضخام في الحجم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVdy4fnIVhvctxPK2i1bXTC-ZQa7j0Uz3IgzHlFg_vm0nNsdfy-l9g2hi5f1VCwJ4JsxKb-3CC0WVe7O62_p22hwp9g2-MdauHpMJkmXfwg7MJr6_tF3wsXX.jpg?r=c86",
+     "url": "https://www.netflix.com/watch/80052550",
+     "duration_sec": 1405,
+     "air_date": "2018-03-10"
     },
     {
-      "name": "بول دوبسون"
+     "number": 6,
+     "id": "80052551",
+     "title": "\"غاربي\"",
+     "description": "بينما يرحب \"تاي راكس\" بـ \"ستيغارباصوراس\" صاخب وكريه الرائحة في الفوّهة، يختفي \"ريفيت\" وينطلق الفريق في مهمة خطيرة لإنقاذه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeRKtg-fpFaeiTr42uY9Qc5aDBWkxzkkb5NBofwwqGBfz-RuuHQUPLDXN8wP1-bJi0hnZpuXY3nuIyarlsL9Htjrk2bwCwyMcUbKIsLcA0QZIF0fvg824BQq.jpg?r=d87",
+     "url": "https://www.netflix.com/watch/80052551",
+     "duration_sec": 1405,
+     "air_date": "2018-03-10"
+    },
+    {
+     "number": 7,
+     "id": "80052552",
+     "title": "صحراء",
+     "description": "يسرق \"سكراب إت\" أحد أجزاء \"غاربي\" بأوامر من \"دي ستراكتس\"، وهو ما يدفع \"داينوتركس\" في رحلة مضنية عبر الصحراء لجلب المساعدة لصديقهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcK1R3F4q3_S3WeLYo2EpWgHzfxrByKrui1Irdmwsd_2fcpARYTLmpQCPwuVPmyq0yLhrETQVzxA_bG3H62gODg_kFA0xpI0No75Rkb4RrQB1Rr74g1-yjiZ.jpg?r=7e0",
+     "url": "https://www.netflix.com/watch/80052552",
+     "duration_sec": 1405,
+     "air_date": "2018-03-10"
+    },
+    {
+     "number": 8,
+     "id": "80052553",
+     "title": "كائنات التورتول",
+     "description": "يعثر فريق \"داينوتراكس\" على عش لبيض الـ \"تورتول\" ويظن الأفراخ الصغار أن \"دوزر\" هو والدتها وتبدأ في إشاعة الفوضى وتلوين كل شيء حولها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYx6msHSzZIkzRIzGv4ljKQm8sBVeOiLs5k6wTyxRoNPSEp3fMhBGKPTplYFKTWvFP8Rah6pxoXibqGbFeXyJC7ACAxbN7-U4TnBcRy1mK0HmxumKzvNcf_f.jpg?r=8f7",
+     "url": "https://www.netflix.com/watch/80052553",
+     "duration_sec": 1405,
+     "air_date": "2018-03-10"
+    },
+    {
+     "number": 9,
+     "id": "80052554",
+     "title": "عاصفة رملية",
+     "description": "يواجه فريق \"داينوتركس\" عاصفة رملية قوية تعيق تقدمه، ويتعين على \"تاي راكس\" و الـ \"ريبتول\" العثور على طريقة لإنقاذ الفريق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXziKqdohiDYSermCHBBEvpLYeAK7q7a1xOEeh3DFnHAxweOcXshL6Ls6-FsukmnA7zCw1CXJiaHp0HxnEIsXFE97zTObdK65JXa8DhdxUdhmHkXjZ9XaNIQ.jpg?r=584",
+     "url": "https://www.netflix.com/watch/80052554",
+     "duration_sec": 1405,
+     "air_date": "2018-03-10"
+    },
+    {
+     "number": 10,
+     "id": "80052555",
+     "title": "الوادي المزيف",
+     "description": "عندما يستقر أعضاء فريق \"داينوتركس\" سويًا في الفوّهة، يقرر \"دي ستراكتس\" السعي وراء أهم موارد الفريق... وهم الـ \"ريبتول\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU3PfZ5Bz-bygGPUYyQjqURaxXWXra26xAFDPXzQpVE6K87wW03rIBxlNuypNVq8O8RsQeg-Y792y1SM_XPYD_mqHMg3SDl9yWeRStNglQCD9uTO9lzNnX8_.jpg?r=e1e",
+     "url": "https://www.netflix.com/watch/80052555",
+     "duration_sec": 1405,
+     "air_date": "2018-03-10"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:01:55+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "80080351",
+   "title": "موسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80052556",
+     "title": "ذيل جديد",
+     "description": "يخسر \"دي ستراكتس\" كرة التدميرخاصته ويريد إثبات أنه ما زال خطيرًا، لكن عندما يعلق، يتعيّن على أفراد الفريق اتخاذ قرار بشأن إنقاذه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRtXmPc3d6CvQeyAVjlsOd81xycgvHOJUwHwiSt_ORyHzFU63Xm4VtK9Ju-v3l9buiVGHGd-2zyxjfQVzAzyZObtba87AIUcEjBbo7YsUcAxRhsjKEXeq14h.jpg?r=4a8",
+     "url": "https://www.netflix.com/watch/80052556",
+     "duration_sec": 1405,
+     "air_date": "2018-03-10"
+    },
+    {
+     "number": 2,
+     "id": "80052557",
+     "title": "كائنات الـ \"أوتو\"",
+     "description": "أثناء استكشاف موقع سقوط نيزك، يقابل فريق \"داينوتراكس\" مجموعة من الـ \"ريبتول\" الودودة والمفيدة: مفاتيح الربط السداسية باسم \"أوتو\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSOG3dbskvBCgTPDIf3fQYgndlB6T852QlSfwZ7kCt1FJ9gBwFKmt28zEIwVCFE9SaspbXUkGmxOiC0T_Hc_XePrOZLJmwLo2OwIYE9BtcZWm9-nYV3S52ib.jpg?r=63f",
+     "url": "https://www.netflix.com/watch/80052557",
+     "duration_sec": 1405,
+     "air_date": "2018-03-10"
+    },
+    {
+     "number": 3,
+     "id": "80052558",
+     "title": "ليل",
+     "description": "يستخدم الفريق حشرات مضيئة لإنارة المرآب حين يحتاج \"دوزر\" لإصلاح في وقت متأخر، لكن الفريق  بحاجة لخطة جديدة بعد هجوم الـ \"سكراباداكتيل\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbOyTASkbAxOf1SXJ0OzIRAIj2U46FOs8V3K9DseFQkPr25FcgZBvZ-4e5crzklVmkRu30ZfWvGoHIlf1ml9Jabz_P_p986zk5wUz9PhMG-dn7W8f3YoqDTA.jpg?r=d37",
+     "url": "https://www.netflix.com/watch/80052558",
+     "duration_sec": 1405,
+     "air_date": "2018-03-10"
+    },
+    {
+     "number": 4,
+     "id": "80052559",
+     "title": "كائنات الـ \"رولدون\"",
+     "description": "عندما تمتلئ الفوّهة بالقطران المتسرّب، يحتاج الفريق إلى خطة لجمع قطيع الـ \"رولودون\" الهائمة ورصف القطران اللزج.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc9hRKYf8BnfuT8TSYwubHvasnxQMtSKCt2RXMZCcmpwyud5YeET9v15VWVabB9vnGAWS04SXSB-Gs8Dmg7DP61e1jJxywRgtQdvpT3KF5wHVc8BApZ_5ueQ.jpg?r=6f6",
+     "url": "https://www.netflix.com/watch/80052559",
+     "duration_sec": 1405,
+     "air_date": "2018-03-10"
+    },
+    {
+     "number": 5,
+     "id": "80052560",
+     "title": "مخبأ",
+     "description": "يسرق \"دي ستراكتس\" لوحات معدنية من الخردة ليبني لنفسه عرينًا جديدًا وهو ما يشعل القتال بشأن المورد الثمين، ويدبّر \"تاي\" إنقاذًا ذكيًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABS8zi4u1snYmLWPMzIfK1VnBGmGP31CsDlNWTuBIDDgExE_uAu1Q-i8ckuA6rwWaWDMulEwMMjNRc6UPLe7U-ErcYFDaK398ir0Evwrbf-L72UQ_TQbvzYxD.jpg?r=6f9",
+     "url": "https://www.netflix.com/watch/80052560",
+     "duration_sec": 1405,
+     "air_date": "2018-03-10"
+    },
+    {
+     "number": 6,
+     "id": "80052561",
+     "title": "آلة دكّ",
+     "description": "تساعد \"سكايا\" \"إيس\" في معرفة مَن سرق قطع غيار من المرآب، لكن عندما يحبسهما \"دي ستراكتس\" في كهف، يجب عليهما العثور على طريق للخروج.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdNI_9U5Fy1JPbHlXUUsLKLaX19nmoIpTLmaE01ChFyPMaIiyj_EZPhAQc1cke4nAhWSj1W3HH-J5SJb1ol-4bI-A6i4aNNmY8oyiGSMXFfpo8PHPaKVkJu5.jpg?r=c98",
+     "url": "https://www.netflix.com/watch/80052561",
+     "duration_sec": 1405,
+     "air_date": "2018-03-10"
+    },
+    {
+     "number": 7,
+     "id": "80052562",
+     "title": "مضمار",
+     "description": "يقدم \"تون تون\" فريقه القديم والذي يتكون من ثلاثة من الـ \"آنكلودامب\"، وهم صاخبون لدرجة تجعل فريق \"داينوتراكس\" يبني لهم مسار سباق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXgf-hv7c8sE7xigx-aifN-uKnpoVsTGDNm_vABAg_o7k8iVQB7kB4_VZFmvn56hjiL4YUaHuLXskeakI_P6qp7QqohZ3wwuEdsIFjuZUnBXnq_3X7B-NEqm.jpg?r=c1d",
+     "url": "https://www.netflix.com/watch/80052562",
+     "duration_sec": 1405,
+     "air_date": "2018-03-10"
+    },
+    {
+     "number": 8,
+     "id": "80052563",
+     "title": "كائنات الـ \"غلوفوسور\"",
+     "description": "يخدع \"دي ستراكتس\" الـ \"غلوفوصور\" لِتصدّق أن فريق \"داينوتراكس\" هم العدو... وهو ما يؤدي إلى موقفٍ حرج للفريق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXIEqYqxkBVab8Q-fwJG_MAgNnkvUjDhxFHEJzLhmHMV-sNKrgSVvtaQMOxuIA7dXkJlEh0erPuVXTwCb1CgEIFI-nNy0LsfsERBq0ZGZOoG7Mv1AcLF4ibC.jpg?r=fdf",
+     "url": "https://www.netflix.com/watch/80052563",
+     "duration_sec": 1405,
+     "air_date": "2018-03-10"
+    },
+    {
+     "number": 9,
+     "id": "80052564",
+     "title": "كائنات الـ \"تواكونستريكتور\"",
+     "description": "يفرح فريق \"داينوتراكس\" وأصدقاؤهم عندما يرسم \"ريفيت\" خريطة طريق لغابة مسحورة، إلى أن يكتشف الفريق أنها مسكونة بثعابين \"تواكونستريكتور\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXkWPKynvpLJx-M7BGVrwbKPX94FdsfhyyxpMcd1TU4-K0cniTBdeX7QzmX5TPH4Xcu0ipRTzqpm1BzazKlhEYNDzAB4hWMLg1RPTjCcGYzPpgCvPvqDVmLs.jpg?r=3c6",
+     "url": "https://www.netflix.com/watch/80052564",
+     "duration_sec": 1405,
+     "air_date": "2018-03-10"
+    },
+    {
+     "number": 10,
+     "id": "80052565",
+     "title": "كانات الـ \"سكرابتور\" الصحراوية",
+     "description": "يخطط \"دي ستراكتس\" لدفع أفراد الـ \"سكرابتور\" الصحراوية لمهاجمة \"تاي\" وأصدقاءه، لكن كل شيء يتغير عندما يظن الفريقة أن \"كليك كلاك\" هو القائد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSmf9i-8lS0rCEVjOH5Xf0qEEeBMjM4LK-JmHDy4IGqQQ_DpgFhw6NF0ZxX8DGohUBvLEe6DzK_MXZyZ_pONMqMz5VLHg57mw4GW-OO6Sjh3KmuI4_0bxboW.jpg?r=c6d",
+     "url": "https://www.netflix.com/watch/80052565",
+     "duration_sec": 1405,
+     "air_date": "2018-03-10"
+    },
+    {
+     "number": 11,
+     "id": "80052566",
+     "title": "مياه",
+     "description": "يعاني \"فلات أيرونز\" من الجفاف، لذا يبني فريق \"داينوتراكس\" قناة ليمدّها بالمياه اللازمة، بينما يحاول \"دي ستراكتس\" إفساد خطتها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXRNcpvQKlbKqKQOpAMdhR8RNfD9FAQkTlwzzuJgOkQiBmtpa7CwFWV1_ivK2I-Lm4nW4AD3lv6KddH5uQWEydCtIYFPN-WsG-CBCSSU8Q3wwtM7G_jgrPJ7.jpg?r=32c",
+     "url": "https://www.netflix.com/watch/80052566",
+     "duration_sec": 1405,
+     "air_date": "2018-03-10"
+    },
+    {
+     "number": 12,
+     "id": "80052567",
+     "title": "رياح",
+     "description": "تحبس عاصفة قوية الفريق داخل المرآب، ولكنهم يحاولون الاستفادة من وضعهم قدر الاستطاعة، إلى أن ينفد الطعام ويتعين عليهم حينها إيجاد مهرب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcXL81OB9-nkvucliRmmO6YtuM2wcoloIYaXRLEo625rmgoNhP08nYl_34rr63badBfcF2f_XBtge1d7AIvSbCWjKtbDvBjnVmRtF7tm2z798Q8_B9pVeq4s.jpg?r=99b",
+     "url": "https://www.netflix.com/watch/80052567",
+     "duration_sec": 1405,
+     "air_date": "2018-03-10"
+    },
+    {
+     "number": 13,
+     "id": "80052568",
+     "title": "برق",
+     "description": "عندما يضرب البرق مساعد \"دي ستراكتس\"، \"سكراب إت\"، يُصبح عبقريًا فجأة ويضع خطة لا تشوبها شائبة للتخلص من فريق \"داينوتراكس\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeW6R1PVUQrOyJUVKHlQMNGEJAkRIFTIZzx8610e1DyjQUhE5ACrvDsvXKYSSDbpj0E3WIUjh9x7psSAfpDcIlcLUAwp5s5YcnM_3OcOYPyGIDx68YzJp5kp.jpg?r=b34",
+     "url": "https://www.netflix.com/watch/80052568",
+     "duration_sec": 1405,
+     "air_date": "2018-03-10"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "id": "80093128",
+   "title": "موسم 3",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80052569",
+     "title": "المنزلق",
+     "description": "يطلب \"تون تون\" من فريق \"داينوتراكس\" بناء منزلق، فيما يعتقد \"ريفيت\" و\"تاي\" أنّه أمر مستحيل، ولكن بالعمل الجماعيّ والإبداع قد ينجحون في ذلك.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABS3c5XtzxZFSmBMCuzOlK6ARvBDv8idXNc4q16qK_EPrWmKG6lYhFxYB2CexpZF6bYWNcd9H9vEXsk05tTCaDE2VW4GWhcICcNg29EQ4McLclyEL1DY1i51a.jpg?r=84c",
+     "url": "https://www.netflix.com/watch/80052569",
+     "duration_sec": 1409,
+     "air_date": "2019-07-25"
+    },
+    {
+     "number": 2,
+     "id": "80052570",
+     "title": "دريلاصورز",
+     "description": "مع ظهور مجموعة جشعة من الـ\"دريلاصورز\" للتنقيب عن الماس في الفوّهة، يعقد فريق \"داينوتراكس\" اتفاقًا معهم، وتُجهد \"سكايا\" نفسها أكثر مما ينبغي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV2o54baVAFZqIrSt-LeuiyjI7dcqa-rIPJruMFREjkiDg-rzR10D2bM_1DCJhoqU7_axZ9vrkYsTj1GkTpkF0G0pC3mW4ynsCkUoXH_-r2WlohSQICQHFwD.jpg?r=452",
+     "url": "https://www.netflix.com/watch/80052570",
+     "duration_sec": 1411,
+     "air_date": "2019-07-25"
+    },
+    {
+     "number": 3,
+     "id": "80052571",
+     "title": "البركان",
+     "description": "حين يهدّد انفجار بركاني فوّهتهم، يتوصّل \"تاي\" و\"ريفيت\" إلى خطّة لإنقاذ ديارهم، بينما يحاول \"دي ستراكتس\" تدمير بنائهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ9NGDnXRK23mYjnztZ7m8v1w8XH3-nu88Plx4mnw4OujLRQcrD04DHJGZ0MleRzgYjFwZ3w23YMUfiysK1vEitoTFU6lWdDMDwbwb1LvC3ajQF_5akCK8BO.jpg?r=e7f",
+     "url": "https://www.netflix.com/watch/80052571",
+     "duration_sec": 1419,
+     "air_date": "2019-07-25"
+    },
+    {
+     "number": 4,
+     "id": "80095683",
+     "title": "سوميترادون",
+     "description": "يعمل فريق \"داينوتراكس\" على إنقاذ مجموعة من الـ\"ريبتول\" يتعرّضون لهجوم من \"سوميترادون\" شرّير سوف يدمّر ديارهم بأكملها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfji9JIeORnRFh94cxMSBtzL_0SzXapAbJ6m4RHHQ1z4DDhJ9f968TPo9PnfBe0yC1rUQx0qxsaulX4Nmtt_d0OH1LvGMRYk3WWC63CL7sOTF4XiumDGaPqz.jpg?r=929",
+     "url": "https://www.netflix.com/watch/80095683",
+     "duration_sec": 1419,
+     "air_date": "2019-07-25"
+    },
+    {
+     "number": 5,
+     "id": "80095684",
+     "title": "السرعة",
+     "description": "عندما يُرخي \"سكراب إت\" مسامير أسطوانة \"تاي\" الرئيسيّة، لا يستطيع \"تاي\" إيقاف نفسه، ويتعيّن على فريق \"داينوتراكس\" إيجاد سبيل لإبطائه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZbuHV4JWFkpjEefzC-N0Yqgotrnvr3sDO4OUILoOp0RixW9AS6WVU6NTUjuRdT3lTrd5JifbOnTtJhj_82GfrkFaDV-hwCnFwEs7v553mkECRbbisyEoJ03.jpg?r=fa0",
+     "url": "https://www.netflix.com/watch/80095684",
+     "duration_sec": 1419,
+     "air_date": "2019-07-25"
+    },
+    {
+     "number": 6,
+     "id": "80095685",
+     "title": "فلينت",
+     "description": "يهدّد حريق كبير في الفوّهة حياة فريق \"داينوتراكس\"، فيتعيّن على \"تاي\" طلب المساعدة من \"هايدرودون\" حانق مليء بالمياه يُدعى \"فلينت\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdlCYkGbE7sA09-OMYALuW6WZLulF5gPGybzw7_LsHnVAYGPL40r5fhHJp1-XA2kePriarplH64ccM9qgTOFiqZQXBinJ6inSAzhsAGtWGM9eZ3paiVJY9Ha.jpg?r=ad4",
+     "url": "https://www.netflix.com/watch/80095685",
+     "duration_sec": 1419,
+     "air_date": "2019-07-25"
+    },
+    {
+     "number": 7,
+     "id": "80095686",
+     "title": "الأجنحة",
+     "description": "يصبح فريق \"أوتو\" في خطر، والطريقة الوحيدة للوصول إليهم هي الطيران.... لذا، يبني فريق \"داينوتراكس\" أجنحةً لـ\"تون تون\" كي يُنجز المهمّة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUV_orgGpC_hYwgMiNn6vjKH3sCQSVrA6Xgj7lwwlbzD5YRT_BkL3G9OUSs4Mi4WBvRVyv8q_pdqH0-a4iLJdp3509LslsDnn9PSOaLLY213n0xJrPx9tSZj.jpg?r=137",
+     "url": "https://www.netflix.com/watch/80095686",
+     "duration_sec": 1419,
+     "air_date": "2019-07-25"
+    },
+    {
+     "number": 8,
+     "id": "80095687",
+     "title": "سلامتولز",
+     "description": "يعقد فريق \"سلامتولز\" اتفاقًا مع \"دي ستراكتس\" للإيقاع بفريق \"داينوتراكس\" وسرقة معدنهم الخام، وعلى \"غاربي\" و\"كليك كلاك\" الإسراع لإنقاذهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQphIsK32dWTLMf8yB-5SbeabFYuCAlHgAMpyV22OPBZ6jlEuI2MXMr_3p5_bw2YeHPBvF4rspVM8LT6rlN2vZImHHB1H5p3JfhvO2fXz-hA6deps8hd9MPg.jpg?r=6ab",
+     "url": "https://www.netflix.com/watch/80095687",
+     "duration_sec": 1419,
+     "air_date": "2019-07-25"
+    },
+    {
+     "number": 9,
+     "id": "80095688",
+     "title": "بليد",
+     "description": "يعمل \"دوزر\" وباقي فريق \"داينوتراكس\" معًا للتغلّب على المتنمّرة \"بليد\"، التي كانت صديقة \"دوزر\" قبل أن تُصبح شرّيرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc9Ob6Aps5rArb-2oeDOOzwzaiG8rhMSx6DSP7tenFc9P6Gpmg1yIn-tXdsMfkSvKBLXDAiMPZfLnnWMajf5RlPh83bsl3CsItnLE2f7JUn0bGnh6PgYq4ki.jpg?r=d06",
+     "url": "https://www.netflix.com/watch/80095688",
+     "duration_sec": 1419,
+     "air_date": "2019-07-25"
+    },
+    {
+     "number": 10,
+     "id": "80095689",
+     "title": "المعركة",
+     "description": "يحصل \"دي ستراكتس\" على شمعة إشعال تجعله قويًّا للغاية، فيضع فريق \"داينوتراكس\" خطّةً لتعطيلها والعثور على الشاحن القويّ الخاصّ بهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc7VXUwGfwfejdwv_d4V9SkQBcqIvlq24kgnX7OaYrNKcxjOeQ9DjYY64tsa6Ch3Fsjk5SVisxKCdFRM0X06Sl0hBjzwoGmdctrEwew4VPs_gt55FnqDMOqO.jpg?r=593",
+     "url": "https://www.netflix.com/watch/80095689",
+     "duration_sec": 1419,
+     "air_date": "2019-07-25"
+    },
+    {
+     "number": 11,
+     "id": "80095690",
+     "title": "سيمنتصورز",
+     "description": "يَعلق \"تاي\" ويغرق في إسمنت رطب بسبب مجموعة الـ\"سيمنتصورز\"، ويتعيّن على باقي فريق \"داينوتراكس\" ومجموعة الـ\"ريبتول\" إيجاد طريقة لإخراجه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXfXq_51OnP4yZbOIc2Ayn023qWeVSWvbLHRmADpYer89DPponbXujBUeFXb3vscG5e0fhc1dXDFjQxe-YOLMyLJkgv8BFciYdW0smeWiS6XUZ7wAaJscXTn.jpg?r=039",
+     "url": "https://www.netflix.com/watch/80095690",
+     "duration_sec": 1419,
+     "air_date": "2019-07-25"
+    },
+    {
+     "number": 12,
+     "id": "80095691",
+     "title": "البيض",
+     "description": "يفصل زلزال قطيعًا من الـ\"آنكلودامب\" عن بيضه، فيحمل \"تون تون\" البيض، ويعمل مع باقي فريق \"داينوتراكس\" للحفاظ على سلامته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZa6OCfdQzOzZMVGDLJ9E7dDKrkxqH_-cyVQFGlJf-DyFHepNsqoo1dbALDclqkMRUdCGRqHhtCUg9EZzWu2wwcuxo8GG9_0-inOiReNsr3MRGJzx-O_QM68.jpg?r=1ce",
+     "url": "https://www.netflix.com/watch/80095691",
+     "duration_sec": 1419,
+     "air_date": "2019-07-25"
+    },
+    {
+     "number": 13,
+     "id": "80095692",
+     "title": "باوندر",
+     "description": "يصبح \"باوندرسورولفوس\" طليقًا ويسحق كلّ شيء في طريقه... لذا، يتعيّن على فريق \"داينوتراكس\" إيجاد وسيلة لمنعه من تدميرهم أيضًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSLltCOAlm10el1l9GtMyoMi9riXg_pj239lpVDz2fG5U_-Coeay4uVW76KLDOcgrgymS_tudyTkgVrvv0MbZe0VCTM41qMPPLXrRoe-ioxTa3zjahIpyl2a.jpg?r=894",
+     "url": "https://www.netflix.com/watch/80095692",
+     "duration_sec": 1419,
+     "air_date": "2019-07-25"
+    },
+    {
+     "number": 14,
+     "id": "80095693",
+     "title": "شوكاراكندس",
+     "description": "ينفصل \"دوزر\" و\"سكايا\" عن باقي الفريق وتهاجمهما مجموعة من الـ\"شوكاراكندس\"، وهي عناكب كهربائيّة شرّيرة ذات لدغة قويّة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVbe4cK9b-msjHRFOmuzZe5G77qsM_mcha9emgM5eShH0GIduKismxHtN9Xdn6yaPw-OmiRyBNcgCoQJ7ig4RIj0Y93bg4BieFpjZd-L-1WZaU-J2VH-_b2M.jpg?r=fa4",
+     "url": "https://www.netflix.com/watch/80095693",
+     "duration_sec": 1419,
+     "air_date": "2019-07-25"
+    },
+    {
+     "number": 15,
+     "id": "80095694",
+     "title": "سكيرتروكس",
+     "description": "يحاصر الـ\"سكرابتور\" مجموعة الـ\"ريبتول\"، التي تبني \"سكيرتروكس\" لإبعادهم، ولكن \"سكراب إت\" يريد سرقة الـ\"تي-تراكس\" المزيّف لإبهار \"دي ستراكتس\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRyOBYQNjIAA-uXpCIiqmi1d26rKlMuPJkvRa8S58vR4A7LepaEK1MOXI9PjckS58ogtHrODGNGjPj3LYc_XfVvksip4mOqJTQRwaJ3qlpKwL0q0BOW-zMTm.jpg?r=a08",
+     "url": "https://www.netflix.com/watch/80095694",
+     "duration_sec": 1419,
+     "air_date": "2019-07-25"
+    },
+    {
+     "number": 16,
+     "id": "80095695",
+     "title": "جبل المغناطيس",
+     "description": "يُحاصِر \"دي ستراكتس\" و\"سبليتر\" و\"بليد\" و\"باوندر\" فريق \"داينوتراكس\" داخل جبل مغناطيسيّ، بينما يساعد \"ريفيت\" \"تاي\" على تحريرهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSqnGSDEetnIyJFmcA8g3Rni-vRWo6yyBPk2R5zbtSDPzziyTG0vdgiReOOwhFlCSmt_Z9Xp41HgeMBL9-k16eagbqejszwky0xVp_PQyKG4kEAZnPuWiumv.jpg?r=183",
+     "url": "https://www.netflix.com/watch/80095695",
+     "duration_sec": 1419,
+     "air_date": "2019-07-25"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "id": "80114002",
+   "title": "موسم 4",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80114104",
+     "title": "تيراكوبتر",
+     "description": "حين تهبط مجموعة من الـ\"تيراكوبترس\" اضطراريًا في الفوهة، يساعدهم فريق \"داينوتراكس\" في إنقاذ صديقهم الذي اختطفته طيور \"سكراباداكتيل\" المتسللة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABczGkoYV1FOsbb5MBSklYoIz24RqB0664IECURG8YZkzKEEqAHC04EdwFBGrjVAp3AT7nrXIAXdr5npbH1KDljcgDJJU-XbBnOVJ-fn5zdA3D1IlikP-qEl-.jpg?r=2d0",
+     "url": "https://www.netflix.com/watch/80114104",
+     "duration_sec": 1419,
+     "air_date": "2019-07-25"
+    },
+    {
+     "number": 2,
+     "id": "80113798",
+     "title": "سنوبلايزر",
+     "description": "أثناء عودة الفريق إلى ديارهم من منطقة ثلجيّة تقع شمال فوّهتهم، يقابلون \"سنوبلايزر\"، وهو \"تراكس\" وحيد ولكنّه متعاون يساعدهم في التنقّل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaRmqWXOg5wafNdffTQCeUArF96eWOSrulnIP4tky2XMn86U2LCyWYzZH0pQQ-L6Y-eVBhIsXsuRcdbL0DyhKl8ys8Mt85mk7-AgCxqoORCKAQ6XmwtLotI-.jpg?r=817",
+     "url": "https://www.netflix.com/watch/80113798",
+     "duration_sec": 1419,
+     "air_date": "2019-07-25"
+    },
+    {
+     "number": 3,
+     "id": "80113799",
+     "title": "بيكتولز",
+     "description": "عندما يَعلق الفريق على طبقة رقيقة من الجليد، يقابلون مجموعة \"بيكتولز\"، ويتّضح بعد ذلك أنّ هذه المجموعة تحاول تكسير الجليد من حولهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTFncdXBt_RMEcucK_ScUKfZ3JBlvO1ao_gh9LdwXgaz-u_3qRjwr8ASgck91FWlB3BtBU3OC3Xr892TjTWGZbl1dSk7jXDqC4RW_URKhjW3rbuptWSudVmG.jpg?r=e42",
+     "url": "https://www.netflix.com/watch/80113799",
+     "duration_sec": 1419,
+     "air_date": "2019-07-25"
+    },
+    {
+     "number": 4,
+     "id": "80114102",
+     "title": "تون تون وسكراب إت",
+     "description": "بعد أن يَعلق العدوّان \"سكراب إت\" و\"تون تون\" في وضع خطير بسبب شجار بينهما، يتعيّن عليهما التحالف والعمل معًا لإنقاذ نفسيهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWaoKiJmugCBDr5SDvxQhA25RnTpK4eBFKOFYARYHSrxfW2DwEaVfVqOv7EZVPcY4Y5-Thgkzttu6Jnp2kgOphYqBZoXlusYuDfa_HdXwsxEYNt2gQHaEfqD.jpg?r=280",
+     "url": "https://www.netflix.com/watch/80114102",
+     "duration_sec": 1419,
+     "air_date": "2019-07-25"
+    },
+    {
+     "number": 5,
+     "id": "80113797",
+     "title": "عصابة غاربي",
+     "description": "يتعيّن على \"غاربي\" أن يعزّز ثقته بنفسه كقائد حين يتولّى مسؤوليّة \"فلات أيرونز\"، بينما يَعلق \"تاي\" والآخرون في مكان بعيد عن ديارهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXI6U_cNPlyjdCs8GZVebpWmcNM0x5JC6tNHIAgUdIP2WZZJbxhlzQHmSnSo7kPZo2UJ9IrPHChgkdkz6wFSW84MtN_x34V6sL7aNifQyFr3uMWPj6KYKFWE.jpg?r=bbe",
+     "url": "https://www.netflix.com/watch/80113797",
+     "duration_sec": 1419,
+     "air_date": "2019-07-25"
+    },
+    {
+     "number": 6,
+     "id": "80114105",
+     "title": "غيرويغز",
+     "description": "يخرج \"كليك كلاك\" عن نمطه المألوف للتأكد من أنّ الآخرين ينصتون لأفكاره حين يُدبّر فريق \"داينوتراكس\" خطّة لإيقاف \"دي ستراكتس\" عن سرقة المواد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABY4yjjzz8uOQhmogkyJeHgNwc38yS6MiiDGQ3Of8xAuq68NzRSzhjVFSUAr363ovsy_io_EM17ilYMogVS3Cge0IVVYHHBaCpaSxZaexgk9mbV2jF2ryZR4f.jpg?r=064",
+     "url": "https://www.netflix.com/watch/80114105",
+     "duration_sec": 1419,
+     "air_date": "2019-07-25"
+    },
+    {
+     "number": 7,
+     "id": "80114100",
+     "title": "الجسر",
+     "description": "تلجأ مجموعة من الـ\"تراكس\"، المشرّدين نتيجةً لانفجار بركاني، إلى \"تاي\" لمساعدتهم، ويجب على الفريق العمل معًا لبناء جسر ترحيبًا بضيوفهم الجدد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfRHHPZCz1OajcRPBUERqhKw3dBLlu9vd7-bs0WFrlVJyGlR5eZqsPiD3bKfswnmzwlpIJ42a7zZddLmpHJPyOdsuuAJNjzuDm62saxCDxQp-s6r75cNX-6p.jpg?r=e90",
+     "url": "https://www.netflix.com/watch/80114100",
+     "duration_sec": 1419,
+     "air_date": "2019-07-25"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "id": "80177713",
+   "title": "موسم 5",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80114103",
+     "title": "المحتالون",
+     "description": "يواجه \"تاي\" صعوبةً في إبقاء كلّ أفراد فريق \"تراكس\" الجدد منظّمين ومتعاونين، ويتوصّل \"دي ستراكتس\" إلى خطّة تُحدث مزيدًا من الفوضى في الفوّهة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABenUouAeN8N1SgZBiibD7NmNLl4ayjo0t6kcwsskEgEZ9Q17Afoj_3EscW0jTvEGQORWkqlE8cPGvQaiSFjVd04NyFrouZU17SL1xNYDVTgtDXltKexsfnKX.jpg?r=da6",
+     "url": "https://www.netflix.com/watch/80114103",
+     "duration_sec": 1419,
+     "air_date": "2019-07-25"
+    },
+    {
+     "number": 2,
+     "id": "80114106",
+     "title": "الكائن المائي",
+     "description": "للهروب من مشكلة كبيرة، يبني فريق \"داينوتراكس\" طوّافةً وينطلقون بها في عرض البحر سريعًا... ولكن قد يواجهون خطرًا مُتربّصًا في المياه أيضًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWGn1uhkCgUNsaUzwYgeFgFwO8uHzzWGa56xuRU_EF3edxwyPpORv8tdVXNlEU61o7llFMso0D-zMvROAHxnDYnPpZSOgGNwhGv_7R6yIbEnut8so2WRbZmF.jpg?r=3f3",
+     "url": "https://www.netflix.com/watch/80114106",
+     "duration_sec": 1419,
+     "air_date": "2019-07-25"
+    },
+    {
+     "number": 3,
+     "id": "80114107",
+     "title": "العودة",
+     "description": "يعود فريق \"داينوتراكس\" من أسفارهم إلى الفوّهة، ليكتشفوا أنّ \"دي ستراكتس\" قد استحوذ على الفوّهة وبنى جدارًا منيعًا لمنعهم من الدخول.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb0ABlmmcv2m0Pg18-09e_G7htkls1ICOPrezWM57PKFn1Zx741rjIoEFWYOaZdi3IF7Yq1lMObW56m2HJND8uRdjPoQC3tZhMewtRz9CHBBnpbi5AatNBH_.jpg?r=286",
+     "url": "https://www.netflix.com/watch/80114107",
+     "duration_sec": 1419,
+     "air_date": "2019-07-25"
+    },
+    {
+     "number": 4,
+     "id": "80114101",
+     "title": "جنكتولز",
+     "description": "عندما يضطر الفريق إلى قضاء ليلتهم في الصحراء لتجنّب العاصفة الرمليّة، يستيقظون في اليوم التالي ليكتشفوا أنّهم فقدوا أهمّ أجزائهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaOD0GMwwVBOq1yCyOhW1CUwMahbXMniKB2cc833e8Kbylh1DHp7_ok5vsM4bQjRYvmdT-BI4rqrQzUDByragXa86_iOCZQSaoSk1DdgT0eiI00hO1z9n3bg.jpg?r=d71",
+     "url": "https://www.netflix.com/watch/80114101",
+     "duration_sec": 1419,
+     "air_date": "2019-07-25"
+    },
+    {
+     "number": 5,
+     "id": "80114108",
+     "title": "تراكس المرعب، جزء 1",
+     "description": "يحقّق فريق \"داينوتراكس\" في الأمر، عندما يبدأ باقي أفراد فريق \"تراكس\" في الفوّهة الهروب من جبل غامض يبدو وكأنّ الحياة تدبّ فيه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQ4z100Ldq4mCm7XcFmHQeqbjM9kJsma652TeFYiEWE2OjWFEjBq2i8HANjVT2FH6jIyKbB4MBXpaF4jBtkqXyoER6t_S2CFEXJEEVlTr8Dns-yudUhZqtj8.jpg?r=692",
+     "url": "https://www.netflix.com/watch/80114108",
+     "duration_sec": 1419,
+     "air_date": "2019-07-25"
+    },
+    {
+     "number": 6,
+     "id": "80114109",
+     "title": "تراكس المرعب، جزء 2",
+     "description": "بعد تهديد \"دريدتراكس\" العملاق بتدمير الفوّهة، يفكّر \"تاي\" في الاتّحاد مع \"دي ستراكتس\" والتعاون معه لإنقاذ ديار كلّ منهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaByoQrG6-3iXjnhRzx-JL4B-IKUtiP_I4gRIL4NLvftO4T0GRN-tRZrpIhL0STe1RqUmwnNL7r3afdAyKjERupF60Fngtgql6Fu47e-EzsQUKfmQIu3bLpW.jpg?r=586",
+     "url": "https://www.netflix.com/watch/80114109",
+     "duration_sec": 1419,
+     "air_date": "2019-07-25"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "أندرو فرانسيس"
+  },
+  {
+   "name": "ريتشارد إيان كوكس"
+  },
+  {
+   "name": "آشلي بول"
+  },
+  {
+   "name": "مات هيل"
+  },
+  {
+   "name": "برايان دراموند"
+  },
+  {
+   "name": "بول دوبسون"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:37:09+00:00"
 }

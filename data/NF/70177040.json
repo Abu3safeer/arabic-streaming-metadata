@@ -1,40 +1,1001 @@
 {
-  "platform": "NF",
-  "id": "70177040",
-  "url": "https://www.netflix.com/sa/title/70177040",
-  "type": "series",
-  "title": {
-    "ar": "فأر الخطر",
-    "en": "Danger Mouse: Classic Collection"
-  },
-  "description": {
-    "ar": "تابع مغامرات \"فأر الخطر\" الجاسوس الكبير وصديقه المقرب \"بنفولد\" بينما يجوبان العالم بطائرة لإحباط محاولات أعدائهما الشريرة.",
-    "en": "Follow the adventures of superspy Danger Mouse and his bumbling sidekick, Penfold, as they jet around the world foiling their enemies' evil plots."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUm_eMeHMigYu96-NO3i1of6BosWTa-2ZShBdzylybasl7QB4zVGi97vgmGujfUANZks9SYXmpIiXzbyuRgCFhO2qxpXUNFyFx9A.jpg?r=1e1",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABduPQ2WuJsowGsohEGrMK1mmPGKCmtU8RdZ18APHX46-pUXEpxwuuP6O8EDrc365FEHyk54TPQQEQQMwfE_e8D-P_ATEtRkWYD-L.jpg?r=d9e",
-  "year": 1992,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "70177040",
+ "url": "https://www.netflix.com/sa/title/70177040",
+ "type": "series",
+ "title": {
+  "ar": "فأر الخطر",
+  "en": "Danger Mouse: Classic Collection"
+ },
+ "description": {
+  "ar": "تابع مغامرات \"فأر الخطر\" الجاسوس الكبير وصديقه المقرب \"بنفولد\" بينما يجوبان العالم بطائرة لإحباط محاولات أعدائهما الشريرة.",
+  "en": "Follow the adventures of superspy Danger Mouse and his bumbling sidekick, Penfold, as they jet around the world foiling their enemies' evil plots."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUm_eMeHMigYu96-NO3i1of6BosWTa-2ZShBdzylybasl7QB4zVGi97vgmGujfUANZks9SYXmpIiXzbyuRgCFhO2qxpXUNFyFx9A.jpg?r=1e1",
+ "backdrop": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABduPQ2WuJsowGsohEGrMK1mmPGKCmtU8RdZ18APHX46-pUXEpxwuuP6O8EDrc365FEHyk54TPQQEQQMwfE_e8D-P_ATEtRkWYD-L.jpg?r=d9e",
+ "year": 2015,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": 10,
+ "episodes_count": 89,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "80049759",
+   "title": "موسم 1",
+   "episodes": [
     {
-      "name": "ديفيد جايسون"
+     "number": 1,
+     "id": "80049905",
+     "title": "آليون متمردون",
+     "description": "يجب على \"فأر الخطر\" صد روبوتات الدمار الأكبر على الإطلاق التي أطلقها خصمه اللدود الشرير \"بارون جرينباك\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbH-DZknmKQC0GnxB4GNS8D4Z51FnH9Z9dVqe_E8TBq7Qs3-HnteUpdUG0K9YFe1AkFO8g7Zmcd0o_K7gczZZwUFqrnu2Olp9YFKcou9bbHnqLLyqTkKuyuj.jpg?r=db4",
+     "url": "https://www.netflix.com/watch/80049905",
+     "duration_sec": 671,
+     "air_date": "2015-06-14"
     },
     {
-      "name": "تيري سكوت"
+     "number": 2,
+     "id": "80049906",
+     "title": "من سرق مزامير القرب",
+     "description": "يجب أن ينجو \"فأر الخطر\" من هجوم وحش \"لوخ نيس\" الآلي لإيقاف \"بارون جرينباك\" من السيطرة على العالم بمزامير القرب المسروقة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZArbKNZ8W3Ac_Y3NhgOacrPdZPxyOLig1_XF8Pv6aLuvxQxkJ45xP_1wTXLXcBDEy8MvnsK2UT_L6UZs2ysttjbYlM1JMbvKo5tX7nBYpk7eecVvgY-XdFF.jpg?r=0bf",
+     "url": "https://www.netflix.com/watch/80049906",
+     "duration_sec": 680,
+     "air_date": "2015-06-14"
     },
     {
-      "name": "إدوارد كيلسي"
+     "number": 3,
+     "id": "80049907",
+     "title": "متاعب مع الأشباح",
+     "description": "يختطف \"بارون جرينباك\" العقيد \"كي\" ويجبره على إرسال \"فأر الخطر\" و\"بنفولد\" في إجازة إلى قلعة مليئة بأشباح ومومياوات الروبوتات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYHigtbDjY-jyGOcjqWB0YJmAFUDWB6JjqiZS7TmsFEo8MeXUe5MU0NrEeQKcQx9CK_guII0AJIz0mxYCq6zdFfb7nkcr4JLFy_oSb6G_8jEpB_eGi2e5T1s.jpg?r=676",
+     "url": "https://www.netflix.com/watch/80049907",
+     "duration_sec": 672,
+     "air_date": "2015-06-14"
     },
     {
-      "name": "براين ترومان"
+     "number": 4,
+     "id": "80049908",
+     "title": "هروب الدجاج",
+     "description": "عندما يطلق \"بارون جرينباك\" العنان لدجاجات خارقة عملاقة في لندن، يطلب \"فأر الخطر\" و\"بنفولد\" مساعدة ضابط طيران \"الحمامة باجلز\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcB-Y0PwzIButRfjRCLYyeBk76jnX0ljSA3IX3UUvprJillh6rn3Y3QK3hYwTdDhEqBWbYCUZcsSQCQert3ey-LsDCs4pBNqQ31jj-WWXu9iD2TKucmzCusC.jpg?r=3c8",
+     "url": "https://www.netflix.com/watch/80049908",
+     "duration_sec": 681,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 5,
+     "id": "80049909",
+     "title": "المريخي الغير متطابق",
+     "description": "مع تخطيطه لحفر نفق لدخول مصرف انجلترا، يقوم \"بارون جرينباك\" بابتكار مبيد فئران مريخي للتخلص من \"فأر الخطر\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbv3FtxJEPsP3PeKbHxMbfpwgoz78FOrjz_2FYINQCMZFj25HMYGaV1HgMFolQb14JzKXHA2Cp49epI-8GEabFvnnKZczulsri3QxUNnS70DqrAVjryZ3Yhg.jpg?r=f68",
+     "url": "https://www.netflix.com/watch/80049909",
+     "duration_sec": 680,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 6,
+     "id": "80049910",
+     "title": "ماكنة الأحلام",
+     "description": "يُمسك \"بارون جرينباك\" بـ \"فأر الخطر\" و\"بنفولد\" في ماكنة الأحلام، حيث يتحول أي شيء يقوله \"بنفولد\" إلى حقيقة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABagqREr0Fm5omQ7GrwPvpofQWIwAXRkBDyY-AWYBfe_C8QHDq6suqCggeCzuRrOIQjhQsBkHB_GjKX17YwbuiminjPHWr0kApvwUU2L2RGxdtLRGvUu6mSVK.jpg?r=a04",
+     "url": "https://www.netflix.com/watch/80049910",
+     "duration_sec": 676,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 7,
+     "id": "80049911",
+     "title": "سيد الإتلاف",
+     "description": "يعتقد \"بنفولد\" أنه ملك الغابة عندما يسافر هو و\"فأر الخطر\" إلى أفريقيا لإنقاذ 20000 فيل حوّلهم \"بارون جرينباك\" إلى مكعبات سكر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQT9KBu0u8-iMN_ZcxL6uwCINwWw0dFkw1Fmq9nYSDr3pf_NLmHGI58YVo_vVjzWd6GVvV_gr8dgPbwlxiuALTCNud9MQXDU7JXSxLxNwTV1Ndk0fYD6A4M1.jpg?r=2e9",
+     "url": "https://www.netflix.com/watch/80049911",
+     "duration_sec": 669,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 8,
+     "id": "80049912",
+     "title": "الموت ضحكًا",
+     "description": "يجب أن ينقذ \"فأر الخطر\" رئيس الوزراء من \"بارون جرينباك\" الذي يجعل زعماء العالم يموتون من الضحك.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbGNthlscGbvGDLAyBhiNX5qyDC-f8YF62JrP5wowPosar6mVyg9hKmAe-JP4Yc5K8AkGwF8BcTmJaPT3vos-izKWr0PP3FTJaC-2XuqZtV6g7uq4bC8Avt3.jpg?r=4d1",
+     "url": "https://www.netflix.com/watch/80049912",
+     "duration_sec": 668,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 9,
+     "id": "80049913",
+     "title": "عالم الآلات",
+     "description": "يستخدم \"جرينباك\" جهازه الجديد للسفر بين المجرات، لنفي \"فأر الخطر\" و\"بنفولد\" إلي كوكبٍ تحكمه آلات ناطقة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSrc6YIiwWMadfX8phFN_nhc3Iu6kF__V2zwQxrPXoCMcbT2wE1h_VygUv2CJfapKu2st1UiXhcQt4fK0IbQpC3XSQf2MLtKf1BxK5cuOpfuGnxhCEbxpn-1.jpg?r=c48",
+     "url": "https://www.netflix.com/watch/80049913",
+     "duration_sec": 671,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 10,
+     "id": "80049914",
+     "title": "جمل محطة الجليد",
+     "description": "يسافر \"فأر الخطر\" إلى القطب الشمالي، حيث يستخدم \"بارون جرينباك\" جهازًا مضادًا للجاذبية لمنع الأرض من الدوران.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYklrwZrzKLGHRAErq6aJdkYNR6CD82Ib-ZATRQZtZzHx20OELsVO5uoS81wCL5x7hVHYwyeiqfa7LWBgb8_7ENZ4ooUFJpYgvtFQOH0n_SKCIAtHyIuBEuK.jpg?r=02a",
+     "url": "https://www.netflix.com/watch/80049914",
+     "duration_sec": 670,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 11,
+     "id": "80049915",
+     "title": "وباء الأهرامات",
+     "description": "يجب أن يمنع \"فأر الخطر\" و\"بنفولد\" أحدث مخططات \"بارون جرينباك\" الشيطانية لنشر وباء في جميع أنحاء انجلترا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcCNFbqvzszcTZawapspvVhQRWhqeAJlq4m0YEb9ooR-hopN4t_JNptkk1CKSMxIVR2Q44w4F0iOKK3PZNx-6JTx0JWWMqUzCkQVhTHKY8d7iRyuPxagNlL4.jpg?r=162",
+     "url": "https://www.netflix.com/watch/80049915",
+     "duration_sec": 669,
+     "air_date": "2015-06-14"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:57:02+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "80049916",
+   "title": "موسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80049841",
+     "title": "كاسترد",
+     "description": "عندما يؤدي آخر أعمال \"بارون جرينباك\" الشريرة إلى غرق العالم بالكاستارد، يجب على \"فأر الخطر\" إيجاد سوسة الكاسترد الشرهة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa7-VEEMH6wt-TTtxLzsR5a8om31ChMKcE6MkNRwQbGPPxhpO2jA192qqUCjHDJHE5__qYP_vcp4aU1UqVm9LzBk-ykgHaWNuVmQx2t46hV5BWRgzBC46yLT.jpg?r=240",
+     "url": "https://www.netflix.com/watch/80049841",
+     "duration_sec": 1159,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 2,
+     "id": "80049842",
+     "title": "مواجهات قريبة من النوع السخيف",
+     "description": "يتجه \"فأر الخطر\" و\"بنفولد\" إلى جزيرة بالقرب من مثلث برمودا للتصدي لـ \"بارون جرينباك\" ولكن يختطفهم الفضائيون ويتفحصونهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABThYJZp1taGUHt5DxKfRTfQrgM8IK5cvVep9wf7-AQ_QrXJX_a9SMsX-NX1cy0wHixuqivA7TigqEjuAujSfI8n-HG-BOSD4u_llDLXqjYGIZ9w8j4Blq6zd.jpg?r=c7b",
+     "url": "https://www.netflix.com/watch/80049842",
+     "duration_sec": 1084,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 3,
+     "id": "80049843",
+     "title": "المبارزة",
+     "description": "\"بارون جرينباك\" يتحدى \"فأر الخطر\" في مبارزةٍ، على أن يتنحى الخاسر من عالم الجريمة إلى الأبد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABblz87NZhrzM98QPGR1EBkLUGk-dyCC9cnEhIvQ2Y-Zu-kXO7t8fWMlNwBZyTE0XOxMZVOLJr0Ul9dbLr9GjNLRIKxdEgc1BY_p46GBAPUo_n4AY3w9YzEfJ.jpg?r=76f",
+     "url": "https://www.netflix.com/watch/80049843",
+     "duration_sec": 1176,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 4,
+     "id": "80049844",
+     "title": "يوم الرغوة",
+     "description": "يسيطر \"بارون جرينباك\" على الغسالات في لندن ويأمرها بتدمير \"فأر الخطر\" الذي يدافع عن نفسه باستخدام مغناطيس عملاق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVONaxLz-9tL7G9hBLH4WwtbypsY5MnCh7-VK2ScF6__D9Vz6UQqoIAMnIRBBRV5_ZNEeKFkFv3DVaYQEa3GQBSWA4qclEuHM-EGg220DuaDmkg7aUwXoXxQ.jpg?r=e92",
+     "url": "https://www.netflix.com/watch/80049844",
+     "duration_sec": 1042,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 5,
+     "id": "80049845",
+     "title": "عين الحظ السيء للإله الأصفر الصغير",
+     "description": "عندما يخترع \"بارون جرينباك\" شعاعًا يجلب الحظ السيئ من ليزر وجوهرة مسروقة، يجب أن يعيد \"فأر الخطر\" و\"بنفولد\" الجوهرة إلى صاحبها الشرعي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVzGvn-O65AzimOUl01HKRp4ELYq29UwU09UMdgdYDZ_cyvOAwoHizaBmak31tKnx6DFxC-0h52WpMXQgzHHPxWco-Oq0bKhDtEGchSgyq7b4BhXNQWpE-xM.jpg?r=f7d",
+     "url": "https://www.netflix.com/watch/80049845",
+     "duration_sec": 1137,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 6,
+     "id": "80049846",
+     "title": "الوظائف الأربعة لفأر الخطر",
+     "description": "يختطف \"جرينباك\" \"بنفولد\" ويطلب أن يجمع \"فأر الخطر\" أربعة مكونات لتعويذة من شأنها أن تستدعي وحشًا قويًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZFavRGVcmfsmSNRtgYlQS-xMHD87fu0Ycie7LzdkhUr3S1F9ECBOLcFbAAdzaHKCcJAWpFMNcEBFVzk_ytWtnXPxtCK6O2h0cPOVc8bJgQxu6iTTsa9hrSP.jpg?r=a33",
+     "url": "https://www.netflix.com/watch/80049846",
+     "duration_sec": 1080,
+     "air_date": "2015-06-14"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "id": "80049847",
+   "title": "موسم 3",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80049848",
+     "title": "غزو العقيد كي",
+     "description": "مستخدمًا شعاعًا لتصغير حجمه، يغزو \"بارون جرينباك\" جسد العقيد \"كي\"، ويطارده \"فأر الخطر\" و\"بنفولد\" بعد تصغير حجميهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX0EgKsPRwe_tVkJoQPVULOhIj55VO0rsGdfV1MWlk1VAAQE9TbrEELqM0Gs7_JHXXN2NFHOkhjqLeVRYxtd7AUWvFlfJjSkYABLM_7Q6nSRIUOSHw0C0Aip.jpg?r=3ba",
+     "url": "https://www.netflix.com/watch/80049848",
+     "duration_sec": 1068,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 2,
+     "id": "80049849",
+     "title": "فأر الخطر أنقذ العالم... من جديد!",
+     "description": "مع التهديد بتدمير كل معلم في العالم، يستدرج \"جرينباك\" \"فأر الخطر\" و\"بنفولد\" إلى مخبئه السري في مكان ما في المحيط الهادئ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfBlD50-h1Q2wRg8AGhMtBVcAY740y5Pi9YyGPpRn3VWPv1k95OplBIuFPDm24I_3sCrce5ewZY-gAkQ1Rs8uywPF6lhswhB0kNODxBEDgqiWZf20envL1qC.jpg?r=66a",
+     "url": "https://www.netflix.com/watch/80049849",
+     "duration_sec": 1112,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 3,
+     "id": "80049850",
+     "title": "هروب الكرة الغريبة",
+     "description": "يبذل \"بارون جرينباك\" جهودًا حثيثة لإفشال \"فأر الخطر\" الذي ينقل خططًا سرية مخبأة في كرة قدم أمريكية من أستراليا إلى لندن.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWtFIylu5-APq5kgC0lg_fDxbl7PJ7yoAZrCruCA-3c-RhMDlPA5MsakbM4UmwHU7tlqOa-Ci4PUGqtyobn9xW49e8Js8rn3Z4rUAFoHrVAm6yxrfrNzVtcQ.jpg?r=1c8",
+     "url": "https://www.netflix.com/watch/80049850",
+     "duration_sec": 1035,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 4,
+     "id": "80049851",
+     "title": "قضية الباص الشبح الغريبة",
+     "description": "تبدأ سفن الشحن السرية في الاختفاء في محيط الباص الشبح، وينطلق \"فأر الخطر\" إلى المحيط الهندي ليتحقق من ذلك.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeCRuKwzCawVkbPnmPto5KkcprWu2W-BxWpQR6FKfHHBrp5wiGmiNzhQ2pSNySZCVoo2U17fYA3LoTYdaAOopt4JvBnkQW9F820nalY-yg6HJMdXSaZ2st_d.jpg?r=fe2",
+     "url": "https://www.netflix.com/watch/80049851",
+     "duration_sec": 677,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 5,
+     "id": "80049852",
+     "title": "رحلة إلى أميركا",
+     "description": "يتوجّه \"فأر الخطر\" و\"بنفولد\" إلى أمريكا حين يعلمان أن \"بارون جرينباك\" قد ابتكر وسيلةً مُشينةً لسرقة الآثار العظيمة في العالم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABREP8WkdkGyNaiaRhttejx7BTdOeIV_N1wZgjawFtQO62rM045OShuVxyeTjvqEYRfVucQ2C3pL8Iep6pysKRYnzU22rbt-bjdUWNSM_j0law2s8GBX1S0t8.jpg?r=0a7",
+     "url": "https://www.netflix.com/watch/80049852",
+     "duration_sec": 682,
+     "air_date": "2015-06-14"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "id": "80049917",
+   "title": "موسم 4",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80049760",
+     "title": "مهمة مستحيلة!",
+     "description": "يسافر \"فأر الخطر\" و\"بنفولد\" حول العالم لزيارة مخابئ \"بارون جرينباك\" بعد عثورهما على محدد مواقع المخابىء المحوسب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX3WV-nIH5MwEQ24GqZPdZwBWwB0arXl8HRXk30uu35ojbDAuEjAjdb8yd0nF1XRFfKQU_f7YWpn7HXMtglPBGCJSC-IYZeVAVeMBR56E6PxGLQOsaHHIApV.jpg?r=770",
+     "url": "https://www.netflix.com/watch/80049760",
+     "duration_sec": 1147,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 2,
+     "id": "80049761",
+     "title": "عودة الكونت داكولا",
+     "description": "يزور الكونت \"داكولا\" مدينة لندن، حيث يقبض على \"فأر الخطر\" و\"بنفولد\" أثناء محاولة اقتحام عالم الاستعراضات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZmJ1BNr9oueXLoSwoP8aUICrgHtPUrMhvvjr9FLM8AjtU9Qthj57Q07xLE46gWbF_4xh5xCr7iCDHp59ohb94BxFfFpm4vWToVl0Zng53HNwDFztYH9lJaO.jpg?r=7cc",
+     "url": "https://www.netflix.com/watch/80049761",
+     "duration_sec": 1134,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 3,
+     "id": "80049762",
+     "title": "أليست العفاريت غبية؟!",
+     "description": "يستعد \"فأر الخطر\" لمواجهة عفريت من البُعد الرابع والذي كان يسرق أشهر مباني العالم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUHJUWZaVmPkef9sj8KsYzZcVXQD4cNFeAn9ep2DYl2KT_5VYwu0xFutZSOhCJr1YMmQIBF86ZpoIULhsHlDFFk6CBb87XtWiJfCLVg9FO-liACqbj5Yte93.jpg?r=4ac",
+     "url": "https://www.netflix.com/watch/80049762",
+     "duration_sec": 1125,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 4,
+     "id": "80049763",
+     "title": "ضياع في الماضي",
+     "description": "البروفيسور \"فون سكواكنكلاك\" يُرسل عن طريق الخطأ \"بنفولد\" إلى عصر ما قبل التاريخ باستخدام آلة الزمن، فيهب \"فأر الخطر\" لإنقاذه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWilZQeTwdt25e7H1nb_hWSiUutDQGNahWruBaSZA59Ok3p7JrqDIKUs1W2L8mUdPpGRNq8PbMw1O00eJr_iwQcnzEmvyKXDMUtOZ5f8HMuFr03UvvRdGWTg.jpg?r=ff1",
+     "url": "https://www.netflix.com/watch/80049763",
+     "duration_sec": 1065,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 5,
+     "id": "80049764",
+     "title": "كوكب القطط",
+     "description": "عندما يمر \"مارك 5\" عبر عاصفة كهربائية، يتم نقل \"فأر الخطر\" و\"بنفولد\" إلى مستقبل تحكم فيه القطط بريطانيا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbawvT2o-MCYYLZstmY8pbipksu4i9dDr4JrZ3C-2kPOx04_7NrqOXkf6xK-j4mAJLuxBITbuDUyElZqDUx_n0yemxfKBVJmpjsIY4i4n6RzCqvU6Y5Ukd_6.jpg?r=6ba",
+     "url": "https://www.netflix.com/watch/80049764",
+     "duration_sec": 1078,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 6,
+     "id": "80049765",
+     "title": "أربع رؤوس أفضل من اثنين",
+     "description": "يصمم فريق العقيد \"كي\" روبوتات شبيهة بـ \"فأر الخطر\" و\"بنفولد\" بحيث يقابل زوج منها العميل 57، فيما يتعامل الزوج الآخر مع \"جرينباك\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUWjscn0L0z1duUDYYbeEdvJEQGK2409NWCePrwhoM7DZXh5UK6WcCONcv9AEuiHNMINTsdPmE9_EuYpodldVhHCzyocKJbuoZChyLumGiIJrQ3uTI8C1r-U.jpg?r=ec5",
+     "url": "https://www.netflix.com/watch/80049765",
+     "duration_sec": 1022,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 7,
+     "id": "80049766",
+     "title": "برج الرعب",
+     "description": "بعد زيارة صخرة جبل طارق، يتتبع \"فأر الخطر\" و\"بنفولد\" \"بارون جرينباك\" إلى ناطحة سحاب في مدينة نيويورك.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdvFpY7cLRBz_Exw_KQTkdPXK4z5CWqoHlLRGQczZFgdjrfhvHZ5-ZvWBhsBggt61dyyDOMfJ2_Cy3lrAw54NxzdeQESXyt1m4puK_HfnD4qWJ2e0otbHbXf.jpg?r=519",
+     "url": "https://www.netflix.com/watch/80049766",
+     "duration_sec": 1110,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 8,
+     "id": "80049767",
+     "title": "صنم العظام الكبير",
+     "description": "يتحالف \"بارون جرينباك\" مع الكونت \"داكولا\" للبحث عن صنم العظمة العظيمة، والذي سوف يمكّنهما من التحكم في جميع كلاب العالم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRuzB6eNIqEgE2jbYLEV8Deg4_MBVDbPKkS4fP86GXJtbS7hGdmkqMlzpCkrB1xzDkUa1BpJzi5ICFbQxsRcrms-iUmwC5DqxQjjC_V2VXkD_29sZfltbfeW.jpg?r=fc2",
+     "url": "https://www.netflix.com/watch/80049767",
+     "duration_sec": 1072,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 9,
+     "id": "80049768",
+     "title": "عدو الشعب رقم 1",
+     "description": "عندما يفقد \"فأر الخطر\" ذاكرته، يخدع \"بارون جرينباك\" العميل السري ويقنعه بأنه مجرم عبقري.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVQPWtfQ6T5EzTN3cEElIFgs32GM3YmSAeZ5cyIpE34a6DsToil7wlolgMaszjPOquerV9ibapOctcMyuqZfYf7JKm8kXMlARZH_Ih_ALswko8TK7TQOTKwf.jpg?r=dee",
+     "url": "https://www.netflix.com/watch/80049768",
+     "duration_sec": 1127,
+     "air_date": "2015-06-14"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "id": "80049769",
+   "title": "موسم 5",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80049854",
+     "title": "حادثة التاج المفقود منذ القدم",
+     "description": "ينطلق \"فأر الخطر\" و\"بنفولد\" إلى الغابة للبحث عن تاج مفقود للحاكم \"أزتك\" - ولكن \"بارون جرينباك\" يمتلك حيلة أو اثنتين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUHGj5cyYHzQxxUPbmCvi62p_TTgmHrBB-GDcMjIHeZmVCx04ztjhYD-EdVewKz7Q08QP2bicgLRPfqIg1z8-ET4d9h-1_DANMwnJ-6RJsLpoW2B5B_YvSgs.jpg?r=c48",
+     "url": "https://www.netflix.com/watch/80049854",
+     "duration_sec": 621,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 2,
+     "id": "80049855",
+     "title": "قسمًا، إنه تنين!",
+     "description": "يذهب \"بنفولد\" مع \"فأر الخطر\" لمحاربة تنين صغير شرس، وحينها يأسر الوحش \"بنفولد\" ويحتجزه في قلعته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXr22PwChmamYGUnPD-UvjQNe8oOhppXW_2G8enSkYqWUoxkmR8TFDkVfQnxK7seyfZZ9XKvDytfFWSB4tQAXOwkhYB-6K5zPu2qKpn7_x3MxGB1SvTHsoGC.jpg?r=94d",
+     "url": "https://www.netflix.com/watch/80049855",
+     "duration_sec": 621,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 3,
+     "id": "80049856",
+     "title": "امش بحذر في حقل البنفولد",
+     "description": "يربك اختراع \"بارون جرينباك\" الجديد وهو آلة الاستنساخ، \"فأر الخطر\" عن طريق استنساخ المئات من \"بنفولد\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUPG80cMhlE48m-wHfabIrbzrJWgqEe1xcEJiQQ760CNVWcZBysrMCAj0tldyWo5aDZO27dyx7wInqpMr4Go0-qugUpO-VPmSvSkHS7-T-7Gty9Y7c3-bP3a.jpg?r=99e",
+     "url": "https://www.netflix.com/watch/80049856",
+     "duration_sec": 622,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 4,
+     "id": "80049857",
+     "title": "مشروع القمر",
+     "description": "ينطلق \"فأر الخطر\" و\"بنفولد\" إلى القمر لتخريب قاعدة تشويش اتصالات أنشأها \"بارون جرينباك\" هناك.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbFzrcxSrJAztvn8sL1zMFFXzcIxXdLPwi9oajggAHlQU0CfopkaBjWACQRYRNQwk3suTsFEP391dOkNLO531aYgu8nHuyq1UiogJEVOJ7_ZLCIpoaG-pdSQ.jpg?r=a6b",
+     "url": "https://www.netflix.com/watch/80049857",
+     "duration_sec": 619,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 5,
+     "id": "80049858",
+     "title": "بداية العصر الجليدي القادم عند منتصف الليل",
+     "description": "يتمكن \"بارون جرينباك\" باستخدام آلته الجديدة التي تتحكم في الطقس من قذف \"فأر الخطر\" و\"بنفولد\" بالبَرَد ويخطط لعصر جليدي جديد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV_eHm6FI1LmfL-1zVH3oHuhbfH8q7nhKf_K7xcJF2AOeEmLTSV8x8Q5vDxLR05wah-zDykjAoQ9cXKu5pM66QEq0LOV7t1N9nPTCEo_7KjPHoaX6iYMcw60.jpg?r=1cf",
+     "url": "https://www.netflix.com/watch/80049858",
+     "duration_sec": 621,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 6,
+     "id": "80049859",
+     "title": "الفضائيون قادمون",
+     "description": "يحصل \"فأر الخطر\" و\"بنفولد\" على خبر مرعب عندما يختارهم العقيد \"كي\" كسفراء لاستقبال كائنات فضائية على وشك الهبوط في إسكتلندا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbpXOudiq7fCvP9H6RqVbRPXijkwqFIFDjW4v5INe7BsGvCpS59szOQwSrq6cHiAGtU4nCy0cx13vWsMaJXahNfBZx5veBMTiEdXy2pbVMa9hW3JD6vOoFak.jpg?r=782",
+     "url": "https://www.netflix.com/watch/80049859",
+     "duration_sec": 602,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 7,
+     "id": "80049860",
+     "title": "فوضى بالتحكم عن بعد",
+     "description": "يقوم \"ستليتو\" بإلهاءٍ، ليستخدم \"بارون جرينباك\" جهازًا جديدًا للتحكم عن بعد في السيارة الطائرة الخاصة بـ \"فأر الخطر\" و\"بنفولد\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVV5sbTLEb5ct0xelwkVTYnEb0UaCL2eefi--gDIxwYobBh4SPUVvKylPW751TuVoMUrDbfijxVt8vtGotEy0YWtdIa5NkbX3MP5KYEOTLihO5jEuJ9SUUBh.jpg?r=081",
+     "url": "https://www.netflix.com/watch/80049860",
+     "duration_sec": 611,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 8,
+     "id": "80049861",
+     "title": "بائع الأدوات الآلية",
+     "description": "تحاول آلات صغيرة متجولة لفت انتباه \"فأر الخطر\" و\"بنفولد\" إلى أجهزة تساعد على التسلل إلى مخبأ \"بارون جرينباك\" الجديد المعزول.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRZ1J0gRBqI-sHXwtezWN1TQr6N0s3bkPNN8v67GHJtGVED8CkitlJCDzSXzEzOxgoXTlB9pcYu8jdhibK5wGlvtG2xHifOeL2SoBRDSJzqX4iE-mtQyrorA.jpg?r=9c9",
+     "url": "https://www.netflix.com/watch/80049861",
+     "duration_sec": 619,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 9,
+     "id": "80049862",
+     "title": "نشوة التلاعب بالزمن",
+     "description": "بعد انفجار قنابل \"بارون جرينباك\" التي تغيّر العمر، يتحوّل \"فأر الخطر\" إلى حيوان قارض صغير، ويتحوّل \"بنفولد\" إلى حيوان هامستر عجوز.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc_Jfm9GxFFDdD8ORbZIwDPqriFP1gvGsSPkJ_BJHnAukUu0SQxFBh-Kb0ekfIgmqekjeiaGWpmadi3-8lK1MH2CSv1k_BrwUFWLykYdsJjMzrtbUp6hU7HO.jpg?r=aad",
+     "url": "https://www.netflix.com/watch/80049862",
+     "duration_sec": 617,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 10,
+     "id": "80049863",
+     "title": "قوة نيرو",
+     "description": "يستخدم \"نيرو\" قوى عقلية غير طبيعية اكتسبها دون قصد من أحد اختراعات \"بارون جرينباك\" من أجل تعذيب \"فأر الخطر\" و\"بنفولد\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbA1j_LzyZ2HtteA7rgPjdzlv9-qYpDx7BvIxfsAq1SzsM1FUM_Yc_4Pi8CZ2WMExo-VEqg1Sk8OAU5kBjVOCjmnO-5Vsb1yE97RBMGtkYk3GXAsFyWr43EY.jpg?r=a71",
+     "url": "https://www.netflix.com/watch/80049863",
+     "duration_sec": 617,
+     "air_date": "2015-06-14"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "id": "80049918",
+   "title": "موسم 6",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80049771",
+     "title": "الانزلاق نحو الماضي",
+     "description": "يتم إرسال \"فأر الخطر\" و\"بنفولد\" من دون قصد إلى سنة 1215 التي يحاصرون فيها في سيناريو \"روبن هود\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWsC3W0F2RN3yiTij9V129jmqXnp0K9fWX4Yzl2BmJIwHW8UjXwhFolZd6akXgGNKSjlUW1T4BQwYNajo5JpT9v08vKjynk1Y6qwZiuLOyBqBtWRaMAg7Iew.jpg?r=50c",
+     "url": "https://www.netflix.com/watch/80049771",
+     "duration_sec": 620,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 2,
+     "id": "80049772",
+     "title": "يحيا فأر الخطر",
+     "description": "تمتلئ معظم المقاعد المهمة في إنجلترا بأشواك الصبار، لذا يتوجه \"فأر الخطر\" و\"بنفولد\" إلى المكسيك لتتبع \"جرينباك\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfnWQ6SEoxLOIOFfmVlwbJ9UYkH7QlJ-1-jziHkVBNQ3IT14oZxIxEN4RPS9MlWEIX0GqRMN8W0mLGsIsNTfGCkZ6dsYkQi2PCANkO-Sstg9rOErKdBaCbg5.jpg?r=64a",
+     "url": "https://www.netflix.com/watch/80049772",
+     "duration_sec": 619,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 3,
+     "id": "80049773",
+     "title": "إعزفها ثانية يا وفغانغ",
+     "description": "يجب أن يعتمد \"فأر الخطر\" و\"بنفولد\" على مُشغل الكاسيت عندما يقرر أسوأ مؤلفي العالم تدمير جميع الموسيقى بخلاف ما ينتجه هو.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRufOiCv-qraCCHuQvgghonCqMlGYZB6kyC-zxecWv9Yhava0O9tkM-w9jo1xOhdVVRlFwOjqIxkp18aNJ-KCypZyMBMreGMvDE8hQqfcw7LrnXW4AMbhVs7.jpg?r=989",
+     "url": "https://www.netflix.com/watch/80049773",
+     "duration_sec": 620,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 4,
+     "id": "80049774",
+     "title": "إسمع، إسمع",
+     "description": "يستخدم \"جرينباك\" جهازًا لغسل مخ العقيد \"كي\" لإرسال \"فأر الخطر\" و\"بنفولد\" إلى القطب الجنوبي ولم يؤثر ذلك على \"بنفولد\" لأنه ضعيف السمع.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfdIZ0E7kjks8uXVSYyj7a1Gw9JI2ZsiM5BlUlgAQ_zY3lCSAATew8V2mGXGuHR_O18MtV8pSUL7YmdIY6yCv2gN_zZDblSEZLZgio71C0fu1iU1BncjC0jl.jpg?r=186",
+     "url": "https://www.netflix.com/watch/80049774",
+     "duration_sec": 621,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 5,
+     "id": "80049775",
+     "title": "أسطورة التكاثر",
+     "description": "تسقط سفينة فضائية في \"برمنجهام\"، ويبحث الكائن الفضائي الذي كان بداخلها عن حيوانه الأليف، وهو مخلوق له فراء ويتكاثر كلما لمسه أحد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf6kL26Hl7uxdG7Aj7YVQPq2V0X8FLnGrosh1QTYkCc-3m8wo6jcHztx9cKTdu3bmLQVFT8dfUWGDpbo3q9Okxo7GRez5CaP3_e2GPTC5KJKMZDPPL0mPHTd.jpg?r=18f",
+     "url": "https://www.netflix.com/watch/80049775",
+     "duration_sec": 620,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 6,
+     "id": "80049776",
+     "title": "جاسوس مريض",
+     "description": "\"بنفولد\" مصاب ببرد، لذا ينضم العميل 57 إلى \"فأر الخطر\" في خطة لهزيمة \"جرينباك\". يصاب \"57\" بالبرد ويتغير شكله عندما يعطس.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVoZQIwWyaN3J9QafSqqjL6fxpLefxSMzdcNFA0OrnAE71sXfKcLswvNVFWLJYlXjT_628gtTj34N_pHdWpc120_q3LCdwpUR5Thjbr6lPUgc8az6y-xnaHN.jpg?r=615",
+     "url": "https://www.netflix.com/watch/80049776",
+     "duration_sec": 618,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 7,
+     "id": "80049777",
+     "title": "كل شيء أبيض، أبيض عجيب",
+     "description": "يهرب كائنٌ إنزيميٌ تجريبيٌ يجري تطويره من قبل شركة \"واندر وايت ساب\"، ويبدأ في مهاجمة الناس محولًا كل شيء إلى اللون الأبيض.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbE_VGtOsbmXtKCyDwA4Pse_57QYQ6JIs6u3bX9yPbqobDUIGVBMSx_tmiCgpoZT2uDigyD0WAlRETOFSXekedZgoFVDy4zmHog2YGt94-5Ix0h3KHLnxsC1.jpg?r=ca2",
+     "url": "https://www.netflix.com/watch/80049777",
+     "duration_sec": 617,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 8,
+     "id": "80049778",
+     "title": "مشكلة الساعة",
+     "description": "بينما يحقق \"فأر الخطر\" و\"بنفولد\" في سرقة مجوهرات العائلة البريطانية المالكة، ينتهي بهم المطاف بداخل ساعة، هي في الأصل آلة زمنية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV3psU6H9rr0ENzsK4TEGp0xTzZw2--vSEPdLJ3lAXnp4KWWixKnd0IE-J4nxVd7Kbgp1L2JkrAeyKxWhLL_YfGCod_nwNEuFFeKmZeYD3wcw1faMREpAJsY.jpg?r=949",
+     "url": "https://www.netflix.com/watch/80049778",
+     "duration_sec": 616,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 9,
+     "id": "80049779",
+     "title": "يا لها من دورة ثلاثية",
+     "description": "تبدأ سيارة \"فأر الخطر\" الطائرة التي تُسمى \"مارك 3\" في التمرد عليه وتمنعه هو و\"بنفولد\" من حضور حفل توزيع الجوائز.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZv-UstTJtsee1sVGcJhhEcloJqOU9IyKy7rlTTZQz3gYFFr2c51GdQNWNX9vhUbC-i7PXgdZ93Ddo6JjyTQiyc3hODmUQc1q3uBckaYimaeBUD_MJAAexnC.jpg?r=b84",
+     "url": "https://www.netflix.com/watch/80049779",
+     "duration_sec": 614,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 10,
+     "id": "80049780",
+     "title": "السيد كوارك",
+     "description": "يصل كائن فضائي يُدعى \"جيه جيه كوارك\" ويحاول السيطرة على الأرض، معتقدًا أنها من حقه تبعًا لميثاق قديم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcrcog6lhSSILK2Ux5K9XalPg-RmWxVGrAgYEvpiqCDpxNMQetfKaAqwPupUYob3Chg5Ibu0Qv74pCtJUCMtLYWIY8y2FBOkpKTIU7S7V3Xhfn2rOJdr_o7A.jpg?r=6b1",
+     "url": "https://www.netflix.com/watch/80049780",
+     "duration_sec": 618,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 11,
+     "id": "80049781",
+     "title": "مهمة ثلجية سهلة في جبال الألب",
+     "description": "يأمل \"جرينباك\" أن يستفيد من ذوبان القمم الجليدية القطبية بحيث يمكنه بيع القوارب التي تعمل بالنفخ والألعاب بسعر مرتفع.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSCHlk2rDFKE0DzmpIkAPaFlCPVoXt9eU-x9aABxyHo1HvPUTMKAJg-7EKXDlwpt2PpD93fc9KiN9FFXjqmLVzulo0C9NABH9rqx2cCufTh6BkHOrYGePfmw.jpg?r=4a0",
+     "url": "https://www.netflix.com/watch/80049781",
+     "duration_sec": 621,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 12,
+     "id": "80049782",
+     "title": "يا للهول إنها العناكب!",
+     "description": "أثناء سفر \"جرينباك\" في عطلة في فرنسا، يستخدم \"ستليتو\" شعاعًا لجعل العناكب تنمو وتنسج خيوطًا تغلف كل أرجاء لندن.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXuYsVynHVJMZZrbgLTzRoPG_jO461dT3zZfPcvgswqKabnoZgK-q72T0m7kKh6lSPyGFrAFEeEk7YdZ5MpNi5ZrVxbyxtE6OC0PXfePbxjSeu4mRrHsjBuO.jpg?r=4db",
+     "url": "https://www.netflix.com/watch/80049782",
+     "duration_sec": 616,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 13,
+     "id": "80049783",
+     "title": "أحد بيوتنا الفاخرة مفقود",
+     "description": "يجب أن يتعامل \"فأر الخطر\" مع مؤسسة تسمى \"بليب\" لمعرفة مكان عقار سرقه وغد سيء يسمى \"هانيبال\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZr8DNtYRtbtNd_hWlAf5wryvyAuK-vs-SnlSglF47PdOwAyu2D4Nm9W85MzUlMpzlFhDVLM3ZgrwqRWN4JIiuLQHL5a2luVIEgGb-49DwwZwAHYcNFsJOuY.jpg?r=d43",
+     "url": "https://www.netflix.com/watch/80049783",
+     "duration_sec": 610,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 14,
+     "id": "80049784",
+     "title": "قضاء ما بعد الظهر مع فانجبونر",
+     "description": "يجري \"جيه جيه كوارك\" محادثات سلام مع \"فأر الخطر\" في إفريقيا، لكنه يرسل وحشًا يسمى \"فانجبونر\" وراء \"فأر الخطر\" و\"بنفولد\" عندما يصلا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUNONlPN1tADbC7u3r8XzMj4thBW-zTsSKaP4XJOrGKFFq10AvHr-a2CehjP2nILdP-x-liF65Kw9D0o9QYb0g5RVqG3SI5G95hXC8iSUUFIzwMDVsF1Q7tZ.jpg?r=238",
+     "url": "https://www.netflix.com/watch/80049784",
+     "duration_sec": 616,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 15,
+     "id": "80049785",
+     "title": "احذر أهل المكسيك بائعي الحليب",
+     "description": "يضع \"إلوكو\" الخسيس السم في حليب \"فأر الخطر\" ويضطر \"بنفولد\" إلى التصدي لـ \"إلوكو\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRn7XeuSar3gkql1-DhNLEaiXdTGPhasvxf1AZKe5yxk2DrDBcnRWSMsv_qba_p8BhXaltN3ZQaswrGPRQ6wpcWlMgRLjJ1Mon-eirq4O0TFGFYCjOJUl6t-.jpg?r=d46",
+     "url": "https://www.netflix.com/watch/80049785",
+     "duration_sec": 615,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 16,
+     "id": "80049786",
+     "title": "الكارثة",
+     "description": "عندما تخطف قطة ميكانيكية العقيد \"كي\"، يحاول \"فأر الخطر\" و\"بنفولد\" إنقاذه. ولكن تتفوق القطة عليهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWqHq3LDY8v8v5ofAwxr4Z4oq2C8GxlBUYVtu6jsuz3M-FelWqcAA6gGiVe6Qh4CLTFn9a3abqpxiErEzA3eW3075mrGwp2sjdneDDP0DlNZ_L7XeVBbPNd0.jpg?r=885",
+     "url": "https://www.netflix.com/watch/80049786",
+     "duration_sec": 612,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 17,
+     "id": "80049787",
+     "title": "الحسن والسيئ ومعدوم الحركة",
+     "description": "يسافر \"فأر الخطر\" و\"بنفولد\" إلى \"ستونهينج\" للتحقيق في أحد الاضطرابات، وينتهي الأمر بصراع \"فأر الخطر\" مع جانبه الشرير.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTb7vgRevbBotQmqhy3YIK2yOgJ0Ke2hAhHo-CHDa5OXVinsgmMM5ku8DFrwQZE5eTyoZzwCLhsg6KahkChAIzSXolb6NZOwFCM3rrc4E8wNCb7VrGsC2oj1.jpg?r=9e9",
+     "url": "https://www.netflix.com/watch/80049787",
+     "duration_sec": 614,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 18,
+     "id": "80049788",
+     "title": "التماثيل",
+     "description": "يثير \"جرينباك\" مشاكل في لندن عن طريق استخدام شعاع يجعل التماثيل متحركة، مما يسبب الفوضى والصخب في المدينة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYIkZHSdv3O0_LWUNTm5z9DRoEi19SF6qWFyoY5R5bUj0jeX3zLRUfwCQIkJuyjvTVWMWcLr7_yzCdEd50UAHygAgzwT1WjbZx5Ug981_mgM4HFJ1R2AjARd.jpg?r=58a",
+     "url": "https://www.netflix.com/watch/80049788",
+     "duration_sec": 617,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 19,
+     "id": "80049789",
+     "title": "الساعة تعود للانتقام",
+     "description": "تعود الآلة الزمنية القديمة بساحر يدعى \"ماستر سنوزل\" على متنها، والذي بدوره يسعى إلى السيطرة على العالم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfOGgwm4s8LIcmTQ7D0F1YU8NRQEFMNre8EgmOWGeAziZM1OaTs2zD3-LeC3-ukAV3xJXJbQw33Edts7BZLGFXwd3vs4K47tT_ffUoP_wDAYH5h943iv45Ao.jpg?r=4ba",
+     "url": "https://www.netflix.com/watch/80049789",
+     "duration_sec": 616,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 20,
+     "id": "80049790",
+     "title": "الشاي المقرف",
+     "description": "يسبب \"جرينباك\" ذعرًا كبيرًا في بريطانيا العظمى لأنه سرق كل الشاي الموجود في العالم واستبدله بماء غسيل أطباق قذر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUb3M28hcZW7Em07S3MeJWMWTlNGWbnsXiFzX0wtYaiY68GuvE75i1WRNNlY-oj8597i-wZ69H9aUhHRbHoVzvgzgkLnZoZklFxPdJxh8frhyo8G2_1ylj7g.jpg?r=52d",
+     "url": "https://www.netflix.com/watch/80049790",
+     "duration_sec": 616,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 21,
+     "id": "80049791",
+     "title": "قطاع الطرق والفاصولياء والصخب",
+     "description": "يعيد \"فأر الخطر\" و\"بنفولد\" معهما قاطع طريق يُدعى \"اللوكو\" بدون قصد عندما يعودان من رحلة للمكسيك.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUAtlGkWbOfAwNTKRpbmBLvp5OjLbJnkjjzQZXizqvVQ7sZRyAqmWEfmAX27UEj4CsMnhAEroUbXXlQm__JYiUslup-CsxA9U-0bhMdm0QX75bOq3AXFwp0W.jpg?r=e7b",
+     "url": "https://www.netflix.com/watch/80049791",
+     "duration_sec": 619,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 22,
+     "id": "80049792",
+     "title": "هارب من بين صفحات الكتب",
+     "description": "يمنح \"جيه جيه كوارك\" \"بنفولد\" عضوية في نادي الكتاب بين المجرات، ويحضر وحوش من أحد الكتب إلى الحياة الواقعية لتكون مصدر قلق للجميع.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABT7CndkI3n4cyeQUNr5uIK5KpBL3awvPZJrVy-CPlLS9p8RaRy-oLYVVAOG9v7B0jcYVu0qsVC6GItRG-Yb_ALz0GP8ycWMU8_xgNLBOi7Y3aGDqvlR3ETey.jpg?r=47b",
+     "url": "https://www.netflix.com/watch/80049792",
+     "duration_sec": 617,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 23,
+     "id": "80049793",
+     "title": "توت، توت، لا علاقة له بالفرعون",
+     "description": "يرغب \"جرينباك\" في الحصول على تميمة مصرية قديمة، ولكن بدلًا من البحث عنها، فإنه يخطط لسرقتها بمجرد أن يجدها \"فأر الخطر\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVnBOK_D_aEUj-6PR2mQzUsiBbpcxRf2iYWJcnWiuSckHo4nQv7lmHedw6CTiFLKQThzVPdE_U8WkpsQgQ1y1s6cWJayHrh6vRy_ULB2N447BonDibD9knvK.jpg?r=e5a",
+     "url": "https://www.netflix.com/watch/80049793",
+     "duration_sec": 616,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 24,
+     "id": "80049794",
+     "title": "ضاع، عُثر عليه، و سُحِر",
+     "description": "ينشغل \"فأر الخطر\" و\"بنفولد\" بطبيب مشعوذ عندما يذهبان في مهمة إلى جزيرة بالقرب من الصين لإنقاذ البروفيسور \"سكواكنكلاك\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTXY46StymV3IwTtl71b5r13WXn8zB1QGi9X1r9kAqXnQAHXnzX34SoSqmRsGnaxMaUr6fpFIYb0RqGvJjST9lRJutRQGACzHnZaq-scpc9JVvq3xOmS-2wn.jpg?r=885",
+     "url": "https://www.netflix.com/watch/80049794",
+     "duration_sec": 620,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 25,
+     "id": "80049795",
+     "title": "بينفولد الصديق الأفضل",
+     "description": "يتناول \"بنفولد\" حبة دواء اخترعها الدكتور \"سكواكنكلاك\" فيتحول إلى بطل خارق، مما يسبب المشاكل لـ \"فأر الخطر\" أثناء بحثه عن حمامة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXrCmXzQhRmHFJ_jKAGIfDZM9Vv1is_y4kxJJk00irG02VEn2GJjdZz_Qs7hSP2GanXJUQdz_JBvvuW2vMLW457zSqDXL0d0WeJhligMW6w7EZ3FTF1gMiaG.jpg?r=929",
+     "url": "https://www.netflix.com/watch/80049795",
+     "duration_sec": 614,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 26,
+     "id": "80049796",
+     "title": "دمارٌ آلي",
+     "description": "جميع آلات العالم تثور ضد أصحابها وترفض القيام بأعمالها، فيضطر \"فأر الخطر\" لإنقاذ الموقف بنموذجه المضاد للتمرد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABd0xLS_tHvVTKLJIZaivnkbvpfsNWwSzIGthn632xnbBNWLFgzcHiBHbpQVzDtXtHTcp_D9-HzICs9COuRJOqY_lS-PWMr4y8jAtn9LRJciUPVnnzwiIjYeQ.jpg?r=a62",
+     "url": "https://www.netflix.com/watch/80049796",
+     "duration_sec": 618,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 27,
+     "id": "80049797",
+     "title": "رحلة  إلى مركز الأرض",
+     "description": "حاملَين على عاتقيهما مهمة العثور على مصدر ضوضاء شنيعة تزعج العالم، يصل \"فأر الخطر\" و\"بنفولد\" إلى  القطب الشمالي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXgrYPebgYazXDhZMhytH-3pJkmR0sWhvNJlkx7P2zDIMBLNVp-sznBe7DjnNz--6oDCeFBSeKeoj7JH-YHaG-jLaQBS3Pe9EB6yKaN5dD_uQxMF51nNVrLY.jpg?r=009",
+     "url": "https://www.netflix.com/watch/80049797",
+     "duration_sec": 621,
+     "air_date": "2015-06-14"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "id": "80049853",
+   "title": "موسم 7",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80049798",
+     "title": "فأر الخطر في قطار الشرق السريع",
+     "description": "يركب \"فأر الخطر\" و\"بنفولد\" قطار الشرق السريع عندما يعلمون خطط \"بارون جرينباك\" للاستيلاء على المتحف المخصص لـ \"باري مانيلو\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTd6Dxj6veZ0rBraxF32WVent8lksY_A_LLpZiz2CWc5opHX6RAsuQ6zSCHs6YLDVIfZ69rrICbv-9Le5dy8zWY5uB2j0l-e7rWJJW8MGwvmPr33Z-BI5xXL.jpg?r=9de",
+     "url": "https://www.netflix.com/watch/80049798",
+     "duration_sec": 1481,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 2,
+     "id": "80049799",
+     "title": "سري للغاية",
+     "description": "عندما يلوح غزو أجنبي في الأفق، يعرض \"بارون جرينباك\" الانضمام إلى \"فأر الخطر\" و\"بنفولد\"، لكن الهدنة قد تكون فخًا بالفعل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABS0x-nRMWJR_2l1bMj7Dnxtjo1DGoipmYqnQLsRQop5YzqVn99inb3yEmRcnE8Mqm2TxgClcObqmTEqluPvZKuQTMR0w_FksbxQPgYCA3g6-41gH9Y0-TaBm.jpg?r=b05",
+     "url": "https://www.netflix.com/watch/80049799",
+     "duration_sec": 1487,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 3,
+     "id": "80050000",
+     "title": "داكولا يلتقي بفرانكنستوت",
+     "description": "عندما يخترع الدكتور \"فرانكنستوت\" آلة شريرة تنتج مصاصي دماء آليين، يُغيْر \"فأر الخطر\" و\"بنفولد\" على قلعته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXwpb6v7dhb8RsWBc4AFG7eiu5xgpMB2lDpu5I0vY6Bni4WyEy62CRkzYMPriGc5hftc8UzfH8aaWqMgaF62bIXek8S9_ZJcVtR7XHKr3VmR75jX0CYLA3dU.jpg?r=c67",
+     "url": "https://www.netflix.com/watch/80050000",
+     "duration_sec": 1487,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 4,
+     "id": "80050001",
+     "title": "بالسحر نصنع ما نشاء",
+     "description": "\"فأر الخطر\" و\"بنفولد\" يبحثان عن بئر \"مارلين\" لتحقيق الأمنيات، لكنهما يقعان في منافسة مع \"كاسيدي\" الخسيس ذي الرأس النحاسي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQbZoMRgE_3sDUHsGo2AGfHz2nkPDcBjQEplw4OU_4OkxPL3N2x-e31WEMA0THN_M5feX_b3og14hBq1_avXqlwoK6wwSO-Ron6-2F589ONw7-U_idG8HqTV.jpg?r=771",
+     "url": "https://www.netflix.com/watch/80050001",
+     "duration_sec": 1483,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 5,
+     "id": "80050002",
+     "title": "الكل يسقطون",
+     "description": "يتحد الثعبان الإسكتلندي \"ماك ذا فورك\" و\"دودلي بيسون\" - الذي يتمنى أن يصبح عالمًا - لسرقة مخططات لسلاح فتاك يمكن أن يدمر الأرض.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQutZGC375eix4kQBIdfjoEZNa_BkoCp7n9j7iw7JPD7bs9gPGutAsbByX5W3AJb9xZWnxSnWw9ozrQhmY4R3C6WWJMkVMU-PhYOuc9KA4Yw4izwuGpK-igw.jpg?r=6a3",
+     "url": "https://www.netflix.com/watch/80050002",
+     "duration_sec": 1487,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 6,
+     "id": "80050003",
+     "title": "إيقاف المد والجزر",
+     "description": "ينطلق \"فأر الخطر\" و\"بنفولد\" في رحلة إلى الفضاء لاستكشاف السبب الذي يجعل جاذبية القمر تغمر الأرض بفيضانات عارمة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc75QhFcJ8s_kVA06nBaqc8jqkZnzGh-sM_qOEBBXZc5j5tllHkAj_n_gjo5F2zcjY0PDPlHVCZHLJFIL0FQdrjTBGddAJ7zlkXGhWRmmNpY57ipJ2axPe2R.jpg?r=872",
+     "url": "https://www.netflix.com/watch/80050003",
+     "duration_sec": 1479,
+     "air_date": "2015-06-14"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "id": "80049919",
+   "title": "موسم 8",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80050004",
+     "title": "تحذير غريملين",
+     "description": "بعد أن خيم الظلام على لندن لمدة أسبوع تقريبًا، يذهب \"فأر الخطر\" و\"بنفولد\" إلى الفضاء الخارجي للتحقيق في القضية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeiOjS44N-P8glg245FulRF2qu9Bkc0gx748t7xKLR0kYwA7H_XvNEAh4bl9O-cfVCDOL-Ij8sHTUmxApMQSW_z9IWJKrvbFkoa23Zd3bFUj6XjkkZzADh75.jpg?r=a3a",
+     "url": "https://www.netflix.com/watch/80050004",
+     "duration_sec": 619,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 2,
+     "id": "80050005",
+     "title": "يا لها من صورة!",
+     "description": "عندما يستخدم \"بارون جرينباك\" آلته التي تسيطر على العقول وصورة جواز السفر لتحويل \"بنفولد\" إلى قاتل، يكون \"فأر الخطر\" على رأس قائمة الاغتيالات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaY120h9Nksj7rpP65S6Fgs-Ly8GcEfXov4DpgPKItjlgC3Ov2sQyDPO_mKJVvWYZV0ORjjlGkmHZWsb5GOUKIwCSkGBSDMUBpWO8XzGm6GhcQT6PFhFSSmU.jpg?r=d42",
+     "url": "https://www.netflix.com/watch/80050005",
+     "duration_sec": 610,
+     "air_date": "2015-06-14"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "id": "80049920",
+   "title": "موسم 9",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80049864",
+     "title": "أتجسس بعيني الصغيرة",
+     "description": "عندما يُخطط \"بارون جرينباك\" لإذابة القمم الجليدية بمصابيح ضوئية، يتوجه \"فأر الخطر\" و\"بنفولد\" إلى القطب الشمالي لإفشال خطته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABd_g2hR6vaLcpwbNTYn0lqQCsoMW5dCyfXv39I_zwjFr_2p1U_YGkYIUCMgePPzsekJgKswUj2rILizQ8nETju7oe2B-jLwkrek5pwxjqKbjeqqZFBQ-7iel.jpg?r=9a8",
+     "url": "https://www.netflix.com/watch/80049864",
+     "duration_sec": 1346,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 2,
+     "id": "80049865",
+     "title": "ذو القدم الكبيرة يسقط",
+     "description": "بعد أن يعلم \"فأر الخطر\" و\"بنفولد\" أن وحشًا كثيف الشعر يطوف الريف ويدمر القرى بقدميه، يسافران إلى كندا للتحقق من ذلك.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABd4S4z8Kwo_sCdZFxKfLiWZD61riITEkX3lSQGKrGusRSSEO_pcd_-9PFqchlMOBv3CbMp3krST8PI34aYqg7DegKISz02fo7LB2W9OdddpRAEBjRYnah0DW.jpg?r=d34",
+     "url": "https://www.netflix.com/watch/80049865",
+     "duration_sec": 1335,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 3,
+     "id": "80049866",
+     "title": "خدعة تمثال الحرية",
+     "description": "عندما يختفي تمثال الحرية، ينطلق \"فأر الخطر\" و\"بنفولد\" لاكتشاف كيف تمكن \"بارون جرينباك\" من فعل ذلك.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa1juF-yJoMcEvSCPRp2vs4YE6p4DXi7kI3LXVe6oOyYvc9l4yrcxiHyOfzpHmFirDOWUNqhTKGHwCiiNzt7ijOPD-LVu4oKud65rpl7xJKsNmCSRILwdFa6.jpg?r=2c7",
+     "url": "https://www.netflix.com/watch/80049866",
+     "duration_sec": 1336,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 4,
+     "id": "80049867",
+     "title": "تحول بنفولد",
+     "description": "يقوم دكتور \"كرمهورن\" باستبدال \"بنفولد\" بشبيه ميكانيكي، فيقوم \"بارون جرينباك\" بإجبار \"ستليتو\" على انتحال شخصية \"بنفولد\" أيضًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV_YnIWY_LaoY4hvIitO25JFXev_z9ovwsnZo9fQtiCThd3GhqRA4xkSGmlcILMz5Lud-hDYz89lJraEymoS-huz6sQAsbrsQPojQz2BCFH7NyqG4QVnr4vs.jpg?r=b62",
+     "url": "https://www.netflix.com/watch/80049867",
+     "duration_sec": 1342,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 5,
+     "id": "80049868",
+     "title": "كثيب رمليّ ذو إطلالة",
+     "description": "عند نفاد الوقود من السيارة الطائرة \"مارك 3\"، يجد \"فأر الخطر\" و\"بنفولد\" نفسيهما عالقَين في الصحراء الكبرى.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdCFL_e4DRRiOFkjqIBwK5dOQ35oqbWpQyXB2gPRkfCxecPvqQROerJK8YA2w-fVmsvuQKCMhP7ld9OcC_R9VSKe9MHHs5w_QGgy9s_cu7mQqOqLjBEZd5up.jpg?r=bc9",
+     "url": "https://www.netflix.com/watch/80049868",
+     "duration_sec": 1342,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 6,
+     "id": "80049869",
+     "title": "دون كويوتي وسانتشو بنفولد",
+     "description": "في إسبانيا، يتخذ \"دون كويوتي\" من \"سانتشو بنفولد\" صديقًا له. ويهاجمان معًا طاحونة تحوي جهاز \"جرينباك\" الجديد والشنيع.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfHQnunHWJkBcxIeDJJCIjPMoWHfmtn9Gr71iLjmqUDPzRXYffkGwULfDGL2znDb92SynAExW3k8YNAr4614AlZIoNDd2TKC5SIIzBfzXCIJEsRIBd6Y2u9e.jpg?r=0ec",
+     "url": "https://www.netflix.com/watch/80049869",
+     "duration_sec": 1343,
+     "air_date": "2015-06-14"
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "id": "80049770",
+   "title": "موسم 10",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80049921",
+     "title": "كرمهورن يرد الضربة!",
+     "description": "أثناء وجود \"فأر الخطر\" و\"بنفولد\" في نيويورك، يتظاهر الدكتور \"أغسطس بي كرمهورن\" الثالث بمظهر فتاة وتدعي خطف والدها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbF3uH0DMw9dAASCSSLhnpLcLmYeWuX44IyHjINmExx2KZSx2sN_7mHZkQY8xD5qJq7ZsAzbway9_-FCExGIsHxyVWcHAky8bjHEB1_f02GsZtPY632R1p3b.jpg?r=c1c",
+     "url": "https://www.netflix.com/watch/80049921",
+     "duration_sec": 1341,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 2,
+     "id": "80049922",
+     "title": "نمل و أشجار وزهرة أقحوان",
+     "description": "يسافر \"فأر الخطر\" و\"بنفولد\" إلى أدغال الأمازون حيث توجد قبيلة غامضة تضحي بالأشخاص لإرضاء معبودتهم النملة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTPGX-OuTYsx-BCvhrcjTABp5F0XcSIeweeXnfRI5XWIUytd6UcIhsvVWRrCER-HKxWEeN_PvfNhbxOQltGJSKKbarWj7GadTm3Rgv6rnAzi4k08V83HjOfI.jpg?r=6fc",
+     "url": "https://www.netflix.com/watch/80049922",
+     "duration_sec": 1345,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 3,
+     "id": "80049923",
+     "title": "هناك بنفولد في بدلتي",
+     "description": "يسافر \"فأر الخطر\" و\"بنفولد\" إلى \"براتسلويكيا\" للتحقيق في السبب وراء تبادل كل دول أوروبا مواقعها الجغرافية، فيجدان شيئًا أسوأ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZJrqUmzAkAuJ2DmPsraV7BbsK6-nxAaJjlDAPWN8j8LhJTojNhORScQ41NvQ71cst1wjw0V7pb3yO5ngYiZPdfcH-KHn1r2gyyFRz4zxIiQckVdMkLMM4dM.jpg?r=0dc",
+     "url": "https://www.netflix.com/watch/80049923",
+     "duration_sec": 1346,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 4,
+     "id": "80049924",
+     "title": "قافية وعقاب",
+     "description": "بعد كتابة \"بنفولد\" لذكريات حياته مع \"فأر الخطر\"، يرسلهما د. \"كرمهورن\" إلى عالم الهذيان.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRgOe7U-Eo8scRId97EUJIygHd43aI-VEsPdRSbV7k0BWdAPg3TAhhns2qwJIV9eG_1x_HdKJR2kvaI0HYK_MhvYk5KiFVMpR2SD7DG_pltyjY2nTVUVYubm.jpg?r=0a8",
+     "url": "https://www.netflix.com/watch/80049924",
+     "duration_sec": 1346,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 5,
+     "id": "80049925",
+     "title": "هلع المخدات",
+     "description": "ينبغي على \"فأر الخطر\" إيقاف محاولة \"جرينباك\" لتولي شؤون لندن مع جيشه من الوسائد المسببة للحساسية التي يتم التحكم فيها عن بعد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdM-DMnAMsTCHVMLNU3EcMCNV8Pt9x5uWyBCa27DIbXSH0TKujfPpflOjANGOMs1Zv5XiD1BvMhHLMmLwxL1kfh8j57qeiEuGg1cM8CqHLOkNapWvbyN00XG.jpg?r=148",
+     "url": "https://www.netflix.com/watch/80049925",
+     "duration_sec": 1347,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 6,
+     "id": "80049926",
+     "title": "مهمة صعبة",
+     "description": "سيطر الدكتور \"كرمهورن\" على لندن بواسطة أسماك القرش، وأصبحت الأمور أكثر ريبةً عندما يصبح \"بنفولد\" طعمًا لسمك القرش.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSgi5_H6SOLxGy8icsQkToxdeDLIZi0oo40JlalAUZA7sjjU5F8CqrtJGPyCQOw7hUPUR6zZsFFES14GfWX172nZzwUk9LtW989JuB5UP33n9lTrVYfkd4Mc.jpg?r=09e",
+     "url": "https://www.netflix.com/watch/80049926",
+     "duration_sec": 1348,
+     "air_date": "2015-06-14"
+    },
+    {
+     "number": 7,
+     "id": "80049927",
+     "title": "ما بين المجرات 147",
+     "description": "تتجه سفينة فضائية تُعد جزءًا من لعبة السنوكر \"ما بين المجرات 147\"، مباشرة نحو الأرض لكي تلقيها في ثقب أسود.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXxdBNpK8NFCS3AEGEdmlZ8xzzvoMtLxKR6UQ4tHPEu_arovUkH3kpCUIwWh4GKD0wHIbiyAHSSb0h5GVMVzq3I2m55_ZvYBKIPv559pxt25RixnszEMsEN_.jpg?r=7e3",
+     "url": "https://www.netflix.com/watch/80049927",
+     "duration_sec": 1343,
+     "air_date": "2015-06-14"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "ديفيد جايسون"
+  },
+  {
+   "name": "تيري سكوت"
+  },
+  {
+   "name": "إدوارد كيلسي"
+  },
+  {
+   "name": "براين ترومان"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:22:18+00:00"
 }

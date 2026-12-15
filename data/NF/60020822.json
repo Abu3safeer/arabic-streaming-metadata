@@ -1,27 +1,58 @@
 {
-  "platform": "NF",
-  "id": "60020822",
-  "url": "https://www.netflix.com/sa/title/60020822",
-  "type": "movie",
-  "title": {
-    "ar": null,
-    "en": null
+ "platform": "NF",
+ "id": "60020822",
+ "url": "https://www.netflix.com/sa/title/60020822",
+ "type": "movie",
+ "title": {
+  "ar": "Joy Ride",
+  "en": "Joy Ride"
+ },
+ "description": {
+  "ar": "تتحوّل رحلة طالب جامعي عبر البلاد من مجرد تسلية إلى رعب بعد أن نفّذ هو وشقيقه مقلبًا في سائق شاحنة يسعى للانتقام.",
+  "en": "A college student's cross-country trip switches gears from funny to frightening after he and his big brother prank a vengeful trucker."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYSslAtl1by-RPHI7h3o8tBf_lmNqVz5SxU_IqGHzBomgVdSG5T_hy07KQuBEWTuVvSWsKEEzI7cnn0LV2aL7ZffCcCV9KwrKxBc.jpg?r=40b",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYD5llnN9KPP_2KisipZ0VCLJa0Bsv8xeyQ5VlqKQp77qOwq7o69fzahaKPyGNUdUE3QucKCSTlBgB097pk9q_8vsRrQv-EHaPsz.jpg?r=572",
+ "year": 2026,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ستيف زان"
   },
-  "description": {
-    "ar": null,
-    "en": null
+  {
+   "name": "بول ووكر"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYSslAtl1by-RPHI7h3o8tBf_lmNqVz5SxU_IqGHzBomgVdSG5T_hy07KQuBEWTuVvSWsKEEzI7cnn0LV2aL7ZffCcCV9KwrKxBc.jpg?r=40b",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:49:47+00:00"
+  {
+   "name": "ليلي سوبيسكي"
+  },
+  {
+   "name": "جيسيكا بومان"
+  },
+  {
+   "name": "ستيوارت ستون"
+  },
+  {
+   "name": "بايزل والاس"
+  },
+  {
+   "name": "براين لكنر"
+  },
+  {
+   "name": "ماري ويكليف"
+  },
+  {
+   "name": "ماكنزي ساترثويت"
+  },
+  {
+   "name": "ديل يونت"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:20:47+00:00"
 }

@@ -1,52 +1,220 @@
 {
-  "platform": "NF",
-  "id": "81011508",
-  "url": "https://www.netflix.com/sa/title/81011508",
-  "type": "series",
-  "title": {
-    "ar": "طبيب الأمل",
-    "en": "Life"
-  },
-  "description": {
-    "ar": "تتعارض المُثُل والمصالح في أفضل مستشفى جامعي في كوريا عندما يصطدم طبيب طوارئ شديد العناية بالمرضى بالمدير التنفيذي للمستشفى المعيّن حديثًا.",
-    "en": "At Korea's top university medical center, ideals and interests collide between a patient-centered ER doctor and the hospital's newly-appointed CEO."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABU0a9gRTsHvYev6yQCIupWyNl-gODeu0MFzJGL_sVKmJnxslyHy4B7GqyhAdrmy5ToJMej1A9i529de2KLN2WWqW9Hg_avCIcpGD.jpg?r=ad4",
-  "backdrop": null,
-  "year": 2018,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "81011508",
+ "url": "https://www.netflix.com/sa/title/81011508",
+ "type": "series",
+ "title": {
+  "ar": "طبيب الأمل",
+  "en": "Life"
+ },
+ "description": {
+  "ar": "تتعارض المُثُل والمصالح في أفضل مستشفى جامعي في كوريا عندما يصطدم طبيب طوارئ شديد العناية بالمرضى بالمدير التنفيذي للمستشفى المعيّن حديثًا.",
+  "en": "At Korea's top university medical center, ideals and interests collide between a patient-centered ER doctor and the hospital's newly-appointed CEO."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABU0a9gRTsHvYev6yQCIupWyNl-gODeu0MFzJGL_sVKmJnxslyHy4B7GqyhAdrmy5ToJMej1A9i529de2KLN2WWqW9Hg_avCIcpGD.jpg?r=ad4",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABV6jloeUKso7avu-rKgCAs9DIvcxBEJs43L7VlvGGr0Zp4lAYdQNJfYGbQO9MuoYSzyX_U9U_ppvfhJpEi-vlWVPjJAbrj_O20NW.jpg?r=283",
+ "year": 2026,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 16,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81011509",
+   "title": "موسم 1",
+   "episodes": [
     {
-      "name": "لي دونغ-ووك"
+     "number": 1,
+     "id": "81011510",
+     "title": "حلقة 1",
+     "description": "يتفاجأ \"يي جين-وو\"، طبيب الطوارئ في مستشفى جامعة \"سانغ كوك\"، برؤية وجه مألوف مُمّد في سيارة الإسعاف دون معرفة السبب الحقيقيّ للوفاة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZCcJlvKYzhtNWwyXm9XearvvHnz7Q9nQUWZoDzhP1LwTCaP_C4HAvqkmYccN95HHEwE6cDrl6EH_uTX7Ws-YfBDv5xzmiEIriE1wbsPaIYJU3pHnxMm2Pak.jpg?r=15b",
+     "url": "https://www.netflix.com/watch/81011510",
+     "duration_sec": 4046,
+     "air_date": "2026-09-23"
     },
     {
-      "name": "تشو سونغ-وو"
+     "number": 2,
+     "id": "81011511",
+     "title": "حلقة 2",
+     "description": "يدعو المدير التنفيذي \"غو سيونغ-هيو\" الطاقم الطبّيّ لاجتماع كي يستمع لآرائهم حول تعديل نظام المستشفى، ولكن سرعان ما يدركون دوافعه الحقيقيّة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR9IcnzlymktZc0hTTDmlvMyOnIV-5U8L_prOGTWRvvxnVmv-GXuGmnF27FOJWo0pIPMFNoQOVT8a738c1SIphwCNke0bUXBIs7UWh_s7yAt01QBb7c5lKpL.jpg?r=977",
+     "url": "https://www.netflix.com/watch/81011511",
+     "duration_sec": 3919,
+     "air_date": "2026-09-23"
     },
     {
-      "name": "وون جين آه"
+     "number": 3,
+     "id": "81011512",
+     "title": "حلقة 3",
+     "description": "يلتقي الأطبّاء مُجددًا، ولكنّ \"جين وو\" ليس سعيدًا بنتائج ذلك الاجتماع، ويلتقي لاحقًا بـ\"غو سيونغ هيو\" الذي يبوح بشيء غامضً.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbkGec7jhMf5-tDDvdQqx18ui74zuLjG5tnoEYKf-S42gM_NMnpuizaMkmMiH09x8JrReCPN9pY3bBVyVY2iMa7wgjvevKcQoBQQ0Qe1R0pMkLHsttUYJkBD.jpg?r=8b2",
+     "url": "https://www.netflix.com/watch/81011512",
+     "duration_sec": 3929,
+     "air_date": "2026-09-23"
     },
     {
-      "name": "لي كيو هيونغ"
+     "number": 4,
+     "id": "81011513",
+     "title": "حلقة 4",
+     "description": "يبدأ موظّفو كلّ قسم في التصويت وهم في حالة سخط من مطالب المدير التنفيذيّ، ويشعر رئيس \"غو سيونغ-هيو\" بالرّضا عنه من جرّاء التقدّم الذي أحرزه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZg-WOx9QVEAd6JuNewZD-D__aUzr7tB6ppp_KFOzGh2y6wvw0Cu9_1KYqdGajWn5xdNmTolLH9vtZfkHqz7IpQiL-xbUuYUEF12dnk7_BrUs5FrEm7vOWch.jpg?r=623",
+     "url": "https://www.netflix.com/watch/81011513",
+     "duration_sec": 4049,
+     "air_date": "2026-09-23"
     },
     {
-      "name": "مون سينغ كيون"
+     "number": 5,
+     "id": "81011514",
+     "title": "حلقة 5",
+     "description": "يطلق \"غو سيونغ-هيو\" هجومه المضاد الذي يتصدّر العناوين سريعًا، ويعلق \"جين-وو\" في مقابلة شخصيّة لا يرغب أحد غيره في إجرائها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUUyjaZ805FoTmhR7GpE8x3fWa0I_o5YDbgpjINneUnuS7RAjkgp96Ille7KPjjaf3e-uqU9lVjBatf033gRNVUnELeqoXil71X3r9Ps4SpBupPLXKH7MTQZ.jpg?r=51c",
+     "url": "https://www.netflix.com/watch/81011514",
+     "duration_sec": 4406,
+     "air_date": "2026-09-23"
     },
     {
-      "name": "يو ميونغ تشيا"
+     "number": 6,
+     "id": "81011515",
+     "title": "حلقة 6",
+     "description": "يبتهج البعض لسماع أخبار سارّة، ولكنّ الأطباء يتقبّلون الأمر على مضض. كما تُعلِن إدارة المستشفى عن إجراء انتخابات لاختيار المدير القادم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABe7TIf0e-wJYbf4ZRTmtEBJbOkly43X-UesbEgtxJvvg7rNW1Ya5JbHZNmCee_zRLRKSO8ddvxONc77CiCyX6-9HbUKU-g05mGK7IuJKBdzfyb1bLonA6cNe.jpg?r=a44",
+     "url": "https://www.netflix.com/watch/81011515",
+     "duration_sec": 3900,
+     "air_date": "2026-09-23"
     },
     {
-      "name": "مون سو ري"
+     "number": 7,
+     "id": "81011516",
+     "title": "حلقة 7",
+     "description": "تختبرُ \"نو-يول\" \"غو سيونغ-هيو\" بحوارها معه، وتتحدث بصراحة عن رأيها في دوره. ويعرف \"جين-وو\" من المستفيد الأكبر من سياسة الحوافز الموسعة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZMIiw9Ow8K2DvFTNLSOQf08hvBJtqK4Tadj4kx-hQ1HORhLHyeC9pZcZw9e3hZbxPXPNA1UONL-onqGGYEP6baULEXL89sCVI5ycDeYELXYkYcVQBNbvq6M.jpg?r=666",
+     "url": "https://www.netflix.com/watch/81011516",
+     "duration_sec": 3750,
+     "air_date": "2026-09-23"
     },
     {
-      "name": "تشيون هو جين"
+     "number": 8,
+     "id": "81011517",
+     "title": "حلقة 8",
+     "description": "تمنح \"نو يول\" \"غو سيونغ هيو\" جولةً أخرى في المستشفى، بينما يفكّر \"جين وو\" فيمن سيدخل في المنافسة بعد إفساد عرض نائب المدير.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf0gOUTWexZQY4t4W4SsorhhnksLcq9OWjD_gFd_Gk8i5ZBywNmBEVPkeNnG-uKe4Em7Eogv7EFgPdqfXSRaNBSBq98iokxnYqpo3eDF0Edo7fGHK_tZDsdA.jpg?r=af0",
+     "url": "https://www.netflix.com/watch/81011517",
+     "duration_sec": 3935,
+     "air_date": "2026-09-23"
+    },
+    {
+     "number": 9,
+     "id": "81011518",
+     "title": "حلقة 9",
+     "description": "يُطلب من الدكتور \"جو كيونغ مون\" أن يترشّح لمنصب مدير المستشفى، ويسعى \"غو سيونغ هيو\" إلى إبرام اتفاق مع \"سيون وو\" يتعلّق بقضيّة نائب المدير.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcttl2bH2iUgbpMjoeKFJaCripIom-uBPbiw9_cnunr4_DPcoV1hoHsy-HSdvoihMCSYdrjA4BRQ1LM0_dFhESinwrqA0qZc8-5WFhStx4GsPy3j_LsQZThC.jpg?r=e49",
+     "url": "https://www.netflix.com/watch/81011518",
+     "duration_sec": 4307,
+     "air_date": "2026-09-23"
+    },
+    {
+     "number": 10,
+     "id": "81011519",
+     "title": "حلقة 10",
+     "description": "تنتشر أخبار نتيجة التصويت سريعًا، وتلمح \"نو يول\" \"سيون وو\" وهو يدخل مكتب الدكتور \"جو\"، فتدرك أنّه ربما يُخفي أمرًا ما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXGanpLbpxObi2bgmqKCfjn3J1VCBw-b5PbrOGpULmYeXolLaFnxo43uDrgQdEYZbwhZvi2e1y4UG6a0ssNizx7Vv9WJJ3Q9wtVr4qoPiEqq5ZyH6jNvBeYf.jpg?r=bfc",
+     "url": "https://www.netflix.com/watch/81011519",
+     "duration_sec": 4372,
+     "air_date": "2026-09-23"
+    },
+    {
+     "number": 11,
+     "id": "81011520",
+     "title": "حلقة 11",
+     "description": "تعقد الدكتورة \"أوه سي-هوا\" مؤتمرًا صحفيًّا للإعلان عن سبب الوفاة لحالة مُحيّرة، ولكنّ \"جين-وو\" يستشعر أمرًا مُريبًا، فيتحرّى عنه بشكل أعمق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZsRMbgk1qR5pGhoqQ9NAM0Unf_1MQ913roDJ530rdmlzNQflWEm4p5J29oZOAozu2upMFEkxlUErUi0JwzhbRI5OH3wQflJ_wTV3S4_agH8hnrf3w9Cc_kP.jpg?r=ea3",
+     "url": "https://www.netflix.com/watch/81011520",
+     "duration_sec": 3674,
+     "air_date": "2026-09-23"
+    },
+    {
+     "number": 12,
+     "id": "81011521",
+     "title": "حلقة 12",
+     "description": "يشعر مدير مجموعة \"هواغيونغ\" بغضب عارم عقب سماعه بتغير موقف الوالدين المفجوعين، لكن \"غو سيونغ هيو\" يؤكد له أن كل شيء سيكون على ما يرام.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTQsoPWGhr1Kb794SctTOIEVXVn4h2CwBzi9j4IpLkZguETHZOvIMEhZ7EuA3gb_esZX2tNXOFZwbwimZNXr3N0YFM52l1vM5mKampFcvY68KW0k_b09l7I_.jpg?r=3c8",
+     "url": "https://www.netflix.com/watch/81011521",
+     "duration_sec": 3679,
+     "air_date": "2026-09-23"
+    },
+    {
+     "number": 13,
+     "id": "81011522",
+     "title": "حلقة 13",
+     "description": "يفكّر \"غو سيونغ-هيو\" مليًّا بما قاله مديره في المصعد، ويطلب لاحقًا طرد أربعة من الأطباء، كما تُفضي \"نو-يول\" بسرّ لأحدهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABftqthJ05pi6Oo9UrK9Bqy7p01QgBperFwkoys08AncLAyHIthJ6W8R34vM5g17IBAIO2P6ywkOeIxmPZKQlZiW1txoNueZD8TisE3zMdihR9Oz3tNBru9OL.jpg?r=215",
+     "url": "https://www.netflix.com/watch/81011522",
+     "duration_sec": 3830,
+     "air_date": "2026-09-23"
+    },
+    {
+     "number": 14,
+     "id": "81011523",
+     "title": "حلقة 14",
+     "description": "يعلم \"غو سيونغ هيو\" ومديره عن اجتماع الأطباء عبر وسائل مُختلفة، ويجمع \"جين وو\" والدكتور \"جو\" أدلّة لمواجهة \"غو سيونغ هيو\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcwEtiFrcpaiqTdPUCotRgbwuqGrsGcxmHhjHTvv_6s-767AOsI6LS8ogR84ePKq_1rgQpfIoNtqG6E8zsQNUvoPHKRk9hy_PCHDmSrBmNPP6Xfhn-Vu1e0E.jpg?r=9cc",
+     "url": "https://www.netflix.com/watch/81011523",
+     "duration_sec": 4546,
+     "air_date": "2026-09-23"
+    },
+    {
+     "number": 15,
+     "id": "81011524",
+     "title": "حلقة 15",
+     "description": "يُطالب مدير \"هواجيونغ\" بتغييرات شاملة في هيكليّة المستشفى، ويُكلّف \"غو سيونغ هيو\" بمهمّة إصدار إعلان عامّ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaBc8k5i-uV8NGpeD7QwwH2Z2VmOiYNtuhI-Nixg5agGKasbzXiwRU-XaiKsnuXmmZdgrkW2JOYWks_1te9ncS9SLdEB3t477lLlhpNNEa0pzbN8X_6-TGn_.jpg?r=b5e",
+     "url": "https://www.netflix.com/watch/81011524",
+     "duration_sec": 4320,
+     "air_date": "2026-09-23"
+    },
+    {
+     "number": 16,
+     "id": "81011525",
+     "title": "حلقة 16",
+     "description": "تصدم الأخبار بشأن \"غو سيونغ هيو\" الجميع، فيما يُكافح الأطباء لإيجاد طريقة تمنع مجموعة \"هواجيونغ\" من تولّي زمام الأمور في مستشفاهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTI4f3C27VXMisgn8GjQ3_5QPMHB_DDB9Anoi_5fFQBibMsOt0RD-rnXUmAJQTqFcBiNxFakwGT_fuBbg0jaTpJ2ZmtTzjIav_Bvxh21Zo0XjXCAT23PUIUM.jpg?r=20e",
+     "url": "https://www.netflix.com/watch/81011525",
+     "duration_sec": 5664,
+     "air_date": "2026-09-23"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:02:34+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "لي دونغ-ووك"
+  },
+  {
+   "name": "تشو سونغ-وو"
+  },
+  {
+   "name": "وون جين آه"
+  },
+  {
+   "name": "لي كيو هيونغ"
+  },
+  {
+   "name": "مون سينغ كيون"
+  },
+  {
+   "name": "يو ميونغ تشيا"
+  },
+  {
+   "name": "مون سو ري"
+  },
+  {
+   "name": "تشيون هو جين"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:23:23+00:00"
 }

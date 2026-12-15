@@ -1,49 +1,117 @@
 {
-  "platform": "NF",
-  "id": "81236173",
-  "url": "https://www.netflix.com/sa/title/81236173",
-  "type": "series",
-  "title": {
-    "ar": "هذا ما لديّ مع ديفيد ليترمان",
-    "en": "That’s My Time with David Letterman"
-  },
-  "description": {
-    "ar": "يدعو \"ديفيد ليترمان\" بعضًا من أروع نجوم الكوميديا الارتجالية الصاعدين لأداء عروض وإجراء حوارات معهم.",
-    "en": "David Letterman invites some of the hottest up-and-coming stand-up stars to perform a set and sit down for a chat."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYTU92uhTixAgBADuGPDMrpqOBBspG2Bo557GJhe5zzeqaCETvEwWFirmzrJGCUbA8RjzZLXNgEebjUSPObi5EAbzql4SJJHNbDV_U-OpNGm_5YY_Sh-YGGbzTCU6SibKpHrYQ.jpg?r=258",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRJ8XxFMMMi9_AUWV2ZF8KrBdnDf9EiQM_TFN2fV9_tERanPctVzIJieb6H97CyUmKveY0_B3thfFDH-LwoYvmLc18qQhH1u0Cls.jpg?r=37a",
-  "year": 2022,
-  "genres": [
-    "برامج حوارية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "81236173",
+ "url": "https://www.netflix.com/sa/title/81236173",
+ "type": "series",
+ "title": {
+  "ar": "هذا ما لديّ مع ديفيد ليترمان",
+  "en": "That’s My Time with David Letterman"
+ },
+ "description": {
+  "ar": "يدعو \"ديفيد ليترمان\" بعضًا من أروع نجوم الكوميديا الارتجالية الصاعدين لأداء عروض وإجراء حوارات معهم.",
+  "en": "David Letterman invites some of the hottest up-and-coming stand-up stars to perform a set and sit down for a chat."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYTU92uhTixAgBADuGPDMrpqOBBspG2Bo557GJhe5zzeqaCETvEwWFirmzrJGCUbA8RjzZLXNgEebjUSPObi5EAbzql4SJJHNbDV_U-OpNGm_5YY_Sh-YGGbzTCU6SibKpHrYQ.jpg?r=258",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRJ8XxFMMMi9_AUWV2ZF8KrBdnDf9EiQM_TFN2fV9_tERanPctVzIJieb6H97CyUmKveY0_B3thfFDH-LwoYvmLc18qQhH1u0Cls.jpg?r=37a",
+ "year": 2022,
+ "genres": [
+  "برامج حوارية"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 6,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81235735",
+   "title": "هذا ما لديّ مع ديفيد ليترمان",
+   "episodes": [
     {
-      "name": "ديفيد ليترمان"
+     "number": 1,
+     "id": "81236181",
+     "title": "سام موريل",
+     "description": "يتناول \"سام موريل\" آلام فقدان الهاتف ومتعة تقويض صفوف مجموعات الكراهية ببراعة. ولاحقًا، يتحدّث إلى \"ديف\" حول دور \"الجوكر\" الذي قدّمه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQDmxL2XcWIjlLAdlxhjrEouBlr2ppLVC1z0nTiR9eF0JAAWU9uBDF82EAzefK2H2mnqef_SzQZ5mlzD0VnSVex2dfYnSPRVugZOJpb9ERnW_CX_UMGEuXr4.jpg?r=312",
+     "url": "https://www.netflix.com/watch/81236181",
+     "duration_sec": 1139,
+     "air_date": "2022-06-07"
     },
     {
-      "name": "سام موريل"
+     "number": 2,
+     "id": "81236182",
+     "title": "نايومي إكبيريغين",
+     "description": "إدراكات فترة الإغلاق ومتطلّبات أطباء نفسيين إلزامية وقوّة أغنية It's OK… تكشف \"نايومي إكبيريغين\" نجمة Mythic Quest كلّ شيء وتلمس لحية \"ديف\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWqTeJ_wTnkZWYIuaaOEn3EX-nVVawkdyigTpfZSbe3YkvE-hVF00kFEwPvqVdWT2NuXKiqZP6g3rs43dOdZ7i3VqesQY6d3-TfHx0sylX61s0I8BjJQym2k.jpg?r=29c",
+     "url": "https://www.netflix.com/watch/81236182",
+     "duration_sec": 1121,
+     "air_date": "2022-06-07"
     },
     {
-      "name": "نايومي إكبيريغين"
+     "number": 3,
+     "id": "81236180",
+     "title": "روزباد بيكر",
+     "description": "تتحدث \"روزباد بيكر\" عن تجربتها مع الانتخابات والمواعدة - والمعيشة - بالإضافة إلى صعوبة عملها اليومي المعتاد في \"Saturday Night Live\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYzkXJYzCxQHwKEsnecx2XdXO4vilM4_i3-V3fKROSp_o3y06r1RymRqF0WkXjiQ6ZOt0v_TeT_rBK_xiEarYUfNiAk7Oiu6xDn3yvW3_2clMh1jfWuHg7yD.jpg?r=540",
+     "url": "https://www.netflix.com/watch/81236180",
+     "duration_sec": 1164,
+     "air_date": "2022-06-07"
     },
     {
-      "name": "روزباد بيكر"
+     "number": 4,
+     "id": "81236179",
+     "title": "براين سيمبسون",
+     "description": "يعدّد \"براين سيمبسون\" أسبابه الكثيرة لكره الناس، ومنهم الأشخاص الذين يخلطون بين \"النشادر\" و\"الالتهاب الرئوي\" والضيوف غير المبالين… والآباء.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdU8mIBgnvGdXR2xUZf4ApVipaz8qdhVBFn8yUJGktfBR_hlbVDNFX18FIVRgvKDzVFJ0O1qwQNvw7QFGveqXhcQ1nJwfDeItK0u2UtqRadTBZMLNjLL5N3r.jpg?r=044",
+     "url": "https://www.netflix.com/watch/81236179",
+     "duration_sec": 1149,
+     "air_date": "2022-06-12"
     },
     {
-      "name": "براين سيمبسون"
+     "number": 5,
+     "id": "81236177",
+     "title": "روبن تران",
+     "description": "تجيب \"روبن تران\" مؤلّفة \"مسائل تاريخية لا تحتمل الجدّية\" عن أسئلة مزعجة بشأن التحوّل والاعتراف إلى والدتها ومشاهدة أفلام عن حرب \"فيتنام\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc1XZW6PQ8dl7OFK44G2a4y80fHMA_untt11U92Sr4sMYNAx92rJ2BA36bcQzSDFGK00uZfHSxkv76Gg4kp4cdO6r39_sK7Fl_iKUxUYJkMnJtOlBWBdM_a1.jpg?r=d58",
+     "url": "https://www.netflix.com/watch/81236177",
+     "duration_sec": 1113,
+     "air_date": "2022-06-12"
     },
     {
-      "name": "روبن تران"
-    },
-    {
-      "name": "فيل وانغ"
+     "number": 6,
+     "id": "81236178",
+     "title": "فيل وانغ",
+     "description": "ساعدوا \"فيل وانغ\"… إنّه يناقش فكرة التلاعب بالنظام حين يتعلّق الأمر بعرضه الكوميدي الخاصّ على Netflix ويكشف عن موقف مسيء تعرّض له وهو صغير.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaSq-oC9hhYfK-5BiLp-8oD72FvmpjGoLl4XJBP6q4S6Ah8U7Qy6grxIrpmnbLoivhKwjFOrzd4Us7on0evi-QkWsE3rqGuVyf0yxdwZGPmkfY5sFY1eJI_u.jpg?r=dfe",
+     "url": "https://www.netflix.com/watch/81236178",
+     "duration_sec": 1133,
+     "air_date": "2022-06-12"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:37:50+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "ديفيد ليترمان"
+  },
+  {
+   "name": "سام موريل"
+  },
+  {
+   "name": "نايومي إكبيريغين"
+  },
+  {
+   "name": "روزباد بيكر"
+  },
+  {
+   "name": "براين سيمبسون"
+  },
+  {
+   "name": "روبن تران"
+  },
+  {
+   "name": "فيل وانغ"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:18:41+00:00"
 }

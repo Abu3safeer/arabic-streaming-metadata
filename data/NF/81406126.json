@@ -1,34 +1,92 @@
 {
-  "platform": "NF",
-  "id": "81406126",
-  "url": "https://www.netflix.com/sa/title/81406126",
-  "type": "series",
-  "title": {
-    "ar": "آل كامارغو: العائلة التي تغنّي معًا",
-    "en": "The Family That Sings Together: The Camargos"
-  },
-  "description": {
-    "ar": "بصحبة العائلة والأصدقاء، يقضي \"زيزي دي كامارغو\" وابنته \"فانيسا\" وقتهما معًا ويتعاونان لتقديم عمل إبداعي في هذا المسلسل الواقعي الحصري.",
-    "en": "Surrounded by family and friends, Zezé Di Camargo and daughter Wanessa spend time together and collaborate creatively in this exclusive reality series."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZOcoGwG2mjewH_K2iEHaq6s492-B_twajfrsPdCNqsfjwIB2Amlia0aFgIrqLy7E9KHeOri8m8lAq_ZWm4VgVinYAvVoey22kCO1phTiUMquvuqJIeLxsts_lMesw7Sy28sjQ.jpg?r=984",
-  "backdrop": null,
-  "year": 2021,
-  "genres": [
-    "برامج تلفزيون الواقع"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "81406126",
+ "url": "https://www.netflix.com/sa/title/81406126",
+ "type": "series",
+ "title": {
+  "ar": "آل كامارغو: العائلة التي تغنّي معًا",
+  "en": "The Family That Sings Together: The Camargos"
+ },
+ "description": {
+  "ar": "بصحبة العائلة والأصدقاء، يقضي \"زيزي دي كامارغو\" وابنته \"فانيسا\" وقتهما معًا ويتعاونان لتقديم عمل إبداعي في هذا المسلسل الواقعي الحصري.",
+  "en": "Surrounded by family and friends, Zezé Di Camargo and daughter Wanessa spend time together and collaborate creatively in this exclusive reality series."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZOcoGwG2mjewH_K2iEHaq6s492-B_twajfrsPdCNqsfjwIB2Amlia0aFgIrqLy7E9KHeOri8m8lAq_ZWm4VgVinYAvVoey22kCO1phTiUMquvuqJIeLxsts_lMesw7Sy28sjQ.jpg?r=984",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYMmUqFN1DfHK9uhUR0DKvZEUAXQonmFyvpeoJu2-ryITYj2xMJ4z2fjOvdLQcrXUSqM7iFSIegpPpaByXXTlstQWtHCl_C7_loB.jpg?r=d44",
+ "year": 2021,
+ "genres": [
+  "برامج تلفزيون الواقع"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 5,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81406127",
+   "title": "آل كامارغو: العائلة التي تغنّي معًا",
+   "episodes": [
     {
-      "name": "زيزي دي كماهغو"
+     "number": 1,
+     "id": "81416246",
+     "title": "بداية جديدة في كل ناحية",
+     "description": "يتذكّر \"زيزي\" والده الراحل عندما يصطحب \"فانيسا\" في جولة إلى منزل طفولته، ويجتمعان بعد ذلك مع بقيّة أفراد العائلة في مزرعتهم وسط \"البرازيل\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTXqpKx2Wlo-cMb9TSXW5H1ojVVn-nPCptD2QoQldh_-shcH-ArAP0AfQ6ZoE-lP8GBA1hrMeJ-1jLKwBZAD14CV_-oF87r2D4OjBUNWp8hd1jIc03vBegV-.jpg?r=0cb",
+     "url": "https://www.netflix.com/watch/81416246",
+     "duration_sec": 2848,
+     "air_date": "2021-12-09"
     },
     {
-      "name": "وانيسا كماهغو"
+     "number": 2,
+     "id": "81416247",
+     "title": "افرح ولا تخف",
+     "description": "فيما يواصل آل \"كامارغو\" العمل على ألبومهم الجديد، يتحدّثون عن العائلة وكيف أنّ الشهرة منحت \"فانيسا\" مزيدًا من التفحّص… وعدم الشعور بالأمان.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeqYksc50tstZ3675b1ZFaCZsMkzt-HfhMjvNf3FhZkpWpgJ1OLO24xyG9sEIc7dOWreDWd5tjf9JmyfVVyXB63ZY0lolY7P9XiaIrD8iQHXSah5p1SJ2Cuq.jpg?r=095",
+     "url": "https://www.netflix.com/watch/81416247",
+     "duration_sec": 2067,
+     "air_date": "2021-12-09"
+    },
+    {
+     "number": 3,
+     "id": "81416248",
+     "title": "شظايا قلب محطم",
+     "description": "تتحدّث \"فانيسا\" عن مواجهة الانتقاد والمقارنات مع الفنّانين الآخرين، فيما يزور \"زيزي\" و\"غرا\" عيادة الخصوبة، ويمرّ \"ليو سانتانا\" على المزرعة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaUObU9-SLc_0tBcoYSphT7L15IXOXnOdjVEQw4H9YP1W5GVAAEaVHL2hXsGBzTGXiKYGe1yQ4gv32O2cZ-PsRLAOvIe2yxCGYHOvUCx2F_ZcVQnjg5ZS6pj.jpg?r=a9a",
+     "url": "https://www.netflix.com/watch/81416248",
+     "duration_sec": 2125,
+     "air_date": "2021-12-09"
+    },
+    {
+     "number": 4,
+     "id": "81416249",
+     "title": "الحب",
+     "description": "يصارح \"زيزي\" \"زيلو\" بشأن قلقه على \"فانيسا\". وفي المزرعة، تُعدّ \"غرا\" خططًا مميّزة لعيد الحبّ، فيما تعزف \"بولا فيرنانديز\" الموسيقى مع \"زيزي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTJcVOC4huXc402x8ZcJRzpsk4OCJd-iFB4uarnXVheBhFRTU4_tDIna9238tBoAlZGunQeaMuqFY_9xMDa8Ze_gRcS7_w8xnQrf79CwupCCbZNTiiZ04_ap.jpg?r=2c1",
+     "url": "https://www.netflix.com/watch/81416249",
+     "duration_sec": 2088,
+     "air_date": "2021-12-09"
+    },
+    {
+     "number": 5,
+     "id": "81416250",
+     "title": "قلبان وماض واحد",
+     "description": "يتذكّر \"زيزي\" فترة عصيبة في مسيرته المهنية ويركز اهتمامه على الحاضر والمستقبل. وفي استوديو التسجيل، تبدأ ملامح الألبوم الغنائي بالتبلور.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABexlYtuFUoyRkzPe6O-e7p8u02VNG4aCGUnPgUN3hdW6KC5NwGM-R6spVp-h0bWhEaVZDol888gzXPNpscyNNygVCAM8wsZJh6v9vNH89c9mK3f5IC9WUtbR.jpg?r=ee0",
+     "url": "https://www.netflix.com/watch/81416250",
+     "duration_sec": 2561,
+     "air_date": "2021-12-09"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:01:28+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "زيزي دي كماهغو"
+  },
+  {
+   "name": "وانيسا كماهغو"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:37:04+00:00"
 }

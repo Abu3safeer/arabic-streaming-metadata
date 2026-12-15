@@ -1,55 +1,183 @@
 {
-  "platform": "NF",
-  "id": "82755552",
-  "url": "https://www.netflix.com/sa/title/82755552",
-  "type": "series",
-  "title": {
-    "ar": "مهمة في المجمع السكني",
-    "en": "The Apartment Job"
-  },
-  "description": {
-    "ar": "لحاجته الماسة إلى المال، يتعاون زعيم عصابة سابق مع محامية طموحة لسرقة صندوق الاحتياطي الخاص بمجمع سكني... ولكنهما يكشفان عن عمليات فسادٍ مستشرٍ.",
-    "en": "Desperate for cash, a former gang boss teams up with an aspiring lawyer to steal an apartment complex's reserve fund — only to uncover deep corruption."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcSA3dfxUqq4FMQtfUQ-RURoesl9cvM462WUSsRc_yH6YE8T1FfqblXEKW2wnCaPSqy9HbX9k5q385VuMJlkNr7a_jmMW0M5sg6xlGa3QDnNpw3mRtp310Y6-c5TrIMz7W544Q.jpg?r=19e",
-  "backdrop": null,
-  "year": 2026,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "82755552",
+ "url": "https://www.netflix.com/sa/title/82755552",
+ "type": "series",
+ "title": {
+  "ar": "مهمة في المجمع السكني",
+  "en": "The Apartment Job"
+ },
+ "description": {
+  "ar": "لحاجته الماسة إلى المال، يتعاون زعيم عصابة سابق مع محامية طموحة لسرقة صندوق الاحتياطي الخاص بمجمع سكني... ولكنهما يكشفان عن عمليات فسادٍ مستشرٍ.",
+  "en": "Desperate for cash, a former gang boss teams up with an aspiring lawyer to steal an apartment complex's reserve fund — only to uncover deep corruption."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcSA3dfxUqq4FMQtfUQ-RURoesl9cvM462WUSsRc_yH6YE8T1FfqblXEKW2wnCaPSqy9HbX9k5q385VuMJlkNr7a_jmMW0M5sg6xlGa3QDnNpw3mRtp310Y6-c5TrIMz7W544Q.jpg?r=19e",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQIQRsQe6TmWIpe0g4Ty8I5YTo8C3JlkIR0tYyOXZVClha5lGoSWmLQ4qpcLtoW1O1egZjHWF2bRQZAvSpj3lGORSszo1C8DFhr2.jpg?r=cdc",
+ "year": 2026,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 12,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "82755553",
+   "title": "مسلسل محدود",
+   "episodes": [
     {
-      "name": "جي سونغ"
+     "number": 1,
+     "id": "82755602",
+     "title": "حلقة 1",
+     "description": "في محاولاته المستميتة لجمع ثروة، يجرّب \"بارك هاي كانغ\" كل حيلة ممكنة. لكن عندما يفشل في الوصول إلى مبتغاه، تقوده معلومة سرّية إلى مجمع سكني.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYaqQI9qJWTB5VKfUYSOMxAEpIOpz_aY-qn_nMKOWrHQgrcGcJ-ci6ZrSCySGUwQkhHLhtdHEryDAfyVZos1LSq5d7ZR0gUEH9vGs7shp0KL94XR9_-ncTUk.jpg?r=1d9",
+     "url": "https://www.netflix.com/watch/82755602",
+     "duration_sec": 3822,
+     "air_date": "2026-07-11"
     },
     {
-      "name": "ها يون كيونغ"
+     "number": 2,
+     "id": "82755603",
+     "title": "حلقة 2",
+     "description": "بعد اكتشافه للثروة المخبأة في صندوق ودائع المجمع السكني، يخطط \"هاي كانغ\" لسرقته، لكن عليه أولًا أن ينجح بطريقة ما في الفوز بالانتخابات للانضمام إلى اتحاد الملاك.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQnIvjU4htwQSMRxKzEIQeHiXHtSAn-iqNh7jmAmr8xOE4lowCC3h147G7y4m8WfcABRf8vPhSvFXkGCvlZ5iXBrBGaJGruarm7KXPtekP9seQEKdI0PQ9gA.jpg?r=b0e",
+     "url": "https://www.netflix.com/watch/82755603",
+     "duration_sec": 3704,
+     "air_date": "2026-07-12"
     },
     {
-      "name": "بارك بيونغ إيون"
+     "number": 3,
+     "id": "82755604",
+     "title": "حلقة 3",
+     "description": "يخوض \"هاي كانغ\" انتخابات شرسة ومتقاربة. وبينما يحاول خصم متطفل استمالة الناخبين، يقتنص هو فرصة فريدة لكسب ثقة السكان.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXO8nUllUgjnc9x-Ko7DjJ0lsBYNrYGCpGnni49euC6FTD2MDt0tGb7dflxvkkoxSgzTW7dxoWqzfEWsEAOkDIhvlbPaG0FHsMQdKmzMx0QuzrGbXSBVPwLc.jpg?r=81d",
+     "url": "https://www.netflix.com/watch/82755604",
+     "duration_sec": 3862,
+     "air_date": "2026-07-18"
     },
     {
-      "name": "مون سو ري"
+     "number": 4,
+     "id": "82755605",
+     "title": "حلقة 4",
+     "description": "بعد فوزه بالانتخابات، يطمح \"هاي كانغ\" للرئاسة. لكن مع انكشاف ماضيه كعضو في عصابة إجرامية، يصبح مشروع مدخل المترو الجديد طوق نجاته الوحيد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeb4vTMf_7nJxBgZg5QB0wl38-zjsnzr8kkmYosRTcvhaFsfjCntdXeZEP7b4x0bht6s95Dj6mBbIPprpywRwVeE3BVk77gq5Yv6pa61sDzUtAjrL4cnERI5.jpg?r=ad7",
+     "url": "https://www.netflix.com/watch/82755605",
+     "duration_sec": 3717,
+     "air_date": "2026-07-19"
     },
     {
-      "name": "كيم ون هي"
+     "number": 5,
+     "id": "82755606",
+     "title": "حلقة 5",
+     "description": "بعد أن بلغ هدفه أخيرًا، يستعدّ \"هاي كانغ\" للاختفاء دون أثر. ولكن بمجرد توجهه إلى المصرف لاستلام أمواله، ينقلب كل شيء رأسًا على عقب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa9IhRa_kqJhBe_YsrYSK-f-SBUPZIjjPxTcJZB60stMbmtWiTlM_U0-e-9OPdnNcy_j3sR_CxiPAOEeeFnvMiIVjMIPLFvl682pZl4ptBQ2-zzue5I7vdUD.jpg?r=a01",
+     "url": "https://www.netflix.com/watch/82755606",
+     "duration_sec": 3884,
+     "air_date": "2026-07-25"
     },
     {
-      "name": "جيونغ سون وون"
+     "number": 6,
+     "id": "82755607",
+     "title": "حلقة 6",
+     "description": "في حين يتتبع \"جانغ سوك جين\" كل خطواتهما عن كثب، يبذل \"هاي كانغ\" و\"كانغ ها ري\" قصارى جهدهما للحفاظ على سرّهما. وسرعان ما ينطلقان في مهمة للعثور على الأموال المفقودة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABev3ijavYR2EXzhZhdy8kRwwXuGQqzNE-vcEkOxaw5KZnJTrqiKGfXkVGkcoHqcAI_zdJqPn0WLbm1g4qEViqKAaLhUedG09gj6TVSi9kC1dpSAT2HajzCbW.jpg?r=db5",
+     "url": "https://www.netflix.com/watch/82755607",
+     "duration_sec": 3756,
+     "air_date": "2026-07-26"
     },
     {
-      "name": "هوانغ هي"
+     "number": 7,
+     "id": "82755608",
+     "title": "حلقة 7",
+     "description": "يرصد \"لي تشونغ وون\" كلّ تحركات \"هاي كانغ\"، بما في ذلك مساعيه لرفع رسوم الصيانة. وعلى صعيد آخر، تعاني \"ها ري\" من تأنيب الضمير جرّاء خداعها لشقيقتها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABarrmNDGdXub_k56L9hFTioq0nwAHvhrABDG1VrU3JSOTTFDhDoo6LCfPHFNsLhfx-9JQITMj_C1rfK6zf25ZKAociD4l0WlNHWeleDSKplF1yRShJv3Zdab.jpg?r=70d",
+     "url": "https://www.netflix.com/watch/82755608",
+     "duration_sec": 3727,
+     "air_date": "2026-08-01"
     },
     {
-      "name": "كيم كيو وون"
+     "number": 8,
+     "id": "82755609",
+     "title": "حلقة 8",
+     "description": "ينشب نزاع بين بعض الملّاك وقاطني الوحدات المؤجّرة بعد ضبط غرباء وهم يستخدمون السّاونا، ممّا يضطر \"هاي كانغ\" للبحث عن سبيل لرأب الصدع بين الطرفين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa-GQ_JJux3gyyG4tgMciPnBpbRmujUmKeRMLb9VPSwqOXtUDNaj9dOMt0AlqN5n9kVcrQizAfa4Fk44MGXpdw0g6G5nmAJV9ZRVspzmhIvTbrNGoDH-ncuo.jpg?r=c54",
+     "url": "https://www.netflix.com/watch/82755609",
+     "duration_sec": 4190,
+     "air_date": "2026-08-02"
     },
     {
-      "name": "كيم هان غيول"
+     "number": 9,
+     "id": "82755610",
+     "title": "حلقة 9",
+     "description": "يأمر \"تشونغ وون\" \"هاي كانغ\" بتسليم دفتر الحسابات، ممّا يضع شقيقة \"ها ري\" في خطر محدق. وحين يكشف \"هاي كانغ\" الحقيقة للأخيرة، تترنح من وقع الخيانة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaRA_ydma-NnSx7FJ6T2-tujgN1_HIQgNKB0Vg0ihKVfyXagBNsgtJI3M2CAPZAotGW_ISIwBA3aJ4LBZk_4uJjkaiYtLlZ7XCvnbA21HaR2WU_uFfUUUCy1.jpg?r=993",
+     "url": "https://www.netflix.com/watch/82755610",
+     "duration_sec": 3858,
+     "air_date": "2026-08-08"
+    },
+    {
+     "number": 10,
+     "id": "82755611",
+     "title": "حلقة 10",
+     "description": "تعتقل الشرطة \"هاي كانغ\" بعد اتهامه بسرقة صندوق احتياطي الإصلاحات، لكنّه يعود بهجوم استراتيجي مضادّ للانتقام من \"تشونغ وون\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfqNa-TBxbxy0ldQ7tWtSmuYVtstxnpkWIDzEIGjw0_i4S-nV0b7RswLx8wDUoveHIIxf99hjNL1QSejN3Asbdj3RgR5U7OwbNdZBxbG4ZRst37Su6ZtUE5j.jpg?r=c96",
+     "url": "https://www.netflix.com/watch/82755611",
+     "duration_sec": 4254,
+     "air_date": "2026-08-09"
+    },
+    {
+     "number": 11,
+     "id": "82755612",
+     "title": "حلقة 11",
+     "description": "بعد المأساة التي ألمّت به، يعمد \"هاي كانغ\" إلى الإطاحة بـ\"تشونغ وون\" الذي يمضي قدمًا في مشروعه الجديد، وينضم إلى \"سوك جين\" لكشف الأموال المختلسة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQjMgwYBegbUCnT2fUyXbfsFyo7h5DBohPw1jMUkzjkXzZJPJ6ranSz5s3NxNMK1LpQXbfy0PQ_xRgFHtaxtA-jUKTKoTGhb1ARVmrm6xk1ZkfN8ACoKRpe7.jpg?r=152",
+     "url": "https://www.netflix.com/watch/82755612",
+     "duration_sec": 4171,
+     "air_date": "2026-08-15"
+    },
+    {
+     "number": 12,
+     "id": "82755613",
+     "title": "حلقة 12",
+     "description": "على الرغم من الانتكاسات، يشرع \"هاي كانغ\" في تنفيذ مهمته الأخيرة للإطاحة بـ\"تشونغ وون\" بشكل نهائي. فهل ستتحقق العدالة أخيرًا في المجمع السكني؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWUhjAsTfwJK0Rhpq10mfa3Kit9Fvi4NVsjMaf21LUYWdAJbDd_EyOrePrvip_L8Xyzdt1nVPxxsMDu5oLAnB0BH5ibEtF-teeCT6HjPhqMVNsN_BlTW3y-y.jpg?r=aa1",
+     "url": "https://www.netflix.com/watch/82755613",
+     "duration_sec": 3828,
+     "air_date": "2026-08-16"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:55:04+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "جي سونغ"
+  },
+  {
+   "name": "ها يون كيونغ"
+  },
+  {
+   "name": "بارك بيونغ إيون"
+  },
+  {
+   "name": "مون سو ري"
+  },
+  {
+   "name": "كيم ون هي"
+  },
+  {
+   "name": "جيونغ سون وون"
+  },
+  {
+   "name": "هوانغ هي"
+  },
+  {
+   "name": "كيم كيو وون"
+  },
+  {
+   "name": "كيم هان غيول"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:34:28+00:00"
 }

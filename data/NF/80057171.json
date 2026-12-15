@@ -1,40 +1,282 @@
 {
- "platform": "NF",
- "id": "80057171",
- "url": "https://www.netflix.com/sa/title/80057171",
- "type": "series",
- "title": {
-  "ar": "لونا بتونيا",
-  "en": "Luna Petunia"
- },
- "description": {
-  "ar": "تدخل \"لونا بيتونيا\" المحبة للمرح بمساعدة صندوق ألعابها السحري عالم \"أمازيا\" الرائع، حيث بانتظاركم المغامرات الشيقة والصداقات والمعرفة.",
-  "en": "With help from her magic toy chest, fun-loving Luna Petunia enters the fantastic land of Amazia, where adventures, friendship and learning await."
- },
- "poster": null,
- "backdrop": null,
- "year": 2017,
- "genres": [
-  "أطفال"
- ],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
- "cast": [
-  {
-   "name": "سيارا أليكسيس"
+  "platform": "NF",
+  "id": "80057171",
+  "url": "https://www.netflix.com/sa/title/80057171",
+  "type": "series",
+  "title": {
+    "ar": "لونا بتونيا",
+    "en": "Luna Petunia"
   },
-  {
-   "name": "كاتي غريفن"
+  "description": {
+    "ar": "تدخل \"لونا بيتونيا\" المحبة للمرح بمساعدة صندوق ألعابها السحري عالم \"أمازيا\" الرائع، حيث بانتظاركم المغامرات الشيقة والصداقات والمعرفة.",
+    "en": "With help from her magic toy chest, fun-loving Luna Petunia enters the fantastic land of Amazia, where adventures, friendship and learning await."
   },
-  {
-   "name": "كوري دوران"
-  },
-  {
-   "name": "جوناه واينبرغ"
-  }
- ],
- "crew": [],
- "source": "netflix-web+graphql",
- "fetched_at": "2026-12-15T07:54:39+00:00"
+  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRI9QNu4O1e_InWAh8bC88RtPgKZA0xLCaDjukQJlrarO6oQk_dOadIzs2Xgi6i5FsBPpJlKXwSpo7VQh7uC0to5cMoc-HyDtVEr-cgdC7Cctd0ZDYZUmvr_U-aHnTyIP_yBbw.jpg?r=ca2",
+  "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXmuHodKsH7pFRW0JI7GJB1bpscLuY8jKcGoe-XX4UES4WtQTwQNSqs1mg2yF1a59fProN6DdfFHKIdnJRevzgoIGkmU8TwOpOnS.jpg?r=8cc",
+  "year": 2016,
+  "genres": [
+    "أطفال"
+  ],
+  "seasons_count": 3,
+  "episodes_count": 22,
+  "seasons": [
+    {
+      "number": 1,
+      "id": "80057393",
+      "title": "موسم 1",
+      "episodes": [
+        {
+          "number": 1,
+          "id": "80057436",
+          "title": "قوس قزح أمازيا المذهل",
+          "description": "تحصل \"لونا\" في عيد ميلادها على صندوق ألعاب سحري يأخذها إلى عالم \"أمازيا\" الساحر ورفاقها الجدد المقربين \"بيبي\" و \"سامي\" و \"كاروو\".",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVRx98UPB35jWWnBGPGSgrDhwc4WjIlb7OnvkVwcMT-DDtu_iHU0hB3ewjfc_6TcxtyrAvPHzVJE5YOmCpk4gV-wVaLb42iCnygKi5l37qwLD4ZXh94ZGQVv.jpg?r=ee4",
+          "url": "https://www.netflix.com/watch/80057436",
+          "duration_sec": 1490,
+          "air_date": "2016-12-09"
+        },
+        {
+          "number": 2,
+          "id": "80057428",
+          "title": "ألفازلينغ / هذا هو الطهو",
+          "description": "تجتمع \"لونا\" ورفاقها للعثور على ثلاثة من طيور \"الفازلينغ\" الضائعة، وتختبر مهارات القيادة لديها بينما تنوب عن شيف \"زيستو\".",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcGqLD3YMroXSM9YHOsqMZynj6faQAgLTOxdto08PiBnd3z36PsEAdZRVhP_thZlZ-BCt8C2Qvjclb8p5HMTW9uWaPcC6P1NY4il63jLvyn0uK4M5YGStdlJ.jpg?r=f05",
+          "url": "https://www.netflix.com/watch/80057428",
+          "duration_sec": 1434,
+          "air_date": "2016-12-09"
+        },
+        {
+          "number": 3,
+          "id": "80057430",
+          "title": "بركان شكس / عرض خيال الظل",
+          "description": "يرفض البركان الغاضب \"أشتون\" أن يفجر الألعاب النارية، لذا تحاول \"لونا\" أن تبهجه، كما تلعب دور المفتش بعد اختفاء ظلال رفاقها الثلاثة.",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb7XWmD0lHEKmsF5WIIEFiooBntM5kt32FEiTA0vLr2Ty86ofwdjDE3gGweIcpTWrQGjr9ZDth87LBC3A5xsaVZR4xRHwjFccMkufH4cBJf29iliWdHiAGfv.jpg?r=6a0",
+          "url": "https://www.netflix.com/watch/80057430",
+          "duration_sec": 1437,
+          "air_date": "2016-12-09"
+        },
+        {
+          "number": 4,
+          "id": "80057429",
+          "title": "غبار الشمس / عاصفة الفشار",
+          "description": "تعرض \"لونا\" تنظيف نجوم \"أمازيا\" التي يعلوها التراب، ترى هل تتمكن وحدها من استعادة بريقها؟ كما تساعد \"سامي\" في قهر خوفه من عواصف الفشار.",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABern-b3gUNy5aEgsCzZ92wZvMTbDD1xaFw_SLPqSc4UQ1yYC9H61ISZCCgn_wBZawJTRDv_9AdEqRrLieUwMHGibbaIuyp5KECMXsvvlSLlOjKGaDEYUU9HN.jpg?r=c7b",
+          "url": "https://www.netflix.com/watch/80057429",
+          "duration_sec": 1437,
+          "air_date": "2016-12-09"
+        },
+        {
+          "number": 5,
+          "id": "80057434",
+          "title": "الملكة البلورية / فرس البحر البطل",
+          "description": "في حفل الترحيب بالملكة، تتصرف \"لونا\" بناءً على افتراضات خاطئة لتعم الفوضى. وتقود حملة إنقاذ عندما تفقد \"بيبي\" السيطرة على فرس البحر.",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR2hJmX6kG1H5Nzh8ePHFAdCuerz3OjQ3do3UQ-AMNmHJk80eA2lZQBrOTvFxBie0nM3opb10z2aEKJR1oW4oHSau0MIIQqu13pXVaU0fgewx-xI8MGvNXeO.jpg?r=11e",
+          "url": "https://www.netflix.com/watch/80057434",
+          "duration_sec": 1438,
+          "air_date": "2016-12-09"
+        },
+        {
+          "number": 6,
+          "id": "80057435",
+          "title": "الأرض المفقودة / بريق",
+          "description": "يعلق الفريق في \"الأرض الضائعة\" بعد إلقاء الساحر \"ملفين\" تعويذة دون علمهم. وتجرب \"زوم شاين\" حيلة خطرة بعد أن استفزها ابن عمها المتغطرس.",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRxFynegCLgq5VqJEvEJGuLCTuRqvCWQemcl-QuSZtHFwT2Z6MsfTog2Qgdgcsluj2emDY6HJdQXSzy2x2MAM-x3J7NOOtm8aKk6h6pzwX781e_c9HqE8u5U.jpg?r=9dd",
+          "url": "https://www.netflix.com/watch/80057435",
+          "duration_sec": 1438,
+          "air_date": "2016-12-09"
+        },
+        {
+          "number": 7,
+          "id": "80057432",
+          "title": "العرض يجب أن يستمر/ مطاردة القطار",
+          "description": "يصطف رفاق \"أمازيا\" للعمل بروح الفريق وإقامة استعراض للملكة، وعندما يفقد \"كاروو\" المشوش السيطرة على قطار \"سامي\"، يهرع طاقم خاص لنجدتهم.",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaYRC-C6O_fmY1ATb2EIMrQ_UcR-Ykd48JMlkfOcBaDpEKRQvKkNszeBYD4SY3A-xM8ySjyLgpXdmlbwfz-eVbcP8iHHHmxllq9Xb_sIlHLR3-sbCf8Is74z.jpg?r=430",
+          "url": "https://www.netflix.com/watch/80057432",
+          "duration_sec": 1437,
+          "air_date": "2016-12-09"
+        },
+        {
+          "number": 8,
+          "id": "80057433",
+          "title": "بئر الأمنيات / يوم الرسم",
+          "description": "يتسبب \"كاروو\" في انفجار بئر الأمنيات، لكن \"لونا\" تضع خطة لإصلاحه. ويكتئب \"كاروو\" في يوم الرسم حتى يريه رفاقه كيف يحول الفن إلى متعة.",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXKvBM8B38vlOtUzt0YvQaun4vkeTLQz21ALO1QoGWsdoS_YxxOSSRNyed7SKP5Dgu_az9EiZT6rzCmJxJdxYFjG9g5FUQg1rsOomaC3UX0mVTRAN8OvDBWD.jpg?r=137",
+          "url": "https://www.netflix.com/watch/80057433",
+          "duration_sec": 1437,
+          "air_date": "2016-12-09"
+        },
+        {
+          "number": 9,
+          "id": "80057431",
+          "title": "اخلع حذاء الرقص / قارب الأحلام",
+          "description": "ليكف \"سامي\" عن خجله، تمنحه \"بيبي\" حذاءً سحريًا لتشجعه على الرقص، أهذا ما يحتاجه؟ وتُبحر \"لونا\" في رحلة مع الرفاق بعد أن جافاها النوم.",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWt5ka31lL-UKW3xOQ59YIH23iXcZvGp0knyA2TrDLj6mETPjn7mc9D6HQmgw7OWFPtC5DIyzVLc7NuvKUT4SC3OBvaW1IX4AYIARkTTnM4bUoI-FURi7Gv4.jpg?r=eba",
+          "url": "https://www.netflix.com/watch/80057431",
+          "duration_sec": 1437,
+          "air_date": "2016-12-09"
+        },
+        {
+          "number": 10,
+          "id": "80057437",
+          "title": "جدة سامي / مزيج \"ملفين\" السحريّ",
+          "description": "يساعد الفريق \"سامي\" في الترحيب بجدته الهادئة أثناء زيارتها لـ \"أمازيا\". ويتعين على الرفاق إقناع \"ملفين\" بقبول مساعدتهم بعد فشل سحره.",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRTPXodtFkfrB4UPA6at2BU0aG6K5Fik9b9L5yI6cY1KvWPbaCuQWdeVxBTQIYKv1Oxcj6AkjAutTKfPD68975LORtPhgd1xw87J5IbPvpx3Nr3PMWz679es.jpg?r=76b",
+          "url": "https://www.netflix.com/watch/80057437",
+          "duration_sec": 1438,
+          "air_date": "2016-12-09"
+        },
+        {
+          "number": 11,
+          "id": "80057438",
+          "title": "أيام مرح سعيدة",
+          "description": "تعرف \"لونا\" كل شيء عن أيام المرح في \"أمازيا\"، لكن هل تتمكن من إنقاذ العيد بعد أن خرقت قاعدة \"جولي كلوز\" وتسببت في اختفاء هدايا الرفاق؟",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdI1a55UR3BGqARfSXUQ2Jfq5Ps6zoJpaWBRGDOAe08Uut_mQwu_4Htht9iTWX6YMrcJV5HarGgQC8JLwhNNPFJw0ZdEdI79Wo-3Wu-GEmAo9rPI9H0M9P0u.jpg?r=d31",
+          "url": "https://www.netflix.com/watch/80057438",
+          "duration_sec": 1450,
+          "air_date": "2016-12-09"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "id": "80057439",
+      "title": "موسم 2",
+      "episodes": [
+        {
+          "number": 1,
+          "id": "80057394",
+          "title": "القلعة المخيفة / جيمهينج",
+          "description": "تتلقى \"لونا\" والرفاق درسًا قيمًا في استضافة الحفلات أثناء المبيت داخل قلعة، ويفكر الرفاق بشكل مبدع في حل لانقطاع الكهرباء في \"جيمهينج\".",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRMkm6yUhgFRdmnV-QIaoERQy1sYWoVh3MiBoE59ZU7kEH9HjucN-fFEtxJcNKB-q42hztrqPwKXj5dWHB5TFQZYCg1Piec6kMMcRGBLPesEcjCjfHy5rR1h.jpg?r=567",
+          "url": "https://www.netflix.com/watch/80057394",
+          "duration_sec": 1438,
+          "air_date": "2017-07-07"
+        },
+        {
+          "number": 2,
+          "id": "80057395",
+          "title": "الملكة لونا / غائم مع احتمال تساقط بالونات",
+          "description": "تحلّ الكارثة عندما تحلّ \"لونا\" محلّ \"كريستا\" في القلعة وتُهمِل واجباتها الملكية، بينما يهرع الرفاق لإيقاف \"أشتون\" عن تملّك البالونات.",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWaO9JJCqSwfbQKs2fivFW2uazryLMfzRfzz99-niaiVzVToazpNMnTXOwaQnfzI4Z_V8Q9zNiLWytfEF7b8orMHz_cttJ1tV0n7uwIWitUFZghBKTnCfpf-.jpg?r=13c",
+          "url": "https://www.netflix.com/watch/80057395",
+          "duration_sec": 1438,
+          "air_date": "2017-07-07"
+        },
+        {
+          "number": 3,
+          "id": "80057396",
+          "title": "النزهة الكاملة المتكاملة / الفقاعات الزرقاء السيئة",
+          "description": "عندما تُحبَط خطط \"بيبي\" للتنزه، تُريها \"لونا\" طرقًا أخرى للاستمتاع، ويساعد الرفاق \"بيبي\" المريضة في إيجاد علاج \"للفقاعات السيئة\".",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfKJbZRJmJlhfjXdASxCk4Au6NDp6JNn2_BvwQq0VlNH7qjJ0hxtCEwa7yVUhNA8VWAyPDMXh4nbaiJLPvdqwUqUhQaeIzuan6Y3HGgkXM1n_J_rirmhA7w9.jpg?r=527",
+          "url": "https://www.netflix.com/watch/80057396",
+          "duration_sec": 1438,
+          "air_date": "2017-07-07"
+        },
+        {
+          "number": 4,
+          "id": "80057397",
+          "title": "كروو العظيم الجبّار / فيلينوكيو",
+          "description": "يسحر \"ملفين\" \"كاروو\" ليشعر بالأهمية بدلًا من الحزن يوم عيد ميلاده، وتتحول حكايات \"فيللينو\" الكاذبة إلى مشكلة ذيل طويل في مهرجان الفطائر.",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQdpZScdjVYQiXwmPVnDEB24uHprqlYsPfPMSomK-6iTT0Q0X291pGX8FcJuxhiHBwxHIuzVmVsM7pcKFrIHxpTn3w0qTszmS01QZWBacwBIG2NMcIk2Swy4.jpg?r=704",
+          "url": "https://www.netflix.com/watch/80057397",
+          "duration_sec": 1438,
+          "air_date": "2017-07-07"
+        },
+        {
+          "number": 5,
+          "id": "80057398",
+          "title": "إضاءة! تصوير! (سامي)! / موقف صعب",
+          "description": "يتلقّى \"سامي\" درسًا في العمل الجماعي أثناء توجيه أصدقائه في الفيلم، وعندما يسيء \"سامي\" استخدام العصا السحرية، يعلق \"كاروو\" داخل قبعته.",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABe-6jX-WOEAecUgnSm5EEkBJp5e3-fjnD4YJPG1LfFxUGtkRMRQIFSENBDo203xL6vqOguPrZNHC238T_-mZOgIBJYau6QXG3eOh4Ph1J733FMq65tgExATH.jpg?r=2ed",
+          "url": "https://www.netflix.com/watch/80057398",
+          "duration_sec": 1438,
+          "air_date": "2017-07-07"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "id": "80189349",
+      "title": "موسم 3",
+      "episodes": [
+        {
+          "number": 1,
+          "id": "80057500",
+          "title": "التمدد الكبير / تعلم الطيران",
+          "description": "يساعد الأصدقاء \"سامي\" على تقبّل شكله الجديد بعد تعرضه للتمدّد، بينما يشارك الرفاق في تعليم رضيع خفاش خجول كيفية الطيران.",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdyA-GU7a_i_V9oa8aG1gnJoXbGSDeW6_gkxM3ifia4jWWe1jDY5OMJO9DvUfgK5sa6yrNsPNZ2wouWI8MFLDhjYl3YSadmRk584-FO7SW8SlvV4zYMDiC0W.jpg?r=104",
+          "url": "https://www.netflix.com/watch/80057500",
+          "duration_sec": 1438,
+          "air_date": "2017-11-17"
+        },
+        {
+          "number": 2,
+          "id": "80057399",
+          "title": "ليل روي / كيف تنمو حديقتك",
+          "description": "عندما يفقد \"كاروو\" المُشتت الذهن \"ليل روي\" داخل متاهة، يهرع الرفاق لإيجاده، كما يواجه الأصدقاء قرارًا صعبًا بعد إغارة لص على حديقتهم.",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ5JZTJjHBLf5mbNvJJEoz2B5mvhyGhkcgm4tupT_PIldxysxw8HhuTcjd3Mn4xZLkfFshf6Imh0N7qlVVICQv1T7eA9w6QhgeqEWXoiIUgK-yLFXet05B0K.jpg?r=c6b",
+          "url": "https://www.netflix.com/watch/80057399",
+          "duration_sec": 1440,
+          "air_date": "2017-11-17"
+        },
+        {
+          "number": 3,
+          "id": "80057501",
+          "title": "القوة الخارقة / اللعبة المثالية",
+          "description": "يتعين على \"كاروو\" أن يتعلم الرقة بعد حصوله على القوة الخارقة الخاصة بـ\"دوني\"، كما يحتاج لمساعده أصدقائه بعد كسره لعبة \"ليل روي\" المميزة.",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX8WWPmfVKtSpt0C-MuCUOyp9Q3lnL5DALJGyUtECJ8R95pxZ9MF_EhPj8wz3wi9WzhYqNIO4rna1dLUUDXsOTtvPQAG-Cj08HgITMo1slCBH6m9UV9DJI-D.jpg?r=654",
+          "url": "https://www.netflix.com/watch/80057501",
+          "duration_sec": 1438,
+          "air_date": "2017-11-17"
+        },
+        {
+          "number": 4,
+          "id": "80057503",
+          "title": "يوم لونا / المبيت الكبير",
+          "description": "يفزع أصدقاء \"لونا\" حين يواجه حفل \"يوم لونا\" الكبير بعض العقبات، ويتسلّق الرفاق عاليًا لمشاهدة نيزك ضخم في وقت متأخر، لكن \"كروو\" يغفو.",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUWSbBdNao7SAMqWh0INkg7OpmR4yw_2zj6o4BqawrBVs6eNn_6P3KMK2IL3pVA7d6opO26kyGTVx0YBCN_ZJgoZyXj9QGhPtCui3xkPZ_-lJISrfBYdcbF7.jpg?r=ae4",
+          "url": "https://www.netflix.com/watch/80057503",
+          "duration_sec": 1438,
+          "air_date": "2017-11-17"
+        },
+        {
+          "number": 5,
+          "id": "80057502",
+          "title": "أزهار برية / كرة اليرقة",
+          "description": "تقطف \"لونا\" زهرة نادرة دون استئذان، مسببة جلبة في \"الأدغال الهلامية\"، وتكافح \"لونا\" في تعلّم \"كرة اليرقة\"، لكن يقدّم أصدقاؤها يد المساعدة.",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZuHLUlC80xu2WWeU7wa5O64DqoJL86KC9sdyqoBtjPUwcQVHVj6owwjgnUWvlFkqOVVXyLMLaES3TyxLK3lSEd63UFTcNDi_k01TRrTxDR7UjVEnamSiUpB.jpg?r=a1d",
+          "url": "https://www.netflix.com/watch/80057502",
+          "duration_sec": 1438,
+          "air_date": "2017-11-17"
+        },
+        {
+          "number": 6,
+          "id": "80057504",
+          "title": "كنز أمازيا",
+          "description": "تذهب \"لونا\" والرفاق في رحلة بحث عن كنز \"أمازيا\" المفقود، حيث يتبعون الخيوط ويحلّون الألغاز للكشف عن السر والتعرّف على صديق جديد.",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZXeJE7KIqTEv5JHJTih6PW3uqp3om7PzUZqY37fnOWDzCUb0kLI68vFiy2PjoN4WslcUJiQ8D9eQbDb8FkmU4hnRDTDwI-BGZLaO78JhXNvmz_6PwafattN.jpg?r=52d",
+          "url": "https://www.netflix.com/watch/80057504",
+          "duration_sec": 1450,
+          "air_date": "2017-11-17"
+        }
+      ]
+    }
+  ],
+  "cast": [
+    {
+      "name": "سيارا أليكسيس"
+    },
+    {
+      "name": "كاتي غريفن"
+    },
+    {
+      "name": "كوري دوران"
+    },
+    {
+      "name": "جوناه واينبرغ"
+    }
+  ],
+  "crew": [],
+  "source": "netflix-web+graphql",
+  "fetched_at": "2026-12-15T13:34:25+00:00"
 }

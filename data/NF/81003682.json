@@ -1,43 +1,318 @@
 {
-  "platform": "NF",
-  "id": "81003682",
-  "url": "https://www.netflix.com/sa/title/81003682",
-  "type": "series",
-  "title": {
-    "ar": "تلفزيون الفضائيين",
-    "en": "Alien TV"
-  },
-  "description": {
-    "ar": "يسافر المراسلون الفضائيون \"إيكزبي\" و\"بيكزبي\" و\"سكوي\" إلى كوكب لطيف ولكنه غريب يُدعى \"الأرض\"، حيث يحاولون فهم البشر وهواياتهم.",
-    "en": "Alien reporters Ixbee, Pixbee and Squee travel to a lovely but odd planet called Earth, where they attempt to make sense of humans and their hobbies."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdO1M4og3IWs_qAIyE21fqShGtqOG46yUNIQcORi7MRTmJQnjcEPjJYi_Euo1DYGhH7TVF8Adln81Dhsme-tjsZzu-qFmTHaxhgBurLzoVhBjldWkKUbQGiwXK92zgQxMm09dQ.jpg?r=246",
-  "backdrop": null,
-  "year": 2021,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "81003682",
+ "url": "https://www.netflix.com/sa/title/81003682",
+ "type": "series",
+ "title": {
+  "ar": "تلفزيون الفضائيين",
+  "en": "Alien TV"
+ },
+ "description": {
+  "ar": "يسافر المراسلون الفضائيون \"إيكزبي\" و\"بيكزبي\" و\"سكوي\" إلى كوكب لطيف ولكنه غريب يُدعى \"الأرض\"، حيث يحاولون فهم البشر وهواياتهم.",
+  "en": "Alien reporters Ixbee, Pixbee and Squee travel to a lovely but odd planet called Earth, where they attempt to make sense of humans and their hobbies."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdO1M4og3IWs_qAIyE21fqShGtqOG46yUNIQcORi7MRTmJQnjcEPjJYi_Euo1DYGhH7TVF8Adln81Dhsme-tjsZzu-qFmTHaxhgBurLzoVhBjldWkKUbQGiwXK92zgQxMm09dQ.jpg?r=246",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYiuukB5S4NROu3xh7rtK37HJXYXBKv4CCyjNpdjnmrnmh0JvtFOC8YyjvZ50hGsg2urr73N3V0IsNtf5B7WqTjeuhNF7y5doJu7.jpg?r=383",
+ "year": 2020,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": 2,
+ "episodes_count": 26,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81027002",
+   "title": "موسم 1",
+   "episodes": [
     {
-      "name": "روب تينكلر"
+     "number": 1,
+     "id": "81094192",
+     "title": "الدراجة \\ الجمباز \\ التخييم",
+     "description": "يجرّب \"إيكزبي\" و\"بيكزبي\" و\"سكوي\" ثلاثة أنشطة بشرية خطيرة، وهي ركوب الدرّاجة والجمباز والتخييم... وبالمناسبة، ليس من السهل أن تكون فضائيًّا!",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbwBPB-6sdMeX0NQLL9rSvyl65q9hv01lWE65EkdQqc0ucgy0z0gelq1-wD3E5KhSm358OYwlhkoa9dGCW5gEjog9PiiSMAagEJpsZs_OS6w79k3jqMiQRVk.jpg?r=d37",
+     "url": "https://www.netflix.com/watch/81094192",
+     "duration_sec": 1446,
+     "air_date": "2020-08-21"
     },
     {
-      "name": "جولي ليميو"
+     "number": 2,
+     "id": "81094197",
+     "title": "الملعب \\ الفنّ \\ العلكة",
+     "description": "يبحث الفضائيون الشجعان عن المتعة في ساحة للعب، ويحاولون فهم الفنّ، وتحيرهم تلك المادة القابلة للمضغ والتي تُسمّى \"علكة\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcFxGDyCbIBfoiIDZleE7MIGDN1mcPu3AzQLaKVIW8htqEo6IXMR3cZmBvHiBwvPos6rSTkZMpiwgy8ZBuAsSePa60iBXNckmDiZx5nl5CUFEx9MHBvMgIzj.jpg?r=475",
+     "url": "https://www.netflix.com/watch/81094197",
+     "duration_sec": 1446,
+     "air_date": "2020-08-21"
     },
     {
-      "name": "جون كليلاند"
+     "number": 3,
+     "id": "81094182",
+     "title": "الصالة الرياضية \\ عيد الميلاد \\ المطعم",
+     "description": "يُقوي المراسلون \"إيكزبي\" و\"بيكزبي\" و\"سكوي\" عضلات البطن في صالة لياقة بدنية، ويقتحمون حفل عيد ميلاد، ويستمتعون بعشاء شهي في مطعم. هنيئًا لكم!",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVc6zNGHsr4YsiGkmyHVgRWBv5GpeuczU9ZqWmSbE-FCwzyvF5Z4e31n0fK3TTtKOS6HccdJPmvouqpGcebI64bL2NjoLcWxFH428hAXgzA4h0bR4hVFvzFD.jpg?r=732",
+     "url": "https://www.netflix.com/watch/81094182",
+     "duration_sec": 1446,
+     "air_date": "2020-08-21"
     },
     {
-      "name": "كايل دولي"
+     "number": 4,
+     "id": "81094190",
+     "title": "حفل الشواء \\ المكتب \\ الهالووين",
+     "description": "يتفقّد المراسلون حفل شواء لذيذ، ويستكشفون لاحقًا مبنًى مكتبيًّا ممتعًا بشكل مدهش، ويعيشون السعادة الفوضوية في الهالووين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX1KXLMZbgGZsCP3BMmA6Iyww01ae6v3CDRJ6rDey03YwsZU5OanYbQlyjGqbcAJVj0FQ1RTADaDlkVC2feq6SPQ0xoZ_n1k9vE9UjGafGqWnllvGf-AFYHC.jpg?r=aa7",
+     "url": "https://www.netflix.com/watch/81094190",
+     "duration_sec": 1446,
+     "air_date": "2020-08-21"
     },
     {
-      "name": "روبرت ديغاس"
+     "number": 5,
+     "id": "81094195",
+     "title": "البيتزا \\ السحر \\ التنظيف",
+     "description": "ينطلق \"إيكزبي\" و\"بيكزبي\" و\"سكوي\" إلى مغامرة في مطعم بيتزا، ويؤدّون فقرات سحرية مذهلة، ويتعلّمون كيف ينظّف البشر الفوضى التي يُحدثونها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUQCxVpwwu_ORnis9FYKbKemY4fwbYaEGAHK0IrwyZa3cmBjM6A7gt0lPKn0cJh7WUENjVcBkZ85cBWubZA6zRsKvvJvyRo0T77-zox3-fSG_iZkNMjOjx_Y.jpg?r=055",
+     "url": "https://www.netflix.com/watch/81094195",
+     "duration_sec": 1446,
+     "air_date": "2020-08-21"
+    },
+    {
+     "number": 6,
+     "id": "81094198",
+     "title": "صالة الألعاب \\ الزلابية \\ الهدايا",
+     "description": "يحرز \"إيكزبي\" و\"بيكزبي\" و\"سكوي\" نتيجة مُرضية في صالة الألعاب. ولاحقًا، يلتهمون وليمة من الزلابية، ويبحثون عن الهدية المثالية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ3krNk7UWVTDUV4yPUVPj5fs_o4SCw-22iPnrLrAw826gzR6vcsv6b_KCQ5-nnUriY64RRf55mKS0tyyKS3u4CZm5XdMyqRLu8R8PfbrNy1MrgObzH6TY3j.jpg?r=c10",
+     "url": "https://www.netflix.com/watch/81094198",
+     "duration_sec": 1446,
+     "air_date": "2020-08-21"
+    },
+    {
+     "number": 7,
+     "id": "81094191",
+     "title": "ساحة الخردة \\ المنتجع الصحي \\ الحبّ",
+     "description": "يقضي الفضائيون وقتًا ممتعًا بجنون في ساحة خردة، ويراقبون البشر المستجمّين في منتجع صحّي، ويحاولون فهم ذلك الشيء الذي يُسمّى \"الحبّ\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ8UK9o2tScRfO0Y4eYJUdlRxDu72JS22_cgkeoqtmB4lpmNB2L0lpAs2NsIBj_cKi30wss18WkMAmuBKl0RTUqjvWje_XY8E7hzLMLDIh3dymqSlztj1PT-.jpg?r=b35",
+     "url": "https://www.netflix.com/watch/81094191",
+     "duration_sec": 1446,
+     "air_date": "2020-08-21"
+    },
+    {
+     "number": 8,
+     "id": "81094194",
+     "title": "السينما \\ روضة الأطفال \\ المرض",
+     "description": "أطفئوا الأنوار وأديروا الكاميرات وابدؤوا التصوير، فالفضائيون ذاهبون للسينما. ولاحقًا يستكشفون عجائب رياض الأطفال ويتعرفون على الشعور بالمرض.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfgosILNtkp2bHmZOFm0GkFjtCSS55ZSVT0FPhu6veFAujR57jkrxtl-jFq5lgaMAEnDwEIK7JQ3DObxjilQaWGrO4gi7YuXeOpEB6fmwX6x6oTLlrZcl80D.jpg?r=de7",
+     "url": "https://www.netflix.com/watch/81094194",
+     "duration_sec": 1446,
+     "air_date": "2020-08-21"
+    },
+    {
+     "number": 9,
+     "id": "81094193",
+     "title": "الأطفال \\ المتجر الكبير \\ الشاي",
+     "description": "تسبّب دمية ناطقة على شكل طفل ارتباكًا كبيرًا، وتَنتج عن ذهابهم إلى المتجر فوضًى عارمة، ويحظى الثلاثي ببعض الوقت لارتشاف الشاي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbqCltWKsMRGNUzSv-0HX3BwYjukMMQR05oJB0CnTZpBhBAgzH8kNnVWr5LZQJB9Zkrvpk2aN42vzipvfX0EyTSTpiiIfOYU-QLkoJ6d8Vh_cEiRR4tXuj8Y.jpg?r=493",
+     "url": "https://www.netflix.com/watch/81094193",
+     "duration_sec": 1446,
+     "air_date": "2020-08-21"
+    },
+    {
+     "number": 10,
+     "id": "81094200",
+     "title": "الزفاف \\ وحش لوخ نيس \\ كرة القدم",
+     "description": "مهلًا! مَن دعا هؤلاء الفضائيين؟ يقتحم \"إيكزبي\" و\"بيكزبي\" و\"سكوي\" حفل زفاف بلا دعوة، ويذهب ثلاثتهم أيضًا للصيد، ثم يلهون في ملعب كرة القدم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZjj_rkrZThURbPDjzIMyEcWdAFFpghujVMmdO_NBMJEw7luW_D2HJKG40EGFocRSsusSEyYzZFoya0iDkEeP0_ru51w8udk8VzvIeXFISL49c1dkLxzd8b8.jpg?r=1f5",
+     "url": "https://www.netflix.com/watch/81094200",
+     "duration_sec": 1446,
+     "air_date": "2020-08-21"
+    },
+    {
+     "number": 11,
+     "id": "81094201",
+     "title": "لوح التزلج \\ دمية العرض \\ البقاء على قيد الحياة",
+     "description": "يجرّب مستكشفو ما بين الكواكب ركوب لوح التزلج، ويحرّكون دمية عرض لإعادتها إلى مكان عرضها، ويتعلّمون كيفية البقاء على قيد الحياة في البرّية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfrnPCG980_M97U9tNA7VgiaIA-SJ64z5xzfpRKUw1CcFY9vwjBiBMf5uA3BjoRMqTbCYZd3DC4hM0qWKSkm8MjdVG1PsmsGvYfRxfc1t7v-yIHfvBGDIItI.jpg?r=ac5",
+     "url": "https://www.netflix.com/watch/81094201",
+     "duration_sec": 1446,
+     "air_date": "2020-08-21"
+    },
+    {
+     "number": 12,
+     "id": "81094199",
+     "title": "متجر الألعاب \\ المغسلة \\ اليوغا",
+     "description": "تنتظر الفضائيين متعة قد تخرج عن نطاق سيطرتهم أثناء جولتهم في متجر الألعاب، ويتفقّد \"إيكزبي\" و\"بيكزبي\" و\"سكوي\" مغسلة قبل تجريب اليوغا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXH0RzT4rI2N3judE0asLvuHKzdJqe6bAn5z7pt-uKEsxukPGJkt-WkCWJ1-lYjfrM8Vr_8oTswa6ZdAKgNH1Ndno7gGgmyMbFG4TXsZhBc_0FFhSSPEHiHr.jpg?r=d17",
+     "url": "https://www.netflix.com/watch/81094199",
+     "duration_sec": 1446,
+     "air_date": "2020-08-21"
+    },
+    {
+     "number": 13,
+     "id": "81094196",
+     "title": "بابا نويل \\ الكأس \\ مستحضرات التجميل",
+     "description": "من ذلك الرجل المبتهج ذو اللحية البيضاء والرنّة؟ سيحاول \"إيكزبي\" و\"بيكزبي\" و\"سكوي\" اكتشاف الأمر وتجربة هوكي الجليد، ثم يعبثون بأدوات المكياج.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeZEtDuaqXbjoZ7xNOVJbydwZLt8fl-IOByhyYyEV28nOnkzHRC4ixialDE0nPA4cOSnjKj_7t1bhYPyA4PJVgMvx64ZKhUIpoKH38e01AyOIfHJl1N-RGeM.jpg?r=d0d",
+     "url": "https://www.netflix.com/watch/81094196",
+     "duration_sec": 1446,
+     "air_date": "2020-08-21"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:31:14+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "81144144",
+   "title": "موسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81094202",
+     "title": "القطارات \\ صالون الحلاقة \\ قزم الحديقة",
+     "description": "لنصعد على متن القطار مع \"إيكزبي\" و\"بيكزبي\" و\"سكوي\" الذين يتعرّفون على ذلك الاختراع، ثم يتفقّدون صالون حلاقة، ويحاولون فهم فكرة قزم الحديقة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU9SrZrnylXJt8maX8BgBHWQ9JH5GX4buo1Mwh1ByK_0aqmDcMQmQiW_QSFgSOv_Jy3hbUb32c0EYF4ueOQ0wuXwbJNCGUMdkEOkmLoHg3VdcXSE-cAW06zS.jpg?r=c93",
+     "url": "https://www.netflix.com/watch/81094202",
+     "duration_sec": 1446,
+     "air_date": "2021-03-19"
+    },
+    {
+     "number": 2,
+     "id": "81094205",
+     "title": "متجر الزهور \\ الأزياء \\ الأسنان",
+     "description": "يستكشف الفضائيون الثلاثة متجر زهور زكيّة الرائحة، ويتعلّمون بعض الأمور عن الأزياء الراقية، ثم يزورون عيادة طبيب أسنان… فما هو انطباعهم؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTBhAJ1AcXeP4sSbbmg1I78Lk0h_DW-og367IoXMO6B2aS7cGlES1Vajx8yM08NbtHp3qM0ETm7LfemZzXB1Pqva5F7TtXL5JdhSXh157ye2lDLIzc-aOmiL.jpg?r=030",
+     "url": "https://www.netflix.com/watch/81094205",
+     "duration_sec": 1446,
+     "air_date": "2021-03-19"
+    },
+    {
+     "number": 3,
+     "id": "81094211",
+     "title": "حوض السباحة \\ حفل العشاء \\ التزلج",
+     "description": "مُرتدين أزياء القراصنة، يلعب الفضائيون في حوض السباحة. ولاحقًا، يستمتعون بحفل عشاء فاخر، ويستكشفون أحد منتجعات التزلج.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABahUeO56-mPvAaHBykFg8DT0-Tnfn-VM_W34TYbXSR1bcxEqJ3ZkBa8DEdNBk-sh4KhHaC4JYcz9ya0t2EW84gGogf1Y4Y3s-CoBAGwkQXEcC-AvfQ73qNYX.jpg?r=911",
+     "url": "https://www.netflix.com/watch/81094211",
+     "duration_sec": 1446,
+     "air_date": "2021-03-19"
+    },
+    {
+     "number": 4,
+     "id": "81094206",
+     "title": "متجر ألعاب المقالب \\ المناطق النائية \\ مركز الإطفاء",
+     "description": "طق طق، مَن الطارق؟ نحن \"إيكزبي\" و\"بيكزبي\" و\"سكوي\"! يمرح الثلاثي في متجر لألعاب المقالب ثم يزورون المناطق النائية ويرتدون ملابس رجال الإطفاء.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUm_pCcZEgZMZovQbUMABF8B0104v2s8fQUruveZCdgL1pTQE2wnYNPLFKPGwau1uGFc1Yt6tCLMTgVBv9tj9cgEM-3T4HkFt1Mv0vGBfMF-bGtX9RkuDFrV.jpg?r=0c2",
+     "url": "https://www.netflix.com/watch/81094206",
+     "duration_sec": 1446,
+     "air_date": "2021-03-19"
+    },
+    {
+     "number": 5,
+     "id": "81094204",
+     "title": "حفل الطفل المنتظر \\ مبيعات الفناء \\ حديقة الأسماك",
+     "description": "ما هو بالتحديد حفل الطفل المنتظر؟ هذا ما سيحاول الفضائيون \"إيكزبي\" و\"بيكزبي\" و\"سكوي\" معرفته، ويزورون أيضًا ساحة لمبيعات الفناء وحديقة أسماك.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUCH28XqArdrhmcKAAIcxhPVKTvrES3eveiMHU-mKpj6QIHrGXoiepdRm_xMiLzkvVxBa2-Cq_qrIPzBX5kmFHb9Y798ac6ZlHsKaty7VKhd-5YpEZ7GWePO.jpg?r=caf",
+     "url": "https://www.netflix.com/watch/81094204",
+     "duration_sec": 1446,
+     "air_date": "2021-03-19"
+    },
+    {
+     "number": 6,
+     "id": "81094212",
+     "title": "الرقص \\ الألعاب الدولية \\ التسوّق",
+     "description": "يحرّك الفضائيون أجسامهم بشكل إيقاعي أثناء استماعهم إلى الموسيقى، أي أنّهم يرقصون. ولاحقًا، يتعرّفون على المسابقات الرياضية والتسوّق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ0g18kFgfqNhggIqEpjZFL9gClFa-Q12ejnyGNq5xMnjhRAbx7zKlwgJrFgOGGmyU7yxEcVv-t0-pBAF2MfAyA78q8w-z4eNXv7BjPG5EPrnzD9OFYTkluW.jpg?r=4f8",
+     "url": "https://www.netflix.com/watch/81094212",
+     "duration_sec": 1446,
+     "air_date": "2021-03-19"
+    },
+    {
+     "number": 7,
+     "id": "81094207",
+     "title": "المدرسة \\ العطلة \\ المصارعة الحرّة",
+     "description": "يعود الفضائيون إلى المدرسة حيث يدركون أنه لا يزال أمامهم الكثير لتعلّمه. ولاحقًا، يزورون مستشفًى، ويجرّبون ممارسة المصارعة الحرّة المكسيكية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX2jdpyjYk6tnHYmcq5-SPznyy80fE7I_P9IbXBcgSbteOAgBTE9_vIilHftxJNzgObSsSqYAfqKedX7c1X27-GDcyEcatTlFxOu-uJKfu-SopEyt_NF3K1K.jpg?r=9fc",
+     "url": "https://www.netflix.com/watch/81094207",
+     "duration_sec": 1446,
+     "air_date": "2021-03-19"
+    },
+    {
+     "number": 8,
+     "id": "81094208",
+     "title": "السيارة \\ النوم \\ الغولف",
+     "description": "يحصل \"إيكزبي\" و\"بيكزبي\" و\"سكوي\" على درس مكثف في السيّارات، ويحاولون اكتساب عادات تُساعدهم على النوم، وتسديد الكرات ببراعة في ملعب غولف.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZTuFZuZDcIsU7wmaGFrlTBxVKzW8jF_IwzO14JL4d-Ze2steoDQu8SwLpN4J9FBj4yurKcwCYVOfu1PB4K2g4JDwcihtYLzAg3fL4QUtPswMP8JJyvZMzZv.jpg?r=01e",
+     "url": "https://www.netflix.com/watch/81094208",
+     "duration_sec": 1446,
+     "air_date": "2021-03-19"
+    },
+    {
+     "number": 9,
+     "id": "81094210",
+     "title": "الطائرة \\ الملاهي المائية \\ البريد",
+     "description": "بعد تعلّم كل شيء عن الطائرات، يصمّم \"إيكزبي\" و\"بيكزبي\" و\"سكوي\" الملاهي المائية الخاصة بهم، ويحاولون توصيل الخطابات والطرود في أنحاء المدينة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdjSTD6_5vl-nhavshm1ftDtj2Vuq7GTGS1vOQU4vJ-NjqmIEeE-u4LJPQnzeNjEWFjfHVTY7IW8NXGzalCD1nczxR4q98CBRsh8RcM5YygOnJou4P0fKRKz.jpg?r=c4e",
+     "url": "https://www.netflix.com/watch/81094210",
+     "duration_sec": 1446,
+     "air_date": "2021-03-19"
+    },
+    {
+     "number": 10,
+     "id": "81094203",
+     "title": "الموسيقى \\ البولينغ \\ البستنة",
+     "description": "يعزف الثلاثي الموسيقى معًا، ويزورون صالة بولينغ عصرية، ويقضون بعض الوقت في تجربة زراعة النباتات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSfHTJ0MuJ2CVu4JJaLL8xvDBpfw9SwEGLtnmvZIcC49xIfY-G5Uo63I7-F333o1IgO5PSPyeVG_7m-1qRqlpaVpt4lTvwqYqNuu0kvEO2cHfARXsLaMoP3B.jpg?r=cdb",
+     "url": "https://www.netflix.com/watch/81094203",
+     "duration_sec": 1446,
+     "air_date": "2021-03-19"
+    },
+    {
+     "number": 11,
+     "id": "81094209",
+     "title": "المتحف \\ بوليوود \\ القلعة",
+     "description": "احذروا! فالفضائيون يتعرّفون على المتاحف وما تضمّه من فنّ قديم وعجائب الطبيعة. وفي هذه الحلقة أيضًا، سيكتشفون \"بوليوود\"، وفنّ اقتحام القلاع.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABe-8W5MvzGthbqmIqHh4_PQ2xOIvvKPuCBpaEAyLVUubSCopuTx99gE5URm6LP8aTdLrClALzC77dFtNxr-d4vkV7880rKRxLxq603FfbsDS_m7fxZwllWun.jpg?r=5a5",
+     "url": "https://www.netflix.com/watch/81094209",
+     "duration_sec": 1446,
+     "air_date": "2021-03-19"
+    },
+    {
+     "number": 12,
+     "id": "81094213",
+     "title": "الباليه \\ الطاقة \\ الجِنّي",
+     "description": "يجرّب الفضائيون رقص الباليه، ويتعرّفون على كيفية إنتاج الأنواع المختلفة من الطاقة، ثم يرتدون أزياء الجنّي من التراث الأيرلندي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcN1W15XmdRY23HW7ZbXbzOfFQuAaBOg3wB4W36UPc5vR7oBt9VCef_VdhQ4lijLcg7tb2CaWb1FM41_NfcDj1c2ORaySpa5HnQyymQox7zKE3yLLn6NTt9b.jpg?r=a5d",
+     "url": "https://www.netflix.com/watch/81094213",
+     "duration_sec": 1446,
+     "air_date": "2021-03-19"
+    },
+    {
+     "number": 13,
+     "id": "81094214",
+     "title": "النظارات \\ المحاكمة \\ الرعب",
+     "description": "يتعلّم الفضائيون أنّ للنظارات استخدامات عدّة، بدءًا من توضيح الرؤية وحتى أناقة المظهر، ثم يخضعون للمحاكمة ويتساءلون عن سبب وجود أشياء مرعبة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXGfET3gvBaxUtryuZdXSkJ109l1FNv_wbYYLojx9IGIOxYRtRWmxyK8D1U8dbkb7EXJ-LRRQG4YsrmCj3Kw2G145Y5x0U8NxK3NcPmd4mEuiRvb77KHzbYj.jpg?r=7b2",
+     "url": "https://www.netflix.com/watch/81094214",
+     "duration_sec": 1446,
+     "air_date": "2021-03-19"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "روب تينكلر"
+  },
+  {
+   "name": "جولي ليميو"
+  },
+  {
+   "name": "جون كليلاند"
+  },
+  {
+   "name": "كايل دولي"
+  },
+  {
+   "name": "روبرت ديغاس"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:12:45+00:00"
 }

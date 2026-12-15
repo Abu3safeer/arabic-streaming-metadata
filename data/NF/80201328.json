@@ -1,37 +1,259 @@
 {
-  "platform": "NF",
-  "id": "80201328",
-  "url": "https://www.netflix.com/sa/title/80201328",
-  "type": "series",
-  "title": {
-    "ar": "Sugar Rush",
-    "en": "Sugar Rush"
-  },
-  "description": {
-    "ar": "يصبح الوقت أكثر المكونات أهمية عندما تُسابق الأفرقة الزمن وتنافس بعضها، لإعداد أفضل أطباق الحلوى مذاقًا.",
-    "en": "Time's the most important ingredient as teams race against the clock — and each other — to bake up the best-tasting sweets."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYsBMvfMQ4xsb6EvqJlmF0OhzK_j3C512iDwsfsMnnVGCwxuLCT2uWMh7csK1evRmQ7AH7J-ISzoSrAGhk4D_qORmHqb_Op_HQEQNPkNMiYC5q6_4mNiA_H9O2x_lVttVWRkSw.jpg?r=493",
-  "backdrop": null,
-  "year": 2020,
-  "genres": [
-    "برامج تلفزيون الواقع"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "80201328",
+ "url": "https://www.netflix.com/sa/title/80201328",
+ "type": "series",
+ "title": {
+  "ar": "Sugar Rush",
+  "en": "Sugar Rush"
+ },
+ "description": {
+  "ar": "يصبح الوقت أكثر المكونات أهمية عندما تُسابق الأفرقة الزمن وتنافس بعضها، لإعداد أفضل أطباق الحلوى مذاقًا.",
+  "en": "Time's the most important ingredient as teams race against the clock — and each other — to bake up the best-tasting sweets."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYsBMvfMQ4xsb6EvqJlmF0OhzK_j3C512iDwsfsMnnVGCwxuLCT2uWMh7csK1evRmQ7AH7J-ISzoSrAGhk4D_qORmHqb_Op_HQEQNPkNMiYC5q6_4mNiA_H9O2x_lVttVWRkSw.jpg?r=493",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWvW0X5VlSPXoKcKAtdy_2DakM6kfjIViJHLQOz9zbfgfYbp0ekwLqlXhNbSOsRPzLYPloCXVyhgT1Z4uUPVe6vFnqeErL1px-lw.jpg?r=ced",
+ "year": 2018,
+ "genres": [
+  "برامج تلفزيون الواقع"
+ ],
+ "seasons_count": 3,
+ "episodes_count": 20,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81205741",
+   "title": "حلاوة زائدة",
+   "episodes": [
     {
-      "name": "هانتر مارش"
+     "number": 1,
+     "id": "81205744",
+     "title": "عشّاق الوجبات السريعة",
+     "description": "يتبارى المتسابقون لإعداد وجبات خفيفة شهية حلوة ومالحة في ثلاث جولات مستوحاة من الأطعمة السريعة، والضيف الحكم هي الكوميدية \"فورتشن فيمستر\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUSSU-ObhC1Z0BCVsXHEX-qGBv_TS-zdFWyCADyzTP-hc-14AkLexbgfYO4cXtXQ9ke8lUKMa4POk37_X9nrved6YD-yYDB2J3pqkWFD77qO2MaXIrqJWUvj.jpg?r=c28",
+     "url": "https://www.netflix.com/watch/81205744",
+     "duration_sec": 3224,
+     "air_date": "2020-07-31"
     },
     {
-      "name": "كانديس نيلسون"
+     "number": 2,
+     "id": "81205745",
+     "title": "كعكات وطيور",
+     "description": "ما بين إعداد الأعشاش والخَبز بالحشرات، يخوض المتسابقون تحدّيات موضوعها الطيور، والضيف الحكم هي الممثلة والمغنّية \"نايا ريفيرا\" (Glee).",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUyCVTje3FP_Lyn3ZykP3v8FiGkPzCqklJYCs0o5BeQaJA-bHIX-4YJhnkVqH0ubSvmKBGIRxFQKBDTpbgPm84fuvKqWNMFdk142A1wwog52lQa0JZak6GN6.jpg?r=030",
+     "url": "https://www.netflix.com/watch/81205745",
+     "duration_sec": 3131,
+     "air_date": "2020-07-31"
     },
     {
-      "name": "أدريانو زومبو"
+     "number": 3,
+     "id": "81205747",
+     "title": "خداع مثالي",
+     "description": "كعك مكوّب سحري، وخُدع قابلة للأكل، وكعكات طافية في الهواء؟ أيّ سحر هذا؟! والضيف الحكم هو الساحر \"جاستين ويلمان\" (Magic for Humans).",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb19aqmK_hRYzWe2pxB9k7daW8UeZJDKioSGWbhmuucLFRwg6Jft34smrxbPlymmM828seD6jtQx6AWG0mctkfk3z0aWeC-ShgSHJBPz5NwpcpeuWag6WdHg.jpg?r=f8e",
+     "url": "https://www.netflix.com/watch/81205747",
+     "duration_sec": 3221,
+     "air_date": "2020-07-31"
+    },
+    {
+     "number": 4,
+     "id": "81205746",
+     "title": "التعتيم",
+     "description": "يخضع الخبّازون لاختبار موضوعه اللون الأسود الأنيق الشهي... والنتائج مفاجئة! والضيف الحكم هو الممثل والموسيقي \"تايلر بوزي\" (Teen Wolf).",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb60-OKh_W3C9gYTZNdoopap87pOfXcOgWvg8Z14x4jgf2Zv8w09GeLJrEVjesul0a47w_ArgHt4RQ1hNSVk2FKSEocdq726x1voYqSdRq-wM8CQlpxtip5F.jpg?r=143",
+     "url": "https://www.netflix.com/watch/81205746",
+     "duration_sec": 3180,
+     "air_date": "2020-07-31"
+    },
+    {
+     "number": 5,
+     "id": "81205748",
+     "title": "روح الإجازة الاستوائية",
+     "description": "تخوض الفرق تحدّيًا عن نكهات العطلات الاستوائية الشهيّة، والضيف الحكم هي الممثلة \"غارسيل بوفيه\" (ربات البيوت الحقيقيات في بيفرلي هيلز).",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSRLAANo-miSSCSdDIrwclB0WXGsAibKyMQ7Wmh1lWTlJvJsVXyxzq1EKwaTdBZaG1qwqZznc_Azxf6DkERGZ9U_KZylzV3D7Oty1zH2l_-31Au6qXb0BPoZ.jpg?r=f2c",
+     "url": "https://www.netflix.com/watch/81205748",
+     "duration_sec": 3158,
+     "air_date": "2020-07-31"
+    },
+    {
+     "number": 6,
+     "id": "81205743",
+     "title": "إفطار وغداء وعشاء",
+     "description": "تحدّيات مستوحاة من أطباق الفطور والغداء والعشاء تحدّد أي فريق هو الأكثر تعطّشًا للفوز والضيف الحكم هو مصمّم الكعكات الشهير \"رون بن إسرائيل\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeMoCHI6-yRhTj3xNE7lwNIERBnDG3-L02YrTejuv5RoOb_ZmHG3E5xUKsnghNNCbeI5l6SJOnFGLwxe6Ii064RZLVvXBvZHRRxy4QpmznAvr8bB9MeRaiYi.jpg?r=51e",
+     "url": "https://www.netflix.com/watch/81205743",
+     "duration_sec": 3167,
+     "air_date": "2020-07-31"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:42:49+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "81028322",
+   "title": "موسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81028325",
+     "title": "ابتكار الحلويات السائدة",
+     "description": "يحاول خبّازون، قد التقوا أولًا عبر الإنترنت، إعادة ابتكار حلويات شهيرة سائدة، وتقديم ما سيكون الصيحة القادمة، والحكم الضيف هي \"جاكي سوركين\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYupAVadk49Gbf4B5CUfChRs7kDzvylGqbuvFHWwwTp5_zpBwD3Me3udjF65CLG6OYXAMSKS1Kso65ju5aBN-VPHCIQHpwQ5KhSd0NQQJo7i0dY4o9NsulvN.jpg?r=dd3",
+     "url": "https://www.netflix.com/watch/81028325",
+     "duration_sec": 2870,
+     "air_date": "2019-07-26"
+    },
+    {
+     "number": 2,
+     "id": "81028329",
+     "title": "الكعكات المضاءة",
+     "description": "يُشعل تحدٍّ ذو طابع مُضيء شرارة إبداع الخبّازين في المطبخ، بصحبة الحكم الضيف الممثّلة \"أيرين شوي\" (Insatiable).",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdnnb2HprPSh5TawIPC4EwKxQY7pThJDR7vT-wtISkGTuU4HwoHrJZVfSguzMS9gvYkXVcj6cixEbpTaeeGPpN4jrGH7XvzlVnpv-_E0migBwDyochjN6tXN.jpg?r=8a4",
+     "url": "https://www.netflix.com/watch/81028329",
+     "duration_sec": 3048,
+     "air_date": "2019-07-26"
+    },
+    {
+     "number": 3,
+     "id": "81028326",
+     "title": "حلويات عائليّة",
+     "description": "يثير تحدٍّ ذو طابع عائلي ذكريات عزيزة لدى خبازين تربطهم روابط عائلية من شقيق وشقيقته وأمّين وأبنائهما وغيرهم، والحكم الضيف هي \"كارلا هول\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWIXTmNqhn1yklWhUBtX9Vokr13ht7OJydeojGmeH7KUOIqEUmz7FBerLNb_lidrWNw1SghNJxqznOg4Y27kyIx52u_kp7uKDtdS8G5It7XQ-VQkz2F-EakP.jpg?r=eed",
+     "url": "https://www.netflix.com/watch/81028326",
+     "duration_sec": 3032,
+     "air_date": "2019-07-26"
+    },
+    {
+     "number": 4,
+     "id": "81028328",
+     "title": "كلّ شيء من الشوكولاتة",
+     "description": "يتنافس خبازون ضدّ الوقت في جولات تحدي الشوكولاتة الثلاث ولا مجال لفقد التماسك، وينضم لطاقم التحكيم سيد الشوكولاتة \"جاك توريس\" (Nailed It!‎).",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZXQnJvAX4xdUPsTffxl03wiGUMh9yNmCEsvz3ZUidvsBAvoq_mo7Gr4M8OnwB0QwV5rWO5y0UF-eL1HG_TDmVYMTIunDuIWNPEUZfpxglA3sg936M4oY1aR.jpg?r=4d3",
+     "url": "https://www.netflix.com/watch/81028328",
+     "duration_sec": 2939,
+     "air_date": "2019-07-26"
+    },
+    {
+     "number": 5,
+     "id": "81028327",
+     "title": "حلويات شعارها الحبّ",
+     "description": "يقدِم خبازون متزوجون يعيشون ويعملون معًا على خوض تحدي حلويات لذيذة مع الحكمين الضيفين مقدمَي برامج التلفزيون، الزوجين \"نيك\" و\"فينيسا ليشيه\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUxf8YR6MSNxAtu0PU-yJtJ--QxxV6sAYjZ3RkgY-3a3NgNW0ZQqffImP1At_3S5bsumOUuHRxo7wLx5EBHl-IedGhgXxCdWVOf4eemawv6dcDCavvSXFK7c.jpg?r=6c5",
+     "url": "https://www.netflix.com/watch/81028327",
+     "duration_sec": 3021,
+     "air_date": "2019-07-26"
+    },
+    {
+     "number": 6,
+     "id": "81028324",
+     "title": "حلويات ذات طابع علمي",
+     "description": "يُخرج الخبّازون أفضل ما لديهم في ثلاث جولات ابتكارية مستوحاة من العلوم، بصحبة الحكم الضيف الممثّلة \"باريس بيرلس\" (Alexa & Katie).",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdpPZaly82euZ9RARqv-QKSYmfTM5o8fIQ76N2Tz5MeJXoG2Bm5YrB7kSyPBfAjvXlhlxDxf6U3nMmQG_A7k4TsLyW7A1gq-OWxJOTT3grc3Wc62fvvDXXDP.jpg?r=e26",
+     "url": "https://www.netflix.com/watch/81028324",
+     "duration_sec": 2831,
+     "air_date": "2019-07-26"
+    }
+   ]
+  },
+  {
+   "number": 1,
+   "id": "80201329",
+   "title": "موسم 1",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80201330",
+     "title": "مفاجأة!",
+     "description": "تعمل الفِرق على إبهار الحكّام بالحلويات التي تحقّق عنصر المفاجأة، والحكم الضيف هي الطاهية والخبّازة \"نانسي سيلفرتون\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWpOHqX-eAMFNMSvVekC9ZGYypLZwKYz0WNnbGV91KcykYE-wZ49RATxrqn9w3cqeyr1uj--dHUm1Fc89Jtm66aFGgpgqdOjP70CSwr05ev6jUF2pIbN-Nts.jpg?r=df2",
+     "url": "https://www.netflix.com/watch/80201330",
+     "duration_sec": 3281,
+     "air_date": "2018-07-13"
+    },
+    {
+     "number": 2,
+     "id": "80201333",
+     "title": "أطفال في متجر حلوى",
+     "description": "يحنّ أفراد الفِرق للحلوى اللذيذة المستوحاة من الحلوى الشعبيّة، والحكم الضيف هو صانع الشوكولاتة الذوّاقة \"جوناثان غرام\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVtI4W1tYgGqp3T5OuHj6XqZRB9Kk2sHh0_Y5viU0iOVYq42CpkqnWYcq3LMdlggo3nEQpKdGqrAx_tJdybpaOGWOThsDwA9cfRDVyInd2_PNhcz9uLlJFw4.jpg?r=0b0",
+     "url": "https://www.netflix.com/watch/80201333",
+     "duration_sec": 3073,
+     "air_date": "2018-07-13"
+    },
+    {
+     "number": 3,
+     "id": "80201335",
+     "title": "احتفالات الأعياد",
+     "description": "يتسارع الخبّازون لجعل الحلوى الفائزة مستوحاة من عطلات الحكاّم المفضّلة، والحكم الضيف هو مصمّم الكعكات والخبّاز \"ثياجو سيلفا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbj-XwG-BaE6wYEVgVlGWvE_b1RvNPSsBNzqI7kZInob3s-KLsEOekpqm4WDVjOzaB_fpJZ4niOh-MqFJQ6Inz126hD7eLXibiZC2wctZ8w7Yta7-liDsV3S.jpg?r=f28",
+     "url": "https://www.netflix.com/watch/80201335",
+     "duration_sec": 3050,
+     "air_date": "2018-07-13"
+    },
+    {
+     "number": 4,
+     "id": "80201332",
+     "title": "كعك مستوحًى من المحيط",
+     "description": "يغوص الخبّازون في أجواء أعماق المحيط لصنع أشكال ومخلوقات بحريّة ونكهات حلوة ومالحة، والحكم الضيف هو الطاهي وصاحب مطعم شهير \"ريتشارد بلايز\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQGmWRJEe31RPkTb4D7TeCW7e2Xvtoka0z1A97XypzaEKXy6QzC2IOVpvEC6gSgkehx4Srgi0p70KSHArO_0qWNKvvyTcz_d7GBMOFF2EjA1FiNXZKwr6YSq.jpg?r=40b",
+     "url": "https://www.netflix.com/watch/80201332",
+     "duration_sec": 3145,
+     "air_date": "2018-07-13"
+    },
+    {
+     "number": 5,
+     "id": "80201337",
+     "title": "مهوسو الخيال العلمي والحلوى",
+     "description": "تثير تحدّيات الخيال العلمي الغريب تدفّق العصائر الإبداعيّة بإضافة دماء الزومبي، والحكم الضيف هو الممثّل ومحبّ الخيال العلمي \"كولن هانكس\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSR-yS-E3anxictTCB2jNOZCohQA_kArBB9gz0ilikeBMsxB-fMWtfsaym0WM0POaofQatozvKSlVoCATQF3BmkSFoRIiCKNZTqMmeIYmLdZhi0RyTblrQZz.jpg?r=cac",
+     "url": "https://www.netflix.com/watch/80201337",
+     "duration_sec": 3073,
+     "air_date": "2018-07-13"
+    },
+    {
+     "number": 6,
+     "id": "80201334",
+     "title": "مخيّم شوغار راش",
+     "description": "يُعدّ المتسابقون حلوى بنكهات الصيف تستحضر أجواء الأماكن المفتوحة الرائعة، والحكم الضيف هو \"مايكل شوالتر\" مُبدع فيلم Wet Hot American Summer.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWZVgt2oB73FPr7Wz5u2G5ZjVfxSFChxRCXBT7MDM55GRWSgxdGf50f6NzHdp_d-i2KRqQD3lU54Hk5rU02MBHX_5tePN-GS9BetBOS6UYTny604OHv-vovY.jpg?r=eea",
+     "url": "https://www.netflix.com/watch/80201334",
+     "duration_sec": 3058,
+     "air_date": "2018-07-13"
+    },
+    {
+     "number": 7,
+     "id": "80201336",
+     "title": "حلوى أنيقة وشهيّة",
+     "description": "تُجبر تحدّيات محاكاة أحدث وصفات رائجة المتسابقين المتوتّرين على التفكير خارج حدود المألوف، والحكم الضيف هي مُصمّمة الأزياء \"بيتسي جونسون\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRmV6nhs_kmHtUrnJimUTkWXKzmZFGT1oAKzmvA8MOJy0WfZE7i0X8LtJHU-LOhRmm7FSOJKMri8il4BKlpOSnbJnlNm49RTRx9928AWknqTJuXUxOrzAfc8.jpg?r=f07",
+     "url": "https://www.netflix.com/watch/80201336",
+     "duration_sec": 3094,
+     "air_date": "2018-07-13"
+    },
+    {
+     "number": 8,
+     "id": "80201331",
+     "title": "اِبتكِر وأذهِلنا",
+     "description": "تضفي فِرق الخبز مكوّنات رائعة مثل القهوة والعسل والكحول لإعداد مأكولات مبتكرة ومذهلة، والحكم الضيف هي طاهية المعجنات \"ميندي سيغال\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfvizT4EmfpiMNNsy7xsJyhI9EVdM9x7Pz644aiyn4anXzRd1Uc92S6E_ylhjBgSMkFbUuG7v0Gw6GSSkMWBA6ymoL6_QyJIGQVbdrbQRIsAp49Ft7hdbv1G.jpg?r=3ba",
+     "url": "https://www.netflix.com/watch/80201331",
+     "duration_sec": 3209,
+     "air_date": "2018-07-13"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "هانتر مارش"
+  },
+  {
+   "name": "كانديس نيلسون"
+  },
+  {
+   "name": "أدريانو زومبو"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:19:47+00:00"
 }

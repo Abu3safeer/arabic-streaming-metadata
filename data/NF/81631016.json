@@ -1,27 +1,135 @@
 {
-  "platform": "NF",
-  "id": "81631016",
-  "url": "https://www.netflix.com/sa/title/81631016",
-  "type": "series",
-  "title": {
-    "ar": "سايرن: النجاة على الجزيرة",
-    "en": "Siren: Survive the Island"
-  },
-  "description": {
-    "ar": "تجتمع أربع وعشرون امرأة، يعملن كضابطات شرطة ومكافحات حرائق وحارسات شخصيات وجنديات ولاعبات رياضة وبديلاتٍ مُخاطِرات في أفرقة مقسمة حسب المهنة للمنافسة من أجل البقاء في جزيرة نائية.",
-    "en": "24 female police officers, firefighters, bodyguards, soldiers, athletes and stuntwomen team up by profession to compete for survival on a remote island."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRfY8XeCHGCveNx46xtu3eCe6IEzKbneDWJGh_Zq2pJau14phaRo01gLBMk6AoZKQqWeSq_z7CjhQR1YIQ41o1eXiwUwFSRLR3j-kcCYV1sgObh4UpzFej9p9rJ6YzuJgaFDfA.jpg?r=136",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbUfd2URkexh_DlbWPC_jUPBsLzHEoNBp8N66V5L-AEomjyMVoOAKhyyiB8yh_GL2RXZUhlY9vVjfQrzuQwQoBJmFujUjpfj8lp4.jpg?r=f2b",
-  "year": 2023,
-  "genres": [
-    "برامج تلفزيون الواقع"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:32:33+00:00"
+ "platform": "NF",
+ "id": "81631016",
+ "url": "https://www.netflix.com/sa/title/81631016",
+ "type": "series",
+ "title": {
+  "ar": "سايرن: النجاة على الجزيرة",
+  "en": "Siren: Survive the Island"
+ },
+ "description": {
+  "ar": "تجتمع أربع وعشرون امرأة، يعملن كضابطات شرطة ومكافحات حرائق وحارسات شخصيات وجنديات ولاعبات رياضة وبديلاتٍ مُخاطِرات في أفرقة مقسمة حسب المهنة للمنافسة من أجل البقاء في جزيرة نائية.",
+  "en": "24 female police officers, firefighters, bodyguards, soldiers, athletes and stuntwomen team up by profession to compete for survival on a remote island."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRfY8XeCHGCveNx46xtu3eCe6IEzKbneDWJGh_Zq2pJau14phaRo01gLBMk6AoZKQqWeSq_z7CjhQR1YIQ41o1eXiwUwFSRLR3j-kcCYV1sgObh4UpzFej9p9rJ6YzuJgaFDfA.jpg?r=136",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbUfd2URkexh_DlbWPC_jUPBsLzHEoNBp8N66V5L-AEomjyMVoOAKhyyiB8yh_GL2RXZUhlY9vVjfQrzuQwQoBJmFujUjpfj8lp4.jpg?r=f2b",
+ "year": 2023,
+ "genres": [
+  "برامج تلفزيون الواقع"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 10,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81631017",
+   "title": "مسلسل محدود",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81643610",
+     "title": "ما أفعله ليس سهلًا",
+     "description": "تصل ست مجموعات من نساء محترفات إلى الجزيرة، فتخوض غمار تحدٍ يتمثل في عبور سهل طيني والتحضير للمعركة الأولى بين القواعد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbLSgt6qItlo5Qfj-OsRpUOiigHLklfUpkbAgQRmsRqX4LaEoMtEEBBy6H20a122LPoZj_bofR9fHzbfGYaGP--6KURbct4q7UP09DYuH1zidbkz6cAPce8T.jpg?r=a2b",
+     "url": "https://www.netflix.com/watch/81643610",
+     "duration_sec": 3892,
+     "air_date": "2023-05-30"
+    },
+    {
+     "number": 2,
+     "id": "81643611",
+     "title": "الصلابة هي اسمي الأوسط",
+     "description": "تنطلق المعركة الأولى بين القواعد وتبدأ الأفرقة بالهجوم على بعضها، فيوظف كل منها ذكاءه وتحالفات استراتيجية سعيًا لتجنب أن يكون أول فريق يُستبعَد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf8hR3IKGJWsaat9s529iCbUR4uk_vIvrEmhuYcZkOHoI3oP433ss-u2hsU4hGSu8zPYhpFZp8cay3-3L8m89bxtNtN-7R6q9j92etqmiynTuFBWd8svFVF3.jpg?r=bea",
+     "url": "https://www.netflix.com/watch/81643611",
+     "duration_sec": 2590,
+     "air_date": "2023-05-30"
+    },
+    {
+     "number": 3,
+     "id": "81643612",
+     "title": "كل هذا لا يهم طالما أننا سنفوز",
+     "description": "تنتهي المعركة الأولى بين القواعد بمغادرة فريق، وتخطط بقية الأفرقة لخطواتها التالية قبل أن تتنافس في الميدان طمعًا في الفوز بعنصر مساعدة ثمين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVj_h3nMah1bSpqJknbnbMALdWhXhiPDbp-NyE4icUIJsifI3vtL3IRGQ_rjwdUdsQOyyuoj764unVKIzpYfP6tMjqjI8HfeQZ0nOYk7iSThp8ERqrN_iwjB.jpg?r=6c5",
+     "url": "https://www.netflix.com/watch/81643612",
+     "duration_sec": 3065,
+     "air_date": "2023-05-30"
+    },
+    {
+     "number": 4,
+     "id": "81643613",
+     "title": "لا متعة في الفوز السهل",
+     "description": "يحصد الفريق الفائز في معركة الميدان غنيمته المتمثلة في درع ضد الهجمات يستمر لمدة ثلاثين دقيقة، بينما تستثمر الأفرقة الأخرى كل ثانية من وقتها في التخطيط للهجوم التالي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaFIe4vVRDZ4A7y3TZBbhYBeIVII8539s6rZ-1DkNcLKxrzTVfKh393LhuMxUbbQu8Centt_XfLtjx7yDdbZnKGMmofyGNo6JV2aeVBE9dMn9fdY3xAftoU4.jpg?r=aff",
+     "url": "https://www.netflix.com/watch/81643613",
+     "duration_sec": 2483,
+     "air_date": "2023-05-30"
+    },
+    {
+     "number": 5,
+     "id": "81643614",
+     "title": "لنثق بقوّتنا",
+     "description": "تستنفر الأفرقة حين يعلن صفير إنذار مفاجئ عن هجوم جديد على القواعد. وفي اختبار حقيقي لصلابتها، تواجه الأفرقة الناجية من هذا الهجوم معركة أخرى في الميدان.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYyKgPnQR9H5cJ1NYjpUXfqCUcUWA9p80W2g9_lieUhmobN5oEAkeiWo33n75Meick_wAxLArz2-kFh1wMbWVnnFUQeW0DxfMJ2VTWppqZWcsqL61gwQIozJ.jpg?r=17e",
+     "url": "https://www.netflix.com/watch/81643614",
+     "duration_sec": 2422,
+     "air_date": "2023-05-30"
+    },
+    {
+     "number": 6,
+     "id": "81643615",
+     "title": "من سيتمكن من هزيمتنا؟",
+     "description": "تبدأ منافسة شرسة للتحكم في \"سايرن\"، فأي الفرق ستوحّد قواها مع اقتراب موعد الجولة الأساسية التالية؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRdGol0zdr1d7eKr-qfyG9J6UzV27nhWsrUyir4KJS5fzKxste1i6A4YmiHyte2ZhiKNyn0h5810F6C4otxT0y6YBTLm0hll9l_2fBoIgNMyT9TrK75LSUF5.jpg?r=d2b",
+     "url": "https://www.netflix.com/watch/81643615",
+     "duration_sec": 2403,
+     "air_date": "2023-06-06"
+    },
+    {
+     "number": 7,
+     "id": "81643616",
+     "title": "كان الأمر يستحق الانتظار",
+     "description": "في ظل تحكم أحد الأفرقة بصافرة الإنذار، تنتظر البقية منها على وجل لحظة انطلاق المعركة التالية، ولكن بعدما تُقرع طبولها وتبدأ الأحداث يقع مأزق محيّر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbIKjIG9klPb7fy4uU5SZt3IaWu2Co5ImmpMhztq9-nLTXo1aMsxgczeou1mTn_ptpNsm2TGkMzpdB307R-qaKs-KEUGjQaQVvLVSyEgzWc3mzUxyrxr0bLN.jpg?r=76d",
+     "url": "https://www.netflix.com/watch/81643616",
+     "duration_sec": 2383,
+     "air_date": "2023-06-06"
+    },
+    {
+     "number": 8,
+     "id": "81643617",
+     "title": "لندع النتيجة تتحدث عن نفسها",
+     "description": "تزداد التوترات سوءًا مع تتابع المعركة الفوضوية، لكن فرقة واحدة تعلو فوق الجميع. ويجلب تحدٍّ إنقاذي الأمل إلى الفرق المستبعدة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbwtHRBVxHzU01u4VGipGvEagrV_gX7Jw4c7_fflL4gCxAlHlbM2WxHl_9fzi5eN0EhVc86QQvA_Zc5GUt_qzVmVhQFIZ_DflSuAM4WN-ixU3ber7ISXCx8l.jpg?r=49c",
+     "url": "https://www.netflix.com/watch/81643617",
+     "duration_sec": 2426,
+     "air_date": "2023-06-06"
+    },
+    {
+     "number": 9,
+     "id": "81643618",
+     "title": "المحاربات المخضرمات",
+     "description": "يعود فريق مستبعد إلى الجزيرة الرئيسية، لكن سرعان ما يصبح مستهدفًا. وتزداد شراسة المنافسة مع استبعاد فريقين هذه المرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZBJtXduw3_u4DYv3mh3rbEAQCtN9DddaUeydi1Wg8yvpIiOKG7dsYgafbP8xdjZwr9G1UI6YTPfWCuj-_-Ien-6gjqFoRAi6YXy5P-CNX6KkGNQxjs2bzCD.jpg?r=bcf",
+     "url": "https://www.netflix.com/watch/81643618",
+     "duration_sec": 2069,
+     "air_date": "2023-06-06"
+    },
+    {
+     "number": 10,
+     "id": "81643619",
+     "title": "مهمة جريئة",
+     "description": "تبذل الفرقتان المتبقيتان قصارى جهدهما في المواجهة الأخيرة… ولكن في النهاية، تحقق إحداهما فوزًا حاسمًا وتُتوج بالبطولة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX3Olf9-AMZK7arG1w__uBxhsxzPHsyXOgznzYo0BfNTSZEFXFbtuzsvFmoAqP96gAVNXGngRQtmEERLVLA6Hu5xv-bXqvkcSawVykoxA-PiLVzV_-BiR3JT.jpg?r=95f",
+     "url": "https://www.netflix.com/watch/81643619",
+     "duration_sec": 2016,
+     "air_date": "2023-06-06"
+    }
+   ]
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:29:29+00:00"
 }

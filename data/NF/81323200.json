@@ -1,58 +1,226 @@
 {
-  "platform": "NF",
-  "id": "81323200",
-  "url": "https://www.netflix.com/sa/title/81323200",
-  "type": "series",
-  "title": {
-    "ar": "مرحبًا بذاتي",
-    "en": "Hello, Me!"
-  },
-  "description": {
-    "ar": "في ظلّ ما تعانيه من بؤس وخيبة، تعتقد امرأة أنها فقدت كلّ ما في حياتها من بريق… حتى تظهر أمامها يومًا ذاتها الشابّة الجريئة مُطالبة بالتغيير.",
-    "en": "Miserable and unsuccessful, a woman thinks she's lost all her spark — until one day, her spunky younger self appears in front of her demanding change."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeBn1qxCECrS4NOH3GLfiMJGyPYSbSg0LK34TgdnxF0doI6ph0kRWb0_k-W5LpKYUlH0hYmZlfQfONkfxm5fy87NotyLrUyyBWYJRT4hM4WO55Dfj5p1W-MflDnLsfEpvlr3Vw.jpg?r=8b0",
-  "backdrop": null,
-  "year": 2021,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "81323200",
+ "url": "https://www.netflix.com/sa/title/81323200",
+ "type": "series",
+ "title": {
+  "ar": "مرحبًا بذاتي",
+  "en": "Hello, Me!"
+ },
+ "description": {
+  "ar": "في ظلّ ما تعانيه من بؤس وخيبة، تعتقد امرأة أنها فقدت كلّ ما في حياتها من بريق… حتى تظهر أمامها يومًا ذاتها الشابّة الجريئة مُطالبة بالتغيير.",
+  "en": "Miserable and unsuccessful, a woman thinks she's lost all her spark — until one day, her spunky younger self appears in front of her demanding change."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeBn1qxCECrS4NOH3GLfiMJGyPYSbSg0LK34TgdnxF0doI6ph0kRWb0_k-W5LpKYUlH0hYmZlfQfONkfxm5fy87NotyLrUyyBWYJRT4hM4WO55Dfj5p1W-MflDnLsfEpvlr3Vw.jpg?r=8b0",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdPGsXGvEMFSiNCos65gRRkb_C6rGCCB-Tb949A80SDS-evvWdD3IR3JmFtGSTJmevVUlTkKokiuHO3TmGyRe2WNoDc92W61Q3_l.jpg?r=e5b",
+ "year": 2021,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 16,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81323201",
+   "title": "مرحبًا بذاتي",
+   "episodes": [
     {
-      "name": "تشوي كانغ هي"
+     "number": 1,
+     "id": "81323204",
+     "title": "حلقة 1",
+     "description": "في يوم مشؤوم، تواجه \"بان ها ني\" مشكلة كبيرة في العمل، وموقفًا عسيرًا داخل قسم الشرطة، ومُصادفات عديدة بـ\"هان يو هيون\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTB90sXIHnMVU-mafYnrZHmrUk5ojgLqPipNq6HHy1SYb-iXwO6jmLJ3X-bbqU6DIOeZze-_7fNXawQ3ToYUdGe7OrELVeONzSo_CnxifGqI3JSlxa1jKZY9.jpg?r=12e",
+     "url": "https://www.netflix.com/watch/81323204",
+     "duration_sec": 3897,
+     "air_date": "2021-02-17"
     },
     {
-      "name": "كيم يونغ-كوانغ"
+     "number": 2,
+     "id": "81323557",
+     "title": "حلقة 2",
+     "description": "يصعب تقبّل \"ها ني\" الصغرى لحالتها المزرية في الحياة حين تشاهد ذاتها بعد عشرين عامًا، ويلجأ \"يو هيون\" إلى \"ها ني\" لانقطاع التمويل المالي عنه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc5WtUiRUwCfte2fh9Uwt8Nz11b_5koiVCFOyghApw0V8qmnUqWKi2PMh_rSQq3_MUkmGt_XoCdk6PCRNbimBYgcTlrv8TcD2M3-WZyEWVDCn7b3GMbzgbEo.jpg?r=6f8",
+     "url": "https://www.netflix.com/watch/81323557",
+     "duration_sec": 3788,
+     "air_date": "2021-02-18"
     },
     {
-      "name": "لي ري"
+     "number": 3,
+     "id": "81323558",
+     "title": "حلقة 3",
+     "description": "يبدو من المستحيل إيجاد طريقة لإعادة \"ها ني\" الصغرى إلى زمنها، إلى أن يظهر شامان غامض. أمّا \"يو هيون\"، فيطرق رجال إحدى العصابات بابه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYXKq5YPnfQu3lEHTwmOJfkp6qe4YpoPeUiTnUXkWL-54X2APiAto5gPWnnUq02ZuXy8ki66t0aTAVMTClRCFvLDQ-ISeug73oYI03aSMOIU__iRBGopJAwG.jpg?r=23b",
+     "url": "https://www.netflix.com/watch/81323558",
+     "duration_sec": 3781,
+     "air_date": "2021-02-24"
     },
     {
-      "name": "أوم مون سوك"
+     "number": 4,
+     "id": "81323559",
+     "title": "حلقة 4",
+     "description": "تجد شخصيتا \"ها ني\" مكانًا خاصًّا للعيش فيه وتتلقّيان خبرًا مفاجئًا من شركة الوجبات الخفيفة، ويبذل \"أنثوني\" قصارى جهده لإنقاذ مسيرته المهنية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUsCVixhXJcpx0t3JkXhz6LrVIWt6pN-5V4IUXGP_xlcg5uKqIlEMvKY_UibqIKEq51BPxksnU61ZbSTHLZZd1XgmYsITEtO6ZPIRGa9oD6jgizQatjwR0s0.jpg?r=03f",
+     "url": "https://www.netflix.com/watch/81323559",
+     "duration_sec": 3761,
+     "air_date": "2021-02-25"
     },
     {
-      "name": "كيم يو مي"
+     "number": 5,
+     "id": "81323560",
+     "title": "حلقة 5",
+     "description": "على نحو مفاجئ، يجتمع شمل \"ها ني\" بصديقة قديمة في أوّل يوم لها في وظيفتها الجديدة، وتقتنص \"ها ني\" الصغرى دورًا صغيرًا في جلسة تصوير إعلان.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABd1H03lfwBLChT4pLPLqvR7GFqQcn7gMlf-WGSqZ71MhtxbRXzHUJqfMAwj1QMYapr3eFO1qxZG9KHYt_2ZFd2dbgBrv1VwWAxj8Wb-WyGoaD90zDv9BTLb6.jpg?r=0dc",
+     "url": "https://www.netflix.com/watch/81323560",
+     "duration_sec": 3728,
+     "air_date": "2021-03-03"
     },
     {
-      "name": "جي سيونغ هيون"
+     "number": 6,
+     "id": "81323561",
+     "title": "حلقة 6",
+     "description": "أثناء قضائها حاجة لـ\"أوه جي إيون\"، لا تتردّد \"ها ني\" عن أداء الواجب حين ترى شخصًا في خطر. وعلى جانب آخر، تعبث \"ها ني\" الصغرى برأس \"أنثوني\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXGChRm67zdvEKuM68ALaQ6R-eCqp3-C5fFyE2TsokMbFBkt3S2fnia6kxTZbQRAbpEtTt-VZUkaAZ-gvYPNDmENX2UvyDzFaauq3g6ByVN_nlLXiX2MkSty.jpg?r=c28",
+     "url": "https://www.netflix.com/watch/81323561",
+     "duration_sec": 3738,
+     "air_date": "2021-03-04"
     },
     {
-      "name": "يون جو سانغ"
+     "number": 7,
+     "id": "81323562",
+     "title": "حلقة 7",
+     "description": "عند زيارة منزل \"ها ني\" الصغيرة، يجد \"أنثوني\" نفسه أمام اكتشاف صادم، وتأتي \"ها ني\" بفكرة ذكيّة حين يواجه فريقها في العمل تحدّيًا صعبًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdEp_vbCI0Zd4VfE7jvqkLRfBb3PgUZOAH1tS_UpJobH8N7sWIWyKy1r0hUOpWo0FuRLvpTfZ7DXZ_lG-VEJGqDuNGw3vwK9dKyvMU-R1hxhNwLNEkR7z9Rn.jpg?r=0fd",
+     "url": "https://www.netflix.com/watch/81323562",
+     "duration_sec": 3717,
+     "air_date": "2021-03-10"
     },
     {
-      "name": "بايك هيون جو"
+     "number": 8,
+     "id": "81323563",
+     "title": "حلقة 8",
+     "description": "يوافق \"يو هيون\" على التعاون مع \"ها ني\" في مسابقة الشركة، ويحاول \"أنثوني\" تحسين صورته العامة، فيجمع أصدقاءه متصيّدي الإنترنت لأجل جلسة تصوير.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVOtppQYO74YDxDcDq9rN6z2aN8k5sMIe_4jTnmNZ4CAoC3PKjANEKzj6twkrWtMLSYqTBUkrE9GzzPoEibzR7Fl7X5E1mMsKQc8tp3CSPI7IQ3-hsYYSrQE.jpg?r=606",
+     "url": "https://www.netflix.com/watch/81323563",
+     "duration_sec": 3630,
+     "air_date": "2021-03-11"
     },
     {
-      "name": "كيم يونغ ليم"
+     "number": 9,
+     "id": "81323564",
+     "title": "حلقة 9",
+     "description": "تقترح وكالة الترفيه التي يمتلكها \"أنثوني\" توقيع عقد مع \"ها ني\" الصغرى. وأثناء زيارة \"ها ني\" لعائلتها، تختفي جدّتها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABd4MEzzWV3CsSUS54kHuAQW1gmZAirO_UNLtbGj35NWOT4t3HNCQc6j735-jZ-IaOg3SKcgvGRHwyRtXmQ03EWH9sFf4slDvCZzhUYi6I-u8GO0ecoK2Sw0z.jpg?r=7c6",
+     "url": "https://www.netflix.com/watch/81323564",
+     "duration_sec": 3685,
+     "air_date": "2021-03-17"
     },
     {
-      "name": "كيم بيونغ تشون"
+     "number": 10,
+     "id": "81323566",
+     "title": "حلقة 10",
+     "description": "تحضر والدة \"ها ني\" وفي جعبتها بضعة أسئلة وغرض من الجدّة، وتطوّر \"ها ني\" و\"يو هيون\" نموذجًا أوّليًّا لوجبتهما الخفيفة الجديدة لأجل المسابقة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb3go6FMLifVz6Wiw62VgSV0uKW2yQjCTYaCPZPibm4Ab5LYQ07GGKi1ZcFIAopWI7yvRnGb2o3A7_yY6C1FjLe-P8PKMYSvBSC7o-RsmGESYnFwqN-Ar3Nx.jpg?r=bf6",
+     "url": "https://www.netflix.com/watch/81323566",
+     "duration_sec": 3647,
+     "air_date": "2021-03-18"
+    },
+    {
+     "number": 11,
+     "id": "81323567",
+     "title": "حلقة 11",
+     "description": "تهرع شخصيتا \"ها ني\" لمقابلة الشامان بسبب توقّعات بهطول الأمطار، ويرى \"يو هيون\" رسالة نصّية غريبة على الهاتف الذي تركته \"ها ني\" وراءها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeOwDRPOkhsDO9N2nqpR8oKOhZyIHaq_xlADLA3K2fRritlkUk_l4vwpRe-fd6z34AS09o7-aebSkMnHlyhuOFlLbJ1iHRuL0bjwGC__MdDzvH3VMcWpdZVv.jpg?r=426",
+     "url": "https://www.netflix.com/watch/81323567",
+     "duration_sec": 3709,
+     "air_date": "2021-03-24"
+    },
+    {
+     "number": 12,
+     "id": "81323568",
+     "title": "حلقة 12",
+     "description": "تواجه \"ها ني\" اتهامًا باطلًا في العمل، فتستاء من نفسها، فيما يدرك \"يو هيون\" و\"يانغ دو يون\" أنّ هناك شيئًا مريبًا يحدث.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABW8S3c0QNkYSp0o-pX9OBKNxHZzTYC_0nC45jfj5xrF1e8EH50rPPkKPmPoqIFfcJa5WRh7EnEuHn_y4eeChiBeGCH0DkeM3vSALf9X7mMcko5IbemYhNrXB.jpg?r=d9f",
+     "url": "https://www.netflix.com/watch/81323568",
+     "duration_sec": 3721,
+     "air_date": "2021-03-25"
+    },
+    {
+     "number": 13,
+     "id": "81323569",
+     "title": "حلقة 13",
+     "description": "تُطالب \"ها ني\" الصغرى بمعرفة سبب عدم تمكّنها من الخروج. وفي خضمّ أزمة تتعرّض لها الشركة، يكتشف \"يو هيون\" بعضًا من أسرار عائلته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABY23RyyHapAoYfcbY539I3U-ZsOAfYTQQRWa4C-z1QWbDE8Pdel3JYSgS_DdSzRxYlQplI8OeV8tvtCmdgCmS92n6-UwxIZB6bFUEcZlxVLEAfqPqCaQLhow.jpg?r=f95",
+     "url": "https://www.netflix.com/watch/81323569",
+     "duration_sec": 3733,
+     "air_date": "2021-03-31"
+    },
+    {
+     "number": 14,
+     "id": "81323570",
+     "title": "حلقة 14",
+     "description": "يكشف \"يو هيون\" عن هويّته الحقيقية، ويتعاون مع الموظّفين للمساعدة في حماية الشركة التي يحبّونها جميعًا، ويخرج ماضي \"أنثوني\" البغيض إلى العلن.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdHPKZDy_9xYuGdYl_ETazztTOHB4huG5vGnhd0NVSD0sZO1eo984tMlx4sXfSUBZeOKRdl6QeXgywfp2CPNL7dIl1rdmjWOC6RqsXqQX0ODTmi2-hD0oBzf.jpg?r=4e2",
+     "url": "https://www.netflix.com/watch/81323570",
+     "duration_sec": 3704,
+     "air_date": "2021-04-01"
+    },
+    {
+     "number": 15,
+     "id": "81323571",
+     "title": "حلقة 15",
+     "description": "تدخل \"ها ني\" الصغرى في صراع مع واقع مُحطّم للقلوب، وتتلقّى \"ها ني\" اتّصالًا هاتفيًّا مفزعًا، ويطلب \"أنثوني\" النصح بشأن خطواته التالية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ4RuBry-4Jcqsu6NmK01QqoGR1uJ6-fNx05V3CH__UKRANNkFxPSpho4VuseylT21kUohByvBBX6EGVIUWTiPY2UmtuZuqbBFYfjlsw4Uo2GKY8EHQSIUwj.jpg?r=ea2",
+     "url": "https://www.netflix.com/watch/81323571",
+     "duration_sec": 3725,
+     "air_date": "2021-04-07"
+    },
+    {
+     "number": 16,
+     "id": "81323572",
+     "title": "حلقة 16",
+     "description": "ليس لدى \"ها ني\" الصغرى متّسع من الوقت لتكتشف طريق العودة إلى زمنها، غير أنّها ترى أباها في المنام وهو يُلمّح لأمر قد يفيد مسعاها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABenXHssqTQnRKFXFft5jWMLlZ0PE9w4BZVl2BKbtVyg4BEpHTKRJsimolvxWSLrnBm_WpiNPrLiWjDeasZ8AmoRdXwCD4PLSJ4p5pYcsG0-0Ml4xndM7ofdc.jpg?r=321",
+     "url": "https://www.netflix.com/watch/81323572",
+     "duration_sec": 3772,
+     "air_date": "2021-04-08"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:57:03+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "تشوي كانغ هي"
+  },
+  {
+   "name": "كيم يونغ-كوانغ"
+  },
+  {
+   "name": "لي ري"
+  },
+  {
+   "name": "أوم مون سوك"
+  },
+  {
+   "name": "كيم يو مي"
+  },
+  {
+   "name": "جي سيونغ هيون"
+  },
+  {
+   "name": "يون جو سانغ"
+  },
+  {
+   "name": "بايك هيون جو"
+  },
+  {
+   "name": "كيم يونغ ليم"
+  },
+  {
+   "name": "كيم بيونغ تشون"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:34:56+00:00"
 }

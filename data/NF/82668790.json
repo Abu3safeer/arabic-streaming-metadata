@@ -1,32 +1,960 @@
 {
- "platform": "NF",
- "id": "82668790",
- "url": "https://www.netflix.com/sa/title/82668790",
- "type": "series",
- "title": {
-  "ar": "New Rory & MAL",
-  "en": "New Rory & MAL"
- },
- "description": {
-  "ar": "يقدّم المضيفان \"روري فاريل\" و\"جاميل كلاي\" المعروف بـ\"مال\"، إلى جانب المضيفة الدائمة \"ديمارس غيزكومب\"، تعليقات متعمقة حول ثقافة الموسيقى في بثّهم الصوتي.",
-  "en": "Hosts Rory Farrell and Jamil \"MAL\" Clay and podcast regular Demaris Giscombe provide in-depth commentary on music culture."
- },
- "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABTU2HvrfcaOGgyBPYC6oIVQJRd8Oh4C3rcQYtJya0EmlBLqf9Mkrrwrl9pmI7BM1PnLigx-K3rvmFkkfRmcEwgd8xHDoG79KbJOF.jpg?r=3ab",
- "backdrop": null,
- "year": 2026,
- "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
- "cast": [
-  {
-   "name": "Rory Farrell"
+  "platform": "NF",
+  "id": "82668790",
+  "url": "https://www.netflix.com/sa/title/82668790",
+  "type": "series",
+  "title": {
+    "ar": "New Rory & MAL",
+    "en": "New Rory & MAL"
   },
-  {
-   "name": "Jamil 'Mal' Clay"
-  }
- ],
- "crew": [],
- "source": "netflix-web+graphql",
- "fetched_at": "2026-12-15T06:17:11+00:00"
+  "description": {
+    "ar": "يقدّم المضيفان \"روري فاريل\" و\"جاميل كلاي\" المعروف بـ\"مال\"، إلى جانب المضيفة الدائمة \"ديمارس غيزكومب\"، تعليقات متعمقة حول ثقافة الموسيقى في بثّهم الصوتي.",
+    "en": "Hosts Rory Farrell and Jamil \"MAL\" Clay and podcast regular Demaris Giscombe provide in-depth commentary on music culture."
+  },
+  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWP_aojt1KxEFJD_9w-G1GcgJJi6NDItn7DhQpinJLDDI5eWrFacSwIM64jfkl7R5vd-I2brg2f1kJGWxIPLTiio26560GJBjOp9afZZdRRwBf2a2wcB0RjNMb8qtueeg3mS23n6jcYasMT6uUbGA48jn0rNNLuyhRd2.jpg?r=e5d",
+  "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABTU2HvrfcaOGgyBPYC6oIVQJRd8Oh4C3rcQYtJya0EmlBLqf9Mkrrwrl9pmI7BM1PnLigx-K3rvmFkkfRmcEwgd8xHDoG79KbJOF.jpg?r=3ab",
+  "year": 2026,
+  "genres": [],
+  "seasons_count": 1,
+  "episodes_count": 92,
+  "seasons": [
+    {
+      "number": 1,
+      "id": "82713541",
+      "title": "2026",
+      "episodes": [
+        {
+          "number": 148,
+          "id": "83527288",
+          "title": "Cry Me a River | Ep 583",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZnfo5pW8D37Q4XR1YaMuL9aAKlZoTVtTIHt2RSTGb3xaV0uP5uO-01HekdQKVdXp2U0m46l2e3dS81eDYZEuAT2_QgolcCe96zvWC_P43uE3dkpPf-22Sik.jpg?r=0cf",
+          "url": "https://www.netflix.com/watch/83527288",
+          "duration_sec": 6442,
+          "air_date": "2026-12-15"
+        },
+        {
+          "number": 147,
+          "id": "83527287",
+          "title": "Coi Boyz | Ep 582",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUDsHZloUGWqoHR7ThwBObRr7Pq32p2lvyrWMrxTsqQltaIWrD9PWE6Ey-qlECIht241gaWaS9CoVSo7sIzauNqDYPAmc5envV7yvOd8bjfGnDjfEs1los2Y.jpg?r=299",
+          "url": "https://www.netflix.com/watch/83527287",
+          "duration_sec": 5129,
+          "air_date": "2026-12-11"
+        },
+        {
+          "number": 146,
+          "id": "83527286",
+          "title": "Man of the Year + Sleepy Hallow | Ep 581",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUINUqhYrRdL8TtYYHs3YAOd7hk3E8dneRa07qTaNciznZinqJh_K_kTZxu5S5x9kvR2EkblczNm2XY2XXQXh-iYSEzj2DcEC-2uB8zscBvnBUX4N1-OAvZ9.jpg?r=4c3",
+          "url": "https://www.netflix.com/watch/83527286",
+          "duration_sec": 5303,
+          "air_date": "2026-12-10"
+        },
+        {
+          "number": 145,
+          "id": "83527285",
+          "title": "Moss or Meech | Ep 580",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYdYj5ciIL3fY07HeAiGYFlri_zEvzAWrJ1jFO8WXkuCxW1XqMysWn5AUSsoTkSxp50x-HGSXCBzlELfovH7tu-j5HEIQMZqIEIsj22jlYwY9xlrQLkoCWc7.jpg?r=dfc",
+          "url": "https://www.netflix.com/watch/83527285",
+          "duration_sec": 5562,
+          "air_date": "2026-12-08"
+        },
+        {
+          "number": 144,
+          "id": "83527284",
+          "title": "Partridge in a Pear Tree | Ep 579",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR-FrGz3ouyyScB2zhXJqUGWIINtYdv1aY3Mrruj6E5zOIigMlxhAH9rf8Z-UqQHQUnCEFMi2UIyJLeruFtt5iRvOvHsrZBkphx7EIiST9gTp8ypYgvXQaBU.jpg?r=fc0",
+          "url": "https://www.netflix.com/watch/83527284",
+          "duration_sec": 5784,
+          "air_date": "2026-12-04"
+        },
+        {
+          "number": 143,
+          "id": "82669079",
+          "title": "The Oracle of Omaha + Statik Selektah | Ep 578",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQVxMt0lfzRcxjPedMYSjZZPFwFZaBsMHu19Wecg9D1mUJSV7xKUihi0HaRnSnpgfVK-l9O2m3o1EW6hPc2s7jXtaoTIqd6YmWXSz2eSTvKv2gdDbuxgn2SM.jpg?r=ce8",
+          "url": "https://www.netflix.com/watch/82669079",
+          "duration_sec": 4917,
+          "air_date": "2026-12-03"
+        },
+        {
+          "number": 142,
+          "id": "82669078",
+          "title": "The Tupac Tapes: Review | Ep 577",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdCbtyzq3UtDUI4O7GRFkEFH-C0Hua-JPuGc2AeR6rAQZbZEUoSkI1C24fbQ0NO9NXRf0TS_alPZ0Ae4cEdS5gK0X4WfsPjxRTozlsWwHYE1EqYmU7cWPBVn.jpg?r=d9f",
+          "url": "https://www.netflix.com/watch/82669078",
+          "duration_sec": 9315,
+          "air_date": "2026-12-01"
+        },
+        {
+          "number": 141,
+          "id": "82669077",
+          "title": "Thanksvegan Dinner 2 | Ep 576",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaier-VqaJWo43PAVGkF09ykYDtRyuWZ3Dnz20tKB4npaASkXWqu87qxzv2-PJw9Xva1HCfnbxLTl7F8TnwJSBN5clok7eYpFfcM6EttPq1RA-RJUCO9CjP2.jpg?r=d1a",
+          "url": "https://www.netflix.com/watch/82669077",
+          "duration_sec": 5586,
+          "air_date": "2026-11-27"
+        },
+        {
+          "number": 140,
+          "id": "82669075",
+          "title": "The Good ,The Bad & The Ugly and Belly Gang Kushington | Ep 575",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeN-afZgJx2ZokD433M4zox2QtYFJWDiTEqfCxskz-m1I1ZfsAdNiTTsJkBlQBnBEFapBvXtVlBMZbCMwMTFhjzcOCZbJdEiJCYevM3DpfMTe2YvutjcYwO_.jpg?r=73c",
+          "url": "https://www.netflix.com/watch/82669075",
+          "duration_sec": 5398,
+          "air_date": "2026-11-24"
+        },
+        {
+          "number": 139,
+          "id": "82669074",
+          "title": "Attention Seeking | Ep 574",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa9-oKetLPZ1jnKpqhbkw08249ZTgF6CgCkiyup9pmIba5t1bNpymH3jl0XTFc-1REvKke0fuGaACW_o6xwCeb4mWK0eB4cOTa8CaWSMR0urboEcnldRjNDB.jpg?r=883",
+          "url": "https://www.netflix.com/watch/82669074",
+          "duration_sec": 5058,
+          "air_date": "2026-11-20"
+        },
+        {
+          "number": 138,
+          "id": "82669073",
+          "title": "Criss Cross Applesauce | Ep 573",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRC3yhefzKpnuZABdb8sj2cvMqfK6WxQSUC1wZG67UusYypamPeSEHT6mdh1soDGBUtNBe6paxzE6AQPGiSgf50dOh5G7vBz6ZKCj50ZIbL7bV-2LscOFY66.jpg?r=f81",
+          "url": "https://www.netflix.com/watch/82669073",
+          "duration_sec": 5980,
+          "air_date": "2026-11-19"
+        },
+        {
+          "number": 137,
+          "id": "82669071",
+          "title": "Gongorrhea | Ep 572",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf39XdylQG_STKSMByn3I7KgBnZX0Cg2apvY_EVBBDwjyFZPKlGyHdKcacMtw2hvUgXJ3jlGulgw667fpUf5h7Q-oteJ46Z5wGLwCsdlZMQXwUlAGqUXAdcV.jpg?r=30b",
+          "url": "https://www.netflix.com/watch/82669071",
+          "duration_sec": 5325,
+          "air_date": "2026-11-17"
+        },
+        {
+          "number": 136,
+          "id": "82669072",
+          "title": "Sorry You're Sensitive | Ep 571",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABT87Y60HGnJ_fdNtWIM4Wap2kWN8_kjFtjHH77U-fc34Wp-hqSc8Ql8-4hX78zlG1T2gFkiZAOj1odpEtYTzdOFOHdarXzJSw7QYx5UP17yLfsEXwNagNlFS.jpg?r=c5b",
+          "url": "https://www.netflix.com/watch/82669072",
+          "duration_sec": 7243,
+          "air_date": "2026-11-13"
+        },
+        {
+          "number": 135,
+          "id": "82669070",
+          "title": "Go Balenci On Em | 570",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSjfM0A_h9oPXk-cWf98zoB0lUhFNLchzS24fGcH3cNnp2ABY95L3Het44xPeqDSL1clELdJf7_KUsv9sxGuLUebQhBTiSd9qciaj4OsmL4UhDhNb1KqZvos.jpg?r=c4d",
+          "url": "https://www.netflix.com/watch/82669070",
+          "duration_sec": 5347,
+          "air_date": "2026-11-12"
+        },
+        {
+          "number": 134,
+          "id": "82669068",
+          "title": "Cupid is Stupid | Ep 569",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSb3HwtTIsdaPN6Vl-7jD_cQmqeE_0p2Eln7aa1vw62zgy0VWdYjBeWdZMfcirnx82qQzStOpDsvw3WkTPT0DvsjlFIV9xW4WEEU9Y-6M2p2tLVrIHhfRtbE.jpg?r=197",
+          "url": "https://www.netflix.com/watch/82669068",
+          "duration_sec": 7416,
+          "air_date": "2026-11-10"
+        },
+        {
+          "number": 133,
+          "id": "82669069",
+          "title": "Adam22 | Ep 568",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYPHg3Kwsc4WMU0G4OM8tSfyznLZi5WBtzWdo-GWiYuzykzIgdPQ1gVWAhiyGv65E6pqw47zqJ-_gSid1fgi_ygejLawj1gBU0Pu28W9yJqSzUMrXkQwrBNQ.jpg?r=f53",
+          "url": "https://www.netflix.com/watch/82669069",
+          "duration_sec": 5401,
+          "air_date": "2026-11-06"
+        },
+        {
+          "number": 132,
+          "id": "82669067",
+          "title": "The FatCast | Ep 567",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWCZzsWYdcO0uM1qP408HZ6l_fcb4ijAEk1YvQbP5WHjna8N_pivCQuKithjeIe6_kg8FduqkUAqdkVQOVRACf9jbgpQSKfJ_zEU_coCmjAE9_GdZoHAnbnI.jpg?r=2ca",
+          "url": "https://www.netflix.com/watch/82669067",
+          "duration_sec": 5451,
+          "air_date": "2026-11-05"
+        },
+        {
+          "number": 131,
+          "id": "82669066",
+          "title": "On The Blade | Ep 566",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbUdOmcQLWctELlOY5z67cuNdCw2yVmRGiwcRlk4E9IQqKPEf78Q1Wor3eljvqhGmYwItP4D8Ryo1pFtHV2T5GtsOrUoX2yYOucPO_gtGMdErImVuQsIGPVG.jpg?r=f4d",
+          "url": "https://www.netflix.com/watch/82669066",
+          "duration_sec": 5289,
+          "air_date": "2026-11-03"
+        },
+        {
+          "number": 130,
+          "id": "82669065",
+          "title": "Freaky Friday | حلقة 565",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR6us3GV9PdgXMkMad42b-EmlTXlZh5geAdj_S2ZnsJPTi-jU8LrR78U-E8XyL_NuG5RxV6hbnKmk0iM6Njht2uWALMnywjnv7LfiDiyMZrioktrp3KYVvYS.jpg?r=dc1",
+          "url": "https://www.netflix.com/watch/82669065",
+          "duration_sec": 5411,
+          "air_date": "2026-10-30"
+        },
+        {
+          "number": 129,
+          "id": "82669064",
+          "title": "Armani Ceasar | Ep 564",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWJGFjv9PH5K_Fjj3p0eR9553c5ttIeq7-YOyQe0ASj_ObfEMne6lquWoVk_OWpAoo9J8LxE3y7hhybaz9nPDrqYUC1EnzgqAX68rGKSD4jZ6dRgnURPe6f6.jpg?r=3da",
+          "url": "https://www.netflix.com/watch/82669064",
+          "duration_sec": 2789,
+          "air_date": "2026-10-29"
+        },
+        {
+          "number": 128,
+          "id": "82669063",
+          "title": "You Really See Everything | Ep 563",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSgCPyz_azoFzUly7yVtR07shw4eshUMPVmQHvBqDF6lR6gPZOdAto5YdCCkzjn_BcSmzE1hBJCx3FA-9lJ2s8hZc29aXpYHB8nBntLEe1jDBOSybLjl_khT.jpg?r=bdf",
+          "url": "https://www.netflix.com/watch/82669063",
+          "duration_sec": 7627,
+          "air_date": "2026-10-27"
+        },
+        {
+          "number": 127,
+          "id": "82669062",
+          "title": "Crocs & Opps | Ep 562",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTtFTH8BXma9mFoUE_zWXGP-GIqsrwegbokfP4rM5Utr5MOduiSqLG6lZzeEMk-NGgAx-WZjxNsHr3yPOCY4yYkgqqrq_71GU8E4fO3D3VyaSfL85YVFbPcn.jpg?r=43c",
+          "url": "https://www.netflix.com/watch/82669062",
+          "duration_sec": 5364,
+          "air_date": "2026-10-23"
+        },
+        {
+          "number": 126,
+          "id": "82669061",
+          "title": "Kardinal Offishall | Ep 561",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdmUbFxezQxX2KWfpgZNm1mnNH7Smj33wujtQATo_4pqDTSlNKKcns9ysOzIGav_QbxFB3eZXGkf0Cgu-NVArF4b1wkWJBq3YOsv0eh7JmnHfikRwQPmOjnM.jpg?r=4a4",
+          "url": "https://www.netflix.com/watch/82669061",
+          "duration_sec": 4704,
+          "air_date": "2026-10-22"
+        },
+        {
+          "number": 125,
+          "id": "82669060",
+          "title": "Wee Wee & Ziti | Ep 560",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfmC3sVE8qEhAA0TR2Qf4KhC1RQahX_FWuXnDaaY8cwnphHOA48-qYkdy3FtG0hedPI7Dp-5-XeF37Z2-o1DYjPMRTRRKr2FDRmVomz391Bo9vv7lfD0sgGE.jpg?r=272",
+          "url": "https://www.netflix.com/watch/82669060",
+          "duration_sec": 6901,
+          "air_date": "2026-10-20"
+        },
+        {
+          "number": 124,
+          "id": "82669059",
+          "title": "Ponzi Schemes | Ep 559",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVHvsQMJbCg5x5Ftzg6tI9HevLbtFahArUOpLPq9LfRWEgS88B-ycBf0FYsIcf6VbFeISEgq8iEXH7BnlEMAtI85kLpNMy-w6DWvXY-L6aAecjuawdUs0SGL.jpg?r=86b",
+          "url": "https://www.netflix.com/watch/82669059",
+          "duration_sec": 5646,
+          "air_date": "2026-10-16"
+        },
+        {
+          "number": 123,
+          "id": "82669058",
+          "title": "Mez Speaks on working with J. Cole, Dr. Dre & Kanye West | Ep 558",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV6qIPe5YBAtEuu-z_VMZIoJK5oQ6CwqYG9gXD0NwcF8F-gFIQ2KV3p8YaOu68sOzi0r0uh4VZrZvBJZKqIjJyRXs0TI0XHsec11cOgBpC60NwkBKQTN2mGm.jpg?r=170",
+          "url": "https://www.netflix.com/watch/82669058",
+          "duration_sec": 4324,
+          "air_date": "2026-10-15"
+        },
+        {
+          "number": 122,
+          "id": "82669057",
+          "title": "SHAME! - Ep 557",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX4xvahS9vBEOXXUNV6Ww7EE_tC08wjLABY3_FKLgynvH1cPAyHU4e4xIPOBIo38W2pu_GmYFnMnBk55HxAQHxijA1wjXG978q_PKBG61LCkonP5u-nfo4dF.jpg?r=762",
+          "url": "https://www.netflix.com/watch/82669057",
+          "duration_sec": 7158,
+          "air_date": "2026-10-13"
+        },
+        {
+          "number": 121,
+          "id": "82669056",
+          "title": "WTF GOIN | Ep 556",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcOufedgSOUfqDaALRfAVvwp3bJoJ8gYpv28QKf8YZ55SBuY3tDeIJXK1nxEorPDZUiFsBarND2QBgdL5-tlXJRr60U-yzM8SRn2pKrjdUpAmbCMMdqoWScn.jpg?r=d59",
+          "url": "https://www.netflix.com/watch/82669056",
+          "duration_sec": 5068,
+          "air_date": "2026-10-09"
+        },
+        {
+          "number": 120,
+          "id": "82669055",
+          "title": "Major League | Ep 555",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV7yRJQPTqgeESRVR9pGdcQ2J8SrJ3N_ed06njAw0fIk5dHrLmnwCTSXO_qIPa04mQTXS1Z0GiTI-3rU5z1pqJtI98gRWa1BhAscHWVu1f5jPDq0F-sv_-Og.jpg?r=6e0",
+          "url": "https://www.netflix.com/watch/82669055",
+          "duration_sec": 5022,
+          "air_date": "2026-10-08"
+        },
+        {
+          "number": 119,
+          "id": "82669054",
+          "title": "Seashells by the Seashore | Ep 554",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABe6ijTxkkUqg3n9JXkvDPLJur6NhKXv67EgsnQNncULcY9M0SKwp2vEh-d6YXQ15fAfNFtiiaZEUcQ3JJss-aFV4-0QDEAvbS6wVjon4wgZpp6di7TqvWo6O.jpg?r=181",
+          "url": "https://www.netflix.com/watch/82669054",
+          "duration_sec": 6546,
+          "air_date": "2026-10-06"
+        },
+        {
+          "number": 118,
+          "id": "82669053",
+          "title": "Lethal Injection | Ep 553",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcWxaEVN8e95K-Afe_ssN7MI7sbeuUcwlSPHTfbxW9Fp-p_khfnvzsR0r9P5d7PqpMANZ5bZB5mgpr0-AcsG8q0DbVQ7r2tNOCErz1TLglp-mlYYrSzPAFLP.jpg?r=d64",
+          "url": "https://www.netflix.com/watch/82669053",
+          "duration_sec": 4841,
+          "air_date": "2026-10-02"
+        },
+        {
+          "number": 117,
+          "id": "82669052",
+          "title": "Forefathers | Ep 552",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZqMmt-wlZcEjhzVxKW3CK6Ep2NdJKWxfL42hjJE3wkiiwPt-tq36flXWGpdFEOgjKuUvqr56q6hJva8PjBlmEfbajNoivyT2dUqruglUXKRXWEsxNZtVKyE.jpg?r=1ba",
+          "url": "https://www.netflix.com/watch/82669052",
+          "duration_sec": 5462,
+          "air_date": "2026-10-01"
+        },
+        {
+          "number": 116,
+          "id": "82669051",
+          "title": "Guys Night Out |  Ep 551",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQfWj071JK-cKvlPVF_QvDtqqcG9sMf2XmqWIfJaj-OwDav-ORx-p_M6lwAtCXJMe6FpHxDvclI29YEy_8sS7ydwx9c3WpQsa068-KLnHkl2XJFGLxmMfREv.jpg?r=75b",
+          "url": "https://www.netflix.com/watch/82669051",
+          "duration_sec": 6617,
+          "air_date": "2026-09-29"
+        },
+        {
+          "number": 115,
+          "id": "82669050",
+          "title": "CLIP THAT! | Ep 550",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfTKw9TCWdMLQUTQKfsWZW7ZTUxasxxeiSTzYRyQ1n6QtsZfiAw5N6UiowvfhZGxtxnteDspULoodoBwyQAeMK1BhdJSD4SdxsDjCh6iwF5GjQaX76nsuaKT.jpg?r=04b",
+          "url": "https://www.netflix.com/watch/82669050",
+          "duration_sec": 4519,
+          "air_date": "2026-09-25"
+        },
+        {
+          "number": 114,
+          "id": "82669049",
+          "title": "Akeem Ali | Ep 549",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWba1ZpDntfG8D8oNVKPcFbOGOtGFvSzpQm4LbA9lKZS9tmP5ZP2pmaEmvIXsIkNkpOhST0-qO5DUSveCK5N-QkpBPTFlSlMC3g_mNnRrcy3Go4oQZCr7uM3.jpg?r=661",
+          "url": "https://www.netflix.com/watch/82669049",
+          "duration_sec": 3524,
+          "air_date": "2026-09-24"
+        },
+        {
+          "number": 113,
+          "id": "82669048",
+          "title": "Trapped in the Closet | Ep 548",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfaMexgZ54rjCD8o4DqhvOE9wdvWcDdKXWZWMOg3CsZ0qmQTU_EJqupu91j54J_gc5bPeaBUnE_cDuLL0B8DCyDyYe61-bI_mOVtGz9TWmds6nbZ7pjbqQKa.jpg?r=d2f",
+          "url": "https://www.netflix.com/watch/82669048",
+          "duration_sec": 6343,
+          "air_date": "2026-09-22"
+        },
+        {
+          "number": 112,
+          "id": "82669047",
+          "title": "FOMO | Ep 547",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTPt8OS5rHu-2oALxgBcScyWLy8A0rsAtSt35ri1CTmtk7CvY71b4yM4aI3_IgzNqvKYNdiNe7jYSzb4Dl5nL0wh6AhFVTSZDgYo2G9GYwTax7e7OrR8y45T.jpg?r=7e8",
+          "url": "https://www.netflix.com/watch/82669047",
+          "duration_sec": 5624,
+          "air_date": "2026-09-18"
+        },
+        {
+          "number": 111,
+          "id": "82669046",
+          "title": "The Splitz! w/ Kurupt & Daz Dillinger | Ep 546",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRoRr3AK4A4IsJSdP0JHPZcONX7T5isyBw_3LUq63KbRA9vXy6Pq2SLnHC-0xz-GslFucueyVvxqgkSumoHZXMTO4e71Idxn9IqAwyfPiBe4KNLj6ONm-clM.jpg?r=859",
+          "url": "https://www.netflix.com/watch/82669046",
+          "duration_sec": 3478,
+          "air_date": "2026-09-17"
+        },
+        {
+          "number": 110,
+          "id": "82669045",
+          "title": "You People Are Jezebels | Ep 545",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX14KlhPUYGJu2jGi9-rcSL3dHIoAYd947pJeQiaU0HmRuzUIGztoU4t4FBvO5CCSi_cmo8_Psf93Fa2xn6KpMY9pMZIJDpB1DUmxhpAj69dJdALE6ty7xL8.jpg?r=c51",
+          "url": "https://www.netflix.com/watch/82669045",
+          "duration_sec": 6214,
+          "air_date": "2026-09-15"
+        },
+        {
+          "number": 109,
+          "id": "82669044",
+          "title": "Notorious Diapers | Ep 544",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABS5R6LSXZpENK61-TGUDM2j01d8oFNjSSTnj3I-pvZGHbCj4RJnZ3asTKRGeTq-y7HupAKVoJcs7giIRAA4dpRux-GvZB4s2q9mzJym0TAS-KLhn1irsdrrV.jpg?r=19c",
+          "url": "https://www.netflix.com/watch/82669044",
+          "duration_sec": 6081,
+          "air_date": "2026-09-11"
+        },
+        {
+          "number": 108,
+          "id": "82669043",
+          "title": "Family | Ep 543",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdU1xBjLYH_qPzLMuRAtSErmS9feAiBqymUgxLTTtGbYq7ZWDHHIQdyrSYfQMkCAESEew6nyvBFpkWfAoRqS-oaq7jYSdGywCxvjiAXXnXpjPb7GF1xNwhPw.jpg?r=ccf",
+          "url": "https://www.netflix.com/watch/82669043",
+          "duration_sec": 5014,
+          "air_date": "2026-09-10"
+        },
+        {
+          "number": 107,
+          "id": "82669042",
+          "title": "125th & Me | Ep 542",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU0c0d_hfD23oBoPYMU6bahj55F2a2CWCby4j2UU_T8KC2qOpeK35a3Uj96gYttgwlYV8lCcBWl0ZMHhX3cZVil7XsNHvIC0vTgy21530AxNoEcP9aFqfw_y.jpg?r=022",
+          "url": "https://www.netflix.com/watch/82669042",
+          "duration_sec": 5560,
+          "air_date": "2026-09-08"
+        },
+        {
+          "number": 106,
+          "id": "82669041",
+          "title": "Lotus Flower Bomb | Ep 541",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSWFFLZryspnnOmvxp9t3fF-TlkgSWDlTSXXosDzr0pdoaSmO1XXJkbm4QASIq0iu4xqtgugR9q5wKw5dzzf6eFMpcgkA3poWW61qpWYJF63KWzzF89HZS35.jpg?r=c8a",
+          "url": "https://www.netflix.com/watch/82669041",
+          "duration_sec": 4808,
+          "air_date": "2026-09-04"
+        },
+        {
+          "number": 105,
+          "id": "82669040",
+          "title": "E-40 | Ep 540",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRkMNobWrasHz9FuxofQc1EZhEuXkFXCc-MeHoP7uxHCXs7RvvnD1bRDZev2-bgw8FLOse5Cu0jZvC_o-kvAlu7ruk8n_lIiKP5ONBtbUubgimYvaI_HMqyG.jpg?r=ba1",
+          "url": "https://www.netflix.com/watch/82669040",
+          "duration_sec": 3024,
+          "air_date": "2026-09-03"
+        },
+        {
+          "number": 103,
+          "id": "82669038",
+          "title": "For Dolly w/ ZipWitTheDrip | Ep 538",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUvqWmOD_x7DPJjcAYK1wAees2OuOMC0skV6eCMFfkqBypYGmopPYrNp7G1o-7IofOeVuftCFbSFTG2mQDov88N7B13S_Qb-PtAy4kCSVBVA4KZZfK89Ypqc.jpg?r=f6e",
+          "url": "https://www.netflix.com/watch/82669038",
+          "duration_sec": 5391,
+          "air_date": "2026-08-28"
+        },
+        {
+          "number": 102,
+          "id": "82669036",
+          "title": "JR Writer, Hell Rell & DukeDaGod | Ep 537",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQBmVZvkET4nvkDRPzsodm1gUSkap-XIkPOZbIcsq6wQBW9lUAN9cO6RiJWyUA12EGAa1A9oXpBqhTWiR9M_gpZKF-_4Is12Y48Oqqn8lTY4R9oV4bGletAE.jpg?r=652",
+          "url": "https://www.netflix.com/watch/82669036",
+          "duration_sec": 4270,
+          "air_date": "2026-08-27"
+        },
+        {
+          "number": 101,
+          "id": "82669037",
+          "title": "No Brakes + DIXSON | Ep 536",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABT8qYF-z2E9CPSDGVMJUyf5r95-Z2war4vVhGEvI7JGOaF9ZmY-dvHvWPR1x0FQe_04ka7z7gtzI576YzXjqzDZtyi5LwExT1NlnVhL5s2qk-ugWqgilIIfO.jpg?r=090",
+          "url": "https://www.netflix.com/watch/82669037",
+          "duration_sec": 7942,
+          "air_date": "2026-08-25"
+        },
+        {
+          "number": 100,
+          "id": "82669034",
+          "title": "Bend Dat Sh*t + Juvenile & B.G. | 535",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcQzFeaiFBrVA4nEnG_qu6ZoFwBdFbfLHbw0A2Hb2hYLTDW-KyZl5I4y4pthnuuO4gq36wsSBQWJ286ollJ8OVmD681niTDb46ip_LeuzaAvImTjiXdmaeLf.jpg?r=a02",
+          "url": "https://www.netflix.com/watch/82669034",
+          "duration_sec": 5672,
+          "air_date": "2026-08-21"
+        },
+        {
+          "number": 99,
+          "id": "82669035",
+          "title": "Maliibu Miitch | 534",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQNukhsCiyP900nk4xpCKwUFI39GNQiUcvxu1-otzKpgR6mPpUlTneCgrhRk_MnYbY0RsUAQZAaq63EBCw9KfoyHcBQgjBBHdoaXPMaLD0Cqh_lcKeHXwkUD.jpg?r=c96",
+          "url": "https://www.netflix.com/watch/82669035",
+          "duration_sec": 3472,
+          "air_date": "2026-08-20"
+        },
+        {
+          "number": 98,
+          "id": "82669033",
+          "title": "Starfish | Ep 533",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABai89W6SFyVF5QwFty6kRQrrLctp1PHhQTbp7sQiiNy4ljU_CFkmcu6tJgjj55x4MSS4_gwSiYhj_4MszWF1hrY9GrfD6mteXGNo1qkupIEZ8dWgGgSdfAMM.jpg?r=e89",
+          "url": "https://www.netflix.com/watch/82669033",
+          "duration_sec": 5807,
+          "air_date": "2026-08-18"
+        },
+        {
+          "number": 97,
+          "id": "82669032",
+          "title": "‘Obsession’ + ‘The Drama’ Review | Ep 532",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRop-SDqA9UkatJ6KDgZj9T2dn_qT7d-KASKz8yBj83PIBhV0T-XxL2nGbn_Z1fGoXwK15Q3KK41KDBfBO6EKhvBx0a1dN294c6xx_H6YuooWcrnwzfOkwY3.jpg?r=d08",
+          "url": "https://www.netflix.com/watch/82669032",
+          "duration_sec": 5741,
+          "air_date": "2026-08-14"
+        },
+        {
+          "number": 96,
+          "id": "82669031",
+          "title": "Deante' Hitchcock | Ep 531",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTYsH-IxSyQYgBU16gRJ3AeuLDqyfsQJ0O2HJ4c8GnA_6xmBGxN9t9eyEKU4OgUEW2W4sf_V63FEmgdXW-zXsgkGRjDjyNFoutgdxseifDzE0CqL1FjdswY_.jpg?r=01c",
+          "url": "https://www.netflix.com/watch/82669031",
+          "duration_sec": 3007,
+          "air_date": "2026-08-13"
+        },
+        {
+          "number": 95,
+          "id": "82669030",
+          "title": "Goth's Plan | Ep 530",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYicMyNpB4sFkeXdFhuSddGnhR6SlZdDwgHgsbGPmXJIpDYY6_xTIBN7Kx1QRhdr6opD-iBIF7FhsdLolZTfsHAJWQzqTjrCXANgsrU-GarVzDYaboOBUJgo.jpg?r=82e",
+          "url": "https://www.netflix.com/watch/82669030",
+          "duration_sec": 5797,
+          "air_date": "2026-08-11"
+        },
+        {
+          "number": 94,
+          "id": "82669029",
+          "title": "Get In The Ring | Ep 529",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABedUE-NzAc5B1qHyQxsvTOjin7_IrCLFbB5yMjQ6c-0rSZB0aLQ0SN383m5kR49UeGqNQ6FKHQ4A0vSfFAaLpPAOiy6zuZR40tAGDqyX1pAvp5CTdoV4LglL.jpg?r=723",
+          "url": "https://www.netflix.com/watch/82669029",
+          "duration_sec": 5950,
+          "air_date": "2026-08-07"
+        },
+        {
+          "number": 93,
+          "id": "82669028",
+          "title": "Trinidad James & Fyre are The Bess Drssd | Ep 528",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTi5oKxtRDjuLEENyMHh1lL_g0A4Abuj4kHcqDc8NDEgUj8TXbY5LpmAi50uIkHktbiGSbX5XX-y2xnV0KZXSXhn1oE6zUW2-X0f-p_HWJx4cvMqwM5Wi3mN.jpg?r=dc9",
+          "url": "https://www.netflix.com/watch/82669028",
+          "duration_sec": 4233,
+          "air_date": "2026-08-06"
+        },
+        {
+          "number": 92,
+          "id": "82669027",
+          "title": "Wet Dreamz and Nightmares | Ep 527",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaSoK3y7aVj58NT5yRLL7GDMoU915HnHEOc3aylHszpSUU7KnDh2Fb2JEs0KYc7t5ixK07H-jSjItTT8U0xl_P-fwlMJFC0uQywutFauwd8RKzhaAUDaYIKQ.jpg?r=88f",
+          "url": "https://www.netflix.com/watch/82669027",
+          "duration_sec": 5724,
+          "air_date": "2026-08-04"
+        },
+        {
+          "number": 91,
+          "id": "82669026",
+          "title": "Memphis Bleek Talks ‘Reasonable Doubt’ Memories, Uncle Murda Beef, Dame Dash Criticism | Ep 526",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWUQpKnGYzsLxG5QYaB0H6dc_JdA4nhL5odAx10gQfn6SNM3AfTOLM4CHwLySMgCTuog9BhPnmOlKiVTEjxHwTItq3OFOcVdNMLlfiDGjclPJRxeTopMZNoZ.jpg?r=b2b",
+          "url": "https://www.netflix.com/watch/82669026",
+          "duration_sec": 5072,
+          "air_date": "2026-07-31"
+        },
+        {
+          "number": 90,
+          "id": "82669025",
+          "title": "Rome Streetz | Ep 525",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcelfXWot_CTMrkMIdVFBQvo3z3zoUmpVC31t9tnzH4LuR2_5mf4DAggVdTb46g5iij1nwVWTlYx4n8nNX2IEgoQOjBlb_A225_RIgsyjIM-OIgZwwMdj6bS.jpg?r=792",
+          "url": "https://www.netflix.com/watch/82669025",
+          "duration_sec": 3532,
+          "air_date": "2026-07-30"
+        },
+        {
+          "number": 89,
+          "id": "82669024",
+          "title": "Scamma Phi Scamma | Ep 524",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWqmwOiZywsuB6MmMS1Q1wRhUJ0kR-6fDgBsIQjJzJ7GZ6jGaZCOr3XSapF897VQYumSVGPJ3zUl-mjqBfz-IIsZ8TZjfc5pNxOONFBWdxTJBb7sjmtNGrUc.jpg?r=d20",
+          "url": "https://www.netflix.com/watch/82669024",
+          "duration_sec": 5653,
+          "air_date": "2026-07-28"
+        },
+        {
+          "number": 88,
+          "id": "82669023",
+          "title": "GRICO | Ep 523",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVaNtK1gEC1rG5BhUju65e_N49xeVCMdqx4fKpnKAVKU9MM_1jQRYT0KyH6Mbh3VTic_hRkWftIBlRfhzAKNqegi66tFtMt86wNY2ukjiJyru9bH7OF34BAB.jpg?r=ca2",
+          "url": "https://www.netflix.com/watch/82669023",
+          "duration_sec": 6054,
+          "air_date": "2026-07-24"
+        },
+        {
+          "number": 87,
+          "id": "82669022",
+          "title": "The Gun Line with Lil Rel & Karlous Miller | Ep 522",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeoKSdFNU-UTfOCEFmrewb1wIdttAs5Je8PWeEz2-HavLUABTVWFx9snsAwlo8ryLCcYRgJ934bAJa7di5beN_3PLJFurfBtbwqaa4TRTZzSgkCboKAplkyo.jpg?r=f3d",
+          "url": "https://www.netflix.com/watch/82669022",
+          "duration_sec": 3144,
+          "air_date": "2026-07-23"
+        },
+        {
+          "number": 86,
+          "id": "82669021",
+          "title": "Glory Hole Roulette | Ep 521",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUlmj0xRxNI1lyEUF1lxKe8uKN-2XBQoT6GBEHSOh5DGBNoedmLgnq9edRKyclYFhRMN7PJ79Lg9gvQrzO9T50FpCiFlw3ycXBhD_Y24vtfboPYbgMrZIxHk.jpg?r=fac",
+          "url": "https://www.netflix.com/watch/82669021",
+          "duration_sec": 5565,
+          "air_date": "2026-07-21"
+        },
+        {
+          "number": 85,
+          "id": "82669020",
+          "title": "I Play Rocky | Ep 520",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdJuqah9t6Ko5aMKQ7N192vXncFh9Ke7NjgHlRSkJ2XFivZrU5xniHupjZ0Aq7EypcmmdHSFfuxhaaAM-VZ1ldmOH6_vXarFUI0kyV3cCcI7juFohihKZ2Nw.jpg?r=d06",
+          "url": "https://www.netflix.com/watch/82669020",
+          "duration_sec": 4640,
+          "air_date": "2026-07-17"
+        },
+        {
+          "number": 84,
+          "id": "82669019",
+          "title": "Dude Bombs | Ep 519",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcwHcPnN2yPLZU0Ivz9ZsUhZVHbFxDVuHlL6lyGRziTlosqH5rls6TJSqG5IY3uE1MVhIm0A2x1k4bt-TOWpEFc3fYWZDY2PQMsCc4gXzOLX5Oxs8IaONqL5.jpg?r=62c",
+          "url": "https://www.netflix.com/watch/82669019",
+          "duration_sec": 5969,
+          "air_date": "2026-07-16"
+        },
+        {
+          "number": 83,
+          "id": "82669018",
+          "title": "Hovchella | Ep 518",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTs2eHqInf9TtTon8eLtLYrzJ-rOXTR5s-ppQ0aBDdoWVPfQ1a8sMuCpiHNd9Dr_vOM04O5jQJfZA0eHAp-w_O0YxaV3j6HfBPA0BpLRg5WbXxvgv0NZ3O1E.jpg?r=8a2",
+          "url": "https://www.netflix.com/watch/82669018",
+          "duration_sec": 5862,
+          "air_date": "2026-07-14"
+        },
+        {
+          "number": 82,
+          "id": "82669016",
+          "title": "The Stroke Monster | Ep 517",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABesfQBOT2ZTBJF30PrM5mZIpx664A5Ac9rhE5ypj3q0mYXS5180Vj2llHHyNVhqthbypzaCqtuTDVYW8EXHQg5zmCiKb6yj_AKlBHavogisEYMwi97N1jG6G.jpg?r=c16",
+          "url": "https://www.netflix.com/watch/82669016",
+          "duration_sec": 4828,
+          "air_date": "2026-07-10"
+        },
+        {
+          "number": 81,
+          "id": "82669017",
+          "title": "Leave Jay-Z Alone! + Joyce Wrice Stops By | Ep 516",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYmzFhUegWybSg3PjS6hhW-2aCcEk3RqKfvY9M7ycZZxwGTfl-hvtOKxpPcNneCaAzgACnqe2f3D-kHSCSw_WRLYHCbFG4Lj-3IfPSHez5y2RbH1_2EWwBeI.jpg?r=6c1",
+          "url": "https://www.netflix.com/watch/82669017",
+          "duration_sec": 4916,
+          "air_date": "2026-07-09"
+        },
+        {
+          "number": 80,
+          "id": "82669015",
+          "title": "Dumbo is Heaven | Ep 515",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSQmcZh2iUMwM3QnXKV9c_sbZxj5UQGd4GcLRq1vukxjphzJlek8o-DGrRNfB0c_AGuRgD1XKyDU6DO6NAQEllEzyIZ_iK3tWyv77rsFduuyQfMTR5fG33a_.jpg?r=8d7",
+          "url": "https://www.netflix.com/watch/82669015",
+          "duration_sec": 6112,
+          "air_date": "2026-07-07"
+        },
+        {
+          "number": 79,
+          "id": "82669014",
+          "title": "Best Of | Random Moments | Happy 4th",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWOjH0fVYls6ktTbg8LU9sPaSOXthAJS7kA1sEvvDJnobMj2_jczTdIvmJ3srHSckr3Pi0WLU7a4EKZyuEkepuEQz8Brz-DGx1-XbSOTlupLQUZ0TQWQV4mG.jpg?r=5e0",
+          "url": "https://www.netflix.com/watch/82669014",
+          "duration_sec": 7928,
+          "air_date": "2026-07-03"
+        },
+        {
+          "number": 78,
+          "id": "82669013",
+          "title": "Duck Sauce | Ep 514",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXTNSKBKnGuf6G5NB376GUyk2CL0R9YzwBIljvWgrWN1jfP5dz4i59y6mUqp5U-wUd0lrWIZjAzmmA3jc_gNxkxgr8-Sh9LaIdR_ebr1It7-ayzX4nNlcpAJ.jpg?r=a96",
+          "url": "https://www.netflix.com/watch/82669013",
+          "duration_sec": 4226,
+          "air_date": "2026-07-02"
+        },
+        {
+          "number": 77,
+          "id": "82669012",
+          "title": "Chili's Triple Dippers | Ep 513",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa1fCZYrPbTmBKX1Ic1a5vZGdxpEHG7Hcag1eocODNxpj7Pz_E-_OniDvPLbyWNN0TSv2sYbfSu93A5SPWjY3DKpByj_H5R7mNeRcljEQLY_Z_lv4WZotdtr.jpg?r=ebe",
+          "url": "https://www.netflix.com/watch/82669012",
+          "duration_sec": 5162,
+          "air_date": "2026-06-30"
+        },
+        {
+          "number": 76,
+          "id": "82669011",
+          "title": "Songs of the Year (So Far) + Rjtheweirdo | Ep 512",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYEW0lPvwxKFG2bWu-79h8eJFp69TAWs0FTZP3ROEYawZ8B3Gn8lf_N-eA9ZrvjKEiJ-7MSqx5IX9vQtB84Nc1YxtqBsyknhvtcZhHU_3izrhtCanfQZUp5x.jpg?r=d0b",
+          "url": "https://www.netflix.com/watch/82669011",
+          "duration_sec": 7249,
+          "air_date": "2026-06-26"
+        },
+        {
+          "number": 75,
+          "id": "82669010",
+          "title": "Ron Taylor is NOT in the Illuminati | Ep 511",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcNuEM9ezcvRlyzLfYoLReC16_25fp9YIaL6jnmApymtJUpyMcDzxwFo8dLL1DXOnzxTzYDsVFxo0_xIjaSCoxIRL6XAOTszz_zXXI5sHXPedwFLmHbPcghX.jpg?r=574",
+          "url": "https://www.netflix.com/watch/82669010",
+          "duration_sec": 3764,
+          "air_date": "2026-06-25"
+        },
+        {
+          "number": 74,
+          "id": "82669009",
+          "title": "Jamal Jerome Tyrone + Kyle Dion Stops By | Ep 510",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZXdY4bkPGkB1CQpe0gXQfFEJYrm9XCRXPvwxQ-pOMrrz2e6l5d7OvIAnJ3_nGm74-P2LatYazVxTH2iWvYNAeJPbwEFNwkqaWsaeRJhPP-0E-_BbFmv-I3A.jpg?r=92d",
+          "url": "https://www.netflix.com/watch/82669009",
+          "duration_sec": 7818,
+          "air_date": "2026-06-23"
+        },
+        {
+          "number": 73,
+          "id": "82669008",
+          "title": "Kidney Beans & Applesauce | Ep 509",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABd_LD4KFpV1Ggnkk4UI-e36jDlaBsRiMu2Is-ts7axd9NTy5uN3QwaKWGw3HQ7_gwYL-MOPCZvbtrsbrk0YvnrNjjEP7Pu0Nk41UguMxSjxq7S9rYY8eAFOZ.jpg?r=16d",
+          "url": "https://www.netflix.com/watch/82669008",
+          "duration_sec": 6398,
+          "air_date": "2026-06-19"
+        },
+        {
+          "number": 72,
+          "id": "82669007",
+          "title": "Key Glock | Ep 508",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYWHEi3TdlcvHM-kukKK6vEpB_XT_xF5qikhaCiSBvP4_6hOyaWAVZvujEtqRopJVYPJJHMRcPR4bQMyDnmUEXO9tnusvKBAK1mjhynFCxe0hPVMzbx9ScTP.jpg?r=51a",
+          "url": "https://www.netflix.com/watch/82669007",
+          "duration_sec": 3876,
+          "air_date": "2026-06-18"
+        },
+        {
+          "number": 71,
+          "id": "82669006",
+          "title": "Let An OG Put The Tip In | Ep 507",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbg7KQaUePnhFMVsDLrbVn9I22nBYukcvrG7sQMNH0c0YjEBMcw-cdTSRAj4Bz6Z1aJeCdcg6FXfMS01JBNuMnOW87wUQZ2eG99EqQUSjPnDGoROz1W9SwHv.jpg?r=559",
+          "url": "https://www.netflix.com/watch/82669006",
+          "duration_sec": 6171,
+          "air_date": "2026-06-16"
+        },
+        {
+          "number": 70,
+          "id": "82669005",
+          "title": "Knicks in 5 | Ep 506",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUdaoXaqlsEPmq7n16uOhAdt0cHECYiltpDvaq3X5gh56k_zLAHXMOYbaQENPEwVK8bPiZdi_zA5F6zpLYloZW5g_BzO2yAFdRZ7V0tfbvkhugvLWn1aF3ul.jpg?r=3cf",
+          "url": "https://www.netflix.com/watch/82669005",
+          "duration_sec": 5813,
+          "air_date": "2026-06-12"
+        },
+        {
+          "number": 69,
+          "id": "82669004",
+          "title": "Ali Siddiq Doesn't Give AF About Your Roast | Ep 505",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABW7jnvwN4EOQ19rAjnGQbojLetSNbbxCLXEwg_ZVhtQJcHWzjBz-cX5Hs9MMvpc4-jLjWrUMthunuTUpsJiO7726oxphF9E1ppVk0LO-EThQNtyNvbrR2Xd4.jpg?r=2e5",
+          "url": "https://www.netflix.com/watch/82669004",
+          "duration_sec": 5496,
+          "air_date": "2026-06-11"
+        },
+        {
+          "number": 68,
+          "id": "82669003",
+          "title": "Akon | Ep 504",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYJuQdo4ISp_L4n9cCcmVjFHWgkQ20zbV5CIWOeIMws4EfXFas3fMQy_LcyObInWx7-ndKlk4A_E7mPVRy8izFwhIBprY_64y2wK4Ox_zEk_CAJFGxnq0AZj.jpg?r=967",
+          "url": "https://www.netflix.com/watch/82669003",
+          "duration_sec": 4983,
+          "air_date": "2026-06-09"
+        },
+        {
+          "number": 67,
+          "id": "82669002",
+          "title": "I Know It Was You, Fredo + BINK | Ep 503",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSKU_3dLAW6QxJ6AfX1Amu3VBLzA0-jUpXJJOibX85QrGV20rWYtfGEc_1sKujNxtIZ891jrr2C0H25MP-TjMwonqFsFEXTbqqoUA5Z0zPfs--CkC9SGC1uD.jpg?r=caa",
+          "url": "https://www.netflix.com/watch/82669002",
+          "duration_sec": 7032,
+          "air_date": "2026-06-05"
+        },
+        {
+          "number": 66,
+          "id": "82669001",
+          "title": "38 SPESH | 502",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABY_oxRPW8LSZTRCS5nLt5aifTiAEZ-AqpP5BYvrXtVJnX0CQK7HEvmdyJvIaXyqXYhVIKdxwMiktAAiIxGB3St2Nnvn1vJVB_0mVMT6Leb4pb6EA5vfCDqQ3.jpg?r=b56",
+          "url": "https://www.netflix.com/watch/82669001",
+          "duration_sec": 3574,
+          "air_date": "2026-06-04"
+        },
+        {
+          "number": 65,
+          "id": "82669000",
+          "title": "The Roots Remember | Ep 501",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXqoREA50Qi6ddsi2r4vbCRMJ0J7Ua5bUCq0QJnHQTPFWaF5liKcxswLIRoED59jf_ivbHL9hyWsfRkls9tW-AYQmygur0cdyLn_lDHyQZOpa1R_ybxb9ht6.jpg?r=0e3",
+          "url": "https://www.netflix.com/watch/82669000",
+          "duration_sec": 6971,
+          "air_date": "2026-06-02"
+        },
+        {
+          "number": 64,
+          "id": "82669080",
+          "title": "Still Be Mine ft. BLK ODYSSY & Lucky Daye",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZDuZyixK1eih4zRCSPEtEmOE6zcbq2ZBbLzcy3jYNILJBPcIJTUrwC3vOdLRzp-9LUeLE9dhq1tUo9Qg35Zt5Lc4CUn6cI-9VX9SIPohz_6t0IPEN4IcLb_.jpg?r=f31",
+          "url": "https://www.netflix.com/watch/82669080",
+          "duration_sec": 291,
+          "air_date": "2026-05-29"
+        },
+        {
+          "number": 63,
+          "id": "82668999",
+          "title": "Rapplebee's | Ep 500",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbUMEujFRIrb7RlKIRbtk7r1c7oMgxkggmjvz8m5aKPImAe7ho5NiA0_nY06uyIgqjAwWXVAPmvdh22leslk04CDFkhQnBaRWBA47_h2aoGnc-j-sVeID8V6.jpg?r=07a",
+          "url": "https://www.netflix.com/watch/82668999",
+          "duration_sec": 4711,
+          "air_date": "2026-05-29"
+        },
+        {
+          "number": 62,
+          "id": "82668998",
+          "title": "Brad Williams | Ep 499",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTLhwGKLwdNVvVj7KEsdMdpe5JLuYaF_gSn48LYss6VMJzXBcNwYhnOP7gC4AuYS9JM02SZstexqNHnms1OVarP-89-JozvUHzBXUe8lr8a_dggylv7eGJam.jpg?r=851",
+          "url": "https://www.netflix.com/watch/82668998",
+          "duration_sec": 3602,
+          "air_date": "2026-05-28"
+        },
+        {
+          "number": 61,
+          "id": "82668997",
+          "title": "Hard as Nailz | Ep 498",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZH9b5IKgyPpu0HtH05rK6sf63MlZOeYIqtoMjoyLS7VVe1uRv-JXbJ6kQDcoiV-goAjOd6_PfgEihLN9tyPNVlOPyzXGb9JWhLvACS8Fc8VQ7Zlm83SwLZM.jpg?r=93f",
+          "url": "https://www.netflix.com/watch/82668997",
+          "duration_sec": 4332,
+          "air_date": "2026-05-26"
+        },
+        {
+          "number": 60,
+          "id": "82668996",
+          "title": "The Jig Is Up | Ep 497",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXNm7FfOpBwuWxZV6crs3hvdZHUnAc-8kVAKmBPhqeERgn900zuq1Om2FSMQJhphpzq6xwhRnh8sEeGy9EeAc44pWfj_kNB8omgpX-2z0wGni8R9a_Jhy8yG.jpg?r=f81",
+          "url": "https://www.netflix.com/watch/82668996",
+          "duration_sec": 4887,
+          "air_date": "2026-05-22"
+        },
+        {
+          "number": 59,
+          "id": "82668995",
+          "title": "Benny the Butcher & Fuego Base | Ep 496",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbPEysTMCLp2OWnuz8TmBwcIkKSb4Kj8m61RmIocnjOdrM7gQ8gfxvBlf4Br5hRvN6Ta0n4JgjWmPUlvRWw5vIISfNm6b0rQ7fYl9cj3kcIkoClio47a6zv5.jpg?r=f5d",
+          "url": "https://www.netflix.com/watch/82668995",
+          "duration_sec": 3598,
+          "air_date": "2026-05-21"
+        },
+        {
+          "number": 58,
+          "id": "82668994",
+          "title": "Ran to Toronto | Ep 495",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABREh2nIbEOlMVrLGIxaGJkR5-o6EqhcpW0kPbmB3TMq7AQmvVcQghjOC4ghoIfYL_cCggVXj-QYgmMPk48osx17J6QYSGXEUWy8vEwcC3sYcTY0tspKhHuns.jpg?r=2a7",
+          "url": "https://www.netflix.com/watch/82668994",
+          "duration_sec": 5953,
+          "air_date": "2026-05-19"
+        },
+        {
+          "number": 57,
+          "id": "82668993",
+          "title": "D-Dot and Tracey Lee Bring The Law and Disorder | Ep 494",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABS9mU_4HZNXg1kLt-worj5irGoiRlrbXBqweuAuqW4nlVUP7LcU8NiNjvBOXq07920xirIjl8EWKu4rIrr4VxLnCXybpO0694gCFPOoeNu6vUcOGFlJ_Gewd.jpg?r=eb4",
+          "url": "https://www.netflix.com/watch/82668993",
+          "duration_sec": 5768,
+          "air_date": "2026-05-15"
+        },
+        {
+          "number": 56,
+          "id": "82668992",
+          "title": "Checking In With Reason | Ep 493",
+          "description": "",
+          "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV9ysmsxsfAPVolixirFajrZaqlps2S9sA-hnfW2FsiHwRgwKzX7Ei2kv-CXn8rRTaU-dUJGuEmr850PiGgth47E1ednuyhslkILuVaGJqGRANibt-HYIdkI.jpg?r=fcd",
+          "url": "https://www.netflix.com/watch/82668992",
+          "duration_sec": 4691,
+          "air_date": "2026-05-14"
+        }
+      ]
+    }
+  ],
+  "cast": [
+    {
+      "name": "Rory Farrell"
+    },
+    {
+      "name": "Jamil 'Mal' Clay"
+    }
+  ],
+  "crew": [],
+  "source": "netflix-web+graphql",
+  "fetched_at": "2026-12-15T13:17:53+00:00"
 }

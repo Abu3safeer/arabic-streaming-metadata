@@ -1,46 +1,455 @@
 {
-  "platform": "NF",
-  "id": "80201451",
-  "url": "https://www.netflix.com/sa/title/80201451",
-  "type": "series",
-  "title": {
-    "ar": "تشيكو وحزام الأدوات",
-    "en": "Chico Bon Bon: Monkey with a Tool Belt"
-  },
-  "description": {
-    "ar": "القرد الميكانيكي \"تشيكو بون بون\" مستعدّ دائمًا بأدواته وفطنته الهندسية وفريقه \"قوة الإصلاح\" لمساعدة سكان \"بلاندربرغ\" على حلّ مشاكلهم.",
-    "en": "Armed with tools and engineering smarts, monkey mechanic Chico Bon Bon and his Fix-It Force help the people of Blunderburg solve all of their problems."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTdTr0Ov1YIhNWdrYK-Wh6HRWVz0dmVuQyiYQCT1qyn9SzIIxk9HOE74G3XVhP0my3w_H_rcAvPSDP9k-n0u3xsnmMsFICdhQsUEuEYj124McSMLT7yIB3kgda4-qVCyZMO-rQ.jpg?r=1db",
-  "backdrop": null,
-  "year": 2020,
-  "genres": [
-    "أطفال"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "80201451",
+ "url": "https://www.netflix.com/sa/title/80201451",
+ "type": "series",
+ "title": {
+  "ar": "تشيكو وحزام الأدوات",
+  "en": "Chico Bon Bon: Monkey with a Tool Belt"
+ },
+ "description": {
+  "ar": "القرد الميكانيكي \"تشيكو بون بون\" مستعدّ دائمًا بأدواته وفطنته الهندسية وفريقه \"قوة الإصلاح\" لمساعدة سكان \"بلاندربرغ\" على حلّ مشاكلهم.",
+  "en": "Armed with tools and engineering smarts, monkey mechanic Chico Bon Bon and his Fix-It Force help the people of Blunderburg solve all of their problems."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTdTr0Ov1YIhNWdrYK-Wh6HRWVz0dmVuQyiYQCT1qyn9SzIIxk9HOE74G3XVhP0my3w_H_rcAvPSDP9k-n0u3xsnmMsFICdhQsUEuEYj124McSMLT7yIB3kgda4-qVCyZMO-rQ.jpg?r=1db",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcp6B1cE-FVv2hV0VXZzXkvipQVD0UjrcvQhmcrBhJTvZkpMbA75Rg5WMVZJAYCIhquUMH5GeI2zDhYmnwG8nrfGcRd8TzcJlKjI.jpg?r=277",
+ "year": 2020,
+ "genres": [
+  "أطفال"
+ ],
+ "seasons_count": 4,
+ "episodes_count": 38,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "80237346",
+   "title": "موسم 1",
+   "episodes": [
     {
-      "name": "روبي ديموند"
+     "number": 1,
+     "id": "80237136",
+     "title": "عرض الملابس الداخلية",
+     "description": "حان عرض الملابس الداخلية السنوي في \"بلاندربرغ\"، لكن السروال الملكي للعمدة لا يثبت مكانه... فهل يستطيع فريق \"قوة الإصلاح\" إعادة المطاطية له؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABY9vGz68xPEYQ0zn1zxSPaZ5vvELnhxYzRu75nIrlvDEKUt0Vig9I0DyfhHc2K8PmlvIR1JDvHBTRmuo6T6QaHled5Wa8HFqyzcjNTELcNe4WFqFlz_UdpT6.jpg?r=92c",
+     "url": "https://www.netflix.com/watch/80237136",
+     "duration_sec": 861,
+     "air_date": "2020-05-08"
     },
     {
-      "name": "دايسي بروكشاير"
+     "number": 2,
+     "id": "81097547",
+     "title": "كارثة موسيقية",
+     "description": "سيؤدّي عازف البيانو الشهير \"إلكين جون\" حفلًا موسيقيًا أعلى قمّة برج \"بلاندربرغ\"، ولكن هناك مشكلة واحدة... فالمصعد لا يتّسع لآلته الموسيقية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRQwdpBUN75fwGHFF11BbiVbbqf1Fy8R3kjw0SNMhqeRK3b41Sug1sKgCm-_7iv3tQNrKJyqKPy_F1q7MnG-spjamQJHeDvMwGT5ox_vzDWAEuXW3rcCYBMF.jpg?r=fd5",
+     "url": "https://www.netflix.com/watch/81097547",
+     "duration_sec": 859,
+     "air_date": "2020-05-08"
     },
     {
-      "name": "آنثوني تيديسكو"
+     "number": 3,
+     "id": "81097565",
+     "title": "مشكلة البيتزا الساخنة",
+     "description": "تمنع الخنافس آكلة الجسور عامل توصيل البيتزا \"السيد ماكفلاستر\" من إيصال فطيرته عبر الأخدود إلى عميل جائع... فهل يمكن لضغط الهواء المساعدة؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfmOPlcxQndC2V-Uvy_VwjKEp6C3kJlJQ8P_T9LebEThQCMgPyCUEr9mImqr1Uge_OfQY2xW8e8_DDjH5Cax9VLSUmSwth3nQP9i27hlv5A2hEVZl77Gz-u9.jpg?r=179",
+     "url": "https://www.netflix.com/watch/81097565",
+     "duration_sec": 859,
+     "air_date": "2020-05-08"
     },
     {
-      "name": "آندي أبوت"
+     "number": 4,
+     "id": "81097566",
+     "title": "الآلي الهارب",
+     "description": "عند الضغط على الزر الخطأ، تتحوّل الثلاجة عالية التقنية التي صنعها فريق \"قوة الإصلاح\" من أجل جارتهم وتصبح آليًا يعيث فسادًا!",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcASVHZdu8gy4nojvYw258n9lhEq-FLSmsBLpPvDWJwh_2BHfO1BXU6lIbpaye21x-BYy9yN_WkGDBpJGSeSfJooKkDfWtO4TTTxUyr0wmc8YUJwLV6k_-Dl.jpg?r=6fb",
+     "url": "https://www.netflix.com/watch/81097566",
+     "duration_sec": 861,
+     "air_date": "2020-05-08"
     },
     {
-      "name": "روبرتا ليمونز"
+     "number": 5,
+     "id": "81097567",
+     "title": "قرصان في مأزق",
+     "description": "يوصل القبطان \"سكوريل بيرد\" كعكة مُكوّبة إلى صديقته الوحش البحري، فتَعلق سفينته على أرض يابسة... فهل يتمكّن فريق \"تشيكو\" من تحريكه مجدّدًا؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX6xZwGMZGQVVhjcAmc4ypBzyJzZ0lCaPHVxqAHp2fdrqeKRPW12NPFzFT_lrcv46rRHYjzUF_KQ471z_uc5A0XGnmDgeRzueA8K0ZlVbscvTX45C-E8eC4p.jpg?r=659",
+     "url": "https://www.netflix.com/watch/81097567",
+     "duration_sec": 859,
+     "air_date": "2020-05-08"
     },
     {
-      "name": "كول سيفر"
+     "number": 6,
+     "id": "81097722",
+     "title": "مأزق مع الكلب",
+     "description": "بينما يرعى فريق \"قوة الإصلاح\" كلب \"إلكين جون\"، ينسلّ الجرو \"بيرني\" من زمامه ويختفي! والآن، يجب على الأصدقاء إيجاده... فهل يستطيعون؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb1Is4-kNhoGqPUIiCeBbfGCN9J-DaqX2D3dQJ0lOk7x42FzogomO-OTpiF5dXuxs9fMsoyS12ddjvGTc9F9Q9IEykuBA6gIOCeUTPAmveMKiY4lUfltydKW.jpg?r=b32",
+     "url": "https://www.netflix.com/watch/81097722",
+     "duration_sec": 861,
+     "air_date": "2020-05-08"
+    },
+    {
+     "number": 7,
+     "id": "81097724",
+     "title": "فشل الوجبات السريعة",
+     "description": "\"بيتزاريتو\" هي أفضل وجبة خفيفة جديدة في \"بلاندربرغ\"، لكن آل \"لوميرتي\" لا يستطيعون صنعها بسرعة كافية... حان الوقت لابتكار حلّ بمساعدة الآلية!",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWaMhuIUJAql69FqSA9A8D8_aJWcLkAJYtwfqYzr_2FLL_RLfKD7GEeXL04n007aLej_jkm2myUTymZjTZhUBICgWWsyivn66GOY84RgG099wm7vBvZQGoWr.jpg?r=edc",
+     "url": "https://www.netflix.com/watch/81097724",
+     "duration_sec": 861,
+     "air_date": "2020-05-08"
+    },
+    {
+     "number": 8,
+     "id": "81097591",
+     "title": "حالة فقس عاجلة!",
+     "description": "ينتظر \"نيل\" و\"نل النعامة\" إنجاب طفلتهما... ولكن هل يمكن لفريق \"قوة الإصلاح\" التوصّل إلى طريقة لنقل البيضة إلى المستشفى قبل أن تفقس؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABev-icinErhksbqtklAa8CzRJp5I_e4ihf1anfWmYJZpErGatDjwkx_cIZGwqyDoNxVEQSYiwBI5r8F6aagfFiDx9hfjUY955bvrSZDKosUXeusD0Q3rk6uK.jpg?r=12a",
+     "url": "https://www.netflix.com/watch/81097591",
+     "duration_sec": 855,
+     "air_date": "2020-05-08"
+    },
+    {
+     "number": 9,
+     "id": "81097583",
+     "title": "من يفوز بالفطائر المحلّاة؟",
+     "description": "تواجه \"رينبو ثاندر\" \"ستورم كلاود لايتننغ\" في تحدٍ لتعرف أيّهما الأفضل في تقليب الفطائر المُحلّاة... ولكي تفوز، فهي تحتاج إلى الملوق المثالي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR_hoMHDNHlbVSvHHZ-ABVnDQm8GTBOPIz-KlLMaOvpHiWScItUD00RQMvLZ-Ur51k_7D3TH-NOrIO5Xtb4aW-11dIqDir8IP5ijvSQYUZNLxwZhpge5bqMQ.jpg?r=822",
+     "url": "https://www.netflix.com/watch/81097583",
+     "duration_sec": 861,
+     "air_date": "2020-05-08"
+    },
+    {
+     "number": 10,
+     "id": "81097568",
+     "title": "قطار العُطاس",
+     "description": "يُصاب \"كلارك\" ببرد، فلا يتمكّن من الذهاب إلى محطّة \"بلاندربرغ\" ليشاهد وصول القطار \"تشو تشو\"... فهل يجد أصدقاؤه طريقة تأتي بالقطار إليه؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU2tOfxsvRC5LhU4C5BzKNyAakxkJIA6tcOHaRfHjOhBOsuixZO_9_vKJBg46kf7X6HfRklqX9KLqWbDOR8JHEUHJIjsmAZeWkl6RySraDBuYBh8wmBPgAXD.jpg?r=6f3",
+     "url": "https://www.netflix.com/watch/81097568",
+     "duration_sec": 863,
+     "air_date": "2020-05-08"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:41:03+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "81052760",
+   "title": "موسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81097585",
+     "title": "كرة الصمغ العملاقة",
+     "description": "في أعقاب زلزال تجشؤ هائل، يستخدم فريق \"قوة الإصلاح\" صمغًا قويًا لاصقًا لإصلاح أشياء مكسورة في جميع أنحاء المدينة، لكن نتائجه أقوى من اللازم!",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRHm0xtOGkWH4vtTMzgvfa8M1BNcW8VwPlHY1DbvmFrnu8Qh37NaahDWNV0z4IPgg8PZfqRnzzO_jgyzpnNMdqb6MpXPnpezXGX6ys-R6hdaeIBZz2nIRnbZ.jpg?r=1be",
+     "url": "https://www.netflix.com/watch/81097585",
+     "duration_sec": 867,
+     "air_date": "2020-07-01"
+    },
+    {
+     "number": 2,
+     "id": "81097588",
+     "title": "الشطيرة في الخزنة",
+     "description": "تعدّ العمدة \"ميرفي\" شطيرة مميّزة لدرجة أنها تضعها في خزنة، لكنها تفقد المفتاح... فهل يمكن لفريق \"تشيكو\" استخدام منطق النمط لفكّ الشفرة؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSXTGzGxOaNR1kBEytMgBm6ar5I4dQH_ESs7MkUK3F9ynSwGGZvoNdiF-MBOmJifm8bW1MkBuejBPRi8bp8Ptv-PUT1n69lGPFlzDjRQkngcRj4TM5TJY8p8.jpg?r=bff",
+     "url": "https://www.netflix.com/watch/81097588",
+     "duration_sec": 867,
+     "air_date": "2020-07-01"
+    },
+    {
+     "number": 3,
+     "id": "81097589",
+     "title": "النجاة من الحفرة",
+     "description": "يتعاون فريق \"قوة الإصلاح\" لإخراج محمصة السيدة \"كولسلو\" من حفرة عميقة باستخدام طاقة الزنبرك وسحر لعبة الكرة والدبابيس.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU9yuJRwQ5c4Zn1UwKKiZl-xq5ztl14XHwhkBq-oT6X2EFkjgYVrP6rHvmO8MIH_mf_MrjEStSIZS1sleTb56P2muiRuV5aRPhXPPRnsoIgXxiZXLy7g-244.jpg?r=999",
+     "url": "https://www.netflix.com/watch/81097589",
+     "duration_sec": 867,
+     "air_date": "2020-07-01"
+    },
+    {
+     "number": 4,
+     "id": "81097582",
+     "title": "مشكلة الكاكاو الساخن",
+     "description": "يشعر \"هيرب السلطعون الناسك\" بالانزعاج الشديد لأن كوب الكاكاو الذي يتناوله صباحًا بارد... تُرى ما الطريقة المُثلى لتسخينه مرّة أخرى؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWLzZn1AzKKUWN3SlD5cWNBiXr5Brh_B7rTKdvpUtiSStJD-MMPnItEwJAPmZR14MkYr1fjJ2YkP2r9emWbzXdgTFjehYAHOoGbjOay-pkICjjRfqn9-h5OS.jpg?r=ecc",
+     "url": "https://www.netflix.com/watch/81097582",
+     "duration_sec": 865,
+     "air_date": "2020-07-01"
+    },
+    {
+     "number": 5,
+     "id": "81097581",
+     "title": "دفاعًا عن الجزر",
+     "description": "تنقضّ \"آكلات الحشائش\" على جزر العمدة نهمًا، وقريبًا لن يتبقّى منه أي شيء... فهل بإمكان قوّة الشفط حلّ تلك المشكلة؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUlBf05Ov1Mtrhy8ypmLCZyX9lQMUC9L3du_UpoKENgxxR2BX69uF2QZj3w-StkVtBD2slQiCqCv4UptIGrXulppklZEB2XdB-BQ3GR3_xYHkAvNfK_e-Pnh.jpg?r=156",
+     "url": "https://www.netflix.com/watch/81097581",
+     "duration_sec": 865,
+     "air_date": "2020-07-01"
+    },
+    {
+     "number": 6,
+     "id": "81097593",
+     "title": "سرّ التمتمة الغامضة",
+     "description": "تدعو السيدة \"كولسلو\" \"تشيكو\" وفريقه إلى منزلها لحلّ لغز ميكانيكي كبير، حيث تصبح سجّادة ناطقة هي دليلهم الأول... فهل يتمكّنون من حلّ اللغز؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABazKtSVvPfMYvknKqZAOME_Ld0ewRxu81AfsgZROQe_2Ujizl9mzb2JOjZBWmAkuH11dIf2TKPKFooCCbR55NjRR1lH0pMyOReXmoO88h2Jk2uj2fApkz3mi.jpg?r=b17",
+     "url": "https://www.netflix.com/watch/81097593",
+     "duration_sec": 867,
+     "air_date": "2020-07-01"
+    },
+    {
+     "number": 7,
+     "id": "81097594",
+     "title": "جبل الجوارب المفقودة",
+     "description": "للسيطرة على جبل من الجوارب المفقودة وإعادتها إلى أصحابها الشرعيين، يصنع الفريق آلة خارقة لفرز الجوارب وفقًا للشكل واللون وعدد الأصابع.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWnncfj1VNUfPcnOw0P88VgBjpXgCcy1veW6uMrNGm0EnBWarB-yA6Lhpwjud9KUP86Sn_qT0jFAQXoYOrMcXpbq7-NsGO-EG7yB3F17ksK9Vx1HFTU5lF2O.jpg?r=ffe",
+     "url": "https://www.netflix.com/watch/81097594",
+     "duration_sec": 867,
+     "air_date": "2020-07-01"
+    },
+    {
+     "number": 8,
+     "id": "81097595",
+     "title": "أقزام خطيرون",
+     "description": "تعمل أقزام الحديقة الآلية لدى العمدة بطريقة إحراق الفحم ما يتسبّب في انتشار الدخان... فهل يجد فريق \"قوة الإصلاح\" مصدر طاقة نظيفًا لتشغيلها؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXM5hm52Vh3oZAn1SSUfZ2YVyUKuV-ebb93_JqeOMaXKbYrtKCHRY2T2AqbEgvq6_1cgFNeH2MsUFJFD8LPKJD2BGaCZGH4eFrom1BzJzBv1--J4akxs6Yg7.jpg?r=2ad",
+     "url": "https://www.netflix.com/watch/81097595",
+     "duration_sec": 867,
+     "air_date": "2020-07-01"
+    },
+    {
+     "number": 9,
+     "id": "81097596",
+     "title": "الممزق الليلي",
+     "description": "حين يثير \"ممزّق ليليّ\" غامض الفوضى في \"بلاندربرغ\"، ترافق السيدة \"كولسلو\" فريق \"تشيكو\" للمساعدة في تعقّب الجاني... فمن هو؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWi98lytBQQet8Xghcc9Z6BUYauVIyLXSYGTUvT9fHSR7YopKlBb8fJQ6SVJhqyyvvCevCiu8RCv1lf_EHWWLTXH2FTx6CgfLjBlkuMmpKTGPCPBQgRcwd_1.jpg?r=094",
+     "url": "https://www.netflix.com/watch/81097596",
+     "duration_sec": 867,
+     "air_date": "2020-07-01"
+    },
+    {
+     "number": 10,
+     "id": "81097597",
+     "title": "الوصول إلى الاسباغيتي",
+     "description": "يقع مطعم آل \"لوميرتي\" على قمّة جبل \"بارميزان\" ممّا يجعل مهمّة الوصول إليه مستحيلة على الزبائن... فالجميع يتوقون إلى حلّ المشكلة لسدّ جوعهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV8jsd4xnfGG21DuSaMVVCj3PZjT9ZGPa2gwI_pS_XBzZXyvSB4ho-XARQTBAjwRZmp3PYid8e0xJxhJfemFw-iGIGIvwKiwOt5ihOgyGSGfK3MfyqqRza48.jpg?r=f91",
+     "url": "https://www.netflix.com/watch/81097597",
+     "duration_sec": 867,
+     "air_date": "2020-07-01"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "id": "81052768",
+   "title": "موسم 3",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81097614",
+     "title": "هجوم الوحش اللزج",
+     "description": "تلتصق السيّدة \"كولسلو\" وبعض مواطني \"بلاندربرغ\" الآخرين بوحش لزج عملاق، فيحاول \"تشيكو\" اختراق المادة اللزجة لإنقاذهم برذاذه الخاصّ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc_Vfe70k9kK8KP5FMWI25UX5SMaLYicVqTaiKF0t2ejCFvf70rU4E_dPAIdrRTQbsh7IxqUWm6Q40-BTkgpPQUPoun5TRAs2_wZkkaq-_pTh7jo5tzfXmk4.jpg?r=343",
+     "url": "https://www.netflix.com/watch/81097614",
+     "duration_sec": 863,
+     "air_date": "2020-09-22"
+    },
+    {
+     "number": 2,
+     "id": "81097717",
+     "title": "حذاء الرقص المميّز",
+     "description": "يزور برنامج \"الرقص مع الفقمات\" البلدة، فتطلب السيّدة \"كولسلو\" من \"قوة الإصلاح\" صنع حذاء لها يمكّنها من الانزلاق والثبات لمواكبة خطوات رقصها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaPpK8mH1Uogpzyh_iOV7OkCuj25sAwTbdGEjU95AubG6kxaQNbMUor4KvR3VYE_O6dlp1uU7OC7JohxK3jY5AwJElDJSCr-QwijxVJrMkFBUCj7Ji6FH_cV.jpg?r=e0b",
+     "url": "https://www.netflix.com/watch/81097717",
+     "duration_sec": 861,
+     "air_date": "2020-09-22"
+    },
+    {
+     "number": 3,
+     "id": "81097580",
+     "title": "البينياتا العصيّة",
+     "description": "حين تمارس \"تايني\" مصارعة البينياتا، تصبح \"ماتشو ماوس\" لا تُقهر... فهل يستطيع فريق \"قوة الإصلاح\" مساعدتها في مباراتها ضدّ \"بينياتا الهلاك\"؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRNIjLONjDz3DhurwfeJw3dKmOlwrVoJEqqQct0M74wWVA6TxZeXwBIijGqojOZqZrEn6K1R54yhOTSkoe2KCQiRiJC9s6PP-OQ6xIBfZfxZ7BK28pF65CWr.jpg?r=6e4",
+     "url": "https://www.netflix.com/watch/81097580",
+     "duration_sec": 859,
+     "air_date": "2020-09-22"
+    },
+    {
+     "number": 4,
+     "id": "81097719",
+     "title": "الجرس المزعج",
+     "description": "يُبقي جرس الكنز المرتفع الخاصّ بالقبطان \"سكوريل بيرد\" الجميع مستيقظين، ممّا يدفع \"قوة الإصلاح\" للبحث عن طرق لعزل الصوت عن البلدة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbQ3zwnm6u_-slFuZ1TGu51bxLeqQRjNVEDwjR2wPZz0YPV5KKegMeZS3CX8sXJsHQA5HQTjzNqmH978YjG_yoPhnVDJJZLslvx2lue11g2nNkLgpo6FSt4I.jpg?r=283",
+     "url": "https://www.netflix.com/watch/81097719",
+     "duration_sec": 861,
+     "air_date": "2020-09-22"
+    },
+    {
+     "number": 5,
+     "id": "81097720",
+     "title": "كيف أُصبح كرة مدمّرة؟",
+     "description": "من أجل مساعدة \"كلارك\" في الفوز بسباق الأفيال محاربي النينجا، تبني \"قوة الإصلاح\" بندولًا يجعله يخترق جدارًا مرتفعًا جدًّا عند خطّ النهاية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYnU-Wm4zFOJkiBbTu1gWDcOF4lkBIpqR5aFP6l3WHJbl4ZfXROwARpUjJy_is1vw8qefz98vXYbXkaj4xm0KSEPOtsjsrTBHAab7-Z8F1DbErFDYmxiuUUz.jpg?r=e37",
+     "url": "https://www.netflix.com/watch/81097720",
+     "duration_sec": 859,
+     "air_date": "2020-09-22"
+    },
+    {
+     "number": 6,
+     "id": "81097721",
+     "title": "عالقون في الصحراء",
+     "description": "تتقطّع السبل بفريق \"قوة الإصلاح\" في الصحراء على بعد أميال من الديار بلا طعام أو ماء… وصُنع طائرة شراعية هو أفضل فرصة للعودة إلى \"بلاندربرغ\"!",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSGW86tno-97e9uW9tEKh7XScXOHblFWs3C8mMwUOyT2hRLfedFvK1ansdclrUMlNi9EUfOt8zFiURW8vJ5mBNoV6PWQC48b6VBP_HoQLkqqoS0H4iEDJq-_.jpg?r=e84",
+     "url": "https://www.netflix.com/watch/81097721",
+     "duration_sec": 859,
+     "air_date": "2020-09-22"
+    },
+    {
+     "number": 7,
+     "id": "81097718",
+     "title": "آلة الاغتسال العملاقة",
+     "description": "تفوح من \"ريكي بيغ\"، قريب \"رينبو\"، رائحة كريهة لرفضه الاستحمام. لذا، يصمّم فريق \"تشيكو\" مضمار المجازفات الخطيرة لتنظيفه في نهاية المطاف.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZRwcxnaKqiXZenZnz-f3zZ5eAWQFrZFRrAjM2jzeJygmZrl0pb31bwYchUA1yDq_dDvd6WG3uU5z5nN7cKOfc_NmHULD-QW4Zvsq4K9mD3y_tetSKEOigJa.jpg?r=13d",
+     "url": "https://www.netflix.com/watch/81097718",
+     "duration_sec": 859,
+     "air_date": "2020-09-22"
+    },
+    {
+     "number": 8,
+     "id": "81097723",
+     "title": "تشيكو بوت بوت",
+     "description": "يثير روبوت الإصلاح الجديد في \"بلاندربرغ\" المشاكل بدلًا من حلّها... فهل يمكن لفريق \"تشيكو\" التدخل لردعه عن إثارة مزيد من الفوضى في البلدة؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWqSTlE5rlcg3mD6Ng8BaRmaRXysywtKjQo54PDSkuSeHoTVH9fJLVVlItqGMg_OF0BqW1i3Lg-3pDxKa60madBKlgqD_xoZkqs_GVSzGx_dmJiUymsvL8U4.jpg?r=77b",
+     "url": "https://www.netflix.com/watch/81097723",
+     "duration_sec": 858,
+     "air_date": "2020-09-22"
+    },
+    {
+     "number": 9,
+     "id": "81097590",
+     "title": "بركان البودينغ",
+     "description": "يوشك جبل \"فادجي\" على الثوران ودفع بودينغ الشوكولاتة في كل مكان ما لم تتمكّن \"قوة الإصلاح\" من إنشاء نظام أنابيب لتوجيه التدفق وتجنب كارثة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTIDGQXyhX4GruPkcKrkrjtT8yXA3XTeJLi9vSjOURX5V29ECqJqEd3ICLLrkFJOdFU2J0fI8bvGhzJYp2yq0cBvZEVoppKxD1XhVim06jcMmsjshnDMkf_c.jpg?r=f83",
+     "url": "https://www.netflix.com/watch/81097590",
+     "duration_sec": 859,
+     "air_date": "2020-09-22"
+    },
+    {
+     "number": 10,
+     "id": "81097725",
+     "title": "محمصة خبز فضائية",
+     "description": "يحبّ آل \"يام يام\"، الفضائيان من سكان كوكب \"زام زام\"، الخبز المحمص، فيعلّمهما \"تشيكو\" والأصدقاء طريقة صنعه قبل أن يرحلا عن البلدة بكلّ خبزها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWiDd4jVPk50jzeU1J3bUJdOvqcBuJ8okVCoQqeQoqNqqVKeXJ-GIgqj-9tX1_yuhXCBpzRSCul8wo11JIWvKSNKegqafdGggLd8S14E_Vmypvz5xGGl1MOC.jpg?r=9b6",
+     "url": "https://www.netflix.com/watch/81097725",
+     "duration_sec": 859,
+     "air_date": "2020-09-22"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "id": "81052770",
+   "title": "موسم 4",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81097730",
+     "title": "وحش المثلّجات",
+     "description": "يتعيّن على فريق \"قوة الإصلاح\" إيجاد كمية هائلة من المثلّجات قبل تدمير كائنة عملاقة لـ\"بلاندربرغ\" بحثًا عن كل المثلّجات التي يمكنها التهامها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABe1slW6rBfKRnBfH25THF81AWhqDKAtCVGxWHJOy2jlxayTtV__7BbM5Qt-z1bbpDNpeIb3F_-bF7wdZUQ8PyTfs5ZXg50ASwlZW3VXqQEcP3Pq8zcUBqLRl.jpg?r=feb",
+     "url": "https://www.netflix.com/watch/81097730",
+     "duration_sec": 863,
+     "air_date": "2020-10-27"
+    },
+    {
+     "number": 2,
+     "id": "81097736",
+     "title": "الأشجار في خطر",
+     "description": "يهدّد سرب من الخنافس الآكلة للأشجار \"بلاندربرغ\"! ولكن \"تشيكو\" والأصدقاء يدركون أنّ هوايتهم المفضّلة، \"كرة النثار\"، قد تنقذهم جميعًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSTBem0Y0h8L1MMgFocvnGroMx9qJDzOjFkaMkiC3rL-9EoNFSk0od1H4MjnYRJpIQenaEpKREaGLKBN1EUJ-yqHXtM4bR7D34kRLcxwjjBs7RgEWcjN0p4r.jpg?r=f40",
+     "url": "https://www.netflix.com/watch/81097736",
+     "duration_sec": 863,
+     "air_date": "2020-10-27"
+    },
+    {
+     "number": 3,
+     "id": "81097731",
+     "title": "اختبار حزام الأدوات",
+     "description": "ينجح \"تشيكو\" دومًا في اختبار حزام الأدوات، فهل يتشتّت تركيزه بسبب التفاعل المتسلسل للحوادث التي تقع من حوله… ويوقف سلسلة نجاحاته؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVX9azlMcL6sJveY9QLwEbKXxpzPsHoZJZ2lo_t1mGaOnNh-1P0Jj4H0GAz8udKcT2up0j0U30ESBYugl8ZAoEVzDyUxz72FuYGvov3UL9fUdlWiqtceH4Vr.jpg?r=573",
+     "url": "https://www.netflix.com/watch/81097731",
+     "duration_sec": 863,
+     "air_date": "2020-10-27"
+    },
+    {
+     "number": 4,
+     "id": "81097732",
+     "title": "حالة تنظيف طارئة",
+     "description": "سيُحدث المتزلجون فوضى في مبنى البلدية قبل التفتيش السنوي للسيد \"ماكفلاستر\"… إلا إذا تمكن طاقم \"تشيكو\" من بناء ساحة فيها منحدر بالغ الارتفاع.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABchcySq0vmKWBRvjo2ZDiS1zXzYsszeL7Uc6pu90oB8zLF8VpJoz8xF5p1zKrYUpbVZFSuhlSuymrDjg-qmEox5DuUuvPn7-blhOQ61OQdLr2CTnE_-rguT8.jpg?r=78b",
+     "url": "https://www.netflix.com/watch/81097732",
+     "duration_sec": 861,
+     "air_date": "2020-10-27"
+    },
+    {
+     "number": 5,
+     "id": "81097733",
+     "title": "مكابح معطّلة تمامًا",
+     "description": "ما من عربة شارع بمأمن حين تنزلق السيدة \"كولسلو\" صدفة لتجد نفسها على مقعد قيادة \"مركبة الإصلاح\"، ولا يُبطئها سوى مظلة يصنعها \"تشيكو\" على عجل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRM7fKIkCK_enl0zHq_dsxI5YKE4BCQ2MWzkxXZSYDgCdUQaXS0q_9Fxagrz-Gg9WiOay4wQhVg80cHOnQA_7pYijld6I5nWzl7Z8sbDTtzYC_pHKxJbHfoi.jpg?r=dd7",
+     "url": "https://www.netflix.com/watch/81097733",
+     "duration_sec": 863,
+     "air_date": "2020-10-27"
+    },
+    {
+     "number": 6,
+     "id": "81097734",
+     "title": "لغز الكتب المفقودة",
+     "description": "يسرق لصوص مُحبّون للكتب أي شيء يمكنهم قراءته في بيت الشجرة… فهل يستطيع فريق \"قوة الإصلاح\" إعادة هندسة أداة لتعقّبهم؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABShmYtXIWYjQjx13m3lDw_cldrORzjODDAL3d_4SM_vSm7Xaaxk7QVhfp2sS7nhFt2QpXm_zsUeMFroHP0x3k1Bw10-GsE-MAGrN_uDec-Yv8tW-3n1M1kUW.jpg?r=361",
+     "url": "https://www.netflix.com/watch/81097734",
+     "duration_sec": 863,
+     "air_date": "2020-10-27"
+    },
+    {
+     "number": 7,
+     "id": "81097727",
+     "title": "المدينة يعمّها الظلام",
+     "description": "ينقطع التيار في برج \"بلاندربرغ\" بالكامل… ولكن ليس لدى \"تشيكو\" وفريقه بطارية مشحونة كبيرة تكفيه، وعليهم إيجاد طريقة جديدة لتوليد الكهرباء.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZEngdBp009iU9-xdSosioSbxzKg6FEJtaYuPbW7CBOa37BNeZYGlvzNYPKqdd25jeTsdtxYoRWgmihICR8J_VcpnCD2lNANa2dfciLnqYuIqM5YxiKNNi8h.jpg?r=01a",
+     "url": "https://www.netflix.com/watch/81097727",
+     "duration_sec": 863,
+     "air_date": "2020-10-27"
+    },
+    {
+     "number": 8,
+     "id": "81097738",
+     "title": "الأعواد في كلّ مكان",
+     "description": "تصبح أعواد المثلجات الحلّ الأمثل لمقاومة الحرّ… لكن الأعواد الخشبية المستخدمة المنتشرة في البلدة تسبب أزمة، وعلى \"تشيكو\" إيجاد سبل لتوظيفها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRDwOQxlpg21JVHsmnrg6T8zdxVF0-2f4yOjgYN4ZkpkjrJa-vhnW6xEzGHhRf8qny6F7e--14an2jkum2eLQMcXmOFG70nX_eY6N6kyecKABx_51BgL8k6T.jpg?r=5aa",
+     "url": "https://www.netflix.com/watch/81097738",
+     "duration_sec": 863,
+     "air_date": "2020-10-27"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "روبي ديموند"
+  },
+  {
+   "name": "دايسي بروكشاير"
+  },
+  {
+   "name": "آنثوني تيديسكو"
+  },
+  {
+   "name": "آندي أبوت"
+  },
+  {
+   "name": "روبرتا ليمونز"
+  },
+  {
+   "name": "كول سيفر"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:19:26+00:00"
 }

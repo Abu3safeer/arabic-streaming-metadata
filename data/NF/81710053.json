@@ -1,27 +1,115 @@
 {
-  "platform": "NF",
-  "id": "81710053",
-  "url": "https://www.netflix.com/sa/title/81710053",
-  "type": "series",
-  "title": {
-    "ar": "انتداب اللاعبين الأخير",
-    "en": "Final Draft"
-  },
-  "description": {
-    "ar": "يتنافس خمسة وعشرون رياضيًا، معظمهم متقاعدون، للفوز بجائزة قيمتها ثلاثون مليون ين لبدء مسيرتهم المهنية الثانية… فهل يستطيعون التغلب على التحديات البدنية والنفسية العصيبة؟",
-    "en": "Twenty-five athletes, most retired, compete to win 30M yen to launch their second career. Can they overcome tough physical and psychological challenges?"
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbkMXJVgeHrK52drqbvO3wn8kRfBb20ApWFJEfUgBjXZg-HiGpZsaxIjqCiSppamQzxQLDbhwKNVRqVIX232YxFX_k5bxdQ9KL2R5fxDrokLYUx-LAe7egqCw8SEMxtslywSOg.jpg?r=eab",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbQ-d1d1JPz_fvfs5Nz2HxXsIZCxKAu-cbTV69aW85Lf-XqEWODsQafT85kij7dr-ZsrOM0_EmKK9TjVP1mCfFztQ-GeUtsSCtYT.jpg?r=8e7",
-  "year": 2025,
-  "genres": [
-    "برامج تلفزيون الواقع"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:11:32+00:00"
+ "platform": "NF",
+ "id": "81710053",
+ "url": "https://www.netflix.com/sa/title/81710053",
+ "type": "series",
+ "title": {
+  "ar": "انتداب اللاعبين الأخير",
+  "en": "Final Draft"
+ },
+ "description": {
+  "ar": "يتنافس خمسة وعشرون رياضيًا، معظمهم متقاعدون، للفوز بجائزة قيمتها ثلاثون مليون ين لبدء مسيرتهم المهنية الثانية… فهل يستطيعون التغلب على التحديات البدنية والنفسية العصيبة؟",
+  "en": "Twenty-five athletes, most retired, compete to win 30M yen to launch their second career. Can they overcome tough physical and psychological challenges?"
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbkMXJVgeHrK52drqbvO3wn8kRfBb20ApWFJEfUgBjXZg-HiGpZsaxIjqCiSppamQzxQLDbhwKNVRqVIX232YxFX_k5bxdQ9KL2R5fxDrokLYUx-LAe7egqCw8SEMxtslywSOg.jpg?r=eab",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbQ-d1d1JPz_fvfs5Nz2HxXsIZCxKAu-cbTV69aW85Lf-XqEWODsQafT85kij7dr-ZsrOM0_EmKK9TjVP1mCfFztQ-GeUtsSCtYT.jpg?r=8e7",
+ "year": 2025,
+ "genres": [
+  "برامج تلفزيون الواقع"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 8,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81710054",
+   "title": "انتداب اللاعبين الأخير",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81760204",
+     "title": "آخر فرصة للبقاء",
+     "description": "على برج جليدي شاهق، ينزع خمسة وعشرون رياضيًا عُصابات أعينهم ويبدؤون مهمة تسلّق مرهقة… ما هي إلا نبذة قاسية عن الجهد البدني والنفسي الذي ينتظرهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABddr3eLp1-m6z9mp_BqnDoLPMbwqvz5DQByvmCS6821Vl3BhmN4533tnLejyIYfEZRrMind5FmMV-7xUw1wsI26TPoZORaf2-muxdaeBI0JOmkU1Wgkgpl5l.jpg?r=449",
+     "url": "https://www.netflix.com/watch/81760204",
+     "duration_sec": 2591,
+     "air_date": "2025-08-12"
+    },
+    {
+     "number": 2,
+     "id": "81760205",
+     "title": "صداقة تحوّلت إلى عداوة",
+     "description": "يبدي أحد المتسابقين أداءً استثنائيًا في منافسة شديدة وصارمة لتمرين البطن، ويؤدي تحول مفاجئ في الأحداث خلال المرحلة التالية إلى إفساد التحالفات التي شكّلها المتسابقون.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWVIwGfBG3qu8YDS6rSp3IQTgz6-bNShiTJjkQip--zpkcLEGhSPTN5OvLnq6_gNPoXe4j7phTwpYS0BYJW47xrOEuKdjYy2tG5lyort2kkIi7ZAndMuYFFN.jpg?r=073",
+     "url": "https://www.netflix.com/watch/81760205",
+     "duration_sec": 2714,
+     "air_date": "2025-08-12"
+    },
+    {
+     "number": 3,
+     "id": "81760206",
+     "title": "انتداب اللاعبين الأخير",
+     "description": "بعد الدفع بمهاراتهم في صنع القرار واستجاباتهم اللحظية إلى الحافة على عارضات القرود العملاقة، يواجه المتسابقون عملية اختيار مثيرة للتوتر… فمَن يواجه الإقصاء؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc-f-nGURBCJGmFry4_nzh6t8uk-ZnlMLeNodHX_jM7wvDEkp80wgJcfC7hTMYTVLGSY_4GuoREU6DmT8wep33x7D-PR15bEvZseUObaX-4PTO146CyG1-O_.jpg?r=b67",
+     "url": "https://www.netflix.com/watch/81760206",
+     "duration_sec": 2776,
+     "air_date": "2025-08-12"
+    },
+    {
+     "number": 4,
+     "id": "81760207",
+     "title": "إغراء يهدد الروابط",
+     "description": "تتسابق الفرق المختارة نحو القمة خلال تحدي أكياس الرمل المحفوف بالمخاطر، مما يختبر مدى تعاونهم واتحادهم. ولاحقًا، يتهدد عزمهم وإصرارهم أمام عرض مغرٍ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV90CYVzydnp8bFk3EG7ygad96xhyKusVQz7AHRJ7YbybnCVhLzvaKRPatCyyElOg0u88X31XueSgD85gfhhHvy0JU6wz-eGfuwozrklzEvCQTjHNRLh6s7n.jpg?r=fec",
+     "url": "https://www.netflix.com/watch/81760207",
+     "duration_sec": 2483,
+     "air_date": "2025-08-12"
+    },
+    {
+     "number": 5,
+     "id": "81760208",
+     "title": "حبل يتدلّى إلى الجحيم",
+     "description": "تحت ضغط الوقت، يتخذ المتسابقون قرارًا بين البقاء والاستسلام. ولاحقًا، يتنافس الرياضيون الذين واجهوا الإقصاء على فرصة العودة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUxYqjVhK_jcWcCXtD8x-d2DRSwU8G4dcAQGOc2ph3TZPc9_cZ6nowQkA5cMtx-EqkGGjnb7o77CLOBf3ERC-ZfBv6GsaGARGwshO4U6w8N1PlTEqse6Vbo_.jpg?r=b54",
+     "url": "https://www.netflix.com/watch/81760208",
+     "duration_sec": 2025,
+     "air_date": "2025-08-12"
+    },
+    {
+     "number": 6,
+     "id": "81760209",
+     "title": "دخول المنافس الأقوى",
+     "description": "في خضمّ نهائيات مشتعلة، يواجه المتسابقون أصعب عقبة تعرقل طريقهم حتى الآن… تتمثل في تحديين مذهلين يتطلبان سرعة خارقة وقوة جبارة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdQtAnXaNFP8-me5u0a-jIy4Z4oyUYVjv_KlN4CSz1mk37zUvtyCx-7ZvvUXiYMDoOEBt6N4NuDZ79B0GHQoqwXSJhEsa6XeRO__9YaB0jAwGSBZNnneb-SY.jpg?r=ca9",
+     "url": "https://www.netflix.com/watch/81760209",
+     "duration_sec": 2337,
+     "air_date": "2025-08-12"
+    },
+    {
+     "number": 7,
+     "id": "81760210",
+     "title": "لا أحد يتمنى الخروج في هذه المرحلة",
+     "description": "تقع حادثة مؤسفة خلال صراع شرس على المركز النهائي. وما أن يظن المتسابقون أن الأمر انتهى، حتى يمنحهم تحوّل مفاجئ فرصة أخيرة للبقاء في المنافسة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeBsg6QE3iW8L8dKt-XktBDDCSKNBNhetN6Yku4dmncXcvz_I3Kf43rd0Fe8YD8C1JtyjYaLno4aNnrVZebHLDk2ejTyb6nqkKxPI7UnL7MnmvsLrTa8De4r.jpg?r=f5b",
+     "url": "https://www.netflix.com/watch/81760210",
+     "duration_sec": 2442,
+     "air_date": "2025-08-12"
+    },
+    {
+     "number": 8,
+     "id": "81760211",
+     "title": "نهاية مَن لم يقع عليهم الاختيار",
+     "description": "بأجساد ممتلئة بالجروح ونفوس منهكة، يبذل المتسابقون النهائيون أقصى ما في وسعهم خلال المواجهة الفاصلة… ولكن مَن يتربّع على القمة ويتلقى الجائزة النقدية التي ستغيّر حياته؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfqajn_RuLv0EeqtTzgIRP9iuGryvHASz-qiUqjO8LheoO4khPate4WL4R-Qhrcqe9BWJIk1QTeLnU6jAkshKG962jU_aseRTRlCFCDwxEcpHGA8_NZwz8UH.jpg?r=8c2",
+     "url": "https://www.netflix.com/watch/81760211",
+     "duration_sec": 2256,
+     "air_date": "2025-08-12"
+    }
+   ]
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:24:56+00:00"
 }

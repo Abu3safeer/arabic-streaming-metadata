@@ -1,58 +1,126 @@
 {
-  "platform": "NF",
-  "id": "81393636",
-  "url": "https://www.netflix.com/sa/title/81393636",
-  "type": "series",
-  "title": {
-    "ar": "المتحولون - حرب سايبرترون: المملكة",
-    "en": "Transformers: War for Cybertron: Kingdom"
-  },
-  "description": {
-    "ar": "يبلغ السباق المحموم لتحديد مكان \"أولسبارك\" أوّلًا ذروته على كوكب غريب، حيث يخترق المستقبل الحاضر ويهدّده… تُرى لمَن تكون الغلبة؟",
-    "en": "The frantic race to locate the Allspark first culminates on a strange planet as the future comes crashing through to the present day."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABe8q-KYG_067UIDwVLzS0WLNLcb6_cvX4I6k4-0W6POpCfen3zjTc-OCRVzyRI3PR2rGnfTGK7yAaEBnGdXjoJt84myaNYI3GBJjB05Fvrja_1wwGhj1WJOXRDcGqfWyhYcnHg.jpg?r=57b",
-  "backdrop": null,
-  "year": 2021,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "81393636",
+ "url": "https://www.netflix.com/sa/title/81393636",
+ "type": "series",
+ "title": {
+  "ar": "المتحولون - حرب سايبرترون: المملكة",
+  "en": "Transformers: War for Cybertron: Kingdom"
+ },
+ "description": {
+  "ar": "يبلغ السباق المحموم لتحديد مكان \"أولسبارك\" أوّلًا ذروته على كوكب غريب، حيث يخترق المستقبل الحاضر ويهدّده… تُرى لمَن تكون الغلبة؟",
+  "en": "The frantic race to locate the Allspark first culminates on a strange planet as the future comes crashing through to the present day."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABe8q-KYG_067UIDwVLzS0WLNLcb6_cvX4I6k4-0W6POpCfen3zjTc-OCRVzyRI3PR2rGnfTGK7yAaEBnGdXjoJt84myaNYI3GBJjB05Fvrja_1wwGhj1WJOXRDcGqfWyhYcnHg.jpg?r=57b",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaHQ85cRcMvtREkcSa-J72b6h2dyLnOa7mub0oCYLkNNQSLTiDuCmdLr8DohSPbD73aqwXAFUDz_NUhavtNOfsUmwgVk6epLQ1ca.jpg?r=450",
+ "year": 2021,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 6,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81056812",
+   "title": "المملكة",
+   "episodes": [
     {
-      "name": "جيك فوشي"
+     "number": 1,
+     "id": "81056825",
+     "title": "حلقة 1",
+     "description": "عقب اصطدامهما في موقعين مختلفين، تلتقي جماعة \"أوتوبوت\" وجماعة \"ديسيبتيكون\" بسكّان الكوكب ويصابون بصدمة حين يكتشفون هويّتهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVf_FJc8D5RYfL7MiEqorU4oTYxLnjOFB8qm3XtOJ6xMeHvHWdqNFqGgnvkIfdz4X4pi_xAvcuGL0m2PgQQtHh0b_70fQ340_u8vqLvaJe-41n109CKomNgj.jpg?r=a2f",
+     "url": "https://www.netflix.com/watch/81056825",
+     "duration_sec": 1493,
+     "air_date": "2021-07-29"
     },
     {
-      "name": "جيسون مارنوكا"
+     "number": 2,
+     "id": "81056826",
+     "title": "حلقة 2",
+     "description": "يكتسب \"ميغاترون\" ميزة في تحديد موقع \"أولسبارك\"، بينما تشرع جماعة \"ماكسيمال\" في محاولة إنقاذ عندما تأسر جماعة \"بريداكون\" واحدة من الرفاق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABch92olt15gHQQQiQmFfOME3-VyWn9VKcUMYPSzhhZ88OaAmwk_lxJ-hrWeSCXtLX9oXEPSRatrLll10QDApz5Odmapku05KdMdVctQDkKT45axf_8eEfZNh.jpg?r=8bb",
+     "url": "https://www.netflix.com/watch/81056826",
+     "duration_sec": 1460,
+     "air_date": "2021-07-29"
     },
     {
-      "name": "لينساي روسو"
+     "number": 3,
+     "id": "81056827",
+     "title": "حلقة 3",
+     "description": "بينما تقترب جماعة \"أوتوبوت\" وجماعة \"ديسيبتيكون\" من \"أولسبارك\"، تُطلق نظامًا دفاعيًّا يعمل على تشويش الإدراك وتعطيل الأنظمة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ0NG4WaoQx0JUpMZmvVk_z39ZRB-A5MFgexC4OghmwpGBKgb398aj-s3TsrE7kJ2EImvFs_uA8bnuhEqAiXQNUNgqMyJiFcpJry2GKdoLyxn589IycyQb3d.jpg?r=8e9",
+     "url": "https://www.netflix.com/watch/81056827",
+     "duration_sec": 1483,
+     "air_date": "2021-07-29"
     },
     {
-      "name": "جو زيجا"
+     "number": 4,
+     "id": "81056828",
+     "title": "حلقة 4",
+     "description": "يؤدّي استخدام \"ميغاترون\" المستمرّ لـ\"القرص الذهبي\" كموجّه لتحرّكاته إلى التهديد بعرقلة محاولة \"أوبتيموس برايم\" للحصول على \"أولسبارك\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWSehIREV-WKGf7FsXTV_Lgr8fxUr_9YunzXK_igbBbDbL0oiyfAvWRyK5WfzD2r7rLEA7SfuPuK2YeIJ1T6FPlSA4feEtYrEtR8vbF6h8J8SB8UaOnu5OOD.jpg?r=46a",
+     "url": "https://www.netflix.com/watch/81056828",
+     "duration_sec": 1540,
+     "air_date": "2021-07-29"
     },
     {
-      "name": "فرانك تودارو"
+     "number": 5,
+     "id": "81056829",
+     "title": "حلقة 5",
+     "description": "بينما تحاول جماعة \"أوتوبوت\" وجماعة \"ماكسيمال\" تشغيل \"ذا آرك\" من أجل العودة إلى \"سايبرترون\"، يواجهون مقاومة شديدة… إلى أن يحدث شيء مروّع.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYd-Xnf1bTzjg_8aAnWOj_mLnCRzEW-VPyHAyJEstCP-8ulvl6b2Zpnjy_AS6ILdWcf1jHJP-59lautedwtyrUTHm-GWypNXKNM0tEO3Ru0cJ0rwKsdhG7OT.jpg?r=eff",
+     "url": "https://www.netflix.com/watch/81056829",
+     "duration_sec": 1525,
+     "air_date": "2021-07-29"
     },
     {
-      "name": "بيل روجرز"
-    },
-    {
-      "name": "إدوارد باسكو"
-    },
-    {
-      "name": "تيسو غيندا"
-    },
-    {
-      "name": "ريوهي كيمورا"
-    },
-    {
-      "name": "كيكوكو إينو"
+     "number": 6,
+     "id": "81056830",
+     "title": "حلقة 6",
+     "description": "يصطدم الماضي والحاضر والمستقبل على \"سايبرترون\" مع بدء المعركة النهائية من أجل \"أولسبارك\" مع طرفين غير متوقّعين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABY27TGuC4DA79HLPfBX2n1_rBzRO1uuyqzcMx7QSDBtWmAXAgy4qzzdqfHnvM02S7M7OH_F0s6gM1oIxI4He_uthrymrU9pJ1ivg39QzrK9EZsLkRzNO2Meg.jpg?r=a56",
+     "url": "https://www.netflix.com/watch/81056830",
+     "duration_sec": 1605,
+     "air_date": "2021-07-29"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:35:49+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "جيك فوشي"
+  },
+  {
+   "name": "جيسون مارنوكا"
+  },
+  {
+   "name": "لينساي روسو"
+  },
+  {
+   "name": "جو زيجا"
+  },
+  {
+   "name": "فرانك تودارو"
+  },
+  {
+   "name": "بيل روجرز"
+  },
+  {
+   "name": "إدوارد باسكو"
+  },
+  {
+   "name": "تيسو غيندا"
+  },
+  {
+   "name": "ريوهي كيمورا"
+  },
+  {
+   "name": "كيكوكو إينو"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:29:55+00:00"
 }

@@ -1,43 +1,475 @@
 {
-  "platform": "NF",
-  "id": "81674514",
-  "url": "https://www.netflix.com/sa/title/81674514",
-  "type": "series",
-  "title": {
-    "ar": "ويل ترينت",
-    "en": "Will Trent"
-  },
-  "description": {
-    "ar": "تتعقّد رحلة محقّق حكومي في مطاردة القتلة والخاطفين بسبب الفساد وماضٍ دفين يطارده.",
-    "en": "A state investigator's hunt for killers and kidnappers is complicated by corruption and his buried past."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRzh_ueWcx8diCG-sVCeLranc-5jQm1IDuoCq7mUb7XgyEdeQZ95GLsDFRJBUMDsgMlyifxh4tgQEuqlJ3jkghJF467yyd3IotPo.jpg?r=b04",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABX9TbEClJErPFkLHU4em0Lple_M2jeF1ECbd-CASkEL9X5JdWmn6OVbbZS7qA9lGGJrax-JEFL3CGpZxYQ00HyGIX61VPOm5X2uq.jpg?r=eb0",
-  "year": 2025,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "81674514",
+ "url": "https://www.netflix.com/sa/title/81674514",
+ "type": "series",
+ "title": {
+  "ar": "ويل ترينت",
+  "en": "Will Trent"
+ },
+ "description": {
+  "ar": "تتعقّد رحلة محقّق حكومي في مطاردة القتلة والخاطفين بسبب الفساد وماضٍ دفين يطارده.",
+  "en": "A state investigator's hunt for killers and kidnappers is complicated by corruption and his buried past."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRzh_ueWcx8diCG-sVCeLranc-5jQm1IDuoCq7mUb7XgyEdeQZ95GLsDFRJBUMDsgMlyifxh4tgQEuqlJ3jkghJF467yyd3IotPo.jpg?r=b04",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABX9TbEClJErPFkLHU4em0Lple_M2jeF1ECbd-CASkEL9X5JdWmn6OVbbZS7qA9lGGJrax-JEFL3CGpZxYQ00HyGIX61VPOm5X2uq.jpg?r=eb0",
+ "year": 2026,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": 3,
+ "episodes_count": 41,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "83164556",
+   "title": "موسم 1",
+   "episodes": [
     {
-      "name": "رامون رودريجيز"
+     "number": 1,
+     "id": "83164557",
+     "title": "حلقة تجريبية",
+     "description": "ما يبدأ كقضية قتل يقود \"ويل ترينت\" إلى لغز أعمق، ويجمعه مجددًا بشخص أسهم في تشكيل شخصيته كعميل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWo0kQFBl5GXTYelUidaUrp1hIZ6-bEp8w9qASEMQoOhixQ0r_T5ucI97dZE9vU5XR_9pKQ1A6ncQWwEIBuybNaocW-WqQP1YSMVyPNiyrwlkou2K7g3LySe.jpg?r=1e0",
+     "url": "https://www.netflix.com/watch/83164557",
+     "duration_sec": 2754,
+     "air_date": "2026-11-02"
     },
     {
-      "name": "أيانتا ريتشاردسون"
+     "number": 2,
+     "id": "83164558",
+     "title": "أنا رجل قوي الملاحظة",
+     "description": "يشتد إحباط \"ويل\" مع تعثر البحث عن فتاة مفقودة. وفي الأثناء، تعمل \"أنجي\" على قضية مع \"أورموود\"، فيما تعيد النظر بتمعّن في أقرب علاقاتها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVjCPp7VRbVXgqmn9pnc8ONa95Y5YqU-2G23liAar89u08r8mLrEHiJHzTFzQy57bO1OvvVQU1HSlO2OQKsIC0MDlgJ7WHNsA42rIN63XakG1W9KdgPwKMNH.jpg?r=7da",
+     "url": "https://www.netflix.com/watch/83164558",
+     "duration_sec": 2656,
+     "air_date": "2026-11-02"
     },
     {
-      "name": "إريكا كريستشنسن"
+     "number": 3,
+     "id": "83164559",
+     "title": "حتى لا يتكرر الأمر",
+     "description": "يكتشف \"ويل\" و\"فيث\" صلة مقلقة بين جريمة قتل وقعت في بلدة صغيرة وقضية مقيدة ضد مجهول، بينما تحقق \"أنجي\" في ملابسات وفاة حارس أمن تثير التساؤلات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABURN2GjCZTIIZHR-M5rkp6vN_rsFLUIrhvBM2hmYD9wQH2mZMwjXO6v0zZuPwA4jRXn4tpru4raqAggDZZBycLnrDMuhObPFvfz-i2sTTixUOrQCOIDU-zWL.jpg?r=b3a",
+     "url": "https://www.netflix.com/watch/83164559",
+     "duration_sec": 2652,
+     "air_date": "2026-11-02"
     },
     {
-      "name": "جيك ماكلاغلين"
+     "number": 4,
+     "id": "83164560",
+     "title": "عقلي البوليسي الأحمق",
+     "description": "يؤدي اتصال من مسؤولي منتزهات الولاية إلى تعاون الفريق مع قسم شرطة \"أتلانتا\"، فيما تتوطد الشراكة بين \"ويل\" و\"فيث\" بفضل الأسرار المشتركة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdsWL9bBFSu4iJCUCS1C9lQdPDKOZgpRhJMQ7GmU-0w2pzm4EOHVP7WbfoFEVvQdJ-ZsScR6PoILIqutc_JvsaXAjs7yO8mgXfUEgNYCueZ8d3RO3yGqr3bT.jpg?r=a6a",
+     "url": "https://www.netflix.com/watch/83164560",
+     "duration_sec": 2649,
+     "air_date": "2026-11-02"
     },
     {
-      "name": "سونيا سون"
+     "number": 5,
+     "id": "83164561",
+     "title": "المراقبة",
+     "description": "تسترعي قضيتان محيّرتان اهتمام \"ويل\" تتعلق إحداهما بعملية سطو مرتبطة بنجم سابق في كرة القدم الأمريكية، فيما تخصّ الأخرى وفاة مريبة لوكيل عقارات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRqYIyxJcIYIxIbBHMJTYJDwKaOMRQZWQD0VaG7sIM7hhI097kj7UFrPCqLelwiyn8tN15lPrrYOKCqJLTI62_vxJA5EMGNBZYl8nSTRyo-IC2hV-qH3FKXP.jpg?r=c29",
+     "url": "https://www.netflix.com/watch/83164561",
+     "duration_sec": 2639,
+     "air_date": "2026-11-02"
+    },
+    {
+     "number": 6,
+     "id": "83164562",
+     "title": "هل أحضر قبعتي المصنوعة من ورق القصدير؟",
+     "description": "تقود حالتا وفاة الفريق إلى التحقيق في الأنشطة السرّية لشركة برمجيات، بينما تواجه \"أنجي\" تحديًا أثناء محاولتها إحضار شاهدة رئيسية إلى المحكمة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABY4dyrsKr_snD9pruPu0dUQ2OqbHG5KGZMWUYTdFAeHzapEmWq8cB1lBls33DIIX-rN5nsCFRbuMO8iWMfO9wut_BaICabIkYLLda94BP8EVmTgqcaTshnjE.jpg?r=7a5",
+     "url": "https://www.netflix.com/watch/83164562",
+     "duration_sec": 2545,
+     "air_date": "2026-11-02"
+    },
+    {
+     "number": 7,
+     "id": "83164563",
+     "title": "المتعذر تحديد موقعها",
+     "description": "يستنفر مكتب تحقيقات \"جورجيا\" أمام تهديد منظّم، فيما تعيش \"أنجي\" لحظة فارقة في حياتها الشخصية، وتنضم إلى \"أورموود\" للتحقيق في إصدار حذاء رياضي ينتهي بفوضى.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYuyWiY6Wby7N3OQr_E0CdUWn4zDQK0MtAwXBTx1M0gXpChh2BgjTL5C-achWdD_QscU3aGTbEoDaUDAZW28pgLimiCbNcSb2NL4NFiT_viFsrAGItzsbOuf.jpg?r=13c",
+     "url": "https://www.netflix.com/watch/83164563",
+     "duration_sec": 2624,
+     "air_date": "2026-11-02"
+    },
+    {
+     "number": 8,
+     "id": "83164564",
+     "title": "مئتا دولار وتذكرة حافلة",
+     "description": "ثمة قضية تخصّ \"ويل\" شخصيًا تقوده للتوصّل إلى حقائق غير متوقعة، بينما تكشف \"أنجي\" و\"أورموود\" خيوط الخداع المحيطة بوفاة ساحر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWzZm--cI35bj3ViblzKfHwKLytqERRFKvU1WLYsVikJ68J-Qd94nYH--hyCIRYMy_cSOC2Kr03yh8t6qyM2lUtoyP5GnJMCZiX4Xh-xmmV7-u8u3KhK217X.jpg?r=80b",
+     "url": "https://www.netflix.com/watch/83164564",
+     "duration_sec": 2637,
+     "air_date": "2026-11-02"
+    },
+    {
+     "number": 9,
+     "id": "83164565",
+     "title": "مطاردة",
+     "description": "تكافح \"أنجي\" للحفاظ على تعافيها من الإدمان بعد خروج شخص سبق أن اعتدى عليها من السجن، فيما يكتشف \"ويل\" و\"أورموود\" أدلة قد تُبرئ مشتبهًا به له سجل جنائي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABarSJxtBq53gYXbxe0Ykt0pZsZX5hOK9-f0QOjmqxZcmXmzkB2qmsUuRxkAq2umEvxhSR2wVt5iHT7zGtal-Pl-OJLss0JxOo530BohhaLSWFef_tUGxM7Tw.jpg?r=27e",
+     "url": "https://www.netflix.com/watch/83164565",
+     "duration_sec": 2656,
+     "air_date": "2026-11-02"
+    },
+    {
+     "number": 10,
+     "id": "83164566",
+     "title": "الزاحف المجنح يستطيع الطيران",
+     "description": "حين يجد صبيّ نفسه وقد صار وحيدًا في أعقاب هجوم مميت، يصبح \"ويل\" وصيًا مؤقتًا عليه. وفي الأثناء، تصل والدة \"فيث\"، وتجتاح \"آنجي\" ذكريات مؤلمة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWFsBdSMqYFE2kR1YbkiOGNTISPNk7HT8-nUHoVzmI6L_OSPlYt5bqtfEg4QMWwgUtqct1wH6teACOff2yzKMlPJKWAUvYeuAJz-a4lj3bZ1O5wi02MJmkXW.jpg?r=1e6",
+     "url": "https://www.netflix.com/watch/83164566",
+     "duration_sec": 2602,
+     "air_date": "2026-11-02"
+    },
+    {
+     "number": 11,
+     "id": "83164567",
+     "title": "بيل بلاك",
+     "description": "يتخفى \"ويل\" منتحلًا شخصية \"بيل بلاك\"، ويخترق شبكة لتجارة المخدرات بحثًا عن عميل مفقود من إدارة مكافحة المخدرات، وتضطر \"أنجي\" إلى مواجهة \"ليني\" بمفردها وتحاول تخطي علاقتها بـ\"ويل\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYKmxJGDsNTVWqAZEh2I6_gyJQ-6CxUArA78R2IfQ6Muivh9fU-rQl8yBd7pC5L1CUm_7ffw0MVdwb4EdIBftESOBwXcG__kzBInGeXUngP5xK7f3QmYAq_s.jpg?r=74a",
+     "url": "https://www.netflix.com/watch/83164567",
+     "duration_sec": 2628,
+     "air_date": "2026-11-02"
+    },
+    {
+     "number": 12,
+     "id": "83164568",
+     "title": "لم يتغيّر شيء باستثناء كل شيء",
+     "description": "أثناء إجازة \"أنجي\"، يتكاتف الآخرون للتحقيق في سلسلة من جرائم القتل المرتبطة بطفولة \"ويل\" وتحقيق من ثمانينيات القرن الماضي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQ6H5K1UK9hy118HjvevYqJaNgP1DAQd5qv5FgYORgUTBtbIBVU-8pXkREUumvaka67zNI_yVJLGzF859srf4VZ0SRn3MWRV4VuiP_z1IrbTz2pS0i0i046v.jpg?r=468",
+     "url": "https://www.netflix.com/watch/83164568",
+     "duration_sec": 2643,
+     "air_date": "2026-11-02"
+    },
+    {
+     "number": 13,
+     "id": "83164569",
+     "title": "سريعة الغضب وقاسية القلب",
+     "description": "تمنح رسالة خفية \"ويل\" طرف خيط في قضية اختفاء فرد شرطة من \"أتلانتا\"، وتُقرّبه تساؤلات حول أصوله من إجابات طال انتظارها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSVQ6vuJNKPJP_f3XMgntVPfLldcpHbfQza0Y977Eeu1KLHtvPYw1mgGa1JIMC-sSm3g74Tw95NE6Pij5IzYNOfc1W0UaqP3mfvPs-JhrjhjtESE_PSc5Iiy.jpg?r=87d",
+     "url": "https://www.netflix.com/watch/83164569",
+     "duration_sec": 2709,
+     "air_date": "2026-11-02"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:57:36+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "83164570",
+   "title": "موسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "83164571",
+     "title": "اسمي ويل ترينت",
+     "description": "يجمع هجوم بين \"ويل\" وخبيرة متفجرات، وتصرّ \"أنجي\" على العودة إلى العمل في حين يواجه \"أورموود\" مشكلات في منزله، وتخوض \"فيث\" غمار قصة حب جديدة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZRAfHDOEstJO6SG1ljDu2UIXCPFAIThN7qCSyt0p2kHYB6_v82dLwq1sbV3P8wGCxCqEncu0TV07Z_i4F3m1e3JM2kxAoRR8UkLyMntNkExPW6qusCo0it2.jpg?r=fae",
+     "url": "https://www.netflix.com/watch/83164571",
+     "duration_sec": 2655,
+     "air_date": "2026-11-02"
+    },
+    {
+     "number": 2,
+     "id": "83164572",
+     "title": "هذا العمل الذي اضطلعت به",
+     "description": "تتسبّب مواجهة مع \"جيمس\" داخل السجن في تعقيد تحقيق \"ويل\"، بينما يركّز \"أورموود\" على أسرته، وتعيد تجربة \"أنجي\" في الإرشاد إحياء ذكريات من ماضيها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSiX-YsP6Ap1171YBc2AJ7nDbiAzuR101xGdpmb3f2zCaj5rnxV-h-JQokotoBaDewKQFqoqYUDj12w9dbANJryd38fM7xN-2x-cs2-Dj8WveA7Zb1aRmo4J.jpg?r=8f5",
+     "url": "https://www.netflix.com/watch/83164572",
+     "duration_sec": 2659,
+     "air_date": "2026-11-02"
+    },
+    {
+     "number": 3,
+     "id": "83164573",
+     "title": "ليس عليك أن تفهم",
+     "description": "تقود حالة اختفاء وسقوط عدّة ضحايا \"ويل\" و\"فيث\" إلى استجواب شخصية دينية قبيل فعالية سياسية، بينما تنضم \"أنجي\" مجددًا إلى \"أورموود\" للتحقيق في جريمة قتل داخل حمام بخاري.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX3g7LYub9iOWBrbMqI44kz8FuBETX70c1TDfRMSQKkEdTJBIMOLP8PcFnjChcg-U2GKjYlE2VbYoTMOE3U9aCe96AMYh8dXKK6ZS5tkP_NtwQD7RvQji-sS.jpg?r=9f5",
+     "url": "https://www.netflix.com/watch/83164573",
+     "duration_sec": 2648,
+     "air_date": "2026-11-02"
+    },
+    {
+     "number": 4,
+     "id": "83164574",
+     "title": "الأسهل أن نكبّل إنسانًا",
+     "description": "تجرّ أسطورة محلية مرعبة \"ويل\" و\"فيث\" إلى قضية محيّرة في بلدة صغيرة. وفي الأثناء، يحقق \"أورموود\" في وفاة نجمة تلفزيونية، بينما تستشعر \"أماندا\" خطرًا وشيكًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWgxyr8FjH9I13aPsREI8QiHGxWoVtFZ__reCvyoOkIu3QUWMO1GZgSAbuM9ZgYbXB0N1PIUrNadzFaSyUHI-rfi36KXi0_LBbZnJEPXc3_pa1NPPPC_XPEV.jpg?r=030",
+     "url": "https://www.netflix.com/watch/83164574",
+     "duration_sec": 2643,
+     "air_date": "2026-11-02"
+    },
+    {
+     "number": 5,
+     "id": "83164575",
+     "title": "ابنة النقيب دوك واغنر",
+     "description": "يسابق \"ويل\" الزمن لكشف الشخص الذي يستهدف \"أماندا\"، بينما تجبرها القضية على مواجهة ماضيها المؤلم. وفي الأثناء، تتفاقم مشكلات \"أورموود\" في المنزل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa0XJljV3gULyS_xXGpiRloUDVlL1mMgai2TLRdFY_KB6we7bHT5qdU-vOar19mW7jxZ8NuhkPsdM5VUMzitknr4UbRU6QgWnrEcCgjtPGXHBabTQEBFdPLp.jpg?r=043",
+     "url": "https://www.netflix.com/watch/83164575",
+     "duration_sec": 2601,
+     "air_date": "2026-11-02"
+    },
+    {
+     "number": 6,
+     "id": "83164576",
+     "title": "نحن عائلة",
+     "description": "تجمع جريمة قتل قاضية بين مكتب تحقيقات \"جورجيا\" وشرطة \"أتلانتا\" في تحقيق مشترك. ويكشف لقاء عائلي عن أوجه تشابه لافتة في حياة \"ويل\" بينما تتطور علاقة \"فيث\" الجديدة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZAR-Ouu9ZprAf4C5l6fHOftw-elmFvTOF_jIV2WjhoqvrgppE6OZn9qAD-tkZoFv7G7vhZKcHiEzYCy1dfMjxeHBk4d_T8jDJsamMA4b5nInbhm1Gc4l0Mq.jpg?r=529",
+     "url": "https://www.netflix.com/watch/83164576",
+     "duration_sec": 2648,
+     "air_date": "2026-11-02"
+    },
+    {
+     "number": 7,
+     "id": "83164577",
+     "title": "هل سبق لك أن حضرت حفل زفاف؟",
+     "description": "تحفّ المخاطر بحفل زفاف عندما يعثر \"ويل\" و\"فيث\" و\"جيريمي\" على جثة ويكتشفون وجود دخلاء مسلحين، وتساور \"أنجي\" و\"أورموود\" الشكوك بشأن تصرفات \"كريستال\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc2LSDq8Iy3d7tlnZaJW9Q-KURUjirNJ5yFgvh4KlOLlNHHivnu0HYQ-998Ht9vVW2gIug1NQTSe_5zLKwFtrWn4R1Gq9qt_kO0U7wF7gEXLZpifgtHaGtme.jpg?r=fd6",
+     "url": "https://www.netflix.com/watch/83164577",
+     "duration_sec": 2602,
+     "air_date": "2026-11-02"
+    },
+    {
+     "number": 8,
+     "id": "83164578",
+     "title": "لماذا تنزف ذراع جاك؟",
+     "description": "يعيد العثور على رفات فتاة فُقدت منذ ثلاثة عشر عامًا فتح ملف قضيتها، ويوقظ ذكريات أليمة لدى \"ويل\"، بينما يحقق \"أنجي\" و\"أورموود\" في وفاة أحد المحاربين القدامى.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRDQdGnD2Ae6qqdCMdCQY_MQ0giIZEI6-Te6IeCccOqEwfcVbbVuLGTvjE5DOvl9ZUhC6fwTIy9ycws-tYTrCUNPnFHq9rWmTyERpsPeZmdDVzJCP_imFVc-.jpg?r=e77",
+     "url": "https://www.netflix.com/watch/83164578",
+     "duration_sec": 2613,
+     "air_date": "2026-11-02"
+    },
+    {
+     "number": 9,
+     "id": "83164579",
+     "title": "مقيم أم زائر؟",
+     "description": "بعد تتبّع جذور والدته الراحلة، يحقق \"ويل\" في مقتل صديق خاله، بينما يحقق \"أورموود\" و\"فيث\" في وفاة تحيط بها الشبهات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdLnfDbaCl1bw945vHnO6Tl3_U5vK6XW-3pWyhNMvKPMQ0sdFraPN9svhFFMUNxop179J6r2htve2_uvSEza6b2ubUFYlmo1Vy9Eyfmjm369zh1TeDYA_Yyd.jpg?r=4e3",
+     "url": "https://www.netflix.com/watch/83164579",
+     "duration_sec": 2661,
+     "air_date": "2026-11-02"
+    },
+    {
+     "number": 10,
+     "id": "83164580",
+     "title": "أترين فكرتي؟",
+     "description": "يربط دليل مشترك بين جرائم قتل عدد من مرتكبي الاعتداءات الجنسية، ما يقحم \"ويل\" و\"فيث\" و\"أنجي\" في القضية. وتجد \"أنجي\" في عرض \"أماندا\" حافزًا لإعادة التفكير في مستقبلها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXbym7sMnQL3xW2QA0t1r3cWZpyW6bArq1vJg9h5WYpQpOP9PvQLmTNacXHCpiMi4xxy75jEUyW-GmtFtKiV_hKIUT6Z-UqQwP0_1h069ETGPIlqxOKZkBZf.jpg?r=38f",
+     "url": "https://www.netflix.com/watch/83164580",
+     "duration_sec": 2722,
+     "air_date": "2026-11-02"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "id": "83164581",
+   "title": "موسم 3",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "83164585",
+     "title": "أنا ضيف هنا",
+     "description": "يُصاب ضابطان خارج الخدمة في هجوم، بينما يسعى مكتب تحقيقات \"جورجيا\" للوصول إلى \"ويل\" الذي يكشف عن قضايا فساد أثناء محاولته إثبات براءة أحد أصدقائه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaqTC4nWyNp0uEbfmwIBT4L0tEQu-1EL4563q0l4pNIyjccPqAefvrfAImnotYkEFCJqP7537dD7HdQ1s3vMpN3gcYUriB3BkyEuQIhFLYGNi3PovWYUjQmn.jpg?r=0de",
+     "url": "https://www.netflix.com/watch/83164585",
+     "duration_sec": 2713,
+     "air_date": "2026-11-02"
+    },
+    {
+     "number": 2,
+     "id": "83164588",
+     "title": "صني سايد أب",
+     "description": "تتصاعد الضغوط السياسية أثناء بحث مكتب تحقيقات \"جورجيا\" ونائبة المدعي العام \"ماريون ألبا\" عن فتاة مختطفة، لتتكشّف حقائق مقلقة داخل الأوساط الأمنية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX3dYiihpf9XAvS5xRkqmTEVwNoNH3SmXwmc2QW74FWYxcD5LDeKMJSaKjF0ZQIFTIMHMGQqSeYuLBRzgjHibTIWRJPe6yDS7XPnj33uW31b5pe0bLp7wKFX.jpg?r=fd2",
+     "url": "https://www.netflix.com/watch/83164588",
+     "duration_sec": 2615,
+     "air_date": "2026-11-02"
+    },
+    {
+     "number": 3,
+     "id": "83164589",
+     "title": "ابحثي عن بركة جديدة",
+     "description": "بعد وقوع حالات تسمم في شركة عائلية، ينطلق \"ويل\" و\"فيث\" للبحث عن الدافع ورائها، بينما تكشف \"أنجي\" معلومات جديدة عن مجمّع \"والدورف\" السكني أثناء سعيها للعودة إلى عملها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZxigtNygN_DtxzkfMwuCHdQqrw4xaq6Jp9lAifPiioXCK2apqnqMqL1ZJsRsb3LDjr36QhW5h0xzWmqyrUbYBa8UPB2RjtMTOpBV2zd5FP_nBq_9tsEF9dO.jpg?r=c75",
+     "url": "https://www.netflix.com/watch/83164589",
+     "duration_sec": 2643,
+     "air_date": "2026-11-02"
+    },
+    {
+     "number": 4,
+     "id": "83164591",
+     "title": "الأرض حمم بركانية",
+     "description": "يتعامل الفريق مع قضايا تجسس وخيانة والتباس في الهوية، بينما تساعد \"أماندا\" \"صني\" على التأقلم، ويواجه \"أورموود\" الطلاق، وتتوطد علاقة \"ويل\" بـ\"ماريون\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQ3unrxOfdyxo_G71fsgcV86FWNDNEYK5wo8Yw-bdH59t9OGV3a7pRX5v9geqOIzftTz6p-mIBvonUagfa1FbMhop1itgEm7-5zXpXq1tnGX6Z6zQEb9dJjs.jpg?r=89d",
+     "url": "https://www.netflix.com/watch/83164591",
+     "duration_sec": 2585,
+     "air_date": "2026-11-02"
+    },
+    {
+     "number": 5,
+     "id": "83164592",
+     "title": "تنفّسي معي",
+     "description": "حين تعود والدة \"فيث\" وتتورط في قضية عملات نادرة، تحاول \"فيث\" استيعاب قدرتها على التوفيق بين مجريات التحقيق ومشاعرها المعقدة كابنة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdF8AXlfMOSUgEiPyrD6IMvOLb4BRtnGZ85InsNwBsijvlmLINmtModgMwpTsvj0Q4VhsEmx7YzSFKmjiXIsAHitbW5VuoNjFC7ScyxXaWp2Heb-L23Rp2PU.jpg?r=f5d",
+     "url": "https://www.netflix.com/watch/83164592",
+     "duration_sec": 2656,
+     "air_date": "2026-11-02"
+    },
+    {
+     "number": 6,
+     "id": "83164593",
+     "title": "لا إيمان بالفرص الثانية",
+     "description": "بعد وقوع جريمة قتل تتبع نمطًا قديمًا، يُجبَر \"ويل\" على مواجهة ماضيه أثناء ملاحقته لقاتل، ليبدأ بالشك في وجود صلة شخصية تجمعه بالقضية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdR2HI7H6Tq9aIci5GQYTrGP7GlsceHjkcdc6-ZbV4s-V5EYV14Ee600RISY8uwsm2SCmDFRA-bROcGt8bZvXeIXqIYhH9_FpWB8LpoR-uYqra9Qe9_2MHOG.jpg?r=6c8",
+     "url": "https://www.netflix.com/watch/83164593",
+     "duration_sec": 2654,
+     "air_date": "2026-11-02"
+    },
+    {
+     "number": 7,
+     "id": "83164594",
+     "title": "فرانكشتاين لمارياتشي شيلي",
+     "description": "بينما تضرب عاصفة استوائية \"أتلانتا\"، يسعى المحققون لتبرئة رجل اتُّهم ظلمًا، ويكتشفون أدلة تشير إلى أن القاتل على مقربة منهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZQfixKRzqlOu0j-ipk5qArBhWfEDJC5Hh6d_NMTuCBkwJfdLizp1OHEq69Fxxv-BIFgHypq2pfB29LDUE4wmx17cQN3VSmktQ7vuqydposU6n0jl3vp1Yov.jpg?r=279",
+     "url": "https://www.netflix.com/watch/83164594",
+     "duration_sec": 2591,
+     "air_date": "2026-11-02"
+    },
+    {
+     "number": 8,
+     "id": "83164595",
+     "title": "أبيغيل بي",
+     "description": "يحقق \"ويل\" و\"ماريون\" في قضية اتجار بالأطفال، بينما يتولى \"أورموود\" حماية \"أريانا ماديكس\"، لكن مهمة حراسة عادية تُعرّض حياتهما للخطر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZtOaQWxF9vQW0leZhz5HGu7oE6niqqv8zEA77AHFolRYSsIuYvxL-dm6Il22Kl9HgLkZZHunzh5Q5tr0eTZV-G0wMS4ohzNUjVKlfPV95VdP1LMigQveLM2.jpg?r=63e",
+     "url": "https://www.netflix.com/watch/83164595",
+     "duration_sec": 2650,
+     "air_date": "2026-11-02"
+    },
+    {
+     "number": 9,
+     "id": "83164596",
+     "title": "سيكون هذا الفتى بخير",
+     "description": "بعد  مقتل موسيقي شهير، ينتهي المطاف بـ\"ويل\" و\"فيث\" بالوصول إلى ما وراء مجال التسجيلات، بينما تحقق \"أنجي\" و\"أورموود\" في أمر نادٍ خاص غامض.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSRgc_diejf9U_CYy4We7NJ0DmWyptkwrJ26pBSOXKsVO864Mrwo5mhWMb3pzO4bu7yQTFeS8DQPKsQzGKBIhpVwW8XG_Q_qrLKch7HL6Pu1GE5UwbbXvI4G.jpg?r=9fe",
+     "url": "https://www.netflix.com/watch/83164596",
+     "duration_sec": 2660,
+     "air_date": "2026-11-02"
+    },
+    {
+     "number": 10,
+     "id": "83164597",
+     "title": "بشأن موت ويتني ماكادامز",
+     "description": "يبحث \"ويل\" عن مراهقة مفقودة، بينما تحوم الشكوك حول المحيطين بها. وفي الأثناء، تحقق \"أنجي\" و\"أورموود\" في وفاة زبون دائم لمتجر شطائر في الحي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYbkfCKX3kn9qeaif2xDQuMDqy3y8nhx1tegpFE-yqEhR778gS1EQeMBsN94ugxV8Aa5ZSD60tfsE0aSPbVkmyO14X8Iskh8sYoxVSGr6PNbnkU5v38aLegM.jpg?r=4eb",
+     "url": "https://www.netflix.com/watch/83164597",
+     "duration_sec": 2657,
+     "air_date": "2026-11-02"
+    },
+    {
+     "number": 11,
+     "id": "83164598",
+     "title": "حسبما تسعفك ذاكرتك",
+     "description": "بعد حادثة إطلاق للنار، يواجه \"ويل\" تحقيقًا داخليًا يوتر علاقته مع \"فيث\"، بينما تضعه مشاعره تجاه كل من \"ماريون\" و\"أنجي\" في حيرة من أمره.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQdX9hNi3WtlkhE-W6H3azYOTurA8O4_Qk2ENgGdQdtAhYFQ-Zb9y_lGSkrUBv1S-7p-PgVN3XBJdxiKNHDXBHI_DRlXktX19eoV4ABYQryjv4AmFSXo6h5n.jpg?r=250",
+     "url": "https://www.netflix.com/watch/83164598",
+     "duration_sec": 2654,
+     "air_date": "2026-11-02"
+    },
+    {
+     "number": 12,
+     "id": "83164599",
+     "title": "أنت أسوأ إنسان في العالم",
+     "description": "بينما لا يزال متأثرًا بالأحداث الأخيرة، يتخفى \"ويل\" داخل مجتمع استشفائي سري للتحقيق في عدة وفيات مرتبطة بأعضائه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdAsaifMYy7dkHbZyucGKDvC1amYTMu6qW6NEFCFRjw7_fzyLdyV0lYwCfynlomkKqkm2yM0PXrUi3DrVr4KOMpkttbBjux36jA1aidEN5JJ474XAwdT8Bvb.jpg?r=97d",
+     "url": "https://www.netflix.com/watch/83164599",
+     "duration_sec": 2664,
+     "air_date": "2026-11-02"
+    },
+    {
+     "number": 13,
+     "id": "83164600",
+     "title": "أنت تنتمي إلينا الآن",
+     "description": "يكشف \"ويل\" عن معلومات مثيرة للقلق داخل جماعة \"أولاس كوليكتف\" ويُطلع \"أماندا\" عليها، في حين يقترب محققو \"أتلانتا\" من قادة هذه المنظمة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSP56XQZYO1mIxDF5rT_EvKSABGavGBXhyMo7oG7h7WOeLsVqycrX0l2f8MIGME3sBdqGxeeNLmzgAv_oGVek0wVMp6NbbFiPBTDHbrGpYrR2JcVyYJwtu6l.jpg?r=3fe",
+     "url": "https://www.netflix.com/watch/83164600",
+     "duration_sec": 2661,
+     "air_date": "2026-11-02"
+    },
+    {
+     "number": 14,
+     "id": "83164601",
+     "title": "جنازة تليق بفرد من عائلة كوارترمين",
+     "description": "بعد وفاة جدته المفاجئة، يلجأ \"رافاييل\" إلى \"ويل\" طلبًا للمساعدة، مما يجبر كلا الرجلين على استعادة ذكريات مؤلمة ومواجهة تهديد جديد وخطير.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSECSEhxg44oNfprvhjftk0fb_yLayoO6SY8skjOcZMYBXdYua8g9LK_-OyrvU1sxGZP5Yb0TgMgwyzmamTR4mLcnQcHh57vf04dXqmGCFtrI4HIHp24H2OZ.jpg?r=d97",
+     "url": "https://www.netflix.com/watch/83164601",
+     "duration_sec": 2647,
+     "air_date": "2026-11-02"
+    },
+    {
+     "number": 15,
+     "id": "83164602",
+     "title": "أجمل مخلوقة في العالم كله وأكثرها جسارة وذكاء وقوة",
+     "description": "تتحوّل عطلة \"أماندا\" و\"إيفلين\" إلى قضية إثر وقوع جريمة قتل في منتجع فاخر. وفي الديار، تقلق \"أنجي\" بشأن أزمة صحية يمر بها أحد أفراد عائلتها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYqWGp8akBbufQ6oBmDrjGgSUTQ8IJdW9zJjA-wWvcitB7ZfVlZtzyk538Fvlruo0QNUUxaYQYrlzV_mVjuAyeqQ6HNKIQ2EQT0GJDUch76lebgNmOT9Duej.jpg?r=ab7",
+     "url": "https://www.netflix.com/watch/83164602",
+     "duration_sec": 2657,
+     "air_date": "2026-11-02"
+    },
+    {
+     "number": 16,
+     "id": "83164603",
+     "title": "دُفع أم قفز أم سقط",
+     "description": "يبذل \"ويل\" و\"فيث\" أقصى جهدهما لتبرئة امرأة لم تُذنب أثناء كشفهما عن شبكة مخدرات، بينما تعاني \"أنجي\" إثر حادث صادم، ويفكر \"أورموود\" في البوح عن خبر شخصي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQkgV5EqSpWcnsGmjm7kelupSp9L9bTos6Oyj6TcrcZNmyQynG6wcdT7LphDY7ELSdrEmbB6x5Nowf4GqKIJmNMkEtu-zwsYS-0Mp9ZF6HGjsNuBLzvjhl4S.jpg?r=6af",
+     "url": "https://www.netflix.com/watch/83164603",
+     "duration_sec": 2646,
+     "air_date": "2026-11-02"
+    },
+    {
+     "number": 17,
+     "id": "83164604",
+     "title": "يا أهلًا بحضرة المأمور!",
+     "description": "يضطر \"ويل\" إلى مواجهة مأمور الشرطة المحلي إثر قضية قتل ريفية، الأمر الذي يتحدى كل ما يعرفه عن ماضيه. وفي هذه الأثناء، يصارع \"أورموود\" تشخيصه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZwLeLC_0_oz1Y1PEADPq9XOLpOMHo8c-GOmTZxf9Nmv39LAYqTeDSpIg0dlxbfa8vYtoVDsNjqqOrlVQ6op1VylVVj5hECrpX6ol-KgiWsMW6MJ5P6a2YIg.jpg?r=0a7",
+     "url": "https://www.netflix.com/watch/83164604",
+     "duration_sec": 2625,
+     "air_date": "2026-11-02"
+    },
+    {
+     "number": 18,
+     "id": "83164605",
+     "title": "الإصغاء إلى نبضات قلب",
+     "description": "ينتشر تهديد بيولوجي غامض في \"أتلانتا\"، فيسعى \"ويل\" وفريقه إلى احتوائه، بينما يحاول التعامل مع التوترات التي تعصف بأسرته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRz9Fv9dmbBhf4Yj20piY_Mwtuxg5YQtUTD7upRaA8SMmDarEApLDNBmJ99QA6nCJbM1KcYhapkI4BU5jPVynPuCxUSkgGfWE7ZhjQVVRg3rpTg7FF0vPBl4.jpg?r=543",
+     "url": "https://www.netflix.com/watch/83164605",
+     "duration_sec": 2666,
+     "air_date": "2026-11-02"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "رامون رودريجيز"
+  },
+  {
+   "name": "أيانتا ريتشاردسون"
+  },
+  {
+   "name": "إريكا كريستشنسن"
+  },
+  {
+   "name": "جيك ماكلاغلين"
+  },
+  {
+   "name": "سونيا سون"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:22:28+00:00"
 }

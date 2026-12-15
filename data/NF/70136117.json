@@ -1,58 +1,1895 @@
 {
-  "platform": "NF",
-  "id": "70136117",
-  "url": "https://www.netflix.com/sa/title/70136117",
-  "type": "series",
-  "title": {
-    "ar": ".House, M.D",
-    "en": "House, M.D."
-  },
-  "description": {
-    "ar": "يلعب \"هيو لوري\" دور الطبيب المشاكس \"غريغوري هاوس\" ذو الشخصية المتناقضة، والذي يكره مرضاه لكنه بارع في علاج الأمراض الغامضة.",
-    "en": "Hugh Laurie stars as Dr. Gregory House, an ornery physician who loathes his patients but is a genius at treating mysterious ailments."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfidJm5eHWIE1yEpsI_EAyIeZ9g-iOxYgkaoCqk90W4ZsH-yMfiXEdY8uSV0oA3GS1ACrB7QSWO2SMF6OQQIGRqCaIqaQ0sAnFxc.jpg?r=39b",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABXe0l9n5FQkSlmTUH8tMcGnjS44Eg2xXr1n5M1jnuPcHmyMY3s9dEqVEtrWdtv8qffiatBSsANgJrgn60kkwRzmlrZeukHlDw9D_.jpg?r=70f",
-  "year": 2011,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "70136117",
+ "url": "https://www.netflix.com/sa/title/70136117",
+ "type": "series",
+ "title": {
+  "ar": ".House, M.D",
+  "en": "House, M.D."
+ },
+ "description": {
+  "ar": "يلعب \"هيو لوري\" دور الطبيب المشاكس \"غريغوري هاوس\" ذو الشخصية المتناقضة، والذي يكره مرضاه لكنه بارع في علاج الأمراض الغامضة.",
+  "en": "Hugh Laurie stars as Dr. Gregory House, an ornery physician who loathes his patients but is a genius at treating mysterious ailments."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfidJm5eHWIE1yEpsI_EAyIeZ9g-iOxYgkaoCqk90W4ZsH-yMfiXEdY8uSV0oA3GS1ACrB7QSWO2SMF6OQQIGRqCaIqaQ0sAnFxc.jpg?r=39b",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABR-1xOVy64xtTRgFynPqhu5ftO7bcFheKOxVnUWsWWXdE-qdT0LHYTCIL7jGAyRxc3P-R1n4HTAEqjku8I3yapYzjD8OM4j9btFn.jpg?r=f24",
+ "year": 2026,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": 8,
+ "episodes_count": 178,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "70032271",
+   "title": "موسم 1",
+   "episodes": [
     {
-      "name": "هيو لوري"
+     "number": 1,
+     "id": "70274490",
+     "title": "الحلقة التجريبية",
+     "description": "يهرع د. \"غريغوري هاوس\" وفريقه المميز لإنقاذ حياة معلمة فقدت وعيها أمام الطلاب بعد أن بدأت تتمتم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc-tZgUYOC3icYC9MkhjwBOT5YWOq49S6JuNA3gMiKHvtJXJb185GLOZbvRzBz3fFq1XLkTmeFjaQ9iCUk42h16Y8A7tf238R-WmlhvePA0GQqLGGBqHZgbo.jpg?r=cfe",
+     "url": "https://www.netflix.com/watch/70274490",
+     "duration_sec": 2652,
+     "air_date": "2026-01-31"
     },
     {
-      "name": "عمر إبس"
+     "number": 2,
+     "id": "70274491",
+     "title": "الأُبوّة",
+     "description": "عندما يُصاب لاعب اللاكروس المراهق بمرض دماغي غير معروف، يتحايل \"هاوس\" والفريق لإيجاد ردود على استفسارات أبويه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYh1zYuOAKBVy5UWRSYhBPRmnDiMNgFvBTxCp1P14SEPR1L0-tzdofko105YjDQ9Op3uFSLFIdCDWCpsMNEW--TL51eq7rAYu8dFuFAkFqhAvVI3QrFZmybA.jpg?r=31f",
+     "url": "https://www.netflix.com/watch/70274491",
+     "duration_sec": 2598,
+     "air_date": "2026-01-31"
     },
     {
-      "name": "روبرت شون ليونارد"
+     "number": 3,
+     "id": "70274492",
+     "title": "\"موس أوكام\"",
+     "description": "عندما ينهار طالب جامعي بعد جولة من الحميمية الصاخبة مع صديقته، يندفع الدكتور \"هاوس\" وفريقه لمعرفة السبب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABULH-qA_kOG6xMBEo2CQUofQQp-G6cfdx149gQS7N1EX5E0KqzckVQLn4buf1wRJhGyns_eG1t7MIV_oy97_5bC2ZkpkKKYP5ReINKoAlaxDnxY4qwLuSZnc.jpg?r=a47",
+     "url": "https://www.netflix.com/watch/70274492",
+     "duration_sec": 2651,
+     "air_date": "2026-01-31"
     },
     {
-      "name": "جيسي سبنسر"
+     "number": 4,
+     "id": "70274493",
+     "title": "الأُمومة",
+     "description": "وباء يصيب الرضع المرضى في جناح الولادة ويتجادل \"هاوس\" مع \"كاميرون\" بشأن خطتها بالتضحية بطفل من أجل البقية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdt0rem2sV-0bWFPIcSO2D_ROcUGNYeFGA-BoDbw8sCRsr0wVO255xfzCP719WBGWpGRy-EiVRp7mAN9CmPNS62MwQwFWz-4Kjea-0nuXcwMGft6t_Juvaye.jpg?r=5e4",
+     "url": "https://www.netflix.com/watch/70274493",
+     "duration_sec": 2614,
+     "air_date": "2026-01-31"
     },
     {
-      "name": "ليسا إدلستين"
+     "number": 5,
+     "id": "70274494",
+     "title": "اللعنة عليك إن فعلتها",
+     "description": "تتسبب زيارة راهبة للعيادة تعاني من ورم في الذراعين وطفح جلدي ونزيف في كفيها في تفكير الفريق بأسئلة حول حياتهم الخاصة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRlNdt9zmgodfXf3Pn1C4ltkWrv53GrDqrvCX06yhu3Ij0csZhDlMwACV46zK-D_bMwpk-WYgEIZc4tr5hsPbSoZNKEHBlIdKCzGFMbmnlGNEuFfm18OiZUW.jpg?r=5cd",
+     "url": "https://www.netflix.com/watch/70274494",
+     "duration_sec": 2644,
+     "air_date": "2026-01-31"
     },
     {
-      "name": "بوبن بيرجستروم"
+     "number": 6,
+     "id": "70274495",
+     "title": "الطريقة السقراطية",
+     "description": "يشتبه \"هاوس\" في أنّ امرأة مصابة بانفصام الشخصية وجلطات دموية خطرة تكذب بشأن تناولها الكحول، فيرسل فريقه لاستكشاف الأمر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVA-RXBpLmBp1fsPUd21c3HCdrQxbjSC6VG5Yb-TaWcxXF9Mb6NmdpS8DyaCoK0_JTNAZF6OrubDJH9Zd9phT1RflVu4zuYGe4HjWCFFAqP1yT7Ca1Tbybsi.jpg?r=d0d",
+     "url": "https://www.netflix.com/watch/70274495",
+     "duration_sec": 2625,
+     "air_date": "2026-01-31"
     },
     {
-      "name": "جنيفر موريسون"
+     "number": 7,
+     "id": "70274496",
+     "title": "إخلاص",
+     "description": "لإنقاذ امرأة شابة تقع فريسة لمرض غير محتمل إصابتها به، يجب أن يعرف الفريق أن \"هاوس\" على حق: الجميع كاذبون.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdf5oiSvl29y7Mlbvxw5umxGyFj9ZkA98uaZZBXFG9uxdq2nvrJQqwKg5-dpTA3LbAdKTvDb2aJjEIgL_TLILuzGsyJOj0bh7Qc74Cij3-2UfI6eY1GEWvwF.jpg?r=cd8",
+     "url": "https://www.netflix.com/watch/70274496",
+     "duration_sec": 2638,
+     "air_date": "2026-01-31"
     },
     {
-      "name": "بيتر جيكبسن"
+     "number": 8,
+     "id": "70274497",
+     "title": "سم",
+     "description": "عندما يسقط طالب ضحية لسم غامض، يقوم \"هاوس\" بإرسال \"كاميرون\" لمنزل الفتى للبحث عن المخدر الجديد الذي يثق \"هاوس\" أن الفتى يتعاطاه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR627A5ysj15tZQfbyO5_ke3xcb9uAblhY9vdkSip1lTBcThFq4b0vqqZMesSBJfXWAT25J3uds8Dg4eCUGAJiVKhNdcDd1Dp3sKyyPBHzjn104l8C9cAwy5.jpg?r=e4f",
+     "url": "https://www.netflix.com/watch/70274497",
+     "duration_sec": 2634,
+     "air_date": "2026-01-31"
     },
     {
-      "name": "أوليفيا وايلد"
+     "number": 9,
+     "id": "70274498",
+     "title": "عدم الإنعاش",
+     "description": "بعد تجاهل \"هاوس\" لوصية \"عدم الإنعاش\" لمطرب الجاز الأسطوري الذي يحتضر بسبب التصلب الجانبي الضموري، يواجه \"هاوس\" قضية جنائية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbARzcTRV-E3RNfUj1cIIoTtD6Yl4BW5SOzLHtKuHACHjBXpxdTFwG1Z90uXCYS_acHwQRxJaBjVn5WSs7yjCz21yZyveKamV1quFqWPwbAtBK6j9ro3QyEA.jpg?r=b30",
+     "url": "https://www.netflix.com/watch/70274498",
+     "duration_sec": 2628,
+     "air_date": "2026-01-31"
     },
     {
-      "name": "كال بين"
+     "number": 10,
+     "id": "70274499",
+     "title": "تواريخ",
+     "description": "يعتقد \"فورمان\" أن امرأة مشردة تفتعل نوبة مرضية لتحصل على وجبات مجانية في المستشفى ولكن \"ويلسون\" يتعهد بمنعها من السقوط في المتاعب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUCcwEXvI3Ksd2OUi69-OCJrfANPuqBy1VFh-aWjhIXGVITRM4FxJcc4__g-QNh0lxFOEuWivLMatWp7A_UwKNOEpfI6YYFK3fiRo_QJToULSiNHS1GYC7Nb.jpg?r=c72",
+     "url": "https://www.netflix.com/watch/70274499",
+     "duration_sec": 2661,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 11,
+     "id": "70274500",
+     "title": "إزالة السموم",
+     "description": "بينما يحاول \"هاوس\" اكتشاف سبب نزيف المريض المستمر، يقبل تحدي \"كادي\" ويوقف الـ\"فيكودين\"… ولكن هذه الخطوة تترتب عليها نتائج خطرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfExa4KUXAOE2IY7HDTeY2JpLdlb1sZfvIdM1oetJH8WJWMNwzSfLlERs1Tagxap_vMf9Iv3RpCe8-MOFlUXtC7bnBqx3R4fRViLfBC_xi4LW9Q8T6VszozE.jpg?r=380",
+     "url": "https://www.netflix.com/watch/70274500",
+     "duration_sec": 2647,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 12,
+     "id": "70274501",
+     "title": "الطب الرياضي",
+     "description": "عندما يكشف كسر مضاعف لذراع لاعب الرمي في الدوري الرئيسي عن حالة غريبة لفقد العظام، يشتبه \"هاوس\" في تعاطي اللاعب المفرط للمنشطات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTwZOvXyNo_IIhni9CB2gv3mvcTlRhgoK0iqlJjUkfB2NAS0g2bwNcqtvK373Zh8Ni8UsNKLUu6L-N-5USFpP990ZZ0ewN5cXXCFayWQHa43M--V1eOK3kfk.jpg?r=106",
+     "url": "https://www.netflix.com/watch/70274501",
+     "duration_sec": 2598,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 13,
+     "id": "70274502",
+     "title": "ملعون",
+     "description": "مانح رئيسي للمستشفى يتقدم بمطالب متزايدة للفريق بينما يحاولون تشخيص حالة ابنه البالغ من العمر 12 سنة بأعراض تشبه الالتهاب الرئوي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX0zNFXctYzyyTZxzUHiDR3N4VGuYUREuAHxKE0xob2ELTgMBbF9h2X9e3TksV44Cj-zGxD9Ay0BE_BDURMGsD8Ss8y1wzilS7NYdb4jCoGhTfKYaTpRCSLp.jpg?r=94d",
+     "url": "https://www.netflix.com/watch/70274502",
+     "duration_sec": 2631,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 14,
+     "id": "70274503",
+     "title": "سيطرة",
+     "description": "ينقلب مستشفى \"برينستون بلاينزبورو\" التعليمي رأسًا على عقب عندما يسلك رجل أعمال ثري طريقه ليصبح رئيس مجلس الإدارة بالرشوة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYDWukjMWckdSMrMgC_kwrQ1mrmGJ6GegGOt5gcqKIzu5MeTBPuQ_X4n9qfM37YZOamDF9JlJxS-85PDfm0XS9rIEzuLdxBQxHvsf3_jukgkTRaiupm8GARv.jpg?r=aad",
+     "url": "https://www.netflix.com/watch/70274503",
+     "duration_sec": 2660,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 15,
+     "id": "70274504",
+     "title": "قوانين العصابات",
+     "description": "عندما ينهار عضو عصابة قبيل شهادته التي من المقرر أن يدلي بها، تأمر المحكمة \"هاوس\" أن يكتشف هل حالة المحتال حقيقة أم تمثيل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ3JlPoGKasPAwIm5H7IE7A4Pl32skeESLtCjAmx8cMJir_ZVN2K31npaFpJuUoNlAbuK55r31fCOknGtHw5QyaltVKg27d-6UbG_gX2bEapj0iUuWn26KO1.jpg?r=c5c",
+     "url": "https://www.netflix.com/watch/70274504",
+     "duration_sec": 2660,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 16,
+     "id": "70274505",
+     "title": "ثقيل",
+     "description": "عندما تعاني طفلة بدينة تبلغ 10 سنوات من أزمة قلبية، يشك \"هاوس\" وفريقه في الآثار العكسية لحبوب التخسيس أو ما هو أسوأ من ذلك.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZcaeC59BupwB3s44vqKEYRhKhQiTUrmQ3E2ia-2btrEx4mdTqdxyGwcXpaCvoU9JeFXBnfwoZCiv-Co2nBpw8j3phPqiW0NKY9HEKyeGFjy8MNFjbrj7Kci.jpg?r=5eb",
+     "url": "https://www.netflix.com/watch/70274505",
+     "duration_sec": 2655,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 17,
+     "id": "70274506",
+     "title": "قُدوة",
+     "description": "عندما يصاب سيناتور شاب واعد بمرض شديد، تشير كل القرائن إلى إصابته بالإيدز -- الحالة التي تدمر طموحاته الرئاسية تمامًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZJzj74HoZfBiXdj9vIlcmvW0PxekPAs8L8Dgr2MvkTf3FU_QsTrnRBDAsTaR-uXHf4qP8HCwtGz9-CqcBHdIEN7xdDKcJ_0FL_qbrfXcAMmr8nSNS0eGXsV.jpg?r=f27",
+     "url": "https://www.netflix.com/watch/70274506",
+     "duration_sec": 2661,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 18,
+     "id": "70274507",
+     "title": "أطفال وماء الحمّام",
+     "description": "تعاني امرأة حامل من فشل في الدماغ والكلى وقد تضطر لاختيار صعب بين حياتها أو حياة جنينها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcG3EzzID4_POusSE6ccyedUvz4bGSj6J_gGawEi-Ns5AEmYWl8ds_T4EXodnYaJWFmUG80lNAWZFZMKM83FnXc7lPoP3ZO7rXk7QakghAW1n2c0696qfehv.jpg?r=7c5",
+     "url": "https://www.netflix.com/watch/70274507",
+     "duration_sec": 2651,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 19,
+     "id": "70274508",
+     "title": "أطفال",
+     "description": "يكتسح الخوف من الالتهاب السحائي المستشفى، بينما يركز \"هاوس\" على فتاة عمرها 12 سنة تعاني من أعراض مشابهة لهذا المرض.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVuLvj4iy_ECuO6HGg9AVjZQaXyFoLxhQWK6eAUQwTE7SDpEnrMk_EmWIsZ_80T5rx8USdRyMc7RW2bcjvsg3ynxr7F2F5G_TBdgbCfWbvB7SHCkIp7opiED.jpg?r=d56",
+     "url": "https://www.netflix.com/watch/70274508",
+     "duration_sec": 2650,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 20,
+     "id": "70274509",
+     "title": "الحب مؤلم",
+     "description": "بينما تمتلئ المستشفى بكلام عن مواعدة \"هاوس\" الوشيكة لـ \"كاميرون\"، يتسبب \"هاوس\" في سكتة دماغية لأحد المرضى.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXiDrfXx7opso42zPOZl1wdp2X0TM_J-Y75Cj3z22u-ZEBsUUchAM5EMJNHUhGddhQcjKNfRGVAeLMwuSI0am01sSPonIW6k8iIlAyLluYhGVrLgH-Vdz4RO.jpg?r=3ff",
+     "url": "https://www.netflix.com/watch/70274509",
+     "duration_sec": 2654,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 21,
+     "id": "70274510",
+     "title": "ثلاث قصص",
+     "description": "تطلب صديقة \"هاوس\" السابقة منه مساعدة زوجها المريض. بينما تطلب \"كادي\" من \"هاوس\" إلقاء محاضرة على صف طلاب الطب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbrY_8--jgES0koIG7dzq0SaRQCFlkPKbr5FvMyeK_UaA7mKl0d_Oyz7VDkLoH7gciD1ZJ4NoWaGf9wa_eJdLMKOyP-qvSfYe95YE-IOKxL2u8mNKaQCgNcs.jpg?r=b86",
+     "url": "https://www.netflix.com/watch/70274510",
+     "duration_sec": 2645,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 22,
+     "id": "70274511",
+     "title": "شهر العسل",
+     "description": "يصر \"هاوس\" على أن بمقدوره معالجة حالة زوج صديقته السابقة الجديد، لكن قد يستعصي حل اللغز الطبي على \"هاوس\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc4L00uWV9xNblpGH94zR4NFesTVJP7nDknwrNC4lj664kTUUuxFsNS_C6l90S_CqBKVSbSoMJgLfppQvEpwBoj8azN3szkXKfoMVflvLguvzaKvB_-niIui.jpg?r=325",
+     "url": "https://www.netflix.com/watch/70274511",
+     "duration_sec": 2653,
+     "air_date": "2026-01-31"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:37:32+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "70037514",
+   "title": "موسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "70274512",
+     "title": "قُبول",
+     "description": "عندما ينهار سجين محكوم عليه بالإعدام بصورة غامضة ومفاجئة بعد الهلوسة، يستغل \"هاوس\" الفرصة ليتولى الحالة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZLXrCXKjsPBMLeEws53xVV8Etls7S8qxxcrrwIRehmEn4solai1G7xw-GYxif83elErmuwsnbeB2gCCkVobflqPsN6sn0D8tGjAGR8pSjipFWdbXXCsgYun.jpg?r=854",
+     "url": "https://www.netflix.com/watch/70274512",
+     "duration_sec": 2632,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 2,
+     "id": "70274513",
+     "title": "تشريح الجثة",
+     "description": "يشك \"هاوس\" في أن الشجاعة الملحوظة على مصابة السرطان المميت ذات الـ 9 أعوام قد تكون من أعراض مرضها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcnzLdByvHYAgylQ-VJj7HWiUneFLjy-qt8zYCcdwP7p-55VP75C8ylJrS5AyA-SPgp6chMrReOBFJ4Nnmai4UUAYXgkABGTdxCj0Vh5-wtIE5aZPSl4GGoi.jpg?r=191",
+     "url": "https://www.netflix.com/watch/70274513",
+     "duration_sec": 2638,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 3,
+     "id": "70274514",
+     "title": "هامبتي دامبتي",
+     "description": "عندما يسقط العامل البارع لديها عن السقف وتبدأ أصابعه بالتحول إلى لون داكن غريب، تنضم \"كادي\" إلى الفريق لمعرفة ماذا حدث له.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSGmpi0IZxcv2RBHwb4u_9cGoTQjC2uce5fTZbek7LAtEAVU7zn4iMxEOj8oIuIm8tp4hrrKzceGf0fhl6Qoy0V03WYSpksasAGd7lRiZUMH99hoEmuUnFLK.jpg?r=36e",
+     "url": "https://www.netflix.com/watch/70274514",
+     "duration_sec": 2616,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 4,
+     "id": "70274515",
+     "title": "سل أو لا سل",
+     "description": "تم التصريح بإصابة طبيب شهير بمكافحة السل في أفريقيا بأعراض مشابهة لمرض السل لكن \"هاوس\" يعتقد أنه يعاني من حالة مختلفة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYKl701Wqvwm2Zey08Thu3TCJvrckWyChDK3UKeC7kgRLCG42nTUE95fggCctb2i2pbta9MpzUV7S-0KvgA5ltQnnc8s62lsqAJMZOZUCY4p6CzL5U2iOmEL.jpg?r=a28",
+     "url": "https://www.netflix.com/watch/70274515",
+     "duration_sec": 2637,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 5,
+     "id": "70274516",
+     "title": "حبيب أبوه",
+     "description": "ينهار خريج جديد من الكلية في الحفل، ولكن جهود الفريق لإنقاذه تتأثر بسبب علاقته السيئة بوالده.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWwrBxtkxbCNL8_Ochkfal2Nnr0j_XW4WOEY8R7CRk8cgDzP0LVunXyvBwCWRlwitLn090aF_-jJpcP5aGtz7PvjboFLd2FcTVX-O4lal8YsWYc_7jCWw2aM.jpg?r=5cc",
+     "url": "https://www.netflix.com/watch/70274516",
+     "duration_sec": 2617,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 6,
+     "id": "70274517",
+     "title": "التحويرة",
+     "description": "يتم إحضار هاوي دراجات شهير بعد سقوطه أثناء سباق، ولكن \"هاوس\" يرفض علاجه لأنه يشك أنه يكذب بشأن تعاطي المخدرات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSU4bd4ttqhUO0pno5YEVz85mR9R_jp9r2LdJdo40c3KFh5arLEa4KQtgVhseIRPCz1IItDI-vBzOcY6ax7BZoAX2nYBxPdOm9p_zPT6kYQC2NDEXP5jv4S9.jpg?r=b16",
+     "url": "https://www.netflix.com/watch/70274517",
+     "duration_sec": 2649,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 7,
+     "id": "70274518",
+     "title": "الصيد",
+     "description": "يقع \"هاوس\" في ورطة عندما يواجه رجلاً مصابًا بالإيدز، وينهار، ثم يدعي أن \"هاوس\" اعتدى عليه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABalLSu6-qpjgiHKe1ni_ej6UvXIrWKxzzYDJ_egqdM1b73T5EOnB0pDPNIije1uXKL2GOJ4cxI-yerZinP5oJaj5j98xhaEpL--igKTIfu1ZjCkAp6H3WaGv.jpg?r=b7c",
+     "url": "https://www.netflix.com/watch/70274518",
+     "duration_sec": 2650,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 8,
+     "id": "70274519",
+     "title": "الغلطة",
+     "description": "يواجه \"هاوس\" و \"تشايس\" قرارًا تأديبيًا حول دورهما في موت مفاجئ لوالدة فتاتين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQ8KpKGNtvleB9tpkye6k6CYihw2h3s3BquLN15sKLcwXq7eo1d6-EG6g7BtNubYkxuOPZcZNqWmE5pCxCGuG49wdXBnX7OtQFY8zAdjC1ov3RgNylfe35AU.jpg?r=dbf",
+     "url": "https://www.netflix.com/watch/70274519",
+     "duration_sec": 2650,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 9,
+     "id": "70274520",
+     "title": "خِداع",
+     "description": "يعتقد الفريق أن مقامرة رهانات خارج المسار والتي تعاني من عدة شكاوى تدّعي المرض للفت الانتباه، ولكن \"هاوس\" يرفض ذلك.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABelRZGTliKlTqZkHDMdv4US4sakSQuDdGi0pKfg9iuJ58K73QaT-7EjSp6Xzts7P_4rp0xLVq96lEbCFCujPyder2g_t7BFQsU3TOQqVX1Jka_MKyytHVTPh.jpg?r=f86",
+     "url": "https://www.netflix.com/watch/70274520",
+     "duration_sec": 2648,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 10,
+     "id": "70274521",
+     "title": "فشل في التواصل",
+     "description": "بعدما يخرج \"هاوس\" من المدينة، يعتمد الفريق على نفسه لتشخيص حالة صحفي يعجز فجأة عن تكوين جملة مترابطة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRLPEg1fuarq0S1IEbMcbSL6SE2zDlDNCaNaInaoVfUaZzk2GGMaDIi9uwWKpZ2txPTeTjFR-acETXPOwbiKJRhcOnF3On3MwTduEj0xycenMlmGzHmIFJzk.jpg?r=376",
+     "url": "https://www.netflix.com/watch/70274521",
+     "duration_sec": 2629,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 11,
+     "id": "70274522",
+     "title": "معلومات ليست للجميع",
+     "description": "يتم نقل زوجة شابة تأخذ دواء للخصوبة إلى مستشفى \"برينستون بلاينزبورو\" عندما تفقد السيطرة على عضلاتها وتتحطم سيارتها في حادث.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTNzjUg4XB0a7cQEu2XBex7Lgm33vcp1pZCdAMQo2b-siUeQpIdG4m5wt0NG7mwXKkKBe5zrWYs8NoTL7_M26azc3P9KiJ6uFoC92gbW2snNHSx9qCDt7Wsw.jpg?r=be4",
+     "url": "https://www.netflix.com/watch/70274522",
+     "duration_sec": 2647,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 12,
+     "id": "70274523",
+     "title": "إلهاءات",
+     "description": "يحضر للمستشفى شاب مصاب بحروق شديدة ويتوجب على \"هاوس\" وفريقه ابتكار طرق جديدة لمعرفة نوعية دمه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYpCppYdOcyN34PJjqFi5E12gG0Bylt6nQhkY2A0q-IO2dwiMwO3_RbGNQ1GICnN8NmIbmMlB8MgL6KZ-gvxHVQ0CzaCvGFkk4gY0vXNMLE3Qg3zcBvvHoYi.jpg?r=0cd",
+     "url": "https://www.netflix.com/watch/70274523",
+     "duration_sec": 2651,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 13,
+     "id": "70274524",
+     "title": "جمال ظاهري",
+     "description": "يعالج \"هاوس\" عارضة أزياء مراهِقة من إدمان الهيروين ويكتشف سرًا مذهلاً عن الفتاة خلال العلاج.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABT9eOZC9MxFLkIRc-HvK4bfx_4ZCu_MQMS1MVaQ_XPnv2RhkXikiHnJyIOFx-v2AgKdMIiv8mjX14ZV6FBSlkbJpR4qM0lRPgTDnOt-z8bR7AXDExq58HP6N.jpg?r=4a4",
+     "url": "https://www.netflix.com/watch/70274524",
+     "duration_sec": 2644,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 14,
+     "id": "70274525",
+     "title": "الجنس قاتل",
+     "description": "أثناء معالجة رجل بحاجة إلى عملية زراعة قلب عاجلة، يجد \"هاوس\" متبرعة بالأعضاء في حالة ملائمة… إن تمكن من تشخيص مرضها الغامض في الوقت المناسب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcMaG6t0_MYpmUCBqbMHe-rXAEvz8WbMRH1OJP3WFlGT7-wYiX9P2INPLG7TlRDo-dYVwzhiVHy7rdDybVsZ7TzQWJ9UMNSrsR0nMyJ9RAis8RQbOnONNFFa.jpg?r=681",
+     "url": "https://www.netflix.com/watch/70274525",
+     "duration_sec": 2622,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 15,
+     "id": "70274526",
+     "title": "غافل",
+     "description": "يتولى \"هاوس\" وفريقه رعاية مريض جديد يطلب العلاج بعدما يعاني من أزمة في التنفس أثناء تمثيل أدوار جنسية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABY-OuahC5K7tryPvaYz1pnKFoFV1SKl4mxvT-wy539jMXdD6NQ5YFGZxtllni1isAmhAd0FoKd_QPJy9PFC8wksueWohtfeLj8mfWO9XtLq06J0VG7WkBEUK.jpg?r=57f",
+     "url": "https://www.netflix.com/watch/70274526",
+     "duration_sec": 2650,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 16,
+     "id": "70274527",
+     "title": "آمن",
+     "description": "يفحص \"هاوس\" حالة فتاة تعاني من ضعف الجهاز المناعي وتُصاب بحساسية شديدة وتُصاب بصدمة بالرغم من العيش في غرفة نظيفة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaIU--SBTe6FqlMPYKg9RuxrCMbWFdaC-hQ2AveF7VqEKdSKqJMlnSBJKFDUYUdLrDjsveifzvHIIxSBrFKa5y-r0UD7RklrmrIq-YS_4yoY4210wSZDWhMd.jpg?r=0f1",
+     "url": "https://www.netflix.com/watch/70274527",
+     "duration_sec": 2609,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 17,
+     "id": "70274528",
+     "title": "المراهنة بكل شيء",
+     "description": "تتم مقاطعة بطولة بوكر لجمع التبرعات في المستشفى عندما يتم قبول طفل بأعراض تُذكر \"هاوس\" بمريض سابق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTB0vvjuvy3U0N9tCS2xwU3eVr5YU4UpVdbRxntB7aUx8JRhMCIEUGyVwxhFK6US2Mbjmnozg-Nc7-lW9NdGP-kxHL-UcIFhK-lFDAH0KMJ2oWORYI9obX-B.jpg?r=0f6",
+     "url": "https://www.netflix.com/watch/70274528",
+     "duration_sec": 2646,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 18,
+     "id": "70274529",
+     "title": "الفتنة نائمة",
+     "description": "يعالج الفريق امرأة شابة بلعت زجاجة كاملة من الحبوب المنومة بسبب عدم قدرتها على النوم لأكثر من أسبوع.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbrw4H5kVw_1GI0VvgE9hRegrQSgW7_I4c8zyGBeZhC6q-3nRBAlcHcIpWYIeS3f-_LS2klNFIBPKgVOiyIzZ_Z9K7-rjdGV4SB9W9KV6e5AwGe8oS9gymx1.jpg?r=568",
+     "url": "https://www.netflix.com/watch/70274529",
+     "duration_sec": 2648,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 19,
+     "id": "70274530",
+     "title": "هاوس في مواجهة الرب",
+     "description": "يظن \"هاوس\" أنّ الفتى البالغ من العمر خمسة عشر عامًا الذي نصّب نفسه معالجًا بالإيمان ما هو إلا مخادع ماهر… إلى أن يتسبب في تحسن حالة مريضة مصابة بالسرطان.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSshAqxbFGpcJnmBze4TvdHGL3KhFyJd9A53K_DVrae77CXozYZSv7h-Qm6bbXRs0Gl5td08U0OObgOsDHtJpxboIhXqNERIZLjwJls3i5jPwEYZPvMW1Ifa.jpg?r=0b0",
+     "url": "https://www.netflix.com/watch/70274530",
+     "duration_sec": 2649,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 20,
+     "id": "70274531",
+     "title": "النشوة: الجزء الأول",
+     "description": "يدخل ضابط شرطة في حالة حرجة إثر إصابته بطلقة نارية في الرأس وبأعراض تشمل الدوار غير المبرر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSmcdaMluDxBqt3z40FBJmMElqXoILmO3dk8o7MsjzNGAoxiD4a7Egz2Am1HLdQUk9oURB4uZIijCYqC5N0JzaYezwrEGMHJuaTdcQPvbm_n6rH857zjX8sQ.jpg?r=cbd",
+     "url": "https://www.netflix.com/watch/70274531",
+     "duration_sec": 2646,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 21,
+     "id": "70274532",
+     "title": "النشوة: الجزء الثاني",
+     "description": "يواجه \"فورمان\" تطورًا رهيبًا في الأعراض المماثلة لتلك التي عانى منه الشرطي الذي فارق الحياة… العمى والانكماش العضلي والألم المبرح.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc6v40oyXcDH-fsyLjyLMBdOQQOEJLBrzbVNlBqr7Ax7wwrCk-SiAxJZhmOwScCC59DTWSXed6VQSHZKxw704IwDnNQ4bSfskFyAsduQyeWEW3l7O1YtA4O_.jpg?r=ae7",
+     "url": "https://www.netflix.com/watch/70274532",
+     "duration_sec": 2651,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 22,
+     "id": "70274533",
+     "title": "للأبد",
+     "description": "عندما نتج عن نوبة الأم الغرق الوشيك لابنها حديث الولادة تحت الماء، يتسابق \"هاوس\" وفريقه لتشخيص حالتها وإنعاش هذا الرضيع.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcCji67EPsnzLQg16RxnsAUh8MM5btUJbXf0WcY0qLcSqc8CjupdiQrrLKvhdQ9-j3A0reTssT5nMMilKOoOnGRQIayWUfMLUIS4JBjfSMNloOmyPIGql-AN.jpg?r=3e1",
+     "url": "https://www.netflix.com/watch/70274533",
+     "duration_sec": 2653,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 23,
+     "id": "70274534",
+     "title": "من أبوك؟",
+     "description": "يُحضر أب ابنته التي تعاني من هلوسات عن \"إعصار كاترينا\" إلى \"هاوس\" وهو صديقه السابق الذي اكتشف أبوته للتو.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYIl37ULR2CEaRqx39CdeM01xkbgM5sYCEHZ0G9L4RodqN9SSKzCIkGstsblgyK139J05kBq7r7z7AlHDny71Vrk16zN6176dFoWi4cll75y6-LQWlih58R0.jpg?r=186",
+     "url": "https://www.netflix.com/watch/70274534",
+     "duration_sec": 2623,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 24,
+     "id": "70274535",
+     "title": "بلا سبب",
+     "description": "يعمل \"هاوس\" وفريقه على تشخيص حالة رجل يعاني من تضخم اللسان، ويدخل مريض سابق يملؤه الغضب إلى مكتب \"هاوس\" ويطلق عليه النار.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXSra_is0Dfj4jQfRevaNduCt3QNTdnnAOrnRLhwsIJM_JG3h10AXkkj1Brg2hyba1jT2J0UOeKjAmxh04gcNvmgdxHjsscpASZ5LoohccfMgqDvSTLuy1AT.jpg?r=3f4",
+     "url": "https://www.netflix.com/watch/70274535",
+     "duration_sec": 2644,
+     "air_date": "2026-01-31"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "id": "70054892",
+   "title": "موسم 3",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "70274536",
+     "title": "معنى",
+     "description": "بعد شفائه من آثار أعيرة نارية، يتولى \"هاوس\" قضيتين في وقت واحد، إحداهما كانت تدفعه إلى ممارسات طبية مقبولة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQMNb9sEIEA03orYycd7XfqiZDh9KPRStT4_1hBteimq7BJGY6lOiSM88ln9qItNP6rRXJbWXugP7CkFqte6NmNEBj57sP43J56MK8eFlrbWSt6_iER_G9bX.jpg?r=3f6",
+     "url": "https://www.netflix.com/watch/70274536",
+     "duration_sec": 2629,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 2,
+     "id": "70274537",
+     "title": "قابيل وهابيل",
+     "description": "يناضل \"هاوس\" لإنقاذ صبي صغير يدّعي أنه خضع لتجارب فضائيين وتحجب \"كادي\" و\"ويلسون\" الحقيقة بشأن حالة \"هاوس\" الأخيرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYtvCgKETafnpYvzHUh-dL6vorVWwmDPzNngffqKy3zNVWSoL36VEFgb6HryIGSGEvIbag142ELNvgrTqtVEOBp2un9FTTYJrvStaZLVIgiOjEbZwQTpPeXt.jpg?r=d8f",
+     "url": "https://www.netflix.com/watch/70274537",
+     "duration_sec": 2642,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 3,
+     "id": "70274538",
+     "title": "موافقة مطّلعة",
+     "description": "يحتار \"هاوس\" وفريقه ويجدون صعوبة أخلاقية عندما يطلب منهم أحد المرضى مساعدته وإنهاء حياته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTuPiv-eJ602DaiY8BZwiaPPPhBIolpNQpI52w-RGhCK-lhTR9MhAXw3JJbPY3WlJPfY7nDJOXDNL_DiHVabJVOYmYzpM5Nmb9M0i_rEeITdRw_Q21wE0Qk9.jpg?r=579",
+     "url": "https://www.netflix.com/watch/70274538",
+     "duration_sec": 2626,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 4,
+     "id": "70274539",
+     "title": "حدود وهمية",
+     "description": "يحاول \"هاوس\" تشخيص ما يسبب ألمًا شديدًا لمريض يبلغ من العمر عشر سنوات مصاب بالتوحد وغير قادر على التحدث.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdYdBq3OvcVHwFA2_fZYZe6g5I5jrAdbCLNVRO3r66i23T-etrw6acU-MyQVFwXueLB20Kwgq_C6MXk_u8kdfXQ_HxCmhucr3PaIr-YQFQtrG9olePpRZh7e.jpg?r=2b9",
+     "url": "https://www.netflix.com/watch/70274539",
+     "duration_sec": 2645,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 5,
+     "id": "70274540",
+     "title": "حمقى في الحب",
+     "description": "يتسابق \"هاوس\" وفريقه لإنقاذ زوجين شابين يعانيان من أمراض متشابهة ولكن يجب أن يتجاوز البحث مرحلة الزواج ليكتشفوا الإجابة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABerW2X1OQkemGI-uDPopGBiDj062dU5lwxc7trPe8emlO_MRqoAVhjXURhmxu4LwAHxJPUndx6Kpdvf42arF257Vlr6k0bry0W0rg9oujxdkjV8OTgtK6oJ1.jpg?r=70c",
+     "url": "https://www.netflix.com/watch/70274540",
+     "duration_sec": 2644,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 6,
+     "id": "70274541",
+     "title": "يا هل ترى",
+     "description": "يتم نقل رجل يزن 600 رطلٍ إلى المستشفى بعد العثور عليه في غيبوبة داخل شقته، ولكن وزنه قد لا يمثل المشكلة الحقيقية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdXYorriqdL-bj9JY-liJWuzflszrrYZ60QVHEmrjIA0xiMB6tkH627riHmSwIWAC39TB7DGy6GnlNGQgVNeJBTiChADdgYCpgy-Rvr3om3U6R92JlGEVZTB.jpg?r=032",
+     "url": "https://www.netflix.com/watch/70274541",
+     "duration_sec": 2602,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 7,
+     "id": "70274542",
+     "title": "ابن مريض الغيبوبة",
+     "description": "يوقظ \"هاوس\" رجلاً من غيبوبة دامت عشر سنوات من أجل جمع معلومات عن تاريخ العائلة قد تنقذ حياة ابنه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUhdhNS7_7MkPGOv8yO2dl63dC_aSDBG_mbZJL4yfnNvvuucMvnVakWlCZ1qqen-AfsVGErB59df5VKZ5vMmjMZ28yqnzU4dm57e8YtV2eKD3wTerI_fVGfD.jpg?r=0ce",
+     "url": "https://www.netflix.com/watch/70274542",
+     "duration_sec": 2641,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 8,
+     "id": "70274543",
+     "title": "اضرب الخلد",
+     "description": "شاب صغير أُجبر على لعب دور الأب لإخوته يواجه خيارًا يمكن أن يُنقذ حياته أو يُفرّق عائلته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZUcknTy2faqg5RmJLfry1Y0Gz-1SE1Y--ylrp1wLIiyFn7DXTHB1AC3AI5DYaNkOfuvIfN5iu-j7SCbUvqzGg5r5xZ9KHtYaI6zh-cPudkuWcpYuJzmnP92.jpg?r=378",
+     "url": "https://www.netflix.com/watch/70274543",
+     "duration_sec": 2643,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 9,
+     "id": "70274544",
+     "title": "البحث عن الخائن",
+     "description": "يجر \"هاوس\" والدي أحد المرضى إلى المحكمة للالتزام بدورة علاجه، ويضغط \"تريتر\" على \"فورمان\" للكشف عن تعاطي \"هاوس\" للمخدرات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbVgZbgsz2vmgakszS4XVpUVGVt1418FDAl7PI_Z_9QdIUxiuTLYStrXFzDlDZ71QamycE3FE07_Mau8cL40v2D5yFAjpkKjIQVmLEFjSXZEHwJ5FjKZPYPN.jpg?r=aec",
+     "url": "https://www.netflix.com/watch/70274544",
+     "duration_sec": 2626,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 10,
+     "id": "70274545",
+     "title": "عيد ميلاد مجيد صغير",
+     "description": "غضبًا من عقد \"ويلسون\" صفقةً مع \"تريتر\"، يتولى \"هاوس\" علاج مريضة مصابة بالقزامة تعاني من داء غير معروف يهدد حياتها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUL6aNmqoeJjl46YUc4TLD7Ex5MhHyobdmdMts9h1fYL3RGukNBUyD36GCMcR58Ai0hAoy1JoQB1pa_0RI9yXEqwyYch2BKgyQ7qsO1nMcoU6gBXlCVZHLUd.jpg?r=5e9",
+     "url": "https://www.netflix.com/watch/70274545",
+     "duration_sec": 2644,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 11,
+     "id": "70274546",
+     "title": "أقوال وأفعال",
+     "description": "محاولة أخيرة من طرف \"هاوس\" لتجنب عقوبة السجن ويعالج الفريق رجل إطفاء لديه سر على استعداد للمخاطرة بحياته للحفاظ عليه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZC-Bp-pBbwOEK2rHw9XVh628KzzYJkwH8ElGe0n_8ALFRqUIIxL3MmCGPJJnq0rV4zKeNp6ykRkeSYwKsg8tmAveajCvMh3GParHypzqQHBclHGTyhSJAu7.jpg?r=166",
+     "url": "https://www.netflix.com/watch/70274546",
+     "duration_sec": 2645,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 12,
+     "id": "70274547",
+     "title": "يوم واحد، غرفة واحدة",
+     "description": "يؤدي \"هاوس\" عملاً إلزاميًا ويصادف ضحية اغتصاب تتحداه لكشف نوع مختلف جدًا من الألغاز الطبية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWSH8I8B2h9FKtvCrsovqgeg8IGjw4cvzxnvoL2IwOcEc-5SOVjEtVPA4XEq99c2SdxBApIPP-CIIUatk8nCa8VB4RIvpmUKPUPbZqaQ-i_ORwQv9r9YJFIM.jpg?r=37f",
+     "url": "https://www.netflix.com/watch/70274547",
+     "duration_sec": 2639,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 13,
+     "id": "70274548",
+     "title": "إبرة في كومة قش",
+     "description": "يحاول \"هاوس\" استعادة موقف سيارته المخصص للمصابين بالإعاقة، ويسعى مع الفريق لمساعدة مراهق ترفض عائلته جميع طرق العلاج الحديثة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVXVFzwb4YqH73Wyvf-nDw8S-jIZAJGeaUz4H8GY5GIUtc5tatFjpjykMFZRLF5v0qp-iZdMkkVInr7sA6MegSlc1sH8ZOnkpY8P-rz5UgehM8mSZtA-b8EC.jpg?r=7ea",
+     "url": "https://www.netflix.com/watch/70274548",
+     "duration_sec": 2574,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 14,
+     "id": "70274549",
+     "title": "غير حساس",
+     "description": "يتولى \"هاوس\" حالة امرأة شابة لا تشعر بأي ألم، ولكن حالتها بعد حادث سيارة تأخذ منعطفًا غير متوقع نحو الأسوأ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc017887V4lX3c8opQERxxBPE2jrgjvPylkj8BM5CWWOlqMmaHwkNJ1Au_fBaGGWbCMmyYglpjI7jRcqxqpqPp7x8c9iwnLi1tgkbfzv8NqaNN3qkOw5Wfca.jpg?r=38b",
+     "url": "https://www.netflix.com/watch/70274549",
+     "duration_sec": 2646,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 15,
+     "id": "70274550",
+     "title": "الذكي الأبله",
+     "description": "يقابل \"هاوس\" عازف بيانو مصابًا بتلف دماغي وله قدرات غير معقولة، ويواجه الفريق مخاوف خطيرة بشأن صحة \"هاوس\" الشخصية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABd5_R0yXTwafDIgdRWN_O5qwVdUOywPAbkO6XeqcNUS_BbeATZ66ERuuZwI7Fuh0EdurdSHKWd3owH2H65swAFv3sKtiOG_SAb0PDMHEqJ0XZajR3VQfc1RV.jpg?r=ede",
+     "url": "https://www.netflix.com/watch/70274550",
+     "duration_sec": 2675,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 16,
+     "id": "70274551",
+     "title": "سري للغاية",
+     "description": "بينما يحاول \"هاوس\" معالجة مرضه، يفحص الفريق حالة جندي بحرية سابق يعاني من أعراض غريبة منذ عودته للوطن بعد أداء الخدمة العسكرية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXSS3PDz7lPHxU4dVJN1Z4cbS1Lm4hdASIAB-9k4CAxbC-kbkj7rQwp7UjfmZOYqhV936BWkV8n4cEpuHo5JWX-0MRaLkWi52DKAFzThcRr4om0i3Ge8GkL0.jpg?r=a2b",
+     "url": "https://www.netflix.com/watch/70274551",
+     "duration_sec": 2632,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 17,
+     "id": "70274552",
+     "title": "وضعية الجنين",
+     "description": "عندما يهدد الحمل حياة مصورة مشاهير، يضطر الفريق إلى اتخاذ إجراء قبل فوات الأوان على إنقاذها هي أو الجنين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZykF1ywaEjOuhd70pNFJ1pxlZozMggfiUqk-rHykP4bMbUdrHlLUTWQ70ZJvnCrpvp2w3baZAuRQKfoOYpMIgwZc7QYXbcAa9UXKswSNYEIAHY4LBqR5vdA.jpg?r=af8",
+     "url": "https://www.netflix.com/watch/70274552",
+     "duration_sec": 2642,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 18,
+     "id": "70274553",
+     "title": "في الجو",
+     "description": "\"هاوس\" و\"كادي\" في رحلة عودة من سنغافورة، ولكن يبدأ مرض عنيف في الانتشار بين الركاب، معرضًا حياتهما للخطر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZh4Flw3sAXwR5Yq4KZdfDeog6tVk98q3PUB7o7Jw-hFYLHz8xZTwC1PGtZx2BFZeGD2eQZkdtaSA_11q70qgre6eEO8_UAtgPLizn7WGwAg4vo0xQzLiz8z.jpg?r=987",
+     "url": "https://www.netflix.com/watch/70274553",
+     "duration_sec": 2644,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 19,
+     "id": "70274554",
+     "title": "تصرف بما يقتضيه عمرك",
+     "description": "عندما تصاب فتاة تبلغ 6 أعوام بأمراض من المفترض أن تصيب مرضى أكبر في السن، يرسل \"هاوس\" \"تشايس\" و \"كاميرون\" للتعرف على حياتها المنزلية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf9Eerx-1pOXu1UNHpk6vothgyIzpFYR1IPmiGflvXHz3CIKIbWLZWTHLU8GS-RAkYd_mA65S9UbWE0U7ywlX48JxgyT6QKB-8zrGmWKzaz5Ln_P4mTCYWaM.jpg?r=0be",
+     "url": "https://www.netflix.com/watch/70274554",
+     "duration_sec": 2635,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 20,
+     "id": "70274555",
+     "title": "تدريب هاوس",
+     "description": "يتولى الفريق حالة شابة محتالة فقدت وعيها أثناء ممارسة الاحتيال بلعبة الورق في الشوارع.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABezUxvM5IvMh-Ajd_-3J7Su-YKcixduXXJ6ip0rdCDSPhOk97aKcJLjnPde_1WKiue6m0Utq4huTDmummz-xeD68lNVUziHdOmMb-tsUAj7EOyg914WdGw4A.jpg?r=075",
+     "url": "https://www.netflix.com/watch/70274555",
+     "duration_sec": 2640,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 21,
+     "id": "70274556",
+     "title": "عائلة",
+     "description": "يتطرق \"هاوس\" وفريقه\" إلى تدابير بعيدة لتشخيص حالة صبي صغير بحيث يمكنه إنقاذ حياة أخيه الأكبر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX7IEzc5feOmALTtW59M3snx8hM-A3GyI0fxWA80WQ-m5X7jEgq0DsmeTPMs8uzf9DLPdC3DvKXZ5rqaryYrQQJu7XY2sPfLrKmxTMpvzsd_9Vvv9T6sdxIa.jpg?r=134",
+     "url": "https://www.netflix.com/watch/70274556",
+     "duration_sec": 2645,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 22,
+     "id": "70274557",
+     "title": "إستقالة",
+     "description": "يتقدم \"فورمان\" باستقالته، ويتبارى الفريق لتشخيص حالة طالبة جامعية نزفت دمًا من فمها أثناء حصة الكاراتيه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUe-topZrAE51JlswLCJd3_LP40Qy-XckPKJ81fbcWHTgd6wsmaD_M-GLqGTWDyWsIlWrnr4Dh4o_YoCH4xtIGBMcz_1Sx5sEJlmDmNl9DgObqrVdyMjTV2t.jpg?r=92c",
+     "url": "https://www.netflix.com/watch/70274557",
+     "duration_sec": 2630,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 23,
+     "id": "70274558",
+     "title": "البغيض",
+     "description": "مراهق مقيت بارع في الشطرنج يحضر للعلاج من صداع شديد أصابه بعد أن هاجم لاعبًا منافسًا في بطولة للشطرنج.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR-If7YZedC49ZKxB71vM4l4tumSPjtoP4KQyuTJzOmBmbpFz_Z40YeoefaqhxBTRS3tMPsq9ZcFfLBe72TenTRmIGQ2Y4PoL6lfSnTMbD2xtZKCV2wGfF3w.jpg?r=13d",
+     "url": "https://www.netflix.com/watch/70274558",
+     "duration_sec": 2633,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 24,
+     "id": "70274559",
+     "title": "خطأ بشري",
+     "description": "يواجه زوجان خطراً بالغاً في أعالي البحار في محاولتهما للوصول إلى أمريكا ومطالبة \"هاوس\" تحديداً بتشخيص مرض الزوجة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaX2dLQlokZq2aAlXQpe-oMqPfTrjhkl1WvmbOL0YbmPLQQopazmtVC_gw7QiBoEI_NB_gJzDfMMp0wM4mhceDSPVIGShuTRfho3Yk_VIxEZ948QjHSQ-GMe.jpg?r=eb1",
+     "url": "https://www.netflix.com/watch/70274559",
+     "duration_sec": 2650,
+     "air_date": "2026-01-31"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "id": "70079948",
+   "title": "موسم 4",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "70274560",
+     "title": "وحيد",
+     "description": "عندما ينهار مبنى للمكاتب، يعمل \"هاوس\" بسرعة لتشخيص حالة امرأة شابة نجت من الكارثة ولا يمكنها التواصل الآن إلا بطرف عينيها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUuSc8GA2rXovR0a5bbFVR2Pxo0HKJnSIyx0116p7V0OPMDWIY-hf6gbWwxytfe_QkBXgS1hIBquWJv8gOHM8oHCkXiHUfbWZgG5k1s5D6NVqYDyBmvqt6K_.jpg?r=ac7",
+     "url": "https://www.netflix.com/watch/70274560",
+     "duration_sec": 2628,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 2,
+     "id": "70274561",
+     "title": "\"الأشياء الصحيحة\"",
+     "description": "لتكوين فريق عمل جديد، يحضر \"هاوس\" 40 متقدمًا ويحفزهم ضد بعضهم البعض في فترة تجريبية ضارية مليئة بالمتاعب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV0MBFS-WLrmOY_yiIspC_KLpS8_ck5vOWwE3V85b_75U6PdAiygJN7cvg_B4WcVLcCIfO82U12xLS5vJz1k7zkRejrWgdov44ixRB84p6n-l-vp8fuJUuyh.jpg?r=254",
+     "url": "https://www.netflix.com/watch/70274561",
+     "duration_sec": 2632,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 3,
+     "id": "70274562",
+     "title": "\"97 ثانية\"",
+     "description": "\"هاوس\" يقسم مرشحي المنح النهائية إلى فريقين يتنافسان بشراسة لمعالجة رجل مقعد على كرسي متحرك ويختنق ببطء.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVx9MQAqDLCI0QGGtq8KdR8Ar1we8T2WLPucVAv1zL7vv-1765izlf3WscJFJ81nMztSKquqI-WccAb96fWwSdsxcgbGwAYm2GIxK6ZbN2_vjdDPzDxNVhEi.jpg?r=b8b",
+     "url": "https://www.netflix.com/watch/70274562",
+     "duration_sec": 2644,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 4,
+     "id": "70274563",
+     "title": "\"الملائكة الحراس\"",
+     "description": "عندما تنتاب مسؤولة عن تجهيز الموتى في دار جنائز هلاوس بأن الحياة تعود للجثث، يقوم \"هاوس\" وباقي المرشحين للعمل بتقصي الأمر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUyv681rKehSpQM9ELvJxRGZBgK1YrulV2cLs_BhGAltPqiHh2RgDI2xAjwu0FeDcSN-4icjD2x-ngTdq0Qx5kCvyT07PlRxtmXFMHNo0a4v-MnKRbA2Wr1E.jpg?r=402",
+     "url": "https://www.netflix.com/watch/70274563",
+     "duration_sec": 2642,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 5,
+     "id": "70274564",
+     "title": "\"أيتها المرآة، أيتها المرآة\"",
+     "description": "يعالج المرشحون الستة للزمالة رجلاً ربما يكون مصابًا بالوسواس، فيكتشفوا أمورًا عن أنفسهم أكثر مما اكتشفوا عن المريض.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf_iFQ2a2yRgFPrOFt9XtI-IamjLdgWEKEUvWqy17lbRZNuq6bA6xYpotcehWug_cIoE9iGj6nPSpui5VTFzO6vXKmzhA8EGgYKGCopDCCwmfCifUns20udL.jpg?r=cf7",
+     "url": "https://www.netflix.com/watch/70274564",
+     "duration_sec": 2642,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 6,
+     "id": "70274565",
+     "title": "\"مهما تطلب الأمر\"",
+     "description": "إدارة \"سي آي إيه\" تكلف \"هاوس\" بتشخيص حالة عميل يعاني من مرض قاتل، ولكن دون الكشف عن تاريخ العميل أو مهامه السابقة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUR3YuL1VmgpH5RlCkncwZt7h_5HCGy0pCidvVjO7r3z9aEgAR1xw6X0lcpQfecz7-SZS3-Xmr9AETEUiF44l2eabLAK76CVkvSTOwe8fwZ_jNE1Pv8nr2bW.jpg?r=f92",
+     "url": "https://www.netflix.com/watch/70274565",
+     "duration_sec": 2643,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 7,
+     "id": "70274566",
+     "title": "\"بشع\"",
+     "description": "بعد عمل فيلم وثائقي عن مراهق يعاني من أزمة قلبية، تحول الكاميرات تركيزها إلى عمل \"هاوس\" ومرشحي الزمالة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfhsruNFjDp4Ty4CGUP2T14r0n66FiHrLw2kDnLSpbtOLFH66-TKi114sZEnuAVa725Z1gabgvkzRjUoZc04_Im-mGIjPUXWxxJnR8Uvp8Xp-pZXLhIW_qq2.jpg?r=546",
+     "url": "https://www.netflix.com/watch/70274566",
+     "duration_sec": 2643,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 8,
+     "id": "70274567",
+     "title": "\"لن ترغب في المعرفة\"",
+     "description": "بعدما يتوقف قلب ساحر وهو يؤدي فقرة لفك القيود تحت الماء، ينوي \"هاوس\" إثبات أن المشعوذ فنان مخادع يدّعي المرض.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVbZ6ObCN4gyyj6f5Di7ceEGvgO3JesUnLDQ0dqsbV0glQwQj-42Uqj7anTWuqiqevzurZPnjCWbWe3HxVOWiwhaM3kxZyBYGQjLqXRUbYw_RPKl3CrNCjpd.jpg?r=304",
+     "url": "https://www.netflix.com/watch/70274567",
+     "duration_sec": 2640,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 9,
+     "id": "70274568",
+     "title": "\"الألعاب\"",
+     "description": "يخبر \"هاوس\" المرشحين بتشخيص حالة نجم موسيقى الروك السابق غير المتعاون والغاضب الذي يتضمن سجله إدمان المخدرات والعصيان المدني.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWOT_MtO-Eq7Hxyq1ejhd4l3uaFxoeoMwsrC4aaxcZwENim924rJB5cfv1wElowHoH5OpWHgU-Tn4VJUNcLzRkegT_Ky4U74QVOwNdHW0vQCOYsSPiTy1-Vf.jpg?r=55d",
+     "url": "https://www.netflix.com/watch/70274568",
+     "duration_sec": 2645,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 10,
+     "id": "70274569",
+     "title": "\"إنها كذبة رائعة\"",
+     "description": "يعالج \"هاوس\" والفريق امرأة تعاني من شلل مفاجئ في اليدين ويشتبهون بأنها تخفي معلومات مهمة جدًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ5TbDL_LQaLK1tJGnfiJ7CKs1ZN9Bf5tsHfdLNb6FFCLOhRDF3ney4mToa961eoQQG0q94SAL2Oi_0LXsyLTyg3b1vj0Vdrc8s3zgmBltHFyjATKOKWe2Iy.jpg?r=87e",
+     "url": "https://www.netflix.com/watch/70274569",
+     "duration_sec": 2641,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 11,
+     "id": "70274570",
+     "title": "جامد",
+     "description": "عندما تمرض الضابطة الطبيبة الوحيدة المُتمركزة في القطب الجنوبي، يتعاون \"هاوس\"  والفريق عبر كاميرا الويب لمساعدتها في تشخيص حالتها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXvTHx9QZXO-kKBTFCNW4QvXj6IZZy63MRI0CnViM4VBXRkRe5BXNUOrGG3rDjhqrNy7MhHxdqGOfqxFerZ8M_9YwCOyQJoJiI_0Pj-_4uRaDZHbRbxMjCev.jpg?r=2ed",
+     "url": "https://www.netflix.com/watch/70274570",
+     "duration_sec": 2647,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 12,
+     "id": "70274571",
+     "title": "\"لا تتغير أبداً\"",
+     "description": "عندما تتدهور صحة منتجة موسيقية عصامية سابقة، يجب على \"هاوس\" وفريقه تشخيص حالتها دون المساس بمعتقداتها الدينية المكتشفة حديثًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABe6Abt3kaJ5jOOeQVq-m1F0KYneAKgC6acfhdEHkDwzCAoY-PRCQJfyNBuM6S0mBEvgXWBYqQU8VZ3WLtvfQDva-pGMKi-i5D0I4naTL1DPixYg3hf8HPGpr.jpg?r=2a1",
+     "url": "https://www.netflix.com/watch/70274571",
+     "duration_sec": 2644,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 13,
+     "id": "70274572",
+     "title": "\"لن أكون لطيفًا بعد الآن\"",
+     "description": "يشك \"هاوس\" في أن مريض غرفة الإسعاف لديه مشكلة أكبر من التشخيص الأصلي لأن الرجل لطيف للغاية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfBk0LokRWHOJJYSxp-Atb5WG373HpLOWz1ukLic-GI71-90yO-MjAm18DfMMkJnSuOe07Kt15UZvE2hi91tqMnlE9pOmuUt8QgoPWB_3OMJKG8LCKdjLC4Q.jpg?r=5a6",
+     "url": "https://www.netflix.com/watch/70274572",
+     "duration_sec": 2639,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 14,
+     "id": "70274573",
+     "title": "\"أعيش الحلم\"",
+     "description": "يتدخل \"هاوس\" عندما يستدل على أن أحد ممثليه المفضلين في مسلسل \"Prescription Passion\" التلفزيوني يعاني من حالة طبية خطيرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTWiuW-uo20YTSf_4agQRReF5K7bQ8H6mDaHp0R_8DDnIBWGx6dvSJ1U0EWImux_AmMzCiAkFyX9wDNQrPJbJpJJEQ-ydCpb6KWqRr-6Xqi7yUQbRRzTDijv.jpg?r=a49",
+     "url": "https://www.netflix.com/watch/70274573",
+     "duration_sec": 2647,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 15,
+     "id": "70274574",
+     "title": "\"رأس (هاوس)\"",
+     "description": "ينجو \"هاوس\" بأعجوبة من حادثة حافلة مروعة، ولكن ذكرياته المتقطعة تقنعه بأنه رأى أحد الركاب يؤدي إشارات غريبة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUswuRBp1N48ENK1hrCFf4aS0KTj2BhX67n6z7mSzChJgbvTcPOHqyq-s0g8I_7LWxgwgyn1bh-tS6P7BLCXzcG56HYP-Qt-rDVkWEh8nQ32nBCPAXQt7U2k.jpg?r=c9d",
+     "url": "https://www.netflix.com/watch/70274574",
+     "duration_sec": 2618,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 16,
+     "id": "70274575",
+     "title": "\"قلب (ويلسون)\"",
+     "description": "يحاول \"هاوس\" أن يسترجع ذكريات ما قبل حادثة الحافلة للعثور على المعلومات التي يحتاج إليها لإنقاذ رفيقه، وهو أحد ضحايا التصادم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWfOP_76GkeE1h8tKjwBQoWW1h6fb9ekMuBojahM5VuBK78-JKH_E8ARgiZtdfUf_31b-ml6H_ox270IHkmg4thtFVZFeeTxzSDMDvop7-xGLxTVJp19kYrF.jpg?r=94f",
+     "url": "https://www.netflix.com/watch/70274575",
+     "duration_sec": 2645,
+     "air_date": "2026-01-31"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "id": "70107859",
+   "title": "موسم 5",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "70286538",
+     "title": "الموت يغير كل شيء",
+     "description": "لا يزال \"ويلسون\" يشعر بالسوء بسبب موت صديقته، ويستقيل من مستشفى \"برينستون بلاينزبورو\" ويفكر في قطع علاقته بـ \"هاوس\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWJ2nSOz6n68bbxpXJxgJNWQKnEwAjpYOAQvy9ZqYa-3WKRWuQxQ5bOXusQDqMvFHgRi9ZfBZAoMCtRVaM4euY2x5um4L8r8ybqFqKZxYjPkfkrr3tnfzINe.jpg?r=0ed",
+     "url": "https://www.netflix.com/watch/70286538",
+     "duration_sec": 2619,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 2,
+     "id": "70286539",
+     "title": "ليس سرطان",
+     "description": "بعد موت العديد ممن قاموا بعمليات زرع أعضاء من متبرع واحد منذ خمس سنوات مضت، يسعى \"هاوس\" الحفاظ على حياة الشخصين الباقيين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUFOHREwOh5FYqDDcHbjaTOiQhRj3Bgcf_WsbaoEQavlP5zGSipZcEQjo-BGgByJSzmPA1btHbdEXKWV4ZwddpPrapyTIgSnpc_8PIYSPlzrjDa-iPAEq6bo.jpg?r=fe4",
+     "url": "https://www.netflix.com/watch/70286539",
+     "duration_sec": 2633,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 3,
+     "id": "70286540",
+     "title": "أحداث سلبية",
+     "description": "يعمل \"هاوس\" والفريق مع فنان مكافح يؤدي مرضه غير المشخص إلى تشويش إدراكه ويضعف عمله.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdOUBIVAqbRcZeGVZzIPGn2Pqu_FmK-GD0iIEzCt5l_YlQkUXIzDHwCDdL7g_UF2qNEArH4q2sK3mtLPIPQqwqUwaYSp0dy86QdUQhXdTF8ObRkX0xWD0bEh.jpg?r=1e0",
+     "url": "https://www.netflix.com/watch/70286540",
+     "duration_sec": 2647,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 4,
+     "id": "70286541",
+     "title": "وحمات",
+     "description": "يتعاون \"هاوس\" أثناء سفره مع فريقه عبر الهاتف الخلوي لتشخيص حالة سيدة تتعرض للإغماء أثناء زيارتها إلى الصين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaZQE1vek3Eqx0vjkkCThCJhRa-qhrFFLs-V1_1P3S9iFoUlFMXFcxOOEeA-Z-XSf93tnnqkya4t4pvN16p7C9YcppneZKlDHfXOywE5_A6lEIAW7wwQ8soQ.jpg?r=233",
+     "url": "https://www.netflix.com/watch/70286541",
+     "duration_sec": 2648,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 5,
+     "id": "70286542",
+     "title": "13 المحظوظة",
+     "description": "تصاب امرأة قضت معها \"ثلاثة عشر\" ليلة واحدة بنوبة فيتولى الفريق الحالة، مما يفضح نمط حياة \"ثلاثة عشر\" المغرمة بالحفلات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaDEdLA27XZRe-vNdPgI6SdRgnpwoNI42Npp4JXFhlf4z8xaUjs6zeRdRMoKTZG6t8pJR-H7Rxz_JcSTbdJRqmSK2BfTyli1-pRw1W2NtpCG5QvnXvirvRvI.jpg?r=774",
+     "url": "https://www.netflix.com/watch/70286542",
+     "duration_sec": 2648,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 6,
+     "id": "70286543",
+     "title": "سعادة",
+     "description": "يتولى الفريق علاج حالة رجل كئيب في منتصف العمر يعاني من حالات فقدان للوعي متكررة وغير مفسرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABURCkUXqP3ebCi3BI5DYpcnO1MEAwpGFH4QReHdriR1NPc0sSSvLvGujyuaJaWs60Upt0NAYvf1wMKP1NTc-FgvK5Tmsc8ljDs0manpZN3oWwSs8gMuKwnYB.jpg?r=df1",
+     "url": "https://www.netflix.com/watch/70286543",
+     "duration_sec": 2640,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 7,
+     "id": "70286544",
+     "title": "الحكّة",
+     "description": "عندما يسقط رجل يرهب الميادين مريضًا بشكل غامض، يرفض مغادرة منزله، على \"هاوس\" وفريقة إيجاد وسيلة لنقل المستشفى إليه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZys2ezN7AtTuBhMGgNHvJ_1FtM1fz9-wXP_NhFpW5pxvVzDHuQxl317FYTP6Xvkc5GcUoMlZPzoZh3ClmWJQm9dHJm2XHggY1dEE9LUjJtU9u754H2DCNdk.jpg?r=32a",
+     "url": "https://www.netflix.com/watch/70286544",
+     "duration_sec": 2648,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 8,
+     "id": "70286545",
+     "title": "إعتاق",
+     "description": "يتولى الفريق حالة خاصة بمديرة مصنع دون السن القانونية، تعيش بمفردها، تسقط بعد امتلاء رئتيها فجأة بالسوائل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc3u18BlU-7DfDp4wlePHzmyJ8dhMxOqz9ZzVckXPWKJGPCdB0dCBh6nIWaM4EFzuLGdj8JiMBUKJHRhRMPrFLE_badrtmCx1RSun-4uVfJSZu2giFwS9t0-.jpg?r=fb3",
+     "url": "https://www.netflix.com/watch/70286545",
+     "duration_sec": 2644,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 9,
+     "id": "70286546",
+     "title": "السبيل الأخير",
+     "description": "يزعم رجل مسلح بأن لديه مرضًا مزمنًا غير مُشخص ويأخذ رهائن في المستشفى لكي يشخص مرضه \"هاوس\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfRfYahtHefnqqleIpr1IpeuBouKcodW4trO46qYem6nTLNewM8gb9sTxK9pG2EKnJI78l7Eh_h3axLSxeXTPHwJPbHCYRV1UjOiJle21HULbNHvUHAPjO9q.jpg?r=863",
+     "url": "https://www.netflix.com/watch/70286546",
+     "duration_sec": 3008,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 10,
+     "id": "70286547",
+     "title": "فليأكلوا الكعك",
+     "description": "يتولى \"هاوس\" والفريق معالجة حالة \"غور\" عظيم يتمتع بلياقة بدنية والذي يمرض أثناء تصوير إعلان تلفزيوني.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR4ZhDzdHqpsbpjzdHXR5-pZ_C0Yy3gWZa-GVKhO9CH7QXPnXMmHviGNnK3-8UW_QEVraV-t7cIH1sUGlZcpjYwUwO5afZwfY78XkiiJm7ZmkN8SSCNY0s6B.jpg?r=01d",
+     "url": "https://www.netflix.com/watch/70286547",
+     "duration_sec": 2634,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 11,
+     "id": "70286548",
+     "title": "فرح العالم",
+     "description": "يواجه \"هاوس\" والفريق مراهقة تمر بمتاعب بفعل المتنمرين، حيث تنهار أثناء برنامج عيد الميلاد بمدرستها الثانوية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaPkG6c7mNW_W4E9zeDH-QIKe-gCyNa8kMQvijNd-AHUzyn1MsGmI8KaG6fmKtch0hgZuNlnI84L_QEZ6qpC6iGqy22va2iK1OibX88anUXFsD1PpjtxeqLS.jpg?r=dee",
+     "url": "https://www.netflix.com/watch/70286548",
+     "duration_sec": 2644,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 12,
+     "id": "70286549",
+     "title": "من دون ألم",
+     "description": "بضغط من \"كاميرون\"، يتولى \"هاوس\" والفريق مهمة علاج رجل يعاني من ألم مزمن حاد ويحاول قتل نفسه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQJzmYDIFCaxvmLSe62GvpmpYVstqrXik2vMLqiJGzlZBm4eZpxK1VwlKpZHpQlESyX9-P3TAkd27MNMWRJ80DDpO0ydk-Xw3zUQtH8WS8f9tir0qTLHH1ly.jpg?r=441",
+     "url": "https://www.netflix.com/watch/70286549",
+     "duration_sec": 2648,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 13,
+     "id": "70286550",
+     "title": "طفل كبير",
+     "description": "تكافح \"كاميرون\" المشرفة على \"هاوس\" للحفاظ على سلطتها عندما يتولى الفريق مسؤولية حالة أحد المدرسين الذي بصق دمًا أثناء المحاضرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYZx4F3MN4b5L0sUCor5ubrgcH7Xsyfx2hJlbYhY-8lLAuzpqYCjvoRaCQDIAxSCMQyyqBMSs249QO9nLYmvuepFNCzrPR_lGIOpHcurc9fV3qQfOgBgmUo0.jpg?r=9f1",
+     "url": "https://www.netflix.com/watch/70286550",
+     "duration_sec": 2648,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 14,
+     "id": "70286551",
+     "title": "المصلحة العامة",
+     "description": "تحمل الأمور طابعًا شخصيًا عندما يشخص \"هاوس\" والفريق حالة باحثة معروفة في مجال السرطان تركت وظيفتها لتستمتع بحياتها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR0uQE4C8QoAsVJeZWMnaOjSyxkzwGxbjyOSo1foBPWvUH3fHDM2nu2c0W1gSwx-0dii7u779n5_al3_WCQ0nzVU-7TjZTuNq131vl2IguMUxabZNyiK30BX.jpg?r=a88",
+     "url": "https://www.netflix.com/watch/70286551",
+     "duration_sec": 2648,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 15,
+     "id": "70286552",
+     "title": "خائِن",
+     "description": "عندما يرى قسّ مضطرب \"يسوع\" الملطخ بالدماء وهو يترنح على عتبة منزله، يتولى \"هاوس\" الحالة… ويجد نفسه يتصارع مع ماضيه ومعتقداته الخاصة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbbaadTD-SiNZWXPZn2gqn5g6DNL4gTRIGtKHmmiBjf5CxPbOIAh99kQyaFXY_YxTcnPx_Fabeq4_FxRH75D8Ikbt4viRsIIQfWc0Nef1fnKoYeB9jGbuUIr.jpg?r=6ff",
+     "url": "https://www.netflix.com/watch/70286552",
+     "duration_sec": 2646,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 16,
+     "id": "70286553",
+     "title": "الجانب الأنعم",
+     "description": "بعد أن أُسند إلى الفريق حالة فتى سقط بسبب ألم بمنطقة الحوض أثناء لعب كرة السلة، يتفاجأ الفريق بجنس الطفل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc570B8tTXEASlfQYIixmm9WVa4Slu5aRZFcEychkqnaN8EPWP1iYKF7LvT99a3nC9ngo3WFYS6EtXrMM45t6gBlowou7mNsbusEVJuLdNsEHPQE_Zdzb8k6.jpg?r=f75",
+     "url": "https://www.netflix.com/watch/70286553",
+     "duration_sec": 2644,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 17,
+     "id": "70286554",
+     "title": "العقد الاجتماعي",
+     "description": "يتولي الفريق حالة أحد محرري الكتب الذي يفقد السيطرة على نفسه ويبدأ فجأة في التعبير عن كل أفكاره الداخلية بعنف.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZxHxmYTB7JLrMeEoRt-jlixfyEMFIrYN9J9UzKICo3i9uh-oqOTtRc03AOgHb7pE84EcxMGc-ZdFtF60CKb5S4R778sJoLxm3M4sZ5iQNHVk3VMDpi7ULIh.jpg?r=be2",
+     "url": "https://www.netflix.com/watch/70286554",
+     "duration_sec": 2648,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 18,
+     "id": "70286555",
+     "title": "تعالي يا قطة",
+     "description": "يتولى \"هاوس\" والفريق حالة غريبة لأمراة تمرض بشدة بعد أن تزعم أن قطتها الأليفة قد نبأتها بموتها القريب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVAdOLRpw9C7S_lCJ9IMKyufte-njmoSafftPx4eucv_C6wrvjbsYKeBL21_UGnVuocqWjN81jR_zGxe_hhgnIPQWaofmlUXjQsYh6Io9vzQkzi-I5Qp4zI3.jpg?r=17b",
+     "url": "https://www.netflix.com/watch/70286555",
+     "duration_sec": 2648,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 19,
+     "id": "70286556",
+     "title": "محبوس",
+     "description": "يدرك \"هاوس\" أنّ المريض ضحية الحادثة الذي اعتُبر في حالة موت دماغي هو في الواقع واعٍ تمامًا، لكنه غير قادر على التواصل إلا عن طريق طرف عينيه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdA_r0oXR-ZORlWKzrL_G6162O1tH3fnZ0cORbZE18vICEr9A0em-Lkn9gcYja4P03muFFoHmKDE6mYaZOidr7T8LAneFFs8hZXSFvkuXhDEY91V2BwD3Lgy.jpg?r=e5b",
+     "url": "https://www.netflix.com/watch/70286556",
+     "duration_sec": 2651,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 20,
+     "id": "70286557",
+     "title": "تفسير بسيط",
+     "description": "تدخل امرأة مسنة تعتني بزوجها المريض معه إلى المستشفي، وتطلب شيئًا غريبًا من \"هاوس\" وفريقه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfi_6ko-2iqxkZSmMp6OW187Wn02E2ZGJrFMCLcpIWwdV1hUciUxumqQPO9Pe0zNlB76P4HPLigw6OqiDkqvp9xwJ_6KfPS5cJ-HTNqp4eIVqjE9sv4D8xMM.jpg?r=618",
+     "url": "https://www.netflix.com/watch/70286557",
+     "duration_sec": 2654,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 21,
+     "id": "70286558",
+     "title": "المخلّصون",
+     "description": "تضغط \"كاميرون\" على \"هاوس\" لتشخيص حالة ناشط بيئي ينهار في اجتماع حاشد ولكن \"هاوس\" يترك لـ \"كاميرون\" تولي هذه الحالة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcshueP7xNd-zPqFaoES1krbWWc1ze2Oe9tKIMW5A1LjJ-3ugO-2qWd5RUQ_yAlBT4anYKJ2D7eLVS9ZQuY9W3G7lG3ByZHVwZobo0dJJ7JGABNC6vO6q3Jm.jpg?r=53f",
+     "url": "https://www.netflix.com/watch/70286558",
+     "duration_sec": 2645,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 22,
+     "id": "70286559",
+     "title": "هاوس منقسم على نفسه",
+     "description": "يتولى الفريق حالة طفل أصم يبلغ 14 عامًا ينهار بعد أن يبدأ \"سماع\" أصوات انفجارات أثناء مشاركته في مباراة مصارعة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdppv05_S-swiNdRBIAgmSp4vxzgN9tDU4NmbHDMm8uDYVaKhdQwYoeKINXbPPhUsNvOs2NmsKoiUEfLd23msgHzLysAuOzJgEVvP8TQ9yVxfcnlGVTcLfh2.jpg?r=0bb",
+     "url": "https://www.netflix.com/watch/70286559",
+     "duration_sec": 2648,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 23,
+     "id": "70286560",
+     "title": "تحت جلدي",
+     "description": "يعمل \"هاوس\" والفريق لتشخيص حالة راقصة باليه تعرضت رئتها لقصور في منتصف العرض ولكن يتسبب العلاج في انسلاخ جلدها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV4st3pil5r53z-FqPmygP1ie_AJbUI1XEIAFA1AOUOYQZTmTgWZUFnZCmoLN005DjGpyRjqlnjL0xkieE6y8Tf1ZnE4ohd3g5ZqB_P4IMjfzPVAQW8eUWh7.jpg?r=80d",
+     "url": "https://www.netflix.com/watch/70286560",
+     "duration_sec": 2653,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 24,
+     "id": "70286561",
+     "title": "والآن كلا الجانبان",
+     "description": "يجاهد الفريق لعلاج مريض يعمل نصفي دماغه بشكل مستقل عن بعضهما البعض مما يعطيه شخصيتين مختلفتين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVpU5mpQBDsNFy7qVFC9k6cmpPurtKyAxhXlOfKVDGQ910TdV6dcwucb5TSZMT9zbAm5kd33iSHp95xjnaLKxx_EoOOFrUzwVbROsIt9rIS8dmfn1qLuEeYr.jpg?r=34a",
+     "url": "https://www.netflix.com/watch/70286561",
+     "duration_sec": 2676,
+     "air_date": "2026-01-31"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "id": "70120883",
+   "title": "موسم 6",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "70301283",
+     "title": "مُحَطَّم - الجزء 1",
+     "description": "يبدأ \"هاوس\" برنامجًا للتخلص من السموم في مستشفى \"مايفيلد\" للأمراض النفسية لإخراج الـ\"فايكودين\" من نظامه ومحاولة السيطرة على هذيانه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeNq4ORPwS98VbjsAP3XlcpCCUSM0qPISF0wA18qkOklBxM6i5NRXGbvq8yLpd2jqCoSFSnAElsKa2isSua9WCPZMtL6wMOR9yxP8pflLGe99hswkzBlf6Jn.jpg?r=525",
+     "url": "https://www.netflix.com/watch/70301283",
+     "duration_sec": 2688,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 2,
+     "id": "70301284",
+     "title": "محطَّم - الجزء 2",
+     "description": "بعد أن يقفز المريض الذي يعاني الأوهام من المبنى، يقرر \"هاوس\" أنه يحتاج إلى مواجهة نفسه وقبول علاج د. \"نولان\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWMAU1uZlcJyfA76GwEjplXE8E_Fe-VTCFNPnTzJ0KnOsMkGZWBqBmco30h71eJsySMDvMmSoSMn-RKtC79HWAZDO_vFdmublw1mZlP1DD-EfgwyfQdGFtvn.jpg?r=0b2",
+     "url": "https://www.netflix.com/watch/70301284",
+     "duration_sec": 2722,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 3,
+     "id": "70298737",
+     "title": "إخفاق مذهل",
+     "description": "يعود \"هاوس\" وفي جعبته أخبار مفاجئة لـ\"كادي\"، بينما يختار مصمم ألعاب فيديو مريض العلاجات المقترحة من أشخاص عبر الإنترنت.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfYXmgUdYZaRo6TijRKBROEkBmfjPQxensGLqhMcMlWfIlu4_9rpR_4xz58zjnjCOIG0oeEtkzsfLp00taesqljQsqT3yqap5LXBrHgjPDsYGx4Xn4ujQ7FY.jpg?r=362",
+     "url": "https://www.netflix.com/watch/70298737",
+     "duration_sec": 2648,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 4,
+     "id": "70298738",
+     "title": "الطاغية",
+     "description": "يعالج الفريق سياسيًّا إفريقيًّا مثيرًا للجدل اسمه \"ديبالا\" أُصيب بالمرض أثناء قدومه إلى أمريكا لإلقاء خطاب في الأمم المتحدة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbjYsUb2Z2FtZho_S7WlL83Tzax8WIVXCFhFZTuFUT4sjm84PLxv_ZmzKq9WOhKjfEZ97ff5LnP7GV9XhyFEgWNro1Ao9awmYTnLu6idDMp4yvtYnsOXateN.jpg?r=fb3",
+     "url": "https://www.netflix.com/watch/70298738",
+     "duration_sec": 2645,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 5,
+     "id": "70298739",
+     "title": "عاقبة أخلاقية فورية",
+     "description": "يصر رجل أعمال غني على جعل د. \"هاوس\" يشرف على حالة ابنه المراهق الذي يعاني من آلام في المعدة يتعذّر تشخيصها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSosa4BiTdn4dDBl-zm5VGyzJEGrzm25cEel9WzmlER007A3fgRGukbXILSgEUIYSW0TzlgWSlanqGjYpiKLAg69Ywg-5ShW_QWzA1BFs0M2STYMWZ3RrIMY.jpg?r=2f2",
+     "url": "https://www.netflix.com/watch/70298739",
+     "duration_sec": 2622,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 6,
+     "id": "70298740",
+     "title": "قلب شجاع",
+     "description": "تدفع \"كاميرون\" بالفريق إلى علاج رجل قد فارق كل من أبيه وجده وأبي جده الحياة بسبب نوبات قلبية مفاجئة قبل سن الأربعين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYSvu5LlQvaTGVxslObxMtINNlA9vaA32O5WzY9iDIXtavpBiXbhqRvBL94e8QbfA-OfHFU9_ucFrP07ChG5Sb_zKPY3CODQwJqBcmMBiEJbgTZFrbA-BbqW.jpg?r=6b9",
+     "url": "https://www.netflix.com/watch/70298740",
+     "duration_sec": 2639,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 7,
+     "id": "70298741",
+     "title": "مجاهيل معلومة",
+     "description": "بعد ليلة طائشة، تأتي فتاة مراهقة إلى المستشفى مصابة بتورم شديد في الأطراف. على الفريق العمل لتشخيص حالة الفتاة الصغيرة غير المتعاونة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABd8Vx7H7QRNCgMBCtR0AspUexzYgA463C3Ce8Luv2DhVdIAfXV3BEJ27EzeMw7IT3rl32pnulqyZir3LJKrIsHlPMm6mTnPnwVOqtIoiqYlz_pspWSayZ-A9.jpg?r=fd6",
+     "url": "https://www.netflix.com/watch/70298741",
+     "duration_sec": 2648,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 8,
+     "id": "70298742",
+     "title": "عمل جماعي",
+     "description": "بعدما يستلم \"هاوس\" رخصة ممارسة الطب مجددًا، يستعيد منصب رئيس قسم التشخيص في الوقت المناسب لعلاج نجم أفلام للبالغين يعاني من ألم في العين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABchaRiUmRfIt6Jg4PnEWmWQmqViyCYp0Ld2nancSBpuZGSx_g_gqDA91ydPJWCKxJyDoHl8foQC5Uc81gIaO31vbH3S7NHqd7xJvzBgjbEgG_i9T7qoBmHlj.jpg?r=572",
+     "url": "https://www.netflix.com/watch/70298742",
+     "duration_sec": 2644,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 9,
+     "id": "70298743",
+     "title": "الجهل نعمة",
+     "description": "في عشية عيد الشكر، يتولى \"هاوس\" والفريق حالة عالم فيزيائي بارع ومؤلف قام بتغيير عمله ليعمل كساعٍ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdcV4M8uGki4lFtyujWyiULQPZuT1x8UsUnL_ypSQzETkTktunKb8qb5cqvbJkD6na5Pc_UY5zbE7h0e-jNYl7LLCVJJqr5OmHKczUaSGQH76U3LP1-slgxh.jpg?r=01b",
+     "url": "https://www.netflix.com/watch/70298743",
+     "duration_sec": 2650,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 10,
+     "id": "70298744",
+     "title": "ويلسون",
+     "description": "يعاني صديق قديم ومريض سابق لدى \"ويلسون\" من شلل في الذراع الأيسر. ويتولى \"ويلسون\" هذه الحالة بنفسه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVNwL9Cp5CmLS0izOyjj02tPO7adx_mlfTVD_VskqQB2zq3ljmrFdGDjfG7fEz2KmhYoZf6XNfHLVfKNeuVSNQer06fdc3Fkwm-JUGcjtNpQA07czqRVcJZB.jpg?r=29b",
+     "url": "https://www.netflix.com/watch/70298744",
+     "duration_sec": 2646,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 11,
+     "id": "70298745",
+     "title": "متخفي",
+     "description": "تنهار حالة رجل على علاقة بتجار المخدرات خلال إتمام صفقة، ولكنه يرفض الإفصاح عن أي معلومات شخصية للفريق حتى لا يُدين نفسه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRKzAJ06O8eKWtOJJ4KvzwDWWWzuOxMDAS7xeIyGl6iEYdWDepiFUBbpRTk0eWu-9KJQ6cIG4Ti6MO6EIFXVBSkeLxN4ZLTEctMsiO0wv0o058AZwuF6nMvm.jpg?r=c77",
+     "url": "https://www.netflix.com/watch/70298745",
+     "duration_sec": 2635,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 12,
+     "id": "70298746",
+     "title": "\"تأنيب الضمير\"",
+     "description": "يعمل الفريق على حالة \"فاليري\" وهي موظفة تنفيذية جذابة تعاني من نوبات ألم شديد غير منتظمة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbFdaIOGT3Mt7QeTN9TJRCENQUTGTrA7ha0_DptD8Ebq7n5Bb2ZTm4wI9upc_cCERfdwiDJSnfeBhWzwybGeENmM52N8RrgL0iiMu3khZSA9VcXadM1IowBW.jpg?r=71a",
+     "url": "https://www.netflix.com/watch/70298746",
+     "duration_sec": 2647,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 13,
+     "id": "70298747",
+     "title": "إحراز تقدم",
+     "description": "يهرع \"هاوس\" والفريق لعلاج نجم كرة القدم التابع للكلية الذي أُصيب إبان إقامة مباريات الدوري الوطني لكرة القدم الأمريكية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQahHmTqQe1WD_4WAr7x25AZF9tqvf6oMKQuclb-PGjn-tc1UAKDMeJhX1OHW4_anmMlnWrX7_gWCvyU5DY_Ie5cWszNdmZpTQm_6WdypRupLyFXlboapgH0.jpg?r=187",
+     "url": "https://www.netflix.com/watch/70298747",
+     "duration_sec": 2654,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 14,
+     "id": "70298748",
+     "title": "5 إلى 9",
+     "description": "تواجه د. \"ليسا كادي\" اختبارًا لمهارتها ومدى مثابرتها على مشاكل المستشفى المتعددة والنزاعات بين موظفيها إلى جانب مشاكلها الشخصية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ1Gny6Nln7S5W5XSuloV7DfK3yPp5Wu5XgwpcTIglXAN1o_a0jZQnwT6p037MME7JL-FLrL37qGBSpVegOUVzf3iSy3z93t9emyEV2yfD3oR0MYG6EExJta.jpg?r=7db",
+     "url": "https://www.netflix.com/watch/70298748",
+     "duration_sec": 2652,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 15,
+     "id": "70298749",
+     "title": "حياة خاصة",
+     "description": "يعالج الفريق مدوِّنة شهيرة، لكن يصعب عليه علاجها عندما تصر على مناقشة جميع العمليات والأطباء على مدونتها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRqjYIDEwDVqKpPxu5vS3vTOglN5ZPyp3_AaCpxsdB71MrauY3si9RH9_r4PnrUpAXJg1IbLmVOOJiQGCXJCsszM5lWnE16Uu3bb7FcVGrTwxJLvHaQU03oa.jpg?r=c93",
+     "url": "https://www.netflix.com/watch/70298749",
+     "duration_sec": 2648,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 16,
+     "id": "70298750",
+     "title": "ثقب أسود",
+     "description": "يحاول \"هاوس\" تشخيص حالة طالبة في مدرسة ثانوية تعاني من فقدان الوعي والهذيان، ويُجبَر على اتباع أسلوب مثير للجدل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABW_u8_YZmsAdsyzWIT8l7PBprcQUtG6QEd6saexhlTfDPhLP1iqENFNDVF7S3LxV0iuFusRN8tWfzStPrK2OEzvp1s4oGHPMctyWyQIXQL29TQWjGJEVN6ck.jpg?r=a1a",
+     "url": "https://www.netflix.com/watch/70298750",
+     "duration_sec": 2646,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 17,
+     "id": "70298751",
+     "title": "إغلاق تام",
+     "description": "عندما يتوقف العمل في المستشفى بسبب رضيع مفقود، يتعين على الأطباء البقاء في أماكنهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUn9TYjJKciNrDc-LOdXgPoBFR2BvTNHmAp_Yqe_LZNbko7JpcuO54rayxdkE8KC0LXrKE9Ybdg6dp3htd4XKlkJviz9IV-X6fMeUgf0WFu69pWbRF9X0-3_.jpg?r=b42",
+     "url": "https://www.netflix.com/watch/70298751",
+     "duration_sec": 2654,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 18,
+     "id": "70298752",
+     "title": "كبوة الفارس",
+     "description": "يتولى فريق التشخيص حالة رجل كان يمثل دور فارس وينهار في نهاية مبارزة أثناء معرض لعصر النهضة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVFDdcTjPte0j5stsz5cihwJ6kyxt3BzaFnwZmC3CXNXODs-LSIhHhXlTiVI-gxgCJTnPBz9vcgSRsJB0Dj-gIV8O0BDFGCUsSX5cbviJdlgRJMxf8-g8Cn2.jpg?r=2b2",
+     "url": "https://www.netflix.com/watch/70298752",
+     "duration_sec": 2649,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 19,
+     "id": "70298753",
+     "title": "قضية مبتوت فيها",
+     "description": "تمرض امرأة في زواج مفتوح فجأة أثناء موعد مع صديقها؛ يختبر \"هاوس\" العلاقة بين \"ويلسون\" و\"سام\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTKNZgKBJ_XiFktl4cAVJpT87UOZY9tUbOhOK_RAyv4FcdWp_uMcR2B3zxXUsgHYk7ytZCKrjIO9tnZTLZsijIjbxL4NZWG4bkmupAkhe_2gsCj8-ozwGA5J.jpg?r=172",
+     "url": "https://www.netflix.com/watch/70298753",
+     "duration_sec": 2647,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 20,
+     "id": "70298754",
+     "title": "الخيار",
+     "description": "يتولى الفريق حالة مريض مقبل على الزواج يكتم أسرارًا من علاقة سابقة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaFglC0QfscA65vyGxOnJEnHRq0O9rTcAroaxMxGnITOREzaxd87Bm4tvOcvuFADiCCLstt04K55qYDLfGbapWWicdKv879J4XUZl9MFnaV8v8KdFKZyRf5Z.jpg?r=ac2",
+     "url": "https://www.netflix.com/watch/70298754",
+     "duration_sec": 2649,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 21,
+     "id": "70298755",
+     "title": "حمل ثقيل",
+     "description": "يُخبر \"هاوس\" د. \"نولان\" عن حالة امرأة تعاني من فقدان ذاكرة وحالة غامضة أخرى، ولكن هناك شيئًا آخر يثير قلق \"هاوس\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYfLhw6VaPyTNeg2XwqL-FH0GjAZu_-YcvslqamnXbQZ-GPgxd_yjhuQ4bUUKrK93J_Lg-faNhFNqTcGuMeZE6VP0fv7ywDxrQpmbqI6g1Tc5ovI9A23kUDY.jpg?r=36a",
+     "url": "https://www.netflix.com/watch/70298755",
+     "duration_sec": 2649,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 22,
+     "id": "70298756",
+     "title": "ساعدوني",
+     "description": "انهيار رافعة يدفن  امرأة تحت الأنقاض ويقسم \"هاوس\" وقته بين البقاء معها وبين تشخيص حالة مشّغل الرافعة الذي أغمي عليه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX6Aw9cifo8zrwhQpC7TKlnx3S24zWBPWyfqGFT9DbAtmKGpo0u9AnNsYA9LLaJX3C3dMsLn23P9B2yPLtw9mP3VI0zaQBwMOv0fDYfSo_QUymKH3_m5r_lU.jpg?r=022",
+     "url": "https://www.netflix.com/watch/70298756",
+     "duration_sec": 2709,
+     "air_date": "2026-01-31"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "id": "70144547",
+   "title": "موسم 7",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "70298757",
+     "title": "ماذا الآن؟",
+     "description": "يقضي \"هاوس\" و\"كادي\" يوم العطلة في الحديث عن علاقتهما بينما يحاول الفريق علاج جراح أعصاب يحتاج لعملية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTaINikTYjrPa5ADjigUN-hO7BppuYuiTY12JrckwVrXFBOeUn-G86Hn1VdvhAe7yrgdViCvFaImZnpleEFgirz8XC1gjxMmNoIiwYoAn6AgDq1FHEG0daxb.jpg?r=a00",
+     "url": "https://www.netflix.com/watch/70298757",
+     "duration_sec": 2513,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 2,
+     "id": "70298758",
+     "title": "أناني",
+     "description": "يعالج الفريق متزلجة مراهقة انهارت أثناء المنافسة ويلزم أن تتخذ عائلتها قرارًا صعباً.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQdWhrbc3P34mHZgunSSophQ14knTZ0J56gZRp_Z8ZmcI2ldd6Q-GnZY1gHbf08OIkqJzFDQgytHFiqpx4CbUM286uZFCgcB8lu13uiawR2e6YAw_sRW88F2.jpg?r=896",
+     "url": "https://www.netflix.com/watch/70298758",
+     "duration_sec": 2649,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 3,
+     "id": "70298759",
+     "title": "غير مكتوب",
+     "description": "يسابق \"هاوس\" وفريقه الزمن لمساعدة مؤلفة تعرضت لنوبة صرع أثناء محاولة الانتحار.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXZYok9bP3Vuo3LhCUDcwimLrcWqmCluoDbI5yfujF_YwrOwAEqpRYha-xGihKJNPHjIPj6ZQ5KKG9KpskqsVxQZ9VnCBzh8I2_z-yNLUsF6WoZXpKsAfxvu.jpg?r=c3f",
+     "url": "https://www.netflix.com/watch/70298759",
+     "duration_sec": 2637,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 4,
+     "id": "70298760",
+     "title": "العلاج بالتدليك",
+     "description": "يعالج \"هاوس\" والفريق امرأة تعاني من قيء شديد ومشاكل في القلب ولكنهم يكتشفون أنها منتحلة شخصية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVHrjGZ9_jNY7P1HMs8l4zCj6V5RhlaBDucR3VCOLiHDWQmGW_z9gbBxJWJy7FwOWMQRvHzB3kR9HVY3NVQhdtEL1TkRclim_CFM8h9-Efggb2fxAG-CA7ru.jpg?r=8a0",
+     "url": "https://www.netflix.com/watch/70298760",
+     "duration_sec": 2635,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 5,
+     "id": "70298762",
+     "title": "أسرة غير مخطط لها",
+     "description": "عندما تعاني طفلة حديثة الولادة من مشاكل في التنفس، يجب أن يفحص الفريق سجل والدتها الصحي لمعرفة الأسباب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVePOSCCXcgwqLkgOOHa02TNX_bkmDZ292Y_4M5mrp4o_iNasNapdhZtxNfgZ4PPmPq_BDAYItJZqPSR_sg0qmKdrXWM0yuyp2c43hXqSB0st_GD-NC44apd.jpg?r=6db",
+     "url": "https://www.netflix.com/watch/70298762",
+     "duration_sec": 2649,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 6,
+     "id": "70298763",
+     "title": "سياسات مكان العمل",
+     "description": "تنضم طالبة الطب المتفوقة \"مارثا إم ماسترز\" إلى الفريق بعد إصرار \"كادي\"، والحالة الأولى لها هي علاج مدير حملة مصاب بالفشل الكبدي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRQpftoMtgAaIiEd8ZbXdsunQqiD5hiuCT9NyVUMasJX3I8gnhfA00kVQYTOnmwP8xMzza47dfYEOYC2qDBOqcIYeRlum_hky9MRyloRbDlzd17MMs9fMxqv.jpg?r=d3f",
+     "url": "https://www.netflix.com/watch/70298763",
+     "duration_sec": 2650,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 7,
+     "id": "70298764",
+     "title": "في بيتنا جدري",
+     "description": "تصل فتاة مراهقة إلى المستشفى تظهر عليها أعراض الجدري، الأمر الذي يستبعده الفريق باعتباره مستحيلًا… إلى أن يمرض زوج والدتها أيضًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABT4j7rA8o7I5f3jrg1MsATCr4eBgtHtt8d5-wqXgpUNYpDcD0L4mSaOcBRuU9UcgxY-JSxJsnBCmtUBdZjsU2gsEtfdTK9s8Mabg2lJyl0jUFeJ5Fu4OvpUh.jpg?r=18c",
+     "url": "https://www.netflix.com/watch/70298764",
+     "duration_sec": 2648,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 8,
+     "id": "70298765",
+     "title": "تضحيات صغيرة",
+     "description": "تتفاقم حالة مريض \"هاوس\" بعد صلبه لنفسه كجزء من صفقة يعقدها مع \"الرب\" للحفاظ على ابنته معافاة من السرطان.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU6VuCcxD4xceuwQisDuwHxQKdNVrTBCV06hRnAP0lEpmkPgHguwGI9T218GwmamUxDcwwjqRDvMLmuOBeYQoNKroPduYFdMUhq2GmUiOAy0lUrVzLhZ_POZ.jpg?r=251",
+     "url": "https://www.netflix.com/watch/70298765",
+     "duration_sec": 2649,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 9,
+     "id": "70298766",
+     "title": "أعظم من أن يوصف",
+     "description": "حين يفقد عازف غيتار وعيه بعد إنقاذه لامرأة في محطة المترو، يتعين على الفريق أن يعالجه في ظل شهرته الجديدة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWBgqa5kMlTUEiqyti2ox3HjEHUBwPuRCZmwr5X68tEohxscBaxZAIO96kOGzABMFog3ArAcUg7Gzzu-PKwOBayEe5AJOy0uTEmGcnVhjCLohB_8jgsucKRQ.jpg?r=066",
+     "url": "https://www.netflix.com/watch/70298766",
+     "duration_sec": 2650,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 10,
+     "id": "70298767",
+     "title": "العصا أم الجزرة",
+     "description": "يصاب مدرب عسكري في معسكر للأطفال المتعثرين بألم شديد في الظهر، ويصاب أحد جنوده بأعراض مماثلة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRmrqWBx2r50n5OaPdIioew1lbWN3_uaZiWPkJgYzM5i66iEeDCBQTk7aX5hH4gin7MH6ZudFV53mfhj-4EZB2stLeB8tEQr-8a8E7DWxXnZEG-GhNBoKEao.jpg?r=55d",
+     "url": "https://www.netflix.com/watch/70298767",
+     "duration_sec": 2648,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 11,
+     "id": "70298768",
+     "title": "تطبيب عائلي",
+     "description": "تهرع والدة \"كادي\" إلى المستشفى بمشكلات في القلب، لكنها ترفض أن يعالجها \"هاوس\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABda5V82Z0kYbMw_lfeSWa-py0ZumHSFgQ4d7U9yJJjJV5LS0xYrmnQPkAS_i-RPCcWG46YF1oh677SD_UNpGzKs16WqrPeTBTHzlxzfFv2vV813yb0HOAjLC.jpg?r=10c",
+     "url": "https://www.netflix.com/watch/70298768",
+     "duration_sec": 2649,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 12,
+     "id": "70298769",
+     "title": "يجب أن تتذكر هذا",
+     "description": "تحضر امرأة مصابة بشلل مؤقت إلى المستشفى، ولكن ذاكرتها الحديدية تجبر \"هاوس\" على تولي القضية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV5f0lxbr2wvv-GDfIFpORltk7TLHvcjGKd2wR56ILZsFqKFsro26vOfiM1oTUMPYugVVjR-rqPw1AiuYfsPBIWLyQAxSatuDqQ_ptMKxyAfWnw7mEAobDIg.jpg?r=0b6",
+     "url": "https://www.netflix.com/watch/70298769",
+     "duration_sec": 2649,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 13,
+     "id": "70298770",
+     "title": "قصتان",
+     "description": "يحضر \"هاوس\" يومًا مهنيًا في مدرسة ابتدائية، ويُصبح معظم طلاب الفصل مفتونين بحالة الرجل الذي سعل إحدى رئتيه بالفعل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV9OZknR5HhW42t44b8AaNbfeGrOYIpR7DNLTUzTps0tR3aUKL6E8jgDfBKjKiEki0zzj8JaL_kSJovr5v6duwA0XBaCvLagtxeX4gPfNml_j7BqSYxgRQSB.jpg?r=fe4",
+     "url": "https://www.netflix.com/watch/70298770",
+     "duration_sec": 2643,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 14,
+     "id": "70298771",
+     "title": "مقاوم للكساد",
+     "description": "تم نقل مطور عقاري إلى المستشفى بسبب معاناته من الطفح الجلدي، وسرعان ما يتضح أنه يخفي أمراً ما عن زوجته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcN66bxx2fgXsWDaqucg99s8-rWoCYSHgRH0Z_W4Qps4ezDPHfhIxyhi-VyGBC76Szpio44FkOP303ia2CtHIPGMK9J0-5KZEfsRmoUfJ7xY7p_7IYgNprZh.jpg?r=be4",
+     "url": "https://www.netflix.com/watch/70298771",
+     "duration_sec": 2649,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 15,
+     "id": "70298772",
+     "title": "مفاجأة مذهلة",
+     "description": "عند إدخال \"كادي\" إلى المستشفى، يكتشف \"هاوس\" أنه ليس الشخص الداعم الذي تريده \"كادي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfmiQtvF3Hgsf8thMkQqcNyAcpBPYL9jFDHlaolmSORxT4T9AseO8saFPXIKolLzTWYoAsjGdtPg60XX3Ctw7juaLVuYdMdNPy62pR0q1vc2YwRbZQWFg9LA.jpg?r=1d9",
+     "url": "https://www.netflix.com/watch/70298772",
+     "duration_sec": 2648,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 16,
+     "id": "70298773",
+     "title": "منذ البداية",
+     "description": "بعد عودته إلى العزوبية من جديد، وللـ\"فايكودين\" كذلك، يشعر \"هاوس\" بالقلق من فقدانه حس الإثارة بكل شيء… حتى بالألغاز الطبية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWB_MieDIFfzxompzZMgs1N0-YT-Ymn81rEtqsVTbLFvZkKpXfsZf0Me7Tu5i9RGxVBfuNjsE2e6XXQHFVARN0SAUu6bwDSJaQtvcRJpgISWGINrx-By23LG.jpg?r=651",
+     "url": "https://www.netflix.com/watch/70298773",
+     "duration_sec": 2645,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 17,
+     "id": "70298774",
+     "title": "الهبوط من النعيم",
+     "description": "يُنقل رجل مشرد للمستشفى بعد تعرضه للحرق، لكنه يصر على عدم تقديم أي معلومات عن هويته الحقيقية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYBnqxgIBv-bsYKz5NePg-LSL6DcV6TWwtSjZWyd_YJrjdztXGY6xKY_CXamFdNr-fVPYmUyxtd2NG_7xzoo1jJetunw5m1cOm0Rn9FA_t-sX0gRSHcyt17b.jpg?r=cdb",
+     "url": "https://www.netflix.com/watch/70298774",
+     "duration_sec": 2639,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 18,
+     "id": "70298775",
+     "title": "التنقيب",
+     "description": "يكتشف \"هاوس\" أن \"ثلاثة عشر\" كانت في السجن لفترة الستة أشهر الماضية، ويحاول اكتشاف الجريمة التي أدينت بها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRqyXFSTtwfFlUuZgbFeelgL_AYiisFclg3aTnurw4gB1oKMnFZ0ZkhLZ7EIXabc-EHPYBuBSB_9LoZIzWLUz4pz81Q3RhJYpUEQeVg72dDMw15nUYbQn-gX.jpg?r=8c1",
+     "url": "https://www.netflix.com/watch/70298775",
+     "duration_sec": 2648,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 19,
+     "id": "70298776",
+     "title": "الامتحان الأخيرة",
+     "description": "تستعد \"ماسترز\" للتخرج، وحالتها الأخيرة هي فتاة شابة تهدف إلى أن تصبح أصغر بحّارة تُبحر حول العالم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfkYj9nAF3jqJk4RwQjxiGM5ti6dqY8YEpm506NOzqL7Ko2C4taLcONyfhkqFfdfoIWf7JeOqZsmhDtKnk2cWGXREjmazOpsH23yOI7aXYUSpgQ8uA7M4ygl.jpg?r=7b1",
+     "url": "https://www.netflix.com/watch/70298776",
+     "duration_sec": 2641,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 20,
+     "id": "70298777",
+     "title": "تغييرات",
+     "description": "يتناول الفريق حالة فائز يانصيب يعاني من الشلل والسرطان. هل حياته الجديدة كمليونير تجعله مريضًا؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABajpAWIxVGORY768rjqAIp7Rm91XPy8NJuPbXH01ecoFMdXXMPCDFKLOxdySr4dBmWufrQ_ubXNoZOv4C0fWFjw0vS53_kgfMKZ2NxzBb3YwLmKTW5l8Ub6s.jpg?r=fa2",
+     "url": "https://www.netflix.com/watch/70298777",
+     "duration_sec": 2649,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 21,
+     "id": "70298778",
+     "title": "الجرعة",
+     "description": "بعد خسارة الرهان في مبارة ملاكمة يقتنع \"هاوس\" بأن اللاعب الذي راهن عليه يعاني من ظروف صحية جعلته يخسر المباراة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVoLUrOrrSfPIdcbfl79T8E5Ullz7tMczyUmCs8Y-ToS1uh7eUy60sObE8ewj-T3vh06oCp1XK44oF63Zk5ZOKjdA-e5BYCwbg5HDGk3J-_1VLIwRuLx_6Hz.jpg?r=99d",
+     "url": "https://www.netflix.com/watch/70298778",
+     "duration_sec": 2648,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 22,
+     "id": "70298780",
+     "title": "بعد ساعات العمل",
+     "description": "عندما يكتشف \"هاوس\" أن عقارًا تجريبيًا كان يستخدمه قد سبب أورامًا قاتلة، يقرر الامتناع عن تناوله بنفسه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABS7Re7aSC-pbfEFsV2rXWMO8kHNDMG4WbHH4TtZkkhoif3iDW1GrGyaxcVLk_8Zzio9ErxsRUTfLplT3BfLlQowudJ3piE9UMEJ1MpQMUYAuakrqYj2BG1bG.jpg?r=06a",
+     "url": "https://www.netflix.com/watch/70298780",
+     "duration_sec": 2645,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 23,
+     "id": "70298781",
+     "title": "المضي قدماً",
+     "description": "يعالج الفريق فنانة استعراضية تتعمد التسبب في إظهار أعراض إضافية عليها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZoMZduxA-Da5oXyWTRYvTPwiui2yJHj77KJ0B0LrYcQamUmIYfEf-yD4qNBU6I2HYl6moIfNL9WvYPfMYpKwoL8vU_ZfCgiZlqOE44PeQmWYh1niU_R_3e_.jpg?r=fe1",
+     "url": "https://www.netflix.com/watch/70298781",
+     "duration_sec": 2649,
+     "air_date": "2026-01-31"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "id": "70196165",
+   "title": "موسم 8",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "70298782",
+     "title": "عشرين حبة فايكودين",
+     "description": "مع تبقي خمسة أيام فقط على رجوعه إلى منزل \"كودي\"، يجد \"هاوس\" السجين نفسه مجبرًا على دفع \"ضريبة خروج\" إلى زعيم عصابة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUa10XIno145MOJH9QzF2fq9k9Py-TogfMLaKsnYxI0ULJfTCDiiKYb8C3SVIsdhhZG_1QI79KsT79ch9ofeaUlDfEAeUDiDy5jdXfszdGylPx73BmpjJbRU.jpg?r=3df",
+     "url": "https://www.netflix.com/watch/70298782",
+     "duration_sec": 2647,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 2,
+     "id": "70298783",
+     "title": "عملية زرع",
+     "description": "يخرج \"هاوس\" من السجن، ليجد أن الأمور قد تغيرت: حيث خسر فريقه وتقلص منصبه، ويتجاهله \"ويلسون\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcIY5QqLMLCbmT6sYbWa81nxHvdF4wujYAeLGk9v3QHbBHD1QN7hC0HnN8TXJDpXO7E6Qsq8NVktJkFO_yMaGBQz5fVwGPAOxwW6_a0j5SatShj9-ryKSbxi.jpg?r=bee",
+     "url": "https://www.netflix.com/watch/70298783",
+     "duration_sec": 2638,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 3,
+     "id": "70298784",
+     "title": "حالة خيرية",
+     "description": "عندما ينهار رجل بعد تقديم مساهمة خيرية بقيمة مليون دولار، يشك \"هاوس\" و\"بارك\" أن إيثاره قد يكون مؤشرًا لوجود اضطراب عصبي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXnX9R7fJ3xU3cKZVmVBcfojFPR5WZiVjPodeMTfFGVy242XCJVZNzGD7qCWMNxOiKHjut_nHlJblOR6CnaU-qb_IBJ3WACGzxoS2_XADx7ln92AQRmxiu0w.jpg?r=543",
+     "url": "https://www.netflix.com/watch/70298784",
+     "duration_sec": 2621,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 4,
+     "id": "70298785",
+     "title": "تجارة خطيرة",
+     "description": "عندما يمرض الرئيس التنفيذي قبل أيام من اتخاذ قرار تجاري رئيسي، يرى \"هاوس\" تلك فرصة مثالية لتمويل القسم بالابتزاز.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSoXcVLAM6aLZpM6HXOYaKctj3LAHBqzfDvzNDsADz62RM1NbLIx2swwrkzVV4Ef-7Ittkt8gWWwnDnyf2bazyvi9LSeEX_YxhNdg1pT19daGf8zv1WuB2SI.jpg?r=e28",
+     "url": "https://www.netflix.com/watch/70298785",
+     "duration_sec": 2645,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 5,
+     "id": "70298786",
+     "title": "الاعتراف",
+     "description": "يعمل الفريق على حالة رجل مصاب بمشاكل قلبية، ويعترف بكل خطاياه ليريح ضميره، ويأمل في الشفاء.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcQDbMQ8VdbkaJctHv5TnZjUUGGXZHw3y5KNMgYl7epLr8Fbg5S8SyMr3sTTW_3wjbnYmoosUFntCSontYlclG564upqIiXdLn5jJ3HLM3QwiESD69ugkG5c.jpg?r=06f",
+     "url": "https://www.netflix.com/watch/70298786",
+     "duration_sec": 2648,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 6,
+     "id": "70298787",
+     "title": "والدين",
+     "description": "عندما يتم نقل مراهق يعاني من شلل جزئي إلى مستشفى \"برينستون بلاينزبورو\"، يكتشف الفريق سرًا عائليًا قد يهدد رحلة علاجه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ5yhOfdF5W7pVadLGxTGFf3zvmk4fQ2j_ejG-QPLVCuETxALsMaaNTnhTxXsXdu7faLoq_jfJkG0Jc4s8iXtOI5X9v_grjNjIWgWAd4cOR9moLGL7rIcc9I.jpg?r=b61",
+     "url": "https://www.netflix.com/watch/70298787",
+     "duration_sec": 2650,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 7,
+     "id": "70298788",
+     "title": "ميتة ومدفونة",
+     "description": "يدرس الفريق حالة مراهقة مصابة بحساسية مفرطة تزداد حالتها سوءًا. بينما يحاول \"هاوس\" أن يكشف لغز وفاة طفل يبلغ من العمر 4 سنوات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQTz1qHMkyEsO0d9K55Nbf6-I8FHEb2lvRyjpQOKZIrvNJ42wXFnqQnyEAUVgmZ5RFugNe_TJk10NDAcWrfByqazWJUKTVjtc4kx-wwqMclqkvoucGCqzuUb.jpg?r=4d9",
+     "url": "https://www.netflix.com/watch/70298788",
+     "duration_sec": 2647,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 8,
+     "id": "70298789",
+     "title": "مخاطر الريبة",
+     "description": "بعد أن يعاني النائب العام من أزمة قلبية حادة، يفكر الفريق في التشخيص الأصلي عندما يجدون كمية كبيرة من الأسلحة في منزله.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV9UxKYdkAN8ZQACItI3DOFBogBe6cmlQUfB8UQm3_0ibXN-gG5fRzo5ckSUZoJaUWo5Iz7NKey9dJz_EVztX2ubqLYDKQGCcEt1-oOJH8OwK1LQBSaj-9OT.jpg?r=9e8",
+     "url": "https://www.netflix.com/watch/70298789",
+     "duration_sec": 2641,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 9,
+     "id": "70298790",
+     "title": "القرينة",
+     "description": "يعالج \"هاوس\" وفريقه مريضًا بالزهايمر يعاني من القيء وتبدو عليه علامات العدائية. وتتضارب آراء \"فورمان\" و\"هاوس\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRm6o1-Hwfma78dBPVHQKQj3s2GPEjmhhnzLEsajd4jn-uqCB2YGfS4WhzDeEM9nLC6b4VWwYwpc5Fc-1npuj8UehT8L_CxXfVHaZerIB_vcGsxcveuNuhGm.jpg?r=94d",
+     "url": "https://www.netflix.com/watch/70298790",
+     "duration_sec": 2641,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 10,
+     "id": "70298791",
+     "title": "هاربون",
+     "description": "يتجادل \"هاوس\" و\"أدامز\" حول استدعاء الخدمات الاجتماعية عندما تحتاج هاربة قاصرة إلى عملية جراحية تتطلب موافقة شخص بالغ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVeIMPwqauEIJuI_rMiMcHZHe_1uPnh7d_ETEdEfvPpWHwYYSHvJfSI7sUMmXxr5Oacbmi6TNGPFxnsELjATaqJapO4xXWv_AURaelrI_WdfZyrs8wu_S_lC.jpg?r=68b",
+     "url": "https://www.netflix.com/watch/70298791",
+     "duration_sec": 2647,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 11,
+     "id": "70298792",
+     "title": "ليس ذنب أحد",
+     "description": "يتسبب تصرف عنيف من أحد المرضى في جلب عواقب وخيمة للغاية على أحد أفراد الطاقم، كما يؤدي إلى إجراء مراجعة لأساليب \"هاوس\" وأفراد فريقه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRFT9zkDmBLs5Y7vv_gWoqcBScQ8bss5J2BkSFwrp7ff7iD_tjdxOEnmXoXplBYCW88UKxFpYBzPEsnUQLXHtancWf-y3YrcS07mMUP5E9LuoMjbXB93IBME.jpg?r=7c8",
+     "url": "https://www.netflix.com/watch/70298792",
+     "duration_sec": 2648,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 12,
+     "id": "70298793",
+     "title": "تشايس",
+     "description": "أثناء علاج راهبة على وشك اتخاذ نذورها الأخيرة، تصبح نزاهة \"تشايس\" في خطر حين تبدأ مشاعره بالتطور تجاهها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbx8w-oq-XibRBCIqApzwD11lLpPbsxr-VqAxEbxA8tyH7wxfn-zBttN2A4-lkqIW22OJKZiyXKGD9gFuJMvRJXc2D9iSBCLFshil9Tirahk4_HrAC-yZlOJ.jpg?r=5ed",
+     "url": "https://www.netflix.com/watch/70298793",
+     "duration_sec": 2653,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 13,
+     "id": "70298794",
+     "title": "رجل البيت",
+     "description": "بعد سقوط مستشار الزواج مغشيًا عليه أثناء إلقائه خطاباً، يكتشف الفريق أن سبب ذلك هو انخفاض مستويات هرمونات الذكورة لديه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXecwZSUPiogeNx6yeP4hxtPautnXeXpOKoiK7SLHNmSea-ww28rMoll7UWZB0ZG_nIsp8aQOJcmcDBM4KYgCgTBvTQb9uOMYHn9KSvXxhLO0527-_0SY5z4.jpg?r=9eb",
+     "url": "https://www.netflix.com/watch/70298794",
+     "duration_sec": 2649,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 14,
+     "id": "70298795",
+     "title": "الحب أعمى",
+     "description": "مريض ضرير يعاني من هلوسات سمعية يسعل دماً ويمكن أن يتسبب علاجه في حدوث إعاقة أكبر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVh60BomwVpwS-AzdUydYtvXVG0bWEAeNbQ1CPl-Ldq2R3HqwO1aXiPTOw1tZP0RBJvBXbO91aYG-Kf8T6msrWFktO079P3j7VPN7ez7ciApP5-rX87RfaX4.jpg?r=de1",
+     "url": "https://www.netflix.com/watch/70298795",
+     "duration_sec": 2649,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 15,
+     "id": "70298796",
+     "title": "الوشاية",
+     "description": "بعد أن يدخل المستشفى إثر فقده الوعي، يرفض الجندي المتهم بالخيانة العلاج حتى يقدم الجيش معلومات عن والده.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVfQtnHbt1XRXecC-rgKXuK9h0vGBQLgLsUe9hdX0tHXr93fhzrZhhyxlP_3nP_Qz6ehJ7-QO3JikTvwuZO-xuPhj8NoFEmF522jupaYUU2MKf52JPilGG12.jpg?r=1a9",
+     "url": "https://www.netflix.com/watch/70298796",
+     "duration_sec": 2605,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 16,
+     "id": "70298797",
+     "title": "فحص الأحشاء",
+     "description": "يتولى \"هاوس\" والفريق حالة لاعب هوكي في بطولة الناشئين بدأ ينزف دمًا بعد معركة على الجليد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTIRXut8ocQRBxh5guIl4U2jUziv9yE_FlHBkyEy7cl9I2xHaVbpPwSS9ngMbqBQgJSQ-LU1GBBQxF6vSNxOti6Rzdcs1RrWFcVRUUCApyb4Jmw0eT3tKgIU.jpg?r=52a",
+     "url": "https://www.netflix.com/watch/70298797",
+     "duration_sec": 2648,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 17,
+     "id": "70298798",
+     "title": "نحتاج إلى البيض",
+     "description": "يشكّ أفراد الفريق في وجود اضطراب لدى أحد مكونات الجهاز العصبي عندما يقابلون \"حبيبة\" المريض، وهي دمية للجنس تشبه البشر وقع في غرامها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABftq-soINLAkWYLtENIPLpSWLfV4SMBbRLevH-arD5yW-HEfKR3XSAVDYuBvJz-vg6wpiX--hmTxHwzr_YEzeRhVeisa53c_-EYXtu-uZmgu_E6zFyYWVKPn.jpg?r=bc6",
+     "url": "https://www.netflix.com/watch/70298798",
+     "duration_sec": 2635,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 18,
+     "id": "70298799",
+     "title": "الجسد والروح",
+     "description": "عندما تؤدي كوابيس الاختناق التي يراها طفل إلى مشاكل في التنفس، يتم إيداعه المستشفى، كما يجب أن يواجه \"هاوس\" مشاعره حيال \"دومينيكا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWCQE2XmhbaTWBjQYckIn1jjjpmaH5r5cnUzQ2CyrUED0Wf-jlEMoVlfMoL8SalhG-_z4U3YibrBws4PIQKxCFj7c3MasKMNBzttXUTjWC8fiB-Yt1SQX3Te.jpg?r=cbb",
+     "url": "https://www.netflix.com/watch/70298799",
+     "duration_sec": 2647,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 19,
+     "id": "70298800",
+     "title": "إنه ذلك المرض",
+     "description": "يعمل الفريق مع أمّ تعاني طفلتها البالغة 6 أعوام من مرض وراثي نادر، بينما يختار \"ويلسون\" علاجًا جذريًا للسرطان.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfDPnyiLGMRIO5IOtpKiWITydjm8lsOMN_w2dF1o65GWX7e5Gx1_XEz2v0XrQqv6Llq_JJosScZgT3IS_hQkdyqkNcQ2tCKKHAnQ1NZ3PBr1nJ-QLenXbcU1.jpg?r=3db",
+     "url": "https://www.netflix.com/watch/70298800",
+     "duration_sec": 2647,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 20,
+     "id": "70298801",
+     "title": "بعد الموت",
+     "description": "يتعين على الفريق معالجة الطبيب الشرعي المصاب في المستشفى، الذي لا يثق بأحد سوى \"هاوس\" لتقديم الرعاية الطبية… ولكن لا يمكن الوصول إليه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR6LG9-QzOIsoiOuZmS7lxOGsuiVNvys3BkTQEvBcGPhOtgJ-FubPL3nCfJ2FZ9jmHHLPwN5gbPUliOx5Slqf_F0I-4iIbWhEIskwRp_QeGOQ9xXlJRPigfx.jpg?r=ccb",
+     "url": "https://www.netflix.com/watch/70298801",
+     "duration_sec": 2625,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 21,
+     "id": "70298802",
+     "title": "الصمود",
+     "description": "يجب أن يحدد الفريق أي من الأعراض نفسية وهم يعالجون طالبًا جامعيًا يعاني من نزيف الأنف، ويسمع صوت أخيه المتوفي في رأسه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTZiAfKjamBvOIFkw9YHyvTXzV8kRyhvSL8vTF4Yo14tyHmMZyBbJIZqbCFrh7vdQtL5PhFsMm0T8GC9G2VXcbyuLvIBELsXUdFl27FAWuUaVAwZy6rxVq6m.jpg?r=d95",
+     "url": "https://www.netflix.com/watch/70298802",
+     "duration_sec": 2648,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 22,
+     "id": "70298803",
+     "title": "الكل يموتون",
+     "description": "في الحلقة الأخيرة المثيرة من هذا المسلسل، اضطر \"هاوس\" إلى مواجهة هواجسه لمعرفة أن كانت حياته تستحق أن يعيشها أم لا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcDnuELjRt6fZKpfcHPXXwDfqfOu7mzi_otPsBL3SRc4DPzFxaPh7q2zCnS9BPT9IrWcGBT8g1tjEfFh_QbQn73qiuiFDEItcTXuwnynDVrQnLFrGulJh7_Y.jpg?r=fc0",
+     "url": "https://www.netflix.com/watch/70298803",
+     "duration_sec": 2648,
+     "air_date": "2026-01-31"
+    },
+    {
+     "number": 23,
+     "id": "81744246",
+     "title": "أغنية الإوز",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUT5L1rc4FnKY2WMjeXLX4W3SM1ZoZooqNvDB0eOWBMyR1wC56h13-n1Y9XB3REg3vSbjPNGLLA1Ii0eXyWG2LNz0xQufzPBZfzg3ZZUSrSPqLDTPayNXNud.jpg?r=2eb",
+     "url": "https://www.netflix.com/watch/81744246",
+     "duration_sec": 2617,
+     "air_date": "2026-01-31"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "هيو لوري"
+  },
+  {
+   "name": "عمر إبس"
+  },
+  {
+   "name": "روبرت شون ليونارد"
+  },
+  {
+   "name": "جيسي سبنسر"
+  },
+  {
+   "name": "ليسا إدلستين"
+  },
+  {
+   "name": "بوبن بيرجستروم"
+  },
+  {
+   "name": "جنيفر موريسون"
+  },
+  {
+   "name": "بيتر جيكبسن"
+  },
+  {
+   "name": "أوليفيا وايلد"
+  },
+  {
+   "name": "كال بين"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:30:13+00:00"
 }

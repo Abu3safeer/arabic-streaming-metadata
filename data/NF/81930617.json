@@ -1,27 +1,45 @@
 {
-  "platform": "NF",
-  "id": "81930617",
-  "url": "https://www.netflix.com/sa/title/81930617",
-  "type": "series",
-  "title": {
-    "ar": "WWE One Night Only",
-    "en": "WWE One Night Only"
-  },
-  "description": {
-    "ar": "تجلب بطولة WWE معها The Attitude Era في Premium Live Event الأولى من نوعها في \"برمنغهام\" إنجلترا في المملكة المتحدة.",
-    "en": "WWE brings The Attitude Era across the pond for its first Premium Live Event in the United Kingdom, from Birmingham, England."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQHvzk8sbUwpKvrzeFWoaeDrAdl6O_byBW5o3UPVCKgrCjggKMxIqTs_290oeQNPHGwNg1DiEmgkJdIToYVJyKqljJqX62LzTy4i.jpg?r=81e",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABU3NemRl5yKrsAESDdHWfP-RhuwewCHO4sXw_FS5j5gVCcshRXkbrJFlY21rC1-5OwJXtAgTb4K6Hu_AnhPXGth-udnDMycT_nNj.jpg?r=ba1",
-  "year": 1997,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:13:07+00:00"
+ "platform": "NF",
+ "id": "81930617",
+ "url": "https://www.netflix.com/sa/title/81930617",
+ "type": "series",
+ "title": {
+  "ar": "WWE One Night Only",
+  "en": "WWE One Night Only"
+ },
+ "description": {
+  "ar": "تجلب بطولة WWE معها The Attitude Era في Premium Live Event الأولى من نوعها في \"برمنغهام\" إنجلترا في المملكة المتحدة.",
+  "en": "WWE brings The Attitude Era across the pond for its first Premium Live Event in the United Kingdom, from Birmingham, England."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQHvzk8sbUwpKvrzeFWoaeDrAdl6O_byBW5o3UPVCKgrCjggKMxIqTs_290oeQNPHGwNg1DiEmgkJdIToYVJyKqljJqX62LzTy4i.jpg?r=81e",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABU3NemRl5yKrsAESDdHWfP-RhuwewCHO4sXw_FS5j5gVCcshRXkbrJFlY21rC1-5OwJXtAgTb4K6Hu_AnhPXGth-udnDMycT_nNj.jpg?r=ba1",
+ "year": 2025,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 1,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81930618",
+   "title": "‎1997‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81930619",
+     "title": "WWE One Night Only UK 1997",
+     "description": "British Bulldog, Shawn Michaels, Bret Hart, Undertaker, Hunter Hearst Helmsley. (متاح بلغات محدودة)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWIiuCX0oru3zTlPglkBTes0CpUfRZqSC9dh-4nDsWu8aUYQTC04nAJLshNMgl0RrfvQsCwuKjCuB313yYRq6xPc7ZXZbx_Pr5e8W2hJb9YfvsA18YnYEWRE.jpg?r=b71",
+     "url": "https://www.netflix.com/watch/81930619",
+     "duration_sec": 10493,
+     "air_date": "2025-01-01"
+    }
+   ]
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:25:17+00:00"
 }

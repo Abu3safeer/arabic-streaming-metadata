@@ -1,27 +1,95 @@
 {
-  "platform": "NF",
-  "id": "81505899",
-  "url": "https://www.netflix.com/sa/title/81505899",
-  "type": "series",
-  "title": {
-    "ar": "ليدي تمارا",
-    "en": "Lady Tamara"
-  },
-  "description": {
-    "ar": "تحتل الحياة الساحرة لسيدة المجتمع \"تمارا فالكو\" مركز الصدارة في هذا المسلسل الواقعي، بينما توازن بين العمل والترفيه وعائلتها الشهيرة.",
-    "en": "The glamorous life of socialite Tamara Falcó takes center stage in this reality series as she balances work, play and her famous family."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABf7I9ZuJinmJFe7SFmlgBunx3ws_5XCL-rQGSpcbkyc36nByb54PhlEOxjNYpz2GOYtNVLoUjZNvx3vuwjFzU3gkCW1DMDSOeu6EhT8RzhgPFOYJ7Vwqa0kvmAatuzcArqzfhQ.jpg?r=182",
-  "backdrop": null,
-  "year": 2022,
-  "genres": [
-    "برامج تلفزيون الواقع"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:56:53+00:00"
+ "platform": "NF",
+ "id": "81505899",
+ "url": "https://www.netflix.com/sa/title/81505899",
+ "type": "series",
+ "title": {
+  "ar": "ليدي تمارا",
+  "en": "Lady Tamara"
+ },
+ "description": {
+  "ar": "تحتل الحياة الساحرة لسيدة المجتمع \"تمارا فالكو\" مركز الصدارة في هذا المسلسل الواقعي، بينما توازن بين العمل والترفيه وعائلتها الشهيرة.",
+  "en": "The glamorous life of socialite Tamara Falcó takes center stage in this reality series as she balances work, play and her famous family."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABf7I9ZuJinmJFe7SFmlgBunx3ws_5XCL-rQGSpcbkyc36nByb54PhlEOxjNYpz2GOYtNVLoUjZNvx3vuwjFzU3gkCW1DMDSOeu6EhT8RzhgPFOYJ7Vwqa0kvmAatuzcArqzfhQ.jpg?r=182",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUS_iMXMaHzbnEm0zqFYNzcyukXmLEWQ3QCDBfvf3JTFe2lFM8-8YGLVy7SMh1_I6d8dnCqKHaiTiH4y6si1PSRz3B876oCNOM8F.jpg?r=1fe",
+ "year": 2022,
+ "genres": [
+  "برامج تلفزيون الواقع"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 6,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81505900",
+   "title": "ليدي تمارا",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81565235",
+     "title": "عيد ميلادي الأربعون!",
+     "description": "بعد إقامتها لحفل لامع بمناسبة عيد ميلادها الأربعين، تفكّر \"تمارا\" في خطوتها المهنية القادمة، وهي افتتاح مطعم في قصر أجدادها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRCmb0BFlVJXuRc1NdVhKGVPdLNwoQawyd2aHt3WQzK6OYYKMJ8_MDdabb8uaiJKEFRiPrY0ErbVg5Oa2yjEkN8skNM1SHPVThR2Vd9Hw-3I84zfu_UJZJ7F.jpg?r=8f9",
+     "url": "https://www.netflix.com/watch/81565235",
+     "duration_sec": 2385,
+     "air_date": "2022-08-04"
+    },
+    {
+     "number": 2,
+     "id": "81565236",
+     "title": "المرح والعائلة في نيويورك",
+     "description": "تذهب \"تمارا\" في رحلة إلى \"نيويورك\" لتحظى ببعض المرح والأزياء، ويستمرّ التخطيط للمطعم… لكن \"إيزابيل\" والدة \"تمارا\" لا تزال متشكّكة في الفكرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa9l9oLNDZnm0LjrXdKfO3DRjI2AYzA5BNmg8GdvReaWgmz14eUUukPjLIZHHQWf56tnmGSHuhy6E7MhXG4AUN2dN0WTjB2a_y9jOmk2czKRdSrjHUdaOvFP.jpg?r=86c",
+     "url": "https://www.netflix.com/watch/81565236",
+     "duration_sec": 2346,
+     "air_date": "2022-08-04"
+    },
+    {
+     "number": 3,
+     "id": "81565237",
+     "title": "باريس وقصة حب",
+     "description": "أثناء التواصل مع الأصدقاء، تنغمس \"تمارا\" في ذكريات وقوعها في غرام \"إنييغو\". وخلال رحلة إلى \"باريس\"، تبحث \"تمارا\" عن إلهام لأجل حلوى مطعمها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWJjDqW8p9QRlID9cn7qSdwhxtyab91mCMBqv8gFSD94Uis2apn_roczlrk1EPTN63HDOqijU7jtQrCYHuGXkIvsd8So8xn6zCxQl53pLIgNN-o5D4hQ6SL_.jpg?r=421",
+     "url": "https://www.netflix.com/watch/81565237",
+     "duration_sec": 2256,
+     "air_date": "2022-08-04"
+    },
+    {
+     "number": 4,
+     "id": "81565238",
+     "title": "التحلّي بالإيمان",
+     "description": "تحظى \"تمارا\" بلقاء لا يُنسى مع البابا \"فرنسيس\"، وتستكشف قيمها الروحانية في الريف. ولاحقًا، تتشكّل رؤيتها للمطعم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfhqgNVYLWC88OyY4lGLnpeUv2jcmMIRGX9b0EmQyIE2XzzZi7SyLONGRC2nTWTUX7eavL4FAeF2qmgcI_h6oQeFSUvnK2E0_kzLW61tCS-RM9JP1yK5I8jH.jpg?r=f65",
+     "url": "https://www.netflix.com/watch/81565238",
+     "duration_sec": 2542,
+     "air_date": "2022-08-04"
+    },
+    {
+     "number": 5,
+     "id": "81565239",
+     "title": "الوقت يمضي والقصر لم يكتمل بعد",
+     "description": "تسعى \"تمارا\" إلى تلقّي التوجيه والمشورة من طاهٍ شهير في \"نيويورك\". وقبل إصدار كتابها الجديد، تلجأ إلى الروائي \"ماريو فارغاس يوسا\" طلبًا للنصيحة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXfP9F8L3l4gpSg-Gruh5R9fkDS5fEtmTF4880eNNNMOnZmHjLnN3Ttitt3t2wXhfV7rY-6SzKxQTuXVzegpO9pX416P9FtcrI-OF-dr36DVImOr2UWMHxNj.jpg?r=77e",
+     "url": "https://www.netflix.com/watch/81565239",
+     "duration_sec": 2139,
+     "air_date": "2022-08-04"
+    },
+    {
+     "number": 6,
+     "id": "81565240",
+     "title": "إل رينكون وحفل العشاء وأخبار غير متوقعة",
+     "description": "يحلّ أخيرًا يوم افتتاح المطعم المؤقّت الجديد الذي ستديره \"تمارا\"، لكنّ بعض التعقيدات تظهر بينما يستعدّ فريقها للأمسية الأولى.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeDfVuOhame7jkli3NWxWx1fDqzzsLNil3RU9hMCd8TWst7tFsr9vutsKXhP_7rN_sxHiVecsUbeyiXzBcp3PckwcENTQK2drmvLfqu1-X1HzpCbgdyL_Egd.jpg?r=765",
+     "url": "https://www.netflix.com/watch/81565240",
+     "duration_sec": 2018,
+     "air_date": "2022-08-04"
+    }
+   ]
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:22:13+00:00"
 }

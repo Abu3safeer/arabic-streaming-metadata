@@ -1,31 +1,69 @@
 {
-  "platform": "NF",
-  "id": "81231940",
-  "url": "https://www.netflix.com/sa/title/81231940",
-  "type": "series",
-  "title": {
-    "ar": "بهجة الحياة مع ماري كوندو",
-    "en": "Sparking Joy"
-  },
-  "description": {
-    "ar": "في سلسلة واقعية، تقدّم \"ماري كوندو\" أساليب ترتيبها المبهجة لمَن يعانون في تحقيق التوازن بين الحياة المهنية والمنزلية… وتشاركنا في عالمها.",
-    "en": "In this reality series, Marie Kondo brings her joyful tidying tactics to people struggling to balance work and home life — and shares her own world."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdFwY8kk37k7_K6EqYa0rcq6RxD-1oWyfMXmIO02N6UsdouM61Ra2sQ9nvjY8xe14ItLeF9_svK9hmYT8B5bSpyY4aleMpZnGKysK6O2w7w9rGhaI6qeT7rLpdb8WTG-zl-27g.jpg?r=0dc",
-  "backdrop": null,
-  "year": 2021,
-  "genres": [
-    "برامج تلفزيون الواقع"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "81231940",
+ "url": "https://www.netflix.com/sa/title/81231940",
+ "type": "series",
+ "title": {
+  "ar": "بهجة الحياة مع ماري كوندو",
+  "en": "Sparking Joy"
+ },
+ "description": {
+  "ar": "في سلسلة واقعية، تقدّم \"ماري كوندو\" أساليب ترتيبها المبهجة لمَن يعانون في تحقيق التوازن بين الحياة المهنية والمنزلية… وتشاركنا في عالمها.",
+  "en": "In this reality series, Marie Kondo brings her joyful tidying tactics to people struggling to balance work and home life — and shares her own world."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdFwY8kk37k7_K6EqYa0rcq6RxD-1oWyfMXmIO02N6UsdouM61Ra2sQ9nvjY8xe14ItLeF9_svK9hmYT8B5bSpyY4aleMpZnGKysK6O2w7w9rGhaI6qeT7rLpdb8WTG-zl-27g.jpg?r=0dc",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaYidYbCJnsmSVzo8JKFXwSbpuDmwWClu2I-f4bzO3JSU6Fzb4NoIb1tXq57Sfaj7JGTYFnrd32pS5Evrnt8QJ1834ClFBo2q34m.jpg?r=cca",
+ "year": 2021,
+ "genres": [
+  "برامج تلفزيون الواقع"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 3,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81343302",
+   "title": "بهجة الحياة مع ماري كوندو",
+   "episodes": [
     {
-      "name": "ماري كوندو"
+     "number": 1,
+     "id": "81351745",
+     "title": "بهجة العائلة",
+     "description": "توطّد \"ماري\" علاقتها بعائلة تتوق إلى تنظيم حديقة عضوية مزدهرة… فهل توفّر العملية الوقت والمساحة الكافيين كي تعيد العائلة التواصل مع أفرادها؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTNFk3z9SJlZb72hnzlwqFB3jzMwwhLgk-87ngmM7IX7rJBcgXEN5jR6hkVYk_GLEMKn02GOZKG-xOgE6nZ4Kyk7zmwtdw_VGffYlyqhAFVdOn6KaGFip-9Y.jpg?r=a9d",
+     "url": "https://www.netflix.com/watch/81351745",
+     "duration_sec": 2482,
+     "air_date": "2021-08-31"
+    },
+    {
+     "number": 2,
+     "id": "81351746",
+     "title": "بهجة التوازن",
+     "description": "يصطدم العمل بالأسرة في حياة مالكة مقهًى لديها مكتب منزلي فوضوي… لقد حان وقت معرفة محفّزات البهجة، وكيفيّة طيّ وترتيب أغراض تلامس المشاعر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUsL2SfQl7o4STVvLVYrGcDCnDaydF7CviPLnc_zMdPqU6mTZcx_p3FUMg7oYtcfNO9J4G7Bt_h54VE_x0Ix4Fe7Ldh1HvNeZrBOd3-o3Mc2nzz9D3RvrDL8.jpg?r=e57",
+     "url": "https://www.netflix.com/watch/81351746",
+     "duration_sec": 2707,
+     "air_date": "2021-08-31"
+    },
+    {
+     "number": 3,
+     "id": "81351747",
+     "title": "بهجة النسيان",
+     "description": "بعد تغيير مكان إقامتها وعملها، يتعيّن على أمّ عزباء مواجهة فوضاها لتتمكّن من المضيّ قُدمًا… ولأوّل مرّة، تعمل \"ماري\" مع مجموعة لترتيب كنيسة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUcBSScEKgnThES66ZxUM-5S-xY1lQ91Rb2Px7OByaKR5fPmXkvsE832dzZGp-dfdFAcB8wWK54HV6CQj7Mv9fQcb8cHWn5ebF7q2MMxegbiFEMitDD1xYPn.jpg?r=a5a",
+     "url": "https://www.netflix.com/watch/81351747",
+     "duration_sec": 2433,
+     "air_date": "2021-08-31"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:03:52+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "ماري كوندو"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:23:37+00:00"
 }

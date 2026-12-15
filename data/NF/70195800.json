@@ -1,58 +1,1462 @@
 {
-  "platform": "NF",
-  "id": "70195800",
-  "url": "https://www.netflix.com/sa/title/70195800",
-  "type": "series",
-  "title": {
-    "ar": "Suits",
-    "en": "Suits"
-  },
-  "description": {
-    "ar": "بعد أن أثار إعجاب محامٍ بارع بذكائه الحاد كالسيف، يفوز شخص لم يكمل دراسته الجامعية بوظيفة المساعد التي كانت مطمعًا للجميع رغم عدم امتلاكه لشهادة قانونية.",
-    "en": "After impressing a slick lawyer with his razor-sharp mind, a college dropout scores a coveted associate job, even though he has no legal credentials."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRk5_haG8Xrr7O4WEEJ3f_oS6If_JXKr4RD5SJeDuE7K2Zc_MaZU_Rva3aWtbvUx0iIN8QOdlwDuzvrWjSvF9eoM9hWUsPewq5JT.jpg?r=efd",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABb1EJp49yLIrsvPm_XM2zFZ4_N7uvpN5FZOk4xOapZOdf70QsSWsLDl-ymmoqnnZir85og6H3TMac5plQgcrtD1yxzc0ukpq_cl8.jpg?r=c5d",
-  "year": 2019,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "70195800",
+ "url": "https://www.netflix.com/sa/title/70195800",
+ "type": "series",
+ "title": {
+  "ar": "Suits",
+  "en": "Suits"
+ },
+ "description": {
+  "ar": "بعد أن أثار إعجاب محامٍ بارع بذكائه الحاد كالسيف، يفوز شخص لم يكمل دراسته الجامعية بوظيفة المساعد التي كانت مطمعًا للجميع رغم عدم امتلاكه لشهادة قانونية.",
+  "en": "After impressing a slick lawyer with his razor-sharp mind, a college dropout scores a coveted associate job, even though he has no legal credentials."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRk5_haG8Xrr7O4WEEJ3f_oS6If_JXKr4RD5SJeDuE7K2Zc_MaZU_Rva3aWtbvUx0iIN8QOdlwDuzvrWjSvF9eoM9hWUsPewq5JT.jpg?r=efd",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABb1EJp49yLIrsvPm_XM2zFZ4_N7uvpN5FZOk4xOapZOdf70QsSWsLDl-ymmoqnnZir85og6H3TMac5plQgcrtD1yxzc0ukpq_cl8.jpg?r=c5d",
+ "year": 2025,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": 9,
+ "episodes_count": 134,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "70191211",
+   "title": "موسم 1",
+   "episodes": [
     {
-      "name": "غابرييل ماخت"
+     "number": 1,
+     "id": "70283145",
+     "title": "الحلقة التجريبية: الجزء 1 و 2",
+     "description": "عندما تتطلب ترقية \"هارفي\" أن يوظف خريجًا من كلية هارفارد للقانون، يختار \"مايك روس\". إلا أن \"مايك\" لا يحمل شهادة قانونية في المحاماة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb8IDc2HYJv53LNz-s13Ev1dCJfoPLCTPuyrfR2ccFNNKg8y_Ej71TXYOXEK7vOldgN0k1FTjaJQZ1V0DbBqfSPjvwtzlVrxt7Q.jpg?r=b70",
+     "url": "https://www.netflix.com/watch/70283145",
+     "duration_sec": 4880,
+     "air_date": "2025-12-31"
     },
     {
-      "name": "باتريك جاي ادمز"
+     "number": 2,
+     "id": "70283146",
+     "title": "أخطاء وسهو",
+     "description": "قد تكون أي قضية سهلة الحل، إلا عندما يُتهم \"هارفي\" بمغازلة امرأة متزوجة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbpeFUIL8kxb274Lrqna9NBvQTusVyconFrBpfKSY3gcBXRyS54SEysRTeyWMCBqXF5MJ7mNdsVn8YMFAf5RY9RX6RrAaWCrNbHOaTDMZFfLoDXaLHC7Q4rY.jpg?r=72a",
+     "url": "https://www.netflix.com/watch/70283146",
+     "duration_sec": 2583,
+     "air_date": "2025-12-31"
     },
     {
-      "name": "سارة رافيرتي"
+     "number": 3,
+     "id": "70283147",
+     "title": "المسار الداخلي",
+     "description": "تأمل \"جيسيكا\" أن تعمل ترقية \"هارفي\" على ضبط أموره، ولكن عندما تظهر أزمة ما، يحتال \"هارفي\" محاولاً إصلاحها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbGtWSmXD734e8l5TeJvDj6X52I2uv8BJNiwb804z9BqyyRcVcaWn86Os1S9gQw1PThUuX4QS3pr6TuRSrFC1ymoP50LQYRIeLQ6YMs5hAdNk-lhuPi1Xf1n.jpg?r=21d",
+     "url": "https://www.netflix.com/watch/70283147",
+     "duration_sec": 2533,
+     "air_date": "2025-12-31"
     },
     {
-      "name": "ريك هوفمان"
+     "number": 4,
+     "id": "70283148",
+     "title": "أسرار صغيرة قذرة",
+     "description": "تمر علاقة \"هارفي\" و\"جيسيكا\" باختبار عندما يدافع \"هارفي\" عن شخص من ماضيها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQoDaS_yIVb6AaPfkp9kr9fm5aIbT6Niij1X_7-EgJDvCYE15pyvhqe2Jladx7FXQYDQV8hO9AsBGf-uhAV9n1VFEziZ5N9OJpFMnzFT8pD-Nskg0T89463V.jpg?r=c0f",
+     "url": "https://www.netflix.com/watch/70283148",
+     "duration_sec": 2587,
+     "air_date": "2025-12-31"
     },
     {
-      "name": "ميغان ماركل"
+     "number": 5,
+     "id": "70283149",
+     "title": "كفالة",
+     "description": "تصبح حياة \"مايك\" معقدة، عندما يظهر صديق قديم ويطلب مساعدته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZTgmEf1G8GPIclIL1Kkgt2ZduNzwicKCFk3olMf-0sNSWiogGuL-9W7qCwAwlmBdLzFYgyTz5NieBDyRpkcKbzACK6RyKzHTslxl37qnbCPC4LEzq9NuDwO.jpg?r=e4e",
+     "url": "https://www.netflix.com/watch/70283149",
+     "duration_sec": 2531,
+     "air_date": "2025-12-31"
     },
     {
-      "name": "جينا توريس"
+     "number": 6,
+     "id": "70283150",
+     "title": "خدع المهنة",
+     "description": "يعمل \"هارفي\" و \"مايك\" على إنقاذ سيدة متهمة ظلمًا بالتجارة في الأسهم باستغلال معلومات داخلية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeIp71h1EXCs_Oz9MUzX3FJh2JgYC1oFyM24uXqnX0zQ1gq5mF7tRrcwye9VuIYnNH_G4O4jW02WgV7bwCh8TWdT-qiv4vfEW6t278yGtZ4lGqO6zvSNKP1s.jpg?r=c83",
+     "url": "https://www.netflix.com/watch/70283150",
+     "duration_sec": 2561,
+     "air_date": "2025-12-31"
     },
     {
-      "name": "أماندا شال"
+     "number": 7,
+     "id": "70283151",
+     "title": "العب دور الرجل",
+     "description": "حان وقت المحاكمة الصورية في مؤسسة \"بيرسون هاردمان\" للمحاماة، حيث يواجه \"مايك\" \"كايل\"، الفتى المدلل لدى \"لويس\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbiTP-GzvRozmvnr7unnVqrize2f5jtdi2enryvWpV7bH3-nGTRP35dUyky75vo_CkD3CzUwfVrwufZDaMdAlR_HK6mO4i3s-21IBEe1jAJ5vVwCgp3bTHQ4.jpg?r=585",
+     "url": "https://www.netflix.com/watch/70283151",
+     "duration_sec": 2575,
+     "air_date": "2025-12-31"
     },
     {
-      "name": "وينديل بيرس"
+     "number": 8,
+     "id": "70283152",
+     "title": "أزمة هوية",
+     "description": "يتولى \"مايك\" مهمة لجم تصرفات \"روبن هود\" العصري الذي تؤدي أفعاله السيئة إلى المخاطرة بأعمال العملاء.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbSNCVNj50l6fYPcPPRU3IYNWqFviiTpn4Cof-8Q4umTiHoPRUyZIESh3dpK-MkcJvzCokucxAm6YLez2_-DFUfurw1k1qbRS-B07EfH_37981AeLzaDULPu.jpg?r=692",
+     "url": "https://www.netflix.com/watch/70283152",
+     "duration_sec": 2587,
+     "air_date": "2025-12-31"
     },
     {
-      "name": "ألوما رايت"
+     "number": 9,
+     "id": "70283153",
+     "title": "غير مهزوم",
+     "description": "التكتيك الغامض لمحامٍ ماهر يجعله متقدمًا بخطوة إلى الأمام على \"هارفي\" الذي عليه أن يقرر ما إذا كان مستعدًا للتضحية بأخلاقه لكسب القضية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQR74SrCGY3aBgha1QNa3WaoaKRepV2kaALw3UScTmgtyj6Fa6pC-jgKYZgU6-5tlnhcWhfNQ1mRMcBe4PVuy_ssRmp-pMKMV7x-ky2S0dNd2RzIp5Dy8wTY.jpg?r=ad2",
+     "url": "https://www.netflix.com/watch/70283153",
+     "duration_sec": 2579,
+     "air_date": "2025-12-31"
     },
     {
-      "name": "كاثرين هيغل"
+     "number": 10,
+     "id": "70283154",
+     "title": "مدة الصلاحية",
+     "description": "يجب على \"هارفي\" إبقاء \"مايك\" بعيدًا عن معركة \"جيسيكا\" عندما يعرِّض تعاطفه مع مدير مطرود علاقة الشركة بأحد عملائها للخطر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbEKyW91mhEixBq-HGpATLq2uiomXRA0G_ox306etjjWN4Ospp5emEz1mkUEQJydPKI1QE3ubc7iTIXqSy9WDIGv_SS0JK-1MlFX4d6hp-uWrnSoDMdx_9jC.jpg?r=5e6",
+     "url": "https://www.netflix.com/watch/70283154",
+     "duration_sec": 2559,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 11,
+     "id": "70283155",
+     "title": "قوانين اللعبة",
+     "description": "يلجأ معلم \"هارفي\" السابق إليه طلبًا للمساعدة عندما يخضع مكتبه للتحقيق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTbrJmf7sMVOKfsiP9MmJanpa0UBSuwu6s8a15rfyCelCSTsbqg1fiqapNgXX4rzno4MY5KzVeCRyhxLSEdBKUjxUG0sNib91S9ZutuHXQ3rwmDqQNLHdX4g.jpg?r=07f",
+     "url": "https://www.netflix.com/watch/70283155",
+     "duration_sec": 2557,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 12,
+     "id": "70283156",
+     "title": "مواجهة محتدمة",
+     "description": "تذهب جهود \"هارفي\" لإطلاق سراح رجل بريء هباءً عندما يعارض المدعي العام الجديد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeAYuJ4GyifTbajg6WFQM8LMQysszCN1_fKCNP7MkFk6hnifOQqoKGwxhBskVteZPb883vm1vUht9vEkOPg2Huj2lhm-ZmgWu7tl0Co94FJzKTMibAocp6hF.jpg?r=e37",
+     "url": "https://www.netflix.com/watch/70283156",
+     "duration_sec": 2556,
+     "air_date": "2025-12-31"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:02:55+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "70245097",
+   "title": "موسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "70283157",
+     "title": "هي تعلم",
+     "description": "يشعر \"مايك\" بسعادة غامرة بعد أن عهد إليه \"هارفي\" بإنهاء إحدى القضايا المهمة للشركة، جاهلًا بأن \"تريفور\" قد أخبر \"جيسيكا\" بأمره.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSzTeuhN1b7Sk2tHb200CJe6lul-1lTTy7jcQ_OFUDBJ_ZHb3-t6-zqz24E8P4yQjyPWBlUu-p1xXJv3ciuIZ37yOgUfBSqop_QjWq509XmIGmzdBcdZYDJI.jpg?r=864",
+     "url": "https://www.netflix.com/watch/70283157",
+     "duration_sec": 2587,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 2,
+     "id": "70283158",
+     "title": "الخيار",
+     "description": "يعلن \"هاردمان\" أنه قد عاد للبقاء، وتكلف \"جيسيكا\" \"هارفي\" بمساعدتها في حشد المؤيدين لها داخل الشركة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcpDm1w6tJH5nEajkRAndImjGsefX0LWRH0nwqN3yPjOuI5MFsDkXfbhbpHHSbwWMEr6N7iC20TrkBnW4BsmaYwHqc3JrZ6ULdjIPpKd7QiagAn2MiIlbx1y.jpg?r=8ba",
+     "url": "https://www.netflix.com/watch/70283158",
+     "duration_sec": 2578,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 3,
+     "id": "70283159",
+     "title": "تعرّف على المدير الجديد",
+     "description": "يتخذ \"هارفي\" موقفًا عدائياً من تورط \"دانيال\" في قضية يعمل عليها، ولكن عراكهما يهدد القضية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSLCsOKJb6z_LG2YzK2s-PZY0ZS-TUi_A1MKciJNE90G6Duh7JYXRudAH_tbqk9agSmDW4m7M8Z24AnDZoci36XwogcPECV3lDvtwq1S0JlHtqOtlMq0G_bj.jpg?r=eec",
+     "url": "https://www.netflix.com/watch/70283159",
+     "duration_sec": 2582,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 4,
+     "id": "70283160",
+     "title": "اكتشاف",
+     "description": "يلتقي \"لويس\" و \"مايك\" وجهًا لوجه أخيرًا، لكن جنون العظمة لدى \"لويس\" قد يضر بصداقته الجديدة مع \"مايك\" وكذلك بمركزه في الشركة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVz-iw6DYE855x-Esv2ipEBKkfzNS5h-qhxx_lYIjBw0cG65UBJXdjaF6p6YWndiNMK63xTLYzYMjsYU8WvTWFpqZz00whB6WLyeXxqFq7VQ4WyZ9gyzaSGT.jpg?r=3d8",
+     "url": "https://www.netflix.com/watch/70283160",
+     "duration_sec": 2592,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 5,
+     "id": "70283161",
+     "title": "نقطة الانهيار",
+     "description": "يشعر \"هارفي\" بالإحباط عندما تبعده \"جيسيكا\" عن موقع المسؤولية في قضية جنائية مما قد يضر الشركة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcmmcvAGZomWI797cGsJoU52vC_Uc3z3GvZ2vAaNzWu9P4zBmJHR8nLmRR7aMT_dVzpk0rI4YBZWi7VWNtZ7fDACUSqQwP9dz_iczd9ru64cwT3zIAhWTOZQ.jpg?r=19f",
+     "url": "https://www.netflix.com/watch/70283161",
+     "duration_sec": 2580,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 6,
+     "id": "70283162",
+     "title": "الكل في الكل",
+     "description": "تاريخ \"هارفي\" الشخصي مع أحد العملاء يجبره هو و\"مايك\" على تولي قضية غير عادية كانا عادة ما يرفضانها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSyif9la7EsqXdRBoLvKGRFXfcaG9u3BpBAvs8FG6bH6Pc8QfutyonW0pkVZprgmlVQp7Lrh0uiF42YYGDsF7n5VbuAh3mGLnoMIJPKE4FWmp7t2BCRHVB-1.jpg?r=99d",
+     "url": "https://www.netflix.com/watch/70283162",
+     "duration_sec": 2590,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 7,
+     "id": "70283163",
+     "title": "لكمة مفاجئة",
+     "description": "مع استمرار أصداء فشل الدعوى المرفوعة ضد \"بيرسون هاردمان\"، يطلب \"هارفي\" مساعدة زميل سابق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABftgANGV9TI3ir-l3C3MBT9g8KiSeOtNBBN33YPbF48Wt_PAchb8MZiNWtjaSL8MP_H_IaSYSsq4cyxMzUnaS-wJ3dJOHam69-p7RoTs9WI0N2rjVuxSD3L6.jpg?r=4c6",
+     "url": "https://www.netflix.com/watch/70283163",
+     "duration_sec": 2587,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 8,
+     "id": "70283164",
+     "title": "إعادة",
+     "description": "مع استمرار الاضطرابات في الشركة، يركز \"مايك\" و\"هارفي\" على كيفية تأثير قراراتهما الماضية على موقفهما الحالي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZg78FAFvjLeCSEXj4hP30qlwujjUE_KnT-d1LBI42cwkqORGaEpbAYWGMsevZ0g_4R5V_WwoHF5JE_4S0KJVInvABfxydHyBtJ54HD86G4knEz7ZuB-wVM3.jpg?r=af4",
+     "url": "https://www.netflix.com/watch/70283164",
+     "duration_sec": 2578,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 9,
+     "id": "70283165",
+     "title": "نجمة",
+     "description": "يتولى \"هارفي\" مهمة السيطرة على الشخص الوحيد الذي سوف يقرر تصويته مستقبل \"بيرسون هاردمان\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYcGx3XgIJCtyUYxpBKuQFm4-Rgsr3xjnv9aTI5mYAKFKxq53kRGAt0ehh4_aCSONZ5Ha87kAwrygoH1RSVh-hwKUAixcQcLpXpm3XQwsZsYmHWiTXNRJwUm.jpg?r=4af",
+     "url": "https://www.netflix.com/watch/70283165",
+     "duration_sec": 2582,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 10,
+     "id": "70283166",
+     "title": "عز الظهيرة",
+     "description": "يحتاج \"هارفي\" لمساعدة \"مايك\" حيث تحتدم معركة السيطرة على \"بيرسون هاردمان\" وتبلغ ذروتها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRBjROmRRuDuC_MGkjMa3GYPx6r_5IwwicbkWzZVUZPTVKDwY_boaZH9QMRNo2k0b3YZNb-b71_t7U58DtBY6n6GPG717KBeScefzyjv4MvNJlR25KEHSXwC.jpg?r=a83",
+     "url": "https://www.netflix.com/watch/70283166",
+     "duration_sec": 2652,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 11,
+     "id": "70283167",
+     "title": "هجوم مباغت",
+     "description": "يتولى \"هارفي\" و \"مايك\" دعوى جنائية تمس حياة \"مايك\" الشخصية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUK0pdLH-zioRhjPOic98WUM4t6VgZpYhl0M2LuQ_sAG-P84KBJl5s8eSTiSpIB0OYeOpSbk4A3oCb2eMNsZtXPfKu88AXvhVG_X30LuuRhhGugzjOG7W178.jpg?r=b90",
+     "url": "https://www.netflix.com/watch/70283167",
+     "duration_sec": 2579,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 12,
+     "id": "70283168",
+     "title": "دم في الماء",
+     "description": "ربما انتهت الحرب مع \"دانيال\"، لكنها تركت \"بيرسون هاردمان\" عرضة للخطر، ويجب على \"هارفي\" حماية الشركة من المنافسين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXUFjFKF0ShhbiJEdH65eKteQWEH5kppy0Og1lCDPOAVk6gKYJ2dxy1eBZU2yT80JJwkh60qnf2PfiiRc1L4JU5ncdaRedAB4lbAsiAPtot4xUJmHju5JVii.jpg?r=028",
+     "url": "https://www.netflix.com/watch/70283168",
+     "duration_sec": 2566,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 13,
+     "id": "70283169",
+     "title": "قضية زين ضدّ زين",
+     "description": "يواجه \"هارفي\" \"روبرت زين\"، والد \"راتشيل\"، في قضية تمييز بين الجنسين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQjbxc7JXlsh_dKJQLh28SRpsRz-rY2aIThqd0NGrksi91YZcTtwPWJ_E6_JhQGJ4aOXJOcT6qRG_5urQxrc2LUx-8ZsmRJJ6VKDoHJQq_HxwV7HaM5_xuZV.jpg?r=799",
+     "url": "https://www.netflix.com/watch/70283169",
+     "duration_sec": 2590,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 14,
+     "id": "70283170",
+     "title": "لقد عاد",
+     "description": "بعد وصول موارد المؤسسة إلى الحد الأقصى، يرفع \"دانيال هاردمان\" قضية جنائية مشينة ضد \"جيسيكا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXdql1STkRaFypgPYt-5PkIkzCl9IuA5XqnjlDlsQd0PFrwrGC5FFOjjJKgcEuNFlMy6dRaxOcCaFZ6QoTumB5wHrGXhIBIRLFEUjUSOJO257BTXRLmwUAvP.jpg?r=57f",
+     "url": "https://www.netflix.com/watch/70283170",
+     "duration_sec": 2593,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 15,
+     "id": "70283171",
+     "title": "نورماندي",
+     "description": "تعود \"دانا سكوت\" أو \"سكوتي\" لكي تزيد من تعقيد معركة \"هارفي\" و\"جيسيكا\" ضد \"هاردمان\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ6A7T3lv_thiDhyWxBHxtsM9EOZh9Ms2qa6zoMJUUWNXIMzejg5OEio8h0eVxuoXjuH8F5u-QFqSmp8labA0zLlR-CH1bKKR4w.jpg?r=eff",
+     "url": "https://www.netflix.com/watch/70283171",
+     "duration_sec": 2582,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 16,
+     "id": "70283172",
+     "title": "حرب",
+     "description": "تتعارض رؤية \"هارفي\" لمستقبل الشركة مع رؤية \"جيسيكا\" عندما تقدم شركة بريطانية عرضًا مغريًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABawx9oUzTCd30z1hOsFX-LOM6Vrj4fEqZ0LMbvYGrgWn-Amo3zq-3nLb7KxINmqXpEWNjLxGjK48erLd1NAs2h2ny3OKIzDEfmMbpkGP9mbdal0_IDAkUbCZ.jpg?r=cf5",
+     "url": "https://www.netflix.com/watch/70283172",
+     "duration_sec": 2593,
+     "air_date": "2025-12-31"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "id": "70261694",
+   "title": "موسم 3",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "70291038",
+     "title": "التنسيق",
+     "description": "في أعقاب شراكتها الجديدة، تغضب \"جيسيكا\" من تولي \"داربي\" للقضية، ويتفق \"مايك\" مع \"راتشيل\"، ويتنافس \"نايجل\" و \"لويس\" على المنصب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYuRwgM82BLayxInDjUDTFRsO7p3aYniiTMsWKSpyTXix3eKIXOQRq_owCaPuJkBHD-Nc3_3R7ad00bBrJmJEZ2vF9gR0H2x_C43fQ7iUbTRUnl3G71uiMfm.jpg?r=e2a",
+     "url": "https://www.netflix.com/watch/70291038",
+     "duration_sec": 2582,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 2,
+     "id": "70291039",
+     "title": "أُريدك أن تريدني",
+     "description": "يتعين على \"هارفي\" إعادة التفكير في استراتيجيته في قضية \"إيفا\" عندما يدخل المدعي الخاص في القضية،  وهو مدعٍ عام مطرود ومدرب \"هارفي\" سابقًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRJiE2ze7QQ3XRZ0JlKV65mfurZ-Ki7_lQjgl3rqmqtPjYwqOUS7ZmqEHVPwTOlHTMFz4pAS0srquR3iSSU5JgHKDGAIwLfkP-OlLKteCVrI5yZoib_Cwh_y.jpg?r=10a",
+     "url": "https://www.netflix.com/watch/70291039",
+     "duration_sec": 2585,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 3,
+     "id": "70291040",
+     "title": "عمل غير مكتمل",
+     "description": "بينما ينشغل \"هارفي\" و \"لويس\" بالدفاع عن أعمال \"إيفا هيسينغتون\" وأمورها الشخصية، تعيد \"كاترينا\" ترتيب أوراقها لكسب ودهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABewb4exgUf1O7lJ3a4jpUt15YZ0oPl8G5vz4wSaEdocZLWQkYSnOSW4qrvQX4M0i3yiOXh0cONh1HdT5iaOeSU9Mu1AxCs2j5F2xFMZI4h6bgNw63U8GQI5T.jpg?r=3d4",
+     "url": "https://www.netflix.com/watch/70291040",
+     "duration_sec": 2592,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 4,
+     "id": "70291041",
+     "title": "تضارب مصالح",
+     "description": "يحاول \"مايك\" و \"كاترينا\" منع السيطرة على شركة \"جيانابولس القابضة\"، وتعترف \"إيفا\" أخيرًا بالرشوة التي برأتها من جريمة القتل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABT7MggL3LvtfDGoWGmvXshJOZWodhOH3YBzrNq2LQ33HueNZfhtgaluPMnM3VUvRJNH-Sgj8GUcxptjvTbr0yPLC55CvV_wAVwxYHFGknMGtMxjeniBlcUvj.jpg?r=c98",
+     "url": "https://www.netflix.com/watch/70291041",
+     "duration_sec": 2582,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 5,
+     "id": "70291042",
+     "title": "ظل الشك",
+     "description": "تفشل محاولة لإجبار شاهد على المساعدة في محاكمة \"إيفا\"، ويعلم \"مايك\" أن \"راتشيل\" قدمت طلبًا إلى جامعة \"ستانفورد\"، لذا لن تنضم للشركة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWB9W8VpqMEMdiDAFGf1is1f1mlSlmeYXL6wokeAz9CLUsRg961SX16FgCyGNhlphLn_jpi7Gdht7L0FqvMRglRzUTEZIWSfX_PrkDL1g-uEL6VFwP5qo-O9.jpg?r=e0e",
+     "url": "https://www.netflix.com/watch/70291042",
+     "duration_sec": 2587,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 6,
+     "id": "70291043",
+     "title": "الوقت الآخر",
+     "description": "توضح لقطات من الماضي \"هارفي\" وهو يستقيل من مكتب المدعي العام ويتم قبول \"مايك\" في جامعة هارفارد، مما يفسر وصول الأحداث إلى نتائجها الحالية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRysi8WKt4bLnPQZ7K7Txs-4patHg3xCKBzPIgyx6xheD7wVHOUNJEUXju_3yR26rMhKLz2O1Oul4GcRkWlJTkXXXA0wKHXa1PjccdIByZzSVzg_P49IXJSq.jpg?r=cd2",
+     "url": "https://www.netflix.com/watch/70291043",
+     "duration_sec": 2591,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 7,
+     "id": "70291044",
+     "title": "هي لي",
+     "description": "يزداد تعقيد قضية \"إيفا\"، ويتسبب سر في ابتعاد \"دونا\" عن \"ستيفن\"، ويرفع \"لويس\" دعوى لرعاية قطة \"نايجل\" في محاكمة صورية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABajxrOJBKaj8P3NLz9CJjo3k-_Ch87qA1WNgqx5AAR13WFcg1t8crpMEeoDmAOTTJuaD2AqJT50G0SS60VDM5E9Rc48Epg4-MbgoxVt3Qc9s9S_ilZ2IxpwI.jpg?r=b56",
+     "url": "https://www.netflix.com/watch/70291044",
+     "duration_sec": 2575,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 8,
+     "id": "70291045",
+     "title": "نهاية اللعبة",
+     "description": "تجري \"جيسيكا\" تعديلات مع \"هارفي\" للمساعدة في تبرئة \"إيفا\" عندما تبدو الاستراتيجيات المتعددة فاشلة، ويتصاعد عداء \"لويس\" لـ \"هارولد\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABemaEfjoUgf2zhU2TSOCXIxb7L5KYuSXNpuFexOYfyTcf5vsUiJFATJDy9nhSJACy_7a7ummVJ_TqW9ZI213ce1Zp8jnpDAX5WIFTIjGMElpSpU7e2FDmS4-.jpg?r=12a",
+     "url": "https://www.netflix.com/watch/70291045",
+     "duration_sec": 2587,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 9,
+     "id": "70291046",
+     "title": "إيمان سيِّئ",
+     "description": "بينما تسير عملية تصفية مؤسسة \"بيرسون داربي سبكتر\"، يملك \"لويس\" خطة لزيادة الإيرادات، فيما يريد \"مايك\" الارتقاء بعلاقته مع \"راتشيل\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfICWVjUtdngYVIK-mMfQwHIsOMfQfXcXSGjYuQBUP6rbx_WTds37HbAtBWihbIQZLw3teSbLUxszWVJQPrIRV8PsezWNRJNaP-bdXQ8x73d7Aw1woPsdXUN.jpg?r=982",
+     "url": "https://www.netflix.com/watch/70291046",
+     "duration_sec": 2593,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 10,
+     "id": "70291047",
+     "title": "اِبق",
+     "description": "يتولى \"هارفي\" قضية الإهمال الوظيفي لـ \"إيفا\". تعلم \"جيسيكا\" بعلاقة \"مايك\" و \"راتشيل\"، ويكتشف \"لويس\" أحد أسرار \"مايك\" الكثيرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTUQ8WdWO38uwWwP_xoD8g1rAB2gvd1QYx9Co8qZBjpDj5a50ezlS08vdIXCbSIiwhsRIIGXwEyltWe-gCq60z9Ow7uWb6Ml1rDlxyzryb8zM85ba6I296XI.jpg?r=1d9",
+     "url": "https://www.netflix.com/watch/70291047",
+     "duration_sec": 2582,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 11,
+     "id": "70291048",
+     "title": "أسرار مدفونة",
+     "description": "تظهر التعقيدات فجأة بعد أن يقدم \"هارفي\" على تعيين \"سكوتي\" في الشركة. بينما يواجه \"مايك\" ذكريات مؤلمة في قضية ضد عدو قديم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbuO_qYR13t_-ECgdPpxWLUbLi1l8gYH-cOdmqizIUdXGjFiZ5pceb6wB6ZLS25AMwRz1XCyYjcczdEJbW8xdeP7ozcmBY8Uc4lGITEzIJdhr01uPG1A2IhQ.jpg?r=137",
+     "url": "https://www.netflix.com/watch/70291048",
+     "duration_sec": 2589,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 12,
+     "id": "70291049",
+     "title": "انصرف يوم أمس",
+     "description": "بعد رحيل زوجها السابق، تصبح \"جيسيكا\" شريكةً في تنفيذ وصيته وتجد نفسها بعد وقت قصير في مواجهة أرملته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXFwTyuLDur4ug7S3mLJgic-V4WlUwVilKbWrs0lv9FI3ykkt2fqXROWGBGnsBT67uNNY-CWVwBNfMzZqVnltuAy3SGI6gCW89pUhwv9LY4P3RXWkTWVBVqs.jpg?r=192",
+     "url": "https://www.netflix.com/watch/70291049",
+     "duration_sec": 2567,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 13,
+     "id": "70291050",
+     "title": "نقطة نقاش",
+     "description": "يحصل \"هارفي\" على فرصة لمواجهة منافس قديم ولكن عليه هزيمته في المحكمة. وفي الوقت نفسه، تتعدى \"سكوتي\" على قضية تخص \"لويس\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdUjuXrtM8HKPF_2MurNLiJNim1JcPtqCxNIJHoP2ycQZUtzK0RQfEJ7tZpYPQ2LDcKzSc7wPtSaq1ZLAheOjc2ReyenvH0PXCtANgLxLJw3qLB-6yTAzazN.jpg?r=664",
+     "url": "https://www.netflix.com/watch/70291050",
+     "duration_sec": 2586,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 14,
+     "id": "70291051",
+     "title": "قلب محترق",
+     "description": "يتعرض \"لويس\" لأزمة قلبية مفاجئة أثناء وجوده في المحكمة. في وقت لاحق، تنتصر \"راتشيل\" على \"جيسيكا\" للوفاء بالوعد الذي قطعه \"لويس\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUvdXsR9IcV71su2k1I28XHUpEZa_ErugS8mK5xtJ05-VtAsoSGh9Xa1P6qV8Up76Xk2jTS4GHL7BJcsCYdlTRa5IyPbNlVAmrLPLZwGN50NxcKAWS5BQL2P.jpg?r=a9c",
+     "url": "https://www.netflix.com/watch/70291051",
+     "duration_sec": 2590,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 15,
+     "id": "70291052",
+     "title": "تعلّم متى تطويهم",
+     "description": "عشية إطلاق الاكتتاب العام ، يواجه أحد عملاء \"بيرسون سبكتر\" دعوى قضائية زائفة. في تلك الأثناء يفكر \"مايك\" في عرض \"جوناثين\" للعمل معه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXBnMDhGIQ09Z-Xg_5UZV9xILCabi8Ex3UKPj-cXO8_0QeItmCCc2LMD3Shsa_sirspASYRxnHu5rhgl6dDOhmgGqFAkHt86TZi97ZDIavTiXpbVFUqgTxoL.jpg?r=5e1",
+     "url": "https://www.netflix.com/watch/70291052",
+     "duration_sec": 2581,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 16,
+     "id": "70291053",
+     "title": "لا مخرج",
+     "description": "بعد معرفته بالتسوية في قضية \"هيسينغتون\"، يُحضر النائب العام العنيد \"إريك ووديل\" \"مايك\" للاستجواب. لكن هدف \"ووديل\" الحقيقي هو \"هارفي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR4E7pr6Q1kvTWlnoiBfnOXSL8za9NKDq6d3qrejH1hj1BruCPfWuVKpvzpuInjPJUYP8169b0GiQP0a8nCfkBZOoRBlwmKIU5AIEl93tgP2X6N0XP6a_3--.jpg?r=069",
+     "url": "https://www.netflix.com/watch/70291053",
+     "duration_sec": 2750,
+     "air_date": "2025-12-31"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "id": "70291054",
+   "title": "موسم 4",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80011594",
+     "title": "واحد-اثنان-ثلاثة انطلق...",
+     "description": "في الوقت الذي يتأقلمان فيه مع طريقة العمل الجديدة، يقدم \"مايك\" خطة لـ \"هارفي\" تضعه في ورطة وتواجه \"جيسيكا\" اختياراً صعباً.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSwNSRrE0CzPFgriNzItokbTVgyJc85mp7GGH5cbyz4SirzKHekjnuDFvlVyTEaFdBK1rTck9Q329NPFNstbHWmg0AScf9HwnkRLX4Jj09UkpyWJ52QgwOPC.jpg?r=28f",
+     "url": "https://www.netflix.com/watch/80011594",
+     "duration_sec": 2585,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 2,
+     "id": "80011595",
+     "title": "فطور وغداء وعشاء",
+     "description": "يتنازع \"هارفي\" و \"مايك\" على صفقة شراء متعثرة؛ ويعثر \"لويس\" على شريك غير متوقع انشق عن \"هيئة الأوراق المالية والبورصات\" يدعى \"جيف مالون\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABadoHeItn2IMTLS1kZ6d3Oewk5zgCdn6v1-LtlU-YbXTMpQPVWSH4MnrBgjw4QS1tJJoL4Rswq9BK5D_CANmIvLRFF9DZO7o9M_knoG_vLYYUQvjS8dE3ENb.jpg?r=0af",
+     "url": "https://www.netflix.com/watch/80011595",
+     "duration_sec": 2584,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 3,
+     "id": "80011596",
+     "title": "اثنان في الركبتين",
+     "description": "يضغط عميل \"بيرسون سبكتر\"، \"لوغان ساندرز\"، على \"هارفي\" لإثبات أن علاقته بـ \"مايك\" لن تؤثر على صفقة الشراء.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfhJEa0_5rG--BPHVTH1GCREt0CHkvjueB_hKBdYzBzhc_VTTXEUik1Er7dkxV7lM-v5NIfhzbGHK5d5DV7CAkkCRNGLUO2AYu-LTdOyJxdCgtmSwv0tx5NU.jpg?r=dd6",
+     "url": "https://www.netflix.com/watch/80011596",
+     "duration_sec": 2584,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 4,
+     "id": "80011597",
+     "title": "إدانة",
+     "description": "تغير الأحداث بشكل شخصي عندما يبدأ \"مايك\" بالاستيلاء على شركة \"غيليس\" للصناعات، ويبذل \"هارفي\" و\"لويس\" كل ما بوسعهما للفوز بالمعركة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWC-bAQ4i8M-y5xdlOb0ViMFicM-hEqhvoaHPAiS9gQG6TnqbxQ0Xb1h_gK7KM-vc5T_56zlTvxg74xgfkU9nnxwbawTYvDKQsTOxtvdg30qMG_sdtc_wnkR.jpg?r=e0e",
+     "url": "https://www.netflix.com/watch/80011597",
+     "duration_sec": 2663,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 5,
+     "id": "80011598",
+     "title": "رطل من اللحم",
+     "description": "يتخذ \"مايك\" خطوة خاطئة في العمل؛ وهناك تقرّب غير مريح بين \"راتشيل\" و\"لوغان\"؛ يساعد \"لويس\" \"دونا\" في حفظ دورها في مسرحية \"شكسبير\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTjnByapmllHE47nI2vpnYnOChwSTdd3LNSAUSyHUcMtIhAswG__CBm3iYEr_HM6DkgYHlOqG4SjIQ-j3SpYeK0rjKY9cBTuIcNvfDcBIHhL6FQWhn8UTRUQ.jpg?r=fa4",
+     "url": "https://www.netflix.com/watch/80011598",
+     "duration_sec": 2574,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 6,
+     "id": "80011599",
+     "title": "حمي الوطيس",
+     "description": "يحاول \"هارفي\" إيقاف بيع شركة \"غيليس\" للصناعات، ولكن عندما يستمر \"مايك\" في التنافس بقوة، يجدها \"لويس\" فرصة لبناء اسم لنفسه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWglfnBnr0uM79Ad7QwUUITzVWvemjOwlFdy5f-lO9aysK5uj_7cK2ucuUtQWuPiPCk3QaiC4sNa0c80WieNfMnAVZtnIQDjU1wJGXPYzneCtD1TSfOfp9Pm.jpg?r=d37",
+     "url": "https://www.netflix.com/watch/80011599",
+     "duration_sec": 2596,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 7,
+     "id": "80011800",
+     "title": "لقد انتهينا",
+     "description": "بينما تنقل \"راتشيل\" أخبارًا مزعجة، يتخذ \"مايك\" قرارًا متسرعًا، مما يجعل \"هارفي\" الصديق الأخير الذي يمكن اللجوء إليه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaMojFVW5N5tthp3JOv13DHTVHrMrQrHNYaTGdsABGtVoHMA-MxwIzHcFZG6MTp-rZL1DFQC8ocaUPQG4e0_B-2yV2oYAYgHrqp0sRJ0oheBGurN-8NNzgt7.jpg?r=f9b",
+     "url": "https://www.netflix.com/watch/80011800",
+     "duration_sec": 2584,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 8,
+     "id": "80011801",
+     "title": "تَعرُّض",
+     "description": "يعود مايك إلى \"بيرسون سبكتر\" حيث تصبح الشركة تحت القصف ويعود للعمل مع \"راتشيل\" في أعقاب اعترافاتها بخصوص \"لوغان\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRJ04gmmGMMf6C49k1aGhm6tNB8AcFgkbEM-JTh7R8x2QgkYCCQBG9PGmw5vVqYT1DEZyt-qF6kqbIvi1nR1_zsCRHtIMUNZo8aGM5SDZIbUhn_E_KBEdp6w.jpg?r=933",
+     "url": "https://www.netflix.com/watch/80011801",
+     "duration_sec": 2556,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 9,
+     "id": "80011802",
+     "title": "رحل",
+     "description": "يثير تحقيق \"هيئة الأوراق المالية والبورصات\" القلق عندما يبدأ \"شون كاهيل\" بأخذ الشهادات، ويكشف التحقيق عن أسرار على الصعيد المهني والشخصي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV-G2ITCkhicg6wQFN0ckOHH2Kys_Ri36u3Xh6oN-eVUu-FmENbvfVv2ixDpAbaZcFJJjtxzeWSwGlo9aRVx48ct8wpuOZK1A3HeHJ1lfaaQV7vB1BEivf_j.jpg?r=f3e",
+     "url": "https://www.netflix.com/watch/80011802",
+     "duration_sec": 2585,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 10,
+     "id": "80011803",
+     "title": "هذه روما",
+     "description": "يحاول \"هارفي\" و \"جيسيكا\" حماية الشركة من شخص دخيل يحاول استمالة عملائهم؛ ويحاول \"لويس\" جاهدًا إعادة ترتيب علاقاته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfuuH_5fRoxaslxXPmro_BvMBoeAJwH2YQl5Y6WD86kZ68kOi5joqfe3NdIx0nSNjeuWr_-2AfldCGB7w-Inoar0RT-teMvO5xnXV0G9OM-VVjIDo9dEipvf.jpg?r=50f",
+     "url": "https://www.netflix.com/watch/80011803",
+     "duration_sec": 2644,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 11,
+     "id": "80011804",
+     "title": "طفح الكيل",
+     "description": "بعد أن تم تعيينه مجددًا من قبل \"جيسيكا\" يبدأ \"لويس\" بابتزاز \"مايك\" و \"راتشيل\" لإجبارهما على الاستقالة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUNlnAHXdtB2jL93KQ4z3eh8lYErerdCealVazDxKi2oITc08999XVCIVRD6meiVKTMnyjmbcgQXCqTwfaBVIhgamyHpqAdG0UIMg7srH2JxQLM5Imc2CsX7.jpg?r=818",
+     "url": "https://www.netflix.com/watch/80011804",
+     "duration_sec": 2580,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 12,
+     "id": "80011805",
+     "title": "احترام",
+     "description": "يطلب مُتخصّص في علم الأخلاق مساعدة \"هارفي\" في قضيّة فساد ورشوة، بينما ينشغل \"لويس\" في الوقت ذاته بأوّل قضيّة له بصفته شريكًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUJoSAT1Q60RjpTNW5SGKwe-HCp6eYipiz8cqXXqK_D0mCDZo_uB3zXsZbAoX1qFa0KPp7jOTmWXxn35RZbSsPoEndNYGPiNb-O8n1ix_9_NtqEYTG1Jmd2k.jpg?r=578",
+     "url": "https://www.netflix.com/watch/80011805",
+     "duration_sec": 2534,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 13,
+     "id": "80011806",
+     "title": "مفترق طرق",
+     "description": "يدفع \"هارفي\" \"لويس\" و \"مايك\" إلى مواجهة مشاكل الثقة بينهما، بينما تكشف ذكريات العودة إلى الماضي عن سبب التنافس بين \"هارفي\" و \"لويس\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQY3QRmpmyeOcG1T88FLJ35dc8Nu_VWcFv35ofRROD7r_QUK5NoMNI34CpIwwBxYHnTII2Le-4if3MG8Qrj1jmU4h_GpAZLnGAzTEWfIBPRLXQrlkl61n71X.jpg?r=3d2",
+     "url": "https://www.netflix.com/watch/80011806",
+     "duration_sec": 2691,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 14,
+     "id": "80011807",
+     "title": "خرج عن السكة",
+     "description": "يحاول \"هارفي\" تهدئة \"مايك\" عندما يوافق الأخير على التعامل مع ملف إنساني قد يضر بأعمال المكتب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSvJLhgnEl6TVsx8LeIOC7R7oOCRf6moN1Lk4EHEtd9W5tLHxCQNFu4XWNe3cJaEv8vNf5JE2DgZCkM23X1QJCeeO_K4JZKqBKdlaqJkiF9cgJRHSNJgBs1K.jpg?r=4ab",
+     "url": "https://www.netflix.com/watch/80011807",
+     "duration_sec": 2589,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 15,
+     "id": "80011808",
+     "title": "نية",
+     "description": "بينما يعمل \"هارفي\" و\"مايك\" بجد للحفاظ على قضية شركة \"لبرتي ريل\"، تحاول \"جيسيكا\" و \"مالون\" التكيف مع أدوارهما الجديدة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYWCx-jCTzpqEZ9l93XAZOFIm3rYrpkU8R-P0Y8lE-A9hLJWdxlAI0T2YUA2M5Uv2TcrlXvnoBh-VHt4KS49TOKVdnBK40-1YesNBIBvM0Y-MEKFJ3A2MAx-.jpg?r=085",
+     "url": "https://www.netflix.com/watch/80011808",
+     "duration_sec": 2593,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 16,
+     "id": "80011809",
+     "title": "ليس مجرد وجه جميل",
+     "description": "يعيد \"هارفي\" النظر في ماضيه أملاً في إيجاد وسيلة لإبعاد \"إريك ووديل\" و \"تشارلز فورستمان\" نهائيًا وإلى الأبد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWIY8N6-m_oVQUzKrAlrk2sv3q6bWj9KzXW7UkKGvsQHIyjAkZpcR-WlpCSr_IvPtqgW4BIiZoVsTtrGUQtQi9Ur-50NO3RuAnzrQ0uXtMFT57N3Evkl9UKS.jpg?r=d3a",
+     "url": "https://www.netflix.com/watch/80011809",
+     "duration_sec": 2733,
+     "air_date": "2025-12-31"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "id": "80011810",
+   "title": "موسم 5",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80011811",
+     "title": "إنكار",
+     "description": "يحاول \"هارفي\" التركيز وسط التقلبات وتحاول \"دونا\" التأقلم مع العمل لدى \"لويس\"، بينما يستعد \"مايك\" و \"راتشيل\" لمشاركة نبأهما السعيد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYqAJnHfowoZoL3tyuRk2uWRykIBOeEZ-jE-5rG5PQ3IrskzmQ6V6Kyx9fCgA2kOUSnxoRbpLd2JrY4pZSxsuTDi4pc6YIdMQ0_VcCv5qYEqBCuxuM9ewgcU.jpg?r=37d",
+     "url": "https://www.netflix.com/watch/80011811",
+     "duration_sec": 2557,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 2,
+     "id": "80011812",
+     "title": "تعويض",
+     "description": "يبحث \"هارفي\" عن بديل لـ \"دونا\"، ويتحدث والد \"راتشيل\" مع \"مايك\" بشأن الخطوبة، بينما ينهمك \"لويس\" في خلاف على الراتب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdchDUEfsXABcGqE6mKq-Fr7He4mthPJHA6KP7el20l1PqI4VDcKAVSgr_0Yvc3yDPl782B_1dFqtwgwH5fZHF7Pl6REPdD6PHSHTEeBJxj1IoKlgqZQhG1E.jpg?r=73d",
+     "url": "https://www.netflix.com/watch/80011812",
+     "duration_sec": 2519,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 3,
+     "id": "80011813",
+     "title": "تمنع إعادة التعبئة",
+     "description": "يستعين \"هارفي\" بـ \"تشارلز باركلي\" ليساعده في سرقه أحد عملاء \"جاك\"، بينما يفقد \"مايك\" السيطرة على قضية عندما يطلب مساعدة \"روبرت زين\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbgZSNQAVK09mCWD06MPdrlwlXOTougo-Ji3A18uMh78UubCcv-anSUSf30sNy7wzAlkct-0FnZSe79pZYFibf1lK1j2a1TMDvIOeaio6fNDMCk4QSYQ0IV8.jpg?r=269",
+     "url": "https://www.netflix.com/watch/80011813",
+     "duration_sec": 2575,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 4,
+     "id": "80011814",
+     "title": "لا يمكنني أن أفعل ذلك",
+     "description": "يوافق \"هارفي\" على القبول بـ \"إستر\"، شقيقة \"لويس\"، كعملية وينتهي الأمر بوقوعه في غرامها، بينما يتنازع \"مايك\" و \"زين\" على دعوى جماعية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbzof_EjVyqV8aHDiBTPJQ3GNrgpbvIIu6LlJifvTAhIAhjzdyZ0sqEJIQQlmGizFEHqBTl2P3yrflDbXgEzBzwRyoDy7dhUOjyM_CKFtuaf07udtlc4CqOe.jpg?r=74b",
+     "url": "https://www.netflix.com/watch/80011814",
+     "duration_sec": 2580,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 5,
+     "id": "80011815",
+     "title": "وجهًا لوجه",
+     "description": "يدّعي \"ترافيس تانر\" عدو \"هارفي\" القديم أنه قد تغيّر، لكن ستظهر الحقيقة عندما يقف كلاهما في قاعة المحكمة في قضية تخص الملكية الفكرية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZUJi1HrDGY4EpLN3TFQIm8QCEdw5siZKrICzfKtOOxZH_QhKPT0GsQAqXExlWQcd0cO9Rcrd96TIE6DT5LMFNlb7s1lWim3W37k3TazhmPYUijXO8YhBvYh.jpg?r=e4b",
+     "url": "https://www.netflix.com/watch/80011815",
+     "duration_sec": 2559,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 6,
+     "id": "80011816",
+     "title": "امتياز",
+     "description": "تُجبر قضية عسيرة \"هارفي\" على مواجهة الدكتور \"إيغارد\" على المنصة، بينما يتعامل كل من \"مايك\" و \"لويس\" مع أقدم عملاء \"هارفي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUCzYe9-FWRpln933JCOFacq9PUf5jA59kKzbo3G8RK7Bqcd9hOw5chS9Ar31L5ivv19eqnMqIFXLMIMs10QCPXdo4gBylkKSSamIlX92ohNDEBePcBz_FIl.jpg?r=f29",
+     "url": "https://www.netflix.com/watch/80011816",
+     "duration_sec": 2485,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 7,
+     "id": "80011817",
+     "title": "تحقيق الهدف",
+     "description": "يخبر \"هارفي\" طبيبه النفسي عن والدته، وتأمر \"جيسيكا\" \"مايك\" بالعمل مع \"جاك\" على مضض منه، بينما تعرف \"لويس\" حقيقة \"هارفي\" و\"إيستر\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYHTCS4QW2afA54D9PeY94d8MKsp5QZrkoKeT4jBht_K3tVHM1tlDkGlSjZBD736Ao41lQI0kim1nBYKCqB3XykJPRj7QDKtQB4KkDIUWuliFkYww1vzsaJg.jpg?r=e46",
+     "url": "https://www.netflix.com/watch/80011817",
+     "duration_sec": 2587,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 8,
+     "id": "80011818",
+     "title": "لقد أخطأت",
+     "description": "تفكر المؤسسة في معاقبة \"هارفي\" على خطئه، بينما يحاول \"مايك\" التملّص من أول عميل له كشريك صغير عازف عن المشاركة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX4FKyzhPnwg8cpJ6sMs_ck4ioMyvAbxIXw-C41JTsXVO4qSoNUsNE3ScyVK1dPF4ySvLc49mj8uCAvEtrKe_ZbcMB_jV1haVz3l346Wl0P21oPCPjsewP2G.jpg?r=c86",
+     "url": "https://www.netflix.com/watch/80011818",
+     "duration_sec": 2585,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 9,
+     "id": "80011819",
+     "title": "ضيوف غير مدعوين",
+     "description": "يكتشف \"هارفي\" و \"مايك\" مدى وضاعة \"دانييل هاردمان\" وهما يحاولان إيقاف استيلائه العدواني على عملاء \"بي إس إل\" في أعقاب رفض \"جيسيكا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTBNQKZKrfe2fCg_TLGR4duSCfdMf9fe4gHHPZ8OC3RSkg_HTqL-59qZgNtkNecmH2676YkpuySUupJFr7wBNTKzVlW1u6GhvjdUTqCVEQSF1zsCoIKxWdZg.jpg?r=46a",
+     "url": "https://www.netflix.com/watch/80011819",
+     "duration_sec": 2590,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 10,
+     "id": "80011820",
+     "title": "إيمان",
+     "description": "يكشف استرجاع بعض الذكريات أحداثًا من ماضيَي \"هارفي\" و \"مايك، بينما يحاول \"هاردمان\" ليّ ذراع المجلس من أجل إقصاء \"جيسيكا\" كشريك إداري.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVhr1ajGf4uwzL4V3Z38QjmOmAeOIrGMIXrIagQar2S3k-YqMUPq1W9hgwOvDQ8XZT4zNI1LJ-BbZ-ywK-GTKFFAclRH9Oh273RCakd-5AJ8a0GVb1DqVrf4.jpg?r=117",
+     "url": "https://www.netflix.com/watch/80011820",
+     "duration_sec": 2650,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 11,
+     "id": "80011821",
+     "title": "نكسة",
+     "description": "يستقبل \"مايك\" زائرًا مفاجئًا ويواجه سجينًا يبدو مخيفًا لكنه مألوف، ويقع \"جاك سولوف\" في مأزق، أما \"هارفي\" فيعود إلى المنزل ليجد مفاجأة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcngdYnDJYvGqs5it3KFowMso2SEd7N7vT5Yi3p5VgR5eXacI7zzOil7iLKiXeWN1Iu4ZVCQ6B5KAxDfkeHQHmFptPPVfKhJ6SX-oYhkF5MgvsJedyGpAbxZ.jpg?r=a3b",
+     "url": "https://www.netflix.com/watch/80011821",
+     "duration_sec": 2704,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 12,
+     "id": "80011822",
+     "title": "عِشْ لتقاتل",
+     "description": "يستخدم \"جيم بولسن\" كوسيلة ضغط، ويتعرض \"هارفي\" و \"جيسيكا\" لانتقاد \"أنيتا\"، ويلتمس \"مايك\" مساعدة البروفيسور \"جيرارد\"، ويتم تحديد الواشي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdJeSWhWVo7QttjvnkipU4eNth1f8qNA5qr4HRPnFt6DX1HOXAz4_U3g0g_RMcsOasKRJtwThHpNocRaWhWfQ9cEFDdqGN1wu60WTQnVb9PawRK1T2GJPBjZ.jpg?r=5ba",
+     "url": "https://www.netflix.com/watch/80011822",
+     "duration_sec": 2601,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 13,
+     "id": "80011823",
+     "title": "أرض الله الخضراء",
+     "description": "أثناء بحثها عن وسائل ضغط في حملتها الشرسة ضد المؤسسة، تُجبر \"غيبس\" \"راتشيل\" على الاختيار بين الشهادة ضد \"مايك\" أو خيانة \"جيسيكا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTQHeUeCXseCTLNdKDGgsEOkf44ydvBg2Lk99ozsiLC4oLWIh_dsK0Hi4HzMHISUkKfTmY4haQ_4Q4mGbitRpQH8LbqwelXjIJ5bYYCrfJPiy7GhnKAruBAX.jpg?r=184",
+     "url": "https://www.netflix.com/watch/80011823",
+     "duration_sec": 2548,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 14,
+     "id": "80011824",
+     "title": "دفاع عن الذات",
+     "description": "تبدأ محاكمة \"مايك\" بمفاجأة عندما تستدعي \"غيبس\" شاهد إثبات إلى المنصة. وفي تلك الأثناء، يتشاجر \"هارفي\" و \"مايك\" على تولّي القيادة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU4InxXietg0qFh1RuVAJpR_O9aj2WYoRS3zaeFkMLZa8trbHNOtPnqte6i10qVZlUS38DNR1afDgEUst2kGv4ccrFht5eCEQuERBSu12z864vBDyEtxsUMv.jpg?r=b92",
+     "url": "https://www.netflix.com/watch/80011824",
+     "duration_sec": 2572,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 15,
+     "id": "80011825",
+     "title": "دقات الساعة",
+     "description": "يعمل \"مايك\" على قضية أخرى فيما ينتظر حكمًا يحسم مصيره، بينما يفكر كل من \"لويس\" و \"هارفي\" في اتخاذ إجراء صارم قبل صدور حكم المحكمة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYfZam5xLiWOyhpKd9WKXc4HsOabVVGfbkVsXLZeyjRuJnVOQkLF2SM2JypP6yNxrsB_R-9Z71S0onbsR5Dxk3AwvfYBvM1GBuGQQk1AgD546o5lBVrOsgA6.jpg?r=1d3",
+     "url": "https://www.netflix.com/watch/80011825",
+     "duration_sec": 2600,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 16,
+     "id": "80011826",
+     "title": "متأخر جدًا",
+     "description": "بينما تبدأ ملامح مستقبل \"مايك\" القريب بالتوضّح، يضطر إلى التعامل مع العواقب الشخصية والمهنية للقرارات التي اتخذها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABY351UeWlzWxBPTGRjAY8gJeeIWzEIBmVJPI9BIgaSYPwB05Fb2GU5GZGZPYI9asic-m31uh_kWxHclswmXa33K6B3ilK1XYspu8uhynUBuQk-vvuwYUwB40.jpg?r=c17",
+     "url": "https://www.netflix.com/watch/80011826",
+     "duration_sec": 2749,
+     "air_date": "2025-12-31"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "id": "80077974",
+   "title": "موسم 6",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80078123",
+     "title": "نخب الورطة",
+     "description": "يُواجه \"مايك\" واقعه الجديد فيما يهرع بقية شركاء \"بي أس أل\" لإنقاذ المؤسسة وسط خلافات داخلية ودعوى قضائية خارجية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABffvo5hbnfykLHA9NQNc5i9BK-LPAEB3doEfJjBXsvomsIG1aBwJUlR1rHmGu8cm2vsX8FHRNwpQnv2wY88CF3rM43qLw0g2Ne8_4fUPO2wOPoriw72GIufr.jpg?r=bbb",
+     "url": "https://www.netflix.com/watch/80078123",
+     "duration_sec": 2513,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 2,
+     "id": "80078124",
+     "title": "ذمم مستحقة",
+     "description": "تواصل المؤسسة الترافع ضد الدعوى القضائية الجماعية، ويكسب \"مايك\" على مضض صداقة جديدة، بينما يقوم كل من \"هارفي\" و\"رايتشل\" بزيارة \"مايك\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcwXAsPOnMnAAU9_x8UouDj7AiQ7Ptf1XrL6U1oCv7uStz3BijpcQ9ftwoH0RdQzD65ZrcciGfMhQQYBV7lriWjfc8CYIGQY29JHRSn-2D-JVBxYyGY0vhh4.jpg?r=7f9",
+     "url": "https://www.netflix.com/watch/80078124",
+     "duration_sec": 2561,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 3,
+     "id": "80078125",
+     "title": "العودة إلى الخارطة",
+     "description": "يحاول \"مايك\" البقاء في مأمَن في \"دانبري\"، بينما تعمل \"جيسيكا\" و\"هارفي\" للحصول على عميل مُربح، ويجد \"لويس\" مستأجرًا جديدًا للمكتب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX7wUKPcL3VPWlRthzRaUC-Q9pERGg1iHQpGqvR9AD7BbNrGJSbBL1m7jPzpRs3WbSeHPLIuphkRS9b7HzHv5F9xDkXUg5RAOXFqiYuKjz5XC-e6JsInvgUR.jpg?r=dad",
+     "url": "https://www.netflix.com/watch/80078125",
+     "duration_sec": 2509,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 4,
+     "id": "80078126",
+     "title": "الوشاية",
+     "description": "يفكر \"مايك\" في قبول صفقة قد تطلق سراحه مبكرًا، ويُزعج مستأجرو المكتب الجدد \"لويس\" و\"جيسيكا\"، وتترافع \"رايتشل\" عن سجين يواجه حكم الإعدام.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABculOPcRJTIz3n6NVx9LfwzVini-hBSvqcT5fQLF8egK8mRrNTGu1Tk81oBhQZ9cVDZkIbPfl7blErUoia3hfGYd4X_FiV4tbQPuYG9-kVQ295S4l2fqRfuO.jpg?r=33a",
+     "url": "https://www.netflix.com/watch/80078126",
+     "duration_sec": 2521,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 5,
+     "id": "80078127",
+     "title": "الثقة",
+     "description": "تتصارع \"رايتشل\" و\"جيسيكا\" على قضية المحكوم عليه بالإعدام، ويحاول \"مايك\" حثّ \"كيفن\" على أن يُفضي بما يؤرقه، وينسّق \"هارفي\" خطة خطيرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABekXYPsNlrz2iTlnZE8vF4Ydm1Mg9wcHaKCRuP31JmktkwQIMdzpRmrxdJOwz1Vmh4o1m-KeZaoKw8UI9_1cMkznpt4gVetuzWgxVBJ5MI8h4ZxegBHilHh7.jpg?r=150",
+     "url": "https://www.netflix.com/watch/80078127",
+     "duration_sec": 2522,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 6,
+     "id": "80078128",
+     "title": "إسبانيا",
+     "description": "يحاول \"جوليوس\" مستشار \"مايك\" إقناعه بمواجهة الماضي، ويترافع \"هارفي\" و\"كاهيل\" ضد بعضهما في المحكمة، ويدلي \"لويس\" باعتراف إلى \"تارا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYWQpuA4tLLX7TmJb-7DXilI8E7bZhqCruAQV_4R847F2-YNCtEdhD3gZ_xRNP8RPfxiDjPa6WPZLsLA10hy2zK9qN3bocTyBKbg5B3zcivYhsVo0ZxDGT25.jpg?r=54a",
+     "url": "https://www.netflix.com/watch/80078128",
+     "duration_sec": 2574,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 7,
+     "id": "80078129",
+     "title": "زعزعة الثقة",
+     "description": "تلحظ \"رايتشل\" أن الوقت ليس في صالح قضية \"بايلي\"، ويهرع \"هارفي\" لإيجاد واشٍ وسط موظفي \"سوتر\"، بينما يستمر \"مايك\" في التأثير على \"كيفن\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRos4Fm12j0Iw_xcVmWh0bnq1FpAJqr43tBs5GWzrevkvZiiM3Ue1y6Fq85o3ETznw4GDQqz4rKZZW3KTtzt1mfsr3L5vrF4dwto4gC5XnSMvWgXBOB1ESgX.jpg?r=f86",
+     "url": "https://www.netflix.com/watch/80078129",
+     "duration_sec": 2520,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 8,
+     "id": "80078130",
+     "title": "الوقت الضائع",
+     "description": "تحاول \"جيسيكا\" و\"رايتشل\" باستماته حل قضية \"بايلي\"، ويصل \"لويس\" و\"تارا\" إلى مفترق طرق، ويركز \"هارفي\" و\"مايك\" على صفقة مع \"جيل\" و\"كيفن\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaGpo-xfOHR_pcljEbSQI9_NxGev9Mj9YeXbm3krhpd5Qn_e33tpVi1Q8IwU4ZJmE0iEhr3akUTO1nG-qkXox2SF0GWp5tr7ZZxwhPJA_NAquGx6a_bTqgaw.jpg?r=9ea",
+     "url": "https://www.netflix.com/watch/80078130",
+     "duration_sec": 2545,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 9,
+     "id": "80078131",
+     "title": "من يساعدونك",
+     "description": "يتخذ \"كاهيل\" إجراءً ضد \"جيل\" مما يُسبب المتاعب إلى \"مايك\" مُجددًا، ويواجه \"هارفي\" و\"مايك\" خيارات صعبة وخطيرة إلى حدٍ ما في قضية \"غالو\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWEnrfBz_CG6hDNTwsFC2Ty-dGKnN7o1fsonXVbThCYvgByiNgvUQVtJh7UIZWs2WA-ODoGTmvSRMF6dWr-Sah9YWvKJtX71R1Ccyyz2kq2rpaXwPbvc9GAd.jpg?r=a1c",
+     "url": "https://www.netflix.com/watch/80078131",
+     "duration_sec": 2484,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 10,
+     "id": "80078132",
+     "title": "شركة \"بيرسون، سبكتر، ليت\"",
+     "description": "تتسبب النتيجة التي انتهت إليها قضية \"سوتر\" في تهديد بقية أعمال المؤسسة، بينما يُمعن \"مايك\" و\"هارفي\" و\"جيسيكا\" النظر في خطواتهم القادمة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb7EbOsi2l4etQtyb0uYTRz4T6LW1fKMwZCRCFOGBRTPBMBiR8i1TFv6ZHg2sZOmwu0dBxwfL1KNRVlgPaDdUetElBLXuo_FE5SMoml5mkAUPaCEcDe9ish0.jpg?r=88c",
+     "url": "https://www.netflix.com/watch/80078132",
+     "duration_sec": 2636,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 11,
+     "id": "80078133",
+     "title": "لقد رحلت",
+     "description": "يأخذ \"مايك قرارًا بشأن مستقبله، ولكن قد يكون الواقع أكثر ألمًا للتعايش معه. وفي هذه الأثناء، يتحدّى \"لويس\" \"زين\"، وتقدّم \"دونا\" النصيحة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSAnw8ZIdrlRnDuVR5oie2j6yt3xrlLtyjTI5Xab9owMKR44NiCkIto8EnCtxR0V_K5cAYorCHL8oCewL_4Hvcqpj1SoNr8MD8Vzrh-Itv5b3Ur1UY5dlfkU.jpg?r=7c2",
+     "url": "https://www.netflix.com/watch/80078133",
+     "duration_sec": 2593,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 12,
+     "id": "80078134",
+     "title": "اللوحة",
+     "description": "بينما يفكر \"هارفي\" في اِلتزاماته العائلية، تصل \"مايك\" أنباء سارة طال انتظارها. وفي غضون ذلك، تتأزم المعركة على مركز الشريك الإداري.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfq3O0gVXqhXLWvcV0clD6hcgcPApy5uVNHgSXEZ-tLo4Ja8Zjy9PqWbzozkX8n4VMcD0IiFAfV-QDIKPb8gklAQXacPtwu-zFcz33b73Zuabti0KrA_obRQ.jpg?r=cbc",
+     "url": "https://www.netflix.com/watch/80078134",
+     "duration_sec": 2557,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 13,
+     "id": "80078135",
+     "title": "الأسنان والأنف والأسنان",
+     "description": "تخطط \"رايتشل\" لمستقبلها، ويتلقّى \"هارفي\" إنذارًا أخيرًا مُفاجئًا، بينما تتلقى \"دونا\" عرض عمل، ويجد \"مايك\" نفسه في موقفٍ حرج.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcNglQ0AetZY7bUMEakiqdE_pFrMga4xROiYjJ5uzzxsiL3FVkwTmbP1p4Ne9Lh98ht8YOCTxX43JRxz56GaaXVA1oUpNsyt1R_RffqNp6ZfpD1oqQXXYyt0.jpg?r=e70",
+     "url": "https://www.netflix.com/watch/80078135",
+     "duration_sec": 2630,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 14,
+     "id": "80078136",
+     "title": "الإقرار بالذنب",
+     "description": "يحارب \"لويس\" للاحتفاظ بأحد العملاء، بينما يغيّر اكتشاف طريقة تعامل \"هارفي\" مع قضية \"فيلوسيتي\"، بينما تخاطر \"دونا\" بسمعتها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXHNxf3TKlVCXRl-j9l9tcYfTwdhIgMhe2t7D4E1Io3uLtS-bb9ZfeJIySIfabM4qTsZL3_fLeiBvff7ziLHGqNzjtAbiZC1FbZuwM5HfQoQ306-5NxqZCej.jpg?r=c5b",
+     "url": "https://www.netflix.com/watch/80078136",
+     "duration_sec": 2497,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 15,
+     "id": "80078137",
+     "title": "المقايضة",
+     "description": "يشعر \"مايك\" بالاغتراب عندما تفشل إحدى الصفقات، بينما تعرض \"دونا\" فكرتها على المستثمرين، ويعرف \"لويس\" أن الحقيقة قد تكون باهظة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdgI4XT-PQtFsoAUPnnpzzekHWfXqSL3YWYHwv0tAcsbFKBiI7FeDMDb0yMklT7aeTV1abqGDqezMkMY2H9y-cWW0v29gWzja3bzCZ3lHi3m0Tt-7Lt6iHNQ.jpg?r=a83",
+     "url": "https://www.netflix.com/watch/80078137",
+     "duration_sec": 2480,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 16,
+     "id": "80078138",
+     "title": "الأهلية والمواصفات",
+     "description": "يحين موعد جلسة استماع \"مايك\" المهمة أخيرًا، وتكافح \"تارا\" و\"لويس\" لإصلاح الأمور في علاقتهما، بينما يواجه مشروع \"دونا\" التجاري عقبة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdx3fyGrniLp45z2UbYAqWWS07xhwxvocoX9u_HmV9S0eAxWvMFtepFnUQCdlhomAMGFv8Fk7tsyCK-mop1IN-YZ45_T63IanwhoV25inhQk8ALbCG2pN_Y1.jpg?r=218",
+     "url": "https://www.netflix.com/watch/80078138",
+     "duration_sec": 2651,
+     "air_date": "2025-12-31"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "id": "80084839",
+   "title": "موسم 7",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80084840",
+     "title": "استثمار المال",
+     "description": "يستهلّ \"مايك\" عودته إلى \"بيرسون سبيكتر ليت\" بالعمل على قضية مريبة مع \"هارفي\"، وتخطّط \"دونا\" لتنال السلطة، ويدخل \"لويس\" في دوامة من المشاكل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZoWEDrcT_ZGBEdnwN8tKh8s3xFyR97-ULQJmc85gnzLB0KMs8nLOjQGL3XVjNhJACt2AnAASaP0R_-BciKHWiYQdAVPbqfVMmkBhNKP_kP0icRO8XALyx4K.jpg?r=a1a",
+     "url": "https://www.netflix.com/watch/80084840",
+     "duration_sec": 2716,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 2,
+     "id": "80084841",
+     "title": "التمثال",
+     "description": "يتكبّد \"هارفي\" العناء لتعزيز نفوذه في الشركة، ويعُرّض سجلّ \"مايك\" الجنائي قضيّة عميل للخطر، ويقوم \"لويس\" بالبحث عن الذات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSMscDN0a44h4zYQrKY7wTrw2AbnKYzxCMVDCPNMtN1jRFOTdfF0bh-0rk3RAajTnc3X1d4JatWOol-uDv3aDS3BgNNg1OX3nPTnO8hHxbSJrslRBBaxr6rw.jpg?r=2ae",
+     "url": "https://www.netflix.com/watch/80084841",
+     "duration_sec": 2492,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 3,
+     "id": "80084842",
+     "title": "الكابوس الوحليّ",
+     "description": "يتصادم \"لويس\" و\"هارفي\" بخصوص شريك الشركة الجديد، وتسعى \"رايتشل\" جاهدةً لإدارة معاونيها، ويبحث \"مايك\" عن حقيقة أمر رجل تُوفّي في السجن.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWWFX7IYn4VcuAZ0Cay9m7HB3H87ady4673G_hAgXlMCyA7P_3-8sxjb_S_VHnwxpWtsSaOF9PHSla06NBvDyQaD8Nx17Z-PiIyC05Bh2WsiguUlYdlTdRg_.jpg?r=90d",
+     "url": "https://www.netflix.com/watch/80084842",
+     "duration_sec": 2514,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 4,
+     "id": "80084843",
+     "title": "فرّق تسُد",
+     "description": "يتعيّن على \"هارفي\" و\"لويس\" و\"دونا\" الاتحاد معًا حين تلاحقهم شركة أخرى لصيد محامٍ بطريقة غير قانونية، وتضغط \"رايتشل\"على \"مايك\" ليخطّط للزفاف.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXzrs3jIedpV4Bo-3nHe5br6Us-yyW3mTt3k7VJtDU3whxAaRmHAvTtMCnWhSLLK896FjzgSdFSQzu9ZRhdqdh34u0uWD9rCvzbFBCtUfirmOjs4zXnzCWLb.jpg?r=291",
+     "url": "https://www.netflix.com/watch/80084843",
+     "duration_sec": 2510,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 5,
+     "id": "80084844",
+     "title": "هيئة مساكن بروكلين",
+     "description": "يضع \"هارفي\" ثقته في \"لويس\" ليتولّى مهمّة حسّاسة، ويخلف \"مايك\" وعدًا ليحافظ على آخر، بينما تواجه \"رايتشل\" \"مايك\" بشأن إخفائه عنها سرًّا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRXQINxmow3fNsvPapoDEl_cFDiWNYQyWDyUDnqfxJ5w8i1lLe_upuDlAg3H54HCWkCtXxjsPvZOGNmMPXDIEmm4QH-RncB_7BJJh9K2MQSFpQXkEAH2J_te.jpg?r=afd",
+     "url": "https://www.netflix.com/watch/80084844",
+     "duration_sec": 2583,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 6,
+     "id": "80084845",
+     "title": "عودة المشاكل",
+     "description": "تواجه \"رايتشل\" \"مايك\" بشأن سرّه الذي يخفيه بعد مجازفتها لحمايته، بينما يتسبّب تورّط \"هارفي\" مع \"بولا\" بالمشاكل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABS_bdAVlEFq8LWmHlUAQUdALr48hxDbWo2-Lak53lIxHB9FSa_tv8XLm0wXh-ycTOhDl4NQINCHfzNW9PlcjBLGdPNRiw59tVTKzicqBSd4nJqQbv1JROyZd.jpg?r=c8c",
+     "url": "https://www.netflix.com/watch/80084845",
+     "duration_sec": 2513,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 7,
+     "id": "80084846",
+     "title": "المسؤوليّة الكاملة",
+     "description": "يضع \"مايك\" مسيرته المهنيّة على المحكّ للدفع بقضيّة السجن قُدمًا بعد أن خسر ثقة \"هارفي\". أمّا مُعالج \"لويس\" فيحثّه على المجازفة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVIg3qWhNtbFf7V_3yRYNjnfHrQlqT8h4lI76nbUD8NWekb3XRPk5t_j5qELvLX6hBroBf0m0Jtb2SgRivGeGcgVYg5FQd9PBtzaNTuR1LvdjMD_24THCCfP.jpg?r=868",
+     "url": "https://www.netflix.com/watch/80084846",
+     "duration_sec": 2581,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 8,
+     "id": "80084847",
+     "title": "100",
+     "description": "تُعرّض \"رايتشل\" عائلتها للخطر من أجل مساعدة \"مايك\" و\"هارفي\" في قضيّة السجن، وتتّخذ \"دونا\" موقفًا مع حبيب سابق لها، ويواجه \"لويس\" خيبة أمل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRNEGXy_EQCYapVrpsdDFCC2UzDkhJoJZOCpCIXkcLwHtAWWwfA-zKgcS_jfYKN3nPu85Dq0AVYxtUGiAkEMM6BJwR5WxuSeQoRd1ax1N3UNFwQzKlDosDDz.jpg?r=84b",
+     "url": "https://www.netflix.com/watch/80084847",
+     "duration_sec": 2669,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 9,
+     "id": "80084848",
+     "title": "عار عليك",
+     "description": "يقترح \"مايك\" خطوة قويّة لتعزيز العمل، ولكنّ ماضي \"هارفي\" يُعقّد الأمور. أمّا والد \"رايتشل\" فيُقدّم فرصة غير مُتوقّعة للتعاون.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdd6AukSVXCfZbbsCIe5Kzup9b5xqo6mHYuL8Sd1b53D159eqbpvgdq3u72cLYaZ-bwfeuC_VNKqWTirZGVavQaZ3_i4AxRERfjf2GvMEA4yrjHuQ8kEa9rq.jpg?r=219",
+     "url": "https://www.netflix.com/watch/80084848",
+     "duration_sec": 2568,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 10,
+     "id": "80084849",
+     "title": "دونا",
+     "description": "تصل \"دونا\" و\"هارفي\" إلى مفترق طرق في علاقتهما، وتواجه \"رايتشل\" المخاوف بشأن قرار والدها، ويُقدّم \"لويس\" يد العون إلى \"أليكس\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdcEhasy5fXah538YoO8ToSRqgKwqd1oRxqMxfLWLFxDhG8GrjX-GhttBhMx2HYe_cktmCqdEQXhji0VIZM9owoow6m9d1i_UcTAhA8qx7slTYdhBsjZazWM.jpg?r=4a7",
+     "url": "https://www.netflix.com/watch/80084849",
+     "duration_sec": 2699,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 11,
+     "id": "80084850",
+     "title": "الحقائق المرة",
+     "description": "تواجه \"دونا\" و\"هارفي\" عواقب قرارها المندفع، فيما يتصرّف \"لويس\" بشدّة لمساعدة \"جيسيكا\"، ويتّخذ \"مايك\" خطوة جريئة مع عميل جديد مهمّ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ6CxFGGmGBfzbKT8ZdPjc2UL4TvAjdNsHnT8U3exDyGMzWcV0407N9lucxBujGGAhHgatHJNuyksUqy1CsICrtW-3IljCpYU9ml3JbucdlOQAY7VqxUPiCD.jpg?r=13b",
+     "url": "https://www.netflix.com/watch/80084850",
+     "duration_sec": 2500,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 12,
+     "id": "80084851",
+     "title": "رجل مشاكس",
+     "description": "فيما يواجه \"هارفي\" معضلةً بشأن إنقاذ تراث والده، يخاطر \"مايك\" لإنقاذ أحد أصدقائه، ويواجه \"لويس\" حدثًا مؤلمًا من ماضيه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb1mwTjLyS-zVkyR4j1ZTJqFMkhiSEWz9KYHNe9jOVlrvqTia3oU2P0JIXwICDWXtba2-V-qE8-_OdVAn7rS9bb3ew6skhJ4hW0RJCPFiUqenfhf9QJSoJg2.jpg?r=607",
+     "url": "https://www.netflix.com/watch/80084851",
+     "duration_sec": 2600,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 13,
+     "id": "80084852",
+     "title": "حتمي",
+     "description": "يتصرّف \"مايك\" و\"هارفي\" بقسوة لمنع نقل وظائف المصنع إلى الخارج، بينما تضغط \"بولا\" على \"هارفي\" ليختار بين الولاء والحبّ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSXloh2_zvdIX8-rLaFEO62Agf4YuQxXxdrbWdbDhCAK1vF8W7dlPuDAgrEP-Swe0rsxkNCGXaty2CanvcfiTt9DCIn7gBVHnAelmP_GThPY1AqM06R8M4rP.jpg?r=fcd",
+     "url": "https://www.netflix.com/watch/80084852",
+     "duration_sec": 2661,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 14,
+     "id": "80084853",
+     "title": "التخلص من وسيلة منع الحمل",
+     "description": "يتولّى \"مايك\" و\"هارفي\" قضية القاضية المتّهمة زورًا، فيما يُعلن \"لويس\" الحرب على خطيب \"شيلا\"، وتتشاجر \"دونا\" مع مالك عقار الشركة المخادع.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSl-7PNPJONJ3hEyUYMP5QhfwLxrZ4xY-l9iKihjiyQpiUauT8Mm_BrUoGKqPwwSQ8Ac0FIYlu4mPA4W3NwcAycHblCJxyWAeQgIN_qUwZ0bhkwKTt0qk_fH.jpg?r=325",
+     "url": "https://www.netflix.com/watch/80084853",
+     "duration_sec": 2663,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 15,
+     "id": "80084854",
+     "title": "الحجج الواهية",
+     "description": "يتولّى \"مايك\" مسؤولية قضية دعوى جماعية ذات قيمة عاطفية قد تُنقذ مكتب الاستشارات أو تقضي عليه، في حين يسارع \"هارفي\" لصدّ تهديد مفاجئ للشركة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaSTSHeRpuy2uqEFp6juaTCYPJgyyuGCfuIN28BfMEzt8i0xrS3GfDNS8lU---bxLjb7ajys3_Gd-WR3f_kT9CHnSEZ2auWulI3huthMi30frCRqq4oRA1aZ.jpg?r=a14",
+     "url": "https://www.netflix.com/watch/80084854",
+     "duration_sec": 2578,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 16,
+     "id": "80084855",
+     "title": "وداعًا",
+     "description": "يساعد \"هارفي\" \"جيسيكا\" في \"شيكاغو\"، ويدافع \"لويس\" عن شركة \"سبيكتر ليت\"، ويقاتل \"مايك\" و\"رايتشل\" لأجل مكتب الاستشارات ويتخذان قرارًا مفاجئًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABS4YeMMKn9TCrY1ae9wICWzSBOY5Gt8x8LwvzdqGZi_t3Hkfq-TANGEah1uqIVJJ9TUqGniOo6RoYfmTXukkx51ExwI9y0TkKi5pwx6NDK1bPZYluZ9s3qgg.jpg?r=c85",
+     "url": "https://www.netflix.com/watch/80084855",
+     "duration_sec": 3354,
+     "air_date": "2025-12-31"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "id": "81006446",
+   "title": "موسم 8",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81006447",
+     "title": "المساعد الأمين",
+     "description": "يختلف \"هارفي\" و\"روبرت\" بشأن إدارة الشركة، فتندلع حرب وكلاء بين \"أليكس\" و\"سامانثا\"، فيما تتصادم \"كاترينا\" مع \"لويس\" بشأن فصل أحد الموظفين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABReRjtToHrriQpu64e1JUa10u7aaYEU78BY4j7eE_nRiaHYeWoT5TLD8KtE6wYxSct7hZHDfnG6maIylmCP3pgYXI4vkxMLJxhna_nAYqWYWw1pLWj7n6qTl.jpg?r=f6b",
+     "url": "https://www.netflix.com/watch/81006447",
+     "duration_sec": 2576,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 2,
+     "id": "81006448",
+     "title": "تسلسل النفوذ",
+     "description": "ينشأ خلاف بين \"هارفي\" و\"سامانثا\" وهما يهرعان لمساعدة أحد عملاء \"مايك\" السابقين، ويعاني \"لويس\" من مشكلة حميميّة... فما سببها؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb6X0cyg_QZ6Aw2WE3gLpx-EN-mjjDQDh6kbEJ--zLNDOX-5pX5KxORy-kiEtZMXTvhAOSbBVGqr9jQGTARMOcHDDeC46Do8-LSP_yAlwz1I7mWmNoksV7mK.jpg?r=d1f",
+     "url": "https://www.netflix.com/watch/81006448",
+     "duration_sec": 2586,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 3,
+     "id": "81006449",
+     "title": "الوعد ذاته",
+     "description": "يتصادم \"هارفي\" مع الشركاء بينما يخرج نزاع عن السيطرة، وتتعرض \"كاترينا\" لانتكاسة، فيما يكتشف \"أليكس\" أمرًا مزعجًا بشأن أحد العملاء... فما هو؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZFV0pBR9NlXYEjkwXymAmaXh3QIIh8ieOC_joUZf2SrhytKHeO-Yx5b7XTQZWJAOzdzQ-zRcx26v2Naj7pZgG-Zh15LvVzrP7VG1dA0tO_zbPB3jvCAOl_o.jpg?r=81c",
+     "url": "https://www.netflix.com/watch/81006449",
+     "duration_sec": 2501,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 4,
+     "id": "81006450",
+     "title": "الإيرادات لكل قدم مربعة",
+     "description": "يواجه \"لويس\" صعوبة في التعامل مع حادث ألمَّ به، ويبدأ \"روبرت\" في التدخل في كلّ صغيرة وكبيرة في إدارة الشركة، فيما يجد \"أليكس\" نفسه في محنة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTfc7Rkunb2Uc8nnnFKhGE_1B24g9qZOBV1YJDgDQkAVUugHXqznw7HZnE3Ax0d595dyx27a2CqoDaz9XEBm_a79-6dSKLvUN3k7NK_kva543T1HyNvh6T5N.jpg?r=2ca",
+     "url": "https://www.netflix.com/watch/81006450",
+     "duration_sec": 2522,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 5,
+     "id": "81006451",
+     "title": "غمر وحل طيب",
+     "description": "يجعل اختبار للفحولة \"لويس\" في حيرة، وترتكب \"سامانثا\" حماقة أثناء اعتنائها بابنة \"أليكس\"، وتفتح معركة حضانة جراحًا عائلية قديمة لدى \"هارفي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZNYYzg52764nnVEiOYfzDqu22kED1pum7jx23NtW---HOlu8SP_jMNISZAF-Pw_NGA1ndJrAIZxlAUd3nGWUrX5snvcAPR2T3Bl7-OSU1f30YVXooHciG3a.jpg?r=afe",
+     "url": "https://www.netflix.com/watch/81006451",
+     "duration_sec": 2530,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 6,
+     "id": "81006452",
+     "title": "القطط، الباليه، هارفي سبكتر",
+     "description": "يتمكّن \"لويس\" من إقناع \"هارفي\" بزيارة الطبيب \"ليبشيتز\" بعد مشادّة بينهما ليساعدهما على إصلاح علاقتهما، فيما يساور \"دونا\" الشكّ في \"سامانثا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXpv4LtJ7rs_fQUmtec989XLNYDL9fzbr4jE5R08nhJFIsKZfBxuikyYQluprq8PZxUlS-LIjy_pSxocCUJCJ8xIVEPu19udqa5X9mgTXp1utoVHsCpObQDo.jpg?r=c35",
+     "url": "https://www.netflix.com/watch/81006452",
+     "duration_sec": 2581,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 7,
+     "id": "81006453",
+     "title": "العنب الحامض",
+     "description": "يسعى \"أليكس\" لمساعدة \"روبرت\" على إنقاذ مصنعه الريفي، وتساعد \"سامانثا\" \"هارفي\" في قضية مشبوهة، فيما يتجادل \"لويس\" و\"شيلا\" حول معتقدات دينية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYKfX3WS0hhQKkNAZnVSyChYVCFTugoltZAI4X-ouZ28mEwEdwXn2SKN6obrGG1_eNEwvrm2TWxD6KuTrMpmgg3qhdGNKetnOceljwHmi5uY4ca2r0v8FBVA.jpg?r=de5",
+     "url": "https://www.netflix.com/watch/81006453",
+     "duration_sec": 2546,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 8,
+     "id": "81006454",
+     "title": "كورال غيبلز",
+     "description": "تحاول \"سامانثا\" لفت الانتباه، فتدخل معركة يصعُب أن تنتصر فيها، فيما يتحدى \"لويس\" متنمّرًا منذ الثانوية، وترتكب \"غريتشن\" خطأ يضعها على المحك.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbBjPnXZU8DUQHpIrmN15pv_pmFIS38V2Gt5bZKZrIYn06cD3aWic2MF6XJopEOhnvANzkiHBleVdOlDJ0XRcWzCOJOMw8L0__S-Pa1fxg1NzTjDlbNtAxOH.jpg?r=909",
+     "url": "https://www.netflix.com/watch/81006454",
+     "duration_sec": 2706,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 9,
+     "id": "81006455",
+     "title": "التماس للتأجيل",
+     "description": "تشتعل جذوة التناحر بين \"أليكس\" و\"سامانثا\" بعد أن طال خمودها فيما هما يستعدّان لمناطحة بعضهما في المحكمة ممثّلين عميلين متنازعين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVOX-H5qfRYFWKbW9iy2YMwg7iCMFYIDew3VhuizEOjQa32xeTaKFxex7rBPeZ7ZfvRUPBlWJajE7Gdgl5sQ6JWCVF6ggdAx4ngH_pEj5oTyzOiai9S28Ck9.jpg?r=daa",
+     "url": "https://www.netflix.com/watch/81006455",
+     "duration_sec": 2589,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 10,
+     "id": "81006456",
+     "title": "الشريك الإداري",
+     "description": "تندلع حرب بين \"أليكس\" و\"سامانثا\" داخل المحكمة وخارجها للفوز بمنصب الشريك القادم للشركة، ولكن عداوتهما تُنذر بانهيار شركة \"زين سبكتر ليت\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc2JzJYEC8TTehZUAuzRcpEVSowtY0Z7da8H0iRfUpKfP07uZKDSXHnA7LC5uLDKz5QB2KaTpJy_8yC8qTSXRKxS2l2uP3PTmhklOkTE7zwsB8Om2q3SGDtO.jpg?r=a71",
+     "url": "https://www.netflix.com/watch/81006456",
+     "duration_sec": 2713,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 11,
+     "id": "81006457",
+     "title": "روكي 8",
+     "description": "ينشغل \"لويس\" بدور جديد، لكن سرعان ما يجد نفسه مغمورًا بعدّة مهام، ويدافع \"هارفي\" و\"روبرت\" عن متعهد مباريات ملاكمة متهم بالتلاعب بنتيجة قتال.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYm5UAJc2oeckUSoa0Mj27k_A8CmpKvf8whFVrD32agWAETWpIO-MJp8rZbiK1QzUoFGiqw03jiF6aKGhturDyIFbRgDE9zpwmKGG6KUrmRVNEIoJJOjONCF.jpg?r=e0d",
+     "url": "https://www.netflix.com/watch/81006457",
+     "duration_sec": 2601,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 12,
+     "id": "81006458",
+     "title": "صيد الحيتان",
+     "description": "ينافس \"لويس\" \"هارفي\" في حفل بوكر خيري للفوز بالتعاقد مع عميل جديد مهمّ، وتلعب الفيرمونات دورًا حين تتولى \"كاترينا\" و\"برايان\" قضية شركة عطور.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUoY-Wp_mLuGwNLdNRxAcvjhd9Al7n8YvT1j2BIGkwZKPYGjscWM0aRSj1mqHqrYib0eVRt0zJTBAemCW5uEAAu2GSZMvhbnFG5VUZRgr58yAxAgYlexCvJJ.jpg?r=f2a",
+     "url": "https://www.netflix.com/watch/81006458",
+     "duration_sec": 2593,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 13,
+     "id": "81006459",
+     "title": "الصالح العام",
+     "description": "يلجأ \"هارفي\" لأساليب لي الأذرع كي يطيح بمبتزّ، وتدافع \"سامانثا\" عن أمّها بالتبني، وتصطدم \"كاترينا\" و\"برايان\" بشأن مستقبلهما في الشركة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABd0bObLq0BnpTGWx0MaLs8CSUj7imxtajvqfzRiYeBsBgYwjtEWZLETQPVN_cJUSD1VyKh2wyQBOO223v1v-DWUpwQPXOP7uoMVvbIS3Mf2ZhjoTp3ZSahJP.jpg?r=582",
+     "url": "https://www.netflix.com/watch/81006459",
+     "duration_sec": 2505,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 14,
+     "id": "81006460",
+     "title": "متشابهان",
+     "description": "يوقظ زوج حزين ضمير \"أليكس\"، فيما يذهب \"لويس\" لمساعدة طبيبه النفسي، وتتسبّب تعاملات مشبوهة في صدام عنيف بين \"سامانثا\" و\"سكوتي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRN1YShhTe4_mRDS6LptmZR-n91vadhCd-_kejQGaqA8gReIsHpax6is0q6F7lfk2U4OLqRiW9Q9pxyMoh-1z-kxbTHjL6AvRAQ-3kH3SStO5uCzXuJzvZ13.jpg?r=8f4",
+     "url": "https://www.netflix.com/watch/81006460",
+     "duration_sec": 2630,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 15,
+     "id": "81006461",
+     "title": "وسيلة لترهيب الخصم",
+     "description": "تسبب رومانسية \"دونا\" مشاكل لـ\"هارفي\" و\"أليكس\"، ويتعرّض \"لويس\" للخطر في سعيه للعدالة دافعًا بـ\"سامانثا\" لأقصى الحدود، ويتّخذ \"بريان\" موقفًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXVXb0AON3TV0BUA8pH2roO3Pc4ZDsGSBfn9PzDW2Elri3P0nJj9ZEekleVD4u1YObjo9y47ysvLDp0GHy8cbSR-fgLVct1cTO-j1ZXRvDqmKnd5bklgOzwG.jpg?r=d31",
+     "url": "https://www.netflix.com/watch/81006461",
+     "duration_sec": 2587,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 16,
+     "id": "81006462",
+     "title": "هارفي",
+     "description": "تضع خيانة للأمانة ودعوًى مرفوعة ضدّ الشركة حياة \"هارفي\" المهنية على المحكّ، ويدفع موقف عصيب \"سامانثا\" و\"روبرت\" للبحث عن طرق لتحقيق العدالة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ1sj8v5QWPDcuW8wtMvGrrVcOWhFad9WIWkLR2MHxqTmAGf78-zEvUIzxsIc5JHgGwLgR14SLZAffqSrMBiopjJgs1BQpRFeP4da_770MaodEWQlenXVfSz.jpg?r=890",
+     "url": "https://www.netflix.com/watch/81006462",
+     "duration_sec": 2731,
+     "air_date": "2025-12-31"
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "id": "81143872",
+   "title": "موسم 9",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81143875",
+     "title": "لقد تغيّر كلّ شيء",
+     "description": "تفقد الشركة عملاءها بالجملة، فيلجأ موظّفوها إلى أسلوب هجومي لإنقاذ سمعتها، فيما تدخل علاقة \"هارفي\" و\"دونا\" نفقًا مجهولًا… تُرى ما مصيرها؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcpasFTnf37QCDB60ZUF5ieIEmYDOMZVJDbyBT6EbTIi-kNZ20wQDExCoEpxeptW-EelDl_iRuivj5l7KgOhFZ1FzCNdCV6BkWgssoAroItFzTSLS36XQhB1.jpg?r=09b",
+     "url": "https://www.netflix.com/watch/81143875",
+     "duration_sec": 2675,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 2,
+     "id": "81143876",
+     "title": "مشرفة قضائية خاصّة",
+     "description": "تخضع الشركة لإشراف صارم جديد، وتدعم \"سامانثا\" صديقًا قديمًا مضطربًا، بينما يحاول \"أليكس\" إقناع \"لويس\" بأن يأخذ قسطًا من الراحة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc_V8-XlfMnTi9jj9tIHHDSCCU6iapxrqP_lc1J_QOV_N28ZGDYY5lvZfBW4t12tLG0WtaflJBH2y866texeFsVThR0geUrUVRD9Ifz9u4mo3phWJhFfr4DS.jpg?r=fd2",
+     "url": "https://www.netflix.com/watch/81143876",
+     "duration_sec": 2607,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 3,
+     "id": "81143877",
+     "title": "طواحين الهواء",
+     "description": "يصعب على \"لويس\" التكيّف مع منصبه الجديد، ويحاول \"هارفي\" الاستفادة من عميل ما لوضع حدّ لتحكّم \"فاي\"، وتشتبك \"كاترينا\" مع محامية مساعدة طامحة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcY1QPbyfsjp4Pyy0IgHE4K-ixcPG4KIFxhciyXW1pSg9nJToeW7dsxeGdugUyqmUVCZes4_M8DWsLwEvW7x8WRe8JAm-r9UBZVvg1cjYk1qT2akBzCRTafl.jpg?r=d0f",
+     "url": "https://www.netflix.com/watch/81143877",
+     "duration_sec": 2608,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 4,
+     "id": "81143878",
+     "title": "القاهرة",
+     "description": "يصبح \"أليكس\" عُرضة للابتزاز بسبب خطأ قديم ارتكبه، وتتعارض علاقة \"دونا\" و\"هارفي\" مع رغبة والدها… ولا تروق لـ\"فاي\" أيضًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABesu3-F3aX8u30FbCXC6H23VmIRp1lrMVTBcttfLLhY6CnYnL1tzRriJ6hsFehTDTWcR0Oty035sobBCYJykUHRIBxDXFpSVvzyeqVx12PyRQ1I6a1fa9Vlg.jpg?r=282",
+     "url": "https://www.netflix.com/watch/81143878",
+     "duration_sec": 2554,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 5,
+     "id": "81143879",
+     "title": "إن كان الحذاء مناسبًا",
+     "description": "يعود \"مايك روس\" ليخوض معركة مع \"هارفي\"، وتصارع \"كاترينا\" مشاعرها طويلة الأمد تجاه \"برايان\"، بينما تمرّ علاقة \"لويس\" و\"شيلا\" بفترة عصيبة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVdw8nlr1NT4Qyl9VQ5aRIhVgLP6on6-Dc3wF4G5rQX6_x4yFsO0NPDLO9HhYeksEQy94DF0V8pGelRro0REFJN1ip1aZfzF-fJgVLxMIoG5cQCubl1Cbkgc.jpg?r=58b",
+     "url": "https://www.netflix.com/watch/81143879",
+     "duration_sec": 2609,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 6,
+     "id": "81143880",
+     "title": "مهما تطلّب الأمر",
+     "description": "يستعدّ الشركاء لمعركة يستخدمون فيها أساليب ملتوية في أعقاب اتخاذ \"فاي\" لقرار مزعج، وتلجأ \"سامانثا\" إلى \"روبرت\" طلبًا للمشورة، ويشكل حضور \"برايان\" مفاجأة لـ\"كاترينا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbwySDl-nSEs8M7XfzETwJ3dre6PyN03u7XpYLyWd002hBsDYQ0DRRrw8kB0zXDT1rfZldWeQanTk2SkXp-fIP0rpiSdGKFE523g4duyKBvzTYcxQoPVZqxB.jpg?r=d65",
+     "url": "https://www.netflix.com/watch/81143880",
+     "duration_sec": 2562,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 7,
+     "id": "81143881",
+     "title": "طريق المناظر الخلابة",
+     "description": "تسترجع \"سامانثا\" ذكريات مؤلمة خلال رحلتها مع \"هارفي\" للقاء والدها، وتؤدّي دعابة هزلية إلى وقوع \"لويس\" في مأزق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXi-MF7_bQu6pS4zqbqRyZPFXkHrOnc9heYUPtzBCWMPprVtrfe12L9UdkSPHL6Tsr2_A-kw01s0M3mQ77W8OkJ9QWU5K-ZUMEmtqwViv0XeOZTNaqUrGZ6r.jpg?r=5ed",
+     "url": "https://www.netflix.com/watch/81143881",
+     "duration_sec": 2607,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 8,
+     "id": "81143882",
+     "title": "معضلة السجناء",
+     "description": "يساعد \"لويس\" أخته في منع اندماج الشركة، وتكشف له في المقابل سرًا كانت تتكتم عليه. ويواجه \"هارفي\" ثأرًا يضع حياته المهنية على المحك.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbiRIRj6XC7YIsHrnfZkT42d7btKanOiHnuLvumEAF-YIeUDmveY5_F6dXhFGHcfEs5-HG41R77PprAJWUjCN-FXMqJASP6aLhJgwpv07mZuhI8plBD9DR7j.jpg?r=1e3",
+     "url": "https://www.netflix.com/watch/81143882",
+     "duration_sec": 2610,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 9,
+     "id": "81143883",
+     "title": "حالة من الغضب",
+     "description": "بعد أن يُكشف الستار عن خطّة مدبّرة للإطاحة بـ\"فاي\"، تنتقم وتقود \"هارفي\" و\"لويس\" إلى معركة قضائية شرسة ضدّ \"سامانثا\" و\"مايك\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVeAtxGpLhfDNL-gKVi1IG6MJ-W-TEii-BQ0grvENhfjXUKBL07ZPWSIzVlsf7Bj7pjyRUgcq8RwEKfsC_oXGEuE6uPjq1wj4ghrV8Ay4OYI2OwgqEzc9JIl.jpg?r=31f",
+     "url": "https://www.netflix.com/watch/81143883",
+     "duration_sec": 2772,
+     "air_date": "2025-12-31"
+    },
+    {
+     "number": 10,
+     "id": "81143884",
+     "title": "خدعة أخيرة",
+     "description": "يتّفق \"هارفي\" والفريق على تنفيذ مخطّط يائس قد ينقذ الشركة أو يطيح بها دون رجعة، فيما تأخذ مناسبة سعيدة منعطفات غير متوقّعة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbM53Hcq7mId4kDLZ3eky-olCjO4gzsRIg9I0zAEFSG90BNmXVd48S3NzaUx9MIDo4OK2EwDzHzuf052YCmL6cm4FpNiRRwK0NG9xYx_prndJJvvhDQsqJ6f.jpg?r=6cd",
+     "url": "https://www.netflix.com/watch/81143884",
+     "duration_sec": 2876,
+     "air_date": "2025-12-31"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "غابرييل ماخت"
+  },
+  {
+   "name": "باتريك جاي ادمز"
+  },
+  {
+   "name": "سارة رافيرتي"
+  },
+  {
+   "name": "ريك هوفمان"
+  },
+  {
+   "name": "ميغان ماركل"
+  },
+  {
+   "name": "جينا توريس"
+  },
+  {
+   "name": "أماندا شال"
+  },
+  {
+   "name": "وينديل بيرس"
+  },
+  {
+   "name": "ألوما رايت"
+  },
+  {
+   "name": "كاثرين هيغل"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:37:22+00:00"
 }

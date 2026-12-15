@@ -1,27 +1,115 @@
 {
-  "platform": "NF",
-  "id": "81698994",
-  "url": "https://www.netflix.com/sa/title/81698994",
-  "type": "series",
-  "title": {
-    "ar": "عمالقة العقارات: نيويورك",
-    "en": "Selling The City"
-  },
-  "description": {
-    "ar": "يسعى فريق من وكلاء العقارات البارعين والمتأنقين في \"نيويورك\" لإبرام صفقات بملايين الدولارات، ويشعلون خلال عملهم أجواءً درامية في هذا المسلسل الواقعي المثير.",
-    "en": "A team of stylishly savvy New York real estate agents hustle to seal multimillion-dollar deals while stirring up drama in this soapy reality series."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABULzdIW03ycXbxiKMX4_h3uJi1Qns0UgyuOMHZ4CEl_E8LJBUJYYfdzZiAWHoncOxqfY1xvguaXdjzbmSNCy3UGEJVcWPy_cik2M-FLa2GeC7LuhZkxJ8aWKk8k69OldUIx27A.jpg?r=07f",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABeDIBT0iJq9-QKQSqGEPxa2OTYOhGZOhmu8Q3Sht73n0rv_-EJ6ZakJsyJQq4ovYjxHyUmHIoe8PNSCrgo7FSLCtJK_u1ZtPSgeh.jpg?r=36c",
-  "year": 2025,
-  "genres": [
-    "برامج تلفزيون الواقع"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:51:20+00:00"
+ "platform": "NF",
+ "id": "81698994",
+ "url": "https://www.netflix.com/sa/title/81698994",
+ "type": "series",
+ "title": {
+  "ar": "عمالقة العقارات: نيويورك",
+  "en": "Selling The City"
+ },
+ "description": {
+  "ar": "يسعى فريق من وكلاء العقارات البارعين والمتأنقين في \"نيويورك\" لإبرام صفقات بملايين الدولارات، ويشعلون خلال عملهم أجواءً درامية في هذا المسلسل الواقعي المثير.",
+  "en": "A team of stylishly savvy New York real estate agents hustle to seal multimillion-dollar deals while stirring up drama in this soapy reality series."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABULzdIW03ycXbxiKMX4_h3uJi1Qns0UgyuOMHZ4CEl_E8LJBUJYYfdzZiAWHoncOxqfY1xvguaXdjzbmSNCy3UGEJVcWPy_cik2M-FLa2GeC7LuhZkxJ8aWKk8k69OldUIx27A.jpg?r=07f",
+ "backdrop": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABeDIBT0iJq9-QKQSqGEPxa2OTYOhGZOhmu8Q3Sht73n0rv_-EJ6ZakJsyJQq4ovYjxHyUmHIoe8PNSCrgo7FSLCtJK_u1ZtPSgeh.jpg?r=36c",
+ "year": 2025,
+ "genres": [
+  "برامج تلفزيون الواقع"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 8,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81698995",
+   "title": "عمالقة العقارات: نيويورك",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81771893",
+     "title": "العمل من أجل شراء حقيبة بيركن",
+     "description": "تتحول مأدبة غداء عمل راقية إلى منعطف مُحرج حين تتصاعد التوترات بين \"إليونورا\" و\"جايد\". وعند العودة إلى المكتب، يتساءل السماسرة الآخرون عن سبب عدم دعوتهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQ6HWw9myMm1BJ37OFTvy8aQz1LL5jT8peGUCi2wojRXBee_6kZL-s87Y__W7auQ4wnGcbEnQGTzqkzQBmtj978wJiQAf-JC9arZSVyu8PaQ547aywFA1Hw4.jpg?r=8c4",
+     "url": "https://www.netflix.com/watch/81771893",
+     "duration_sec": 2389,
+     "air_date": "2025-01-03"
+    },
+    {
+     "number": 2,
+     "id": "81771894",
+     "title": "مشاكل في تريبيكا",
+     "description": "تختلف \"إليونورا\" و\"جايد\" حول كيفية التعامل مع العرض، ويوجّه \"ستيف\" انتقادات شديدة إلى \"جاستن\" أثناء جولة في شقة فاخرة بقيمة 65 مليون دولار، وتكشف \"تايلور\" عن أمر مؤثر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSdEQvl-X5T1WnkZWdz9Inj8oyfsnEOMBJ9T_kQAqjaA0qKewtOM572LLcek1J9osSJURz3TbjsHErkLrX2mEjsOEltLaVeeyBRcPj5Gud2YkkQ2emAvwO-l.jpg?r=1f7",
+     "url": "https://www.netflix.com/watch/81771894",
+     "duration_sec": 2148,
+     "air_date": "2025-01-03"
+    },
+    {
+     "number": 3,
+     "id": "81771895",
+     "title": "ليست مدينة الملائكة...",
+     "description": "تتلقى \"إليونورا\" نصيحة بعدم التعامل مع أعضاء فريقها كعائلة. وبعد أن يشارك \"جاستن\" أخبارًا مزعجة، تجد \"تايلور\" نفسها في موقف صعب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXfVsYjYSq2wuRSm5OIFGRSWlSc7uUCIWK_5MSnxaGbiQt9umCpkknkbbBcF4Z-_MEG9kuaxPwA2hoJdjLFwv1BOSGQ6U8OLZuu1gfNFHHI0skt57s0Z3W84.jpg?r=aac",
+     "url": "https://www.netflix.com/watch/81771895",
+     "duration_sec": 1988,
+     "air_date": "2025-01-03"
+    },
+    {
+     "number": 4,
+     "id": "81771896",
+     "title": "مهاجمة الفريق",
+     "description": "تشعر \"آبي\" بأنها خارج دائرة الاتفاق والاهتمام مع \"جوردن\" وتتّخذ موقفًا معاديًا بسبب معاملتها كفتاة مبتدئة، وتكتشف \"إليونورا\" الشائعات وتدعو إلى اجتماع.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABemuDRDFHHd3QagdJABJu8AHKrLFcdRtFCi7K0vTOeqgJVLoLGR8LwKXb3crdsSckRt7SpUJDphSdamwRxBO_dAV0W0-5W7dgWks31G-OEcaqMByfqSv6JHq.jpg?r=e4b",
+     "url": "https://www.netflix.com/watch/81771896",
+     "duration_sec": 2072,
+     "air_date": "2025-01-03"
+    },
+    {
+     "number": 5,
+     "id": "81771897",
+     "title": "أزمة في حي دامبو",
+     "description": "تندلع حرب على النفوذ حول عميل مشهور، الأمر الذي يتسبب في نشوب خلافات في المكتب. وتخوض \"إليونورا\" مواجهة مع \"جايد\" تنتهي بالبكاء.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfTWTOt6KpOytVy31KlwCP7ld9yQdov06j_j3lblp-RF2eiv1tJespCtOLR7BSRPoDhV8ImKPRgMSctOnjbpNU5HH4deJuSGx7yKNnKZOZ6J5i5aVvEMAnyI.jpg?r=4c7",
+     "url": "https://www.netflix.com/watch/81771897",
+     "duration_sec": 1786,
+     "air_date": "2025-01-03"
+    },
+    {
+     "number": 6,
+     "id": "81771898",
+     "title": "زواج المصلحة",
+     "description": "تكتشف \"إليونورا\" أنّ إحدى وكيلاتها تصرّفت بشكل غير لائق، بينما تبثّ \"آبي\" شكواها، وتعيد \"تايلور\" وزوجها النظر في سؤال يغيّر حياتهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRfw8PFuORn4uIdYQoMchUwLz1_CovANVwnLtSNJN8oF0Nbb6uB5NMelUALFJvTm-Tv6KLcdvHKHds_7HuK797yA3PWilLXEPyGVOse8TEePC3XRYGAC3CW0.jpg?r=3b3",
+     "url": "https://www.netflix.com/watch/81771898",
+     "duration_sec": 1982,
+     "air_date": "2025-01-03"
+    },
+    {
+     "number": 7,
+     "id": "81771899",
+     "title": "نيويورك وإلا فلا!",
+     "description": "في حفل عيد ميلادها، لا تستهوي مزحة \"جيزيل\" زميلها في العمل، فيما تعيد \"جوردن\" تقييم حياتها العاطفية وتواجه \"جايد\" صعوبة للتعامل مع خيارات عميلة أخرى.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWjy_hiMsHiMWiF5L37697DCZvYkwvfrU5rGsf8eN5pSZ_RzADH1fHPGTcoaN5IcJcZ8Cp0areKOs8oVFP9CgcoJmcND0q6ZAkbDjkJ8ixdHXUZSAGYz2n3M.jpg?r=242",
+     "url": "https://www.netflix.com/watch/81771899",
+     "duration_sec": 2429,
+     "air_date": "2025-01-03"
+    },
+    {
+     "number": 8,
+     "id": "81771900",
+     "title": "العرض الأفضل والنهائي",
+     "description": "تكشف \"آبي\" عن شائعات فاضحة أثناء احتساء الشراب مع \"جيزيل\". فيما تقوم \"تايلور\" و\"إليونورا\" بتصفية الأجواء فيما بينهما. وتنتهي مناسبة خاصّة على نحو سيئ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABd0BlDFnfcbtaoTiUNNl8gUh3hOjitFmemWCNmLxru7RVnPzbMi03z82jaXIeannhZGmnpZLrD47IQEeU0MeSnREAJmr6SNUg4_JKzHYSgLP1aiJ09MJjOlQ.jpg?r=a01",
+     "url": "https://www.netflix.com/watch/81771900",
+     "duration_sec": 2643,
+     "air_date": "2025-01-03"
+    }
+   ]
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:21:01+00:00"
 }

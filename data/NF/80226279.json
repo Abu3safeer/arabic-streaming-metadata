@@ -1,27 +1,125 @@
 {
-  "platform": "NF",
-  "id": "80226279",
-  "url": "https://www.netflix.com/sa/title/80226279",
-  "type": "series",
-  "title": {
-    "ar": "Becoming Champions",
-    "en": "Becoming Champions"
-  },
-  "description": {
-    "ar": "تُلقي هذه السلسلة نظرة على القصص التي تقف وراء الرياضيين والدول التي حازت على لقب بطولة العالم.",
-    "en": "This series looks at the stories behind the athletes and countries that have achieved World Cup champion status."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSW8uuLM9yqK0m6VAgB8_kPrqQMlqwVow9JUZQDFMY3p_itdB5XmdpTFvuDCqX8rMa-bq-d2vEPH1xx_2Nm2d2zoaKq03E141iPA.jpg?r=74e",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUcKhBtdSi4O2dTpWRsxoHEZwn1LGwshrVAuB2VIraU8yHQ1VwYlBBsL-xfR5LM4pjTAZi2_DoHtAehwxpzQzZ2F0tErmmEHbOS9.jpg?r=4d9",
-  "year": 2018,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:53:53+00:00"
+ "platform": "NF",
+ "id": "80226279",
+ "url": "https://www.netflix.com/sa/title/80226279",
+ "type": "series",
+ "title": {
+  "ar": "Becoming Champions",
+  "en": "Becoming Champions"
+ },
+ "description": {
+  "ar": "تُلقي هذه السلسلة نظرة على القصص التي تقف وراء الرياضيين والدول التي حازت على لقب بطولة العالم.",
+  "en": "This series looks at the stories behind the athletes and countries that have achieved World Cup champion status."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSW8uuLM9yqK0m6VAgB8_kPrqQMlqwVow9JUZQDFMY3p_itdB5XmdpTFvuDCqX8rMa-bq-d2vEPH1xx_2Nm2d2zoaKq03E141iPA.jpg?r=74e",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUcKhBtdSi4O2dTpWRsxoHEZwn1LGwshrVAuB2VIraU8yHQ1VwYlBBsL-xfR5LM4pjTAZi2_DoHtAehwxpzQzZ2F0tErmmEHbOS9.jpg?r=4d9",
+ "year": 2018,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 9,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81003438",
+   "title": "Becoming Champions",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81003439",
+     "title": "الأوروغواي: قصة \"داوود\" وذبحه لـ\"جليات\"",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbXIyk6LxzlC4hNGIFRbmSwB3QKcBlt2frrzWHJRzX7zBzV0fj__LYroyaYAIkVDL75ZtGzlNmpKefw7_HKuHp9ZsDfgOOw_Hyh6okr-LCiF5_EZMEDcWCqu.jpg?r=716",
+     "url": "https://www.netflix.com/watch/81003439",
+     "duration_sec": 3037,
+     "air_date": "2018-07-31"
+    },
+    {
+     "number": 2,
+     "id": "81003440",
+     "title": "إيطاليا: رغم كلّ التحدّيات",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWsIXD1Qbf0WrBpDwbY_-DtCiHAS4Axgxhw9CIkwQYq-RqKVnnzi_RkxPsyVIG_a8x7iTtoR5k7Vk2tnPn4cFIKU-I1bcMrhclubRyO5BVmBA5iq6QQoLNzS.jpg?r=1dc",
+     "url": "https://www.netflix.com/watch/81003440",
+     "duration_sec": 2638,
+     "air_date": "2018-07-31"
+    },
+    {
+     "number": 3,
+     "id": "81003441",
+     "title": "ألمانيا: عودة العنقاء",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQTXqBKXTtzOdbYLskawpZWWzeH-CVPjLUKCPoZHUqGnkzIlRx6jOmGm9QbnsasPPiKMePCAo9eq0_L_nBrxObZg4NHI5q_zBRrpHnoNeHWWtZYd_6fG9Kl2.jpg?r=39e",
+     "url": "https://www.netflix.com/watch/81003441",
+     "duration_sec": 3247,
+     "air_date": "2018-07-31"
+    },
+    {
+     "number": 4,
+     "id": "81003442",
+     "title": "البرازيل: ملوك كرة القدم",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaqtU39qU0AoX0302Ru_Ka54kve1FJ2-5pyrG2_u0D0QVvnSe78xHoDuRT5pS9uQj_wTynxsXGEAJXynqvWkAmRF7Ao1QIYcWnzP9jZLDVI2WNDZ1kGCB3w_.jpg?r=a20",
+     "url": "https://www.netflix.com/watch/81003442",
+     "duration_sec": 2992,
+     "air_date": "2018-07-31"
+    },
+    {
+     "number": 5,
+     "id": "81003443",
+     "title": "إنجلترا: هل الفوز لمرّة واحدة فقط؟",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWqImTdD7spKxT4o7-GT_lwywnGdc72DFhvw4Ypr64I9xrEh6fMtQ0ku2Ocf2ceYbPimxHaLwGOTv9DNgy-cDhMSjtF6Uq2d_HVx9QbWz1Qp3l_zVGvATCgo.jpg?r=508",
+     "url": "https://www.netflix.com/watch/81003443",
+     "duration_sec": 2755,
+     "air_date": "2018-07-31"
+    },
+    {
+     "number": 6,
+     "id": "81003444",
+     "title": "الأرجنتين: هدف اليد الإلهية",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU0k-AK6MwJ8-gg_Yv_DVA9MTlpmFlBuJRd5rHqXwF6-V_byZJEkX4GLWEqDq3w_lyoBHct6ShCPClq2KVyWIIf95dwK2VphYVBrsA-JGfx8eAgqh9CCSPz7.jpg?r=50c",
+     "url": "https://www.netflix.com/watch/81003444",
+     "duration_sec": 3747,
+     "air_date": "2018-07-31"
+    },
+    {
+     "number": 7,
+     "id": "81003445",
+     "title": "فرنسا: موعد مع التاريخ",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU6BnOqQYo4wR0VuWFO1ljlcNS3eOfyYMERYj5eZ8Cc5f8Jhckxp7i1eY5Jrc8_mMrhfDa5PnHXPx3MOysL02j_kr5312uMY21sWnpmO2AgZa73LEZzDvaaB.jpg?r=541",
+     "url": "https://www.netflix.com/watch/81003445",
+     "duration_sec": 2497,
+     "air_date": "2018-07-31"
+    },
+    {
+     "number": 8,
+     "id": "81003446",
+     "title": "إسبانيا: التحوّل الجذريّ",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbVKucvVBLE8yQdbdEMrrHjHdiqdnSBik6btoU729P2Op_LeWz-1ynmsT9_Nsd6mkLVdjmYoAzpNFtjCb6BWz9E7GZ1sRTOAvanM4_wRBVPZkLksUMLZUNkH.jpg?r=dcb",
+     "url": "https://www.netflix.com/watch/81003446",
+     "duration_sec": 2920,
+     "air_date": "2018-07-31"
+    },
+    {
+     "number": 9,
+     "id": "81003447",
+     "title": "آراء المحلّلين",
+     "description": "",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQZezYiWQCMamltfLeO15Vs43nPIZxLcWvo33Dd4Z43evL5BAnEX6PE09PPsWLuH_4Y6fDLboYVBFKQqGwImiNnagSpfNZrRhI92BwM9KbKKgnPmOC80wtvB.jpg?r=3ce",
+     "url": "https://www.netflix.com/watch/81003447",
+     "duration_sec": 3810,
+     "air_date": "2018-07-31"
+    }
+   ]
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:34:12+00:00"
 }

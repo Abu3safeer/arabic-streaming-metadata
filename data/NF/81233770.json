@@ -1,58 +1,266 @@
 {
-  "platform": "NF",
-  "id": "81233770",
-  "url": "https://www.netflix.com/sa/title/81233770",
-  "type": "series",
-  "title": {
-    "ar": "عوالم متحدة",
-    "en": "Reunited Worlds"
-  },
-  "description": {
-    "ar": "بعد مضي اثني عشر عامًا على موته، يعود طالب في المدرسة الثانوية بشكل مفاجئ إلى حياة عائلته وأصدقائه الذين لا يزالون محزونين على فراقه.",
-    "en": "Twelve years after his death, a high school senior makes a shocking return to the lives of his broken family and friends."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdJJseSdVJuOPpYZHSvsa8aSREz6knfdxhyib9TolrC7pqMgnQ6flQO0FCpP0sZaEJY2DvybCUy_TGzWc7vbzLKbmRKbP41qUsS2.jpg?r=092",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdpGl_5Quzkc2D4OuVTvabRnXHCPaV35E-vTsVXZM7aF6J1l0Y-2lALob8L5kpo6mEv4QT58eXerz2W75hdzc04HXheY-NLtZr4S.jpg?r=ce1",
-  "year": 2017,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "81233770",
+ "url": "https://www.netflix.com/sa/title/81233770",
+ "type": "series",
+ "title": {
+  "ar": "عوالم متحدة",
+  "en": "Reunited Worlds"
+ },
+ "description": {
+  "ar": "بعد مضي اثني عشر عامًا على موته، يعود طالب في المدرسة الثانوية بشكل مفاجئ إلى حياة عائلته وأصدقائه الذين لا يزالون محزونين على فراقه.",
+  "en": "Twelve years after his death, a high school senior makes a shocking return to the lives of his broken family and friends."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdJJseSdVJuOPpYZHSvsa8aSREz6knfdxhyib9TolrC7pqMgnQ6flQO0FCpP0sZaEJY2DvybCUy_TGzWc7vbzLKbmRKbP41qUsS2.jpg?r=092",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdpGl_5Quzkc2D4OuVTvabRnXHCPaV35E-vTsVXZM7aF6J1l0Y-2lALob8L5kpo6mEv4QT58eXerz2W75hdzc04HXheY-NLtZr4S.jpg?r=ce1",
+ "year": 2025,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 20,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81233771",
+   "title": "مسلسل محدود",
+   "episodes": [
     {
-      "name": "يو جين-غو"
+     "number": 1,
+     "id": "81233772",
+     "title": "حلقة 1",
+     "description": "يستيقظ \"سيونغ هاي سيونغ\" من قيلولته ليجد نفسه على سطح مدرسته الثانوية، فتعتريه الحيرة حين يكتشف أنه في العام 2017... وليس 2005!",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABey_Z1H5QpV4-G6gF7_55NCxHxoUzFKtXH4EuNMeygC-GVapkTUmkfMc-eVwFv-NMExzmSZwsJnMwnk_3bX2AZ_au1AGKGNnv1i-T4FaRsuFwMw7AVFb8_kQ.jpg?r=cf2",
+     "url": "https://www.netflix.com/watch/81233772",
+     "duration_sec": 3530,
+     "air_date": "2025-10-14"
     },
     {
-      "name": "لي يون-هي"
+     "number": 2,
+     "id": "81233773",
+     "title": "حلقة 2",
+     "description": "يبحث \"هاي سيونغ\" عن إخوته، فيقوده بحثه أيضًا إلى \"جيونغ جيونغ وون\" التي يرهقها الدَّين، ويؤرّقها اعتراف من مديرها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbIkKttgVrydqoqAglV4FVeOqqPDcZiZBdSxSv-92--RVBlwZCW1RWafHbn6-AvRuDVHN6qhcBbztuHnKhwqw5nBx1XMiaEQmsRmaZZEh3AsvO_0Ql1lI0Wa.jpg?r=aff",
+     "url": "https://www.netflix.com/watch/81233773",
+     "duration_sec": 3781,
+     "air_date": "2025-10-14"
     },
     {
-      "name": "آن جاي هيون"
+     "number": 3,
+     "id": "81233774",
+     "title": "حلقة 3",
+     "description": "رغم أنّ عودة \"هاي سيونغ\" أثارت مشاعر ترحيب دافئة من أصدقائه، كان أخواه \"سيونغ هاي تشول\" و\"سيونع يونغ جون\" أقل ترحيبًا به... فما السبب؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdCPMpA2yXviZsT6LcMR3-RroBa7zO-zPzL-leTRa0w6LJYnZw4RHGMmxSn1Rck-Nyh4NTs0mXXOU77SCDVqmCuIP0wrmXssZCH20F9IzcwczPA3At4bV7ea.jpg?r=cb3",
+     "url": "https://www.netflix.com/watch/81233774",
+     "duration_sec": 3814,
+     "air_date": "2025-10-14"
     },
     {
-      "name": "جونغ تشاي-يون"
+     "number": 4,
+     "id": "81233775",
+     "title": "حلقة 4",
+     "description": "يستفيد \"هاي سيونغ\" من قواه الغامضة حين يذهب لملاحقة شخص تلاعب بشقيقته الصغرى، فيما يحمي \"تشا مين جون\" \"جيونغ وون\" في السوق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRmg1Vqr73qFB5pL-3oEp4PGEjtNoZ7l9uvzupbklpsl3x-XcMYVXLbdyD8VTnkpPml4YNiI1SHPFI6iFY_DqUBKiE4yKsDBbHBNDBRlEYHcUepn9HvSXd7G.jpg?r=8f1",
+     "url": "https://www.netflix.com/watch/81233775",
+     "duration_sec": 3556,
+     "air_date": "2025-10-14"
     },
     {
-      "name": "لي سي-إيون"
+     "number": 5,
+     "id": "81233776",
+     "title": "حلقة 5",
+     "description": "تتعرَّض \"جيونغ وون\" لموقف محرج مع \"مين جون\" بسبب التسلّل إلى المطعم المغلق لطهي عشاء، ويحتاج \"هاي سيونغ\" من \"يونغ جون\" أن يساعد مريضًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABe8Cxj9BBnBNGD0k518TGOJarfpZJVRDhvd301qySFcPEVe0B8F5AlhSR_zo_P7clGHUDs7f5GBTYufoOGKHcfh9E5hdGrQgD1xkLuPo7MOGzwkfUquhcOhz.jpg?r=299",
+     "url": "https://www.netflix.com/watch/81233776",
+     "duration_sec": 3835,
+     "air_date": "2025-10-14"
     },
     {
-      "name": "شين سو هو"
+     "number": 6,
+     "id": "81233777",
+     "title": "حلقة 6",
+     "description": "بينما تحاول \"جيونغ وون\" تخطي ما حدث لها في العمل، يختبر \"هاي سيونغ\" قدراته الخاصة، ويتفقان على الذهاب إلى مهرجان الألعاب النارية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWBXNDC8eJY1HW76qozEUTv3wYrNnC3lAk-fkysInsiyYB52lKppTdz2ckzzaNdGLk-YC9bSOrWHMa02oFtOTWqk9sOj4XoCLtTjsWjsjv1AS5Z11a7UP-Cl.jpg?r=f5e",
+     "url": "https://www.netflix.com/watch/81233777",
+     "duration_sec": 3822,
+     "air_date": "2025-10-14"
     },
     {
-      "name": "كيم جين وو"
+     "number": 7,
+     "id": "81233778",
+     "title": "حلقة 7",
+     "description": "تتلقّى \"جيونغ وون\" زيارة أخرى من المقرضين المرابين، ولكن هذه المرّة لديهما خبر سارّ، ويُصلح \"هاي سيونغ\" بين \"هاي تشول\" وشقيقتيه ويجمع شلمهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX5w4Rb1PhnHHjI635QaC8SaSXxYZaXKi-Sb0ixTJaQ1TahdsGxwyxd5NZCAKPMLQaFfpNlPc7W1jNwCJluyrBQQr2MBq3kikdovbZV2oooIvFubSrYR1Q1R.jpg?r=5fb",
+     "url": "https://www.netflix.com/watch/81233778",
+     "duration_sec": 3853,
+     "air_date": "2025-10-14"
     },
     {
-      "name": "بارك جين-جو"
+     "number": 8,
+     "id": "81233779",
+     "title": "حلقة 8",
+     "description": "بعدما يصبح المطعم هو الدليل الوحيد الذي يملكه \"هاي سيونغ\" الآن في بحثه عن قاتله، يتقدّم لوظيفة شاغرة كمساعد مطبخ جديد، فهل يصل إلى القاتل؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTGISFuD6trQMfp1KWOSeWM7CcnKxZeLb_Knd8p114Hn18q5mr08EKDv7OqzDiPLtbvUUH9UyQOrOL_XtG-mnEFsIjp1v8tlrtpkURscPmlD1MCSt1InwX0U.jpg?r=397",
+     "url": "https://www.netflix.com/watch/81233779",
+     "duration_sec": 3740,
+     "air_date": "2025-10-14"
     },
     {
-      "name": "يون سون وو"
+     "number": 9,
+     "id": "81233780",
+     "title": "حلقة 9",
+     "description": "لا يستطيع \"هاي سيونغ\" فهم سبب تصرف \"جيونغ وون\" بغرابة شديدة فجأة حين تكون حوله، فيما يُنهي \"تشا تاي هون\" موعدًا غراميًا رتبته أمه بشكل سريع.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeeYfZ7aRAwgcVdte0II5RB_qxcPiwIU7Vue9Tv-DyDjw3OoKDikkAvD6iQa6DJCM3DypJTMEnv21WCx1DxrE6PImA2vbi4xb77aTIhsjLku4gNvHoHR0iOq.jpg?r=0a3",
+     "url": "https://www.netflix.com/watch/81233780",
+     "duration_sec": 3804,
+     "air_date": "2025-10-14"
     },
     {
-      "name": "كيم غا يون"
+     "number": 10,
+     "id": "81233781",
+     "title": "حلقة 10",
+     "description": "يخشى \"هاي سيونغ\" و\"شين هو بانغ\" أن يكون الدليل الذي يحتاجان إليه ضدّ قاتله قد ذهب مع الريح منذ زمن بعيد، لكن قد يتمكن \"مين جون\" من المساعدة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYHCotYdsDUDFh2JfhvaXkVE1Dy9FBjGvd4wxbpvfGeLDDsuVLFdXJTOLvruJJl8QAH6aAsdDSx6LmM4m1mrZcY-570oyFdWVfHHEghtTSF9pNQMyDmGwD_u.jpg?r=a80",
+     "url": "https://www.netflix.com/watch/81233781",
+     "duration_sec": 3678,
+     "air_date": "2025-10-14"
+    },
+    {
+     "number": 11,
+     "id": "81233782",
+     "title": "حلقة 11",
+     "description": "بعدما يعلم \"هاي سيونغ\" أمرًا صادمًا عن ليلة وفاته، يشعر أنّه بحاجة إلى الابتعاد، فيما يعاقب \"تشا غوون بيو\" \"مين جون\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUfQuY0cslvUUcfzsRKYzf7JLjck4lsJ0ghVpYw4Md9zBlG4l4Wel583MnQ33TrOdu61-Nm4RKu8wLn_ny1NbfCbyFtQfp8WJy57joayB91Nhhc0fnWqdcM-.jpg?r=e9e",
+     "url": "https://www.netflix.com/watch/81233782",
+     "duration_sec": 3876,
+     "air_date": "2025-10-14"
+    },
+    {
+     "number": 12,
+     "id": "81233783",
+     "title": "حلقة 12",
+     "description": "يبدو أنّ افتتاح شاحنة طعام يتطلّب عملًا شاقًّا من \"مين جون\" و\"هاي سيونغ\" لكنّه مربح أيضًا، وتبدأ أكاذيب \"يونغ جون\" تحيق به.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVHrKAfhC-r2PTSMZVXRc-KaV-4ishAdWWlzxjG6B9wekHMM3Iod8-mm9JKVsxdaYmtiTztMNeTxpCE8rTrgL7G8_w4apI1o1u8CpKtP8Ihv7T9M9xCocbh_.jpg?r=cab",
+     "url": "https://www.netflix.com/watch/81233783",
+     "duration_sec": 3797,
+     "air_date": "2025-10-14"
+    },
+    {
+     "number": 13,
+     "id": "81233784",
+     "title": "حلقة 13",
+     "description": "يعلم \"هو بانع\" باحتمالية تورُّط معلّمة فنون في مقتل طالب، فيحقّق في الأمر، فيما يقنع \"هاي سيونغ\" \"مين جون\" بالانضمام إلى مسابقة طعام الشارع.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQnlL64EiZpouJGKe3o87N0NvAzota0kKuf07etu5gtrh4X3UOg3ZzTc09GFWx-6rPS9PONL0oyZhmKOx_VsmFvcbLuE5uj0kGd8yznTtfIJSYtt0Tu-o96c.jpg?r=63a",
+     "url": "https://www.netflix.com/watch/81233784",
+     "duration_sec": 3886,
+     "air_date": "2025-10-14"
+    },
+    {
+     "number": 14,
+     "id": "81233785",
+     "title": "حلقة 14",
+     "description": "يتبين أنّ تعقّب المعلّمة المراوغة أمر صعب. وفي خضم الاستعداد لافتتاح المطعم، يقع كتاب \"جيونغ وون\" السنوي بين يدي \"مين جون\" مصادفةً.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb9TpuvrUOkrBdYeu70ssgmDPgEnaKbAoGXKFLRFQn8fbhdzE2a3dSGfP8v8Y2Tu_jZyMkAjfcpV1L-YU-hgB9xf3WU_nMkAhBMFFIKqhmug7qzOQiYXXB3C.jpg?r=d6a",
+     "url": "https://www.netflix.com/watch/81233785",
+     "duration_sec": 3779,
+     "air_date": "2025-10-14"
+    },
+    {
+     "number": 15,
+     "id": "81233786",
+     "title": "حلقة 15",
+     "description": "تصل شائعة عن علاقة \"تاي هون\" بـ\"سيونغ يونغ إن\" إلى مسامع والدته، ويتلقّى \"هاي سيونغ\" تذكيرًا مزعجًا بأنّ وقته أوشك على النفاد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQJBNgjn9PfMDykAdki1Timv-zL2O5PIJtHo-5VstYL6fXBViCar2GZ4ZDNr93eA56eVzdu1SIB_fDqWu243CWvevvRpUZjyu5koca3eQ99Ow6dKEzg15cI_.jpg?r=f1d",
+     "url": "https://www.netflix.com/watch/81233786",
+     "duration_sec": 3572,
+     "air_date": "2025-10-14"
+    },
+    {
+     "number": 16,
+     "id": "81233787",
+     "title": "حلقة 16",
+     "description": "ينزعج \"هاي سيونغ\" بشدّة بسبب احتمال حول هويّة الجاني الحقيقي وراء حادث القتل الذي وقع في المدرسة، ويواجه \"هاي تشول\" مشكلة فقدان حضانة ابنته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdXI_xe7AyoAbJx4_rzKvnMl-yYJR8Wuc7cjB-oiZn6wCpr1FYfInSjIE_07FNn5ObhA0kVDjtvLXug-GBqOQfZt-QLh1znI-3gKtK-lYkl2ZrAtNTuNHmX3.jpg?r=13d",
+     "url": "https://www.netflix.com/watch/81233787",
+     "duration_sec": 3591,
+     "air_date": "2025-10-14"
+    },
+    {
+     "number": 17,
+     "id": "81233788",
+     "title": "حلقة 17",
+     "description": "تلتئم أجزاء الحقيقة الكاملة لما حدث داخل المدرسة، وتنتاب \"هاي سيونغ\" الحيرة حيال ما إن كان ينبغي أن تعلم \"جيونغ وون\" بشأن قدره المحتوم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdlHwrYvUc0ZcoL6aGyUX34lYFC_kFMNNF6u7h4th0HYeDkwwElUogoWrRR32zs1Mxq7j6J0N11uMNYikCAazLHeUthESEf3jIKpFW5CPVhDS20dCe8cmXW2.jpg?r=b41",
+     "url": "https://www.netflix.com/watch/81233788",
+     "duration_sec": 3571,
+     "air_date": "2025-10-14"
+    },
+    {
+     "number": 18,
+     "id": "81233789",
+     "title": "حلقة 18",
+     "description": "تودّ \"جيونغ وون\" قضاء كلّ ما لديها من وقت مع \"هاي سيونغ\"، ولكن تلوح فرصة لم تكن بالحسبان، ويحتاج \"هو بانغ\" إلى بصمات أصابع \"بارك دونغ سيوك\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbXmoHK_M5Tp-cNGD1yq4s3nwjpwMobkIwokOIbx2vHgABrAirDafq21bwDcif4lbXXjHdzVWA_CBDnjKtEYMu2joiQyfEfWoax-h4tv6xxkyT4FGwk8BpuZ.jpg?r=6e7",
+     "url": "https://www.netflix.com/watch/81233789",
+     "duration_sec": 3530,
+     "air_date": "2025-10-14"
+    },
+    {
+     "number": 19,
+     "id": "81233790",
+     "title": "حلقة 19",
+     "description": "في هذه الحلقة، يعود \"هاي سيونغ\" للعيش في شقة \"جيونغ وون\". ومع احتياج \"سيونغ سو جي\" الماس إلى كُلية، يتخذ \"يونغ جون\" قرارًا يلمس قلوب أشقائه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABS-VhPXeQZE0bN7ukgezgJHxdHMiP1iJMICh_9AGtfs8VjsQYZDSfqylpNFDGhYh784jWYq_bl4UOeTwZ0CvR5t1As6uVD-Z_ZBJIESX3jFgKtPouQdrjQXx.jpg?r=10e",
+     "url": "https://www.netflix.com/watch/81233790",
+     "duration_sec": 3561,
+     "air_date": "2025-10-14"
+    },
+    {
+     "number": 20,
+     "id": "81233791",
+     "title": "حلقة 20",
+     "description": "يهرع الجميع إلى إيجاد ابنة \"هاي تشول\" ومنع القاتل الحقيقي من الهرب من \"كوريا\"، فتتسنّى الفرصة لتبرئة اسم \"هاي سيونغ\" أخيرًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXNEsa5qzAjQsGysBO-JbdfSYXD28JTOlUkdRyb0xoDnvRRv-iVsvS86lTha9gp6OvRu4_3Jy5dAR8APnDac4TkYDlcHQzToSTjYzC80KKtoYhYDL9lKZ6Ve.jpg?r=fee",
+     "url": "https://www.netflix.com/watch/81233791",
+     "duration_sec": 3550,
+     "air_date": "2025-10-14"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:52:19+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "يو جين-غو"
+  },
+  {
+   "name": "لي يون-هي"
+  },
+  {
+   "name": "آن جاي هيون"
+  },
+  {
+   "name": "جونغ تشاي-يون"
+  },
+  {
+   "name": "لي سي-إيون"
+  },
+  {
+   "name": "شين سو هو"
+  },
+  {
+   "name": "كيم جين وو"
+  },
+  {
+   "name": "بارك جين-جو"
+  },
+  {
+   "name": "يون سون وو"
+  },
+  {
+   "name": "كيم غا يون"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:14:57+00:00"
 }

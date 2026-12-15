@@ -1,27 +1,62 @@
 {
-  "platform": "NF",
-  "id": "82135686",
-  "url": "https://www.netflix.com/sa/title/82135686",
-  "type": "series",
-  "title": {
-    "ar": "WWE Wrestlepalooza",
-    "en": "WWE Wrestlepalooza"
+ "platform": "NF",
+ "id": "82135686",
+ "url": "https://www.netflix.com/sa/title/82135686",
+ "type": "series",
+ "title": {
+  "ar": "WWE Wrestlepalooza",
+  "en": "WWE Wrestlepalooza"
+ },
+ "description": {
+  "ar": "يتطلع \"أبرز نجوم\" WWE إلى إشعال الأجواء في عالم الرياضة وهم يتنافسون في مباريات ملحمية ويقدّمون لحظات ممتعة جديرة بالمشاهدة.",
+  "en": "WWE's biggest Superstars look to light the sports world on fire as they compete in epic matches and deliver must-see moments."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbwR6djXaIyf16swY9yensEHXtabawEbHL1JQw8C5oqlLnkm75foQ1emRhu5vBbZRPkJQPNMtr4xFpFT1zxr6ZuI5M_CfQYfEnL6z9LQhaCuJcopucJdg6hT_43-RroNSoBCJAYnP5JDJEpMF2KFiP5rychAriwqxeaXeozfgmBNC8TcSQ.jpg?r=b45",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaJgIwy1CbJTgQbgtyBK2d1cFShv3FEYnkYpF6_jY1K4M7E4h_8PkJ4KQFlMFq9ycXIOU1E2b1Cn0YrRAEpraJ3M7qCBoF1_1Fdd.jpg?r=fd7",
+ "year": 2026,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": 2,
+ "episodes_count": 2,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "83194571",
+   "title": "2026",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "83194572",
+     "title": "Wrestlepalooza: Perth",
+     "description": "يحطّ أبرز نجوم Raw وSmackDown رحالهم في \"أستراليا الغربية\" للمشاركة في فعالية WWE Premium Live Event التي تُقام في صالة \"آر إيه سي أرينا\" في مدينة \"بيرث\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZufVofLuxlT8BtuvVJB3KoRbe28jzmoVUEIbE0qpGSI3Yprr8Suam2fYW_APIHVSd3EOhRRbt8LR2qCzK7NESscIkR3HMDa9w6BDAiDc41vrFueij3KYrG7.jpg?r=e5a",
+     "url": "https://www.netflix.com/watch/83194572",
+     "duration_sec": 8423,
+     "air_date": "2026-12-12"
+    }
+   ]
   },
-  "description": {
-    "ar": "يتطلع \"أبرز نجوم\" WWE إلى إشعال الأجواء في عالم الرياضة وهم يتنافسون في مباريات ملحمية ويقدّمون لحظات ممتعة جديرة بالمشاهدة.",
-    "en": "WWE's biggest Superstars look to light the sports world on fire as they compete in epic matches and deliver must-see moments."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbwR6djXaIyf16swY9yensEHXtabawEbHL1JQw8C5oqlLnkm75foQ1emRhu5vBbZRPkJQPNMtr4xFpFT1zxr6ZuI5M_CfQYfEnL6z9LQhaCuJcopucJdg6hT_43-RroNSoBCJAYnP5JDJEpMF2KFiP5rychAriwqxeaXeozfgmBNC8TcSQ.jpg?r=b45",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQb6QGmKEBgyCyXLouMbOb1OUmOIhQdiR5K8trmOcXFn1Ckvgatg4a6kUvmPF7-dn92-LoeprgqZpcP5I38JlJ0iWWrBiiBhkUP_.jpg?r=313",
-  "year": 2025,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:47:20+00:00"
+  {
+   "number": 2,
+   "id": "82135688",
+   "title": "‎2025‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "82135752",
+     "title": "Wrestlepalooza",
+     "description": "يشتبك John Cena مع Brock Lesnar في أحد صراعات عمالقة الأجيال، وتعود AJ Lee إلى الحلبة للانضمام إلى CM Punk ضد Seth Rollins وBecky Lynch.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABT1uJYDammxmn5_uAqt8A8GsHMVWBu4_bjS11javi42wtJUivIEzMyd0jjlmhzS3mQ3wtz17xtzrm7kb2o1xnW22dUONKkSmv6DPttWQNrZsEATkk-WMGrB1.jpg?r=4a3",
+     "url": "https://www.netflix.com/watch/82135752",
+     "duration_sec": 10154,
+     "air_date": "2025-09-20"
+    }
+   ]
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:14:23+00:00"
 }

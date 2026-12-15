@@ -1,31 +1,79 @@
 {
-  "platform": "NF",
-  "id": "81251991",
-  "url": "https://www.netflix.com/sa/title/81251991",
-  "type": "series",
-  "title": {
-    "ar": "روائع الزجاج: عيد الميلاد",
-    "en": "Blown Away: Christmas"
-  },
-  "description": {
-    "ar": "يعود خمسة فنّانين في موسم الأعياد لملء ورشة الزجاج بتصاميم احتفالية، وواحد منهم سيفوز بالجائزة النقدية… فيا له من عيد ميلاد سعيد بالتأكيد!",
-    "en": "'Tis the season for five returning artists to fill the hot shop with festive designs. One will win cash for the stocking — a merry Christmas indeed!"
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbwAJmylmS9RbiCqCtfDvOWjfdrWcHv4T6Mu-gzmXHjwJr5D8vc7Ti6ph5sKvtOdqA580tVfzrB5a8sVnR-XrE4KLnRVule0W29w0s1ttLcgWo_GwtvEUmKeBldj47OecJQaFw.jpg?r=018",
-  "backdrop": null,
-  "year": 2021,
-  "genres": [
-    "برامج تلفزيون الواقع"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "81251991",
+ "url": "https://www.netflix.com/sa/title/81251991",
+ "type": "series",
+ "title": {
+  "ar": "روائع الزجاج: عيد الميلاد",
+  "en": "Blown Away: Christmas"
+ },
+ "description": {
+  "ar": "يعود خمسة فنّانين في موسم الأعياد لملء ورشة الزجاج بتصاميم احتفالية، وواحد منهم سيفوز بالجائزة النقدية… فيا له من عيد ميلاد سعيد بالتأكيد!",
+  "en": "'Tis the season for five returning artists to fill the hot shop with festive designs. One will win cash for the stocking — a merry Christmas indeed!"
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbwAJmylmS9RbiCqCtfDvOWjfdrWcHv4T6Mu-gzmXHjwJr5D8vc7Ti6ph5sKvtOdqA580tVfzrB5a8sVnR-XrE4KLnRVule0W29w0s1ttLcgWo_GwtvEUmKeBldj47OecJQaFw.jpg?r=018",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUyAEGFZ978I0YXZNKjGhg_H9_0V99gJW15wixPSgo5TgZqWQQ9leXTp8PWlwV62w1ttJFi7qQ5MVVGWuHSJi195ZRquxDW1IQjr.jpg?r=c98",
+ "year": 2021,
+ "genres": [
+  "برامج تلفزيون الواقع"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 4,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81251992",
+   "title": "روائع الزجاج: عيد الميلاد",
+   "episodes": [
     {
-      "name": "بوبي بيرك"
+     "number": 1,
+     "id": "81259998",
+     "title": "مساعدو بابا نويل",
+     "description": "في ورشة الزجاج، يحوّل المتنافسون الذكريات الدافئة لهدايا سابقة إلى منحوتات، من بينها كسّارة بندق لطيفة ونموذج نابض بالحياة للمجموعة الشمسية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRN_yq9cEZkORpPWRtXMIiKgyIJRqrtaf9Qw336VRWRzjiHyT6qCh4SXUoX0917gVHfhoMsCXbHX26ywezDRigsnxnI2ZojU67q0uzmxqDdbHgwTaho3gs-y.jpg?r=77b",
+     "url": "https://www.netflix.com/watch/81259998",
+     "duration_sec": 1783,
+     "air_date": "2021-11-19"
+    },
+    {
+     "number": 2,
+     "id": "81259999",
+     "title": "طعام المناسبات",
+     "description": "يعيد المتنافسون صنع أطعمة الأعياد المفضّلة كفطيرة اليقطين وعلب الأوسيتشي اليابانية في صورة تحف فنية شهية… إنها وليمة تشتهيها العين قبل الفم!",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQKUYAOuWWvXP42T_BriCXhnOKwNvEsyz14RcDQlKf7c37uklziZkpkAEnulEQVU7Sh7sJc4_x2NmD1jEYM_T8zf0BZfXzC4MxzIQa2CSwit161TAZSUiVVq.jpg?r=f61",
+     "url": "https://www.netflix.com/watch/81259999",
+     "duration_sec": 1695,
+     "air_date": "2021-11-19"
+    },
+    {
+     "number": 3,
+     "id": "81260000",
+     "title": "يا إلهي… شجرة عيد الميلاد!",
+     "description": "حان وقت تزيين الشجرة… فيتسابق الفنّانون لابتكار قطع زينة فريدة وهادفة تتراوح بين التصميم التقليدي، والبسيط، والغريب جدًّا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfeDYJ-SssogdPfqb5DFGcxOvD1MlCSHqqTxDkeexEwZSvz47WV3olSkYk9v06uGOA5T8TMiVeIKu4XhHFSRgON1PO1F-BX96M0YQXezbpXH9z0fnhQcuu8R.jpg?r=ada",
+     "url": "https://www.netflix.com/watch/81260000",
+     "duration_sec": 1701,
+     "air_date": "2021-11-19"
+    },
+    {
+     "number": 4,
+     "id": "81260001",
+     "title": "أرض الشتاء الساحرة",
+     "description": "بعد الوصول إلى النهائي، تكسو المعرض تصميمات تعبّر عن أرض الشتاء الساحرة… وتحين لحظة الحقيقة المباركة، فمن سيحظى بلقب الأفضل في أعمال الزجاج؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTf6MguVtg32rL0DXeK748LVnxQ3GFLyCGFgn6v9CHfuOMlJ7_c-fz1Yblu6nq-e7-rQGuQuxjG0OQUbUf4RAtVn1yIODbJApRW7Apvb_6u-H6ElNulnSOKP.jpg?r=e58",
+     "url": "https://www.netflix.com/watch/81260001",
+     "duration_sec": 1766,
+     "air_date": "2021-11-19"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:41:40+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "بوبي بيرك"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:19:34+00:00"
 }

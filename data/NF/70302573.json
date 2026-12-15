@@ -1,58 +1,563 @@
 {
-  "platform": "NF",
-  "id": "70302573",
-  "url": "https://www.netflix.com/sa/title/70302573",
-  "type": "series",
-  "title": {
-    "ar": "سيف النجاة",
-    "en": "Sword Art Online"
-  },
-  "description": {
-    "ar": "يساعد خبير في ألعاب الفيديو على ابتكار تقنية جديدة تتيح للاعبين التحكم في شخصياتهم الافتراضية من خلال حركات أجسادهم... لكن سرًّا مظلمًا يظهر إلى الواجهة.",
-    "en": "A video game whiz helps create a new technology that enables players to guide their online avatars with their own bodies — but a dark twist emerges."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABc8IC7RxkL5hs6KRNI8Y2bKYhVOC-qRuN62b459JEAGKsm-0yB2vTvB0x2NHWrYVKpWNLczI99DsOYAJTXsQyP41-G3k-MBm6AoO.jpg?r=eb7",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdII91q-iLZeMD1IFqiW8ovowtOpoCviZuAFcHL3MVaPdPxn6nnmMutc80v2evKuYMQPqKl8BAYbvAJnJoXwZ6kNJ1rP2jFv5fZQ.jpg?r=a96",
-  "year": 2019,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "70302573",
+ "url": "https://www.netflix.com/sa/title/70302573",
+ "type": "series",
+ "title": {
+  "ar": "سيف النجاة",
+  "en": "Sword Art Online"
+ },
+ "description": {
+  "ar": "يساعد خبير في ألعاب الفيديو على ابتكار تقنية جديدة تتيح للاعبين التحكم في شخصياتهم الافتراضية من خلال حركات أجسادهم... لكن سرًّا مظلمًا يظهر إلى الواجهة.",
+  "en": "A video game whiz helps create a new technology that enables players to guide their online avatars with their own bodies — but a dark twist emerges."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABc8IC7RxkL5hs6KRNI8Y2bKYhVOC-qRuN62b459JEAGKsm-0yB2vTvB0x2NHWrYVKpWNLczI99DsOYAJTXsQyP41-G3k-MBm6AoO.jpg?r=eb7",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYt-nZx5yx7VgL35cb6Ht4gHjdssi9lV-ZGPbDZ-aekaFQLHBHguaLlhSY55_5V4sNCfqeAeqtgl4uVAmPSDWSIha9jnuB1GhGKG.jpg?r=768",
+ "year": 2026,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": 2,
+ "episodes_count": 49,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "70302156",
+   "title": "سيف النجاة",
+   "episodes": [
     {
-      "name": "يوشيتسوغو ماتسوكا"
+     "number": 1,
+     "id": "70302157",
+     "title": "عالم السيوف",
+     "description": "إنه اليوم الرسمي لإطلاق \"فن السيوف على الإنترنت\"، وهي إحدى أكثر ألعاب الفيديو المُنتَظرة في التاريخ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXczhaUMcOE4TMUk7ojngHI1IzA0cLh4IsHCHYkIhWL3aSJBHHz0IVPFb2l_vSmAoCV8gBn8J-yWICzB7gfNtQEZnTRihr4SCfj9hnYyw79A21xhszluP8xT.jpg?r=e87",
+     "url": "https://www.netflix.com/watch/70302157",
+     "duration_sec": 1431,
+     "air_date": "2026-11-17"
     },
     {
-      "name": "هاروكا توماتسو"
+     "number": 2,
+     "id": "70302158",
+     "title": "مُختبِر غشّاش",
+     "description": "على الرغم من أن اللاعبين ظلوا محتجزين في اللعبة لمدة شهر، إلا أن الطابق الأول لم يتمّ إخلاؤه بعد... وقد مات 2,000 شخص حتى الآن.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSoLb4hubiyjzk_Tjq6FSySpvkw7zsA4ym3_9R6U27Hs-RfQgfWhcELdcQyDxgC4mPGRlJSrQNLqY-gQGvaQagloHXwWh9vc4gGg7U13UT2twy5bbpuZTi-p.jpg?r=72b",
+     "url": "https://www.netflix.com/watch/70302158",
+     "duration_sec": 1430,
+     "air_date": "2026-11-17"
     },
     {
-      "name": "أيانا تاكتاتسو"
+     "number": 3,
+     "id": "70302159",
+     "title": "الرنّة ذات الأنف الأحمر",
+     "description": "حين ينضم \"كيريتو\" إلى طائفة تتألف من أصدقاء مقربين في عالم الواقع، يسير كل شيء على ما يرام... إلى أن يغير حادث مأساوي من شخصيته تمامًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaSEWoKVLQaKvqRZaMtvHvGXNkJQhluDfPcNmgHj2T4sSwN_hoR-kMZaB1UyWyrQuyomWtfQh7Z7HPY6wST-_9WfORCQ2mykNQZ9yhm39t0SPvGS-ns_cfwq.jpg?r=ac5",
+     "url": "https://www.netflix.com/watch/70302159",
+     "duration_sec": 1431,
+     "air_date": "2026-11-17"
     },
     {
-      "name": "كاني إيتو"
+     "number": 4,
+     "id": "70302160",
+     "title": "المُبارز الأسود",
+     "description": "بعد أن تشاجرت مع قائد جماعتها، تندفع \"سيليكا\" مروضة الوحوش الشابة إلى الخارج، لكنها تضلّ طريقها في الغابة، حيث تصادف وحوشًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbPL5dtT_NqodOWpPXw-u4qZTl9OSe-CPun77Qqg0CXMj3W_z0kmqcZ5RHiQOGr_huuobOf5-IAzz0T6lMk_71I4KMMmnvqUBAGYz5MeEnwIoRHBiHo_mr31.jpg?r=d96",
+     "url": "https://www.netflix.com/watch/70302160",
+     "duration_sec": 1431,
+     "air_date": "2026-11-17"
     },
     {
-      "name": "رينا هيداكا"
+     "number": 5,
+     "id": "70302161",
+     "title": "جريمة قتل في المنطقة الآمنة",
+     "description": "حين يُقتل أحد اللاعبين في منطقة آمنة، يأخذ كل من \"أسونا\" و\"كيريتو\" على عاتقهما مسؤولية اكتشاف طريقة حدوث هذا وسببه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUv8UqUc_NcOK6T-BJzRPPicO-SmBn4YhMXI1FWixUoPAD1vLuq4ZfAi54WGGW2_4w6z3UIrBi-c0QMDnTJ8_zcFUVB2evDKuEb40KdeNvS9qPuJTLxOKiYK.jpg?r=23f",
+     "url": "https://www.netflix.com/watch/70302161",
+     "duration_sec": 1430,
+     "air_date": "2026-11-17"
     },
     {
-      "name": "أياهي تاكاغاكي"
+     "number": 6,
+     "id": "70302162",
+     "title": "مُنتقم خيالي",
+     "description": "يحقق \"كيريتو\" و\"أسونا\" في حادث قتل كان يُفترض أنه مستحيل الحدوث في اللعبة ليشهدا ضحية جديدة تموت أمام أعينهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfxMO8JvMP34BomMFEISMPA6uauipPxPLwqflahi5LmXlqC_b4VIBZmiVzhxEEOlXdOVVQqIOSISm2HcRrc6E-qT7D4ZIo_7SiWmSLWHYNYaC0RwdLCo7gU1.jpg?r=e77",
+     "url": "https://www.netflix.com/watch/70302162",
+     "duration_sec": 1431,
+     "air_date": "2026-11-17"
     },
     {
-      "name": "هيرواكي هيراتا"
+     "number": 7,
+     "id": "70302163",
+     "title": "حرارة القلب",
+     "description": "يصل عميل إلى ورشة \"ليزبيث\" للحدادة، طالبًا منها أن تصنع له أفضل سيف يمكن صنعه على الإطلاق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABURr86TEO8vthmHydum1SfkUfmPFlZbAZ4ckmUGhEwni0nPdN0UdpwWQGsueQ5NYXVYhQ6EztAbJYJsnLpqU2hKk_B80lg8xceRf6hiM_Us4Kq_UMavCM3dt.jpg?r=f72",
+     "url": "https://www.netflix.com/watch/70302163",
+     "duration_sec": 1431,
+     "air_date": "2026-11-17"
     },
     {
-      "name": "هيروكي ياسوموتو"
+     "number": 8,
+     "id": "70302164",
+     "title": "رقصة السيف بالأسود والأبيض",
+     "description": "بعد مرور عامين، اعتاد اللاعبون على العيش داخل اللعبة، ولكن مع تضاؤل الخطوط الأمامية، فقد يقع على كاهل \"كيريتو\" و\"أسونا\" واجب متابعة الهجوم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdOCHIUgm1nPT3WU9AFjN90w4MDGdMEYVdvljCBsbY0SVpQcfc5v0KrxAMooWtLkG06wOqMEpAE-qq_dk_yNkiJ0fojauQsgrELZrg-H8aQhQZstLJh3F1YF.jpg?r=37d",
+     "url": "https://www.netflix.com/watch/70302164",
+     "duration_sec": 1430,
+     "air_date": "2026-11-17"
     },
     {
-      "name": "ساوري هايامي"
+     "number": 9,
+     "id": "70302165",
+     "title": "الشيطان أزرق العينين",
+     "description": "يتحد \"كيريتو\" مع \"أسونا\" ويُخليان الزنزانة في الطابق الـ 74، كما يكتشفان غرفة الزعيم... ولكنهما يهربان بمجرد رؤيته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbOPUCJztRfKqn5YX4lcGnOR34LLUSKwAuTRVh_9ioaRWblWJ5EGU87GbGd5FPjYKCxlj0gvlb2KHSdnkSV0sDZPV8JCTfD95QquYKfvkqUaOwkaa_Hdgvu9.jpg?r=041",
+     "url": "https://www.netflix.com/watch/70302165",
+     "duration_sec": 1431,
+     "air_date": "2026-11-17"
     },
     {
-      "name": "كويتشي ياماديرا"
+     "number": 10,
+     "id": "70302166",
+     "title": "نيّة القتل بالقُرمزي",
+     "description": "حين تقف حرية \"أسونا\" على المحك، يوافق \"كيريتو\" على مبارزة قائد فرسان \"قسم الدم\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeONafGaym0I6HnoBR46HPfP63RW_EywltrpFs78hUOf9qjLwPBGxrHjxR30JzlgV4prDs16G5T_Ul_PK5JgRyi9qIswUMXDiavuxusLnJYAg6T06uG47GAT.jpg?r=991",
+     "url": "https://www.netflix.com/watch/70302166",
+     "duration_sec": 1431,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 11,
+     "id": "70302167",
+     "title": "فتاة ندى الصباح",
+     "description": "يستمتع \"كيريتو\" و\"أسونا\" المتزوجان حديثًا بوقتهما بعيدًا عن الخطوط الأمامية، ولكن عمّا قريب ستأخذهما وافدة جديدة رجوعًا إلى البداية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbWeEreaC3sDRdz_W2ZX3M-urKvvt7OwMvngCvHPFtHTIoVDyr8b35ycBI1k3S-6qYlaSYxuMbOhiB0fIrTW5CaEeTvM3hYqm7LRnUT0_Ka0sErMDj4vLdzg.jpg?r=27a",
+     "url": "https://www.netflix.com/watch/70302167",
+     "duration_sec": 1431,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 12,
+     "id": "70302168",
+     "title": "قلب يوي",
+     "description": "تطلب \"يوليير\" نائب قائد جيش التحرير مساعدة \"كيريتو\" و\"أسونا\" في إنقاذ صديقها وطائفتها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf15E_rGRCQeSOEvwt1QDSey_VXqHdv1y_VELxUKkpWbY7QT-okdCm6xjes8d0Ls4WZPTI9tN5n1QHUOlnHVR54Qs7x7CV64D4B4CwDkrQ9ui8tTL2dI-ybT.jpg?r=5cc",
+     "url": "https://www.netflix.com/watch/70302168",
+     "duration_sec": 1431,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 13,
+     "id": "70302169",
+     "title": "حافّة هاوية الجحيم",
+     "description": "أثناء الاستمتاع بمسابقة صيد سمك، يتلقّى \"كيريتو\" رسالة عاجلة من قائد الطائفة، طالبًا عودته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfiHSykaq2AinLVBnkqtxlWeRVl2j6Opwkjtxy0pBqRXJv5bBvIuSSMV3LjxCiMXGPdcXKrr_BOUXt8ynM7IOdwmcBPOYv1X31yQ5BkxIRGbE9s85JVyq7Tl.jpg?r=5d1",
+     "url": "https://www.netflix.com/watch/70302169",
+     "duration_sec": 1431,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 14,
+     "id": "70302170",
+     "title": "نهاية العالم",
+     "description": "يتضح أن المعركة ضدّ \"حاصد الجماجم\"، زعيم الطابق الـ 75، أكثر ضراوة مما توقعه الجميع، وينتج عنها الكثير من الضحايا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbjS8bmcz_5f3iRoDmGppX2cEDXlkryOJyjJLbLdzMbu2MhuN_1N42HZdBCtpWQqWeSNTxS170uBankti76JOK97oaOIA9bkZImgrMKupPr3uvk1uvJd7oZ9.jpg?r=ed9",
+     "url": "https://www.netflix.com/watch/70302170",
+     "duration_sec": 1431,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 15,
+     "id": "70302171",
+     "title": "العودة",
+     "description": "يتأقلم \"كيريغايا\" على الحياة خارج اللعبة، لكنه لم ينسَ أمر \"أسونا\" التي لم تستفق بعد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU989hGwlkL82gL1njtjjAWIPeEA5ph0dcniq_Rg3WahlnHtxXX5VO6rnhVCUXr328p4o6gED0tuwvXTXxRqsGFXWlZY2mbLVVwEWGxp5rJdDbCNcYMTEpsO.jpg?r=497",
+     "url": "https://www.netflix.com/watch/70302171",
+     "duration_sec": 1431,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 16,
+     "id": "70302172",
+     "title": "أرض مخلوقات الجنّ",
+     "description": "في سعيه للبحث عن \"أسونا\"، ينضم \"كيريتو\" إلى لعبة إنترنت ضخمة متعدّدة اللاعبين تتيح للمستخدمين الطيران، وتشجع على قتل اللاعبين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeE92Es8AWgtSa35C8rOLwFd47yrJ7U_l5Di9MjRYk5rHtP75b77bZH3dpDA7F5BvTKJmw5s4ebCeKkPEk5T7XfYe4KLvL63bM72wfEdTZXRzqJAPSq8wIBd.jpg?r=d5f",
+     "url": "https://www.netflix.com/watch/70302172",
+     "duration_sec": 1431,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 17,
+     "id": "70302173",
+     "title": "الملكة الأسيرة",
+     "description": "بينما تُعلّم \"ليفا\" \"كيريتو\" قواعد اللعبة والكراهية بين الأعراق فيها، تعرف \"أسونا\" حقيقة دورها من ملك الجن.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRIozyQMhd_EX2zd34o3B3a60dfAhRuXs_Cb6jGOzxjCmV3N5qiwghjBa_MU1wM9xrQmhIIo80x126U6jJCX9eVa-PzOkCa4E2it1iQTypqe265_34OkQYTM.jpg?r=f46",
+     "url": "https://www.netflix.com/watch/70302173",
+     "duration_sec": 1431,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 18,
+     "id": "70302174",
+     "title": "إلى شجرة العالم",
+     "description": "تكسب \"ليفا\" أعداء وذلك بسبب مغادرتها لمجموعتها كي تنضمّ إلى \"كيريتو\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRD81Lu--FyW-u2ZYe99jF3-s7Xf2QuCvjyBD7JlP7lwwPPPp9XKVLmGx5nTiR5LPEy2GBqsznHmnXn_6AAejDrLPWeekbprMJEFLcjbDXqhbWfn7V-OFNLS.jpg?r=821",
+     "url": "https://www.netflix.com/watch/70302174",
+     "duration_sec": 1431,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 19,
+     "id": "70302175",
+     "title": "ممرّ ليغرو",
+     "description": "حين يبعث \"ريكون\" رسالة مبهمة إلى \"ليفا\"، فهل ستجد هي و\"كيريتو\" الوقت الكافي لاكتشاف مغزاها قبل تعرّضهما للهجوم؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABT1bgf4oJeKDVcXs2tromWxo3qZ1xU1_Hs2Bmlz4yMTVtypY-4ofqgBgSvznpR7OKjKrVvQQ01Zm05jB-6MF7mU4kOf_2fvExB5Ho307t_nipYbC4vSAYsdW.jpg?r=0d2",
+     "url": "https://www.netflix.com/watch/70302175",
+     "duration_sec": 1431,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 20,
+     "id": "70302176",
+     "title": "لواء اللهب المُتّقد",
+     "description": "قد تُجدي خطة \"كيريتو\" لمنع الحرب بين الأعراق، هذا إذا نجا من قتاله ضدّ قائد \"سلاماندر\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX0IEAu4klWJ5bxZC8_Z7DkhwiGy2BhVT7z_ESllhg74DId1uDWsoTWx0EBLqKnGhGgvs8BjpG5nu0uV9VLuy6Jl-Jz3x96iURZj-gt36eQu53OrqwvkvKCe.jpg?r=e9c",
+     "url": "https://www.netflix.com/watch/70302176",
+     "duration_sec": 1431,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 21,
+     "id": "70302177",
+     "title": "الحقيقة حيال ألفهايم",
+     "description": "يصل \"كيريتو\" والآخرون أخيرًا إلى أكبر مدينة في \"ألفهايم\"، الواقعة أسفل \"شجرة العالم\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTuHj4KdHYVAc3WXQ2FNKSUhk9b9UWq3pYfBJ8BWYf2U7KrbscQn5s-I489S5pVy3lpyK6bgmwXh0HpZ_F8Emi5lCbB9WvJ1rPJH-8mFVEGB5-FyvJoF7mVa.jpg?r=46f",
+     "url": "https://www.netflix.com/watch/70302177",
+     "duration_sec": 1431,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 22,
+     "id": "70302178",
+     "title": "المُهمّة الكُبرى",
+     "description": "يصل تصميم \"كيريتو\" على إنقاذ \"أسونا\" إلى حدّ الجنون، لكنه يتوقف عن التمادي في تهوره حين تخرج \"ليفا\" فجأة من اللعبة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaffQw2DV_6QBxtcDA3xddLst1v5cRR9mO1ChK4sTGLWwdPQJdrf4ZNNjLbntQXDUkVwsE9ciJ7WYhCgsxckTCs6XjXkmUqXwXyT82-ovd0DZxnNEuum9F71.jpg?r=ea4",
+     "url": "https://www.netflix.com/watch/70302178",
+     "duration_sec": 1431,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 23,
+     "id": "70302179",
+     "title": "روابط",
+     "description": "على الرغم من بناء جدار بين \"سوغوا\" و\"كيريتو\"، إلا أنه يتعيّن عليه إنقاذ \"أسونا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeqTxSpqfmxwwprZeiYP7QM5Sxy5EqT7xnLSFT-BoF6ehzjFXo8YZ0Nc9hUSMvxkYxv5E3Jn8_E3M033yfuuTzJ2jrSeFH7p624zR7kw3wlM6l6Psyt_HUva.jpg?r=d25",
+     "url": "https://www.netflix.com/watch/70302179",
+     "duration_sec": 1431,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 24,
+     "id": "70302180",
+     "title": "بطل مُغترّ",
+     "description": "يلتئم شمل \"كيريتو\" و\"أسونا\" و\"يوي\"، لكن القيود التي تكبل \"أسونا\" لا يمكن كسرها، وقبل أن يتمكنوا من وضع خطة هرب، يدخل ملك الجن.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVWOJ2tOnMmjZmjpGLcpc31KFvzZeflNtcrEOI7i5BkVdFiJFxs_yfmCc1QaazIU1nnGEjhAZKoIb505yWhQumrbi5dN-HEXldhIe9MNmNqpPNJLuFkrwDjC.jpg?r=e75",
+     "url": "https://www.netflix.com/watch/70302180",
+     "duration_sec": 1431,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 25,
+     "id": "70302181",
+     "title": "بذرة العالم",
+     "description": "لقد انتصر \"كازوتو كيريغايا\" على الموت مرتين، ولكن أمامه أمر واحد أخير عليه فعله قبل أن يتمكن من رؤية \"أسونا\" في عالم الواقع.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc-CFluLpva3O18Ngtb7fydCm2obPNDwe5LV_Z7VGCHydqjoj5P_VEvUZ6wxOxNpiWADBDVMxSoULw1WeSn2gKEx1U33DJqd-RDfK1r09xCL0rgoOhzxyAhP.jpg?r=1d0",
+     "url": "https://www.netflix.com/watch/70302181",
+     "duration_sec": 1525,
+     "air_date": "2026-11-17"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:43:41+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "80041088",
+   "title": "سيف النجاة 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80040955",
+     "title": "عالم المُسدّسات",
+     "description": "حين تثبت لعبة جديدة اسمها عاصفة الأسلحة على الإنترنت أنها مميتة في الواقع، تطلب الحكومة من \"كازوتو\" المشاركة في اللعبة ليحقق في هذه الحوادث.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeNo-rb0cpP8H0BwJlj1TrEUQaj_Q_xQnV0tAfW6y4bVucHXl7M1S8ZsYh4qe6MyC23pj3MfLfNo7qvbr3AQwPC8T4rJm3nAIRrheMhM7RFR8nOUJ2TYGd1_.jpg?r=101",
+     "url": "https://www.netflix.com/watch/80040955",
+     "duration_sec": 1426,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 2,
+     "id": "80040956",
+     "title": "القنّاص قاسي القلب",
+     "description": "داخل عالم لعبة عاصفة الأسلحة على الإنترنت، تواجه فرقة بقيادة قناصة من النخبة اسمها \"شينون\" عدوًا جبارًا على نحوٍ غير متوقع.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQ4wMZXL55FLVcigxuzz2bV1BpgtjV-HZcs8NraFLtF6CVW-j8gD1Yy5UqGR70adRSwl9qQrikKPOKvUeY2j1jVpYAtSCTT6TF_8Aeq51Y6x1fJCPSQ0E7t2.jpg?r=55a",
+     "url": "https://www.netflix.com/watch/80040956",
+     "duration_sec": 1426,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 3,
+     "id": "80040957",
+     "title": "ذكريات دم حديث",
+     "description": "تتذكر \"شينو\" المتحكمة في \"شينون\" حادثًا صادمًا مرتبطًا بسلاح ناري من ماضيها. وفي الوقت نفسه، يخبر \"كيريتو\" \"أسونا\" بخطته لدخول اللعبة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeoh-DeP2LEzU-jZfNt8ioCoVLx6kuYnl5kbUd2lc-IwiWCEW-WkhnDPS9aOG_HReqfh0R3oZPYh8_XsjnWx_K3HpEhjmJ0tdkjYWeXC7w9s81TEAIFZqomy.jpg?r=dc8",
+     "url": "https://www.netflix.com/watch/80040957",
+     "duration_sec": 1427,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 4,
+     "id": "80040958",
+     "title": "لعبة جي جي أو",
+     "description": "بعد دخوله إلى اللعبة، يخطط \"كيريتو\" لإجبار \"سلاح الموت\" على الظهور بدخوله مسابقة \"رصاصة الرصاصات\"، والتي تحدّد أفضل مقاتل في اللعبة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVgP8LNNkYXcNNC1lwq3B9MU-dtcWmBB2HZhjv_90sNeh-zE5fvKJcjxkunATHJQI5pfMtkzdYR0tNKvWclakw7oGZylJhTYdIfBpaBFireofj1BfQ8Q4jJU.jpg?r=bf5",
+     "url": "https://www.netflix.com/watch/80040958",
+     "duration_sec": 1427,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 5,
+     "id": "80040959",
+     "title": "مُسدّسات وسيوف",
+     "description": "بعد إدراك \"كيريتو\" و\"شينون\" أنهما قد يضطران لمقاتلة بعضهما بعضًا في المسابقة، يتعهدان ببذل قصارى جهدهما إذا انتهى بهما المطاف إلى المواجهة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRvZCjczxkywH4kIebVQZfkW-rp2227cDk7OUxT5axLVZYYMacGiWSH0z5OXCMq-G-Ug2uxQU28mm1KhF_HIAYPMIpHSlJ3KKjZu-aiUJGC24Vng7li3I7tu.jpg?r=e64",
+     "url": "https://www.netflix.com/watch/80040959",
+     "duration_sec": 1426,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 6,
+     "id": "80040960",
+     "title": "مواجهة حاسمة في البرّية",
+     "description": "يتذكر \"كيريتو\" صدمة حادثة فنّ السيوف على الإنترنت، ويقاتل \"شينون\"، لكنه يرفض بعناد هزيمتها على الرغم من مهاراته المتفوقة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUnzF6X15OSWQefdgXPoRg7CVngL4j3Vqf8UCO0UYRIwgbBxYdzwWl44jxTegeamJk1_zYn_1fE2OBuAje0xsmdQydgH5JMJitJLB45FIY9DtdUWn-GJW1ml.jpg?r=74e",
+     "url": "https://www.netflix.com/watch/80040960",
+     "duration_sec": 1427,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 7,
+     "id": "80040961",
+     "title": "ذكريات قرمزيّة",
+     "description": "تواجه \"سوغوها\" \"كازوتو\" بشأن أنشطته في عالم الإنترنت، بينما تعذبه حقيقة قتله أشخاصًا في حادثة لعبة فنّ السيوف على الإنترنت.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQ1dYyamTDCjdcBWd3dRNNvWIaQoIdew6lDGN-MKR9hRx4_5ZLXBGDZvWF_COlXdhHI-VJ28G3bJH-S1zkIrisq35Y4CNAY06M3ZxuFabL7ZwkEQ3GxnHx91.jpg?r=bee",
+     "url": "https://www.netflix.com/watch/80040961",
+     "duration_sec": 1426,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 8,
+     "id": "80040962",
+     "title": "الطلقة النهائية",
+     "description": "إيمانًا منهما بأن \"سلاح الموت\" سيكشف عن نفسه أثناء المسابقة، ينصب \"كيريتو\" و\"شينون\" كمينًا بينما يستعر القتال حولهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfAULVjQLhoIWNZvjVvTlsy2r8Oh9xgFvURI1e7d6Jj4faPPtqi4ZgOegYD6F5sWjz7kJd05jumZrZ_ax8eDwI1XicF8-1orLgUt1TK9oa20zENAclqu3LTJ.jpg?r=666",
+     "url": "https://www.netflix.com/watch/80040962",
+     "duration_sec": 1426,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 9,
+     "id": "80040963",
+     "title": "مُسدّس الموت",
+     "description": "يكشف \"سلاح الموت\" عن نفسه، ويقرّر \"كيريتو\" و\"شينون\" توحيد قواهما للقضاء عليه قبل وقوع المزيد من الضحايا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbj0hlfqWFY_SeUMxmx6v1PfIir-SFCbs9KbSiWiYgSlmvYzWB9bbKx9TtIpfp4brFqmhY3pvuZ1NLAk8E0vRMnnIDzmNy8b6VUImIpGRNn7ajSSoBjM6mG5.jpg?r=adb",
+     "url": "https://www.netflix.com/watch/80040963",
+     "duration_sec": 1427,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 10,
+     "id": "80040964",
+     "title": "مُتعقّب الموت",
+     "description": "بعد أن أنقذ \"كيريتو\" \"شينون\" من رصاصة \"سلاح الموت\" في اللحظة الأخيرة، يهرب الاثنان على أحصنة ميكانيكية ويلجآن إلى كهف لالتقاط الأنفاس.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWP8kyVuhOfTNHe2Ciw3LwFshQb6T4S-rtdt_XMXTam1sSxj5ue1iffO-Yk7moxo8OQUZz3JcXzNm3zK6MKZh7n8TOWjhCF7XD4a4CYF9YRI8Vid-u6KoBA0.jpg?r=88b",
+     "url": "https://www.netflix.com/watch/80040964",
+     "duration_sec": 1427,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 11,
+     "id": "80040965",
+     "title": "معنى القوّة",
+     "description": "بعد الهرب من فخّ \"سلاح الموت\"، يضع \"كيريتو\" و\"شينون\" نظرية عن كيفية قتله الناس في الواقع أثناء قتل تجسداتهم داخل اللعبة نفسها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRyBvh80RSyqNUoFiV7ansZsXOh_8DdNUO6pZgo9TPYeC4LlZlhfKhGYD0-xCnooGSMJN69L43Hw-vDCtawgT5Dre5foaVvdSaW2-79Sv4ODgHb4qSglENn4.jpg?r=28a",
+     "url": "https://www.netflix.com/watch/80040965",
+     "duration_sec": 1427,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 12,
+     "id": "80040966",
+     "title": "رصاصة طيف",
+     "description": "بوصول مسابقة \"رصاصة الرصاصات\" إلى ذروتها، \"يستهدف \"كيريتو\" و\"شينون\" \"سلاح الموت\"، ولكن يظهر متسابق آخر ليزيد الأمور تعقيدًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSw5Li0MD4M7fIzTRp9S-3mG66ZRlUBTxM-RYRfwu4atMEewFe-7yfg1gCpw4wnJgbGUsynqA0LE9lErdUbc1fZDaobCAcTbRHZyoGkuaCtm3g2GRlx_RDi1.jpg?r=8f9",
+     "url": "https://www.netflix.com/watch/80040966",
+     "duration_sec": 1427,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 13,
+     "id": "80040967",
+     "title": "الرصاصة الخفيّة",
+     "description": "يدحر \"سلاح الموت\" \"كيريتو\"، معرضًا إياه للخطر. وبينما تشهد \"شينون\" الموقف، تحاول بيأس العثور على طريقة لإنقاذه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVFqgx7JITV-jnVWmXdPDFQH1OPC4zEUtoSOWaLWyLOVqlbWZdBthTLNRL-kmPcToz42HxTOz40I8c8Zk4benvgSoiPRrlcC_HcUdJ8HIRcOAlz4Q-IHJRps.jpg?r=f44",
+     "url": "https://www.netflix.com/watch/80040967",
+     "duration_sec": 1427,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 14,
+     "id": "80040968",
+     "title": "خطوة واحدة صغيرة",
+     "description": "يهاجم \"كيوجي\" \"شينون\" آملًا أن يقتلها ثم ينتحر، ولكن \"كازوتو\" يتمكن من إنقاذها، معرضًا نفسه لخطر محدق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaObvxjqchYfN6BJXzFG6nz255qhjy5ZPzffqwl3MQ8qKNsHq3f_OvuucmXbUWb7IyrrQWugse_FfDTX_mIrW_yu4l5GKdKzeZtoAw8C2bgYWzbgp2SZgj7r.jpg?r=25e",
+     "url": "https://www.netflix.com/watch/80040968",
+     "duration_sec": 1427,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 15,
+     "id": "80040969",
+     "title": "ملكة البحيرة",
+     "description": "حين يُشاع أن السيف الأسطوري \"إكسكاليبر\" في زنزانة جليدية في \"ألفهايم\" على الإنترنت، ينطلق \"كيريتو\" و\"شينون\" وأصدقاؤهما ليعثروا عليه أولًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbUYaVQ0xyux5bSyoa4DFPOVugoE00cIP_KldJub6XxH0gy_lJZiM2gSXwpQl9uGeTA3xiQzDvZ0wxUFqhyOwiyckMN9YgXboqTY8hBZqtARtgL-a7ut1Xbl.jpg?r=b3c",
+     "url": "https://www.netflix.com/watch/80040969",
+     "duration_sec": 1426,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 16,
+     "id": "80040970",
+     "title": "ملك العمالقة",
+     "description": "يواجه \"كيريتو\" وصحبته عملاقًا في مسعاهم للكشف عن \"إكسكاليبر\"، ويعلمون أن فشلهم في مهمتهم سيثير نهاية العالم داخل اللعبة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXQsDI6_SnBnSv0vMwJRHGtU3o_MsTGHNZDsRFZJM33Tu-YgBkP9K9nAyOOM3GDMWKZosOJNlL0KXbwx565FtWuwqFxozqxsgQvhei9eI43bYQM0PmP4v4TL.jpg?r=e9d",
+     "url": "https://www.netflix.com/watch/80040970",
+     "duration_sec": 1427,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 17,
+     "id": "80040971",
+     "title": "سيف إكسكاليبر",
+     "description": "يثبت القتال ضدّ عملاق الجليد الذي يحرس \"إكسكاليبر\" أنه يفوق طاقة الأصدقاء، وتُرشد \"فريا\" \"كيريتو\" بطريقة كي يهزمه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSMYPpGY3NZAqh-uj19xJrVll-isHC7zsCUZ42xz-iMqEsjoJvciXGgJrIEuslpJQxqH-VhVpx9MafF-0wbWnVeGY32OY7WZzUf3rvtoXO2YMtYsUT5C_F69.jpg?r=755",
+     "url": "https://www.netflix.com/watch/80040971",
+     "duration_sec": 1427,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 18,
+     "id": "80040972",
+     "title": "منزل في الغابة",
+     "description": "تنفتح الطوابق 21-30، ويأمل \"كيريتو\" و\"أسونا\" و\"يوي\" في العيش معًا في الطابق الـ 22، هذا إذا تمكنوا من النجاة من الزعيم في الطابق الـ 21.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfeC27I0kDffHR19ZD1xqRfjlKH2H7hx4BErTbUkkSwFN0jPPTtMc7tS4ktGRDzOsNGcEtxObDj3GxEpxWwG_jIO0Q7vfFoj72nGvgNl6GaINA-sWzhvwcKo.jpg?r=39d",
+     "url": "https://www.netflix.com/watch/80040972",
+     "duration_sec": 1427,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 19,
+     "id": "80040973",
+     "title": "زيكين",
+     "description": "بعد شجارها مع أمها بشأن مستقبلها في عالم الواقع، تواجه \"أسونا\" متحديًا رائعًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX2BZmq15ZyKHd1KVoEk5N82O2WZPts3TjSueyVEljge_QEWPdoA4B0A9XN2HrBtjlM_4Yfwj6QXkU9DbCmAXglY7YAEd9eumI27-PNplAqy1RbN5Bsso4dt.jpg?r=c47",
+     "url": "https://www.netflix.com/watch/80040973",
+     "duration_sec": 1427,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 20,
+     "id": "80040974",
+     "title": "الفرسان النائمون",
+     "description": "توافق \"أسونا\" على معاونة طائفة \"الفرسان النائمين\" لهزيمة زعيم قوي، ولكن طائفة منافسة لهم تُهدد النجاح في مهمّتهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa9n3AVwB31KSfl_n3m_5r3iXR5mRAyIGHiOqDUu_gd0yMxDPtLg2swlHyFRZoFMQGEmgCk7ahaj8eHtaJ_7K7xls1oqbLQGru4_Y6KNshJeuCb_SR0ePeUd.jpg?r=16c",
+     "url": "https://www.netflix.com/watch/80040974",
+     "duration_sec": 1427,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 21,
+     "id": "80040975",
+     "title": "نصب المُبارزين التذكاري",
+     "description": "أثناء قتال \"كيريتو\" الطائفة المنافسة، يواجه \"الفرسان النائمون\" زعيم الطابق، وتطلب \"أسونا\" طلبًا لكنها تُقابل بمقاومة مفاجئة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABW-F5nnpULaGx7WJPhra4dZeydnz0k3RDU0LLNLmxzrFVgVeiFScl_HY-yHG3DoIhFL57XPKudQdhCeNcuARhqze5N-PpYkjD6RMLOPf-MrXZzJ3-_Wt2hKW.jpg?r=312",
+     "url": "https://www.netflix.com/watch/80040975",
+     "duration_sec": 1427,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 22,
+     "id": "80040976",
+     "title": "نهاية الرحلة",
+     "description": "بالعودة إلى الواقع، يساعد \"كازوتو\" \"أسونا\" في تحديد مكان \"يوكي\"، التي تكشف عن قصتها المأساوية وتطلب من \"أسونا\" مقابلتها مجددًا في \"ألفهايم\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdjyE9n9ZPp-c-E0HS96cTs1bGkFGdenOtlwWnI9oJArPQLkTBawTCxk5gxZowbr7liX-NIZVnf3kQVL1Ol_jNrx9uu11NExoWPypMdLfS3fgltMzN90d8K3.jpg?r=f93",
+     "url": "https://www.netflix.com/watch/80040976",
+     "duration_sec": 1426,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 23,
+     "id": "80040977",
+     "title": "ويبدأ الحلم",
+     "description": "بعد أن ساعدت \"أسونا\" \"يوكي\" على تحقيق حلمها في الالتحاق بالمدرسة، تبدأ \"أسونا\" في إصلاح علاقتها الهشة بأمها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbclkc94lh_oL1InAQD7rjyXOVrL_5QXs5VEu45fJQ3H8R0Ti8RZNAvVixw5bpwH65Le-cBBc-jzkDeIIWSytROIJR0kpmZ_T8Vwu2MeblZda3Hgsug3LppT.jpg?r=cc5",
+     "url": "https://www.netflix.com/watch/80040977",
+     "duration_sec": 1427,
+     "air_date": "2026-11-17"
+    },
+    {
+     "number": 24,
+     "id": "80040978",
+     "title": "صلوات الأم",
+     "description": "تتفاقم حالة \"يوكي\" في عالم الواقع، وتكتشف \"أسونا\" رابطًا مفاجئًا بحادثة لعبة \"فن السيوف\" على الإنترنت.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABY0n9f43XHjo2xxAQfN6gqbDQGp5rfc6Qw5aKcF-Tvly7mx-23hTg_fbo5bA9uRV3ubAoJYvtojNb6Ls2NCVgtSJHHaaan5v5T7UNSsqZnTZ2AtM16_eRQOW.jpg?r=be9",
+     "url": "https://www.netflix.com/watch/80040978",
+     "duration_sec": 1426,
+     "air_date": "2026-11-17"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "يوشيتسوغو ماتسوكا"
+  },
+  {
+   "name": "هاروكا توماتسو"
+  },
+  {
+   "name": "أيانا تاكتاتسو"
+  },
+  {
+   "name": "كاني إيتو"
+  },
+  {
+   "name": "رينا هيداكا"
+  },
+  {
+   "name": "أياهي تاكاغاكي"
+  },
+  {
+   "name": "هيرواكي هيراتا"
+  },
+  {
+   "name": "هيروكي ياسوموتو"
+  },
+  {
+   "name": "ساوري هايامي"
+  },
+  {
+   "name": "كويتشي ياماديرا"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:19:56+00:00"
 }

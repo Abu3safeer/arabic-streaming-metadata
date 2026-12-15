@@ -1,27 +1,52 @@
 {
-  "platform": "NF",
-  "id": "70104269",
-  "url": "https://www.netflix.com/sa/title/70104269",
-  "type": "movie",
-  "title": {
-    "ar": null,
-    "en": null
+ "platform": "NF",
+ "id": "70104269",
+ "url": "https://www.netflix.com/sa/title/70104269",
+ "type": "movie",
+ "title": {
+  "ar": "أناكوندا 3",
+  "en": "Anaconda 3: Offspring"
+ },
+ "description": {
+  "ar": "عندما يهرب ثعبانا أناكوندا عملاقان ومتحوّلان جينيًا من مختبر علمي في \"أوروبا الشرقية\"، يستعين ملياردير غامض بقاتل مأجور لتعقبهما والقضاء عليهما.",
+  "en": "When a pair of giant, mutated anacondas escape from a laboratory in Eastern Europe, an enigmatic billionaire hires a mercenary to hunt them down."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQ3LAk8PEuXO5oTGshAlo5jm1_e-czx9O4H0pcx9xkpoqkgrv6uJxW6TNaaVoNxF6COmblv6yrTwitn5-8gtinelMOijr8I2KPQx.jpg?r=f61",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTzLZjozF_wetEx5gbATNquVU4LEtnHPs0zxwadgfefSP69qcINBsMkgcCTf9AdZxAqqBSQ72UKHOWOOA5DdgU3C8EuPbSR94Qca.jpg?r=e74",
+ "year": 2026,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ديفيد هاسيلهوف"
   },
-  "description": {
-    "ar": null,
-    "en": null
+  {
+   "name": "كريستال ألين"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQ3LAk8PEuXO5oTGshAlo5jm1_e-czx9O4H0pcx9xkpoqkgrv6uJxW6TNaaVoNxF6COmblv6yrTwitn5-8gtinelMOijr8I2KPQx.jpg?r=f61",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:18:43+00:00"
+  {
+   "name": "رايان ماكلاسكي"
+  },
+  {
+   "name": "باتريك ريجيس"
+  },
+  {
+   "name": "أنطوني غرين"
+  },
+  {
+   "name": "جون ريز-ديفيس"
+  },
+  {
+   "name": "ألين أولتيانو"
+  },
+  {
+   "name": "توما دانيلا"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:26:33+00:00"
 }

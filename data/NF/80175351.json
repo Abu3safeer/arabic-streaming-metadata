@@ -1,58 +1,313 @@
 {
-  "platform": "NF",
-  "id": "80175351",
-  "url": "https://www.netflix.com/sa/title/80175351",
-  "type": "series",
-  "title": {
-    "ar": "مدرسة المقامرة",
-    "en": "Kakegurui"
-  },
-  "description": {
-    "ar": "تُخطط لاعبة القمار \"يوميكو جابامي\" القضاء على الفساد في أكاديمية \"هياكاو\" الخاصة، حيث يتمّ تقييم الطلاب وفق مهاراتهم في المقامرة فحسب.",
-    "en": "High roller Yumeko Jabami plans to clean house at Hyakkaou Private Academy, a school where students are evaluated solely on their gambling skills."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTJD-NJsCPQJG_q199wZm1xfHsvmfM0srKjkEf0KnvL-rHYs-H75JCeFgwp-J2lVqki5VIK8IjmWKjNPXnhvR4clrgEtXbBt4KIymsrM0PVqxOyudIvImIeZzn9ykRrZaPbnug.jpg?r=5d0",
-  "backdrop": null,
-  "year": 2019,
-  "genres": [
-    "أنيمي"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "80175351",
+ "url": "https://www.netflix.com/sa/title/80175351",
+ "type": "series",
+ "title": {
+  "ar": "مدرسة المقامرة",
+  "en": "Kakegurui"
+ },
+ "description": {
+  "ar": "تُخطط لاعبة القمار \"يوميكو جابامي\" القضاء على الفساد في أكاديمية \"هياكاو\" الخاصة، حيث يتمّ تقييم الطلاب وفق مهاراتهم في المقامرة فحسب.",
+  "en": "High roller Yumeko Jabami plans to clean house at Hyakkaou Private Academy, a school where students are evaluated solely on their gambling skills."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTJD-NJsCPQJG_q199wZm1xfHsvmfM0srKjkEf0KnvL-rHYs-H75JCeFgwp-J2lVqki5VIK8IjmWKjNPXnhvR4clrgEtXbBt4KIymsrM0PVqxOyudIvImIeZzn9ykRrZaPbnug.jpg?r=5d0",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbYfrHtQt8T7ACuT4oIEW47aDL7voCx52N_XMp9zCPV6506b__Bevaa0et1nhBeRorI3qTJse2S85p-Th0SZkwiuuyARK1fS6pw5.jpg?r=62d",
+ "year": 2018,
+ "genres": [
+  "أنيمي"
+ ],
+ "seasons_count": 2,
+ "episodes_count": 24,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "80191965",
+   "title": "Kakegurui",
+   "episodes": [
     {
-      "name": "ساوري هايامي"
+     "number": 1,
+     "id": "80192102",
+     "title": "حلقة 1",
+     "description": "تحاول حاملة لقب المقامرة \"ماري\" خداع التلميذة المنقولة غير المتمرّسة \"يوميكو جابامي\" في لعبة \"حجر، ورقة، مقص\" عالية المخاطر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABboIZJJA5EbjiRJZHOqVfyChwtBPzwNhWPrOMVjrv0geymlPAhscAlJtX16eFwBpxEPQP5p4nguQ3DJ4Ck0EnhjLyF3Kwhhl3MNfdFZ5Bvgj0rCrqSGEQuWK.jpg?r=436",
+     "url": "https://www.netflix.com/watch/80192102",
+     "duration_sec": 1523,
+     "air_date": "2018-02-01"
     },
     {
-      "name": "مينامي تاناكا"
+     "number": 2,
+     "id": "80192103",
+     "title": "حلقة 2",
+     "description": "تذهب \"ماري\" إلى أدنى مراتب طبقة المقامرين بعد خسارتها، بينما تقوم عضوة مجلس الطلاب \"إتسوكي\" بتحدّي \"يوميكو\" في لعبة الأزواج المتطابقة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU8OWKKtttmicmDHgX7C__SKk14xe_DnNLLusJ9cnIxHBk5ZcqJPlC9Io6DCc7cT2U3owBVBXK0_VO2EQzHJQuEgfFZlcESYP-OvE9vH0uTAgFLczr7oqlSu.jpg?r=4a4",
+     "url": "https://www.netflix.com/watch/80192103",
+     "duration_sec": 1523,
+     "air_date": "2018-02-01"
     },
     {
-      "name": "تاتسويا توكوتاكي"
+     "number": 3,
+     "id": "80192104",
+     "title": "حلقة 3",
+     "description": "تبارز \"ماري\" طالبة مجلس الطلاب \"يوريكو\" في لعبة \"حياة أو موت\" لتسترد وضعها. ومع هزيمة \"ماري\" الساحقة، تعرض \"يوميكو\" أن تكون اللاعبة المقبلة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUtYhIvwkUozMDf8LJ3IOXY7OGILs7bjdsTjW3ToI-WSe7iguGWznMgVEC4LnQ5f0Dh44dkct4uo6ZdYlK0TMIkJcoFg-LRMHxoCkXLI21ESzPblukwuQ_gI.jpg?r=46f",
+     "url": "https://www.netflix.com/watch/80192104",
+     "duration_sec": 1523,
+     "air_date": "2018-02-01"
     },
     {
-      "name": "يوكي واكاي"
+     "number": 4,
+     "id": "80192105",
+     "title": "حلقة 4",
+     "description": "تتأهب \"يوميكو\" و\"ماري\" للنزال ضدّ شخصين آخرين في لعبة البوكر الهندي بعد حصولهما على فرصة لتقليل ديونهما الضخمة بسبب المقامرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRiIZIHxRxpTZIeD04MqHLJldRKiCQNOzx-0AMudwmRlGM-FyuHi3B1RljD0hqEOXu06O8fd13W9B4qbE7I2EcGPC8GDrqReuRd4BZpCazi2OH_1nUVgWVkg.jpg?r=2ce",
+     "url": "https://www.netflix.com/watch/80192105",
+     "duration_sec": 1523,
+     "air_date": "2018-02-01"
     },
     {
-      "name": "كارين نانامي"
+     "number": 5,
+     "id": "80192106",
+     "title": "حلقة 5",
+     "description": "يستمر \"كيواتاري\" في الخسارة بينما تكسب \"يوميكو\" و\"ماري\" بالخداع طيلة المباراة، لكن تقع المحصلة النهائية على كاهل \"تسوبومي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSnHvmx83166Jl1aiCSpgYew1Ag5nEx3l4EaBvZ5VUemYK37dWWZlhAsAqLL6xAYIDaPx5GlYhTZr6zIN_jeCSQm2Jyp-iXlAvwUlzr-7PDl-MwD6OSZhz7m.jpg?r=79b",
+     "url": "https://www.netflix.com/watch/80192106",
+     "duration_sec": 1523,
+     "air_date": "2018-02-01"
     },
     {
-      "name": "ماريا إيسي"
+     "number": 6,
+     "id": "80192107",
+     "title": "حلقة 6",
+     "description": "يتعين على \"يوميكو\" مواجهة رئيسة لجنة التجميل \"ميداري\" في لعبة أوراق \"قراءة الأفكار\" تتضمن \"روليت روسي\" قبل مواجهة رئيسة مجلس الطلاب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYtnbgf415WHBvyJHtwAXOmV-GO-ssuS8CqaIXIDd1ljKiFE09KVS5hIfSm15pVLIfKlsmr4T-0f5JUpIE3sQDbTz4_GQvwIAkv841Q_Q52E6Qhfq-kfuZ2t.jpg?r=556",
+     "url": "https://www.netflix.com/watch/80192107",
+     "duration_sec": 1523,
+     "air_date": "2018-02-01"
     },
     {
-      "name": "يو سيريزاوا"
+     "number": 7,
+     "id": "80192108",
+     "title": "حلقة 7",
+     "description": "تخبر \"ميداري\" \"يوميكو\" عن مباراتها الملتهبة أمام رئيسة مجلس الطلاب \"كيراري\" أثناء انهماكهما في مباراة أوراق \"قراءة الأفكار\" المميتة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVIYQCZKjA1Se_7an7_59aJ2ZwxQ-jP9SQ9nQSJ2Tpmzry9-J0HbCnAquuTnfM1eZnFqxrBNmBk4mfYFVkhPPIwuwTlS0PCkEitQxKpeJLNJKxzWCbq4-FII.jpg?r=c96",
+     "url": "https://www.netflix.com/watch/80192108",
+     "duration_sec": 1525,
+     "air_date": "2018-02-01"
     },
     {
-      "name": "توموكازو سوجيتا"
+     "number": 8,
+     "id": "80192109",
+     "title": "حلقة 8",
+     "description": "تعرض نجمة البوب \"يوميمي\" اللعب ضدّ \"يوميكو\" أثناء غياب \"كيراري\" طالبة منها المقامرة بالسيطرة التامة على حياتها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb0Z9uvGrvl6xs8ted0T0EoEL0YlHU2IbNTfzarms53Tdo3vd5iNHP2QYE8Zcpvi4WY6Dz0pKHBoe0yNI2RxS3PaR3kDWCaVdHkyUvcFa3YXH05PA6Fec1CE.jpg?r=7a6",
+     "url": "https://www.netflix.com/watch/80192109",
+     "duration_sec": 1527,
+     "air_date": "2018-02-01"
     },
     {
-      "name": "مايو أدونو"
+     "number": 9,
+     "id": "80192110",
+     "title": "حلقة 9",
+     "description": "بينما تقف مسيرتها الفنية على المحك، تسعى \"يوميمي\" الغاضبة لتدمير \"يوميكو\" بعد استغلالها تسجيل صوتي فضائحي كورقة مساومة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABesQA9vFal9aGP-zm2ZWp6bZHEb3yenHcweHd-BMVDkbYy0RV6XIW9mXckC6Kz0Ng3YJEwLCpq2ueBGbyxGQ6PTTtYZpdYIelNnmZNSAkw_16DoDUAbJl76s.jpg?r=5b4",
+     "url": "https://www.netflix.com/watch/80192110",
+     "duration_sec": 1525,
+     "air_date": "2018-02-01"
     },
     {
-      "name": "أياكا فوكوهارا"
+     "number": 10,
+     "id": "80192111",
+     "title": "حلقة 10",
+     "description": "تنعكس فرص \"يوميكو\" ضدّها عندما تتحدى الثري أمين صندوق مجلس الطلاب \"مانيودا\" في مباراة بوكر أصلية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVrKyheOPI2m5G3g1Ch0Ko0Pwz5LNICLVgRZDkza_WuiSgy91fhdr7GtPo6Sv_RjG__1Kjoh2wsiPDOJUNO69KlpGv-MzK-DiDublT4OMhTvP8iWi630Tfg5.jpg?r=184",
+     "url": "https://www.netflix.com/watch/80192111",
+     "duration_sec": 1523,
+     "air_date": "2018-02-01"
+    },
+    {
+     "number": 11,
+     "id": "80192112",
+     "title": "حلقة 11",
+     "description": "تعرض \"إتسوكي\" تمويل \"يوميكو\" بمائة رقاقة بعد خسارتها في آخر جولة بدافع التخلّص من سيطرة \"مانيودا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABT45Phe7KRpn-2L3T-1u52XvfZ7iwVrw7n5Bo5RJ3GaYn2Yqm-msarw0V_5Kt8CA9UzIVjtoGokGu80H3kgpitiimCfVDMgonZzxJSzJwQlsDx_ehAjeGaYF.jpg?r=008",
+     "url": "https://www.netflix.com/watch/80192112",
+     "duration_sec": 1523,
+     "air_date": "2018-02-01"
+    },
+    {
+     "number": 12,
+     "id": "80192113",
+     "title": "حلقة 12",
+     "description": "تقامر \"يوميكو\" ورئيسة مجلس الطلاب \"كيراري\" على وجودهما في الأكاديمية بينما يصبح \"ريوتا\" مفتاح المحصلة النهائية للمباراة الفاصلة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABT1l2NsoFmrPS2mX72EUKpUpeMFKN-TblJb3fPF0ONna2lxKRiqM6VMyj_MnBN4W6Qay9pA-41V3ug9RNLY75lpYD3WVt2PQmZmeqU6m_4xaAtKAEy6kbXR8.jpg?r=0d4",
+     "url": "https://www.netflix.com/watch/80192113",
+     "duration_sec": 1509,
+     "air_date": "2018-02-01"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:35:28+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "80196049",
+   "title": "Kakegurui xx",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80196120",
+     "title": "عودة مدمنات القمار",
+     "description": "تتحدّى \"إيريمي\"، وريثة \"موشيبامي\"، كلًّا من \"يوميكو\" و\"ميدوري\" في لعبة \"اِسحب إصبعك، تخسر\" بقوانينها القاسية المتمثّلة في بتر سادي للأصابع!",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXLa3FmXcSq5wC95XZylKFHlXApBdy4BsydBx1xews525RoR7r5TJar7PfD0W_VXgUuk9KgDPr1NgCvLEZ1eGxB-fpbskOiXPUMwVZbXd3DW38qsomZFlpJh.jpg?r=d67",
+     "url": "https://www.netflix.com/watch/80196120",
+     "duration_sec": 1521,
+     "air_date": "2019-06-13"
+    },
+    {
+     "number": 2,
+     "id": "80196121",
+     "title": "فتيات عشيرة موموبامي",
+     "description": "تعمّ الفوضى في عشيرة \"موموبامي\" بعد إعلان \"كيراري\" عن أنّ الفائز في الانتخابات سيكون رئيسًا للمدرسة، وقائدًا لعائلاتهنّ أيضًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX6N3gIdxi8O-th26oFf3WMFtM4M3VRDzHUKHdyxBsYkymZcbN8RwepVhf03JbxWVh6V5SMFAEQJgiJdSMimwlkOeOi2dVp09cVQIRZx7S2XQJPPL6LDU0vd.jpg?r=ca6",
+     "url": "https://www.netflix.com/watch/80196121",
+     "duration_sec": 1527,
+     "air_date": "2019-06-13"
+    },
+    {
+     "number": 3,
+     "id": "80196122",
+     "title": "الفتاة المنبوذة",
+     "description": "مع رئاسة \"رونا يوموتسوكي\" للجنة الانتخابات، تُحرّض نائبة الرئيسة السابقة عضوتي عشيرة \"موموبامي\"، \"مايو\" و\"ميري\"، ضد \"يوميكو\" المتلهّفة للعب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVJiS8Yb-tR7zV6lv9NERR8SGg3V1Z0BMKs4e9f5U7oNEA1U_t75K0hlRl04E-0BM6Ibj-YPNnZbDmuJpgipC03moxqZhgb6ynVpiYQVWjazNB5aPBCd-d4P.jpg?r=93a",
+     "url": "https://www.netflix.com/watch/80196122",
+     "duration_sec": 1521,
+     "air_date": "2019-06-13"
+    },
+    {
+     "number": 4,
+     "id": "80196123",
+     "title": "الفتيات المترابطات",
+     "description": "عند لعبها بدلًا من \"يوميكو\" المحقونة بالسُّم، تطلب \"ماري\" من \"ريوتا\" عرض أوراقه، غير أنّ \"مايو\" الواثقة تحاول إقناعه بأن يحتفظ بها لنفسه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfDl2RaIV3aLo3D4Cj7frljKWyrC5vCIfMLeOakbQfLjNbNoh_k3kKAZrTbZ2Ecl5v3f7l7AaS4DDEeTk5ENTnP52KQ89Kf3qL9yPcBXYYj2Fw8y8VSppoqD.jpg?r=695",
+     "url": "https://www.netflix.com/watch/80196123",
+     "duration_sec": 1527,
+     "air_date": "2019-06-13"
+    },
+    {
+     "number": 5,
+     "id": "80196124",
+     "title": "الفتاة المتغيّرة",
+     "description": "تقنع \"يوميمي\" \"يوميكو\" بتشكيل مجموعة متكاملة معها لربح المزيد من الرقاقات وللتمتع بشعبية أكبر، لكن دخول ممثلة هوليوودية حقيقية يزيد المخاطر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWo8LU5-MqD33DCfS94bnnHh6u8931z13GDwnG98cmu4SwTBZA3Dl-MDiAmY7srHjYkalhAUOy76-Pd5WGE5wSnxj3FiPFULcRoaw6oyWeDK9O9ib37JtEge.jpg?r=03c",
+     "url": "https://www.netflix.com/watch/80196124",
+     "duration_sec": 1521,
+     "air_date": "2019-06-13"
+    },
+    {
+     "number": 6,
+     "id": "80196125",
+     "title": "فتاة هوليوود",
+     "description": "تدخل \"يوميمي\" الجولة الثانية بكلّ ما تملك بعد تفوّق \"كاوارو ناتاري\" عليها في الجولة الأولى، لينتهي بها المطاف إلى الإفلاس والتعرّض للخطر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfatPewhkBYw5g6mIwJC42CsxBBwLvLwg4dacjhBYe7kjIPV7qH_GfGmHHXhuJngZwZxQhQHIixVlP__7M_oCyka86GYgko7cr02ZlLjdByRY1GzhjLe1Erj.jpg?r=b13",
+     "url": "https://www.netflix.com/watch/80196125",
+     "duration_sec": 1525,
+     "air_date": "2019-06-13"
+    },
+    {
+     "number": 7,
+     "id": "80196126",
+     "title": "الفتاة الخائنة",
+     "description": "فيما تكسب \"كيراري\" الأصوات بوتيرة سريعة، تُقامر \"يوميكو\" واللاعبون المتمرّسون الآخرون في ما بينهم لزيادة عدد الرقاقات، أو لتكبد خسائر فادحة!",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbM_whS75h6uMonc1Y86HZ2FgmY8U8ZISCuxXmG3SUJN9SqOw23-i2PovrmOKlFiE1ZQAiKcBVnHspmzzcglbCwR_b91Uawmhx-8sGE59M8nWrOgXiolpOc0.jpg?r=6ff",
+     "url": "https://www.netflix.com/watch/80196126",
+     "duration_sec": 1519,
+     "air_date": "2019-06-13"
+    },
+    {
+     "number": 8,
+     "id": "80196127",
+     "title": "الفتاة التي لا تُقهر",
+     "description": "تهدّد \"يوميكو\" المتّهمة بالخيانة بالتخلّي عن اللعبة برمّتها، فهل في ذلك خدعة؟ وتُقدم \"إتسوكي\" على مجازفة خطرة لتختبر نفسها و\"مانيودا\" أيضًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXBSIjCDdpY0mU18E87eARIFMm-BFUzunVCVykEo6MB3dg3V3JcccprCiKp_qktz5_PQKtEeuoohg2fFJPf43GWjrXjrnIDcS4ADWoIjOAL_X6wgJrk6Xf-F.jpg?r=7cb",
+     "url": "https://www.netflix.com/watch/80196127",
+     "duration_sec": 1519,
+     "air_date": "2019-06-13"
+    },
+    {
+     "number": 9,
+     "id": "80196128",
+     "title": "الفتاة المجاورة",
+     "description": "تتحدى \"ساياكا\" \"يوميكو\" وهي غاضبة منها في لعبة وضع \"كل شيء\" على المحك، بلا رقاقات ولا تصنيفات انتخابية... لا شيء سوى ما تضمره إحداهن للأخرى!",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR67DF3GxZ9RS-oMK82mfbGieOfKE06chQU7e8AU6hyLVOpl_tjbLH9yU5KsVj64iL9UUdjJ1sQLMi8QvcovO89b93Ijmd4OASvOOQhPbBSzWmx4gW6fFhrY.jpg?r=916",
+     "url": "https://www.netflix.com/watch/80196128",
+     "duration_sec": 1525,
+     "air_date": "2019-06-13"
+    },
+    {
+     "number": 10,
+     "id": "80196129",
+     "title": "الفتاة المنطقية",
+     "description": "تستعين \"ساياكا\" بالمنطق للمضي قدمًا في لعبة \"برج الأبواب\"، في حين أنّ فضول \"يوميكو\" وحبّها للمقامرة يُلهمانها أن تتّخذ طرقًا بديلةً.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdo9-eEPTcMrw4uoiLCvE2nIn6NyQLWbtwooDnjxF2LD_cx-PFKgt8xaR2aT5L1Pgb-TS9VCrDVfgffOW1QzvxR4BSll_d_7YdWwoFTQvLjmM1qBziWatV3P.jpg?r=848",
+     "url": "https://www.netflix.com/watch/80196129",
+     "duration_sec": 1521,
+     "air_date": "2019-06-13"
+    },
+    {
+     "number": 11,
+     "id": "80196130",
+     "title": "الفتاة المُنحرفة",
+     "description": "عند دعوة مجموعة مختارة من المتنافسين للمزايدة في لعبة \"مزاد الـ 100 صوت\"، تُغيّر \"يوميكو\" قواعد اللعبة وتعرض المستحيل!",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVFw4ppo3LFFM3PZHACTh4v2GwlBBMsqecGjGUUfD1y9zsCz_AGhRLjaX9irTlke6VZbl7ZuUE3vI2B1_U3H-UHkWR2EhC-A_LGuIC2Pk-SgZZDahmEKnvcN.jpg?r=3e5",
+     "url": "https://www.netflix.com/watch/80196130",
+     "duration_sec": 1525,
+     "air_date": "2019-06-13"
+    },
+    {
+     "number": 12,
+     "id": "80196131",
+     "title": "فتاة بلا قيمة",
+     "description": "تُعلن \"ري\" الثائرة بأنّها ستفوز في الانتخابات وسترأس مدرسة \"هياكو\" وعشيرة \"موموبامي\" أيضًا، لكن \"يوميكو\" تتصدّى لها وتقف حجر عثرة في طريقها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc8GLSGhDcTjRhwSVVcOLjw285i9u3A3iJZ1Wt0o4-nnGS6Q-JOoB443aNH8r3k_NwdxMfBhd_Bm6LzlPnGXGs6h0Vcbgdtii_jqXAnwxiRqog5iwJmcKkaW.jpg?r=08e",
+     "url": "https://www.netflix.com/watch/80196131",
+     "duration_sec": 1529,
+     "air_date": "2019-06-13"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "ساوري هايامي"
+  },
+  {
+   "name": "مينامي تاناكا"
+  },
+  {
+   "name": "تاتسويا توكوتاكي"
+  },
+  {
+   "name": "يوكي واكاي"
+  },
+  {
+   "name": "كارين نانامي"
+  },
+  {
+   "name": "ماريا إيسي"
+  },
+  {
+   "name": "يو سيريزاوا"
+  },
+  {
+   "name": "توموكازو سوجيتا"
+  },
+  {
+   "name": "مايو أدونو"
+  },
+  {
+   "name": "أياكا فوكوهارا"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:29:53+00:00"
 }

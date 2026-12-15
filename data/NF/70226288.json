@@ -1,27 +1,58 @@
 {
-  "platform": "NF",
-  "id": "70226288",
-  "url": "https://www.netflix.com/sa/title/70226288",
-  "type": "movie",
-  "title": {
-    "ar": null,
-    "en": null
+ "platform": "NF",
+ "id": "70226288",
+ "url": "https://www.netflix.com/sa/title/70226288",
+ "type": "movie",
+ "title": {
+  "ar": "الهوبيت: رحلة غير متوقعة",
+  "en": "The Hobbit: An Unexpected Journey"
+ },
+ "description": {
+  "ar": "في هذا الجزء الذي تسبق أحداثه ثلاثية Lord of the Rings، ينضمّ \"بيلبو باغينز\" لأقزام أقوياء وشجعان في مهمّة خطيرة لاستعادة مملكتهم المفقودة.",
+  "en": "In this prequel to the \"Lord of the Rings\" trilogy, Bilbo Baggins joins a hardy group of dwarves on a dangerous quest to reclaim their lost kingdom."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRECmsXS8adjwd9C7ZAoXlidY6W9FGHDnmeqdnlCu7Sa4w0ySUGnKxjCw98KCCloKhERnxq6aQEigUjl1eKbz6ijlqOm455WRdgS.jpg?r=c1c",
+ "backdrop": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXD1WfJJhxvopH72GLrQWXWhqMorKkDrrHmo86aT9R442mWyXpf-AD5EIY8vCjohnbH4px_k5RWey6kjCqozVf4qtH9I_cQUBuG6.jpg?r=1ae",
+ "year": 2026,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "إيان ماكيلين"
   },
-  "description": {
-    "ar": null,
-    "en": null
+  {
+   "name": "مارتن فريمان"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRECmsXS8adjwd9C7ZAoXlidY6W9FGHDnmeqdnlCu7Sa4w0ySUGnKxjCw98KCCloKhERnxq6aQEigUjl1eKbz6ijlqOm455WRdgS.jpg?r=c1c",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:52:13+00:00"
+  {
+   "name": "ريتشارد ارميتاج"
+  },
+  {
+   "name": "جيمس نسبيت"
+  },
+  {
+   "name": "كين ستوت"
+  },
+  {
+   "name": "سيلفستر ماكوي"
+  },
+  {
+   "name": "باري هومفريس"
+  },
+  {
+   "name": "كيت بلانشيت"
+  },
+  {
+   "name": "إيان هولم"
+  },
+  {
+   "name": "كرستوفر لي"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:21:08+00:00"
 }

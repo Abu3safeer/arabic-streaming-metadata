@@ -1,27 +1,95 @@
 {
-  "platform": "NF",
-  "id": "81127121",
-  "url": "https://www.netflix.com/sa/title/81127121",
-  "type": "series",
-  "title": {
-    "ar": "الراقصون المائة",
-    "en": "Dance 100"
-  },
-  "description": {
-    "ar": "في سبيل الفوز بمائة ألف دولار، يتعيّن على ثمانية مصممي رقصات إبداع أساليب رقص ترتقي بمستوياتها تدريجيًّا لنخبة من الراقصين المتزايدة أعدادهم… والذين يؤدون دور لجنة التحكيم أيضًا.",
-    "en": "To win $100,000, eight choreographers must create increasingly complex routines for an ever-growing number of elite dancers — who are also the judges."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZU2h9HLsD5avxX3u71z5witSte8X7AT56dgzZjCCiT7AYK-VxhyFjlWo1BdQkKYtBQ7LVq5ubknRl_eoikEGk6iNj6Jf3C5Dnyqh2_D9HyW4dN5Wzw5p4mPZOP94ZFV29Q8ow.jpg?r=153",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWmFWxfoVvgCsxSZpJnIi-W4-gxQiq4eR9EdAk5cTz5DZannBO0oyBJHp2-6zIIPXRGl2BeYfyPzGTqoSZSolnehOB4HU7uZAtYX.jpg?r=535",
-  "year": 2023,
-  "genres": [
-    "برامج تلفزيون الواقع"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:53:16+00:00"
+ "platform": "NF",
+ "id": "81127121",
+ "url": "https://www.netflix.com/sa/title/81127121",
+ "type": "series",
+ "title": {
+  "ar": "الراقصون المائة",
+  "en": "Dance 100"
+ },
+ "description": {
+  "ar": "في سبيل الفوز بمائة ألف دولار، يتعيّن على ثمانية مصممي رقصات إبداع أساليب رقص ترتقي بمستوياتها تدريجيًّا لنخبة من الراقصين المتزايدة أعدادهم… والذين يؤدون دور لجنة التحكيم أيضًا.",
+  "en": "To win $100,000, eight choreographers must create increasingly complex routines for an ever-growing number of elite dancers — who are also the judges."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZU2h9HLsD5avxX3u71z5witSte8X7AT56dgzZjCCiT7AYK-VxhyFjlWo1BdQkKYtBQ7LVq5ubknRl_eoikEGk6iNj6Jf3C5Dnyqh2_D9HyW4dN5Wzw5p4mPZOP94ZFV29Q8ow.jpg?r=153",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABc2Uz3WMA2-gTx5MbqPlmkmC8dx9d50Ig_w0twrZ-ncIZFEHYgZx1qculzuIMGDioZxkENjE60y7TRQXEbR4H5Lm_easJn2nrMR2.jpg?r=d9b",
+ "year": 2023,
+ "genres": [
+  "برامج تلفزيون الواقع"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 6,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81183901",
+   "title": "الراقصون المائة",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81218700",
+     "title": "حلقة 1",
+     "description": "تنطلق المسابقة بثمانية طامحين يصمّمون رقصات لسبعة راقصين، ولكن هل تكون حركاتهم كافية لإبهار الراقصين المائة؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUsUm1WYvppShwC0SwRuXQ04Eu6BZFOmtAm7cFUQsy7xi04EHo2kMf6womTKt5Q3xpMWMEyUF7hM2gFPT8JPIoXMYjB-qcrDc4OqXE42sZPfHB-I_7Ti-1DA.jpg?r=9e4",
+     "url": "https://www.netflix.com/watch/81218700",
+     "duration_sec": 3569,
+     "air_date": "2023-03-17"
+    },
+    {
+     "number": 2,
+     "id": "81218701",
+     "title": "حلقة 2",
+     "description": "عندما يتضاعف عدد الراقصين إلى 14، يتعيّن على مصمّمي الرقصات إدخال أدوات مسرحية… لكن بعض المتسابقين لا يحسنون التصرّف تحت الضغط الإضافي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRy_cFZ_cVYyHocg1BQMIX6wJHoJ760XVpGvZTRBNzqP5HfUP453qFmWrtWPh-L_OM__SMAHGvTG082Y7GNYDzC90m7jet_LjtrB_tzzsUWjn4rIDi-GnL-6.jpg?r=b90",
+     "url": "https://www.netflix.com/watch/81218701",
+     "duration_sec": 3279,
+     "air_date": "2023-03-17"
+    },
+    {
+     "number": 3,
+     "id": "81218702",
+     "title": "حلقة 3",
+     "description": "مع وجود عشرين راقصًا في الفريق، يجب على المتسابقين الارتقاء حرفيًّا بتصميمات الرقصات. أمّا مَن سيعجزون عن مواكبة مستوى التحدّي، فسيضطرون إلى خوض منافسة رقص.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQuC5L-vpcZftKMl_YzbFaub_XDUN0weYq50uW9kWDS5zI7x3wp4G7JoiKnvCRiCF3RDNsDDy2b-oxZZDyk5Vh8ZjzrvkGkBLhzamJKsy0k5dXN7EkP4eo0P.jpg?r=096",
+     "url": "https://www.netflix.com/watch/81218702",
+     "duration_sec": 2867,
+     "air_date": "2023-03-17"
+    },
+    {
+     "number": 4,
+     "id": "81218703",
+     "title": "حلقة 4",
+     "description": "إنها منافسة رقص عبر عقود الزمن! في التحدّي الأول من نصف النهائيات، سيبتكر المصمّمون من أجل 25 راقصًا رقصات مستوحاة من الستينيات والسبعينيات والثمانينيات والعقد الأول من الألفينيات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRXDxNucTjz5rDnRVVN4rcLwJbxXRKgX9ri7fLxU60s0ESGMtG6Shg1cRlFOXTdbDLpQj6lD_xq3Bgv3wqYdX_wW5M7ekNWRkYv2HzeKvGN3jI6c5BwkkGu2.jpg?r=095",
+     "url": "https://www.netflix.com/watch/81218703",
+     "duration_sec": 2391,
+     "air_date": "2023-03-17"
+    },
+    {
+     "number": 5,
+     "id": "81218704",
+     "title": "حلقة 5",
+     "description": "قبل اختيار الراقصين المائة لمصممَي النهائيات، يستخدم مصمّمو الرقصات 25 راقصًا ليقدموا قصة من خلال رقصة روائية… فهل تكون هذه الجولة هي مرحلة وداع المتسابق المفضّل لديك؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcBREld_HCJQ3m2GnDueoAxDhAS5SKBXQPHcrClwxE5lB3ebTrV8SX74KoScP3h3QMdG8Y20lqvx4TbvFjxVMvpR39b3I3S7cLc7j_rQtpN67ZvfDMR3lj8U.jpg?r=d41",
+     "url": "https://www.netflix.com/watch/81218704",
+     "duration_sec": 2112,
+     "air_date": "2023-03-17"
+    },
+    {
+     "number": 6,
+     "id": "81218705",
+     "title": "حلقة 6",
+     "description": "ها قد حانت المرحلة النهائية الملحمية! سيخوض المتسابقان الصامدان أكبر تحدّياتهما حتى الآن، وهو تصميم رقصتين… الأولى مع خمسين راقصًا، والأخرى مع الراقصين المائة بالكامل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX9lIB_xrxXAgyP0cRxl7PKAfbYQ0fZGdhqc3Rc6MWbHKzy2zQQ2uAQHNM_jE9QtT_bS-VBCNmVpeXNRLFfMxeix6WXkxhm1g0bl4rYlw8HzYuh29VU6td5w.jpg?r=fe9",
+     "url": "https://www.netflix.com/watch/81218705",
+     "duration_sec": 2838,
+     "air_date": "2023-03-17"
+    }
+   ]
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:34:10+00:00"
 }

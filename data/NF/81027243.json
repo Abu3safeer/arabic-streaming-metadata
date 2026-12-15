@@ -1,27 +1,58 @@
 {
-  "platform": "NF",
-  "id": "81027243",
-  "url": "https://www.netflix.com/sa/title/81027243",
-  "type": "movie",
-  "title": {
-    "ar": null,
-    "en": null
+ "platform": "NF",
+ "id": "81027243",
+ "url": "https://www.netflix.com/sa/title/81027243",
+ "type": "movie",
+ "title": {
+  "ar": "سيدات بالأزياء السوداء",
+  "en": "Ladies in Black"
+ },
+ "description": {
+  "ar": "في ظل مجتمع يمر بتغيرات متسارعة، تبدأ تلميذة معزولة عن العالم بالعمل في متجر متعدد الأقسام، ليفتح عينيها على آفاق وفرص جديدة تنتظر حياتها كامرأة شابة.",
+  "en": "Amid her changing society, a sheltered schoolgirl works at a department store that exposes her to the new possibilities of life as a young woman."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeM4kIoNX9toEVCPL0y1BZ6oqBAJWp25ax8kzMsAAS4OifEtyhh8DmnR--bNgX3bQPZl1kZqJ0DJmUJWL4e4XIBgMlXwzMC_kaJX.jpg?r=f86",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABa3RFQ5iEWuDjWyK600hMzN2fT1YaxG5zhC0fEiFHzjQ-gbQFHE9l_E2_dRysQeg6XM7tc63iswU6BsjOZMBR241Qhda_XBFyIll.jpg?r=d8c",
+ "year": 2026,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جوليا أورموند"
   },
-  "description": {
-    "ar": null,
-    "en": null
+  {
+   "name": "أنغاري رايس"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeM4kIoNX9toEVCPL0y1BZ6oqBAJWp25ax8kzMsAAS4OifEtyhh8DmnR--bNgX3bQPZl1kZqJ0DJmUJWL4e4XIBgMlXwzMC_kaJX.jpg?r=f86",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:10:38+00:00"
+  {
+   "name": "راشيل تايلور"
+  },
+  {
+   "name": "أليسون ماكغير"
+  },
+  {
+   "name": "ريان كور"
+  },
+  {
+   "name": "فينسنت بيريز"
+  },
+  {
+   "name": "سوزي بورتر"
+  },
+  {
+   "name": "شين جايكوبسون"
+  },
+  {
+   "name": "نوني هازلهورست"
+  },
+  {
+   "name": "نيكولاس هاموند"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:17:09+00:00"
 }

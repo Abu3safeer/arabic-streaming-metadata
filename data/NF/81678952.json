@@ -1,27 +1,95 @@
 {
-  "platform": "NF",
-  "id": "81678952",
-  "url": "https://www.netflix.com/sa/title/81678952",
-  "type": "series",
-  "title": {
-    "ar": "النجاح في مربلة",
-    "en": "Making It in Marbella"
-  },
-  "description": {
-    "ar": "يتنافس الوكلاء السويديون في شركة العقارات الفاخرة \"هومران بروكرز\" للوصول إلى أفضل الصفقات في وجهة العطلات الراقية الإسبانية \"مربلة\".",
-    "en": "The Swedish agents at the luxury real estate firm Homerun Brokers compete for the best listings in Spain's high-end holiday destination Marbella."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQVRVC1B9rKIJhuWthY3Aqp5QU9-7HQouUqt-MsXFHkhw1rrQ6SKYBON58hEM2Qd-476R7tzUq93DEuOibNf61539zGfXT0VlmKbkjkysUVDCheFFsqWPbaqAL_fS034lyIGSQ.jpg?r=3d3",
-  "backdrop": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQVRVC1B9rKIJhuWthY3Aqp5QU9-7HQouUqt-MsXFHkhw1rrQ6SKYBON58hEM2Qd-476R7tzUq93DEuOibNf61539zGfXT0VlmKbkjkysUVDCheFFsqWPbaqAL_fS034lyIGSQ.jpg?r=3d3",
-  "year": 2024,
-  "genres": [
-    "برامج تلفزيون الواقع"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:42:52+00:00"
+ "platform": "NF",
+ "id": "81678952",
+ "url": "https://www.netflix.com/sa/title/81678952",
+ "type": "series",
+ "title": {
+  "ar": "النجاح في مربلة",
+  "en": "Making It in Marbella"
+ },
+ "description": {
+  "ar": "يتنافس الوكلاء السويديون في شركة العقارات الفاخرة \"هومران بروكرز\" للوصول إلى أفضل الصفقات في وجهة العطلات الراقية الإسبانية \"مربلة\".",
+  "en": "The Swedish agents at the luxury real estate firm Homerun Brokers compete for the best listings in Spain's high-end holiday destination Marbella."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQVRVC1B9rKIJhuWthY3Aqp5QU9-7HQouUqt-MsXFHkhw1rrQ6SKYBON58hEM2Qd-476R7tzUq93DEuOibNf61539zGfXT0VlmKbkjkysUVDCheFFsqWPbaqAL_fS034lyIGSQ.jpg?r=3d3",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfIEiAQCe5KCHw53sBYCQR1rHjwL4vlOCu_KNNNxCAcu3llCSv2hhsiTOOy01PQfYCOAOdn5ed_zcLEAA77WraCJlM2MvXuYfzrm.jpg?r=57e",
+ "year": 2024,
+ "genres": [
+  "برامج تلفزيون الواقع"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 6,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81678953",
+   "title": "النجاح في مربلة",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81705690",
+     "title": "\"ترقّب الأموال!\"",
+     "description": "تعرفوا إلى فريق \"هومران بروكرز\"! وعلى جدول أعمال \"إيريك إيبينغ\" ووكلائه العقاريين مهمة بيع فيلا \"أوليفيا\"، وقد تكون هناك مكافأة مقابل إتمام هذه الصفقة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfeEtohp5THzqiXA2ESiAAaCHzt3LGaMtHbFzWIYTUsdcqpSjkGWWOkRPyGgK_U-0X40v5c1lszBWuZ7RPXD6r4pg7-kIbsPgcW6QGfcRSOo_BtemcbKWDig.jpg?r=52f",
+     "url": "https://www.netflix.com/watch/81705690",
+     "duration_sec": 1840,
+     "air_date": "2024-10-01"
+    },
+    {
+     "number": 2,
+     "id": "81705691",
+     "title": "فريق النخبة وفريق الهواة",
+     "description": "يواجه أكثر من وكيل لدى \"إيريك\" تحديًا لتحسين سلوكهم بعد بيع فيلا \"أوليفيا\"، ثم ينضم عضو جديد إلى الفريق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUPdHxa8RgxLZFV1oPonvADa9vhMxjDZ6ImofBc9paRCA4Z3bV2AOw1ga3TKZqyuJ--Ab5k1UCrtK_P1qrAbXOn54aBWSK4LiXG6og3Dyd6OLADHF_SEtowe.jpg?r=9bd",
+     "url": "https://www.netflix.com/watch/81705691",
+     "duration_sec": 1724,
+     "air_date": "2024-10-01"
+    },
+    {
+     "number": 3,
+     "id": "81705692",
+     "title": "مصطنعة ومنافقة وتواجه خطر الطرد",
+     "description": "يرغب \"إيريك\" في تحفيز الوكلاء الذين يعملون لديه بينما يتفاقم العداء بين \"روبرت\" و\"داملا\"، وتتسبب بطولة \"البادل\" التي تهدف إلى تعزيز روح الفريق في مواقف درامية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfP4OiBib7bpx3UWyjhGW0-lVUbLgijKIvK47352yI2DtZyBEGJHVlxXwm4KBc5OzPm_F7mYIdMBtc2516wU5MLFnoCp0S8pzbgvrP_v560Z1uduawW7n9Zk.jpg?r=490",
+     "url": "https://www.netflix.com/watch/81705692",
+     "duration_sec": 1408,
+     "air_date": "2024-10-01"
+    },
+    {
+     "number": 4,
+     "id": "81705693",
+     "title": "نعمل في بيئة تنافسية للغاية: إما أن نغلب أو نُغلب",
+     "description": "بينما يعيّن \"إيريك\" شخصًا بشكل مفاجئ، يأمل \"روبرت\" و\"جينيفر\" في إجراء تغييرات في مجموعة القيادة. وتخرج فعالية المعاينة عن مسارها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWeYScynHjwJhhE_fTB4h8l2EipU-nWW0f5JSmPnpmyW_qgvHXf2kNK1-OpFoygnQHFYolcDJyscsctVYjODcm4p2o5MIa_I_8hNKnCFJ-20dy9UCFDfkw4P.jpg?r=479",
+     "url": "https://www.netflix.com/watch/81705693",
+     "duration_sec": 1493,
+     "air_date": "2024-10-01"
+    },
+    {
+     "number": 5,
+     "id": "81705694",
+     "title": "سينتهي أمر تروي!",
+     "description": "يستاء \"كيرو\" من نقص الوكالات ويجتمع مع \"روبرت\" و\"ميا\" لمناقشة الأمر. وبينما يجهز \"إيريك\" مكتبًا جديدًا، فإن الأمور لا تسير وفق ما هو مخطط له.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABW8tSRBCyyzOP5RxKO2YLqWwguv-7qGq-Jj4BM0ko0mKUxS2EaS0mNMDID1Gsr0W7iASDqCPtlhMBl0D9rj8DUnwlU_3YL96879m6QoDXP0-KNtbbFm1ecB6.jpg?r=3f5",
+     "url": "https://www.netflix.com/watch/81705694",
+     "duration_sec": 1532,
+     "air_date": "2024-10-01"
+    },
+    {
+     "number": 6,
+     "id": "81705695",
+     "title": "تعزيز روابط الفريق لكن العواقب وخيمة",
+     "description": "تنكشف التوترات بين أفراد المجموعة حين يتوجّهون إلى ملاذ يُقصَد به تعزيز روابط الفريق، ويُعيد عدة وكلاء النظر في خياراتهم مع الإعلان عن تغيير في إدارة شركة \"هومران\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXcn4zLEkwvhhbZuhv4XmyBUxh7l1GyQutBxEU1APsrI8XaVzJj4Uu8_GWAd55e7hQ_IFNC8e04qrM9ZI2RyuO3__zoYAxlLuasYpdMcio-fQCH1ikrRD7zC.jpg?r=35f",
+     "url": "https://www.netflix.com/watch/81705695",
+     "duration_sec": 1668,
+     "air_date": "2024-10-01"
+    }
+   ]
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:13:53+00:00"
 }

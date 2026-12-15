@@ -1,27 +1,58 @@
 {
-  "platform": "NF",
-  "id": "80045292",
-  "url": "https://www.netflix.com/sa/title/80045292",
-  "type": "movie",
-  "title": {
-    "ar": null,
-    "en": null
+ "platform": "NF",
+ "id": "80045292",
+ "url": "https://www.netflix.com/sa/title/80045292",
+ "type": "movie",
+ "title": {
+  "ar": "الحب المثالي",
+  "en": "The Perfect Guy"
+ },
+ "description": {
+  "ar": "بعد أن تنهي \"ليا\"، عضوة مجموعة ضغط، قصة الحب الطويلة مع \"ديف\" الخائف من الزواج، تقع في حب \"كارتر\"، خبير أمن جذاب وصاحب خطط خفيّة شريرة.",
+  "en": "After lobbyist Leah ends her longtime romance with marriage-phobic Dave, she falls for Carter, a charming security expert with a hidden, dark agenda."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRUex1LLxm1_ygVoy6HX2kEFWAkJZfy6FxgT54eTOUtAgTMfR_YlSZXO3PgqeMpNEy1JPdDGw5tyaMwwjNJ1ZZTH5VpFfOI_aVwv.jpg?r=2aa",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZdV90OBae5hL-s0s6YkBoqSgBownsZB0gKJfo3Qf7qUvva0ey3ZGrN3fVeaGeMGsC3g0KqlujXHFi4k5jVPaWbT965KSctmovpK.jpg?r=727",
+ "year": 2026,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "سانا لاثان"
   },
-  "description": {
-    "ar": null,
-    "en": null
+  {
+   "name": "مايكل إيلي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRUex1LLxm1_ygVoy6HX2kEFWAkJZfy6FxgT54eTOUtAgTMfR_YlSZXO3PgqeMpNEy1JPdDGw5tyaMwwjNJ1ZZTH5VpFfOI_aVwv.jpg?r=2aa",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:47:59+00:00"
+  {
+   "name": "موريس تشستنت"
+  },
+  {
+   "name": "إل. سكوت كالدويل"
+  },
+  {
+   "name": "تشارلز س. دوتون"
+  },
+  {
+   "name": "جون جيتز"
+  },
+  {
+   "name": "تيس هاربر"
+  },
+  {
+   "name": "كاثرين موريس"
+  },
+  {
+   "name": "روتينا ويسلي"
+  },
+  {
+   "name": "هولت مكالاني"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:33:16+00:00"
 }

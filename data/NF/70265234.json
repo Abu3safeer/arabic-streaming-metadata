@@ -1,27 +1,58 @@
 {
-  "platform": "NF",
-  "id": "70265234",
-  "url": "https://www.netflix.com/sa/title/70265234",
-  "type": "movie",
-  "title": {
-    "ar": null,
-    "en": null
+ "platform": "NF",
+ "id": "70265234",
+ "url": "https://www.netflix.com/sa/title/70265234",
+ "type": "movie",
+ "title": {
+  "ar": "The Purge",
+  "en": "The Purge"
+ },
+ "description": {
+  "ar": "في مستقبل غارق في الجريمة حين تسمح الشرطة المنهَكة بارتكاب جميع الجرائم حتّى القتل في ليلة واحدة كلّ عام، يطرق شخص غريب باب \"جايمس ساندين\".",
+  "en": "On the one night of the year when violent crimes carry no consequences, a family living in a supposedly safe gated community fights to stay alive."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWKdhpbuSq3iVLD-w53oZiTrpfDhCGhb-lb995GPJk4yVu-akgrETZaUvVvASeMNsBhEzysj3Tj2SzbRErN8rWEmJyeytcBV3H6w.jpg?r=b69",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABawiHS_4NaOYpduti7SZahHmVJN_FyUj7t0T0lPPumZQGUBVe-6KuDMITEtWVAkr3UvAinJgImV9KS4zAIbYPzAAxSVCPZnjGg5O.jpg?r=0e2",
+ "year": 2026,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "إيثان هوك"
   },
-  "description": {
-    "ar": null,
-    "en": null
+  {
+   "name": "لينا هيدي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWKdhpbuSq3iVLD-w53oZiTrpfDhCGhb-lb995GPJk4yVu-akgrETZaUvVvASeMNsBhEzysj3Tj2SzbRErN8rWEmJyeytcBV3H6w.jpg?r=b69",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:42:19+00:00"
+  {
+   "name": "ماكس بيركهولدر"
+  },
+  {
+   "name": "أديلايد كين"
+  },
+  {
+   "name": "إدوين هودغ"
+  },
+  {
+   "name": "ريس ويكفيلد"
+  },
+  {
+   "name": "توني أولر"
+  },
+  {
+   "name": "أريجا باريكيس"
+  },
+  {
+   "name": "توم يي"
+  },
+  {
+   "name": "كريس مولكي"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:19:40+00:00"
 }

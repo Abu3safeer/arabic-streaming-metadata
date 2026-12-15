@@ -1,58 +1,226 @@
 {
-  "platform": "NF",
-  "id": "81697983",
-  "url": "https://www.netflix.com/sa/title/81697983",
-  "type": "series",
-  "title": {
-    "ar": "الرجوع إلى سامدال",
-    "en": "Welcome to Samdal-ri"
-  },
-  "description": {
-    "ar": "بعد تورطها في فضيحة، تعود مصوّرة فوتوغرافية إلى مسقط رأسها وتصادف صديقًا من الطفولة، فتشتعل بينهما مجددًا جذوة قصة حب لم تكتمل.",
-    "en": "After suffering a fall from grace, a photographer returns to her hometown and bumps into her childhood friend — rekindling an unfinished romance."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfJENnpelAMF7Z-JMwJkz8Z6Jnqt3ti5mlFQQ6kg1ws-9qAOAEWSKPks2CtvyyAJA4K4YH_G-EJgUEmu2GZc7yWcoJmM3Simd8xXQYsFSBs8VcPhq4VIwMzBldWpbQ_LRzddGQ.jpg?r=db8",
-  "backdrop": null,
-  "year": 2023,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "81697983",
+ "url": "https://www.netflix.com/sa/title/81697983",
+ "type": "series",
+ "title": {
+  "ar": "الرجوع إلى سامدال",
+  "en": "Welcome to Samdal-ri"
+ },
+ "description": {
+  "ar": "بعد تورطها في فضيحة، تعود مصوّرة فوتوغرافية إلى مسقط رأسها وتصادف صديقًا من الطفولة، فتشتعل بينهما مجددًا جذوة قصة حب لم تكتمل.",
+  "en": "After suffering a fall from grace, a photographer returns to her hometown and bumps into her childhood friend — rekindling an unfinished romance."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfJENnpelAMF7Z-JMwJkz8Z6Jnqt3ti5mlFQQ6kg1ws-9qAOAEWSKPks2CtvyyAJA4K4YH_G-EJgUEmu2GZc7yWcoJmM3Simd8xXQYsFSBs8VcPhq4VIwMzBldWpbQ_LRzddGQ.jpg?r=db8",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWnXPSEDwX-zRsN61YkOUucwKXSeeyjk0FfsG3a0uoKnyzNn6-dPKgQS5pKRz8sZGtrg8YoKhD2Ie0xmJAwg95SNY6vbkYegiQwO.jpg?r=9ae",
+ "year": 2023,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 16,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81697984",
+   "title": "مسلسل محدود",
+   "episodes": [
     {
-      "name": "جي تشانغ-ووك"
+     "number": 1,
+     "id": "81697987",
+     "title": "دموع التنين",
+     "description": "بعدما توبخ مساعدتها بقسوة، تتورط \"سام دال تشو\" في فضيحة وتواجه عواقب وخيمة، مما يُجبرها على العودة إلى مسقط رأسها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbUme1IL5EkOwH9P72uQ4FNpozGpZlBylMEiDqa4LcTrgNUUfsK3bXJiHnWK57oOUFgYxaCU8lGfsqRmAVoTJvwWUDZvHpL_eb83p0ZvjRS7vXmB3EyW9ASx.jpg?r=b2d",
+     "url": "https://www.netflix.com/watch/81697987",
+     "duration_sec": 4198,
+     "air_date": "2023-12-02"
     },
     {
-      "name": "شين هاي صن"
+     "number": 2,
+     "id": "81697988",
+     "title": "تاريخ توأم الروح",
+     "description": "بينما تجلس \"سام دال\" مكتئبة بسبب انهيار مسيرتها المهنية، تصادف \"يونغ بيل تشو\" في موقف محرج. ولاحقًا، تقابله من جديد وهو في وضع يحتم عليها التدخل لإنقاذه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTFOaVCwzO0KdXcCraoZIgAWdagDnwOEl2wW6j_T74s4FgEz_MBgXnVlryNv0o58RIIINqQ0RPJpmnr7cogZFdzPHVJIjlghGT0ggRZEDUWzq80HxrA9fMCp.jpg?r=1e1",
+     "url": "https://www.netflix.com/watch/81697988",
+     "duration_sec": 3939,
+     "air_date": "2023-12-03"
     },
     {
-      "name": "كيم مي كيونغ"
+     "number": 3,
+     "id": "81697989",
+     "title": "كالطيور البرية، تحلّق وتحلم وتهبط",
+     "description": "تتفادى \"سام دال\" أن يراها الآخرون علنًا بعدما علِم مزيد من الأشخاص بوصولها، لكنها تسمع صدفةً محادثة تجرح مشاعرها وتدفعها إلى حافة الانهيار.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABepZoq--FclvbnlbSqPx7NkTSnC_cDKSYrV8e8bONT_PD8H-9kYTXKflaRNGYq0IFFJyuIwfwxbTv0rcc5uJhVJVjZxQDiKuanMJjYPYZWsxLsxQ3fgFfrR2.jpg?r=9a7",
+     "url": "https://www.netflix.com/watch/81697989",
+     "duration_sec": 3719,
+     "air_date": "2023-12-09"
     },
     {
-      "name": "سيو هيون تشول"
+     "number": 4,
+     "id": "81697990",
+     "title": "عدوّ نفسي",
+     "description": "بينما تنتشر النميمة بين أهل البلدة، توضح \"سام دال\" حقيقة الحال لمجتمعها وتضع الأمور في نصابها الصحيح، لكنها تكذب على \"يونغ بيل\" بشأن حياتها العاطفية لخجلها من الحقيقة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeeogMdKkHgg8czGjIs7bSGQPVYc_by4EXmEAmoM8K7HVB-YQ5XiWL5TBLKP6nsRVrDQZBfOCrko1oXFhcC3Vk8wT4m-Pez-VRSh6HhceL9pNUlRdYVPCIlI.jpg?r=faf",
+     "url": "https://www.netflix.com/watch/81697990",
+     "duration_sec": 3950,
+     "air_date": "2023-12-10"
     },
     {
-      "name": "يو أوه سونغ"
+     "number": 5,
+     "id": "81697991",
+     "title": "أراك",
+     "description": "يعرب \"يونغ بيل\" عن قلقه حيال \"سام دال\"، فتواجهه بشأن سبب إصراره. وحين يأتي مراسل صحفي إلى بلدة \"سام دال\"، يقدم أصدقاؤها الدعم لها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbPqtXNb-DfZHX-8XndqusMx_JkkTI8zEmfWuqW3L6b_S92aD8CX96jJDK1sqT8h9D2cm1S4HQU6-v8-YqsPMOODS34DnZD-16t19IEZdPp7X4SQg0gRl04L.jpg?r=3ed",
+     "url": "https://www.netflix.com/watch/81697991",
+     "duration_sec": 4087,
+     "air_date": "2023-12-16"
     },
     {
-      "name": "شين دونغ مي"
+     "number": 6,
+     "id": "81697992",
+     "title": "الأحلام ليونغ بيل تشو",
+     "description": "يتنافس \"يونغ بيل\" و\"سانغ دو بو\" على حب \"سام دال\"، التي تكتشف مخطط \"إيون جو بانغ\" وتتوجه إلى \"سيول\" لمعرفة الحقيقة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfauAImM7IIrytaTwDWIoO5OMDCH35JyvR6XFbWn9XxFwvSErMOfIbc5gBM9h_FeojrqZkqiT8ri-1rCAuDg5Aaxn-V0CiRcj7eTKkrhEOywbi8HWLyrjOXe.jpg?r=9e1",
+     "url": "https://www.netflix.com/watch/81697992",
+     "duration_sec": 4249,
+     "air_date": "2023-12-17"
     },
     {
-      "name": "لي جاي وون"
+     "number": 7,
+     "id": "81697993",
+     "title": "فراق بحب",
+     "description": "يعمد \"سانغ دو\" إلى مواجهة \"يونغ بيل\" بشأن مشاعرهما المشتركة تجاه \"سام دال\"، التي بدأت والدتها بالشك بأن ثمة ما يدور بينها وبين \"يونغ بيل\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdD5a617oUKj-5fPyB1vpiBaT-FHhtm3hiANr9-vKzaLPBm8GfZ9YJR8BCFRRXCqob5mT1q-3l5D1DBHAh8hXBTIZpsf6AMICgqArgDJhrMWQbXKWHL3sgdT.jpg?r=6f1",
+     "url": "https://www.netflix.com/watch/81697993",
+     "duration_sec": 4280,
+     "air_date": "2023-12-23"
     },
     {
-      "name": "باي ميونغ جين"
+     "number": 8,
+     "id": "81697994",
+     "title": "أمطار جنيحية جيجو",
+     "description": "في ظل مشاكل صحية مستمرة، تعيش \"مي جا كو\" لحظة مرعبة أثناء غوصها تحت الماء. وتشارك \"سام دال\" في مسابقة تصوير بعد تلقيها تشجيعًا كبيرًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQ397ag5gTHiEqYEPjOCdP8c2jnuvuhmg9nLLGFRgc3dAzh1XuQv2HCfrvxQFHbRwXT25IksnODSUQHVNJ5pbaSSy5VLM9v28vdug1fJgaJhb1E1_3gju6tA.jpg?r=15f",
+     "url": "https://www.netflix.com/watch/81697994",
+     "duration_sec": 4328,
+     "air_date": "2023-12-24"
     },
     {
-      "name": "كانغ يونغ سوك"
+     "number": 9,
+     "id": "81697995",
+     "title": "قصة امرأتين باسم مي جا",
+     "description": "فيما لا تزال حالة \"مي جا\" حرجة، تكتشف \"سام دال\" أنها لم تكن على دراية بوضع والدتها الصحي، وأن \"يونغ بيل\" كان حاضرًا دائمًا رغم عدم معرفتها بذلك.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQQa9sMDDm5hegebgrZRO_bByhWyJNEkZV-QIMYayEOmUQ-U0qt9b2Bjb9OR3BfognfvhNhdKX7u7SCYhl8dNG1y2LDcOEbeiPf5azdCu8xasrVsqTTb9nfw.jpg?r=09b",
+     "url": "https://www.netflix.com/watch/81697995",
+     "duration_sec": 4356,
+     "air_date": "2023-12-30"
     },
     {
-      "name": "كانغ مي نا"
+     "number": 10,
+     "id": "81697996",
+     "title": "الاحتمالات غير المتوقعة",
+     "description": "بعد ليلة من الثمالة، ينشغل بال \"سام دال\" بلحظة حميمية مع \"يونغ بيل\"، لكنهما سرعان ما يضطران إلى الذهاب في رحلة عبر أرجاء \"جيجو\" للمشاركة في مسابقة للصور.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdrsSiCWglPitVM7ncYr33t3CuQE5XmdWqPvlc_Q_Q3rhc5FHEZTfXCQTY6ywpCAeYuV51k1T0QEZXvkhKa42EMXFCLHxQAAqJU1jz--p-5OOnDHSwZN1rmB.jpg?r=516",
+     "url": "https://www.netflix.com/watch/81697996",
+     "duration_sec": 4275,
+     "air_date": "2023-12-31"
+    },
+    {
+     "number": 11,
+     "id": "81697997",
+     "title": "ما لا يقتلك، يقوّيك",
+     "description": "يتملّك عائلة \"جين دال تشو\" الغضب بعد أن يطلق رجل من ماضيها تصريحًا طائشًا، وتستمر معاناة \"سام دال\" مع مشاعرها تجاه \"يونغ بيل\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXE47ZFuL-Q7-UWGYFpbeLMG8-CzNlsux3KgWwsl1TJhhe2thG3j8L-MN6j-l6U-HY_xnqoMpqz-I7AwDPtEJS61aYC-FyWL3h7hVOevJgrnK7bkfn3IEZ0S.jpg?r=01b",
+     "url": "https://www.netflix.com/watch/81697997",
+     "duration_sec": 4300,
+     "air_date": "2024-01-06"
+    },
+    {
+     "number": 12,
+     "id": "81697998",
+     "title": "عودًا حميدًا إلى الديار",
+     "description": "تقلق \"سام دال\" بشأن نظرة والدتها لها في ظل توطد علاقتها بـ\"يونغ بيل\"، وتأتي \"إيون جو\" إلى قرية \"سامدال\" بعد نشرها فيديو لـ\"سام دال\" على الإنترنت.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdk3YnzWANaX0-YtCTdCo0PpIU0b_Cwo5sU5kMY9UwcIYuXuAM1nEkliUZsVODDJWlM2k1oJImtjaZ1JD7D3e0Dnet5-BzfukWJXxvSTERP0RwVKC2L0YP4v.jpg?r=012",
+     "url": "https://www.netflix.com/watch/81697998",
+     "duration_sec": 4199,
+     "air_date": "2024-01-07"
+    },
+    {
+     "number": 13,
+     "id": "81697999",
+     "title": "ذلك الحب الملعون من طرف واحد",
+     "description": "بعد أن تتوطد العلاقة بين \"يونغ بيل\" و\"سام دال\"، يتلقى الاثنان توبيخًا عنيفًا من والده. وفي خضم الأجواء المشحونة بالتوتر، تهمّ \"مي جا\" أخيرًا للدفاع عن موقفها… وما حدث في الماضي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdVUi49O1joBMOYoLnbg-kMqWn0mE3N7SxoxW0XCPvivwksBlHymln1cvDEJXhpWm18kz8JF4wmmNAQCukmgiddg74iElOsfJHByhxkIMdl9j0V2Uy4yKhW7.jpg?r=ff7",
+     "url": "https://www.netflix.com/watch/81697999",
+     "duration_sec": 4413,
+     "air_date": "2024-01-13"
+    },
+    {
+     "number": 14,
+     "id": "81698000",
+     "title": "عندما تجف دموعك",
+     "description": "بعد انتقال علاقتهما إلى الطور الرسمي، يذهب \"يونغ بيل\" و\"سام دال\"، إلى جلسة تصوير، حيث تنضم إليهما هناك ضيفتان. ولاحقًا، تحاول \"سام دال\" كسب ودّ والد \"يونغ بيل\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbKrevkQbElj3bUPFKl78owN9_Q-y3Ubf7aVE5OyB2hPITEK4gQXU4esaeOy9goXYqZJGucIyT0lSUis110dh0hZqewGjUhoIbSbgHjwwUt7DWm7rmCLXE6w.jpg?r=6dd",
+     "url": "https://www.netflix.com/watch/81698000",
+     "duration_sec": 4337,
+     "air_date": "2024-01-14"
+    },
+    {
+     "number": 15,
+     "id": "81698001",
+     "title": "يحتاج التنين إلى قرية ترعاه",
+     "description": "تُفبرِك \"إيون جو\" قصة عن \"سام دال\"، مما يعقّد دورها في مسابقة التصوير الفوتوغرافي… غير أن المجتمع المساند لـ\"سام دال\" يتحد لدعم معرضها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUvitqMv1YtL4UE9Gbx1w09lx-6Ujl5VXcJuQ1tbpB5y5pQmavLb-DDxfin9X1EtkUH-X-21HWxVciPmd8TlfKiazPnkG6BZaau4BTI0P9w5lRRlhYscjYta.jpg?r=180",
+     "url": "https://www.netflix.com/watch/81698001",
+     "duration_sec": 4255,
+     "air_date": "2024-01-20"
+    },
+    {
+     "number": 16,
+     "id": "81698002",
+     "title": "الرجوع إلى سامدال",
+     "description": "تستضيف \"سام دال\" معرضها الخاص على الرغم من ملاحقة أكاذيب \"إيون جو\" لها، وتكتشف لاحقًا حلم \"يونغ بيل\" السري… وتَردده في السعي لتحقيقه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABe0QO94vaTzZfRHxk77mlfkhkK7boO8ZkmYdDp9xV2k2QAKeKd8u7IC18NHPC0zc6AlKXR7PuQZCQ2InjGVdt-uF35ZwDcPDHmZyXgkmDivoeV7KB7hDPz4q.jpg?r=a1b",
+     "url": "https://www.netflix.com/watch/81698002",
+     "duration_sec": 4607,
+     "air_date": "2024-01-21"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:44:21+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "جي تشانغ-ووك"
+  },
+  {
+   "name": "شين هاي صن"
+  },
+  {
+   "name": "كيم مي كيونغ"
+  },
+  {
+   "name": "سيو هيون تشول"
+  },
+  {
+   "name": "يو أوه سونغ"
+  },
+  {
+   "name": "شين دونغ مي"
+  },
+  {
+   "name": "لي جاي وون"
+  },
+  {
+   "name": "باي ميونغ جين"
+  },
+  {
+   "name": "كانغ يونغ سوك"
+  },
+  {
+   "name": "كانغ مي نا"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:31:44+00:00"
 }

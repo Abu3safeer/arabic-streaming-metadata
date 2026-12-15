@@ -1,52 +1,340 @@
 {
-  "platform": "NF",
-  "id": "70215460",
-  "url": "https://www.netflix.com/sa/title/70215460",
-  "type": "series",
-  "title": {
-    "ar": "سلّفني شكرًا",
-    "en": "Shining Inheritance"
-  },
-  "description": {
-    "ar": "تؤدي سلسلة من حالات سوء التفاهم والأحداث المؤسفة إلى تحطيم الحياة الواعدة لفتاة من عائلة ثريّة.",
-    "en": "A series of misunderstandings and unfortunate events conspire to shatter the once-promising life of girl from an affluent family."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYtAkBFJ2Qdz3krjvAB2kZn6VGw_8uFZW78C4NV4rLK9Xbvm3gF7VpJ5PInrYbtKdB98JRJUeCpBqRgFcjal-tXlT7fjk4gtFUMy.jpg?r=e58",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABa-k4kY1lVIGTByZ1BTvkpuaKCqSMAnXDddJ40R5ruRFKMidxOydmwLuVbsIo0xyplNzHq3t74u8f4Y45MsKTKmgcZ-OMuGhE2EN.jpg?r=cf3",
-  "year": 2009,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "70215460",
+ "url": "https://www.netflix.com/sa/title/70215460",
+ "type": "series",
+ "title": {
+  "ar": "سلّفني شكرًا",
+  "en": "Shining Inheritance"
+ },
+ "description": {
+  "ar": "تؤدي سلسلة من حالات سوء التفاهم والأحداث المؤسفة إلى تحطيم الحياة الواعدة لفتاة من عائلة ثريّة.",
+  "en": "A series of misunderstandings and unfortunate events conspire to shatter the once-promising life of girl from an affluent family."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYtAkBFJ2Qdz3krjvAB2kZn6VGw_8uFZW78C4NV4rLK9Xbvm3gF7VpJ5PInrYbtKdB98JRJUeCpBqRgFcjal-tXlT7fjk4gtFUMy.jpg?r=e58",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABa-k4kY1lVIGTByZ1BTvkpuaKCqSMAnXDddJ40R5ruRFKMidxOydmwLuVbsIo0xyplNzHq3t74u8f4Y45MsKTKmgcZ-OMuGhE2EN.jpg?r=cf3",
+ "year": 2026,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 28,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "70210726",
+   "title": "سلّفني شكرًا",
+   "episodes": [
     {
-      "name": "هان هيو-جو"
+     "number": 1,
+     "id": "70210727",
+     "title": "حلقة 1",
+     "description": "بدعوة من والدها، تعود \"إيون سونغ\" من دراستها في الخارج، وعلى متن الرحلة ذاتها \"وو هوان\" أيضًا. وعند الهبوط، يتبادلان حقائبهما عن طريق الخطأ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABY5xlCI1avPsHapRYLnpBt9g9aykGWaTqFglpMn7n9_FrRKal4SaOwhba9MQlFbWGdqLFNopsji7DcVZB5xFf3QDj9D15yI-2ZNdpw8BJQCcJgUBg4x5Cyyu.jpg?r=6ce",
+     "url": "https://www.netflix.com/watch/70210727",
+     "duration_sec": 3846,
+     "air_date": "2026-11-14"
     },
     {
-      "name": "لي سيونغ غي"
+     "number": 2,
+     "id": "70210728",
+     "title": "حلقة 2",
+     "description": "لا تستطيع \"إيون سونغ\" أن تتقبّل حقيقة موت والدها. وفي غضون ذلك، ترغب جدّة \"وو هوان\" في أن يتولّى هو أمور الشركة التي لا يُبدي اهتمامًا بها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZLG53Ls1jnrWj01o8qAhxdOpOJeviOfr-6QmzyS8pjEDThlic7paCJ7a3wKCmfJpd-BK5XrOsaN0_GKPUesfMvEsTJKmgx2lRPH46e3tJuIScth4CZzQdvj.jpg?r=bd6",
+     "url": "https://www.netflix.com/watch/70210728",
+     "duration_sec": 3829,
+     "air_date": "2026-11-14"
     },
     {
-      "name": "باي سو-بين"
+     "number": 3,
+     "id": "70210729",
+     "title": "حلقة 3",
+     "description": "تكتشف \"إيون سونغ\" أن شقيقها قد اختفى، بينما تأخذ زوجة والد \"إيون سونغ\" \"إيون وو\" بعيدًا، وتجعله يقطع وعدًا بألّا يتّصل بشقيقته أبدًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV9fFRZZqnMOHVwyqv4MdJrIU5u533s8-RSplTHMsY9fQHXnIqeWU_xCbTY9TPJ9gCvMR-M6zWZ_a7ghe4kdyAbsCdoNuDuVMKwbOE8P6BxZeqzGqarbHDQP.jpg?r=cde",
+     "url": "https://www.netflix.com/watch/70210729",
+     "duration_sec": 3727,
+     "air_date": "2026-11-14"
     },
     {
-      "name": "مون تشاي-وون"
+     "number": 4,
+     "id": "70210730",
+     "title": "حلقة 4",
+     "description": "تخبر \"إيون سونغ\" السيّدة العجوز أنّ عليها المغادرة للبحث عن أخيها، فيما تتشبّث السيّدة العجوز بها. وتعتني \"إيون سونغ\" بالسيّدة العجوز.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaXLlyCY71jxBs7yk4pNyRU4hjCunygHdkSKXF-XUS52yq7arpg6m7LLFdjYOYYevvkeTgCulHNDl659p35Nlac6dCrRFidj-B9W9LWvbb9In0MWAl_ylVem.jpg?r=baf",
+     "url": "https://www.netflix.com/watch/70210730",
+     "duration_sec": 3819,
+     "air_date": "2026-11-14"
     },
     {
-      "name": "كيم مي-سوك"
+     "number": 5,
+     "id": "70210731",
+     "title": "حلقة 5",
+     "description": "تصل \"إيون سونغ\" إلى منزل السيّدة العجوز. وخلال وجبة الإفطار، تقترح السيّدة العجوز أن تعيش هي و\"إيون سونغ\" معًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZz24vp_eZdTRheiChcbMGbzGl-jzOsStIWmXEFkCYydHXsrlhouBKKjKzDpKvhtrsQdx-keWJlh8bewstmDERY7WIZkvXqzuVQ27OaL8JxpaYVdJT9Ee_au.jpg?r=79e",
+     "url": "https://www.netflix.com/watch/70210731",
+     "duration_sec": 3796,
+     "air_date": "2026-11-14"
     },
     {
-      "name": "بان هيو-جيونغ"
+     "number": 6,
+     "id": "70210732",
+     "title": "حلقة 6",
+     "description": "يظهر \"غو بيونغ جون\" أمام \"بيك سونغ هي\"، فتشعر \"سونغ هي\" التي كانت تعتقد اعتقادًا راسخًا أنّه كان ميتًا، بالرعب والصدمة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcMO5-rkaq2ztSKdqDRmrtBs49-rN1A4BVPUFg1Qz8oIZVqvjSIBmPN6Tg1Dq8FdeIS1luIoA-1sGPClFAnjGb4U4O5unxysi20qYfAkgQXdxC8z09rDQYUJ.jpg?r=3d4",
+     "url": "https://www.netflix.com/watch/70210732",
+     "duration_sec": 3854,
+     "air_date": "2026-11-14"
     },
     {
-      "name": "يو جي-إن"
+     "number": 7,
+     "id": "70210733",
+     "title": "حلقة 7",
+     "description": "تعلن رئيسة الشركة \"جانغ\" لعائلتها أنّها سوف تتوقّف عن دعمهم ماديًّا، وأنّها سوف تترك كلّ ممتلكاتها لـ\"إيون سونغ\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVhv-hIeGpm87qt1rgbQpFla9LlzGfBlnSeE0p7VDRPdku0JPpJrZP-VhfcejodhIhPKH2KRre8_EU5SWFl9r03Z-WA7EYJ3jjZaszA-d1gh_S8Hhh0qBLuw.jpg?r=67c",
+     "url": "https://www.netflix.com/watch/70210733",
+     "duration_sec": 3783,
+     "air_date": "2026-11-14"
     },
     {
-      "name": "تشوي جونغ وو"
+     "number": 8,
+     "id": "70210734",
+     "title": "حلقة 8",
+     "description": "تنذر \"إيون سونغ\" \"هوان\" بأنّها لن تقرضه المزيد من المال، وينصحها \"هوان\" بألّا تعبث لأنّها لن تحصل على الميراث.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRs8Fu4A3Qshe5ehD1LkH-HZidIxyn5vU_b0Hw_KOQxyghOzieNtmSuxeplqOtvt81hFiMF0Y2JskiNUUSE54K1E1GCvv4B1mV2CWHDmH06-oJpG4MIU6qLK.jpg?r=205",
+     "url": "https://www.netflix.com/watch/70210734",
+     "duration_sec": 3831,
+     "air_date": "2026-11-14"
+    },
+    {
+     "number": 9,
+     "id": "70210735",
+     "title": "حلقة 9",
+     "description": "تخبر \"إيون سونغ\" زوجة أبيها عن مساعدة رئيسة الشركة \"جانغ\" في البحث عن شقيقها، وتنصحها زوجة أبيها برفض مساعدة رئيسة الشركة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSzlm2WGOcUr6LNXYKn9XL_FKejKqaXEIOPNEpokEc2O-vN_W-VNzicEOgj31aBL32k3dbBRsn3cQ1hVVnX6EVmJ7AVZG6O8kFXZursSKvwdEmPanPovQ7pW.jpg?r=8a1",
+     "url": "https://www.netflix.com/watch/70210735",
+     "duration_sec": 3806,
+     "air_date": "2026-11-14"
+    },
+    {
+     "number": 10,
+     "id": "70210736",
+     "title": "حلقة 10",
+     "description": "عندما تتلقى \"إيون سونغ\" دعوة على العشاء من صديق، تساعدها \"سوك جا\" في التزيُّن من أجل هذه المناسبة الخاصّة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRs6lOp7C75aWoMcmgxiaRj987TMTpBh0zlnfRfTKddwoE-TEcFzWK6IR5NtrHIICf8IjIhsZwwfsJ70839SKu_BOHUbhY-8UQ1PSZDiw7rpJ4Utde55y0yA.jpg?r=fb9",
+     "url": "https://www.netflix.com/watch/70210736",
+     "duration_sec": 3819,
+     "air_date": "2026-11-14"
+    },
+    {
+     "number": 11,
+     "id": "70210737",
+     "title": "حلقة 11",
+     "description": "يتمّ نقل \"إيون سونغ\" إلى مصنع الشركة، بينما تُخبر \"سونغ هي\" \"بيونغ جونغ\" أنّ \"إيون سونغ\" و\"إيون وو\" مُتواجدان في أمريكا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQln2k2FjseIOKbVZSw5yfwQ_6Q_afMdQXvscPPagIzoyyhe8WY20Pgfl9TThFiyQRF1BYqmd4NyH2ohc1WAMwvuE5dvg2clM-aeYygQgqFv7lJRh1OB9Jac.jpg?r=d33",
+     "url": "https://www.netflix.com/watch/70210737",
+     "duration_sec": 3809,
+     "air_date": "2026-11-14"
+    },
+    {
+     "number": 12,
+     "id": "70210738",
+     "title": "حلقة 12",
+     "description": "ما زالت \"إيون سونغ\" حزينة على اختفاء \"إيون وو\" لمرّة ثانية، وتواجه \"سونغ هي\" و\"هوان\". ويعثر \"يونغ ساك\" مصادفةً على \"إيون وو\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABS360FPms_rsJ4yi9X1FAZC3BhuDm6G0n9wPEaNDegLEQADMDOfmEgpVBQf10eG9AY9MSbToYtq8pEMcQoxfYctuJ0BwGPt6qOmDWEcZGTRpza7mBIcYysHe.jpg?r=a96",
+     "url": "https://www.netflix.com/watch/70210738",
+     "duration_sec": 3734,
+     "air_date": "2026-11-14"
+    },
+    {
+     "number": 13,
+     "id": "70210739",
+     "title": "حلقة 13",
+     "description": "تُعلن \"سوك جا\" عن وصيّتها الجديدة التي تُصرّح أن \"إيون سونغ\" وحدها مَن سترث الشركة وثروتها، لكن عائلتها وموظفوها يردّون ردًا عنيفًا على ذلك.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaxb9QT7DQctNVuX4F2VqtPmYg3hw15o5E4cBT_A7mGsy3-to5hbGMmONkTyH8NOXXl2Jlydt_l-5xTSV33IF5imYeYJk2Efn-FPwu6NS7NDmjUimH6HM_OE.jpg?r=fd5",
+     "url": "https://www.netflix.com/watch/70210739",
+     "duration_sec": 3724,
+     "air_date": "2026-11-14"
+    },
+    {
+     "number": 14,
+     "id": "70210740",
+     "title": "حلقة 14",
+     "description": "مع استمرار \"يونغ ران\" و\"جونغ\" في الاحتجاج على وصيّة \"سوك جا\"، تحاول \"سونغ هي\" إخفاء أيّ أثر لقرابتها بـ\"إيون سونغ\" و\"إيون وو\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeKvlyHa5NqFCXmbpyM4nxayO7vah7gYctEbFMsCaco9f8xM1pn2Bn0dXl3WX2HJvWX3BNsbnSXuMRGTpkOEl6nyL0qYtInEhFYSVTEP5s1y5aa3ZbhtdS1t.jpg?r=6ae",
+     "url": "https://www.netflix.com/watch/70210740",
+     "duration_sec": 3765,
+     "air_date": "2026-11-14"
+    },
+    {
+     "number": 15,
+     "id": "70210741",
+     "title": "حلقة 15",
+     "description": "يعثر \"هوان\" على صورة عائليّة يظهر فيها كلّ من \"إيون سونغ\" و\"سيونغ مي\"، وتُخالج \"جون سي\" مشاعر أكثر عمقًا تجاه \"إيون سونغ\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdHwq1bmWyombaabuJkwh0wgpvUcA8p9b8UKzjTTji3HE1T-vbLF4110rfIUo-UkiheOC9oLtyxZcrt1QEFJkvXSYPC8hpdeCgN46vSN1Oh5S0NH4SwMCIxy.jpg?r=b99",
+     "url": "https://www.netflix.com/watch/70210741",
+     "duration_sec": 3836,
+     "air_date": "2026-11-14"
+    },
+    {
+     "number": 16,
+     "id": "70210742",
+     "title": "حلقة 16",
+     "description": "تشتعل الدراما لأنّ \"جون سي\" لا يُبادل \"جونغ\" الحبّ. وبينما يعمل \"هوان\" و\"إيون سونغ\" على الترويج لذكرى المطعم السنويّة، يبدأ هو باستلطافها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf8BztUrRYdh5b9KJPkA324PyerCvA4kLqzg1rolYs3kyKOx3UM39DOGuMTIUt7KXJ2Xgn6vcZHGXDO1OL-_XKKvVYU6AKOm2utOb-MNpNwPusYWoc-yqBYT.jpg?r=dd3",
+     "url": "https://www.netflix.com/watch/70210742",
+     "duration_sec": 3531,
+     "air_date": "2026-11-14"
+    },
+    {
+     "number": 17,
+     "id": "70210743",
+     "title": "حلقة 17",
+     "description": "تكتشف \"سيونغ مي\" أنّ \"هوان\" يحبّ \"إيون سونغ\"، وتُرسل \"سونغ هي\" \"بيونغ جونغ\" إلى الريف لتجنّب أيّ فرصة للقائه بـ\"إيون سونغ\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXtS3ylezfWJ37Sj0mK0MG7NXci_0gbmN0JllDqmQI9VieEf8x3pnm4bKEzSQaw8tp4Eal_ww6R5tW4g5w0MwS7wvecYIGxRF5zvINy8RSTFdbkPkNyxsrhG.jpg?r=eb6",
+     "url": "https://www.netflix.com/watch/70210743",
+     "duration_sec": 3757,
+     "air_date": "2026-11-14"
+    },
+    {
+     "number": 18,
+     "id": "70210744",
+     "title": "حلقة 18",
+     "description": "بعد إلقاء نظرة خاطفة على \"إيون سونغ\"، يستأنف \"بيونغ جونغ\" بحثه عن أطفاله. ويحاول كلّ مِن \"هوان\" و\"إيون سونغ\" زيادة مبيعات المطعم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWVnpqZxcWeMBDB_Me_YlKTfA8QdISYolfdIohUqXSbIZlc2LHSGnaJQp23O11QHY1UbUCxgD2upZV22z5Qciiqs72heJpLCLA2rv1FRPt5E48JGdgAIpu3A.jpg?r=3af",
+     "url": "https://www.netflix.com/watch/70210744",
+     "duration_sec": 3794,
+     "air_date": "2026-11-14"
+    },
+    {
+     "number": 19,
+     "id": "70210745",
+     "title": "حلقة 19",
+     "description": "تكتشف \"إيون سونغ\" أن \"سونغ هي\" أخذت كلّ أموال التأمين التي تُركت لها ولـ\"إيون وو\"، وتكشف \"سونغ هي\" عن هويّة \"إيون سونغ\" لـ\"يونغ ران\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf7UoV39BFxXeWpcg1J_Vv6a7gNHvIGeF3mUOq73suVj3lspZq749zddvL8ZxjpVHwBvXe-7KIZ-SPAzCAT0_QkzU4AiIjV85Xqi0YOdrOqtjnfl9zeiH6CH.jpg?r=698",
+     "url": "https://www.netflix.com/watch/70210745",
+     "duration_sec": 3835,
+     "air_date": "2026-11-14"
+    },
+    {
+     "number": 20,
+     "id": "70210746",
+     "title": "حلقة 20",
+     "description": "تطرد \"سوك جا\" \"إيون سونغ\" من بيتها تحت انطباع أنّ \"إيون سونغ\" محتالة، وتحاول \"إيون سونغ\" إيجاد طريقة لإثبات براءتها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR_T1sxLZe6ZnmwcSriq4BbxmAjCghnxp4jroD3_KO09lnW8_qWREmBOckip3D0ZFnZ5O2-eZptZ-e_oN-5MQqrjJMvWADGXTiiN6stzTK5W2xPDobPU5RbE.jpg?r=639",
+     "url": "https://www.netflix.com/watch/70210746",
+     "duration_sec": 3792,
+     "air_date": "2026-11-14"
+    },
+    {
+     "number": 21,
+     "id": "70210747",
+     "title": "حلقة 21",
+     "description": "تصبح الأمور مُحرجة عندما يفقد \"هوان\" الثمل الوعي في شقة \"إيون سونغ\". ولاحقًا، يسافران معًا في رحلة عمل لتقديم مُناقصة لقائمة طعام صباحيّة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWVK8lmxyQfX21NHf9TZfKEJZRLxifPyYG7HWCyiGOJGA0ZNpTA31STxSGGxoGJ_BEQHErW7GQbg7nQMmAjrEGB2TIHCDWbHypuFmJb30BUJqroNBWSkGExv.jpg?r=bdd",
+     "url": "https://www.netflix.com/watch/70210747",
+     "duration_sec": 3755,
+     "air_date": "2026-11-14"
+    },
+    {
+     "number": 22,
+     "id": "70210748",
+     "title": "حلقة 22",
+     "description": "يجب أن تتعامل \"سيونغ مي\" مع حقيقة أن \"هوان\" يضمر مشاعر تجاه \"إيون سونغ\"، ويتغيّر منظور \"هوان\" نحو عمله عندما ينفّذ عمليّة تسليم مصيريّة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVFnTjFuax1okxPFgSpDOoY7ElF0PxSVf4A5pgiX9E6Fd96Jr7H2YMBSA1_QAQXu1DudPJbvbIvia2Qg5HB8HBp8gZVIRmU2BPKp5TxCOzVMsRekk0akO5F8.jpg?r=55d",
+     "url": "https://www.netflix.com/watch/70210748",
+     "duration_sec": 3816,
+     "air_date": "2026-11-14"
+    },
+    {
+     "number": 23,
+     "id": "70210749",
+     "title": "حلقة 23",
+     "description": "مع دخول \"سوك جا\" المستشفى، تُمنع \"إيون سونغ\" من زيارتها، ولا يساندها سوى \"هوان\" و\"جون سي\" في حزنها على حالة \"سوك جا\" الصحّيّة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVMk8q9aWDrqxWHs-2FKLacPC7Jt7TkzMahsXwLD48sIXkzV_Iiq3g2Y2c76Tis9Wj2o3XtzjjmlNjL7C4YGPmjfr0M6t9ZFyka3XpIENcdcqBSR-ja47nxD.jpg?r=06d",
+     "url": "https://www.netflix.com/watch/70210749",
+     "duration_sec": 3847,
+     "air_date": "2026-11-14"
+    },
+    {
+     "number": 24,
+     "id": "70210750",
+     "title": "حلقة 24",
+     "description": "يواجه \"هوان\" \"سيونغ مي\" بالأكاذيب التي أخبرته بها عن \"إيون سونغ\"، وتُحاك الخطط لإقالة \"سوك جا\" من منصبها بصفتها رئيسة للشركة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTnGkqAw-7yct22cP53v85P_HTlWGqtYcr68TRisUp5nCBYP-6PzqdAmrOlOAJpqB5h6ArOFpY89mWWw7puKyxqHVSWSuFRlmmNJEBaKion_hwmrejioBWqJ.jpg?r=10d",
+     "url": "https://www.netflix.com/watch/70210750",
+     "duration_sec": 3828,
+     "air_date": "2026-11-14"
+    },
+    {
+     "number": 25,
+     "id": "70210751",
+     "title": "حلقة 25",
+     "description": "على الرغم من جهود \"هوان\" و\"إيون سونغ\"، تظلّ \"سوك جا\" رئيسة الشركة. وبينما يغتبط الموظفون، لا يشعر والد \"جون سي\" و\"سونغ هي\" بذلك.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWdBoDzdrc-d-tznEs4M0VMzPslLNRf0ULRi6e0VIJukkZ_VDMiBqT9W0VNcfUE5bedU8I8_cj019pATeXu1fobssq_6tkIgnJcxk3QF6yrGCjoBMvn0md-F.jpg?r=adf",
+     "url": "https://www.netflix.com/watch/70210751",
+     "duration_sec": 3822,
+     "air_date": "2026-11-14"
+    },
+    {
+     "number": 26,
+     "id": "70210752",
+     "title": "حلقة 26",
+     "description": "تكتشف \"سيونغ مي\" ما فعلته \"سونغ هي\" بـ\"إيون وو\"، وتقوم \"سونغ هي\" بإجبار \"إيون سونغ\" على مغادرة البلاد من أجل رؤية شقيقها \"إيون وو\" مرّة أخرى.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABS2CTslwbWUIMdhG19U9T6vH4GlGlNQ2erjcd9G7EDgfe09VhlQqu5K98mGulxpRWRmJi5ArST9oKL67Dxo0qn0_GsbeUBoJs4-FcK9Yx-BYfWAnpgBWdd-K.jpg?r=079",
+     "url": "https://www.netflix.com/watch/70210752",
+     "duration_sec": 3736,
+     "air_date": "2026-11-14"
+    },
+    {
+     "number": 27,
+     "id": "70210753",
+     "title": "حلقة 27",
+     "description": "بينما توشك \"إيون سونغ\" على الصعود إلى الطائرة، يلتئم شملها مصادفةً مع \"بيونغ جونغ\"، في حين يكتشف \"هوان\" و\"جون سي\" مؤامرة \"سونغ هي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQotLUY6YyVZdfxzKDfnRPN6idsWFV6lN7q5GGBD8xyLloCRQ-7qorTWgTiDeyvaUuSfu83JdC4zCpTe-PAqHsrWVmKXYneIO9-tC6BsCmGGP6wRtEmqaK0r.jpg?r=4ce",
+     "url": "https://www.netflix.com/watch/70210753",
+     "duration_sec": 3828,
+     "air_date": "2026-11-14"
+    },
+    {
+     "number": 28,
+     "id": "70210754",
+     "title": "حلقة 28",
+     "description": "تُعيد \"سونغ هي\" أموال التأمين التي أخذتها من وفاة \"بيونغ جونغ\"، وتترك \"سوك جا\" الشركة للموظفين، بينما تسافر \"إيون سونغ\" للدراسة في الخارج.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZVWWd5xLYRBa2qcig7JV31j5ZSJhgwRzbEoVtCi9vWr4MbqDfk3TQOO0R6BrAXZFE7K13oleIAaPp3ASFKnxWvJASWpklXbXXJvfXm4D3-WDhcywybNydFi.jpg?r=bdf",
+     "url": "https://www.netflix.com/watch/70210754",
+     "duration_sec": 3828,
+     "air_date": "2026-11-14"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:57:08+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "هان هيو-جو"
+  },
+  {
+   "name": "لي سيونغ غي"
+  },
+  {
+   "name": "باي سو-بين"
+  },
+  {
+   "name": "مون تشاي-وون"
+  },
+  {
+   "name": "كيم مي-سوك"
+  },
+  {
+   "name": "بان هيو-جيونغ"
+  },
+  {
+   "name": "يو جي-إن"
+  },
+  {
+   "name": "تشوي جونغ وو"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:34:57+00:00"
 }

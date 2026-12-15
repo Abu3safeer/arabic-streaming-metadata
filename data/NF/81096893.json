@@ -1,27 +1,215 @@
 {
-  "platform": "NF",
-  "id": "81096893",
-  "url": "https://www.netflix.com/sa/title/81096893",
-  "type": "series",
-  "title": {
-    "ar": "براون والأصدقاء",
-    "en": "Brown and Friends"
-  },
-  "description": {
-    "ar": "تجتمع شخصيات تجمعها الصداقة وحبّ المرح في مقهى الحيّ الصغير والمريح… وسرعان ما تخوض المجموعة معًا مغامرات مختلفة بجميع أشكالها.",
-    "en": "In a cozy little neighborhood coffee shop, a group of fun-loving friends get together — and get up to all kinds of adventures."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSrT6PHQ55HY4Oyd2S3CZxzrCZjGOYoni3umgvINI0SHLjLWPHxlAmYrSECD56iQwQ3AxMuul-285BZ1UPzXMhNDP61kPwJHQjs0nXVDjeVJuFBM1opEGl1nf1ODC15fYkuqCA.jpg?r=8ac",
-  "backdrop": null,
-  "year": 2022,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:41:32+00:00"
+ "platform": "NF",
+ "id": "81096893",
+ "url": "https://www.netflix.com/sa/title/81096893",
+ "type": "series",
+ "title": {
+  "ar": "براون والأصدقاء",
+  "en": "Brown and Friends"
+ },
+ "description": {
+  "ar": "تجتمع شخصيات تجمعها الصداقة وحبّ المرح في مقهى الحيّ الصغير والمريح… وسرعان ما تخوض المجموعة معًا مغامرات مختلفة بجميع أشكالها.",
+  "en": "In a cozy little neighborhood coffee shop, a group of fun-loving friends get together — and get up to all kinds of adventures."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSrT6PHQ55HY4Oyd2S3CZxzrCZjGOYoni3umgvINI0SHLjLWPHxlAmYrSECD56iQwQ3AxMuul-285BZ1UPzXMhNDP61kPwJHQjs0nXVDjeVJuFBM1opEGl1nf1ODC15fYkuqCA.jpg?r=8ac",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABah4zGl6vHbtWhzSvD8wLPsFLz53bcsbyy0NUU8-iVCqvyS1lZLTtC00NRcMCUB-vTGw5awRAF7OZ0-bYugWntBykPLuRQWGiZ7I.jpg?r=27a",
+ "year": 2022,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 18,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81239713",
+   "title": "براون والأصدقاء",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81297117",
+     "title": "الحبّ الكبير \\ شغف إدوارد \\ الشعرية الحارّة",
+     "description": "تُرى هل ينجح \"براون\" في تقديم فنجان قهوة لاتيه إلى \"كوني\"؟ وينضمّ أحد الحلزونات إلى الرفاق للخروج معهم في نزهة، ويتناول \"براون\" و\"كوني\" وجبة غداء غنيّة بالتوابل الحارّة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaLSxvEysV2XswdurOEzI-Q_QSnupDZsBuQt3wUODcJaistO-TAr5V9MWhKnW1JIJjUfnTd4S1Z58BuevflIqX97mU2lG_wPgr5R7xGeMrtLEmT0ZIpG5WOP.jpg?r=e55",
+     "url": "https://www.netflix.com/watch/81297117",
+     "duration_sec": 745,
+     "air_date": "2022-12-29"
+    },
+    {
+     "number": 2,
+     "id": "81297118",
+     "title": "جيمس وعشق الحفلات \\ روائح كريهة فتّاكة \\ تجربة إسباغيتي استثنائية",
+     "description": "يقيم \"جيمس\" احتفالًا كل ليلة سواء ارتضى الآخرون ذلك أم لا، وتنبعث روائح كريهة أثناء تجمّع يسوده الودّ، وتحضّر \"كوني\" معكرونة إسباغيتي رهيبة… تُرى ما مذاقها؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfOkUAvaTDrrKjq_kK2D1D23n-TUbuOMk9qZMa1miwAkquvoSWjujaIw-i_T5I_XlzPRnAaNaVclBTjcHHtYd4dV-hZRZad3_Iqpp9nX0CYCkL5YU4yqWo2G.jpg?r=972",
+     "url": "https://www.netflix.com/watch/81297118",
+     "duration_sec": 744,
+     "air_date": "2022-12-29"
+    },
+    {
+     "number": 3,
+     "id": "81297119",
+     "title": "يا للهول! تقلّصت أحجام الرفاق \\ المصعد \\ كرة المناورة",
+     "description": "تقلّص \"سالي\" أحجام الجميع دون قصد، لكن ذلك لا يردعهم عن الإمساك باللّص. ويعلق الأصدقاء في أحد المصاعد، وبعد ذلك يحين موعد كرة المناورة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWfTiQjmq-mP6alDCwNRyKP__4lAXFmiWtw-rTsZJhYNuXOUyFIsW-cH99TzSzqzMIYBfM6S1NEhBZW6de2NZF-PfrR-t2KPTbbzsOd2IdIKHMNR9tkIBDmD.jpg?r=5ba",
+     "url": "https://www.netflix.com/watch/81297119",
+     "duration_sec": 769,
+     "air_date": "2022-12-29"
+    },
+    {
+     "number": 4,
+     "id": "81297120",
+     "title": "لقاء الفضائي الأول من نوعه \\ المربية كوني \\ يوم عصيب في حياة موون",
+     "description": "يتصدّر الارتباك الشديد المشهد حين يزور الحيّ كائن فضائي، ويتبع جرو آلي لطيف \"كوني\" إلى المنزل، وتبدأ \"موون\" معركة مقالب ضدّ \"سالي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbVrNcD1C2BjMFIxhdHFWGC9GSK9mmXgyxyiDgiyLbs3_fZ_rY-kfX3dLLJZBWi4bivg2iA0Bwt6OaKLEmurZq8dlAK3_U8Yt5Ut6ivhlRthzm3qH9XDc69q.jpg?r=216",
+     "url": "https://www.netflix.com/watch/81297120",
+     "duration_sec": 752,
+     "air_date": "2022-12-29"
+    },
+    {
+     "number": 5,
+     "id": "81297121",
+     "title": "زهرة الرعب \\ جسد براون المثالي \\ إيقاف الزمن",
+     "description": "يلتقط \"براون\" وردة جميلة تتمتّع بإرادة مستقلّة، ويبدأ ممارسة الرياضة مع \"موون\". أمّا \"سالي\" فتكتسب مهارة تمكّنها من إيقاف الوقت.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWB776xnc88XuaCz_tnU533-7CQL72ZXIwo6lj5S9Fi7RsF9FUmg1Cn1Kr9P8A_ZhnUgkXwzHCHXThX_hO3Di0ecFFlGFWH2y_HiEEjND1esegNU0OAzW7oh.jpg?r=287",
+     "url": "https://www.netflix.com/watch/81297121",
+     "duration_sec": 750,
+     "air_date": "2022-12-29"
+    },
+    {
+     "number": 6,
+     "id": "81297122",
+     "title": "قمر مكتمل",
+     "description": "يحلّ موسم الهالوين وينتشر الخوف، وتتعلّم \"سالي\" بعض مهارات السحر لكنها لا تتقنه، ثم تتحوّل \"موون\" إلى مستذئبة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTCRWKJw5DGrpzSuZ3jnoyJbhLrSYk1gkGGzqF0h8ygorIIq-101IpIA_d-tVaZR2r8GrBvtxokKV1sZL1cTnH67m2cZLYmJjKYdByeK7ZBiY-7Bqih0mgsd.jpg?r=2e1",
+     "url": "https://www.netflix.com/watch/81297122",
+     "duration_sec": 819,
+     "air_date": "2022-12-29"
+    },
+    {
+     "number": 7,
+     "id": "81297123",
+     "title": "رفيقا السكن \\ تبادل الأجسام \\ ليلة الألعاب",
+     "description": "تعاني \"كوني\" من مشاكل سباكة في شقّتها، ويصاب \"براون\" بالارتباك حين تتبادل \"كوني\" و\"سالي\" جسديهما، ثم يعلق \"براون\" و\"كوني\" على السطح.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABao6PgyfTqTrTiLrQucIPJ92ba7ptC0w38ISV9BK_wtOSNPZuUxwiP9RoSndbp86nSol_0H-zLhT5vcco8F27KNFjsZK2ioYvBxlVx4P8aHtVqc9UMMYcDOa.jpg?r=13e",
+     "url": "https://www.netflix.com/watch/81297123",
+     "duration_sec": 727,
+     "air_date": "2022-12-29"
+    },
+    {
+     "number": 8,
+     "id": "81297124",
+     "title": "ما سبب العبوس يا براون؟ \\ الحفاظ على الهدوء وممارسة اليوغا \\ النجم المتألّق ومُعدّ القهوة",
+     "description": "تسيء \"سالي\" التصرّف باستخدام قلم سحري، وكل ما تريده \"جيسيكا\" هو بعض السلام والهدوء، ويشبه \"براون\" نجمًا شهيرًا بطريقة غريبة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRsbCBr4TI8XKLP97MIcDaeJA0FfLHeWmp_FcwG4-woIyl4Cz3venjvXQBa9GJQyfUXQ8AuPHtwmuOxdSTrg80KEGJxirN4U1fvKr6GK34j0xE6Oncvz1rDj.jpg?r=f16",
+     "url": "https://www.netflix.com/watch/81297124",
+     "duration_sec": 758,
+     "air_date": "2022-12-29"
+    },
+    {
+     "number": 9,
+     "id": "81297125",
+     "title": "منافسة الكاريوكي \\ لقاء ليونارد وسالي \\ صوت المياه الغامض",
+     "description": "تتحوّل ليلة كايروكي إلى منافسة شديدة، وتستمتع \"سالي\" حقًا حين تسمع \"ليونارد\" يعزف موسيقاه، وينزعج \"براون\" من صنبور تتساقط منه المياه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU8-TXZ8-Qb7DcyRXC-UqCTwEE0v8Yxmd5_WJwA2Ey5gDx0V0Zy2UGflcaKiQZOChbycTlX6l9mw1couQDA2TZrbCAv6w7IDFGFPrs0TUNblcdtX_CBPe-sN.jpg?r=7f5",
+     "url": "https://www.netflix.com/watch/81297125",
+     "duration_sec": 789,
+     "air_date": "2022-12-29"
+    },
+    {
+     "number": 10,
+     "id": "81297126",
+     "title": "مصارع في الجوار \\ الاستنساخ مرارًا وتكرارًا \\ السيد تمثال الثلج",
+     "description": "تعثر \"سالي\" على قناع مصارع، ويحاول \"بانجو\" مساعدة \"براون\" المنهك في العمل من خلال استنساخه، ثم يصنع تمثالًا جليديًّا يشبه \"سالي\" تمامًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdLH0e7CNSD4T3Y00SsqBJXSzyC7yqeZ75eEPMmL8R99FU17xnTa-VmQp_8irwseekUjPrdqWCwMI1cHQFmn_fx4r3051lz4UQ4.jpg?r=ac4",
+     "url": "https://www.netflix.com/watch/81297126",
+     "duration_sec": 737,
+     "air_date": "2022-12-29"
+    },
+    {
+     "number": 11,
+     "id": "81568327",
+     "title": "الحاجة إلى قهوة الصباح \\ عيد الشكر مع الأصدقاء \\ الغيرة!",
+     "description": "يتعيّن على \"براون\" الإسراع في فتح المقهى لأن الأصدقاء يريدون شرب قهوتهم، وعلى الجميع الحذر من تناول معكرونة \"كوني\" المميتة. أمّا \"براون\"، فيشعر بالغيرة من صديق \"كوني\" الجديد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfrm8SjzUle2eYrzIrbI2NYd85n6yH_OLe4qHK5xm3tajNXlGU8wkgTEk6KQI1aUgipwV4kTJMynTpAAE1zu4DZQP7-EyC_LeKOy4YsGTCD9tOYHKytCQFSd.jpg?r=300",
+     "url": "https://www.netflix.com/watch/81568327",
+     "duration_sec": 771,
+     "air_date": "2022-12-29"
+    },
+    {
+     "number": 12,
+     "id": "81568328",
+     "title": "عجائب أعياد الشتاء الساحرة",
+     "description": "تملأ الثلوج الشوارع، وتبدو الأجواء ساحرة. ولاحقًا، يحظى \"براون\" بلقاء مفاجئ… ومبهج للغاية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVyrsjJcrD9DDAmTtwIs_MjHduTU6czVlT8VsrcOYWsXKM1PupzGkEG8ejjS3VwwmkIZDxL9QPbePh_bwt3x02t1d0otQsWnBOnrH08qqAN_9bniCB0AXEX9.jpg?r=3c3",
+     "url": "https://www.netflix.com/watch/81568328",
+     "duration_sec": 918,
+     "air_date": "2022-12-29"
+    },
+    {
+     "number": 13,
+     "id": "81568321",
+     "title": "وجبة مشبعة ومُرضية \\ براون، فتًى جذاب؟ \\ الارتقاء أو السقوط",
+     "description": "يشتري \"براون\" حساء شعيرية لذيذ من كشك غامض، وتُقدّم \"تشوكو\" إلى \"براون\" ملابس جديدة، ويتّضح أنّ \"الزعيم\" يتمتّع بشخصية رائعة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYRMx7CLSZMt5eFrkADuOKAvSitqasmSfBq9uQ6_DOanlzJSNqAftPoKjZNehLtAwexD41m6afdGz70Z_s3AGVxuSdkkmVQSRfIAECK02XEn0oi5YknFsafC.jpg?r=80e",
+     "url": "https://www.netflix.com/watch/81568321",
+     "duration_sec": 749,
+     "air_date": "2022-12-29"
+    },
+    {
+     "number": 14,
+     "id": "81568322",
+     "title": "انشغال براون بوسائل التواصل الاجتماعي \\ عمل تشوكو في المقهى \\ براون على الجليد",
+     "description": "يصبح جلّ اهتمام \"براون\" هذه الآونة هو جمع الإعجابات، وتعمل \"تشوكو\" على إصلاح الأمور عندما تُهمل \"سالي\" عملها، ويجرّب \"بروان\" التزلّج على الجليد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABW67ubSbA_QfdrfCw3kX3aZC5Wvxbh_7u9IikGgGp5YA-BL8f_Voey2-Lhv2jOCAPHDzbUUjW8_1AIVDKJDClEX4TT9sQT7cuAEjWk3ZdQoHjAHSJOyz5GYR.jpg?r=3c8",
+     "url": "https://www.netflix.com/watch/81568322",
+     "duration_sec": 772,
+     "air_date": "2022-12-29"
+    },
+    {
+     "number": 15,
+     "id": "81568323",
+     "title": "إدوارد الفراشة \\ أحداث غامضة في المدينة \\ مطلوب موظفين للمساعدة",
+     "description": "يحلم \"إدوارد\" أن يطير كفراشة جميلة، ويبدو أنّ أحدهم يسير أثناء نومه… فمَن يا ترى؟ وعندما يأخذ \"براون\" إجازة مرضيّة، هل يحافظ المقهى على سير العمل من دونه؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbfaUb4qxSl0sVBVzYa51b6ERYV-lnVIZjLkzKNg75jLEnYmsLwLYjdxBKu5LtzQGaJ1fHPsIW0deZPf_QechtaOJzfuBrt5ttZFQEsnZjJ1Gu4031TPm8lW.jpg?r=836",
+     "url": "https://www.netflix.com/watch/81568323",
+     "duration_sec": 804,
+     "air_date": "2022-12-29"
+    },
+    {
+     "number": 16,
+     "id": "81568324",
+     "title": "جمهور بث براون المباشر \\ جريمة خيالية \\ موعد براون وجيسكا الغرامي",
+     "description": "تتحوّل حياة \"براون\" إلى مسلسل كوميدي، وتؤدي \"سالي\" دور المحقّقة لكشف لغز بسيط، ويطلب \"براون\" من \"جيسيكا\" الخروج في موعد خلال لحظة ذعر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU5WHhnPxBD9lkxFodpX5UGnKWfjCenfJ4xzxUuFG-YxhIfXYk_xdVjmIu4S8E5Fgdw97iVQY9znUT045fiCbNpdEhaaAtE6xqqZWqSBb3SRM9nbHJEXpQ8x.jpg?r=ecd",
+     "url": "https://www.netflix.com/watch/81568324",
+     "duration_sec": 797,
+     "air_date": "2022-12-29"
+    },
+    {
+     "number": 17,
+     "id": "81568325",
+     "title": "جسد سالي العملاق \\ انقلاب الأحوال \\ أزمنة عشوائية",
+     "description": "أن تكون كائنًا صغيرًا وظريفًا ليس بالأمر السهل، والدليل هو \"سالي\". ويتحدّى \"براون\" قانون الجاذبية بعد حصوله على قبلة على خده، ويحصل \"الزعيم\" على ساعة فائقة التقنية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaFXwceBOSdnRkT3qRIrIvxEX7a2D6Nj7pjJcywV8_CRSoW4FCUjHfzr5GxQuYxfwBzepLL9vut0gOnqSEh5Q13GBq90E226toDLNZTZvcVmWcyT7FNg4KwO.jpg?r=16c",
+     "url": "https://www.netflix.com/watch/81568325",
+     "duration_sec": 836,
+     "air_date": "2022-12-29"
+    },
+    {
+     "number": 18,
+     "id": "81568326",
+     "title": "أجواء الربيع وسحر الحبّ",
+     "description": "تنتشر رائحة الربيع في الأجواء، خاصة عندما تبتكر \"سالي\" ترياقًا للحبّ وتخرج الأمور عن السيطرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeNwb6DaYcj-vqQL6EvX_ym9Ygz5F7kr-c_AfTSCVstQjt2kL3QMOX6lZJdLIdBM00Ax5spjV9OJq-WywRWrH9O7IjyPtz9MMlXiohkNKdQ2i86_3-ucfC-u.jpg?r=1af",
+     "url": "https://www.netflix.com/watch/81568326",
+     "duration_sec": 745,
+     "air_date": "2022-12-29"
+    }
+   ]
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:19:33+00:00"
 }

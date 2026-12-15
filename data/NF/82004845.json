@@ -1,27 +1,55 @@
 {
-  "platform": "NF",
-  "id": "82004845",
-  "url": "https://www.netflix.com/sa/title/82004845",
-  "type": "movie",
-  "title": {
-    "ar": null,
-    "en": null
+ "platform": "NF",
+ "id": "82004845",
+ "url": "https://www.netflix.com/sa/title/82004845",
+ "type": "movie",
+ "title": {
+  "ar": "صاحبة المعرض",
+  "en": "The Gallerist"
+ },
+ "description": {
+  "ar": "في سباق يائس لإنقاذ مسيرتها المهنية، تُقدّم صاحبة معرض فنّي انتهازية جثةً على أنها تحفة في معرض \"آرت بازل\"، فتستحوذ على اهتمام المؤثرين والشرطة على حدّ سواء.",
+  "en": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWS-K1mmbBtAqnmUf7EfroaJpd2QeyW46_Ri540CCeJ1s8dWrpedTSS2h65gytmiZgBY6Zlypxxfep_72edFF9FOKKG73F9PSIG1.jpg?r=3b6",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQqncyb5W5m0lV0uCogBABNLm9g8VJzFQAg95lMsedPxS74drvm9OhzviX70od4aAnJNypsOTvHmyuxHIDuSj1tp2quxI1zntHlr.jpg?r=b18",
+ "year": 2026,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ناتالي بورتمان"
   },
-  "description": {
-    "ar": null,
-    "en": null
+  {
+   "name": "جينا اورتيجا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWS-K1mmbBtAqnmUf7EfroaJpd2QeyW46_Ri540CCeJ1s8dWrpedTSS2h65gytmiZgBY6Zlypxxfep_72edFF9FOKKG73F9PSIG1.jpg?r=3b6",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:11:48+00:00"
+  {
+   "name": "ستيرلنغ ك. براون"
+  },
+  {
+   "name": "دانيال برول"
+  },
+  {
+   "name": "تشارلي إكس سي إكس"
+  },
+  {
+   "name": "يوسف كركور"
+  },
+  {
+   "name": "زاك غاليفياناكيس"
+  },
+  {
+   "name": "دافين جوي راندولف"
+  },
+  {
+   "name": "كاثرين زيتا جونز"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:24:58+00:00"
 }

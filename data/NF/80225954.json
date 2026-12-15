@@ -1,43 +1,238 @@
 {
-  "platform": "NF",
-  "id": "80225954",
-  "url": "https://www.netflix.com/sa/title/80225954",
-  "type": "series",
-  "title": {
-    "ar": "كوميديان بالألوان",
-    "en": "Almost Happy"
-  },
-  "description": {
-    "ar": "يحاول \"سيباستيان\"، مقدّم برنامج إذاعي متواضع الشهرة، شقّ طريقه في هذا العالم وهو يخوض الحياة مع طفليه وزوجته السابقة التي لا يزال يحبّها.",
-    "en": "Sebastián is a radio show host of modest fame, trying to find a way in the world as he deals with his ex-wife (whom he still loves) and two kids."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABR-RVkQUp_iiQwxdl3wox2oUz0wdCALwvYnP9LTDQyAO1tFhZkkoEyozB8UPEWr49TC9o2WsmPfqze1VbOEz_g9bKAREgumK3v1bVXXleXUlUF8swzd-P-7mlamdBEkO5uE6PA.jpg?r=16a",
-  "backdrop": null,
-  "year": 2022,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "80225954",
+ "url": "https://www.netflix.com/sa/title/80225954",
+ "type": "series",
+ "title": {
+  "ar": "كوميديان بالألوان",
+  "en": "Almost Happy"
+ },
+ "description": {
+  "ar": "يحاول \"سيباستيان\"، مقدّم برنامج إذاعي متواضع الشهرة، شقّ طريقه في هذا العالم وهو يخوض الحياة مع طفليه وزوجته السابقة التي لا يزال يحبّها.",
+  "en": "Sebastián is a radio show host of modest fame, trying to find a way in the world as he deals with his ex-wife (whom he still loves) and two kids."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABR-RVkQUp_iiQwxdl3wox2oUz0wdCALwvYnP9LTDQyAO1tFhZkkoEyozB8UPEWr49TC9o2WsmPfqze1VbOEz_g9bKAREgumK3v1bVXXleXUlUF8swzd-P-7mlamdBEkO5uE6PA.jpg?r=16a",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTS6aG8Jebav5onylBks1qzkrvMqzkJA2jVcwJ7GS2qIyA2jMPim8xxKmrFBGyHPz4iKYXIadkZySPZj_UUSOV1aBgeb52P_8z9S.jpg?r=af7",
+ "year": 2020,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": 2,
+ "episodes_count": 18,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81073458",
+   "title": "موسم 1",
+   "episodes": [
     {
-      "name": "سيباستيان فينريتش"
+     "number": 1,
+     "id": "81074211",
+     "title": "حلقة 1",
+     "description": "يستغلّ \"سيباستيان\" تذكرتين لحضور حفل \"بول مكارتني\" لمغازلة سكرتيرة شابّة، لكنّ طليقته \"بيلار\" لا تزال تأسره بجمالها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfm6-LkAWridU1MkehLPBV1NtZsafu5iZpTuurLWv6cajE4_wSmp2fNX0A6s3AJDKMVrD3EhuZCyX9-t5V6W5xGfwpU72swIQaKxsb3m6Q52Bi3rfjfJ1kSq.jpg?r=3a7",
+     "url": "https://www.netflix.com/watch/81074211",
+     "duration_sec": 1451,
+     "air_date": "2020-05-01"
     },
     {
-      "name": "ناتالي بيريز"
+     "number": 2,
+     "id": "81074212",
+     "title": "حلقة 2",
+     "description": "يتعارض عرض كوميدي لا يرغب \"سيباستيان\" في أدائه مع مباراة كرة قدم مهمّة، وقراره بشأن ما يتعيّن عليه فعله سيكون له أهمية كبيرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSmF-mGTI86e8AsNEWzjtZVKZNok6_Gl28j7HBhXQpNP1EgwUwz8eKleXc9-q-RCo8iZvWgDTpTK6XokuSf_q69VdCPnJMl-O03ykcoaVQVkYNeOupVjSHQ4.jpg?r=3c4",
+     "url": "https://www.netflix.com/watch/81074212",
+     "duration_sec": 1430,
+     "air_date": "2020-05-01"
     },
     {
-      "name": "سانتياغو كوروفسكي"
+     "number": 3,
+     "id": "81074213",
+     "title": "حلقة 3",
+     "description": "يقابل \"سيباستيان\" حبيبته منذ المدرسة الثانوية صدفة بعد ثلاثين عامًا، والتي لا تزال تحمل له ضغينة لإبقائه على علاقتهما سرًّا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABciENBhdFpa1wEqo_R0kzvhhBnhXZFX-UoF6w-TqyEihF6HNXMwI_UsTDTTI3MqlKlzKsq13Cgd_iYKFRjP-3N2tKPb7QH02gOg9spatLTF41shkPSxe47UZ.jpg?r=6a9",
+     "url": "https://www.netflix.com/watch/81074213",
+     "duration_sec": 1679,
+     "air_date": "2020-05-01"
     },
     {
-      "name": "بيتو مناخم"
+     "number": 4,
+     "id": "81074214",
+     "title": "حلقة 4",
+     "description": "تطلب صديقة قديمة من \"سيباستيان\" أن يقدّم حديثًا فرديًّا في حفل عيد ميلاد والدها المسنّ، فيوافق \"سيباستيان\" على مضض ويسفر عن ذلك عواقب وخيمة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYojgTDoKntVCsGgxAiSBCaxucmZzm2kwbqQPCEXkP48IIMLFOtmzX_ErQzVkDZENchci537nLJvZjaBz68we0fjEVzPbszLmI-XvtpG88ghFugc48UirM73.jpg?r=ddd",
+     "url": "https://www.netflix.com/watch/81074214",
+     "duration_sec": 1591,
+     "air_date": "2020-05-01"
     },
     {
-      "name": "كارلا بيترسون"
+     "number": 5,
+     "id": "81074215",
+     "title": "حلقة 5",
+     "description": "حين يعلم \"سيباستيان\" بخبر انفصال صديق له، يعود بذاكرته لسنوات مضت ويتذكّر محاولة حبيبته السابقة \"بيلار\" إقناعه بكسر رتابة حياتهما العاطفية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbRhc5rhu2HsbFcAnoxUeLj03feTWlm_Pfp7r6KqA0jF_kNpSPWybQyTefOxukE58qTG_JFtQhTfHphRP20X0XMKKpLI8MJqIWAhUZIc3VW-HuN12PGooWj1.jpg?r=79a",
+     "url": "https://www.netflix.com/watch/81074215",
+     "duration_sec": 1381,
+     "air_date": "2020-05-01"
+    },
+    {
+     "number": 6,
+     "id": "81074216",
+     "title": "حلقة 6",
+     "description": "تهدّد سذاجة \"سيباستيان\" مع الأطفال بإفساد يوم إجازة \"بيلار\"، رغم أنّها في أمسّ الحاجة إليه لتجربة أشياء جديدة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX9GM7e1DI96xMPAy4N1B9q2O6xT7rPeN3JGwPMjB1CLNyGedBwA7ia63MPSfxSW3RgTwHzyPwZWnGe3rD6dsamH0u9iHuVCtP-9XoGP-wu8x4hRLIot-rPf.jpg?r=ff6",
+     "url": "https://www.netflix.com/watch/81074216",
+     "duration_sec": 1274,
+     "air_date": "2020-05-01"
+    },
+    {
+     "number": 7,
+     "id": "81074217",
+     "title": "حلقة 7",
+     "description": "عندما يظهر \"غاستون\"، شقيق \"سيباستيان\"، وهو في طريقه إلى \"مدريد\"، يشعر \"سيباستيان\" برغبة ملحّة في التحدّث عن علاقتهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUE3bID2u3atr3ir__xuNSLsANG6uv-ZOmfZQ0YP0rDkcjNNz0JTGJUwfiJCN1NIrdEFzT4fetj2pU1AXgMCtjdpqxisJiFHRqX2shoV3XhOwTR_Qn8b9Gr3.jpg?r=bf9",
+     "url": "https://www.netflix.com/watch/81074217",
+     "duration_sec": 1332,
+     "air_date": "2020-05-01"
+    },
+    {
+     "number": 8,
+     "id": "81074218",
+     "title": "حلقة 8",
+     "description": "قبل أن يغادر إلى \"مدريد\"، يرفض \"غاستون\" رؤية العائلة ويصرّ على أن يحتفل هو و\"سيباستيان\" معًا، حتى بعد موقف العيادة الذي حدث مؤخرًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABW3nx7kY7dAXDH8baW__ZS7O0D2pt2cBon91F3SnJJJPanXa0dMJ9RsICuR2sA7gTN2aWitQm_spWZUE5_Fct_ohn1-KfbPZqim1coO4R9uCGllFHJ1JkLIY.jpg?r=6dd",
+     "url": "https://www.netflix.com/watch/81074218",
+     "duration_sec": 1494,
+     "air_date": "2020-05-01"
+    },
+    {
+     "number": 9,
+     "id": "81074219",
+     "title": "حلقة 9",
+     "description": "بينما يدرك \"سيباستيان\" أنه لم يرغب في الانفصال عن \"بيلار\" قطّ، تتّصل به على الفور... ولكن آخر شيء يتوقعه \"سيباستيان\" هو ما ستخبره به.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb8rc_l2KGOn8p9ZzARmjQVk4meYzF04RVqBCUue423_DNcHBOP5QhqRJdkn31K4cElYxFIrdobJN5DG3BKhCZRdTgXozj-e3YR97OFtitOcpIB4-Uu2HtfP.jpg?r=d7d",
+     "url": "https://www.netflix.com/watch/81074219",
+     "duration_sec": 1384,
+     "air_date": "2020-05-01"
+    },
+    {
+     "number": 10,
+     "id": "81074220",
+     "title": "حلقة 10",
+     "description": "يبدو أن \"سيباستيان\" يتلقّى الصدمات من كل جانب دفعة واحدة، ولكن يتعيّن عليه اتخاذ قرار بشأن ما قد يكون التغيير الأكبر المحتمل في حياته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUFBBhutB4zcnWqpyX5FDfwz7rgmCR2VNAl8RDYDZcc0I0VYRsiJFyQ7pyjsb8ZeULRnfllFIrt2IQgVeMwVkXwSngTykBzGTvT2KzTbGfqqw5d0drI-Kxst.jpg?r=d97",
+     "url": "https://www.netflix.com/watch/81074220",
+     "duration_sec": 1675,
+     "air_date": "2020-05-01"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:34:49+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "81298844",
+   "title": "موسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81298848",
+     "title": "إذن بالعودة",
+     "description": "بعد الانفصال عن \"روتشا\"، تعود \"بيلار\" مع الصغيرين إلى \"بوينس آيرس\" للعيش مع \"سيباستيان\". وعلى عكس مبادئه، يقبل \"سيباس\" معروفًا من سياسي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU0mceKjwEnduurHFfkiHlZkOI_vwgL-oKA7bCXrkQGrS6t9gxdlQfrsZrvETnEZM2irDSBP7q7YK1b0A6n5qVm68IQbWQhpiacMQZi-y1Abm3fak34Ire9L.jpg?r=db7",
+     "url": "https://www.netflix.com/watch/81298848",
+     "duration_sec": 1708,
+     "air_date": "2022-04-13"
+    },
+    {
+     "number": 2,
+     "id": "81298849",
+     "title": "الإرادة الإلهية",
+     "description": "يفكّر \"سيباستيان\" في عرض رعاية جديد ويقدّم أداءً في معبد حيث يعرفه الجميع جيّدًا. أمّا \"سومبريلا\"، فيفاجئ \"سيباس\" بالمستجدّات حول مَن يواعد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABd0kjfqWVvjQ3RwuG36ozbcdVIji7In-l3r80F7P3LfCbGuzw0zIu9cO0lt7L6R7JhUTsHaG_-cx52LobZP-j6ef88j0mmkp3qYM2U8-Po6g0fsyzpYfzUlA.jpg?r=23b",
+     "url": "https://www.netflix.com/watch/81298849",
+     "duration_sec": 1888,
+     "air_date": "2022-04-13"
+    },
+    {
+     "number": 3,
+     "id": "81298850",
+     "title": "العمل لكسب المال",
+     "description": "\"فرانسيسكا\" تواجه \"سيباستيان\" بشأن آخر امرأة قرّر مواعدتها، وتحاول \"سيسيليا\" و\"سيباس\" تمثيل موقف انفصال كلّ منهما عن شريكه السابق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYe4T5_nSjlBTI4yN1mEZY9OVwzXjeTqiu4aNvY6uuTSfx2GVUkuJ4KoKwDVubJ1K2gOMuI0d4E4ybfIElsF85o2kjMbeckOXYmt0fuIn2tvkreP7MWiKCTJ.jpg?r=634",
+     "url": "https://www.netflix.com/watch/81298850",
+     "duration_sec": 1532,
+     "air_date": "2022-04-13"
+    },
+    {
+     "number": 4,
+     "id": "81298851",
+     "title": "القُبلة",
+     "description": "يفاجئ \"سيباستيان\" و\"بيلار\" أحدهما الآخر، ويقلق \"شيد\" بسبب حالة \"سيباستيان\" العاطفية، ويظهر زائر على حين غرّة منتهكًا خصوصية \"سيباستيان\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbIQy2BpWtwlbTRBGwQcAkypHCRgWHXv9rEm9vIKVGKYVPiJPVe2_ojfhbtJKh3JRDQwRUiDfCb-IYHJ1s9WPRMUVsGfGpVaV8u8SlOEDnIFo92obCBf6a5q.jpg?r=1fd",
+     "url": "https://www.netflix.com/watch/81298851",
+     "duration_sec": 1647,
+     "air_date": "2022-04-13"
+    },
+    {
+     "number": 5,
+     "id": "81298852",
+     "title": "هابي هابي",
+     "description": "يصطحب \"سيباستيان\" \"فاكوندو\" إلى إطلاق حملته الإعلانية الجديدة ويندهش من ردّه، فيما يقضي \"غاستون\" و\"بيلار\" ليلة ممتعة مليئة بالإبداع.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbDZBZGSjci3UJmX_34l__ZsAdro8amYRCpnYrBxesrLIQ0YAtXu5LOP8x6_wqs1_2UxhPTiXMCWd9wRWmMPIQ2jM4wGjLauAOcVITo3rcv8hlCaG8wD3bqc.jpg?r=aa0",
+     "url": "https://www.netflix.com/watch/81298852",
+     "duration_sec": 1851,
+     "air_date": "2022-04-13"
+    },
+    {
+     "number": 6,
+     "id": "81298853",
+     "title": "حفل لثلاثة أشخاص",
+     "description": "يصطحب \"سيباستيان\" و\"غاستون\" والدتهما إلى العشاء، حيث تعترف لهما بسرّ خاصّ، وتشتعل الخصومة بين \"سيباس\" و\"ليون\" بشأن الرحلة إلى \"نيويورك\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABS4ZdBGKhjtERqTCn9vv7kpd0Izs4G6TaEaliCxLgb_R9_8lroHCi1AoU8xFotCiA72qGRwfSfEkyBjdqri9mG2SQ4ycNrTL6zmwzTGCBw9IYx5hbr9sQm_9.jpg?r=6d0",
+     "url": "https://www.netflix.com/watch/81298853",
+     "duration_sec": 1742,
+     "air_date": "2022-04-13"
+    },
+    {
+     "number": 7,
+     "id": "81298854",
+     "title": "النهر الفاصل بيننا",
+     "description": "يذهب \"سيباستيان\" إلى الشاطئ في \"أوروغواي\" لأجل حفل زفاف أخيه، ويكشف عن وضع غير عاديّ، فيما تسمح \"بيلار\" لوالدتها بإقامة حفل استقبال لتوأمها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUA4sV8GWWeAl7fHOsbOHckp_rgX3vhLU4tQ-TQWoTs_BRhh6lf1PNR8tb6TUCrw8WVU2G5yBtXLw1i1pyw1Y3eIr1TawgZx0Q4LTEjsZH8w5XlztLnA1qNp.jpg?r=92b",
+     "url": "https://www.netflix.com/watch/81298854",
+     "duration_sec": 2119,
+     "air_date": "2022-04-13"
+    },
+    {
+     "number": 8,
+     "id": "81298855",
+     "title": "الأمّ",
+     "description": "تعقد \"بيلار\" و\"سيباستيان\" اتفاقًا، ويكتشف \"سيباستيان\" وطفلاه أمرًا قد يغيّر مسار الأمور تمامًا وهم في طريقهم إلى \"نيويورك\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcThXF6HIPajwLVM1ysW0_SkJKqBp2zRz5QplwqXDY45x2AcuLhWZsuRey-RFVs6Oi7uV3ta8hO1kdUfiABEakoPU5KQC6VjNQ0xoASjqpqgZXZD7wEMyofr.jpg?r=eaf",
+     "url": "https://www.netflix.com/watch/81298855",
+     "duration_sec": 1949,
+     "air_date": "2022-04-13"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "سيباستيان فينريتش"
+  },
+  {
+   "name": "ناتالي بيريز"
+  },
+  {
+   "name": "سانتياغو كوروفسكي"
+  },
+  {
+   "name": "بيتو مناخم"
+  },
+  {
+   "name": "كارلا بيترسون"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:18:04+00:00"
 }

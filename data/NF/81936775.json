@@ -1,27 +1,43 @@
 {
-  "platform": "NF",
-  "id": "81936775",
-  "url": "https://www.netflix.com/sa/title/81936775",
-  "type": "movie",
-  "title": {
-    "ar": null,
-    "en": null
+ "platform": "NF",
+ "id": "81936775",
+ "url": "https://www.netflix.com/sa/title/81936775",
+ "type": "movie",
+ "title": {
+  "ar": "الرجل الذئب",
+  "en": "Wolf Man"
+ },
+ "description": {
+  "ar": "تتحول العطلة إلى كابوس عندما يتعرّض الأب \"بليك\" لهجوم من مخلوق غامض، ما يتسبب في تحوّله إلى كائن عنيف ويعرّض عائلته للخطر.",
+  "en": "A vacation becomes a nightmare when a creature attacks struggling father Blake, triggering a violent transformation and putting his family in danger."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcNk3gcV3c1n4g7qeYY2L73pzQncGJIQzzQgOsRucoADbGuJNbljCBDdywwSgXrD144jJr49b29aTOAdi4Gc3pitvr8KeQcfUTQL.jpg?r=002",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABW7W-gKTEtSzpSj5evqr-PnLdrGzLAKeLXmXRUfBcs3wP_HS7ZDy3X1iwe4bz05HZURjmgzc3drsEc_0Gfg8TVlzEaO7qq64QtBi.jpg?r=32b",
+ "year": 2026,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كريستوفر أبوت"
   },
-  "description": {
-    "ar": null,
-    "en": null
+  {
+   "name": "جوليا غارنر"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcNk3gcV3c1n4g7qeYY2L73pzQncGJIQzzQgOsRucoADbGuJNbljCBDdywwSgXrD144jJr49b29aTOAdi4Gc3pitvr8KeQcfUTQL.jpg?r=002",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:44:14+00:00"
+  {
+   "name": "ماتيلدا فيرث"
+  },
+  {
+   "name": "بينيديكت هاردي"
+  },
+  {
+   "name": "سام جايغر"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:20:01+00:00"
 }

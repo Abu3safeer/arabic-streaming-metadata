@@ -1,58 +1,380 @@
 {
-  "platform": "NF",
-  "id": "81446288",
-  "url": "https://www.netflix.com/sa/title/81446288",
-  "type": "series",
-  "title": {
-    "ar": "بلدة الضياع",
-    "en": "From"
-  },
-  "description": {
-    "ar": "يجد مسافرون في حالة من التشوّش والارتباك أنفسهم عالقين في بلدة غامضة لا مَخرج منها، حيث تتلاعب قوى شريرة بعقولهم وتطاردهم حين يسدل الليل ستاره.",
-    "en": "Disoriented travelers find themselves trapped in a mysterious town with no exit, where malevolent forces toy with their minds and hunt them by night."
-  },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUj1x19kKsuRBeZaLE12YQCson07rnglgcbdYZEAPnM684psqeafYhuL3XL1UFeZuc1gQC9cwHDXIjS8rBQst4LLBdt87BmAJePV.jpg?r=6c5",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABc5okYw0HFRa9bA3Gue8wjkqVdml5e_JfQruGQjGrEF_d_YfZcDgcBkyqMBtZTioopbtL6mNnw3NFNMtATly6c-49kSL_nL-gzAf.jpg?r=a13",
-  "year": 2024,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "81446288",
+ "url": "https://www.netflix.com/sa/title/81446288",
+ "type": "series",
+ "title": {
+  "ar": "بلدة الضياع",
+  "en": "From"
+ },
+ "description": {
+  "ar": "يجد مسافرون في حالة من التشوّش والارتباك أنفسهم عالقين في بلدة غامضة لا مَخرج منها، حيث تتلاعب قوى شريرة بعقولهم وتطاردهم حين يسدل الليل ستاره.",
+  "en": "Disoriented travelers find themselves trapped in a mysterious town with no exit, where malevolent forces toy with their minds and hunt them by night."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUj1x19kKsuRBeZaLE12YQCson07rnglgcbdYZEAPnM684psqeafYhuL3XL1UFeZuc1gQC9cwHDXIjS8rBQst4LLBdt87BmAJePV.jpg?r=6c5",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABc5okYw0HFRa9bA3Gue8wjkqVdml5e_JfQruGQjGrEF_d_YfZcDgcBkyqMBtZTioopbtL6mNnw3NFNMtATly6c-49kSL_nL-gzAf.jpg?r=a13",
+ "year": 2026,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": 3,
+ "episodes_count": 30,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81446289",
+   "title": "موسم 1",
+   "episodes": [
     {
-      "name": "هارولد بيريناو"
+     "number": 1,
+     "id": "81573741",
+     "title": "رحلة طويلة حتى ظلمات الليل",
+     "description": "بعد انحراف حافلة رحلات عائلة \"ماثيو\" عن الطريق أثناء القيادة عبر بلدة غريبة، يسارع السكان للعثور على مكان يأويها قبل غروب الشمس.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfYTznwhGCpjJA6_Ux_GlIzSOwhLae79bLPJuhrxWKh0JckuDiIwgUa3F_RG_ZUepox37Yk-Yo--H1FFvN_yJcSzMjo6ilI5tLzOer8w4xw9Rypkrp77B2Gf.jpg?r=1e6",
+     "url": "https://www.netflix.com/watch/81573741",
+     "duration_sec": 3199,
+     "air_date": "2026-11-23"
     },
     {
-      "name": "كاتالينا ساندينو مورينو"
+     "number": 2,
+     "id": "81573742",
+     "title": "طريقة سير الأمور الآن",
+     "description": "يخيم الظلام ويشهد آل \"ماثيو\" ليلة مليئة بالرعب في موقع الحادثة وداخل منزل جماعي، ويقود خطر غير متوقع إلى مجزرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc2N48Nh5hSipPwrpk2J8QO5r9RhpLtytzuAsvOPfp8jmSyL-N7AwSekDP_P4CR4BKdMUYUFIFP-9SFFquH5PMiV3MlhRYSBZ5SiMk8WsUTAYUIuX9K0muY9.jpg?r=b39",
+     "url": "https://www.netflix.com/watch/81573742",
+     "duration_sec": 3008,
+     "air_date": "2026-11-23"
     },
     {
-      "name": "إيون بيلي"
+     "number": 3,
+     "id": "81573743",
+     "title": "يوم الاختيار",
+     "description": "يتعلم \"جيم\" و\"تابيثا\" مهارات البقاء ويختاران ملاذًا لعائلتهما، ولكن ثمة تصويتًا معارضًا داخل الأسرة. ويشعر \"بويد\" بالحيرة الشديدة بشأن اتخاذ قرار مروّع.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWIhpzS_YeqAi8vPGffPqWkJiucMsjffOh3SOPkeF9AOxNFQDBUJBkPtnBkcX4ysCtt-1nyuT1fm7cgpNedK36cZTjYhzsV0rhOdwXf3511eCOKQm3K7TjAt.jpg?r=f23",
+     "url": "https://www.netflix.com/watch/81573743",
+     "duration_sec": 3330,
+     "air_date": "2026-11-23"
     },
     {
-      "name": "ديفيد ألباي"
+     "number": 4,
+     "id": "81573744",
+     "title": "صخرة وشجرة سحرية",
+     "description": "تطارد الذكريات السيئة آل \"ماثيو\"، ويستكشف \"فيكتور\" و\"إيثن\" الغابة الغامضة، ويدخل الأب \"كاتري\" في مواجهة مع \"بويد\"، ويحاول \"كيني\" إقناع \"جايد\" بطريقة منطقية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVegpEntnvamH2FgbcbWlTXMbCQQX6C7NeKGAfhMGDSKOHNj7MVmJqBEXgpSZbX70cTXzMiT1qxG-VTlK84NutednfL9KGHO8O_b5UntzsB46qrqLp_Y-zHH.jpg?r=8f5",
+     "url": "https://www.netflix.com/watch/81573744",
+     "duration_sec": 2916,
+     "air_date": "2026-11-23"
     },
     {
-      "name": "إليزابيث ساندرز"
+     "number": 5,
+     "id": "81573745",
+     "title": "صور الظل",
+     "description": "يتناقش آل \"ماثيو\" والسكان الآخرون حول مكان وجودهم وكيفية العودة إلى الديار، ويحاول الأب \"كاتري\" و\"نايثان\" العثور على \"سارة\" قبل وقوع مأساة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV2v4fBd8zPjMR5ox5ueG_uRPTcmWbDMY-9w29l6Z55MENefzxZeWY8ilOK5zhJrIOpDjS61kO5LZE76e3-LQXTzTS8kjX8JaQr1IIxQuueB3INGboUKI_8c.jpg?r=05e",
+     "url": "https://www.netflix.com/watch/81573745",
+     "duration_sec": 2942,
+     "air_date": "2026-11-23"
     },
     {
-      "name": "Shaun Majumder"
+     "number": 6,
+     "id": "81573746",
+     "title": "كتاب 74",
+     "description": "يتفاقم اليأس ويفكر \"بويد\" في اختراق الغابة، ويأتي \"جايد\" و\"جيم\" بخطة، ويطرح الأب \"كاتري\" بعض الأسئلة، وتنقب \"تابيثا\" عميقًا للحصول على الإجابات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABd2z5_pMXkOWXO5Hi29lyNCHZo0sR0pdhHlr_mh9VszwLl1YYxFlDdTA9vZSq5R2Q_nDMNyrN0X-GJhftHR4rwmj4utFLH_WOKxHDcKJzwEIiRFqB204dnXB.jpg?r=361",
+     "url": "https://www.netflix.com/watch/81573746",
+     "duration_sec": 2945,
+     "air_date": "2026-11-23"
     },
     {
-      "name": "سكوت ماكورد"
+     "number": 7,
+     "id": "81573747",
+     "title": "كل ما هو خير",
+     "description": "ينتهي حفل ذكرى سنوية في \"كولوني هاوس\" بصورة فوضوية، وتكتشف \"جولي\" منفذًا، ويعترف الأب \"كاتري\" لـ\"بويد\" بالسرّ الذي يخفيه في القبو.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQzywSn5ymULlvYXrfnjk8OCI20wGa37pazZFZh2KpxIqbZYDqcp5ehG9DUUmmF9wYo94a1XNhTa2fVfT9SmYItslNPw098RWkmzy5naVAsOXH4jRtBrmelr.jpg?r=917",
+     "url": "https://www.netflix.com/watch/81573747",
+     "duration_sec": 3051,
+     "air_date": "2026-11-23"
     },
     {
-      "name": "Ricky He"
+     "number": 8,
+     "id": "81573748",
+     "title": "النوافذ المكسورة والأبواب المفتوحة",
+     "description": "يحاول الناجون في \"كولوني هاوس\" التعافي. وبينما يسترجع \"بويد\" ذكريات أيامه الأولى في البلدة، يبدأ رحلته مع رفيقة غير محتملة إلى جانبه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQxMltAX5OpKLukGJ-K2bU-dA3D8pPTrWDaiI2N_q9PW6wcy7pdb2U2rOtiOlS0ELg9gy2HdwcHHFDEMyaIxXDHu-t2mLfsGQmX4r46yx-z9YjMxpcMtdRfg.jpg?r=198",
+     "url": "https://www.netflix.com/watch/81573748",
+     "duration_sec": 3346,
+     "air_date": "2026-11-23"
     },
     {
-      "name": "Chloe Van Landschoot"
+     "number": 9,
+     "id": "81573749",
+     "title": "خبايا الغابة",
+     "description": "يدفع موت مأساوي \"دونا\" إلى حافة الانهيار، ويتكاتف أهل البلدة لبناء برج اتصالات لاسلكية. وفي الغابة، يشهد \"بويد\" و\"سارة\" أهوالًا جديدة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABanygKNH6l-i2Wf_eoPvy3rfzGWD9kMoqEZ86toQbP6G67yPxFrzfTNYkzn0gEINeYEfBmgzxWiR57K33tZi9WYX8jzTonurIAlYEzIMAA_C_EjtNRZA0OGU.jpg?r=5ff",
+     "url": "https://www.netflix.com/watch/81573749",
+     "duration_sec": 2759,
+     "air_date": "2026-11-23"
     },
     {
-      "name": "Pegah Ghafoori"
+     "number": 10,
+     "id": "81573750",
+     "title": "كل الأماكن التي سنزورها يومًا ما",
+     "description": "في ظل هبوب عاصفة، ينقل الإرسال تحذيرًا غامضًا، وتتوغل \"تابيثا\" في ظلمات المجهول، ويواجه \"بويد\" و\"سارة\" ظواهر أغرب من الخيال.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXRfq7ZCR5O23OT_iJo_7HaMRLzhOnDLIXd2kbY7WvmL4Z_xqPm3mVHRbmNsVR9vPGxDd38hXG6CWT4gA_mzaQdgmn5a3Kvl9MTxBjEHfe5_R7TPX6VOznvn.jpg?r=20f",
+     "url": "https://www.netflix.com/watch/81573750",
+     "duration_sec": 2887,
+     "air_date": "2026-11-23"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:35:42+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "81993518",
+   "title": "موسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81993519",
+     "title": "غرباء في أرض غريبة",
+     "description": "تصل حافلة تقلّ مجموعة من الغرباء إلى البلدة المنكوبة التي تعمّها الفوضى، بينما تنضم \"تابيثا\" إلى \"فيكتور\" في استكشاف ما تحت الأرض، حيث يعثران على غابة خفية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfuPD0wyCxtlrwNGVpvgJk7ExdIH7ae0Xr49_ZEyLprGqVIJOgvoHu3NDRj2dvZSJ0s6KmiN8phxkSuT47N2svULqWWx4XVLKDmgJlUFFCeJmiEfNtMncU6Q.jpg?r=1d8",
+     "url": "https://www.netflix.com/watch/81993519",
+     "duration_sec": 2884,
+     "air_date": "2026-11-23"
+    },
+    {
+     "number": 2,
+     "id": "81993520",
+     "title": "لطف الغرباء",
+     "description": "يوجّه غريب مقيّد بالسلاسل تحذيرًا خطيرًا إلى المحافظ \"بويد\" بشأن الغابة، بينما يتحصّن ركاب الحافلة المذعورون داخل المطعم محاولين النجاة حتى الصباح.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeItmvoQw-7GSY5cgwW-D20z9gxn91R6ckz5KAv57HowqWBR8wcjyQ4m3KpcxUfkLi-fkmWhs4l8IbLECFBGfR3Akk5M0IURd97JKxLHBvQ4yH_rxwswdhsc.jpg?r=29d",
+     "url": "https://www.netflix.com/watch/81993520",
+     "duration_sec": 2794,
+     "air_date": "2026-11-23"
+    },
+    {
+     "number": 3,
+     "id": "81993521",
+     "title": "الوثاق",
+     "description": "تُطلع \"تابيثا\" زوجها \"جيم\"، الذي لا يزال يتعافى من إصابته، على ما يكمن تحت البلدة، بينما يعثر \"كيني\" و\"إليس\" في الغابة على أحد ركاب الحافلة عالقًا ومصابًا بجروح خطيرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdZqPKhsigC0wvP5wmxOWl7HXByAU2y1eUl--PT9jilEKJg9GyOO1jY078jRlAxbDnu1QMHx9hNx2Sf_Gvaic9e7ZkaW82rniKmCs0bV3pMcf0nbAbWL4OrN.jpg?r=98b",
+     "url": "https://www.netflix.com/watch/81993521",
+     "duration_sec": 3084,
+     "air_date": "2026-11-23"
+    },
+    {
+     "number": 4,
+     "id": "81993522",
+     "title": "طريق الضياع",
+     "description": "يبوح \"جيم\" لـ\"تابيثا\" بنظرية مقلقة عن البلدة، بينما يصطحب \"كيني\" المحافظ \"بويد\" إلى الكنيسة لمقابلة \"سارة\"، حيث يتبيّن له مدى خطورتها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWYVk32b5WoZOCne2aVZzD21cQt15sCm-fYsHQ4xI763TBvip9Wj03P2FSHD-nQVP8io2eb3lFCbx2ySHbDreyqZGtkq8Wsm-Nkf5RtR8AmE_wSQ2-fuWEXr.jpg?r=b9e",
+     "url": "https://www.netflix.com/watch/81993522",
+     "duration_sec": 2895,
+     "air_date": "2026-11-23"
+    },
+    {
+     "number": 5,
+     "id": "81993523",
+     "title": "أغنية النوم",
+     "description": "يثير انتشار خبر عودة \"سارة\" موجة من الغضب العارم في البلدة. وسعيًا إلى طيّ صفحة الماضي، تزور منزلها السابق والمطعم لاستعادة متعلقاتها ومتعلقات أخيها \"نايثان\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbh1S-l76HSwD8KbKsF6lxDynGEF7HWlKSQAgTWW9ILFGm01I06el6iIUsjTz2x6e5CMSBInegDpFDp5IkIYPxnWh_Qq5abtWHxyR70DO0tJI_Gumz38IMZe.jpg?r=b4a",
+     "url": "https://www.netflix.com/watch/81993523",
+     "duration_sec": 3216,
+     "air_date": "2026-11-23"
+    },
+    {
+     "number": 6,
+     "id": "81993524",
+     "title": "رقصة ثنائية",
+     "description": "يتصاعد خلاف حول نقص الطعام إلى مواجهة عنيفة بين \"دايل\" و\"إليس\"، بينما يجد المحافظ \"بويد\" نفسه مضطرًا للتدخل لإنقاذ حياة شخص عزيز عليه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfqSA2_EKlJkKUrHZMHQRf_djATt5DVJKm4lXyC2mM9P_jWUP4XqH93yAA5UzvFzlWqYKK7jZNPgCWGYg_-6_egHY-mX0KzEZnlP69CmgjxD8qo8nLdQmsPB.jpg?r=1a6",
+     "url": "https://www.netflix.com/watch/81993524",
+     "duration_sec": 2960,
+     "air_date": "2026-11-23"
+    },
+    {
+     "number": 7,
+     "id": "81993525",
+     "title": "جوف الوحش",
+     "description": "بينما يختلف \"جيم\" و\"تابيثا\" بشأن أفضل طريقة لحماية ابنهما \"إيثن\"، يستعين \"جيم\" بـ\"راندال\"، المعروف بتصرفاته غير المتوقعة، لاختبار نظرية مثيرة للجدل حول البلدة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABT3B6oMrtZlWr7yXQiSxBYUbKjTxJsujUFMPRQggS4-toMzkEK01rClPYwNK3iS-oi4c_Jfyw9wDbQIqQK8jBZSqYV7rJDV58GpJtACQ223ZV9VpuU_hN3jP.jpg?r=f64",
+     "url": "https://www.netflix.com/watch/81993525",
+     "duration_sec": 2970,
+     "air_date": "2026-11-23"
+    },
+    {
+     "number": 8,
+     "id": "81993526",
+     "title": "الأشجار تحجب الغابة",
+     "description": "يشكّ \"راندال\" في تواطؤ بعض سكان البلدة مع الأخطار الغامضة التي تحيط بها، بينما تعاود ذكريات الطفولة المؤلمة مطاردة \"فيكتور\" بعد أن يكشف لـ\"تابيثا\" سرًّا من ماضيه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXAeh0Up5p_2McNQ-wj4gWthEk7nvhi4mfSdfC3ZFr8pg8KSK4yOE3kTQoEAFZzbZMa2ysLdZGYXQyM8PtYGeBoWyOYQXuOpFbkkFYblooEOzG7mQoIR3yRk.jpg?r=386",
+     "url": "https://www.netflix.com/watch/81993526",
+     "duration_sec": 2763,
+     "air_date": "2026-11-23"
+    },
+    {
+     "number": 9,
+     "id": "81993527",
+     "title": "كرة من النار السحرية",
+     "description": "تثير وفاة إحدى سكان البلدة في ظروف غامضة أثناء نومها مخاوف من خطر خفي، بينما يدفع الارتياب \"راندال\" إلى المجازفة بحياته لاختبار نظريته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeNTNY4FsK4i0Y1DvqKk8PcLJqEQKnGWEf8Q8_yHE4SGPxMeeeij0oZ3F4QxePfzralxkg84Fn2ROLne171ZlxN8_TeFuEj4XhjpLe3oBZD57SzoZjAXVW-g.jpg?r=a76",
+     "url": "https://www.netflix.com/watch/81993527",
+     "duration_sec": 2830,
+     "air_date": "2026-11-23"
+    },
+    {
+     "number": 10,
+     "id": "81993528",
+     "title": "كان يا ما كان...",
+     "description": "يسابق المحافظ \"بويد\" الزمن لإيقاف صندوق موسيقي فتاك وإنقاذ السكان الغارقين في غيبوبة، بينما يقود \"فيكتور\" \"تابيثا\" إلى شجرة غامضة قد تكشف لهما بعض الإجابات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcmNhduiSJSpApOXV4RjX3ypXL5hCxpdKzALzuDqC2pciyvgZFOgVJqryNh_bHt58DQDVej3C6VtuReRklBEyZcU_Ab9njrjgTvlcxVRiGFUeCyKJDT2BRQu.jpg?r=47c",
+     "url": "https://www.netflix.com/watch/81993528",
+     "duration_sec": 3597,
+     "air_date": "2026-11-23"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "id": "81993530",
+   "title": "موسم 3",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81993531",
+     "title": "الانكسار",
+     "description": "بينما يمشّط \"جيم\" و\"كيني\" الغابة بحثًا عن \"تابيثا\"، تستيقظ الأخيرة في العالم الخارجي وتتبع عنوانًا عثرت عليه داخل صندوق غداء \"فيكتور\" القديم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV94VxhWy6PUXw-6Bn_FIC4oypNz0juVIOAlToBiVQeTcMi2VblyfuG6R3rs_BAWU5xwY1-LLrE_uXBx0mHIBaCOahZ0z-Iw6kVXv-_b8zc82BkWQbx6K8f0.jpg?r=622",
+     "url": "https://www.netflix.com/watch/81993531",
+     "duration_sec": 3106,
+     "air_date": "2026-11-23"
+    },
+    {
+     "number": 2,
+     "id": "81993532",
+     "title": "عندما نرحل",
+     "description": "بينما تخيّم أجواء الحزن على البلدة إثر وفاة أحد سكانها، تتوجّه \"فاطمة\" إلى العيادة بسبب تفاقم أعراض الحمل لديها، حيث تتلقى أنباءً مثيرة للقلق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXPv34Rv01WjD06EdEX4EB2f811EOgYsHMDbDtm65kp_ajeA-Sclv5kXBijIDhP7R9IXpP7ZksSnOzJosOtL2XwweK0VlW-Fk3FhbKutcWLamJncuqiUnSmf.jpg?r=017",
+     "url": "https://www.netflix.com/watch/81993532",
+     "duration_sec": 3589,
+     "air_date": "2026-11-23"
+    },
+    {
+     "number": 3,
+     "id": "81993533",
+     "title": "مصيدة الفئران",
+     "description": "يقود \"كيني\" مجموعة إلى الغابة لجمع المزيد من الطعام، لكن رؤى \"جايد\" المرعبة تفسد المهمة وتُعرّض \"كريستي\" لخطر محدق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb18sKCFTwCPju4iTuzuzEFYNSYmZ6p1PfVWJraUAFqkPbi55JMJirygiAKvGL4P3_LvZZ1O-68brMYlierpiRlkaYkJV4p8Q-NTHqzN0ZIn9xMdi-b8NZqS.jpg?r=1a2",
+     "url": "https://www.netflix.com/watch/81993533",
+     "duration_sec": 2891,
+     "air_date": "2026-11-23"
+    },
+    {
+     "number": 4,
+     "id": "81993534",
+     "title": "ذهاب وإياب",
+     "description": "بينما يتفحّص \"فيكتور\" تذكارات سكان البلدة الراحلين، يجد \"بويد\" نفسه أمام خيار صعب مع وصول سيارة إسعاف تقلّ ركابًا لم يكن يتوقعهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZdTnhzLRkGxzo3gyraaXfLVnZin4JzO_OnBoQBdZ0ViAsCwG74l63S7n0wVdiQ7SsZjm2DRFxz0b0nuMnTiAF-5SXRqYZOL4nfSpmOf9G737QjlsGeoDXJR.jpg?r=4f7",
+     "url": "https://www.netflix.com/watch/81993534",
+     "duration_sec": 2795,
+     "air_date": "2026-11-23"
+    },
+    {
+     "number": 5,
+     "id": "81993535",
+     "title": "في وضح النهار",
+     "description": "يكافح المحافظ \"بويد\" للسيطرة على اجتماع محتدم بين سكان البلدة، بينما يتلقى \"فيكتور\" صدمة مدوّية إثر لقائه مجددًا بشخص من ماضيه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdpmymMru42vSZj_WIcK7h-4rtQVO4kA-jU6JNbbfiHMXzpivEZiwaBf2A47f-D3_Pvzg5_PzTlBztOE3sVtXgfbK0d-CWXxRu6FsJp4IIIRUK6p55x52sC8.jpg?r=9a5",
+     "url": "https://www.netflix.com/watch/81993535",
+     "duration_sec": 3240,
+     "air_date": "2026-11-23"
+    },
+    {
+     "number": 6,
+     "id": "81993536",
+     "title": "ندوب قديمة",
+     "description": "يثير التصوير بالموجات فوق الصوتية تساؤلات مقلقة بشأن حمل \"فاطمة\"، بينما تعرض \"مارييل\" على \"راندال\" الإقامة لديها ريثما يتعافى من هجوم وحشي تعرّض له.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaUXWF6HagPWDuQG_nuISmlFubb0iv-QSgUAzc-L0Oj206qP59dpgCpHgQC39tXxK7caxe__eFgUhbU79TtPE8BLVPqzNDxdr1mX-SRnnVw1IzdEkx3o92L4.jpg?r=a9b",
+     "url": "https://www.netflix.com/watch/81993536",
+     "duration_sec": 3352,
+     "air_date": "2026-11-23"
+    },
+    {
+     "number": 7,
+     "id": "81993537",
+     "title": "أرواح هشة",
+     "description": "بينما تؤجّج أعراض حمل \"فاطمة\" التوتر في \"كولوني هاوس\"، تتوغل \"تابيثا\" في الغابة وتتعرف على مكان لطالما ظهر لها في كوابيس طفولتها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXqWe27P0ndmB3dyl0gRM0wdy5oTCfNIgganIBagy7qfEFln2WKkvewkt6k4YTcvHiHtBskhI_EtjSYQq5PO7J5Rob6gNQExldNR-gVzoy4wUuirC9cCiqOB.jpg?r=93a",
+     "url": "https://www.netflix.com/watch/81993537",
+     "duration_sec": 2957,
+     "air_date": "2026-11-23"
+    },
+    {
+     "number": 8,
+     "id": "81993538",
+     "title": "العتبات",
+     "description": "يحقق المحافظ \"بويد\" في حالة وفاة غامضة وسط تراشق الاتهامات بين عدد من السكان، وتحاول كل من \"تابيثا\" و\"سارة\" مساعدة \"فيكتور\" على فهم ذكرياته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXxEs0Tkov28qA8xlBHCKcy8fRVJ0ljFp5RnGrR3wflL7gX8k3wlFapRotR_7QyRvQ1aZycLoGuA6JcvTpsC-BJD60d42V7Szd0slCJUeBo5Nt_cQ6EqQY3o.jpg?r=a5d",
+     "url": "https://www.netflix.com/watch/81993538",
+     "duration_sec": 3048,
+     "air_date": "2026-11-23"
+    },
+    {
+     "number": 9,
+     "id": "81993539",
+     "title": "أسرار تنكشف: الفصل الأول",
+     "description": "تتلقى \"سارة\" رسالة غامضة بشأن مصير \"فاطمة\" التي اختفت في ظروف غامضة. وفي خضم أزمة طبية، يلجأ المحافظ \"بويد\" إلى \"كيني\" طلبًا للمساعدة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABe3u43exopGaeSTmKiuJlloCSC0VSTIZfI3009y0H-XxvgnmGre8JaeNp5py-MdexurjcDvBdQHk_qAMNQ15JACaBvCZNkCuCHskHHOzrSAj1Vh17rlztPfJ.jpg?r=d18",
+     "url": "https://www.netflix.com/watch/81993539",
+     "duration_sec": 3468,
+     "air_date": "2026-11-23"
+    },
+    {
+     "number": 10,
+     "id": "81993540",
+     "title": "أسرار تنكشف: الفصل الثاني",
+     "description": "يواصل الشريف \"بويد\" استجواب \"إلجين\" بإصرار لمعرفة مكان \"فاطمة\". وفي الأثناء، تتوصل \"تابيثا\" و\"جايد\" إلى اكتشاف مذهل يتعلق بماضيهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQxyhxztRGcVuKA9SWvhgOwtVDJV-yRgOWVuSIr6xdpoLonhatDtcHgOHaiiviTKs3aylCdjvpk6bx_J31-cdZagNejRLVZ_095wq499FCzz2B6M9xLUvSqx.jpg?r=da7",
+     "url": "https://www.netflix.com/watch/81993540",
+     "duration_sec": 3621,
+     "air_date": "2026-11-23"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "هارولد بيريناو"
+  },
+  {
+   "name": "كاتالينا ساندينو مورينو"
+  },
+  {
+   "name": "إيون بيلي"
+  },
+  {
+   "name": "ديفيد ألباي"
+  },
+  {
+   "name": "إليزابيث ساندرز"
+  },
+  {
+   "name": "Shaun Majumder"
+  },
+  {
+   "name": "سكوت ماكورد"
+  },
+  {
+   "name": "Ricky He"
+  },
+  {
+   "name": "Chloe Van Landschoot"
+  },
+  {
+   "name": "Pegah Ghafoori"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:13:12+00:00"
 }

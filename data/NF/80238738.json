@@ -1,58 +1,477 @@
 {
-  "platform": "NF",
-  "id": "80238738",
-  "url": "https://www.netflix.com/sa/title/80238738",
-  "type": "series",
-  "title": {
-    "ar": "يلوستون",
-    "en": "Yellowstone"
-  },
-  "description": {
-    "ar": "يدافع \"جون دوتون\"، صاحب أكبر مزرعة في \"مونتانا\"، عن أسلوب حياة أصبح من الماضي في ظل تخطيط جهات مهتمة بأعماله التجارية وتآمر سياسيين لإخراجه بالقوة.",
-    "en": "The owner of Montana's largest ranch, John Dutton, defends a vanishing way of life as business interests and politicians scheme to force him out."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABf0mB3pwt59LejP1SoF-_PumQcf745H1JthdvuZKiX9wN13Fip2EyM1IkytXdd3xjzUhyY6O3Vp0NJlNgD0t0OG7x3FO-nLcp_aI.jpg?r=403",
-  "backdrop": null,
-  "year": 2018,
-  "genres": [
-    "أعمال الغرب الأمريكي"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "80238738",
+ "url": "https://www.netflix.com/sa/title/80238738",
+ "type": "series",
+ "title": {
+  "ar": "يلوستون",
+  "en": "Yellowstone"
+ },
+ "description": {
+  "ar": "يدافع \"جون دوتون\"، صاحب أكبر مزرعة في \"مونتانا\"، عن أسلوب حياة أصبح من الماضي في ظل تخطيط جهات مهتمة بأعماله التجارية وتآمر سياسيين لإخراجه بالقوة.",
+  "en": "The owner of Montana's largest ranch, John Dutton, defends a vanishing way of life as business interests and politicians scheme to force him out."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABf0mB3pwt59LejP1SoF-_PumQcf745H1JthdvuZKiX9wN13Fip2EyM1IkytXdd3xjzUhyY6O3Vp0NJlNgD0t0OG7x3FO-nLcp_aI.jpg?r=403",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaIOfHvIynfU5EmkvkemMwgpg5looLlNO2atF0_rGmrhO1ovujx05jii65_9_DxfLlDVjPTyg7SO_GnaE-eRobk_DsLZnSqjNxGf.jpg?r=19a",
+ "year": 2025,
+ "genres": [
+  "أعمال الغرب الأمريكي"
+ ],
+ "seasons_count": 4,
+ "episodes_count": 39,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "80238841",
+   "title": "موسم 1",
+   "episodes": [
     {
-      "name": "كيفن كوستنر"
+     "number": 1,
+     "id": "81012470",
+     "title": "مع بزوغ الفجر",
+     "description": "يهدد توتر الأجواء بين عائلة \"دوتون\" وقبائل \"بروكن روك\" إلى نشوب حرب نطاق، بينما يناور المطور العقاري \"دان جنكينز\" لشراء المزرعة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdE3AJQA_wQZl6OcWiTe19aQ16epYvL0Y_kXrcWHDPiBVadC0JHXj6TI9EtntHC4N7owm49rXVyaJZ5OJJvg_bhyqw3Oi8HClMHbRAms5ECLvCxGxgnIqdv9.jpg?r=08d",
+     "url": "https://www.netflix.com/watch/81012470",
+     "duration_sec": 5546,
+     "air_date": "2025-01-29"
     },
     {
-      "name": "لوك غرايمس"
+     "number": 2,
+     "id": "81012471",
+     "title": "ناقل الرسالة",
+     "description": "رغم حزن \"جون\" العميق على خسارته البالغة، إلا أنه يلجأ إلى تدبير كل الأساليب الممكنة، بما في ذلك الترهيب الشديد، كي يُقصي اسم \"كايسي\" من تقرير للطب الشرعي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABe4XIVtWFS4ovaeqckPF30vDdeO5uq3b1GlfKROu-BgLlYpIdzP0VOzJ-XD-5kYKIdIEldJr1hE4DW2bn-yAg-5naKGT_2UxGW93rpwc9M5PgLqNqM5FpxpG.jpg?r=6c8",
+     "url": "https://www.netflix.com/watch/81012471",
+     "duration_sec": 2815,
+     "air_date": "2025-01-29"
     },
     {
-      "name": "كيلي رايلي"
+     "number": 3,
+     "id": "81012472",
+     "title": "لم يتبقَ أي حصان جيد",
+     "description": "تحاول \"بيث\" التغلب على حزنها وشعورها بالذنب في الذكرى السنوية لمأساة عائلية. فيما يفكر \"جايمي\" في السعي لمنصب حكومي على مستوى الولاية. أما \"كايسي\"، فيُحبط عملية اختطاف.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTSlAkmXkdZQ1ahYpfjXSIhgOJsg-djSIhAtViUL275C1ZpYujl_7_xou8433q5jie2XLouV5ApdfIa9j9iE_PIFCsKJW0PO8KZfNG567svPKVbUzfMb-p-P.jpg?r=991",
+     "url": "https://www.netflix.com/watch/81012472",
+     "duration_sec": 2816,
+     "air_date": "2025-01-29"
     },
     {
-      "name": "ويس بنتلي"
+     "number": 4,
+     "id": "81012473",
+     "title": "القطار الأسود الطويل",
+     "description": "يتعثر \"جيمي\" خلال قيامه بمسؤولياته، ما يدفع مساعدًا آخر في المزرعة إلى التمادي. من جانب آخر، يتستر \"جون\" على مشكلة صحية يعاني منها، ويكتشف الزعيم \"راينووتر\" سرًّا مروعًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQrc5ZfciwplK3T4rLkL7qq9HJmhzoHjUndn-Znv8ZxuPWoC08MPdRmwbQeojSOzwouN1DLBosmTf-LlvqX6yL6WpUkZ3CsiypLi_VV5YQNr3PK0W-pmFA67.jpg?r=62d",
+     "url": "https://www.netflix.com/watch/81012473",
+     "duration_sec": 2567,
+     "air_date": "2025-01-29"
     },
     {
-      "name": "كول هوسر"
+     "number": 5,
+     "id": "81012474",
+     "title": "العودة للديار",
+     "description": "يوظف \"ريب\" مساعدًا جديدًا، ويعمد \"جون\" إلى حثّ \"كايسي\" و\"مونيكا\" على نقل عائلتهما إلى المزرعة رغم ترددهما. فيما تصبح \"بيث\" شخصية صدامية نتيجة الإفراط في معاقرة الشراب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTyfKKlaKyHzCfbywqu1y-h2aXrqtRJ0H7XUDzz-8DwYVMJ2bCtdAPtqIumtXEpPffLpq953UXlVPDIXsD0ERpLuu8VwkVCP-SFsH94BcdoqRjegFM-QL3bV.jpg?r=4fe",
+     "url": "https://www.netflix.com/watch/81012474",
+     "duration_sec": 2816,
+     "air_date": "2025-01-29"
     },
     {
-      "name": "كيلسي آزبيل"
+     "number": 6,
+     "id": "81012475",
+     "title": "التذكر",
+     "description": "يحصل \"جايمي\" على تأييد شخصية مهمة لترشحه للمنصب العام، فيما يتآمر \"جنكينز\" و\"راينووتر\" ضد مصالح آل \"دوتون\". أما \"ريب\"، فيؤنّب \"كايسي\" ويوبخها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXX-DzpCq1tZQBWBdLbmGN5Tmk4VoSx-eT-kgvdWWSxkH6D8uyv_IJTqJ1VStkU26ecQ1V9MvugKS29kzv8RFKWbzN0OflWPt5PoQqXJCujD1KwW9lwMPyLC.jpg?r=cd5",
+     "url": "https://www.netflix.com/watch/81012475",
+     "duration_sec": 2503,
+     "air_date": "2025-01-29"
     },
     {
-      "name": "جيفرسون وايت"
+     "number": 7,
+     "id": "81012476",
+     "title": "ثمة وحش يتجوّل بيننا",
+     "description": "يتجوّل دب في المزرعة، مما يُعرض حياة \"ريب\" وسيّاحًا تائهين إلى الخطر. وتحتدم الأمور مع \"جايمي\" فيما يتعلق بترشّحه للمنصب العام، وكذلك علاقته مع مديرة حملته الانتخابية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf5ZFqjSo6lURXukCY3-m6-aiO5scnP98ff2tXq266ou8m6HTGkBxD1HKejTI_zDImS2ylAgDtXbSPMD36W8neO2W4Q397gXCuRTA2cDi99ZiaXPg5S2DvGf.jpg?r=1bf",
+     "url": "https://www.netflix.com/watch/81012476",
+     "duration_sec": 2816,
+     "air_date": "2025-01-29"
     },
     {
-      "name": "داني هيوستن"
+     "number": 8,
+     "id": "81012477",
+     "title": "كشف المستور: جزء 1",
+     "description": "تتوصل \"بيث\" إلى طريقة شريرة تُحكِم بها قبضتها على أحد الخصوم، فيما يكشف \"كايسي\" عن حقيقة مؤلمة لـ\"مونيكا\"، وتتبين حقيقة \"ريب\" السوداوية في مشهد ذكريات من الماضي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcddo3lu-M1btqFxRpVg8O362WDHkwKDX5p3b8Z8GW-hDejl4ww8zkeCGirNDqQfArHXnJKXfykSXYz4lYIQVuGiUPhDxDfJfkwRxfrMC5JFiNWqUHub3XY5.jpg?r=b99",
+     "url": "https://www.netflix.com/watch/81012477",
+     "duration_sec": 2460,
+     "air_date": "2025-01-29"
     },
     {
-      "name": "ديف أنابيل"
-    },
-    {
-      "name": "بريكن ميريل"
+     "number": 9,
+     "id": "81012478",
+     "title": "كشف المستور: جزء 2",
+     "description": "يتعرض \"جايمي\" للإقصاء من قبل والده بعد أن رفض وقف الحملة الانتخابية لترشحه لمنصب المدعي العام، وفي الوقت الذي يتجنب فيه \"جون\" أحد أبنائه، يعود آخر إلى أحضانه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQn3HaNNbArGzD1YnrLbObELCCyrvn4bacdCfVFY72DM7qzXARfJ3s_ymJ9nrOfnUn6XdPrKtiplxMtS9jfkasbmulugY-Ze5KCSOHsY0_xwu-SwbPQUcpHL.jpg?r=ba0",
+     "url": "https://www.netflix.com/watch/81012478",
+     "duration_sec": 2776,
+     "air_date": "2025-01-29"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:43:32+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "81136750",
+   "title": "موسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81720221",
+     "title": "دويّ هائل",
+     "description": "تدعم \"بيث\" مرشحة منافسة لـ\"جايمي\"، فيما يعهد \"جون\" بمسؤوليات متزايدة إلى \"كايسي\". أما \"راينووتر\"، فيقترح بناء كازينو جديد خارج المحمية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUM9056WnU_IMZDeS89O2iJwkhhC3sk3a61RYdPcljoalrN-vZhQ3DTXREPtYhnT6NSC8QFYUZ5F3Fz8iWUf3CW5g1UtPG7NSu7zSh00GP7Vid_rhK6Sueok.jpg?r=1a8",
+     "url": "https://www.netflix.com/watch/81720221",
+     "duration_sec": 2814,
+     "air_date": "2025-01-29"
+    },
+    {
+     "number": 2,
+     "id": "81720222",
+     "title": "بدايات جديدة",
+     "description": "يمر \"جون\" بفترة تعافٍ مؤلمة، فيما تدفع مشاكل في المهجع \"كايسي\" إلى التدخل والقيام بدور \"ريب\". وتبحث \"بيث\" عن أراضٍ لتشتريها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaK05v5TB8z4FoLdkWuLv9tVVr2LgV32n3gJ4QsXTv1_xG18Nmb9Su0cLFnIYgfbpFK4p2bmBs921xp2wdNidkzp80Tbv9xBUaQNHlj2B-94jveedhqGoOqh.jpg?r=700",
+     "url": "https://www.netflix.com/watch/81720222",
+     "duration_sec": 2816,
+     "air_date": "2025-01-29"
+    },
+    {
+     "number": 3,
+     "id": "81720223",
+     "title": "اليائس بشكل ملحوظ",
+     "description": "يقدّم متبرع مفاجئ دعمه لحملة \"جايمي\"، بينما يعارض \"كايسي\" خطط أبيه. ويهدد الأخوان \"بيك\"، اللذان يمتلكان نفوذًا قويًا، مشروع الكازينو.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU_ckRMnTyl19W4tLAr7yQSPH5X6zID_3VHcUQ991a7ahj3RsP-eiHjUkNw3DAA3629-ltbbDE0l8gkl-hCSieuPDrrp1EY_HFYN4vjVDVCCeHEIgWksQ1UK.jpg?r=4a4",
+     "url": "https://www.netflix.com/watch/81720223",
+     "duration_sec": 2818,
+     "air_date": "2025-01-29"
+    },
+    {
+     "number": 4,
+     "id": "81720224",
+     "title": "لا أخيار في الحياة",
+     "description": "يرسل أعداء آل \"داتون\" رسالة تحذير للعائلة عبر استهداف قطيعهم، مما يجعل \"كايسي\" عرضة للمساءلة القانونية إثر تحريه عن الأمر. فيما تتشاجر \"بيث\" و\"جايمي\" بشأن عودته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWD2L-utAESQ7FfV77WJymbaxsBsidZO80t5nSyW8rckUq8nUbE1qGQ_4ZAlVgxTofHR2I9a5LSiB3SFJ6-CDMbpsMsRpo6C5H_qwgsOAHKShKToMLqqrqdb.jpg?r=122",
+     "url": "https://www.netflix.com/watch/81720224",
+     "duration_sec": 2746,
+     "air_date": "2025-01-29"
+    },
+    {
+     "number": 5,
+     "id": "81720225",
+     "title": "الاعتراف بالهزيمة",
+     "description": "يحاول \"كايسي\" انتزاع الحقيقة من \"جنكنز\"، فيما يُدلي \"جايمي\" باعتراف مؤلم أمام عائلته. وبالعودة إلى الماضي، يجد \"ريب\" و\"بيث\" رابطًا يجمعهما عندما كانا أصغر عمرًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWrhgysri3faeVMfNhYnxgF9G6zpssoIqbBVsm3pCUMvQ9gojVLfc-ZyqD7ulVheCTUZ7lm3SA8iIXuRO6SDgxlV1zxtqk2sECJjMvV7un8ANUyeqi7Qqa7F.jpg?r=626",
+     "url": "https://www.netflix.com/watch/81720225",
+     "duration_sec": 2687,
+     "air_date": "2025-01-29"
+    },
+    {
+     "number": 6,
+     "id": "81720226",
+     "title": "تجديد الشباب",
+     "description": "يتذوق \"جيمي\" طعم النجاح أخيرًا، فيما يبذل \"جايمي\" قصارى جهده في سبيل منع صحفيّة من نشر قصة قد تجلب الوبال على والده. فيما يقترح \"جون\" التوصل لهدنة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUXpBRzvrUdepABuSFAovjNsDBNN3__6-LIb09f9rpk9KHdS4PijAlGV-UryN0JeWxnSJZZrkjvp-C_ziqJiTyMukkczgCyfCNYVDun45qrqkT8A9nGTmggl.jpg?r=314",
+     "url": "https://www.netflix.com/watch/81720226",
+     "duration_sec": 2939,
+     "air_date": "2025-01-29"
+    },
+    {
+     "number": 7,
+     "id": "81720227",
+     "title": "اليوم الموعود",
+     "description": "يحاول \"جايمي\"، الذي يعض أصابعه ندمًا، أن يبدأ حياة جديدة كليًا. فيما يُقدِم آل \"بيك\" على خطوة عنيفة تجاه آل \"داتون\"، بعد أن تم إحباط خططهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZFMa9sE2XvRMsXHTgB29pTQxNqmo7NdBV-8Si_QPiWbJAieEL-lAd8tmP-nEfaafv6fbvxkhJ1JECZgDh5Em4QVuhz5XsWJg3P03Bu8uiotu0sZJs29upsS.jpg?r=349",
+     "url": "https://www.netflix.com/watch/81720227",
+     "duration_sec": 2884,
+     "air_date": "2025-01-29"
+    },
+    {
+     "number": 8,
+     "id": "81720228",
+     "title": "أمور عالقة",
+     "description": "يعقِد \"جون\" وشريكاه الجديدان اتفاقًا مصيريًا في أعقاب هجمات عنيفة على آل \"داتون\". فيما تعيد \"مونيكا\" التفكير في قرار الانتقال للمزرعة مع \"كايسي\" و\"تايت\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVIPUzUP6A9Intp7sQisaHhbOA71_QHev-nG4TX2Any0OW2yybYQtd9r5tj5LPlmpEsec2DAyJNKzwTVXa5FOigMeiPoPNl5ndka9R61gitL2ae2uV7JYMxD.jpg?r=ad3",
+     "url": "https://www.netflix.com/watch/81720228",
+     "duration_sec": 2856,
+     "air_date": "2025-01-29"
+    },
+    {
+     "number": 9,
+     "id": "81720229",
+     "title": "لقاء حاسم",
+     "description": "يرد آل \"داتون\" على هجوم آل \"بيك\"، إلا أن خطط أعدائهم قد أصبحت قيد التنفيذ، وثمة اتهامات باطلة توثّق العلاقة بين \"بيث\" و\"مونيكا\" بصورة غير متوقعة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTqptWx1_9zgf-Zond-H3C2XinmAHtvlPQYinH4nlzHnpUb5bhkFWJ9Bw5fhy-mIehJ90E10m5U3sjldpcqD6Uh1RV6oYVgIUbipjYwzdeHNZ6sq55Heg_Sh.jpg?r=a3c",
+     "url": "https://www.netflix.com/watch/81720229",
+     "duration_sec": 2558,
+     "air_date": "2025-01-29"
+    },
+    {
+     "number": 10,
+     "id": "81720230",
+     "title": "خطايا الأب",
+     "description": "يتعين على الجميع الانحياز لأحد الطرفين عندما يرفض آل \"داتون\" ومن معهم الاستسلام لآل \"بيك\". فيما يتخذ \"جون\" قرارًا يؤثر تأثيرًا بالغًا على \"ريب\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTF5IkPlXuW9_d60w9Kt-mCvuOhJdA_PBlTGe7hsDwXyb7GSGUQv2ML3Cn02LXKvxzPnRlZESsZdMdnuO3K8EIflMuN6Qmit9jlsFI5VwOaYjtQWomIcDCks.jpg?r=337",
+     "url": "https://www.netflix.com/watch/81720230",
+     "duration_sec": 2821,
+     "air_date": "2025-01-29"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "id": "81294195",
+   "title": "موسم 3",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81720231",
+     "title": "إنك تؤدي دور الهندي الآن",
+     "description": "بينما تحظى عائلتا \"داتون\" و\"رينووتر\" بفترة قصيرة للتعافي من أحداث صادمة ومؤلمة، تكتشفان ظهور لاعب جديد في المنطقة، وهو المتمثل في شركة \"ماركيت إيكويتيز\" للتطوير العقاري.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSl_d8T9sQ-2zJz--GOAW-0JXN14NJEaHwlLZyMhSPgZJ_1FxF5rnVXtYdECjCG2YcjbUXHR1ACGD1ciYuzn7ay9QjeCyWpX4KhC5OWCfXP7F2jdk4sARFKI.jpg?r=ab5",
+     "url": "https://www.netflix.com/watch/81720231",
+     "duration_sec": 2395,
+     "air_date": "2025-01-29"
+    },
+    {
+     "number": 2,
+     "id": "81720232",
+     "title": "قطارات الشحن والوحوش",
+     "description": "تقضي عائلة \"داتون\" وقتًا في مخيم صيفي بعيدًا عن المزرعة، بينما يستعلم \"جايمي\" عن مهام دوره الجديد ومتطلباته. أما \"بيث\"، فتكتشف المزيد حول \"رورك\" وصاحب عمله.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX_KztE8TxMjPkY55R0RDVq7YyArTZRy_MVFnbwWMuDOzKNISZsSsDUctCjcj1irrvQqECP8PT2sQPYwdlp3HTG0sh2c1woeJbgRPxshrzIj04XfGFytj8fL.jpg?r=0ab",
+     "url": "https://www.netflix.com/watch/81720232",
+     "duration_sec": 2830,
+     "air_date": "2025-01-29"
+    },
+    {
+     "number": 3,
+     "id": "81720233",
+     "title": "استسلام مقبول",
+     "description": "يخوض \"جايمي\" غمار تعقيدات وظيفته الجديدة. وتجهّز الحاكمة عرضًا قد يدرّ أموالًا طائلة على الولاية… إلا أنه سيؤذي عائلة \"داتون\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeu3tUskzEtyYucu9oyXddvNcIu3NZ5UEl9GjqOuw5ZHJt6lkzQc2Lp58GNOjB0gkIIAPgR59-KfEZueqK-Wlua-IcFR6E0wXbY1U1WEOdq4YKYrNXEos0NN.jpg?r=00a",
+     "url": "https://www.netflix.com/watch/81720233",
+     "duration_sec": 2383,
+     "air_date": "2025-01-29"
+    },
+    {
+     "number": 4,
+     "id": "81720234",
+     "title": "سأعود إلى كاليفورنيا",
+     "description": "يقتحم سائقو دراجات نارية من \"كاليفورنيا\" المزرعة، وتعتمد الحاكمة خطط \"جون\"، وتتلاعب \"بيث\" بسوق الأسهم وتكشف سرًّا لـ\"ريب\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcPrehGoRvgOggkKODhtYkfQbtZd6RfZ1A1hkYrv1a1IAEttgLGqVhlBQPbBjSvhLh6ijoN5Hm9Qb57r6NpaNX62OnxkYMJogzBZGbAVVMDsOwdk-UjfrIFg.jpg?r=436",
+     "url": "https://www.netflix.com/watch/81720234",
+     "duration_sec": 2792,
+     "air_date": "2025-01-29"
+    },
+    {
+     "number": 5,
+     "id": "81720235",
+     "title": "رعاة البقر والحالمون",
+     "description": "يرجع سبب كراهية \"بيث\" طويلة الأمد تجاه \"جايمي\" إلى خديعة مريعة. ولمساعدة عائلة محلية، يتخذ \"كايسي\" قرارًا صعبًا للغاية بصفته مفوّض ماشية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaFSd3s4YrNJQV6O-81G2MITXN0lSHGqHiyhYVz4R6psL2X-k6UeXjaEE03gGRFYOxqMKI-_l5GGX_zsvweuJDhV101m9n_Qaj2X_Q79ov6ILk6K30GnXlym.jpg?r=cb6",
+     "url": "https://www.netflix.com/watch/81720235",
+     "duration_sec": 2587,
+     "air_date": "2025-01-29"
+    },
+    {
+     "number": 6,
+     "id": "81720236",
+     "title": "كان كل شيء عبثًا",
+     "description": "تهدد عداوة قديمة \"جون\" والقطيع، وينخرط \"كايسي\" و\"مونيكا\" في البحث عن فتاة مفقودة، وتقدّم شركة \"ماركيت إيكويتيز\" عرضًا لأحدهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVJ7IF-M861YsTf7RGzRhbCMOa6C6Wkt6uzpSF39hixSxaeLPX5LLgHJ8ZB7Z7dwcUksw62DsKFWmASCMCXnGwxRoUFo7o21y4fAn-6myIp4ZowRH7_pfWZS.jpg?r=62f",
+     "url": "https://www.netflix.com/watch/81720236",
+     "duration_sec": 2227,
+     "air_date": "2025-01-29"
+    },
+    {
+     "number": 7,
+     "id": "81720237",
+     "title": "الضربة",
+     "description": "يصطحب \"ريب\" كلًّا من \"جيمي\" و\"ميا\" على مضض إلى منافسة روديو، في حين يتعقب \"كايسي\" لصوص أحصنة، ويكتشف \"جايمي\" سرًّا عائليًا، ويضرب \"جون\" أحد الأشخاص.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaPimLboNs8Py4gQvmgYqSFiTKxnHqdHzDu8izbOaR3j9j7NQef_b0f5u7NZtBodZeM3mZqSl5vxUsHOzbz8taj7L7U_7uQik6_5YAyhHfvQj2JUzTEr1eFB.jpg?r=82e",
+     "url": "https://www.netflix.com/watch/81720237",
+     "duration_sec": 2617,
+     "air_date": "2025-01-29"
+    },
+    {
+     "number": 8,
+     "id": "81720238",
+     "title": "قتلت رجلًا اليوم",
+     "description": "تضطلع \"مونيكا\" بدور أكثر فعالية في مساعدة قومها، ويرفض \"جون\" بعناد عقد صفقة مربحة. أمّا \"وايد\"، عدوّ عائلة \"داتون\"، فيرتكب اعتداءً صادمًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTZOcbbchHBFvQ4Huh265G4JMV7h_YomOcTTLOlrasA7b3qqHDoScLYCaqh4AK90EGveQ1Tf4yjrPUJfiQ7GlmzeN4wCP8pak67jldkMzfZRJKRn66gZPbp3.jpg?r=cf3",
+     "url": "https://www.netflix.com/watch/81720238",
+     "duration_sec": 2631,
+     "air_date": "2025-01-29"
+    },
+    {
+     "number": 9,
+     "id": "81720239",
+     "title": "أكثر شرًا من الشر",
+     "description": "تفشل مكائد \"بيث\" التي تدبّرها ضد شركة \"ماركيت إيكويتيز\" وتؤثر على مسيرتها المهنية، ويتعقب \"جايمي\" فردًا منفصلًا عن عائلته. أمّا \"جون\" و\"وايد\"، فعلى موعد لتصفية الحسابات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQzAoOHQE7OIZmJnasC8I2j8tp7pD78sI0k-fuN-F9KHTAX6_vKNkzvm4HxIKJs5y2_4YErDs1Riru3Jp4nwDt6Ntbd2Y3qGq9FZ4urnoTcG9rvPIpTnqdu4.jpg?r=46b",
+     "url": "https://www.netflix.com/watch/81720239",
+     "duration_sec": 2590,
+     "air_date": "2025-01-29"
+    },
+    {
+     "number": 10,
+     "id": "81720240",
+     "title": "الدماء فداء للأرض",
+     "description": "يُظهر \"جايمي\" وجهه الحقيقي في مناورة سياسية صادمة، ويتآمر أعداء \"جون داتون\" لاتخاذ خطوة نهائية مميتة لمحو عائلته من المعادلة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfaYKMzsK5wx6hC9RTXVSKkR-P_R6Ow3kXkohIcKV8UZyDC2-TttoTZaDBbHTfNtz8HMRhilAx-tCptoFWNbCW4WZnVvm797GpTEzfjwC6bngE9X60E0vP7O.jpg?r=ac8",
+     "url": "https://www.netflix.com/watch/81720240",
+     "duration_sec": 2859,
+     "air_date": "2025-01-29"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "id": "81939589",
+   "title": "موسم 4",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81939590",
+     "title": "نصف المال",
+     "description": "في أعقاب محاولة اغتيال عنيفة تسعى للقضاء على آل \"دوتون\" والتخلص منهم، ينطلق \"كايسي\" و\"ريب\" في ثورة انتقامية ضد مُنفّذ الهجوم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYH0xuUC8bNto3R9sg-HDRsAU9pBRbAq4n_2VCbd1kItJjp42FxL9AAKTeyNk577cTCHQnQekbz6-x92yMOZQWbBJEIyKe9Yn8lt0IlwDzDsOlcxU6ftGG-3.jpg?r=b1f",
+     "url": "https://www.netflix.com/watch/81939590",
+     "duration_sec": 3467,
+     "air_date": "2025-01-29"
+    },
+    {
+     "number": 2,
+     "id": "81939591",
+     "title": "الألم الشبح",
+     "description": "يعود \"جون \"إلى المنزل وتتكفل \"بيث\" برعاية مراهق يتيم، فيما يُنهي \"جايمي\" صفقة شراء بمساعدة والده الحقيقي \"غاريت\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABazYK6beA9EglfNygmXsLjjFT1-UEdJavfeL2rlRHgVVUDWDFU-DCALETJCXkdNqZWHsd7uPS7bTlFVIpv9uA68ItE_7zCS_RCJp4_1YlIGbqrJbafE6zbMQ.jpg?r=e2c",
+     "url": "https://www.netflix.com/watch/81939591",
+     "duration_sec": 2968,
+     "air_date": "2025-01-29"
+    },
+    {
+     "number": 3,
+     "id": "81939592",
+     "title": "لا أرى سواك",
+     "description": "يعمد \"راينووتر\" إلى مساعدة \"جون\" في التعرف على مرتكب الهجوم \"ريجينز\"، فيما ترغب \"مونيكا\" بمغادرة المزرعة بصحبة \"تيت\". أما \"جيمي\"، فيغادر إلى \"تكساس\" مجبرًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaFK0kHB7P04J9qWOWFSV0tDeS9iGCemFkgXjOmAoV9hOyG3997c-Lqu1_6DeKidYZ81r_zR5H5qFDogdje5G1JnwmOhWo3ljdEvNNTtiCah-1h-0X-Xpfzz.jpg?r=b38",
+     "url": "https://www.netflix.com/watch/81939592",
+     "duration_sec": 2855,
+     "air_date": "2025-01-29"
+    },
+    {
+     "number": 4,
+     "id": "81939593",
+     "title": "إمَّا الفوز أو التعلم",
+     "description": "يضع \"جون\" و\"كايسي\" ولاء \"جايمي\" تحت الاختبار ويطالبانه بالحصول على معلومات إضافية عن \"ريجينز\"، فيما تكشف النتائج عن رابط صادم بـ\"غاريت\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZsT7gtrPa8FtkrhKQpIcqAl_tuDBEq173Nt1nISwBcrSuL2rkrothq_Epasw3lmqku2SijmTXR50ZATWhVPLQ5qlFrSTMbsZZUT2l2wsGlAocFfruVLOuZb.jpg?r=fab",
+     "url": "https://www.netflix.com/watch/81939593",
+     "duration_sec": 2984,
+     "air_date": "2025-01-29"
+    },
+    {
+     "number": 5,
+     "id": "81939594",
+     "title": "تحت غطاءٍ أحمر",
+     "description": "يعرض \"جايمي\" على \"ريجينز\" صفقة حصانة مقابل إخباره بحقيقة والده، ويتعرّف\"جون\" على شخص غير متوقع، فيما تقبل \"بيث\" عرض عمل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWYWxDxiGvCR4Y0v5GsX2zf20KhwKlt8Rhcicr4MJQVWwX6GnH7jxaVPO-_MWxTmOAH9hnnSf7mVj3Ei1eUyWKbtGRs2U2vkQfC5ggrhhTNRayGgJWy1_4eH.jpg?r=aba",
+     "url": "https://www.netflix.com/watch/81939594",
+     "duration_sec": 2753,
+     "air_date": "2025-01-29"
+    },
+    {
+     "number": 6,
+     "id": "81939595",
+     "title": "أريد أن أصبح مثله",
+     "description": "بفضل \"بيث\"... يقضي ضيف جديد ليلة غير مريحة في المزرعة، فيما يطالب \"ريب\" بإنهاء العداء القائم بين \"لويد\" و\"ووكر\" الذي طال أمده.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZTi-X-1i8MeSB5ZamjDQnaSmz-FNVAykNrvD5YmOaPdAZscpfKXy98GDyCUZBtz0oTYrRFug5EJxlK2gMrobV6HE2k85xfBNLC6ZDR554_6J1uhESjFE--x.jpg?r=8be",
+     "url": "https://www.netflix.com/watch/81939595",
+     "duration_sec": 2943,
+     "air_date": "2025-01-29"
+    },
+    {
+     "number": 7,
+     "id": "81939596",
+     "title": "أبقِ الذئاب قريبة",
+     "description": "يستعد \"جايمي\"، بدعم عائلته الجديدة، للإعلان عن حملته للترشّح لمنصب حاكم \"مونتانا\"... لكن ثمة خيانة غير متوقعة تعصف به.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYkRO5wqW4ChISTJFgLPRJdvg-xBXy_17fp-q2CM7hlbhfSl7R11y8r04wCtbWTmnJWE9oZL1AM1QsYlS49isnF6LonzrjWBHS7c36bIoR4wz8jvj4mkKeeF.jpg?r=c40",
+     "url": "https://www.netflix.com/watch/81939596",
+     "duration_sec": 3322,
+     "air_date": "2025-01-29"
+    },
+    {
+     "number": 8,
+     "id": "81939597",
+     "title": "لا رحمة للجبناء",
+     "description": "يحاول \"جايمي\" إنقاذ مستقبله السياسي، ويصادف \"جون\" و\"ريب\" وقوع جريمة قتل وهما في طريقهما لحضور اجتماع يتعلق بالهجوم الذي تعرّضت له عائلتهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABexqinNdYA5x3Z2HkkCJFheEjv9VDl3cQFDSWGoq7gwZaeT8_pri3V0Zn-qBG_Wyu3qgYL8SmtO-LP1a2OL_XF-3QOGCwD1e9rUz3gXYQhhG_2zZMQqoAYaa.jpg?r=796",
+     "url": "https://www.netflix.com/watch/81939597",
+     "duration_sec": 2737,
+     "air_date": "2025-01-29"
+    },
+    {
+     "number": 9,
+     "id": "81939598",
+     "title": "لا وجود للإنصاف",
+     "description": "يتحمّل \"كايسي\" طقوسَ تعليمِ المحارب التقليدي بناء على طلبه، ويشعر \"جون\" بالغدر والخيانة بسبب تورط \"بيث\" في عملية اعتقال أحد المتظاهرين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTeHDE3d9Tfg6-YJqV4P0l9c1FxhWQDMhViQP4R7Sc8thMlCcP-HqONjaiUql5Q9K-UYvFzRbNmmrGvTwjq3HcCff5wiBm8m4ZT25TSwKEFykgm6f_Iieew-.jpg?r=534",
+     "url": "https://www.netflix.com/watch/81939598",
+     "duration_sec": 3431,
+     "air_date": "2025-01-29"
+    },
+    {
+     "number": 10,
+     "id": "81939599",
+     "title": "عشب في الشوارع وأعشاب ضارة على الأسطح",
+     "description": "تتصالح \"بيث\" مع والدها، في الوقت الذي تفقد فيه وظيفة مهمة وتحتفل بارتباط يغيّر حياتها... وتضبط \"جايمي\" بالجرم المشهود.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRuPOxVU5xcRjwdHOCUQW_IU-ht4S0j12h6dEy7IxV7_salFlUFT6l_JcaN5Wy3iChSxj-neO8mXP4Wm6Mo1_gFJ0sAb1HQjplFkVspawUXMqUOY_uA8pWIS.jpg?r=52b",
+     "url": "https://www.netflix.com/watch/81939599",
+     "duration_sec": 4569,
+     "air_date": "2025-01-29"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "كيفن كوستنر"
+  },
+  {
+   "name": "لوك غرايمس"
+  },
+  {
+   "name": "كيلي رايلي"
+  },
+  {
+   "name": "ويس بنتلي"
+  },
+  {
+   "name": "كول هوسر"
+  },
+  {
+   "name": "كيلسي آزبيل"
+  },
+  {
+   "name": "جيفرسون وايت"
+  },
+  {
+   "name": "داني هيوستن"
+  },
+  {
+   "name": "ديف أنابيل"
+  },
+  {
+   "name": "بريكن ميريل"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:31:38+00:00"
 }

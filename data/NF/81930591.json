@@ -1,27 +1,45 @@
 {
-  "platform": "NF",
-  "id": "81930591",
-  "url": "https://www.netflix.com/sa/title/81930591",
-  "type": "series",
-  "title": {
-    "ar": "WWE St. Valentine's Day Massacre",
-    "en": "WWE St. Valentine's Day Massacre"
-  },
-  "description": {
-    "ar": "لا مشاعر غير التنافر في هذ العمل الكلاسيكي In Your House الذي يتألق فيه كوكبة من نجوم The Attitude Era.",
-    "en": "There's no love lost in this In Your House classic featuring the biggest Superstars of The Attitude Era."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABa8hLrAYB3SjYiK2kCOuYDueH2xGbr3mLYwgE3acm1u-458rqvf5-OCsSaAWXLgyzaZBffSrZE2z1DsfV0ioL3kdJZDvmOWbkOvB.jpg?r=81e",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdka3biQSpo0NodHpdZoJ1qb80quNV_oc-pzJQdLFQVbgN5LgdB5gryr2rt7f66p4_Yd08GHZPAbrBR--vQMkhsN6EGHe8qc8aQG.jpg?r=609",
-  "year": 1999,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:15:33+00:00"
+ "platform": "NF",
+ "id": "81930591",
+ "url": "https://www.netflix.com/sa/title/81930591",
+ "type": "series",
+ "title": {
+  "ar": "WWE St. Valentine's Day Massacre",
+  "en": "WWE St. Valentine's Day Massacre"
+ },
+ "description": {
+  "ar": "لا مشاعر غير التنافر في هذ العمل الكلاسيكي In Your House الذي يتألق فيه كوكبة من نجوم The Attitude Era.",
+  "en": "There's no love lost in this In Your House classic featuring the biggest Superstars of The Attitude Era."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABa8hLrAYB3SjYiK2kCOuYDueH2xGbr3mLYwgE3acm1u-458rqvf5-OCsSaAWXLgyzaZBffSrZE2z1DsfV0ioL3kdJZDvmOWbkOvB.jpg?r=81e",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdka3biQSpo0NodHpdZoJ1qb80quNV_oc-pzJQdLFQVbgN5LgdB5gryr2rt7f66p4_Yd08GHZPAbrBR--vQMkhsN6EGHe8qc8aQG.jpg?r=609",
+ "year": 2025,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 1,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81930592",
+   "title": "‎1999‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81930593",
+     "title": "St. Valentine's Day Massacre 1999",
+     "description": "The Rock, Mankind, \"Stone Cold\" Steve Austin, Ken Shamrock, Val Venis. (متاح بلغات محدودة)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSVWvdM5Kmz2OxSCfgPE3Sm3pN5KGOpkp9KP11BIntFFHANZtzE5elR6A9-0I1oEo7MVOUdw5NOmuI1hsFT5b3QEnaCdjj6IlXCYPFlbHJAtMHImM7brylaz.jpg?r=688",
+     "url": "https://www.netflix.com/watch/81930593",
+     "duration_sec": 10315,
+     "air_date": "2025-01-01"
+    }
+   ]
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:25:56+00:00"
 }

@@ -1,31 +1,539 @@
 {
-  "platform": "NF",
-  "id": "81283162",
-  "url": "https://www.netflix.com/sa/title/81283162",
-  "type": "series",
-  "title": {
-    "ar": "تويرليووز",
-    "en": "Twirlywoos"
-  },
-  "description": {
-    "ar": "تُبحر عائلة \"تويرليووز\" الفضولية والمبهجة بقاربها، فتزور أماكن جديدة وتحوّل عملية التعلّم إلى مغامرات أينما ترسو.",
-    "en": "The colorful and curious family of Twirlywoos bounces around their boat and visits new places, turning learning into adventures wherever they land."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRq2vxuFAVA_-pSL5rWK-Y4fmxEEXvDKjx4a5sGNa2uMNihrlLVjQn8Bq1mhszOwvpViu87VQmRHUT-b9_IPPc3GGq07WMlUi-i_.jpg?r=5b8",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUeALKVxNhit-mB3k_MGZFy-ShwhNCORkcnhEUXrHxmOWaopyngSJ9XUHzx7Kkbl-zi_jyLpvm1VcTsbbWAgZYnz-PcZC4hV81pN.jpg?r=490",
-  "year": 2018,
-  "genres": [
-    "أطفال"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "81283162",
+ "url": "https://www.netflix.com/sa/title/81283162",
+ "type": "series",
+ "title": {
+  "ar": "تويرليووز",
+  "en": "Twirlywoos"
+ },
+ "description": {
+  "ar": "تُبحر عائلة \"تويرليووز\" الفضولية والمبهجة بقاربها، فتزور أماكن جديدة وتحوّل عملية التعلّم إلى مغامرات أينما ترسو.",
+  "en": "The colorful and curious family of Twirlywoos bounces around their boat and visits new places, turning learning into adventures wherever they land."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRq2vxuFAVA_-pSL5rWK-Y4fmxEEXvDKjx4a5sGNa2uMNihrlLVjQn8Bq1mhszOwvpViu87VQmRHUT-b9_IPPc3GGq07WMlUi-i_.jpg?r=5b8",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUeALKVxNhit-mB3k_MGZFy-ShwhNCORkcnhEUXrHxmOWaopyngSJ9XUHzx7Kkbl-zi_jyLpvm1VcTsbbWAgZYnz-PcZC4hV81pN.jpg?r=490",
+ "year": 2024,
+ "genres": [
+  "أطفال"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 50,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81283163",
+   "title": "تويرليووز",
+   "episodes": [
     {
-      "name": "ليندا باست"
+     "number": 1,
+     "id": "81283164",
+     "title": "الامتلاء",
+     "description": "أثناء زيارة الـ\"تويرليووز\" لمطبخ، يقومون بملء حاويات مختلفة بالماء. وعند عودتهم إلى البيت، يأخذون كفايتهم من شاي البطيخ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfPTDjMaYZ7asU5CXTpbtnQHfftTU7VkV3Hdsoc9bRW-KEbiWE4o4tklpulEKfkzxQJ_4PrjpHgfhi8oWJYQ4hYJTvY93quJlPR0gll_mBBeLVDvuDgRwEOn.jpg?r=1be",
+     "url": "https://www.netflix.com/watch/81283164",
+     "duration_sec": 675,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 2,
+     "id": "81283165",
+     "title": "الأسفل",
+     "description": "يختبئ الـ\"تويرليووز\" في محلّ يبيع قبّعات رائعة، وتتلقّى عائلة الـ\"تويرليووز\" مفاجأة مبهجة مخبّأة في \"الصندوق\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABalYpxGUF7LVQGHBzXT366jTvwu1N_1slcqSwgf3DOupBRCpTOXqZsARJ8Y32FAo4UvXHlkoK8kmwY_8_eRaAVlLdcSPxCtIazHo8yb6xEHztyv2SP5kNT1n.jpg?r=0f3",
+     "url": "https://www.netflix.com/watch/81283165",
+     "duration_sec": 675,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 3,
+     "id": "81283166",
+     "title": "الدوران",
+     "description": "تلفّ الأرجوحة بالـ\"تويرليووز\" في حركات دائرية خلال انطلاقهم في رحلة إلى ساحة ملعب، ثمّ يتلقّون زيارة من شخص سريع الخطى.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUzjqwpCENfG5825y5hYRL050l6gsJSWGjpVbeKf89g_gw7-unbPeG8hpzAzfEVNEXfZnPeiK0Bvs5-OYMztLQ1lhNXCaUCsVVypfv57ZgQ3ZocpwJxYsM0L.jpg?r=9fc",
+     "url": "https://www.netflix.com/watch/81283166",
+     "duration_sec": 676,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 4,
+     "id": "81283167",
+     "title": "أعلى",
+     "description": "يتعاون \"الكبير هو\" و\"تودلو\" لإنقاذ \"تشيكيدي\" و\"تشيك\" وتحريرهما من حبل الغسيل، ثمّ تتصرّف طاولة الشاي العائلية بغرابة… بل وتخرج عن السيطرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQ3qFwWJyHCpKRHCCpaThgLCl0Z4h_DbtIvfc_SvrJub7fFqL1PVe1KOsQ3f-Njg3oP3JZOkTwgO3X9wd_ueEAErdqyioTw9DZheWIsMgxbUUcN7qGy53QVh.jpg?r=a13",
+     "url": "https://www.netflix.com/watch/81283167",
+     "duration_sec": 664,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 5,
+     "id": "81283168",
+     "title": "التوصيل",
+     "description": "تصبح زيارة موقف الحافلات بمثابة درس في التوصيل بين البشر وأربطة الأحذية، ثمّ تحتاج \"السيّدة المهمّة\" المساعدة في إعادة تجميع أجزائها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUfprGYF3XsQdVrb02UFUA3GNwJp6L7_27IST3W50XdvktzYOYUK4MqICYe-uJAD3cvI7-oyAaTN4ScaK9KlkbheWcwrwJJtAiz6gr4_JBjl0tXwkXtU8_8V.jpg?r=32a",
+     "url": "https://www.netflix.com/watch/81283168",
+     "duration_sec": 680,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 6,
+     "id": "81283169",
+     "title": "الإزعاج",
+     "description": "يكتشف الـ\"تويرليووز\" صوتًا مزعجًا صادرًا عن مذياع في بيت سيّدة نائمة، وتثير زيارة \"السيّارة العابرة\" ضجّةً لا تُطاق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQ0ZSJhiQTtJGzyQvD1BbDsrUhYpD4Fi6trhmejnG8ZdtxearTiGeYVm9ScSwTJT6nMgc6lbLqnXTSNvRMhSqhV1SGn9fTo1B_vSEPq0fYoqVi_Qb6bYFwZn.jpg?r=988",
+     "url": "https://www.netflix.com/watch/81283169",
+     "duration_sec": 676,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 7,
+     "id": "81283170",
+     "title": "النفاد",
+     "description": "يجد أفراد العائلة، خلال زيارتهم للمطبخ، الكعك المخبوز المزيّن بحبّات الكرز، ثمّ يختفي شاي الفواكه الذي يحضّره الـ\"تويرليووز\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXDi69rZb6UlI5Ji_Z2FnveuzxsaTovxLUCUId-GDikfDmAMwDwPD8kuJxbmgYIMaXCGCRDelyDAvtySzNBRtNjp73iLVrzh07r3LVx19SIqH40C34Qj8Sjp.jpg?r=bd2",
+     "url": "https://www.netflix.com/watch/81283170",
+     "duration_sec": 670,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 8,
+     "id": "81283171",
+     "title": "الوراء",
+     "description": "يلعب الـ\"تويرليووز\" مع طفل في المتنزّه، ثمّ يشاهد أفراد عائلة الـ\"تويرليووز\" عرضًا كرتونيًّا على شاشتهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdIRzg1Ys8vLS1s8bRL_8etiv_DnjtUyj3T0HfrjeAPI7TMDoB_S2hFTfeA1bFH_YzPj7B1dHzeJYQj0_eaylgz7YnYdt4Td4rtWu3pC9iE_mqBN2E0lJNBu.jpg?r=7e8",
+     "url": "https://www.netflix.com/watch/81283171",
+     "duration_sec": 658,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 9,
+     "id": "81283172",
+     "title": "إلى هنا، إلى هناك",
+     "description": "يطارد كلب مفعم بالحيوية عائلة الـ\"تويرليووز\" أثناء ممارستهم للعبة التقاط حماسية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ9plov9WGtxdbkeyF4F8aOYic_1_kAeN8H-TJPtSzwIxsdFho0W7t9W_A8p4BeRR5A1UrSLFU8gUqv8k9SjwoysjjFof-pCwKnp6JvKaV3ZoFKGEFlOJN9P.jpg?r=abc",
+     "url": "https://www.netflix.com/watch/81283172",
+     "duration_sec": 679,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 10,
+     "id": "81283173",
+     "title": "الأعلى والأسفل",
+     "description": "تقود مغامرة في الحديقة الـ\"تويرليووز\" إلى المرح عندما يكتشفون وجود صبيّ يلعب بكرته القافزة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABauoYm1Ron7xRxgMTHMkYznkFjHsUath6nkwdCsE283PoB0k9VxdJVPhCa-97nSzJDRpQ0ex6SznT5iy0K1Uf2G2ku1kXNw0vAIvK2q-aF1rXI7_z_cTZZJH.jpg?r=7d3",
+     "url": "https://www.netflix.com/watch/81283173",
+     "duration_sec": 662,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 11,
+     "id": "81283174",
+     "title": "فَوق",
+     "description": "يعبر أحد الرجال فوق البرك بينما يتبع الـ\"تويرليووز\" خطاه، ثمّ يختبئ \"بيكابو\" منهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdj0RZB156iOy4ZN9NrCMh6RYRHGyd1NXf2Rj0ckkEw1js-K337cDuTXSbcqQUHRetikqJ9-2h9Xmdi2n9dsuhMY5B30rsMeCC7Ir7-DM_8m2-rY3dZ1eviQ.jpg?r=c6c",
+     "url": "https://www.netflix.com/watch/81283174",
+     "duration_sec": 670,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 12,
+     "id": "81283175",
+     "title": "الأقصر فالأقصر",
+     "description": "بينما هم يستكشفون غرفة نوم مريحة، يعثر الـ\"تويرليووز\" على بطانية تمّت حياكتها... لكنّ بعض الصوف بدأ ينفكّ منها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXAiKlL6YTJqXQSVhWOGTl3K1xuILDnCkQtYb5HRPZlL1OSHi3MF5jh2VDH5lXBMWSqmTugZ1pBFPCiXhsxwpz00mXDhgoFAdiq_Pn6hK28vVDtCjauAjLe9.jpg?r=96e",
+     "url": "https://www.netflix.com/watch/81283175",
+     "duration_sec": 676,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 13,
+     "id": "81283176",
+     "title": "التغليف",
+     "description": "ينغمس الـ\"تويرليووز\" في مشروعهم التزييني الخاصّ بعدما شاهدوا سيّدة تغلّف هدية، ثمّ تُحضر لهم \"السيّارة العابرة\" وشاحًا طويلًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWyIKUQM8-1HbcNkTsm9Yu2oOiJkSyoKdrEXiQ8kZotMpEna1IklNf7J5BHHOA0OE37ifVnEbRkI0Y1eMpWT9Q7TXmj9jIQTKxedWdXYIvg7H5n3IuUnIl5K.jpg?r=bb7",
+     "url": "https://www.netflix.com/watch/81283176",
+     "duration_sec": 676,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 14,
+     "id": "81283177",
+     "title": "الاختفاء",
+     "description": "يكتشف الـ\"تويرليووز\" ما يحدث عندما يختفي قطار لعبة داخل نفق مُلتفّ، ويواجهون أيضًا بعض المشاكل مع الشاي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUPxnFE_emcIiVdDglvyKKWn7VxHmp8IAeePOgOLq_IUXOEGSL1AsYVA4x_iUpKVLiYJF4aRjBvGdvKq_nJwQ7DAWhC3CsBiKCTZEsUcfLrpxIhucJydcScC.jpg?r=83b",
+     "url": "https://www.netflix.com/watch/81283177",
+     "duration_sec": 674,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 15,
+     "id": "81283178",
+     "title": "التغطية",
+     "description": "بعد إعجابهم بمفرش طاولة، يقرّر الـ\"تويرليووز\" تغطية بعض أشيائهم الخاصّة، ثمّ تغطّي البقع العائلة في المنزل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUIb1rWUtOTbmyMXQZ2yUSbFEob5GGc9_A4DTCmtUv66XHl9PUBrLRj5tclz7H6CzfbQzmebeljTHdNNTfZngEpy1f6RPEsPyf19aEabekd3jRYvA9JUg_lz.jpg?r=08b",
+     "url": "https://www.netflix.com/watch/81283178",
+     "duration_sec": 673,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 16,
+     "id": "81283179",
+     "title": "القدوم والذهاب",
+     "description": "يصبح مكان اختباء الـ\"تويرليووز\" صعبًا حين يستمرّ الرجل الذي يراقبون تحرّكاته في المغادرة والعودة، ثمّ توصل \"السيّارة العابرة\" هديّة للعائلة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSGZFBvCEAsCS063jMchKRDhtslzG94-lNdFbHpEdMEpFBosKbQcF7e8FMy1MBAXFUP6n1FR0YUTWa0F8YCTZ_ZwACk1-LjzcXmE4OemAUENAbHhqtMs2JMg.jpg?r=3b9",
+     "url": "https://www.netflix.com/watch/81283179",
+     "duration_sec": 675,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 17,
+     "id": "81283180",
+     "title": "عبر",
+     "description": "يقلّد الـ\"تويرليووز\" ساعي البريد بعد مشاهدته وهو يضع البريد عبر الفتحة. وفي المنزل، تقدّم شاشة الـ\"تويرليووز\" بابًا للعائلة للمرور من خلاله.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdBkm7py8KEfoM12J-tFbATyD2lMDWclKZVhGv1Inde85Ls0r3jJkYC_qsrgjiHRiYfyxrYk39GH_X10t0uLojUh3Y_up9ULDff2VI4A6cOrpZEJWEv-KTbq.jpg?r=26c",
+     "url": "https://www.netflix.com/watch/81283180",
+     "duration_sec": 681,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 18,
+     "id": "81283181",
+     "title": "النعومة",
+     "description": "يقضي الـ\"تويرليووز\" اليوم مع هرّة شعرها ناعم بشكل رائع، ثمّ تتلقّى العائلة من \"الصندوق\" مفاجأة تتّسم بالنعومة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABddTgn4QaHhwkWVpwfjMXh2C6sKavmQsteEzLLRFqw8VGehDHb247skPIQBXWkKeqN81N_P3w_CdqSIh4mRUlAyUo1QnTl6qe9sgBK1pO0hHSg2dfgADSFdu.jpg?r=62f",
+     "url": "https://www.netflix.com/watch/81283181",
+     "duration_sec": 669,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 19,
+     "id": "81283182",
+     "title": "الفرقعة",
+     "description": "تكشف آلة الفقاعات لعائلة الـ\"تويرليووز\" طريقة الفرقعة، ويفسد \"بيكابو\" وقت احتساء الشاي بنفخ الفقاعات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUp5IRynfSZE6y2huMy3Ogyw55JXm82AwaWTjdz2XD-8K_5PHWN1nej6wka70flLUvrkDprfm4zqEhjK7eEXGU-VKws2ikSVItQeMsqSc-RdXj7hp4kgtzfh.jpg?r=df9",
+     "url": "https://www.netflix.com/watch/81283182",
+     "duration_sec": 664,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 20,
+     "id": "81283183",
+     "title": "رأسًا على عقب",
+     "description": "أثناء زيارة معرض، يشاهد الـ\"تويرليووز\" المالك وهو يعلّق لوحات جميلة، ثمّ تضع العائلة لمساتها الخاصّة على الأعمال الفنّية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcYhHnO_RLLEWCMoalFF-DmR59FJMcV1shEezo8J7F2iqI1HH0XKqBKCTKxoCFfLvWVuChF59zpzlkG_oUPPWTkYqmEPQw1cyzWQ4bTQ7lT739rKmaNbmP8m.jpg?r=1b3",
+     "url": "https://www.netflix.com/watch/81283183",
+     "duration_sec": 681,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 21,
+     "id": "81283184",
+     "title": "التبلل",
+     "description": "يشاهد الـ\"تويرليووز\" سيّدة بستانية تسقي حوض الأزهار بخرطوم مياه، ثمّ يجلب \"الصندوق\" للعائلة غيمة ممطرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbawxCUSPgqT5swsMPAVwTNf4NwWp1Dnrnq3BoDBYx7a_L6bbs0Q3yTUwUxq4X_At4vNT7swwJKDHZqO5ZJ1CBZLd-18k5JITFMvKQkXNLsG2ja1z3qzMITf.jpg?r=d12",
+     "url": "https://www.netflix.com/watch/81283184",
+     "duration_sec": 679,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 22,
+     "id": "81283185",
+     "title": "الخارج",
+     "description": "يحتاج رسّام إلى مساعدة الـ\"تويرليووز\" لإعداد عمل فنّي استثنائي، ثمّ تحمل \"السيّارة العابرة\" مفاجأة في صندوقها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa7x9sPgjEExi28NdGY-Q5mXFwGdGRblQnehPlxl1vHjiHrLlZwOXzHuVcmcZbGestWoIf-jeFbbfgqMZaCirDKzZ3s4SFiS9XuSO19GG9TokARnOEWUTmCf.jpg?r=d50",
+     "url": "https://www.netflix.com/watch/81283185",
+     "duration_sec": 674,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 23,
+     "id": "81283186",
+     "title": "الأسفل",
+     "description": "يتحرّك الـ\"تويرليووز\" للأسفل ويحومون في الأرجاء حين تَعلق \"تودلو\" في مزلاج هارب، ثمّ تنشئ شاشة الـ\"تويرليووز\" مسارًا لنزول الكُرات للأسفل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABd74nYqb8i0rmBQgvSelecCeS_7pukrtpul1CU5DawJsHKEbqJMFB53tynPWksEbcFbUBIblNh1Mx9deR0rMham24iZDbaCdWeCjGGjCDrPYdg-rSXsiugbL.jpg?r=1cd",
+     "url": "https://www.netflix.com/watch/81283186",
+     "duration_sec": 663,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 24,
+     "id": "81283187",
+     "title": "الداخل",
+     "description": "على شاطئ البحر، يضع أفراد عائلة \"تويرليووز\" أغراضًا في خيمة رجل، ويَعلق \"بيكابو\" داخل إبريق شاي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcqPm3jWbD4U67ExbgNAQReYoWPt2cAxI5AYDjHb_46_I10m0yd1RV_S7hrjQBt60T7ZHmcVFuC4RJnfV37lYkS7sR-XePbjM5vzXMu3TmNqWsD7NVv6qNQ6.jpg?r=d04",
+     "url": "https://www.netflix.com/watch/81283187",
+     "duration_sec": 674,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 25,
+     "id": "81283188",
+     "title": "التخطي",
+     "description": "يشاهد أفراد عائلة \"تويرليووز\" فارسة تتدرّب مع حصانها على الوثب، ويلعب \"بيكابو\" و\"السيّارة العابرة\" لعبة التخطّي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUBACIBn7J8znHsExTc53VsqeRzX_JmpuA2QcoeomYB9MkTd81GMQVc_1HyhVf6FBQwbLbsofTEgMHytyg9PS74OLZwch5tQCZHO5SxEs7BXmdq0TBsglhW9.jpg?r=150",
+     "url": "https://www.netflix.com/watch/81283188",
+     "duration_sec": 673,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 26,
+     "id": "81283189",
+     "title": "التدحرج",
+     "description": "يتدحرج أفراد عائلة \"تويرليووز\" إلى أسفل التلّة في الحديقة بعد مشاهدة عائلة تتنزّه هناك، وتفقد \"السيّدة المهمّة\" السيطرة على رأسها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeMI9seKm3f8q8Sk8dJGNQRJpeSFONtczO7uGy0tFJ651EEE6iznl5SDh41klaTBww34oTIxHlQBRIIQoz0gE_KxADX8Uwby4W2T5EGm-wsLfUhd4tNfwzQI.jpg?r=b9e",
+     "url": "https://www.netflix.com/watch/81283189",
+     "duration_sec": 673,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 27,
+     "id": "81283190",
+     "title": "الداخل والخارج",
+     "description": "تعمّ الفوضى حين يزور أفراد عائلة \"تويرليووز\" إسطبل الأحصنة. وفي المنزل، يقفز أفراد العائلة إلى داخل الصندوق وخارجه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcshU5jZSJzGfcQqRQ96gYf8fL20pgGD-wFYNqXW5qe0G1Z-hbN02BAoafs-yEMYe046lLm-8HOf8C2ZxUlSwafTaRjocbiHT0aEyrAnW6w91k6XyfGLa1g-.jpg?r=b07",
+     "url": "https://www.netflix.com/watch/81283190",
+     "duration_sec": 679,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 28,
+     "id": "81283191",
+     "title": "التنظيف",
+     "description": "يلهم رجل ينظّف النوافذ أفراد عائلة \"تويرليووز\" بالقيام ببعض أعمال التنظيف بأنفسهم، وتترك \"السيّارة العابرة\" آثارًا موحلة على \"المركب\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfN_vzPVhlqSnUyLiUX62MEeWl7yXcsdJjCyNriSCD-4AYkgu5mxXKx0PDUrtIM_sgEbMQrhYbt_SCj_zy7BVQlHIaDWyiXGNaM6wuswYwr_N9z1LDccI-h6.jpg?r=a73",
+     "url": "https://www.netflix.com/watch/81283191",
+     "duration_sec": 660,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 29,
+     "id": "81283192",
+     "title": "عالٍ وأعلى",
+     "description": "يسلّي عازف الطبول أفراد عائلة \"تويرليووز\" بأداء مذهل، ويتنافس \"الكبير هو\" مع \"البوق\" لمعرفة من يُصدر الصوت الأكثر صخبًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTLbq22EIQRK1EjzLEWztkVyoF7pzR4XFTxPujfeYo4onESYASdH0A6cnVX87Po1xPmBiE1iLPKuumtU4KK_ZbSsPbFdYrnqYvQFA7qnUX3bu28wbBIzfvcF.jpg?r=8c6",
+     "url": "https://www.netflix.com/watch/81283192",
+     "duration_sec": 662,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 30,
+     "id": "81283193",
+     "title": "الدوران",
+     "description": "تخرج الأمور عن السيطرة عندما تلعب \"تشيكيدي\" و\"تشيك\" بالدراجة، ثمّ تقدّم شاشة الـ\"تويرليووز\" جولة خاصّة لأفراد العائلة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf0Ohsso35u-su7GQjdJcVfL7V4PazF8YS1ZNcoWyHjIVzX-DA7xxpMhqAjpw4zE_ITpIZ_L4XOeP45BeZFacaq6aMcgDH2Gasdis5LgIzBXIWX3p4s9vUXx.jpg?r=fcd",
+     "url": "https://www.netflix.com/watch/81283193",
+     "duration_sec": 660,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 31,
+     "id": "81283194",
+     "title": "التجميع",
+     "description": "يعثر أفراد عائلة \"تويرليووز\" على طفلين يجمعان البيض فيقرّرون الانضمام إليهما. وفي المنزل، يجعل \"بيكابو\" أفراد العائلة يجمعون أغراضًا أكثر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQ4S-qX-H_GPEVC0KAj4AAb-Lp2qRDtJ92wexlOgEBmsAI8JUgTHYF4RFw0hLQxs4j2_A_84ploEp4byCL__N5iHP0H3RZSIPwQO0KwGE6VBufE5l2NQYv4A.jpg?r=6b1",
+     "url": "https://www.netflix.com/watch/81283194",
+     "duration_sec": 668,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 32,
+     "id": "81283195",
+     "title": "أطول",
+     "description": "تدفع طريقة الخبّازة أفراد عائلة \"تويرليووز\" إلى فرد العجين، وتتصرّف \"آلة صنع الشاي\" بطريقة غريبة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR77NZKDgyNG4QSO4FFhfffU2mclKQywqE0aB205GB03iQBftASpWpcnrIqcXEUHXpNFWDgyvyNe7yTnnrFfi6Vq8aET_aNYbP4KU86ZFKe4vInk80kQPLeg.jpg?r=d53",
+     "url": "https://www.netflix.com/watch/81283195",
+     "duration_sec": 672,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 33,
+     "id": "81283196",
+     "title": "أكبر وأكبر",
+     "description": "يبني طفلان قلعة رملية على الشاطئ، ويحاول أفراد عائلة \"تويرليووز\" أن يجعلوا القلعة أكبر، ثمّ يصادفون هلامًا غريبًا في المنزل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSB9RlSKtd3D8tYP30TqX87mffNcbhUm_tAl5lba9PERpPWchL72T5lPK1DHti-pe5KkykXtTauJbTQdqC8VpSlbXsDKZnfTsoS_kBNqTlwakbzaOYzolYDu.jpg?r=667",
+     "url": "https://www.netflix.com/watch/81283196",
+     "duration_sec": 669,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 34,
+     "id": "81283197",
+     "title": "الارتفاع والانخفاض",
+     "description": "يتعلّم أفراد عائلة \"تويرليووز\" عن الارتفاع والانخفاض بمشاهدة سيّدة تعلّق مرآتها، ثمّ تأتي شاشة \"تويرليووز\" بأرجوحة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbGMnPuQ_GfwwknZfrscpeu1yu4s8l7HhvKPuiOR41YtfWMrkWIZY7msMW-ouBzNRQfnBbafdn7La70qjSS0JotjtMap50AFJRv_8oU0-bmZzqOFBbz3Hgj1.jpg?r=cf6",
+     "url": "https://www.netflix.com/watch/81283197",
+     "duration_sec": 676,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 35,
+     "id": "81283198",
+     "title": "الخارج",
+     "description": "يُخرج أفراد عائلة \"تويرليووز\" الأغراض إلى الحديقة، بينما يعلق \"بيكابو\" خارج القارب… فهل يتمكّن من العودة إلى الداخل؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXxt8eI2b-iY5sUJ3X0o4sxrOQTTWJkHgT4Fz3ezQ-ZuoBDb4RKlIGFKefJpdVTo4PMkB8Z4tey6IVPR21E0KcyB62QmkocDXjrzL9-msRUrC9Vo7H4iS81y.jpg?r=26b",
+     "url": "https://www.netflix.com/watch/81283198",
+     "duration_sec": 669,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 36,
+     "id": "81283199",
+     "title": "الجوار",
+     "description": "يلاحظ أفراد عائلة \"تويرليووز\" سيّدة تضع نجومًا ملوّنة إلى جانب الأغراض في نافذة المتجر، ثمّ يلعبون مع \"السيّارة الدوارة\" بالقرميد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTY_V1Uwy2ZMLFGmFPF0btZR3YDedqYOnS-mylk7i59LH89H6W05UYZ87UQu63dMvddFg5L3ooQFPZtaWCb75kMPkIq1ND8ao29fHZf3gKMd2pENtb2p3K8Z.jpg?r=c09",
+     "url": "https://www.netflix.com/watch/81283199",
+     "duration_sec": 672,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 37,
+     "id": "81283200",
+     "title": "الفتح والإغلاق",
+     "description": "يعبث أفراد عائلة \"تويرليووز\" بستائر المسرح بينما تحاول مغنّية أداء عرضها، ثمّ يزور \"الصندوق\" العائلة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYU2Z_rZDkRNZnOGD8UOlL2QpclXjkv62n7WBZKvRP0VlDS5pUqMp09vYPIZpqkNveR6j5KSPaL-tMb74VZpOJcda4TOniXYtpi7DFInZqGjzRUN3tMKBXzA.jpg?r=654",
+     "url": "https://www.netflix.com/watch/81283200",
+     "duration_sec": 670,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 38,
+     "id": "81283201",
+     "title": "فوق",
+     "description": "يتحمّس الـ\"تويرليووز\" كثيرًا لتكديس القبعات فوق بعضها... فيما يجد \"بيكابو\" نفسه فوق \"آلة صنع شاي الفواكه\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ4KaixKWzKBvTHAcEaiCgznmUhvAevcHbDgJ0TjHp3LRHUh0hMWlPzWWWIF-bk4encx7zpBbF20mftDCqy3uIJB2s1nE90s3qQxHOF7-HyqVkUhDbppcD1v.jpg?r=bb4",
+     "url": "https://www.netflix.com/watch/81283201",
+     "duration_sec": 658,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 39,
+     "id": "81283202",
+     "title": "التوازن",
+     "description": "يواجه أفراد عائلة \"تويرليووز\" صعوبة في الحفاظ على توازنهم بعد مشاهدة عرض لاعبة جمباز، ثمّ يؤدّي تنظيف \"بيكابو\" للنبع إلى التأرجح على المسار.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXg_b0aAVJEJIj51PSugIioXDIXZEX3eS4O4Kxw2v5RtMirnijZ35G6DZwoAk6UX7GvAV6vM0p7RlUof8GWoP22Q5gyUJ9gdx13XnXLYjjymucEAQAl06yfz.jpg?r=cbf",
+     "url": "https://www.netflix.com/watch/81283202",
+     "duration_sec": 681,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 40,
+     "id": "81283203",
+     "title": "الوصل",
+     "description": "يضيف أفراد عائلة \"تويرليووز\" الأغراض إلى حقيبة أحد المخيّمين، ثمّ تأتي شاشة \"تويرليووز\" بنقاط ليوصلها أفراد العائلة ببعضها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWxbZOHRcrYtAIkxNwbS9zImur4IPUp2_t1FrGXfhZvAOteKWh3_EIge3vhhGEfOtpqzsL0HuADmX-mmdXrOF9rZ3ZKtHXCS3gy5R5oCqgvtkXuBWNO9-IKV.jpg?r=631",
+     "url": "https://www.netflix.com/watch/81283203",
+     "duration_sec": 660,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 41,
+     "id": "81283204",
+     "title": "التركيب",
+     "description": "يوصل أفراد عائلة \"تويرليووز\" نوافير مياه مختلفة باستخدام أنابيب متنوّعة، ثمّ تطلب \"السيّدة المهمّة\" مساعدة عائلة \"تويرليووز\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSYLL1glBq4In0YGOLobvHdBwP5TdEimd9TCXgW8ikYd4r5Mnc6lUE_Em49zTuFBaSkyOoblU3XlnHezt0uSUDlFkopGwXWuofmxksOdhvwXC9VKfEPo3jXi.jpg?r=b43",
+     "url": "https://www.netflix.com/watch/81283204",
+     "duration_sec": 664,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 42,
+     "id": "81283205",
+     "title": "الدوران",
+     "description": "يبتهج أفراد عائلة \"تويرليووز\" بمشاهدة صناعة الفخّار باستخدام العجلة الدوارة، ويستمرّون في الدوران على طاولة الشاي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaS9dJMypC37-6us4y6O-9BEoxWUNUHk7BM8ruw48doYvCjXg6_yrwtUszAfg0H2YSsnEuiQ45Ep0Vi6Wc2FPEZ_lupaZO_ZsBArBSZSYgj8FiKulvDETsXN.jpg?r=473",
+     "url": "https://www.netflix.com/watch/81283205",
+     "duration_sec": 675,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 43,
+     "id": "81283206",
+     "title": "المزيد والمزيد",
+     "description": "يتعلّم أفراد عائلة \"تويرليووز\" درسًا قيّمًا من طريقة عرض صاحب المتجر للتفّاح، ثمّ تأتي شاشة \"تويرليووز\" بشجرة موز للعائلة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeSeM0G4_LmDPZZl1GNFVOThmYmeuRBcl2SZyjsXKNVrI_OALueLCmzO9aqTo0DQnpohYsO0v6bE5PiWy2VslxPIG1lu4WvQ4-ulqRrCtYAzZYsAaUvembQc.jpg?r=774",
+     "url": "https://www.netflix.com/watch/81283206",
+     "duration_sec": 673,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 44,
+     "id": "81283207",
+     "title": "أطول وأطول",
+     "description": "يشاهد أفراد عائلة \"تويرليووز\" الخبّاز وهو يصنع برجًا من الكعك، ثمّ يؤدّي ازدياد نمو \"آلة صنع الشاي\" إلى صعوبة الحصول على مشروب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZEO2_O5KTjUqkWIdAF23xGKx31JeamtntiBspQzYJRTvUcnQoS-ZGCFFim0IL74mfiD-aYFigUPQik5X7BzUeHLatmojRLc0GSPYLvSZimMKnGYlAqyWzNL.jpg?r=a2c",
+     "url": "https://www.netflix.com/watch/81283207",
+     "duration_sec": 667,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 45,
+     "id": "81283208",
+     "title": "أصغر",
+     "description": "تتحوّل مطاردة الفراشة إلى درسٍ عن الأشياء الصغيرة، بينما يتلقّى أفراد عائلة \"تويرليووز\" زيارة من كائن صغير.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdzUNJwWlfjijqqiyqPW29YgK9g__WX1M74y75KXFS0OdhiTiloVVND3JoT_oE9r-bDO2LHX6xxapFRTh4PHM2w7ipkXSuz_-9T5MFRowtqRXYo1__Zs3-5R.jpg?r=df3",
+     "url": "https://www.netflix.com/watch/81283208",
+     "duration_sec": 665,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 46,
+     "id": "81283209",
+     "title": "الدوران",
+     "description": "يذهب أفراد عائلة \"تويرليووز\" في جولة مليئة بالدوران عندما يزورون حلبة للتزلّج على الجليد، ثمّ يجلب \"الصندوق\" لهم تنّورة عشبية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfaV80_GW5JqSiurc4YPsIrNX5f_pwDZ2iJB7zz1-hbe_gVeMlDKGLy_9CdZtaKLndlFvHla7C7lnSVG0xQOQba9HmbdWqDAxTnk4Ox0bUdqhhNeGPOtz7fq.jpg?r=f8f",
+     "url": "https://www.netflix.com/watch/81283209",
+     "duration_sec": 668,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 47,
+     "id": "81283210",
+     "title": "أسرع وأسرع",
+     "description": "يبذل راقصان قصارى جهدهما لمواكبة عزف أفراد عائلة \"تويرليووز\" ذي الإيقاع السريع على البيانو.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABftCDoLjMDHwu1tFPIbKM6Rp2drPe8IfnHEiplGHyzDkcW9CZgTySWFHTWUoz3F7wQ-Ov73xQ2v3MzlblAOgBZdE1q7XfABjNjkbhWV_7qcE8VO1xI9HJ6o4.jpg?r=996",
+     "url": "https://www.netflix.com/watch/81283210",
+     "duration_sec": 678,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 48,
+     "id": "81283211",
+     "title": "ارتداء وخلع",
+     "description": "يصعب على شخص يستجمّ تحت أشعة الشمس خلال النهار على الشاطئ إبقاء القبعة على رأسه بينما يستمرّ أفراد عائلة \"تويرليووز\" في إزالتها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUzXW-BmkyogPBW3heM131TB8CUbR8UvkLVSQcdJubiWE0y58Tw_I5s4aIHV9pheoOU49bSrtDzKMvJ66m6GNYb2cWJO87O5XJx6fa7uDjgWyb4dXv-vxPCF.jpg?r=a3f",
+     "url": "https://www.netflix.com/watch/81283211",
+     "duration_sec": 669,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 49,
+     "id": "81283212",
+     "title": "الاختباء",
+     "description": "يتحوّل البحث عن الكنز في حفل عيد ميلاد للأطفال إلى لعبة الغميضة بالنسبة لأفراد عائلة \"تويرليووز\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcSSdjFw4VFIBUzxHyU8XKOJasT4PNneDWfsqHtvw97wuYnvAgtb0EQRcFvjZXnCK4FDmOzVfVhzQChNNf9iI9lMORZaLVGOquvK0nBE7UQSf45yhwnAqvme.jpg?r=7d4",
+     "url": "https://www.netflix.com/watch/81283212",
+     "duration_sec": 674,
+     "air_date": "2024-03-31"
+    },
+    {
+     "number": 50,
+     "id": "81283213",
+     "title": "السحب",
+     "description": "يتورّط أفراد عائلة \"تويرليووز\" في عملية شدّ الحبل مع نجّارة عند سحبهم لطرف شريط القياس.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVsMzsx5HNpNGlo0xjEyQM8XaTyOWFQaC1XnNn0KvGY9e5emqs1ao4U3Gajh9nVJUYRKq6DMajvTyYDVoKQ0gNGcx73gi8iW4TafyaqaOVD4WRqRbCDw9kKT.jpg?r=ea2",
+     "url": "https://www.netflix.com/watch/81283213",
+     "duration_sec": 659,
+     "air_date": "2024-03-31"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:36:01+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "ليندا باست"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:29:57+00:00"
 }

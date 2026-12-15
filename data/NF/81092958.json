@@ -1,58 +1,340 @@
 {
-  "platform": "NF",
-  "id": "81092958",
-  "url": "https://www.netflix.com/sa/title/81092958",
-  "type": "series",
-  "title": {
-    "ar": "هي مان وأسياد الكون",
-    "en": "He-Man and the Masters of the Universe"
-  },
-  "description": {
-    "ar": "يكتشف المراهق القويّ \"آدم\"، وفرقته من الأبطال غريبي الأطوار، قوّة \"غراي سكال\" الأسطورية… ومصيرهم في الدفاع عن \"إيتيرنيا\" من شرّ \"سكيلاتور\".",
-    "en": "Mighty teen Adam and his heroic squad of misfits discover the legendary power of Grayskull — and their destiny to defend Eternia from sinister Skeletor."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZbHySF35QyalFP_zOsrDxs9XQaHDSGaAFroEZNPwPSnWdRdbF_8YZTxJj7dD9x6jT_niaCN1lA5zawnxvhOweh7Ki-E4MmVGn1EoPz1O7MoJehi8UuB0DrGZNwOKwP72k3oKg.jpg?r=d6b",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTqOBDATFG9kN51Cm2wSbZzsikGmDikoQRVgEDTdxxw2IREQ-TC5J0Q1bgXnbjj-uCjeXuRdlhqF_QKfHF-nM59aSUVCThhknys7.jpg?r=edd",
-  "year": 2022,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "81092958",
+ "url": "https://www.netflix.com/sa/title/81092958",
+ "type": "series",
+ "title": {
+  "ar": "هي مان وأسياد الكون",
+  "en": "He-Man and the Masters of the Universe"
+ },
+ "description": {
+  "ar": "يكتشف المراهق القويّ \"آدم\"، وفرقته من الأبطال غريبي الأطوار، قوّة \"غراي سكال\" الأسطورية… ومصيرهم في الدفاع عن \"إيتيرنيا\" من شرّ \"سكيلاتور\".",
+  "en": "Mighty teen Adam and his heroic squad of misfits discover the legendary power of Grayskull — and their destiny to defend Eternia from sinister Skeletor."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZbHySF35QyalFP_zOsrDxs9XQaHDSGaAFroEZNPwPSnWdRdbF_8YZTxJj7dD9x6jT_niaCN1lA5zawnxvhOweh7Ki-E4MmVGn1EoPz1O7MoJehi8UuB0DrGZNwOKwP72k3oKg.jpg?r=d6b",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTqOBDATFG9kN51Cm2wSbZzsikGmDikoQRVgEDTdxxw2IREQ-TC5J0Q1bgXnbjj-uCjeXuRdlhqF_QKfHF-nM59aSUVCThhknys7.jpg?r=edd",
+ "year": 2021,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": 3,
+ "episodes_count": 26,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81149127",
+   "title": "موسم 1",
+   "episodes": [
     {
-      "name": "يوري لوينثال"
+     "number": 1,
+     "id": "81175067",
+     "title": "سيف غراي سكال",
+     "description": "تبحث الساحرة المحاربة \"تيلا\" عن بطل \"سيف القوة\" الأسطوري، فتجد المراهق المغامر \"آدم\" وأصدقاءه \"كرينجر\" و\"كراس\" من \"قبيلة النمر\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYZEff-wpr0eGMm7SKfpkMLol3h3BVZiBYZkvJku-ydqXQaQvjZGDS6p1WPnM7YBLRd2zGm8B2hpVVhKw1aMmTj1G6HmR0W9deJixw_78A-2h19C2uuz6vJz.jpg?r=037",
+     "url": "https://www.netflix.com/watch/81175067",
+     "duration_sec": 1563,
+     "air_date": "2021-09-16"
     },
     {
-      "name": "كيمبرلي بروكس"
+     "number": 2,
+     "id": "81175068",
+     "title": "قوّة غراي سكال",
+     "description": "مندهشًا من قواه الجديدة، يتسابق \"آدم\" وفرقته إلى \"قلعة غراي سكال\" لإعادة شحن \"سيف القوة\"، مع مطاردة الأمير \"كيلدور\" وحلفائه الأشرار لهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWBetvOv5nrpL3hvvLETicvsR_jWI0If1TabPv1T_UT4DOno-pYFqv-uqvzLSllV6s5bpruCFkxc4B1F66768Jh1v_d8k7t3r6XajJ-lEVbOD-TQYMRQPXfI.jpg?r=b97",
+     "url": "https://www.netflix.com/watch/81175068",
+     "duration_sec": 1531,
+     "air_date": "2021-09-16"
     },
     {
-      "name": "أنتوني ديل ريو"
+     "number": 3,
+     "id": "81175069",
+     "title": "ورثة غراي سكال",
+     "description": "يكتشف \"آدم\" حقيقة ماضيه المنسيّ، في حين أنّ لقاءً مفاجئًا مع أحد الأقرباء غير المتوقّعين يترك \"آدم\" وأصدقاءه في حالة من الذعر والحصار.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABR9PPDJFEY0Zv8Afzlgw6rUOEQEkyj48-9uFhs8b9qYqaj3of7p5crxXyplatAWNfrsnBfMuHDY5MdoGnbu1dxouvj6cah95Qm4q0qwZGxgDoxsPEX3x3B6O.jpg?r=8e7",
+     "url": "https://www.netflix.com/watch/81175069",
+     "duration_sec": 1534,
+     "air_date": "2021-09-16"
     },
     {
-      "name": "تريفور ديفال"
+     "number": 4,
+     "id": "81175070",
+     "title": "أبطال غراي سكال",
+     "description": "يستغلّ \"كرينجر\" و\"كراس\" و\"تيلا\" و\"دانكان\" قوّة \"غراي سكال\" لتحرير الأبطال داخلهم ومساعدة \"آدم\" ليقاوم الأشرار \"كيلدور\" و\"إيفيلين\" و\"كرونيس\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYtI5EJuwnHdKQ1WDnwhElrU-ereiwYJxUrEMqk16NFfrw5BCAm94r7QJ57HnbyF-xzxDFiX_os6LjDTfA2wOufntReMfChZ7wnvu2TnTVzPmfCNHPmNd3AQ.jpg?r=1ea",
+     "url": "https://www.netflix.com/watch/81175070",
+     "duration_sec": 1529,
+     "air_date": "2021-09-16"
     },
     {
-      "name": "بن دسكين"
+     "number": 5,
+     "id": "81175071",
+     "title": "لدينا القوّة",
+     "description": "يرسم مُساعدا \"سكيلاتور\" خطّة دون علمه، وتتردّد \"تيلا\" في توحيد جهودها مع فريق \"آدم\"، لكنّ تَدافُع الوحوش الشرّيرة قد لا يمنحها خيارًا آخر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb4LN6hiIpe9smMrHpJRyzoPn-5fO3AnMpLWDD5w98C3hjpB7FDW5dAt4wmXUfFdnWcMJs0nBTlgXQ9Pgq9EQzDNN-pzaNzdfA1BdkIw4Fr8VzFo0Gq83O8s.jpg?r=122",
+     "url": "https://www.netflix.com/watch/81175071",
+     "duration_sec": 1548,
+     "air_date": "2021-09-16"
     },
     {
-      "name": "غراي غريفين"
+     "number": 6,
+     "id": "81175072",
+     "title": "أوركو العظيم",
+     "description": "يُعيد \"دانكان\" تشغيل رجل آلي يعتقد أنّه ساحر عظيم فيُسبّب الفوضى حول القلعة، ويتنكّر \"كرونيس\" بذكاء ليتجاوز الحرّاس الملكيّين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa2MmikYERk0Aqq-0yAA84jocoI2NJo09SkD6q3qcDtx7qUX3bsAQe8XfSag3h37NuDLshW3XrbevQLex3VvkT71fQO_Mh6bimBJNMiT95sOk3Xn54M7nNMj.jpg?r=0c9",
+     "url": "https://www.netflix.com/watch/81175072",
+     "duration_sec": 1569,
+     "air_date": "2021-09-16"
     },
     {
-      "name": "ديفيد كاي"
+     "number": 7,
+     "id": "81175073",
+     "title": "هي مان المُطارَد",
+     "description": "يواجه الأعداء السابقون \"كرينجر\" و\"آدم\" و\"كراس\" في الغابة، ويكتشفون كيف فقد النمر الوفيّ مخالبه، وتحاول \"تيلا\" تحديد موقع \"كيلدور\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABapYKOkt5Be8BFmP6yOvWmoOA9TtXXdHRM-6RtD9KMNzxeb3ODcHJxqBljzjCnuBUDBnEJoBHYHBae2DclhY-fEXLRMJE3tUFvSDHrINa8-H6lPsU4xu31Bp.jpg?r=36b",
+     "url": "https://www.netflix.com/watch/81175073",
+     "duration_sec": 1540,
+     "air_date": "2021-09-16"
     },
     {
-      "name": "توم كيني"
+     "number": 8,
+     "id": "81175074",
+     "title": "هدوء ما قبل العاصفة",
+     "description": "يستأجر \"كرونيس\" و\"إيفيلين\" الصيّاد \"راكاز\" للإطاحة بـ\"سكيلاتور\"، ويقاتل \"هي مان\" والملك \"راندور\" معًا بينما تلتهم عاصفة \"الخراب\" \"إيتيرنوس\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV8nfuR3Ew2c3tTijSfzbMcNUuWrPK4P7h45Ls8Y2EgxPE6BsjOVIqtfgENVG4EeVdTCHLFPScDn90cEzTIZkz1MOO4FcXR0X9V6uNoLB_8zjtDznTLE98s8.jpg?r=fdb",
+     "url": "https://www.netflix.com/watch/81175074",
+     "duration_sec": 1563,
+     "air_date": "2021-09-16"
     },
     {
-      "name": "جودي أليس لي"
+     "number": 9,
+     "id": "81175075",
+     "title": "صيحة الخراب، جزء 1",
+     "description": "يواجه \"آدم\" و\"أسياد الكون\" أخيرًا \"سكيلاتور\" قبل أن يستدعي قوّته \"أسياد الظلام\" لمجابهة وحشيّة حاسمة في \"جبل الثعبان\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ-uagaHw9kcWcUjSgG6SBia5cOpOsM0vd23di58WvFg4LDcyxFUw2v26QXDF24dPO-10IGtl-f1C893W1MJTzPwYt0PaEcow9Y6o_-TNRZnnLg6SDQno5v9.jpg?r=1ea",
+     "url": "https://www.netflix.com/watch/81175075",
+     "duration_sec": 1566,
+     "air_date": "2021-09-16"
     },
     {
-      "name": "روجر كريغ سميث"
+     "number": 10,
+     "id": "81175076",
+     "title": "صيحة الخراب، جزء 2",
+     "description": "تلحق \"كراس\" و\"أوركو\" بـ\"آدم\" والأبطال قبل أن يندفعوا إلى مدينة \"إيتيرنوس\" لإنقاذ الملك \"راندور\" من \"سكيلاتور\" وهجوم جيش الظلام الأسطوري.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdHjhy48d3DE8CxVVitm71kzQT65mxvlhuLOaLoR3DrAEr523CrFl71ssWuUQoDXyB2DXhaeZzUpDpdsqyhQuX6ESF-f_b3_ugJ0WXGTeTfWjYFpawfUyNo7.jpg?r=476",
+     "url": "https://www.netflix.com/watch/81175076",
+     "duration_sec": 1551,
+     "air_date": "2021-09-16"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:35:17+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "81175065",
+   "title": "موسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81175077",
+     "title": "العالم العلوي",
+     "description": "فيما يخطّط \"سكيلاتور\" لخطواته القادمة، يواجه \"هي مان\" والفريق الملك \"ستراتوس\" الجريء حين تهبط قلعة \"غراي سكال\" بين سحب مملكة السماء \"آفيون\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWXCexwIlP4Ke-17oNUV_JAuL6tentirPkhoFi8-LnmYTKvIYkDanApmLWZYhddVyYGg3KrcvpqNGsm5lAPzImbvV8a0znRfRCi-4A38v1gXN1QqjJW_ZTr9.jpg?r=928",
+     "url": "https://www.netflix.com/watch/81175077",
+     "duration_sec": 1566,
+     "air_date": "2022-03-03"
+    },
+    {
+     "number": 2,
+     "id": "81236562",
+     "title": "العالم السفلي",
+     "description": "تغامر \"تيلا\" و\"أوركو\" و\"الملك راندور\" بالنزول تحت الأرض للبحث عن ملاذ مع معلّم \"تيلا\" السابق، ومنعه من عقد صفقة مصيرية مع \"سكيلاتور\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVqJIen8jyRjY_vn9sLu5QgzKRo4ZEiQ-5vNJAbDccZHKjUHVj1tNVQ_IAjxHmvgVdIfebqJQwNvjaPlLlSGVN6itwoAZDQxL68ybQHSKRCFz4D-A6hqFwmi.jpg?r=f12",
+     "url": "https://www.netflix.com/watch/81236562",
+     "duration_sec": 1550,
+     "air_date": "2022-03-03"
+    },
+    {
+     "number": 3,
+     "id": "81236565",
+     "title": "قطار إيتيرنيا 2000",
+     "description": "يتسابق \"هي مان\" و\"سكيلاتور\" للظفر بقطعة ختم جبّارة وهما على متن قطار عالي السرعة، وتأتي اللصّة المحترفة \"موسكيتا را\" فجأة لتزيد الطين بلّة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABd8nrSSsKw3nh4zDQapcn8CWr1JLcX9w78wsrljBOCw0LfmAJks6sX0NvxNHgGnUgGwRVb79QI0t-SFBr4HXDjBJQWfa1hQ3lcO0ZHDrigZ6CBrVi0MKHVfl.jpg?r=216",
+     "url": "https://www.netflix.com/watch/81236565",
+     "duration_sec": 1539,
+     "air_date": "2022-03-03"
+    },
+    {
+     "number": 4,
+     "id": "81236564",
+     "title": "يعسوب جائع للغاية",
+     "description": "يستمر بحث \"هي مان\" عن \"إلدريس\"، وعلى \"الشريرة لين\" والساحرة الاتحاد لمقاومة يعسوب تحرّكه طاقة \"الخراب\" في سعيهما لاقتناص قطعة الختم الأخيرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRUV7V4yYJXZocDRGpbVxpVMr93NqEb3J_31ohG34bAStsP35dNHjhZgCrrV1axezYV-5yM5PwX3YkqUbts6aCvpY_nUVZ08seLg-LcuZXpp6F9YmpqHLjrx.jpg?r=b50",
+     "url": "https://www.netflix.com/watch/81236564",
+     "duration_sec": 1542,
+     "air_date": "2022-03-03"
+    },
+    {
+     "number": 5,
+     "id": "81236563",
+     "title": "في تلك الأثناء…",
+     "description": "يتولّى \"الفك الحابس\" و\"الرجل الوحش\" المسؤولية في غياب \"سكيلاتور\" المفاجئ الذي اختفى أثناء احتفاله بعيد ميلاده في السجن الكوني مع \"دانكان\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXFVd0yB_zrFGlNPUVjQsPRwHiLCJfiUo3n576Gny0glGBbs_etJx7bL25CZCj2nQTdOVszq7tBsT3otG0PhlDq9vb9APl0G2Pplwihz-GLWnHp7XxXT4EP4.jpg?r=b96",
+     "url": "https://www.netflix.com/watch/81236563",
+     "duration_sec": 1554,
+     "air_date": "2022-03-03"
+    },
+    {
+     "number": 6,
+     "id": "81236566",
+     "title": "قتال بشكل منفصل",
+     "description": "تتّحد \"كراس\" و\"ستراتوس\" للتحرّي بشأن \"الجبال الغامضة\". أمّا \"هي مان\" و\"تيلا\"، فينحّيان اختلافاتهما جانبًا للاستعداد لهجوم \"سكيلاتور\" الوشيك.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABW2YDRacWI1MSjROZjlC0ZqzpQSqzzGCNcA5SWWtM4VwqM_ISjXXmV26Xg2Mw582kk2k2vZzaeStZ8vgDP2QryqgPuPxcPDjVERJTiF8OQH7ZnSRpPqBYC-W.jpg?r=f6a",
+     "url": "https://www.netflix.com/watch/81236566",
+     "duration_sec": 1534,
+     "air_date": "2022-03-03"
+    },
+    {
+     "number": 7,
+     "id": "81236567",
+     "title": "معركة آفيون",
+     "description": "يتصادم \"هي مان\" والأبطال مع \"سكيلاتور\" في مدينة السحب، فيما يستعرض \"ستراتوس\" وحلفاؤه الجدد قدراتهم، ويهبّ \"أوركو\" و\"مان إي فيسيز\" للمساعدة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWh7wBOb0fLkghlYkXyWqkLsKSwO1gG_zcBA3iCGGUqoIYpWtQCkF0fqn-0xZHKwT_kZozmpTLwbaN3nk0W0YCEvJWFThaFssZZLX4cT6b9MhkAjQi7dPeS7.jpg?r=ef8",
+     "url": "https://www.netflix.com/watch/81236567",
+     "duration_sec": 1545,
+     "air_date": "2022-03-03"
+    },
+    {
+     "number": 8,
+     "id": "81236568",
+     "title": "العدو اللدود الخامس",
+     "description": "تتشكّك \"كراس\" بشأن كلّ شيء حين تكتشف صلة جوهرتها بـ\"الخراب\" و\"سكيلاتور\"، ويدافع \"هي مان\" عن قلعة \"غراي سكال\" من عدوّ جديد غير متوقّع.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQUAiuBNUz8Khu-obbOqt-q9GuRwxU7XD25BQw_yq9icjt4RBLg8pPmEOgncP3WEtHo_xUokuY2oaRPMpk2K60k6pA_n0YpD6qX0b0E8AArlfKkJV77wxve8.jpg?r=af6",
+     "url": "https://www.netflix.com/watch/81236568",
+     "duration_sec": 1556,
+     "air_date": "2022-03-03"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "id": "81175066",
+   "title": "موسم 3",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81236569",
+     "title": "قلعة غراي سكال المسكونة",
+     "description": "في هيئته الشبحيّة، يكشف \"سكيلاتور\" عن أسرار خفيّة حول قلعة \"غراي سكال\"، بينما يستدعي جيوشه الزاحفة لإبعاد \"هي مان\" وفريقه عن جدرانها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaaH7tvF027m1WAhRG0v7at27_Q1bBb4ePwitIhNqMCDEciOKVqwbXvvkRxyIkYHP_--7IPi38Wfh10r9tqWecMcpPjFdAFzzb73HKRv1qfccoqBAF6nX_za.jpg?r=8a7",
+     "url": "https://www.netflix.com/watch/81236569",
+     "duration_sec": 1543,
+     "air_date": "2022-08-18"
+    },
+    {
+     "number": 2,
+     "id": "81236570",
+     "title": "الأرض المتجمدة",
+     "description": "تشكك \"كراس\" في علاقاتها مع \"سكيلاتور\"، وتجتمع \"تيلا\" و\"دانكان\" مجددًا في أرض جليدية، بينما يقاتل \"هي مان\" ووالده قوى الشر في الغابة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfhfsxBOssTFJ3g7Eaxxfg5HausLwQWuDT7oSt2Oc29S0Wfr0kWXJe4VKTI9Vm-yoADKcIjNL1EhtV1zHoCcI379MA15MoZixR0cU-1WOAQokdKOU29tttSJ.jpg?r=d28",
+     "url": "https://www.netflix.com/watch/81236570",
+     "duration_sec": 1520,
+     "air_date": "2022-08-18"
+    },
+    {
+     "number": 3,
+     "id": "81236571",
+     "title": "غضب مير مان",
+     "description": "يحاول \"دانكان\" و\"تيلا\" و\"إلدريس\" جعل تقنيتهم تعمل تحت الماء للهروب من \"مير مان\"، فيما تستعيد \"إيفيلين\" ورفاقها الأشرار قواهم المظلمة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRlG3JIwA9MQu3-BvQXdZ8GGOuS5zwHbCmEMn5m5zdCF0UcGK2QGw4sr7rs_cVrWKh4qi1LZ2PY-hpSC9PggWElqbpxNgw44Z7DhV4SR7j8ZY1DfA5c7rNif.jpg?r=694",
+     "url": "https://www.netflix.com/watch/81236571",
+     "duration_sec": 1548,
+     "air_date": "2022-08-18"
+    },
+    {
+     "number": 4,
+     "id": "81236572",
+     "title": "مقبرة غراي سكال",
+     "description": "تستمر المعركة بين \"أسياد الكون\" و\"مير مان\"، فيما يحاول \"هي مان\" إعادة \"كراس\" إلى جانبه وإيقاف مؤامرة \"سكيلاتور\" الشريرة للعودة إلى الحياة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX8lFv-MNfDCtKZhGDHS5CMoE5JNyTumKuh-UJeKsUoTriqdbyHPiUoQtSyYlPncT5tZym7ZLsjj6GV_1ZU1QVHILEq7Grwiv01zZD-gktSUxAzvmCtre54b.jpg?r=b1a",
+     "url": "https://www.netflix.com/watch/81236572",
+     "duration_sec": 1554,
+     "air_date": "2022-08-18"
+    },
+    {
+     "number": 5,
+     "id": "81236573",
+     "title": "التحلّي بالإيمان",
+     "description": "يجرّب \"هي مان\" قوى \"الخراب\" المغرية، ويتخلى عن \"الملك راندور\" وفريقه على الجليد مفضّلًا الانطلاق بمفرده، فيما يطلق \"سكيلاتور\" العنان لسحره الشرير.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABclEG0nh5iXChc06ELH313p5k_Q0ke6itqTVaVa_rw4bbMXnH8QwCyqJHnTSn7Jhlo2IlgHEh_05EaNvmFVk6stNc5YzWo29jtWFRmEnpVYf4UlIpqFvXbR-.jpg?r=f2d",
+     "url": "https://www.netflix.com/watch/81236573",
+     "duration_sec": 1556,
+     "air_date": "2022-08-18"
+    },
+    {
+     "number": 6,
+     "id": "81236574",
+     "title": "أوركو الفاشل",
+     "description": "بمساعدة من \"تيلا\"، يلتقي \"أوركو\" بـ\"أوركو العظيم\" ليجد تعويذة يمكنها إزالة \"الخراب\" من \"آدم\" فيما تشكّك \"إيفلين\" في دوافعها الشخصية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZYFbFoeQunWOPcffIZloycNDNmChUCi7g29AhYxln5tKrFWgAv43B1e0r_lBWSo9jIBasgxePPSTs1Gr6m8ZXBXl4nHh_Y5k2Dq2mvJ1EfM4oLyMKDGtd7E.jpg?r=716",
+     "url": "https://www.netflix.com/watch/81236574",
+     "duration_sec": 1540,
+     "air_date": "2022-08-18"
+    },
+    {
+     "number": 7,
+     "id": "81236575",
+     "title": "بداية النهاية (جزء 1)",
+     "description": "يكشف \"سكيلاتور\" عن المدى الكامل لخططه التي تغذيها قوى \"الخراب\" لشعب \"إيتيرنوس\"، وتقدّم \"تيلا\" اليائسة هدنة غير متوقعة لتعزيز موقفهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSGymNqfxp7tt7Hkn7xJJOJmttUlywSMins9XoBa21d58jN9xmgd6SU8mSvMBFBDs_4XUHXlVEp1qReR4vFDD1ovR5FCeCbZh2ZJMEC0XcazL7JwrlKkwFdk.jpg?r=796",
+     "url": "https://www.netflix.com/watch/81236575",
+     "duration_sec": 1686,
+     "air_date": "2022-08-18"
+    },
+    {
+     "number": 8,
+     "id": "81236576",
+     "title": "نهاية البداية (جزء 2)",
+     "description": "مع اقتراب دمار \"إيتيرنيا\" على يد \"سكيلاتور\"، هل يستطيع \"هي مان\" و\"الأسياد\" الاتحاد معًا لإظهار من يملك القوة المطلقة؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ_Ho5N-DmeR1nXU3-x1CRvK_fjCoEVlxkA-Jgqt4RAf2UfXkdypC7CNv0WHTSfUVplt7DVEP3jLi7IQRwPorHrXB3YqjQin-DSyQUJ44uS4-ZiNYv__xtZl.jpg?r=45f",
+     "url": "https://www.netflix.com/watch/81236576",
+     "duration_sec": 1690,
+     "air_date": "2022-08-18"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "يوري لوينثال"
+  },
+  {
+   "name": "كيمبرلي بروكس"
+  },
+  {
+   "name": "أنتوني ديل ريو"
+  },
+  {
+   "name": "تريفور ديفال"
+  },
+  {
+   "name": "بن دسكين"
+  },
+  {
+   "name": "غراي غريفين"
+  },
+  {
+   "name": "ديفيد كاي"
+  },
+  {
+   "name": "توم كيني"
+  },
+  {
+   "name": "جودي أليس لي"
+  },
+  {
+   "name": "روجر كريغ سميث"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:29:53+00:00"
 }

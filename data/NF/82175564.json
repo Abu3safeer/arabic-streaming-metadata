@@ -1,58 +1,186 @@
 {
-  "platform": "NF",
-  "id": "82175564",
-  "url": "https://www.netflix.com/sa/title/82175564",
-  "type": "series",
-  "title": {
-    "ar": "حبي لك بضاعة لا تنفد",
-    "en": "Sold Out on You"
-  },
-  "description": {
-    "ar": "تتجه مقدمة برامج تسوّق منزلي مُفرطة في العمل إلى الريف لإعادة برنامجها إلى القمة، لكن مزارعًا غامضًا يزعزع خططها... ويخطف قلبها.",
-    "en": "A workaholic home shopping host heads to the countryside to get her show back on top, but a mysterious farmer shakes up her plans — and her heart."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbCIYK10Gfhqx5anr6bEWFFg3LoYzKB-k3kMwTxtdP4d28_KVnuYs3ElP-DryffCA65IXfIfI9Ma8X5kBkLXoRSGXdpBqU_pz-00KpPQD4enzpZKVEaFYx7O_datz69UmUUY4g.jpg?r=028",
-  "backdrop": null,
-  "year": 2026,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "82175564",
+ "url": "https://www.netflix.com/sa/title/82175564",
+ "type": "series",
+ "title": {
+  "ar": "حبي لك بضاعة لا تنفد",
+  "en": "Sold Out on You"
+ },
+ "description": {
+  "ar": "تتجه مقدمة برامج تسوّق منزلي مُفرطة في العمل إلى الريف لإعادة برنامجها إلى القمة، لكن مزارعًا غامضًا يزعزع خططها... ويخطف قلبها.",
+  "en": "A workaholic home shopping host heads to the countryside to get her show back on top, but a mysterious farmer shakes up her plans — and her heart."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbCIYK10Gfhqx5anr6bEWFFg3LoYzKB-k3kMwTxtdP4d28_KVnuYs3ElP-DryffCA65IXfIfI9Ma8X5kBkLXoRSGXdpBqU_pz-00KpPQD4enzpZKVEaFYx7O_datz69UmUUY4g.jpg?r=028",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdIGDCqUXGGe4WDbtapumVA7nfRdBFd0LbhedINmSo3qJFrY4BtevV4mVsQf7GhQnIdOSAs2zi0ZMNvHJzEasEwG-BBTJb9aa34K.jpg?r=3a5",
+ "year": 2026,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 12,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "82175565",
+   "title": "مسلسل محدود",
+   "episodes": [
     {
-      "name": "آن هيو سوب"
+     "number": 1,
+     "id": "82702220",
+     "title": "حلقة 1",
+     "description": "مسيرة \"دام يي جين\" المهنية كمقدمة برامج تسوّق منزلي في نجاح مستمر، إلى أن تفقد فقرتها الذهبية في ساعة الذروة. وفي سعيها للعثور على مُنتَج الموسم، تتجه إلى الريف.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeE89L9gx5paiLkKPhLkNFDx840QDsDrOQXj_qmatBrjOTKHwtytpg3h13SSZzAmMBsxJyUC0wg0iA0sOR8boV35lPMuIc3JOBcpTaT4Yhw1HLKVAfDrO3Os.jpg?r=31f",
+     "url": "https://www.netflix.com/watch/82702220",
+     "duration_sec": 3898,
+     "air_date": "2026-04-22"
     },
     {
-      "name": "تشاي وون بين"
+     "number": 2,
+     "id": "82702221",
+     "title": "حلقة 2",
+     "description": "تدرك \"يي جين\" أن بوسع المزارع \"ماثيو لي\" مساعدتها، لكن محاولاتها بإقناعه تبوء بالفشل… إلى أن تصادف الفرصة المثالية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdMjAfHG8ChXE71SvILPGgO1I4bZzmBWlGHJRDghjGCii3TzV8XGySST-SC2TwSa6iE2Z208Na1CEDfyitPukK4cSKJHPi6L_LaTBVsdrqHhfDfe7_4ViEcI.jpg?r=16e",
+     "url": "https://www.netflix.com/watch/82702221",
+     "duration_sec": 4080,
+     "air_date": "2026-04-23"
     },
     {
-      "name": "كيم بوم"
+     "number": 3,
+     "id": "82702222",
+     "title": "حلقة 3",
+     "description": "تُقلق مكالمات ليلية غريبة نوم \"ماثيو\"، ويضاعف \"إيريك سيو\" و\"يي جين\" جهودهما لإقناع \"ماثيو\" بالعودة إلى العمل مع علامة \"ليتوال\" التجارية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV3C-lvGJ0zOOlLNJlAwwoVoVFOA-FNO44y_gEAB5UUuwrtOryRq_2pvRwwovKtOs0Ysp0n1L-IGQ2DXBsgprrVgPkf05ZetgFRWfvFUiNyXjrhbLLWagCOb.jpg?r=3f7",
+     "url": "https://www.netflix.com/watch/82702222",
+     "duration_sec": 4092,
+     "air_date": "2026-04-29"
     },
     {
-      "name": "غوه دو شيم"
+     "number": 4,
+     "id": "82702223",
+     "title": "حلقة 4",
+     "description": "عندما تتأزم الأمور في المزرعة، تبتكر \"يي جين\" طريقة للمساعدة. وبعد لحظة حميمية غير متوقعة بينهما، يبدأ \"ماثيو\" في النظر إليها بعين مختلفة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABefOAJWo2-JE3KMN8dJqGcHYcY0lo4nYR3XouRt4jWF3TneEFT9S9satJYMNrIFnllwZfVlyr4NTAEQxSu1I1vuA063X5UEAug3SE2PAV7OPZ6_LXHBBSLht.jpg?r=9e8",
+     "url": "https://www.netflix.com/watch/82702223",
+     "duration_sec": 4031,
+     "air_date": "2026-04-30"
     },
     {
-      "name": "يون بيونغ هي"
+     "number": 5,
+     "id": "82702224",
+     "title": "حلقة 5",
+     "description": "يبرم \"ماثيو\" و\"يي جين\" اتفاقًا للعمل معًا، لكن حين يكتشف \"ماثيو\" معلومات بالغة الأهمية، تُضطر \"يي جين\" إلى اتخاذ قرار مصيري. ",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVa1EUs87Ll0gXdsY2_3wtIMGEReRrhyJZ-hpXOsgUJEwC9arU-jLO3GtmlfAXDR5rB8kVA5OwVgwhLEpDYK6Qj0eU8Vm76-DEpvQAtmnNAj9Q9hNa4XHtAt.jpg?r=807",
+     "url": "https://www.netflix.com/watch/82702224",
+     "duration_sec": 4062,
+     "air_date": "2026-05-06"
     },
     {
-      "name": "جو بوك راي"
+     "number": 6,
+     "id": "82702225",
+     "title": "حلقة 6",
+     "description": "فيما تواجه \"يي جين\" تداعيات قرارها، يدعوها \"ماثيو\" إلى قرية \"دوكبونغ\" لتصفية ذهنها... ومشاركته السكن بشكل مؤقت أيضًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABapi02F4lniqaYzC0dmHiMOzoZ2vFqKMKrJ7O2p39r15IyA5yGHNoDpqZRiQPyiAkAX_kNE780MaYxnlrWSiTCFiqPs-5-DArwdU1XaS5Q6VSGK1a7Vgz2Y9.jpg?r=aef",
+     "url": "https://www.netflix.com/watch/82702225",
+     "duration_sec": 4057,
+     "air_date": "2026-05-07"
     },
     {
-      "name": "وو هي جين"
+     "number": 7,
+     "id": "82702226",
+     "title": "حلقة 7",
+     "description": "في تجمّع مؤثر في القرية، تتكشف الحقائق وتنبض مشاعر جديدة، بينما تفتح \"يي جين\" حديثًا صريحًا مع \"ماثيو\" بشأن التلميحات المتضاربة التي يرسلها لها. ",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZfrzat24lEHujAA5ypXwXRZjFZn_vxBOwDHUBa2gTEnfTyV5ip3EIyHB2hzf0_fePOKh3b_13u01gSN3gHFXRr0eCmGZF4dv6OFmZ6yqzhDXrzGkpEDEzov.jpg?r=07e",
+     "url": "https://www.netflix.com/watch/82702226",
+     "duration_sec": 4098,
+     "air_date": "2026-05-13"
     },
     {
-      "name": "كيم يونغ جاي"
+     "number": 8,
+     "id": "82702227",
+     "title": "حلقة 8",
+     "description": "بعد الإفصاح عن مشاعرهما، يستكشف \"ماثيو\" و\"يي جين\" علاقتهما الجديدة، لكن أسرار الماضي سرعان ما تطل برأسها مهددةً سعادتهما الوليدة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTr1XGWuc_chJJ-cKhtIliHksPzB80D82o6G8K27k_UNa0O8WiG4ef8ABwZplcoQ8dgqwUev3noH8NWEK-MkMXQEUlo1Hla0ZKVrK1-rKnc8KjEJbxCYe6Ks.jpg?r=96b",
+     "url": "https://www.netflix.com/watch/82702227",
+     "duration_sec": 4101,
+     "air_date": "2026-05-14"
     },
     {
-      "name": "شين دونغ مي"
+     "number": 9,
+     "id": "82702228",
+     "title": "حلقة 9",
+     "description": "بعد أن يكشف \"ماثيو\" عن ماضيه بصراحة، يدفع \"يي جين\" بعيدًا عنه. لكن الابتعاد يزداد صعوبة عندما تكتشف \"يي جين\" أمر الاتصالات التي كانت تجريها في وقت متأخر من الليل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb_4aGpowFnFVYdhWfyJg_1CPnzyJAIPAaYbpBM3NoJQy6md2lOlzYG_v9Bi1ygA9x-1LYLFslkeNSqe8cp6ExBCciOw5pvPJ2lsH43EtXGPFB21sQDqCsbG.jpg?r=3c9",
+     "url": "https://www.netflix.com/watch/82702228",
+     "duration_sec": 4099,
+     "air_date": "2026-05-20"
     },
     {
-      "name": "بارك آه إن"
+     "number": 10,
+     "id": "82702229",
+     "title": "حلقة 10",
+     "description": "تنتاب \"ماثيو\" مشاعر الغيرة عندما يكتشف أنّ \"إيريك\" أصبح جار \"يي جين\" الجديد. وتزدهر في القرية قصص حبّ متعددة تُبقي الأجواء مرحة ومفعمة بالحياة… إلى أن يختفي أحدهم فجأة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABemUwGJ_bLpuUInb1hzAXxF1Xn2zyA1c968LjeNJPdfxtRU8wskPSH1FRIYhdo1Ibc47wLw3DlKbrh8y_Mj_wPiH2pg2MIUd7GjeotaG8Q62wWHSmt4o-PGm.jpg?r=09c",
+     "url": "https://www.netflix.com/watch/82702229",
+     "duration_sec": 4103,
+     "air_date": "2026-05-21"
+    },
+    {
+     "number": 11,
+     "id": "82702230",
+     "title": "حلقة 11",
+     "description": "يستعين \"ماثيو\" بـ\"يي جين\" لتطوير كريم جديد للعناية بالبشرة، وكل شيء يبدو واعدًا... إلى أن تُشعل حملة تشويه هجومًا على القرية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABahDTTx6Qyrj7iKJsM0a72YU9MukorW-oRiosUfAMMjxV1dUmjLrKHNKtK_nleXz9lAj2gkVGlx4uZmWTLgCY1AkKIDvdnOg98v4gRkfMvlIcnSoByUqh7Dt.jpg?r=531",
+     "url": "https://www.netflix.com/watch/82702230",
+     "duration_sec": 3974,
+     "air_date": "2026-05-27"
+    },
+    {
+     "number": 12,
+     "id": "82702231",
+     "title": "حلقة 12",
+     "description": "بعد الكشف عن حقيقة الفضيحة التي وقعت قبل خمس سنوات، يستعد \"ماثيو\" و\"يي جين\" لإطلاق مشروعهما للتسوق المنزلي، فهل ينجحان في بيع كل ما لديهما؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSaxRvMI7O77pRtf8vQlh0_LKv9Wnz3A-F2eG1nKVzu3MTYH-e0q8aOynMFpO8PJ65gljOkENwNFzcNpZdGzkvoc5WhtABXa3qm0ZRLWAdo4afPQGNB1-O_5.jpg?r=e64",
+     "url": "https://www.netflix.com/watch/82702231",
+     "duration_sec": 4126,
+     "air_date": "2026-05-28"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:31:55+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "آن هيو سوب"
+  },
+  {
+   "name": "تشاي وون بين"
+  },
+  {
+   "name": "كيم بوم"
+  },
+  {
+   "name": "غوه دو شيم"
+  },
+  {
+   "name": "يون بيونغ هي"
+  },
+  {
+   "name": "جو بوك راي"
+  },
+  {
+   "name": "وو هي جين"
+  },
+  {
+   "name": "كيم يونغ جاي"
+  },
+  {
+   "name": "شين دونغ مي"
+  },
+  {
+   "name": "بارك آه إن"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:29:21+00:00"
 }

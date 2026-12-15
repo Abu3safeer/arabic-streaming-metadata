@@ -1,58 +1,461 @@
 {
-  "platform": "NF",
-  "id": "80002479",
-  "url": "https://www.netflix.com/sa/title/80002479",
-  "type": "series",
-  "title": {
-    "ar": "بيكي بلايندرز",
-    "en": "Peaky Blinders"
-  },
-  "description": {
-    "ar": "عصابة شهيرة في \"برمنغهام\"، إنجلترا، عام 1919، يقودها الشرس \"تومي شيلبي\"، زعيم إجرامي يحاول الوصول إلى القمة بأي ثمن.",
-    "en": "A notorious gang in 1919 Birmingham, England, is led by the fierce Tommy Shelby, a crime boss set on moving up in the world no matter the cost."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUfoOYSDYG9TIt-0n6d7e74YImx0zi8j3oDBDb4dWoWZaoZArrDQvaKawwMf81WLnDTb8fOs3_eOXW0DpmdbhkR5xsU3hi2Dx8pAQm101J0LmGYMnV1fJXGIByn5WZxgibTNCQ.jpg?r=3d0",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABR56zDndchJNyRUdF3EZHA-mGtz0L41nYrfYU8jVvUWXBeHKTI-IFN6-EDGar90mw0dzOhivySLv2fUH-iQKhzEi3k7kmDUidnGw.jpg?r=0c2",
-  "year": 2022,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "80002479",
+ "url": "https://www.netflix.com/sa/title/80002479",
+ "type": "series",
+ "title": {
+  "ar": "بيكي بلايندرز",
+  "en": "Peaky Blinders"
+ },
+ "description": {
+  "ar": "عصابة شهيرة في \"برمنغهام\"، إنجلترا، عام 1919، يقودها الشرس \"تومي شيلبي\"، زعيم إجرامي يحاول الوصول إلى القمة بأي ثمن.",
+  "en": "A notorious gang in 1919 Birmingham, England, is led by the fierce Tommy Shelby, a crime boss set on moving up in the world no matter the cost."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUfoOYSDYG9TIt-0n6d7e74YImx0zi8j3oDBDb4dWoWZaoZArrDQvaKawwMf81WLnDTb8fOs3_eOXW0DpmdbhkR5xsU3hi2Dx8pAQm101J0LmGYMnV1fJXGIByn5WZxgibTNCQ.jpg?r=3d0",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABR56zDndchJNyRUdF3EZHA-mGtz0L41nYrfYU8jVvUWXBeHKTI-IFN6-EDGar90mw0dzOhivySLv2fUH-iQKhzEi3k7kmDUidnGw.jpg?r=0c2",
+ "year": 2015,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": 6,
+ "episodes_count": 36,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "80003120",
+   "title": "موسم 1",
+   "episodes": [
     {
-      "name": "سيليان مورفي"
+     "number": 1,
+     "id": "80003008",
+     "title": "حلقة 1",
+     "description": "يجد زعيم العصابة الطموح \"تومي شيلبي\" فرصة للصعود إلى القمة وذلك بفضل صندوق البنادق المفقود.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYC4IsEtA94PnYElP8NhG33NWI-0tOgtqePchugZIbxVqPjl0LS-BqtS-lWLlELT7rlcp71H3n7bM6IdysqYRyFtz8kLrXlU2E95_UWodYsttdVJ7rU5EMWq.jpg?r=c76",
+     "url": "https://www.netflix.com/watch/80003008",
+     "duration_sec": 3435,
+     "air_date": "2015-12-31"
     },
     {
-      "name": "بول أندرسون"
+     "number": 2,
+     "id": "80003009",
+     "title": "حلقة 2",
+     "description": "يستفز \"توماس\" زعيم عصابة محلي عن طريق تحديد سباق الخيل، ويبدأ حربًا مع عائلة غجرية؛ ينفذ المفتش \"كامبل\" مداهمة عنيفة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYP5a6H2gMH7y1aoPMM1MJwMGeG55ouoLF06TI71uPwb_Nu7GqJeHEdi85wIYyWUPW9vo3pi5I4dEW2z1rCvm2CdsuxjXiuO59IV4W0ryPcfLMH9_a2ZawGC.jpg?r=c06",
+     "url": "https://www.netflix.com/watch/80003009",
+     "duration_sec": 3487,
+     "air_date": "2015-12-31"
     },
     {
-      "name": "صوفي راندل"
+     "number": 3,
+     "id": "80003010",
+     "title": "حلقة 3",
+     "description": "يخطط \"توماس\" للاقتراب من \"بيللي كيمبر\" في سباقات \"تشلتنام\"، وينظر في عرضٍ مقدم من المتعاطفين مع الجيش الجمهوري الأيرلندي لشراء بنادقه المسروقة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfMEZeypUiwWD2lSlAX450tD1ETrTax1572o_aWu1XS255WjHQICIMSwb5Cc7_VZYuPH0guYKt2tRc_rtPEOBIeZ5Fc3ExuZtrD43kRRmZr2aMcg25vf4grK.jpg?r=b69",
+     "url": "https://www.netflix.com/watch/80003010",
+     "duration_sec": 3321,
+     "air_date": "2015-12-31"
     },
     {
-      "name": "هيلين ماكروري"
+     "number": 4,
+     "id": "80003011",
+     "title": "حلقة 4",
+     "description": "في الوقت الذي تتصاعد فيه حربه ضد عائلة \"لي\"، تزداد شكوك \"توماس\" حول خطيبة أخيه؛ ويضغط \"كامبل\" على العصابة لتسليم البنادق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWhQ8HVoxHJVGsc-rDGKaUCbEy0MMjlSyQlwNI4YttC4DQ6LfHMAkg9NopX5YFjHoAzi8PCrIptcBVmISVIX8SMJ6WZOIvP6--XRGWcsLPzmpK5dErrncTN8.jpg?r=753",
+     "url": "https://www.netflix.com/watch/80003011",
+     "duration_sec": 3517,
+     "air_date": "2015-12-31"
     },
     {
-      "name": "ند دينيهي"
+     "number": 5,
+     "id": "80003012",
+     "title": "حلقة 5",
+     "description": "يتعامل \"توماس\" مع قائد الجيش الجمهوري الأيرلندي، حيث يعتزم الانتقام لوفاة ابن عمه؛ يجب على \"غريس\" تحديد ولاءها إما لـ \"كامبل\" أو \"توماس\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABedqgiCh6FQHmb2koU4n17Q2HcE6aINNUuz6JObkL4ArH9INZAYqt8bTWCIZeKZHECvFS3YLrJHSxWlBu2NBECzVXBGHJwm3JN2OfdeezSa9CoFFc2hbcgDb.jpg?r=a07",
+     "url": "https://www.netflix.com/watch/80003012",
+     "duration_sec": 3389,
+     "air_date": "2015-12-31"
     },
     {
-      "name": "فين كول"
-    },
-    {
-      "name": "ناتاشا أوكيفي"
-    },
-    {
-      "name": "هاري كيرتون"
-    },
-    {
-      "name": "جو كول"
-    },
-    {
-      "name": "أنابيل واليس"
+     "number": 6,
+     "id": "80003013",
+     "title": "حلقة 6",
+     "description": "يستعد \"توماس\" للإطاحة بـ \"بيللي كيمبر\" من منصبه، ولكن أسرار الأسرة التي يتم كشفها و \"كامبل\" المهووس قد تُثبت تراجعه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABar35qAHKcOlUqI6AWM5ZbB68qIFDDSujAIuENdxqC5HbdXqMogex0wnpHcqMTzk_rMDBFcDVedYFxE0EggReLQV3EW6IE6Anh_FjiMwSuiweG-36kQJ1Gws.jpg?r=e86",
+     "url": "https://www.netflix.com/watch/80003013",
+     "duration_sec": 3255,
+     "air_date": "2015-12-31"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:15:13+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "80019119",
+   "title": "موسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80019120",
+     "title": "حلقة 1",
+     "description": "عندما تم قصف \"حانة غاريسون\" المفضلة لزعيم العصابة الإجرامية \"تومي شيلبي\" في \"برمنغهام\"، تعرض للابتزاز لقتله أحد المنشقين الأيرلنديين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABei2EI83Ob9lNbD7l6Gapom17v3HE7ZKQjONRyC4JV5kOmeZiyIugLXZxYr6v17XUtY4Pie07jpQV60HgM8FLrERk69oHDssloZjxOIN1jBBXCTTY-BeY_7i.jpg?r=f51",
+     "url": "https://www.netflix.com/watch/80019120",
+     "duration_sec": 3552,
+     "air_date": "2015-12-31"
+    },
+    {
+     "number": 2,
+     "id": "80019121",
+     "title": "حلقة 2",
+     "description": "بعد قتل أحد المنشقين الأيرلنديين، لم يعد يمتلك \"تومي\" أي خيار سوى أن يكون رهن اللعبة السياسية الغادرة للمحقق \"كامبل\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABT-YSIuuehgb316Fzm_rEM4nFaL_nh39STJdZjKWkN7hQLC7CvZdUYpoI2rloXIKfYj0PP3bOI9078VSJbInexG-_NVcmCJ8CNG__Gn9Ft9pCFzGaMuGB-9j.jpg?r=5a6",
+     "url": "https://www.netflix.com/watch/80019121",
+     "duration_sec": 3468,
+     "air_date": "2015-12-31"
+    },
+    {
+     "number": 3,
+     "id": "80019122",
+     "title": "حلقة 3",
+     "description": "بعد انضمام زعيم العصابة الإجرامية \"ألفي سولومونز\" في لندن لمشروع تجاري، يشعر \"تومي\" بالقلق من تقلبات \"ألفي\" التي قد تؤدي لحدوث مشاكل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTtyvfbcZ9J44NK4JMrehVP8-tM6shaUZ7kUtY8zrgG1A8OsfwgU8ixLt8VSCT85BTITPqN7okpt4qMW3MKQtqXw-jsEO6Ynt6CmKbAs5c-1JFzNoP8YBrVK.jpg?r=a44",
+     "url": "https://www.netflix.com/watch/80019122",
+     "duration_sec": 3534,
+     "air_date": "2015-12-31"
+    },
+    {
+     "number": 4,
+     "id": "80019123",
+     "title": "حلقة 4",
+     "description": "يتولى \"بيكي بلايندرز\" مسؤولية \"إيدن كلاب\" في لندن؛ ويقنع \"سابيني\" خصمه القديم \"ألفي سولومونز\" لتوحيد الجهود والقضاء على العصابة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXXtZS-Q6a90GHUcvOj3m1pF8WgT5v09F8i_K2qCMeyTQg71gQ_mIC2MLMClnP3fQYhhr2Wyq5QzcYqLFyALvzMNg0PPsWkPfbdzkmq9A6vZa5OwFC7tNGFP.jpg?r=fba",
+     "url": "https://www.netflix.com/watch/80019123",
+     "duration_sec": 3481,
+     "air_date": "2015-12-31"
+    },
+    {
+     "number": 5,
+     "id": "80019124",
+     "title": "حلقة 5",
+     "description": "تتعرض عصابة \"بيكي بلايندرز\" للهجوم. يتم محو القاعدة السياسية لـ \"تومي\" في لندن، ويتم القبض على كل من \"آرثر\" و \"مايكل\" وزجهما في السجن.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQi8TLSBGvCdLMuaOiB9FgFlyoPtkvd2Qp0efDpgNQCAXxyu_hjkHz7ZUiC8G9xQ0YwmO2mgRLw8fLGq-9jIx96QKmV_UuzIptwMwJFmvBE6FyV_ronFPalE.jpg?r=63b",
+     "url": "https://www.netflix.com/watch/80019124",
+     "duration_sec": 3502,
+     "air_date": "2015-12-31"
+    },
+    {
+     "number": 6,
+     "id": "80019125",
+     "title": "حلقة 6",
+     "description": "يخطط \"تومي\" لتنفيذ المهمة المسندة إليه من قبل \"كامبل\"، والتي تتمثل في اغتيال عضو رفيع المستوى من المؤسسة العسكرية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeWH44kDfStPKyIGmXoEA-tAaFBiaX-WtZtN5QPICIabLOEOkIKjBKzdj1o2STGY1o9_JOs8vIO8SKYjbqu5FmqQajRQMeqwHCClKC9rBXaWAthOplgzu-tt.jpg?r=856",
+     "url": "https://www.netflix.com/watch/80019125",
+     "duration_sec": 3546,
+     "air_date": "2015-12-31"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "id": "80082668",
+   "title": "موسم 3",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80082816",
+     "title": "حلقة 1",
+     "description": "في يوم زفاف \"تومي\"، يعدّ شريك أعمال جديد لإبرام صفقة سرية، ويعثر \"آرثر\" على امرأة ورِعة، بينما تقابل \"بولي\" رجلًا جذابًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfSrruijs2uVYOdeU4tWNRFFXpwm1PONyjol6_ol4Esj980NJX-uG1qcUd8mWDApJ97c7eZVC6WdPot2004EjgHHgl9b3tfJYF36bC57Xhv47K10wUO-_L6P.jpg?r=9cd",
+     "url": "https://www.netflix.com/watch/80082816",
+     "duration_sec": 3360,
+     "air_date": "2016-07-31"
+    },
+    {
+     "number": 2,
+     "id": "80082817",
+     "title": "حلقة 2",
+     "description": "يشعل تهديد طائش فتيل الحرب، ويحصل \"تومي\" على وسيلة سداد نادرة، لكن يُمعن رؤساؤه في فرض سلطتهم للسيطرة عليه، وتستأجر \"بولي\" رسامًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQjs-nIJXEsv7YMEmeBAo8CkUKDI4ZR_vBMiIrAYKeB5CagFhtWZkmZ0S9Cl-s1etsEqUM36scjD_ExA4etER2vDvjbL-tH1Va3jzaP6Kbvwh6r1EhS3ivgF.jpg?r=58a",
+     "url": "https://www.netflix.com/watch/80082817",
+     "duration_sec": 3472,
+     "air_date": "2016-07-31"
+    },
+    {
+     "number": 3,
+     "id": "80082818",
+     "title": "حلقة 3",
+     "description": "يسافر \"تومي\" إلى \"ويلز\" سعيًا للغفران ويكتشف خائنًا في المجلس الاقتصادي. فيما ينمي \"مايكل\" معرفته بالسلاح، ويتلقى \"آرثر\" أنباء سارة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABenSR6ngw1hyAtJPM3r_3y7_JOn9dwem82Nh6IGohrfZ39gyhaR1t1mphF1larf0PMy7stxL0Ou6GqoajBoiggmKKfnD32JggSTuq2BFAeLjVefeKEGYvS9-.jpg?r=18c",
+     "url": "https://www.netflix.com/watch/80082818",
+     "duration_sec": 3495,
+     "air_date": "2016-07-31"
+    },
+    {
+     "number": 4,
+     "id": "80082819",
+     "title": "حلقة 4",
+     "description": "تذهب \"بولي\" للاعتراف فتُثار سلسلة من الأحداث تكشف عن فخ وُضع في حساب مصروفات \"شيلبي\"، ويعتزم \"تومي\" الابتعاد عن الأعمال المشبوهة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXo5o5hAgeYRhHOgThIVEz92rmWfQ0XvoLPXHxzIK3_zhxQOqCjgcMotaqlyX0DZKQmHQhvJ_DoVZBiDOgBcrLB8M7uL-4-jiNE9dYevzW_0MZ3BpwM7Sq4W.jpg?r=73f",
+     "url": "https://www.netflix.com/watch/80082819",
+     "duration_sec": 3284,
+     "air_date": "2016-07-31"
+    },
+    {
+     "number": 5,
+     "id": "80082820",
+     "title": "حلقة 5",
+     "description": "يطلب \"تومي\" المساعدة من شريك عمل قديم بعد إدراكه بأن الروس يفوقونه دهاءً، كما تتطور صداقة \"بولي\" الجديدة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABW5oSRHGYcTiovI0zpydLWrrB5ZW_9vDaTkUdYSm9tr2tq1XXT3XZaTzMrOCVR6gaqDNOLDqkvTvGCcBUWLm-kqiQdbgsmEU3XMyo5rGnpabSvk7wfyLCnXs.jpg?r=9c7",
+     "url": "https://www.netflix.com/watch/80082820",
+     "duration_sec": 3375,
+     "air_date": "2016-07-31"
+    },
+    {
+     "number": 6,
+     "id": "80082821",
+     "title": "حلقة 6",
+     "description": "بينما يستعد \"تومي\" للقيام بالجريمة الأكثر جرأة في حياته، يتلقّى ضربة غير متوقعة تجبره على مواجهة أكبر مخاوفه في سباق مع الوقت.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaOfoP0SHX8bixz5gDOWBgg6rly_6S6teiyYCsSDUcK7r2FVm0Gm3JRVlUkZKLjNATs029nb_UptS5P248_g6UieZyPKMMOobUjPddHLaU1mlcTF0mgKlw-e.jpg?r=249",
+     "url": "https://www.netflix.com/watch/80082821",
+     "duration_sec": 3461,
+     "air_date": "2016-07-31"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "id": "80203938",
+   "title": "موسم 4",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80203939",
+     "title": "حبل المشنقة",
+     "description": "إبّان عيد الميلاد عام 1925، ينمو إلى علم أعضاء عائلة \"شيلبي\" المُتصدعة أن مافيا \"نيويورك\" قادمة كي تنتقم لجرائم قد ارتكبوها منذ عام مضى.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZB9FKJ9BSHxZV1f0i-mtIvPrONPC7tnLzTfHSfqyvYCr_gehDl6Lt5UpLF0zVY_4fLNWbOS7VKCUBhMwlbLxqurcY28aLkzZyewK-LmkiFMRSEKzrFfw0fY.jpg?r=173",
+     "url": "https://www.netflix.com/watch/80203939",
+     "duration_sec": 3506,
+     "air_date": "2017-12-20"
+    },
+    {
+     "number": 2,
+     "id": "80203940",
+     "title": "الهمجيون",
+     "description": "بعد معاناتهم من خسارة فادحة، يجتمع آل \"شيلبي\" في \"سمول هيث\"... حيث يطلب \"تومي\" عقد هدنة داخل العائلة من أجل شنّ هجوم كاسح على المافيا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABd2qp021w6JjR0PVfLqxdV1-T-2b9IrxwAeuiH7sJ2VkPzzn1muBI6y0lxSQnvHQtslHNClo8yatvJenGy_-HotgTbwwvBdKUkO6AY12FwzPSZDlP2OFL1Jj.jpg?r=add",
+     "url": "https://www.netflix.com/watch/80203940",
+     "duration_sec": 3476,
+     "air_date": "2017-12-20"
+    },
+    {
+     "number": 3,
+     "id": "80203941",
+     "title": "طائر الشحرور",
+     "description": "تحاول \"ليندا\" تشتيت انتباه \"آرثر\" الذي يقع لاحقًا في كمين مُحكم، ويتذكر \"تومي\" ما كان عليه قبل الحرب، بينما تقابل \"بولي\" رجلًا من ماضيها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUVZzv1PW4uqgZKPH99O6LOsFHe-p5oAiFmSJdgiK9N-i6KHz1LG8KcmD5c2-FOAkj-Xx1iPcyXkiV0FWmD9_Oz7Ag-uNK6MXdn2UGrLwASTxudP4-DUU_2y.jpg?r=c61",
+     "url": "https://www.netflix.com/watch/80203941",
+     "duration_sec": 3551,
+     "air_date": "2017-12-20"
+    },
+    {
+     "number": 4,
+     "id": "80203942",
+     "title": "الحصان دينجوريس",
+     "description": "تحاول المافيا استدراج أحد أفراد عائلة \"شيلبي\" إلى فخّ، ويتلقى \"تومي\" زيارة من حبّ قديم، بينما تصل أخبار غير متوقعة إلى \"ليزي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZGfL2Fs8MGFLhVJ19q_KDjXD6gOLoTh1W9Ql2Aalnzr8zCVYm98D_fKV2iZn2OYpZsw7Sh4lcNdQ59SIqF3n2ld3gqcSy0vd0ot2YexLgwYLulNINOMUtq9.jpg?r=e3a",
+     "url": "https://www.netflix.com/watch/80203942",
+     "duration_sec": 3451,
+     "air_date": "2017-12-20"
+    },
+    {
+     "number": 5,
+     "id": "80203943",
+     "title": "المبارزة",
+     "description": "رغم أنهم يفوقونه عددًا، يشرع \"تومي\" في إطلاق النار على المافيا، ويتواصل \"لوكا تشانغريتا\" مع \"آلفي سولومنز\"، ويبحث الجيش البريطاني عن \"آدا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSU9XgNRAsbdG-6YhnluL-hSajfDGGlosaSxohAEoo8t22fYLOBENJesmZkWji0aNujaIgq8feIChDDNLVcECTLBoHUHlp7z8qzdEwwZPPcMeEaU1EzFg3W9.jpg?r=15d",
+     "url": "https://www.netflix.com/watch/80203943",
+     "duration_sec": 3465,
+     "air_date": "2017-12-20"
+    },
+    {
+     "number": 6,
+     "id": "80203944",
+     "title": "الشركة",
+     "description": "يتتبّع \"آرثر\" حدسًا راوده أثناء مبارة الملاكمة، ويستمدّ \"تومي\" الإلهام من كلمات حكيمة لـ\"آلفي سولومنز\"، كما يحصل على معلومات قيمة من \"جيسي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeWMMzsui1Nee9ZePKbIJeS94VBjAfH9NpVZYW7aohN9oYPMPjENsVECs8AK0yEsI9IW7RIYU4n0Lw8o-Vhj-cUT_-fxjeC5y3twPNBM34UTKvhYlRY3ujiN.jpg?r=cbc",
+     "url": "https://www.netflix.com/watch/80203944",
+     "duration_sec": 3419,
+     "air_date": "2017-12-20"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "id": "80206308",
+   "title": "موسم 5",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80206240",
+     "title": "الثلاثاء الأسود",
+     "description": "يرد خبر هام من الولايات المتحدة يدعو آل \"شيلبي\" إلى عقد اجتماع عاجل لمجلس الإدارة، فيما تخفي \"إيدا\" سرًا، ويلتقي \"تومي\" بصحفي يذكّره بماضيه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXyYsOonNaJbXL8_mtoQClN3DXtPLMpMML3IAY3IkFZroDshBnxOdBK3D96AJapm4LLaSZ1TmHs1ijFIBHXg_EMVvhmWOYUAAkebPUb2d8lHfa-LX4xwUObR.jpg?r=f09",
+     "url": "https://www.netflix.com/watch/80206240",
+     "duration_sec": 3387,
+     "air_date": "2019-10-04"
+    },
+    {
+     "number": 2,
+     "id": "80206241",
+     "title": "القطة السوداء",
+     "description": "تأخذ الرسائل المجهولة منعطفًا خطِرًا ومخيفًا، فيما تدور التساؤلات حول ولاء \"مايكل\"، ويتلّقى \"تومي\" عرضًا من \"أوزوالد موزلي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTXJS05x2p9yUTeMOxnF5iuUED_2Dj9WrPqoIUpEr8bMZly1aWKy27E1HW4amsCSQL06rvgkD8Y7YEHkRjjndShKTf6EcrFIp98LJMqwmTrdXfi9gbZwV9aq.jpg?r=fd8",
+     "url": "https://www.netflix.com/watch/80206241",
+     "duration_sec": 3491,
+     "air_date": "2019-10-04"
+    },
+    {
+     "number": 3,
+     "id": "80206242",
+     "title": "الخطّة",
+     "description": "يتوجه \"أبراما\" إلى \"غلاسكو\" رغبة في الانتقام، ويقرر \"تومي\" قلب الأمور على \"موزلي\" حينما يبتزّه، ويفقد \"آرثر\" أعصابه عند بحثه عن \"ليندا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcRdum1qHl65Iw6f1alemgtC6KFSZNeeOvKu1AvotlGIQ8m6FyST5E9mq_x2QHOe44vq34Fsob9j95uw6JkLDMmcNBlJokNTUXrc8XxYo4mT-rNco9HJLL7u.jpg?r=621",
+     "url": "https://www.netflix.com/watch/80206242",
+     "duration_sec": 3478,
+     "air_date": "2019-10-04"
+    },
+    {
+     "number": 4,
+     "id": "80206243",
+     "title": "العقدة",
+     "description": "يدعو \"تومي\" إلى عقد هدنة، ويلتقي بـ\"جيمي ماكافيرن\"، إذ تُعرَض عليه فرصة تجارية مربحة، فيما يُطلب من \"أبراما\" أن يقدّم الحبّ على الانتقام.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSXeE3MpJERQ0HpcOdKvaNCXn9h8ws38h1loudEV8Lt-LWKoh8zkItc8BYgtxUwXXI3KliGbLLtZU9CpdwPgeCTpXgEqycJiXTgNQpWRtWTOfEcUNeD-e_3D.jpg?r=31e",
+     "url": "https://www.netflix.com/watch/80206243",
+     "duration_sec": 3477,
+     "air_date": "2019-10-04"
+    },
+    {
+     "number": 5,
+     "id": "80206244",
+     "title": "الصدمة",
+     "description": "يُلقي \"موزلي\" خطابًا في الحفلة، ويواجه \"بن يانغر\" عواقب مُفاجئة لإبلاغه عن معلومات \"تومي\" عن الفاشيين، فيما يزور \"تومي\" أحد المرضى اللاجئين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQcg0gu5LXSUmdzvaWm95OGdXz7hyx7baJzrhHo7yLIVuUAbhzIR5KNWZihZbuqQ7fZVYwQrD7gPA36uChhjOSCcnzXckVdsL6pMncr522PK1qUHk5OjMcEy.jpg?r=7d0",
+     "url": "https://www.netflix.com/watch/80206244",
+     "duration_sec": 3350,
+     "air_date": "2019-10-04"
+    },
+    {
+     "number": 6,
+     "id": "80206245",
+     "title": "السيّد جونز",
+     "description": "في اجتماع عائلي، يقدم \"مايكل\" مقترحًا جريئًا، وتُحدّد هوية العميل المتخفي، ويطلب \"تومي\" من منافس قديم مساعدته في خطته للقضاء على \"موزلي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdec90AXseBPU4OETOHj72Rh0AqmaI3Vpl5cxMvZSOhFhkSTSHwqqruQqzvSDB5iTvnRhyyF2HZ_JtYgxXiT1bcHW8cS2HdVpjBYYQFsK3FyjBFo7_G70YQ_.jpg?r=57b",
+     "url": "https://www.netflix.com/watch/80206245",
+     "duration_sec": 3911,
+     "air_date": "2019-10-04"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "id": "81028307",
+   "title": "موسم 6",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81252608",
+     "title": "اليوم الأسود",
+     "description": "تُكلّف محاولة اغتيال \"موزلي\" الفاشلة حياة فرد من آل \"شيلبي\". وبعد مضيّ أربع سنوات، تُعيد النهاية الوشيكة للحظر \"تومي\" إلى \"أمريكا الشمالية\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSOfsD_ia_DsGLTOpXqLwSeOpP_Iirym8iGJo2b-LbbRkz9mE93CtvRjuFgv0iG-qmPl3PwNriCTb5Mpw-KTLO5ZocRmrAgFfFJaB_Atq8sGa5Aklaw07xxG.jpg?r=a9c",
+     "url": "https://www.netflix.com/watch/81252608",
+     "duration_sec": 3355,
+     "air_date": "2022-06-10"
+    },
+    {
+     "number": 2,
+     "id": "81252609",
+     "title": "القميص الأسود",
+     "description": "في الوطن، يعقد \"تومي\" تحالفًا مع شخصية غير متوقّعة تمامًا لإغواء \"جاك نيلسون\" بعرضه، فيما تدّعي الابنة \"روبي\" أمرًا مثيرًا للقلق.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABY6agVC5Jd9r0RGcS-UATDBdVSehC9i6CwUI93Ym1zVdiUNobHBSEpVro0iUYQnLbuJ7ryDpDQ7WlFB_0U09wealMqe77exS4UU5n_q_6y1AQurQX5-dCsLn.jpg?r=f3b",
+     "url": "https://www.netflix.com/watch/81252609",
+     "duration_sec": 3594,
+     "air_date": "2022-06-10"
+    },
+    {
+     "number": 3,
+     "id": "81252610",
+     "title": "الذهب",
+     "description": "يهرع \"تومي\" للعثور على \"إيزماي\"، وتُعرّف \"إيدا\" بدورها \"جاك نيلسون\" إلى \"موزلي\" و\"ديانا\"، ويلتقي \"آرثر\" بمدمن متعافٍ يتفهّم معاناته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABT2g1OpzmuTFjjymW2G0bwJdJP0fCYwpR-CsyY1jfIjcUaqB599184Gqb3ZxsBuokNtalY-HEozVoQcHAJf-H5U2dlTWIT6MNrCY64JzkW1Pp-bOHBoSG7Wr.jpg?r=69b",
+     "url": "https://www.netflix.com/watch/81252610",
+     "duration_sec": 3388,
+     "air_date": "2022-06-10"
+    },
+    {
+     "number": 4,
+     "id": "81252611",
+     "title": "الياقوتة",
+     "description": "بعدما عصفت به خسارة أخرى، يعتزم \"تومي\" الانتقام، وتطال الفاشية المقرّبين من \"إيدا\"، فيما تصل رسالة طارئة من مصحّة مرض السُّلّ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABd3Uw4mdmFmJzXF8BL_vJA5D1rJjEK4xZ3kf1HWHnscftPRxy2pQUfVhU32nvI2qn92-GTNJu8RUCom6dYniSin99Qm0pA-J5QbmY5bmIWYQIprUGPfNZd5K.jpg?r=422",
+     "url": "https://www.netflix.com/watch/81252611",
+     "duration_sec": 3553,
+     "air_date": "2022-06-10"
+    },
+    {
+     "number": 5,
+     "id": "81252612",
+     "title": "الطريق إلى الجحيم",
+     "description": "يعقد \"تومي\" صفقة مع \"ليندا\"، بينما يحصل المُخبر المتواري بين آل \"شيلبي\" على مهمّة جديدة، وتوافق \"ديانا\" على تقديم خدمة لـ\"تومي\"… بشرط واحد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSgRg2x9RDEJROzI74On4KkeEBwrKlYqtSRJa28nRX3t9sjfbk6v_7rDynebbgeH_gW1QfN172n45jeqLWz3ubc3LHoLoIkQNq3BFEvJy7qyZUnFH-Nxwwx8.jpg?r=4b4",
+     "url": "https://www.netflix.com/watch/81252612",
+     "duration_sec": 3604,
+     "air_date": "2022-06-10"
+    },
+    {
+     "number": 6,
+     "id": "81252613",
+     "title": "قفل ومفتاح",
+     "description": "يكتشف المخبر أين ومتى سيكون \"آرثر\" بمفرده، وينطلق \"مايكل\" في مهمّته لحظة خروجه من السجن، ويخضع ولاء \"فين\" نحو عائلة \"شيلبي\" للاختبار.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTK8W7hvCn2usbYuV6v_D3cp9dU1Xho3Sfw5d5wRv15io3tgr3dR7zfll9KVP12Q8Dd58qfBjcQK20Lbe6gEZYQr34K3HlKzqQA.jpg?r=bcc",
+     "url": "https://www.netflix.com/watch/81252613",
+     "duration_sec": 4962,
+     "air_date": "2022-06-10"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "سيليان مورفي"
+  },
+  {
+   "name": "بول أندرسون"
+  },
+  {
+   "name": "صوفي راندل"
+  },
+  {
+   "name": "هيلين ماكروري"
+  },
+  {
+   "name": "ند دينيهي"
+  },
+  {
+   "name": "فين كول"
+  },
+  {
+   "name": "ناتاشا أوكيفي"
+  },
+  {
+   "name": "هاري كيرتون"
+  },
+  {
+   "name": "جو كول"
+  },
+  {
+   "name": "أنابيل واليس"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:25:54+00:00"
 }

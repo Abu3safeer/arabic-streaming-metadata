@@ -1,27 +1,96 @@
 {
-  "platform": "NF",
-  "id": "81930396",
-  "url": "https://www.netflix.com/sa/title/81930396",
-  "type": "series",
-  "title": {
-    "ar": "WWE One Night Stand",
-    "en": "WWE One Night Stand"
+ "platform": "NF",
+ "id": "81930396",
+ "url": "https://www.netflix.com/sa/title/81930396",
+ "type": "series",
+ "title": {
+  "ar": "WWE One Night Stand",
+  "en": "WWE One Night Stand"
+ },
+ "description": {
+  "ar": "تضرب WWE بالقواعد عرض الحائط من أجل ليلة مليئة بالإثارة تكريمًا لإرث ECW الطاغي.",
+  "en": "WWE throws the rules out the window for one extreme night in celebration of the hardcore legacy of ECW."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABd0ymQTnbKZ5UQ6xT459xeY_gVvM_9T9YbdXJcMI8wlS7xYA8MdpKsjtLV9tegClGMiKDCC6rSDEbk-HtqzxkJaYmuOEjX4wXurk.jpg?r=4c6",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcTdNZ4ld716Ku7TCGJlOAAr7Ju7fnENBXeDb7tGGR3m8yPYzX_CnsP3PZ_TGx9AnmBpjN66orfXF_OvLCM4HaL5JadLdqTn7Khj.jpg?r=497",
+ "year": 2025,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": 4,
+ "episodes_count": 4,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81930400",
+   "title": "‎2008‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81930404",
+     "title": "One Night Stand 2008",
+     "description": "Undertaker, Edge, Triple H, Randy Orton, Shawn Michaels. (متاح بلغات محدودة)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVMLDf1Rpl4EJiqx-U8hqrNXwIfyJOQH2O3WHhc9IU4gH-24MA9JTTPLsKdfzVamqsz2KW2OsjT22nhOJA14yae8rOtZOha2VWhgv-NQm5g7jT5KFEZQF8CB.jpg?r=361",
+     "url": "https://www.netflix.com/watch/81930404",
+     "duration_sec": 10161,
+     "air_date": "2025-03-20"
+    }
+   ]
   },
-  "description": {
-    "ar": "تضرب WWE بالقواعد عرض الحائط من أجل ليلة مليئة بالإثارة تكريمًا لإرث ECW الطاغي.",
-    "en": "WWE throws the rules out the window for one extreme night in celebration of the hardcore legacy of ECW."
+  {
+   "number": 2,
+   "id": "81930399",
+   "title": "‎2007‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81930403",
+     "title": "One Night Stand 2007",
+     "description": "John Cena, The Great Khali, Edge, Batista, Bobby Lashley. (متاح بلغات محدودة)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc_ZMcL3ivTEo1K6xGO9llI85VrA4bXI6jsstW8VMKOOtLsa4fDr2nFRXYTVNQsjNSvgbQ8Njqw0tRVm791VZedH2FTBuXQF0eJDDv4GmexSmt7UBr5VSkme.jpg?r=64b",
+     "url": "https://www.netflix.com/watch/81930403",
+     "duration_sec": 9460,
+     "air_date": "2025-03-20"
+    }
+   ]
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABd0ymQTnbKZ5UQ6xT459xeY_gVvM_9T9YbdXJcMI8wlS7xYA8MdpKsjtLV9tegClGMiKDCC6rSDEbk-HtqzxkJaYmuOEjX4wXurk.jpg?r=4c6",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcTdNZ4ld716Ku7TCGJlOAAr7Ju7fnENBXeDb7tGGR3m8yPYzX_CnsP3PZ_TGx9AnmBpjN66orfXF_OvLCM4HaL5JadLdqTn7Khj.jpg?r=497",
-  "year": 2008,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:19:26+00:00"
+  {
+   "number": 3,
+   "id": "81930398",
+   "title": "‎2006‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81930402",
+     "title": "ECW One Night Stand 2006",
+     "description": "John Cena, Rob Van Dam, Mick Foley, Edge, Lita. (متاح بلغات محدودة)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABd8_KgxM8nR0pXqYpLAIhBDFsQ4nF6KLbHFcTLL4_yEry2R-63cQNZjycwGEx-F0eA7htdeGdta5MlRYXBGeY-60KHlWGtVWTpkZDw2CUz_SGhx1yJ_K72PR.jpg?r=672",
+     "url": "https://www.netflix.com/watch/81930402",
+     "duration_sec": 9636,
+     "air_date": "2025-03-20"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "id": "81930397",
+   "title": "‎2005‎",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81930401",
+     "title": "ECW One Night Stand 2005",
+     "description": "Chris Jericho, Lance Storm, Rhyno, Sabu, Mike Awesome. (متاح بلغات محدودة)",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABW6_AxQokPmZ1FPzjeNXgnTohMm6iEun4KPK0hwebnDmKgUxWXHhgTPuO_jgVEXcsUNrxJqv-MmktyHVO1kPc0WOi-tj0_7mhv5JPGF8otfLWOqrG9Enh1DN.jpg?r=96a",
+     "url": "https://www.netflix.com/watch/81930401",
+     "duration_sec": 9157,
+     "air_date": "2025-03-20"
+    }
+   ]
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:26:49+00:00"
 }

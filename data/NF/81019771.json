@@ -1,55 +1,193 @@
 {
-  "platform": "NF",
-  "id": "81019771",
-  "url": "https://www.netflix.com/sa/title/81019771",
-  "type": "series",
-  "title": {
-    "ar": "ميلاد قارة",
-    "en": "Ultramarine Magmell"
-  },
-  "description": {
-    "ar": "بعد مرور عقود على الميلاد المفاجئ لقارّة جديدة، يُوظَّف مُنقذ شابّ لمساعدة المغامرين المستكشفين لهذا العالم المجهول والمحفوف بالمخاطر.",
-    "en": "Decades after the sudden birth of a new continent, a young rescuer-for-hire provides aid to adventurers exploring this dangerous, uncharted world."
-  },
-  "poster": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaXRBu_GYv7mHWfCKM2WK2Uk57WmbW2kQfw3QwoufT5cjHByxMw-10Zf5RfKRDij1kPUHL8dA78dtyv3QVdyCOHRZpVE0Xx7guwpZRGwDqqnIATuFvDhXF3tYNoRf3JMlqYEIA.jpg?r=35f",
-  "backdrop": null,
-  "year": 2019,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "81019771",
+ "url": "https://www.netflix.com/sa/title/81019771",
+ "type": "series",
+ "title": {
+  "ar": "ميلاد قارة",
+  "en": "Ultramarine Magmell"
+ },
+ "description": {
+  "ar": "بعد مرور عقود على الميلاد المفاجئ لقارّة جديدة، يُوظَّف مُنقذ شابّ لمساعدة المغامرين المستكشفين لهذا العالم المجهول والمحفوف بالمخاطر.",
+  "en": "Decades after the sudden birth of a new continent, a young rescuer-for-hire provides aid to adventurers exploring this dangerous, uncharted world."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaXRBu_GYv7mHWfCKM2WK2Uk57WmbW2kQfw3QwoufT5cjHByxMw-10Zf5RfKRDij1kPUHL8dA78dtyv3QVdyCOHRZpVE0Xx7guwpZRGwDqqnIATuFvDhXF3tYNoRf3JMlqYEIA.jpg?r=35f",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUTrT6yIJ-cmdOE4SNcJunc2EVljf2OfH4YdK0Mdu_OqpCDKhGUL3bP9wzsFoQ-9wPeXn-C1618cPUONu_pm79_q9V2geu-jCbOH.jpg?r=e34",
+ "year": 2019,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 13,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81069272",
+   "title": "ميلاد قارة",
+   "episodes": [
     {
-      "name": "كينغو كوانيشي"
+     "number": 1,
+     "id": "81089326",
+     "title": "صيّاد",
+     "description": "يطلب فتًى مصاب بداء عضال من \"إنيو\" مساعدته في العثور على أخيه الذي فُقد في \"ماغميل\" خلال بحثه عن فاكهة نادرة تُعيد للجسد قوّته، فهل ينقذانه؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYT0mARI93mJmi0pKv7OXwifOrh2hl38_kKAReuB9_mmO-wA2oLXE5HsIKUJp0l_Hs-d5lVETnTI5mL9-mq1OECdDFgmG5RedlduMKQ5_yjsI4dpWQwJ4zCt.jpg?r=952",
+     "url": "https://www.netflix.com/watch/81089326",
+     "duration_sec": 1455,
+     "air_date": "2019-10-10"
     },
     {
-      "name": "ام. اي. او"
+     "number": 2,
+     "id": "81089327",
+     "title": "حاكم القطاع السابع",
+     "description": "تطلب شابّة تُدعى \"إيميليا\" من \"إنيو\" أن ينقذ أباها، ولكنّه يرفض طلبها... تُرى هل يُغيّر رأيه حين تذكر اسم معلّمه؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZuH1fZudG6GjL_7rjY5zeglGM_VXJ2Ei8gYLmD4Zopwtk5-OZMa9v8pMPEe9olMvY5lj2j_fuEsQSYJv-_CeAQbMKfBIHl6DtxWn39nGNphufJH6tN6U4cv.jpg?r=a13",
+     "url": "https://www.netflix.com/watch/81089327",
+     "duration_sec": 1455,
+     "air_date": "2019-10-10"
     },
     {
-      "name": "توشيوكي موريكاوا"
+     "number": 3,
+     "id": "81089328",
+     "title": "اليمامة ذات الألوان السبعة",
+     "description": "يرغب رجل نبيل ثريّ في التصالح مع ماضيه والعثور على صديقَي الطفولة، فيطلب من \"إنيو\" أن يُرشده إلى حيّ خطير في \"ماغميل\" كان يسكنه في الماضي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRXaajNm8U4aEAf7cSZqqR4jgASBEAoNhmvSX5UydNqZ06mlOeGRkqsIm0v9h3ou8x2GVZQZ8K4HS-0MlcR6yVX4FUoL7-yaaX2HuH3N2PjtpkTgeinQd7Q0.jpg?r=f7e",
+     "url": "https://www.netflix.com/watch/81089328",
+     "duration_sec": 1455,
+     "air_date": "2019-10-10"
     },
     {
-      "name": "هيبيكو يامامورا"
+     "number": 4,
+     "id": "81089329",
+     "title": "ماريا الدموية",
+     "description": "تختفي سيّدة اكتسبت صفة القداسة لما تُقدّمه من أعمال خيريّة داخل \"ماغميل\"، فيطلب أهل البلدة من \"إنيو\" إنقاذها، لكنّه يرفض... فما السبب؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXA6h1V3q1DWNzGRrXZmwVHTJQKYQ9WcoFyfgNwzWMHNwILI3T1573jaqxkYNcLc4bIP2SZsdJbcBTZZvDLOBDTS4K11U58tAjd8PtGQ0c0B7_AQBoY7_Eqt.jpg?r=089",
+     "url": "https://www.netflix.com/watch/81089329",
+     "duration_sec": 1455,
+     "air_date": "2019-10-10"
     },
     {
-      "name": "ساتوشي ميكامي"
+     "number": 5,
+     "id": "81089330",
+     "title": "ديندين أوياجي وماغميل",
+     "description": "يسأم العم \"ديندين\" من خسارة المال بسبب أساليب \"إنيو\" الصارمة في المساومة، فيغلق متجره وينطلق إلى \"ماغميل\" أملًا في الثراء... فهل يحقق مراده؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRFa7Fg4tPUqdZn18V1sWYa-dyn1rGJmlb_o6L7tvccHgAdIdJ7P62eljrP7TZkYeDMDMpBqw5GT-z5gfL12hsvI1cmNwNBwAi2VQKZBre6o321NPZDkur1E.jpg?r=c92",
+     "url": "https://www.netflix.com/watch/81089330",
+     "duration_sec": 1453,
+     "air_date": "2019-10-10"
     },
     {
-      "name": "كوجي يوسا"
+     "number": 6,
+     "id": "81089331",
+     "title": "عين شوين",
+     "description": "يرفض \"إنيو\" طلب \"زيرو\" باقتناء قطّة كحيوان أليف، مُتذكرًا تجربته الخاصّة تحت إشراف معلّمه \"شوين\"... فهل يتخطّى الأمر؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYvqLddbAVDqOiyU0yUBZpTqULW8TM_cVPe9cemtP-Ukl3D_eUm7Aae34DOfe6fUqzFOMhIB5SAgWjLnLsXylTnEVtK7Gq_gyDttOexZTlwldlwx_snTdjlZ.jpg?r=a5e",
+     "url": "https://www.netflix.com/watch/81089331",
+     "duration_sec": 1453,
+     "air_date": "2019-10-10"
     },
     {
-      "name": "هيروشي ياناكا"
+     "number": 7,
+     "id": "81089332",
+     "title": "إيرين",
+     "description": "حين تختفي \"إيميليا\" داخل \"ماغميل\"، يطلب والدها المساعدة من \"إنيو\". ولكن مع وصولهما إلى موقع تواجدها، يتصدّى لهما عدوّ يهدّد عملية الإنقاذ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRgZNj4IR3XEDD-otAzF1GKZIAApy_fNhevUF6TgzEdG6BXu_KLvpz1cLnRYOtiUt8DXp_7ObZOign1LqW5Edd8S8GAf8EI_dF0jFPJT7LQyXblKZSKWLTYx.jpg?r=7f9",
+     "url": "https://www.netflix.com/watch/81089332",
+     "duration_sec": 1452,
+     "air_date": "2019-10-10"
     },
     {
-      "name": "شيرو سايتو"
+     "number": 8,
+     "id": "81089333",
+     "title": "الرجل المُسنّ وحقل البُنّ",
+     "description": "أثناء خروج \"إنيو\" بحثًا عن الطعام في \"ماغميل\"، يحتجزه رجل عجوز قليل الكلام، ثم يطلق سراحه فجأة دون أي مشاكل... فما السبب؟ وما سرّ هذا الرجل؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQ1iZDOX5MIjLmANa7UOe9MQm1kVkpjAPK-zdYR_B5Bl7ovNUzcbxGMipSSGYthqtyx7irV5TVqhY3WwbflaiAKZDLJqUTF8xPhmp1wxCA-fTPSBenI8G0LN.jpg?r=78c",
+     "url": "https://www.netflix.com/watch/81089333",
+     "duration_sec": 1452,
+     "air_date": "2019-10-10"
     },
     {
-      "name": "كييشي سونوبي"
+     "number": 9,
+     "id": "81089334",
+     "title": "مغامرة زيرو الكبرى",
+     "description": "بسبب عدم ثقة \"زيرو\" في مظهرها الطفوليّ وقامتها القصيرة، تتّجه إلى \"ماغميل\" للبحث عن فاكهة يُفترض أن تزيد من طولها... فهل تجدها؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABep1hT4AkSvYiWN-bY-yfYZaS2L1zo97bQ9toACUxRYTGaT4fPBjgCz-wycP_JW4-G-oZ2FZaILygAp5ZAVDjVPhUMo_l4aIjd2dyCuhe3AizHZMlxzD4M_o.jpg?r=f7d",
+     "url": "https://www.netflix.com/watch/81089334",
+     "duration_sec": 1453,
+     "air_date": "2019-10-10"
+    },
+    {
+     "number": 10,
+     "id": "81089335",
+     "title": "الولع بالوحوش",
+     "description": "يقابل \"إنيو\" شابًّا لطيفًا يدرس نظام \"ماغميل\" البيئي، لكن متعتهما بالطبيعة يعكّرها وجود رجلين يعبثان بالحياة البرّية لحصد نسبة مشاهدة عالية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRDSSJOAyGhiRG0pMlo--Kpod1CdfsSgV7hmqNhKYJ6gmFPXDdXGNQvolXe8hHGK4SqpfwzTHU2SUk4H9LGcjAm66sjjU_k0Hf1DlimVv1I6Vb_EV9TmqLXF.jpg?r=724",
+     "url": "https://www.netflix.com/watch/81089335",
+     "duration_sec": 1455,
+     "air_date": "2019-10-10"
+    },
+    {
+     "number": 11,
+     "id": "81089336",
+     "title": "زيرو الأسيرة",
+     "description": "بعد ابتعاد \"إنيو\"، يطلب \"بارتون\" من \"زيرو\"، وهو معلّمها السابق، استعادتها، ويهدّد بإلحاق الأذى بجميع من تحبّ إن لم تنفّذ طلبه... فهل تُطيعه؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABd3Rud7qd0eB-yXMK5fI3bQ7K0hPOWajnpxyeSN7YofVTZOG_Ul8nSeNlUGWnY8LloRm0mYIsySxSwbuEMQyC6Y853wVo-2Cv7MTX4a33ESXsnFltaeDc-TP.jpg?r=99b",
+     "url": "https://www.netflix.com/watch/81089336",
+     "duration_sec": 1455,
+     "air_date": "2019-10-10"
+    },
+    {
+     "number": 12,
+     "id": "81089337",
+     "title": "شعور باليأس",
+     "description": "تتعرّض \"زيرو\" للاحتجاز على يد معلّمها السابق لإجراء تجارب عليها مجددًا، فيهبّ \"إنيو\" لإنقاذها، لكن \"بارتون\" يستقبله بفخّ خبيث... فهل ينقذها؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUz4lm8BOP9FUZ0Gfhzp1C6S1brcMnF7IT-QCahky7_UkyOswm9gs2FzTzQ8BIgyLwG-6VYqVZAi7VfVSnAro_v6RjRlcgttkfvH7tEjEDIgfZJgvmlp7EZM.jpg?r=dce",
+     "url": "https://www.netflix.com/watch/81089337",
+     "duration_sec": 1455,
+     "air_date": "2019-10-10"
+    },
+    {
+     "number": 13,
+     "id": "81089338",
+     "title": "المهمّة السرّية",
+     "description": "بعد مواجهه لوابل من هجمات \"بارتون\" وقواه المكتسبة مؤخّرًا، يُناشد \"إنيو\" الأسيرة \"زيرو\" أن تتذكّر أوّل لقاء لهما... فهل تُجدي المحاولة؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXCTd3rYHHqqIe8K-7mQJgDmbN_FPbyDbJyekH4qR449YCNfubbRlI_jyKcZYCK3_5ltbRh02822ijSORj_64fbYLiRAtIhURuHwNgOXPZhShu4e08qG7Uo1.jpg?r=69f",
+     "url": "https://www.netflix.com/watch/81089338",
+     "duration_sec": 1425,
+     "air_date": "2019-10-10"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:04:56+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "كينغو كوانيشي"
+  },
+  {
+   "name": "ام. اي. او"
+  },
+  {
+   "name": "توشيوكي موريكاوا"
+  },
+  {
+   "name": "هيبيكو يامامورا"
+  },
+  {
+   "name": "ساتوشي ميكامي"
+  },
+  {
+   "name": "كوجي يوسا"
+  },
+  {
+   "name": "هيروشي ياناكا"
+  },
+  {
+   "name": "شيرو سايتو"
+  },
+  {
+   "name": "كييشي سونوبي"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:16:30+00:00"
 }

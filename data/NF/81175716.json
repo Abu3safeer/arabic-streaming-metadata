@@ -1,27 +1,95 @@
 {
-  "platform": "NF",
-  "id": "81175716",
-  "url": "https://www.netflix.com/sa/title/81175716",
-  "type": "series",
-  "title": {
-    "ar": "حلّة فندقية جديدة",
-    "en": "Motel Makeover"
-  },
-  "description": {
-    "ar": "لم تمنع مشاكل المشروع والجائحة صديقتين أصبحتا شريكتين من إضفاء لمساتهما السحرية في مجال التصميم على نُزل متهالك وتجديده ليصبح ملاذًا للعُطل.",
-    "en": "Amid project pitfalls and a pandemic, besties-turned-business partners bring their design magic to a rundown motel and revamp it into a go-to getaway."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUFC_umBU9FodLMS6s2DZs5D4CCzXzyeXS7J4kqzz0h74j2wV1g1JuE0YbsXk2Blif33fGCFVV_DCWVpCgt3tRw9fnDJGTrnnWudK5nh-G22VUn3H80NMzH62RwVgG-anZq5Eg.jpg?r=6f7",
-  "backdrop": null,
-  "year": 2021,
-  "genres": [
-    "برامج تلفزيون الواقع"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:28:48+00:00"
+ "platform": "NF",
+ "id": "81175716",
+ "url": "https://www.netflix.com/sa/title/81175716",
+ "type": "series",
+ "title": {
+  "ar": "حلّة فندقية جديدة",
+  "en": "Motel Makeover"
+ },
+ "description": {
+  "ar": "لم تمنع مشاكل المشروع والجائحة صديقتين أصبحتا شريكتين من إضفاء لمساتهما السحرية في مجال التصميم على نُزل متهالك وتجديده ليصبح ملاذًا للعُطل.",
+  "en": "Amid project pitfalls and a pandemic, besties-turned-business partners bring their design magic to a rundown motel and revamp it into a go-to getaway."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUFC_umBU9FodLMS6s2DZs5D4CCzXzyeXS7J4kqzz0h74j2wV1g1JuE0YbsXk2Blif33fGCFVV_DCWVpCgt3tRw9fnDJGTrnnWudK5nh-G22VUn3H80NMzH62RwVgG-anZq5Eg.jpg?r=6f7",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABX82qgrF7j58U7L_xlzmxs9VuKzVfD-JghAZsxQqjpx1FXscMtN4c3XxgP_f6D_LCQLY8aB_AIQ6yZV43Ih8zdpKiscIcjDG6c2U.jpg?r=312",
+ "year": 2021,
+ "genres": [
+  "برامج تلفزيون الواقع"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 6,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81237856",
+   "title": "حلّة فندقية جديدة",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81241553",
+     "title": "نُزلنا الجميل",
+     "description": "ترمّم \"أبريل\" و\"سارة\" مسكنهما في النزل الصغير بجوار البحيرة، فتجدّدان مطبخًا كئيبًا وحوض جاكوزي مكشوفًا ومكسوًّا بألواح خشبية في غرفة النوم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZoSJV1OnStRlUYzxuEFqZaN2p4nE1Ekzhw0ICog-tKMpNOG4iS2NaXXZdc2vL66jopb7c9sU4mb3YZvxNiFpJeeDgFS_z0NI94XgzyxaaRFnj09ya1Ypro4.jpg?r=a4e",
+     "url": "https://www.netflix.com/watch/81241553",
+     "duration_sec": 1916,
+     "air_date": "2021-08-25"
+    },
+    {
+     "number": 2,
+     "id": "81241554",
+     "title": "أجواء رائعة",
+     "description": "رغم تجاوز الميزانية والتأخّر عن الجدول الزمني، يصمّم الثنائي ومديرة المشروع \"كورتني\" غرفًا مزدوجة ذات طابع كلاسيكي جريء تناسب عُطل الفتيات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfQymLFWr68aQdunBjIO_ZUocJTbAPCRim5qIZHsQfoLZ6LWoGaIBCLGN-5KP9XVaYZ9UEIbpx73ZhG0VTofmb3PPihOcCqoThmysnLiSISJPgByRB6w96z_.jpg?r=ff8",
+     "url": "https://www.netflix.com/watch/81241554",
+     "duration_sec": 1765,
+     "air_date": "2021-08-25"
+    },
+    {
+     "number": 3,
+     "id": "81241555",
+     "title": "الغرف ذات السرير الكبير",
+     "description": "يحدّد الفريق تدرّجات ألوان طلاء الغرف ذات السرير الكبير المخصّصة للأزواج… ويظهر شريكان متحمّسان للمشاركة في المطعم، لكنّ الجائحة تنتشر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb6NrPP58gEVnV-fEtYjohr41AvaeQTJLBYaXAf9ZmK2Nzy8gZ9qK3UQQSS4fouoz0HahcYWnu30SWrjj3VkE8ZQRg2jUGJfZFxpWvbk7Xf7svf48flW4c-a.jpg?r=2dc",
+     "url": "https://www.netflix.com/watch/81241555",
+     "duration_sec": 1826,
+     "air_date": "2021-08-25"
+    },
+    {
+     "number": 4,
+     "id": "81241556",
+     "title": "لا بد من إكمال العمل",
+     "description": "تزيّن قطع سيراميك كسر الرخام واللافتات المضيئة منطقة مكتب الاستقبال. ولاحقًا، يُطلق الفريق الموقع الإلكتروني ويفتح باب الحجز لضخّ المال.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZrK9MMckpSQFIdtyXodvvokdHahEJuSiC0E2zhSQ6V_QYXb1YoJ0UzvnbZpO1FPZQLua1sBWOrxUMIZkJY5VbTXvyR4DOdEt0JS_PVXZOii2gB3kOe4xUOq.jpg?r=b7b",
+     "url": "https://www.netflix.com/watch/81241556",
+     "duration_sec": 1831,
+     "air_date": "2021-08-25"
+    },
+    {
+     "number": 5,
+     "id": "81241557",
+     "title": "مهما كانت الظروف",
+     "description": "يجعل الطلاء الجديد وطاولات الرحلات المريحة والفناء المرصوف حديثًا المطعم جاهزًا لاستقبال الزوار، لكنّ تسريبًا كبيرًا يهدّد الافتتاح المرتقب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb9_FLvW43AFID_SQMNM2GpOUZ3pvVYWNvUkpJ-L9J4nVDUdVGTiNzAWpZaJJI22Ulrtn0nfNu6fTuVaCC1ZNWlYwjwj2PGWlTl15-05z0aWkKk_B2nWKfjU.jpg?r=04c",
+     "url": "https://www.netflix.com/watch/81241557",
+     "duration_sec": 1785,
+     "air_date": "2021-08-25"
+    },
+    {
+     "number": 6,
+     "id": "81241558",
+     "title": "عطلة نهاية الأسبوع الافتتاحية",
+     "description": "بينما تصبح مقاعد السطح والمظلّات جاهزة، تبقى أعمال المسبح غير مكتملة. وحين يلوح هطول الأمطار في الأفق، يحاول الفريق التماسك قبل الافتتاح.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdAEK74mUNpwS8JpIpLgLkuFUoEMuizKieZmlljphDBaIsdaG5kCjEBWQH7hLIY56nDkPi5uPuS70MueR8gwEyMMQhSpEJs9OjPvK4R5URTcN5U9ekG5NV9f.jpg?r=a3c",
+     "url": "https://www.netflix.com/watch/81241558",
+     "duration_sec": 1726,
+     "air_date": "2021-08-25"
+    }
+   ]
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:28:37+00:00"
 }

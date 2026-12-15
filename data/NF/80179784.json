@@ -1,58 +1,333 @@
 {
-  "platform": "NF",
-  "id": "80179784",
-  "url": "https://www.netflix.com/sa/title/80179784",
-  "type": "series",
-  "title": {
-    "ar": "ثلاثةٌ بيننا: أساطير أركاديا",
-    "en": "3Below: Tales of Arcadia"
-  },
-  "description": {
-    "ar": "بعد تحطّم سفينتهما على كوكب الأرض، يُكافح مراهقان ملكيّان فضائيّان هاربان للاندماج في عالم البشر أثناء تجنّبهما لصيّادي جوائز المجرّات.",
-    "en": "After crash-landing on Earth, two royal teen aliens on the run struggle to blend in with humans as they evade intergalactic bounty hunters."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdEPnwUk6gwev2_4OTyO6YWqk3z3SckoBL8VMi8bohFzLf40c0htkm8k4dac_2Sx_TE3NKQvRcw9Y03ZnfrINrc-dhaUvIgSq0V3VasD5poKYBxuhBFSMXtX-UVKhFKsVvHaFQ.jpg?r=6cd",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABc_TCdXtBETfSwN15ohra_vQhb5AwlYIAp_WsQudbHiF2gbSs9NVKv5mgKszdsrkrJRodCw1KKjBCwffFgBV0nO7esQos8lwjhvI.jpg?r=a2e",
-  "year": 2019,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "80179784",
+ "url": "https://www.netflix.com/sa/title/80179784",
+ "type": "series",
+ "title": {
+  "ar": "ثلاثةٌ بيننا: أساطير أركاديا",
+  "en": "3Below: Tales of Arcadia"
+ },
+ "description": {
+  "ar": "بعد تحطّم سفينتهما على كوكب الأرض، يُكافح مراهقان ملكيّان فضائيّان هاربان للاندماج في عالم البشر أثناء تجنّبهما لصيّادي جوائز المجرّات.",
+  "en": "After crash-landing on Earth, two royal teen aliens on the run struggle to blend in with humans as they evade intergalactic bounty hunters."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdEPnwUk6gwev2_4OTyO6YWqk3z3SckoBL8VMi8bohFzLf40c0htkm8k4dac_2Sx_TE3NKQvRcw9Y03ZnfrINrc-dhaUvIgSq0V3VasD5poKYBxuhBFSMXtX-UVKhFKsVvHaFQ.jpg?r=6cd",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUloaS_CevWF4Iveq5FD2JsWdzhVWOOOMiRNNDgy-hoPsoYnuu2xoYWgnq9oRPw8tdvAUzcWOmVutr3-g702LKA0K6pTkVLFVfMa.jpg?r=91f",
+ "year": 2018,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": 2,
+ "episodes_count": 26,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "80180009",
+   "title": "جزء 1",
+   "episodes": [
     {
-      "name": "تاتيانا ماسلاني"
+     "number": 1,
+     "id": "80179785",
+     "title": "الأرض المجهولة، جزء 1",
+     "description": "عندما يُطيح انقلاب عسكري بالعائلة الملكيّة على كوكبهما، يهرب المراهقان الملكيّان الفضائيّان \"أجا\" و\"كريل\" إلى الأرض مع حارسهما الشخصي الشرس.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdqUe6dGg9MgJ5HDxJZ5xPnnqBftm-vev81ZC7VC822Z2MFWZn4nFlhwh8YG8S6d3XMFR9tc1y78RDEqmuB1Il8zy-E8f1omP2seArIQkU6xPdzLf9zOPf1k.jpg?r=67f",
+     "url": "https://www.netflix.com/watch/80179785",
+     "duration_sec": 1398,
+     "air_date": "2018-12-21"
     },
     {
-      "name": "دييغو لونا"
+     "number": 2,
+     "id": "80179786",
+     "title": "الأرض المجهولة، جزء 2",
+     "description": "بعد تحطّم سفينتهما في مدينة \"أركاديا\"، يبحث الملكيّان، المتنكّران في هيئة بشريّة حاليًا، عن تكنولوجيا مُلائمة لإمداد سفينتهما بالطاقة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABauaezic3BDU2KNRWSpSa4Y6IFaC3Y5P36xtH0QHfR8oKPw4gEnHImrN4X8e5t6RmCflvtsPf1T_ADNElKnLoGoYA1HQeGNmgUozdxyGaK3s4P5XeG8kXOIU.jpg?r=79b",
+     "url": "https://www.netflix.com/watch/80179786",
+     "duration_sec": 1444,
+     "air_date": "2018-12-21"
     },
     {
-      "name": "نيك أوفرمان"
+     "number": 3,
+     "id": "80179787",
+     "title": "قوة العقل",
+     "description": "يصمّم \"كريل\" جهاز قراءة أفكار على أمل الاندماج في عالم البشر. وفي مكان آخر، يرسل الجنرال \"موراندو\" صائدي جوائز لتعقّب الملكيّين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVwH3_hgp_u5LHOeuM6ZNJiesCGMrW9yILRre_VA-uoN_CIC4kUWCSddHuwCfUMjsSMkGORqbDj9jtHyDSTAUeetO2_vPKCNHNncldp1HHX11F_0tHkUvmeD.jpg?r=f49",
+     "url": "https://www.netflix.com/watch/80179787",
+     "duration_sec": 1430,
+     "air_date": "2018-12-21"
     },
     {
-      "name": "ألون أبوتبول"
+     "number": 4,
+     "id": "80179788",
+     "title": "الخنفساء",
+     "description": "يعرض المعجب الملكيّ الكبير \"ستيوارت\" مساعدته في القضاء على اجتياح الخنافس الفضائيّة قبل أن تكشف هويّة الشقيقين الحقيقيّة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABe794rkGXnZI_j4SL41yvBWeLDaSQWefkqORZjXWBiE-tGv2fqG8tQYil3fM1ryY_SCna6OBm5q8YGPmf22cuNXLcXF0y8jbNKXBP-dUUYE-F-KJhguM0z21.jpg?r=348",
+     "url": "https://www.netflix.com/watch/80179788",
+     "duration_sec": 1427,
+     "air_date": "2018-12-21"
     },
     {
-      "name": "أوزو أدوبا"
+     "number": 5,
+     "id": "80179789",
+     "title": "الخلاف العنيف",
+     "description": "يحضر الملكيّان صفّ تعليم القيادة، آملين أن يجدا أجزاءً لأجل سفينتهما. ولكن بدلًا من ذلك، ينتهي بهما المطاف في مطاردة سريعة مع جماعة \"زيرون\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc79FD9QA_ByBQxQe9TUfBVKLKRh3cen3jOnLRD13EhpPOZFchw6xd89HkG3uFMZ3TeeKzFWQCbjMzLTJtg7siU3TIgbRAWaOj7n7882ipbkyu7pXuStdGMq.jpg?r=a67",
+     "url": "https://www.netflix.com/watch/80179789",
+     "duration_sec": 1421,
+     "air_date": "2018-12-21"
     },
     {
-      "name": "هايلي أتويل"
+     "number": 6,
+     "id": "80179794",
+     "title": "سبق الرؤية",
+     "description": "يعيث غول ضخم فسادًا في معرض علوم المدرسة، مهدّدًا بفضح سرّ عالم الغيلان... وهويّة الملكيّين الحقيقيّة أيضًا .",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa8_TAG8TTF5fZ6arMnQs6951YXD9eVP_RfnRb6wlAHTtcEmrdnwiS6X8czEYaUMFKT4xe3onvQgigPkqiw-p48NaukjGJUesqYK2io_XZEPmcD40MQqOmgW.jpg?r=2a4",
+     "url": "https://www.netflix.com/watch/80179794",
+     "duration_sec": 1428,
+     "air_date": "2018-12-21"
     },
     {
-      "name": "نيك فروست"
+     "number": 7,
+     "id": "80179790",
+     "title": "الهروب",
+     "description": "يستدعي مجلس المدرسة \"أجا\" و\"كريل\" لاستخراج بطاقة تعريف مناسبة، وتكتشف \"زدرا\" هويّة الخائن الذي ساعد على الانقلاب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUUWhIR6ilzzAKPLB7_5IYlW8fk9rVxdgNOcAwSF0cSl0cxUdcOWRs1LMZtn5pbAnqCH_627NvBmDj9oZ7xOFVYx3I7ivR1upBygqxjbHhzeiJM0VO25mc2Y.jpg?r=533",
+     "url": "https://www.netflix.com/watch/80179790",
+     "duration_sec": 1419,
+     "air_date": "2018-12-21"
     },
     {
-      "name": "آندي غارسيا"
+     "number": 8,
+     "id": "80179791",
+     "title": "مفسدو الحفلة",
+     "description": "تثير الرسالة الواردة من \"أكيريديون 5\" قلق \"فيكس\"، بينما يفسد وصول صيّادي الجوائز نزهة الملكيّين في الغابة مع أصدقائهم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWDYrJhfdYvWqho8T-aB1-kd7ScUlR856l_Ogo5lYppR5qkFieVEVkSKeUKGPglCLvCWFqSKChhEMdtCkZBX09cM1fwOT45RgL9D5OyPgWeRXILi9X627FwS.jpg?r=9f7",
+     "url": "https://www.netflix.com/watch/80179791",
+     "duration_sec": 1431,
+     "air_date": "2018-12-21"
     },
     {
-      "name": "جينيفر هيل"
+     "number": 9,
+     "id": "80179792",
+     "title": "مهمة شبه مستحيلة",
+     "description": "يبحث الملكيّان عن السيراتور الخاص بـ\"أجا\" المفقود في الغابة، حيث يظنّان خطأً أن تميمة ضوء النهار لصائد الغيلان \"جيم لايك\" هي سلاحها المفقود.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf5i4fR37aI8yJODD7jFFt9X-51NfzcvuMXrJZj7RES6wszHJbwqhe0QJHYIteKaVnXwgq0ftIinsdfT0ZpPFGq6CpFgRhKLTTDS1cFmdW5kCuFI9HGsmDZQ.jpg?r=d40",
+     "url": "https://www.netflix.com/watch/80179792",
+     "duration_sec": 1425,
+     "air_date": "2018-12-21"
     },
     {
-      "name": "شيريل هاينز"
+     "number": 10,
+     "id": "80179793",
+     "title": "أسرار عسكرية",
+     "description": "في عملية سطو خطيرة، يتسلّل الملكيّان و\"ستيوارت\" إلى قاعدة عسكريّة مشدّدة الحراسة، أملًا في سرقة الجزء الأخير لإمداد السفينة الأمّ بالطاقة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfXNxgvx_g8hqYwdaEzGkoV0tPSLlh9_SOIXiPZVuT0s1AVZg5xB5SFurQwtQzAM8jB9urQifcfJLyKffQ-913uhfbP7pncRMoeyNI311xHNSCZi7lkWCSto.jpg?r=365",
+     "url": "https://www.netflix.com/watch/80179793",
+     "duration_sec": 1432,
+     "air_date": "2018-12-21"
+    },
+    {
+     "number": 11,
+     "id": "80179795",
+     "title": "والحق يقال",
+     "description": "تقرّر \"أجا\" أن تخبر \"ستيف\" أنّها في الحقيقة فضائيّة، ولكنّ اعترافها لا يكتمل بسبب زيارة من جماعة \"زيرون\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaVkfbIhRZq1AMbJCeyTUQ6YBvfd1R6mzitU1FA8XLfvBYvnczV60gsPosxBh0CrWEsRCDvE1N0oOByUNIOYXzFZf3UP8-_V9yOyEBejMhtirOKQoaTVW8_-.jpg?r=a93",
+     "url": "https://www.netflix.com/watch/80179795",
+     "duration_sec": 1420,
+     "air_date": "2018-12-21"
+    },
+    {
+     "number": 12,
+     "id": "80179796",
+     "title": "الليلة الأخيرة على الأرض",
+     "description": "يحتفل الملكيّان بآخر يوم مدرسيّ لهما، وكذلك على الأرض، مع الأصدقاء... ولكنّ وصول \"زادرا\"، مصحوبًا باكتشاف الخيانة، يزعزع نواتهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVUDst_uUKli37bf7AKi-GInKiYYBGVnNvcOLLMIfYI5MkK-hZ--dJ3sKVp-0CncsAR5gZ52GRAJqgCu6RCb_-Ob-kM8Aer4NYkHYjzl_DuIw0DtIFLDJikd.jpg?r=2c9",
+     "url": "https://www.netflix.com/watch/80179796",
+     "duration_sec": 1424,
+     "air_date": "2018-12-21"
+    },
+    {
+     "number": 13,
+     "id": "80179797",
+     "title": "نذير شؤم",
+     "description": "تطلق \"ألفا\" وابلًا من الهجمات على الشقيقين، فيتمكّن \"الأومين\" من اختطاف السفينة وأخذ نواتَي الملكيّين. فهل ستكون هذه نهاية عائلة \"تارون\"؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABW3XWIQYEhigD3bfDGG_Rmvx029R8-fI5Bx9rRMH1Qyqxywoy-xjtfJ37BhGyrSMrP8bOhfX-FSNW5EFjFqoSI3_oiHszakW3bXeIEdzK_bgU3Hua530GVyc.jpg?r=ba3",
+     "url": "https://www.netflix.com/watch/80179797",
+     "duration_sec": 1431,
+     "air_date": "2018-12-21"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:49:46+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "80238363",
+   "title": "جزء 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81020363",
+     "title": "يوم الانتقال",
+     "description": "بعد تعرضهما لهجوم من \"الأومين\" وتركهما مهددين، يتطلع الوريثان الملكيان لإخفاء سفينتهما المتضررة وسرعان ما يواجهان صائد الجوائز \"ماجما ترون\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbbfWa0fFnhdGM0bV-JAXVCYRRs-jv_qgUyZ9IW9o0fCwZeaYuGiejFuxcfpQkq_CsWbDztGKj4yXeV16CJJphu65NOMZdCORU9DktNwZpkHQKhd_oH2c9ty.jpg?r=fd0",
+     "url": "https://www.netflix.com/watch/81020363",
+     "duration_sec": 1428,
+     "air_date": "2019-07-12"
+    },
+    {
+     "number": 2,
+     "id": "81020364",
+     "title": "مهمة إنقاذ بالقمر",
+     "description": "تقوم \"أجا\" و\"كريل\" بتجنيد \"ستيوارت\" لمساعدتهما في العثور على حليفهما السابق، والمُحتجز في موقع صائدي الجوائز على سطح القمر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWxU7VIvVK6w4QNQc7pCOp392HaxUJ045mX-5AHrfHyfOe5nIwXLMykPnyqG2r3rgF207F_YHQ8FH8NAsUf_us57RD_lInrQFJYCeG0GSqa177AlqjPDLQLs.jpg?r=0b9",
+     "url": "https://www.netflix.com/watch/81020364",
+     "duration_sec": 1429,
+     "air_date": "2019-07-12"
+    },
+    {
+     "number": 3,
+     "id": "81020365",
+     "title": "صيف حرب الكلاب",
+     "description": "مع تَعرُّض الأرض لغزو الجنرال \"موراندو\" الوشيك، يحاول \"كريل\" وقف تقدّم الأسطول بمساعدة غير مقصودة من أطفال \"أركاديا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXe9n7zDia1xRren-LKHL4W5z2GpWUlmV9ye8XU75NwXgrj4y7cE65heTDxl-yeih2RyiGpQcS01U0pGGfhe83ehX5FQklki0RKKE7EN_1CVULXBn9AxA37p.jpg?r=a68",
+     "url": "https://www.netflix.com/watch/81020365",
+     "duration_sec": 1434,
+     "air_date": "2019-07-12"
+    },
+    {
+     "number": 4,
+     "id": "81020366",
+     "title": "ملفات الأم",
+     "description": "تُفكّرُ \"الأمُّ\" المُتحكّمةُ في سفينة الملكيَّيْن في إرساء السلام بين عائلتها المتنازعة، بينما يكتشف \"موراندو\" سرًا مخفيًا على الأرض.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWaKyrKcakaFrakbVuhoHvGHaLZeywWhQyOXBct8l4xw7EUWUv7UOBG6XbWkbsbwpavHNRiyiRrPKrdIwdvNkha2bmbW1Izdg0RYfC-u67JgZmzyyG4NSPC6.jpg?r=673",
+     "url": "https://www.netflix.com/watch/81020366",
+     "duration_sec": 1427,
+     "air_date": "2019-07-12"
+    },
+    {
+     "number": 5,
+     "id": "81020367",
+     "title": "المكاسب غير الشرعية",
+     "description": "تفرض الكولونيل \"كوبريتز\" حجرًا صِحيًّا مُزيفًا على مدرسة \"أركاديا\" الثانوية كحيلة للإمساك بالملكيَّيْن وتكنولوجيا الأسلحة المتقدمة لديهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABT13Tnj_OlXqqwbTB0sZk__DAZZzVxf1Tf6FdXefUFZ8yPJPuT215lUIguamsDxEKDvKJOnAl30BP_Qrw10EC3miyznkgg4KqOWP1nuZGG18y93BJeJthBtQ.jpg?r=794",
+     "url": "https://www.netflix.com/watch/81020367",
+     "duration_sec": 1401,
+     "air_date": "2019-07-12"
+    },
+    {
+     "number": 6,
+     "id": "81020368",
+     "title": "لغز جوين من جوربون",
+     "description": "يتلقّى \"ستيوارت\" زيارة غير متوقعة من رفيقته السابقة، ويساعد \"كريل\" \"توبي\" و\"إيلاي\" على إنتاج فيلم قصير بعنوان \"كليب أو حي\"، لمسابقة محلية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABazu3WXysHExx-um2XZNMGn84IydHbzHPtaVnBBiP9fU2YMRP6kH2WBZM2BqlnYDRvxLEnJFdDKzrf71acdC9uyUl25_zpocM_sFdAKYpxN9_GFbPGL2p5XH.jpg?r=3be",
+     "url": "https://www.netflix.com/watch/81020368",
+     "duration_sec": 1429,
+     "air_date": "2019-07-12"
+    },
+    {
+     "number": 7,
+     "id": "81020369",
+     "title": "غضب الكويكب",
+     "description": "بعد عجزها عن إيقاف كُويكب يتجه صوب الأرضِ، تناشد \"كوبريتز\" الملكيَّيْن للمساعدة في تدميره بتقديم تكنولوجيا فضائية من القاعدة الرئيسية 49 بي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc0oh_psKBC16pdBuDnTIBb51KQsr92UhAIW4VbfQXlgAoCEIlk7W7arwEp4eg6NW-4f52eq4Lrf_HVzf1okV8bpd7hyc0WRnzdGUlf0ITub7n1hwcvUOytp.jpg?r=029",
+     "url": "https://www.netflix.com/watch/81020369",
+     "duration_sec": 1413,
+     "air_date": "2019-07-12"
+    },
+    {
+     "number": 8,
+     "id": "81020370",
+     "title": "يوم نزهة لوج",
+     "description": "يُصمّم \"كريل\" جهازًا أوليًّا من شأنه إنشاء ثقب زمني يعود بهم إلى \"أكيريديون 5\"، لكن \"لوج\" سرعان ما يلتهمه قبل إجراء مزيد من الاختبارات عليه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV_M0BzIKhISAJwg6DmPOyajr4vHCNmzFYDTKORZZt5smM4A9LTlg6_dMnCV22SDIBbJXJqYqcGAISto-PZqoJzMTBHCbupWquFzbSPiAwECmw7Z5KWOmVq_.jpg?r=ee8",
+     "url": "https://www.netflix.com/watch/81020370",
+     "duration_sec": 1426,
+     "air_date": "2019-07-12"
+    },
+    {
+     "number": 9,
+     "id": "81020371",
+     "title": "سقوط بيت تارون",
+     "description": "يواجه آخر المدافعين عن عائلة \"تارون\" الجنرال \"موراندو\" وجيشه المكوَّن من روبوتات \"الأومين\" في معركة شاملة من أجل البقاء.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRR67VdpFooZ2vG-8chyEbjCXXf2NvWNYzwFYAWuvJS0HlObL7IR22Z3zDIbv5Q5FFsmKMgiE_DbnYsbhwVFx2bKhPMB_xSZBVn_iamX9V29gxkcfT8QP2CO.jpg?r=322",
+     "url": "https://www.netflix.com/watch/81020371",
+     "duration_sec": 1449,
+     "air_date": "2019-07-12"
+    },
+    {
+     "number": 10,
+     "id": "81020372",
+     "title": "السبات العميق",
+     "description": "مع بحث الجنرال \"موراندو\" عن نواة \"جايلين\"، يتوجّب على \"أجا\" و\"كريل\" السفر إلى العقل الباطن لآبائهما لمعرفة مكانه قبل أن يصل إليها \"موراندو\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU4dO5mGAj_5WQrSQQtl7TS8pQ4lnsfr5HCkx6sYe-IYXkwDqkP2HcRLGx0t0l4leQNzaMevHU5HLO8IO0hIczcmNoU3jiVQhgHy9TgQKLrUfpqtUeUjdoJF.jpg?r=71c",
+     "url": "https://www.netflix.com/watch/81020372",
+     "duration_sec": 1412,
+     "air_date": "2019-07-12"
+    },
+    {
+     "number": 11,
+     "id": "81020373",
+     "title": "السباق لأرض الغيلان",
+     "description": "بعد معرفتهم بمكان نواة \"جايلين\"، يستدعي \"توبي\" صائد الغيلان \"جيم لايك\"، ويقدّمُ \"بلينكي\" النصيحة للملكيَّيْن باستشارة \"كاشف السرّ\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcKPzRsNrv0N0m25_ARoBiCzYTgQnQxSVftI768gvC_Zfh8NfyU4OgfiYbK3sAZbeyrHMFIcLRhN1FyimN1x3JxT6sOOnNvlE8fiui0WgBtdZxvx26vjGA3Q.jpg?r=164",
+     "url": "https://www.netflix.com/watch/81020373",
+     "duration_sec": 1404,
+     "air_date": "2019-07-12"
+    },
+    {
+     "number": 12,
+     "id": "81020374",
+     "title": "النهاية المجيدة - الجزء الأول",
+     "description": "يخطط جيش من \"الأومين\" بقيادة \"كوبريتز\" المرتدية للدرع لاستدراج الملكيّين خلال تجمع مدينة \"أركاديا\" لمشاهدة العرض الأول من فيلم \"كليب أو حي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbxHdEEGTdwaaeMNntDaXWDm-C4wKMV7xwH-iIc7HUEpir7ps70xsCaI1NB-bfCW-nldgRhjdXXz9y8k-wfGsgkeTYt2W-o1fL0cNWMLtYKkYHOU_Yft1kkM.jpg?r=437",
+     "url": "https://www.netflix.com/watch/81020374",
+     "duration_sec": 1393,
+     "air_date": "2019-07-12"
+    },
+    {
+     "number": 13,
+     "id": "81020375",
+     "title": "النهاية المجيدة - الجزء الثاني",
+     "description": "مع وجود خطرٍ مُحدِق يُهدّد مصير عالمهما، يتعين على الوريثين الملكيَّيْن مع حلفائهما حشد قواتهم لهزيمة الجنرال \"موراندو\" في المعركة النهائية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRJW-dfYurb6ujzJuFgJkdcEf6-vK8-1QwMwV9Wf_vTl6qIRdUl72X5CG1S8Nz9ucbSHoq0jazxySmhr3QQiXpV72hbaXNSfbwdjp2D-f1Ube2X7XOjJDTgr.jpg?r=51d",
+     "url": "https://www.netflix.com/watch/81020375",
+     "duration_sec": 1441,
+     "air_date": "2019-07-12"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "تاتيانا ماسلاني"
+  },
+  {
+   "name": "دييغو لونا"
+  },
+  {
+   "name": "نيك أوفرمان"
+  },
+  {
+   "name": "ألون أبوتبول"
+  },
+  {
+   "name": "أوزو أدوبا"
+  },
+  {
+   "name": "هايلي أتويل"
+  },
+  {
+   "name": "نيك فروست"
+  },
+  {
+   "name": "آندي غارسيا"
+  },
+  {
+   "name": "جينيفر هيل"
+  },
+  {
+   "name": "شيريل هاينز"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:33:40+00:00"
 }

@@ -1,58 +1,313 @@
 {
-  "platform": "NF",
-  "id": "80059465",
-  "url": "https://www.netflix.com/sa/title/80059465",
-  "type": "series",
-  "title": {
-    "ar": "هذا ما جناه قلبي",
-    "en": "Locked Up"
-  },
-  "description": {
-    "ar": "يتلاعب بها حبيبها في قضية اختلاس أموال لصالحه فينتهي بها الحال في السجن، وليس أمامها سوى أن تكتسب بسرعة القدرة على النجاة في عالم جديد قاسٍ.",
-    "en": "Manipulated into embezzling funds for her boyfriend and sentenced to prison, a naïve young woman must quickly learn to survive in a harsh new world."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABR-XYGuqa86sJeqN5FWvkxHg0OKTw2QB-wm3rxxfc9YUgquozFprdlvwL_-Q95_xVR4s0xnmt2480vZFnzE-mEULYTGZox7mreQqg0S8WxHfVp1j7ItOTDegmAnoBC0BDQ3c5g.jpg?r=434",
-  "backdrop": null,
-  "year": 2020,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "80059465",
+ "url": "https://www.netflix.com/sa/title/80059465",
+ "type": "series",
+ "title": {
+  "ar": "هذا ما جناه قلبي",
+  "en": "Locked Up"
+ },
+ "description": {
+  "ar": "يتلاعب بها حبيبها في قضية اختلاس أموال لصالحه فينتهي بها الحال في السجن، وليس أمامها سوى أن تكتسب بسرعة القدرة على النجاة في عالم جديد قاسٍ.",
+  "en": "Manipulated into embezzling funds for her boyfriend and sentenced to prison, a naïve young woman must quickly learn to survive in a harsh new world."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABR-XYGuqa86sJeqN5FWvkxHg0OKTw2QB-wm3rxxfc9YUgquozFprdlvwL_-Q95_xVR4s0xnmt2480vZFnzE-mEULYTGZox7mreQqg0S8WxHfVp1j7ItOTDegmAnoBC0BDQ3c5g.jpg?r=434",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQcZCpVhTJCtYZaQZxV_Ha6jUkMzQ7VsV4FFEvevKQnXAiPGY61udy1ZrsT9k03JdP2zSi_rr7zCmXBeTkVW4pPR6bJls5-LT3GB.jpg?r=d5c",
+ "year": 2019,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": 2,
+ "episodes_count": 24,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "80060092",
+   "title": "موسم 1",
+   "episodes": [
     {
-      "name": "نجوى نمري"
+     "number": 1,
+     "id": "80060093",
+     "title": "ذات الوجهين",
+     "description": "تنهار حياة \"ماكارينا\" عندما يُحكم عليها بالسجن سبع سنوات بتهمة ارتكاب جرائم مالية، وهي حقيقة تكافح لإخفائها عن والديها... فهل تنجح في ذلك؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdMKr-gYmQl3tdO-V9vtuo_KOO7O_kZNLI2dhrhvV-YLXxG3TWIQkr8fAGcLoM02gsTvhpSk3Q3FAJi91bw545_SEsi4VJpMlV4lFcE0R-Y7wx4RVCnttHR_.jpg?r=1b1",
+     "url": "https://www.netflix.com/watch/80060093",
+     "duration_sec": 4454,
+     "air_date": "2019-05-31"
     },
     {
-      "name": "ماغي سيفانتوس"
+     "number": 2,
+     "id": "80060094",
+     "title": "حياكة رداء تينكربل",
+     "description": "تعاني \"سولي\" من أزمة صحّيّة، وتسارع \"ماكارينا\" بالبحث عن طريقة لتحذير والديها من الخطر الوشيك المتربّص بهما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeJU8ZoQwnGADFbPQEMWM4o9bpYMvTQa_6p9K8tjyEh2mQofsOd11IsdP1zn741RMlzrgibt1g14iCoimAraviDxnYbNy9kvZKM1hWYgckha0fUHJbQjM_S_.jpg?r=f35",
+     "url": "https://www.netflix.com/watch/80060094",
+     "duration_sec": 4276,
+     "air_date": "2019-05-31"
     },
     {
-      "name": "إيتزيار كاسترو"
+     "number": 3,
+     "id": "80060095",
+     "title": "كلّ شيء يحدث لسبب",
+     "description": "تسابق \"ماكارينا\" موعدًا نهائيًّا لسداد دينها المتزايد لدى \"آنابيل\"، فيما تضيع شريحة الهاتف وتنتقل من يدٍ إلى يدٍ عدّة مرات.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf1udVmHfhWp1OIKr6Rw8z9a7PLCvxhYnXVQq5s9HVsiEJkxL9DTATWBHXvmhlyO9nWNuiU9GjL_FtMtG5Q84cTqXxJfDrhMQzoDKKuPQxmir121nzaSpI2l.jpg?r=6c1",
+     "url": "https://www.netflix.com/watch/80060095",
+     "duration_sec": 4518,
+     "air_date": "2019-05-31"
     },
     {
-      "name": "دافيد أوستروسكي"
+     "number": 4,
+     "id": "80060096",
+     "title": "يوم في ربوع الريف",
+     "description": "حين تتحرّش \"زوليما\" و\"آنابيل\" بـ\"فالبوينا\"، يوقِع بينهما. وتتلقّى \"ريزوس\" عرضًا لا تستطيع رفضه، حتّى وإن استلزم الأمر خيانة \"ماكارينا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABevUefzmSlqc1mtxJpitmQXoBHr9CHRARNAYnP2Z72lLVIiQ2_ODZ8TGoPm6UVYuvshxan1zkGQKIJKyyojFze6jRjkiJI1AYBoCk08Xd_3USWjiOMNFhwLA.jpg?r=e63",
+     "url": "https://www.netflix.com/watch/80060096",
+     "duration_sec": 4274,
+     "air_date": "2019-05-31"
     },
     {
-      "name": "لوكاس فيرارو"
+     "number": 5,
+     "id": "80060097",
+     "title": "واقع مرير",
+     "description": "فيما تظهر الوقائع التي جرت في الغابة في صورة ذكريات، تعلم \"ريزوس\" أنّ عليها الحصول على عمل خارج السجن، وتكشف \"زوليما\" سرًّا لأسرة \"سراي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb4qGEsXYpBMPamMxFvVUZGQLuWt5dyFmHUMoWKLPFO9kn_815eLqTLiKO8ShXwnj_wrW_Hna91JpHdxk_f--dWYo-2nnccrA7yN6UplGFJb_YMiJ1DrY089.jpg?r=856",
+     "url": "https://www.netflix.com/watch/80060097",
+     "duration_sec": 4731,
+     "air_date": "2019-05-31"
     },
     {
-      "name": "آنا ماريا بيكيو"
+     "number": 6,
+     "id": "80060098",
+     "title": "سيأتي أحدهم لأجلك",
+     "description": "تُجبر \"آنابيل\" \"ماكارينا\" على أن تنقل إليها المزيد من المخدّرات عبر زيارة زوجية من شخص غريب فيما يتعقّب \"ليوبولدو\" و\"رومان\" شاحنة \"المصريّ\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWowaCGXDQJbyrW_J3cwxcP_lXPmRoPGgmgTdc6YIEKTmORwMVC5C0-SAttszQWy-pldRWuaCPSUb-aoM_qF9S68oPIDmj2g9yyZB4m_o7aGvq8NO19manvg.jpg?r=c32",
+     "url": "https://www.netflix.com/watch/80060098",
+     "duration_sec": 4157,
+     "air_date": "2019-05-31"
     },
     {
-      "name": "إيزابيل نافيرا"
+     "number": 7,
+     "id": "80060099",
+     "title": "الساعة 5 تمامًا",
+     "description": "تدرك \"ماكا\" أنّها تمتلك ما يمثّل دليلًا على علاقتها بـ\"سيمون\": جنينها. لكنّ إجراء اختبار الحمض النوويّ للجنين لن يكون بالأمر اليسير.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTTo28nZpR8on3oUpdVuV59gz9D2UInSDPPHs86_seZAjwfmAtfih_5yNzUbUaH3G7lv2RAWcr9jD1iSVoKNEJ5Q3_HuEqD9NzGp_VyuEqXBlaNcc4NL2wTp.jpg?r=53f",
+     "url": "https://www.netflix.com/watch/80060099",
+     "duration_sec": 4582,
+     "air_date": "2019-05-31"
     },
     {
-      "name": "ليسي ليندر"
+     "number": 8,
+     "id": "80060100",
+     "title": "المرأة الجميلة",
+     "description": "تطغى على \"ماكارينا\" مشاعر الإعجاب التي تُكنّها لـ\"ريزوس\" وتربكها. ويمرّ \"ليوبولدو\" بانتكاسة صحية خطيرة، وتحاول \"زوليما\" الهرب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUDpUsF-AnoqbAGQBcBem_-vM5pSY-Pm2CPZhqemuzSyLFgUoHIy4uQ9THvjXY_OKTWWCG6qCE-DXgmQddng0cKwCnF619QFez_SrDLNBGfrsC5efDQz2lxX.jpg?r=23e",
+     "url": "https://www.netflix.com/watch/80060100",
+     "duration_sec": 4763,
+     "air_date": "2019-05-31"
     },
     {
-      "name": "كلاوديا ريرا"
+     "number": 9,
+     "id": "80060101",
+     "title": "مقايضة",
+     "description": "تتخذ \"زوليما\" و\"سراي\" من \"ماكارينا\" رهينة لإطلاق سراح \"المصريّ\" قسرًا، لكنّ \"ليوبولدو\" يرغب في أن يكشف \"هانبال\" عن مكان المال أولاً.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXlFVsSsTPa12Ry3GC-sDZgzWGsBy0ffMuum_qZM7WBd2-6Y665aHGFatvp7JVpdC1BkS8I8F-2cCWlZFER9Fxr1bljMDOJxIWqlQZfDQsCDvIjnGM0ryqYX.jpg?r=faf",
+     "url": "https://www.netflix.com/watch/80060101",
+     "duration_sec": 4139,
+     "air_date": "2019-05-31"
     },
     {
-      "name": "ألما إتسيل"
+     "number": 10,
+     "id": "80060102",
+     "title": "قطّة رمادية",
+     "description": "تقبل \"ماكارينا\" أن تكون صديقة \"ريزوس\"، ويحاول \"ساندوفال\" إقناع \"ميراندا\" بإرسال \"ماكارينا\" التي تراودها رؤًى عن قطة إلى سجن للمرضى النفسيين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSQMC1kAQOQgFGRdMKnGCd1H2kmp8KDHMRELxL3eU5758K0i40PKrFctTCmiUqRCRzgRifXyyM1aruq3n55gN4BqK77OPwDplsckuGtfHGKl5BPkg4M5QR9D.jpg?r=b58",
+     "url": "https://www.netflix.com/watch/80060102",
+     "duration_sec": 4811,
+     "air_date": "2019-05-31"
+    },
+    {
+     "number": 11,
+     "id": "80060103",
+     "title": "مبدأ السلحفاة",
+     "description": "يتوفّر قلب متبرّع لـ\"سولي\"، وتعرض \"زوليما\" على \"ليوبولدو\" تسليمه \"المصريّ\" مقابل ثمانية ملايين يورو، وتتوصّل \"ماكارينا\" لاكتشاف سابق لأوانه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbU2knvCsjdklK728LrTyCfrU8-JfOxV1pzw587RXxMDhEnJY1PhqkNKRdHeSaNeqe_gNRBiy59MS8VH0I-rE7Z2j-kMdEEPK1p7_wPZPFAU0sf6RcntiXkR.jpg?r=1d8",
+     "url": "https://www.netflix.com/watch/80060103",
+     "duration_sec": 4457,
+     "air_date": "2019-05-31"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:56:25+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "80127480",
+   "title": "موسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80127481",
+     "title": "منح الوحش أسلحة كثيرة",
+     "description": "تخيف حادثة \"ماكارينا\" وتدفعها للهرب إلى خارج البلاد مع بقية الهاربات، ويتخذ \"فابيو\" قرارًا حول زواجه، وتختار \"ميراندا\" شخصًا لمنصب مدير أمن.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa4JFxD7xviIq6dDX2m_R7zC65A2Tuq6J8OuWpw7mqkCUIC-2oM4T65-H-aFn6-39huIt7l_PQW5dI6mbNJFG5hvK4jA4ONOiLv1AvY3T-p5Pw5jMlFJkbKj.jpg?r=6d1",
+     "url": "https://www.netflix.com/watch/80127481",
+     "duration_sec": 4660,
+     "air_date": "2019-06-28"
+    },
+    {
+     "number": 2,
+     "id": "80127482",
+     "title": "ما أحلى العودة إلى الديار",
+     "description": "تتلقى زوجة \"ساندوفال\" صدمة، ويجبر \"كريم\" محامي \"زوليما\" على إعطائه دليلًا عن \"المصريّ\"، ويتحول بحث \"كاستيو\" عن منزل آل \"فيريرو\" لمهمة مفجعة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWyO3a1ncBhKEfCFXd7oNSxf0t9Ma6HugVOGOa2IkY_0PqbHTaETY1rp33bhwZAoXKqnRiCi4XiJzAt7D9fM2Q3NyOrAZDDiNbBmKr4aZoxbmbapMY0IYnlC.jpg?r=923",
+     "url": "https://www.netflix.com/watch/80127482",
+     "duration_sec": 4243,
+     "air_date": "2019-06-28"
+    },
+    {
+     "number": 3,
+     "id": "80127483",
+     "title": "الدجاجة الصغيرة",
+     "description": "ينقلب \"كاستيو\" ضدّ \"ليوبولدو\" وينكث بوعوده بمساعدة \"ماكارينا\"، وتتولّى الشرطة قضيّة جديدة تنطوي على مراهقة مفقودة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUH0lTJB1wn71b5yj7Xow-6mO0UfVVVGZuB2S9qZQb4aADX5vOAvPcF6L5--QFBCwB09zojfIBVC67UaUnsxDH_fhT-l1tUe_OlsxBgqFFeqQn5XIBl6UR1K.jpg?r=8a8",
+     "url": "https://www.netflix.com/watch/80127483",
+     "duration_sec": 4466,
+     "air_date": "2019-06-28"
+    },
+    {
+     "number": 4,
+     "id": "80127484",
+     "title": "جثّة في صندوق السيّارة",
+     "description": "ترسل \"ماكارينا\" بريدًا إلكترونيًا إلى \"كريم\"، وتعثر \"سولي\" على عائلة المتبرع بالقلب، وتكتشف \"سراي\" و\"ماكارينا\" ما فعله \"فالبوينا\" بـ\"ريزوس\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbgUW3Y-RKNBlKUQ1GqZ0bRu7vnUvypWvagjMBtz7XqBFQ3dAK4zvKMas9jjbtfTRlqtAywPuaFImp1r_0tJRp8wCkfqhaht0GIFnMYCjxpG7RpNHwemWdWw.jpg?r=8a9",
+     "url": "https://www.netflix.com/watch/80127484",
+     "duration_sec": 4311,
+     "air_date": "2019-06-28"
+    },
+    {
+     "number": 5,
+     "id": "80127485",
+     "title": "على خطّ النار",
+     "description": "تحت ذريعة زيارة زوجيّة، تُطلع \"زوليما\" \"رومان\" على خطّة سرّيّة سيستفيد كلاهما منها. وفي الحبس الانفرادي، تقع \"سراي\" فريسةً لـ\"ساندوفال\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUyIQ-ea-J_tUYKgz9FBnyFRJkk6FWr6qh95SLg65YI4bswbD0VIn-4VIPOpX1pHS8qu0HFQ-8J3gEMb3IMY6RDnGqu_NhUSNX_DcgiWzUKEpYzTiiadM8IH.jpg?r=26d",
+     "url": "https://www.netflix.com/watch/80127485",
+     "duration_sec": 4325,
+     "air_date": "2019-06-28"
+    },
+    {
+     "number": 6,
+     "id": "80127486",
+     "title": "القرود",
+     "description": "يدخل كلّ من شرطي سرّيّ له تاريخ مع \"فابيو\" ومشتبه به في قضيّة المراهقة المفقودة إلى السجن، وتجلب \"إنكارنا\" رماد \"المصريّ\" إلى والدته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRYM7xvlsSijGde0rhdgbcgw2hFu6AqJ-FEu6x-kCfbCGS3v9bA3dUylD_7gRShAe1H2ylfKlp-I-Ju57clXUn6FhBTF8Cl_WPMRwpYrorORI4F1CTEHTHNP.jpg?r=bb1",
+     "url": "https://www.netflix.com/watch/80127486",
+     "duration_sec": 4170,
+     "air_date": "2019-06-28"
+    },
+    {
+     "number": 7,
+     "id": "80127487",
+     "title": "يومٌ من الحرية",
+     "description": "يدفع انتشار تسمّم غذائي السجينات إلى تنظيم احتجاج معارض، وتُمنح \"ماكارينا\" مغادرةً خاصّةً لمدّة أربع وعشرين ساعةً، لكنها تنحو نحوًا مُقلقًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeGIjbB1DyItGnisN_NImuZgryr2C78fQcTUb7XTln7-FE4TjJEapfk_b8hzst0_zEKCDSo9LBOYMBvFfxpU4EV4dWPVG8JP-EUpj2W9mHitnOyhnYPTR-2m.jpg?r=358",
+     "url": "https://www.netflix.com/watch/80127487",
+     "duration_sec": 4767,
+     "air_date": "2019-06-28"
+    },
+    {
+     "number": 8,
+     "id": "80127488",
+     "title": "وتستمرّ الحياة",
+     "description": "تخبر \"سوزانا\" \"هيلينا\" بأنّ لديها ابنةً، ويُطلع \"ساندوفال\" \"ميراندا\" على شكوكه حيال زوجها، ويفاجئ \"فرناندو\" \"سولي\" بطلبٍ ما.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUjfSPKCOUxDwHKhBh4cmt_XAHB0VakkbxqaPUL5-EGyLOdrzPJWeHvzrB3FmUNMn2sAY3gGR9ALHG1VjS5G-oVu9L8GE5iZfgi0NWING8eoTpQMYGTrPA38.jpg?r=2e9",
+     "url": "https://www.netflix.com/watch/80127488",
+     "duration_sec": 4201,
+     "air_date": "2019-06-28"
+    },
+    {
+     "number": 9,
+     "id": "80127489",
+     "title": "أصابعك تحت فكّ الحياة",
+     "description": "تسعى \"زوليما\" لتدمير ولاء \"سوزانا\" لزوجها، وتحظى \"سولي\" و\"فرناندو\" بزيارتهما الزوجيّة في السجن. أمّا في المغرب، فيبحث \"رومان\" عن المال.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRhoYPJQLybhMsutK4AvHl_qtOnXZjDg3P8Cga1Gfz55BImJx_mg1s4hBtdrlub_Mbsxvkf9TeEq4umcw9tGseK9Zr7hBoIpE44DkZku74LT9N8CB4cl4STr.jpg?r=2d3",
+     "url": "https://www.netflix.com/watch/80127489",
+     "duration_sec": 4283,
+     "air_date": "2019-06-28"
+    },
+    {
+     "number": 10,
+     "id": "80127490",
+     "title": "خطايا وحيرة",
+     "description": "تقترح \"ريزوس\" حملة جمع تبرعات للترافع عن \"ماكارينا\"، ويعترف \"بالاسيوس\" لـ\"فابيو\" بأمر ما، وتبذل \"زوليما\" أقصى جهدها لمغادرة الحبس الانفرادي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVOVvENW0KjraLVtto7JWjh6GOnD8rFD-xYJ46_dOp5ofFrXw1eu4Rlbus1z5dVpLRhg1ZeSjjTeGBq-8W6TpZevx_iF974Z9COUEHuXwjPn1t5WFUVJAbwG.jpg?r=074",
+     "url": "https://www.netflix.com/watch/80127490",
+     "duration_sec": 4214,
+     "air_date": "2019-06-28"
+    },
+    {
+     "number": 11,
+     "id": "80127491",
+     "title": "راعية القضايا المستحيلة والخاسرة",
+     "description": "يطلب والدا \"أمايا\" مقابلة \"زوليما\". وحين تتعرض \"ريزوس\" للتوبيخ لتطرّقها لتجارة المخدّرات، تبحث \"ماكارينا\" عن طريقة لتجريد \"آنابيل\" من قواها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZl691Z3L4fW8N2WhLd7CooiCpCHep7gYt0izplgNqBBxLW3BHgFlwJ8tnaEuq43YAWnGgGOy4-IWJ3jHiiF6qSLZ22MxpSxLqHUsqWTeV3Axcxtbljq2eI4.jpg?r=4dc",
+     "url": "https://www.netflix.com/watch/80127491",
+     "duration_sec": 4443,
+     "air_date": "2019-06-28"
+    },
+    {
+     "number": 12,
+     "id": "80127492",
+     "title": "موز وليمون",
+     "description": "تبتعد \"سولي\" خوفًا من الأمل الذي قدمه لها \"فرناندو\"، ويستمع قاضٍ لطلب \"زوليما\" لعقد صفقة ويحدث \"فابيو\" تغييرًا في الخطط مما يذهل \"ماكارينا\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWpiggy0tltamBSKc_bnyfxXSPaqkceOHlKRIvgZOG9hk1ra24wTbdDQc3BzjMgup6bJj9uZQwiTVJveH2VmWux6B3MQVT0JMrW56G6kRJ7Yx4LUTQXfcHRt.jpg?r=10f",
+     "url": "https://www.netflix.com/watch/80127492",
+     "duration_sec": 4272,
+     "air_date": "2019-06-28"
+    },
+    {
+     "number": 13,
+     "id": "80127493",
+     "title": "السائل",
+     "description": "يحلّ يوم زفاف \"سولي\" أخيرًا، ويتلقى \"ساندوفال\" عرضًا، وتحاول \"ماكارينا\" إجبار \"زوليما\" بالقوة على الإفصاح عن مكان \"أمايا\" قبل فوات الأوان.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABebZdp36QaC_5A9CYCLylf-JIEp7xJyUR-h-OBRxcu7VkT27UNOE993j-rPSIn-8UnoC_Esmem8IUatnV1tLmgRlYbv2qQM311uBQA0G0VFcxIeHIolGAATD.jpg?r=2a1",
+     "url": "https://www.netflix.com/watch/80127493",
+     "duration_sec": 4466,
+     "air_date": "2019-06-28"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "نجوى نمري"
+  },
+  {
+   "name": "ماغي سيفانتوس"
+  },
+  {
+   "name": "إيتزيار كاسترو"
+  },
+  {
+   "name": "دافيد أوستروسكي"
+  },
+  {
+   "name": "لوكاس فيرارو"
+  },
+  {
+   "name": "آنا ماريا بيكيو"
+  },
+  {
+   "name": "إيزابيل نافيرا"
+  },
+  {
+   "name": "ليسي ليندر"
+  },
+  {
+   "name": "كلاوديا ريرا"
+  },
+  {
+   "name": "ألما إتسيل"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:34:48+00:00"
 }

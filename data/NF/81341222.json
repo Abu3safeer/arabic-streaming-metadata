@@ -1,58 +1,146 @@
 {
-  "platform": "NF",
-  "id": "81341222",
-  "url": "https://www.netflix.com/sa/title/81341222",
-  "type": "series",
-  "title": {
-    "ar": "هايب هاوس",
-    "en": "Hype House"
-  },
-  "description": {
-    "ar": "تعمّق في حياة النجوم الأكثر شهرةً على وسائل التواصل الاجتماعي وهم يخوضون غمار الحبّ والشهرة والصداقة بينما يصنعون المحتوى ويعيشون معًا.",
-    "en": "Get an inside look at social media’s most talked-about stars as they navigate love, fame and friendship while creating content and living together."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSOtCcNxzKl3LlPHKg98VE-rxoi9VUY6UgJXGQLrdfZ-rbWKaqI0HUp05uVWWJmfbapDw5xi5iDkWkcUT7bZ0cacsT3BVg4A8L_APVmKBChp_hAyrDJ32y0pfT3llwHJgrceJg.jpg?r=60e",
-  "backdrop": null,
-  "year": 2022,
-  "genres": [
-    "برامج تلفزيون الواقع"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "81341222",
+ "url": "https://www.netflix.com/sa/title/81341222",
+ "type": "series",
+ "title": {
+  "ar": "هايب هاوس",
+  "en": "Hype House"
+ },
+ "description": {
+  "ar": "تعمّق في حياة النجوم الأكثر شهرةً على وسائل التواصل الاجتماعي وهم يخوضون غمار الحبّ والشهرة والصداقة بينما يصنعون المحتوى ويعيشون معًا.",
+  "en": "Get an inside look at social media’s most talked-about stars as they navigate love, fame and friendship while creating content and living together."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSOtCcNxzKl3LlPHKg98VE-rxoi9VUY6UgJXGQLrdfZ-rbWKaqI0HUp05uVWWJmfbapDw5xi5iDkWkcUT7bZ0cacsT3BVg4A8L_APVmKBChp_hAyrDJ32y0pfT3llwHJgrceJg.jpg?r=60e",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABR3oX_F2aS5izCGtnElNTYiA0dMQbPXfWzLs-k4c_hfhS66SISMub8164dreAQ_9zFhloOjTPSgSXkjig4bH7bKs6GfuN4REN0lB.jpg?r=d8d",
+ "year": 2022,
+ "genres": [
+  "برامج تلفزيون الواقع"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 8,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81341223",
+   "title": "هايب هاوس",
+   "episodes": [
     {
-      "name": "تشيس هادسون"
+     "number": 1,
+     "id": "81397508",
+     "title": "انقسام في هايب هاوس",
+     "description": "يلتقي \"جاك\" و\"فيني\" مع \"تشيس\" مجددًا حين يزورانه لأول مرة في منزله الجديد. ولاحقًا، يتحدّث \"تشيس\" و\"توماس\" عن العمل في حفل مسبح \"هايب هاوس\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXCVNX3iYZT19MssA3BhvA8W8-gCsU9SF3IbbNbaMz8ZHHc84QmuH-vkk2koytSkA6kefQeH7PZrJPaXonuV33iWM4y7ma333GT1U_t3s1CQJjGM3wgqauxs.jpg?r=cbf",
+     "url": "https://www.netflix.com/watch/81397508",
+     "duration_sec": 1909,
+     "air_date": "2022-01-07"
     },
     {
-      "name": "نيكيتا دراغون"
+     "number": 2,
+     "id": "81397509",
+     "title": "الحب ووسائل التواصل الاجتماعي",
+     "description": "يقيم \"تشيس\" حفل عشاء في منزله، حيث يجتمع زملاؤه صانعو المحتوى لمناقشة تجاربهم مع ثقافة النبذ، فيما يدخل \"أليكس\" و\"كوفر\" في جدال.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQoMGDIiNHfhWys5Qx6NhAbtrrRuHkGsBcJDdl4kE-V2dtb2x4Oato_sCVQjzXDrdAnNPXmMP4gA-DBzElrQGotN3xNiCaeFhRBASSrn29g3PO_shhxwUHvb.jpg?r=ca6",
+     "url": "https://www.netflix.com/watch/81397509",
+     "duration_sec": 1779,
+     "air_date": "2022-01-07"
     },
     {
-      "name": "أليكس وورين"
+     "number": 3,
+     "id": "81397510",
+     "title": "ضغينة غير معلنة",
+     "description": "يعقد \"توماس\" اجتماعًا منزليًا حول قلّة المحتوى في حساب المجموعة، فيما لا تستطيع \"نيكيتا\" مواصلة تجاهل \"لاري\" حين يحتاج للحديث معها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeo2HHg2zr2bVc3IyQCYEuY4FI-KtGA0hzd4deehXnBBnyATOxJYqE4jCAZzGr3MenieiyFpjRfZlTloZWQygtlLYVZkvHg5-ip9rtdc2sRfoj3mLcb8zaHW.jpg?r=0d1",
+     "url": "https://www.netflix.com/watch/81397510",
+     "duration_sec": 2048,
+     "air_date": "2022-01-07"
     },
     {
-      "name": "كوفر أنون"
+     "number": 4,
+     "id": "81397511",
+     "title": "وجهة نظر: زفاف مزيّف",
+     "description": "يخطط \"أليكس\" لإقامة حفل زفاف مزيف لنشره في فيديو على يوتيوب مما يخيّب أمل \"كوفر\"، فيما يواجه \"لاري\" \"نيكيتا\" بشأن بعض الصور المثيرة للمشاكل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABT66bDFoGrAL2scbBPwM-OnM3-yjtL1Gge4e2Fh6tnYqQELMZczpPYwblDcngLOiLOLkzmFLAKvK9k_8KKkb9_nLdIC8NoCzmCOHSd95T0GQ-wNrNDop5Bpj.jpg?r=1c9",
+     "url": "https://www.netflix.com/watch/81397511",
+     "duration_sec": 1828,
+     "air_date": "2022-01-07"
     },
     {
-      "name": "لاراي ميريت"
+     "number": 5,
+     "id": "81397512",
+     "title": "أليكس والأسبوع الأسوأ على الإطلاق",
+     "description": "يستذكر \"أليكس\" طفولته المضطربة حين يلتقي أخيه، أمّا \"نيكيتا\" فتشجّع \"فيني\" الحذِر على تغيير للمظهر... وارتداء حذاء بكعب عالٍ.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRcEtGSuaG2MimCrwl86-qwwVQPbR9HxqKtMlmc3KqWygwABS2QehddzuEAr19HAccpeYKIXYgP-0b864XSlido8_anyyMOMPMaSKpaMY_xHEunknmnWy6wu.jpg?r=06c",
+     "url": "https://www.netflix.com/watch/81397512",
+     "duration_sec": 1957,
+     "air_date": "2022-01-07"
     },
     {
-      "name": "فيني هاكر"
+     "number": 6,
+     "id": "81397513",
+     "title": "الشللية",
+     "description": "في محاولة لجمع شمل الجميع، ينظّم \"توماس\" رحلة جماعية إلى منطقة \"جوشوا تري\"، لكنّ هذا التجمّع لا تسير فيه الأمور كما كان يتمنّى.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABf1UH6erAwOAz-T83A5gsdfJeJut--4TvorVu9v0VIoxVVLf6DSVmspv8F6Mg0eOdMgYL9YNDKJFOp8KjmdZ0iUb39PVRaFp3pd5VUuk6G_r4SASh0d473BY.jpg?r=2e7",
+     "url": "https://www.netflix.com/watch/81397513",
+     "duration_sec": 1632,
+     "air_date": "2022-01-07"
     },
     {
-      "name": "توماس بيترو"
+     "number": 7,
+     "id": "81397514",
+     "title": "أهداف الصداقة",
+     "description": "يصل \"توماس\" إلى حافة الانهيار ويدرك مدى الضغط الذي يتعرّض له. أمّا \"كوفر\"، فتصطحب \"أليكس\" في زيارة عاطفية إلى قبر والده.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSIJ1wK8pb2DDvJz8SXnTBXNdacPCda4KuHZgq4ar7C0Vq1SnO22lRNnNGnu6_G4QXH6h6ooGdUzVm4ygyUkSuH-T0nQwXHOMkDX20hm8yRqQui_MdF_IeRH.jpg?r=533",
+     "url": "https://www.netflix.com/watch/81397514",
+     "duration_sec": 1964,
+     "air_date": "2022-01-07"
     },
     {
-      "name": "جاك رايت"
-    },
-    {
-      "name": "ميا هيوارد"
-    },
-    {
-      "name": "كونر ياتس"
+     "number": 8,
+     "id": "81397515",
+     "title": "التألّق",
+     "description": "يؤدّي \"تشيس\" حفلًا على المسرح للمرّة الأولى، وتعيش \"نيكيتا\" حفل تخرّج الثانوية بهويّتها الحقيقية، ويكتشف \"توماس\" خطوات \"هايب هاوس\" التالية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRtChD_TR7qGnuwkAcxKVVy8_ZNlmfZzpA2Zoo6WGL0gAsMHNJ91lsX1yAg7h7BQfO3bRFMZiuQMcbJ8qjp_nfwFkirGPGOVUbnlZ_NtUQOO8ct7G3Z9qaUE.jpg?r=a1d",
+     "url": "https://www.netflix.com/watch/81397515",
+     "duration_sec": 2195,
+     "air_date": "2022-01-07"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:07:22+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "تشيس هادسون"
+  },
+  {
+   "name": "نيكيتا دراغون"
+  },
+  {
+   "name": "أليكس وورين"
+  },
+  {
+   "name": "كوفر أنون"
+  },
+  {
+   "name": "لاراي ميريت"
+  },
+  {
+   "name": "فيني هاكر"
+  },
+  {
+   "name": "توماس بيترو"
+  },
+  {
+   "name": "جاك رايت"
+  },
+  {
+   "name": "ميا هيوارد"
+  },
+  {
+   "name": "كونر ياتس"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:16:47+00:00"
 }

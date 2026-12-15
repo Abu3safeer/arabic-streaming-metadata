@@ -1,58 +1,380 @@
 {
-  "platform": "NF",
-  "id": "81630938",
-  "url": "https://www.netflix.com/sa/title/81630938",
-  "type": "series",
-  "title": {
-    "ar": "Mayor of Kingstown",
-    "en": "Mayor of Kingstown"
-  },
-  "description": {
-    "ar": "تحاول عائلة \"ماكلوسكي\"، ذات النفوذ القوي، الحفاظ على السلام الهش في مدينة \"كينغستاون\" بولاية \"ميشيغان\"… حيث يشكّل قطاع السجون أكبر نشاط اقتصادي في المدينة.",
-    "en": "The powerful McLusky family attempts to maintain a fragile peace in Kingstown, Michigan — where incarceration is the city's biggest business."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfUlWrzocKcLuXU1om-viiaVr88k0ynJpNI0T7FdR2nl9a4slGb103GjT9ONspIV-BYFmjxHr8iMnkZ5ZVrVHnorjFZQyvdMLHOR.jpg?r=dda",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTREVIXVFPIKTLTIl470ObfR8NYJxCu9sjOu6LHWDo7jMrCRWhIEuVQfzyfojd0ibF9kFyCxKlpGkOTi7kFm27HS2ScsSQjfIPi4.jpg?r=9f6",
-  "year": 2025,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "81630938",
+ "url": "https://www.netflix.com/sa/title/81630938",
+ "type": "series",
+ "title": {
+  "ar": "Mayor of Kingstown",
+  "en": "Mayor of Kingstown"
+ },
+ "description": {
+  "ar": "تحاول عائلة \"ماكلوسكي\"، ذات النفوذ القوي، الحفاظ على السلام الهش في مدينة \"كينغستاون\" بولاية \"ميشيغان\"… حيث يشكّل قطاع السجون أكبر نشاط اقتصادي في المدينة.",
+  "en": "The powerful McLusky family attempts to maintain a fragile peace in Kingstown, Michigan — where incarceration is the city's biggest business."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfUlWrzocKcLuXU1om-viiaVr88k0ynJpNI0T7FdR2nl9a4slGb103GjT9ONspIV-BYFmjxHr8iMnkZ5ZVrVHnorjFZQyvdMLHOR.jpg?r=dda",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTREVIXVFPIKTLTIl470ObfR8NYJxCu9sjOu6LHWDo7jMrCRWhIEuVQfzyfojd0ibF9kFyCxKlpGkOTi7kFm27HS2ScsSQjfIPi4.jpg?r=9f6",
+ "year": 2026,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": 3,
+ "episodes_count": 30,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "82619330",
+   "title": "موسم 1",
+   "episodes": [
     {
-      "name": "جيرمي رينر"
+     "number": 1,
+     "id": "82619335",
+     "title": "عمدة كينغزتاون",
+     "description": "يتوسط الشقيقان \"ميتش\" و\"مايك\" بين السجناء وأهالي \"كينغستاون\"، المدينة التي تضم سبعة سجون. ويبتز أحد السجناء حارسًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWaXCBoMUU5UZZawMDAYhMBvr6u01uQWHb_UyERL71a2MiaWToFfPBOmhjX5YLygqccoUSzOVgOHmeJkxOrlr6MaYEVXQHB1GFtjnqFUl-krn8i-xD3vSHHo.jpg?r=53a",
+     "url": "https://www.netflix.com/watch/82619335",
+     "duration_sec": 3962,
+     "air_date": "2026-10-04"
     },
     {
-      "name": "ديان ويست"
+     "number": 2,
+     "id": "82619336",
+     "title": "بداية النهاية",
+     "description": "يستشيط زعيم عصابة محلية غضبًا عندما يعزل الحراس أحد رجاله عن بقية السجناء. وبعدما يتوسط \"مايك\" لإبرام صفقة، يزوره زملاء \"ميتش\" السابقون في المباحث الفدرالية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABb3pQUQ45euVojGph_hC627fzyJElwCrTEYUsedICjCw7stqlGexIEcsZRhSqKoVQp7CkxCEdnQcnuo0lAzYsppK03umGx5_O1jb3dQ009YZo0NraX7JjPNk.jpg?r=dc6",
+     "url": "https://www.netflix.com/watch/82619336",
+     "duration_sec": 3005,
+     "air_date": "2026-10-04"
     },
     {
-      "name": "هيو ديلون"
+     "number": 3,
+     "id": "82619337",
+     "title": "جريمة قتل لا أكثر",
+     "description": "تبدأ مطاردة محمومة بعد أن تفضي حادثة إلى عواقب مميتة، بينما يعاود \"مايك\" التواصل مع أحد معارفه القدامى من السجن.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbWCwEoESXPmZNoqq_YO4j9n-Qbzj0Tp2gGaTEdA2SdDB0S-SzRK8jQZMZfAgM863sUAJk8e5iwBOaqBrhiocNS4mM6w8s2LdfqBsYsBTNzljQjmzWrXlLxy.jpg?r=717",
+     "url": "https://www.netflix.com/watch/82619337",
+     "duration_sec": 3290,
+     "air_date": "2026-10-04"
     },
     {
-      "name": "توبي بامتيفا"
+     "number": 4,
+     "id": "82619338",
+     "title": "الثمن",
+     "description": "تثقل مطالب العمل والحياة المتضاربة كاهل \"مايك\"، لكنه يثبت للجميع أنه صاحب القرار. ولاحقًا، تزوره \"آيريس\" وتقدّم له عرضًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeLLmEsw7aP0OYqqVaTM6n9A9JX2nj8CkxbjajswRCrXTTgNxvA5sYFxbYrKCBinFanfiiYiUpvSfOV_sv7D8AnBUas_P241YTVufTLpFwNytgYkNMdIe1NR.jpg?r=eff",
+     "url": "https://www.netflix.com/watch/82619338",
+     "duration_sec": 2794,
+     "air_date": "2026-10-04"
     },
     {
-      "name": "تايلور هاندلي"
+     "number": 5,
+     "id": "82619339",
+     "title": "كوكبة الجبار",
+     "description": "يستجوب قسم الشؤون الداخلية \"إيان\" و\"كايل\" عقب تبادل لإطلاق النار، ويطلب \"باني\" مساعدة \"مايك\" في التواصل مع أحد أقاربه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdvo618jehxwBs33GsI4YMUuW8vuvbRUhOXQPLItW4S3qUsraFmfywpt21FLPa_8eRyMOsjYhdAWd9puC4UendwTpNzu4i8zgtVucFRrRcLPk96rs6OyAuvi.jpg?r=d28",
+     "url": "https://www.netflix.com/watch/82619339",
+     "duration_sec": 2828,
+     "air_date": "2026-10-04"
     },
     {
-      "name": "إيما ليرد"
+     "number": 6,
+     "id": "82619340",
+     "title": "كل ريشة",
+     "description": "يتورط \"سام\" في مأزق خطير إثر أعمال شغب في ساحة السجن، ولا يتورع \"ميلو\" عن فعل أي شيء لبلوغ غايته، بينما تتحدث \"آيريس\" بصراحة مع \"مايك\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcVi_K81FsS9w7q_uQ6lU2YX8OPXApt_jsXL7C-1DDKnqu_eMVP8KWLIuKO82A0n55D0pASgUoFcU1YLDUFjQ9YdAm6Uwg345OKBha2i6F-TfL2vKFTw1h3X.jpg?r=626",
+     "url": "https://www.netflix.com/watch/82619340",
+     "duration_sec": 3039,
+     "air_date": "2026-10-04"
     },
     {
-      "name": "ديريك ويبستر"
+     "number": 7,
+     "id": "82619341",
+     "title": "وجاء العنكبوت",
+     "description": "يطالب \"مايك\" بالحصول على إجابات من \"ميلو\"، لكن الأخير يرد بخطوة تثير الشكوك. ولاحقًا، يتبادل \"كايل\" و\"مايك\" حديثًا صريحًا حول أعمال العائلة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTZZFDz-ZIPrHKNPwn3CICWdmiVaZMfkS8k0cZLQ15N1y85DZVxt49QAu246WPDRTSiIeCAfT0yf0UwFA3BvR_FuCqECXg7Yxh4R1-TviOk_SrIz3QPifyyB.jpg?r=850",
+     "url": "https://www.netflix.com/watch/82619341",
+     "duration_sec": 3416,
+     "air_date": "2026-10-04"
     },
     {
-      "name": "آيدن جيلن"
+     "number": 8,
+     "id": "82619342",
+     "title": "شياطين أنفسنا",
+     "description": "تنضم الشرطة إلى \"مايك\" للبحث عن صندوق \"ميلو\" المعدني المدفون، لكن ما يعثرون عليه يثير الفزع. وتبحث \"آيريس\" عن مخبأ آمن.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABe4hsmEAvQLaGgi5JtZyzFUoIJ866hmwJKqXC2V0BJNhbeFiYVVKcqDH7SgOhBXjquSivfoB5T2ug5vcXc-g4RgVu5ucdI2o4RSHeLheZXyfKW1wBr703-Xt.jpg?r=77e",
+     "url": "https://www.netflix.com/watch/82619342",
+     "duration_sec": 3308,
+     "air_date": "2026-10-04"
     },
     {
-      "name": "هاميش ألان هيدلي"
+     "number": 9,
+     "id": "82619343",
+     "title": "تحريف الحقيقة",
+     "description": "تندلع الفوضى في سجن \"كينغستاون\" أثناء نقل \"ميلو\"، فيتحرك \"كايل\" و\"إيان\" على الفور. وفي الأثناء، تتوطد العلاقة بين \"مايك\" و\"آيريس\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABel8F1U85eeT-64jduP6eQK32KuAalnu289YCh8sAkrQAeZSnX-YE9YzrKbdZ6AMYf-CoboPe-cmyOTmf484TohxTcTyuLeqQqcSfV_34SXVtZ0DZYwcT07x.jpg?r=8a2",
+     "url": "https://www.netflix.com/watch/82619343",
+     "duration_sec": 2821,
+     "air_date": "2026-10-04"
     },
     {
-      "name": "مايكل بيتش"
+     "number": 10,
+     "id": "82619344",
+     "title": "هذه القطعة من روحي",
+     "description": "عندما تشعل أحداث الشغب في سجن \"كينغستاون\" صراعًا دمويًا على السُلطة، يتولى \"مايك\" زمام الأمور محاولًا التصدّي للفوضى... لكن مَن المسيطر فعلًا؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXua7KqlW0cc6QwG3BtSxjyhT1ThT8U3roN5D9OPgTlyHfzqKDNG0uYBco2SPXjnnfEZUVVYWsZX6mnKYn9Hi-elUYiqjjqE6qVJx_6tw-jYBi8MsZyOeeuq.jpg?r=063",
+     "url": "https://www.netflix.com/watch/82619344",
+     "duration_sec": 3051,
+     "air_date": "2026-10-04"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:42:24+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "82619331",
+   "title": "موسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "82619345",
+     "title": "لم تفتني حمامة يومًا",
+     "description": "في أعقاب أعمال الشغب، يُقام سجن مؤقت من الخيام في العراء، بينما يسارع \"مايك\" و\"باني\" لملء فراغ السُلطة المتنامي داخل السجن.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABezUnSeP-QCNkwlRyvS_r5pPe2sQUJMqMWGI9T6LA6TP2C3tmq18N2c2UdKIR-yE-L_RbJ9kzWMW1lz8zGGZsA_kC2J5wqT_SPMFrA6bZX-NrwwL9UlCQL4q.jpg?r=c3e",
+     "url": "https://www.netflix.com/watch/82619345",
+     "duration_sec": 3166,
+     "air_date": "2026-10-04"
+    },
+    {
+     "number": 2,
+     "id": "82619346",
+     "title": "التحديق في الشيطان",
+     "description": "يحاول \"مايك\" منع الفوضى من تجاوز أسوار السجن والامتداد إلى المدينة. وفي الأثناء، يزداد شعور \"آيريس\" بعدم الارتياح في مخبئها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUGY_bLQ-dxpnP-ZHc9xRdckVNPnfFtPd8hsBPBO_dWMD3Npm79rPrCGlqbTreluQMDyQn0GNznhrv4r6BAtE5eKG6qZrhhNQlsmSX9tBOItV17pdzIUBM8c.jpg?r=477",
+     "url": "https://www.netflix.com/watch/82619346",
+     "duration_sec": 2793,
+     "air_date": "2026-10-04"
+    },
+    {
+     "number": 3,
+     "id": "82619347",
+     "title": "غضّوا النظر في الخامسة",
+     "description": "يتدخل \"روبرت\" وفريقه في اللحظة الحاسمة، مهددين خطط \"مايك\" الكبرى، بينما يتوجه \"كايل\" إلى \"إيان\" بطلب صادم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYdAqkw86RE7oesbO1PTz_p3xCnfFPlP0iG-xqwy4gItWN_3W6ZVrkMFSuD6sa5FFFjXUKKoQNw9aS96uHWgTu5EmnftE_L23hxu_EUByME81H4Yg3HTJdX7.jpg?r=d94",
+     "url": "https://www.netflix.com/watch/82619347",
+     "duration_sec": 2238,
+     "air_date": "2026-10-04"
+    },
+    {
+     "number": 4,
+     "id": "82619348",
+     "title": "حوض السباحة",
+     "description": "مع اقتراب الأوضاع في \"مدينة الخيام\" من الانفلات، يخشى \"باني\" أن يفقد \"مايك\" زمام الأمور، ويتزايد الضغط على \"إيفلين\" لتنفيذ ما وعدت به.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX0izasqXloVUEHGCfh4WvLSswvXbaD7oXgwTMMpQMKE5C0lhxhkhKm--YctqqRSxL6P_T6_3jJx-FDy-3s5UfeqNtQ5joDWjM6yn5nryWtFd3rrfI67PYdi.jpg?r=644",
+     "url": "https://www.netflix.com/watch/82619348",
+     "duration_sec": 2362,
+     "air_date": "2026-10-04"
+    },
+    {
+     "number": 5,
+     "id": "82619349",
+     "title": "صندوق الموت",
+     "description": "يسابق \"مايك\" الزمن للعثور على \"باني\"، غير آبه بإلحاح \"كايل\" عليه للالتفات إلى أمور أخرى. وفي الأثناء، يواجه \"جوزيف\" توبيخًا صارمًا من \"ميلو\" بسبب الانتكاسات الأخيرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXAj96Zsn2K3AhYBNeIGOKN8ZyoATldj9HxPz-pz-MA2z2F4Ba9cOWyBeCOCZHtdVdjuT4iyYgNk2ijlitlPC8ms-GHHfZhFsG8FXRnrmmRdu00_iqjuJCY0.jpg?r=a36",
+     "url": "https://www.netflix.com/watch/82619349",
+     "duration_sec": 2369,
+     "air_date": "2026-10-04"
+    },
+    {
+     "number": 6,
+     "id": "82619350",
+     "title": "ضحية الخداع",
+     "description": "عندما تصل صفقة \"مايك\" مع مكتب الادعاء إلى طريق مسدود، يلجأ إلى \"ويندي\" لتستخدم نفوذها. لكن هجومًا في \"آنكور باي\" قد يجعل تدخلها بلا جدوى بعد فوات الأوان.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbUjmNFbMC_vEw93allRsjPNBuVMqx8BVMBndTXMIIdAm9HFz34Oh35V7rw3h568pxNK7OLoMLZcyUzzlSj5OttoVNyDn4NOae0pG3HhD6uVvuhFkWnkjEsT.jpg?r=a9f",
+     "url": "https://www.netflix.com/watch/82619350",
+     "duration_sec": 2305,
+     "air_date": "2026-10-04"
+    },
+    {
+     "number": 7,
+     "id": "82619351",
+     "title": "طائرات من دون طيار",
+     "description": "تُلقي طائرات مسيّرة غامضة طرودًا في \"آنكور باي\"، بينما تلقي \"إيفلين\" باللوم على \"مايك\" في المأساة التي طالت رئيسها، وتصرّ على أنّ \"كينغستاون\" لن تعرف السلام أبدًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABS9iaATYZ0Qm1rrwLtA0Bsb6z8c5TIkUhbgACxjaU0D8pgimzL8nUTNHGz0cmEJpsbqeXKfbZQDO99frGVNWJmZGx7sf9NAihYtt6XKQ-EQceUrrMLkQO6YP.jpg?r=f3d",
+     "url": "https://www.netflix.com/watch/82619351",
+     "duration_sec": 2083,
+     "air_date": "2026-10-04"
+    },
+    {
+     "number": 8,
+     "id": "82619352",
+     "title": "سانتا جيسوس",
+     "description": "يسارع الجميع إلى البحث عن \"مايك\" حين ينقطع أثره. ولاحقًا، ينفرد \"ميلو\" بـ\"آيريس\" ليواجهها بماضيهما المشترك.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeAxB3OnkgvzrywGbReEpkIwZ6VuonbRNkoL4WXFEe57JXSe3S-wIwuWKcXFT6V2ttFawS73KCZ01Lp5XuGmHqmDyqVP5aui_SrLMFDu7OPXr4fp7_okRcX1.jpg?r=a06",
+     "url": "https://www.netflix.com/watch/82619352",
+     "duration_sec": 2865,
+     "air_date": "2026-10-04"
+    },
+    {
+     "number": 9,
+     "id": "82619353",
+     "title": "السلام في الوادي",
+     "description": "يتوصل \"مايك\" و\"ميلو\" إلى اتفاق هشّ تكتنفه الشكوك. وفي الأثناء، يقدم \"باني\"، بعد إطلاق سراحه، على خطوة جريئة لتسليح عصابته والاستعداد للانتقام.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZfxyt9iIvf2rTpcARhR9eshFRHl2RC5bI4qTZ7RyeeiI3XiRqq6TlY6soFf2FIoyHWsNieTc66fWwyd_Vyp5YljNWML9s3aibXZWP9laimlGvUczQYVQSyB.jpg?r=206",
+     "url": "https://www.netflix.com/watch/82619353",
+     "duration_sec": 2249,
+     "air_date": "2026-10-04"
+    },
+    {
+     "number": 10,
+     "id": "82619354",
+     "title": "فتيل الفوضى",
+     "description": "مع امتداد الحرب الشاملة إلى شوارع \"كينغستاون\"، يدرس \"مايك\" و\"كايل\" خطواتهما التالية، بينما تصل علاقة مصيرية بينهما إلى نقطة تحوّل.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQD3IxcCviNaN-KQNYNmZxm5jVw0CIVfSjKrnlPDvELOODf0-qQTRvBqXjArxBK2TiDHd6K4aatgnbBzUUPXwlkeTBUsyn2HEG0eczQiyxgbzYqXSff4FCM6.jpg?r=b25",
+     "url": "https://www.netflix.com/watch/82619354",
+     "duration_sec": 2824,
+     "air_date": "2026-10-04"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "id": "82619332",
+   "title": "موسم 3",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "82619355",
+     "title": "منهك من الحرب",
+     "description": "في أعقاب مأساة مفجعة، يسعى \"مايك\" إلى تهدئة الأوضاع المتوترة في أنحاء \"كينغستاون\"، بينما يظهر زعيم جديد للمافيا الروسية على الساحة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYT7ZRJ5rrPr_jt4XqXyjzlHu2vbsdOuHneazrOUZ7eRyTtQA9bC4pXD8GcauWcvCrGbSES5QvjwcEEKCsXtGK9cttvBBrR325um6nhrlStuesJlOXMteWNZ.jpg?r=fe2",
+     "url": "https://www.netflix.com/watch/82619355",
+     "duration_sec": 3273,
+     "air_date": "2026-10-04"
+    },
+    {
+     "number": 2,
+     "id": "82619356",
+     "title": "الأمعاء",
+     "description": "يحقق \"مايك\" في موجة من الوفيات داخل أسوار السجن وخارجها، ويلجأ إلى \"إيفلين\" بحثًا عن بعض العزاء. وفي الأثناء، تصل أعمال \"باني\" إلى طريق مسدود.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUvXb_E9VlhW0UyT1hV8bGhSPUfEYCWtMdY2PjQp77OOY1l15Ak1gBimuNa94KI4IYWPZxAemnYee58t2VylAXZGHdS-wm-lNsIfbDAnAiX2Mi9HqHoHBFQC.jpg?r=118",
+     "url": "https://www.netflix.com/watch/82619356",
+     "duration_sec": 2572,
+     "air_date": "2026-10-04"
+    },
+    {
+     "number": 3,
+     "id": "82619357",
+     "title": "الخطر على الأبواب",
+     "description": "تضع جريمة مروعة \"مايك\" و\"كونستانتين\" في مواجهة بعضهما، بينما يكشف \"إيان\" حقيقة قاتمة من ماضي \"آيريس\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABU517DoUafAzHft50D9Ystwqv5Agy7gaBQzbLL9bxXGUTHR8yIq62qkBzUk0UCpS93YTAsWoY5Ekuj2TfLIZO-j24FMyuvZIUx_d8qQk4dtOcdcOrSjJjhP-.jpg?r=f36",
+     "url": "https://www.netflix.com/watch/82619357",
+     "duration_sec": 2414,
+     "air_date": "2026-10-04"
+    },
+    {
+     "number": 4,
+     "id": "82619358",
+     "title": "دمية من قماش",
+     "description": "بعدما يتيقن \"مايك\" من هوية مدبّر التفجيرات الأخيرة، يسعى إلى هدنة مع طرف غير متوقع. ولاحقًا، يناشد \"إيفلين\" الرأفة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXqegU028_NcgqEhNZ3FJNcx62er07hGDGve3plGWfkoj0SDxwlKmeM_tq-nz5Kg47-LV_LxzOiLukX9SDWLNAz42_0MXiD_ETafGPQMFClHs7CuQ3DeQJ2X.jpg?r=3bd",
+     "url": "https://www.netflix.com/watch/82619358",
+     "duration_sec": 2449,
+     "air_date": "2026-10-04"
+    },
+    {
+     "number": 5,
+     "id": "82619359",
+     "title": "أيريس",
+     "description": "بينما تواجه \"آيريس\" ماضيها بلا تردد، يكتشف \"مايك\" ورقة رابحة تخدم خطته. وفي الأثناء، يحتدم الصراع بين \"باني\" و\"كونستانتين\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRNJ7vCoVrTPK2fLEolLOesydc3Z9IRLEIab7GRAQUL064sGevhhVcyPorhSVsrRyVWsQrlutHRPLJw1-YeeyeXMhXs5kuv0wzUVlU9WDWWht9fkFoK8VS7j.jpg?r=076",
+     "url": "https://www.netflix.com/watch/82619359",
+     "duration_sec": 2856,
+     "air_date": "2026-10-04"
+    },
+    {
+     "number": 6,
+     "id": "82619360",
+     "title": "بيئة انتقالية",
+     "description": "يترنح \"مايك\" إثر هجوم مميت، ثم يتلقى إنذارًا صادمًا قد يغيّر كل شيء، بينما تخالف \"آيريس\" الأوامر بشأن مداهمة للشرطة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRHpg-RjEoD74yulws8EBjlmimM6p8oAWVoFOp_kxfFkgG4v5h4VKxvrT8WSprqQsbkqsiiVLMyWXVSzvUen-hySbuzswgmNGbHVB-eJStIFdCnwndt_tEJw.jpg?r=bcb",
+     "url": "https://www.netflix.com/watch/82619360",
+     "duration_sec": 2302,
+     "air_date": "2026-10-04"
+    },
+    {
+     "number": 7,
+     "id": "82619361",
+     "title": "ماريا كانت هنا",
+     "description": "تهزّ حادثة مروعة أرجاء \"كينغستاون\"، بينما يشرع \"مايك\" في تنفيذ خطة. وفي الأثناء، تعجز \"ترايسي\" عن التخلص من زميل يثير قلقها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUZwKuSWHSQoBp3iRvQz97rUI4kQhUZtFSzxzf2ZdZfarxEhnzLM81IRFSucjjaNFACCLQ4cUBv9xH_08PFM4dBg1dNR9RSZc3e-8rksn1JxrJVCKC2cx23z.jpg?r=67c",
+     "url": "https://www.netflix.com/watch/82619361",
+     "duration_sec": 2642,
+     "air_date": "2026-10-04"
+    },
+    {
+     "number": 8,
+     "id": "82619362",
+     "title": "زعيم المنحوسين",
+     "description": "يستهدف هجوم مُدبّر ساحة سجن \"آنكور باي\"، بينما تلجأ \"ترايسي\" إلى \"مايك\" طلبًا للمساعدة، في حين يُحكم \"كونستانتين\" قبضته على \"آيريس\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSIRMIckchZs8LRrr8ElfAxbJO8OlRapgXaHHElcOhXKuE3Xpd21un-r_rzic0gTI1PcStC5zr5OfRopLnrZpdsyZv8OCc3Cdqrkr1F2PciJMoMGHwu50rjE.jpg?r=a99",
+     "url": "https://www.netflix.com/watch/82619362",
+     "duration_sec": 2774,
+     "air_date": "2026-10-04"
+    },
+    {
+     "number": 9,
+     "id": "82619363",
+     "title": "رجال غاضبون في المكان",
+     "description": "تخيّم على \"كينغستاون\" حسابات لم تُحسم بعد. وبينما تسعى عصابة \"باني\" للانتقام، تنهار خطط \"كالاهان\" وينشأ خلاف بين \"كايل\" و\"ترايسي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdeB4DZo1KmcS9fu9knv7tAWYhoIg0v6ueIvfSYNEU9io9UHEyZt1mAeglLt8QAQAQ-BWE13OeSgrWdwqsXAupLPr_WoyQVW4_oaWz1ockxC_Pw6Jt3QV12x.jpg?r=362",
+     "url": "https://www.netflix.com/watch/82619363",
+     "duration_sec": 3468,
+     "air_date": "2026-10-04"
+    },
+    {
+     "number": 10,
+     "id": "82619364",
+     "title": "القصاص",
+     "description": "في محاولة يائسة لإنهاء الحرب بين فصائل \"كينغستاون\"، يواجه \"مايك\" عدوًّا قديمًا، بينما تستعيد \"آيريس\" زمام السيطرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYNhfGOH4oKpsUP2wT0pOgGVGy1qec2s2wVxVgsIXd9xjnABxjx317el1Wu2ZOu5cv7hI9-4JbBIj5HEus5C1wM58PzXQXz-R-_SobT3OxmVJuGIQab1ygMD.jpg?r=195",
+     "url": "https://www.netflix.com/watch/82619364",
+     "duration_sec": 3870,
+     "air_date": "2026-10-04"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "جيرمي رينر"
+  },
+  {
+   "name": "ديان ويست"
+  },
+  {
+   "name": "هيو ديلون"
+  },
+  {
+   "name": "توبي بامتيفا"
+  },
+  {
+   "name": "تايلور هاندلي"
+  },
+  {
+   "name": "إيما ليرد"
+  },
+  {
+   "name": "ديريك ويبستر"
+  },
+  {
+   "name": "آيدن جيلن"
+  },
+  {
+   "name": "هاميش ألان هيدلي"
+  },
+  {
+   "name": "مايكل بيتش"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:13:49+00:00"
 }

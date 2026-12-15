@@ -1,58 +1,614 @@
 {
-  "platform": "NF",
-  "id": "70181814",
-  "url": "https://www.netflix.com/sa/title/70181814",
-  "type": "series",
-  "title": {
-    "ar": "غزو من السماء",
-    "en": "Falling Skies"
-  },
-  "description": {
-    "ar": "يوظف أستاذ جامعي علمه ومعرفته بتاريخ الحروب للانتقام من الكائنات الفضائية التي دمرت الأرض وقتلت زوجته وخطفت ابنه.",
-    "en": "A professor uses his knowledge of military history to strike back against aliens who have devastated Earth, killed his wife and kidnapped his son."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZd4qLKAn_Qo3koFuymSacFgGBrbcZH-DArwyaRBGI3qmJ-Ay892ZCBSfCdUYBREn9JP9JSouKmfRiiUEy1KBAbl2NN8qXcbLS6M.jpg?r=957",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABb8X9Z8XKlaeQ-OpbJRXkU42tjLHtKu1W1mfc_fkU1fIt7kEJccxXw4zRzUCP5f4qqe_3-y40-zwYq6UcW1TlXjh5_UXVjzY7W8Q.jpg?r=3ea",
-  "year": 2015,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "70181814",
+ "url": "https://www.netflix.com/sa/title/70181814",
+ "type": "series",
+ "title": {
+  "ar": "غزو من السماء",
+  "en": "Falling Skies"
+ },
+ "description": {
+  "ar": "يوظف أستاذ جامعي علمه ومعرفته بتاريخ الحروب للانتقام من الكائنات الفضائية التي دمرت الأرض وقتلت زوجته وخطفت ابنه.",
+  "en": "A professor uses his knowledge of military history to strike back against aliens who have devastated Earth, killed his wife and kidnapped his son."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZd4qLKAn_Qo3koFuymSacFgGBrbcZH-DArwyaRBGI3qmJ-Ay892ZCBSfCdUYBREn9JP9JSouKmfRiiUEy1KBAbl2NN8qXcbLS6M.jpg?r=957",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdue0kj_QW3OLcZIPSMLG0eWdN6HAfFLUEEnv3xRzaS7oTAMOOX0x4wz_ovgfNjRZAvNYDWRH3xzR1MxKg6PmxlP4ePd5Tf2MX3a.jpg?r=8de",
+ "year": 2026,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": 5,
+ "episodes_count": 52,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "70181807",
+   "title": "موسم 1",
+   "episodes": [
     {
-      "name": "نواه وايل"
+     "number": 1,
+     "id": "70259049",
+     "title": "عش وتعلّم",
+     "description": "بعد غزو فضائي مدمّر للأرض، يقود أستاذ التاريخ الجامعي الأرمل \"توم ميسون\" الناجين لمحاربة الغزاة وإنقاذ أبنائه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSPZhWMZGynIlovrzlsyBof-dfBkeukZYVx9vkZgRPYA9BmG1lTA4xskZm77QVrzLH_XUV7Pr2POjzu6OQVgLxVAGAg0djj-vESf1s9y4KEyPC1H8uc0uiJ4.jpg?r=d38",
+     "url": "https://www.netflix.com/watch/70259049",
+     "duration_sec": 2532,
+     "air_date": "2026-05-14"
     },
     {
-      "name": "ماكسيم نايت"
+     "number": 2,
+     "id": "70259058",
+     "title": "مستودع الأسلحة",
+     "description": "أثناء بحثهم عن الإمدادات، يواجه \"توم\" و\"هال\" وفرقتهم مجموعة من اللصوص العنيفين المصممين على بناء ترسانة للأسلحة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQkdj9sYww9XhhXWC-0q-hpLLz6O3KCaNOCoKPlSFCQYZOwss2w7A1QMMyscPE0RMZhGKto_T_8cdzDe59YoAW1D_nYLbZZ6yxwtHY3EBi2nCDR_2H_oR63l.jpg?r=953",
+     "url": "https://www.netflix.com/watch/70259058",
+     "duration_sec": 2522,
+     "air_date": "2026-05-14"
     },
     {
-      "name": "مون بلودجود"
+     "number": 3,
+     "id": "70259050",
+     "title": "أسرى حرب",
+     "description": "ينضم الدكتور \"مايكل هاريس\" إلى ميليشيا \"كتيبة ماساتشوستس الثانية\" للتحقيق في مصير المراهقين المخطوفين، بينما يشرع \"توم\" في مهمة محفوفة بالمخاطر لإنقاذ ابنه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbg8KTBVZHwOPzFhEvqnOGsKkwbfZbU-b_NSxoIfjv-BzBaJBXMGpYGlQlDpqv45LY1moVUv-V2BPYZE43RUdBN_C3DNzGwNiTN1PlpJ_bKZc5pEUBhoJOQ0.jpg?r=81d",
+     "url": "https://www.netflix.com/watch/70259050",
+     "duration_sec": 2464,
+     "air_date": "2026-05-14"
     },
     {
-      "name": "درو روي"
+     "number": 4,
+     "id": "70259051",
+     "title": "صلوات المائدة",
+     "description": "ينجح \"توم\" وفريقه في مهمة البحث عن مزيد من الدراجات النارية لـ\"كتيبة ماساتشوستس الثانية\"... إلى أن يهاجمهم مراهقون خطيرون مدججون بالأسلحة، ما يعرض الفرقة للخطر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVwBg5xVvA7X2AU1_pLWgOdHqSy1gDZzm9czbMCdMXNOF4nZe4zgTeemxwf0Kg-KHvLZVEaVPgJYpQ_7AHCHO_xUHajKVeHPXjCNbboCAtsne-btqBt8flAu.jpg?r=73c",
+     "url": "https://www.netflix.com/watch/70259051",
+     "duration_sec": 2474,
+     "air_date": "2026-05-14"
     },
     {
-      "name": "سايشل غابرييل"
+     "number": 5,
+     "id": "70259052",
+     "title": "قتل صامت",
+     "description": "يضع \"هال\" خطة لإنقاذ المراهقين الأسرى… لكن الأمر قد يتطلب تعريض شخص للخطر. وفي تلك الأثناء، تحلّ عليهم مأساة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABShIKMIoZIUCOc1z6DnIgUh5vnbqbDGmavwLr6wB8A_OGRFYyMpsmsk3MAr8EM2iKZCUA6n9rMgZMTRDg6ApxevF47JgXwpLEFyV3sgKKsGRK1Xxfn-zZ80F.jpg?r=173",
+     "url": "https://www.netflix.com/watch/70259052",
+     "duration_sec": 2478,
+     "air_date": "2026-05-14"
     },
     {
-      "name": "ويل باتون"
+     "number": 6,
+     "id": "70259053",
+     "title": "ملاذ: جزء 1",
+     "description": "ينذر الملازم \"تيري كلايتون\" من \"كتيبة ماساتشوستس السابعة\" بهجوم فضائي وشيك، ويقترح ضرورة إجلاء أطفال \"كتيبة ماساتشوستس الثانية\"، غير أنّ \"توم\" يشكّ في خطته.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX6t5ZcFaOYW41y_8sCIzbg0_vgUyHQPF4v0IZl-ZPm6n5iaX_uc6HE3TPI7JTRuQBpTe0oNBhvG-SMi5o2la4IbU0DkCRzUrzEx8YE5xoUl617YNxPYUwH9.jpg?r=97c",
+     "url": "https://www.netflix.com/watch/70259053",
+     "duration_sec": 2494,
+     "air_date": "2026-05-14"
     },
     {
-      "name": "ساره كارتر"
+     "number": 7,
+     "id": "70259054",
+     "title": "ملاذ: جزء 2",
+     "description": "يستعد \"هال\" لمجابهة تهديد مفاجئ لأطفال \"كتيبة ماساتشوستس الثانية\"، وتضطر \"آن\" إلى التصرف فورًا حين تشعر \"سارة\" بآلام المخاض.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQg5tt0fzB_vSLlmKJ_pwrJ3uAsPi-n5vTw1EeBVPFBa_5dG0fr-TxIiLB2piOgz3wSqTGv1_h-UloxF3vePn_YpyVSMGmYcKeaeDwAcDxswm0koE5R71gqq.jpg?r=308",
+     "url": "https://www.netflix.com/watch/70259054",
+     "duration_sec": 2516,
+     "air_date": "2026-05-14"
     },
     {
-      "name": "كونور جيسيب"
+     "number": 8,
+     "id": "70259055",
+     "title": "خفايا كامنة",
+     "description": "يشكّ\"توم\" في قدرة \"ويفر\" على تولّي زمام القيادة، وتستعدّ \"كتيبة ماساتشوستس الثانية\" لشنّ هجوم جريء على قاعدة فضائية من أجل قلب المعركة لصالح البشرية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABehwLnZfSH7dKGcQxKZiiz8f99kK1-8QLB3X7Xk7ncoivK3cSy4943sfXq397FB-fSgwRHRi1m-SsljVpFD3GeI8Sry5cEfhKgibEGswoKSNiDgKT7FiEBRv.jpg?r=901",
+     "url": "https://www.netflix.com/watch/70259055",
+     "duration_sec": 2529,
+     "air_date": "2026-05-14"
     },
     {
-      "name": "كولن كننغهام"
+     "number": 9,
+     "id": "70259056",
+     "title": "تمرّد",
+     "description": "مع استعداد \"كتيبة ماساتشوستس الثانية\" لمواجهة هجمات عنيفة، تمثّل الانقسامات داخل صفوفها تهديدًا محتملًا بالشقاق بين أفراد الوحدة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABemihKQ-cUjALPWAkL1XVHfpeB5PZAOunVNZd03NQqCatAM96LIlt3w1cz5PbCVgs6KstgchgvJwlnSGZVKlyiLU_BDwPHgpE44MNuqLWaFQT6Rf_3OckRNB.jpg?r=a13",
+     "url": "https://www.netflix.com/watch/70259056",
+     "duration_sec": 2506,
+     "air_date": "2026-05-14"
     },
     {
-      "name": "أمبو كواهو"
+     "number": 10,
+     "id": "70259057",
+     "title": "ثمان ساعات",
+     "description": "يتولى \"ويفر\" قيادة الهجوم على قوّات \"الإيشفينيين\"، ويتخلّف \"توم\" عن المشاركة معهم لحماية المدنيين الذين يتم إجلاؤهم قبل مواجهة أزمة مفاجئة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQJN-YgV_LtRJdRQSR1HwEpGU9bpsc8k_HuhZj78dXoGmD_LH_Tn67gn5ZUL0d66fY9S-4kHPvAr-3uv0LkMgvJOMo8KBiijG3FRQpsJp5pBYWjANzuc8CYx.jpg?r=765",
+     "url": "https://www.netflix.com/watch/70259057",
+     "duration_sec": 2355,
+     "air_date": "2026-05-14"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:59:16+00:00"
+   ]
+  },
+  {
+   "number": 2,
+   "id": "70234891",
+   "title": "موسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "70302304",
+     "title": "عوالم متباعدة",
+     "description": "بعد ثلاثة أشهر من تنازل \"توم\"، يتولى \"ويفر\" قيادة \"كتيبة ماساتشوستس الثانية\"، وتشكّ المجموعة في ولاء \"توم\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa4xbusIDuLhw8dqlTrnzHMw4lqNhQ0i-js2CqQVcSpWdk6vj5nb0dEuu5Hu5ZdL-2e6Yb8_AKjwjWVshYy6gFsg037561cA4BAK-1cKBcsRvs6KvB-Z9BJx.jpg?r=852",
+     "url": "https://www.netflix.com/watch/70302304",
+     "duration_sec": 2533,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 2,
+     "id": "70302305",
+     "title": "هل نجتمع عند النهر",
+     "description": "يعاني \"توم\" من ذكريات السجن المروعة التي لا تفارقه، بينما يشرع \"بوب\" في إجراء استجواب، ما يزرع الشكوك ويُفاقم عدم الثقة بين الناجين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABSOTfApg8zI3d3G5JSw6NL-w5IyXeB2wB7e06JZ9fGFnyKelzo6D0nWbCSuMAszN6SX1GbbMD1LbgLi4Z0WxBk0bT_c9tNtHy6DuqIvGmZ4jPXwal9oYwpuN.jpg?r=5a5",
+     "url": "https://www.netflix.com/watch/70302305",
+     "duration_sec": 2534,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 3,
+     "id": "70302306",
+     "title": "بوصلة",
+     "description": "تنتقل \"كتيبة ماساتشوستس الثانية\" إلى مستودع مطار، لكن \"آن\" تخشى على صحة أفراد الوحدة. وفي الأثناء، يخطط مقاتلون متمردون للتخلص من \"توم\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABX84BAWLCvOoqS0KPV_ahJelb2q7fuAw4yShre4BW3HIT8C3cbmuLMxf5hu6iYT9vsMOvCQSU2E_vIk1X95nCJhu5SQmg6WG7Z5NYbo_0whO6X4kB6hslcZH.jpg?r=a9a",
+     "url": "https://www.netflix.com/watch/70302306",
+     "duration_sec": 2534,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 4,
+     "id": "70302307",
+     "title": "دماء شابّة",
+     "description": "يحاول \"بن\" و\"هال\" مساعدة فتًى صغير، لكن اللصوص يسرقون دراجاتهما النارية. وحين يبحثان عنهما، يكتشفان أمرًا أكثر أهمية وشخصًا مفقودًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZ_RJgEQQTmyCR-ifQ1z39jMOiR3Tmq1GvORebF0xKFfz80xUmQ0yN0RL77v0sOt8-oexZTt6c6XFJSDMviCgq0u58TpBqEFBKo3NARncDqgO4VHjmIUFKGr.jpg?r=5e7",
+     "url": "https://www.netflix.com/watch/70302307",
+     "duration_sec": 2504,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 5,
+     "id": "70302308",
+     "title": "الحب وأفعال شجاعة مختلفة",
+     "description": "يعود وجه مألوف إلى \"كتيبة ماساتشوستس الثانية\" بنوايا مجهولة، فيما يعود كائن \"سكيتر\" إلى المخيم كأسير.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABV11VLnLhLBaHhEtrsip9cjSjYCRCH-cx01E3ZPWGncQtcHessh82Sy2NcU46jVou3hgYjQ78AKdlnLUDdEFkLm8aF5dUZm0-uTFjTUoHIg55Dx9rFWcsgqc.jpg?r=71c",
+     "url": "https://www.netflix.com/watch/70302308",
+     "duration_sec": 2534,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 6,
+     "id": "70302309",
+     "title": "العودة إلى الوطن",
+     "description": "يعثر \"هال\" على قبر جماعي يضم أشخاصًا يعرفهم، ويشكّ \"توم\" في أنه لا يملك كل المعلومات المتعلقة بصحة \"ويفر\" المستمرة في التدهور.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcJoFBn98Dq4l7JYVivAQZ1Jl7BXjbMDTWPRHuPbxz1r6RJa5dc7bXJ2dNB8_-m1xN9CETXzrZgVroAicYzUSOfDNalrm4Q_Cf82ifOuysiS9XdfXdP_6Atn.jpg?r=1af",
+     "url": "https://www.netflix.com/watch/70302309",
+     "duration_sec": 2534,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 7,
+     "id": "70302310",
+     "title": "تعال وخذها!",
+     "description": "يواجه \"بن\" الخطر من شخص ظن أنه جدير بالثقة ويحتجز \"توم\" رهينة، فيما يعرض \"ويفر\" مهمة على \"مات\" ويقع أعضاء من \"كتيبة ماساتشوستس الثانية\" في الأسر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYQ_-sZJwH13Elhn4lGFE_fiCjc36ozHZB6ROzhwWV5DqBhMxUhxdjI3_52Gz8CMINMsEaHmeWRd8P_uwd3CHfhOUjJKsjpbRFrAC_sMu8fC_p0ajo2JImGv.jpg?r=4e4",
+     "url": "https://www.netflix.com/watch/70302310",
+     "duration_sec": 2503,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 8,
+     "id": "70302311",
+     "title": "مسيرة الموت",
+     "description": "يحزن الناجون على خسارة المجموعة، ويكشف \"ويفر\" المزيد من المعلومات عن ماضي \"تيكتور\" قبل الغزو، ويصادق \"مات\" شخصية نجت مؤخرًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYwoCXuymao1QGLiMfJUTSwmBZE4i5jlkM4Za2o0ybiC8iwcXAI7iYNOnSriU8X2OVqdwOKjlwtWOoTPfv_NzTMADD8I7bbA0WVtDEiO8pbDgtk_HGlDUxF_.jpg?r=845",
+     "url": "https://www.netflix.com/watch/70302311",
+     "duration_sec": 2534,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 9,
+     "id": "70302312",
+     "title": "ثمن العظمة",
+     "description": "يقابل أفراد \"كتيبة ماساتشوستس الثانية\" وجوهًا جديدة، ويلتقي \"توم\" بمعلّمه السابق. أمّا \"ماغي\"، فتدرك أنّ \"بوب\" قد يغادر الوحدة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdQciNgCBE16iRDVMsZrZaOGrzR89G7p3qlI177kb7mjR-NbXwweehAW82_JGEU_clvuHpFHMpOM67_AESaplWgST5HEJELfWuWU3WcRzr61mAbDfy4IFMtZ.jpg?r=2af",
+     "url": "https://www.netflix.com/watch/70302312",
+     "duration_sec": 2534,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 10,
+     "id": "70302313",
+     "title": "اتحاد أكثر مثالية",
+     "description": "بينما تتجمع قوات المتمردين لقتل حاكم فضائي، تهدد الصراعات داخل \"كتيبة ماساتشوستس الثانية\" وحدتهم. وفي هذه الأثناء، تفكر \"آن\" في كيفية التعامل مع تطور جديد.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaJNHPa8EoZXhjKMJyOMgSj6CfLL2ye3ZB_FW3DhElSLDykSLfxN6jTRjTqDyKdIsZsD4XDlnCHMM8eT-cme3p3-mQ_JgGl4Adh4j9WGO1aXHvvXs5nEt3UL.jpg?r=cea",
+     "url": "https://www.netflix.com/watch/70302313",
+     "duration_sec": 2534,
+     "air_date": "2026-05-14"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "id": "70285741",
+   "title": "موسم 3",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "70302314",
+     "title": "وضع حرج",
+     "description": "بعد مضي سبعة أشهر من وصول \"كتيبة ماساتشوستس الثانية\" إلى \"تشارلستون\"، يُنتخب \"توم\" لشغل منصب سياسي في الحرب ضد \"الإيشفينيين\" بينما يصارع \"هال\" الكوابيس.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcuxb0URclhjXjM9Vaylw6RjlxhFh7vjJEuB05yswBVnbv-MkRBVYoAs2B3Unkc7S8fWe33aaUvZBernAGH_ohJ6do7e689x0AT_vVLABSCuE7Cpc-kSjgiV.jpg?r=126",
+     "url": "https://www.netflix.com/watch/70302314",
+     "duration_sec": 2533,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 2,
+     "id": "70302315",
+     "title": "أضرار جانبيّة",
+     "description": "تشتعل التوترات عندما يستعين \"توم\" بخبير نووي لتنفيذ ضربة جريئة تستهدف تدمير مصدر طاقة الغزاة ومعقلهم الاستراتيجي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYzO_2Uao-o-o_8Sch-LKWZxTurx3UK04vbB8UA9e9lyIDt02UhNNUhXTO5mM5n8G8Qn_V1PyXOOMZshML6Zs52oxAQq8lWT3K_OT3KD-HoOC5KQGUXqcr3Y.jpg?r=18d",
+     "url": "https://www.netflix.com/watch/70302315",
+     "duration_sec": 2534,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 3,
+     "id": "70302316",
+     "title": "بالد لاندز",
+     "description": "بينما تلوح الذكرى السنوية الثانية للغزو في الأفق، يتأهّب أهالي \"تشارلستون\" لهجوم عنيف... إلى أن يثير هجوم أحد القنّاصين الخوف والشكوك.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABa-XmG4ZczgXf548EAqMYW_itwlfpmwjSfu662EaNeg1D5mbP3gJUlRkYdijJKRLbMkkfRqeQhiIExUlIR_yGMbBwdYG9Nj5K4sH57lzGNqufyqz_x_EAt9Q.jpg?r=713",
+     "url": "https://www.netflix.com/watch/70302316",
+     "duration_sec": 2534,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 4,
+     "id": "70302317",
+     "title": "مهما كان الثمن",
+     "description": "يدعو زعيم قوي \"توم\" للنظر في مقترح الوحدة في ما بينهم بعد أن يتصدّى مواطنو \"تشارلستون\" لهجوم أجنبي مدمر باستخدام أسلحة متطورة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTDH0PlvRPuyy6072Hy3gnifMjIZVUToQ8qodoghPhc52W4wLbpUXzLu-pXFti0ka27aGc3-SwTPV4qqZcvLrrS2YLwwAuJDj5ApJUvFANOFz7BzKjqq2TUW.jpg?r=fbe",
+     "url": "https://www.netflix.com/watch/70302317",
+     "duration_sec": 2534,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 5,
+     "id": "70302318",
+     "title": "عملية بحث",
+     "description": "تجبر مهمة فاشلة \"توم\" و\"بوب\" على الدخول في تحالف متقلّب. وفي هذه الأثناء، يبحث \"ويفر\" والناجون الآخرون عن أعضاء مفقودين من \"كتيبة ماساتشوستس الثانية\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTJDDX5LslJT2GP8j4Wa5JhC8w1doo0reLTfJAfByo8t2JAySzW7ocDaXoPa1lxTuttmhwj0q-lU9K92JrpQRLD2BTi5wwiBXwabkgE0Xtndy0yGphK8bN3u.jpg?r=b25",
+     "url": "https://www.netflix.com/watch/70302318",
+     "duration_sec": 2474,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 6,
+     "id": "70302319",
+     "title": "اصمت، واخرج",
+     "description": "يستنتج \"توم\" أنّ \"هال\" يواجه أمرًا ما فيسعى للقتال في سبيل إنقاذه. وفي ظل تطور وضع محتدم، تتناقش \"كتيبة ماساتشوستس الثانية\" حول أفضل استراتيجية تتبعها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXiMOPa8GQGKDlPxS_uSlOscPmMfFelc3ZC-H6hedeFjEgpq2vMHARtaJv8z6_yhkqF3bqBhjsijat5-pF7mcPVY_Qk9GeDcTAU9SRloq3TC8vz3Ey0inMro.jpg?r=ed3",
+     "url": "https://www.netflix.com/watch/70302319",
+     "duration_sec": 2534,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 7,
+     "id": "70302320",
+     "title": "آل بيكيت",
+     "description": "يواجه آل \"مايسون\" مشاكل متواصلة حين تظهر عائلة من الخارجين عن القانون، وتتزايد الشكوك حول بناء سلاح فضائي ضخم.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABY3hNgaLjM4mB4QzGRKCLASW6qyZGIS3cBMPXx0giCEzI2D5VmbFNiZaGB32ZXPO1MceqSmX2l44Z2XFqOatXi9fLRupj_tzS8zfrz8FGhtp7EnazddXGrGz.jpg?r=d57",
+     "url": "https://www.netflix.com/watch/70302320",
+     "duration_sec": 2534,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 8,
+     "id": "70302321",
+     "title": "غرابة",
+     "description": "يستيقظ \"توم\" من حلم مبهج لعيد الميلاد المجيد، معتقدًا أنّ الغزو لم يكن سوى كابوس. وفي طريق عودته إلى \"تشارلستون\"، يواجه الواقع القاسي.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfaiXlfYPhjJctX8So1bsy_U7sPupbPowdd5dNAZ1Vyaz26tu0DpyQ3x1YoxZFeVtqG9SrUluT71H-1VWbmOWSbaV4R1Za1mUpUWx6VuYyvtBv__CyH9hkhp.jpg?r=5d5",
+     "url": "https://www.netflix.com/watch/70302321",
+     "duration_sec": 2504,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 9,
+     "id": "70302322",
+     "title": "رحلة إلى شيبالبا",
+     "description": "يعود \"توم\" إلى \"تشارلستون\" ويدعو إلى شنّ هجوم على \"بوسطن\"… لكن التخريب يعرقل الاعتداء الجديد ويحبس الناجين من تحالف الـ\"فولم\" تحت الأرض.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQqPbzNjhTzvnIjtZRTvexQ0kFc4sCPLRc8-LTXyNPdQFHdgwNVZrv8bliuhB2PN4GynC70gQhrm_M6oP7xEVPrgztFwybcLUlPoiD2CtznT-PHuocjik_nS.jpg?r=04b",
+     "url": "https://www.netflix.com/watch/70302322",
+     "duration_sec": 2474,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 10,
+     "id": "70302323",
+     "title": "البرازيل",
+     "description": "عندما تدمر \"كتيبة ماساتشوستس الثانية\" قاعدة \"الإيشفينيين\" المهمة وعدوًا قويًا، يجتمع أفراد عائلة \"ميسون\" مع الناجين المتفرقين وأفراد العائلة المفقودين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWh8t2Oy3qs6tuM-MlJZ-2cqMWIQSgJuibemFnqVqPlylXcQ23PdX7YDdqkErvH1FFyxSeIF8g36RJg2HCxRG4fH22adbWLvJaJArmcfjh6ObmWyVul_4QtG.jpg?r=644",
+     "url": "https://www.netflix.com/watch/70302323",
+     "duration_sec": 2534,
+     "air_date": "2026-05-14"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "id": "80022195",
+   "title": "موسم 4",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80041072",
+     "title": "شبح في الآلة",
+     "description": "يحدث هجوم بآلة حربية جديدة ومهيبة من ترسانة \"الإيشفينيين\"، مما يشتت أفراد \"كتيبة ماساتشوستس الثانية\"، ويجبرهم على تطوير استراتيجيات جديدة للنجاة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABaxvqwul1wPIR1FHdI3R4s9igi4WMRos0LXDrj2DFBfGSa7UTtaTod5BScIsKwKUTqXx59RY9pHY5Pjvmi3dTd-9rFVeoC8xEBrNwRaSvfT54dGtkmfcnbqm.jpg?r=084",
+     "url": "https://www.netflix.com/watch/80041072",
+     "duration_sec": 2534,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 2,
+     "id": "80041073",
+     "title": "العين",
+     "description": "يقع على عاتق \"توم\" اتخاذ خيار مريع حين يكتشف تفاصيل خطة \"الإيشفينيين\" تجاه البشرية، فيما تُثار التساؤلات حول ولاء \"ليكسي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRiJJ-DsrnxC2EI0wyrNBvgHRsIE-r2iEg6H-CNzvnZIK3sMVtKQ4hFskTnM9sSj8dJOSUf8iVotDrLa002Mtjw9M-I_WtWUqU5qEXktfNMnUr7XGtBXqny8.jpg?r=07c",
+     "url": "https://www.netflix.com/watch/80041073",
+     "duration_sec": 2534,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 3,
+     "id": "80041074",
+     "title": "الرحيل الجماعي",
+     "description": "بقيادة \"توم\"، تضع \"كتيبة ماساتشوستس الثانية\" خطة للهروب من منطقة \"الإيشفينيين\" المعزولة، وترتب \"ميرا\" للهروب من معسكر الشباب التابع لـ\"الإيشفينيين\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABXqwWf5Rad3SkXdsRMVXx9qBNuBEQVDEsMdhZybs4a-UIJvmw12iT16oPiuQZOEHOBLkKirRaEOnO7eVXrGKvRSAWAP5SmTKiB2ikMea0ZrB5OX1Wl_lfiz5.jpg?r=1f1",
+     "url": "https://www.netflix.com/watch/80041074",
+     "duration_sec": 2504,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 4,
+     "id": "80041075",
+     "title": "التطور أو الموت",
+     "description": "تعرض كائنات الـ\"فولم\" على أعضاء \"كتيبة ماساتشوستس الثانية\" ملاذًا بعد هروبهم من منطقة \"الإيشفينيين\" المعزولة، وتتوصل \"آن\" إلى اكتشاف مذهل بعد لقائها مجددًا بـ\"ليكسي\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZFuppxE1ga7Ov-jfhqKdC44wq7wcxjM8ZLY_RX8IeP3hpgRiUg9599K8L61yanwypllKZXQ5SKGHW0H0R_IG3feF0233MsbDvWTKq1o5lK_feVrjmzRbev2.jpg?r=84f",
+     "url": "https://www.netflix.com/watch/80041075",
+     "duration_sec": 2534,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 5,
+     "id": "80041076",
+     "title": "حروب العقل",
+     "description": "ينجح \"توم\" في إنقاذ \"مات\" من معسكر الشباب التابع لـ\"الإيشفينيين\" ويواجه غرباء جددًا عنيفين. ويحاول \"هال\" قيادة الـ\"فولم\" و\"كتيبة ماساتشوستس الثانية\" إلى موقع يُفترض أنه آمن.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYelzUdbSzTKQpYk7VjzJOxwQAhxd8wiM18Jnm1Y2tEMSfbox32nJF-ojm2UBLXwXOT0rrzeNNLxEu1sZn0sVlZrw57oM0e6a1V8EomuX0RozViq7cvEQyXV.jpg?r=ad9",
+     "url": "https://www.netflix.com/watch/80041076",
+     "duration_sec": 2534,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 6,
+     "id": "80041077",
+     "title": "الباب رقم ثلاثة",
+     "description": "عندما تصاب \"ليكسي\" بمرض له صلة بحمضها النووي الهجين، تنقسم \"كتيبة ماساتشوستس الثانية\" إلى حزبين ما بين مؤيد ومعارض لمسألة الثقة بها وبقدراتها.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABZq6JBRLfwhaOui3cQLoEzSfqRnHz0JvJrMX87iqV4wOPiu3nuSGFlZ2L-0UxzDNqyFZP7hAx00r7UZVGr_F_fh_TC8KxDORR6HngL3PyvZjYI4sxYX-nhNO.jpg?r=1ed",
+     "url": "https://www.netflix.com/watch/80041077",
+     "duration_sec": 2534,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 7,
+     "id": "80041078",
+     "title": "مذبحة ليلة السبت",
+     "description": "توحد \"كتيبة ماساتشوستس الثانية\" والـ\"فولم\" صفوفهما لاستدراج هجوم جديد من \"الإيشفينيين\" إلى داخل المدينة، حيث يعقدان الأمل على تكتيك ماكر بتدمير الغزاة في غمضة عين.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVksbuvpFj1QkHV8JhbCywZqgKp6IEjXVLluag4MAJyJfgk9QczScFOvpcFR8H3nuZ7x2kngNHds3AObQf6GBw1o7UbgWDbYG3Yb7jjR4gYNivwy7Wv0n70z.jpg?r=e70",
+     "url": "https://www.netflix.com/watch/80041078",
+     "duration_sec": 2534,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 8,
+     "id": "80041079",
+     "title": "بصيص الأمل",
+     "description": "بعد معركة كارثية، تصارع \"ماغي\" للبقاء على قيد الحياة خلال معاناتها من إصابة خطرة، ويستولي \"توم\" و\"دينغان\" على مركبة عاطلة تابعة للعدو من طراز \"بيمر\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTqVRJAtFW0ql0ULDkez2LGgozGWWpWHyJ3jjjdDkxfgXN4cZA0MUrt80tTXIcFdP8tChnlLJ7LHMxII27aXbSoXGRQyDu4q9kk1TOxZ-ilGTn591oO9QeCf.jpg?r=b37",
+     "url": "https://www.netflix.com/watch/80041079",
+     "duration_sec": 2534,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 9,
+     "id": "80041080",
+     "title": "حتى يفرقنا الموت",
+     "description": "في طريقه إلى ملقى إمدادات تابع للـ\"فولم\"، يلتقي \"توم\" بـ\"ميرا\" التي تزعم أنها هربت من \"الإيشفينيين\"… لكنه يشكّ بأنها تخفي أمرًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABTrWGq51qSADJfF99uf23niGuAsZIjZzqA2O9K95Bd5nPAqWVAElsWnU-b049BilZ1OL7eDAy3A0YFUjKNf7FOXy5oSJpPCtnWT_bDTw6XgT2pyMnRMVCWLF.jpg?r=331",
+     "url": "https://www.netflix.com/watch/80041080",
+     "duration_sec": 2534,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 10,
+     "id": "80041081",
+     "title": "سحب القرعة",
+     "description": "يقترع أعضاء \"كتيبة ماساتشوستس الثانية\" لتحديد الشخص المفترض أن يقود مركبة \"بيمر\" المصادَرة إلى القمر وإطلاق هجمة على مصدر طاقة \"الإيشفينيين\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABc6TqFHx4hKVbNnmbX3BmASxRB2VMCEzFC1AlKl82nxMq0KYVkayxJxycAC6YuA9c-XEiU9-sF8FetDSkpzKoNpILMeHgTPIqy1hmwJd9yzOBXJQhiOwcFI5.jpg?r=8e5",
+     "url": "https://www.netflix.com/watch/80041081",
+     "duration_sec": 2533,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 11,
+     "id": "80041082",
+     "title": "غرائب الفضاء",
+     "description": "تنضم \"ليكسي\" إلى \"توم\" في مهمته إلى القمر لإثبات ولائها، وتضطر إلى بذل جهد كبير وسريع لإنقاذ حياتها وحياته حين تتعطل المركبة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVir0U5iod5eO-CGuDYDrvzxvUcODHEQPyC0-i58dqL8fTVJ1WYHFT44V9rRUXV2DdwZFMqjPx2H-n6ppAtwflekfpDav-BXgwq3OgKfxcUdG-c3xeqY5FDK.jpg?r=fda",
+     "url": "https://www.netflix.com/watch/80041082",
+     "duration_sec": 2530,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 12,
+     "id": "80041083",
+     "title": "معركة القمر",
+     "description": "يعترض أحد قادة \"الإيشفينيين\" طريق \"توم\" و\"ليكسي\" في مهمتهما لتدمير مصدر طاقتهم على القمر، وتواجه \"كتيبة ماساتشوستس الثانية\" هجومًا \"إيشفينيًا\" جديدًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABT7HooN4IgVCcilPGWEpzlH-lFDY1sfYuauPbStXXyZ7dqIMtHwkvO7b8Si6xl2SZQgNmxmEpwHFGU599CKTMkb3rJu1559C9-a0NAq8HxIxjMB1Y1PUaBm4.jpg?r=47d",
+     "url": "https://www.netflix.com/watch/80041083",
+     "duration_sec": 2504,
+     "air_date": "2026-05-14"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "id": "80030002",
+   "title": "موسم 5",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "80058543",
+     "title": "اكتشف محاربك",
+     "description": "بعد مهمة مأساوية رغم نجاحها لتدمير مصدر طاقة \"الإيشفينيين\" على القمر بمشاركة \"ليكسي\"، يواجه \"توم\" أزمة جديدة مع تعطّل مركبته الـ\"بيمر\" وانجرافها سابحة في الفضاء.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfiATOIDu5RWyVzhTuunuqehefqWvkEljefzSsCi6bbVJxkce9Fu_-QsqkmKPheFSM_FXI0f2BdMbbNU2zRsid7jBR4BYPjE24ZBgQRj06Hs2GeKl4Sj7XrO.jpg?r=1bc",
+     "url": "https://www.netflix.com/watch/80058543",
+     "duration_sec": 2473,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 2,
+     "id": "80058544",
+     "title": "آلام الجوع",
+     "description": "تشنّ كائنات الـ\"سكيتر\" هجومًا على \"كتيبة ماساتشوستس الثانية\"، مما يدفعها إلى خوض مهمة خطرة لملء مخزونها من الطعام، فيما تكتشف الوحدة أن \"الإيشفينيين\" صنعوا كائنًا هجينًا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUxK3zFudk0wuY87dZ_AGS6z7IePq88si2z_8YACP20KQtrqizyuo5v8FbVS8TsCjV4dXNFokABZudWFeG_ED0AQJpxT7HGTShESuYai-EXy_rQJHNqWmr8O.jpg?r=950",
+     "url": "https://www.netflix.com/watch/80058544",
+     "duration_sec": 2533,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 3,
+     "id": "80058545",
+     "title": "صغار العدو",
+     "description": "بينما يوحد \"توم\" جماعات المقاومة الأخرى في العالم تحت رايته، تبحث \"كتيبة ماساتشوستس الثانية\" عن مصدر قوّات العدو الذي يبدو لا نهائيًّا.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYj48IAuwmSiw51kTWgAww6ZmMRGdJXCWWEB8cx_kRQGyNg7mjPrnWeUD6uDlGXAEuUt7J_cDwp7m0CEuXxXfzE2Zy8qkTXBzoBl7OP9ScvoaRvotlQEzw_h.jpg?r=c2f",
+     "url": "https://www.netflix.com/watch/80058545",
+     "duration_sec": 2472,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 4,
+     "id": "80058546",
+     "title": "بوب المقاتل الشرس",
+     "description": "يتعهد \"بوب\" بالانتقام ممن قتل \"سارة\" ويصوب هدفه على \"توم مايسون\"، وتقترح \"آن\" حلًّا لإطالة عمر \"كوتشيز\" حتى يبقى حاضرًا بين أفراد الوحدة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdNEM2ecnlmibbh2ttP0DHMnG_EAP2dJmI14ORN88jWMj_4565RBcmg0TAdIclmHxToLtdqc6Bdsi0_hmk4_zoDH17XKYz-zV1Gtj5s3LCVuNyymH4dP-7Qy.jpg?r=199",
+     "url": "https://www.netflix.com/watch/80058546",
+     "duration_sec": 2533,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 5,
+     "id": "80058547",
+     "title": "عديمو الفائدة",
+     "description": "مع زحف \"كتيبة ماساتشوستس الثانية\" من الحي الصيني نحو مواجهتها الأخيرة مع \"الإيشفينيين\"، يختطف رجل مسلح \"ويفر\" ويطالب بتقديم فدية من الذخيرة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABUz4cFHlajpOztl5l71UGvYQYI2L_o7UGVtpzZMGpNhcH_6Nn4EZm5FipOrmsnYv37Xm2ppuOuRkJYCVUB3mWdnq_B12-_VPwahmvdFHCK2VHQA1a8Sk75zl.jpg?r=efc",
+     "url": "https://www.netflix.com/watch/80058547",
+     "duration_sec": 2533,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 6,
+     "id": "80058548",
+     "title": "فترة راحة",
+     "description": "خلال معاناته مع الإصابة، يجد \"توم\" مأوًى عند أسرة منعزلة ويعثر \"هال\" و\"إيزابيلا\" على دبور عملاق أثناء محاولتهما تحديد مكانه، بينما يكتشف الفريق جهازًا يعود إلى الـ\"إيشفينيين\".",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYUdc29GWlfV0vP3uerhk9hEYAO74vfuDqON4YZk5R4adpq5r1u3ui5wEa1il1h8_ACE2ApRBPZKcnbK76k93P8H3pkZesCKuLy_zZA6zfyN4WoLRnjlfMMe.jpg?r=7a6",
+     "url": "https://www.netflix.com/watch/80058548",
+     "duration_sec": 2533,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 7,
+     "id": "80058549",
+     "title": "لكل شخص أسبابه",
+     "description": "بعد الوصول إلى موقع آمن بمخزون وفير تديره زميلة سابقة لـ\"ويفر\"، تبدأ \"كتيبة ماساتشوستس الثانية\" في التخطيط لهجمة قوية على معقل \"الإيشفينيين\" في العاصمة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYM2cKrdg5qJlA-JdISC78s8m8ptbFQriOn5ZdTbgQT-AVAbLMz4ppsyvcLzIifOSD3_6-woo9zi9wLxIvUrVqAFqtVKOgRZ4IdtLMYDNFFfzPVh_0Jt6gX9.jpg?r=5a0",
+     "url": "https://www.netflix.com/watch/80058549",
+     "duration_sec": 2532,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 8,
+     "id": "80058550",
+     "title": "معسكر الاعتقال الرابع عشر في فرجينيا",
+     "description": "بعدما يكتشف الحقيقة الصادمة عن صديقة قديمة، يصرّ \"ويفر\" على حماية \"كتيبة ماساتشوستس الثانية\". ويقود \"توم\" الوحدة في محاولة هروب.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYttPJRqvBPWbCdi-2Q1x6Z2wizxtUsH7vCLDuZw9hc-WW_q0lIy3RnwjrI7kPDu1n6YRW-gTQCwSYCCbeM8vac97k-dJVakVCzqmn0ewDzNkfNb-dWXCcJP.jpg?r=eec",
+     "url": "https://www.netflix.com/watch/80058550",
+     "duration_sec": 2533,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 9,
+     "id": "80058551",
+     "title": "لمّ الشمل",
+     "description": "يبرز سلاح قوي جديد من شأنه أن يساهم في هزيمة \"الإيشفينيين\". وبينما يخاطر \"بن\" بحياته للاستحواذ على خطط العدو، يطلق \"بوب\" هجومًا، ويحضر زائر غير متوقع.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVA8XDEq98JMbp6LOTPzO3nXjHren_n33cHQRMyjzEgD1fHdwF8YbivNBEY_qZCPMNIptkbXZsYP3236OxTu6juTtfdIF7yYd9RBcytKWlr9qtqOpihgypuz.jpg?r=7a8",
+     "url": "https://www.netflix.com/watch/80058551",
+     "duration_sec": 2527,
+     "air_date": "2026-05-14"
+    },
+    {
+     "number": 10,
+     "id": "80058552",
+     "title": "بداية جديدة",
+     "description": "تجتمع \"كتيبة ماساتشوستس الثانية\" وعائلة \"مايسون\" وحلفاؤهم الجدد عند أثر أمريكي أيقوني وهم يستعدّون لوقفتهم الأخيرة في وجه الغزاة.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABVY55rAgRvHYbWMYCssuccxUIaa2Tp-HaCObQS6vXsod96oEEY9r3pYJarQEs5KitEmU9eu8jxGtDYLX6k5lSZJ23ewQRk03CwIneEqHh8ADWFJoWYfZ7pV_.jpg?r=5ec",
+     "url": "https://www.netflix.com/watch/80058552",
+     "duration_sec": 2816,
+     "air_date": "2026-05-14"
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "نواه وايل"
+  },
+  {
+   "name": "ماكسيم نايت"
+  },
+  {
+   "name": "مون بلودجود"
+  },
+  {
+   "name": "درو روي"
+  },
+  {
+   "name": "سايشل غابرييل"
+  },
+  {
+   "name": "ويل باتون"
+  },
+  {
+   "name": "ساره كارتر"
+  },
+  {
+   "name": "كونور جيسيب"
+  },
+  {
+   "name": "كولن كننغهام"
+  },
+  {
+   "name": "أمبو كواهو"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:36:26+00:00"
 }

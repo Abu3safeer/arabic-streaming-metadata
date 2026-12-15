@@ -1,31 +1,99 @@
 {
-  "platform": "NF",
-  "id": "81417719",
-  "url": "https://www.netflix.com/sa/title/81417719",
-  "type": "series",
-  "title": {
-    "ar": "أليساندرو كاتيلان: سؤال بسيط",
-    "en": "Alessandro Cattelan: One Simple Question"
-  },
-  "description": {
-    "ar": "ينطلق \"أليساندرو كاتيلان\" في رحلة للبحث عن معنى السعادة عبر مقابلات وتجارب فريدة مع ضيوف من المشاهير مثل \"باولو سورينتينو\" و\"روبيرتو باجيو\".",
-    "en": "Alessandro Cattelan searches for happiness through interviews and unique experiences with celebrity guests like Paolo Sorrentino and Roberto Baggio."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABchri9eyloRR9NZPUtNp0ImkSpcE_qw8zi1QoGAFe-4Hva3HDJTbJa1lVR6KCTnP_9N6f600rXBHw97FqE9wHI7k3lUcwrTHXP_UNVj4kNTMdkW4IjY7PPvFNu71DHZxxyTDuQ.jpg?r=29c",
-  "backdrop": null,
-  "year": 2022,
-  "genres": [
-    "برامج حوارية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
+ "platform": "NF",
+ "id": "81417719",
+ "url": "https://www.netflix.com/sa/title/81417719",
+ "type": "series",
+ "title": {
+  "ar": "أليساندرو كاتيلان: سؤال بسيط",
+  "en": "Alessandro Cattelan: One Simple Question"
+ },
+ "description": {
+  "ar": "ينطلق \"أليساندرو كاتيلان\" في رحلة للبحث عن معنى السعادة عبر مقابلات وتجارب فريدة مع ضيوف من المشاهير مثل \"باولو سورينتينو\" و\"روبيرتو باجيو\".",
+  "en": "Alessandro Cattelan searches for happiness through interviews and unique experiences with celebrity guests like Paolo Sorrentino and Roberto Baggio."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABchri9eyloRR9NZPUtNp0ImkSpcE_qw8zi1QoGAFe-4Hva3HDJTbJa1lVR6KCTnP_9N6f600rXBHw97FqE9wHI7k3lUcwrTHXP_UNVj4kNTMdkW4IjY7PPvFNu71DHZxxyTDuQ.jpg?r=29c",
+ "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQtAq5RXb2atvo16XKwjjLVf8BTBsdxY5ROEBMSzK6UNV1-4GKyyL1dLn14UUN25QPGi_8S46iH5rFm3MXZNPe38mFyHk8Ttj0jx.jpg?r=dcf",
+ "year": 2022,
+ "genres": [
+  "برامج حوارية"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 6,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81417720",
+   "title": "أليساندرو كاتيلان: سؤال بسيط",
+   "episodes": [
     {
-      "name": "أليساندرو كاتيلان"
+     "number": 1,
+     "id": "81464863",
+     "title": "كيف نجد السعادة؟",
+     "description": "يبدأ \"أليساندرو\" بحثه مع أسطورة كرة القدم \"روبرتو باجيو\" الذي يصنع أغراضًا غير عادية ويهوى جمعها، إضافة إلى اعتناقه البوذية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRyqGjyqSgRPbhVtAoeCjg00Nz41naMNVfNH8EGJolAD7Cu7xYFtj04qE6GRDaibHJ5ChPEmTOB4ufpLpC9HoePXNPFT1gQPkvPR4yL4-GRX59GdKWC8yXki.jpg?r=a13",
+     "url": "https://www.netflix.com/watch/81464863",
+     "duration_sec": 1672,
+     "air_date": "2022-03-18"
+    },
+    {
+     "number": 2,
+     "id": "81464864",
+     "title": "هل يشعرنا الإيمان بالسعادة؟",
+     "description": "يختبر \"أليساندرو\" معتقداته مع المُخرج \"باولو سورينتينو\" لتحديد الدِّين الأفضل. ويسأل إن هو أقدم على القفز بالحبل المطاطي، فهل تنتهي حياته؟",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABW9niivl4cn9WX5cweAQDePqPUfwHsymmz6jsNSYOm6WT3aOFaWxfXTs2-MpLqOUAr8uMsTtYVWwVCswkPt4Ug5O4ILNV2WJFjiN9URYI7l2fBtBxyJGM6_s.jpg?r=a6d",
+     "url": "https://www.netflix.com/watch/81464864",
+     "duration_sec": 1814,
+     "air_date": "2022-03-18"
+    },
+    {
+     "number": 3,
+     "id": "81464865",
+     "title": "هل هناك سعادة في الألم؟",
+     "description": "يلعب \"أليساندرو\" الغولف مع \"جيانلوكا فيالي\"، وهو لاعب كرة قدم أسبق دفعه القدر للتفكير في احتمالية وفاته حين شُخِّص بإصابته بسرطان البنكرياس.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABbuceO4GPPLBogAQfneGl2WY_xSfJMiMAiEWtvudngEdPCfk2YU-5i99GpDKwzEpPNhyqZeGK7-Xz1p74xAI4QmUN6AtmIc-8elv6CLuOo8YBKIRJlc4dqfK.jpg?r=c25",
+     "url": "https://www.netflix.com/watch/81464865",
+     "duration_sec": 1725,
+     "air_date": "2022-03-18"
+    },
+    {
+     "number": 4,
+     "id": "81464866",
+     "title": "هل يجعلنا الحبّ سعداء؟",
+     "description": "يذهب \"أليساندرو\" برفقة \"جيبي كوتشاري\" إلى معسكر كاثوليكي يحضره عشّاق مخطوبون لمعرفة إن كان الحبّ هو الحلّ، ثمّ يتسكّع مع رفيقيه في الإباحية.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcC1RMKLPgSDqdYY_M_MEDHFQfV0oC_jW56YTFS6HbNiAbYqFdL_pWR3_DzDSkBYCexhjW5A9qAtSdV75ktFZ2YQBm0wmh8xz7wpBQXxsJcpkJl5DiCdWGA6.jpg?r=fa3",
+     "url": "https://www.netflix.com/watch/81464866",
+     "duration_sec": 1846,
+     "air_date": "2022-03-18"
+    },
+    {
+     "number": 5,
+     "id": "81464867",
+     "title": "ماذا عساي أريد أيضًا لأشعر بالسعادة؟",
+     "description": "من أجل معرفة حقيقة شعور أن يكون كلّ شيء في متناول يديك، يقضي \"أليساندرو\" و\"فرانشيسكو مانديلي\" الليلة داخل متجر كبير فاخر.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABfN9n_JkAPzcHKK1MSrXY9PL9pYry69-0OcgXLIMsX-55MntqUQ5yQgF0yAwzR1IV2r4R5teGul0aBOT6FXjtCnJJg6ABk29Zh_gxHxOYnV1RCOiCN9wTmL4.jpg?r=5c0",
+     "url": "https://www.netflix.com/watch/81464867",
+     "duration_sec": 1952,
+     "air_date": "2022-03-18"
+    },
+    {
+     "number": 6,
+     "id": "81464868",
+     "title": "هل يمكن أن تكون السعادة خيارًا؟",
+     "description": "بعد محاضرة ألقاها خبير السعادة \"مو جودت\"، يحظى \"أليساندرو\" بلحظة سعادة عابرة في آخر مكان يمكن توقّعه.",
+     "thumbnail": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABWge_acyjM_qrmKBBcDgjYxyTSxYyvkBVJ0zZTachP-UySXlr4GMhHgXPLytaHVYTfhAQ1vQpMItMdAoMt_G0IBoaj4hCht_joi2xGJTOxfynsHOkGb0Tl7c.jpg?r=cb7",
+     "url": "https://www.netflix.com/watch/81464868",
+     "duration_sec": 1738,
+     "air_date": "2022-03-18"
     }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:41:50+00:00"
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "أليساندرو كاتيلان"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-15T13:19:38+00:00"
 }
