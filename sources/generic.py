@@ -45,7 +45,15 @@ def _yango_portrait(t, page):
         t["backdrop"], t["poster"] = t["poster"], "https:" + m.group(1) + "/600x900"
 
 
-POST = {"TOD": _tod_portrait, "YANGO": _yango_portrait}
+def _starz_portrait(t, page):
+    """STARZPLAY's CDN serves <asset>-portrait-poster-v2.jpg next to the <asset>-hero-main-v2-ar.jpg used by og:image."""
+    u = t["poster"] or ""
+    if "-hero-main-v2-" in u:
+        u = u.replace("http://", "https://")
+        t["backdrop"], t["poster"] = u, re.sub(r"-hero-main-v2-[a-z]+\.jpg$", "-portrait-poster-v2.jpg", u)
+
+
+POST = {"TOD": _tod_portrait, "YANGO": _yango_portrait, "STARZ": _starz_portrait}
 
 
 class GenericSource:
