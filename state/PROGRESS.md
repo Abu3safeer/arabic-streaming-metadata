@@ -1,13 +1,20 @@
-# Progress (shared; each executor edits only its own section)
+# Progress
 
-## DSNP
-Root cause: catalog (1156) came from a partial listing on 2026-12-14 (old list_titles silently skipped failed child sitemaps), cached 3 days by run.py. Full sitemap scan = 3064 ar-sa entities. Medalist = entity bb33d0c2-b077-4bc0-a549-d2ca27d4afa8 (ar-sa title "البطلة", 2 seasons 13+9 eps); the Eng Dub entity da70811f... is US-only (not in SA).
-Done:
-- 64061eac full sitemap streaming discovery + LIST_VERSION forced relist (run.py)
-- b3021201 title.en from en-sa page, SCHEMA 3
-Current step: waiting for chained run 49494938084 (started 08:11 UTC) to finish its chain step, then dispatch DSNP run.
-Next steps:
-1. When run 49494938084 completes: read its chain log line "platforms with queue left: X (chain=N)".
-2. gh workflow run scrape.yml -f platforms="DSNP,X" -f chain=N+1 (replaces the pending chain run; keeps chain alive). If X empty: platforms=DSNP chain=1.
-3. Repeat until state/DSNP.json catalog ~3064 and status/DSNP.json remaining 0 (DSNP in "left" list keeps chain going).
-4. Verify data/DSNP/bb33d0c2-b077-4bc0-a549-d2ca27d4afa8.json exists, and on site https://abu3safeer.github.io/arabic-streaming-metadata/ (search Medalist).
+## Gaps (OSN/ORBIT/WCHT/NP)
+Updated 2026-12-15 ~11:45 Riyadh.
+
+### Done (pushed)
+- SHA links -> /videoDetails/s<id>: 6d059146 (also SHAHID HTTP 400 -> unavailable)
+- WCHT portraits (1284x1716 phone <source> in title page; 680/680) + NP portraits (165/200 from show cards): 8f0a41c0
+- ORBIT links -> home?contentId=<id>&contentType=VOD (web app's own share link): 2da557dc
+- NF IncompleteRead retry: 14566bef
+
+### In progress
+- OSN series (sources/osn.py): series sitemap -> page RSC -> TVSeries LD (also escaped __html variant), seasons + episodes (opened season cards, other seasons via episode pages). Local run on the box (geo-blocked from Actions): `python run.py --platform OSN --workers 8` writes data/OSN/series-<id>.json. 2234 catalog (1098 movies + 1136 series).
+
+### Next steps
+1. Finish OSN local run, push data/OSN + state/OSN*.json + status/OSN.json.
+2. Verify ORBIT/Shasha links in a browser (computerUse subagent was asked).
+3. NP: 35 titles without portrait found yet (state/NP.portraits.json); optional more harvest pages.
+4. Update README/site check: site renders series detail (build_site.py), run python build_readme.py.
+5. Final report: counts + commits.
