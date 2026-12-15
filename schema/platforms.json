@@ -9,10 +9,10 @@
    "scraped": true,
    "titles_saved": 6959,
    "catalog": 14785,
-   "id_pattern": "^[0-9A-Z]{26}$",
+   "id_pattern": "^0[0-9A-Z]{25}$",
    "id_example": "0F5PIYIVMRFRAKPMMOQG9U53CG",
    "link_templates": [
-    "https://www.primevideo.com/-/ar/region/eu/detail/<id>"
+    "https://www.primevideo.com/-/ar/detail/<id>"
    ],
    "types": {
     "movie": 4838,
@@ -22,11 +22,14 @@
    "last_run_runner": "local",
    "notes": [
     "A series or movie can be reached through many Prime ids (season pages, episode pages, ASIN/GTI forms). Each show is stored once, under the first id that resolved to it: series are keyed by the id of their first season, movies by (title.ar, poster). Other ids are recorded as unavailable in state/AMZN.json and have no file.",
-    "title.ar and description.ar hold the Arabic-storefront text, which is often in English (title.ar is Latin-script for most titles). title.en and description.en are always null.",
     "Series title is the parent show title with a trailing ' - الموسم N' removed.",
     "poster is the portrait packshot for movies; series packshots are 4:3 key art. backdrop is the landscape heroshot.",
     "Episode air_date is Arabic date text, e.g. '4 سبتمبر 1997', not ISO.",
-    "Catalog is still being backfilled (large queue); the count grows with every run."
+    "Saudi catalog only: every record was fetched from a Saudi IP (page territory SA). Titles Prime Video lists but marks 'هذا الفيديو غير متاح حاليًا' in Saudi Arabia are recorded unavailable and have no file.",
+    "title.ar and description.ar are what Prime Video Saudi serves. Arabic text exists only where Amazon localized the title; many SA titles are still English (Amazon publishes no Arabic text for them; ?language=ar_AE, Accept-Language and cookies do not change it). title.en and description.en are always null.",
+    "Link: https://www.primevideo.com/-/ar/detail/<id> (Arabic UI; Prime Video redirects to the viewer's region, region eu for Saudi Arabia).",
+    "Not updated by GitHub Actions: Prime Video serves the US catalog (territory US, region na) to GitHub runners, so the source refuses to run there. It is seeded and refreshed from a machine with a Saudi IP.",
+    "Discovery is breadth-first over /detail/ links on SA-available title pages (recommendation rows), skipping the title's own season/episode ids; the catalog grows until the Saudi catalog is covered."
    ]
   },
   {
@@ -202,11 +205,12 @@
    "geo_blocked_on_actions": true,
    "last_run_runner": "local",
    "notes": [
-    "poster is the portrait boxshot when known; otherwise poster holds the landscape image and poster == backdrop. Many titles have no image at all (poster and backdrop null).",
-    "Only part of the series have a season/episode list.",
     "Episode url is https://www.netflix.com/watch/<episode id>; air_date is YYYY-MM-DD.",
     "About half of the catalog is marked unavailable (not offered in Saudi Arabia).",
-    "Marked geo-blocked in the workflow."
+    "poster is the portrait boxshot when known (state/NF.boxshots.json, harvested from public genre pages and 'similar titles' rows); otherwise poster is the landscape image and poster == backdrop. Titles whose only Netflix image is the grey placeholder have poster and backdrop null.",
+    "Series without seasons: Netflix Saudi's own title page reports numberOfSeasons 0 and its public episode API returns no seasons for them; nothing more is published.",
+    "Episode lists depend on the caller's country (the no-login API answers for the IP country). Episode lists are fetched from a Saudi IP; a run from GitHub's US runners keeps the stored Saudi episode lists instead of overwriting them.",
+    "Blank Netflix shells (name ' ', placeholder art) are recorded unavailable and have no file."
    ]
   },
   {

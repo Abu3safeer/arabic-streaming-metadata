@@ -29,4 +29,13 @@ stale = [f for f in glob.glob("data/AMZN/*.json") if not f.endswith("index.json"
          and st["titles"].get(os.path.basename(f)[:-5], {}).get("status") == "unavailable"]
 for f in stale:
     os.remove(f)
+# public link form (Prime Video picks the viewer's region itself): fix records saved with /region/eu/
+for f in glob.glob("data/AMZN/*.json"):
+    if f.endswith("index.json") or f in stale:
+        continue
+    t = json.load(open(f))
+    good = "https://www.primevideo.com/-/ar/detail/%s" % t["id"]
+    if t.get("url") != good:
+        t["url"] = good
+        json.dump(t, open(f, "w"), ensure_ascii=False, indent=1)
 print("removed %d records not available in SA" % len(stale), "index:", build_index("AMZN"))
