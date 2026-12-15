@@ -18,6 +18,17 @@ def load(p):
         return None
 
 
+README_PATH = os.path.join(ROOT, "README.md")
+GUIDE_MARKER = "data guide for programs and bots"
+try:
+    with open(README_PATH, encoding="utf-8") as f:
+        if GUIDE_MARKER in f.read(2000):
+            # README.md is the hand-written data guide for consumers; do not overwrite it.
+            print("README: data guide present, left unchanged")
+            raise SystemExit(0)
+except OSError:
+    pass
+
 rows, total = [], 0
 for code, name in PLATFORMS.items():
     st = load(os.path.join(ROOT, "status", code + ".json"))
@@ -75,6 +86,6 @@ exists), NP.
 Run locally: `pip install requests && python run.py --platform SHAHID --max 20`
 """ % (total, dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M"), "\n".join(rows))
 
-with open(os.path.join(ROOT, "README.md"), "w", encoding="utf-8") as f:
+with open(README_PATH, "w", encoding="utf-8") as f:
     f.write(readme)
 print("README: %d titles" % total)
