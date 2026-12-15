@@ -66,7 +66,7 @@ File names: `<file>` is the title `id` with every character outside `[0-9A-Za-z.
 - A platform run has a time budget of about 47 minutes. If titles are still queued (`status/<CODE>.json` → `remaining` > 0 and something was fetched), the workflow starts the next run itself, up to 40 chained runs; it does not start one while another scrape run is queued or running, and each scheduled run starts a new chain. Large catalogs (AMZN, APTV) are still being backfilled, so their title counts grow.
 - Inside a platform, new titles are fetched first, then titles whose sitemap date changed, then titles fetched with an older parser version, then titles not refreshed for 14 days. The catalog list itself is re-listed about every 3 days.
 - A title file is rewritten only when its content changed; `fetched_at` is the time of that last change.
-- Some platforms are geo-blocked from GitHub's US runners (workflow flag `geo: true`: NF, STARZ, WCHT, VIU, TOD, AMZN, ORBIT, MRYA, OULA, DP, OSN). A run's output is discarded (previous data stays) only when it looks blocked: nothing fetched and every error is HTTP 403/451, everything came back unavailable (geo-blocked), or the catalog listing itself failed. Ordinary per-title errors are kept in state and retried after a day. `status/<CODE>.json` → `runner` says whether the last run was `github-actions` or `local`. OSN, STARZ, VIU, TOD and WCHT are seeded from a machine with a Saudi IP, so their data can lag behind the platform.
+- Some platforms are geo-blocked from GitHub's US runners (workflow flag `geo: true`: NF, STARZ, WCHT, VIU, TOD, AMZN, ORBIT, MRYA, OULA, DP, OSN). A run's output is discarded (previous data stays) only when it looks blocked: nothing fetched and every error is HTTP 403/451, everything came back unavailable (geo-blocked), or the catalog listing itself failed. Ordinary per-title errors are kept in state and retried after a day. `status/<CODE>.json` → `runner` says whether the last run was `github-actions` or `local`. OSN, STARZ, VIU, TOD and WCHT are seeded from a machine with a Saudi IP, so their data can lag behind the platform. AMZN runs on Actions in remote mode (Saudi availability from JustWatch SA, see the AMZN section); its full Saudi check runs from a machine with a Saudi IP.
 
 
 ## 5. Title files: `data/<CODE>/<file>.json`
@@ -457,8 +457,8 @@ Each section lists the id format, the link format, quirks and how completely fie
 
 - **Saved titles:** 6959 (catalog ids: 14785). **Types:** movie 4838, series 2121.
 - **Id format:** `^[0-9A-Z]{26}$` (example `0F5PIYIVMRFRAKPMMOQG9U53CG`).
-- **Link format:** `https://www.primevideo.com/-/ar/region/eu/detail/<id>`.
-- **Source value:** `primevideo-page`. **Last run:** 2026-12-15T13:52:37+00:00, runner `local`, queue left 10904.
+- **Link format:** `https://www.primevideo.com/-/ar/detail/<id>`.
+- **Source values:** `primevideo-page` (fetched from a Saudi IP) or `primevideo-page+justwatch-sa` (fetched by GitHub Actions, Saudi availability from JustWatch SA). **Last run:** 2026-12-15T13:52:37+00:00, runner `local`, queue left 10904.
 - **State statuses:** ok 6959, unavailable 2362.
 - **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 100%, genres 100%, cast 96%, crew 97%. `poster == backdrop`: 0%. No image at all: 1.
 - **Series with episode list:** 2121 of 2121 (100%); 5995 seasons, 83037 episodes.
@@ -468,6 +468,9 @@ Each section lists the id format, the link format, quirks and how completely fie
 - Series title is the parent show title with a trailing ' - الموسم N' removed.
 - poster is the portrait packshot for movies; series packshots are 4:3 key art. backdrop is the landscape heroshot.
 - Episode air_date is Arabic date text, e.g. '4 سبتمبر 1997', not ISO.
+- Saudi availability: a `primevideo-page` record was checked on the Prime page from a Saudi IP (titles marked 'هذا الفيديو غير متاح حاليًا' are unavailable, no file). On GitHub Actions Prime Video answers with US availability, so there the source runs in remote mode: Saudi availability comes from JustWatch's public API for country SA (package `prv`, flatrate + free, about 1,770 titles) and the Arabic text from the same public Prime page (`/-/ar/` sets the language). Those records have source `primevideo-page+justwatch-sa`.
+- Remote mode never changes or removes `primevideo-page` records and does no discovery from US pages; a `primevideo-page+justwatch-sa` record becomes unavailable when JustWatch SA drops it. Rent/buy-only titles and titles JustWatch does not list are found only by a run from a Saudi IP. Episode lists of justwatch-sa series are the ones the US page shows.
+- JustWatch gives the GTI `amzn1.dv.gti.<uuid>`; the record id is base36(1<<128 | uuid), zero-padded to 26 characters (the id form of Prime Video /detail/ links).
 - Catalog is still being backfilled (large queue); the count grows with every run.
 
 ### APTV — Apple TV

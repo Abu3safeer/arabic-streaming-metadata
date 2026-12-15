@@ -25,11 +25,16 @@
     "Series title is the parent show title with a trailing ' - الموسم N' removed.",
     "poster is the portrait packshot for movies; series packshots are 4:3 key art. backdrop is the landscape heroshot.",
     "Episode air_date is Arabic date text, e.g. '4 سبتمبر 1997', not ISO.",
-    "Saudi catalog only: every record was fetched from a Saudi IP (page territory SA). Titles Prime Video lists but marks 'هذا الفيديو غير متاح حاليًا' in Saudi Arabia are recorded unavailable and have no file.",
+    "Saudi catalog only, checked two ways. source 'primevideo-page': fetched from a Saudi IP (page territory SA); titles Prime Video marks 'هذا الفيديو غير متاح حاليًا' in Saudi Arabia are recorded unavailable and have no file. source 'primevideo-page+justwatch-sa': fetched by GitHub Actions (US runner); the Arabic text comes from the same public Prime page (the /-/ar/ path sets the language), but Saudi availability comes from JustWatch's public catalog API for country SA (package prv: Prime Video flatrate + free, about 1,770 titles), because Prime Video gives a US runner US availability.",
     "title.ar and description.ar are what Prime Video Saudi serves. Arabic text exists only where Amazon localized the title; many SA titles are still English (Amazon publishes no Arabic text for them; ?language=ar_AE, Accept-Language and cookies do not change it). title.en and description.en are always null.",
     "Link: https://www.primevideo.com/-/ar/detail/<id> (Arabic UI; Prime Video redirects to the viewer's region, region eu for Saudi Arabia).",
-    "Not updated by GitHub Actions: Prime Video serves the US catalog (territory US, region na) to GitHub runners, so the source refuses to run there. It is seeded and refreshed from a machine with a Saudi IP.",
-    "Discovery is breadth-first over /detail/ links on SA-available title pages (recommendation rows), skipping the title's own season/episode ids; the catalog grows until the Saudi catalog is covered."
+    "Discovery is breadth-first over /detail/ links on SA-available title pages (recommendation rows), skipping the title's own season/episode ids; the catalog grows until the Saudi catalog is covered.",
+    "GitHub Actions (remote) mode, used whenever the page territory is not SA: the catalog is the JustWatch SA Prime titles plus records already saved by an SA run. SA-run records are never changed or removed there (a US page can't re-check Saudi availability); a justwatch-sa record is marked unavailable when JustWatch SA stops listing it. No breadth-first discovery from US pages. Rent/buy-only titles and titles JustWatch doesn't list are found only by an SA run. Episode lists of justwatch-sa series are the ones the US page shows.",
+    "JustWatch links titles by GTI (amzn1.dv.gti.<uuid>); the record id is base36(1<<128 | uuid) zero-padded to 26 chars, the same id form Prime Video uses in /detail/ links."
+   ],
+   "source_values": [
+    "primevideo-page",
+    "primevideo-page+justwatch-sa"
    ]
   },
   {
