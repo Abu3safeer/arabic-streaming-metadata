@@ -17,7 +17,7 @@ CONFIGS = {
     # code: sitemaps, regex (group 1 = id), url rewrite, notes
     "STARZ": {"sitemaps": ["https://starzplay.com/tv-shows-sitemap-ar.xml", "https://starzplay.com/movies-sitemap-ar.xml"],
               "re": r"starzplay\.com/ar/(?:[^/]+/)?(?:series|movies?)/[^/]+/(\d+)", "schema": 3},
-    "YANGO": {"sitemaps": ["https://play.yango.com/sitemap.xml"], "re": r"/ar/movies/film/([0-9a-f]{32})", "schema": 3},
+    "YANGO": {"sitemaps": ["https://play.yango.com/sitemap.xml"], "re": r"/ar/movies/film/([0-9a-f]{32})", "schema": 4},
     "WCHT": {"sitemaps": ["https://www.watchit.com/watch-assets/sitemaps/series.xml",
                           "https://www.watchit.com/watch-assets/sitemaps/movie.xml",
                           "https://www.watchit.com/watch-assets/sitemaps/show.xml"],
@@ -59,6 +59,49 @@ def _tod_art(t, page):
         t["backdrop"], t["poster"] = u, n
 
 
+YANGO_GQL = "https://kp-graphql-api.movies.yango.com/graphql/"
+# the web app's own (allow-listed) anonymous queries, copied verbatim from its bundle
+YANGO_Q_SEASONS = "query SeasonsMetadata($contentId: String!, $limit: Int = 10000, $offset: Int = 0, $source: Source = ONLINE_WITH_ANNOUNCEMENTS) { movieByContentUuid(contentUuid: $contentId) { contentId ... on Series { seasons(offset: $offset, limit: $limit, source: $source) { items { number contentId episodes(limit: 1, source: $source) { total } } } } viewOption { purchasabilityStatus } } }"
+YANGO_Q_EPISODES = "query SeasonWithEpisodes($contentId: String!, $limit: Int!, $offset: Int!, $withUserData: Boolean!, $source: Source = ONLINE_WITH_ANNOUNCEMENTS) { seasonByContentId(contentId: $contentId) { id contentId number viewOption { purchaseOptionCustomProperties } episodes(limit: $limit, offset: $offset, source: $source) { total items { ...Episode } } } } fragment Episode on Episode { id contentId number synopsis(override: OTT_WHEN_EXISTS) title { ...Title } season { ...Season } cover { ...Image } ott { duration editorAnnotation plannedAvailabilityDate viewOption { availabilityStatus availabilityEndDate } timing @include(if: $withUserData) { current } } viewOption { ...EpisodeViewOption } } fragment Title on Title { localized original } fragment Season on Season { id contentId number } fragment Image on Image { avatarsUrl fallbackUrl } fragment EpisodeViewOption on ViewOption { purchasabilityStatus watchabilityStatus contentPackageToBuy { billingFeatureName } subscriptionBadge { image { ...Image } } }"
+
+
+def _yango_gql(src, name, query, variables):
+    r = src.http.s.post(YANGO_GQL + "?operationName=" + name, timeout=30,
+                        json={"operationName": name, "variables": variables, "query": query},
+                        headers={"service-id": "100025", "content-type": "application/json", "x-preferred-language": "ar",
+                                 "accept-language": "ar", "Origin": "https://play.yango.com", "Referer": "https://play.yango.com/"})
+    return (r.json() or {}).get("data") or {} if r.status_code == 200 else {}
+
+
+def _yango_episodes(t, src):
+    try:
+        m = _yango_gql(src, "SeasonsMetadata", YANGO_Q_SEASONS, {"contentId": t["id"]}).get("movieByContentUuid") or {}
+        seasons = []
+        for s in ((m.get("seasons") or {}).get("items") or []):
+            eps, off = [], 0
+            while off < 2000:
+                d = _yango_gql(src, "SeasonWithEpisodes", YANGO_Q_EPISODES, {"contentId": s["contentId"], "limit": 50,
+                                                                             "offset": off, "withUserData": False})
+                e = ((d.get("seasonByContentId") or {}).get("episodes") or {})
+                items = e.get("items") or []
+                for x in items:
+                    ti = (x.get("title") or {})
+                    cov = (x.get("cover") or {}).get("avatarsUrl")
+                    eps.append(episode(number=x.get("number"), id=x.get("contentId"), title=ti.get("localized") or ti.get("original"),
+                                       description=x.get("synopsis"), thumbnail=("https:" + cov + "/640x360") if cov else None,
+                                       duration=(x.get("ott") or {}).get("duration"),
+                                       air_date=((x.get("ott") or {}).get("plannedAvailabilityDate") or "")[:10] or None))
+                off += 50
+                if not items or off >= (e.get("total") or 0):
+                    break
+            seasons.append({"number": s.get("number"), "id": s.get("contentId"), "title": None, "episodes": eps,
+                            "episodes_count": len(eps) or None})
+        if any(x["episodes"] for x in seasons):
+            t["seasons"], t["seasons_count"] = seasons, len(seasons)
+    except Exception:  # noqa: BLE001  (episode list is optional)
+        pass
+
+
 def _yango_portrait(t, page, src=None):
     """Yango publishes the vertical poster as an avatars base URL; the landscape one stays as backdrop."""
     m = re.search(r'"posters":\{"vertical":\{"avatarsUrl":"(?:https?:)?(//[^"]+)"', page)
@@ -72,6 +115,8 @@ def _yango_portrait(t, page, src=None):
         if t["type"] == "series":
             n = re.search(r'"seasonsAll":\{"total":(\d+)', page)
             t["seasons_count"] = int(n.group(1)) if n and int(n.group(1)) else t["seasons_count"]
+            if src is not None:
+                _yango_episodes(t, src)
 
 
 STARZ_API = "https://static-api.aws.playco.com/api/"
