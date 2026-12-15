@@ -49,6 +49,26 @@ def gti_to_id(gti):
     return o.zfill(26)
 
 
+_MOJI = re.compile("\u00e2\u20ac|\u00c3[\u0080-\u00bf]")
+
+
+def unmoji(x):
+    """Some Prime descriptions arrive double-encoded (UTF-8 read as cp1252, e.g. 'â€™' for an apostrophe): undo it."""
+    if isinstance(x, str):
+        if _MOJI.search(x):
+            x = x.replace("\u00e2\u20ac\"", "\u2014")  # the em dash's last byte arrives as a plain quote
+            try:
+                return x.encode("cp1252").decode("utf-8")
+            except (UnicodeEncodeError, UnicodeDecodeError):
+                return x
+        return x
+    if isinstance(x, list):
+        return [unmoji(i) for i in x]
+    if isinstance(x, dict):
+        return {k: unmoji(v) for k, v in x.items()}
+    return x
+
+
 def jw_sa_ids():
     """Page ids of every title JustWatch lists on Prime Video in Saudi Arabia (public GraphQL API, country=SA)."""
     ids = set()
@@ -276,4 +296,4 @@ class Source:
         if sa:  # breadth-first discovery only from local-territory pages (a US page links US titles)
             own = json.dumps(atf.get("seasons") or {}) + json.dumps((btf.get("episodeList") or {}))
             self._remember(page, covered=DET.findall(own))
-        return finalize(t)
+        return finalize(unmoji(t))
