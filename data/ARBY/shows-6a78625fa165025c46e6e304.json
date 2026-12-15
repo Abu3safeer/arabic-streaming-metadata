@@ -1,25 +1,816 @@
 {
  "platform": "ARBY",
  "id": "shows-6a78625fa165025c46e6e304",
- "url": "https://www.alarabyplus.com/ar/shows/6a78625fa165025c46e6e304",
- "type": null,
+ "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons",
+ "type": "series",
  "title": {
   "ar": "الفصول الأربعة",
-  "en": null
+  "en": "Al Fosoul Al Arbaa"
  },
  "description": {
   "ar": "يرصد المسلسل الحياة اليومية لأسرة شامية تضم أبًا وأمًا وعمة وخمس بنات، تختلف طموحاتهن ومساراتهن، في إطار يعكس طبيعة العلاقات الأسرية وتحدياتها.",
   "en": null
  },
- "poster": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/qsHDcvBVXoZGPgu2AHDI7REL_1786453079852_iBaLq.png",
- "backdrop": null,
- "year": null,
- "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
- "cast": [],
- "crew": [],
- "source": "page-jsonld/og",
- "fetched_at": "2026-12-14T21:04:48+00:00"
+ "poster": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/PImJ7VUHbnt4QlhjlxygSprJz_1787747522786_gWqbz.png",
+ "backdrop": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/qsHDcvBVXoZGPgu2AHDI7REL_1786453079852_iBaLq.png",
+ "year": 2026,
+ "genres": [
+  "اجتماعي",
+  "بيئة شامية"
+ ],
+ "seasons_count": 2,
+ "episodes_count": 74,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "6a786e0113551d28280bb7dd",
+   "title": "الموسم 1",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "6a786e89c247b914cc571297",
+     "title": "عيد ميلاد",
+     "description": "تحتفل نبيلة بعيد ميلادها برفقة بناتها وأزواجهن، وسط توترات تكشف خلافات كامنة بينهم.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/CNvUiw2n9ttCOufy7xe9VITQn_1786533542445_fkscn.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a786e0113551d28280bb7dd",
+     "duration_sec": 3216,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "6a786ec7720d9dba4d890383",
+     "title": "الوسواس",
+     "description": "تمر نارا بوعكة صحية تثير قلق والدها عادل، فيما تساندهما العائلة في ظل ظروفهما الصعبة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/aqNOPepShwRM5Xm5xO6LsYBj_1786533781003_EoPrI.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a786e0113551d28280bb7dd",
+     "duration_sec": 2907,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "6a786ef635cb53519073fe06",
+     "title": "غرام و انتقام",
+     "description": "تستقبل العائلة غرام بعد عودتها من السفر، فيما يثير حضورها مشاعر الغيرة بين الزوجات.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/sQgJKEF4fxjiDBalqFjEcecR_1786533954575_VXtjL.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a786e0113551d28280bb7dd",
+     "duration_sec": 3689,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "6a786f1ab8e8a0856baa966d",
+     "title": "حر ملك",
+     "description": "تنظم نبيلة رحلة ترفيهية لنساء العائلة، بعيدًا عن المسؤوليات والأزواج.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/xmeerNISDoG2bmAIPPR0cb_1786534145818_DANhz.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a786e0113551d28280bb7dd",
+     "duration_sec": 2491,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "6a786f3825d3d614a51ed31f",
+     "title": "الدفاتر القديمة",
+     "description": "تعود نبيلة من السفر محمّلة بالهدايا، فيما تثير طريقة توزيعها توترًا بين أفراد العائلة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/SfZ1bH5etceROOpwPcTRnIrEi_1786534432775_bdyQu.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a786e0113551d28280bb7dd",
+     "duration_sec": 2725,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "6a786f5125d3d614a51ed46b",
+     "title": "في يوم في شهر في سنة",
+     "description": "تواجه نبيلة شكوكًا حول زواج كريم سرًا، لتبدأ رحلة البحث عن الحقيقة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/6K3q1esX6QRpkqi134bWkJc4C_1786534815304_mHsKy.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a786e0113551d28280bb7dd",
+     "duration_sec": 2710,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "6a786f75b8e8a0856baa9b82",
+     "title": "استشعار عن بعد ",
+     "description": "يفوز نجيب بتذكرتين إلى باريس في مسابقة، ويستعد للسفر مع ماجدة قبل أن تراودهما الشكوك حول الجائزة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/rjD83b3GefO3ZbGqTcRiXlVI_1786534984091_bCifo.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a786e0113551d28280bb7dd",
+     "duration_sec": 2828,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "6a786f9147cd5785350920be",
+     "title": "الأرملة",
+     "description": "تلجأ الأرملة سراب إلى المحامي عادل لرفع دعوى ضد نفسها، في محاولة غامضة تحركها مشاعر الذنب.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/uXRVqYBrEoom8FDlxhUqCLx4_1786535156475_Tdvhu.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a786e0113551d28280bb7dd",
+     "duration_sec": 2984,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "6a786fb147cd578535092376",
+     "title": "أنا وابنتي والحب",
+     "description": "يقلق عادل بعد عثوره على رسالة إعجاب كتبتها ابنته نارا، ويحاول معرفة هوية الشخص المقصود.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/6dH0egAgqEfUnORZoVUU4ctL_1786535380300_NvTKP.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a786e0113551d28280bb7dd",
+     "duration_sec": 3000,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "6a786fccc247b914cc572260",
+     "title": " نسخة طبق الأصل",
+     "description": "يفكر برهوم في اللجوء إلى الاستنساخ بعد تعذّر حمل زوجته، وسط تساؤلات حول قراره وتبعاته.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/5Dg79duDuJe6PFkXzUT8eCI_1786535552968_HaLCp.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a786e0113551d28280bb7dd",
+     "duration_sec": 2571,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "6a787002720d9dba4d89137a",
+     "title": "عريس على غفلة",
+     "description": "يستعد مازن لخطبة تولين، قبل أن يتعرضا لحادث يضع علاقتهما أمام اختبار صعب.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/wi8nRh2dNqThBZjTzNOT3uw_1786535892042_vzNfP.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a786e0113551d28280bb7dd",
+     "duration_sec": 2913,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "6a78702235cb535190740d5e",
+     "title": "جور بار غيت",
+     "description": "تبدأ مايا علاقة جديدة، فيما تثير زميلة مالك غيرة فاتن، ويواجه مازن أزمة في علاقته.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/a8qRxNecac25VFcauOF4CFL_1786536322152_NCwhH.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a786e0113551d28280bb7dd",
+     "duration_sec": 2980,
+     "air_date": null
+    },
+    {
+     "number": 13,
+     "id": "6a78704235cb535190740f8c",
+     "title": "رزق الله على العربيات",
+     "description": "يشتري نجيب سيارة قديمة تناسب إمكاناته المادية، لكنه يواجه أعطالها المتكررة ويحاول إصلاحها.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/z9qONFTqefJrWbjo4TBDEc4Z_1786536486457_rebvd.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a786e0113551d28280bb7dd",
+     "duration_sec": 3091,
+     "air_date": null
+    },
+    {
+     "number": 14,
+     "id": "6a78706135cb535190741133",
+     "title": "جار الرضا",
+     "description": "تتسبب شادية في تعطّل كاميرا سوسو، وتحاول إصلاحها بمساعدة زوجها برهوم.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/dZHyFk4RbbJFhREhjT8MKNEy_1787327748427_OxXYU.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a786e0113551d28280bb7dd",
+     "duration_sec": 2748,
+     "air_date": null
+    },
+    {
+     "number": 15,
+     "id": "6a78708224b2c6eb0ce25bba",
+     "title": "الجبال لا تلتقي",
+     "description": "يلتقي مالك بعلام وزوجته مهدية، لتكشف المصادفة صلة قديمة بالعائلة ورغبة مهدية في البحث عن أقاربها.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/ZiXXDjubg8Gtqn68xlwiOU_1787331154618_mLpnD.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a786e0113551d28280bb7dd",
+     "duration_sec": 3483,
+     "air_date": null
+    },
+    {
+     "number": 16,
+     "id": "6a78710d47cd5785350936ee",
+     "title": "يا طبيب الروح",
+     "description": null,
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/BkBqdW8Ou6CnPraCCRe4LqvSZ_1787333325478_FmlIa.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a786e0113551d28280bb7dd",
+     "duration_sec": 3114,
+     "air_date": null
+    },
+    {
+     "number": 17,
+     "id": "6a78712c720d9dba4d892469",
+     "title": "ورق الشجر",
+     "description": "تخفي نبيلة خبر وفاة صديق كريم عنه، وتتعاون معها العائلة خشية تأثره.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/CbWOzvuZ8t7KKi7uXYsiYfE_1787333587284_gfrnd.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a786e0113551d28280bb7dd",
+     "duration_sec": 3096,
+     "air_date": null
+    },
+    {
+     "number": 18,
+     "id": "6a78715513551d28280be44e",
+     "title": "حملة إعلانية",
+     "description": "يقرر مالك منافسة منتج يحظى بحملة تلفزيونية واسعة، ويستعين بعائلته لتنفيذ خطته.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/vaEPP5ZKKGc8WFIULXxcLK7q9_1787334257437_qIAnf.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a786e0113551d28280bb7dd",
+     "duration_sec": 2782,
+     "air_date": null
+    },
+    {
+     "number": 19,
+     "id": "6a78717424b2c6eb0ce26839",
+     "title": "البحث عن نعيمة",
+     "description": "تفوز نعيمة بجائزة تلفزيونية، ما يغيّر علاقتها بفاتن ويدفع العائلة إلى البحث عنها بعد اختفائها.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/ggjZFV0c3vK9lB1bAHHMhMOp_1786542360486_PtKyX.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a786e0113551d28280bb7dd",
+     "duration_sec": 3577,
+     "air_date": null
+    },
+    {
+     "number": 20,
+     "id": "6a787198b8e8a0856baabd4f",
+     "title": "تبادل ألقاب",
+     "description": "تتبادل مايا وسوسو الألقاب، فيما يُعجب حسام بسوسو وتبدأ ندى في اكتشاف حقيقة تصرفات مازن.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/nQJA7adZ2CvoB5rBWzM2QdBnJ_1786542045718_SLlPD.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a786e0113551d28280bb7dd",
+     "duration_sec": 2297,
+     "air_date": null
+    },
+    {
+     "number": 21,
+     "id": "6a7871bd25d3d614a51efce1",
+     "title": "سباق مع الزمن",
+     "description": "تحزن نساء العائلة لوفاة الأميرة ديانا، فيما يستعين مالك بمازن لتحسين علاقته بزوجته.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/7eQYWhiJXrqKwPMs0s3MgQPm_1786542869321_Izupq.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a786e0113551d28280bb7dd",
+     "duration_sec": 3505,
+     "air_date": null
+    },
+    {
+     "number": 22,
+     "id": "6a7871e1a165025c46e7ac1c",
+     "title": "أصدقاء نزار",
+     "description": "وسط الحزن الذي يخيّم على العائلة بعد وفاة الأميرة ديانا، يحاول مالك إصلاح علاقته بزوجته بمساعدة مازن، في خطة رومانسية تحمل مفارقات كوميدية.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/5Qkd77ET2bki76Xk36mG1Nnd_1786543055507_FAZyD.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a786e0113551d28280bb7dd",
+     "duration_sec": 2643,
+     "air_date": null
+    },
+    {
+     "number": 23,
+     "id": "6a7871ffa165025c46e7af05",
+     "title": " مشمش هندي",
+     "description": "تتعلق نارا بالأفلام الهندية، فتقودها مخيلتها إلى الاعتقاد بأن والدها يستعد للسفر إلى الهند وتركها.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/jfbdW2toEyMoF2mpQOLO7r7Zr_1786544647640_NcqxM.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a786e0113551d28280bb7dd",
+     "duration_sec": 2523,
+     "air_date": null
+    },
+    {
+     "number": 24,
+     "id": "6a787225720d9dba4d893867",
+     "title": "الفصول الأربعة - سباق مع الزمن",
+     "description": "تبدأ هند تدريبها في مكتب عادل للمحاماة، ما يثير مخاوف العائلة من تقارب محتمل بينهما.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/VC2FgruEYFClGQmUd4y6Pd3F_1786545036082_KuJFA.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a786e0113551d28280bb7dd",
+     "duration_sec": 3504,
+     "air_date": null
+    },
+    {
+     "number": 25,
+     "id": "6a787242720d9dba4d893af3",
+     "title": "التايتانك طوق الحمامة",
+     "description": "يتقدم منقذ لخطبة ناديا، فتوافق لشعورها بالارتياح معه، وسط سعادة العائلة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/ccxjAzkONNxzXsNmM6wJGEi_1786549670162_maYTe.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a786e0113551d28280bb7dd",
+     "duration_sec": 3042,
+     "air_date": null
+    },
+    {
+     "number": 26,
+     "id": "6a798063b8e8a0856bb62697",
+     "title": "حاسة سادسة",
+     "description": "تساعد أم عزيز ناديا، وتتنبأ لصديقتها سلام بعدم اكتمال زفافها، ما يثير القلق والتساؤلات.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/zoiXoXARNuQJaWPs94XUx5nFX_1787335379017_ToUJB.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a786e0113551d28280bb7dd",
+     "duration_sec": 2823,
+     "air_date": null
+    },
+    {
+     "number": 27,
+     "id": "6a7985c5a165025c46f31f49",
+     "title": " أزمة أمومة",
+     "description": "تغار نبيلة من قرب جميلة لابنتها فاتن، ويتصاعد التوتر بينها وبين كريم وسط محاولات العائلة لاحتواء الخلاف.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/Ky12yCxDEIcKvEckIDq7aVYsW_1787335578094_EJPgc.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a786e0113551d28280bb7dd",
+     "duration_sec": 2385,
+     "air_date": null
+    },
+    {
+     "number": 27,
+     "id": "6a7986e6c247b914cc62dd7e",
+     "title": "رمية من غير رامي",
+     "description": "يتلقى رامي زيارات من صديقاته للاطمئنان عليه خلال مرضه، ما يثير غيرة مازن.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/pYzSiMhuacm3JOhjur7x4SfI_1786549986072_roqTj.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a786e0113551d28280bb7dd",
+     "duration_sec": 3119,
+     "air_date": null
+    },
+    {
+     "number": 29,
+     "id": "6a798762020f58331c5471c1",
+     "title": "تأمين مستقبل",
+     "description": "تقرر جميلة الزواج من وسيم، وهو رجل يصغرها سنًا، ما يثير قلق العائلة ويدفع عادل للتحري عن ماضيه.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/rDwdeDXZ3HVklYQzlTnGCGU9_1786550097681_aQQYk.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a786e0113551d28280bb7dd",
+     "duration_sec": 2851,
+     "air_date": null
+    },
+    {
+     "number": 30,
+     "id": "6a7987fcc247b914cc62e3e4",
+     "title": "من لا يحب كاسندرا",
+     "description": "تنشغل العائلة بمتابعة مسلسل «من لا يحب كاساندرا»، بينما يقع حدث غير متوقع في منزل فاتن أثناء عرضه.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/aAUhyCAR1zC8bqHWTg5320sC6_1786550333317_fAUCp.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a786e0113551d28280bb7dd",
+     "duration_sec": 2655,
+     "air_date": null
+    },
+    {
+     "number": 31,
+     "id": "6a799aec13551d2828183490",
+     "title": "عروسة العيد",
+     "description": "يتقدم رجل لخطبة ناديا، لكنها تحاول إبعاده قبل أن تعيد النظر في موقفها منه.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/kASOp6QbZdBra1mmSkR0IWt_1787579613906_NMzkx.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a786e0113551d28280bb7dd",
+     "duration_sec": 2698,
+     "air_date": null
+    },
+    {
+     "number": 32,
+     "id": "6a799b3a13551d2828183899",
+     "title": "التجارة شطارة",
+     "description": "يغيّر مالك أسلوب عمله ويضع خطة لتسويق بضاعته الجديدة، مستعينًا بأفراد العائلة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/MLpQq0RJxl4oGNY3xWNg2sM_1787579376346_YKwzL.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a786e0113551d28280bb7dd",
+     "duration_sec": 2958,
+     "air_date": null
+    },
+    {
+     "number": 33,
+     "id": "6a799b8bb8e8a0856bb704d5",
+     "title": "رسالة من فوق الأسطح",
+     "description": "يساعد جميل ناديا في أبحاثها، فتتردد في مصارحته بإعجابها، بينما تتسبب رسالة نعيمة إلى أبي فتحي في موقف محرج.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/hQuBaqyw4A4e0DMGxW6QCNZ_1787579257487_iJHuZ.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a786e0113551d28280bb7dd",
+     "duration_sec": 3238,
+     "air_date": null
+    },
+    {
+     "number": 34,
+     "id": "6a799bc225d3d614a52b527d",
+     "title": "من باب لباب",
+     "description": "يبدأ برهوم العمل في خدمة العملاء، لكنه يواجه معاملة مهينة، فتقرر ناديا مساعدته.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/JcdtMQS7eQMlMt9M76kRGslAm_1787578947293_qYlWR.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a786e0113551d28280bb7dd",
+     "duration_sec": 2722,
+     "air_date": null
+    },
+    {
+     "number": 35,
+     "id": "6a799c0224b2c6eb0ceeb8ec",
+     "title": "بيت البنات فاضي مليان",
+     "description": "يستعيد كريم ذكرياته مع زوجته وبناته، بينما تهدد الخلافات بين بناته وأزواجهن استقرار العائلة واجتماعها.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/ZjNqon6CjXY8h6bWHKKhkYI_1787583554251_VwwBi.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a786e0113551d28280bb7dd",
+     "duration_sec": 3222,
+     "air_date": null
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "id": "6a9e758040b70aac6593258c",
+   "title": "الموسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "6a9e7839660d4609e52508f0",
+     "title": "أوراق سرية",
+     "description": "تكبر نارا وتبدأ رحلة اكتشاف مرحلة المراهقة، باحثة عن إجاباتها داخل عائلتها.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/WhHIxqhTyjvMeh6SZS2np07Y_1788771225843_erCQG.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 2867,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "6a9e9e96edc59123c6bd90d2",
+     "title": "أربع عيون",
+     "description": "تلتقي فاتن صدفةً بمعلمة اللغة العربية التي لطالما رهبتها، لتعود بها الذكريات إلى أيام الدراسة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/Z4IVWjHy1UhfWCWsiFtc4d5q_1788780620682_nyfGz.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 3220,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "6a9ea0d04d264d65c44948da",
+     "title": "أنا الذي",
+     "description": "يفقد برهوم ذاكرته إثر حادث، فتقف إلى جانبه عائلة شادية في رحلة استعادتها.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/u7ETwlbvd18RyYggRqQQzT5_1788780980824_gURYg.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 2697,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "6a9ea28040b70aac6594ced0",
+     "title": "ست الحبايب",
+     "description": "ترفض نارا تقديم هدايا عيد الأم لخالتها وجدتها، وتفكر في نعيمة التي تعيش وحيدة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/PqzlKGciSmWcms2US9PhvlB6e_1788781799374_UfXCw.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 3282,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "6a9ea521c3f03ad565479e8b",
+     "title": "كذبة أول نيسان",
+     "description": "تستقبل عائلة كريم أول نيسان بمقالب طريفة، فيما تكشف المفاجآت أن لنعيمة شقيقة تُدعى نعمت.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/wVNGfYmFEIIxxGDsgEcdlgCQR_1788782213814_vWFqu.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 2620,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "6a9ea6a83345027ace40d204",
+     "title": "كذبة آخر نيسان",
+     "description": "تظهر شقيقة نعيمة فجأة، فتتغير معاملة عائلة مالك لها، وسط مفاجآت تقلب حياتها.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/Qpmem0DSU62Za9ppgxnkLpqb_1788782566497_cUAZe.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 2833,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "6a9ea83bfc77a17c99264d59",
+     "title": "للنساء فقط",
+     "description": "تطلب ناديا من عادل مساعدة غيداء بعد تعرضها للعنف، وتحاول مواجهة تسلط الرجال داخل العائلة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/rz08lfOegs16VtJfKxD1N3FQ_1788789699571_GTmGK.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 3169,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "6a9eae6256ddf70b5bddf23e",
+     "title": "قطة شامية",
+     "description": "يشارك كريم بناته ذكرياته عن والدته، مستعيدًا تفاصيل من الماضي لا تزال عالقة في ذاكرته.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/jhsJu9JLfcNGSX4rZfXAUZhWH_1788880697972_JKioB.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 3248,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "6a9ea9a702bd79f503794201",
+     "title": "الصندوق الأسود",
+     "description": "تستعد ناديا لرسالة الماجستير في الطب النفسي، وتكتشف جانبًا خفيًا من معاناة مالك.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/ldXUAG92uwYJ4b2BZc2lzAsIo_1788784147798_yvUDk.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 2981,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "6a9eb03556ddf70b5bde042b",
+     "title": "عشاق المقعد الرمادي",
+     "description": "تبدأ ناديا عملها في جمعية تُعنى بذوي الإعاقة، وتتعرف على كاتب يخفي عنها سرًا يغيّر مسار علاقتهما.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/jVRO1dXBuL15ukObmLnJQBn_1788786026133_VmILo.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 3160,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "6a9eb5b2fc77a17c9926d2c4",
+     "title": "بنت وصبي",
+     "description": "تناقش نارا مع والدها معاناة الفلسطينيين وقضية اللجوء والمخيمات في الأراضي المحتلة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/ybTSHv0fcf4rYDvjUQhhUU6Pg_1788786832299_kuoVc.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 2966,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "6a9eb8aeedc59123c6beaf95",
+     "title": "خطرنا على بالك",
+     "description": "يترك رجل أمانة لدى برهوم ثم يختفي، قبل أن تكشف الأمانة عن مفاجأة تغيّر مجرى الأحداث.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/hKtpFfguXrchJOkNJIBqv_1788787465717_gvOGO.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 2781,
+     "air_date": null
+    },
+    {
+     "number": 13,
+     "id": "6a9ec04f660d4609e527e63b",
+     "title": "مالنا ومالك",
+     "description": "تخفي شادية الأموال عن عائلتها وتسافر مع زوجها للاستمتاع بها، قبل أن يكتشفا صاحبها ويعيدانها.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/LbbiXtxDCveoC6oqPJEyk5Iv_1788789407436_jhIWR.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 2825,
+     "air_date": null
+    },
+    {
+     "number": 14,
+     "id": "6a9ec41968803af9a1b04bb7",
+     "title": "تصرفات ثقافية",
+     "description": "تلتقي ماجدة بصديقتها لوجين بعد أن أصبحت كاتبة مشهورة، لكن اللقاء يحمل مفاجأة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/jIhiMd0BKQHtjBP5dFgU8Q7_1788790188579_iiiuv.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 3043,
+     "air_date": null
+    },
+    {
+     "number": 15,
+     "id": "6a9ec5d068803af9a1b059ca",
+     "title": "قناع مسرحي",
+     "description": "يصمم رامي أقنعة مسرحية لأصدقائه، فيما يفاجئ مازن الجميع بخطبة ماسة ابنة سفير سابق.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/bYuv3s9KDZr6sUQoPwnnyQYid_1788790721556_XiAyC.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 2981,
+     "air_date": null
+    },
+    {
+     "number": 16,
+     "id": "6a9ec80c56ddf70b5bdf12b7",
+     "title": "رباعية الأقنعة - ماسك بالعسل",
+     "description": "تتدهور حالة سوسو النفسية، و يواجه مازن مفاجأة تقلب خطبته من ماسة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/jyjTcyDtQZfpAG3RZePSc7Gb_1788791587035_uFEux.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 3099,
+     "air_date": null
+    },
+    {
+     "number": 17,
+     "id": "6a9ecb4b68803af9a1b094a0",
+     "title": "رباعية الأقنعة – قناع العقرب",
+     "description": "يعجب سامي بسوسو ويتقدم لخطبتها، فيما يحاول مازن استعادتها بعد معرفته بالأمر.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/YDZS6c3ynQMkCOq32Wdx0JR_1788792102776_lBYnG.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 3064,
+     "air_date": null
+    },
+    {
+     "number": 18,
+     "id": "6a9ecd4440b70aac6596a503",
+     "title": "رباعية الأقنعة - قارئة الفنجان",
+     "description": "تتغير مسارات علاقة سوسو وسامي، فيما يكتشف عادل سرًا من الماضي يخص معجبة قديمة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/2UrNDNZCvsxSBnwbPgY0gW6B_1788792891934_WDeuC.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 3698,
+     "air_date": null
+    },
+    {
+     "number": 19,
+     "id": "6a9ed072edc59123c6bfd0e4",
+     "title": "إن الكرام قليل",
+     "description": "يشعر نجيب بتأنيب الضمير بعد وفاة أبي عبده، ويسعى لإرضاء ضميره.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/Q0RAFUsWagfIDfJVx7W537w4G_1788793446939_kTYLx.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 2936,
+     "air_date": null
+    },
+    {
+     "number": 20,
+     "id": "6a9ed30ac3f03ad56549bd88",
+     "title": "فازة كريستال",
+     "description": "تكتشف فاتن خيانة مالك وتقرر الانفصال عنه، فيما يحاول استعادتها بمساعدة عادل.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/USO8ra6xpuz2owHp1xbo8Y0DA_1788793823616_EmuRI.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 3060,
+     "air_date": null
+    },
+    {
+     "number": 21,
+     "id": "6a9fbd2fedc59123c6c947e3",
+     "title": "زبدية صيني",
+     "description": "يعلم مالك برغبة فاتن في الانفصال، ويتدخل عادل لحل الخلاف.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/09pEdenazYgoG4jpVwyn0QsG_1788853826360_teeOX.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 3257,
+     "air_date": null
+    },
+    {
+     "number": 22,
+     "id": "6a9fbe9940b70aac65a05b16",
+     "title": "يا واد يا تقيل",
+     "description": "يواجه مازن موقفًا صعبًا يدفعه لمراجعة تصرفاته ومشاعره.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/GrR4hj2vXheAeYQxPuAFYY2MW_1788854467610_AqUBy.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 2965,
+     "air_date": null
+    },
+    {
+     "number": 23,
+     "id": "6a9fc17440b70aac65a0697a",
+     "title": "ليفة ومريول",
+     "description": "يسعى رامي للعمل في أمريكا، وسط تغيرات تفرض نفسها على خططه.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/CHrIP2dWGXoVzcnpKNsNoaLGI_1788855243305_EyTks.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 3104,
+     "air_date": null
+    },
+    {
+     "number": 24,
+     "id": "6a9fc3f2660d4609e5324ee1",
+     "title": "الممنوع والمرغوب",
+     "description": "تتطور علاقة مثنى وناديا، وسط مفاجآت وتوترات مرتبطة بحياته الشخصية.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/wNH7pv6rnuD1HiMzQ4F4oG2a9_1788858727344_uARVx.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 3477,
+     "air_date": null
+    },
+    {
+     "number": 25,
+     "id": "6a9fd1bf68803af9a1bad26f",
+     "title": "مليونير في نصف ساعة",
+     "description": "يشارك رامي في برنامج مليونير في نصف ساعة، ويخوض تحدي الأسئلة وسط أجواء مشوقة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/geDGm7pYLWFMN48unesPvTjwN_1788859225685_HHtoL.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 3569,
+     "air_date": null
+    },
+    {
+     "number": 26,
+     "id": "6a9fd3a902bd79f50384efae",
+     "title": "حركات 1",
+     "description": "تشعر نارا بالغيرة من تقارب والدها وسوسن، فتتدخل في علاقتهما.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/N3wvSr9kgO0O8FTGBGnIYQO1I_1788859611029_robgI.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 3010,
+     "air_date": null
+    },
+    {
+     "number": 27,
+     "id": "6a9fd51c4d264d65c4556830",
+     "title": "حركات 2",
+     "description": "تتوطد علاقة نارا وسوسن، وسط تفاهم ومواقف جديدة بينهما.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/negO4StiLE7dg0GSwa9vnqjr_1788860314222_IEDOI.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 3030,
+     "air_date": null
+    },
+    {
+     "number": 28,
+     "id": "6a9fd7b94d264d65c4557ddb",
+     "title": "بلا حركات",
+     "description": "تتطور علاقة سوسن وعادل، فيما تقودها لقاءات جديدة إلى إعادة التفكير في مستقبلها.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/ejbrUAVy2kUrMmhufczNL6C_1788860686451_PGNzL.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 2759,
+     "air_date": null
+    },
+    {
+     "number": 29,
+     "id": "6a9fd93540b70aac65a0fb54",
+     "title": "الغايب الكن والهدايا النا",
+     "description": "يواجه نجيب وماجدة موقفًا غير متوقع خلال عودتهما من إيطاليا.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/CkSXibPjdzxDAgb4gzNmoFtu_1788869066753_qapxM.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 2918,
+     "air_date": null
+    },
+    {
+     "number": 30,
+     "id": "6a9ffa1502bd79f503867a48",
+     "title": "أم تحت الطلب",
+     "description": "تتأثر مايا بصديقتها دارين، فيما تدفع الغيرة فاتن إلى تغيير نظرتها وحياتها.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/2CVQxT4Z3TL6Iv7nL1E7g3ZOC_1788869581569_HOXTC.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 2857,
+     "air_date": null
+    },
+    {
+     "number": 31,
+     "id": "6a9fff32660d4609e5348038",
+     "title": "الستيتية",
+     "description": "يتلقى كريم خبرًا يثير مشاعره ويدفعه للتأمل في العلاقات العائلية.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/X5lrAYKL7VM2kIiJadGYWOCW_1788870788965_tHMxt.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 2567,
+     "air_date": null
+    },
+    {
+     "number": 32,
+     "id": "6aa000c156ddf70b5beb673a",
+     "title": "موسيقى الحجرات",
+     "description": "تدور الأحداث حول أسرار الحياة الزوجية ومواقف الأزواج تجاهها.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/wtA5kmdLbhBQoetp7L64360g_1788871565355_ofQPd.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 3040,
+     "air_date": null
+    },
+    {
+     "number": 33,
+     "id": "6aa003bc56ddf70b5beb9cf0",
+     "title": "شادو جاردان",
+     "description": "تدخل شاديا وفاتن في عالم الماركات العالمية بأسعار غير متوقعة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/mEGWoxTptYeujJdYoLTFXa_1788871950817_mmbyC.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 2704,
+     "air_date": null
+    },
+    {
+     "number": 34,
+     "id": "6aa00546edc59123c6cc0132",
+     "title": "وحيداً في المنزل",
+     "description": "يجد نجيب نفسه وحيدًا في المنزل، ويواجه صعوبة في التأقلم مع غياب عائلته.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/kO8zR8Eg81cMxzesqekbW4mD_1788872867205_djzvG.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 2657,
+     "air_date": null
+    },
+    {
+     "number": 35,
+     "id": "6aa008de02bd79f503875a84",
+     "title": "الجميلة والوحشة",
+     "description": "تقلق عائلة جميلة عليها، فيما تواجه مواقف جديدة تغيّر مجرى حياتها.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/UxOgTKyXrmsHrQ7uqfAHTdCZh_1788873243596_IzpmD.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 3073,
+     "air_date": null
+    },
+    {
+     "number": 36,
+     "id": "6aa00aa54d264d65c457dc9f",
+     "title": "ذهب مع الريش",
+     "description": "ينزعج نجيب من تسلط مديرته سهيلة، فيما تلقي مواقف من الماضي بظلالها على حياته.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/Wa4BHV2lkpR2PhnICfyTiln9v_1788873581573_TtsxS.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 2652,
+     "air_date": null
+    },
+    {
+     "number": 37,
+     "id": "6aa00be74d264d65c457e940",
+     "title": "زهرة اللوتس",
+     "description": null,
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/mHc1lL4TjUfRgDPotfg6DRhEL_1788874023188_dacsb.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 3039,
+     "air_date": null
+    },
+    {
+     "number": 38,
+     "id": "6aa00ff4c3f03ad565563bdd",
+     "title": "القمر يضحك لبدر",
+     "description": "يدعم مالك بدر، الذي يتميز بموهبة فنية لافتة، ويساعده على إبراز موهبته.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/uJTBWEZaqvBcy6NwCO1k8kWM_1788877345881_Xerhs.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 3025,
+     "air_date": null
+    },
+    {
+     "number": 39,
+     "id": "6aa01b143345027ace4fb613",
+     "title": "بيجاما وقميص نوم",
+     "description": "يمر كريم ونبيلة بوعكة صحية، ويجدان دعم أبنائهما وأحفادهما.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/qgzEd0lCvWMi8UgS0UX3TmtcE_1788877648459_VoVfP.png",
+     "url": "https://www.alarabyplus.com/ar/shows/the-four-seasons?season=6a9e758040b70aac6593258c",
+     "duration_sec": 2471,
+     "air_date": null
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "سلمى المصري"
+  },
+  {
+   "name": "سليم صبري"
+  },
+  {
+   "name": "جمال سليمان"
+  },
+  {
+   "name": "خالد تاجا"
+  },
+  {
+   "name": " نبيلة النابلسي"
+  },
+  {
+   "name": "يارا صبري "
+  },
+  {
+   "name": "بسام كوسا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "حاتم علي",
+   "job": "Director"
+  }
+ ],
+ "source": "alarabyplus-api",
+ "content_rating": "G",
+ "tags": [
+  "حاتم علي",
+  "سوريا",
+  "مسلسل"
+ ],
+ "fetched_at": "2026-12-15T05:30:34+00:00"
 }

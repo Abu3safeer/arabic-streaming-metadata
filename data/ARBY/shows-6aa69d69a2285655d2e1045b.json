@@ -1,25 +1,365 @@
 {
  "platform": "ARBY",
  "id": "shows-6aa69d69a2285655d2e1045b",
- "url": "https://www.alarabyplus.com/ar/shows/6aa69d69a2285655d2e1045b",
- "type": null,
+ "url": "https://www.alarabyplus.com/ar/shows/asa-al-dam",
+ "type": "series",
  "title": {
   "ar": "عصي الدمع",
-  "en": null
+  "en": "Asi Al Dam"
  },
  "description": {
   "ar": "دراما اجتماعية عن قضايا المرأة في دمشق، من خلال قصة حب تتقاطع مع تحديات الأسرة والعدالة الاجتماعية.",
   "en": null
  },
- "poster": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/Sne0pGvqUTjD3sBQZM6Dkbg_1789906345576_bxQcq.png",
- "backdrop": null,
- "year": null,
- "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
- "cast": [],
- "crew": [],
- "source": "page-jsonld/og",
- "fetched_at": "2026-12-14T21:04:41+00:00"
+ "poster": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/PYXyxOME0AHWpzlN0yFFnssS_1789906363069_lpAIT.png",
+ "backdrop": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/Sne0pGvqUTjD3sBQZM6Dkbg_1789906345576_bxQcq.png",
+ "year": 2026,
+ "genres": [
+  "اجتماعي"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 30,
+ "seasons": [
+  {
+   "number": 0,
+   "id": "6aa69e6c54525810178e6a3e",
+   "title": "الموسم 1",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "6aa69f94a2285655d2e11ee0",
+     "title": "عصى الدمع - الحلقة 1",
+     "description": "تواجه رياض العمري مضايقات متكررة، فتتخذ إجراءات لحماية نفسها بمساندة عائلتها.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/K03npD3FxvzZLoANJiXx1kP2_1789374560776_OxZVa.png",
+     "url": "https://www.alarabyplus.com/ar/shows/asa-al-dam?season=6aa69e6c54525810178e6a3e",
+     "duration_sec": 2755,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "6aa6a2e45e4b473d83b1eba0",
+     "title": "عصى الدمع – الحلقة 2",
+     "description": "تتطور حياة رياض وسط تحضيرات عائلية وتغيرات جديدة في محيطها.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/NgWGt0MF49Fxwr8UqewOqFPCj_1789375243958_PszoW.png",
+     "url": "https://www.alarabyplus.com/ar/shows/asa-al-dam?season=6aa69e6c54525810178e6a3e",
+     "duration_sec": 2771,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "6aa6a348a2285655d2e1441a",
+     "title": "عصى الدمع – الحلقة 3",
+     "description": "تستعد العائلة لزواج تهاني، بينما تتطور مشاعر فادي تجاه رياض وتدعوها زميلتها لحضور حفلة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/VB02hxpgwqlKNBbweaiG99Vgf_1789375823323_FgQKv.png",
+     "url": "https://www.alarabyplus.com/ar/shows/asa-al-dam?season=6aa69e6c54525810178e6a3e",
+     "duration_sec": 2724,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "6aa6b58ac077592d8deaff3d",
+     "title": "عصي الدمع  – الحلقة 4",
+     "description": "تتقاطع حياة رياض مع محيط جديد، بينما تنشغل ملك بالبحث عن شريك مناسب.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/1A8Ac87tBSwtjx9koNVSIwn9q_1789376111890_MoZNK.png",
+     "url": "https://www.alarabyplus.com/ar/shows/asa-al-dam?season=6aa69e6c54525810178e6a3e",
+     "duration_sec": 2716,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "6aa6b5fcc077592d8deb06ef",
+     "title": "عصي الدمع – الحلقة 5",
+     "description": "تلتقي رياض بالمرادي للمرة الأولى، بينما تتطور مشاعر خفية بينهما.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/zHy32M09iWgaKO38XIG3QEE_1789376309100_JBZgE.png",
+     "url": "https://www.alarabyplus.com/ar/shows/asa-al-dam?season=6aa69e6c54525810178e6a3e",
+     "duration_sec": 2653,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "6aa6b68f5e4b473d83b2fa3a",
+     "title": "عصي الدمع - الحلقة 7",
+     "description": "تتطور علاقة رياض بالمرادي، وسط مشاعر متباينة من حولهما.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/wuEntoD5IwwiJp3LLVxBSzwr_1789376566145_nSoCw.png",
+     "url": "https://www.alarabyplus.com/ar/shows/asa-al-dam?season=6aa69e6c54525810178e6a3e",
+     "duration_sec": 2684,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "6aa6b6f416d904c6abf38b3a",
+     "title": "عصي الدمع - الحلقة 6",
+     "description": "تتغير حياة سلمى، بينما تتقارب رياض والمرادي وسط أجواء موسيقية جديدة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/ju8BAmSqVF9ENk04BnrxPMx_1789376836585_yTJrU.png",
+     "url": "https://www.alarabyplus.com/ar/shows/asa-al-dam?season=6aa69e6c54525810178e6a3e",
+     "duration_sec": 2636,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "6aa6b722d4bcb39ef42fa280",
+     "title": "عصي الدمع - الحلقة 8",
+     "description": "تتجه ملك إلى خيارات غير مألوفة، بينما تثير غياب سلمى تساؤلات رياض.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/Zn6xLXLMJoBQ0GNj5kjfyrNj_1789383686444_hMbiT.png",
+     "url": "https://www.alarabyplus.com/ar/shows/asa-al-dam?season=6aa69e6c54525810178e6a3e",
+     "duration_sec": 2662,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "6aa6b76854525810178fad7e",
+     "title": "عصي الدمع - الحلقة 9",
+     "description": "تتزايد شكوك فادي تجاه المرادي، بينما تتطور علاقته برياض.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/Ss56zYRJBi6TCu3mCIgoLZU_1789383931443_GmJoP.png",
+     "url": "https://www.alarabyplus.com/ar/shows/asa-al-dam?season=6aa69e6c54525810178e6a3e",
+     "duration_sec": 2666,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "6aa6b9d813be149623f0518d",
+     "title": "عصي الدمع - الحلقة 10",
+     "description": "يختلف المرادي مع ابنه جاد، بينما تواجه رياض سوء تفاهم مع أحد جيرانها.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/pGbkCZsDGGsrYQA153sgRunh_1789384927763_WVupZ.png",
+     "url": "https://www.alarabyplus.com/ar/shows/asa-al-dam?season=6aa69e6c54525810178e6a3e",
+     "duration_sec": 2660,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "6aa6bab854525810178fce22",
+     "title": "عصي الدمع – الحلقة 11",
+     "description": "تواجه رياض تطورات جديدة في قضية التحرش، بينما تعود سلمى إلى عملها ويطلب جاد السفر خارج البلاد.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/rSpLANFYsipvi5DNEVvj5Gmd7_1789386732468_KLfwp.png",
+     "url": "https://www.alarabyplus.com/ar/shows/asa-al-dam?season=6aa69e6c54525810178e6a3e",
+     "duration_sec": 2659,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "6aa6bb6a2030f0a377fa0fa6",
+     "title": "عصي الدمع – الحلقة 12",
+     "description": "يحضر الجميع مؤتمرًا نسائيًا دعمًا لرياض ومساندةً لها.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/YgJDv5rAd6JZxLVXyLN3c7iD1_1789387631892_XSJiB.png",
+     "url": "https://www.alarabyplus.com/ar/shows/asa-al-dam?season=6aa69e6c54525810178e6a3e",
+     "duration_sec": 2675,
+     "air_date": null
+    },
+    {
+     "number": 13,
+     "id": "6aa6bbff2030f0a377fa144a",
+     "title": "عصي الدمع – الحلقة 13",
+     "description": "تتصاعد التوترات حول رياض، بينما تتطور العلاقة بين رياض العمري والمرادي.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/SK2BPl5mydmtz9YHtfiVMVMF_1789387544271_DanxS.png",
+     "url": "https://www.alarabyplus.com/ar/shows/asa-al-dam?season=6aa69e6c54525810178e6a3e",
+     "duration_sec": 2672,
+     "air_date": null
+    },
+    {
+     "number": 14,
+     "id": "6aa6bceea2285655d2e28742",
+     "title": "عصي الدمع – الحلقة 14",
+     "description": "تواجه ملك ضغوطًا جديدة، بينما تتأزم العلاقة بين رياض وابنه.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/SECWAbRD3fDD0x9GM6BQsepj_1789387929635_gjWUb.png",
+     "url": "https://www.alarabyplus.com/ar/shows/asa-al-dam?season=6aa69e6c54525810178e6a3e",
+     "duration_sec": 2674,
+     "air_date": null
+    },
+    {
+     "number": 15,
+     "id": "6aa6bdaca2285655d2e28dec",
+     "title": "عصي الدمع – الحلقة 15",
+     "description": "تتطور علاقة رياض والمرادي، بينما تفرض ماضيه تحديات جديدة على ارتباطهما.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/PvwTUwFHgqaT7ZSv0pTsoODd_1789388255391_ZTvuO.png",
+     "url": "https://www.alarabyplus.com/ar/shows/asa-al-dam?season=6aa69e6c54525810178e6a3e",
+     "duration_sec": 2685,
+     "air_date": null
+    },
+    {
+     "number": 16,
+     "id": "6aa6be4996db6628d52f8090",
+     "title": "عصي الدمع – الحلقة 16",
+     "description": "تتضح الأمور بين رياض والمرادي، بينما تبدأ التحضيرات للزفاف.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/RayOuDDcUAi4j5fJjehW55xZq_1789388488616_pysJG.png",
+     "url": "https://www.alarabyplus.com/ar/shows/asa-al-dam?season=6aa69e6c54525810178e6a3e",
+     "duration_sec": 2727,
+     "air_date": null
+    },
+    {
+     "number": 17,
+     "id": "6aa6c15e2030f0a377fa42c2",
+     "title": "عصي الدمع – الحلقة 17",
+     "description": "تتغير الأوضاع حول رياض وتهاني، بينما تستعد رياض لمرحلة جديدة في حياتها.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/mjLeqdikTkZZroca0usoFobve_1789388849018_AIgDK.png",
+     "url": "https://www.alarabyplus.com/ar/shows/asa-al-dam?season=6aa69e6c54525810178e6a3e",
+     "duration_sec": 2715,
+     "air_date": null
+    },
+    {
+     "number": 18,
+     "id": "6aa79fa02030f0a377026f36",
+     "title": "عصي الدمع – الحلقة 18",
+     "description": "تتغير الأوضاع حول رياض وتهاني، بينما تتصاعد التوترات قبيل الزفاف.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/x208P59QPfWJl6oqV2hrpxd_1789389156338_nltKO.png",
+     "url": "https://www.alarabyplus.com/ar/shows/asa-al-dam?season=6aa69e6c54525810178e6a3e",
+     "duration_sec": 2728,
+     "air_date": null
+    },
+    {
+     "number": 19,
+     "id": "6aa7a05316d904c6abfc22f4",
+     "title": "عصي الدمع – الحلقة 19",
+     "description": "تعود رياض ورياض من شهر العسل، وتواجه تهاني تطورات جديدة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/Yl5FWyY4rc6n7Rd03Lz2Om2_1789389481935_LZudI.png",
+     "url": "https://www.alarabyplus.com/ar/shows/asa-al-dam?season=6aa69e6c54525810178e6a3e",
+     "duration_sec": 2718,
+     "air_date": null
+    },
+    {
+     "number": 20,
+     "id": "6aa7a0d996db6628d537e181",
+     "title": "عصي الدمع – الحلقة 20",
+     "description": "تتغير الأجواء العائلية حول رياض ورياض، بينما تلوح لملك فرصة جديدة للزواج.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/F985tyNAIzjHlZiG1FcFZenL_1789390182633_iSnLS.png",
+     "url": "https://www.alarabyplus.com/ar/shows/asa-al-dam?season=6aa69e6c54525810178e6a3e",
+     "duration_sec": 2760,
+     "air_date": null
+    },
+    {
+     "number": 21,
+     "id": "6aa7a166a2285655d2eae12e",
+     "title": "عصي الدمع – الحلقة 21",
+     "description": "يثير اختفاء ابن المرادي قلق عائلته، وسط توترات جديدة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/7bWVhzYAr3QTJieCw3d0A4ug_1789394741646_MEord.png",
+     "url": "https://www.alarabyplus.com/ar/shows/asa-al-dam?season=6aa69e6c54525810178e6a3e",
+     "duration_sec": 2725,
+     "air_date": null
+    },
+    {
+     "number": 22,
+     "id": "6aa7a2bfd4bcb39ef4383d45",
+     "title": "عصي الدمع – الحلقة 21",
+     "description": "تتصاعد الخلافات بين رياض والمرادي، بينما تستعد ملك لزفافها.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/XlUAhuD9i6IK1AyH1f60alxjz_1789390671848_indoc.png",
+     "url": "https://www.alarabyplus.com/ar/shows/asa-al-dam?season=6aa69e6c54525810178e6a3e",
+     "duration_sec": 2663,
+     "air_date": null
+    },
+    {
+     "number": 23,
+     "id": "6aa7a50f2030f0a377028605",
+     "title": "عصي الدمع – الحلقة 23",
+     "description": "تتواصل أجواء زفاف ملك، بينما تواجه عائلة المرادي تطورات جديدة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/fDBwr5zb5QSdyniM5dDHQvhnF_1789391447615_UgavI.png",
+     "url": "https://www.alarabyplus.com/ar/shows/asa-al-dam?season=6aa69e6c54525810178e6a3e",
+     "duration_sec": 2681,
+     "air_date": null
+    },
+    {
+     "number": 24,
+     "id": "6aa7a5bc5e4b473d83bba93b",
+     "title": "عصي الدمع – الحلقة 24",
+     "description": "تتوالى التطورات حول تهاني ورياض، وسط مستجدات عائلية وقضايا لم تُحسم بعد.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/PHA6ppvInerFmfiDaj01JAZ9_1789393632668_fihDm.png",
+     "url": "https://www.alarabyplus.com/ar/shows/asa-al-dam?season=6aa69e6c54525810178e6a3e",
+     "duration_sec": 2706,
+     "air_date": null
+    },
+    {
+     "number": 25,
+     "id": "6aa7a6b216d904c6abfc3c7e",
+     "title": "عصي الدمع – الحلقة 25",
+     "description": "تصر سلمى على الطلاق، بينما يواجه المتحرش تطورات صعبة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/qtaz8o0424AfglHBsNArbmc3g_1789904856185_PKSdF.png",
+     "url": "https://www.alarabyplus.com/ar/shows/asa-al-dam?season=6aa69e6c54525810178e6a3e",
+     "duration_sec": 2691,
+     "air_date": null
+    },
+    {
+     "number": 26,
+     "id": "6aa7a78216d904c6abfc460e",
+     "title": "عصي الدمع – الحلقة 26",
+     "description": "تتطور الأمور بين رياض المرادي وابنه، بينما تكتشف رياض العمري ما يجري.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/zDmEhjB1LDv6CpG5i68IExbO_1789905128854_QsyBT.png",
+     "url": "https://www.alarabyplus.com/ar/shows/asa-al-dam?season=6aa69e6c54525810178e6a3e",
+     "duration_sec": 2656,
+     "air_date": null
+    },
+    {
+     "number": 27,
+     "id": "6aa7a86816d904c6abfc4e38",
+     "title": "عصى الدمع – الحلقة 27",
+     "description": "تتأزم العلاقة بين رياض والمرادي، بينما تواجه تهاني مشاعر الندم والحيرة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/the5oix5JLtwWjulWSF33TQFx_1789907625186_EaZvb.png",
+     "url": "https://www.alarabyplus.com/ar/shows/asa-al-dam?season=6aa69e6c54525810178e6a3e",
+     "duration_sec": 2654,
+     "air_date": null
+    },
+    {
+     "number": 28,
+     "id": "6aa7a9bb2030f0a37702a53b",
+     "title": "عصى الدمع – الحلقة 28",
+     "description": "تواجه سلمى ضغوطًا جديدة، بينما تجد رنا نفسها أمام قرار لا تريده.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/DOFoSUGQ6mKMTrXzph3k5c_1789907825184_EcOVp.png",
+     "url": "https://www.alarabyplus.com/ar/shows/asa-al-dam?season=6aa69e6c54525810178e6a3e",
+     "duration_sec": 2653,
+     "air_date": null
+    },
+    {
+     "number": 29,
+     "id": "6aa7aced16d904c6abfc644f",
+     "title": "عصى الدمع – الحلقة 29",
+     "description": "يتصاعد الخلاف بين رياض والمرادي بعد اكتشافها تدخله في شؤونها.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/pRj334MWgXBeDhGnpGtGlu3QI_1789908382826_JurUt.png",
+     "url": "https://www.alarabyplus.com/ar/shows/asa-al-dam?season=6aa69e6c54525810178e6a3e",
+     "duration_sec": 2409,
+     "air_date": null
+    },
+    {
+     "number": 30,
+     "id": "6aa7ad4f5e4b473d83bbd622",
+     "title": "عصى الدمع – الحلقة 30",
+     "description": "تواجه رياض فقدان جدتها، بينما يحاول المرادي إصلاح علاقته بها وبدء صفحة جديدة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/9ozks6lB764xsAtwMeTa05sK_1789908782220_myBAp.png",
+     "url": "https://www.alarabyplus.com/ar/shows/asa-al-dam?season=6aa69e6c54525810178e6a3e",
+     "duration_sec": 2699,
+     "air_date": null
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "منى واصف"
+  },
+  {
+   "name": "جمال سليمان"
+  },
+  {
+   "name": "نادين سلامة"
+  },
+  {
+   "name": "يارا صبري "
+  },
+  {
+   "name": "جلال شموط"
+  },
+  {
+   "name": "سلاف فواخرجي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "حاتم علي",
+   "job": "Director"
+  }
+ ],
+ "source": "alarabyplus-api",
+ "content_rating": "G",
+ "tags": [
+  "حاتم علي",
+  "سوريا",
+  "مسلسل"
+ ],
+ "fetched_at": "2026-12-15T05:30:31+00:00"
 }

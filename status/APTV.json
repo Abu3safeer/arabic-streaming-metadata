@@ -1,17 +1,18 @@
 {
  "platform": "APTV",
  "name": "Apple TV",
- "started_at": "2026-12-14T21:04:25+00:00",
+ "started_at": "2026-12-15T05:30:09+00:00",
  "runner": "github-actions",
  "ok": true,
  "error": null,
  "catalog": 153444,
- "fetched": 46,
- "changed": 46,
- "unavailable": 2,
+ "fetched": 561,
+ "changed": 561,
+ "unavailable": 8391,
  "failed": 0,
  "errors_sample": [],
- "titles_total": 123,
- "finished_at": "2026-12-14T21:04:53+00:00",
- "duration_s": 28
+ "remaining": 144360,
+ "titles_total": 684,
+ "finished_at": "2026-12-15T06:17:10+00:00",
+ "duration_s": 2821
 }

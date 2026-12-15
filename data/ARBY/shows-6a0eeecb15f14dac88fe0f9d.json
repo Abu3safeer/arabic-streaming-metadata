@@ -1,25 +1,359 @@
 {
  "platform": "ARBY",
  "id": "shows-6a0eeecb15f14dac88fe0f9d",
- "url": "https://www.alarabyplus.com/ar/shows/6a0eeecb15f14dac88fe0f9d",
- "type": null,
+ "url": "https://www.alarabyplus.com/ar/shows/seket-el-hilali",
+ "type": "series",
  "title": {
   "ar": "سكة الهلالي",
-  "en": null
+  "en": "Sikat Al Helali"
  },
  "description": {
   "ar": "أستاذ جامعي ومرشح برلماني تنقلب حياته بعد اتهام مفاجئ يكشف صراعات سياسية واجتماعية معقدة.",
   "en": null
  },
- "poster": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/tYbjw7LLCQ8NQWgvie2mJhMBR_1779362654408_MhmSo.png",
- "backdrop": null,
- "year": null,
- "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
- "cast": [],
- "crew": [],
- "source": "page-jsonld/og",
- "fetched_at": "2026-12-14T21:04:53+00:00"
+ "poster": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/j1MG9y4chXwXnKXEpbqR1wITT_1779362634108_SuGff.png",
+ "backdrop": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/tYbjw7LLCQ8NQWgvie2mJhMBR_1779362654408_MhmSo.png",
+ "year": 2026,
+ "genres": [
+  "اجتماعي",
+  "عائلي"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 30,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "6a0eefb1ecdec8ed25a36560",
+   "title": "الموسم 1",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "6a0ef153420e5677ec46afb2",
+     "title": "سكة الهلالي الحلقة 1",
+     "description": "تشتعل المنافسة السياسية في كفر أصالة مع ترشح مصطفى الهلالي وعطية للبرلمان عن الدائرة نفسها، وسط صراعات تمتد إلى حياتهما الشخصية.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/jSGflnGay3XjjBbCZhNXsog_1779364172821_Nfhnp.png",
+     "url": "https://www.alarabyplus.com/ar/shows/seket-el-hilali?season=6a0eefb1ecdec8ed25a36560",
+     "duration_sec": 2837,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "6a0f200f15f14dac88ffe26c",
+     "title": "سكة الهلالي الحلقة 2",
+     "description": "يدخل الهلالي سباق الانتخابات بدعم شعبي واسع وسيرة إعلامية إيجابية، بينما يلجأ عطية إلى الرشاوى لضمان الفوز.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/PNjApAUcC3uAd2qZngqbWjken_1779390508910_WfjDz.png",
+     "url": "https://www.alarabyplus.com/ar/shows/seket-el-hilali?season=6a0eefb1ecdec8ed25a36560",
+     "duration_sec": 2899,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "6a0ef5e8420e5677ec46da98",
+     "title": "سكة الهلالي الحلقة 3",
+     "description": "يرفض الهلالي الانسحاب من الانتخابات، بينما يستغل عطية وقف برنامجه التلفزيوني لنشر شائعات تسيء إلى صورته أمام الناخبين.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/SRYoLrclnKyQQh13q7DK02p_1779365345402_pYWJC.png",
+     "url": "https://www.alarabyplus.com/ar/shows/seket-el-hilali?season=6a0eefb1ecdec8ed25a36560",
+     "duration_sec": 2879,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "6a0ef82b420e5677ec46f1e4",
+     "title": "سكة الهلالي الحلقة 4",
+     "description": "تتصاعد الضغوط على الهلالي بعد إصابته بطلق ناري، بينما تكشف سعاد عن سر قديم يقلب حياته السياسية والعائلية.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/e4cpTYdD1CZjHgIy5DsdddqUD_1779365924138_ERJiz.png",
+     "url": "https://www.alarabyplus.com/ar/shows/seket-el-hilali?season=6a0eefb1ecdec8ed25a36560",
+     "duration_sec": 3215,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "6a0ef9b7e1bdc3148b3d514f",
+     "title": "سكة الهلالي الحلقة 5",
+     "description": "يرفض الهلالي الاعتراف بادعاءات سعاد، بينما تواجه الأخيرة دعوى إنكار نسب، في حين يتصاعد الصراع بعد بلاغ يتهم عطية بالوقوف خلف محاولة اغتياله.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/EyoMkZzFan675g5TaiImVKft_1779366316820_wcTCI.png",
+     "url": "https://www.alarabyplus.com/ar/shows/seket-el-hilali?season=6a0eefb1ecdec8ed25a36560",
+     "duration_sec": 2637,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "6a0efa9315f14dac88fe7f92",
+     "title": "سكة الهلالي الحلقة 6",
+     "description": "يبحث الهلالي في تفاصيل ليلة ماضية بمساعدة أصدقائه، ويبدأ في الشك بالحقيقة بعد لقائه نانسي واعترافه لسعاد بشعور الأبوة تجاهها.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/nZBppiW5UFRrqb0fgEmAxi0_1779366540056_LgCxN.png",
+     "url": "https://www.alarabyplus.com/ar/shows/seket-el-hilali?season=6a0eefb1ecdec8ed25a36560",
+     "duration_sec": 2596,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "6a0efc24d47a39db4f46585b",
+     "title": "سكة الهلالي الحلقة 7",
+     "description": "تتداخل حياة نانسي الليلية مع صراعات سياسية متصاعدة، بينما يعجز الهلالي عن مواجهة عائلته بالحقيقة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/RjsSftgg6hDTMCsz3dzdHD2K_1779366942034_hmWwL.png",
+     "url": "https://www.alarabyplus.com/ar/shows/seket-el-hilali?season=6a0eefb1ecdec8ed25a36560",
+     "duration_sec": 2807,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "6a0efd8815f14dac88fe9be0",
+     "title": "سكة الهلالي الحلقة 8",
+     "description": "تتزايد التوترات الانتخابية بين عطية وخصومه، بينما تتكشف أكاذيب حول علاقة الهلالي بسعاد وسط حملات تشويه إعلامية.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/S3p9hfclKwM7Qz9zVq1V9yKIn_1779367297640_xkWGj.png",
+     "url": "https://www.alarabyplus.com/ar/shows/seket-el-hilali?season=6a0eefb1ecdec8ed25a36560",
+     "duration_sec": 2754,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "6a0effb3420e5677ec47389c",
+     "title": "سكة الهلالي الحلقة 9",
+     "description": "تتداخل الأزمات السياسية والإعلامية مع ضغوط شخصية على الهلالي، بينما يدخل في صفقات مرتبطة ببرنامجه وتتصاعد التحقيقات حول ابنته.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/56XJuQwi5hRiAWi9GrmBbfyqz_1779367852134_QzNxe.png",
+     "url": "https://www.alarabyplus.com/ar/shows/seket-el-hilali?season=6a0eefb1ecdec8ed25a36560",
+     "duration_sec": 2918,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "6a0f00e6420e5677ec47433c",
+     "title": "سكة الهلالي الحلقة 10",
+     "description": "تتفاقم أزمات الهلالي مع تورط نانسي في قسم الشرطة وتصاعد الشكوك حول علاقته بها، وسط استغلال سياسي للأحداث.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/Nu50ewopDXitLxccNc2Yi3rP_1779368160637_YSSFe.png",
+     "url": "https://www.alarabyplus.com/ar/shows/seket-el-hilali?season=6a0eefb1ecdec8ed25a36560",
+     "duration_sec": 2737,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "6a0f0e1bd47a39db4f46f847",
+     "title": "سكة الهلالي الحلقة 11",
+     "description": "يتكشف كذب عطية حول تطوير الطريق، بينما يواجه الهلالي ابتزازًا وسرقة معلومات، ويتصاعد التوتر حول نانسي.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/z2WQDLM2MXHHPy2PFasUhyOQ_1779371230873_RZADP.png",
+     "url": "https://www.alarabyplus.com/ar/shows/seket-el-hilali?season=6a0eefb1ecdec8ed25a36560",
+     "duration_sec": 2905,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "6a0f0f5eecdec8ed25a4929d",
+     "title": "سكة الهلالي الحلقة 12",
+     "description": "تصعيد إعلامي وسياسي مع تبادل الاتهامات بين الأطراف، وابتزاز يضع الهلالي تحت ضغط متزايد.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/63LgHRftC2LBGTeZX4sIKDh_1779371863833_NvPjr.png",
+     "url": "https://www.alarabyplus.com/ar/shows/seket-el-hilali?season=6a0eefb1ecdec8ed25a36560",
+     "duration_sec": 3020,
+     "air_date": null
+    },
+    {
+     "number": 13,
+     "id": "6a0f1010fc8d5ffb60a38ed7",
+     "title": "سكة الهلالي الحلقة 13",
+     "description": "يخضع الهلالي للابتزاز لتفادي التصعيد، بينما تتكشف مبادرات جديدة لزينب وتتصاعد أزمة نانسي مع اكتشاف إدمانها.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/A4m7fQIrjMNZebTgr5l5ZEiU_1779372042842_hUcZt.png",
+     "url": "https://www.alarabyplus.com/ar/shows/seket-el-hilali?season=6a0eefb1ecdec8ed25a36560",
+     "duration_sec": 2866,
+     "air_date": null
+    },
+    {
+     "number": 14,
+     "id": "6a0f10d9ab42d12a24c9fd2d",
+     "title": "سكة الهلالي الحلقة 14",
+     "description": "تتفاقم الأزمات مع دخول نانسي المصحة وتزايد الضغوط السياسية والمالية بين الأطراف المتصارعة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/Snb66d50w26LyPVL1Vk0YhXEX_1779372241886_EYyjT.png",
+     "url": "https://www.alarabyplus.com/ar/shows/seket-el-hilali?season=6a0eefb1ecdec8ed25a36560",
+     "duration_sec": 2719,
+     "air_date": null
+    },
+    {
+     "number": 15,
+     "id": "6a0f11b3e1bdc3148b3e3358",
+     "title": "سكة الهلالي الحلقة 15",
+     "description": "تنكشف علاقات معقدة بين الأطراف مع تداخل المصالح والابتزاز، بينما تتكشف حقائق جديدة حول مشروع زينب.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/z9vAqABvXFQqPcn5YlLKFMWa_1779372461495_LLZsl.png",
+     "url": "https://www.alarabyplus.com/ar/shows/seket-el-hilali?season=6a0eefb1ecdec8ed25a36560",
+     "duration_sec": 2873,
+     "air_date": null
+    },
+    {
+     "number": 16,
+     "id": "6a0f1311d422b58ff487cab3",
+     "title": "سكة الهلالي الحلقة 16",
+     "description": "تتسارع الانهيارات السياسية والشخصية للهلالي بعد فصله وإلغاء ترشحه، بينما تتكشف اعترافات ومواقف مفاجئة من المقربين.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/v8VvL9UCgDR9YRjcnePKfLTpA_1779372755695_MUMnc.png",
+     "url": "https://www.alarabyplus.com/ar/shows/seket-el-hilali?season=6a0eefb1ecdec8ed25a36560",
+     "duration_sec": 2988,
+     "air_date": null
+    },
+    {
+     "number": 17,
+     "id": "6a0f14c2ecdec8ed25a4cd7b",
+     "title": "سكة الهلالي الحلقة 17",
+     "description": "تتغير موازين الصراع مع تبرئة الهلالي وإعادة ترشحه، بينما تتقاطع القرارات الشخصية بين الزواج والسفر والعلاج.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/A5PpTeQtSRKC7C60bnZ7eYx_1779373196565_dsWvi.png",
+     "url": "https://www.alarabyplus.com/ar/shows/seket-el-hilali?season=6a0eefb1ecdec8ed25a36560",
+     "duration_sec": 2854,
+     "air_date": null
+    },
+    {
+     "number": 18,
+     "id": "6a0f16a9d422b58ff487ed0f",
+     "title": "سكة الهلالي الحلقة 18",
+     "description": "تتجه الأحداث نحو التعافي والانكشاف، مع تصاعد الفضائح السياسية وتغير مواقف الشخصيات في كفر أصالة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/CTef6XcFXKg6OaMv2j9o6oeHl_1779373637211_KrUNm.png",
+     "url": "https://www.alarabyplus.com/ar/shows/seket-el-hilali?season=6a0eefb1ecdec8ed25a36560",
+     "duration_sec": 2751,
+     "air_date": null
+    },
+    {
+     "number": 19,
+     "id": "6a0f1796d422b58ff487f6e0",
+     "title": "سكة الهلالي الحلقة 19",
+     "description": "يحاول الهلالي احتواء الأزمات العائلية مع تصاعد الضغوط السياسية والإعلامية التي تطال عطية.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/LVOIqC07gcloN9jmH4OP67_1779373946794_XQAYE.png",
+     "url": "https://www.alarabyplus.com/ar/shows/seket-el-hilali?season=6a0eefb1ecdec8ed25a36560",
+     "duration_sec": 2714,
+     "air_date": null
+    },
+    {
+     "number": 20,
+     "id": "6a0f18977e70acfbf45e929b",
+     "title": "سكة الهلالي الحلقة 20",
+     "description": "يحاول الهلالي تجاوز أزماته بعيدًا عن نفوذ بكري، بينما تثير علاقته المتقاربة مع نانسي شكوكًا داخل عائلته.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/Zq5YgRJnqXzITWE33mpKD2LJL_1779374156442_jyQDe.png",
+     "url": "https://www.alarabyplus.com/ar/shows/seket-el-hilali?season=6a0eefb1ecdec8ed25a36560",
+     "duration_sec": 2725,
+     "air_date": null
+    },
+    {
+     "number": 21,
+     "id": "6a0f1ca5ab42d12a24ca74a3",
+     "title": "سكة الهلالي الحلقة 21",
+     "description": "تتصاعد الضغوط على الهلالي مع تحالفات جديدة ضده، بينما تواجه نانسي أزمة قاسية بعد خسارة حقها القانوني.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/i8iNDL3nDZ0Gz5Appdwj4rZWS_1779375262388_zCnMX.png",
+     "url": "https://www.alarabyplus.com/ar/shows/seket-el-hilali?season=6a0eefb1ecdec8ed25a36560",
+     "duration_sec": 2862,
+     "air_date": null
+    },
+    {
+     "number": 22,
+     "id": "6a0f1d91e1bdc3148b3ea967",
+     "title": "سكة الهلالي الحلقة 22",
+     "description": "تستقبل عائلة الهلالي نانسي وسط تصاعد التوترات العائلية والقضائية، بينما يخرج الهلالي من أزمة اتهامه بإطلاق النار.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/ykDOG6USZiRy9fzPucgRh3aB_1779375498371_LRRvT.png",
+     "url": "https://www.alarabyplus.com/ar/shows/seket-el-hilali?season=6a0eefb1ecdec8ed25a36560",
+     "duration_sec": 2984,
+     "air_date": null
+    },
+    {
+     "number": 23,
+     "id": "6a0f1f5ae1bdc3148b3ebb4e",
+     "title": "سكة الهلالي الحلقة 23",
+     "description": "تتشابك الأزمات العائلية والسياسية حول الهلالي، قبل أن يتعرض للحبس بتهم تهدد مستقبله وحياته الشخصية.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/owZT476oNKfcs7MSXEgYz0Q5M_1779375956184_EFbrf.png",
+     "url": "https://www.alarabyplus.com/ar/shows/seket-el-hilali?season=6a0eefb1ecdec8ed25a36560",
+     "duration_sec": 2970,
+     "air_date": null
+    },
+    {
+     "number": 24,
+     "id": "6a0ef3190717ca6826803bc7",
+     "title": "سكة الهلالي الحلقة 2",
+     "description": "يدخل الهلالي سباق الانتخابات بدعم جماهيري واسع، بينما يلجأ منافسه عطية إلى الرشاوى والنفوذ لضمان الفوز.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/wRIkdHP20dNSMz3Rz6Wl4uv5b_1779391205594_jWmhN.png",
+     "url": "https://www.alarabyplus.com/ar/shows/seket-el-hilali?season=6a0eefb1ecdec8ed25a36560",
+     "duration_sec": 2899,
+     "air_date": null
+    },
+    {
+     "number": 25,
+     "id": "6a0f2229d422b58ff4886300",
+     "title": "سكة الهلالي الحلقة 25",
+     "description": "تتشابك القرارات العائلية والسياسية مع انكشاف حقائق جديدة حول نانسي ومستقبل علاقتها بعائلة الهلالي.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/oWL0UdwatYYS4SCQbFq9QIcuL_1779376603514_teAlb.png",
+     "url": "https://www.alarabyplus.com/ar/shows/seket-el-hilali?season=6a0eefb1ecdec8ed25a36560",
+     "duration_sec": 2936,
+     "air_date": null
+    },
+    {
+     "number": 26,
+     "id": "6a0f245cd47a39db4f47ddb9",
+     "title": "سكة الهلالي الحلقة 26",
+     "description": "تنقلب حياة الهلالي العائلية بعد كشفه سرًا صادمًا عن نانسي، بينما تتكشف حقيقة جديدة تغيّر مسار الأحداث.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/CroXRuioYyqU3byMy9VL5EkK8_1779377231433_zlIZJ.png",
+     "url": "https://www.alarabyplus.com/ar/shows/seket-el-hilali?season=6a0eefb1ecdec8ed25a36560",
+     "duration_sec": 3051,
+     "air_date": null
+    },
+    {
+     "number": 27,
+     "id": "6a0f2a6c7e70acfbf45f3ec8",
+     "title": "سكة الهلالي الحلقة 27",
+     "description": "يحقق الهلالي مكاسب سياسية جديدة، لكن أزماته العائلية تتفاقم مع قرارات مفاجئة من هناء ونانسي.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/xvJhPZP9ug3PCJBxRHL1zuFop_1779378785124_KqrYq.png",
+     "url": "https://www.alarabyplus.com/ar/shows/seket-el-hilali?season=6a0eefb1ecdec8ed25a36560",
+     "duration_sec": 2888,
+     "air_date": null
+    },
+    {
+     "number": 28,
+     "id": "6a0f2b08d47a39db4f481d6e",
+     "title": "سكة الهلالي الحلقة 28",
+     "description": "يستعيد الهلالي موقعه الأكاديمي، لكنه يخسر موقعه السياسي وسط صراعات داخل الحزب وانكسارات عائلية.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/e8kYQy4ncGVLEmgrYGc4049jH_1779378947916_efvZC.png",
+     "url": "https://www.alarabyplus.com/ar/shows/seket-el-hilali?season=6a0eefb1ecdec8ed25a36560",
+     "duration_sec": 3031,
+     "air_date": null
+    },
+    {
+     "number": 29,
+     "id": "6a0f2b99d47a39db4f48251a",
+     "title": "سكة الهلالي الحلقة 29",
+     "description": "تتغير موازين القوى لصالح الهلالي مع عودته للحزب، لكن مساره يتجه نحو الفساد واستغلال النفوذ.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/cRRYoqvJErxdJvXG2NWWqaR7_1779379052068_gjYBX.png",
+     "url": "https://www.alarabyplus.com/ar/shows/seket-el-hilali?season=6a0eefb1ecdec8ed25a36560",
+     "duration_sec": 2794,
+     "air_date": null
+    },
+    {
+     "number": 30,
+     "id": "6a0f2c99d47a39db4f4830c7",
+     "title": "سكة الهلالي الحلقة 30",
+     "description": "ينكشف زيف سعاد وتنهار شبكة الأكاذيب، بينما يعترف الهلالي بجرائمه أمام مجلس الشعب ويواجه عقوبة السجن.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/F1yRX1MzjOxtb088NX6hL0i9_1779379346500_Bapej.png",
+     "url": "https://www.alarabyplus.com/ar/shows/seket-el-hilali?season=6a0eefb1ecdec8ed25a36560",
+     "duration_sec": 2603,
+     "air_date": null
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "يحيى الفخراني"
+  },
+  {
+   "name": "منة شلبي"
+  },
+  {
+   "name": "أحمد خليل"
+  },
+  {
+   "name": "أحمد السعدني"
+  }
+ ],
+ "crew": [
+  {
+   "name": "محمد فاضل",
+   "job": "Director"
+  }
+ ],
+ "source": "alarabyplus-api",
+ "content_rating": null,
+ "tags": [
+  "مصر",
+  "مسلسل"
+ ],
+ "fetched_at": "2026-12-15T05:30:34+00:00"
 }

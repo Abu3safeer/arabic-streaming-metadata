@@ -1,25 +1,57 @@
 {
  "platform": "ARBY",
  "id": "shows-6afc4d9308a5f8ad3654ebb4",
- "url": "https://www.alarabyplus.com/ar/shows/6afc4d9308a5f8ad3654ebb4",
- "type": null,
+ "url": "https://www.alarabyplus.com/ar/shows/ancient-settlements-of-europe",
+ "type": "series",
  "title": {
   "ar": "المستوطنات القديمة في أوروبا",
-  "en": null
+  "en": "Ancient Settlements of Europe"
  },
  "description": {
   "ar": "تستكشف هذه السلسلة الشعوب التي استوطنت شمال أوروبا قبل المسيحية، وتكشف اكتشافات رومانية وكلتية من خلال الحفريات الأثرية وآراء الخبراء وإعادة البناء بتقنية CGI.",
   "en": null
  },
- "poster": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/8BNNfcT7XpddKGSWy43QO2mY_1794919874418_ESCQf.png",
- "backdrop": null,
- "year": null,
- "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "poster": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/tTOd6rkUCOIkV3y7CIFIA8i_1794919866515_XTVxl.png",
+ "backdrop": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/8BNNfcT7XpddKGSWy43QO2mY_1794919874418_ESCQf.png",
+ "year": 2026,
+ "genres": [
+  "وثائقيات "
+ ],
+ "seasons_count": 1,
+ "episodes_count": 2,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "6afc4e5d2de313e828e6cd9c",
+   "title": "الموسم 1",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "6afc4f0d08a5f8ad3654f524",
+     "title": "المستوطنات القديمة في أوروبا - الحلقة 1",
+     "description": "يتتبع علماء الآثار مدينة رومانية مفقودة في غابة غالية، ويعيدون بناء ملامح الحياة عند حدود الإمبراطورية.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/dM4DY8jpCXZ9ClEFKLQUSt4Q_1794922237660_KWzRG.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/ancient-settlements-of-europe?season=6afc4e5d2de313e828e6cd9c",
+     "duration_sec": 3139,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "6afc55b271ae5d774a17bab2",
+     "title": "المستوطنات القديمة في أوروبا - الحلقة 2",
+     "description": "حفريات على شاطئ نورماندي تكشف مستوطنة كلتية قديمة، وتعيد بناء حياة سكانها وصلاتهم بعالم البحر المتوسط.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/DZwJscc23GSloRq66arVZMvVm_1794922275425_XeQzC.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/ancient-settlements-of-europe?season=6afc4e5d2de313e828e6cd9c",
+     "duration_sec": 3135,
+     "air_date": null
+    }
+   ]
+  }
+ ],
  "cast": [],
  "crew": [],
- "source": "page-jsonld/og",
- "fetched_at": "2026-12-14T18:53:06+00:00"
+ "source": "alarabyplus-api",
+ "content_rating": "G",
+ "tags": [],
+ "fetched_at": "2026-12-15T05:30:29+00:00"
 }

@@ -1,25 +1,426 @@
 {
  "platform": "ARBY",
  "id": "shows-695d686319c448afe6a2654e",
- "url": "https://www.alarabyplus.com/ar/shows/695d686319c448afe6a2654e",
- "type": null,
+ "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana",
+ "type": "series",
  "title": {
   "ar": "درب الدبانة",
-  "en": null
+  "en": "Darb Al Dibana"
  },
  "description": {
   "ar": "برنامج ساخر يتناول أبرز الترندات السورية بأسلوب طريف، ويسلّط الضوء على جذور المشكلات ضمن رؤية شاملة لمختلف القضايا الاجتماعية والسياسية بطريقة نقدية.",
   "en": null
  },
- "poster": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/UUR6YOhbWtbHkkIQvcGJkX2bv_1767787324668_NEPuz.jpg",
- "backdrop": null,
- "year": null,
- "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "poster": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/vauIFnei2FIJI14Np5w2XN4a7_1767787157716_eeRxB.jpg",
+ "backdrop": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/UUR6YOhbWtbHkkIQvcGJkX2bv_1767787324668_NEPuz.jpg",
+ "year": 2026,
+ "genres": [
+  "ساخر",
+  "اجتماعي"
+ ],
+ "seasons_count": 2,
+ "episodes_count": 37,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "695d681e6c00f318f60f38cc",
+   "title": "الموسم 1",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "6988bead5d7718bfa64c21b6",
+     "title": "ماس كهربائي بين السوريين",
+     "description": "ارتفاع فواتير الكهرباء في سوريا لم يقتصر على الأرقام، بل أثار جدلًا تحوّل إلى سجال في المدينة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/3kbXZf0JAJcuFXHyJDqv1z_1770569380361_IZEdC.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana?season=695d681e6c00f318f60f38cc",
+     "duration_sec": 1029,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "695d6858bac99634d0f9fa8b",
+     "title": "كيف تنتشر الشائعات في سوريا؟",
+     "description": "وسط فوضى المعلومات على وسائل التواصل، نكشف خطر الشائعات في سوريا وتأثيرها في الواقع.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/3JD1ZDIv0auxZygXGqHbOR_1767729232089_HopeX.png",
+     "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana?season=695d681e6c00f318f60f38cc",
+     "duration_sec": 1089,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "695d68d06c00f318f60f3ae3",
+     "title": "صور القائد من القداسة إلى المكب",
+     "description": "صورة حافظ الأسد من رمز للهيبة والخوف إلى مادة للسخرية والرفض في الوعي السوري.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/GrQmWcGZdZAqPc2qtP8IwLfvU_1767729352898_TjcDi.png",
+     "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana?season=695d681e6c00f318f60f38cc",
+     "duration_sec": 1024,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "695d696d5f2b856de037c649",
+     "title": "معركة ردع الفنان",
+     "description": "الفن في سوريا بين حرية التعبير وأداة للسلطة، وتورّطه في الخطاب السياسي وصناعة الرأي العام.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/2pU5XvHl7NDEEwCPmEvw2EW9Y_1767729509560_BJhOp.png",
+     "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana?season=695d681e6c00f318f60f38cc",
+     "duration_sec": 1192,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "695d69325f2b856de037c50c",
+     "title": "ما بتعرف طعمة تمّك",
+     "description": "إباحية الطعام وتحول صور وفيديوهات الأكل المبالغ فيها إلى محرّك للشهية ومؤثر على الشراء.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/BiUtGmsJs6ka2tOiMBmYRNum_1767729448416_WWzxp.png",
+     "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana?season=695d681e6c00f318f60f38cc",
+     "duration_sec": 766,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "695d69e819c448afe6a26a0b",
+     "title": "بعد سقوط الديكتاتور، ماذا تنتظر سوريا؟",
+     "description": "بعد عام على التحرير، يتضح التباين بين ما تغيّر وما لم يتغيّر، مع استمرار الخوف من المستقبل.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/3J1ykFw5HZ8erNhSdwWxcOnk_1767729634055_nrcmV.png",
+     "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana?season=695d681e6c00f318f60f38cc",
+     "duration_sec": 1192,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "695d6a3bbac99634d0fa002f",
+     "title": "نميمة السلطة",
+     "description": "التسريبات تكشف تسجيلات بشار الأسد، وفضائح هزّت قصور الحكم عالميًّا، مُظهرةً خفايا السلطة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/Oex1TRcfsaIpuFCE6LW7edm_1767729716460_UcGPO.png",
+     "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana?season=695d681e6c00f318f60f38cc",
+     "duration_sec": 1119,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "696d204612266753b87abb68",
+     "title": "لماذا يضع السوريون كل شيء في الخرج؟",
+     "description": "الخوف يتحوّل من صرخة إلى حالة اعتياد، وخبر المجزرة يصبح عابرًا كالطقس.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/ssCpTG6IWpthuBUHP4mDtCJ_1768759359142_asLSb.png",
+     "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana?season=695d681e6c00f318f60f38cc",
+     "duration_sec": 1057,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "69765ced357e3e88761c8846",
+     "title": "‎أي جيل دفع الثمن الأكبر في سوريا؟",
+     "description": "الواقع في سوريا يعكس صراع الأجيال، حيث وُلد الجيل في التوقيت الخطأ ودفع ثمن مرحلة لم يخترها.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/MwFCPW1K9SW1tr94O68MIWYG_1769363999247_VvZNl.png",
+     "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana?season=695d681e6c00f318f60f38cc",
+     "duration_sec": 1016,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "6980ad38b0ef182901a1dbf0",
+     "title": "هل تُصنع البطولة بالأغاني؟",
+     "description": "الأغاني الوطنية تعزز الهوية وتحول الموسيقى من لحن إلى وسيلة للتعبير عن المشاعر.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/Hho5VTu9Lqzn0mPDb72Z6bI_1770044280206_hJmSE.png",
+     "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana?season=695d681e6c00f318f60f38cc",
+     "duration_sec": 1349,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "6991fcd3a9c1dabfb4494cf2",
+     "title": "دراما رمضان 2026",
+     "description": "أبرز مسلسلات الدراما السورية لرمضان هذا العام، مع تحليل للموسم التلفزيوني ضمن أجواء رمضانية.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/HizKehGvZjZ3pB41Qp0ZGgSU_1771175120053_ktdav.png",
+     "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana?season=695d681e6c00f318f60f38cc",
+     "duration_sec": 865,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "699c7d7e73208610ad769567",
+     "title": "جلد المسلسلات السورية",
+     "description": "خمس مسلسلات درامية سورية رمضانية، من الأبطال إلى القضايا الحساسة التي تطرَحها هذا العام.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/6Ukfugz0zIput1gsA3ZyXg9L2_1771863419002_cqgiu.png",
+     "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana?season=695d681e6c00f318f60f38cc",
+     "duration_sec": 1071,
+     "air_date": null
+    },
+    {
+     "number": 13,
+     "id": "69a4709254f7267d90ce96da",
+     "title": "هل مسلسل مولانا إيراني؟",
+     "description": "بين نجومية أبطاله وجدل تشابهه مع فيلم إيراني، مسلسل مولانا يكشف حدود الاقتباس.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/MvaKjxkgo7yUNX9hxT6g27duC_1772384397935_abXwc.png",
+     "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana?season=695d681e6c00f318f60f38cc",
+     "duration_sec": 1238,
+     "air_date": null
+    },
+    {
+     "number": 14,
+     "id": "69ade62bb2907f3b7a0fe8fa",
+     "title": "جرأة أم مبالغة في الدراما السورية؟",
+     "description": "الدراما السورية تظهر بين الجرأة في كسر القيود وطرح قضايا حقيقية، وبين المبالغة لجذب الانتباه.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/s0kDbT8JNKtfHl7xscw0YmO0_1773004159939_WikGD.png",
+     "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana?season=695d681e6c00f318f60f38cc",
+     "duration_sec": 1054,
+     "air_date": null
+    },
+    {
+     "number": 15,
+     "id": "69b6f58f72a95c2db68d206a",
+     "title": "بشار الأسد كوميديان أم طاغية؟",
+     "description": "بين تداعيات السخرية وكسر التابوهات الثقافية، بشار الأسد في الدراما السورية بعد عقود من المنع.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/78xOK5hjICvFhr1dddKNlq1H_1773598046785_GWAgX.png",
+     "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana?season=695d681e6c00f318f60f38cc",
+     "duration_sec": 1069,
+     "air_date": null
+    },
+    {
+     "number": 16,
+     "id": "69caadfe52efa3c302fdc949",
+     "title": "لماذا يتشاجر السوريون واللبنانيون دائمًا؟",
+     "description": "علاقة السوريين واللبنانيين بين القرب والتوتر، فيما تولد السياسة والحروب والهجرة المنافسة والتعالي.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/fo58Sve2Qo5SZf1DWzdYJDvf0_1774966644875_cHRiM.png",
+     "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana?season=695d681e6c00f318f60f38cc",
+     "duration_sec": 1194,
+     "air_date": null
+    },
+    {
+     "number": 17,
+     "id": "69d296fbbcebcf463a6d165f",
+     "title": "ظواهر مدهشة في الشارع السوري",
+     "description": "المسؤول الفعلي عن تشوّه الشوارع، وكيفية استعادة جمالها وهويتها التي تعبّر عنّا جميعًا.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/YGflUnwskOZADW9AEDUvIu070_1775408801237_ThApy.png",
+     "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana?season=695d681e6c00f318f60f38cc",
+     "duration_sec": 1241,
+     "air_date": null
+    },
+    {
+     "number": 18,
+     "id": "69dbda937af783d12797233a",
+     "title": "هل سيعود السوريون لسوريا؟",
+     "description": " يأخذنا أحمد وغيث في رحلة صريحة، مؤلمة أحيانًا، حول تجربة العودة إلى الوطن بعد سنوات من الغربة. بين حنينٍ رسمناه في خيالنا وواقعٍ مختلف ينتظرنا، تنكشف فجوة لم نتوقعها: هل تغيّر الوطن فعلًا، أم أننا نحن من تغيّر؟\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/fszD7sZ8qxHlFj4JP4T84Bpaz_1776009140184_gtTac.png",
+     "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana?season=695d681e6c00f318f60f38cc",
+     "duration_sec": 1100,
+     "air_date": null
+    },
+    {
+     "number": 19,
+     "id": "69e50d9e3767a0358c1cd515",
+     "title": "المظاهرات في سوريا",
+     "description": "في حلقة جديدة من درب الدبانة، يناقش أحمد وغيث اعتصام 17 نيسان بدمشق: ما الذي حدث؟ ولماذا خرج الناس؟ بين الغلاء وتراكم الاحتقان الشعبي.\n\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/VblqRB6FYKFwW61fQtbcQNj_1776618904804_QDVAn.png",
+     "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana?season=695d681e6c00f318f60f38cc",
+     "duration_sec": 940,
+     "air_date": null
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "id": "6a80a1935ef759a0106a37f8",
+   "title": "الموسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "6a80a1f80130dc5ce4fa4706",
+     "title": "محاكمة عاطف نجيب",
+     "description": "أبرز ترندات الشارع السوري: من المحاكمات والعدالة الانتقالية، إلى حنين بعض سائقي الأجرة لأيام الأسد، وجدال الحفلات والإيفنتات.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/zYQhxZYzLUQmGY8UbmsrNB_1786815011966_xTEhh.png",
+     "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana?season=6a80a1935ef759a0106a37f8",
+     "duration_sec": 1300,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "6a8c5b76a8281862b8a0e364",
+     "title": "تعرف على المطبلين في سوريا",
+     "description": "نرصد التطبيل السياسي مع أحمد، وننتقل مع غيث إلى عالم التطبيل في المناسبات، لنكتشف أن لكل مطبّل طريقته… لكن النتيجة واحدة: صفّق وطبّل",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/iuCYE9GnleEtlasVT5TUNP2_1787583386540_ONgZZ.png",
+     "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana?season=6a80a1935ef759a0106a37f8",
+     "duration_sec": 1142,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "6a958ef26bdf9f330fa6e38f",
+     "title": "هل ستكون العودة إلى المدارس مختلفة هذا العام؟",
+     "description": "يعود أحمد وغيث إلى أجواء المدارس، لكن من زاوية مختلفة.. ذكريات، مواقف، وتفاصيل تجعل العودة هذه المرة مختلفة!",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/2qd8hSX3SJefame28eI4aTYp_1788186564724_mspxN.png",
+     "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana?season=6a80a1935ef759a0106a37f8",
+     "duration_sec": 1248,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "6a9ee4c6c3f03ad5654a8d6c",
+     "title": "سورية أم Syria ؟",
+     "description": "نستعرض الفروقات الطبقية في سوريا والثقافة الاستهلاكية، ونسأل : هل نعيش في سورية أم Syria ؟",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/q8mBi4sVtLJBZr1cKDpWIm1I_1788798221806_zhIgT.png",
+     "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana?season=6a80a1935ef759a0106a37f8",
+     "duration_sec": 1046,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "6aa820a9a2285655d2f00510",
+     "title": "الستاند أب كوميدي",
+     "description": "من نشأة الستاند أب كوميدي وجذوره الاجتماعية، إلى رحلته في العالم العربي وسوريا، كيف تحوّل من فن للنكات إلى مساحة للتعبير عن الهوية والواقع والسلطة؟",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/f4hzSWzaFAgvtqqVSSlcmA7R_1789403344509_jolBp.png",
+     "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana?season=6a80a1935ef759a0106a37f8",
+     "duration_sec": 1149,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "6ab13bcfd4bcb39ef4932f35",
+     "title": "عودة أصالة",
+     "description": "في هذه الحلقة من درب الدبانة، نناقش الجدل الذي رافق عودة أصالة إلى دمشق وحفلتها، ولماذا أثارت عودتها كل هذا النقاش بين السوريين.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/ihU178EzlIdLQAjnFwU04Qtk_1790000251823_jOCrT.png",
+     "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana?season=6a80a1935ef759a0106a37f8",
+     "duration_sec": 1493,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "6aba870109e80a49b6e2cd66",
+     "title": "أقوى بلد بالعالم",
+     "description": "نناقش النرجسية والنرجسية الجماعية: كيف ينتقل تضخيم الذات من الفرد إلى الجماعة؟ وكيف يؤثر شعور التفوق والاستحقاق في نظرتنا للآخرين؟",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/yCYgFlMFH7a5Vxa3vBEqRAh_1790609315474_RDXJj.png",
+     "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana?season=6a80a1935ef759a0106a37f8",
+     "duration_sec": 1220,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "6ac3c02413be1496230f518a",
+     "title": "باب الحارة 2026",
+     "description": "ظاهرة انتشار مشاهد لمسلسل \"باب الحارة\" المُنتجة بالكامل بواسطة تقنيات الذكاء الاصطناعي (AI)، والتفاعل الكبير الذي أثارته في الشارع السوري وعلى منصات التواصل.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/0LWUDjpwjXjPStlot1IUrr11t_1791213640682_pXwKt.png",
+     "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana?season=6a80a1935ef759a0106a37f8",
+     "duration_sec": 1246,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "6accf129187c7c9f8b970642",
+     "title": "هل الدوري السوري ممتاز ؟",
+     "description": "ستعيد أمجاد الدوري السوري وذكريات زمنه الجميل، ونناقش انطلاقته الجديدة وتحدياته الفنية والتنظيمية وتطلعات الجماهير.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/Gaf3mGnk7SgoJUESEDCEAsAYH_1791817880402_aoQUV.png",
+     "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana?season=6a80a1935ef759a0106a37f8",
+     "duration_sec": 1112,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "6ad64fb858919e3eaae06b35",
+     "title": "كارثة المحركات المحروقة والوقود المغشوش",
+     "description": "ملف البنزين المغشوش الذي تحول إلى كابوس يومي يطارد أصحاب السيارات. كيف تحولت محطات الوقود إلى مسار لتدمير المحركات واستنزاف الجيوب؟",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/ZPUtD89EHkWnwH2lkRbLlrU13_1792430063386_EEVoZ.png",
+     "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana?season=6a80a1935ef759a0106a37f8",
+     "duration_sec": 1266,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "6ae057e6e5bb8ca24925b13f",
+     "title": "هل ظلم السوريون عمر السومة؟",
+     "description": " نناقش عودة عمر السومة للمنتخب وعلاقته ببشار الأسد، وموقف الجمهور منه، وصراع الرموز بينه وبين عبد الباسط الساروت: هل ظُلم أم خذل جمهوره؟",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/C4nwFAONdXmMJmrDMzdYWIJ2_1793116238669_BMjDF.png",
+     "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana?season=6a80a1935ef759a0106a37f8",
+     "duration_sec": 1028,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "6ae8b188d369a1f449714d1d",
+     "title": "الدراما المعرّبة: حب عابر للقارات أم تجارة؟",
+     "description": " ظاهرة الدراما المعرّبة، من القوالب المكررة والبذخ المفتعل إلى المماطلة والابتعاد عن واقع الجمهور العربي. ",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/NTHJmiRdPV21g2dO4pueEk4iu_1793634751548_qsbUG.png",
+     "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana?season=6a80a1935ef759a0106a37f8",
+     "duration_sec": 1039,
+     "air_date": null
+    },
+    {
+     "number": 13,
+     "id": "6af1eee7f250b2393dc269da",
+     "title": " بودكاست لكل مواطن",
+     "description": "ننناقش عالم صناعة البودكاست، وأسباب انتشاره، وأسرار نجاحه، وهل أصبح وسيلة لصناعة المعرفة أم مجرد موضة إعلامية؟",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/OhIahMlTdETBB4o0GFI9etaD_1794240415577_tDKxo.png",
+     "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana?season=6a80a1935ef759a0106a37f8",
+     "duration_sec": 1067,
+     "air_date": null
+    },
+    {
+     "number": 14,
+     "id": "6afb2b532de313e828ddb8e2",
+     "title": "لماذا يريد الجميع الطب ؟ نتائج المفاضلة",
+     "description": "يسخر أحمد وغيث من المفاضلة الجامعية وحيرة الطلاب بين الرغبات والواقع، وكيف ينتهي بهم المطاف في تخصصات لم يختاروها!",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/Xbb0030UY251J0tyqBARHUZt_1794845562186_MqezV.png",
+     "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana?season=6a80a1935ef759a0106a37f8",
+     "duration_sec": 843,
+     "air_date": null
+    },
+    {
+     "number": 15,
+     "id": "6b046daf61cc7e991a23d543",
+     "title": "ماذا تُخبّئ ذاكرة السوريين عن معركة ردع العدوان؟",
+     "description": "ذاكرة السوريين، ومشاعرهم في الأيام التي سبقت التحرير وما تلاه، ولحظات عودة الأمل إلى سوريا.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/s8LS7gvuOD9Ogr7rkXmgAGBt5_1795452370714_tYmwU.png",
+     "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana?season=6a80a1935ef759a0106a37f8",
+     "duration_sec": 1366,
+     "air_date": null
+    },
+    {
+     "number": 16,
+     "id": "6b0d95fdae6842fa5921f53d",
+     "title": "خفايا فلول الأسد بعد التحرير",
+     "description": "بأسلوب ساخر وتحليل مباشر، نستكشف عقلية فلول الأسد بعد عامين من سقوط النظام، وتناقضاتهم بين أوهام العودة ومحاولات التكيف وإعادة التموضع في الواقع الجديد.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/Cqs3stMuxf0AlKmy0bloIkllT_1796052591408_CwqYM.png",
+     "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana?season=6a80a1935ef759a0106a37f8",
+     "duration_sec": 1096,
+     "air_date": null
+    },
+    {
+     "number": 17,
+     "id": "6b16d81ccd8fc623e690281f",
+     "title": "يوم التحرير في سوريا",
+     "description": "اليوم الوطني السوري، وأهمية الاحتفال بالتحرير بوصفه مناسبة لكل السوريين، واعترافًا بتضحياتهم رغم اختلاف مواقفهم السياسية.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/Dr0l5Tg74aZpFvLy32rdwtNCc_1796659293270_qWbcg.png",
+     "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana?season=6a80a1935ef759a0106a37f8",
+     "duration_sec": 874,
+     "air_date": null
+    },
+    {
+     "number": 18,
+     "id": "6b200c189568cc8bf4e9fea6",
+     "title": "الذكاء الاصطناعي.. فخاخ البرمجيات",
+     "description": "في حلقة جديدة من «درب الدبانة»، يناقش أحمد وغيث بسخرية مخاطر الاعتماد المفرط على الذكاء الاصطناعي، وتأثيره على مهاراتنا وإبداعنا وانتباهنا وقدرتنا على التفكير.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/WytNxQdde9vfCKS9PuFPFwNeB_1797262535141_VNhQu.png",
+     "url": "https://www.alarabyplus.com/ar/shows/darb-al-dibana?season=6a80a1935ef759a0106a37f8",
+     "duration_sec": 1228,
+     "air_date": null
+    }
+   ]
+  }
+ ],
  "cast": [],
- "crew": [],
- "source": "page-jsonld/og",
- "fetched_at": "2026-12-14T18:53:30+00:00"
+ "crew": [
+  {
+   "name": "غيث عجيل",
+   "job": "Host"
+  },
+  {
+   "name": "أحمد عجيل",
+   "job": "Host"
+  }
+ ],
+ "source": "alarabyplus-api",
+ "content_rating": null,
+ "tags": [
+  "سوريا"
+ ],
+ "fetched_at": "2026-12-15T05:30:30+00:00"
 }

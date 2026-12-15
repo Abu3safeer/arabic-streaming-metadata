@@ -1,25 +1,213 @@
 {
  "platform": "ARBY",
  "id": "shows-5d9f27b438aef3d47a6ee66a",
- "url": "https://www.alarabyplus.com/ar/shows/5d9f27b438aef3d47a6ee66a",
- "type": null,
+ "url": "https://www.alarabyplus.com/ar/shows/ankoud",
+ "type": "series",
  "title": {
   "ar": "عنقود",
-  "en": null
+  "en": "Ankoud"
  },
  "description": {
   "ar": "دراما اجتماعية عن حرب 2014 في فلسطين، تتقاطع فيها قصص إنسانية داخل عيادة طبية.",
   "en": null
  },
- "poster": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/yn38FxxaIjZEEmGEY1OdHcNx_1767006185062_Hbpye.png",
- "backdrop": null,
- "year": null,
- "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
- "cast": [],
- "crew": [],
- "source": "page-jsonld/og",
- "fetched_at": "2026-12-14T21:04:51+00:00"
+ "poster": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/pq8uGidmrQdFxkDjMp0eH1ke_1767006149928_zshwz.png",
+ "backdrop": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/yn38FxxaIjZEEmGEY1OdHcNx_1767006185062_Hbpye.png",
+ "year": 2025,
+ "genres": [
+  "إنساني",
+  "اجتماعي",
+  "قضية فلسطينية"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 15,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "247f6720830748605042014a",
+   "title": "الموسم الأول",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "bf7032c4ea0af02e0791a63d",
+     "title": "عنقود - الحلقة 1",
+     "description": "يُحاصر الطبيب كمال ومدنيون داخل عيادته تحت القصف في غزة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/UK5eAo9ak069GFiorcXDw10fu_1768304471734_NJhhH.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/ankoud?season=247f6720830748605042014a",
+     "duration_sec": 1748,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "6966307f26119c06053621c1",
+     "title": "عنقود - الحلقة 2",
+     "description": "يسابق كمال الوقت لإنقاذ المصابين بعد انفجار.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/n7AtRqvXu4NgT70vLjM6QcO2A_1768304761469_DDpcX.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/ankoud?season=247f6720830748605042014a",
+     "duration_sec": 1672,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "6966310626119c0605362755",
+     "title": "عنقود - الحلقة 3",
+     "description": "تتزايد المخاطر داخل العيادة، ويواجه المحاصرون خيارات صعبة بحثًا عن النجاة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/78hqkq09NhXYN8C8pbnOWzq_1768304896102_fxubN.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/ankoud?season=247f6720830748605042014a",
+     "duration_sec": 1682,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "6966317026119c0605362ae5",
+     "title": "عنقود - الحلقة 4",
+     "description": "تكافح نورا وفريق العيادة لإنقاذ الأرواح، وسط القصف وضغوط الحرب.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/H3xzNXgDSjGSIvEYNnoHkkPu_1768305001853_IEMdB.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/ankoud?season=247f6720830748605042014a",
+     "duration_sec": 1666,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "696631c926119c0605362ff9",
+     "title": "عنقود - الحلقة 5",
+     "description": "يضع اشتداد الحصار من في العيادة أمام خيار صعب بين البقاء والمخاطرة بالخروج.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/SzX9sZkltMZuvhnOdRVjcYt4h_1768305090928_VQSOU.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/ankoud?season=247f6720830748605042014a",
+     "duration_sec": 1703,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "6966321e26119c06053637b6",
+     "title": "عنقود - الحلقة 6",
+     "description": "تواجه مريم ابتزاز حميد، ويتكاتف سكان الحي لحماية منازلهم من الهدم.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/6GLjDYbOkzOs4VG2n7L0jhubG_1768305175523_sZJgZ.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/ankoud?season=247f6720830748605042014a",
+     "duration_sec": 1631,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "696632a926119c0605363f90",
+     "title": "عنقود - الحلقة 7",
+     "description": "تشغل إلياس تساؤلات حول ماضي مريم.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/PNvjZCE9V5dMfoRcUBYGDmkr_1768305340204_xctMO.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/ankoud?season=247f6720830748605042014a",
+     "duration_sec": 1674,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "696646a926119c060536933a",
+     "title": "عنقود - الحلقة 8",
+     "description": "تتوتر علاقة شفيق وابتسام، وتتزايد شكوك إلياس في مريم.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/dXit4YKbLFAcENwXTFKhQ1WT_1768310434346_UtZNA.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/ankoud?season=247f6720830748605042014a",
+     "duration_sec": 1683,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "6966473326119c0605369814",
+     "title": "عنقود - الحلقة 9",
+     "description": "يتهدّد مستقبل المدرسة، ويواجه كمال تعقيدات عاطفية ومالية وسط صراعه مع يحيى.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/VtUuU0pIz51UGs0IAOQZ7gNp_1768310572180_vdzZE.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/ankoud?season=247f6720830748605042014a",
+     "duration_sec": 1634,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "696647d426119c0605369ce8",
+     "title": "عنقود - الحلقة 10",
+     "description": "تلاحق عبد الواحد شبهات مالية، بينما تتصاعد الضغوط العائلية على زواج مريم.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/f5W79HNTDREP4Ffoldg4SC7i9_1768310735326_AVZjI.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/ankoud?season=247f6720830748605042014a",
+     "duration_sec": 1638,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "6966484b26119c060536a1a5",
+     "title": "عنقود - الحلقة 11",
+     "description": "تخطّط رباب للإيقاع بيحيى، بينما تواجه مريم أزمة متفاقمة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/51kHevx1gq52LGWHjrJM0qbu_1768310844172_YnkZl.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/ankoud?season=247f6720830748605042014a",
+     "duration_sec": 1623,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "69664a2d26119c060536ac99",
+     "title": "عنقود - الحلقة 12",
+     "description": "تلاحق يحيى ذكريات مقلقة، بينما تسعى مريم لبداية مهنية جديدة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/pCv9hARMat1S4FixqpqGVmxp_1768311324701_QxKOY.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/ankoud?season=247f6720830748605042014a",
+     "duration_sec": 1540,
+     "air_date": null
+    },
+    {
+     "number": 13,
+     "id": "69664ab126119c060536b190",
+     "title": "عنقود - الحلقة 13",
+     "description": "تسعى رباب لاستمالة شفيق وسط حسابات انتقامية.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/dP4Ks6CrrkenKF4RWVVRBbC_1768311468142_uWzez.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/ankoud?season=247f6720830748605042014a",
+     "duration_sec": 1835,
+     "air_date": null
+    },
+    {
+     "number": 14,
+     "id": "69664b0f26119c060536b6cb",
+     "title": "عنقود - الحلقة 14",
+     "description": "تثير علاقة رباب بشفيق غضب يحيى، بينما تتفاقم أزمة مريم العائلية.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/VTWGWHqlTDqNjIH3ufzct85Z_1768311563530_OhXlV.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/ankoud?season=247f6720830748605042014a",
+     "duration_sec": 1614,
+     "air_date": null
+    },
+    {
+     "number": 15,
+     "id": "69664b6226119c060536b9f0",
+     "title": "عنقود - الحلقة 15",
+     "description": "يضغط يحيى على رباب لتسليم وثائق المحل، ويحمل مصطفى معلومات حساسة عن أعماله.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/BapwJRM51swwsAnLzFU1PeQ_1768311637767_IlBea.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/ankoud?season=247f6720830748605042014a",
+     "duration_sec": 1881,
+     "air_date": null
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": " جواد حرودة  "
+  },
+  {
+   "name": "  غسان سالم "
+  },
+  {
+   "name": "  لينا الأسطل "
+  },
+  {
+   "name": "برنجي المدهون "
+  },
+  {
+   "name": "زهير البلبيسي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "حسام حمدي أبو دان",
+   "job": "Director"
+  }
+ ],
+ "source": "alarabyplus-api",
+ "content_rating": "G",
+ "tags": [
+  "فلسطين",
+  "مسلسل"
+ ],
+ "fetched_at": "2026-12-15T05:30:34+00:00"
 }

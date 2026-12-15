@@ -1,25 +1,663 @@
 {
  "platform": "ARBY",
  "id": "shows-0816c2c34101fe0ecc87ec9e",
- "url": "https://www.alarabyplus.com/ar/shows/0816c2c34101fe0ecc87ec9e",
- "type": null,
+ "url": "https://www.alarabyplus.com/ar/shows/zol-cafee",
+ "type": "series",
  "title": {
   "ar": "زول كافيه",
-  "en": null
+  "en": "Zol Cafe"
  },
  "description": {
   "ar": "برنامج سياسي ساخر يناقش القضايا الاجتماعية والسياسية والاقتصادية في السودان، بأسلوب فكاهي قريب من الناس، ليمنح رؤية أعمق للواقع السوداني وتحدياته.",
   "en": null
  },
- "poster": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/Ovf4PZ2eQe0NlWHIRfZNPs2k_1767881554697_SsayM.png",
- "backdrop": null,
- "year": null,
- "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "poster": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/qynot23v0c3UuArqR1EwnW_1767881544160_JdTPp.png",
+ "backdrop": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/Ovf4PZ2eQe0NlWHIRfZNPs2k_1767881554697_SsayM.png",
+ "year": 2026,
+ "genres": [
+  "ساخر",
+  "اجتماعي"
+ ],
+ "seasons_count": 2,
+ "episodes_count": 61,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "8e43f328cca606b74d0105ce",
+   "title": "الموسم الأول",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "49f53ce5201333b0df5b09d2",
+     "title": "صمدوك",
+     "description": "انقسام قوى \"تقدّم\" وتحضيرات مدنية لتشكيل حكومة موازية لحكومة بورتسودان.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/2B0fQdZbT28EhGTRzcgfW7oD_1767723561271_HNEYS.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1026,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "3ce2b8e630d83c7a9d2ef7f2",
+     "title": "سندريلا",
+     "description": "\"إعلان نيروبي\" يرسم ملامح مستقبل السودان، ويكشف خلافات القوى الموقِّعة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/L3s6aPJGbdkiAdsv3SOsKzse_1767723578922_gNhAF.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1526,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "42f3c8dcb59abbba822a7993",
+     "title": "حزب البرمة",
+     "description": "الانقسامات داخل حزب الأمة عقب التوقيع على إعلان نيروبي، ورؤية نائبته لمسار الحزب الحالي.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/aqBcaZD3CT2IrLvV7KwsZ3Z_1767723595020_fpDbP.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1448,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "78c6cae75e9534f56869cf5f",
+     "title": "مياو مياو",
+     "description": "مفارقات خطابي حمدوك وعبد الرحيم دقلو وسط تناقضات الاستعدادات الحكومية.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/3Ks9KrauYqlrq6GsbjqikCgOf_1767723611794_TbIRs.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1182,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "258549929f7b4e89d5bede28",
+     "title": "هضربة",
+     "description": "تفكيك خطاب حميدتي وتناقضاته بشأن السلطة، والجيش، والخسائر العسكرية، والدعم الخارجي.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/0q0j87qz7YGFmGgGL7GJbyWr_1767723630392_zXONq.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1306,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "5ba29f1d280aa822dd461380",
+     "title": "تحرير القصر الجمهوري",
+     "description": "ردود فعل الداعمين لقوات الدعم السريع على دخول الجيش إلى العاصمة الخرطوم.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/dZhqkfGn2R6ZqiQGRqKHfbRkh_1767723648525_TsTiL.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1572,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "ee435f03b2de68b69bd6bb5d",
+     "title": "تبريكات وانسحابات",
+     "description": "احتفالات السودانيين بالعيد، واستنكار الدعم السريع وحميدتي رواية انسحابهم التكتيكي بقرار من القيادة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/3ulOH1nmkkvaGjsh3lCZqurZo_1767723666149_MazlN.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 961,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "cb15c429e4a05e4635326061",
+     "title": "مسيلمة الكذاب",
+     "description": "الخطابات الأخيرة لعبد الرحيم دقلو أمام الدعم السريع في دارفور والتناقضات الواردة فيها.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/0lYpkAWtEIzvNA1c1yBt1mV62_1767723691623_SOxFd.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1878,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "171f99f0e29426af1e36abfe",
+     "title": "الأميرة رحيمة",
+     "description": "الانتهاكات المنسوبة لقوات الدعم السريع في مخيم زمزم، وتصريحات بين النفي والتبرير.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/Q11y9Jp7E5HE3LKhbmzNsNpqY_1767723708734_wKGRy.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1271,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "84b10ac76d22961836fbbddc",
+     "title": "سندباد السودان",
+     "description": "انتهاكات دارفور، وخطاب حميدتي بعد عامين من الحرب، وتصريحات حول مكانه والحكومة الموازية.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/MiRFSUhFV8dqEQy2He7l4c6Ju_1767723724609_RGmQM.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1678,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "7df47171985b193757bb3872",
+     "title": "كتيبة المدنيين",
+     "description": "انتهاكات الدعم السريع في صالحة بالخرطوم، وتبريرات تُنكر استهداف الأبرياء وتتجنب المساءلة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/SaoPck8tutkkRKIy2JWeDPm5b_1767723743299_wEdmL.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1149,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "0309d4fffa833dd8e30ef598",
+     "title": "المجد للساتك",
+     "description": "تجاوزات الدعم السريع في النهود، وهجمات مسيراته على بورتسودان تخلف أضرارًا واسعة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/eDgS2BjsWVcaLEtR3DoIPdl9_1767723757251_KRawZ.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1182,
+     "air_date": null
+    },
+    {
+     "number": 13,
+     "id": "b780cadbbb3e415aa9c02d95",
+     "title": "قطع العلاقات",
+     "description": "قطع العلاقات الدبلوماسية بين السودان والإمارات، والأسباب الظاهرية لهذا القرار من الجانب السوداني.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/T2CqwLhrRwzJ713L40x5QDIPk_1767723782704_xytEi.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1232,
+     "air_date": null
+    },
+    {
+     "number": 14,
+     "id": "deef656a0f57d778571f998b",
+     "title": "شرفي ضاع",
+     "description": "تعيين كامل إدريس رئيسًا للوزراء، وتناقضات سياسية في مواقف السفير الأسبق عبد الرحمن شرفي.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/o1ImUwcUNqtw0RHlXbvHwnPrE_1767723799209_oWnwC.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1261,
+     "air_date": null
+    },
+    {
+     "number": 15,
+     "id": "4adf7d4ed8d9b68be8e071be",
+     "title": "البقال والطبال",
+     "description": "آخر ظهور لبقال وسط تحولات في صالحة، وأزمات السودان بين الكوليرا والعقوبات الأميركية.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/NgldDeHjDNtAgmmafgsOWECbh_1767723815908_ToEfU.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1167,
+     "air_date": null
+    },
+    {
+     "number": 16,
+     "id": "282c178c0dcceaf32bb5d33f",
+     "title": "كوكيز حميدتي",
+     "description": "موقف \"صمود\" من تعيين كامل إدريس، ولقاء منعم سليمان بحميدتي، وتقييم ظهور الأخير إعلاميًا.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/NPbnnJMwqlhi6v3toQmfbwGfq_1767723834597_ITVGD.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1469,
+     "air_date": null
+    },
+    {
+     "number": 17,
+     "id": "922b1f23a1764aa484390bab",
+     "title": "عيد من غير جنجويد",
+     "description": "فرحة العيد في السودان رغم الحرب، ومعاناة حجاج هذا العام، ومظاهرات الولايات المتحدة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/Tz4ZHcLRSgdf84RYbZSM6jD_1767723850665_jYnSK.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1256,
+     "air_date": null
+    },
+    {
+     "number": 18,
+     "id": "5b23b19251908509c1f3a268",
+     "title": "مثلث مربع",
+     "description": "هجوم الدعم السريع على المثلث الحدودي، وأزمة شرق السودان بين التصعيد والنفوذ القبلي.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/s77d71o9zYDgfNCtWVXOSwW_1767723873142_kgJUK.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 999,
+     "air_date": null
+    },
+    {
+     "number": 19,
+     "id": "5cb99f6c09c5f1b8f8f166c9",
+     "title": "كامل HR",
+     "description": "تشكيل الحكومة السودانية وسط الانقسام، ورسائل حميدتي السياسية والعسكرية مع تصاعد المعارك.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/h7CnFHOnFH5dWxTxirkpeqS0j_1767723893439_eNOII.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1330,
+     "air_date": null
+    },
+    {
+     "number": 20,
+     "id": "ef10134d8f6d5028843a47b8",
+     "title": "حكومة قوات",
+     "description": "تسريبات اجتماعات حكومة الأمل حول تعيين الوزراء والخلافات الداخلية وتشكيل قوات تهدد السودان.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/e8pN3ykHQeJcuRK45vYjKcbZ_1767723914806_hyZET.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1594,
+     "air_date": null
+    },
+    {
+     "number": 21,
+     "id": "e9d776ba554ae7234d919a3e",
+     "title": "حكومة 9 ميل",
+     "description": "تحديات حكومة الأمل، وتشكيل حكومة خارجية بقيادة حميدتي، وتحركات حمدوك للعودة لرئاسة الوزراء.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/q00KK5ISHMrjnwvm7XPFgxUU2_1767723952840_MFHno.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1283,
+     "air_date": null
+    },
+    {
+     "number": 22,
+     "id": "0f12cb3887d2618721ad466d",
+     "title": "حكومة تفاهات",
+     "description": "تعيينات كامل إدريس، ومطالب موقعي اتفاق جوبا، وموقف حكومة التأسيس الرافض لحكومة الأمل.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/D5rWffGrQ2KXRZCvFDK5q0d_1767723993516_Vuzdf.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1300,
+     "air_date": null
+    },
+    {
+     "number": 23,
+     "id": "a9ffd86fceee2b441b1ba2f6",
+     "title": "متلازمة أصفار",
+     "description": "واقع الخدمة المدنية وتكاليف إعادة إعمار الخرطوم الضخمة مع انسحاب الجيش تمهيدًا لإعادة البناء.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/lYC755Q0XgloCiahcjs5nm4By_1767724025011_otpnX.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1690,
+     "air_date": null
+    },
+    {
+     "number": 24,
+     "id": "b5040859c5d7cbb416e7c342",
+     "title": "خدمة العملاء",
+     "description": "الحكومة غير الشرعية وتعييناتها، وتفاقم مجاعة الفاشر جراء الحصار وسط صمت دولي مقلق.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/RpWBWTVgyuT7dAelwIsWIbvub_1767724043235_DfnMQ.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 922,
+     "air_date": null
+    },
+    {
+     "number": 25,
+     "id": "8b926f4128a6ebdf2d525358",
+     "title": "صناع محتوى",
+     "description": "قرارات حكومتي المنفى والشرعية، والجدل حول فارس النور، وفشل قمة الرباعية.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/4GBngAPlKBCopvaRnr2eTVFq_1767724069050_eEMXr.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1350,
+     "air_date": null
+    },
+    {
+     "number": 26,
+     "id": "b1aac60499827b4d518e63d8",
+     "title": "التسمية الصاح",
+     "description": "التسميات الخاطئة لحرب السودان، وتطورات الفاشر مع المرتزقة الكولومبيين، وزيارة كامل إدريس لمصر.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/TjQndH13rlURbsnFpQnM1_1767724086213_qgupX.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1437,
+     "air_date": null
+    },
+    {
+     "number": 27,
+     "id": "a3afdbe45ae9ac1b312a0848",
+     "title": "صافات 02",
+     "description": "جولات البرهان الأخيرة، واحتفالات الجيش بمئويته وإنجازاته العالمية، وخطاب كامل إدريس للكولومبيين.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/cwL0oQuzNMf5gVK8NX2kL0u7_1767724101946_WXjrS.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1048,
+     "air_date": null
+    },
+    {
+     "number": 28,
+     "id": "f32b06d918d6bc9fed691895",
+     "title": "رأس مربع ورأس مرفوع",
+     "description": "مشاركة السودان في المحافل الخارجية، وادعاءات متناقضة لصحفية إماراتية بشأن الشأن السوداني.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/wbepWekbTqnjpgmfm5slzZx_1767724119468_uHyAF.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1536,
+     "air_date": null
+    },
+    {
+     "number": 29,
+     "id": "69b223ea1ea1f0ebc3284411",
+     "title": "حكومة النحس",
+     "description": "الانزلاقات الأرضية في جبل مرة، وإعلان حكومة التأسيس وقراراتها في صدارة المشهد السوداني.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/JeAcxTnZE0THE4tQYTuMgiw7_1767724144296_lFbFR.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 916,
+     "air_date": null
+    },
+    {
+     "number": 30,
+     "id": "291becfb79dbb77ece060770",
+     "title": "نشجب ونستنكر",
+     "description": "إدانة السودان لاستهداف قطر، وتعيينات حكومة التأسيس، واستهداف البنية التحتية في الخرطوم.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/sqSZvY8W8OQY0ZiyLWjgPcYaM_1767724160497_Fmdhl.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1149,
+     "air_date": null
+    },
+    {
+     "number": 31,
+     "id": "af7a9ca91859607f69270578",
+     "title": "ما قلنا شرعية",
+     "description": "خطة الرباعية ورفض الهدنة، وزيارة البرهان لقطر، وخطاب إدريس، وآراء سياسيين سودانيين في الخارج.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/d879oWWoIb3Tn1ckJy0Hx8G50_1767724180236_KHoxw.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1143,
+     "air_date": null
+    },
+    {
+     "number": 32,
+     "id": "349d5a36cc024131261fa7ef",
+     "title": "سموها انتو",
+     "description": "تصريحات مستشاري الدعم السريع بعد استهدافهم مسجد الفاشر، ورؤية \"صمود\" لإنهاء حرب السودان.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/WpS3Asa6qAFDnPQx6Sa5n13A2_1767724195051_zHKIh.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1065,
+     "air_date": null
+    },
+    {
+     "number": 33,
+     "id": "a9e2c377cbe57c303e2b3d45",
+     "title": "حكومة البرش",
+     "description": "مناظرة الشريف وهشام، وخطاب إدريس بالأمم المتحدة، واستغاثة حميدتي وسط الفيضانات والأوبئة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/uGrF77JpvfBJ7GIyGF1AvZVA_1767724211720_Ewmyk.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1151,
+     "air_date": null
+    },
+    {
+     "number": 34,
+     "id": "e608efa511d34bb7abec5130",
+     "title": "مانديلا من تيمو",
+     "description": "انشقاقات داخل الدعم السريع، وخطابات بأفكار جدلية لحكومة التأسيس الأخيرة بحضور حميدتي.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/cGsEnptCe34XXPy79gzKtbky_1767724226225_AWszU.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 958,
+     "air_date": null
+    },
+    {
+     "number": 35,
+     "id": "665aa9c24320546b49f73612",
+     "title": "الرجل المئوي",
+     "description": "احتفالات بهدنة غزة، والتصعيد في الفاشر، وتناقضات مستشاري الدعم السريع، وغضب تجاه وزير الإعلام.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/PFlPQiL3v6fmrXQ0sXsuXX9Q_1767724242735_mHQuG.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1029,
+     "air_date": null
+    },
+    {
+     "number": 36,
+     "id": "e77c938fd1ac185bc5ea6d81",
+     "title": "اعتراف بالغصب",
+     "description": "تصريحات وزير خارجية حكومة التأسيس، ولقاء البرهان بالسيسي، وظهور حميدتي كرد على البرهان.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/fskBBFEua7fxgNylLfKSvqU_1767724263638_geCZC.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1235,
+     "air_date": null
+    },
+    {
+     "number": 37,
+     "id": "371f265856134a5cefc2c157",
+     "title": "ترند بعد معاناة",
+     "description": "اقتحام الدعم السريع للفاشر وانتهاكاتها للمدنيين، وسط ردود حكومة التأسيس والمستشار الأميركي.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/j5w2lwEwdgHKpCPJ6i4peMOK_1767724288506_vRZgs.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1424,
+     "air_date": null
+    },
+    {
+     "number": 38,
+     "id": "8eb554fd0ef3f58f6873ddab",
+     "title": "كل شي بلس",
+     "description": "تبريرات أنصار الدعم السريع لمجازر الفاشر، والتشديد على ضرورة المحاسبة في أعقاب اعتقال أبو لؤلؤ.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/rbZSXPCN9oXMA9RHHWv9F6IWH_1767724305627_uBDir.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1369,
+     "air_date": null
+    },
+    {
+     "number": 39,
+     "id": "f99df4fac1813a03cf5331a6",
+     "title": "غسيل أعمال",
+     "description": "ذرائع مروّجي قوات الدعم السريع بعد مجازر الفاشر، وتصريحاتهم المتناقضة حول الهدنة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/4WjsUAKqXQsgtymlXtIRkQyR_1767724321247_waIWu.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1304,
+     "air_date": null
+    },
+    {
+     "number": 40,
+     "id": "5c9953ffe5215163646c2f36",
+     "title": "بوردوقا",
+     "description": "مقارنة تصريحات خالد عمر ووزير الخارجية الأميركي، ومسؤولية السياسيين عن تكرار أزمات السودان.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/FXz3Owt9Weg5VmaSB8nRqQSZ_1767724337415_Hwsce.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1396,
+     "air_date": null
+    },
+    {
+     "number": 41,
+     "id": "2eb4484900a013a30009e925",
+     "title": "الرباعية مقدودة",
+     "description": "سجال الهدنة بين حميدتي والبرهان، ورسالة لمرتزقة المنصّات، واستهداف الدعم السريع للشرعية.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/3xJCVFtwzKMM1uHzhWcs5oNQ_1767724680228_ZzQyd.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 822,
+     "air_date": null
+    },
+    {
+     "number": 42,
+     "id": "4e3cf28023eb64dac15de149",
+     "title": "علم السودان",
+     "description": "انتقادات لأداء وزراء حكومة الأمل بقيادة كامل إدريس، وخطاب البرهان حول علم الاستقلال.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/MFmcJHexNqzBBCtZWf6iPKKDZ_1767724699260_GxdGC.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1426,
+     "air_date": null
+    },
+    {
+     "number": 43,
+     "id": "0fe36d6c463bf253e45cf88e",
+     "title": "الطفولة جريمة",
+     "description": "تبريرات مستشاري الدعم السريع لأحداث كادوقلي بجنوب كردفان، وخطاب مالك عقار للسودانيين.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/r39nkhpYrau3ry5lEtVCLXRk_1767724716006_VdBDy.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1183,
+     "air_date": null
+    },
+    {
+     "number": 44,
+     "id": "a120bd153f4d1f679c5b2f96",
+     "title": "خالدة",
+     "description": "توقيع بين المؤتمر السوداني وحكومة التأسيس، خالد عمر بالاتحاد الأوروبي، وجدوى عقوبات الدعم السريع.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/Dqf9rfO2WvybUEUIvQODbJyGJ_1767724732371_UgksI.png",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=8e43f328cca606b74d0105ce",
+     "duration_sec": 1515,
+     "air_date": null
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "id": "6a885e9082b2c52f9fd48143",
+   "title": "الموسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "6a885ef5a74ce726f014bac8",
+     "title": "عدنا",
+     "description": "نتناول تأخر زول كافيه، واستنفار الدعم السريع وحياد دول الجوار، ومصير العائدين بعد 15 أبريل، وجهود إعادة بناء السودان.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/q4tP4jwk9kuDNo3vvJcu2UCmL_1787322100539_gISAu.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=6a885e9082b2c52f9fd48143",
+     "duration_sec": 1135,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "6a91b6f17584b0436963ceb4",
+     "title": "الحول الرقمي",
+     "description": "التحول الرقمي في السودان وتحدياته الراهنة وتقديم حلول تخدم المواطن.  ",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/inMxmQh1CkdkwCnlGFIF59dNN_1787934624504_wEMgS.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=6a885e9082b2c52f9fd48143",
+     "duration_sec": 1073,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "6a9acf3002bd79f503536709",
+     "title": "التمساح رجع و التعليم لِسّه",
+     "description": "يقارن عويضة بين الرعاية الفائقة لتمساح أُعيد لموطنه، ومعاناة الطالب والمعلم بالسودان، حيث يواجه الطلاب رحلات شاقة وامتحانات غير معترف بها",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/SsabwU8QgXSUBeLXwmZpbwgO4_1788530543026_znVoc.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=6a885e9082b2c52f9fd48143",
+     "duration_sec": 1233,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "6aa4100bfc77a17c995aafc8",
+     "title": "الخريطة ورطة",
+     "description": "يناقش محمد عويضة قرار الأمم المتحدة بتعديل خريطة العالم، وتصريحات البرهان، وقرار إعادة فتح الجامعات وسط أزمات الرسوم الخيالية، وضعف ميزانياتها ورواتب الأساتذة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/fyUBrIi1RdXBDzZ68x5AOeeE1_1789136972590_ZpruV.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=6a885e9082b2c52f9fd48143",
+     "duration_sec": 1145,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "6aad62d909e80a49b6625330",
+     "title": "اتعالج كان تقدر",
+     "description": "تتفاقم أزمة الصحة في السودان وسط نقص التمويل والأدوية واستهداف الأطباء، مع معاناة اللاجئين في مصر وتشاد.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/XlpU5A81jHxA6AljirhYDZRp_1789748012878_ekdFb.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=6a885e9082b2c52f9fd48143",
+     "duration_sec": 1441,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "6ab686b8c077592d8d83defa",
+     "title": "مظلة جبريل ",
+     "description": "الغلاء، وأزمتي الوقود والبنك بالسودان، مع تسليط الضوء على تصريحات جبريل إبراهيم بدعم الاقتصاد وتوسيع الضرائب، مما يعكس الفجوة مع الواقع.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/UHUgvfAheszAcLVbTxDVNV_1790346990997_fRMMC.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=6a885e9082b2c52f9fd48143",
+     "duration_sec": 1109,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "6abfe4752030f0a377f10962",
+     "title": "السودان تحب إثيوبيا ",
+     "description": "يناقش محمد عويضه التوتر الدبلوماسي بين الخرطوم وواشنطن والإمارات مستحضراً مبدأ المعاملة بالمثل لعام 2005، وتفاقم الصراع الإثيوبي مع تبادل الاتهامات بالتدخل ودعم السريع.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/wHzRlufZmDjdMwi5O2SvN8Ytf_1790961332073_Bapwe.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=6a885e9082b2c52f9fd48143",
+     "duration_sec": 1083,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "6ac9129a09e80a49b67f0160",
+     "title": "لا توجد أزمة ",
+     "description": "يبدأ بالحركة الساخرة لطائرة \"فلاي دبي\"، وينتقد ترتيب الأولويات الرسمية بتفضيل الإعلام على تكريم أبطال الميدان، ثم يفتح ملف التصريحات والتحركات السياسية\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/nJlMOTqLlWktaojA5grVLUt_1791562626785_kGilM.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=6a885e9082b2c52f9fd48143",
+     "duration_sec": 1333,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "6ad2348b8369d5991735de49",
+     "title": "ذهب و لم يعد",
+     "description": "قصف المعدّنين السودانيين في «شمال الوادي»، والتغطية الإعلامية المصرية للحادثة، وتساؤلات حول تأخر الحكومة السودانية في تشكيل لجنة تقصٍ.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/U5HYy8QBLOQgzfOiRGyp7nOwV_1792161055383_RGwKr.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=6a885e9082b2c52f9fd48143",
+     "duration_sec": 1098,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "6adb95da9324d5fc063c982f",
+     "title": "إعدام الإعلام",
+     "description": "ناقشت الحلقة تحركات البرهان وغلاء المعيشة وأكشاك بائعات الشاي، وغياب رئيس الوزراء، مع مطالبات بإعدام مهاجمي الحكومة، وجهود تحالف صمود الخارجي وتناقضها مع معاناة المواطن.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/eBUQUbNdNyy41HhGdya123x4d_1792775763614_MIWoL.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=6a885e9082b2c52f9fd48143",
+     "duration_sec": 1454,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "6ae4c3b2608c146c11ac1d8c",
+     "title": "حضن الوطن",
+     "description": "استهداف الدعم السريع لشبكات الكهرباء لفرض حصار خدمي وشل الحياة، وسط موجة انشقاقات متتالية لقيادات المليشيا بعد 3 سنوات من الدمار.\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/jl6wL8DFDYiZ0c1r8De2Lrr2F_1793377541349_OwoSr.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=6a885e9082b2c52f9fd48143",
+     "duration_sec": 1076,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "6aedee2cf0e484e5928f43a3",
+     "title": "دكتوراه فخرية ",
+     "description": "جولة إخبارية مع محمد عويضه بين الكونغرس، زيارة البرهان لموسكو، مفارقات أرشيف تلفزيون السودان، إعلام القمم، وأزمة وزير الإعلام مع الصحافة والمحاكم.\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/8KTSXHriNAYk7SMQAgOIPAg3_1793977946777_MCJKH.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=6a885e9082b2c52f9fd48143",
+     "duration_sec": 1166,
+     "air_date": null
+    },
+    {
+     "number": 13,
+     "id": "6af73bb62de313e828b7af27",
+     "title": "آخخ من المناخ",
+     "description": "تسخر الحلقة من كثرة اللجان في السودان، مستعرضةً تخبطات «لجنة تهيئة الحوار» برئاسة قاسم بدري وأزماتها الداخلية، وتقارن ذلك بمشاركة البرهان في مؤتمر المناخ الدولي",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/b0MHgHrrZEJXfxGKg7ZMgV_1794587632215_XlKEP.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=6a885e9082b2c52f9fd48143",
+     "duration_sec": 970,
+     "air_date": null
+    },
+    {
+     "number": 14,
+     "id": "6b006d4361cc7e991a0306cd",
+     "title": "سنعبر و سنحترق",
+     "description": "معاناة العائدين بعد انتهاء الإعفاء الجمركي، حريق معبر أرقين، انشقاق قيادات الدعم السريع بخطابات متشابهة، وخروج يوسف عزت من تشاد و باحتماليه كشفه لاسرار حرب السودان.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/ezLKRLf3phvB9m6uwqMArOR4_1795190130188_NXzYo.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=6a885e9082b2c52f9fd48143",
+     "duration_sec": 1177,
+     "air_date": null
+    },
+    {
+     "number": 15,
+     "id": "6b09ab6675473d4e3701ad5b",
+     "title": "وزراء كبار",
+     "description": "القرارات العشوائية لحكومة الأمل بعد رفع قيمة الدية في السودان، وتحذيرات من ارتفاع تكاليف التأمين والمواصلات وتزايد حالات الاحتيال.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/QBmGnWduGdFflebMGvLk8cMs_1795795869088_GrXbc.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=6a885e9082b2c52f9fd48143",
+     "duration_sec": 1351,
+     "air_date": null
+    },
+    {
+     "number": 16,
+     "id": "6b1304b479060aa6a0e15eaa",
+     "title": "التعافي الوجداني",
+     "description": "ينتقد محمد عويضة فجوة الخطاب الرسمي في السودان أمام أزمات المعيشة، من احتجاجات بورتسودان إلى الجولات الخارجية و«التعافي الوجداني»، مؤكداً أولوية توفير الأساسيات.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/mRxhWfp54EIYpG0xaIthgQUWF_1796408549368_pxWUZ.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=6a885e9082b2c52f9fd48143",
+     "duration_sec": 1044,
+     "air_date": null
+    },
+    {
+     "number": 17,
+     "id": "6b1c20448ad64207e6a0ac18",
+     "title": "جواكر",
+     "description": "تناقش الحلقة بسخرية إقالة مسؤولين دون مبررات، وتدشين مفوضية الفساد، وتعيين وزير الثروة الحيوانية رئيساً لمجلس المطارات، وركوب مسؤولي الجزيرة مركبة واحدة،",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/IrypuYjsNL19LmBKI75mGvYU_1797005602041_RmkeA.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/zol-cafee?season=6a885e9082b2c52f9fd48143",
+     "duration_sec": 1233,
+     "air_date": null
+    }
+   ]
+  }
+ ],
  "cast": [],
- "crew": [],
- "source": "page-jsonld/og",
- "fetched_at": "2026-12-14T18:53:29+00:00"
+ "crew": [
+  {
+   "name": "محمد عويضة",
+   "job": "Host"
+  }
+ ],
+ "source": "alarabyplus-api",
+ "content_rating": "G",
+ "tags": [
+  "السودان",
+  "سخرية ذكية"
+ ],
+ "fetched_at": "2026-12-15T05:30:30+00:00"
 }

@@ -1,8 +1,8 @@
 {
  "platform": "ARBY",
  "id": "movies-6ae77ac5ef0b6bd664a06d90",
- "url": "https://www.alarabyplus.com/ar/movies/6ae77ac5ef0b6bd664a06d90",
- "type": null,
+ "url": "https://www.alarabyplus.com/ar/movies/malaysias-last-tigers",
+ "type": "movie",
  "title": {
   "ar": "آخر نمور ماليزيا",
   "en": null
@@ -11,15 +11,20 @@
   "ar": "لقطات نادرة للنمر الملاوي في غابات ماليزيا المطيرة، تكشف المخاطر التي تهدد بقاءه مع تضاؤل أعداده واقترابه من الانقراض.",
   "en": null
  },
- "poster": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/zAJgqMYx8uApi8dkqveBD7uO_1793555226851_nVqSI.png",
- "backdrop": null,
- "year": null,
- "genres": [],
+ "poster": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/MMUqkq75tloujHGM1Ww6Tx42_1793555218660_YDEfd.png",
+ "backdrop": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/zAJgqMYx8uApi8dkqveBD7uO_1793555226851_nVqSI.png",
+ "year": 2026,
+ "genres": [
+  "ثقافي"
+ ],
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
  "cast": [],
  "crew": [],
- "source": "page-jsonld/og",
- "fetched_at": "2026-12-14T18:53:09+00:00"
+ "source": "alarabyplus-api",
+ "duration_sec": 2924,
+ "content_rating": null,
+ "tags": [],
+ "fetched_at": "2026-12-15T05:30:30+00:00"
 }

@@ -1,8 +1,8 @@
 {
  "platform": "ARBY",
  "id": "movies-6ad62803f7e1f03293641f72",
- "url": "https://www.alarabyplus.com/ar/movies/6ad62803f7e1f03293641f72",
- "type": null,
+ "url": "https://www.alarabyplus.com/ar/movies/jenin-jenin",
+ "type": "movie",
  "title": {
   "ar": "جنين جنين",
   "en": null
@@ -11,15 +11,24 @@
   "ar": "المواجهات بين القوات الإسرائيلية والفلسطينيين في جنين عام 2002، وشهادات من عايشوا الأحداث وتداعياتها الإنسانية.",
   "en": null
  },
- "poster": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/m7l9sYV0rrlDvRGqok1YtY4Q_1792419942300_UriYZ.png",
- "backdrop": null,
- "year": null,
- "genres": [],
+ "poster": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/PCFJAOoKag4HuFx9OUUYITFN_1792419933129_ialKE.png",
+ "backdrop": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/m7l9sYV0rrlDvRGqok1YtY4Q_1792419942300_UriYZ.png",
+ "year": 2026,
+ "genres": [
+  "إنساني",
+  "قضية فلسطينية"
+ ],
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
  "cast": [],
  "crew": [],
- "source": "page-jsonld/og",
- "fetched_at": "2026-12-14T18:53:15+00:00"
+ "source": "alarabyplus-api",
+ "duration_sec": 2992,
+ "content_rating": null,
+ "tags": [
+  "فلسطين",
+  "انتفاضة 2002"
+ ],
+ "fetched_at": "2026-12-15T05:30:30+00:00"
 }

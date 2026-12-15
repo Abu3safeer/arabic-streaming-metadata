@@ -1,25 +1,709 @@
 {
  "platform": "ARBY",
  "id": "shows-6acbd091187c7c9f8b8a379b",
- "url": "https://www.alarabyplus.com/ar/shows/6acbd091187c7c9f8b8a379b",
- "type": null,
+ "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya",
+ "type": "series",
  "title": {
   "ar": "أهل الراية",
-  "en": null
+  "en": "Ahl El Raya"
  },
  "description": {
   "ar": "تتشابك حكايات أهل دمشق خلال الاحتلال الفرنسي، وتختبر الصراعات الاجتماعية قيم الشهامة والأصالة في حاراتها.",
   "en": null
  },
- "poster": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/ZqwMNkLhvVNak3v90va15cxcb_1791742229042_NnVFl.png",
- "backdrop": null,
- "year": null,
- "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
- "cast": [],
- "crew": [],
- "source": "page-jsonld/og",
- "fetched_at": "2026-12-14T18:53:09+00:00"
+ "poster": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/n4Sn4EZ3PWoYUHvwWbIkgKdE4_1791742219769_IgpIE.png",
+ "backdrop": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/ZqwMNkLhvVNak3v90va15cxcb_1791742229042_NnVFl.png",
+ "year": 2026,
+ "genres": [
+  "اجتماعي",
+  "بيئة شامية"
+ ],
+ "seasons_count": 2,
+ "episodes_count": 61,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "6acbd1878a264fcb42155671",
+   "title": "الموسم 1",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "6acceb008a264fcb4221ac66",
+     "title": "أهل الراية - الحلقة 1 ",
+     "description": "تستعد الحارة لزيارة إمبراطور ألمانيا، وسط أحداث طريفة وشائعات تثير قلق السكان.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/rjWh84f5vnHwfR3H0rEi54tgZ_1791814843205_GtMuJ.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6acbd1878a264fcb42155671",
+     "duration_sec": 2550,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "6acced047652218f50711d03",
+     "title": "أهل الراية - الحلقة 2",
+     "description": "يواجه رضا مشكلة في عمله، بينما تعيش الحارة أجواء متباينة بين الفرح والقلق.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/5Pwm3Xnzw0dP9UaSMDSBj2Km7_1791815034561_IbRdf.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6acbd1878a264fcb42155671",
+     "duration_sec": 2531,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "6acced902578c8444f08154a",
+     "title": "أهل الراية - الحلقة 3",
+     "description": "تواجه عائلة الزعيم ظروفًا صعبة تفرض عليها مسؤوليات وقرارات جديدة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/gm9bxlxo3FPZ52TVxc4ROgoc_1792413332645_rWEbk.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6acbd1878a264fcb42155671",
+     "duration_sec": 2545,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "6accee14c31c5f766027f288",
+     "title": "أهل الراية - الحلقة 4",
+     "description": "تشهد دمشق زيارة تاريخية، بينما تتزايد الضغوط العائلية على الزعيم.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/yV8Ev1sfPkW41kdnufUzgLjT_1792413665914_XyJWX.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6acbd1878a264fcb42155671",
+     "duration_sec": 2539,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "6accee53c271a565cc3c291d",
+     "title": "أهل الراية - الحلقة 5",
+     "description": "ينشغل وجهاء الحارات بالاستعداد لاستقبال الإمبراطور، وسط ترتيبات ومواقف غير متوقعة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/PC45gck6On5TcHeK5cWENLHQR_1792413776887_NqIxq.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6acbd1878a264fcb42155671",
+     "duration_sec": 2560,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "6accef44c31c5f76602803f8",
+     "title": "أهل الراية - الحلقة 6",
+     "description": "تتعقد الاستعدادات للزيارة المنتظرة، بينما تتكشف أسرار وتستمر محاولات حل أزمات الحارة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/RDwFTouru1VPHtv5qzBqWm8_1792413938264_JEBUA.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6acbd1878a264fcb42155671",
+     "duration_sec": 2544,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "6ad4bf73e5bb8ca249c18dec",
+     "title": "أهل الراية - الحلقة 7",
+     "description": "يحظى الزعيم بتقدير رسمي، بينما تتشابك مصالح دلال مع تطورات جديدة في حياة رضا.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/XbAY4rLeP7qC1x9ueDSlsIaD_1792414007927_EflFd.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6acbd1878a264fcb42155671",
+     "duration_sec": 2555,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "6ad4c1ecd92fa815ccd020c3",
+     "title": "أهل الراية - الحلقة 8",
+     "description": "تشهد حياة الزعيم تطورات عاطفية، بينما يعود المختار من الحج حاملًا مفاجآت.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/bnjZHmc1WjLwFUOl6nJdCctI2_1792414350206_ogwwe.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6acbd1878a264fcb42155671",
+     "duration_sec": 2540,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "6ad4c24bc86fde86a3c3f3ce",
+     "title": "أهل الراية - الحلقة 9",
+     "description": "تتغير العلاقات داخل الحارة، فيما يواجه زيدان قرارًا عائليًا يربك حياته.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/8tuFLzqwvhHNK0IWbuOOh2vAX_1792414528426_nBsvk.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6acbd1878a264fcb42155671",
+     "duration_sec": 2553,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "6ad4c5b665a9dddd6e50aadd",
+     "title": "أهل الراية - الحلقة 10",
+     "description": "تتصاعد الخلافات بين دلال والزعيم بشأن الطفل، وسط تصرفات تثير الشكوك.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/81EA5vsoc1afouz465b3An6vH_1792414874533_oqXEB.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6acbd1878a264fcb42155671",
+     "duration_sec": 2540,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "6ad4c5fbc927c53f33ee6165",
+     "title": "أهل الراية - الحلقة 11",
+     "description": "تواجه دلال أزمة عائلية، بينما يدخل رضا في مواجهة تهدد استقراره.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/ZNu3uJxZ1pc7C3CqF1YLCRAu_1792414949953_znhbe.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6acbd1878a264fcb42155671",
+     "duration_sec": 2545,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "6ad4c6505a12686d9d7a6e09",
+     "title": "أهل الراية - الحلقة 12",
+     "description": "تتصاعد التوترات بين عائلتين، ويحاول وجهاء الحارة احتواء الخلاف قبل تفاقمه.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/oQfGkxC3fz962eq3Xshaul6f_1792415085605_uAiff.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6acbd1878a264fcb42155671",
+     "duration_sec": 2554,
+     "air_date": null
+    },
+    {
+     "number": 13,
+     "id": "6ad4c6a3e5bb8ca249c198d7",
+     "title": "أهل الراية - الحلقة 13",
+     "description": "يجد رضا نفسه في مواجهة خطيرة مع السلطات، بينما ينشغل وجهاء الحارة بترتيبات زواج.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/dLkUMmHKlVskttOg9YBOWtff_1792415199439_VFhDa.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6acbd1878a264fcb42155671",
+     "duration_sec": 2554,
+     "air_date": null
+    },
+    {
+     "number": 14,
+     "id": "6ad6164205acc2f4ae3ab2eb",
+     "title": "أهل الراية - الحلقة 14",
+     "description": "تتعقد أزمة رضا، فيما تشهد استعدادات الزواج تطورات غير متوقعة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/E2ArA5qww7vED8nsx2DT91mng_1792415297035_yKUQh.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6acbd1878a264fcb42155671",
+     "duration_sec": 2580,
+     "air_date": null
+    },
+    {
+     "number": 15,
+     "id": "6ad618192d8b753dcd599079",
+     "title": "أهل الراية - الحلقة 15",
+     "description": "يثير اختفاء الحسن قلق المقربين، فيما تتصاعد خلافات عائلية.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/zHhiIhWouO28prKWJs0cSbks_1792416405341_LAAsn.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6acbd1878a264fcb42155671",
+     "duration_sec": 2566,
+     "air_date": null
+    },
+    {
+     "number": 16,
+     "id": "6ad6198b413281a8cb7bcc79",
+     "title": "أهل الراية - الحلقة 16",
+     "description": "يصدر الحكمدار أمرًا بإعدام رضا، بينما يسعى الزعيم لمساعدته على الفرار إلى مصر، وسط خلافات عائلية متزايدة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/M62TOK3gFY0k1A3hDmxzlAAb_1792416138210_LZTjq.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6acbd1878a264fcb42155671",
+     "duration_sec": 2548,
+     "air_date": null
+    },
+    {
+     "number": 17,
+     "id": "6ad61b1d166646a515d9f450",
+     "title": "أهل الراية - الحلقة 17",
+     "description": "يصرّ رضا على مواجهة خصومه، فيما يظل مصير الحسن غامضًا.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/kDsyt29XiC3SzXPwbR0mxG_1792416634466_uONxi.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6acbd1878a264fcb42155671",
+     "duration_sec": 2547,
+     "air_date": null
+    },
+    {
+     "number": 18,
+     "id": "6ad61b87657c6a79caa93fad",
+     "title": "أهل الراية - الحلقة 18 ",
+     "description": "تتوتر علاقة الزعيم بدلال، فيما يسعى رضا لتجاوز خلافاته بحثًا عن الاستقرار.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/GQnB5b5PCILJDQdIvw9urVm0J_1792417157573_IUjEd.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6acbd1878a264fcb42155671",
+     "duration_sec": 2542,
+     "air_date": null
+    },
+    {
+     "number": 19,
+     "id": "6ad61cc158919e3eaadfef30",
+     "title": "أهل الراية - الحلقة 19 ",
+     "description": "تتصاعد الاتهامات والخلافات في الحارة، فيما تأخذ قضية رضا منحى جديدًا.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/dONV7ArtQ8BskaOOkRvqq4Na_1792417062572_vMULo.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6acbd1878a264fcb42155671",
+     "duration_sec": 2550,
+     "air_date": null
+    },
+    {
+     "number": 20,
+     "id": "6ad61db8474f3fb1bbe5c786",
+     "title": "أهل الراية - الحلقة 20",
+     "description": "تهدد الاتهامات سمعة قطر الندى وتضع الزعيم أمام موقف صعب.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/LHD62QNTeoyapAcyl9oYEVYPO_1792417509761_lYysm.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6acbd1878a264fcb42155671",
+     "duration_sec": 2541,
+     "air_date": null
+    },
+    {
+     "number": 21,
+     "id": "6ad61f669324d5fc060db029",
+     "title": "أهل الراية - الحلقة 21",
+     "description": "تهدد أزمة عائلية مكانة الزعيم، فيما يسعى رضا لتجاوز تبعات الأحداث.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/0TsMSeiWZ3gqypbrCGV7MajB_1792417762546_xghGK.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6acbd1878a264fcb42155671",
+     "duration_sec": 2565,
+     "air_date": null
+    },
+    {
+     "number": 22,
+     "id": "6ad6203ae5bb8ca249c2f551",
+     "title": "أهل الراية - الحلقة 22",
+     "description": "تسعى عائلة الزعيم لتجاوز أزمتها وسط تغيرات تختبر روابط أفرادها.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/KoZlzWGwCpzgy8eK0a1MRfzs_1792418015934_uxFvm.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6acbd1878a264fcb42155671",
+     "duration_sec": 2556,
+     "air_date": null
+    },
+    {
+     "number": 23,
+     "id": "6ad620f1754bac1710ee9b28",
+     "title": "أهل الراية - الحلقة 23",
+     "description": "تتجدد الخلافات العائلية وتشتد المواجهات بين أهل الحارة وأبناء دياب.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/CIlJiL4mv1jd1XpSmBOxj0upf_1792418179489_RUOHi.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6acbd1878a264fcb42155671",
+     "duration_sec": 2545,
+     "air_date": null
+    },
+    {
+     "number": 24,
+     "id": "6ad62407a856df3d95e122b8",
+     "title": "أهل الراية - الحلقة 24",
+     "description": "تتصاعد اضطرابات الحارة وتفرض تطورات متلاحقة ضغوطًا على الزعيم وعائلته.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/CAUZ6HIhB9wawR2sL9T2K_1792419059119_Rtzja.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6acbd1878a264fcb42155671",
+     "duration_sec": 2558,
+     "air_date": null
+    },
+    {
+     "number": 25,
+     "id": "6ad6254e8a264fcb425d5d33",
+     "title": "أهل الراية - الحلقة 25",
+     "description": "يستعد الزعيم لمواجهة خصومه، فيما يقف رضا وقطر الندى أمام خيارات صعبة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/tVA6KyRCtwaQc48Z70olIgqj_1792419219782_IRLtB.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6acbd1878a264fcb42155671",
+     "duration_sec": 2546,
+     "air_date": null
+    },
+    {
+     "number": 26,
+     "id": "6ad625f9dc45d9e0290844b3",
+     "title": "أهل الراية - الحلقة 26",
+     "description": "يسعى الزعيم لتسوية خلافات قديمة، فيما تتعقد علاقة رضا بالسلطات.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/UxbtS9VnDCkyBG42N38Xn6LhV_1792419767546_vNSOV.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6acbd1878a264fcb42155671",
+     "duration_sec": 2547,
+     "air_date": null
+    },
+    {
+     "number": 27,
+     "id": "6ad6283606c24c805b0fcc03",
+     "title": "أهل الراية - الحلقة 27",
+     "description": "تتطور علاقة رضا بقطر الندى، وتدفع تحذيرات غامضة الزعيم للشك بالمقربين.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/AsP0zW9wN96XYKgTKXXYMxB8j_1792420028121_auXFh.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6acbd1878a264fcb42155671",
+     "duration_sec": 2550,
+     "air_date": null
+    },
+    {
+     "number": 28,
+     "id": "6ad628d59324d5fc060dba1f",
+     "title": "أهل الراية - الحلقة 28",
+     "description": "تثير شهادات جديدة تساؤلات حول الماضي، فيما تشهد الحارة تحولات بعد سنوات.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/Oy5ejGPp1PXJXjVVTDtIZz7n_1792420260615_JiUlu.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6acbd1878a264fcb42155671",
+     "duration_sec": 2631,
+     "air_date": null
+    },
+    {
+     "number": 29,
+     "id": "6ad629f4a36a6a095e8e2210",
+     "title": "أهل الراية - الحلقة 29",
+     "description": "تهدد أسرار قديمة بالانكشاف، فيما تتزايد الضغوط على دلال داخل العائلة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/Uv7nAnq3U3EiFfNTSl3SgEfs_1792420533806_pMuld.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6acbd1878a264fcb42155671",
+     "duration_sec": 2565,
+     "air_date": null
+    },
+    {
+     "number": 30,
+     "id": "6ad62b07e454d15631982f8b",
+     "title": "أهل الراية - الحلقة 30",
+     "description": "تتشابك مصائر الزعيم ورضا وقطر الندى أمام أسرار وخيارات حاسمة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/BqZ8yA3lAXFqnYAKo7KxbUBh_1792421552453_xndav.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6acbd1878a264fcb42155671",
+     "duration_sec": 2444,
+     "air_date": null
+    },
+    {
+     "number": 31,
+     "id": "6ad9d59c06c24c805b2cfa60",
+     "title": "أهل الراية - الحلقة 31",
+     "description": "تتشابك العلاقات العائلية وسط عودة شخصيات غائبة وتحولات جديدة في حياة الزعيم والمقربين منه.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/VRJUBn1a6cb7zH53U2uWrYPr_1792661210983_XSCQH.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6acbd1878a264fcb42155671",
+     "duration_sec": 2399,
+     "air_date": null
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "id": "6af36cffd80d1567d07ea40e",
+   "title": "الموسم 2",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "6af36ea9fd2d33678ef54f8d",
+     "title": "أهل الراية 2 - الحلقة 1",
+     "description": "تتغير موازين القوة في الحارة، بينما يواجه رضا ودلال مرحلة جديدة في حياتهما.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/2qeRrbob9fje2SUoqcPwWbe4p_1794338571078_WMCyQ.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6af36cffd80d1567d07ea40e",
+     "duration_sec": 2735,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "6af36f4ad80d1567d07ebf74",
+     "title": "أهل الراية 2 - الحلقة 2",
+     "description": "تثير عودة أحد أقارب رضا أسرارًا قديمة، بينما تواجه دلال أزمة عائلية.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/4SxVbkpRy3Z6MyPutYDQpHOO_1794338651384_GSFNu.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6af36cffd80d1567d07ea40e",
+     "duration_sec": 2674,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "6af36fa382203dcc40c57f8f",
+     "title": "أهل الراية 2 - الحلقة 3",
+     "description": "يواجه أبو الحسن ضغوطًا للزواج مجددًا، بينما تسعى دلال للتدخل في قراره.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/3BsGU6yPw2Gar8JUZ3h0gUO_1794339007983_Utjct.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6af36cffd80d1567d07ea40e",
+     "duration_sec": 2649,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "6af37ba9c0272564c82835d5",
+     "title": "أهل الراية 2 - الحلقة 4",
+     "description": "تحاول دلال النيل من مكانة أبي الحسن، بينما تثير عودة أحد الغائبين تساؤلات عن الماضي.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/yDOFZBOUWYKNqwjuna21W1Fo_1794341863790_PEldC.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6af36cffd80d1567d07ea40e",
+     "duration_sec": 2584,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "6af37bf682203dcc40c66feb",
+     "title": "أهل الراية 2 - الحلقة 5",
+     "description": "يواجه أبو الحسن خلافات شخصية، بينما يحتج شبان الحارة على الضرائب المفروضة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/syKaj5mDIh8Nfia2E29JuMtnR_1794341943203_twhjw.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6af36cffd80d1567d07ea40e",
+     "duration_sec": 2681,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "6af37c43d80d1567d07fba88",
+     "title": "أهل الراية 2 - الحلقة 6",
+     "description": "يحل شهر رمضان وسط لقاءات عائلية، بينما توسع دلال علاقاتها من خلال عملها.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/183qd2sj73rMUPsqQkYpNqLbY_1794342076253_uNVuo.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6af36cffd80d1567d07ea40e",
+     "duration_sec": 2670,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "6af37cc759af144a25929ce2",
+     "title": "أهل الراية 2 - الحلقة 7",
+     "description": "يسعى أبو الحسن لحل خلافات الحارة، بينما تحاول دلال الحفاظ على روابطها العائلية.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/RyBU4kz1RCCPw34FyPC9b3P_1794342103271_fSxBo.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6af36cffd80d1567d07ea40e",
+     "duration_sec": 2599,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "6af37d0959af144a25929fa4",
+     "title": "أهل الراية 2 - الحلقة 8",
+     "description": "تسعى دلال لبناء تحالف جديد، بينما تعم أجواء العيد الحارة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/XiAv7k2qbqVY136B3cXMU8Gwh_1794342211972_pHmXP.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6af36cffd80d1567d07ea40e",
+     "duration_sec": 2658,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "6af37d5082203dcc40c67f0b",
+     "title": "أهل الراية 2 - الحلقة 9",
+     "description": "يثير قرار التجنيد العسكري اضطرابات في الحارة، ويدفع أبا الحسن لمواجهة السلطات.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/Gl1D9iJnvUzInZ5weyCZ3zFC_1794342276349_pgtAC.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6af36cffd80d1567d07ea40e",
+     "duration_sec": 2709,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "6af37e1cd80d1567d07fcf2b",
+     "title": "أهل الراية 2 - الحلقة 10",
+     "description": "يستعد شبان الحارة للخدمة العسكرية، بينما يواجه رضا تحديات تهدد مستقبله.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/y0JDJYt5D1u0eZlAQnqJT9L_1794342570994_wTLmo.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6af36cffd80d1567d07ea40e",
+     "duration_sec": 2707,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "6af37eb8373ad540031b5563",
+     "title": "أهل الراية 2 - الحلقة 11",
+     "description": "توسع دلال علاقاتها الاجتماعية، بينما يواجه رضا ورفاقه صعوبات الحياة العسكرية.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/qYObUbfkjKzcdnzyrzCF0lkz_1794342605134_tsDvj.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6af36cffd80d1567d07ea40e",
+     "duration_sec": 2702,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "6af37f4e70ed1dc820b09b73",
+     "title": "أهل الراية 2 - الحلقة 12",
+     "description": "يواجه رضا ظروفًا قاسية، ويجد نفسه أمام قرار قد يغير مستقبله.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/m0BoZW0PZTq26lvPajIM7s9DF_1794342797728_GEisJ.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6af36cffd80d1567d07ea40e",
+     "duration_sec": 2622,
+     "air_date": null
+    },
+    {
+     "number": 13,
+     "id": "6af37f9dd80d1567d07fe1ca",
+     "title": "أهل الراية 2 - الحلقة 13",
+     "description": "تتعقد مخططات دلال، بينما تتصاعد التوترات في حارات دمشق.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/U2IHaDPOIvzSMDNxG5UYcpYH_1794343110143_Kdlex.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6af36cffd80d1567d07ea40e",
+     "duration_sec": 2661,
+     "air_date": null
+    },
+    {
+     "number": 14,
+     "id": "6af380372cc2dbda6bf3faad",
+     "title": "أهل الراية 2 - الحلقة 14",
+     "description": "يتصاعد خلاف بين أهل الحارات، مما يدفع أبا الحسن للتدخل واحتواء الأزمة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/cUabXmrkmeZimjA9vOPeep6g_1794343086240_seXpN.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6af36cffd80d1567d07ea40e",
+     "duration_sec": 2651,
+     "air_date": null
+    },
+    {
+     "number": 15,
+     "id": "6af380db70ed1dc820b0ac84",
+     "title": "أهل الراية 2 - الحلقة 15",
+     "description": "يثير هجوم مفاجئ التوتر في الحارة، بينما يواجه عدد من الشبان ملاحقة السلطات.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/UEdmkpAhWuTZBA6lFCHdqhPtO_1794343225449_bugNl.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6af36cffd80d1567d07ea40e",
+     "duration_sec": 2638,
+     "air_date": null
+    },
+    {
+     "number": 16,
+     "id": "6af3814359af144a2592cff0",
+     "title": "أهل الراية 2 - الحلقة 16",
+     "description": "تتصاعد المواجهة بين أبي الحسن وأبناء دياب، وسط توترات تهدد استقرار الحارة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/wfgBWaO4IIXNeeZle1JJzFwX_1794343312610_KQObk.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6af36cffd80d1567d07ea40e",
+     "duration_sec": 2560,
+     "air_date": null
+    },
+    {
+     "number": 17,
+     "id": "6af381a6598ae33dfe3b3d70",
+     "title": "أهل الراية 2 - الحلقة 17",
+     "description": "تتواصل تحقيقات الشرطة، بينما يبحث رضا عن مخرج من أزمته.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/zywpcdrSXpPvxoB1CwqJy9U7C_1794343403213_Ggkqd.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6af36cffd80d1567d07ea40e",
+     "duration_sec": 2689,
+     "air_date": null
+    },
+    {
+     "number": 18,
+     "id": "6af38209598ae33dfe3b41e2",
+     "title": "أهل الراية 2 - الحلقة 18",
+     "description": "يواجه رضا متاعب جديدة مع العسكر، بينما تتطور علاقة عناية خانوم بأبي الحسن.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/wehSUrdFFFEvli9eihErYtUFA_1794343507098_ZEaaM.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6af36cffd80d1567d07ea40e",
+     "duration_sec": 2674,
+     "air_date": null
+    },
+    {
+     "number": 19,
+     "id": "6af38260d80d1567d08001db",
+     "title": "أهل الراية 2 - الحلقة 19",
+     "description": "تتحول أجواء الاحتفال إلى حالة من القلق، وسط تصاعد الخلافات بين العائلات.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/4rtTlMUYD1Yzw3Ae9i1vopW_1794343539543_SrYLG.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6af36cffd80d1567d07ea40e",
+     "duration_sec": 2626,
+     "air_date": null
+    },
+    {
+     "number": 20,
+     "id": "6af382d5ac4ba768e87dc89b",
+     "title": "أهل الراية 2 - الحلقة 20",
+     "description": "يخوض رضا مغامرة محفوفة بالمخاطر، بينما تصل أخبار مقلقة إلى أبي الحسن.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/WfCLwDFQVXDHGzcNIeTVdESj_1794343936387_uLyGt.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6af36cffd80d1567d07ea40e",
+     "duration_sec": 2623,
+     "air_date": null
+    },
+    {
+     "number": 21,
+     "id": "6af38410fd2d33678ef6af89",
+     "title": "أهل الراية 2 - الحلقة 21",
+     "description": "يبحث أبو الحسن عن حقيقة مصير رضا، ويدخل في مواجهة مع السلطات.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/txl51A7Z6mQRyJ0wH0qQt4yKK_1794344020841_xLZDG.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6af36cffd80d1567d07ea40e",
+     "duration_sec": 2652,
+     "air_date": null
+    },
+    {
+     "number": 22,
+     "id": "6af38465c0272564c8289b72",
+     "title": "أهل الراية 2 - الحلقة 22",
+     "description": "تثير تحقيقات الشرطة توترات جديدة، بينما يشغل عرض زواج مفاجئ إحدى العائلات.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/jqxKipp8DVTEmlXSSY21dRIun_1794344087830_ekbyz.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6af36cffd80d1567d07ea40e",
+     "duration_sec": 2618,
+     "air_date": null
+    },
+    {
+     "number": 23,
+     "id": "6af384a382203dcc40c6d500",
+     "title": "أهل الراية 2 - الحلقة 23",
+     "description": "يواجه رضا الظلم داخل المعتقل، وسط ضغوط متزايدة من أصحاب السلطة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/RafBc34kPVOVRbd8uNogQweaY_1794344219651_DKLkw.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6af36cffd80d1567d07ea40e",
+     "duration_sec": 2675,
+     "air_date": null
+    },
+    {
+     "number": 24,
+     "id": "6af3852a598ae33dfe3b63ec",
+     "title": "أهل الراية 2 - الحلقة 24",
+     "description": "تتصاعد التوترات في الحارة، بينما يسعى أبو الحسن لمساعدة العائلات المحتاجة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/vrMrfinr7ccjIvpd0KZ0VDmXz_1794344292029_CBqDI.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6af36cffd80d1567d07ea40e",
+     "duration_sec": 2649,
+     "air_date": null
+    },
+    {
+     "number": 25,
+     "id": "6af38577fd2d33678ef6bd9f",
+     "title": "أهل الراية 2 - الحلقة 25",
+     "description": "يسعى أبو الحسن للحفاظ على مكانته وسط تصاعد المعارضة ضده.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/3W2Lk7kmGgQxeQ6f6qpHGhrt4_1794344388256_mzKXa.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6af36cffd80d1567d07ea40e",
+     "duration_sec": 2753,
+     "air_date": null
+    },
+    {
+     "number": 26,
+     "id": "6af385d482203dcc40c6e18f",
+     "title": "أهل الراية 2 - الحلقة 26",
+     "description": "تتواصل محاولات مساعدة رضا، بينما تتورط دلال في مخطط جديد يهدد استقرار الحارة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/g6uuys88QCIGryoDKd3emaMjb_1794344456292_jbhvr.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6af36cffd80d1567d07ea40e",
+     "duration_sec": 2781,
+     "air_date": null
+    },
+    {
+     "number": 27,
+     "id": "6af38614fd2d33678ef6c43a",
+     "title": "أهل الراية 2 - الحلقة 27",
+     "description": "تحظى قضية رضا باهتمام غير متوقع، وسط تصاعد القلق بشأن أوضاع السجناء.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/f9Q1i7o7CO1SgPae3t1ghpcS_1794344485468_rYVCd.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6af36cffd80d1567d07ea40e",
+     "duration_sec": 2847,
+     "air_date": null
+    },
+    {
+     "number": 28,
+     "id": "6af38680c0272564c828b307",
+     "title": "أهل الراية 2 - الحلقة 28",
+     "description": "يواجه أبو الحسن معارضة متزايدة في محاولته إعادة الأمن إلى الحارة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/nsGwjJQVW8PxgQMiHKd9RIW_1794344628226_DUaOi.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6af36cffd80d1567d07ea40e",
+     "duration_sec": 2822,
+     "air_date": null
+    },
+    {
+     "number": 29,
+     "id": "6af386c9373ad540031bae60",
+     "title": "أهل الراية 2 - الحلقة 29",
+     "description": "تعود أسرار عائلية إلى الواجهة، بينما يواجه رضا ورفاقه تحديات جديدة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/daRQMTZsP5IjnGDE8nwDidgZE_1794344716241_BRyio.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6af36cffd80d1567d07ea40e",
+     "duration_sec": 2905,
+     "air_date": null
+    },
+    {
+     "number": 30,
+     "id": "6af38718373ad540031bb1ba",
+     "title": "أهل الراية 2 - الحلقة 30",
+     "description": "تقترب صراعات الحارة من منعطف حاسم، بينما تواجه العائلات قرارات صعبة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/mVuxMQrXXTW5qr9i4fpbHAxl7_1794344752429_KRTvT.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahl-el-raya?season=6af36cffd80d1567d07ea40e",
+     "duration_sec": 3065,
+     "air_date": null
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "شكران مرتجى"
+  },
+  {
+   "name": "أيمن رضا"
+  },
+  {
+   "name": "   تاج حيدر"
+  },
+  {
+   "name": "قصي خولي"
+  },
+  {
+   "name": "منى واصف"
+  },
+  {
+   "name": "سامية الجزائري"
+  },
+  {
+   "name": " كاريس بشار "
+  },
+  {
+   "name": "جمال سليمان"
+  },
+  {
+   "name": "رفيق السبيعي"
+  },
+  {
+   "name": "سمر سامي"
+  },
+  {
+   "name": "صباح الجزائري"
+  },
+  {
+   "name": "محمد خير جراح"
+  },
+  {
+   "name": "زهير عبد الكريم"
+  },
+  {
+   "name": "سلافة معمار"
+  },
+  {
+   "name": "عباس النوري"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سيف الدين السبيعي",
+   "job": "Director"
+  }
+ ],
+ "source": "alarabyplus-api",
+ "content_rating": "G",
+ "tags": [
+  "عائلة",
+  "مسلسل"
+ ],
+ "fetched_at": "2026-12-15T05:30:30+00:00"
 }

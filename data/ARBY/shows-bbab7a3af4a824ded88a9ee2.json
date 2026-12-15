@@ -1,25 +1,362 @@
 {
  "platform": "ARBY",
  "id": "shows-bbab7a3af4a824ded88a9ee2",
- "url": "https://www.alarabyplus.com/ar/shows/bbab7a3af4a824ded88a9ee2",
- "type": null,
+ "url": "https://www.alarabyplus.com/ar/shows/el-araab-under-the-belt",
+ "type": "series",
  "title": {
   "ar": "العراب تحت الحزام",
-  "en": null
+  "en": "El Araab Under The Belt"
  },
  "description": {
   "ar": "يتواصل صراع عائلة النفيسي على النفوذ والمال، بينما تكشف التطورات عن وجوه جديدة من العلاقات والفساد.",
   "en": null
  },
- "poster": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/U4W73JrbtyXqqjeRNwBwInIb_1774614468526_BVbYZ.png",
- "backdrop": null,
- "year": null,
- "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
- "cast": [],
- "crew": [],
- "source": "page-jsonld/og",
- "fetched_at": "2026-12-14T21:05:03+00:00"
+ "poster": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/i0DaPP77DnaAM3QpkGqsfwQb_1774614458383_EjnQK.png",
+ "backdrop": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/U4W73JrbtyXqqjeRNwBwInIb_1774614468526_BVbYZ.png",
+ "year": 2026,
+ "genres": [
+  "اجتماعي",
+  "جريمة "
+ ],
+ "seasons_count": 1,
+ "episodes_count": 30,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "120a0250b78e9463913c59bf",
+   "title": "الموسم الثاني",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "8cc4efb66475bb62420683f4",
+     "title": "العراب تحت الحزام - الحلقة 1",
+     "description": "يأتي الجميع لتقديم العزاء في أبو عاليا، ويفكر ولديه في الانتقام له، ويختفي يامن في ظروف غامضة، ويحاول الشقيقان معرفة مجريات اﻷمور بعد وفاة والدهما.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/X4cgjul8uq6kLu1nASWeuzcv8_1774615069445_Kkilc.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/el-araab-under-the-belt?season=120a0250b78e9463913c59bf",
+     "duration_sec": 2481,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "a219c5b37087889955df5c86",
+     "title": "العراب تحت الحزام - الحلقة 2",
+     "description": "يشعر الشقيقان أن وجود جومانا يشكل خطرًا عليهما، ويطلب قيصر من جاد أن يعمل معه في شئون العائلة، وعليهما البدء من الصفر.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/SSflhOiYA0BbLjAkp3X7mYjX_1774615173737_YdypF.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/el-araab-under-the-belt?season=120a0250b78e9463913c59bf",
+     "duration_sec": 2477,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "c57a89b0b90c906963ad6599",
+     "title": "العراب تحت الحزام - الحلقة 3",
+     "description": "يطلب قيصر جمع كل أفراد اﻷسرة من أجل اجتماع، وتحتفي أم نورس بعودته إلى المنزل من جديد بعد خروجه من السجن، ويكلف قيصر بقتل زوجة عمه، ويعترض جاد على ذلك.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/B3p9ix1Q8rLDWD8C9TCnd9S_1774615540567_oGPqE.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/el-araab-under-the-belt?season=120a0250b78e9463913c59bf",
+     "duration_sec": 2465,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "be9a5d87183995b6069d5061",
+     "title": "العراب تحت الحزام - الحلقة 4",
+     "description": "تكتشف لونا أنها حُرمت من ميراث والدها، ويفكر قيصر في بيع الجريدة ﻷنها صارت تسبب له الكثير من الصداع، كما يفكر في إغلاق مكاتب بيروت.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/TmlkHhGsqFHMneAxfmkhS1qIR_1774615968870_OXics.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/el-araab-under-the-belt?season=120a0250b78e9463913c59bf",
+     "duration_sec": 2502,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "0f23ddcd01d390b5ad3b5c5f",
+     "title": "العراب تحت الحزام - الحلقة 5",
+     "description": "تتعرض جومانا للإجهاض اﻹجباري من قبل رجال قيصر ويُسحب منها قسيمة الزواج، وتسأل عمة قيصر عن سبب عدم رغبة قيصر في عمل جاد معه بعد اﻵن.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/JLmFf6GWHeVBbQ9e1DFf5LuoZ_1774616150434_GTJce.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/el-araab-under-the-belt?season=120a0250b78e9463913c59bf",
+     "duration_sec": 2500,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "1c4c569b0e423cb4e0e1ba21",
+     "title": "العراب تحت الحزام - الحلقة 6",
+     "description": "يشعر نورس باليأس من عدم عثوره على عمل بعد خروجه من السجن ويفكر في الكتابة الدرامية، ويغضب جاد مما فعله قيصر في جومانا.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/AOtRyobnwE0StxdWXYCWi5sF_1774616593920_UKqYZ.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/el-araab-under-the-belt?season=120a0250b78e9463913c59bf",
+     "duration_sec": 2471,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "d1cd9cc7f94f4694ca8b0343",
+     "title": "العراب تحت الحزام - الحلقة 7",
+     "description": "يفكر قيصر جديًا في تطليق زوجته، وينجح قيصر أخيرًا في بيع الجريدة، ويجبر قيصر زوج شقيقته على تطليقها، ويوافق نورس على العمل مدرسًا خصوصيًا.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/AUdwmakEYaF3pa0TVIZmNYaT_1774616732222_lQZLi.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/el-araab-under-the-belt?season=120a0250b78e9463913c59bf",
+     "duration_sec": 2473,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "93bbc125b78ca0d539465306",
+     "title": "العراب تحت الحزام - الحلقة 8",
+     "description": "يٌطلب من نورس أن يتولى أمور تحرير وتطوير مجلة، ويحتار في مسألة قبول هذه الوظيفة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/2byGqpCpYWHQWxnOdmnCFLig1_1774616926528_xEWJg.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/el-araab-under-the-belt?season=120a0250b78e9463913c59bf",
+     "duration_sec": 2469,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "95e339f155c31db3dc93be91",
+     "title": "العراب تحت الحزام - الحلقة 9",
+     "description": "يجد جاد نفسه منجذبًا إلى فتاة جامعية تدعى ميرا بعدما رآها مع هيثم، ويصارحها بمشاعره نحوها، ويسافر إليها خصيصًا، ويعرض عليها الزواج.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/e5VqQB54a2gg5l0papuC9yCfZ_1774617425585_SGNYn.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/el-araab-under-the-belt?season=120a0250b78e9463913c59bf",
+     "duration_sec": 2473,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "d087a58a4a4c3b2db2f97e4d",
+     "title": "العراب تحت الحزام - الحلقة 10",
+     "description": "يخبر جاد- ميرا أنه حصل على مباركة شقيقها من أجل الزواج بها، وتلح صاحبة المجلة في عرضها على نورس، ويأتي جاد ليطلب يد ميرا رسميًا.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/HaPhYqDzEUtHe9W2GWQnKEJ_1774617716075_gCYTl.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/el-araab-under-the-belt?season=120a0250b78e9463913c59bf",
+     "duration_sec": 2484,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "c7057e17f173eebfedaeac2f",
+     "title": "العراب تحت الحزام - الحلقة 11",
+     "description": "تتعرض بضاعة تابعة لقيصر للسرقة، ويحاول معرفة المتسبب في هذا، ويعقد جاد قرانه على ميرا، ويُقتاد نورس إلى قسم الشرطة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/XZt9EQY2qmsfJG9Si6M1Rf6C_1774617965277_thzGD.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/el-araab-under-the-belt?season=120a0250b78e9463913c59bf",
+     "duration_sec": 2470,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "75d6c9897011bc0ac9f629cd",
+     "title": "العراب تحت الحزام - الحلقة 12",
+     "description": "يخرج نورس بسلام من قسم الشرطة بعد تدخل ميس التي تحبه، وتغضب والدة ميرا من عدم إقامة حفل زفاف، ثم يقرر جاد العدول ويقيم حفل زفاف.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/rbmyyu6CpskUFev66xFKZTd83_1774618076052_soSOj.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/el-araab-under-the-belt?season=120a0250b78e9463913c59bf",
+     "duration_sec": 2456,
+     "air_date": null
+    },
+    {
+     "number": 13,
+     "id": "071b728640324f0275f57aa7",
+     "title": "العراب تحت الحزام - الحلقة 13",
+     "description": "يبدأ نورس عمله الجديد، ويحال والد زوجة قيصر إلى التحقيق، ويخرج نورس في موعد على العشاء مع ميس، ويختلف جاد وقيصر حول التعامل مع قتلة والدهم.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/zzf5UoHwXY3M2Pu39VApiA9R_1774618214000_pSbIl.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/el-araab-under-the-belt?season=120a0250b78e9463913c59bf",
+     "duration_sec": 2466,
+     "air_date": null
+    },
+    {
+     "number": 14,
+     "id": "c2a446a48cf979416d686737",
+     "title": "العراب تحت الحزام - الحلقة 14",
+     "description": "يعرض نورس روايته على ميس وتقترح عليه طباعتها في بيروت، ويقرر جاد التغيير من استراتيجات عمله مما يثير إعجاب قيصر، وتغرق شقيقة جاد في شرب الخمر.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/NpS3eGEcqGVvycfHjRlkypgUp_1774618627938_Yrenm.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/el-araab-under-the-belt?season=120a0250b78e9463913c59bf",
+     "duration_sec": 2477,
+     "air_date": null
+    },
+    {
+     "number": 15,
+     "id": "178b4e75ecaa2d25fd08c08b",
+     "title": "العراب تحت الحزام - الحلقة 15",
+     "description": "يهدد جاد بالحجر على شقيقته إذا لم تنتمع عن إدمان الخمور، ويقرر قيصر أن يشارك صاحبة المجلة بأمواله معها.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/yyLzeAjtFfNkcHmoLuOgOD4g_1774618753339_WRaSt.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/el-araab-under-the-belt?season=120a0250b78e9463913c59bf",
+     "duration_sec": 2503,
+     "air_date": null
+    },
+    {
+     "number": 16,
+     "id": "a5bd833b85bfda4bb8f97dac",
+     "title": "العراب تحت الحزام - الحلقة 16",
+     "description": "يقع خلاف بين ميرا وجاد ﻷنه يطلب منها أن تبقى في البيت وأنها لا تحتاج إلى العمل، ويحذر نورس والد ناجي من تورطه في المخدرات مع نذير.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/bpZ7uSINZgtaf7d7kMKWqW8y_1774618855668_UCCiL.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/el-araab-under-the-belt?season=120a0250b78e9463913c59bf",
+     "duration_sec": 2485,
+     "air_date": null
+    },
+    {
+     "number": 17,
+     "id": "b49e8e6905e23fc0d759149b",
+     "title": "العراب تحت الحزام - الحلقة 17",
+     "description": "تطلب شقيقة جاد الزواج من سعيد، لكنه لا يرغب في هذه الزيجة، ويشعر نورس أن ميس طبعت له الرواية إرضاء له فقط لا أكثر.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/pn18PPti3jsBxFndo6ULOLe3V_1774619487627_ehLrq.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/el-araab-under-the-belt?season=120a0250b78e9463913c59bf",
+     "duration_sec": 2472,
+     "air_date": null
+    },
+    {
+     "number": 18,
+     "id": "58927988bebb071395700900",
+     "title": "العراب تحت الحزام - الحلقة 18",
+     "description": "يحاول الجميع تشجيع ميرا زوجة جاد على التعامل بحكمة معه والصبر عليه، ويقرر جاد أن يمهل شقيقته شهرًا حتى تقلع عن اﻹدمان ليمنحها حصتها، ويشك قيصر أن نادر يعمل لحساب شخص أخر.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/YjySYR0crQKcIUvYxRt6YL9mT_1774619609131_lnbtU.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/el-araab-under-the-belt?season=120a0250b78e9463913c59bf",
+     "duration_sec": 2479,
+     "air_date": null
+    },
+    {
+     "number": 19,
+     "id": "8fe4fa60c8b24f8a248fa390",
+     "title": "العراب تحت الحزام - الحلقة 19",
+     "description": "يختفي ناجي في ظروف غامضة، وتحاول والدة نورس أن تعرف سبب ترك نورس للعمل في المجلة، ويقرر قيصر تصفية نادر بعد تمرده عليه.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/zh14k4lVsNDn4oSWjykYDzXGu_1774619702015_jITwF.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/el-araab-under-the-belt?season=120a0250b78e9463913c59bf",
+     "duration_sec": 2480,
+     "air_date": null
+    },
+    {
+     "number": 20,
+     "id": "4b3325c0d0b49bcccd151ae2",
+     "title": "العراب تحت الحزام - الحلقة 20",
+     "description": "يحاول عصام أن يقنع نورس كي يتعاون معه في مسلسل تليفزيوني من إنتاج ميس لكنه يرفض، وتخبر ميرا زوجها جاد أنها حبلى، ويتحدث نورس مع ناجي بخصوص تعامله مع المخدرات.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/8bpld3jAOoSMTqUJcIGc6TSn_1774619922896_bsaDb.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/el-araab-under-the-belt?season=120a0250b78e9463913c59bf",
+     "duration_sec": 2483,
+     "air_date": null
+    },
+    {
+     "number": 21,
+     "id": "385c124fff13ec19d79b9bfd",
+     "title": "العراب تحت الحزام - الحلقة 21",
+     "description": "يشعر جاد باليأس من تدهور أحوال شقيقته المدمنة، ويطلب جاد من شريك سوزان أن يأتي بعد خسارة أموال طائلة في الجاليري خاصتها، وتطلب عاليا الطلاق.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/oVufb6IVpoLsK13B5yt96a6J5_1774620037630_vqGfW.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/el-araab-under-the-belt?season=120a0250b78e9463913c59bf",
+     "duration_sec": 2484,
+     "air_date": null
+    },
+    {
+     "number": 22,
+     "id": "57598f6f45da7abc66064214",
+     "title": "العراب تحت الحزام - الحلقة 22",
+     "description": "يمهل جاد شريك سوزان حتى يعيد إليها أموالها، ويختلف عصام مع ميس بخصوص المسلسل، ويكتشف قيصر أن شقيقته عاليا تلتقي بأبو موسى في منزل مختلف عن منزل الزوجية.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/DMMtPdFUQQxcgaV1VprJAwQ_1774620139667_PdsAH.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/el-araab-under-the-belt?season=120a0250b78e9463913c59bf",
+     "duration_sec": 2481,
+     "air_date": null
+    },
+    {
+     "number": 23,
+     "id": "093344f3ff82c13ab7bc6151",
+     "title": "العراب تحت الحزام - الحلقة 23",
+     "description": "يذهب قيصر إلى عاليا ويعنفها عما فعلته مع أبو موسى، ويتعرض أبو موسى لتعذيب شديد على يد رجال قيصر، وتنصح ميرا زوجها جاد بطريقة اكتسابه النفوذ داخل العائلة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/gcpyFr4TDGzPobB1KLSlYCCp_1774620393046_tTjsX.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/el-araab-under-the-belt?season=120a0250b78e9463913c59bf",
+     "duration_sec": 2489,
+     "air_date": null
+    },
+    {
+     "number": 24,
+     "id": "275fd3ade1d6d5e7f34b7270",
+     "title": "العراب تحت الحزام - الحلقة 24",
+     "description": "يطلب جاد من قيصر تنظيف أعمالهما، ويموت أبو خضر والد ميس بعد صراع مع المرض، ويحاول قيصر التصرف بعد فشل مشروع شركة الطيران.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/bhrmcoUkCZrBfuAwZQGRmzKUJ_1774620487382_Jnwys.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/el-araab-under-the-belt?season=120a0250b78e9463913c59bf",
+     "duration_sec": 2483,
+     "air_date": null
+    },
+    {
+     "number": 25,
+     "id": "ad5c1ea2e7be67f70586b9f8",
+     "title": "العراب تحت الحزام - الحلقة 25",
+     "description": "تفكر حبيبة نورس في العودة إلى زوجها السابق، ويعتذر لها أنه لم يستطع مبادلتها المشاعر، ويقرر جاد أن يعقد شراكة عمل جديدة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/UFuLCLCMnsjP8rbeZRsOlj9hm_1774620565341_FZTDn.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/el-araab-under-the-belt?season=120a0250b78e9463913c59bf",
+     "duration_sec": 2617,
+     "air_date": null
+    },
+    {
+     "number": 26,
+     "id": "72a9edbecab61c4eb13f73bf",
+     "title": "العراب تحت الحزام - الحلقة 26",
+     "description": "يطلب جاد من ميرا ألا تذكر قيصر بالسوء، ويقع قيصر في مشكلة بعد اندلاع حريق في بضاعته وخسارته ﻷموال طائلة، ويقابل نورس طليقته من جديد.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/RFvD3MSUjTkiPs6WHEyTQ2jh_1774620690302_JwZDk.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/el-araab-under-the-belt?season=120a0250b78e9463913c59bf",
+     "duration_sec": 2645,
+     "air_date": null
+    },
+    {
+     "number": 27,
+     "id": "565dc7e6d5978538d7f8606d",
+     "title": "العراب تحت الحزام - الحلقة 27",
+     "description": "تقع مشكلة بسبب مقال مثير للجدل تحت اسم مستعار في جريدة ميس ويجرى البحث عن كاتبها، وتمنع جريدة ميس في الأراضي السورية، ويقع جاد مع قيصر في خلاف حول أفكاره في الاستثمار.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/LDcXfXIEQUnm0Cm92I3TwR3E_1774620772376_CqeKY.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/el-araab-under-the-belt?season=120a0250b78e9463913c59bf",
+     "duration_sec": 2646,
+     "air_date": null
+    },
+    {
+     "number": 28,
+     "id": "7e28380fd9f11c7b304f9aba",
+     "title": "العراب تحت الحزام - الحلقة 28",
+     "description": "يؤخذ ناجي إلى قسم الشرطة مرة أخرى، ويبلغ عن شريكه نذير، ويكتشف جاد أن شقيقته ما زالت مدمنة على المخدرات، ويخبر شقيقه قيصر باﻷمر.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/3TPSViHKcT2UEAIKAKOXtXavM_1774620918722_XdWJY.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/el-araab-under-the-belt?season=120a0250b78e9463913c59bf",
+     "duration_sec": 2644,
+     "air_date": null
+    },
+    {
+     "number": 29,
+     "id": "4d70a9353b375cc53fb9d3ff",
+     "title": "العراب تحت الحزام - الحلقة 29",
+     "description": "تفكر شقيقة جاد في الارتباط بخضر، ويفكر جاد في الخطوات التالية في التعامل مع خصمه الذي شاركه في أعماله، ويستعد لضربته القاضية.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/gEFIs7i0QO6dNGPhgrBhz1NU3_1774621004885_BtvAf.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/el-araab-under-the-belt?season=120a0250b78e9463913c59bf",
+     "duration_sec": 2590,
+     "air_date": null
+    },
+    {
+     "number": 30,
+     "id": "2c58664e8ebe4b2af08b215b",
+     "title": "العراب تحت الحزام - الحلقة 30",
+     "description": "يصل الوضع بين جاد وشريكه خضر إلى وضع حرج، ويشعر خضر بالتهديد من جاد، ويعرض نورس على طليقته أن يعودا لبعضهما البعض، ويُطلق النار على قيصر من قبل خضر بعدما فعله بشقيقته سوزان.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/RBoQyb83rCVwXyNcFvet3OA16_1774621109722_surZK.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/el-araab-under-the-belt?season=120a0250b78e9463913c59bf",
+     "duration_sec": 2600,
+     "air_date": null
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "باسم ياخور"
+  },
+  {
+   "name": "منى واصف"
+  },
+  {
+   "name": "باسل خياط"
+  },
+  {
+   "name": "أمل بشوشة"
+  },
+  {
+   "name": "دانا مارديني"
+  }
+ ],
+ "crew": [
+  {
+   "name": "حاتم علي",
+   "job": "Director"
+  }
+ ],
+ "source": "alarabyplus-api",
+ "content_rating": "G",
+ "tags": [
+  "حاتم علي",
+  "مسلسل"
+ ],
+ "fetched_at": "2026-12-15T05:30:35+00:00"
 }

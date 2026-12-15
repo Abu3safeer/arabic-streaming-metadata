@@ -1,8 +1,8 @@
 {
  "platform": "ARBY",
  "id": "movies-6b197da7d8f3f38e29f1294e",
- "url": "https://www.alarabyplus.com/ar/movies/6b197da7d8f3f38e29f1294e",
- "type": null,
+ "url": "https://www.alarabyplus.com/ar/movies/الليلة-الأخيرة",
+ "type": "movie",
  "title": {
   "ar": "الليلة الأخيرة",
   "en": null
@@ -11,15 +11,20 @@
   "ar": "شهادات تروي للمرة الأولى كواليس تحرير سجن صيدنايا",
   "en": null
  },
- "poster": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/4bL2ojhycVOvri84KxCS6O4Jt_1796832721146_ULuoi.jpg",
- "backdrop": null,
- "year": null,
- "genres": [],
+ "poster": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/oIyJbVt7jP5VWufgTVHAtwo5_1796832711910_uFfJx.jpg",
+ "backdrop": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/4bL2ojhycVOvri84KxCS6O4Jt_1796832721146_ULuoi.jpg",
+ "year": 2026,
+ "genres": [
+  "وثائقيات "
+ ],
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
  "cast": [],
  "crew": [],
- "source": "page-jsonld/og",
- "fetched_at": "2026-12-14T18:53:03+00:00"
+ "source": "alarabyplus-api",
+ "duration_sec": 3065,
+ "content_rating": "G",
+ "tags": [],
+ "fetched_at": "2026-12-15T05:30:29+00:00"
 }

@@ -1,25 +1,200 @@
 {
  "platform": "ARBY",
  "id": "shows-6b06bf9c86e55c01391280dd",
- "url": "https://www.alarabyplus.com/ar/shows/6b06bf9c86e55c01391280dd",
- "type": null,
+ "url": "https://www.alarabyplus.com/ar/shows/little-big-world",
+ "type": "series",
  "title": {
   "ar": "عالمٌ صغيرٌ كبير",
-  "en": null
+  "en": "Little Big World"
  },
  "description": {
   "ar": "تأخذنا هذه السلسلة الجوية في رحلة لاكتشاف عجائب العالم بحجم مصغر، مستعرضة المناظر الطبيعية الخلابة والهندسة المعمارية والمعالم الشهيرة.ا",
   "en": null
  },
- "poster": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/Re2WqxtaWRKyno0RWbrAhYwbE_1795604525349_Kshkb.jpg",
- "backdrop": null,
- "year": null,
- "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "poster": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/bXoyuBuOb05gN2eOQ5rCm3rRO_1795604515689_IfFPc.jpg",
+ "backdrop": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/Re2WqxtaWRKyno0RWbrAhYwbE_1795604525349_Kshkb.jpg",
+ "year": 2026,
+ "genres": [
+  "ثقافي",
+  "طبيعة"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 16,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "6b06c08403cf189e0b42ad72",
+   "title": "الموسم 1",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "6b06c3a066c031755ae866ce",
+     "title": "دلتا الدانوب",
+     "description": "لقطات جوية تكشف الممرات المائية والتنوع البيولوجي في دلتا الدانوب.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/2QWmpArNfLhyZXn01cUPn2gxA_1795623532829_XzQio.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/little-big-world?season=6b06c08403cf189e0b42ad72",
+     "duration_sec": 196,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "6b06c3d9a5f9bdd3470badd2",
+     "title": "رومانيا",
+     "description": "نستكشف قلاع رومانيا التاريخية وطرقها الجبلية وطبيعتها الريفية.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/lx3k8xybNfq1aXwudIwrvdhfR_1795623561075_ijtNh.png",
+     "url": "https://www.alarabyplus.com/ar/shows/little-big-world?season=6b06c08403cf189e0b42ad72",
+     "duration_sec": 293,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "6b06c49703cf189e0b42d110",
+     "title": "مولدوفا",
+     "description": "جولة جوية في ريف مولدوفا ومزارع العنب ومعالمها الثقافية.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/Bp6pLZoZyjzhbprPWPInS1NV_1795623587247_xLSUw.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/little-big-world?season=6b06c08403cf189e0b42ad72",
+     "duration_sec": 186,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "6b06c4e403cf189e0b42d5c9",
+     "title": "لوس أنجلوس",
+     "description": "جولة جوية بتقنية التصوير المصغّر لمدينة لوس أنجلوس ومطارها الدولي.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/lgw5aYts6PBPOh18i60LvYg_1795623609689_LTaNq.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/little-big-world?season=6b06c08403cf189e0b42ad72",
+     "duration_sec": 177,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "6b06c517529db0589d2e7348",
+     "title": "أميركا",
+     "description": "نستكشف المواقع المهجورة في أميركا وعمارتها المنسية من الأعلى.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/YMxHphkeeyFhttvIZUbVySL_1795623635695_uYHvx.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/little-big-world?season=6b06c08403cf189e0b42ad72",
+     "duration_sec": 160,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "6b06c55066c031755ae876e2",
+     "title": "غران كناريا",
+     "description": "جولة جوية تكشف كثبان غران كناريا وشواطئها وقراها الجبلية.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/6TampOQhiSnICZXM8JTtlo_1795623660518_FkIkw.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/little-big-world?season=6b06c08403cf189e0b42ad72",
+     "duration_sec": 262,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "6b06c5b965371f5ca14b2c3f",
+     "title": "هالشتات",
+     "description": "نستكشف بحيرة هالشتات ومنازلها الخشبية وجبالها الشاهقة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/0oPllpSOUsxgmdTV6Y9q7K3Lw_1795623695948_mqYFy.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/little-big-world?season=6b06c08403cf189e0b42ad72",
+     "duration_sec": 161,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "6b06c62666c031755ae87da3",
+     "title": "البندقية",
+     "description": "جولة جوية في البندقية تستعرض قنواتها وقواربها وعمارتها التاريخية.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/JBWbskm5yvHi5BzbSEfn12Ad_1795623735225_VTFud.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/little-big-world?season=6b06c08403cf189e0b42ad72",
+     "duration_sec": 201,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "6b06c6b013a9013b06b5504e",
+     "title": "أمستردام",
+     "description": "نستكشف قنوات أمستردام وشوارعها المخصصة للدراجات ومنازلها التاريخية.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/TggH9Z8pzAozFZll19SwBqVe_1795623764209_ShDjJ.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/little-big-world?season=6b06c08403cf189e0b42ad72",
+     "duration_sec": 193,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "6b06c90975473d4e37ea17d4",
+     "title": "روتردام",
+     "description": "جولة جوية تكشف عمارة روتردام الحديثة وحركة مينائها الشهير.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/5ZHhCVhr6g7xlUL6UF5QbW0_1795623788607_Yjggq.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/little-big-world?season=6b06c08403cf189e0b42ad72",
+     "duration_sec": 179,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "6b06c97713a9013b06b56a7b",
+     "title": "غنت",
+     "description": "نستكشف قنوات مدينة غنت البلجيكية وعمارتها العائدة للعصور الوسطى.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/Q8ue46HyWOatxMYCrcfbj6RTI_1795623815529_gpIMK.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/little-big-world?season=6b06c08403cf189e0b42ad72",
+     "duration_sec": 168,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "6b06c9f765371f5ca14b51c1",
+     "title": "بروج",
+     "description": "جولة جوية في بروج تكشف شوارعها المرصوفة وقنواتها ومبانيها التاريخية.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/Gcov4K5sTTpj9B7kUDzb29AYl_1795623838974_bQoXw.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/little-big-world?season=6b06c08403cf189e0b42ad72",
+     "duration_sec": 160,
+     "air_date": null
+    },
+    {
+     "number": 13,
+     "id": "6b06ca3a66c031755ae8a2a8",
+     "title": "جبال الخام",
+     "description": "نستكشف طبيعة جبال الخام وبلداتها التاريخية وإرثها التعديني.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/RyGtGPfglztYb3mxZ6KKGjPX_1795623864885_cXFIR.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/little-big-world?season=6b06c08403cf189e0b42ad72",
+     "duration_sec": 239,
+     "air_date": null
+    },
+    {
+     "number": 14,
+     "id": "6b06ca71529db0589d2ea15b",
+     "title": "غارميش-بارتنكيرشن",
+     "description": "جولة جوية في غارميش-بارتنكيرشن تكشف جبال الألب البافارية ومروجها الصيفية.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/MM85noPaizwTarSwNGRDkq95_1795623890072_FlyLG.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/little-big-world?season=6b06c08403cf189e0b42ad72",
+     "duration_sec": 238,
+     "air_date": null
+    },
+    {
+     "number": 15,
+     "id": "6b06ca9e13a9013b06b57495",
+     "title": "ميونيخ",
+     "description": "جولة جوية بتقنية التصوير المصغّر تستعرض شوارع ميونيخ ومعالمها وساحاتها.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/oEO1qwRVK8jU5jHBmy5MDK37T_1795623921614_YghtL.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/little-big-world?season=6b06c08403cf189e0b42ad72",
+     "duration_sec": 200,
+     "air_date": null
+    },
+    {
+     "number": 16,
+     "id": "6b06cad975473d4e37ea26f8",
+     "title": "أوكرانيا",
+     "description": "جولة جوية تستعرض مدن أوكرانيا ومعالمها التاريخية وطبيعتها قبل الأحداث الأخيرة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/z2vvjBFOagh4PMRppkUkxuJC_1795623952545_rvSHh.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/little-big-world?season=6b06c08403cf189e0b42ad72",
+     "duration_sec": 290,
+     "air_date": null
+    }
+   ]
+  }
+ ],
  "cast": [],
  "crew": [],
- "source": "page-jsonld/og",
- "fetched_at": "2026-12-14T18:53:04+00:00"
+ "source": "alarabyplus-api",
+ "content_rating": "G",
+ "tags": [
+  "سلسلة وثائقية"
+ ],
+ "fetched_at": "2026-12-15T05:30:29+00:00"
 }

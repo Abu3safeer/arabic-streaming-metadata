@@ -1,25 +1,358 @@
 {
  "platform": "ARBY",
  "id": "shows-6aa1277656ddf70b5bf5c9bd",
- "url": "https://www.alarabyplus.com/ar/shows/6aa1277656ddf70b5bf5c9bd",
- "type": null,
+ "url": "https://www.alarabyplus.com/ar/shows/ahlam-kabira",
+ "type": "series",
  "title": {
   "ar": "أحلام كبيرة",
-  "en": null
+  "en": "Ahlam Kabira"
  },
  "description": {
   "ar": "تتغيّر حياة عائلة سورية بعد مرض الأب، ويضطر الابن الأكبر إلى التخلّي عن حلمه ليعيل أسرته.",
   "en": null
  },
- "poster": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/L592pre46i5wuTXi0NQ8Nz15_1789996208254_IJJfe.png",
- "backdrop": null,
- "year": null,
- "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
- "cast": [],
- "crew": [],
- "source": "page-jsonld/og",
- "fetched_at": "2026-12-14T21:04:43+00:00"
+ "poster": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/ryYQ3jp2tmAdNbydRf4amzYHg_1789996182303_nzwjj.png",
+ "backdrop": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/L592pre46i5wuTXi0NQ8Nz15_1789996208254_IJJfe.png",
+ "year": 2026,
+ "genres": [
+  "اجتماعي"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 29,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "6aa12a46660d4609e53f063a",
+   "title": "الموسم 1",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "6aa12d5d02bd79f50391703f",
+     "title": "أحلام كبيرة - الحلقة 1",
+     "description": "يتهرّب حسن من المدرسة ويمارس القمار، خلافًا لشقيقه عمر المتفوّق، فتخبر والدتهما الأب.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/03qzXsEZHsKysRj6FK3bNC8q_1788948206685_OVJTy.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahlam-kabira?season=6aa12a46660d4609e53f063a",
+     "duration_sec": 2791,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "6aa1300840b70aac65ad4ecf",
+     "title": "أحلام كبيرة - الحلقة 2",
+     "description": "تتصاعد الخلافات داخل الأسرة بسبب تصرفات حسن، بينما يسعى عمر لرسم مستقبله الدراسي.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/P34vXQJh5qUiuH9zZlmxSii04_1788948906865_EDmfN.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahlam-kabira?season=6aa12a46660d4609e53f063a",
+     "duration_sec": 2889,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "6aa1320602bd79f5039195bd",
+     "title": "أحلام كبيرة - الحلقة 3",
+     "description": "تتباين طموحات عمر وسامي الدراسية بين السفر إلى أميركا ودراسة الفن.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/prIB8kst9A2lQcJVmBtYyrI7T_1788949439404_CYoUt.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahlam-kabira?season=6aa12a46660d4609e53f063a",
+     "duration_sec": 2792,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "6aa133e74d264d65c46207c7",
+     "title": "أحلام كبيرة - الحلقة 4",
+     "description": "تتصاعد التوترات العائلية بسبب تصرفات حسن.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/mk7yU7HLYDxjqnCLbidzPgkbt_1788949946969_qBYXP.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahlam-kabira?season=6aa12a46660d4609e53f063a",
+     "duration_sec": 2803,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "6aa13a0aedc59123c6d6c03d",
+     "title": "أحلام كبيرة - الحلقة 5",
+     "description": "تتصاعد الخلافات بين الشقيقين بسبب الميراث، بينما يسعى أبو عمر لبدء مشروعه الخاص.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/TN9zuO9ML9OE5ZcxFhXKlT21Y_1788951406544_uakfl.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahlam-kabira?season=6aa12a46660d4609e53f063a",
+     "duration_sec": 2872,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "6aa13b963345027ace59a6e8",
+     "title": "أحلام كبيرة - الحلقة 6",
+     "description": "يواجه أبو عمر قرارًا غير متوقع من شقيقه.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/ara1GOQIgyb9JbHNpkLnB4rP_1788951773990_kEjEP.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahlam-kabira?season=6aa12a46660d4609e53f063a",
+     "duration_sec": 2856,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "6aa13cfaedc59123c6d6e0fa",
+     "title": "أحلام كبيرة - الحلقة 7",
+     "description": "يُصاب أبو عمر بجلطة ويُنقل إلى المستشفى، ويُقرر أبو منى إبعاد ابنته عن عمر خارج البلاد إلى شقيقها وينهار عمر بعد معرفته.\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/cfV7vRHQUcRpiEj0kKDmEY2GS_1788952213314_MxEHC.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahlam-kabira?season=6aa12a46660d4609e53f063a",
+     "duration_sec": 2786,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "6aa13ecf56ddf70b5bf6ac72",
+     "title": "أحلام كبيرة - الحلقة 8",
+     "description": "يشعر أبو شريف بتأنيب الضمير ويقرر كتابة نصف المحل باسم شقيقه أبو عمر، ويقرر عمر العمل لتأمين معيشة عائلته.\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/28KJgAehQMam8cFyKAbtvXvL_1788952539514_tInpl.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahlam-kabira?season=6aa12a46660d4609e53f063a",
+     "duration_sec": 2823,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "6aa14002edc59123c6d70035",
+     "title": "أحلام كبيرة - الحلقة 9",
+     "description": "يقرر عمر الاستغناء عن حلم الدراسة بأمريكا ودراسة الحقوق ليظل بجانب والده وتوفير وقت للعمل مع أبو وفيق، ويبدأ أبو عمر في التعافى.\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/xu47iIeP7AOPy0pxdfNgSp4O7_1788952968044_MmvWW.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahlam-kabira?season=6aa12a46660d4609e53f063a",
+     "duration_sec": 2823,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "6aa141bfedc59123c6d7113c",
+     "title": "أحلام كبيرة - الحلقة 10",
+     "description": "ينجح عمر في الثانوية بأعلى الدرجات، وتُرسل منى لعمر مقطعًا تُخبره فيه عن حياتها الجديدة في أمريكا.\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/HiXZZRHL1cDH5SmKdYvGDF0_1788953455643_FSjmN.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahlam-kabira?season=6aa12a46660d4609e53f063a",
+     "duration_sec": 2805,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "6aa154b902bd79f503933bad",
+     "title": "أحلام كبيرة - الحلقة 11",
+     "description": "تموت عائلة سلمى في حادث، ويطلب أبو شريف من أبو وفيق العودة إلى العمل لكنه يرفض.\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/YNHzpduS1QnHOV7rZsMVKXqyY_1788958436021_JPuuX.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahlam-kabira?season=6aa12a46660d4609e53f063a",
+     "duration_sec": 2790,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "6aa1571d3345027ace5affc7",
+     "title": "أحلام كبيرة - الحلقة 12",
+     "description": "تنتقل سلمى مع عمها إلى أمريكا، ويُحذر عمر - رشيد من العمل مع حسن في السياحة بسببب أعماله الغير مشروعة، ويعمل سامي بالتمثيل.\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/cCBciZ3vAXAD4oTac9mnY5ie_1788958864568_ZmxDl.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahlam-kabira?season=6aa12a46660d4609e53f063a",
+     "duration_sec": 2818,
+     "air_date": null
+    },
+    {
+     "number": 13,
+     "id": "6aa158cefc77a17c99407c02",
+     "title": "أحلام كبيرة - الحلقة 13",
+     "description": "يعرض صلاح على عمر أن يصبح معاونًا له في وزارة العدل، ويحاول أبو شريف مصالحة شقيقه أبو عمر.\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/6gsacwvf4n30FHvPzHCeshW_1788959268225_MrBPI.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahlam-kabira?season=6aa12a46660d4609e53f063a",
+     "duration_sec": 2818,
+     "air_date": null
+    },
+    {
+     "number": 14,
+     "id": "6aa15a7556ddf70b5bf7ff5c",
+     "title": "أحلام كبيرة - الحلقة 14",
+     "description": "تُسافر أم عمر إلى إيطاليا للتنزهه بناءً على رغبة أولادها، وينزعج أبو عمر بسبب عدم تواجدها معه.\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/7AS6i6v6ErayZ29XdhZStAQ_1788959667480_istOa.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahlam-kabira?season=6aa12a46660d4609e53f063a",
+     "duration_sec": 2832,
+     "air_date": null
+    },
+    {
+     "number": 15,
+     "id": "6aa15be8c3f03ad565620e22",
+     "title": "أحلام كبيرة - الحلقة 15",
+     "description": "يوافق رشيد على العمل مع حسن على الرغم من تحذير سامي له، وتعود أم عمر إلى بيتها بعد نزهتها.\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/0j7NgGDt9OOmTcAtijMgZ1rf_1788959985830_zmVQg.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahlam-kabira?season=6aa12a46660d4609e53f063a",
+     "duration_sec": 2825,
+     "air_date": null
+    },
+    {
+     "number": 16,
+     "id": "6aa245d8edc59123c6e1c9c8",
+     "title": "أحلام كبيرة - الحلقة 16",
+     "description": "تقرر سلمى العودة إلى سوريا لكي تتزوج من حبيب عمرها سامي، يقابل سامي - سلمى بعد سنين ويخبرها أنها أجمل مفاجأة حدثت له منذ زمن.\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/9TfMRkVkgkpyYEsDVTHyokqdE_1789019778939_OLAmq.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahlam-kabira?season=6aa12a46660d4609e53f063a",
+     "duration_sec": 2780,
+     "air_date": null
+    },
+    {
+     "number": 17,
+     "id": "6aa246ab3345027ace64a891",
+     "title": "أحلام كبيرة - الحلقة 17",
+     "description": "يتأكد عمر من مشاعره تجاه وفاء ويقرر إخبارها عن حبه الشديد وتعلقه به، ويُحذر سامي , رشيد من شقيقه حسن.\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/iG5QflOhFyPFh57FoMmDt3NIe_1789020421956_sojNs.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahlam-kabira?season=6aa12a46660d4609e53f063a",
+     "duration_sec": 2783,
+     "air_date": null
+    },
+    {
+     "number": 18,
+     "id": "6aa24caa02bd79f5039d3810",
+     "title": "أحلام كبيرة - الحلقة 18",
+     "description": "يذهب سامي إلى شقيقه عمر ويخبره أن شقيقهما حسن متورط في مشاكل كبيرة مع مديري شركات السياحة المنافسون له في السوق، ويطلب منه التدخل حتى لا يتطور الأمر.\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/YGqi5rqxPb9CKsh51fwAEHcK_1789021569633_KyznC.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahlam-kabira?season=6aa12a46660d4609e53f063a",
+     "duration_sec": 2773,
+     "air_date": null
+    },
+    {
+     "number": 19,
+     "id": "6aa25edb56ddf70b5b021e07",
+     "title": "أحلام كبيرة - الحلقة 19",
+     "description": "يخبر سامي شقيقه عمر أنه قرر الزواج من سلمى في أسرع وقت خاصة بعدما شعر وتأكد بصدق مشاعرها تجاهه، يتزوج سامي من سلمى.\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/tVRegfbyCc1SawA50zMg4n1_1789026558264_teoBB.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahlam-kabira?season=6aa12a46660d4609e53f063a",
+     "duration_sec": 2808,
+     "air_date": null
+    },
+    {
+     "number": 20,
+     "id": "6aa2616640b70aac65b9793b",
+     "title": "أحلام كبيرة - الحلقة 20",
+     "description": "تدس صديقة سامي السموم في رأسه حول سمعة زوجته سلمى وتجعله يفكر في الأمر بعدما كان يدافع عنها باستماتة بالبداية، يتشاجر سامي مع سلمى.\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/mYBlNj8INlg4bOqxhBGbCrI_1789027426791_FVDpQ.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahlam-kabira?season=6aa12a46660d4609e53f063a",
+     "duration_sec": 2861,
+     "air_date": null
+    },
+    {
+     "number": 21,
+     "id": "6aa2652240b70aac65b99880",
+     "title": "أحلام كبيرة - الحلقة 21",
+     "description": "تخبر هيفاء ، سلمى أنها من الممكن أن تسجل في الوزارة للتدريس للطلبة السوريين وتوافق سلمى، يعلم سامي بالأمر فيتشاجر مع سلمى ويوبخها.\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/NAnekpYnQAp2GeYkfkVREyk2_1789028045560_vJvaH.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahlam-kabira?season=6aa12a46660d4609e53f063a",
+     "duration_sec": 2796,
+     "air_date": null
+    },
+    {
+     "number": 22,
+     "id": "6aa26c79660d4609e54b9d32",
+     "title": "أحلام كبيرة - الحلقة 22",
+     "description": "يذهب عمر إلى منزل شقيقه سامي لكي يطمئن عليه هو وزوجته، ويتصل عمر بصديقته وفاء لتأخذ سلمى معها عندها بضعة أيام.\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/wyZOrBQJ2bYXoPgFkFD8FUvS_1789029842446_BfuPB.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahlam-kabira?season=6aa12a46660d4609e53f063a",
+     "duration_sec": 2775,
+     "air_date": null
+    },
+    {
+     "number": 23,
+     "id": "6aa26df8c3f03ad5656c9ae9",
+     "title": "أحلام كبيرة - الحلقة 23",
+     "description": "تلقي الشرطة القبض على حسن بتهمة قتل رئيس شركة سياحة يُدعى رامز الحربوني، يعلم عمر أن شقيقه متهما في جريمة قتل ويحاول معرفة الحقيقة.\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/MbyYTn6Cd5GJPkVlF2FPQkb_1789030123914_YwyIp.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahlam-kabira?season=6aa12a46660d4609e53f063a",
+     "duration_sec": 2783,
+     "air_date": null
+    },
+    {
+     "number": 24,
+     "id": "6aa26f133345027ace65c907",
+     "title": "أحلام كبيرة - الحلقة 24",
+     "description": "تخبر سلمى ، عمر أن وفاء مريضة قلب، يذهب عمر إلى وفاء ويخبرها أنه علم بمرض قلبها ويطلب منها الزواج ويخبرها أن يُصر على الأمر أكثر من قبل.\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/8cw3ZH8TQm6VX5Og4joM3okrj_1789030388980_VbzEM.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahlam-kabira?season=6aa12a46660d4609e53f063a",
+     "duration_sec": 2808,
+     "air_date": null
+    },
+    {
+     "number": 25,
+     "id": "6aa27033c3f03ad5656cb3cf",
+     "title": "أحلام كبيرة - الحلقة 25",
+     "description": "يحن سامي إلى سلمى ويطلب منها مسامحته ويعود إليها، تطلب سلمى من عمر التصالح مع شقيقه سامي وتخبره بما حدث بينهما.\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/XDER6rhRfs9s19Nrnzvw6jz_1789030718765_dYnFf.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahlam-kabira?season=6aa12a46660d4609e53f063a",
+     "duration_sec": 2788,
+     "air_date": null
+    },
+    {
+     "number": 26,
+     "id": "6aa27abe4d264d65c46ed3ba",
+     "title": "أحلام كبيرة - الحلقة 26",
+     "description": "يخرج حسن من السجن بعدما يثبت شقيقه براءته، يقابل رشيد والد حبيبته هيفاء ويخبره رشيد أنه مُغرم بابنته ويريد الزواج منها.\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/d6UnyGcTjNujbXQGVdwf5osOI_1789033753438_vvzHv.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahlam-kabira?season=6aa12a46660d4609e53f063a",
+     "duration_sec": 2790,
+     "air_date": null
+    },
+    {
+     "number": 27,
+     "id": "6aa27db3660d4609e54c2ec0",
+     "title": "أحلام كبيرة - الحلقة 27",
+     "description": "يخبر عمر شقيقه سامي أن سلمى تريد الطلاق منه، تعمل سلمى في شركة حسن، يُطلق سامي - سلمى، يقابل عمر حب عمره منى بعد سنوات عديدة، يُعجب حسن بسلمى ويتعلق بها.\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/8VwRM7IzMho9oLokmntHMo9la_1789034289451_fuXcm.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahlam-kabira?season=6aa12a46660d4609e53f063a",
+     "duration_sec": 2787,
+     "air_date": null
+    },
+    {
+     "number": 28,
+     "id": "6aa281d6fc77a17c994bcf32",
+     "title": "أحلام كبيرة - الحلقة 28",
+     "description": "يندم سامي على تركه سلمى ويطلب منها العودة، يطلب حسن يد سلمى للزواج وتخبره أنها ستفكر في الأمر بشكل حقيقي.\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/Of87fUUOxsPVUDJ8t8liMlOK_1789035316479_badlF.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahlam-kabira?season=6aa12a46660d4609e53f063a",
+     "duration_sec": 2790,
+     "air_date": null
+    },
+    {
+     "number": 29,
+     "id": "6aa283a6edc59123c6e39b68",
+     "title": "أحلام كبيرة - الحلقة 29",
+     "description": "توافق سلمى على الزواج من حسن، تضع وفاء مولودتها وبعدها تتوفى، يدخل عمر في حالة حزن شديدة ويحاول أشقائه إخراجه من الأمر بشتى الطرق.\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/2de1cFN13OAaXIWzcKZyVjT2_1789036059862_FBcHY.png",
+     "url": "https://www.alarabyplus.com/ar/shows/ahlam-kabira?season=6aa12a46660d4609e53f063a",
+     "duration_sec": 2845,
+     "air_date": null
+    }
+   ]
+  }
+ ],
+ "cast": [
+  {
+   "name": "مكسيم خليل"
+  },
+  {
+   "name": "قصي خولي"
+  },
+  {
+   "name": "رامي حنا"
+  },
+  {
+   "name": "باسل خياط"
+  },
+  {
+   "name": "خالد تاجا"
+  },
+  {
+   "name": "سمر سامي"
+  },
+  {
+   "name": "بسام كوسا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "حاتم علي",
+   "job": "Director"
+  }
+ ],
+ "source": "alarabyplus-api",
+ "content_rating": "G",
+ "tags": [
+  "حاتم علي",
+  "سوريا",
+  "مسلسل"
+ ],
+ "fetched_at": "2026-12-15T05:30:31+00:00"
 }

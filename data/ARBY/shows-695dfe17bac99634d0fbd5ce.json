@@ -1,25 +1,809 @@
 {
  "platform": "ARBY",
  "id": "shows-695dfe17bac99634d0fbd5ce",
- "url": "https://www.alarabyplus.com/ar/shows/695dfe17bac99634d0fbd5ce",
- "type": null,
+ "url": "https://www.alarabyplus.com/ar/shows/joe-show",
+ "type": "series",
  "title": {
   "ar": "جو شو",
-  "en": null
+  "en": "Joe Show"
  },
  "description": {
   "ar": "برنامج سياسي ساخر يتناول الإعلام العربي بأسلوب كوميدي جذاب، يمزج الوقائع بالنكات الهزلية، ويحلل توجهات الإعلام وتأثيره على الرأي العام.",
   "en": null
  },
- "poster": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/SN3Wxf5KOAFGKo78aph3RKSc_1787243027476_gVbrD.png",
- "backdrop": null,
- "year": null,
- "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "poster": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/upDRsQ4BmBuWEmhuTVrC1GYO_1775764103303_WjNJv.jpg",
+ "backdrop": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/SN3Wxf5KOAFGKo78aph3RKSc_1787243027476_gVbrD.png",
+ "year": 2026,
+ "genres": [
+  "ساخر",
+  "اجتماعي"
+ ],
+ "seasons_count": 3,
+ "episodes_count": 75,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "695ffb251d299e43fb459ee9",
+   "title": "الموسم العاشر",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "696548376b28dc98d5fecd12",
+     "title": "خارج التغطية ",
+     "description": "جدل التبرعات لغزة، مظاهرات ضد التلوث، وبودكاست مع حميدتي يكشف مآسي مدينة الفاشر.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/8NCgt8MSHl7JUkIqJMX1YgMG_1768245166891_lMEDo.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 2478,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "69661e27e821fbe1702b18e9",
+     "title": "التحف المصرية القديمة",
+     "description": "جدل تقنين الحشيش، فوضى الانتخابات العراقية، والإعلام يزايد على المتحف. ",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/dvGtobaTDp0zbgYLBx8WWsxGr_1768299938270_LJBRM.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 3129,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "69661ea4e821fbe1702b1f15",
+     "title": "طعم الديمقراطية",
+     "description": "أخبار من الجزائر إلى المكسيك، انتخابات  مصرية شكلية، وسخرية من التغطية الإعلامية في الفاشر.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/rSWByMWBxuG39yZHibM9QZEs_1768300189655_SEebN.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 2755,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "69661f1ae821fbe1702b269e",
+     "title": "تدخل رئاسي",
+     "description": "سخرية من انتخابات مصر، رهان على سقوط الشرع في سوريا، وبودكاست مع الدجال يثير أسئلة غامضة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/wkpEfU6toELKKL0PhPQYr2u_1768300303300_AHyUI.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 2591,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "696620d8e821fbe1702b30a8",
+     "title": "قول متخافشي",
+     "description": "منع البدناء من دخول بعض الدول، وزيارة بن سلمان لأميركا، بينما حرية التعبير في مصر على المحك.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/WFY1laFScq74CfhQ1VX9cp_1768300748379_wfGWy.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 2917,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "696621ee26119c060535df4c",
+     "title": "كارثة مش طبيعية",
+     "description": "الإنجاب يواجه القرارات، سَجن يوتيوبرز لكشف التلوث، ودعوات لتدخل إسرائيل وعودة الأسد.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/BPrtu2G2On0LKUgiMpgpsTEqq_1768301030125_IjlbO.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 2789,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "696622b926119c060535e4cc",
+     "title": "فريق المكسحين",
+     "description": "مصر تخرج من كأس العرب، وسوريا وفلسطين تتآمران، وتسريبات الأسد تكشف ملفات جديدة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/yHqjF4k8Uyhj0xfipKCeyFWHk_1768301233943_BvrQe.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 2761,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "6966240026119c060535eef5",
+     "title": "عالم تالت",
+     "description": "تصريحات السقا ورمضان، عفو رئاسي، واحتفالية المثليين بمباراة مصر وإيران.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/V51SpZXIfvuJqftQdifB7Ih3_1768301553856_kRTGN.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 2672,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "696624c226119c060535f6d7",
+     "title": "صفعة القرن ",
+     "description": "صفقة الغاز تثير الجدل، احتيال أبو عمر يفتح الملفات، وقضية انفصال الجنوب في اليمن.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/eLRNuPZfiOEdjArmKuBX8d3dP_1768301751784_IVOMB.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 3067,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "6966260926119c0605360097",
+     "title": "انسحاب الإمارات",
+     "description": "عام جديد يبدأ مع مشاكل فرح كروان، صومالي لاند، والخلاف السعودي الإماراتي باليمن.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/loyjN2hqVp60BqIkrEgXpMrc_1768302041836_PZPQV.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 2799,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "696945fb26119c06053f8d31",
+     "title": "كارد أحمر ",
+     "description": "احتجاجات في إيران، نادي للمَدينين، وهروب الزبيدي بعد حل المجلس الانتقالي باليمن.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/E62SFuf8GutEFUzl5WykM6xC_1768506823701_sTjrr.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 3354,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "696626df26119c0605360700",
+     "title": "فنزويلا",
+     "description": "أميركا تتدخل في فنزويلا، انتقال إمام الزمالك، ودعم الإمارات للانفصاليين.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/ZeJAhiHL9d3h3jL1gYipswav_1768302294179_nYYCy.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 3190,
+     "air_date": null
+    },
+    {
+     "number": 13,
+     "id": "696a41af26119c06053ff506",
+     "title": "رجل الضحك والسلام",
+     "description": "ترمب يوقع اتفاق السلام في شرم الشيخ، في ظل استشهاد صالح الجعفراوي وحصار مدينة الفاشر.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/77zIByCpuUFx3iaAaQbRMJfNW_1768571092980_lzmti.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 2799,
+     "air_date": null
+    },
+    {
+     "number": 14,
+     "id": "696a6e4e26119c060540aacf",
+     "title": "المولد",
+     "description": "غلاء البنزين يُرهق الشارع، وزيارتا السيسي لبروكسل والشرع لبوتين، وبودكاست مع ياسر أبو شباب.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/6joolxeOwnvstUzKQPlICAgz_1768582722423_nXPeq.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 2745,
+     "air_date": null
+    },
+    {
+     "number": 15,
+     "id": "696a79c626119c060540cfa6",
+     "title": "المفاجأة الكبرى",
+     "description": "تصريحات نتنياهو وحلم إسرائيل الكبرى، وسط تصاعد خطاب التطبيع في سوريا ولبنان.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/zFjwpZP1SMdRlilkvSCifHNtK_1768585641480_HYoNc.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 2957,
+     "air_date": null
+    },
+    {
+     "number": 16,
+     "id": "696a7bd626119c060540d8e6",
+     "title": "إبهار عربي",
+     "description": "موقف إسبانيا من فلسطين، والقمة العربية في الدوحة تسيطر على الاهتمام الإقليمي والدولي.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/6VyJKHmHGF9hvpyMpiZCxcs_1768586189871_LejjF.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 2827,
+     "air_date": null
+    },
+    {
+     "number": 17,
+     "id": "696b347c26119c0605425192",
+     "title": "النهاية؟",
+     "description": "تظاهرات في المغرب، والذكاء الاصطناعي يحاكي السياسة في بودكاست مع بنيامين نتنياهو.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/1iknBmNeiqGEU4ZdyaouB2JQ_1768633457463_qRQpn.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 3450,
+     "air_date": null
+    },
+    {
+     "number": 18,
+     "id": "696b35ac26119c0605425a2e",
+     "title": "ستوب الضرب",
+     "description": "اجتماع ترمب لإيقاف الحرب يتزامن مع هتافات ضد السيسي في سوريا، وانفراجة الحريات في مصر.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/2ogmGCtC2PHmeSSmFjMYGHUee_1768633752325_xlumB.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 3073,
+     "air_date": null
+    },
+    {
+     "number": 19,
+     "id": "696b38f926119c060542653d",
+     "title": "التهجير خسّرنا كتير",
+     "description": "خبر الإفراج عن علاء عبد الفتاح، والتغطية الإعلامية لقضية تهجير الفلسطينيين إلى سيناء.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/Ju5TcdANX8ArUpzohWtjYK0_1768634605822_TQLSS.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 2663,
+     "air_date": null
+    },
+    {
+     "number": 20,
+     "id": "696b3a6126119c0605426ef5",
+     "title": "ما بعد قطر",
+     "description": "صفقة الغاز مع إسرائيل، والتداعيات السياسية بعد استهداف إسرائيل لمكتب حماس في قطر.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/A9o0AL3yQgux01JOnem6RydF_1768634962739_IFnnY.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 3093,
+     "air_date": null
+    },
+    {
+     "number": 21,
+     "id": "696b3bd126119c0605427935",
+     "title": "ظهور الدجال",
+     "description": "الواقع العربي يواجه المسيح الدجال لكشف التناقضات السياسية والإعلامية العبثية المختلفة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/SG2HX3YN78W6TZFaeqH4fsPYP_1768635336791_zUsCs.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 2812,
+     "air_date": null
+    },
+    {
+     "number": 22,
+     "id": "696b3d5c26119c0605428068",
+     "title": "اللعب مع السفارات",
+     "description": "التوترات الدبلوماسية تكشف أساليب ساخرة تتبعها السفارات في التعامل مع الأحداث العربية.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/2ies2lIEl67YdLokYzxR1rpYx_1768635728628_qQdyh.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 3325,
+     "air_date": null
+    },
+    {
+     "number": 23,
+     "id": "696df8f012266753b87dee67",
+     "title": "الخيانة",
+     "description": "نقد الإعلام لانتهاكات إسرائيل وسط تدخلاتها في فلسطين وسد النهضة وأحداث السويداء.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/C4MWu0gFEKjmPx8rJUBXXrYU_1768814819729_cUffk.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 2471,
+     "air_date": null
+    },
+    {
+     "number": 24,
+     "id": "696e0389297d538cce5d169f",
+     "title": "أي بوسيبول",
+     "description": "قواعد المرور في طريق الموت اختيارية، والحوادث إجبارية، وسط شعور العجز أمام مأساة غزة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/fQmpbbxbTRfreyCTi9ZwBoQq_1768815171715_vIVTF.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 3020,
+     "air_date": null
+    },
+    {
+     "number": 25,
+     "id": "696e18c8297d538cce5ea447",
+     "title": "لعبة الحبار بالعربي",
+     "description": "لعبة تقسيم الدول العربية، مع انتقادُ تلميع الإعلام الإسرائيلي بدل مواجهة انتهاكاته ضد الفلسطينيين.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/fwkZb7SyuHmvcwo6lEBsW6O_1768814956003_DkWCF.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 2823,
+     "air_date": null
+    },
+    {
+     "number": 26,
+     "id": "696e194e297d538cce5ea5ea",
+     "title": "الملعب ولّع",
+     "description": "إيران وإسرائيل تصعّدان التوتر وسط تباين واضح في التغطيات الإعلامية والأزمة الإقليمية الناتجة عنها.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/rgz7Qme0ZUOEhOIxgz2VHtI_1768816630308_UXyOJ.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 3042,
+     "air_date": null
+    },
+    {
+     "number": 27,
+     "id": "696e1ae7dda124ea22b3f1ed",
+     "title": "التجويع",
+     "description": "هجوم على قافلة مساعدات، اعتداءات في السويداء، ومجاعة غزة وسط صمت عربي ودولي مقلق.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/H5VkE8Qr7etriYcZZ49sa7uC0_1768823456475_kyjxx.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 2814,
+     "air_date": null
+    },
+    {
+     "number": 28,
+     "id": "696e1cca7db0cae2fccdce4c",
+     "title": "غلق السفارات",
+     "description": "معبر رفح مغلق، وإدخال المساعدات إلى غزة محدود، وصمت عربي أمام تضامن غربي مع فلسطين.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/kx2mjw7bKBgi19zLYCY9vJS_1768811385801_otUEY.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 2520,
+     "air_date": null
+    },
+    {
+     "number": 29,
+     "id": "696e1cf27db0cae2fccdd09b",
+     "title": "جولة مع الدولة ",
+     "description": "مفارقات المجتمع بين الجوع وحفلات الفنانين وأحداث الفاشر وقضية صُنَّاع محتوى التيك توك.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/CL0JWH572mNfwpcBjn6ZzjL_1768811289596_gdsCG.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 2978,
+     "air_date": null
+    },
+    {
+     "number": 30,
+     "id": "696e1d4ed3032fe66589df30",
+     "title": "السايكس والبيكو",
+     "description": "الواقع بدون سايكس بيكو، وازدواجية المعايير الإعلامية وتأثيرها على وعي المصريين.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/Y0rQSEBSRtMdOBig20vKCexz_1768817383111_LttpB.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 2888,
+     "air_date": null
+    },
+    {
+     "number": 31,
+     "id": "697283f15da066550c67b4e1",
+     "title": "الفوطة السحرية",
+     "description": "صدور كتاب أحمد موسى، مظاهرات في عدن، وسيطرة الإمارات على ثروات اليمن.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/Cy9iP7znNSRdPMU9Bl6gy1j1_1769112536163_VDTrS.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 3293,
+     "air_date": null
+    },
+    {
+     "number": 32,
+     "id": "6973f805357e3e8876cf415f",
+     "title": "ماذا يحدث؟",
+     "description": "تطورات في مصر وسوريا والسودان، وأزمة طوابير البنزين، وكيف يُحمَّل المواطن مسؤولية الغلاء.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/1BVf4b790A4bAKv9SXJb2x_1769206490693_dkBxi.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 2700,
+     "air_date": null
+    },
+    {
+     "number": 33,
+     "id": "6973fa65926356a58c057cac",
+     "title": "سمك بلبن تمر هندي",
+     "description": "الجيش المصري يستعد لمواجهة إسرائيل ودعم غزة، والسودان يتهم الإمارات بالإبادة الجماعية.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/3JYiN4VYHa1CulAGDgvw7HMy_1769206164762_XTgwp.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 2637,
+     "air_date": null
+    },
+    {
+     "number": 34,
+     "id": "6975be475da066550cdd7adc",
+     "title": "مسرحية العيد",
+     "description": "تفشي الكوليرا في السودان، وإسرائيل تحذر مواطنيها من السفر لمصر وتلغي زيارة وزراء العرب لرام الله.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/BWJGCLBsCyTHxbcJgL8fdU1hr_1769204431122_tNZaL.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 2800,
+     "air_date": null
+    },
+    {
+     "number": 35,
+     "id": "6975beb0357e3e8876085ece",
+     "title": "زاهي محتاس",
+     "description": "ماكرون تعرض للضرب بالقلم بواسطة زوجته، بينما أصبح التدخل الدولي في السودان مقبولًا.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/gfGaxh0OlBFlcERD3DApvq9F_1769204868388_ROWRN.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 3178,
+     "air_date": null
+    },
+    {
+     "number": 36,
+     "id": "6975bfcd357e3e88760870ba",
+     "title": "تسريبات الرئيس",
+     "description": "دورات عسكرية لأئمة المساجد في مصر، تسريبات لعبد الناصر، وتصريحات ترمب حول قناة السويس.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/RyCzosArVtRENFaILyurrBlM_1769205785700_cWnMp.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 2680,
+     "air_date": null
+    },
+    {
+     "number": 37,
+     "id": "6975cb235da066550cde4a74",
+     "title": "باظت خالص",
+     "description": "العنف ضد الأطباء وهجرة الكفاءات في مصر، الطائفية في سوريا، وتطورات الأوضاع في السودان.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/meuSk42wYNEOKDvcWHdrvA9_1769326253183_IeocS.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 2795,
+     "air_date": null
+    },
+    {
+     "number": 38,
+     "id": "6975cb76ea3556e8d099c450",
+     "title": "ترمب جانا ",
+     "description": "من ضجيج الإعلام المصري حول زيارة ترمب للشرق الأوسط، وصولًا إلى اندلاع حرب الهند وباكستان.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/0sn5Q2eqvsFt2gV6YGQ5CsQkL_1769205334683_DZUHP.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 3021,
+     "air_date": null
+    },
+    {
+     "number": 39,
+     "id": "697ba910926356a58c14e854",
+     "title": "ضريبة التليفون",
+     "description": "صراعات الحكومة السورية مع قسد، ودعوات انفصال طرابلس اللبنانية، وذكريات العندليب الأبيض.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/4EMpFcFius2orPkwBjDTqM9tX_1769711882301_XDkgr.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 2888,
+     "air_date": null
+    },
+    {
+     "number": 41,
+     "id": "698e25d247f74558eb35b153",
+     "title": "أجور العاملين ",
+     "description": "من تأجير الذهب إلى ممشى أهل مصر المؤجّر، ومقترح للتبرع بالأعضاء بعد الوفاة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/576ZGJ1NV838xffIDJ78KFESe_1770923470800_gVGUU.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 2481,
+     "air_date": null
+    },
+    {
+     "number": 41,
+     "id": "6984f0a6f415ab91af12ef28",
+     "title": "تسريبات إبستن",
+     "description": "توتر أميركا وإيران يشتد، بينما العراق يشهد تنازلات سياسية.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/PQ0hVPCdq6T38BmcwySIXLQen_1770320022074_uIsUu.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=695ffb251d299e43fb459ee9",
+     "duration_sec": 2890,
+     "air_date": null
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "id": "6995a0d826ed08b10b625b84",
+   "title": "رمضان 2026",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "699746435d5cb4be2a2d40a8",
+     "title": "أهلًا رمضان ",
+     "description": "مفارقات تتكشّف في زمن الغلاء مع ارتفاع كلفة الإفطار، وجدل حول فتاوى وزير الأوقاف المصري.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/DyCQ6XWLDQJQ3D6xkWTjWdruU_1772138790343_OToBI.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=6995a0d826ed08b10b625b84",
+     "duration_sec": 2438,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "69a09a073c3098c3bd76db2b",
+     "title": "أبو لهب: ليفل جهنم ",
+     "description": "غلاء الأسعار وتقسيم الدجاجة، مرورًا بتصريحات مثيرة للجدل عن فلسطين وحلم إسرائيل الكبرى.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/kbSCAmsPHU4aB54acll8dkdhk_1772133729062_STkhA.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=6995a0d826ed08b10b625b84",
+     "duration_sec": 2502,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "69a9d1a853ca2e871139b33a",
+     "title": "إيران والخليج ",
+     "description": "الحرب الأميركية الإسرائيلية ضد إيران، إعلانات مثيرة للجدل، وطقوس رمضان عند الفراعنة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/cOJSKA9WR2FrtZGobcDdKWAVs_1772736178030_ZGQOQ.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=6995a0d826ed08b10b625b84",
+     "duration_sec": 2189,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "69b30a9367b04c300bf22a9f",
+     "title": "حرب دينية",
+     "description": "بودكاست مع ميسي، نقد تحليلات \"المحنكين السياسيين\"، وكشف البعد الديني للإعلام الأميركي.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/b6al68erkXpIbsQ9FFf6d1IOK_1773341178759_AOAPo.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=6995a0d826ed08b10b625b84",
+     "duration_sec": 2948,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "69bc45f0ecf7bbb3b5395f63",
+     "title": "الشيطان يتعظ ",
+     "description": "بودكاست مع الشيطان، تأجيل كأس العالم، نائب أردني يتحدى إيران، وحوارات حول علاقات مشبوهة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/ytHu24NUiF5W4Z61y1KtzWD_1773946333994_fudKp.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=6995a0d826ed08b10b625b84",
+     "duration_sec": 2413,
+     "air_date": null
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "id": "69d7fefe1d33f4d66c33e56f",
+   "title": "الموسم الحادي عشر",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "69d800a02bc6c2a4d73ad47d",
+     "title": "مولد بلا هُرمز",
+     "description": "معاناة جيل الثمانينات والتسعينات، كذبات ترمب، \"هرمز\" يؤثر على واردات البوتوكس، نصب الإسرائليين، وانقسام لبنان حول الحرب.\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/xoxgTee9j0Bva7ABZ2FQDtwuD_1775763577518_MJmXW.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=69d7fefe1d33f4d66c33e56f",
+     "duration_sec": 2895,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "69e1399465e9bc66c2f86d72",
+     "title": "مين كسبان ؟",
+     "description": "مليون جنيه من كل مواطن، إسرائيليون يحرضون ضد لبنان، المستفيد من الحروب، تناقض إبراهيم عيسى، التلويح باغتصاب التونسيات\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/XfHdEdqH9Y2gifPgBIvjJ_1776360346211_xpYRy.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=69d7fefe1d33f4d66c33e56f",
+     "duration_sec": 3855,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "69ea59f2b1e7e26c76e7da38",
+     "title": "أسرة مع بعضينا",
+     "description": "بودكاست مع هرمز، قانون الأسرة، تذكرة بمليون جنيه، إعدام شيشة، ضياع الصيفية، تهديدات نجل رئيس أوغندا، وفي العراق تسرق الغيوم وتباع المناصب\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/YUpJ5VtbHCWwR1qUdyu4v9vd7_1776963945432_xVhac.png",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=69d7fefe1d33f4d66c33e56f",
+     "duration_sec": 3020,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "69f3a22b93b9edb639ee6961",
+     "title": "العشاء الأخير",
+     "description": "تتناول الحلقة تحقيقات مع أمجد يوسف وبشار، ضمن طرح ساخر يربط بين قضايا سياسية واجتماعية، من بينها مقارنة بين فنلندا ومصر، وارتفاع الأسعار، وصور من الواقع العربي.\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/u4qGOyiK9fK0HRM2Ifr16iya_1777574318939_ILaZo.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=69d7fefe1d33f4d66c33e56f",
+     "duration_sec": 3192,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "69fce587d955f2e9eec4c7bb",
+     "title": "نظام الطيبات",
+     "description": "نقاش حول قضايا متنوعة، من جدل نظام الطيبات إلى أزمات التعليم في مصر، وظواهر اجتماعية في لبنان، واتفاقيات الطاقة في تونس.\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/aPgT3HeVMQx8vCQuUGytXaH_1778181077262_hHqHo.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=69d7fefe1d33f4d66c33e56f",
+     "duration_sec": 3291,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "6a0603f74eedb8f70573af90",
+     "title": "إمشي من هنا!",
+     "description": "كامل الوزير يوبّخ مهندسًا، زيارة \"تبون\" لتركيا، تليفريك عجلون، عودة الدوري اليمني، زيارة \"ماكرون لمصر، واكتشاف قاعدة إسرائيلية بالعراق وبودكاست مع \"خروف\"",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/WCqrF1Vhc9q9Yo0YcbwzjbgN_1778779117103_jhSgy.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=69d7fefe1d33f4d66c33e56f",
+     "duration_sec": 2926,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "6a0f517dab42d12a24cc8423",
+     "title": "أصل الحدوتة",
+     "description": "في هذه الحلقة من الموسم الحادي عشر لبرنامج \"جو شو\"، تناول يوسف حسين مجموعة من القضايا الرياضية والسياسية والاجتماعية بأسلوبه الساخر المعتاد",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/feX7gF1jDj0YYL38jaTkiysLy_1779388603266_yGHrn.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=69d7fefe1d33f4d66c33e56f",
+     "duration_sec": 2973,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "6a188295484d0b10f5fb537a",
+     "title": "عيد اللحمة",
+     "description": "نقاشات تمتد من جدل العيدية والأضاحي وأزمة الطماطم إلى تصريحات كامل الوزير وانشقاقات الدعم السريع في السودان.\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/IVgbMYJWUqnuzkhD7u9fCPJb_1779985194133_kdbHP.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=69d7fefe1d33f4d66c33e56f",
+     "duration_sec": 2784,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "6a21b6ddc324726249d3619b",
+     "title": "الغاء كأس العالم ",
+     "description": "العاصمة الإدارية وضعف الخدمات، جاموس \"ترمب\"، جدل تنظيم كأس العالم، الحرب في جنوب لبنان، وفيضان سوريا بين المأساة والخطاب السياسي.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/cqylpTSR5wGNRPaW6mbrawfs5_1780594369087_rXubb.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=69d7fefe1d33f4d66c33e56f",
+     "duration_sec": 2938,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "6a299f15cc55a5187649f304",
+     "title": "مونديال أمريكا",
+     "description": "حوار تخيلي مع مارادونا عن السياسة وكرة القدم، تعديلات قانون الأسرة، الحالة النفسية للمصريين وارتفاع أسعار المقابر، وأزمة الكلاب الضالة في مصر",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/7rxLd8fbRmF1tZKcoVKqhChy_1781112529152_bprxz.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=69d7fefe1d33f4d66c33e56f",
+     "duration_sec": 2747,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "6a624fb5aca137d06a35adc2",
+     "title": "فضيحة المونديال",
+     "description": "لقاءات اللاعبين بعد كأس العالم، أغرب تصريحات البطولة، تطورات الحرب الإيرانية الأمريكية، وأزمة المياه والكهرباء في تونس",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/DkK4YRkDlxo6FUh2gAtAYSH5_1784975745351_KcWyi.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=69d7fefe1d33f4d66c33e56f",
+     "duration_sec": 2974,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "6a6ba165a1067ff70a27c7f2",
+     "title": "وكسة الساحل ",
+     "description": "الطبقية في لساحل الشمالي، الجدل حول الحريات وتعديل الدستور في مصر، احتجاجات تونس، وآخر تطورات الضفة الغربية",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/CQqmXRANWDp8jE2nLApzfx5fR_1785438653459_RComO.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=69d7fefe1d33f4d66c33e56f",
+     "duration_sec": 3332,
+     "air_date": null
+    },
+    {
+     "number": 13,
+     "id": "6a74d09ea165025c46c1da90",
+     "title": "الزلزال والقاضي ",
+     "description": "علاج أحمد موسى في ألمانيا، الزلزال، \"مُسيّرة\" دمياط، زيادة أسعار الكهرباء، القاضي النصاب، صانعة الأجيال، أصدقاء وديع الشيخ، والهجرة غير النظامية من المغرب عبر سبتة",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/TnatBM47kIHIH025coOhX5JWL_1786040518317_mqiPi.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=69d7fefe1d33f4d66c33e56f",
+     "duration_sec": 3563,
+     "air_date": null
+    },
+    {
+     "number": 14,
+     "id": "6a7de9e025d3d614a55600d5",
+     "title": "الأوديسية المصرية ",
+     "description": "انتقال صلاح، وتصريحات عبدول السيد، ومنع الصلاة في المول، وأزمة تسجيل خطوط المحمول، ورواتب العراق، والنفط عبر هرمز، وحملة «أنا جاوع» في اليمن.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/uvC7uh71rQEbm2ZfHUarAPMXw_1786637353162_gYPba.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=69d7fefe1d33f4d66c33e56f",
+     "duration_sec": 3773,
+     "air_date": null
+    },
+    {
+     "number": 15,
+     "id": "6a873c1aa600ef545e2e8184",
+     "title": "التعفن الدماغي",
+     "description": "سدود إثيوبيا، خلافات زوجات حسام حسن، وفاة سوري بعد التعذيب، أزمة الديون والاقتراض في مصر، ولبنان بين طلاق دكتور فود وطلب التدخل الخارجي\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/2z6D2nFWauArQy4KrE3ODoCUl_1787247667447_tvvSs.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=69d7fefe1d33f4d66c33e56f",
+     "duration_sec": 2737,
+     "air_date": null
+    },
+    {
+     "number": 16,
+     "id": "6a9085b14e3e6fe27c7c423d",
+     "title": "قاع الهامور ",
+     "description": "«قاع الهامور»، موازنات الحكومة بين الحسد والبركة، الاعتداءات الإسرائيلية على سوريا، وتحالفات مفاجئة في الانتخابات الفلسطينية\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/m1dh8WfFdWWU5VQD44K8Alub8_1787856382528_QWKUG.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=69d7fefe1d33f4d66c33e56f",
+     "duration_sec": 2978,
+     "air_date": null
+    },
+    {
+     "number": 17,
+     "id": "6a99a88e3345027ace10530a",
+     "title": "كامل الإبهار ",
+     "description": "الهجوم على \"الديهي\"،  هروب اللاعبين، ماجستير كامل الوزير، أزمة عمال النظافة، 2 مليون للعثور على كلب، حرائق الجزائر، وأزمة انقطاع الكهرباء في ليبيا.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/yOHhsdCxorRXPZz7yXHvHWxy6_1788455604813_vCOoP.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=69d7fefe1d33f4d66c33e56f",
+     "duration_sec": 3066,
+     "air_date": null
+    },
+    {
+     "number": 18,
+     "id": "6aa2d77c660d4609e54ff6c7",
+     "title": "مسؤول غير مسؤول",
+     "description": "جولة محافظ القليوبية، عودة \"حمشو\" للواجهة في سوريا، تبدل خطاب الإعلام حول قطع الأشجار، ومن المسؤول عن تدهور معيشة المصريين؟\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/UxuKH3soCiZ5mr87p6vzaMjpN_1789056929366_cuwwA.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=69d7fefe1d33f4d66c33e56f",
+     "duration_sec": 2973,
+     "air_date": null
+    },
+    {
+     "number": 19,
+     "id": "6aac221e96db6628d5637b4b",
+     "title": "كدباجون",
+     "description": "عودة المدارس وقائمة \"السبلايز\" في مصر، ارتفاع البنزين وعودة ضرب الطلاب في سوريا، ومبادرة تهيئة الحوار السوداني السوداني\n",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/3a4HV6fdJxGQrav8WXyroRlZP_1789665924950_yElOB.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=69d7fefe1d33f4d66c33e56f",
+     "duration_sec": 2914,
+     "air_date": null
+    },
+    {
+     "number": 20,
+     "id": "6ab5598e96db6628d5bc253c",
+     "title": "هي مش فوضى",
+     "description": " واقعة دينا عزت والقبض على زوجها، خيوط الحرب في اليمن، مخاطر تطور الذكاء الاصطناعي، والتطبيع المغربي مع إسرائيل.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/Oog7V7Rq6YLemN9cArXIeuMt_1790269916671_fKxRp.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=69d7fefe1d33f4d66c33e56f",
+     "duration_sec": 2781,
+     "air_date": null
+    },
+    {
+     "number": 21,
+     "id": "6abe9bb7fa49d9e10405f2f6",
+     "title": "مستقبل مجهول",
+     "description": "إسقاط النظام الإثيوبي، مخاوف من إجراءات اقتصادية جديدة، الانتخابات النيابية في المغرب، ومطالب بولاية ثالثة للغزواني في موريتانيا.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/1YCmu7zjevbSrS9xeZIND0Fj3_1790876632982_aiwpR.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=69d7fefe1d33f4d66c33e56f",
+     "duration_sec": 2595,
+     "air_date": null
+    },
+    {
+     "number": 22,
+     "id": "6ac7de87c077592d8d38bf8f",
+     "title": "متصدقش ",
+     "description": "القبض على فريق «متصدقش»، صراع السيطرة على باب المندب في اليمن، أزمة نقص المعلمين في مصر، كعبة الحوثي.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/QBK3MT4hl9EEEmwAuSWP434yh_1791483574205_medbF.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=69d7fefe1d33f4d66c33e56f",
+     "duration_sec": 3302,
+     "air_date": null
+    },
+    {
+     "number": 23,
+     "id": "6ad108f92578c8444f339381",
+     "title": "ولعها ولعها",
+     "description": "احتجاجات فرنسا، حمام السلام في رحلة إلى اليمن، لقاء وزير الداخلية الأسبق محمد إبراهيم، عض \"أذن\" مواطن، وحل مشكلة القمامة.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/lapMSplmmWGEDkxY32A00Uq_1792085638248_dfYqe.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=69d7fefe1d33f4d66c33e56f",
+     "duration_sec": 2313,
+     "air_date": null
+    },
+    {
+     "number": 24,
+     "id": "6ada52618ff66ed5a0d2fcbc",
+     "title": "مطلوب زعيم ",
+     "description": "رئيس مصر عام 2030، ومشاركة مصر في حرب اليمن، والسيارة الطائرة، وضعف اللغة العربية لدى رئيسة الحكومة المغربية، وتطورات المشهد السوداني.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/TpoGSzvXW8ZkM11MWcvRzhl8_1792692831950_RHTyh.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=69d7fefe1d33f4d66c33e56f",
+     "duration_sec": 2946,
+     "air_date": null
+    },
+    {
+     "number": 25,
+     "id": "6ae389d0598bad3d40e9aae6",
+     "title": "مهمة خارجية",
+     "description": "يسخر جو من أزمة الدولار والخطاب الإعلامي في مصر، ويتناول الغارات الأردنية على جنوب سوريا، والأزمة الإنسانية في اليمن وتداعيات الصراع على المدنيين.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/aSHF2KWc2U2j6qlt8JlkQzS_1793297112661_bWoZM.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=69d7fefe1d33f4d66c33e56f",
+     "duration_sec": 2349,
+     "air_date": null
+    },
+    {
+     "number": 26,
+     "id": "6aecbd93ef0b6bd664d1c1d4",
+     "title": "نشأت الديهم",
+     "description": "نشأة نشأت الديهي، جدل تعديل الدستور المصري، زيادة الحد الأدنى للأجور، صور الفراعنة في سوريا، إباحية على المحور، والانتخابات في أمريكا وإسرائيل.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/3b752d8MzKzpIgO5ckaz2hzv_1793900278319_owLHH.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=69d7fefe1d33f4d66c33e56f",
+     "duration_sec": 3019,
+     "air_date": null
+    },
+    {
+     "number": 27,
+     "id": "6af5ff4e4b5c8d713e91d288",
+     "title": "الحادثة السابعة",
+     "description": "حادث قطاري العياط، وأزمة حسام حسن، ومطبخ الحكومة وتحدياتها الاقتصادية، والتوغلات الإسرائيلية في سوريا، ومخاوف تقسيم لبنان.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/TJeswpCK8T4QtwjL1zOtDzPi8_1794506644582_MXYAM.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=69d7fefe1d33f4d66c33e56f",
+     "duration_sec": 2727,
+     "air_date": null
+    },
+    {
+     "number": 28,
+     "id": "6aff384a5943feb8c0e5005b",
+     "title": "بيع الأصول",
+     "description": "نتناول إجراءات التقشف وأزمة الديون وبيع أصول الدولة في مصر، والتغطية الإعلامية لحادث قطاري العياط، وأزمة ارتفاع أسعار الطماطم ونقص السلع الأساسية في تونس.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/xUfnQ2TWQms070NuQ8Hx2JV_1795111033099_wiFCI.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=69d7fefe1d33f4d66c33e56f",
+     "duration_sec": 2537,
+     "air_date": null
+    },
+    {
+     "number": 29,
+     "id": "6b1177f4e6fc34eb7d4abbca",
+     "title": "عش الدبابير",
+     "description": "أزمة حرية الصحافة في مصر، و«بقّ» المدارس، وGTA 6، وتزوير الشهادات، وسيطرة الحوثيين على باب المندب، والجدل حول جرف الصخر في العراق.",
+     "thumbnail": "https://d3ai2m8h2i5k7b.cloudfront.net/global/image/9xvvrw9wlgqW2r5UWf9idPjav_1796307518630_akyQp.jpg",
+     "url": "https://www.alarabyplus.com/ar/shows/joe-show?season=69d7fefe1d33f4d66c33e56f",
+     "duration_sec": 3202,
+     "air_date": null
+    }
+   ]
+  }
+ ],
  "cast": [],
- "crew": [],
- "source": "page-jsonld/og",
- "fetched_at": "2026-12-14T18:53:28+00:00"
+ "crew": [
+  {
+   "name": "يوسف حسين",
+   "job": "Host"
+  }
+ ],
+ "source": "alarabyplus-api",
+ "content_rating": "G",
+ "tags": [
+  "مصر"
+ ],
+ "fetched_at": "2026-12-15T05:30:30+00:00"
 }
