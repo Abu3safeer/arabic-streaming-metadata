@@ -370,7 +370,10 @@ def main():
         try:
             age = (dt.datetime.now().astimezone() - dt.datetime.fromisoformat(last["finished"])).total_seconds() / 3600
             if age < a.skip_if_recent_hours:
-                print("skipped: last cycle finished %.1f h ago" % age)
+                msg = "skipped: last cycle finished %.1f h ago (< %s h)" % (age, a.skip_if_recent_hours)
+                print(msg)
+                with open(os.path.join(LOGS, "skips.log"), "a", encoding="utf-8") as sf:
+                    sf.write("%s %s\n" % (now_local(), msg))
                 return 0
         except ValueError:
             pass
