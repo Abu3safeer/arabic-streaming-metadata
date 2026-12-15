@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "8a45354286704c8cbf42c88aa1e3e2e2",
  "url": "https://play.yango.com/ar/movies/film/8a45354286704c8cbf42c88aa1e3e2e2",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "مسلسل وحوش - وحش حولي",
   "en": null
@@ -15,11 +15,40 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/12808873/2a0000019e263ba11a3b3dbc2b7bf2bc3e3a/816x459",
  "year": 2025,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 2,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "76ab1a59a3c64bf1bb913f268ad71121",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "1e3b920d1a27405e92fd17783d06b390",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a0000019d4ef24c4f520ca04edbb0633176/640x360",
+     "url": null,
+     "duration_sec": 3065,
+     "air_date": "2026-04-02"
+    },
+    {
+     "number": 2,
+     "id": "2a39f98ebda7408b88fc8d533a980209",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17687051/2a0000019d4ef2e51b844cb6e62bf1c3c142/640x360",
+     "url": null,
+     "duration_sec": 2960,
+     "air_date": "2026-04-02"
+    }
+   ],
+   "episodes_count": 2
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:38:26+00:00"
+ "fetched_at": "2026-12-15T13:31:43+00:00"
 }

@@ -107,7 +107,7 @@ def _yango_portrait(t, page, src=None):
     m = re.search(r'"posters":\{"vertical":\{"avatarsUrl":"(?:https?:)?(//[^"]+)"', page)
     if m:
         t["backdrop"], t["poster"] = t["poster"], "https:" + m.group(1) + "/600x900"
-    t["backdrop"] = _https(t["backdrop"])
+    t["poster"], t["backdrop"] = _https(t["poster"]), _https(t["backdrop"])
     # all titles live under /movies/film/<id>; the page's Apollo state says what it is
     m = re.search(r'"__typename":"(Film|TvSeries|MiniSeries|TvShow)"', page)
     if m:

@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "700481e0c4514542b6d4f1ac6be60667",
  "url": "https://play.yango.com/ar/movies/film/700481e0c4514542b6d4f1ac6be60667",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "ذا ووكينغ ديد: أوريجينز",
   "en": null
@@ -15,11 +15,60 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/1648503/2a0000018d564d4f0bb62506f50568dca883/816x459",
  "year": 2021,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 4,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "e1e8af5c99534deba95fc3dd4cd4c22f",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "c0dd650a17a7431e82ffdb10fed993ee",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/212840/2a0000018d596545be6101106b7e0cade157/640x360",
+     "url": null,
+     "duration_sec": 3626,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "c6ed9418c05c40518f5094081cbd8da6",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/2a0000018d5963e40eef22ecc5688d270b1c/640x360",
+     "url": null,
+     "duration_sec": 2476,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "a6b061153b584cd8a7d67177c7ebd1c9",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/223007/2a0000018d59665c71384d492155535e6fc2/640x360",
+     "url": null,
+     "duration_sec": 2622,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "b40ea7def6f64c1dbd1247f511156aae",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2419418/2a0000018d5966daacf8fa68a013f9f5bbd4/640x360",
+     "url": null,
+     "duration_sec": 2721,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 4
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:36:41+00:00"
+ "fetched_at": "2026-12-15T13:29:38+00:00"
 }

@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "a146a8196ff24b669b3b78331941b135",
  "url": "https://play.yango.com/ar/movies/film/a146a8196ff24b669b3b78331941b135",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "سالاكار",
   "en": null
@@ -15,11 +15,70 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/212840/2a00000198d1ece47e6e6efb33f68c6ecfa5/816x459",
  "year": 2025,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 5,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "09c18df712fb4632b979118737a2c430",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "21a30f84afe2494092ae789c9ed02483",
+     "title": "راشتريا سوراكشا سالاكار",
+     "description": "ينطلق أدهير عام 1978 لإيقاف باكستان من صنع أول قنبلة نووية، وفي 2025 يتسلم أشفق ملفًا مرتبطًا بجده ضياء الله.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a00000198e63f42cb8f0a0be97ad4c6491b/640x360",
+     "url": null,
+     "duration_sec": 2348,
+     "air_date": "2025-08-26"
+    },
+    {
+     "number": 2,
+     "id": "19129971b1ad4d39ba1e560d7a79bb9a",
+     "title": "سورما",
+     "description": "يكشف رحمت آغا عام 1978 لأدهير خطط ضياء النووية السرية، وفي 2025 يقلق أدهير دايال على مريم عميلة الـ”راو” في أبوت آباد.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a00000198e63f54ca1a6b38faa4b7d4e278/640x360",
+     "url": null,
+     "duration_sec": 1698,
+     "air_date": "2025-08-26"
+    },
+    {
+     "number": 3,
+     "id": "221b544bae9f420d8478471a3d73e1d6",
+     "title": "غراهون كا برابهاف",
+     "description": "يتسلل أدهير إلى مرفق ضياء النووي ويجد فرصة في قرية قريبة، فيما تكتشف مريم خطط أشفق السرية وتدخل في خطر كبير.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000198e6410c4a8270e1b8dac06e21d8/640x360",
+     "url": null,
+     "duration_sec": 1640,
+     "air_date": "2025-08-26"
+    },
+    {
+     "number": 4,
+     "id": "132dcbe96f5e499ba7c9d1d2de210dd7",
+     "title": "فاندي ماتارام",
+     "description": "تتبع مريم خطة هروب خطيرة من قصر أشفق، وفي 1978 تتعرض جيوتي لهجوم ويجد أدهير حليفًا لإيقاف خطط ضياء النووية.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a00000198e64196a830fafeb5edc3c37e33/640x360",
+     "url": null,
+     "duration_sec": 1792,
+     "air_date": "2025-08-26"
+    },
+    {
+     "number": 5,
+     "id": "7d6d2978df8946878659797960a6ab2b",
+     "title": "توروب كا إيكا",
+     "description": "يتسلل أدهير عام 1978 لمنشأة ضياء النووية لتخريب التجربة، وفي 2025 تحاول مريم الهرب من قبضة أشفق في المطار.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000198e64213f27621aa63c1c6ccea5f/640x360",
+     "url": null,
+     "duration_sec": 2129,
+     "air_date": "2025-08-26"
+    }
+   ],
+   "episodes_count": 5
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:40:14+00:00"
+ "fetched_at": "2026-12-15T13:33:30+00:00"
 }

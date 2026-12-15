@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "55779d8e80ff4087929e84a1842c0123",
  "url": "https://play.yango.com/ar/movies/film/55779d8e80ff4087929e84a1842c0123",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "ذا سيكرت أوف ذا شيلدارز",
   "en": null
@@ -15,11 +15,80 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/12808873/2a000001970d09d2883c2e306b7a1ae91a3b/816x459",
  "year": 2025,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 6,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "5e669cc46aa84abe96d398b4b0ad0d82",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "087acce8dbc745448a30e015a7e384d4",
+     "title": "ذا بيكونينغ",
+     "description": "يواجه د. رافي، المولع بالتاريخ، لقاءً غريبًا مع القاضي ديكسيت يغيّر مجرى حياته... ويجد نفسه متورطًا في جريمة غامضة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a00000197125c455accfddc9f7e140808d7/640x360",
+     "url": null,
+     "duration_sec": 1864,
+     "air_date": "2025-05-27"
+    },
+    {
+     "number": 2,
+     "id": "ae8ca3b58e8d4cefa0036fd31c3d50d3",
+     "title": "ذا سيكرت",
+     "description": "ينطلق رافي في مغامرة مجهولة مع أديتيا وبريال، حيث ينتظره سرّ دفين طُمِس لسنوات.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000197125ca9541357ed558bb90623bb/640x360",
+     "url": null,
+     "duration_sec": 2550,
+     "air_date": "2025-05-27"
+    },
+    {
+     "number": 3,
+     "id": "3badbb0a7dee47d087636f64f2f72817",
+     "title": "ذا لينيَج",
+     "description": "يفكّ رافي الشيفرة ويعثر على لغز جديد، ويكتشف صندوقًا غامضًا بينما يُكابد ألم فقدان صديق... فهل يُواصل البحث عن هذا الإرث؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000197125d8c331ff80ffdc8724078ee/640x360",
+     "url": null,
+     "duration_sec": 2211,
+     "air_date": "2025-05-27"
+    },
+    {
+     "number": 4,
+     "id": "ffd60130ecd84918a62b32baf6484071",
+     "title": "ذا كود",
+     "description": "يأخذه الصندوق الغامض في رحلة جديدة مع المؤرخ براتاب شاندرا راو، ليُصبح رافي وأصدقاؤه الآن هاربين من الشرطة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000197125dcfa7b72d6252fd1ab2b500/640x360",
+     "url": null,
+     "duration_sec": 2610,
+     "air_date": "2025-05-27"
+    },
+    {
+     "number": 5,
+     "id": "0a596cb08007465585099a17a6151788",
+     "title": "ذا تريجر",
+     "description": "يصل رافي وبراتاب إلى كنز مخفي، لكنهما يُدركان أنه ليس السرّ المنشود... فأين يكمن الكنز الحقيقي؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/224348/2a00000197125e1adaa32a707d4f4d9efcfc/640x360",
+     "url": null,
+     "duration_sec": 2134,
+     "air_date": "2025-05-27"
+    },
+    {
+     "number": 6,
+     "id": "a5d154a4269e46b699f08d6f94d1ff36",
+     "title": "برايد أند أونر",
+     "description": "تتجلّى الحقيقة: لا يكشف الكنز المخفي لشاتراباتي شيفاجي إلا 'الشيلدار' الحقيقي... فهل يكون رافي هو المختار؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a00000197125f5acc626f61af8fad00183e/640x360",
+     "url": null,
+     "duration_sec": 1850,
+     "air_date": "2025-05-27"
+    }
+   ],
+   "episodes_count": 6
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:34:42+00:00"
+ "fetched_at": "2026-12-15T13:27:25+00:00"
 }

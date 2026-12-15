@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "8d239f11eb7947b985e658ec5e6450ad",
  "url": "https://play.yango.com/ar/movies/film/8d239f11eb7947b985e658ec5e6450ad",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "حرب",
   "en": null
@@ -15,11 +15,120 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/1672343/2a0000018ceddaeca9c4bca2e8596f39fefa/816x459",
  "year": 2023,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 10,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "f5e9317684444a0b8fdc80ba2a056288",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "2c79d023cb314a4cbdf7b8829265f357",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a0000018cf9f08b1b83042bc639f54440ec/640x360",
+     "url": null,
+     "duration_sec": 1977,
+     "air_date": "2024-01-11"
+    },
+    {
+     "number": 2,
+     "id": "1bc5695cf21d43528754f0ddf60e51aa",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/239697/2a0000018cf9f0ba8dbf57c9b7ef79dc00d4/640x360",
+     "url": null,
+     "duration_sec": 2381,
+     "air_date": "2024-01-11"
+    },
+    {
+     "number": 3,
+     "id": "578554e5fb5947aba0a1d83397f3f741",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/212840/2a0000018cf9f0dbd3ca96e44daae61f577f/640x360",
+     "url": null,
+     "duration_sec": 1934,
+     "air_date": "2024-01-11"
+    },
+    {
+     "number": 4,
+     "id": "7d1b78a45be54b529b044dd75602eaff",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2439731/2a0000018cf9f10ebf4bcc47e1041e34cd6c/640x360",
+     "url": null,
+     "duration_sec": 2234,
+     "air_date": "2024-01-11"
+    },
+    {
+     "number": 5,
+     "id": "f2b3dd8c80644bfb840c1d6e23e1b156",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a0000018cf9f131f966e8bc51bdb236bd09/640x360",
+     "url": null,
+     "duration_sec": 2261,
+     "air_date": "2024-01-11"
+    },
+    {
+     "number": 6,
+     "id": "c452c478f37848129c9d938f6f4bb5a9",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1534341/2a0000018cf9f16187c9af3836c4a1ff993a/640x360",
+     "url": null,
+     "duration_sec": 2091,
+     "air_date": "2024-01-11"
+    },
+    {
+     "number": 7,
+     "id": "bb1c361172654995841219976b300d6a",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/239697/2a0000018cf9f177228a6db2a0805aca6026/640x360",
+     "url": null,
+     "duration_sec": 1906,
+     "air_date": "2024-01-11"
+    },
+    {
+     "number": 8,
+     "id": "c87f1bb727b147beacea4fe4382f5501",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a0000018cf9f18d87ae6a90c6fe153c3823/640x360",
+     "url": null,
+     "duration_sec": 2206,
+     "air_date": "2024-01-11"
+    },
+    {
+     "number": 9,
+     "id": "336898b3ef234eefb4d4da7b4d7f3e76",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2439731/2a0000018cf9f1ac3c98a865774bcd35c497/640x360",
+     "url": null,
+     "duration_sec": 2087,
+     "air_date": "2024-01-11"
+    },
+    {
+     "number": 10,
+     "id": "a7e68522eeb94a02a6adff5736aabde3",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/223007/2a0000018cf9f21b596fb62ed009fadf5b7b/640x360",
+     "url": null,
+     "duration_sec": 1794,
+     "air_date": "2024-01-11"
+    }
+   ],
+   "episodes_count": 10
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:38:43+00:00"
+ "fetched_at": "2026-12-15T13:31:56+00:00"
 }

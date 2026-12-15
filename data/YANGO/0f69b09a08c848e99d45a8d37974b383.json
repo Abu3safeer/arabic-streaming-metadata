@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "0f69b09a08c848e99d45a8d37974b383",
  "url": "https://play.yango.com/ar/movies/film/0f69b09a08c848e99d45a8d37974b383",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "وحش البنوك",
   "en": null
@@ -15,11 +15,40 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/224348/2a0000019e2645e738d3cb259f1dbab86db5/816x459",
  "year": 2025,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 2,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "d4581cd00636435ab3d1f6dbbf784989",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "c1c31e149a6245b1aba2a4d9035b8fed",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2419418/2a0000019d4f4308753dfe140880e4cdd7ad/640x360",
+     "url": null,
+     "duration_sec": 4246,
+     "air_date": "2026-04-02"
+    },
+    {
+     "number": 2,
+     "id": "fe8dad1feb944a73831a5673688011a5",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17636663/2a0000019d4f4383ec1628658bf6b09a703b/640x360",
+     "url": null,
+     "duration_sec": 2915,
+     "air_date": "2026-04-02"
+    }
+   ],
+   "episodes_count": 2
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:30:11+00:00"
+ "fetched_at": "2026-12-15T13:22:02+00:00"
 }

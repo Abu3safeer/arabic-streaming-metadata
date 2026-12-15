@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "cb0f0d3fb33e4b9999ee49df60074704",
  "url": "https://play.yango.com/ar/movies/film/cb0f0d3fb33e4b9999ee49df60074704",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "تهويدات ليتل بيبي بام",
   "en": null
@@ -15,11 +15,40 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/2385704/2a00000192fce5afbad8e5ac110294eeb72f/816x459",
  "year": 2022,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 2,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "b5e8b1b88a6f45db8bf8e6104c36510d",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "f5b23f3edc9e41cf8fd42d02fb35980e",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a000001934817db89c08c15c733c7861769/640x360",
+     "url": null,
+     "duration_sec": 7200,
+     "air_date": "2024-11-20"
+    },
+    {
+     "number": 2,
+     "id": "33e6aea56eed46a4b6c943d7be1df282",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a00000193481802ad1392ae81b5539c93c0/640x360",
+     "url": null,
+     "duration_sec": 7242,
+     "air_date": "2024-11-20"
+    }
+   ],
+   "episodes_count": 2
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:43:04+00:00"
+ "fetched_at": "2026-12-15T13:36:30+00:00"
 }

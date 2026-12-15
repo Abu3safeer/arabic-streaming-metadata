@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "45e9a97a715842c7be5aab9a1d26cf6d",
  "url": "https://play.yango.com/ar/movies/film/45e9a97a715842c7be5aab9a1d26cf6d",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "غابة الأرقام مع باتش",
   "en": null
@@ -15,11 +15,50 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/18701600/2a0000019d3ebbb6e80401e52d3be2243994/816x459",
  "year": 2021,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 3,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "927565057f984c4eb3ddab0a56cbfa19",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "9bcdd23a42b3425aa92cff9a8ef46f7e",
+     "title": "نمبر فورست – 1، 2 & 3",
+     "description": "تكتشفون الأرقام 1، 2، و3 برفقة باتش، تنكر، ونبتون في مغامرة مليئة بالمرح.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/18701600/2a0000019d3f075c64adde5f1da2df245903/640x360",
+     "url": null,
+     "duration_sec": 286,
+     "air_date": "2026-03-30"
+    },
+    {
+     "number": 2,
+     "id": "7497d0e1afa94c27b1255c4fe6ec1657",
+     "title": "نمبر فورست – 4، 5 & 6",
+     "description": "تتعرّفون على الأرقام 4، 5، و6 مع باتش، دين، وإيرل في رحلة شيّقة وسط الغابة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2419418/2a0000019d3f07bd99aa81f930a4fbc8eedd/640x360",
+     "url": null,
+     "duration_sec": 298,
+     "air_date": "2026-03-30"
+    },
+    {
+     "number": 3,
+     "id": "75dd7df53b9941f9b216f10f7b95eb2d",
+     "title": "نمبر فورست – 7، 8 & 9",
+     "description": "تستكشفون الأرقام 7، 8، و9 برفقة باتش، زِن، وروكسي بينما يتعلّمون بطريقة تفاعلية وملوّنة",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a0000019d3f07a29fca32a3140dacf34570/640x360",
+     "url": null,
+     "duration_sec": 293,
+     "air_date": "2026-03-30"
+    }
+   ],
+   "episodes_count": 3
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:33:40+00:00"
+ "fetched_at": "2026-12-15T13:26:19+00:00"
 }

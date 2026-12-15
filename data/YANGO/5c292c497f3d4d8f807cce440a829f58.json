@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "5c292c497f3d4d8f807cce440a829f58",
  "url": "https://play.yango.com/ar/movies/film/5c292c497f3d4d8f807cce440a829f58",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "بليبي سبيشيال",
   "en": null
@@ -15,11 +15,40 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/12808873/2a000001932fe9b1b749a86800da18ed2e90/816x459",
  "year": 2020,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 2,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "8a760355227940f888271de2d458e062",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "3295ad3e47894bd282b34741157d306c",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a0000019346774f4dab36d11c392df41024/640x360",
+     "url": null,
+     "duration_sec": 2423,
+     "air_date": "2024-11-20"
+    },
+    {
+     "number": 2,
+     "id": "ce14a769fd684cc5822f7eac35553717",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a000001934677c86876d87418dc911f3135/640x360",
+     "url": null,
+     "duration_sec": 2352,
+     "air_date": "2024-11-20"
+    }
+   ],
+   "episodes_count": 2
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:35:08+00:00"
+ "fetched_at": "2026-12-15T13:27:54+00:00"
 }

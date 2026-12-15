@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "2a794dabe5e143af935490ebcac4302f",
  "url": "https://play.yango.com/ar/movies/film/2a794dabe5e143af935490ebcac4302f",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "مسلسل وحوش - عرس النار",
   "en": null
@@ -15,11 +15,50 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/17735790/2a0000019e26247d512b6a4c038800bbdaa3/816x459",
  "year": 2025,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 3,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "2f665ce3cd264a27aedee7ffbcc37075",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "8e458ef359ff4315a3c8f1ca92b0eb78",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17687051/2a0000019d52ac73d534d190e7f78d9c3a54/640x360",
+     "url": null,
+     "duration_sec": 3081,
+     "air_date": "2026-04-03"
+    },
+    {
+     "number": 2,
+     "id": "1c7278b3d95b466eb51118333f8794ae",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17687051/2a0000019d52ad13c23fc5d6ee2dbed18f71/640x360",
+     "url": null,
+     "duration_sec": 2478,
+     "air_date": "2026-04-03"
+    },
+    {
+     "number": 3,
+     "id": "7c7322c4222d44c6a86627f4aaa09cef",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17687051/2a0000019d52b117fdbd4b6bd33e59b9436c/640x360",
+     "url": null,
+     "duration_sec": 2325,
+     "air_date": "2026-04-03"
+    }
+   ],
+   "episodes_count": 3
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:31:56+00:00"
+ "fetched_at": "2026-12-15T13:23:58+00:00"
 }

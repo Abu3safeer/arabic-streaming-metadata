@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "1509c3a3204e432780ce25b33f39bdbc",
  "url": "https://play.yango.com/ar/movies/film/1509c3a3204e432780ce25b33f39bdbc",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "الام المتوحشة",
   "en": null
@@ -15,11 +15,40 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/17636663/2a0000019d447efd4043a40a3dbfa210db2b/816x459",
  "year": 2026,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 2,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "bd9ff336ea854021893d665fe1a0d226",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "01d858e58a8f4bcd8ec4ebaedd747b11",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a0000019d4e84e69ddf0527c70155cd243b/640x360",
+     "url": null,
+     "duration_sec": 3586,
+     "air_date": "2026-04-02"
+    },
+    {
+     "number": 2,
+     "id": "6e962441c11c42468761c4f19e3264c5",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17636663/2a0000019d4e8633471a9aa3e66ff2c90ad8/640x360",
+     "url": null,
+     "duration_sec": 2796,
+     "air_date": "2026-04-02"
+    }
+   ],
+   "episodes_count": 2
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:30:32+00:00"
+ "fetched_at": "2026-12-15T13:22:23+00:00"
 }

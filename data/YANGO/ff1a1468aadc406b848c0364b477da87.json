@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "ff1a1468aadc406b848c0364b477da87",
  "url": "https://play.yango.com/ar/movies/film/ff1a1468aadc406b848c0364b477da87",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "عين سحرية",
   "en": null
@@ -15,11 +15,170 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/17667793/2a0000019e1c952eda14cd0d8309126bcf62/816x459",
  "year": 2026,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 15,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "b899b4be405f46c69680c91fd96584d3",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "af827c82e8b3467aa30c3d273da76e37",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17702706/2a0000019c70f028b96e6c156f8189362d3f/640x360",
+     "url": null,
+     "duration_sec": 2535,
+     "air_date": "2026-02-18"
+    },
+    {
+     "number": 2,
+     "id": "eacd3938cea84444981d85924f923a41",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17667793/2a0000019c75d1a407883c802223264693fa/640x360",
+     "url": null,
+     "duration_sec": 2852,
+     "air_date": "2026-02-19"
+    },
+    {
+     "number": 3,
+     "id": "30ba0741fcc947b8a030f0186212dec5",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/224348/2a0000019c7c07919de1f921a5d80c96ad28/640x360",
+     "url": null,
+     "duration_sec": 2604,
+     "air_date": "2026-02-20"
+    },
+    {
+     "number": 4,
+     "id": "04c8afd6b95c486fa88b99363eaa8f1f",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2419418/2a0000019c80bf41c8b9d35ab2067bf8fcac/640x360",
+     "url": null,
+     "duration_sec": 2718,
+     "air_date": "2026-02-21"
+    },
+    {
+     "number": 5,
+     "id": "b503ee1f8d334d4e8cbcc84c7782b468",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a0000019c85fc3fa45b6a5cc51cb132658a/640x360",
+     "url": null,
+     "duration_sec": 2511,
+     "air_date": "2026-02-22"
+    },
+    {
+     "number": 6,
+     "id": "3560df62c4f04f28be9e8765420a5c4c",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a0000019c8b2692d93950fcd6e7fc2d6f74/640x360",
+     "url": null,
+     "duration_sec": 2404,
+     "air_date": "2026-02-23"
+    },
+    {
+     "number": 7,
+     "id": "6944effdec7a41ebb89305ff9aa3e881",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a0000019c9581b9eecec83082e5e8681f12/640x360",
+     "url": null,
+     "duration_sec": 2486,
+     "air_date": "2026-02-24"
+    },
+    {
+     "number": 8,
+     "id": "bc3dcf990ce9446d9edb3772fdf67332",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a0000019c95b91bd1484bdc131035d1faf2/640x360",
+     "url": null,
+     "duration_sec": 2417,
+     "air_date": "2026-02-25"
+    },
+    {
+     "number": 9,
+     "id": "9e8fc671a5f94f4ab80ab1b900269ce2",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17702706/2a0000019c9a864e488a394bef584771775d/640x360",
+     "url": null,
+     "duration_sec": 2696,
+     "air_date": "2026-02-26"
+    },
+    {
+     "number": 10,
+     "id": "fc2d51fefaf94f1bb446dfcb876ad876",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/18701600/2a0000019c9fc54017de4536300b6b09c042/640x360",
+     "url": null,
+     "duration_sec": 2345,
+     "air_date": "2026-02-27"
+    },
+    {
+     "number": 11,
+     "id": "0f3bdea3625b49fea90c5072378d9766",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/224348/2a0000019cad9631798144f9037253146fb5/640x360",
+     "url": null,
+     "duration_sec": 2449,
+     "air_date": "2026-02-28"
+    },
+    {
+     "number": 12,
+     "id": "f55efd5e288e42398a8d5c8aa642d8b9",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a0000019ca9c63c0fc9765034cfc2ddb106/640x360",
+     "url": null,
+     "duration_sec": 2186,
+     "air_date": "2026-03-01"
+    },
+    {
+     "number": 13,
+     "id": "98bd80d47c484cc7a6e268364f5ff045",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17669062/2a0000019cafc4da855333984dd708c47279/640x360",
+     "url": null,
+     "duration_sec": 2432,
+     "air_date": "2026-03-02"
+    },
+    {
+     "number": 14,
+     "id": "a086b37096e94d38a79110fe555f0629",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17667793/2a0000019cb4e08d9b42823a2a5ba49b08f9/640x360",
+     "url": null,
+     "duration_sec": 2252,
+     "air_date": "2026-03-03"
+    },
+    {
+     "number": 15,
+     "id": "079cf717548e483daa6f812f678706f0",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a0000019cba5aa0899d08e6b37748f0f6e5/640x360",
+     "url": null,
+     "duration_sec": 2761,
+     "air_date": "2026-03-04"
+    }
+   ],
+   "episodes_count": 15
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:46:31+00:00"
+ "fetched_at": "2026-12-15T13:40:38+00:00"
 }

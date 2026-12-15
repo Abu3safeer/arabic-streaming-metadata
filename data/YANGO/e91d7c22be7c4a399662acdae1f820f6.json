@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "e91d7c22be7c4a399662acdae1f820f6",
  "url": "https://play.yango.com/ar/movies/film/e91d7c22be7c4a399662acdae1f820f6",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "كابول",
   "en": null
@@ -15,11 +15,80 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/1652588/2a00000198a86156871084a66e72a9262cb7/816x459",
  "year": 2025,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 6,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "9d86a42df4284bab925bccf1de1dbe78",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "50db0405e1ee44df999c30b5350cd8ab",
+     "title": "طالبان تايكس أوفر",
+     "description": "تنهار كابول تحت سيطرة طالبان، فتتفرق عائلة نازاني ويواجه الجميع قرارات مصيرية للهروب وسط الفوضى.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/223007/2a00000198a28d298ffb79c2693e046a81c8/640x360",
+     "url": null,
+     "duration_sec": 3132,
+     "air_date": "2025-08-14"
+    },
+    {
+     "number": 2,
+     "id": "d6995a9c137f4e83bc58345d2c9941b9",
+     "title": "ديسبرت تشويسز",
+     "description": "تختبئ زهرة من انتقام طالبان، وتهرب أمينة مع نورية، ويخاطر فضل بكل شيء لمنع هجوم دموي.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a00000198a28d830c15c899896769c005ed/640x360",
+     "url": null,
+     "duration_sec": 2995,
+     "air_date": "2025-08-14"
+    },
+    {
+     "number": 3,
+     "id": "725423e9ba504e0aa3643de45e38a149",
+     "title": "داعش دينجر",
+     "description": "يقود جيل قافلة خطيرة بينما تختبئ زهرة، ويجبر جيوفاني طائرة على الإقلاع محمّلة باللاجئين.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a00000198a28ee608852107f6b761824c9a/640x360",
+     "url": null,
+     "duration_sec": 3123,
+     "air_date": "2025-08-14"
+    },
+    {
+     "number": 4,
+     "id": "d4996758abaf41f4b2b4384284723939",
+     "title": "ذا إيربورت رود",
+     "description": "يرتدي فضل حزامًا ناسفًا، ويحمي جيوفاني طفلًا تائهًا، وتخاطر فيرا بحياتها لإنقاذ حميد من قبضة طالبان.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/224348/2a00000198a2915653764b400345fafbb526/640x360",
+     "url": null,
+     "duration_sec": 3094,
+     "air_date": "2025-08-14"
+    },
+    {
+     "number": 5,
+     "id": "8e644e5344f5429f8428272f6692c675",
+     "title": "ذا غيت أوف هيل",
+     "description": "يبحث باقر عن أمينة قرب بوابة مغلقة بينما يوشك مخطط داعش على التنفيذ وتزداد مخاوف زهرة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a00000198a291abfc9ccde8709ae97b6a60/640x360",
+     "url": null,
+     "duration_sec": 3120,
+     "air_date": "2025-08-14"
+    },
+    {
+     "number": 6,
+     "id": "d79f0ad543f44e19836b1a38d7c48666",
+     "title": "هو غوز، هو ستايز",
+     "description": "يضرب الانفجار البوابة، ينجو البعض ويُترك الآخرون، يحصل فضل على تأشيرة، ويغادر جيل محطمًا.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a00000198a29459120ae8fdc2b9c421905f/640x360",
+     "url": null,
+     "duration_sec": 3176,
+     "air_date": "2025-08-14"
+    }
+   ],
+   "episodes_count": 6
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:45:08+00:00"
+ "fetched_at": "2026-12-15T13:38:51+00:00"
 }

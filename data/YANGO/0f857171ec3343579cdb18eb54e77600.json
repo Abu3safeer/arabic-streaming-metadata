@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "0f857171ec3343579cdb18eb54e77600",
  "url": "https://play.yango.com/ar/movies/film/0f857171ec3343579cdb18eb54e77600",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "أوم كالي جاي كالي",
   "en": null
@@ -15,11 +15,70 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/1652588/2a000001970c23736f5e562b5b9388bc3ec5/816x459",
  "year": 2025,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 5,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "646168b6b506450b81a80d7eba9dee43",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "b93b60d98e0743f4b2901e3610d057f6",
+     "title": "سورِندِرينغ تو غاد",
+     "description": "يٌعثر على امرأة حامل داخل بئر خلال طقوس 'بيداري بوجا'، فيقود بحث كاثادي وكوثار عنها  إلى قرية ڤاناديزام",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a000001a01f2555439147f04e94ce914c4b/640x360",
+     "url": null,
+     "duration_sec": 2318,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "bf9e465711a441c2958d0da46b210f3d",
+     "title": "كوز أند ڤينجنس",
+     "description": "تكشف نيلا ماضيها المؤلم لأهالي القرية، حيث قُتل حبيبها أثناء هروبه من راجادوراي، وخلال مهرجان دسارا، يتنكر موكاندي بشكل الإلهة كالي.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a000001a01f25717769d6d3ce4d3863539e/640x360",
+     "url": null,
+     "duration_sec": 2893,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "5a1ebbdae8474c76823502b5d25e33e2",
+     "title": "ريفينج أنفولدز",
+     "description": "يسعى جانيسان للثأر لمقتل موكاندي وباما، وفي محكمة ناجيركويل، يعتذر كاثادي لنيلا، التي تُرافق جانيسان إلى راجادوراي والقتلة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17636663/2a000001a01f25bbbe76c7ff7535e3ea553e/640x360",
+     "url": null,
+     "duration_sec": 2575,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "726c4ec11ba54a7e8a931dd4659be400",
+     "title": "جَستِس سِرفد",
+     "description": "يتّحد كاثادي مع جانيسان ومجموعته، وبعد مقتل باراني، يضع AJ خطة لمستقبل ابنه آرون السياسي، بينما تُحتجز أرملة شابة لصالح راجادوراي.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a000001a01f25cc738b08ae02685faada20/640x360",
+     "url": null,
+     "duration_sec": 2330,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "e0fb02f1081642038f1791d563350934",
+     "title": "ذا فاينل ڤيردِكت",
+     "description": "تصل المواجهة إلى ذروتها حين يهرب راجادوراي، ويُختطف آرون، ويُهدَّد وجود 'ڤاناديزام' بالخطر.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a000001a01f25ef299fe9efb92329c2193b/640x360",
+     "url": null,
+     "duration_sec": 3077,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 5
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:30:11+00:00"
+ "fetched_at": "2026-12-15T13:22:02+00:00"
 }

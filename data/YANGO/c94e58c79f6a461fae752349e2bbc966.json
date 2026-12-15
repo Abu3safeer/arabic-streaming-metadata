@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "c94e58c79f6a461fae752349e2bbc966",
  "url": "https://play.yango.com/ar/movies/film/c94e58c79f6a461fae752349e2bbc966",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "فارما",
   "en": null
@@ -15,11 +15,100 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/1534341/2a0000019b5a04bea5214f31a451de07336a/816x459",
  "year": 2025,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 8,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "ef30b7e580494ed49a3d4f5c71bf54d8",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "14180b734665490681e9e4803e5cd018",
+     "title": "ذا همبل ستارت",
+     "description": "يسترجع الدكتور راجيف راو بدايات زاثي الهشّة بالتوازي مع أولى خطوات كاي بي فينود في مسيرته المهنية.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17702706/2a0000019ead051b72a89114331b0ac9fdaa/640x360",
+     "url": null,
+     "duration_sec": 1781,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 2,
+     "id": "1ea6666fd6284a71b714bbe583bf888c",
+     "title": "دايز أوف ديسيبْلين",
+     "description": "يتعلّم كاي بي كيف ينجو في عالم المبيعات القاسي صعودًا وهبوطًا وسط لعبة فرص لا ترحم.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a0000019ead05bb841554539967f83f1e60/640x360",
+     "url": null,
+     "duration_sec": 1747,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 3,
+     "id": "97050f5532e6486bbd1e1791d22b50d7",
+     "title": "أون بروبيشن",
+     "description": "يعود الماضي بثمن لا يمكن تجاهله ويدفع كاي بي إلى البحث عن حقيقة تلاحقه من الظلال.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a0000019b5b36026726566a7c3ad9158a62/640x360",
+     "url": null,
+     "duration_sec": 1400,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 4,
+     "id": "0875f8605f554693b2d57928026e6514",
+     "title": "ذا كونفرميشن كول",
+     "description": "يقرّر فينود الحسم لكن عروضًا مغرية تضعه في صراع خطير بين طريقين.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/2a0000019b5b11650380383ae6c8f41ff383/640x360",
+     "url": null,
+     "duration_sec": 1545,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 5,
+     "id": "dc69a1f3383c4501aadff3e9a984d121",
+     "title": "تشيسنغ تارجِتس",
+     "description": "ينتقل فينود إلى أرض جديدة بحثًا عن الأمان قبل أن يكتشف أن الأمان نفسه موضع سؤال.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a0000019b5b4851c77dcf57c4b897ebd817/640x360",
+     "url": null,
+     "duration_sec": 1108,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 6,
+     "id": "b4d0cd56dc794dd6825e81bad21e8b9d",
+     "title": "وين ذا نمبرز فول",
+     "description": "تضربه الخسارة بقسوة ويجد راجيف وكاي بي نفسيهما أمام حزن لا يشرحه الكلام.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a0000019ead06189982e2d288900fd8bb39/640x360",
+     "url": null,
+     "duration_sec": 1268,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 7,
+     "id": "5650593c361a4ad88774282faeaf9c30",
+     "title": "ريزِرِكشن",
+     "description": "معًا يواجهان التداعيات متنقّلَين بين أماكن ورؤى مختلفة استعدادًا لمواجهة تقترب.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17687051/2a0000019ead065e46f7ae7eb6e321b0241e/640x360",
+     "url": null,
+     "duration_sec": 1687,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 8,
+     "id": "ed5c6186c5f94c6fae1609dfb8e09e0b",
+     "title": "ذا بروموشن ليپ",
+     "description": "تتصاعد المخاطر داخل قاعة المحكمة حيث تتقاطع المصائر وتنقلب الموازين بلحظات صادمة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a0000019ead0724706384a588e871ed8c8b/640x360",
+     "url": null,
+     "duration_sec": 1278,
+     "air_date": "2026-06-08"
+    }
+   ],
+   "episodes_count": 8
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:42:59+00:00"
+ "fetched_at": "2026-12-15T13:36:25+00:00"
 }

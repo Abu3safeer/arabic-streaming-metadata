@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "7dd7a1c882f54720a1f10d61ff6d51db",
  "url": "https://play.yango.com/ar/movies/film/7dd7a1c882f54720a1f10d61ff6d51db",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "By the Grace of the Gods",
   "en": null
@@ -15,11 +15,268 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/236744/2a00000195f72b11fb32f30f62c3402bd22d/816x459",
  "year": 2022,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 2,
+ "episodes_count": 24,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "6e2577827599475abb01fcf266d76450",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "d2333c7bb8a14c5e862c50fcbe006f4f",
+     "title": "ريوما، مع السلايمز",
+     "description": "ريوما تاكيباياشي هو صبي صغير يعيش بمفرده في غابة، والذي كان، في حياته السابقة، عاملاً مكتبياً يابانياً مُعذَّباً في منتصف العمر. يلتقي بمجموعة من المسافرين المنكوبين في الغابة، ويقرر إنقاذهم.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a00000195cbbe995e002456143196939687/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "6d27525a5cd64e80b562fe0f6bb7c07d",
+     "title": "المغادرة مع السلايمز",
+     "description": "يتبين أن المسافرين الذين أنقذهم ريوما هم الدوق ورجاله، وإعجابًا بمهاراته يعرضوا عليه أن يرافقهم في رحلتهم.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a00000196d8a056dfcd9a54416f064d4372/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "d484addd9e954c949ff80c50023e22d8",
+     "title": "أول يوم في البلدة، مع السلايمز",
+     "description": "يسافر ريوما مع عائلة جاميل إلى غيمول، وهي بلدة تعدين. ويُمنح ريوما فرصة أخرى لإظهار قدراته الجديدة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a00000195cbc7cbff7377b108dae6444519/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "f2b3468b148d4b3a895d2daa4b7e5adf",
+     "title": "واجب التنظيف، مع السلايمز",
+     "description": "يصل ريوما إلى منزل ميا الذي يفيض بالقمامة بسبب مكب نفايات قريب. يُظهِر ريوما والسلايمز قدرة رائعة على التنظيف.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/2a00000195cbd9f2182d4dda1955ad2c8dd6/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "dcf73b5354e349948a79b5a6b3ba8ad1",
+     "title": "حصص تدريب الآنسة، مع السلايمز",
+     "description": "-إلياريا وريوما يتدربان على السحر والقتال في غيمول. إنهما يتدربان على القتال ضد الوحوش الضعيفة، لكن العديد من الوحوش تغزو الآن ممرات المناجم المهجورة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a00000196d8a073c09bb7db6f70617eed4f/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "77b6566c485d4b9cb2553410c7889bc3",
+     "title": "مطاردة الوحوش، مع السلايمز",
+     "description": "أنشأت نقابة المغامرين مجموعة واسعة النطاق من المغامرين للتعامل مع غزو الوحوش الهائل المكتشف في المناجم المهجورة وينضم إليهم ريوما في ذلك.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1534341/2a00000196d8a0b3c80cd093d338201172d8/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "64e2197b73364f5f8f468c389dd720d9",
+     "title": "بداية المشروع، مع السلايمز",
+     "description": "يقرر ريوما أن يستقل كمغامر وصاحب عمل. يناقش خططه مع عائلة الدوقية، ويعمل مع سيرجي التاجر ليضع خطط عمله قيد التنفيذ.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a00000196d8a0d087508504ff560fdcd8a2/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "ffef1718035f413c8da7f1a5acfedaa4",
+     "title": "مشروع الغسيل، مع السلايمز",
+     "description": "خدمة الغسيل جاهزة للافتتاح. يوظف ريوما موظفين جددًا للمساعدة في بدء عمله، ويقيم حفلة للتعبير عن شكره للأصدقاء الذين دعموه حتى الآن.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a00000195cbd0edaad2b14345518f9522bf/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "34bd28d166524b88ba5f920bcee05a15",
+     "title": "زملاء العمل الجدد، مع السلايمز",
+     "description": "يذيع صيت خدمة غسيل بامبو فورست، لذلك يلجأ ريوما في اليوم الثاني لتوظيف المزيد من المساعدين. يلتقي فيي ولي لينغ، الأجانب الذين لديهم ماض مخفي.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a00000196d8a11a72f722494aa12814d37c/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "27dcc060bf084134a51baedbf71ba3a3",
+     "title": "السلايمز الجدد، مع السلايمز",
+     "description": "مع سير العمل بسلاسة أكبر مما تخيلها ريوما، أصبح قادرًا على العودة إلى دراسة السلايمز خاصته وإلى مغامراته، ليكتشف عدة أنواع جديدة من السلايمز.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/212840/2a00000196d8a128921e15c227e2747145d5/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "b4f49c405bfd47ff814c643f8b8914dd",
+     "title": "تدريب سحر الترويض، مع السلايمز",
+     "description": "عائلة جميل الدوقية جميعهم خبراء في فن سحر ترويض الوحوش. يتلقى ريوما وإلياريا إشراف كبار جاميل لزيادة صقل سحر الترويض.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a00000196d8a1381c915869a70c6ed908af/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "c4348dbdc46c43b990d82c26ac5279ce",
+     "title": "بداية عصر جديد",
+     "description": "يقوم ريوما وإلياريا بمحاولة أخرى لترويض طيور الليمور. إذا نجحوا، فسيكون ذلك علامة فارقة في حياتهم المهنية كمروضين للوحوش. ومع ذلك، مهما كانت النتيجة، فإن انفصالهما أمر لا مفر منه حيث تغادر إلياريا إلى المدرسة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/374297/2a00000196d8a1a8e0063b30c1f27b346081/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 12
+  },
+  {
+   "number": 2,
+   "id": "314a1a82600f4fc3bf3cfab343a28a14",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "48e854c1dc8543af9d093d6f3775472a",
+     "title": "ريوما والخطة الجديدة",
+     "description": "يستقر ريوما في البلدة الجديدة وتسري الأمور كما يجب في متجره لكنه لا يتوانا مع ذلك ويبتكر وصفة جديدة لصنع زجاج أصلب لتعزيز الحماية ويكتشف أثناء ذلك سلايم جديد يصنع الأدوية.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/212840/2a00000196d8a1fb97100087ec0d8d38ade5/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "9ab7cb9176374cf088c21c6dadf125cb",
+     "title": "ريوما وتدريب منع الجريمة",
+     "description": "يتعرض ريوما وعمله للهجوم فيجري الزعماء تحقيقًا بهذا الشأن بينما يُشدد ريوما الحراسة على عمله ويلجأ لطرق مبتكرة للدفاع عن النفس.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/2a00000196d8a215832b0585be2013da72a2/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "6cec6e340ee44bf19a45ec66d09c2a07",
+     "title": "ريوما وفتاة الملصق",
+     "description": "يصل ريوما إلى بلدة ليناف حيث يُخطط لافتتاح فرع ثان لخدمة الغسيل خاصته ليلتقي بعد ذلك ببيورو بتوصية من غليسيلا لمساعدته في إجراءات العمل.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2439731/2a00000196d8a2228b241ac24acb38032805/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "f30bf02c45ae48c68269746e9204f2db",
+     "title": "ريوما والمحل الثاني",
+     "description": "بينما يؤدي ريوما عملًا بسيطًا في ضواحي ليناف، يصادف الخنزير الساحق، ذلك الوحش الضخم المرعب الذي يُرهب سكان المدينة. فكيف سيتصرف ريوما؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000195cbe3358b69b1cf40d25b9ecae6/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "408044c2b312422988cf561a8d1a11f8",
+     "title": "ريوما ولقاء شخص جديد",
+     "description": "بما أن عمله يسير على نحو سلس، يُقرر ريوما تولي المزيد من الأعمال الخاصة بالمغامرين لرفع رتبته فيتولى عملًا مستعجلًا من نقابة المغامرين يأخذه إلى مكان غير متوقع.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a00000196d8a25385cad881331f1902634c/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "147bef4596124b25ba6d6b25d47f35d1",
+     "title": "ريوما وسوق الأغراض السحرية",
+     "description": "يستمتع ريوما بوقته في سوق الأغراض السحرية ويعقد صفقة مع الحرفي دينوم ليعود بعد ذلك إلى منزله في غيمول حيث يوطد علاقته مع المجتمع المحلي.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000196d8a26455eee2e3f87ebfce1340/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "570e99112ca54aedaa55c0d575125fa3",
+     "title": "ريوما والمطبخ المحلي",
+     "description": "يعثر ريوما على بعض المكونات التي يصعب استخدامها فيستعين بمعرفته بالمطبخ الياباني كما يشد انتباهه حديث عن مهرجان بالمدينة فيُقرر الاستفسار عن الأمر.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000195cbec4aac394a3055375501cb72/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "ebc513561fca4ca593b60c53c66d3bee",
+     "title": "ريوما والفنان المتجول",
+     "description": "بعد لقائه بقائد فرقة الفنانين المتجولين التي ستقدم عرضًا خلال المهرجان، يذهب ريوما لتولي أمر بعض الوحوش التي تسبب المتاعب على الطريق المؤدية للمدينة استعدادًا للمهرجان.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000195cbd0f2b941d7c5d88350b5337d/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "8d3bbaaab8cd4941927f714c3b682b12",
+     "title": "إيلياريا وصديقاتها الجديدات",
+     "description": "تجد إيلياريا الحياة في الأكاديمية مملة للغاية لكنها تلتقي ميابي بفضل رسالة ريوما بالإضافة إلى فتاة أخرى فتقرر ثلاثتهن البحث عن فتاتين ليشكلن فريقًا.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/212840/2a00000196d8a2987a87139ffcefb1372d10/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "fd4d8927d2b5423781a9f7aee0a68062",
+     "title": "ريوما والسلايم الطائر",
+     "description": "يطلب وورغان من ريوما المشاركة في مهمة جديدة، فيوافق ريوما ويذهب برفقة فريق لاصطياد وحوش كالأشجار تُدعى \"ترينت\" لكن يساور ريوما شعور غريب.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000196d8a1c2e6bb3e523e2107c77640/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "156fae28dd83415d9670abaa39ee7ab4",
+     "title": "ريوما وأيام الانشغال",
+     "description": "يعود ريوما من مهمة صيد وحوش \"ترينت\" ليجد أن التجهيزات للمهرجان تكاد تنتهي بفضل تعاون الجميع ثم يرى وجهًا مألوفًا قادمًا من ليناف.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/223007/2a00000196d8a3222d413af6d6cb6da3cf0a/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "9a51afcad12d48f3ba71d2fa4c3fa65c",
+     "title": "ريوما ومدينة غيمول",
+     "description": "بدأ مهرجان التأسيس وحان وقت جني ثمار كل الجهود التي بُذلت للتجهيز له. يأخذ ريوما استراحة للاستمتاع بالمهرجان وللتأمل بالمدينة التي يعتبرها موطنه.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a00000196d8a39f81460cd676235c26a645/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 12
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:37:38+00:00"
+ "fetched_at": "2026-12-15T13:30:41+00:00"
 }

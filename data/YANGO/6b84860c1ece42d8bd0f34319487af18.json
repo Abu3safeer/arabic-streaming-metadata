@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "6b84860c1ece42d8bd0f34319487af18",
  "url": "https://play.yango.com/ar/movies/film/6b84860c1ece42d8bd0f34319487af18",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "وور أوف ذا كِنگدمز",
   "en": null
@@ -15,11 +15,80 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/17687051/2a0000019c4dc4861f3761363c96f9ac426a/816x459",
  "year": 2025,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 6,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "d2900137dcc141abbd2d8cf6562678c0",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "0557951c6d9b4f26acd41cfb879849f8",
+     "title": "ذا كينغز دِث",
+     "description": "يواجه المحارب المخلص شعورًا بالذنب بعد مقتل الملك، فيما تراود الأميرة أحلام تنذر بقدوم رجل غامض مغطّى بالدم.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a0000019c690c3995d4d76e3937fff5e778/640x360",
+     "url": null,
+     "duration_sec": 2556,
+     "air_date": "2026-02-17"
+    },
+    {
+     "number": 2,
+     "id": "66d30ed38a2a4c9f8d015101369bdb0f",
+     "title": "ذا دراغن سلايَر",
+     "description": "يصل قاتل التنين إلى \"وورمز\"، فيكسب القلوب والثقة، لكن عنفه وشهرته المتزايدة يهددان سلام المملكة الهش.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a0000019c690c5073fd3cff9922c0e6acd2/640x360",
+     "url": null,
+     "duration_sec": 2705,
+     "air_date": "2026-02-17"
+    },
+    {
+     "number": 3,
+     "id": "3e15d805d0a64965940b32b16ef7ad09",
+     "title": "ذا كَمنغ وور",
+     "description": "تندلع الحروب وتُختبر التحالفات، بينما تنمو قصة حب محرّمة. يلمع نجم \"زيغفريد\"، لكن \"هاجن\" يشعر بالخطر الكامن خلف مجده.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/224348/2a0000019c690cbe464e5f8be093055945ec/640x360",
+     "url": null,
+     "duration_sec": 2573,
+     "air_date": "2026-02-17"
+    },
+    {
+     "number": 4,
+     "id": "cba3b9a35df44874806dd161fbb9d14a",
+     "title": "ذا كوين أُف آيزنلاند",
+     "description": "تكشف رحلة الفوز بيد الملكة أسرارًا دفينة وقوى غامضة. يشتعل حب \"كريمهيلد\" و\"زيغفريد\" فيما تستيقظ قوى الماضي من سباتها.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a0000019c690da25b4c55bdf858067c45a2/640x360",
+     "url": null,
+     "duration_sec": 3011,
+     "air_date": "2026-02-17"
+    },
+    {
+     "number": 5,
+     "id": "c16ed6e261964f269f5da848ac9d15aa",
+     "title": "ذا دَبَل وِدِنغ",
+     "description": "تتّحد الممالك بزفافين ملكيين، لكن الغيرة والخيانة والسحر القديم تحوّل الاحتفال إلى فوضى حين تستعيد \"برونهيلد\" قوتها.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17735790/2a0000019c690e0b2773bd690d526f861026/640x360",
+     "url": null,
+     "duration_sec": 2823,
+     "air_date": "2026-02-17"
+    },
+    {
+     "number": 6,
+     "id": "f70ba260837c4e85b4c1137e837094e4",
+     "title": "ذا بِترايَل",
+     "description": "تتصادم الأكاذيب والعشق والانتقام. يواجه \"هاجن\" اختباره الأخير في ولائه، فيما تحلف الملكة على انتقام يحرق الجميع.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/18701600/2a0000019c690e4d59881387b14fc42e64d9/640x360",
+     "url": null,
+     "duration_sec": 2959,
+     "air_date": "2026-02-17"
+    }
+   ],
+   "episodes_count": 6
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:36:19+00:00"
+ "fetched_at": "2026-12-15T13:29:13+00:00"
 }

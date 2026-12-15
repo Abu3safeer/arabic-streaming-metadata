@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "9fca2d2f2b924fc4b576d399310fe57a",
  "url": "https://play.yango.com/ar/movies/film/9fca2d2f2b924fc4b576d399310fe57a",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "ذا تيرور",
   "en": null
@@ -15,11 +15,120 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/2419418/2a0000019f22432104ff2a61390ec9a7c35a/816x459",
  "year": 2018,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 10,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "a6861d6ac0d54fc5ba35a5d3804f1226",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "18bab75a000143bab66091ec1e0fbcb2",
+     "title": "Go for Broke",
+     "description": "Two ships, brave captains and their crews, royal marines, all battle the elements and unknown adventure while remembering home and mission beginnings.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17687051/2a0000019f23a7e2c8e859f35f491a48c6ea/640x360",
+     "url": null,
+     "duration_sec": 2706,
+     "air_date": "2026-07-01"
+    },
+    {
+     "number": 2,
+     "id": "a449e35dd5a54730bb28a26a1b7e461b",
+     "title": "Gore",
+     "description": "After a long winter trapped in the ice, scouting parties are sent out in search of open water. One of the teams makes a frightening discovery.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a0000019f23a80cdae69f74c6b3adc2605f/640x360",
+     "url": null,
+     "duration_sec": 2449,
+     "air_date": "2026-07-01"
+    },
+    {
+     "number": 3,
+     "id": "afd5c81acc364c02bb663761d397574a",
+     "title": "The Ladder",
+     "description": "With something stalking the ships, the expedition's commanders debate their dwindling options.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a0000019f23a8460f89c8f449566aa33170/640x360",
+     "url": null,
+     "duration_sec": 2478,
+     "air_date": "2026-07-01"
+    },
+    {
+     "number": 4,
+     "id": "3386c9a447474c13a99e707df51772f3",
+     "title": "Punished, as a Boy",
+     "description": "A series of cunning attacks on the ships proves to the men they are not battling an ordinary bear.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17687051/2a0000019f23a86b3cfa79bbef667744909b/640x360",
+     "url": null,
+     "duration_sec": 2708,
+     "air_date": "2026-07-01"
+    },
+    {
+     "number": 5,
+     "id": "ca9fe6c5884549bca1faa343ce23711c",
+     "title": "First Shot a Winner, Lads",
+     "description": "A strange illness begins to show itself while another more familiar one jeopardizes the expedition's most valuable resource - its captain's judgment.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/18701600/2a0000019f23a93018c3507ba822e61b07a6/640x360",
+     "url": null,
+     "duration_sec": 2469,
+     "air_date": "2026-07-01"
+    },
+    {
+     "number": 6,
+     "id": "b06f29567d1c42db96bbf661c8e2fa1c",
+     "title": "A Mercy",
+     "description": "With the end of their provisions in sight, officers contemplate a tough, risky strategy while struggling to raise the men's worsening spirits.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2419418/2a0000019f23b3b9f32c211fd53a6fe57d29/640x360",
+     "url": null,
+     "duration_sec": 2699,
+     "air_date": "2026-07-01"
+    },
+    {
+     "number": 7,
+     "id": "74e78a905789402dbf117f72ebfb38bf",
+     "title": "Horrible from Supper",
+     "description": "As the men make new attempts to find rescue, a series of shocking events underscores how vulnerable and exposed their situation has become.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/2a0000019f23b4cff31e6f86f722eabf10a0/640x360",
+     "url": null,
+     "duration_sec": 2708,
+     "air_date": "2026-07-01"
+    },
+    {
+     "number": 8,
+     "id": "426deb21a21c49e1b5ce2b6d1b4602ee",
+     "title": "Terror Camp Clear",
+     "description": "Deaths under mysterious circumstances create paranoia among the men, and some of the crew may be considering mutiny.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a0000019f23b58afc8595d85589f6958647/640x360",
+     "url": null,
+     "duration_sec": 2704,
+     "air_date": "2026-07-01"
+    },
+    {
+     "number": 9,
+     "id": "06f28c739e874fa38fbe69209cbf6fb4",
+     "title": "The C, the C, the Open C",
+     "description": "Hope comes in strange forms, and the question of what the men are willing to do to survive begins to be settled in both noble and horrifying ways.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a0000019f23b64eac3ee636de939abfaf4d/640x360",
+     "url": null,
+     "duration_sec": 3265,
+     "air_date": "2026-07-01"
+    },
+    {
+     "number": 10,
+     "id": "9814b72138724244ba4a4ae8e2be8de0",
+     "title": "We Are Gone",
+     "description": "The expedition's epic journey reaches its climax as men find themselves in a final confrontation with the Inuit mythology they've trespassed into.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a0000019f23b726219f9f71f39d0949a031/640x360",
+     "url": null,
+     "duration_sec": 3124,
+     "air_date": "2026-07-01"
+    }
+   ],
+   "episodes_count": 10
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:40:05+00:00"
+ "fetched_at": "2026-12-15T13:33:20+00:00"
 }

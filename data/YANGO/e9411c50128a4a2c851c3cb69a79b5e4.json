@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "e9411c50128a4a2c851c3cb69a79b5e4",
  "url": "https://play.yango.com/ar/movies/film/e9411c50128a4a2c851c3cb69a79b5e4",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "حبتين",
   "en": null
@@ -15,11 +15,100 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/13051577/2a000001a066e769352e53592f9823b98bf7/816x459",
  "year": 2026,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 8,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "a1fb810f31d0466b8b1d0c4a18b96938",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "519112547b054fcba6e6154e31d08b6c",
+     "title": "الخروج إلى الضوء",
+     "description": "يخرج أحمد من السجن ليجد أن كل شيء قد تغير، بينما ينجح فهد في إحباط عملية تهريب مخدرات، وتتقاطع خيوط الماضي والحاضر لتكشف عن بداية مواجهة أكبر.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/18701600/2a000001a05ca16ebda4b8666ea67b7d868e/640x360",
+     "url": null,
+     "duration_sec": 3187,
+     "air_date": "2026-09-02"
+    },
+    {
+     "number": 2,
+     "id": "ddf6c137affc404c819f56fe8b0bfcc2",
+     "title": "حياة جديدة",
+     "description": "يجد أحمد عملاً ويحاول استعادة حياته القديمة، لكنه يكتشف أن حبيبته هدى ارتبطت برجل آخر، بينما يبدأ فهد التحقيق في جريمة قتل مرتبطة بعصابة لتهريب المخدرات.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a000001a05cae340f54bb236ab0f36c275b/640x360",
+     "url": null,
+     "duration_sec": 3221,
+     "air_date": "2026-09-09"
+    },
+    {
+     "number": 3,
+     "id": "f2077c986dce4675b713fbf02c0d4ee0",
+     "title": "ما لا يمكن إصلاحه",
+     "description": "يبدأ أحمد عمله في شركة ناصر، بينما يشن فهد مداهمة كبيرة على شبكة لتهريب المخدرات. ينجو ملفي من المداهمة، وتقترب ريم، ابنة ناصر، من أحمد وتحاول مساعدته.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/412f9382-15df-450a-a387-eea0d4a826b8/640x360",
+     "url": null,
+     "duration_sec": 3144,
+     "air_date": "2026-09-16"
+    },
+    {
+     "number": 4,
+     "id": "1623913ba6e04f4d8d5456acf49d03aa",
+     "title": "الاختيار",
+     "description": "يندلع حريق في محل هدى فتتصاعد الشبهات حول أحمد، بينما يتعرض والده لأزمة صحية. يواصل فهد الضغط على العصابة بعد إصابة ملفي، ويجد أحمد نفسه أمام أصعب اختبار.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/555eecea-c196-46f1-b1d8-b8f6c5da4691/640x360",
+     "url": null,
+     "duration_sec": 2754,
+     "air_date": "2026-09-23"
+    },
+    {
+     "number": 5,
+     "id": "90d24c806fb34b3b85d97cdcea7ef2f6",
+     "title": "المأزق",
+     "description": "تتكشف تفاصيل حادث أم ريم، فتزداد الشكوك حول ناصر، بينما يعقد ملفي صفقة مع فهد. ينتقل أحمد إلى منزله الجديد، ويتصاعد التوتر بين ريم وهدى بسبب ناصر.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17702706/5d38896e-0f7d-4f15-aba0-0db922a1a81d/640x360",
+     "url": null,
+     "duration_sec": 2940,
+     "air_date": "2026-09-30"
+    },
+    {
+     "number": 6,
+     "id": "0cceac88acbe4f398e7898c4ee560965",
+     "title": "المناورة",
+     "description": "يتعرض فهد لضغوط شديدة بعد فشل عمليته، بينما يقرر أحمد الانسحاب من عالم التهريب. يستعد الجميع لعملية كبيرة، وتشتد محاولات أحمد للنجاة من قبضة العصابة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/18701600/a8bacbbd-3ff9-4453-967a-80e7b2504110/640x360",
+     "url": null,
+     "duration_sec": 3085,
+     "air_date": "2026-10-07"
+    },
+    {
+     "number": 7,
+     "id": "4532858545b44a58bb8dfa800bef7602",
+     "title": "الرحلة",
+     "description": "يواجه أحمد سارة بالحقيقة، بينما يكتشف فهد أسرار شبكة التجسس التي تديرها. يخرج أصيل من الحبس لكنه يواجه غضب هدى، وتدخل ريم في مواجهة جديدة مع ناصر.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/63958726-fe78-4bb6-abd3-eabc396fc0b7/640x360",
+     "url": null,
+     "duration_sec": 3123,
+     "air_date": "2026-10-14"
+    },
+    {
+     "number": 8,
+     "id": "7c753945092a49539cbcb3b023054c7f",
+     "title": "مفترق طرق",
+     "description": "يواجه أحمد الخطر، ويُستبعد فهد من القضية، بينما تغادر ريم منزل ناصر بعد حصولها على ملفات تدينه. يثير اختفاء مبارك ذعر ناصر، وتتقاطع مسارات أحمد وناصر وفهد في النهاية.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/60344957-8f99-4f40-b51f-0c4e154d6be4/640x360",
+     "url": null,
+     "duration_sec": 3204,
+     "air_date": "2026-10-21"
+    }
+   ],
+   "episodes_count": 8
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:45:09+00:00"
+ "fetched_at": "2026-12-15T13:38:52+00:00"
 }

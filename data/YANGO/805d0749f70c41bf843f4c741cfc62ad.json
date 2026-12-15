@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "805d0749f70c41bf843f4c741cfc62ad",
  "url": "https://play.yango.com/ar/movies/film/805d0749f70c41bf843f4c741cfc62ad",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "كي يي",
   "en": null
@@ -15,11 +15,120 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/2385704/2a0000019345aa9277c1ce5722edb1ed57f1/816x459",
  "year": 2018,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 10,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "b9f5f30c60874388a3c736dc96d65478",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "983fd1ddc2b242a29b52d2fc08b7426d",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a000001930cd39c00f994a9017c346090f7/640x360",
+     "url": null,
+     "duration_sec": 141,
+     "air_date": "2024-11-21"
+    },
+    {
+     "number": 2,
+     "id": "6e9d81b954434ac6b8402acaa4b9e1d9",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/212840/2a000001930cd3b0f30b79080f093b3bcd86/640x360",
+     "url": null,
+     "duration_sec": 147,
+     "air_date": "2024-11-21"
+    },
+    {
+     "number": 3,
+     "id": "7d7f80340ae94f7886a0de4d0c77fab7",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a000001930cd3b742915241e2997e0105e9/640x360",
+     "url": null,
+     "duration_sec": 140,
+     "air_date": "2024-11-21"
+    },
+    {
+     "number": 4,
+     "id": "b1e6934fe1b94a7b868a270633d8b63a",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/374297/2a000001930cd3a13ff7618eb02b4247cb35/640x360",
+     "url": null,
+     "duration_sec": 140,
+     "air_date": "2024-11-21"
+    },
+    {
+     "number": 5,
+     "id": "3869212bd4ad498e80f047b3ed156b87",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a000001930cd3a7916bf5a0c5a52d5f06fa/640x360",
+     "url": null,
+     "duration_sec": 139,
+     "air_date": "2024-11-21"
+    },
+    {
+     "number": 6,
+     "id": "e251793411a84bf694332b2a97826994",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1534341/2a000001930cd3aba410969badfd4d1c12d6/640x360",
+     "url": null,
+     "duration_sec": 145,
+     "air_date": "2024-11-21"
+    },
+    {
+     "number": 7,
+     "id": "a3bc35b9e5f44f3e94aa93f5f157e245",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/2a00000194f50f6020bde3058bc964af88c0/640x360",
+     "url": null,
+     "duration_sec": 144,
+     "air_date": "2024-11-21"
+    },
+    {
+     "number": 8,
+     "id": "2fa3fa7626ac4d87806fd0984e3100d4",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/212840/2a000001950f7d1893a4f6e0cdf32bdf4972/640x360",
+     "url": null,
+     "duration_sec": 140,
+     "air_date": "2024-11-21"
+    },
+    {
+     "number": 9,
+     "id": "912121be8fc14e778c1b2168ea89147b",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/212840/2a00000194f50f6c3cbb9f6c60b676fc3dec/640x360",
+     "url": null,
+     "duration_sec": 143,
+     "air_date": "2024-11-21"
+    },
+    {
+     "number": 10,
+     "id": "5787ac5fbeaf4eabb8ae0a461c359d3c",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1534341/2a000001950f7d36bcc6af4faa4186c4eab8/640x360",
+     "url": null,
+     "duration_sec": 148,
+     "air_date": "2024-11-21"
+    }
+   ],
+   "episodes_count": 10
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:37:45+00:00"
+ "fetched_at": "2026-12-15T13:30:47+00:00"
 }

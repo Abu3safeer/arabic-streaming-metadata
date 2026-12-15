@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "a4a9dfcbf60a44ccb20b5b8731a2a9c1",
  "url": "https://play.yango.com/ar/movies/film/a4a9dfcbf60a44ccb20b5b8731a2a9c1",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "كوبالي",
   "en": null
@@ -15,11 +15,100 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/12808873/2a000001970c1a6d2fc7a6a71d1bfc774bdd/816x459",
  "year": 2025,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 8,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "670b19b41cfd419f91b1a566c93f830c",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "6e9a7cbdd0e94edda6f3f42c817face3",
+     "title": "ذا شادوز أوف ذا باست",
+     "description": "ينجرف رامو في صراع دموي خلال مهرجان القرية، ويكشف الماضي عن علاقة متوترة تجمعه بعائلته، خاصة شقيقه سرينو.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a00000197082c96c52ca979a3b7d811234c/640x360",
+     "url": null,
+     "duration_sec": 1561,
+     "air_date": "2025-07-30"
+    },
+    {
+     "number": 2,
+     "id": "428a13ba96894019b243269574e2f2e9",
+     "title": "ذا درَغ ليد",
+     "description": "ينخرط رامو في تجارة المخدرات لمساعدة عائلته ماليًا، لكن صدامه مع عصابة محلية يُجبر سرينو على التدخّل.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/224348/2a00000197082364025218e8f8e685f5224f/640x360",
+     "url": null,
+     "duration_sec": 1593,
+     "air_date": "2025-07-30"
+    },
+    {
+     "number": 3,
+     "id": "a0028b09dcd24b88a4e0cc9f21ab0f88",
+     "title": "ذا بيترايَل",
+     "description": "يُكلّف رامانا القاتل ميرثي بالقضاء على عائلة سامباياه، بينما يغرق رامو في شبكة خطيرة من الخداع والخيانة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a00000197082c9b93fd7a0bae2f3a7ee7a2/640x360",
+     "url": null,
+     "duration_sec": 1490,
+     "air_date": "2025-07-30"
+    },
+    {
+     "number": 4,
+     "id": "75fe697a8fbf40b7b42d1933c70668eb",
+     "title": "ذا فيرست سترايك",
+     "description": "يهرب أفراد عائلة سامباياه بعد هجومٍ شرس، ويلتقون بفتاة قُتل والدها، فيما تستجوب الشرطة رامو بعد تورّط شقيقه غوبّي في جرائم متتالية.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a00000197082ca0d5a48b6ed63697c6df22/640x360",
+     "url": null,
+     "duration_sec": 1755,
+     "air_date": "2025-07-30"
+    },
+    {
+     "number": 5,
+     "id": "5001fc833dcc47baad9226e328700316",
+     "title": "ذا ديسپريشن",
+     "description": "يفرّ سرينو ورامو بعد مواجهة قاتلة مع عصابة بيري، ويكتشفان خيانة غوبّي ومصيره، بينما تؤوي امرأة مسنّة مينا وعائلتها... فهل يكون الملجأ آمنًا؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000197083592d6bcfa144b7360298295/640x360",
+     "url": null,
+     "duration_sec": 1540,
+     "air_date": "2025-07-30"
+    },
+    {
+     "number": 6,
+     "id": "e7d9128026064168a670f785fa8623b4",
+     "title": "ذا هَنت بيغينز",
+     "description": "يصدمهما مصير غوبّي، ويقرران الانتقام، بينما يتلقى رامو معلومة مهمة عن مكان بايديا راجو، ويبدأ سرينو بالاستعداد للمواجهة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/2a00000197082ca4d31c460b6710e7774637/640x360",
+     "url": null,
+     "duration_sec": 1625,
+     "air_date": "2025-07-30"
+    },
+    {
+     "number": 7,
+     "id": "c85b912c53684300af40794e8cde9ff7",
+     "title": "ذا رِكونينغ",
+     "description": "يُواجه الضابط راغو بايديا راجو خلال أجواء احتفال صاخبة، وبينما تواجه عائلة سرينو تهديدًا جديدًا، يغرق رامانا في الحزن والعطش للثأر.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a00000197082ca9281c76c27df998ba5d11/640x360",
+     "url": null,
+     "duration_sec": 1553,
+     "air_date": "2025-07-30"
+    },
+    {
+     "number": 8,
+     "id": "a86bdbda5c144f659e1486384d252fb4",
+     "title": "ذا كونفرونتيشن",
+     "description": "يواجه سرينو رامانا طلبًا للانتقام، لكن ظهور شخصية غامضة تسعى للثأر من الماضي يُغيّر مجرى الأمور... فما مصير سرينو وعائلته؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/374297/2a00000197082cae114bdf10d57288ecdcc3/640x360",
+     "url": null,
+     "duration_sec": 1810,
+     "air_date": "2025-07-30"
+    }
+   ],
+   "episodes_count": 8
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:40:29+00:00"
+ "fetched_at": "2026-12-15T13:33:46+00:00"
 }

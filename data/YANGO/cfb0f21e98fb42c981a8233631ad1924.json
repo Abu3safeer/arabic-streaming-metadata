@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "cfb0f21e98fb42c981a8233631ad1924",
  "url": "https://play.yango.com/ar/movies/film/cfb0f21e98fb42c981a8233631ad1924",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "التركو",
   "en": null
@@ -15,11 +15,80 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/1672343/2a000001965cd6a5d5c53dae8bee4878536e/816x459",
  "year": 2025,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 6,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "cb6f0e4f65184502bcdcddf0bd6dc0e5",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "cabd7d39a87e43d596db67509e6533c9",
+     "title": null,
+     "description": "يُصاب حسن ويُنقذ على يد ساحرة تُدعى غلوريا. يتعافى ويقرر الانضمام لثوار البلدة لمواجهة ظلم الإقطاعيين.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a000001965730f7c8995350c6e2ad9e432f/640x360",
+     "url": null,
+     "duration_sec": 2783,
+     "air_date": "2025-04-22"
+    },
+    {
+     "number": 2,
+     "id": "8267ec7e680841eba72229666e555c7a",
+     "title": null,
+     "description": "يدافع حسن عن غلوريا من الأعداء. مع تصاعد الخطر، تخطط ديانا لمواجهة ماركو في لعبة مميتة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a000001965733a1098c2b70acad2a6421fa/640x360",
+     "url": null,
+     "duration_sec": 2838,
+     "air_date": "2025-04-22"
+    },
+    {
+     "number": 3,
+     "id": "592cc8a17de7402e98c67b791ff60b66",
+     "title": null,
+     "description": "يقع حسن وغلوريا في الحب. يعارض أهل البلدة العلاقة، وتهديد ماركو يقود إلى معركة قادمة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a00000196687b64d2decb03f82e149d7e72/640x360",
+     "url": null,
+     "duration_sec": 2579,
+     "air_date": "2025-04-25"
+    },
+    {
+     "number": 4,
+     "id": "990dee8957114392bc6cd54ddf1c5aa2",
+     "title": null,
+     "description": "يُدرّب حسن السكان على القتال. تؤدي الخيانة إلى هجوم مباغت يجبرهم على اتخاذ موقف دموي.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a000001969041f94d320042a6b650ee22e2/640x360",
+     "url": null,
+     "duration_sec": 2565,
+     "air_date": "2025-05-02"
+    },
+    {
+     "number": 5,
+     "id": "3fb557bcbc364d89a1efeca92f309bc6",
+     "title": null,
+     "description": "بينما تحترق موينا تحت الحصار، يتحدى حسن ماركو في مبارزة مميتة، لكن الخيانة وإراقة الدماء تترك التمرد معلقًا بخيط رفيع.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a00000196b0d9fd3a4685159798bd664a07/640x360",
+     "url": null,
+     "duration_sec": 2673,
+     "air_date": "2025-05-09"
+    },
+    {
+     "number": 6,
+     "id": "fe445bb2d79e4c0a8418705ed93efd41",
+     "title": null,
+     "description": "يُقاتل حسن لإنقاذ غلوريا من الإعدام. المعركة الأخيرة ضد ماركو تُحدد مصير موينا وحبّهما الأبدي.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a00000196d78fdd1452b37ac2cea65062ab/640x360",
+     "url": null,
+     "duration_sec": 2966,
+     "air_date": "2025-05-16"
+    }
+   ],
+   "episodes_count": 6
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:43:27+00:00"
+ "fetched_at": "2026-12-15T13:36:53+00:00"
 }

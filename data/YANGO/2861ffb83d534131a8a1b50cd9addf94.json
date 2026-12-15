@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "2861ffb83d534131a8a1b50cd9addf94",
  "url": "https://play.yango.com/ar/movies/film/2861ffb83d534131a8a1b50cd9addf94",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "عرس الجنّ",
   "en": null
@@ -15,11 +15,40 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/1652588/2a0000019e1c9c579f1f889353ee5695b59c/816x459",
  "year": 2026,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 2,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "695b424a1d1943f5a5c5384ff70baa5e",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "9efd59dba9ca444d9ce7fb9fb3c0d7ef",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17702706/2a0000019d4e6decdd7c9073f967870a045b/640x360",
+     "url": null,
+     "duration_sec": 2408,
+     "air_date": "2026-04-02"
+    },
+    {
+     "number": 2,
+     "id": "79e393ac8088446c82c2b3f0a2c0aa6b",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a0000019d4e7023d06b2b2ca2cf4b16d99a/640x360",
+     "url": null,
+     "duration_sec": 2767,
+     "air_date": "2026-04-02"
+    }
+   ],
+   "episodes_count": 2
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:31:47+00:00"
+ "fetched_at": "2026-12-15T13:23:50+00:00"
 }

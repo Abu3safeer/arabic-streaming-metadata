@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "1cd742a0397d432a985471b03efc90a4",
  "url": "https://play.yango.com/ar/movies/film/1cd742a0397d432a985471b03efc90a4",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "Psyren",
   "en": null
@@ -15,11 +15,70 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/2419418/d9e823ab-d7da-43d9-8c69-b596a6728f77/816x459",
  "year": 2026,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 5,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "2fa7cc9a8d2d4369a85b89b0edd55d3e",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "b82139e7430a44a9a3de0f068e825455",
+     "title": "أسطورة حضرية",
+     "description": "تقود بطاقة هاتف غامضة أغيها إلى لغز سايرن، بينما يحاول كشف مصير أماميا المفقودة",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2419418/fd09e164-fdca-4209-bdf2-3b88ca29a989/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "5a7c30f9ea1a464e8f9f77d82f8afb22",
+     "title": "تافو",
+     "description": "تبدأ لعبة سايرن القاتلة، ويحاول أغيها إنقاذ المشاركين والوصول إلى البوابة وسط أخطار مجهولة",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/a19ca98f-7386-4e0f-a869-9d552b986a1c/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "b06872f53b6c4ba59c553b12527bb220",
+     "title": "ساي",
+     "description": "يعود أغيها ورفاقه من سايرن، وتبدأ ماتسوري بكشف أسرار العالم الغامض والقوى التي تنتظرهم",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/18701600/1f411bad-e4cd-42ac-aa8a-da9412a288c6/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "ac4b24a4afe34523a09c8af072513301",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/374297/c6591a7e-1897-4b11-966a-44d33bfe6ce8/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "ea3188090704498bbe7cd5cb56e3421c",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17702706/8a6c4ca3-a932-4cc8-84f8-13dfc32706b6/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 5
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:30:59+00:00"
+ "fetched_at": "2026-12-15T13:22:57+00:00"
 }

@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "5bbc3ecbf5404785a1f3a8afbf937e6d",
  "url": "https://play.yango.com/ar/movies/film/5bbc3ecbf5404785a1f3a8afbf937e6d",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "ثالثهم الشيطان",
   "en": null
@@ -15,11 +15,50 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/224348/2a0000019e25c9766c3cba9fdb8a797bd619/816x459",
  "year": 2026,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 3,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "76478d7d017846aeae90c907d10ad7e9",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "86cdca90286c4bad9c99cf8e618f2986",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a0000019d4e76c6ddf83918331bb61692f8/640x360",
+     "url": null,
+     "duration_sec": 3016,
+     "air_date": "2026-04-02"
+    },
+    {
+     "number": 2,
+     "id": "56e48fa0b7b24319b745cb78ccd34241",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a0000019d4e7846027ec785acf0a1be569f/640x360",
+     "url": null,
+     "duration_sec": 3113,
+     "air_date": "2026-04-02"
+    },
+    {
+     "number": 3,
+     "id": "4881bce2d93940ac8a138c37500d0820",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a0000019d4e787e922174878c100188bfc7/640x360",
+     "url": null,
+     "duration_sec": 2989,
+     "air_date": "2026-04-02"
+    }
+   ],
+   "episodes_count": 3
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:35:05+00:00"
+ "fetched_at": "2026-12-15T13:27:50+00:00"
 }

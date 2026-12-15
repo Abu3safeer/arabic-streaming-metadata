@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "8ade82170e1c41aaa9bea9a10af04984",
  "url": "https://play.yango.com/ar/movies/film/8ade82170e1c41aaa9bea9a10af04984",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "بياديس پبلك دومين",
   "en": null
@@ -15,11 +15,160 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/212840/2a000001990ea973f653f19fd8ed25c7618d/816x459",
  "year": 2024,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 14,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "4663e80bea08450d89bca40933dffdfe",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "8bb2f506564745399ec3834aa312bc43",
+     "title": "إذا كنت سعيدًا وتعرف ذلك",
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a000001990a4cad9a4eac348a2fb9fd0e77/640x360",
+     "url": null,
+     "duration_sec": 83,
+     "air_date": "2025-09-04"
+    },
+    {
+     "number": 2,
+     "id": "d9003464e5544a52834c48bdfec2df3c",
+     "title": "إذا كنت سعيدًا وتحب الخرز",
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/2a000001990a4cb283f2439f425cea18a60e/640x360",
+     "url": null,
+     "duration_sec": 125,
+     "air_date": "2025-09-04"
+    },
+    {
+     "number": 3,
+     "id": "279abdec8c8a4ec6a3c5a9e3ad9e4857",
+     "title": "كان لدى الجد العجوز مزرعة",
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/374297/2a000001990a4cb67749fe377a082e00c00d/640x360",
+     "url": null,
+     "duration_sec": 138,
+     "air_date": "2025-09-04"
+    },
+    {
+     "number": 4,
+     "id": "e33d1f8619be4d8c948976b042c3a366",
+     "title": "مزرعة الجد الذئب",
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1534341/2a000001990a4cbc5de3e6afa25acf0dcb91/640x360",
+     "url": null,
+     "duration_sec": 105,
+     "air_date": "2025-09-04"
+    },
+    {
+     "number": 5,
+     "id": "94e9d9659f7f4e8ca5be015477d9f984",
+     "title": "الرأس والكتفين والركبتين وأصابع القدمين",
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a000001990a43874c6e83bce2bd62a37e86/640x360",
+     "url": null,
+     "duration_sec": 159,
+     "air_date": "2025-09-04"
+    },
+    {
+     "number": 6,
+     "id": "4af92e6faadd47b196477afd3ef60007",
+     "title": "خمس خرزات صغيرة",
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a000001990a4cc0de9fc8099ffb2169ed52/640x360",
+     "url": null,
+     "duration_sec": 158,
+     "air_date": "2025-09-04"
+    },
+    {
+     "number": 7,
+     "id": "8383a91f24cd49eeb4beb6481bddf2c2",
+     "title": "عجلات الحافلة",
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2439731/2a000001990a4cc4628b0c6c289cdf5d5890/640x360",
+     "url": null,
+     "duration_sec": 113,
+     "air_date": "2025-09-04"
+    },
+    {
+     "number": 8,
+     "id": "a6d65114089041f294fb8ab73cac80f9",
+     "title": "الخرز في الحافلة",
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a000001990a4cc9d59cdb75ceda06ddecaa/640x360",
+     "url": null,
+     "duration_sec": 110,
+     "air_date": "2025-09-04"
+    },
+    {
+     "number": 9,
+     "id": "7e30e8b62eac4a22804aa7aae0468a43",
+     "title": "توينكل توينكل نجمة الخرز",
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2439731/2a000001990adf2b04aa410224f2218734f6/640x360",
+     "url": null,
+     "duration_sec": 244,
+     "air_date": "2025-09-04"
+    },
+    {
+     "number": 10,
+     "id": "836e88a6c53b47b49db89c6dda01069c",
+     "title": "توينكل، توينكل ليتل ستار (بياديس ڤيرجن) EP 10",
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1534341/2a000001990ad60936adf8af6118d3e2fc46/640x360",
+     "url": null,
+     "duration_sec": 198,
+     "air_date": "2025-09-04"
+    },
+    {
+     "number": 11,
+     "id": "adfec2b8e01145b689ee754399d96767",
+     "title": "حوض هيكوري ديكوري (إصدار بيديز)",
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2439731/2a000001990afaab4f598b91796e0e0397eb/640x360",
+     "url": null,
+     "duration_sec": 176,
+     "air_date": "2025-09-04"
+    },
+    {
+     "number": 12,
+     "id": "58cb67525c754f289c011aee96122406",
+     "title": "صفّ صفّ قاربك (نسخة Beadies)",
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a000001990af177b6bc0707cd6fe216ee2e/640x360",
+     "url": null,
+     "duration_sec": 118,
+     "air_date": "2025-09-04"
+    },
+    {
+     "number": 13,
+     "id": "09bce3e853914ee4ab07294891ea2391",
+     "title": "هذه هي الطريقة (نسخة Beadies)",
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a000001990adf2db7659e5cc5c121f5c6f8/640x360",
+     "url": null,
+     "duration_sec": 170,
+     "air_date": "2025-09-04"
+    },
+    {
+     "number": 14,
+     "id": "01073763f4f64b24a3e9d6f556c4845f",
+     "title": "واكي واكي (نسخة الخرز)",
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/374297/2a000001990ad60ea45c072cd0b7f9d7f5b8/640x360",
+     "url": null,
+     "duration_sec": 142,
+     "air_date": "2025-09-04"
+    }
+   ],
+   "episodes_count": 14
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:38:28+00:00"
+ "fetched_at": "2026-12-15T13:31:43+00:00"
 }

@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "c19f11efc66d4fbcb97d368c8ba3d6a0",
  "url": "https://play.yango.com/ar/movies/film/c19f11efc66d4fbcb97d368c8ba3d6a0",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "إتيرنا",
   "en": null
@@ -15,11 +15,80 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/200035/2a0000019856c07968f7a687a83fbe8a5085/816x459",
  "year": 2025,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 6,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "42ee45ed56b2435abd5ed5f2bdac789a",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "1692dc59c55d474dbf6eedd50be047ba",
+     "title": "I am sure that I am doing the right thing",
+     "description": "Duke Roque Alva challenges the rebel Egmont to a duel. Years later, Egmont's son, Richard, enrolls in Layik Squire School as an unar (cadet).",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1534341/2a0000019a5572fee05ef7e12138989e2af4/640x360",
+     "url": null,
+     "duration_sec": 2911,
+     "air_date": "2025-11-06"
+    },
+    {
+     "number": 2,
+     "id": "01ebace6ea774259b716259cd4ddbd24",
+     "title": "His pain will become hers",
+     "description": "Richard encounters a rival at Layik: fellow unar Esteban. Exiled Prince Aldo seeks an alliance with Enniohl, head of the Goghan community.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/223007/2a0000019a557524b189d04f419f14ff6995/640x360",
+     "url": null,
+     "duration_sec": 3345,
+     "air_date": "2025-11-06"
+    },
+    {
+     "number": 3,
+     "id": "06f45e44c1c941a1aa8d274e71745b32",
+     "title": "In the name of the One",
+     "description": "Richard gets a chance to take revenge on Roque Alva. Monk Germaine offers cooperation to Magnus Clement, the head of the Order of Veracity.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/223007/2a0000019a55758d0f6de2b3547d8bd8ea0e/640x360",
+     "url": null,
+     "duration_sec": 2795,
+     "air_date": "2025-11-06"
+    },
+    {
+     "number": 4,
+     "id": "921d59a8ed4c462cbe18342d59ba5ede",
+     "title": "I trust no one",
+     "description": "Richard loses his ancestral dagger to Esteban\nin a bet, but Roque Alva may be able to get it\nback. Enniohl's daughter, Maellit, takes on\nAldo's pain.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/223007/2a0000019a5577a19673c4781384087dcfe2/640x360",
+     "url": null,
+     "duration_sec": 3082,
+     "air_date": "2025-11-13"
+    },
+    {
+     "number": 5,
+     "id": "675d20fd67614edb9412291de71e3764",
+     "title": "Open desert lies ahead",
+     "description": "Richard's sister, Iris, goes on a date with\nEsteban. Germaine is captured, and Maellit\nlearns what the future holds for Aldo.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/374297/2a0000019a5577fd64adec0cd90dd29292e6/640x360",
+     "url": null,
+     "duration_sec": 2848,
+     "air_date": "2025-11-13"
+    },
+    {
+     "number": 6,
+     "id": "1010f6359a7f4d3aa3cca7b0f9bb1c49",
+     "title": "They are four, forever four",
+     "description": "Richard challenges Esteban to a duel.\nGermaine finds Galtara's main temple and\nstrives to prevent the end of the world—the\nGreat Fracture.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/224348/2a0000019a557892d62588505b4f1fe35885/640x360",
+     "url": null,
+     "duration_sec": 3613,
+     "air_date": "2025-11-13"
+    }
+   ],
+   "episodes_count": 6
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:42:23+00:00"
+ "fetched_at": "2026-12-15T13:35:47+00:00"
 }

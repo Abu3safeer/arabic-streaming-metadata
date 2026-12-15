@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "29a8fea1f13d4967ae2cb87732d3d8de",
  "url": "https://play.yango.com/ar/movies/film/29a8fea1f13d4967ae2cb87732d3d8de",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "ذا تيرور: إنفامي",
   "en": null
@@ -15,11 +15,120 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/236744/2a0000019f21f15c1284286040a7105a05e1/816x459",
  "year": 2019,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 10,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "18ac983280f84b89aa71a6a6c1dfe742",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "ddec2b6b45434ee3961262f94c19bd25",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/224348/2a0000019f239aa86fda1ccae21fa0b2747d/640x360",
+     "url": null,
+     "duration_sec": 2974,
+     "air_date": "2026-07-01"
+    },
+    {
+     "number": 2,
+     "id": "2fd90a1320754488a9d7e618c68b94f9",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/224348/2a0000019f23a0c614ce7be588b2f4dc3480/640x360",
+     "url": null,
+     "duration_sec": 2475,
+     "air_date": "2026-07-01"
+    },
+    {
+     "number": 3,
+     "id": "789548d0d4f043d1882058577b78fa7f",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17687051/2a0000019f23a10f43ea3167ce4032835137/640x360",
+     "url": null,
+     "duration_sec": 2472,
+     "air_date": "2026-07-01"
+    },
+    {
+     "number": 4,
+     "id": "97ebbdbe1d974a749ed167897a74a2cd",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/2a0000019f23a1b0709b0c91661b52933255/640x360",
+     "url": null,
+     "duration_sec": 2475,
+     "air_date": "2026-07-01"
+    },
+    {
+     "number": 5,
+     "id": "ad5aeae0dd594c99be8148d79cdfc96d",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a0000019f14b7cfa4f40ada15567ade0dd9/640x360",
+     "url": null,
+     "duration_sec": 2475,
+     "air_date": "2026-07-01"
+    },
+    {
+     "number": 6,
+     "id": "5ba2eb9f5bb5447d9b21b561bb801616",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/18164279/2a0000019f23a2d4847453dd3973e7e6b118/640x360",
+     "url": null,
+     "duration_sec": 2475,
+     "air_date": "2026-07-01"
+    },
+    {
+     "number": 7,
+     "id": "0e1aad28b964457a801a8a234c40f138",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17702706/2a0000019f23a345ddd98b48da02c38b7333/640x360",
+     "url": null,
+     "duration_sec": 2471,
+     "air_date": "2026-07-01"
+    },
+    {
+     "number": 8,
+     "id": "026e73ec77944e46b06b3525b428e6c0",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a0000019f14c12861ba98f72127f8a0e6fe/640x360",
+     "url": null,
+     "duration_sec": 2456,
+     "air_date": "2026-07-01"
+    },
+    {
+     "number": 9,
+     "id": "1d5e3dcd6eb64895b34a66231ecbdf57",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a0000019f23a3b59bf4407f34a292dcad90/640x360",
+     "url": null,
+     "duration_sec": 2304,
+     "air_date": "2026-07-01"
+    },
+    {
+     "number": 10,
+     "id": "f8a26bffc238417096648e532f40ac94",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/18164279/2a0000019f23a45a4252adba2aa98e43a5f8/640x360",
+     "url": null,
+     "duration_sec": 2730,
+     "air_date": "2026-07-01"
+    }
+   ],
+   "episodes_count": 10
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:31:53+00:00"
+ "fetched_at": "2026-12-15T13:23:55+00:00"
 }

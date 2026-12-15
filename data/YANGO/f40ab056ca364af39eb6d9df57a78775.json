@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "f40ab056ca364af39eb6d9df57a78775",
  "url": "https://play.yango.com/ar/movies/film/f40ab056ca364af39eb6d9df57a78775",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "Saga of Tanya the Evil",
   "en": null
@@ -15,11 +15,268 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/2385704/2a0000019600ea2f8d6c7344f5ad4fc16c6c/816x459",
  "year": 2017,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 2,
+ "episodes_count": 24,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "eec9144bc17d40f6add84e30f6702cf0",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "0d9548a5516c4e8ca0e0ccd9625965a7",
+     "title": "شيطان راين",
+     "description": "عام 1924، وسط حربٍ ضروس، الملازمة الثانية تانيا ديغريتشاف، وسط تساقط الأمطار والقذائف والرّصاص، تطيرُ عاليًا بنبلٍ وتقضي على فصائل وحدها وكأنها جنيّة حرب",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000196cb79002a0091498b170e9f13bf/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "8fe6829fe5a04714a52cc6488fd43c4e",
+     "title": "تقديم",
+     "description": "ماضي تانيا ومن كانت قبل إعادة الولادة وكيف أصبحت ملازمة ثانية وفازت بوسام هجوم الأجنحة الفضية",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/374297/2a00000196cb791c8a07c0f0aea1ef5345f1/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "f18cbdf1446a4a35bb8f1d70312e5566",
+     "title": "ديوس فولت",
+     "description": "تخضع تانيا إلى اختبار جوهرة حسابية جديدة كان محكومٌ عليها بالفشل لولا تدخل الكيان إكس بمعجزة، ترقية تانيا من ملازمة ثانية إلى ملازمة أولى وارتيادها أكاديمية الجيش",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/2a00000196cb79529ef683c03e9e0b2ea74c/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "06658ab3640341d7b4f4cb7ca6a6101d",
+     "title": "حياة المخيم",
+     "description": "تنضم تانيا إلى الأكاديمية العسكرية حيث تظهر تفوقها كالعادة وتلفت انتباه النائب زيتور وتقدم له اقتراحًا مبهرًا، لكن لا تعلم أن اقتراحها سيضعها في منصبٍ أخطر من الجبهة",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/212840/2a00000195c03a7d28304bcd73f5588a9ffb/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "84124d2c65fa4f2c8252c782e823a97f",
+     "title": "كتيبتي الأولى",
+     "description": "كما هو متوقع من تانيا، معايير القبول لكتيبة السحرة كانت أكثر من صارمة وعدد المقبولين قليل إلّا أنها مع ذلك تحرص على تدريبهم بشكلٍ صارم وقليلًا بعد ذلك، تواجه كتيبتها اختبارًا حيًّا أمام جيش العدو فهو ستنجح هذه الكتيبة التي تقودها الرائد ديغريتشاف؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a00000196cb799ec43a1296c748b2dabb68/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "20ddfc138ac04f87a7348d8213d06d61",
+     "title": "بداية الجنون",
+     "description": "تلقت الكتيبة الـ203 أمرًا بالانتقال إلى الشمال لمواجهة هجوم تحالف الوفاق وحماية الإمدادات، بينما بدا أن جيش الإمبراطورية سيخسر، كان لتانيا رأيٌ آخر",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2439731/2a00000195c0316b2ace31289cccf011dbf6/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "6b47968d6f9d48b09c83e6610ff6024a",
+     "title": "معركة فيورد",
+     "description": "تقترح تانيا استراتيجية فريدة من نوعها لاحتلال أورس فيورد وتبادر هي وكتيبتها في شنّ هجومٍ مفاجئ",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a00000196cb79bf42165002dce32bc006be/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "e39b9f902bb140b3a85cc10165003212",
+     "title": "محاكمة بالنار",
+     "description": "بدأ البارتشيسان تمرّدًا بمدينة أرين ولقوا دعم الجمهورية أيضًا، بالتالي فقط تلقت كتيبة بيكسي أمرًا بقمع المتمردين بالمدينة وإبادة سحرة الجمهورية",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2419418/2a00000196cb79d721dfac4370190f7c0265/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "245aaa7af079435c8a251dcc0c6fed67",
+     "title": "التحضير للتقدم",
+     "description": "مجدّدًا توكل كتيبة تانيا بمهمة بالغة الخطورة، مهمة قد تضع نهاية للحرب أخيرًا",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a00000196cb79ecdb211a1ce7001e376232/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "07ce5d52fc104d8cbdfb355e357d7f9f",
+     "title": "الطريق إلى النصر",
+     "description": "عملية الصدمة والرعب قد أثمرت عن نجاح تام وتمكنت الإمبراطورية من إسقاط وتطويق الجمهورية، لكن لدى تانيا مواجهة جديدة مع عدو قديم",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/374297/2a00000195c03a8b1afb5966e8ceee807c68/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "4390358fcbd04508956f52181cff09b2",
+     "title": "مقاومة",
+     "description": "تواجه كتيبة تانيا خطرًا أخيرًا قبل انتصارهم على الجمهورية، هدنة مؤقتة لكن ليست نهاية الحرب، هذا ما تتوصل إليه تانيا وتأتي بخطةٍ لوضع نهاية للحرب لكن تقابل بالرفض",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a00000196cb7a118e4cb4aa03f02c139fa5/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "60b0fa753d244a7eb3f41fd951a649db",
+     "title": "كيف تستغل الانتصار",
+     "description": "اتّضح أن مخاوف تانيا كانت في محلّها من جديد، بحيث أنّ الجمهورية لم تستسلم بعد كما أنها باتت أقوى الآن بدعمٍ من الولايات المتحدة ويبدو أنّ نيران الحرب ستتأجج أكثر وتانيا تتحدّى الكيان إكس من جديد",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000195c04cef5ac88d86305b1fb2e126/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 12
+  },
+  {
+   "number": 4,
+   "id": "c3cf161fa7784cfaa770fa3c66c06af3",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "ce292ee7a0b244b6b49d65ad41c00554",
+     "title": "‫فرقة السمندل القتالية",
+     "description": "تقود تانيا ديغريتشاف فرقتها المبتدئة وسط جحيم الجبهة الشرقية، فهل يسحق دهاؤها قوات الاتحاد؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/224348/8166a09b-fe35-4d2c-b8c5-8a00a2042331/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "6ba1b88d806e45d1a467d7ebf27da285",
+     "title": "‫صداقةٌ غريبة",
+     "description": "تكتشف تانيا وزيتور سر قوة الفيدراليّة، فيلجآن لخدعة ماكرة لتمزيق العدو وكسب حلفاء جدد!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17687051/c4d65173-e2eb-4431-8ad5-52799ab25591/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "d4895c8638e44ed39ca78d1530e84285",
+     "title": "وسيطٌ حسنُ النّيّة",
+     "description": "تتوسط إلدوا للسلام، فهل تنجح تانيا بكبح كبرياء فايس والإمبراطورية، أم يستمر جحيم الحرب؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/3b65b6e4-426d-4bd8-a16b-7ea8e9ce921d/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "e7294470f107477990fd63589c1bfbe7",
+     "title": "عملية المطرقة الحديدية",
+     "description": "تقود تانيا هجومًا ساحقًا، بينما يخوض رودرسدورف وزيتور معركةً سياسيّةً طاحنة لتحديد مصير الإمبراطوريّة!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/3a2c3af6-881d-4346-8c94-30c2dd93a006/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "93b4242586f648ee9054d34ff338ec4b",
+     "title": "قرعة مشؤومة",
+     "description": "يُنفى زيتور للشرق، ويُجبر تانيا لتكون طعمًا في معركةٍ طاحنة ضد الفدرالية. فهل ستصمد؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17636663/8454512e-da55-4449-88ec-341ff6366232/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "65713513d2644aa1992ce9ab96df184f",
+     "title": "طُعم",
+     "description": "يُخاطر زيتور بحياته كطُعمٍ، لتشنّ تانيا هجومًا مضادًا ساحقًا. فهل تنجح خطتهما الماكرة؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/51e5cc7f-5e6a-45b1-aa72-5f5fa5b47460/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "edd462e4f3e2448b9b2347bd5906794f",
+     "title": "المَطهَر",
+     "description": "تكتشف تانيا مع زيتور ورودرسدورف واقع الإمبراطورية المرير، لتُحاك مؤامرة سرية لإنهاء الحرب المستحيلة!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2419418/c48c19c6-9b97-44d6-96a2-df09d92244c2/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "c81fed58000d49d8b3b89c7c46a819e8",
+     "title": "هجوم خاطف",
+     "description": "لإنقاذ الجنرال روميل، تخوض تانيا معركة بحرية مستحيلة بسلاحٍ تجريبي فتّاك... فهل تنجح؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/c9df4eff-b5b5-4733-8a49-e87f6f172991/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "dc4da347de8a4a1badd88640193b0e24",
+     "title": "جولةٌ سياحيّة",
+     "description": "تستمتع تانيا بسلام إلدوا، قبل أن يصدمها رودرسدورف بخطة مجنونة قد تقلب موازين الحرب!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2419418/5618e240-cf6a-42b1-a845-28150718ba7f/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "e9f59d989b0b45d0aaf85e0e5a3d3e98",
+     "title": "طريقة للنجاة",
+     "description": "الوقت ينفد! هل تنجح تانيا وريروغن في إيجاد مخرج دبلوماسي لإنقاذ الإمبراطورية من الهلاك؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/18164279/99ceeb8a-0fde-4bdc-8aa1-1b2615604311/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "27eaa51ba0a4488dbb60733561b2620c",
+     "title": "ساعة رمليّة",
+     "description": "صراعٌ حاسم بين زيتور ورودرسدورف، وتكليفٌ صادم لتانيا بمهمةٍ قذرة قد تُغيّر مصير الإمبراطوريّة للأبد!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/ed899827-2c6c-49b8-92d6-4adbd28b23cf/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "52b892bbe2594080b4935ef9b3ceda31",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17702706/402c2b67-7b1c-421c-a97b-fe2a2480078a/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 12
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:45:44+00:00"
+ "fetched_at": "2026-12-15T13:39:36+00:00"
 }

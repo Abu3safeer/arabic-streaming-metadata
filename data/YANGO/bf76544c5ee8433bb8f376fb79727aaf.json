@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "bf76544c5ee8433bb8f376fb79727aaf",
  "url": "https://play.yango.com/ar/movies/film/bf76544c5ee8433bb8f376fb79727aaf",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "دان",
   "en": null
@@ -15,11 +15,120 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/1534341/2a000001983c607358424d4b2d70a1f453f8/816x459",
  "year": 2022,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 10,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "d051826b83d040998edcb4cb1f09f98b",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "a447f9ca39fe4422b06671f89b37c6e5",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/212840/2a0000019874bbc138e235973cf7b6b84ba3/640x360",
+     "url": null,
+     "duration_sec": 407,
+     "air_date": "2025-08-04"
+    },
+    {
+     "number": 2,
+     "id": "6bcd8d6960d24472a5fea00963e0b75a",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/223007/2a0000019874bd181dccb7f5d6ad96c889ea/640x360",
+     "url": null,
+     "duration_sec": 400,
+     "air_date": "2025-08-04"
+    },
+    {
+     "number": 3,
+     "id": "bd1479afb58644479b5907b17706da7a",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a0000019874bd5b8f43ba8a4989cfde0f7a/640x360",
+     "url": null,
+     "duration_sec": 463,
+     "air_date": "2025-08-04"
+    },
+    {
+     "number": 4,
+     "id": "4f731b9875f44f8a94d7e735b411625d",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a0000019874bd85f00ae7b2959b67f3827a/640x360",
+     "url": null,
+     "duration_sec": 475,
+     "air_date": "2025-08-04"
+    },
+    {
+     "number": 5,
+     "id": "54c1b08c80d94df5a27e02fc82946aa3",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a0000019874bdc040ad3eea0aaa9bfcd29a/640x360",
+     "url": null,
+     "duration_sec": 392,
+     "air_date": "2025-08-04"
+    },
+    {
+     "number": 6,
+     "id": "12e328e7c0df4daf90e00df8f403640a",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a0000019874bdf9064864bf5dad0d6534d5/640x360",
+     "url": null,
+     "duration_sec": 517,
+     "air_date": "2025-08-04"
+    },
+    {
+     "number": 7,
+     "id": "ca3504c724cb4b04ae07d80a581ee8a3",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a0000019874be5232694087f10bffed1d48/640x360",
+     "url": null,
+     "duration_sec": 397,
+     "air_date": "2025-08-04"
+    },
+    {
+     "number": 8,
+     "id": "58f6782afc7146018cc9c164b2c22724",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a0000019874be7666311980b0d3ffe040b5/640x360",
+     "url": null,
+     "duration_sec": 370,
+     "air_date": "2025-08-04"
+    },
+    {
+     "number": 9,
+     "id": "e48f61d35bd241baa026bb31def6a85b",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/223007/2a0000019874bf1c308f760578507aa126ec/640x360",
+     "url": null,
+     "duration_sec": 398,
+     "air_date": "2025-08-04"
+    },
+    {
+     "number": 10,
+     "id": "2c808023b1d44e88b0839b81d9723187",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a0000019874bfb42cc09186e72d9acf59ce/640x360",
+     "url": null,
+     "duration_sec": 443,
+     "air_date": "2025-08-04"
+    }
+   ],
+   "episodes_count": 10
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:42:14+00:00"
+ "fetched_at": "2026-12-15T13:35:38+00:00"
 }

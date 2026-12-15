@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "0886cfddf11c4ffbb20753e1afdaa7c9",
  "url": "https://play.yango.com/ar/movies/film/0886cfddf11c4ffbb20753e1afdaa7c9",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "You and I Are Polar Opposites",
   "en": null
@@ -15,11 +15,268 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/1652588/2a0000019f3c8d2634e3c374a22a73190833/816x459",
  "year": 2026,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 2,
+ "episodes_count": 24,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "53344e89bf5a4b6997e3fba2a7449cd6",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "b9e33b3f006e40489a45e22fe1b9d082",
+     "title": "سوزوكي وتاني",
+     "description": "هل تنجح سوزوكي في اللحاق بفتى أحلامها بعد زلة لسان كارثية؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17702706/2a0000019f1e3b05277b7fd605f398b23cc1/640x360",
+     "url": null,
+     "duration_sec": 1452,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "7d17f3a38d2544b09315c5adf6af2a59",
+     "title": "هذا وذاك الجميع",
+     "description": "مع انطلاق شرارة الحب الأولى، يواجه سوزوكي وتاني الاختبار الأصعب على الإطلاق: الموعد الأول",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a0000019f1e4d85b8cd28bbd610704b5c96/640x360",
+     "url": null,
+     "duration_sec": 1452,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "9d5cdcec09cb45c885faae345256eb8e",
+     "title": "لا أفهم معنى كلمة ظريف",
+     "description": "علاقة سوزوكي وتاني الجديدة تُربك تايرا، وتدفع تاني للبحث عن معنى \"الروعة\" في نظرها.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a0000019f1e31fd409415c5bcbb738df778/640x360",
+     "url": null,
+     "duration_sec": 1452,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "34b157a193c14fd2a8f875c242d8f2dc",
+     "title": "الحلقة 4",
+     "description": "ما يبدأ كموعدٍ صيفيٍّ محرجٍ لسوزوكي وتاني، ينتهي بليلةٍ ساحرةٍ ومفاجأةٍ لم تكن في الحسبان.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17702706/2a0000019f1e1f970f6b481ca8a881436f9f/640x360",
+     "url": null,
+     "duration_sec": 1452,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "0bc5a399bd83407ab8c6ecbfb828474f",
+     "title": "الحلقة 5",
+     "description": "كيف ستتعامل نيشي، الفتاة شديدة الخجل، مع محاولات يامادا غير المتوقعة للتقرّب منها؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a0000019f1e9fe095b33c5ea5cd5f55bc0b/640x360",
+     "url": null,
+     "duration_sec": 1452,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "1325eae849c54363b4714261318a06c2",
+     "title": "الحلقة 6",
+     "description": "ظهور ريهيتو المفاجئ يضع علاقة سوزوكي وتاني الجديدة على المحك خلال المهرجان الثقافي.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a0000019f1e5fb1bbad2a9d86985d272e1e/640x360",
+     "url": null,
+     "duration_sec": 1452,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "05d964349ead4128abd51a71a0f1f287",
+     "title": "الحلقة 7",
+     "description": "بينما تتفتّح مشاعر يامادا ونيشي، تضع أسئلة سوزوكي الغامضة تاني في حيرةٍ من أمره.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a0000019f1e8458ebac7ea3e8925e34f732/640x360",
+     "url": null,
+     "duration_sec": 1437,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "631fdb833e2c4fa6bededcd33313acdc",
+     "title": "الحلقة 8",
+     "description": "بين حيرة أزوما من رسالة حبيبها السابق ومبادرة تايرا الصادقة، تبدأ علاقتهما بالتحول مع بداية الخريف.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a0000019f1e68e1e1f0ae41ce1f99504e1f/640x360",
+     "url": null,
+     "duration_sec": 1437,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "d65c54a725f042f6b2e0c1cf2962aee5",
+     "title": "مفاجأة",
+     "description": "خُطّة سوزوكي لمفاجأة تاني في عيد ميلاده تأخذ منعطفًا يكشف عن قلوبهما.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a0000019f1e9fdbd26748f9a2c2ce58e600/640x360",
+     "url": null,
+     "duration_sec": 1437,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "0f4d0d37641f423c9ed49bd2e7e0b894",
+     "title": "الحلقة 10",
+     "description": "مع انطلاق الرحلة المدرسية، تختبر سوزوكي وتاني علاقتهما وسط مواقف طريفة ولحظات غير متوقعة تقرب بين قلوب الجميع.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/224348/2a0000019f1e7b204017cfd19dabca70c833/640x360",
+     "url": null,
+     "duration_sec": 1437,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "a2b578e47b88463eb7f68e5fb9b50664",
+     "title": "الرحلة المدرسية الجزء 2",
+     "description": "وسط حماس الرحلة المدرسية، تُحاول نيشي التقرّب من يامادا، بينما يخوض تاني وسوزوكي موعدًا لطيفًا لا يُنسى!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a0000019f1f0df6af42129054a1eed6dd85/640x360",
+     "url": null,
+     "duration_sec": 1437,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "a9b5840c8c0f458494fb48de27aaa50f",
+     "title": "خطوة بخطوة",
+     "description": "تشتعل الرومانسية بعد الرحلة المدرسية؛ فكيف سيكون موعد نيشي ويامادا الأول، وماذا ينتظر سوزوكي وتاني؟!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a0000019f1f0de57a2e0b43200a9b337407/640x360",
+     "url": null,
+     "duration_sec": 1437,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 12
+  },
+  {
+   "number": 2,
+   "id": "b35818541fc74290aa081162c99d10ff",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "9cda069097e2492eb9b54679eead20a9",
+     "title": "ليلة الكريسماس",
+     "description": "كريسماس مليء بالمفاجآت! موعد يجمع سوزوكي وتاني، بينما تواجه أزوما وتايرا مشاعر غير متوقعة!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2419418/2a0000019f3c97f826a9f58ba8a7f349cbcd/640x360",
+     "url": null,
+     "duration_sec": 1452,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "2f1c1ab9013c42d98ae8d334e682116b",
+     "title": "مُعضلة ليلةٍ شتوية",
+     "description": "أجواء شتوية مشوقة! هل يعترف يامادا لنيشي؟ وكيف ستتطور مشاعر تاني، سوزوكي، وتايرا؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17702706/2a0000019f8a176076fd1f76fdeaed99272b/640x360",
+     "url": null,
+     "duration_sec": 1452,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "c97d79eb877542688f1eeb5e3125d8ec",
+     "title": "عامٌ مضى وعامٌ جديد",
+     "description": "رأس سنة حافل! سوزوكي تلتقي بعائلة تاني، فهل ستتجاوز توترها وتستمتع بزيارة المعبد مع الأصدقاء؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/2a0000019f77a33f43389272ad4575a16ca0/640x360",
+     "url": null,
+     "duration_sec": 1452,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "06e3333d2d11469db68fd7a709d014c1",
+     "title": "الفصل الدراسي الجديد",
+     "description": "مظلة تقرّب بين تايرا وأزوما! فهل تدفع هوندا نيشي الخجولة لمواجهة مشاعرها تجاه يامادا؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/374297/2a0000019f9ee710c21e19ac5dca6ecbb679/640x360",
+     "url": null,
+     "duration_sec": 1452,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "9e7553997818492591a5eb7f80fe4665",
+     "title": "عيد الحب",
+     "description": "يستجمع يامادا شجاعته للاعتراف لنيشي بمشاعره! فهل سيشهد عيد الحب بداية قصتهما المنتظرة؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a0000019fc2d8d0898282c78cb908739235/640x360",
+     "url": null,
+     "duration_sec": 1452,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "d2c31defe9c84fc4be9ae2f5a2732f64",
+     "title": "على أعتاب الربيع",
+     "description": "بفضل أزوما، يواجه تايرا مخاوفه. ومع نهاية العام الدراسي، هل تُزهر مشاعر جديدة بينهما؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/18164279/2a0000019fe5f273bb27280eef2791a60610/640x360",
+     "url": null,
+     "duration_sec": 1452,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "d4d0c76b6fd54e888a10286703f169ce",
+     "title": "Gradation",
+     "description": "Now officially a couple, Yamada and Nishi spend an intimate day at the aquarium during spring break.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a000001a009b517cdbceb950a75345e7345/640x360",
+     "url": null,
+     "duration_sec": 1437,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "d9a45d9a8de347feabc379d952d59cab",
+     "title": "فيما بعد",
+     "description": "بين موعد يامادا ونيشي، ومخاوف تاني وسوزوكي، يواجه تايرا مستقبله! حلقة مليئة بالمشاعر والقرارات!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17735790/2a000001a02de1909baffb603e00fe2e66cc/640x360",
+     "url": null,
+     "duration_sec": 1437,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "dc57fbc8b4df43acb3459f7fec2d4186",
+     "title": "الماضي والحاضر",
+     "description": "تكتشف أزوما مشاعرها نحو تايرا المتردد. وسط أجواء المهرجان الثقافي، هل تتغير علاقتهما للأبد؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a000001a050c0fed79da9d1b2e4a36a249b/640x360",
+     "url": null,
+     "duration_sec": 1437,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "68ee7aa1f4b74ed8bfde79e37d91b7de",
+     "title": "المشاعر والخيارات",
+     "description": "قرارات مصيرية تختبر علاقة ناتسومي وكينتارو، بينما يقف يوسكي وميو أمام مفترق طرق حاسم!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17636663/2a000001a0727a609685e6562a3acf5e13ad/640x360",
+     "url": null,
+     "duration_sec": 1437,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "a8e353435a2c4409a456ef5111e725fd",
+     "title": "مكان أنتمي إليه",
+     "description": "وسط شكوك تايرا ومشاعر أزوما، هل تنجح حفلة الأصدقاء المفاجئة في تقريب المسافات بينهما؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/bd1cb6e6-ebd9-43f7-a63b-664b3ad5c911/640x360",
+     "url": null,
+     "duration_sec": 1437,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "36851b6c399d4ed4a5d1d29a26133ca4",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/628f0700-7736-4226-ae53-d0459f56ca4a/640x360",
+     "url": null,
+     "duration_sec": 1437,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 12
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:47:11+00:00"
+ "fetched_at": "2026-12-15T13:41:17+00:00"
 }

@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "a3e55bf589564ffd96ab686f36bc3ec8",
  "url": "https://play.yango.com/ar/movies/film/a3e55bf589564ffd96ab686f36bc3ec8",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "كاونتينغ وذ إيرل",
   "en": null
@@ -15,11 +15,50 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/13074011/2a0000019d3e5fe24c0e5aacc424aad5b662/816x459",
  "year": 2020,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 3,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "f6c3a238f3214ee2adaeff20d94c4a70",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "65444fe3a07d42558c0c4dd181fc8923",
+     "title": "كاونتينگ وذ إيرل - 1، 2 & 3",
+     "description": "انضمّوا إلى إيرل وفليب وهم يعرّفونكم على الأرقام 1، 2، و3.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17687051/2a0000019d3f98554b908e7063a1a288dd21/640x360",
+     "url": null,
+     "duration_sec": 180,
+     "air_date": "2026-03-30"
+    },
+    {
+     "number": 2,
+     "id": "848ab63ebda14a48b05d5782e1a7469a",
+     "title": "كاونتينگ وذ إيرل - 4، 5 & 6",
+     "description": "استكشفوا مع إيرل وفليب الأرقام 4، 5، و6 بطريقة ممتعة وتفاعلية.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/18164279/2a0000019d3f988512564c93161a60b4bee4/640x360",
+     "url": null,
+     "duration_sec": 167,
+     "air_date": "2026-03-30"
+    },
+    {
+     "number": 3,
+     "id": "bb93b77410fb487685769da938452ea2",
+     "title": "كاونتينگ وذ إيرل - 7، 8 & 9",
+     "description": "تعلّموا الأرقام 7، 8، و9 مع إيرل وفليب في رحلة مليئة بالمرح والمعرفة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17636663/2a0000019d3f98c1616ee94e251efb17b346/640x360",
+     "url": null,
+     "duration_sec": 186,
+     "air_date": "2026-03-30"
+    }
+   ],
+   "episodes_count": 3
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:40:26+00:00"
+ "fetched_at": "2026-12-15T13:33:42+00:00"
 }

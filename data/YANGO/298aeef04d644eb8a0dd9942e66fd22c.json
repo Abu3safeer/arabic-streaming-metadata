@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "298aeef04d644eb8a0dd9942e66fd22c",
  "url": "https://play.yango.com/ar/movies/film/298aeef04d644eb8a0dd9942e66fd22c",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "كنّيدا",
   "en": null
@@ -15,11 +15,100 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/200035/2a000001970d13f818bde5db224776191d0a/816x459",
  "year": 2025,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 8,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "1fd1417f756849b68d7044a0dafc3e2c",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "d48d3067d55c4c04a83d7c196c7099c3",
+     "title": "آسِن موندي آن پنجاب دي!",
+     "description": "يحلم نيما، مهاجر بنجابي، بتحقيق النجاح في كندا، لكن العنصرية تُحطم طموحاته وتدفعه إلى الحافة... فهل يستعيد مستقبله؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a0000019c68ed362577e326c526b211548b/640x360",
+     "url": null,
+     "duration_sec": 2620,
+     "air_date": "2026-02-17"
+    },
+    {
+     "number": 2,
+     "id": "8a2ad2cdcb254676ad7a07e02a85592f",
+     "title": "وِلكم تو كانيدا؟",
+     "description": "ينضم نيما إلى عصابة ساراب ويصعد بسرعة، بينما يزرع راوات جاسوسًا داخل الكارتل، لكن خطته تنقلب عليه بكارثة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a0000019c68ed6f3ea9893bf67f21c5d6b8/640x360",
+     "url": null,
+     "duration_sec": 1902,
+     "air_date": "2026-02-17"
+    },
+    {
+     "number": 3,
+     "id": "2836998a64a44a42b55e5b42ca248578",
+     "title": "ريدي فور ذا بيغ غيم؟",
+     "description": "يُصارع راوات بعد فشل عملية الإيقاع، وتُعلن العصابة الصينية الحرب على ساراب، ويُثبت نيما ولاءه من جديد بثمن باهظ.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a0000019c68eddfa9707ca5d8c21156ca32/640x360",
+     "url": null,
+     "duration_sec": 1613,
+     "air_date": "2026-02-17"
+    },
+    {
+     "number": 4,
+     "id": "b9028ee1a55349238e2af1d95f5b8cb1",
+     "title": "ديك دَهَاد تو شيرا دي!",
+     "description": "يتحول نيما إلى هدف أول بعد اختباء ساراب، ويخاطر بكل شيء ليتمرّد على الكارتل... ويشعل الفوضى.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/212840/2a0000019708235a0a7d1af577b151fb3a1c/640x360",
+     "url": null,
+     "duration_sec": 1633,
+     "air_date": "2026-02-17"
+    },
+    {
+     "number": 5,
+     "id": "24e7f54a2ffc466cac0f9973c1dacd3f",
+     "title": "ديسيا دا دور!",
+     "description": "يسيطر نيما على التجارة في غياب ساراب، لكن خلافًا حادًا بينهما ينتهي باعتقال ساراب على يد راوات.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a0000019c68ee13031a953f8d6b75b5b700/640x360",
+     "url": null,
+     "duration_sec": 1817,
+     "air_date": "2026-02-17"
+    },
+    {
+     "number": 6,
+     "id": "851e226e72424f3ba516a20613446d8c",
+     "title": "دار سي داروغي توه روز روز ماروغي!",
+     "description": "يتعرض نيما لهجوم من قَتَلة مأجورين، وفي السجن، يبدأ راوات لعبة نفسية مع ساراب لانتزاع أسماء الكبار.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a0000019c68ee34be09e767e070d8d9682e/640x360",
+     "url": null,
+     "duration_sec": 1786,
+     "air_date": "2026-02-17"
+    },
+    {
+     "number": 7,
+     "id": "5a716f9cabd64ea8ad841244ae5c43c4",
+     "title": "آي آم ستيل أراوند، بِتش!",
+     "description": "يفيق نيما من غيبوبة ليجد نفسه وسط الإدمان والخيانة، وتُشعل جريمة قتل وحادث عرضي طريقًا لا عودة منه.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a0000019c68ee5797ed7f3d3a3a5c545767/640x360",
+     "url": null,
+     "duration_sec": 2274,
+     "air_date": "2026-02-17"
+    },
+    {
+     "number": 8,
+     "id": "d620d74451964b8a9f7e52c0abc1776f",
+     "title": "كانيدا سي كندا كي دوري!",
+     "description": "يهرب ساراب من السجن، ويصل التوتر إلى ذروته عندما يواجه نيما وجهًا لوجه... وكلٌّ منهما متعطش للانتقام.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a0000019c68ee8b00c623e7c9891c7ce321/640x360",
+     "url": null,
+     "duration_sec": 2129,
+     "air_date": "2026-02-17"
+    }
+   ],
+   "episodes_count": 8
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:31:52+00:00"
+ "fetched_at": "2026-12-15T13:23:55+00:00"
 }

@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "3952cf83eb2a43caa62c5637c3f7b2b0",
  "url": "https://play.yango.com/ar/movies/film/3952cf83eb2a43caa62c5637c3f7b2b0",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "Shinobi no Ittoki",
   "en": null
@@ -15,11 +15,140 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/200035/2a0000019610adcd8915211ee82e2ce1bf87/816x459",
  "year": 2022,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 12,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "4cf714f4393d43018cfc37ffb634a184",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "27aa8f766b904a699b99878a2ea99864",
+     "title": "صاعقة من السماء",
+     "description": "يخرج إيتوكي في موعد رفقة فتاة مجهولة من مدرسته فتتم مهاجمته واختطافه في ظروف يكتشف أنّ لعائلته علاقة بها.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a000001964775b3ecf9e652567bf3896f16/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "4ce3b87669664bd49328fa914c8d8e6b",
+     "title": "قرارات لا ترحم",
+     "description": "يعرض على إيتّوكي ثلاث خيارات يعتبرها مستحيلة التنفيذ فيما يتعلق بحياته الجديدة وطريق النينجا.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a000001964775ca46d996fb5f221642677a/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "17fa7f932d20447380c6fb926ff521b1",
+     "title": "قوى القدر",
+     "description": "يلتحق إيتوكي بأكاديمية النينجا ويبدأ أول امتحان عملي باستخدام بدلة النينجا.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/2a0000019647762e291f17f3add9b16cc283/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "95ee5f9e857943b3b08e708f6043f2e5",
+     "title": "الحرفيون والمستخدمون",
+     "description": "يخوض الطلبة امتحانا عليهم فيه سرقة ورقة الأجوبة باستخدام أدوات النينجا.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a0000019647760e6043023e8f4152f76bd8/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "925c18706e5d408d9bd553c1888f21e4",
+     "title": "دورة الألم",
+     "description": "يخوض إيتوكي امتحان نهاية الفصل ويحاول جاهدا ألا يُقتل عل ىيد طلبة كوغا الذين يسعون وراءه للانتقام.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a000001964776447aeec4d080b400ef137c/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "6889c4440f5b4c0ca1d68037b38d5f2a",
+     "title": "الظلّ والدفء",
+     "description": "تقوم عشيرة إيغا بتخليدي ذكرى وفاة زعيمهم السابق ساكورابي هيديتوكي ويكتشف إيتوكي ما حدث ليلة إعلان وفاته.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a000001964776a5addf289a9d8dd6396951/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "c1cc4593cfa748138b6e52d46293382f",
+     "title": "أين تقع العدالة؟",
+     "description": "يعقد اجتماع طارئ لقادة كل القرى ويتم فيه الإعلان عن تفاصيل مروعة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a0000019647766b1fcaca98cceccb095fef/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "2b341c6a7d1c48f59f9b2ae781095999",
+     "title": "الغسق يجلب عاصفة",
+     "description": "بعد الاستيلاء على الإن إس سي، يطلق سراح كيدو ويهبّ للهجوم على إيغا.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a000001964786397364a50b30cb3515c7f1/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "dbca7ed38b5a477e9af4d9583d9d46c8",
+     "title": "في ضوء الفجر",
+     "description": "تحتدم المعركة ما بين جنود كوغا ومقاومة إيغا بينما يحاول إيتوكي إيجاد حل ما إلى حين عودة توكيسادا.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a0000019647867ab1dff672aa737fe9fa7b/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "ef647312fdcf4bd59f0c02051802d18b",
+     "title": "أولئك الذين يسلبون وأولئك الذين يسلب منهم",
+     "description": "تمتد اعتداءات كيدو وتتجاوز قرية إيغا. كزعيم، يجب أن يحشد إتوكي قرية إيغا ولايضيع أي وقت على أحزانه. هل كوسيتسو حقا خائن؟ يكشف تحقيق توكيسادا عن حقيقة مروعة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/2a00000195c0719eff2447d107dc40a6b840/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "3a2c005e64f848ceb295917d8206a3cb",
+     "title": "السبيل الخالي من الندم",
+     "description": "يقرر إيتوكي إعطاء جوهر النينجا السري لكيدو. يعارضه نينجا إيغا كون ذلك إعلانا للهزيمة. يجد سوزاكو وريوكو وكيري حلًا جديدًا. في هذه الأثناء، يقوم خائن إيغا بتحركاته.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a000001964786e961ee06532db51881ca5e/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "b969e35a29794b078c5a03d0096d0af9",
+     "title": "النينجا إيتوكي",
+     "description": "على الرغم من شروع إيتوكي في تسوية الأمور مع كيدو لوحده، إلا أن توكيسادا و كوسيتسو يندفعان للانضمام إليه. أرسل كيدو قواه الكاملة لتدمير قرية إيغا. المعركة النهائية على وشك أن تبدأ.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a00000195c0686a437fab6a1299c2dfd73d/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 12
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:32:48+00:00"
+ "fetched_at": "2026-12-15T13:24:58+00:00"
 }

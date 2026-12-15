@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "4ce439548aba4655bafbab2cb0ecb4c3",
  "url": "https://play.yango.com/ar/movies/film/4ce439548aba4655bafbab2cb0ecb4c3",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "پاريس هاز فالن",
   "en": null
@@ -15,11 +15,100 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/12808873/2a00000196a003cd98008a1a11caeab7a006/816x459",
  "year": 2024,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 8,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "98635e3c105c46c685514c1153a239a3",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "4d1a3e21589b46a591a3356ac7a20b95",
+     "title": null,
+     "description": "يُكلَّف فينسنت طالب بحماية وزير الدفاع، لكنه يجد نفسه وسط الفوضى بعد هجوم إرهابي يهز باريس.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2419418/2a00000196a676fae50d0ae9f4913af755b3/640x360",
+     "url": null,
+     "duration_sec": 2593,
+     "air_date": "2025-05-06"
+    },
+    {
+     "number": 2,
+     "id": "99749a182e2f418c9515a3d799a5ded5",
+     "title": null,
+     "description": "يحقق الفريق في صلة رئيس تنفيذي قوي ببيرس ووزير الدفاع. هل سيتمكنون من كشف حقيقته؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a00000196a6778ce4f14ed0caa32eba9f46/640x360",
+     "url": null,
+     "duration_sec": 2616,
+     "air_date": "2025-05-06"
+    },
+    {
+     "number": 3,
+     "id": "fdcfd68eace34dcfb6a612948e884af9",
+     "title": null,
+     "description": "يطارد بيرس منفذي التفجير الذي غير حياته. هل يسبقه فينسنت وزارا قبل أن ينتقم؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a00000196a678f2df39e7e37c247fd21927/640x360",
+     "url": null,
+     "duration_sec": 2670,
+     "air_date": "2025-05-06"
+    },
+    {
+     "number": 4,
+     "id": "4e164b46abde42809d23d027251fbfa5",
+     "title": null,
+     "description": "يقودهم مطاردة خطيرة إلى حقائق صادمة. فينسنت مذهول باكتشاف شخصي، وزارا تلاحظ شيئًا مقلقًا.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a00000196a6794c7cc0521907044955200e/640x360",
+     "url": null,
+     "duration_sec": 2545,
+     "air_date": "2025-05-06"
+    },
+    {
+     "number": 5,
+     "id": "63c882c2edbf4f548cce0842d2d9eaf4",
+     "title": null,
+     "description": "بعد تقدم مهم، على زارا وفينسنت اتخاذ قرارات صعبة. إلى أي مدى سيذهبان لإيقاف خطة بيرس؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000196a67a1762811bfd79bdef2142f8/640x360",
+     "url": null,
+     "duration_sec": 2650,
+     "air_date": "2025-05-06"
+    },
+    {
+     "number": 6,
+     "id": "e4a3f986ba284448b6715a2d945079f6",
+     "title": null,
+     "description": "بيرس في قبضة الشرطة لكنه لا يزال متحكمًا. زارا وفينسنت يحاولان التفوق عليه، وجولييت تواجه قرارًا مصيريًا.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1534341/2a00000196a67a6c5f3dfd90b31045ac8cbf/640x360",
+     "url": null,
+     "duration_sec": 2654,
+     "air_date": "2025-05-06"
+    },
+    {
+     "number": 7,
+     "id": "ad28307be4de4e40904a90ee1225e832",
+     "title": null,
+     "description": "الوقت ينفد، وزارا وفينسنت يراهنان على خطة أخيرة. هل يستطيعان كسب أحد حلفاء بيرس قبل فوات الأوان؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a00000196a67b845e610dbbb4b2439ad3b7/640x360",
+     "url": null,
+     "duration_sec": 2589,
+     "air_date": "2025-05-06"
+    },
+    {
+     "number": 8,
+     "id": "69b6e27c170c4a3d8ff7f7ac4a8daf06",
+     "title": null,
+     "description": "المواجهة الأخيرة تقترب. مع اقتراب نجاح بيرس، على زارا وفينسنت وجولييت المجازفة بكل شيء لإنقاذ باريس",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a00000196a67c5629da934f8959d25e661c/640x360",
+     "url": null,
+     "duration_sec": 2636,
+     "air_date": "2025-05-06"
+    }
+   ],
+   "episodes_count": 8
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:34:07+00:00"
+ "fetched_at": "2026-12-15T13:26:46+00:00"
 }

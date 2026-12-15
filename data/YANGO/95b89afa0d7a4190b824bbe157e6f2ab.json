@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "95b89afa0d7a4190b824bbe157e6f2ab",
  "url": "https://play.yango.com/ar/movies/film/95b89afa0d7a4190b824bbe157e6f2ab",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "الغالب غالب",
   "en": null
@@ -15,11 +15,100 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/1648503/2a00000197d5acd42b1788334a7141184e26/816x459",
  "year": 2024,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 8,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "2128d38b6d404acfaafb306e2a878880",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "ea06595df7a84a3bb6e1bb462807a4a3",
+     "title": "مواجهة الواقع",
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2439731/2a0000019206ecb6e386a5695ba5098e89ce/640x360",
+     "url": null,
+     "duration_sec": 2477,
+     "air_date": "2024-09-19"
+    },
+    {
+     "number": 2,
+     "id": "f6873649107a464c8cbc4536f3ef88a1",
+     "title": "منعطفات غير متوقعة",
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a0000019205e7b7a46004cef7d5575ccc7e/640x360",
+     "url": null,
+     "duration_sec": 2645,
+     "air_date": "2024-09-19"
+    },
+    {
+     "number": 3,
+     "id": "8fa86ba42f514589b3d4f4da4bec5c4c",
+     "title": "تحديات الساحل",
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a000001922a716bb52c420fd39af0669eb3/640x360",
+     "url": null,
+     "duration_sec": 2319,
+     "air_date": "2024-09-26"
+    },
+    {
+     "number": 4,
+     "id": "5c83951a69a2459aae2a55c9773c6557",
+     "title": "دراما الافتتاح الكبير",
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a000001922a730e86aecad91b7b3a87c985/640x360",
+     "url": null,
+     "duration_sec": 3042,
+     "air_date": "2024-09-26"
+    },
+    {
+     "number": 5,
+     "id": "5153aa8b355748d8a6b942d0c9af7af1",
+     "title": "قلب مكسور وصراعات عائلية",
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/212840/2a000001924983e1d5f4347002159c520cd7/640x360",
+     "url": null,
+     "duration_sec": 2379,
+     "air_date": "2024-10-03"
+    },
+    {
+     "number": 6,
+     "id": "c123cef2f1e5419d994c76ea6dc71b3b",
+     "title": "زيارات غير متوقعة",
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/2a000001924988ff52b967f5281f9c487c9b/640x360",
+     "url": null,
+     "duration_sec": 2538,
+     "air_date": "2024-10-03"
+    },
+    {
+     "number": 7,
+     "id": "e2c9b1d3642a4b228a352abf09ba57e1",
+     "title": "خيوط غير مرئية في حدث الشاطئ",
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a0000019272779b5eed2650bde2f6c0ba92/640x360",
+     "url": null,
+     "duration_sec": 2567,
+     "air_date": "2024-10-10"
+    },
+    {
+     "number": 8,
+     "id": "28c0abf8e23e4e7dbc83794b799ba97f",
+     "title": "حكاية هاديا - طريق من الانتصارات والشرود",
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a00000192727c7033bdf7b578d7a0ddc1f5/640x360",
+     "url": null,
+     "duration_sec": 2859,
+     "air_date": "2024-10-10"
+    }
+   ],
+   "episodes_count": 8
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:39:17+00:00"
+ "fetched_at": "2026-12-15T13:32:31+00:00"
 }

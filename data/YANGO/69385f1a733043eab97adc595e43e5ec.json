@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "69385f1a733043eab97adc595e43e5ec",
  "url": "https://play.yango.com/ar/movies/film/69385f1a733043eab97adc595e43e5ec",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "أنستوبابل",
   "en": null
@@ -15,11 +15,90 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/13051577/2a00000194ac29689d14abb36c92af7191a4/816x459",
  "year": 2024,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 7,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "ffb7911b1033432fbfa5d89c5966c0da",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "bf9077f961734302978fc568e2a464ba",
+     "title": null,
+     "description": "تبدأ رحلة استكشاف مواهب كرة القدم العربية، حيث يواجه اللاعبون منافسة شرسة لحجز مقاعدهم في معسكر الأحلام. من سيبهر الجميع؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a00000194b146bedbde602eaa19243bf890/640x360",
+     "url": null,
+     "duration_sec": 3578,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "24fc7028e757429f8f17d9d891d9fac0",
+     "title": null,
+     "description": "اختبارات دقيقة في مصر والمغرب تُبرز أفضل المهارات. أسماء لامعة تظهر تحت الأنظار، لكن الطريق إلى القمة ليس سهلاً.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a00000194b1482b9cd161ae3f193bcae46c/640x360",
+     "url": null,
+     "duration_sec": 3226,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "883a854605394dca88482d682d37eb88",
+     "title": null,
+     "description": "تحديات أبو ظبي تكشف المواهب الحقيقية، وأمام أساطير الدوري الإيطالي، كل لحظة تُثبت من يملك الإرادة للوصول.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a00000194b1486993eb7b523e23bec21d3e/640x360",
+     "url": null,
+     "duration_sec": 2920,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "2d4ca93520374a58a5d9838a0cf73c9e",
+     "title": null,
+     "description": "خسارة مفاجئة تُغير مسار المنافسة وتُشعل الحماس في قلوب اللاعبين. كل خطوة الآن تُكتب بإصرار وأمل جديد.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a00000194b148bc180f1e86f1a542ec59b3/640x360",
+     "url": null,
+     "duration_sec": 2757,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "e10aa261fc894f7c975c64712b031dbf",
+     "title": null,
+     "description": "جلسات تدريب مكثفة وصراع مع الذات، حيث يُظهر اللاعبون أفضل ما لديهم. هل يكفي ذلك للوصول إلى الهدف الكبير؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/2a00000194b148e29b1ac4dbd0ef18094087/640x360",
+     "url": null,
+     "duration_sec": 2953,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "5037b7ad31a14c568756335c3c6b8ddc",
+     "title": null,
+     "description": "اقتراب التحدي الأخير يُشعل التوتر، ومع كل تدريب تتبلور صورة الحلم. من سيصمد ويخطو الخطوة الأخيرة نحو المجد؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a00000194b14a978b41e6f3994cdd81aa81/640x360",
+     "url": null,
+     "duration_sec": 2618,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "2e60457082144cd8b274cceb9f7e5095",
+     "title": null,
+     "description": "المواجهة الأخيرة تحت أنظار عمالقة اللعبة. فرصة العمر بانتظار من يثبت أنه يستحق مكانه بين الكبار",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a00000194b14b4f92f4a65a906f297124e2/640x360",
+     "url": null,
+     "duration_sec": 2065,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 7
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:36:09+00:00"
+ "fetched_at": "2026-12-15T13:29:04+00:00"
 }

@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "a52e1468eb51410795cbe3d215b56379",
  "url": "https://play.yango.com/ar/movies/film/a52e1468eb51410795cbe3d215b56379",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "الكابتن",
   "en": null
@@ -15,11 +15,170 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/224348/2a00000195c7d32e27a32f6d0659c89632ab/816x459",
  "year": 2025,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 15,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "5ce26f9689894df89b3333709e38aea8",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "6412331846a94846b5f8034b7e142a80",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/223007/2a00000195d71e9253fa25d93204cb3bf3c1/640x360",
+     "url": null,
+     "duration_sec": 2519,
+     "air_date": "2025-03-31"
+    },
+    {
+     "number": 2,
+     "id": "db20e6f749e54687aed4eeff0c1c1f49",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000195d71ea1a0344fa0d4f5353c7998/640x360",
+     "url": null,
+     "duration_sec": 2170,
+     "air_date": "2025-03-31"
+    },
+    {
+     "number": 3,
+     "id": "d7537f180ef54e3181e3da22e096e28f",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1534341/2a00000195d71edba4f54bbcdab8d435aea7/640x360",
+     "url": null,
+     "duration_sec": 2100,
+     "air_date": "2025-03-31"
+    },
+    {
+     "number": 4,
+     "id": "c548f60ec84c47eca5c661301ba6bd38",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1534341/2a00000195d71ec6397a58b1bd5c78e5b991/640x360",
+     "url": null,
+     "duration_sec": 2160,
+     "air_date": "2025-03-31"
+    },
+    {
+     "number": 5,
+     "id": "3a81055f465e406aac96a8060ed7574c",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000195d71f084c1865cbc42c33cf6801/640x360",
+     "url": null,
+     "duration_sec": 2286,
+     "air_date": "2025-03-31"
+    },
+    {
+     "number": 6,
+     "id": "e831fef201d04b8da84a78c7c17633ce",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a00000195d71f286ef8688bc7ca002bc017/640x360",
+     "url": null,
+     "duration_sec": 2288,
+     "air_date": "2025-03-31"
+    },
+    {
+     "number": 7,
+     "id": "9a8a278114ca44bca45f771916058871",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/212840/2a00000195d71f4c0dea576366fe8ad190a6/640x360",
+     "url": null,
+     "duration_sec": 2256,
+     "air_date": "2025-03-31"
+    },
+    {
+     "number": 8,
+     "id": "d72a4a29229a4bef8a6af63c7bf3940f",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/374297/2a00000195d71f7725c86d0c6e4f898b6342/640x360",
+     "url": null,
+     "duration_sec": 2381,
+     "air_date": "2025-03-31"
+    },
+    {
+     "number": 9,
+     "id": "f818b07715314b11b558deb859952b0a",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/374297/2a00000195d71f85c81f01057de16f702d73/640x360",
+     "url": null,
+     "duration_sec": 2164,
+     "air_date": "2025-03-31"
+    },
+    {
+     "number": 10,
+     "id": "52dca508f1ef4ca0b281b16b26ebe9b8",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000195d71f9b9a654c6b8f82afc79f7f/640x360",
+     "url": null,
+     "duration_sec": 2222,
+     "air_date": "2025-03-31"
+    },
+    {
+     "number": 11,
+     "id": "12638e4be8424c498606cb14cac66c0e",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/374297/2a00000195d802d43d80860d4d0c79b84585/640x360",
+     "url": null,
+     "duration_sec": 2052,
+     "air_date": "2025-03-31"
+    },
+    {
+     "number": 12,
+     "id": "e153a39c989c43a5b4cf1a2977e1d227",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/212840/2a00000195dcf76597b5b9cb642cd936f3c3/640x360",
+     "url": null,
+     "duration_sec": 2401,
+     "air_date": "2025-03-31"
+    },
+    {
+     "number": 13,
+     "id": "af9add3669fb4a57a3b3cd24f354b3ae",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a00000195dcf7799699762a1d3b7190621f/640x360",
+     "url": null,
+     "duration_sec": 2273,
+     "air_date": "2025-03-31"
+    },
+    {
+     "number": 14,
+     "id": "0a4d112e3398486b826a94a7bfcc1b07",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2439731/2a00000195dcf7ab57a76a59356bfefab91e/640x360",
+     "url": null,
+     "duration_sec": 2240,
+     "air_date": "2025-03-31"
+    },
+    {
+     "number": 15,
+     "id": "16c1771cbe8c48bd9e434304dda0abd0",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000195c858de27ef7cc9fb2666cf1ca2/640x360",
+     "url": null,
+     "duration_sec": 1974,
+     "air_date": "2025-03-31"
+    }
+   ],
+   "episodes_count": 15
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:40:34+00:00"
+ "fetched_at": "2026-12-15T13:33:49+00:00"
 }

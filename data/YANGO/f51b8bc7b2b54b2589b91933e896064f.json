@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "f51b8bc7b2b54b2589b91933e896064f",
  "url": "https://play.yango.com/ar/movies/film/f51b8bc7b2b54b2589b91933e896064f",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "ذا أساسن",
   "en": null
@@ -15,11 +15,80 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/13074011/2a000001990507e988d1a161040e41b5313d/816x459",
  "year": 2025,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 6,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "dd9df0ea356d416d8cd7279ba76165e0",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "c382f83817e54ec4bd5deeeec66fde75",
+     "title": null,
+     "description": "تُجبر قاتلة متقاعدة مع ابنها البعيد عنها على خوض صراع دموي من أجل البقاء، لتصل علاقتهما المتصدعة إلى حافة الانكسار.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a000001990b114c9c72e5f009d7db62ed5f/640x360",
+     "url": null,
+     "duration_sec": 2937,
+     "air_date": "2025-09-02"
+    },
+    {
+     "number": 2,
+     "id": "80acdff775fd4e68837d46360fde7577",
+     "title": null,
+     "description": "تُخفي جولي ماضيها بينما تحافظ مع إدوارد على قناع هش، لكن زائرًا غير متوقع يهدد بكشف واجهتهما الزائفة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a000001990b115e19e0b8d7848ddedee951/640x360",
+     "url": null,
+     "duration_sec": 2916,
+     "air_date": "2025-09-02"
+    },
+    {
+     "number": 3,
+     "id": "ea9398dd191543459dff4bc833d8323b",
+     "title": null,
+     "description": "تسافر جولي إلى ألبانيا بحثًا عن مديرها السابق، لكن شكوكها في أسرار إدوارد تشعل التوتر بينها وبين ابنها.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a000001990b116e3201d0e136e10ddfcc95/640x360",
+     "url": null,
+     "duration_sec": 2704,
+     "air_date": "2025-09-02"
+    },
+    {
+     "number": 4,
+     "id": "226d100be06743ae9a18ccd86c8ff4ed",
+     "title": null,
+     "description": "يُطارد جولي وإدوارد في أنحاء أوروبا بعدما تحوّلهما مأساة علنية إلى هدف للشرطة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a000001990b118245fcede33ce2c1c97eea/640x360",
+     "url": null,
+     "duration_sec": 3111,
+     "air_date": "2025-09-02"
+    },
+    {
+     "number": 5,
+     "id": "c8194fec52294cd4bf97c39952c1defe",
+     "title": null,
+     "description": "تكتشف جولي مصدر الفوضى لتقترب من حقيقة لم تكن يومًا أقرب إليها.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a000001990b119040ea24fe83d1a9c072e2/640x360",
+     "url": null,
+     "duration_sec": 3058,
+     "air_date": "2025-09-02"
+    },
+    {
+     "number": 6,
+     "id": "918ece37c72e42eca3a7ff5d29bc4914",
+     "title": null,
+     "description": "تنطلق جولي مع لوكا في رحلة يائسة عبر أوروبا نحو المعركة الأخيرة، بينما تكشف ماري سرًا ينسف كل ما آمن به إدوارد.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1534341/2a000001990b11a01b0d346f8f984c876280/640x360",
+     "url": null,
+     "duration_sec": 2770,
+     "air_date": "2025-09-02"
+    }
+   ],
+   "episodes_count": 6
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:45:49+00:00"
+ "fetched_at": "2026-12-15T13:39:36+00:00"
 }

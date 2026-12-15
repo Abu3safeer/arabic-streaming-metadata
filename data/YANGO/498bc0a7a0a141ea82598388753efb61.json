@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "498bc0a7a0a141ea82598388753efb61",
  "url": "https://play.yango.com/ar/movies/film/498bc0a7a0a141ea82598388753efb61",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "جت سليمة",
   "en": null
@@ -15,11 +15,170 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/212840/2a0000018de5c14ef942e63ae6831f5902a5/816x459",
  "year": 2023,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 15,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "75562bff0d354feb9530f01bb5a5b0c4",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "09496c75e2db4951aa7a3cc2529e3933",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/239697/2a0000018dad23b940b3e08c459b6c7f181f/640x360",
+     "url": null,
+     "duration_sec": 2324,
+     "air_date": "2024-02-26"
+    },
+    {
+     "number": 2,
+     "id": "27bc2acb4c21471b873bde8bba068297",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a0000018dad23cd5d4944c53500e1ddf2ec/640x360",
+     "url": null,
+     "duration_sec": 2436,
+     "air_date": "2024-02-26"
+    },
+    {
+     "number": 3,
+     "id": "38a67cd7029f4cc4b98a6a663d0cf641",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a0000018dad23e290d255c80cfb039a77e4/640x360",
+     "url": null,
+     "duration_sec": 2460,
+     "air_date": "2024-02-26"
+    },
+    {
+     "number": 4,
+     "id": "2f406c4ddf2e4dcaa07a8e8481baf2f3",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a0000018dad23fa09585fddb8df7e3c3d7c/640x360",
+     "url": null,
+     "duration_sec": 2167,
+     "air_date": "2024-02-26"
+    },
+    {
+     "number": 5,
+     "id": "7c8ba995ef7441bc9e3e37eff65be399",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2439731/2a0000018dad240a8b958065ee5b07ee9ed5/640x360",
+     "url": null,
+     "duration_sec": 2263,
+     "air_date": "2024-02-26"
+    },
+    {
+     "number": 6,
+     "id": "27f859ce59f54f97aed2702e2fa20080",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a0000018dad241b37176776800c65fd072d/640x360",
+     "url": null,
+     "duration_sec": 2156,
+     "air_date": "2024-02-26"
+    },
+    {
+     "number": 7,
+     "id": "46f7be7623cc40ebbea5da1317bfb278",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a0000018dad243bae7ab90daa3b4320463e/640x360",
+     "url": null,
+     "duration_sec": 2075,
+     "air_date": "2024-02-26"
+    },
+    {
+     "number": 8,
+     "id": "a7e02fe513764a3f9bf0baec591a3f5c",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a0000018dad245050c9fcca33fbdc96c534/640x360",
+     "url": null,
+     "duration_sec": 2114,
+     "air_date": "2024-02-26"
+    },
+    {
+     "number": 9,
+     "id": "e3f3e9cf45cf4134ad0f287ec597ac08",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/212840/2a0000018dad29a2282aaf0835235c2af8d8/640x360",
+     "url": null,
+     "duration_sec": 2149,
+     "air_date": "2024-02-26"
+    },
+    {
+     "number": 10,
+     "id": "d19f2f86d45f4e2ba4575568c809b5ef",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/212840/2a0000018dad2fdd4e33cf32c75fe811a2a2/640x360",
+     "url": null,
+     "duration_sec": 2199,
+     "air_date": "2024-02-26"
+    },
+    {
+     "number": 11,
+     "id": "25c524634b7d4b858c81c091fdf5938b",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/239697/2a0000018dad2ff5c31b79251b97f50503f3/640x360",
+     "url": null,
+     "duration_sec": 2378,
+     "air_date": "2024-02-26"
+    },
+    {
+     "number": 12,
+     "id": "f757070116804f6db68ba5ba566f4ee8",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a0000018dad300e228fc1ae62dd329401cc/640x360",
+     "url": null,
+     "duration_sec": 2159,
+     "air_date": "2024-02-26"
+    },
+    {
+     "number": 13,
+     "id": "cc2d8c6de505441e90f821e368eea459",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2439731/2a0000018dad3027bf151328235508e8cc4e/640x360",
+     "url": null,
+     "duration_sec": 2080,
+     "air_date": "2024-02-26"
+    },
+    {
+     "number": 14,
+     "id": "c07c82cd16164612bdc7be1349c5d009",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/374297/2a0000018dad30405f307ee5f76584342266/640x360",
+     "url": null,
+     "duration_sec": 2394,
+     "air_date": "2024-02-26"
+    },
+    {
+     "number": 15,
+     "id": "5bb746a3b7c14842ae4769be76d71bb7",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/374297/2a0000018dad305631fded6a10f6b71d18ba/640x360",
+     "url": null,
+     "duration_sec": 2391,
+     "air_date": "2024-02-26"
+    }
+   ],
+   "episodes_count": 15
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:33:57+00:00"
+ "fetched_at": "2026-12-15T13:26:35+00:00"
 }

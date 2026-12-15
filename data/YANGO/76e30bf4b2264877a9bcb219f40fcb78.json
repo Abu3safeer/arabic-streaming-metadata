@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "76e30bf4b2264877a9bcb219f40fcb78",
  "url": "https://play.yango.com/ar/movies/film/76e30bf4b2264877a9bcb219f40fcb78",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "تيلز أوف ذا ووكينغ ديد",
   "en": null
@@ -15,11 +15,80 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/236744/2a0000018d5620d5be2e651cd2eccd771110/816x459",
  "year": 2022,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 6,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "78d924eaa13f4bc0baedea4447aff207",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "4bad1c0494774c9aaa131486e16fb41c",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a0000018d594475fd4fdd1d82709e0af9b3/640x360",
+     "url": null,
+     "duration_sec": 2792,
+     "air_date": "2024-02-01"
+    },
+    {
+     "number": 2,
+     "id": "611d41601173458a9a2d1992d48b79ef",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2439731/2a0000018d59452e083e6a35173ba9d8b921/640x360",
+     "url": null,
+     "duration_sec": 2778,
+     "air_date": "2024-02-01"
+    },
+    {
+     "number": 3,
+     "id": "59399ca14451499b84696b2816fb6a67",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/212840/2a0000018ebe692c51ad46d2c3e34f2c8194/640x360",
+     "url": null,
+     "duration_sec": 2544,
+     "air_date": "2024-02-01"
+    },
+    {
+     "number": 4,
+     "id": "e19d89d278734a588a71e9b87b397b80",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/374297/2a0000018d5947163429ea797249d8781420/640x360",
+     "url": null,
+     "duration_sec": 2517,
+     "air_date": "2024-02-01"
+    },
+    {
+     "number": 5,
+     "id": "96864fd79ef449748e8f3982ff4a9409",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2419418/2a0000018d6416a63adbd8a10f8ca5fe6413/640x360",
+     "url": null,
+     "duration_sec": 2628,
+     "air_date": "2024-02-01"
+    },
+    {
+     "number": 6,
+     "id": "4f82a41cadc44c5aaf395084354a6238",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/2a0000018d6416343cf24b55d0ea4ea4dd9b/640x360",
+     "url": null,
+     "duration_sec": 2627,
+     "air_date": "2024-02-01"
+    }
+   ],
+   "episodes_count": 6
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:37:16+00:00"
+ "fetched_at": "2026-12-15T13:30:16+00:00"
 }

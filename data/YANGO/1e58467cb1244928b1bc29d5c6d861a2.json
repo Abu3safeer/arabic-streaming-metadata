@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "1e58467cb1244928b1bc29d5c6d861a2",
  "url": "https://play.yango.com/ar/movies/film/1e58467cb1244928b1bc29d5c6d861a2",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "ذا سيربنت كوين",
   "en": null
@@ -15,11 +15,188 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/236744/2a0000018c9bc4b0d0ca7d6dd5d4b68319d8/816x459",
  "year": 2022,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 2,
+ "episodes_count": 16,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "805b57bfc69e4e7eb7e4d002af94bfde",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "75332f76ffcc4df981070ec1b18314d6",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/374297/2a0000018d69b2bce443d81caeacd9186f1e/640x360",
+     "url": null,
+     "duration_sec": 2871,
+     "air_date": "2024-02-01"
+    },
+    {
+     "number": 2,
+     "id": "9c77cf8cf66c485a9ff0d227c26d2065",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/374297/2a0000018d69b3265071f347cd30c4d79446/640x360",
+     "url": null,
+     "duration_sec": 3100,
+     "air_date": "2024-02-01"
+    },
+    {
+     "number": 3,
+     "id": "c2866b94cb034156be96e8b739caeba6",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/374297/2a0000018d69b33e1446f069d5f78b64b6c2/640x360",
+     "url": null,
+     "duration_sec": 3266,
+     "air_date": "2024-02-01"
+    },
+    {
+     "number": 4,
+     "id": "21d805ad43824e43bf418b14f996ef69",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1534341/2a0000018d69b3705024558226d340707e79/640x360",
+     "url": null,
+     "duration_sec": 3015,
+     "air_date": "2024-02-01"
+    },
+    {
+     "number": 5,
+     "id": "c3ca4f073ea74d2c92dfcf1c4f380fff",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/212840/2a0000018d69b3ac6470af135800ee24964d/640x360",
+     "url": null,
+     "duration_sec": 3086,
+     "air_date": "2024-02-01"
+    },
+    {
+     "number": 6,
+     "id": "4bc647f26a3e436ebe76b5385dcc4c75",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/212840/2a0000018d30c9364a1f0085bd067577804c/640x360",
+     "url": null,
+     "duration_sec": 3228,
+     "air_date": "2024-02-01"
+    },
+    {
+     "number": 7,
+     "id": "71f5cc20c2784513b4721d1572376a78",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2419418/2a0000018d69b3e07d0fbe91c302d5cb302c/640x360",
+     "url": null,
+     "duration_sec": 2922,
+     "air_date": "2024-02-01"
+    },
+    {
+     "number": 8,
+     "id": "46b621a0d67b450992bbffe9d4d08250",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/223007/2a0000018d69b3fc5637c7d102d72b35ad3e/640x360",
+     "url": null,
+     "duration_sec": 3336,
+     "air_date": "2024-02-01"
+    }
+   ],
+   "episodes_count": 8
+  },
+  {
+   "number": 2,
+   "id": "462eef684beb4e8c92229120b4433fe4",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "d800950ca660436cb2e405ea7177f283",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a000001985b4ffa692cba5676ef537c8f99/640x360",
+     "url": null,
+     "duration_sec": 2874,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "06c3d95b180c434b8d2e33c6cfc73050",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/2a000001985b4ffdd3227a3114d72bdd38f4/640x360",
+     "url": null,
+     "duration_sec": 2907,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "4bc56379b3d64bbdb0cdfdcec7fc4e7d",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a000001985b46f0d98d6753f1a3be30bdd8/640x360",
+     "url": null,
+     "duration_sec": 2896,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "4dd0a9c33f0b4dbabae91433e3012379",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/374297/2a000001985b46f44717ea8ab41766e8941f/640x360",
+     "url": null,
+     "duration_sec": 3078,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "823c8aac5e814fee9dec8c8c5641408c",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a000001985b46f8d4078127d719676c1e44/640x360",
+     "url": null,
+     "duration_sec": 3033,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "87a945bb05424f59865ec0eb63c62cfd",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a000001985b47002ac911315926c856742f/640x360",
+     "url": null,
+     "duration_sec": 3110,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "4c9f01249f9540bfa0853c83eb1057b4",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/2a000001985b5002f891b61661a53b38d2ff/640x360",
+     "url": null,
+     "duration_sec": 3287,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "d0f1364a28754209ad56e3a9d3c4b777",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a000001985b47035b335f243046974a285e/640x360",
+     "url": null,
+     "duration_sec": 3977,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 8
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:31:04+00:00"
+ "fetched_at": "2026-12-15T13:23:02+00:00"
 }

@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "a5b8b47e7aeb4caeb32c4c911b632a31",
  "url": "https://play.yango.com/ar/movies/film/a5b8b47e7aeb4caeb32c4c911b632a31",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "#COMPASS2.0 ANIMATION PROJECT",
   "en": null
@@ -15,11 +15,100 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000197219de8abc33bd64f3ee09b19a8/816x459",
  "year": 2025,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 8,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "11f39cc36a1241a0bfddf65456c6efaa",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "75602a03474a458f95d691ec18ca9222",
+     "title": "هذا هو كومباس",
+     "description": "يرفض 13 المشاركة في معارك عالم كومباس ويتهرب من القتال دومًا لكن تقع حادثة تستدعي مشاركته فماذا سيفعل؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a0000019721a4c7ea06b63e9ff5ff6f1879/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "b9c8f02aad854e8a8ce2b6ca45a2d309",
+     "title": "هلا تصبح شريكي؟",
+     "description": "يتجول 13 في الأرجاء بحثًا عن طريقة لفضّ شراكته بينما يبحث عنه شريكه للتعرف عليه والقتال إلى جانبه",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a0000019721a399ac0d7d7cdd194ac589f5/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "782671b333bb410aa74b85dc57ce6dc4",
+     "title": "رفيقٌ في محنة",
+     "description": "يفقد جاستيس السيطرة على نفسه فجأة ويشرع في مهاجمة رفاقه فيحاول 13 ومن معه فكّ لغز ما ألمّ به وإعادته لطبيعته.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a0000019721a5488b83c0a31a6c96c568b0/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "9dea8ba7157f49d9b6f62c4e4f691a32",
+     "title": "مطاردة العقل المدبّر",
+     "description": "يدخل جاستيس في غيبوبة فيذهب 13 وجان برفقة شريكيهما للبحث عن باغدول ومحاولة التوصل لسبب علّته.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/2a0000019721a5776c33e72545e741710b4d/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "2cdb7d31e5de4c55aef171142c476bad",
+     "title": "هزيمة غير النظاميّ",
+     "description": "تجتاح الضوضاء عالم كومباس من جديد وتصيب العدوى بطلًا آخر بينما يحاول ريا و13 فهم مصدرها ومحاولة إيقافها.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a0000019721a5cd0804f9c70d7906ff0ad1/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "7c4b3957cf7f4409a82995971de48e7e",
+     "title": "شيء ما يطاردنا",
+     "description": "#COMPASS2.0 Series 01 Season 01 Episode 06",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a0000019721a6226df08a62a539ac08cb76/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "0ee20e22e9aa49718ab15eef7aa2f9ad",
+     "title": "تذكّر رجاءً",
+     "description": "#COMPASS2.0 Series 01 Season 01 Episode 07",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2419418/2a0000019721a5f92968801fe6281455fbc2/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "13267fccc30a4392b4f638ae6e9b3cc2",
+     "title": "استهداف البرج",
+     "description": "#COMPASS2.0 Series 01 Season 01 Episode 08",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/2a0000019721a67475e49242ed26380a0a25/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 8
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:40:37+00:00"
+ "fetched_at": "2026-12-15T13:33:53+00:00"
 }

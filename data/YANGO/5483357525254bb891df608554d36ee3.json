@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "5483357525254bb891df608554d36ee3",
  "url": "https://play.yango.com/ar/movies/film/5483357525254bb891df608554d36ee3",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "بريستيج",
   "en": null
@@ -15,11 +15,110 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/17667793/2a0000019f27a34182a46b8d72e518d9eb2c/816x459",
  "year": 2025,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 9,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "16a93113010d481b85a216ad6dab7547",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "39acb54c15e94adcb01b3f856ce383df",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2439731/2a000001966840c8cc6b9d1fc3012f526b22/640x360",
+     "url": null,
+     "duration_sec": 2511,
+     "air_date": "2025-04-24"
+    },
+    {
+     "number": 2,
+     "id": "6a6e2a8029af429fb508505785a15f3c",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a000001966840f59481f97fcd0c74b18285/640x360",
+     "url": null,
+     "duration_sec": 1864,
+     "air_date": "2025-04-24"
+    },
+    {
+     "number": 3,
+     "id": "9a6ddad99c9443d7ad0e5c4c8cd42509",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a0000019687c2e3f8844e91841bf5bddeae/640x360",
+     "url": null,
+     "duration_sec": 2363,
+     "air_date": "2025-05-01"
+    },
+    {
+     "number": 4,
+     "id": "9e5e9e71bb324f008235332db603691f",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a0000019687d17d7bce6faea2bf1916fc5f/640x360",
+     "url": null,
+     "duration_sec": 1753,
+     "air_date": "2025-05-01"
+    },
+    {
+     "number": 5,
+     "id": "5a905dc21f0648d381fb1303c5c32316",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000196ac33a3956097192108779714b4/640x360",
+     "url": null,
+     "duration_sec": 1658,
+     "air_date": "2025-05-08"
+    },
+    {
+     "number": 6,
+     "id": "ae23eed518ab4d53952b2c54c1b879ae",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/223007/2a00000196ae38abc1c8152ebc52d91c0a76/640x360",
+     "url": null,
+     "duration_sec": 1913,
+     "air_date": "2025-05-08"
+    },
+    {
+     "number": 7,
+     "id": "404c5e63d68e40b58004c17facb5d98b",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000196d384bb689a1817bee50b9ec5a2/640x360",
+     "url": null,
+     "duration_sec": 1733,
+     "air_date": "2025-05-15"
+    },
+    {
+     "number": 8,
+     "id": "e0ee82e4cc6b47169ff0d3fba0d6c539",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a00000196d4add7f17075036ecdca146148/640x360",
+     "url": null,
+     "duration_sec": 2012,
+     "air_date": "2025-05-15"
+    },
+    {
+     "number": 9,
+     "id": "cbce6836387344179e108e0a571a6d8e",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a00000196d4201373f4f611ce5762897b5a/640x360",
+     "url": null,
+     "duration_sec": 1222,
+     "air_date": "2025-05-15"
+    }
+   ],
+   "episodes_count": 9
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:34:39+00:00"
+ "fetched_at": "2026-12-15T13:27:22+00:00"
 }

@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "8d321478e55441a79f500c438603fa1a",
  "url": "https://play.yango.com/ar/movies/film/8d321478e55441a79f500c438603fa1a",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "فقرة الساحر",
   "en": null
@@ -15,11 +15,100 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/2385704/2a0000019b0d21b41f3fef0ace74ffc84b42/816x459",
  "year": 2024,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 8,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "dd9b3b26f3854ceda0e849ac73c00479",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "72f562c588394e118b9e67c7c11d7c52",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a00000193db1be2ba0fc7d48eeb91fe3284/640x360",
+     "url": null,
+     "duration_sec": 2765,
+     "air_date": "2024-12-19"
+    },
+    {
+     "number": 2,
+     "id": "ae5e02a8506b41cb8cb362c11126c954",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a00000193ff4c7cd54bbf241ad7e6a81171/640x360",
+     "url": null,
+     "duration_sec": 2734,
+     "air_date": "2024-12-25"
+    },
+    {
+     "number": 3,
+     "id": "20d53323219e4ce6ad6b9e39a495f8ce",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a000001941821f3c0a6ec83af9051cc8d86/640x360",
+     "url": null,
+     "duration_sec": 2976,
+     "air_date": "2025-01-01"
+    },
+    {
+     "number": 4,
+     "id": "3ed793d834044573b491739dae2a2b8e",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2419418/2a000001944780b13473cdd72769f3cdee40/640x360",
+     "url": null,
+     "duration_sec": 2877,
+     "air_date": "2025-01-08"
+    },
+    {
+     "number": 5,
+     "id": "4782d82471cb49618257dd23ab44a2c7",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a000001946a7744f0a2911442adc9419a54/640x360",
+     "url": null,
+     "duration_sec": 2729,
+     "air_date": "2025-01-15"
+    },
+    {
+     "number": 6,
+     "id": "69467c9ee3b44c4fa41eefa636634af8",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a000001948ee4954745349077bcacfebbae/640x360",
+     "url": null,
+     "duration_sec": 2035,
+     "air_date": "2025-01-22"
+    },
+    {
+     "number": 7,
+     "id": "18df3eacc839462a90da8e27de7ae717",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/223007/2a00000194b259b0740f2f23a3786d006693/640x360",
+     "url": null,
+     "duration_sec": 2188,
+     "air_date": "2025-01-29"
+    },
+    {
+     "number": 8,
+     "id": "be8e740d60c342e3bf9fab193da63c1a",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a00000194d7af07449c4f4a8ac76d5935aa/640x360",
+     "url": null,
+     "duration_sec": 2591,
+     "air_date": "2025-02-05"
+    }
+   ],
+   "episodes_count": 8
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:38:45+00:00"
+ "fetched_at": "2026-12-15T13:31:58+00:00"
 }

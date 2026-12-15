@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "81154e1b4e3b4759b16483f50a4aceec",
  "url": "https://play.yango.com/ar/movies/film/81154e1b4e3b4759b16483f50a4aceec",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "SPY x FAMILY",
   "en": null
@@ -15,11 +15,536 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/374297/2a0000019b6b02a3c41df0633262db2c42c7/816x459",
  "year": 2022,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 3,
+ "episodes_count": 50,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "3a58a2239b7e4e45817639ef0cdd99df",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "08d23ab90f6d49be9a55338b7aa8b0d6",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a00000196d9da353d8713c50bee05c25274/640x360",
+     "url": null,
+     "duration_sec": 1455,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "e611efdb4baa4c4a9c015c780c5a511a",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/223007/2a00000196d648ee49d40b92b41108b495b4/640x360",
+     "url": null,
+     "duration_sec": 1455,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "38a7b5046cd741b2a942aae28c74f36c",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a00000196d9d6b836cc2d7cceaee0ac1784/640x360",
+     "url": null,
+     "duration_sec": 1455,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "305c6c060cc147548b282392329190af",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000196d9d713d2c42998eb5e0c53ad26/640x360",
+     "url": null,
+     "duration_sec": 1455,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "8260cdc122fd4b72afbd27a1b640acd0",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000196f1f79f9ef129851d0b081c2ca9/640x360",
+     "url": null,
+     "duration_sec": 1455,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "61b7c2d0856d4396bc12437fab7b34ca",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a00000196d9d73074cfb1ece631e0eade62/640x360",
+     "url": null,
+     "duration_sec": 1455,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "687623c1c91b489bab0dad27cde8a9b2",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a00000196d9d6e630e759a0ee4452c7e4a2/640x360",
+     "url": null,
+     "duration_sec": 1455,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "b5c68f9dfc2f4047b6a8530345cc42c1",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000196d9d754c080b6ab1f211de08df9/640x360",
+     "url": null,
+     "duration_sec": 1455,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "ff68c57d5a3d43ec8413d4b585850642",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/224348/2a00000196d9d7f71ab24199b18d85c0cdb9/640x360",
+     "url": null,
+     "duration_sec": 1455,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "2e9379e07da84d2fa085b71c84a7585a",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/223007/2a00000196d9d7d7662be0058d921f8f4c04/640x360",
+     "url": null,
+     "duration_sec": 1455,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "0783d2cde4274806863754986a5df82d",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000196f1f71b8f2d166447ff28451c42/640x360",
+     "url": null,
+     "duration_sec": 1455,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "6a4a11613fb24ecabf64adb14114684d",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a00000196d9d8702e49bc67b5d4b584d4c3/640x360",
+     "url": null,
+     "duration_sec": 1455,
+     "air_date": null
+    },
+    {
+     "number": 13,
+     "id": "4d863a3d6df54684ba416a5b204043b3",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a00000196d9d89c8bf9e0c4cf85d5f1ec55/640x360",
+     "url": null,
+     "duration_sec": 1455,
+     "air_date": null
+    },
+    {
+     "number": 14,
+     "id": "4810e8ba96b84be0b1e0ba169744b69b",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000196d9db87c067e3a86ce8130770b7/640x360",
+     "url": null,
+     "duration_sec": 1455,
+     "air_date": null
+    },
+    {
+     "number": 15,
+     "id": "f3ab0d8cc5224d0aba7c6f2b2ed9e0f0",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a00000196d9d8cbffb29e30a53c90613bd0/640x360",
+     "url": null,
+     "duration_sec": 1455,
+     "air_date": null
+    },
+    {
+     "number": 16,
+     "id": "7432990df8834c8384878070fa09a234",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a00000196d9d996ab3ebfdc576fe44804b7/640x360",
+     "url": null,
+     "duration_sec": 1455,
+     "air_date": null
+    },
+    {
+     "number": 17,
+     "id": "7147f4e39da3482aa302ca7b7d966e4a",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a00000196f1f398b129061c312282fcbb0b/640x360",
+     "url": null,
+     "duration_sec": 1455,
+     "air_date": null
+    },
+    {
+     "number": 18,
+     "id": "728c36c22e1349ab8b0aa851d0d606d2",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a00000196d6521a65e3f33b182eb44b61c9/640x360",
+     "url": null,
+     "duration_sec": 1455,
+     "air_date": null
+    },
+    {
+     "number": 19,
+     "id": "ee1c2ef40f0e4272907bd0387eed223b",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2419418/2a00000196d9d8e5a5ce2c48045f81c44b54/640x360",
+     "url": null,
+     "duration_sec": 1455,
+     "air_date": null
+    },
+    {
+     "number": 20,
+     "id": "c617cb50fdcc4303992d351b69368f88",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/212840/2a00000196d9d8fc42615255395b616a5993/640x360",
+     "url": null,
+     "duration_sec": 1455,
+     "air_date": null
+    },
+    {
+     "number": 21,
+     "id": "ed972b88c26a4b7e83906f772f975690",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a00000196d9d940ea02abe336a1fab318aa/640x360",
+     "url": null,
+     "duration_sec": 1455,
+     "air_date": null
+    },
+    {
+     "number": 22,
+     "id": "7a1ca3c1e7a94692b4b001138d990c89",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a00000196f1f34d81381689c910f9fd52ba/640x360",
+     "url": null,
+     "duration_sec": 1455,
+     "air_date": null
+    },
+    {
+     "number": 23,
+     "id": "c85439b0be284c8b804ae1db8936acb4",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a00000196d9d9c0140bfc07826f6279f185/640x360",
+     "url": null,
+     "duration_sec": 1455,
+     "air_date": null
+    },
+    {
+     "number": 24,
+     "id": "137f04e311524fb593dd59ce9f1cf685",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/374297/2a00000196f1f32e9ba7a22cc2afe101b636/640x360",
+     "url": null,
+     "duration_sec": 1455,
+     "air_date": null
+    },
+    {
+     "number": 25,
+     "id": "ab97d6e587854ed5845ebda6187dcf1d",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a00000196d9d9da04443276cf8f9a6a3e00/640x360",
+     "url": null,
+     "duration_sec": 1455,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 25
+  },
+  {
+   "number": 2,
+   "id": "bfb516964ade46f0862ee0670661ea1b",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "342f689b5c2b469d917794c7957a6526",
+     "title": "ملاحقة بابا وماما",
+     "description": "تصاب يور أثناء مهمّة من أجل \"الحديقة\" وتعود إلى المنزل محاولة إخفاء ألمها. يرى لويد هذا ويخطر بباله فكرة خاطئة، معتقدًا أنّه أزعجها بطريقة ما! في اليوم التّالي، يحاول لويد ابتهاجها من خلال دعوتها للخروج في موعد غراميّ.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a00000196a542fa5bde4bfc62829a154629/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "88d594741c234ffbb469c0c19f659adf",
+     "title": "استراتيجيّة بوند للبقاء حيًّا / رحلة داميان الميدانيّة",
+     "description": "يرى بوند مستقبللاً مشؤومًا ويعتقد أنّ طعام يور هو الّذي سيسبّب ذلك. ومن أجل تغيير هذا المصير، يغادر بوند المنزل للبحث عن لويد! يأمر هندرسون داميان وإميل ويوان بالذّهاب في رحلة ميدانيّة مع المعلّم غرين.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a0000019622e6184f574486eb325749696c/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "97b64734bd534e3d815ff6bde95afa26",
+     "title": "مهمّة وعائلة / بوندمان الأنيق / قلب طفلة / الاستيقاظ",
+     "description": "يقوم يوري بعمل رائع مع الشّرطة السّرّيّة. مهمّته اليوم هي التّحقيق مع مراسل صحيفة سابق يشتبه في قيامه ببيع مقالات تشهير بأوستانيا إلى وستاليس. يستعرض بوندمان، بطل الرّسوم المتحرّكة المفضّل لدى آنيا، حركاته التّجسّسيّة الأنيقة!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a000001966c72c32540d6b715ce7c316b44/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "cd718143a94e4916aed5bbaa1aff7e8d",
+     "title": "حلويّات الحكمة / خطّة المخبر الرّومانسيّة العظيمة 2",
+     "description": "ظهرت حلوى إيدن الأسطوريّة أخيرًا! من أجل الحصول على الماكرون الّتي من المفترض أن تجعلك عالمًا ملكيًّا إذا ما تناولتها، تتسابق آنيا وأصدقاؤها للوصول إليها أوّلاً. لاحقًا، يحاول فرانكي جاهدًا إيجاد قطّة بهدف التّقرّم من صاحبتها.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a000001966c72ff94eea08344b0b9ce4159/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "407efced4e674b8fba51ae10676900ca",
+     "title": "خطّة عبور الحدود",
+     "description": "في مهمّة بصفتها أميرة الأشواء بينما ما زال عليها التّظاهر أنّها موظّفة مدنيّة، تمّ تكليف يور بحماية النّاجين الوحيدين من عائلة غريتشر ، أولكا وابنها، ومساعدتهم على الهروب إلى بلد مختلف عن طريق السّفر على متن سفينة سياحيّة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a00000196a5436fc20a66ad0ebda424de15/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "13ce396c222f4dcd8fd66859e39db613",
+     "title": "الرّحلة البحريّة الفاخرة المرعبة",
+     "description": "بعد صعودها على متن السّفينة السّياحيّة، بدأت يور واجبها كحارسة شخصيّة لأولكا وابنها. في هذه الأثناء، يجد ماثيو، مدير يور، قاتلاً يسعى وراء أولكا وابنها.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a000001966c73185f391da7a4950bcd1aa6/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "be185e3cfcb4471fa3bcf389d2680a7a",
+     "title": "لأجل من هذه المهمّة؟",
+     "description": "يحاول لويد انتقاء الهدايا التّذكاريّة الّتي تجعله يبدو أبًا مرحًا وسعيدًا حتّى يتمكّن من إسعاد آنيا. في هذه الأثناء، كانت يور تواجه بارنابي ذو منجل السّلسلة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a000001966c734252cbbdedfbe16fe69b87/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "ae6f3f02bb6345d386e84d417ffab4bd",
+     "title": "السّمفونيّة على السّفينة / شاي أختي العشبيّ",
+     "description": "بينما يستمتع الرّكّاب بالألعاب النّاريّة، تصل مهمّة يور إلى ذروتها حيث تحاول إنقاذ أولكا والآخرين، لكنّهم يجدون أنفسهم محاصرين من القتلة!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/374297/2a000001966c7378afd455ec5fb674c3eb8e/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "0a88aa913b614b578e4aef3a13d2b599",
+     "title": "اليد الّتي ترتبط بالمستقبل",
+     "description": "بعد اكتشافه وجود قنبلة على السّفينة، يترك لويد آنيا في دار الرّعاية بسرعة ويتنكّر كعضو في جهاز الأمن الوطنيّ لإبطال القنبلة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a0000019622ef2599597eeea2172295fd44/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "e7c297c7ccdb4a88b65d00a3f82e6d2d",
+     "title": "الاستمتاع بالمنتجع بالكامل / التّفاخر بالعطلة",
+     "description": "تصل السّفينة السّياحيّة إلى جزيرة المنتجع في صباح اليوم التّالي للهجوم من قبل القتلة وتهديد القنبلة. يلتقي لويد وآنيا مع يور ويستمتعون بإجازة عائليّة!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a000001966c739fe664dd408116380beea7/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "820423878ae44d06b860d44e31e09fab",
+     "title": "حبّ في برلينت / حياة ⟨المساء⟩ اليوميّة",
+     "description": "بيكي متحمسة جدًّا لمسلسل دراميّ رومانسيّ على التّلفاز، لذا تتوجّه إلى منزل آل فورجر لرؤية لييد، الّذي وقعت في حبّه فور رؤية صورته.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a0000019622af24926d0a63497835db7962/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "96f38b86f17b4319ae712f09e03ff816",
+     "title": "جزء من العائلة",
+     "description": "بينما كان بوند في نزهة مع لويد، راودته رؤيا لحادث، فحاول إيقافه، لكنّه تلقّى توبيخًا من لويد. ثمّ رأى رؤيا لمبنى يشتعل بالنّيران وفتاة تبكي أمامه.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a000001966c73d4ce672e09345488b00eba/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 12
+  },
+  {
+   "number": 3,
+   "id": "ca49138b768841aa885b9a32bd9a36d9",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "bebb21cdd108413eacef80253eeef92c",
+     "title": "هلع برلينت / المُخبِر والمساء",
+     "description": "تنطلق آنيا لإنقاذ العالم من رجل شرّير سيفسد نزهتهم. بينما تذهب المساء في مهمّة مع فرانكي للقاء مزوِّر وثائق.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a0000019b6e485ebc9e0d2a58b0edc141ee/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "47f7e916d41b49c69de4196795ce0356",
+     "title": "تفادي صواعق تونيتروس / ذكريات ■■■■ 1",
+     "description": "تزرع عودة شلاغ للمدرسة الرّعب بسبب منحها صواعق تونيتروس. نظرة إلى ماضي الشّفق وتوتّر الأجواء قبل الحرب.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17735790/2a0000019b6e4898f051094a9f29866fe6ff/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "0dca1f3a1d704c94ab89bf9f797e4a01",
+     "title": "ذكريات ■■■■ 2",
+     "description": "تعود ذكريات لويد إلى رعب الحرب، من طفل فقد أسرته إلى جنديّ يتشكّل في قلب الفوضى كاشفًا جذور صمته وألمه العميق.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17735790/2a0000019b6e48b7c16c4c09fda594735129/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "5b037834da984ccd885c29f9b2c19dfa",
+     "title": "ما خلف الفضيحة / الطّريق للقب لعالِم الملكيّ",
+     "description": "تزيد فضائح مغنّي أوبرا من التّوتّر بين الشّرق الغرب بينما تتعلّم آنيا ما يتطلّبه الأمر لتصير عالمة ملكيّة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17735790/2a0000019b6e48d44bd0e426f854b8c40642/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "29b69341d7404b968d4cc2a456fc1184",
+     "title": "خطّة الأمّ والأصدقاء",
+     "description": "تذهب يور إلى أحد مراكز التّسوّق الكبرى وتلتقي هناك بسيّدة تدعوها للانضمام إليه، بينما تجهل يور تمامًا من تكون.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a0000019b6e48fb3b7d2af7cf9908875eac/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "59f1476bd7ba49a5ae16bb992f71cc18",
+     "title": "الغيرة البيضاء / حادثة اختطاف حافلة إيدن",
+     "description": "بسبب غيرة مدير المشفى من الشّفق، يقوم بالتّبليغ عنه. ولاحقًا، يحدث أمر لا يخطر على البال لحافة آنيا المدرسيّة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/18164279/2a0000019b6b84d2a60b2cdbc887ee3e9f3a/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "3065cb835266402f983ab3a13c19dd05",
+     "title": "السّيرك الأحمر",
+     "description": "يتعرّض تلاميذ إيدن لتهديد يختبر شجاعتهم، بينما تُسابقُ جهات مختلفة الزّمنَ لإنقاذهم وسط توتّر وقرارات مصيريّة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17735790/2a0000019b6e4974b9f9044fca83a9beb31e/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "debc344f17454890a17bccb83f9d9b93",
+     "title": "الإطاحة بخاطفي الحافلة",
+     "description": "تتصاعد عمليّة خطف الحافلة، تواجه آنيا الخاطف بيلي ممّا يوقظ فيه ذكريات عن ابنته.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17735790/2a0000019b6e4a06915f8072bcdd73a74ad8/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "9a7cd147876144f190026eee30e1129b",
+     "title": "حان عهد آنيا",
+     "description": "بعد أن حُلّت حادثة اختطاف الحافلة، تُمنح نجوم ستيلا للتّلاميذ الّذين ساعدوا على ذلك وهذا يزيد من غرور آنيا.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17687051/2a0000019b6e4a3b60946a33fb60ae2f34c9/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "98d1ab9b29be445e90d89d7d3df3dd95",
+     "title": "مشاكل أوستين / حفلة شرب عاديّة",
+     "description": "يواجه الأستاذ أوستين مشاكل نفسيّة بعد الحادثة، لكنّ الشّفق يكشف سببها. لاحقًا تخرج يور للشّرب مع زميلاتها.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17735790/2a0000019b6b7bb91b3df3c70e7753f05bfc/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "0e9c084817624dd3b59ef95ddf1a650e",
+     "title": "حالة طوارئ قصوى من المستوى 3",
+     "description": "يشاهد يوري خلاف لويد ويور. لاحقًا، تبدأ مهمّة خطيرة لاكتشاف الخائن وينستون والسّعي خلف ملفات بالغة السّرّيّة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17667793/2a0000019b6e4ada15fe925723a33761906b/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "3693336d77ad4efdbc26fef8345073f5",
+     "title": "معركة حتّى الموت في المجاري",
+     "description": "يُكتشف أنّ الشّفق هو من التقى بجهاز أمن الدّولة، وتبدأ مطاردة في المجاري. بينما تنفّذ المساء جانبها من الخطّة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17667793/2a0000019b6e4f978d0d33321d7ac19e15d0/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 13,
+     "id": "4bc916eb9f244b048065fb5e03126960",
+     "title": "معركة حتّى الموت في المجاري",
+     "description": "يُكتشف أنّ الشّفق هو من التقى بجهاز أمن الدّولة، وتبدأ مطاردة في المجاري. بينما تنفّذ المساء جانبها من الخطّة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17687051/2a0000019b6e4f7739dabdef634300a809d0/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 13
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:37:49+00:00"
+ "fetched_at": "2026-12-15T13:30:54+00:00"
 }

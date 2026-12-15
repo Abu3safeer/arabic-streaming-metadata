@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "57b8c31612814187a2c9a22de0550da5",
  "url": "https://play.yango.com/ar/movies/film/57b8c31612814187a2c9a22de0550da5",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "الدولة العميقة",
   "en": null
@@ -15,11 +15,100 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/17636663/2a0000019d494b545ccb0daafd11b8787717/816x459",
  "year": 2023,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 8,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "4a0fdb904a5b4c7dac09b7e9fddad48c",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "6007a3669fac4504b5903332b2b16241",
+     "title": null,
+     "description": "سقوط طائرة ووفاة الطيار يفجّران فضيحة فساد، ويُكلَّف بشار وخالد بالسفر إلى كوبا للتحقيق في الصفقة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a0000019d533761e64ec9128e128f706896/640x360",
+     "url": null,
+     "duration_sec": 3917,
+     "air_date": "2026-04-21"
+    },
+    {
+     "number": 2,
+     "id": "fb34ff4a198d487f9f3bb5d26200cd31",
+     "title": null,
+     "description": "في هافانا يجمع بشار وخالد الأدلة، بينما تبدأ ريم تحقيقها في الكويت لكشف حقيقة صفقة الطائرات.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17636663/2a0000019d534968de116c99963605abe3ea/640x360",
+     "url": null,
+     "duration_sec": 2869,
+     "air_date": "2026-04-21"
+    },
+    {
+     "number": 3,
+     "id": "eda9bdfdee214af480a965d7c14d5d27",
+     "title": null,
+     "description": "يطارد بشار وخالد مصدراً كوبياً، بينما تصل ريم إلى مسؤول مفقود مرتبط بالصفقة، ويُبرَّأ عدنان.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17636663/2a0000019d53404fa651831566824c1d8248/640x360",
+     "url": null,
+     "duration_sec": 2863,
+     "air_date": "2026-04-21"
+    },
+    {
+     "number": 4,
+     "id": "594c790e0c5d42478b083cb4366d0525",
+     "title": null,
+     "description": "يكشف تقرير مخفي تورّط عدنان، فيتحد بشار وخالد وريم ويعودون إلى كوبا سراً لكشف المؤامرة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17636663/2a0000019d536e1f5c2e9cab770e8108ef51/640x360",
+     "url": null,
+     "duration_sec": 2849,
+     "air_date": "2026-04-21"
+    },
+    {
+     "number": 5,
+     "id": "8bba391edbad434b8cf6f8dea414abea",
+     "title": null,
+     "description": "خلال محاولة إنقاذ بابلو، ينكشف دور عدنان وتبدأ المطاردة، فيُصاب بشار وتُختطف ريم.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a0000019d532e00802bf49effc67cab2d1f/640x360",
+     "url": null,
+     "duration_sec": 2785,
+     "air_date": "2026-04-21"
+    },
+    {
+     "number": 6,
+     "id": "49555523ae6942d39dda15f031c072fc",
+     "title": null,
+     "description": "بمساعدة الثوار، يخطط بشار وخالد لإنقاذ ريم، بينما يكشف فهد مدى عمق مؤامرة عدنان.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a0000019d53375c57209883f7f8f5ff9a49/640x360",
+     "url": null,
+     "duration_sec": 2745,
+     "air_date": "2026-04-21"
+    },
+    {
+     "number": 7,
+     "id": "7dba6266f1e247d2941d01ac427857fc",
+     "title": null,
+     "description": "يُنقَذ ريم بعد معركة مسلحة، لكن الخسائر تتزايد مع الهروب من كوبا واشتداد صراع عدنان مع متعب.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/224348/2a0000019d53772c06d8dae248db2c4b62b7/640x360",
+     "url": null,
+     "duration_sec": 2835,
+     "air_date": "2026-04-21"
+    },
+    {
+     "number": 8,
+     "id": "0e7304d1cce54bcdbf1f7fa3926fbb66",
+     "title": null,
+     "description": "تصل الأدلة إلى الصحافة، ويحاول عدنان محو السجلات والهرب، لكن متعب يقبض عليه قبل فراره.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a0000019d535bc895c3b3caf5535eb9e9df/640x360",
+     "url": null,
+     "duration_sec": 2713,
+     "air_date": "2026-04-21"
+    }
+   ],
+   "episodes_count": 8
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:34:48+00:00"
+ "fetched_at": "2026-12-15T13:27:32+00:00"
 }

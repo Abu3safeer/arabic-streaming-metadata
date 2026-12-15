@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "3760fafc785947cbbf127e4d0d2bc813",
  "url": "https://play.yango.com/ar/movies/film/3760fafc785947cbbf127e4d0d2bc813",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "Sweet Reincarnation",
   "en": null
@@ -15,11 +15,140 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/374297/2a0000019610c160eebfdd4c85f4aba5e6b5/816x459",
  "year": 2023,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 12,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "b654aad664b74a599db68d2c36dbdd6b",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "3fbf77ddf0564b6788803bf337ab7c9d",
+     "title": "الحلم ببلاد للحلويّات",
+     "description": "تعرّفوا على بيستري ميل مورتلن، الشّابّ الّذي وُلد من جديد بعد أن توفّي في حادث مأساويّ بسبب سقوط تمثال حلوى عليه. يحلم بيس بصنع الحلويات مرّة أخرى في حياته هذه على الرّغم من أنّه يعيش في مجتمع من القرون الوسطى حيث الحلويّات تعتبر رفاهية نادرة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a00000196d87b3ce83d0ead8e781660553f/640x360",
+     "url": null,
+     "duration_sec": 1435,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "d1ce065683064171b6a4a2745bb465c9",
+     "title": "الحلوانيّ وخطّ دفاع الإقطاعيّة",
+     "description": "يقترب قطاع طرق من إقطاعيّة باستري، وليس بوسع والده سوى جمع مجنّدين من الفلاّحين لمحاولة محاربتهم. قرّر بيس وأصدقاؤه القيام بكلّ ما في وسعهم لمساعدة الجميع، على الرّغم من أنّهم مجرّد أطفال.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a00000196d87b5aad0b7234cbbe66df15e9/640x360",
+     "url": null,
+     "duration_sec": 1435,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "92557896163c4993ada6e9abecf4cb11",
+     "title": "فطيرة التّفّاح والابتسامات",
+     "description": "نجح بيس والبقيّة من التّخلّص من قطّاع الطّرق وحصل صديقاه على مكافأة لمشاركتهما في القتال. وبينما الجميع يحتفلون بالنّصر، يقع صديقا بيس بسبب فضولهما في ورطة بعد هروب قائد قطّاع الطّرق.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a00000196d87b77b14606a9b7f256a40440/640x360",
+     "url": null,
+     "duration_sec": 1435,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "71b1acf4adab4430bdbd3a5c37daf42d",
+     "title": "مفاوضات حارّة ووجبات خفيفة مخبوزة حلوة",
+     "description": "لاسترداد خسائرهم الماليّة الّتي تكبّدوها من هجوم قطّاع الطّرق، يسعى بيستري ووالده للحصول على تعويض من كونت ريتيش. لدى بيستري خدعة سحريّة في جعبته أيضًا...",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000196d87b8b5513e4c896983db817f5/640x360",
+     "url": null,
+     "duration_sec": 1435,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "f233b4ea42294d9e902fcc036bf41904",
+     "title": "صور وساطة زواج حلوة وتوأمتان",
+     "description": "لدى بيستري وكاسرول فرصة لكسب بعض المال من خلال الجمع بين عائلتي كادليتشيك وهوباريك. ولكن عندما يتحرّك المجرمون لأذيّة العروس المستقبليّة، سيتعيّن عليهما وضع خطّة جديدة للحفاظ على سلامتها.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/2a00000196488bc609086e1f9e0af76b4751/640x360",
+     "url": null,
+     "duration_sec": 1435,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "3ab654e12d9d4fddb4c2df2ee01c17e5",
+     "title": "مكائد وقلوب رغويّة",
+     "description": "يسعى نبيل ماكر لتخريب خطوبة بيترا وسكوال. ولكن عندما يختطف المرتزقة بيستري وليكوريش بدلاً من العروس المستقبليّة، سيحتاج بيستري إلى التّفكير في طريقة للخروج من هذا الوضع الصّعب!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a00000196488c32b11e4afaedaba0f12c14/640x360",
+     "url": null,
+     "duration_sec": 1435,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "841c3ca442f54ba48a0c404b6f23ec85",
+     "title": "ابتسامات محبوبة ووجبات مخبوزة",
+     "description": "مع حلّ حادثة الاختطاف، يسعى كاسرول وبيستري إلى استغلال التّداعيات لصالحهما بكلّ ما في وسعهما. ولكنّ الدّوق والمارغريف لديهما أفكار مماثلة...",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/223007/2a00000196488cf79f1dac0c81772a6e9782/640x360",
+     "url": null,
+     "duration_sec": 1435,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "aab1e931335f4320972a21f96466e6bf",
+     "title": "حلو أم مرّ؟ مراسم شرب الشّاي",
+     "description": "بينما يتعرّف باس على ليكوريش بشكل أفضل، تدعوه الكونت ريتيس إلى حفل تذوّق الشّاي لكي تتقرّب منه. يوافق بيس على الحضور، لكنّه يرى أنّها فرصة للتّرويج.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a00000196d87bcdf5d0fd581246fe0321ee/640x360",
+     "url": null,
+     "duration_sec": 1435,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "7ce35ce1bca147248d18c8e74da8f533",
+     "title": "حلو أم مرّ؟ مراسم شرب الشّاي",
+     "description": "بينما يتعرّف باس على ليكوريش بشكل أفضل، تدعوه الكونت ريتيس إلى حفل تذوّق الشّاي لكي تتقرّب منه. يوافق بيس على الحضور، لكنّه يرى أنّها فرصة للتّرويج.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2419418/2a00000196d87be5220a1bf76c37561478f7/640x360",
+     "url": null,
+     "duration_sec": 1435,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "538051192e5d4b62a53b01785e64be7b",
+     "title": "تفّاح الحبّ وتهديدات حرب محزنة",
+     "description": "بعد تعزيز علاقته مع ليكوريش، يعمل بيس على تأمين السّكّر وحليب الماعز لأرض الحلويّات المستقبليّة. في هذه الأثناء، هناك مخاوف من الحرب على الحدود.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a00000196d87bf861b86ba7b644ad7b8d1d/640x360",
+     "url": null,
+     "duration_sec": 1435,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "a4d8b28b23e842019ec93d96cc2c9a18",
+     "title": "تعزيزات ونشر قوّات أوّل حلو ومرّ",
+     "description": "الحرب بين هوباريك وجاره لها تداعيات على التّجارة في جميع أنحاء المملكة. مصمّمًا على القيام بكلّ ما يلزم لإدخال بضائعه التّجاريّة، يتّجه بيس إلى الجبهات الأماميّة!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/212840/2a00000195ced1e1f9670d9d2522336b6060/640x360",
+     "url": null,
+     "duration_sec": 1435,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "520fc8adbe05422c9a59f7217ab5de42",
+     "title": "مذاق المواساة: تارت تاتان",
+     "description": "يشعر سكوال بالاكتئاب بشأن نتائج مهمّته الأولى، لذلك يقرّر بيس تجربة إعداد حلوى لإسعاده وكان اختياره لتارت تاتان اختيارًا مدروسًا بالكامل.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2419418/2a00000195cebfa8da799f73ec54642c9b59/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 12
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:32:40+00:00"
+ "fetched_at": "2026-12-15T13:24:52+00:00"
 }

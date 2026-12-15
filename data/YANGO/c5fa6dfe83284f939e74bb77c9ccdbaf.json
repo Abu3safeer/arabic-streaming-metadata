@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "c5fa6dfe83284f939e74bb77c9ccdbaf",
  "url": "https://play.yango.com/ar/movies/film/c5fa6dfe83284f939e74bb77c9ccdbaf",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "هاريكاتا سامبهافامي يوغي يوغي",
   "en": null
@@ -15,11 +15,80 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/13051577/2a000001970c15640abcb4d7c4b3107e0b47/816x459",
  "year": 2024,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 6,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "d71f7262257347ff9cbdb9be05cf278b",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "d81385242baa4952b8ff9584fa0a12d4",
+     "title": "بيغينينغ أوف ذا إند",
+     "description": "يُنفّذ 'الإله' سلسلة جرائم قتل في قرية حالمة، فيجد ضابط شرطة صاحب ماضٍ مؤلم نفسه متورطًا في لغز دموي.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1534341/2a0000019707e34402633a8df20c9b7b3899/640x360",
+     "url": null,
+     "duration_sec": 2591,
+     "air_date": "2025-05-27"
+    },
+    {
+     "number": 2,
+     "id": "6f79cab365c343c0b36d544c1f49f6db",
+     "title": "أنسليپينغ فوريست",
+     "description": "يبدأ فيرات التحقيق في مقتل بهارات، وبينما يعتقد القرويون أن الإله هو القاتل، يربط فيرات الجرائم بعروض فرقة مسرحية محلية.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a0000019707da1e6d68b73af03921343580/640x360",
+     "url": null,
+     "duration_sec": 1617,
+     "air_date": "2025-05-27"
+    },
+    {
+     "number": 3,
+     "id": "fe71e4716b674a56a963a50694b4e891",
+     "title": "فاماناز ثيرد ستيب",
+     "description": "يحضر فيرات عرضًا مسرحيًا مع فريقه ويحدّد ضحايا محتملين، ثم يختفي أحد القرويين خلال العرض، فيتوجه فيرات إلى الغابة للبحث عنه.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/374297/2a0000019707d0f590470360436d4afbc05f/640x360",
+     "url": null,
+     "duration_sec": 1611,
+     "air_date": "2025-05-27"
+    },
+    {
+     "number": 4,
+     "id": "62269564cb92438fa1ea07e63db9f6b7",
+     "title": "دارك آورز",
+     "description": "يُطارد ماضٍ مأساوي رانغاشاري، ويتمحور حول حفيدته فايديهي. ومع عرض جديد، يقترب فيرات من المشتبه به الرئيسي.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a0000019707da249f29cbd7e427178542d4/640x360",
+     "url": null,
+     "duration_sec": 2126,
+     "air_date": "2025-05-27"
+    },
+    {
+     "number": 5,
+     "id": "d8bccd27edf443fb9c9d797158777116",
+     "title": "أَهَم برَمهَسمي",
+     "description": "يُنبذ داس ووالدته بسبب طبقتهما، لكن عندما يلتقي فايديهي بعد سنوات، يجد فيها حنان أمّ افتقده.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/374297/2a0000019707da29afc7c0a742d71ee1234f/640x360",
+     "url": null,
+     "duration_sec": 2212,
+     "air_date": "2025-05-27"
+    },
+    {
+     "number": 6,
+     "id": "fb38274f343b4840b16f1e0e19960a0b",
+     "title": "كَالكي",
+     "description": "يُشعل السعي للانتقام ظهور التجسيد الأخير على المسرح... فهل يُقضى أخيرًا على شياطين القرية؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2419418/2a0000019707e349c63e599338308de8d1ec/640x360",
+     "url": null,
+     "duration_sec": 1623,
+     "air_date": "2025-05-27"
+    }
+   ],
+   "episodes_count": 6
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:42:43+00:00"
+ "fetched_at": "2026-12-15T13:36:10+00:00"
 }

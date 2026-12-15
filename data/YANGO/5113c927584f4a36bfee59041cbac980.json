@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "5113c927584f4a36bfee59041cbac980",
  "url": "https://play.yango.com/ar/movies/film/5113c927584f4a36bfee59041cbac980",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "باراشوت",
   "en": null
@@ -15,11 +15,30 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/18701600/2a0000019d3e3f7f2631ffbc6ff833ca1a6d/816x459",
  "year": 2024,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 1,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "eab481157e6b41e2850e5b29c203b069",
+   "title": null,
+   "episodes": [
+    {
+     "number": 5,
+     "id": "702d348cbef8426da63002de1485c162",
+     "title": "لف أوفر فير",
+     "description": "يتورط فارون ورودرا في أعمال شغب. هل سيتمكن الطفلان من استعادة باراشوت؟ وهل سيتمكن شانموغام ولاكشمي من الوصول إلى الطفلين قبل فوات الأوان؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/18701600/2a0000019d3f9625dc86427ca7cd7731ec43/640x360",
+     "url": null,
+     "duration_sec": 1910,
+     "air_date": "2026-03-30"
+    }
+   ],
+   "episodes_count": 1
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:34:23+00:00"
+ "fetched_at": "2026-12-15T13:27:04+00:00"
 }

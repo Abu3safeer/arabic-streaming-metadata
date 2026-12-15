@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "d1208559a62a4dbe849daa5ca1217cb1",
  "url": "https://play.yango.com/ar/movies/film/d1208559a62a4dbe849daa5ca1217cb1",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "السجين النصاب",
   "en": null
@@ -15,11 +15,80 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/1531675/2a000001a01fa725c2b127301ad69609797d/816x459",
  "year": 2023,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 6,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "a224ee12115b4ebb87a2052326d8e090",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "8fe14dd207da41f289a625654c8d870b",
+     "title": null,
+     "description": "بعد استيلاء السجين النصّاب على 3 ملايين دينار دون أثر، تستعين الأجهزة الأمنية بخبير للقبض عليه.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17687051/2a0000019d54252a2fd306d6f6272dfc66a6/640x360",
+     "url": null,
+     "duration_sec": 3281,
+     "air_date": "2026-04-21"
+    },
+    {
+     "number": 2,
+     "id": "f12e7bc26e5443d89c591f6d7036bfa2",
+     "title": null,
+     "description": "يخطط السجين النصّاب لعملية كبرى ويستعين بمدانين سابقين، بينما تضيّق الأجهزة الأمنية الخناق عليه.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17702706/2a0000019d542e54e3ddfa22238f39c3a673/640x360",
+     "url": null,
+     "duration_sec": 3027,
+     "air_date": "2026-04-21"
+    },
+    {
+     "number": 3,
+     "id": "95ad9d60260749e48079a5d8091fb6d8",
+     "title": null,
+     "description": "تحصد أول عملية نصب لبشاير أكثر من مليون دينار، ويصبح مطرب شهير ضمن أهداف السجين النصّاب.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17636663/2a0000019d5449edc26cba53c287726a24ab/640x360",
+     "url": null,
+     "duration_sec": 3005,
+     "air_date": "2026-04-21"
+    },
+    {
+     "number": 4,
+     "id": "2a83257cc51443be9157b48bf3646feb",
+     "title": null,
+     "description": "يوسّع السجين النصّاب عملياته وينتقل إلى السعودية لاستهداف رجال أعمال ومشاهير.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a0000019d541c188d48d1d1500c12dba234/640x360",
+     "url": null,
+     "duration_sec": 2001,
+     "air_date": "2026-04-21"
+    },
+    {
+     "number": 5,
+     "id": "37d98979fc414e9b87e6d81bba6922c5",
+     "title": null,
+     "description": "بينما يتساقط شركاؤه واحداً تلو الآخر، يحاول السجين النصّاب تنفيذ عملية أخيرة قبل الاختفاء نهائياً.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/18701600/2a0000019d54252f51cbfdc84fbed5dad994/640x360",
+     "url": null,
+     "duration_sec": 2509,
+     "air_date": "2026-04-21"
+    },
+    {
+     "number": 6,
+     "id": "653ac6ba5fec4a1fb06299626b4d1819",
+     "title": null,
+     "description": "تبدأ المواجهة الأخيرة بين السجين النصّاب والمقدّم سامي والدكتور شملان.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17687051/2a0000019d541c1d822b0f60f6a5094bc070/640x360",
+     "url": null,
+     "duration_sec": 2362,
+     "air_date": "2026-04-21"
+    }
+   ],
+   "episodes_count": 6
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:43:32+00:00"
+ "fetched_at": "2026-12-15T13:36:58+00:00"
 }

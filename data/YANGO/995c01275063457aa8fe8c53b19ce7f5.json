@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "995c01275063457aa8fe8c53b19ce7f5",
  "url": "https://play.yango.com/ar/movies/film/995c01275063457aa8fe8c53b19ce7f5",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "زيارات بليبي",
   "en": null
@@ -15,11 +15,90 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/2385704/2a0000018ce0b3f967d39697f73cf134c716/816x459",
  "year": 2020,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 7,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "31d17b62c01a49f599560d244df08e20",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "b78e489a979540c38b295713c2ac1188",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2419418/2a0000018ceee15775af9b1059ffba49b2f6/640x360",
+     "url": null,
+     "duration_sec": 993,
+     "air_date": "2024-01-09"
+    },
+    {
+     "number": 2,
+     "id": "b5abc67c03e74e509eb29866d4042317",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/374297/2a0000018ceee176ececc90a641f66e8c0b3/640x360",
+     "url": null,
+     "duration_sec": 641,
+     "air_date": "2024-01-09"
+    },
+    {
+     "number": 3,
+     "id": "a7154787c4c14cb1bee0dce04394a997",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a0000018ceee1866d32e7152ebdafcbf728/640x360",
+     "url": null,
+     "duration_sec": 606,
+     "air_date": "2024-01-09"
+    },
+    {
+     "number": 4,
+     "id": "a827d57a7e934a3b8376a9767ed4b6ff",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a0000018ceee1a0e7702301d5dee72b9886/640x360",
+     "url": null,
+     "duration_sec": 893,
+     "air_date": "2024-01-09"
+    },
+    {
+     "number": 5,
+     "id": "6685ef10aad74b61b347578ed376d5c0",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a0000018ceee1b58cddf55c36ee0db44847/640x360",
+     "url": null,
+     "duration_sec": 918,
+     "air_date": "2024-01-09"
+    },
+    {
+     "number": 6,
+     "id": "6a8e61cae89c44288f79a0e020b0f30f",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/223007/2a0000018ceee20ab698b76ec453cf39e52d/640x360",
+     "url": null,
+     "duration_sec": 1199,
+     "air_date": "2024-01-09"
+    },
+    {
+     "number": 7,
+     "id": "9cbb1b1a250b4e6c884527e52d5e79ff",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a0000018ceee24f2e092e2d71c9679f3d34/640x360",
+     "url": null,
+     "duration_sec": 805,
+     "air_date": "2024-01-09"
+    }
+   ],
+   "episodes_count": 7
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:39:36+00:00"
+ "fetched_at": "2026-12-15T13:32:51+00:00"
 }

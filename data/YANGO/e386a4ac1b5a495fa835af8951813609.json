@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "e386a4ac1b5a495fa835af8951813609",
  "url": "https://play.yango.com/ar/movies/film/e386a4ac1b5a495fa835af8951813609",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "كابوس",
   "en": null
@@ -15,11 +15,70 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/1652588/2a0000018cf9311d741564c2b1bf9d542bb7/816x459",
  "year": 2023,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 5,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "fcd79e355fdc448892c129393d7a8ec0",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "98f2d0edea6943a79d6102ad4ab25def",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1534341/2a0000018d0778d6ec982a40137e9bc4923a/640x360",
+     "url": null,
+     "duration_sec": 1407,
+     "air_date": "2024-01-14"
+    },
+    {
+     "number": 2,
+     "id": "3fb9eace1a6a4911b115f5dec2a616b4",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/2a0000018d0779016e94123e5d3762f096de/640x360",
+     "url": null,
+     "duration_sec": 2225,
+     "air_date": "2024-01-14"
+    },
+    {
+     "number": 3,
+     "id": "e6713fb72e134cf4bd1325b9613a612f",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/212840/2a0000018cfd6004490f44599f5515bf62a8/640x360",
+     "url": null,
+     "duration_sec": 1535,
+     "air_date": "2024-01-14"
+    },
+    {
+     "number": 4,
+     "id": "53e22933154f4d2aa957d9aa826e9ddb",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a0000018d077942b750ee6471e32c3b09f6/640x360",
+     "url": null,
+     "duration_sec": 1947,
+     "air_date": "2024-01-14"
+    },
+    {
+     "number": 5,
+     "id": "5ace32d63aaf4717a5b9e04d4bebb48b",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/223007/2a000001985647d1319fd645c538de6f8895/640x360",
+     "url": null,
+     "duration_sec": 1274,
+     "air_date": "2024-01-14"
+    }
+   ],
+   "episodes_count": 5
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:44:44+00:00"
+ "fetched_at": "2026-12-15T13:38:14+00:00"
 }

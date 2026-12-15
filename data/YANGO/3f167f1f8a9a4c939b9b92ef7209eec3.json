@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "3f167f1f8a9a4c939b9b92ef7209eec3",
  "url": "https://play.yango.com/ar/movies/film/3f167f1f8a9a4c939b9b92ef7209eec3",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "ملكة العملة المشفرة",
   "en": null
@@ -15,11 +15,30 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/1652588/2a00000192ed692af01a5ee3ab2c2bfa7198/816x459",
  "year": 2024,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 1,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "9f5da8275ae941ef9071a0d1588a9913",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "01e60d107748420c8ad87396c52d00cb",
+     "title": null,
+     "description": "شاهد الجزء الأول من السلسلة المكونة من ثلاثة أجزاء عن ملكة العملات المشفرة روجا إغناتوفا التي تشتهر بسوء سمعتها.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a000001939fee354ef6bc3ceb33aed1c519/640x360",
+     "url": null,
+     "duration_sec": 2822,
+     "air_date": "2024-12-07"
+    }
+   ],
+   "episodes_count": 1
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:33:08+00:00"
+ "fetched_at": "2026-12-15T13:25:20+00:00"
 }

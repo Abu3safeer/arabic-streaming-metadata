@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "6d65b4c4122749b8ae13f71de5625063",
  "url": "https://play.yango.com/ar/movies/film/6d65b4c4122749b8ae13f71de5625063",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "وحش أمينة",
   "en": null
@@ -15,11 +15,50 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/17735790/2a0000019e261fc30210fb72499c7749c8ec/816x459",
  "year": 2025,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 3,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "c78fddfa28a9413aaf8a0e25e1bbdeb5",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "3ccd541208b34fe686386ed439efe1f6",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a0000019d52e62f8618eeab504bc2d2698a/640x360",
+     "url": null,
+     "duration_sec": 3045,
+     "air_date": "2026-04-03"
+    },
+    {
+     "number": 2,
+     "id": "b92677170b70435fa1dc5dc4f8f20099",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/18701600/2a0000019d52e801fb8bf7dced9cb84d8907/640x360",
+     "url": null,
+     "duration_sec": 2740,
+     "air_date": "2026-04-03"
+    },
+    {
+     "number": 3,
+     "id": "47aa2157af084603bd1c85d18c5e08f5",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/224348/2a0000019d52e869c3a9432296474d759b18/640x360",
+     "url": null,
+     "duration_sec": 2452,
+     "air_date": "2026-04-03"
+    }
+   ],
+   "episodes_count": 3
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:36:29+00:00"
+ "fetched_at": "2026-12-15T13:29:23+00:00"
 }

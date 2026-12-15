@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "006a16d1be3f4636aab767874e3582a0",
  "url": "https://play.yango.com/ar/movies/film/006a16d1be3f4636aab767874e3582a0",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "Agents of the Four Seasons: Dance of Spring",
   "en": null
@@ -15,11 +15,160 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/17702706/2a0000019eacab95da877835b372f9524534/816x459",
  "year": 1902,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 14,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "5dca7eb177564b0c9ed365c865317d35",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "ee934931d50f4e27908b597610cdecf3",
+     "title": "رقصة الربيع",
+     "description": "جاءت هيناغيكو لأداء طقس الربيع، والتقت نازونا، التي تجول الجبل الثلجي وحيدة..",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a0000019ead1859c95714c18701d45793e8/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "9b4ba4b2077146e39f9910fb1df76ab7",
+     "title": "الثلج الباقي",
+     "description": "عودة الربيع بعد عشر سنوات تهزّ البلاد، وروزي يطارد أثر هيناغيكو وسط ندمٍ وهجمات المتمرّدين.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a0000019ea8f6f00b8116576f806ceef13b/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "9175d4b1bb76431f8c349f470c5228d1",
+     "title": "لمحة",
+     "description": "تزور هيناغيكو وساكورا قصر الصيف، فتلتقيان بآيامي وروري، وتنكشف خلافاتهما وآلام حياة الوكلاء.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a0000019ea91b9d5bdd690af28272e81e08/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "1d5aaf1f87ad4cc5bb64470f3f7ad913",
+     "title": "هدوء الصباح",
+     "description": "هجوم على قصر الصيف، وساكورا تحمي هيناغيكو، ثم ينكشف توتر روري وأيامي بسبب إخفاء خبر الزواج.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17687051/2a0000019ead1888313efee36620feae4ce4/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "916dfcc9b1644ac38fa9dc4ff2f4f294",
+     "title": "وحيدون معًا",
+     "description": "تتذكر هيناغيكو ذكريات مؤلمة عن ماضيها وعلاقتها بوالدتها، وماضيها مع ساكورا.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a0000019ea9127aa57016ede2d40a8588fc/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "faa66785a7a44fc48e42ab1c1c8851cf",
+     "title": "مكان يُسمى بيتًا",
+     "description": ".تتذكر ساكورا تغيّر هيناغيكو بعد العثور عليها، وتتمسك بالبقاء معها رغم الألم، بينما يُكشف ماضي اختفائها",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17687051/2a0000019ead18bbcdee81bc5aa0404a84cc/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "33c753d6eb7f4942acb0c37f57cd1e12",
+     "title": "الغسق",
+     "description": "تصل هيناغيكو إلى إينيشي وسط توتر أمني، بينما تتفاقم مشاعرها ومشاعر روزي بعد فراق طويل.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a0000019ea9495f84674414d4a2e6593f1b/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "0d77abbc8d7e4f2288f6472f59493da4",
+     "title": "مطر الربيع",
+     "description": "يتذكر روسي لقاءه الأول بهيناغيكو وتعلقه بها، وهجوم المتمردين عليهم واختطافها.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17687051/2a0000019ea937010a87f775b6c9ba456439/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "75ac3119c21d4adb835bbce1a5215927",
+     "title": "الجبهة الموحدة",
+     "description": "توحّدت إرادة الفصول لإنقاذ عميلة الخريف، وساكورا تجدد عهدها بحماية هيناغيكو والعيش معها.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a0000019ead18d2ba515f2185c8e238777f/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "50ac7106ebb940e3b71d20e79fdd07a6",
+     "title": "الصورة اللاحقة",
+     "description": "تتحد الفصول لإنقاذ ناديشيكو بعد كشف هوية الخاطفين، بينما تواجه ميسوزو الطفلة وتحاول السيطرة عليها.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17735790/2a0000019ead18fb2b4fb3699003d376335b/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "51e439d85c934774807873c88e25b278",
+     "title": "نفاد الصبر",
+     "description": "تتعرض الوكالة لهجوم، وتحاول هيناغيكو مواجهة ماضيها والتواصل مع روزي وإيتيتشو.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a0000019eb0aaa5fc7f65012effccdba4db/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "67f25da136db4ca9ad9546ae3a56c91f",
+     "title": "الهجوم",
+     "description": "تكشف ميزوسو مأساتها، وتقتحم كاساي الوكالة بينما تحمي ساكورا هيناغيكو.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17735790/2a0000019ec03f1a3d1cd189c7340a0795bc/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 13,
+     "id": "aa5363fbbd8949b5858f592dec16f84e",
+     "title": "الاستعادة",
+     "description": "تهاجم القوات مخبأ المتمردين لإنقاذ ناديشكو، لكن يواجههم وأيَامي ترث وكالة الصيف.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17636663/2a0000019ee4a71686fc7718762f69d514f1/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 14,
+     "id": "a0a6e8c77d5d4e6580b6139762b52b93",
+     "title": "أزهار الربيع تتفتح في الشتاء",
+     "description": "تواجه هيناغيكو ميسوزو وتختار القتال لكسب الوقت وإنقاذ العالقين قبل وصول وكيل الشتاء.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/2a0000019f0973e13acb2fa98d62b25675ad/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 14
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:46:35+00:00"
+ "fetched_at": "2026-12-15T13:40:39+00:00"
 }

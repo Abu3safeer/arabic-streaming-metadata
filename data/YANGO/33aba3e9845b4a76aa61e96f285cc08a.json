@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "33aba3e9845b4a76aa61e96f285cc08a",
  "url": "https://play.yango.com/ar/movies/film/33aba3e9845b4a76aa61e96f285cc08a",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "An Adventurer's Daily Grind at Age 29",
   "en": null
@@ -15,11 +15,140 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/374297/2a0000019dce6879fe00a904e18c99bf2a10/816x459",
  "year": 2026,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 12,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "a073b8aa529a40bcbdff400e935a0d35",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "3a30140e7780429ca54e5d9538e99360",
+     "title": "لقاء رجل أعزب وفتاة صغيرة",
+     "description": "رجل أعزب مغامر يعمل في قرية نائية، ذات يوم يقابل فتاة عند دخوله إلى ديماس",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a0000019dcee302ab3cd6fa4df8f26e7e6a/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "03a71a1fd0324f1c8ad7878b78bb60e5",
+     "title": "موهبة ريروي",
+     "description": "يبدو أن ريروي سقوبة حسب بحث أوليف لكنها ليست متأكدة لذا يأخذها هاجيمي لأحد معارفه للتأكد",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/224348/2a0000019dc1b8f8edfe0517dff9e936b097/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "0d3fe06a586644b79ee30ff0a350b4c2",
+     "title": "ريروي وأنيانغو",
+     "description": "يصادف هاجيمي فتاة صغيرة في الديماس مجددًا وتذكّره بما حدث مع ريروي",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17667793/2a0000019dc1e6b42a787cd86069c0d744c0/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "01fa3036e9bb43abb068df3dd1098bb0",
+     "title": "نتيجة الحبّ الأول",
+     "description": "يصطحب هاجيمي الصغيرتين ريروي وأنيا لاجتياز اختبار الرتبة النحاسية ويقابل لاحقًا مدمّرة الديماس",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a0000019dc1cb337cdb77ab60dd3d342d6b/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "a41fc6513706418c9c1928759160bf45",
+     "title": "ماذا سيفقس؟",
+     "description": "تفقس بيضة ريروي أخيرًا وتحاول جاهدة حماية المخلوق الخارج منها خوفًا من أن يأكله هاجيمي",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a0000019dc1c21c71d5c81fed850e6bd9e0/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "2ee451bf308340ba8a5a42cd650ad7f9",
+     "title": "معركة حاسمة في هجوم على ديماس",
+     "description": "بعد انهيار متجر فيرونيكا، تستنجد بهاجيمي ليرافقها إليه ويساعدها على حلّ مشكلتها",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a0000019dc1d46c9c4a7b169e11bccccf0d/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "2f33bd0deae84e939def80d2dcca1d75",
+     "title": "ريروي وكوكو",
+     "description": "يزور عالم رفقة ابنته القرية ويطلب من هاجيمي مرافقته إلى الديماس لجمع بيانات عن الوحوش",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a0000019dc1cb38beec379f31c0efad5d05/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "b709b8811e3245d3af20893335521094",
+     "title": "مقيم في القرية",
+     "description": "تبدأ سلسلة زلازل متكررة ويتضح أنّ وحشًا مسؤولًا عنها فتباشر القرية بالبحث عن حل للتخلص منه",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17667793/2a0000019dc1c2216b8083b46f68cb61fd99/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "13567a69309d455cafcd0be85686cd6f",
+     "title": "بعد المعركة",
+     "description": "بعد أن فقد هاجيمي ذراعه، يمضي أيامه في الراحة متساءلًا عمّا تفعله ريروي",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a0000019dc1cb3e78f358c44877e28a1264/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "bc268716446a407a9ebdab0e7e1969a9",
+     "title": "قصّة شعر وقرار",
+     "description": "تتأمل فيرونيكا في ماضيها وتفكر بخصوص ما ستفعله",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a0000019dc1cb41da30e4031e69c8b0f123/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "440263a3207447b9a3f8c9e2824ad611",
+     "title": "قوة الجاذبية",
+     "description": "تحاول ريروي البحث عن وسيلة لجعل هاجيمي يراها كامرأة",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a0000019dc1dd9c1364720ed864b2d02fd6/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "af61430fb9a44e589a2c8d4fd3361c0d",
+     "title": "موطن وأصدقاء",
+     "description": "يحاول هاجيمي التغطية على حقيقة أنّ قوّة ريروي هي المسؤولة عن جذب الوحوش السحرية إلى القرية",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/224348/2a0000019dcee35b66804471b393933d3e5b/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 12
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:32:26+00:00"
+ "fetched_at": "2026-12-15T13:24:34+00:00"
 }

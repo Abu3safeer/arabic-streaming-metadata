@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "85a0b87c787246e3bf31b61d4d4009fa",
  "url": "https://play.yango.com/ar/movies/film/85a0b87c787246e3bf31b61d4d4009fa",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "رامبو إن لَف",
   "en": null
@@ -15,11 +15,620 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/13074011/2a0000019a5e27c025c2e41fa95fb04f94d0/816x459",
  "year": 2025,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 60,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "a420bf9e3f904da59808859d6d5d0a5e",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "6156b7ccb1c84bedb675f75289f1fa52",
+     "title": "ذا إكس جوينز إن",
+     "description": "يفاجأ رامبابو بدخول سوكانيا، حبيبته السابقة، إلى مكتبه كمستثمرة جديدة، لتقلب حياته رأسًا على عقب.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a00000199a74346913459a4a8c5fd51c4ba/640x360",
+     "url": null,
+     "duration_sec": 1401,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 2,
+     "id": "e0471593d3dc48e196376fb265a3d376",
+     "title": "تنشن آت ذا توب",
+     "description": "تفرض سوكانيا سيطرتها في العمل بينما يصارع رامبابو مشاعره القديمة وسط ألعاب نفوذ لا ترحم.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17687051/2a0000019eacf658a96ed8ce84ac59d1fb02/640x360",
+     "url": null,
+     "duration_sec": 1161,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 3,
+     "id": "de8dfe445e51408e85d011123dfc9dde",
+     "title": "وايلد كارد",
+     "description": "يستعين رامبابو بمستثمر غريب الأطوار لطرد سوكانيا، لكن خطته ترتد عليه وتزيد من قبضتها الحديدية.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17687051/2a0000019eacf6be66e5e5b04fae6d059ada/640x360",
+     "url": null,
+     "duration_sec": 1191,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 4,
+     "id": "99877a25d4c54ddb93d683869a6c1a47",
+     "title": "بندِنغ ذا ني",
+     "description": "يحاول الفريق مساندة رامبابو وإظهار ولائهم، لكن سوكانيا تكشف لهم وجهًا أقسى.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/224348/2a0000019eacf74f097fec36f550c0b1ec6e/640x360",
+     "url": null,
+     "duration_sec": 1067,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 5,
+     "id": "ce55e767b3204415b0e8cf9a566756cb",
+     "title": "فلاشباك سبَركس",
+     "description": "شجار بسيط في الكافتيريا يعيد لسوكانيا ذكريات حيل رامبابو القديمة، وربما سحره أيضًا.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17687051/2a0000019eacf78bb6265153dad625182ea8/640x360",
+     "url": null,
+     "duration_sec": 1193,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 6,
+     "id": "2fbbda1e3c2d41f2a938993df1c65940",
+     "title": "ديدلاين مِس ماتش",
+     "description": "يعمّ الذعر بعد أن تقدّم سوكانيا الموعد النهائي، فيما يحاول رامبابو القيادة لكن الأمور تنقلب ضده.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a0000019eacf7effd9dfb21505f1c25ef5f/640x360",
+     "url": null,
+     "duration_sec": 949,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 7,
+     "id": "19d712f2684c446cbe9dd20a7cd0c0da",
+     "title": "أوڤرتايم",
+     "description": "يسابق الفريق الزمن للحاق بالموعد الجديد، وفي الطريق تنكشف أسرار من الماضي.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/18164279/2a0000019eacf813d78647c4ecf35aab86b9/640x360",
+     "url": null,
+     "duration_sec": 1125,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 8,
+     "id": "3b728ccdfe0f4ddea27ecf5433db4ca8",
+     "title": "كود ڤس كود",
+     "description": "يدبّر رامبابو خطة لتعطيل كود سوكانيا، لكنها تسبقه بخطوة وتتركه في موقف محرج.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a0000019eacf834e6611efb605e818bc318/640x360",
+     "url": null,
+     "duration_sec": 1061,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 9,
+     "id": "57dccff37f3c44769dfe42352860f59c",
+     "title": "ذا هارش تروث",
+     "description": "ينفتح الفريق على عيوب رامبابو، قبل أن تصدمهم سوكانيا بحقيقة قاسية تقلب الموازين.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a0000019eacf888884ef6ee6dc287c800ae/640x360",
+     "url": null,
+     "duration_sec": 1125,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 10,
+     "id": "6c4020c480e549379b04fa2150a306cc",
+     "title": "ذا مونكي پلَن",
+     "description": "يقرر رامبابو قلب اللعبة على سوكانيا بخطة ذكية وسحر شخصي بدلًا من الكود.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17687051/2a0000019eacf8d014a00f6ebe4b046d1295/640x360",
+     "url": null,
+     "duration_sec": 1140,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 11,
+     "id": "03a1d34e067046a2a1a5466204c38f31",
+     "title": "پيرنتس إن ذا پكتشر",
+     "description": "تدعو سوكانيا أولياء الأمور للقاء مستخدمي التطبيق، لكن اللقاء يتحول إلى لحظة مؤثرة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a0000019a2ca8929b3b3f467080b79949c9/640x360",
+     "url": null,
+     "duration_sec": 919,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 12,
+     "id": "075a4d2643d14fa7ad2090ad9a23adc8",
+     "title": "بيتا تِستِد",
+     "description": "يطلب يانغ تجربة التطبيق، ومع بداية الفوضى تتدخل لمسة رامبابو لإصلاح الموقف واستعادة بعض الاحترام.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a0000019eacf93f01c7e7ddb83168bd84fc/640x360",
+     "url": null,
+     "duration_sec": 1168,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 13,
+     "id": "4ace0aa42e964e6d8d9162073306cb33",
+     "title": "بيروكرَسي ترَابُلز",
+     "description": "يحصل أناند على فرصة لعقد حكومي، لكن أنانية سوكانيا ورامبابو تضيعها بسبب غرورهما.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a0000019eacf9c47fc2d0354b7ff0854e3b/640x360",
+     "url": null,
+     "duration_sec": 959,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 14,
+     "id": "35cfa21bb54c4ab891bf4c71b78f0613",
+     "title": "ديل دَن",
+     "description": "يحاولان إصلاح خطئهما مع المسؤول، لكن سكر رامبابو يقوده إلى حادث خطير.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/224348/2a0000019eacfa4d839bb4f27a1465822a92/640x360",
+     "url": null,
+     "duration_sec": 953,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 15,
+     "id": "5f71ce796132499789b068aa8f3b8dcb",
+     "title": "لَيت نايت لُوكس",
+     "description": "تتدخل سوكانيا لإنقاذ رامبابو من الحادث وتلتقي بعائلته لأول مرة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/18164279/2a0000019eacfb5c7e19d00727b4ec6224f1/640x360",
+     "url": null,
+     "duration_sec": 1207,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 16,
+     "id": "d3cd8fcb729249789218b6c9af8ff43c",
+     "title": "تيموِرك إيز ذَا بِست",
+     "description": "يرسل أناند الفريق في رحلة جبلية لاختبار معنى العمل الجماعي، فهل يتعلمون الدرس؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a0000019eacfb9b330905f86de06f18c990/640x360",
+     "url": null,
+     "duration_sec": 1415,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 17,
+     "id": "e9c06acf8555486784b1daa162d5bea0",
+     "title": "ترابل إن برادايس",
+     "description": "يختطف أبوتو شانكار رامبابو وتارون لاستعادة أمواله، لتجد ماري وسوكانيا نفسيهما وسط الفوضى. فهل يمكن السيطرة على الموقف؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a0000019eacfbd3ff22ddfc8fd6a412a27c/640x360",
+     "url": null,
+     "duration_sec": 1237,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 18,
+     "id": "934f92e833b34c6695e0274cb4ee9199",
+     "title": "كايوس آند مور كايوس",
+     "description": "تواجه سوكانيا عواقب العقد المفقود وتتصادم مع رامبابو. وصول مستشار فاستو الغريب وتارا يفتحان أبوابًا جديدة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a0000019eacfbff69e4eff9e5841946cb1e/640x360",
+     "url": null,
+     "duration_sec": 1102,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 19,
+     "id": "7eed8e187e8849769fbd7a5369a75e4c",
+     "title": "آيس كريم بوليتيكس",
+     "description": "تهزّ أفكار تارا الجديدة أجواء المكتب، فتغضب سوكانيا، بينما يضيق رامبابو ذرعًا بانضمام شقيقته راميا إلى الفريق.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a0000019eacfc3b0e52e2f62a0ed066080b/640x360",
+     "url": null,
+     "duration_sec": 1090,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 20,
+     "id": "da92104a24a94f3db59a0024255be184",
+     "title": "بانكنغ أوفِس",
+     "description": "تحاول سوكانيا التوفيق بين موعدها مع سيد واجتماعها مع يانغ، فيما يتورط رامبابو في مكالمة محرجة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a0000019eacfc5f188bd80bc286b298d4b6/640x360",
+     "url": null,
+     "duration_sec": 1180,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 21,
+     "id": "7e454606d1464ea48818fc27eb4c8fff",
+     "title": "دبل ديت",
+     "description": "يفاجئ رامبابو سوكانيا وأرجون في موعدهما مصطحبًا تارا. فهل تواجهه سوكانيا بعد إحراجه لها؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/224348/2a0000019eacfcab60084644629f96ea7975/640x360",
+     "url": null,
+     "duration_sec": 1034,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 22,
+     "id": "288d094da67b42928237796560b6e463",
+     "title": "وين ذا سيرفرز كراشت",
+     "description": "ينهار السيرفر ويلوم رامبابو سوكانيا على العطل، بينما تقترح تارا حلاً مجنونًا لإنقاذ الموقف.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17687051/2a0000019eacfcd3e51dac0de44d39a6ca9d/640x360",
+     "url": null,
+     "duration_sec": 1024,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 23,
+     "id": "bce1b6b183924ef99b1445cf857002fc",
+     "title": "تارا غتس داوتفل",
+     "description": "تفسد الأمطار خطط أرجون لموعده مع سوكانيا، فيتحول اللقاء إلى لعبة 'صراحة أو تحدي'، بينما تشك تارا بسوكانيا ورامبابو.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a0000019adce595932741487d4b0835c548/640x360",
+     "url": null,
+     "duration_sec": 1014,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 24,
+     "id": "e06df7bad7274def8c728330c87286e2",
+     "title": "كوت بتوين باست آند بريزنت",
+     "description": "تلاحق سوكانيا ذكريات انفصالها عن رامبابو وخطبتها الحالية من أرجون، فيما يعود أبوتو شانكار للانتقام من رامبابو.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a0000019eacfd1b8b9bfb10e1023a6d2418/640x360",
+     "url": null,
+     "duration_sec": 1271,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 25,
+     "id": "324dc27abc004230bb183106ade14fc3",
+     "title": "ترابل غالور",
+     "description": "يثير إعلان ترويجي في التطبيق عاصفة من المشاكل تنتهي بدعوى قضائية، فيما يتحول أرجون إلى عبء جديد على سوكانيا.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a0000019eacfd4587516c02932a169bbb71/640x360",
+     "url": null,
+     "duration_sec": 1001,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 26,
+     "id": "da35aab61eb74456b34401ac8c502e2e",
+     "title": "دامدج كونترول",
+     "description": "تجد راميا حلاً لأزمات الفريق، ويتحد الجميع مجددًا، بينما تراقب سوكانيا بصمت تقرّب رامبابو وتارا.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a0000019eacfd7e523c53c90bf2ef7d2602/640x360",
+     "url": null,
+     "duration_sec": 928,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 27,
+     "id": "70d11a9611b4480881f2bb1af7b16f13",
+     "title": "إت إز ريننغ غفتس",
+     "description": "تتسبب الهدايا التي جلبها أرجون ورامبابو بسوء فهم بين سوكانيا وتارا، لتندلع بينهما مشادة محرجة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/224348/2a0000019eacfda3412d7265737f7b00eebf/640x360",
+     "url": null,
+     "duration_sec": 1061,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 28,
+     "id": "89dfece8b5d04199be8da3575983db4a",
+     "title": "بونس تايم",
+     "description": "يحتفل فريق 'سورا' بإنجاز جديد، ويمنح يانغ مكافآت للجميع، فيما تتفاجأ سوكانيا بمكافأة من أرجون مع تقديم موعد زفافها.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/224348/2a0000019eacfdd8579bc81bd84257879a26/640x360",
+     "url": null,
+     "duration_sec": 1139,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 29,
+     "id": "017f482929ac45c385bfa8cea12d8bd4",
+     "title": "أوفِس بارتي",
+     "description": "تهزّ خطبة أرجون العلنية رامبابو، الذي يقرر إشاعة الفوضى في الحفلة مستعينًا بماني لإثارة المشاكل.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a0000019eacfe0f2049b9382d93c417e9f6/640x360",
+     "url": null,
+     "duration_sec": 1017,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 30,
+     "id": "eda6ba4bbd024984a3e6b0305bdba35c",
+     "title": "سوشل إيفل",
+     "description": "يشاهد رامبابو سوء معاملة طالبة من قبل سائق الحافلة، فيتأثر ويقرر مواجهة الظلم بشجاعة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a0000019eacfe342c4206dfb8ab5e9b5fad/640x360",
+     "url": null,
+     "duration_sec": 1084,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 31,
+     "id": "b5c29855fffb46288b6f19af7c63d777",
+     "title": "ريبركشنز",
+     "description": "بعد كشف المتحرش بالأطفال، يجد الفريق نفسه مهددًا من سياسي نافذ، وتبدأ معركة من أجل العدالة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/2a0000019add010b8aae1a0c9031d82f782e/640x360",
+     "url": null,
+     "duration_sec": 1242,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 32,
+     "id": "b318aae04deb423d94f6ef5002807067",
+     "title": "سبوتلايت أون سورا",
+     "description": "تتحول شركة 'سورا' إلى حديث الإعلام، وتكتشف تارا أسرار الماضي، بينما يلمّح لقاء فينامرا بمفاجأة مقبلة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2439731/2a0000019adcdc6ce2b497be028d83f17bac/640x360",
+     "url": null,
+     "duration_sec": 1230,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 33,
+     "id": "b3168c21ee7d4fa0934975d5b1ad634f",
+     "title": "كلاودد سبوتلايت",
+     "description": "يتحوّل جلسة تصوير إلى فضيحة حين تخطف غيرة تارا الأضواء من سوكانيا، فتفوز بتعاطف رامبابو.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a0000019eacfe79bff280009f40f6a4705b/640x360",
+     "url": null,
+     "duration_sec": 1266,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 34,
+     "id": "b5d240e0074e4820a7eba2c7935b5d0a",
+     "title": "ذا كلون وور",
+     "description": "تكتشف سوكانيا أن تطبيقهم تم استنساخه، فيحوّل رامبابو الأزمة إلى عملية سرية مستخدمًا أرجون كطُعم.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a0000019add0a329e7c26c460d218342cbb/640x360",
+     "url": null,
+     "duration_sec": 1163,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 35,
+     "id": "61cf4500057a4cffa3e80366203a7930",
+     "title": "بتوين تو هاندز",
+     "description": "تتضارب مشاعر سوكانيا بين الامتنان والكبرياء، فيما يحنّ رامبابو إليها، وتفرح تارا بعودة أرجون.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a0000019eacfee7a463d33ab07d2c01ec87/640x360",
+     "url": null,
+     "duration_sec": 1169,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 36,
+     "id": "24ae15416b6b4a16872d1282010f126f",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a0000019b3a0f0f874691121152057dc38f/640x360",
+     "url": null,
+     "duration_sec": 1382,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 37,
+     "id": "9ffffa66033944e6b06c5e5c3fec9e2a",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a0000019b3a05ed8f0432b6f3c5d953cd3c/640x360",
+     "url": null,
+     "duration_sec": 1389,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 38,
+     "id": "eee2243701f846398431dda17cf34413",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17672310/2a0000019b3a2a8714d37505e0d9b7bd96e6/640x360",
+     "url": null,
+     "duration_sec": 1310,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 39,
+     "id": "30dfd8e050914568b0ebc815d223da3a",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a0000019eacff53ee2d6e1b4cbaaca42266/640x360",
+     "url": null,
+     "duration_sec": 1134,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 40,
+     "id": "ee8bcf4fb4b34e988ef2008bdaf34bc3",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a0000019b3a0f153cc60f59ab1704809a33/640x360",
+     "url": null,
+     "duration_sec": 1150,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 41,
+     "id": "601a912bf18a453c9dfe9f60f247e184",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a0000019b3a05f27c1f378d9687e9b687ff/640x360",
+     "url": null,
+     "duration_sec": 1167,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 42,
+     "id": "f9db5da008fe4a389ae11340bc930f0b",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17687051/2a0000019eacff89ea8f43e6db3dba9981c4/640x360",
+     "url": null,
+     "duration_sec": 1054,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 43,
+     "id": "ff8d7e4dd3c04b73995e21585d86608a",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a0000019ead00054a6188d860cd9f5eb7c1/640x360",
+     "url": null,
+     "duration_sec": 1164,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 44,
+     "id": "8c7557c0074d450782f856d8d4c1e258",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17687051/2a0000019ead002ae1a1a3749b785075cb7a/640x360",
+     "url": null,
+     "duration_sec": 1162,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 45,
+     "id": "2cfad7963a154e8fb5aff15adab71a6f",
+     "title": "بيرنت كونيكشنز",
+     "description": "يحترق هاتف رامبابو قبل أن يرسل رسالته لسوكانيا، ومع غياب أي ردّ، تُدفَع سوكانيا لتحديد موعد زفافها مع أرجون.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a0000019ead006e50bc777e9289ace83315/640x360",
+     "url": null,
+     "duration_sec": 947,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 46,
+     "id": "35c7e1ce9fba493ab13ec41c7f21f100",
+     "title": "بلوكْد كولز",
+     "description": "تزور سوكانيا وعائلتها المعبد للطقوس، فيما تهدي تارا رامبابو هاتفًا وتقوم بحظر سوكانيا. عالمان يتشكلان—واحد بالنية والآخر بالتظاهر.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a0000019ead00a3afd33087e843fabf5432/640x360",
+     "url": null,
+     "duration_sec": 1257,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 47,
+     "id": "c52e09fad93e4c8dba52248131b082dc",
+     "title": "ذا فاميلي فلتر",
+     "description": "تستغل فاسوماتي صور طفولة سوكانيا للتأثير عليها. وعندما تغيّب سوكانيا عن العمل ويعلم رامبابو بزواجها، ينفجر غضبه على فينكي.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/18701600/2a0000019ead00e9f2cab52ef2b4959418fc/640x360",
+     "url": null,
+     "duration_sec": 1013,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 48,
+     "id": "aa687d62720543bc8580ef32a9634d51",
+     "title": "فاينَل ديسيجن",
+     "description": "تتولى تارا الأمور بينما تستعد سوكانيا لمغادرة المكتب. وتحفّز راميا رامبابو للقتال من أجل الحب، لكن رفض سوكانيا الحديث يدفعه لقرار حاسم.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/224348/2a0000019ead01326a14d69c399e0019715d/640x360",
+     "url": null,
+     "duration_sec": 1024,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 49,
+     "id": "265af637d90d435ea0cf598691f3be50",
+     "title": "لوزِر تو ليدر",
+     "description": "يحوّل رامبابو ألمه إلى قوة، بينما تشعر سوكانيا بالذنب لاختيارها العائلة على الحب. وفي مكان آخر، يضع جايرام خطة قد تغيّر الجميع.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17702706/2a0000019ead0175370663e3227db6c06ead/640x360",
+     "url": null,
+     "duration_sec": 1284,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 50,
+     "id": "84b433515cd24d079bd9155de53f5916",
+     "title": "إفريون هاز آ ريزن",
+     "description": "أسرار أرجون، وانفجار سوكانيا العاطفي، وبناء رامبو الصامت، ومفاوضات سانديبا تتقاطع. الجميع مضطر للتضحية لإنقاذ الزفاف.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17702706/2a0000019b2b00c52a19170429a59c7a8387/640x360",
+     "url": null,
+     "duration_sec": 995,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 51,
+     "id": "f06c29fb64de4d0187bf64e429c49730",
+     "title": "تو ويكس أور نَثِنغ",
+     "description": "يقسم اقتراح الذكاء الاصطناعي الذي طرحه رامبابو الفريق، ويقوده إلى مواجهة قاسية مع سوكانيا تكشف جروحًا عميقة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a0000019b2b09d90d617f7513adf44e1a54/640x360",
+     "url": null,
+     "duration_sec": 1065,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 52,
+     "id": "2d98c667db0a40feb34ed4b58e722c17",
+     "title": "تيستِنغ فيز",
+     "description": "يتحوّل تقييم بسيط للشفرة إلى صراع عاطفي. تحاول سوكانيا التصرّف بعقلانية، لكن رسالة واحدة تدفع رامبابو إلى حافة الانهيار.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17702706/2a0000019ead01b9a9e846939c7ff6f18048/640x360",
+     "url": null,
+     "duration_sec": 1139,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 53,
+     "id": "a9d2f6fae6a54ef58d4a12c504f7d9f6",
+     "title": "برايس أوف ستايينغ",
+     "description": "ينغمس رامبو في العمل بلا توقف، بينما تبوح سوكانيا بأسرارها لأرجون، وتُحكم تارا سيطرتها، ويستعد يانغ لخطوة قد تمحو رامبو من الشركة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17687051/2a0000019b6b0dd9d1fc18e8f8bd5e854ad3/640x360",
+     "url": null,
+     "duration_sec": 1210,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 54,
+     "id": "c5714f649d71444a936f07ed0bcb8e27",
+     "title": "وينرز آند لوزرز",
+     "description": "عالقة بين غرور أرجون وبرود رامبو وتملك تارا، تنقذ سوكانيا المشروع من الانهيار، لكنها تشاهد شخصًا آخر يحصد كل الفضل.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/224348/2a0000019ead022e664e53039264adb3f0e9/640x360",
+     "url": null,
+     "duration_sec": 1100,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 55,
+     "id": "7e73bf71a07f4edca750ba8205bc0dfd",
+     "title": "بري-ويدينغ، بري-بريكداون",
+     "description": "يتحوّل ارتباك ما بعد السُكر إلى صدمة حين يقتحم رامبو جلسة ما قبل الزفاف، فتطفو مشاعر حاول الجميع دفنها طويلًا.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17702706/2a0000019ead0257134fe8b671de70468689/640x360",
+     "url": null,
+     "duration_sec": 1502,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 56,
+     "id": "0cfc9eca7aeb4671963b546e386c2328",
+     "title": "أنفينِشد فيلينغز",
+     "description": "طلب زواج مُدبّر وخاتم مفقود وعناق مسروق يدفع رامبو وسوكانيا لمواجهة مشاعر ظلّا يهربان منها.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17702706/2a0000019ead02752924841279e2704a3c96/640x360",
+     "url": null,
+     "duration_sec": 1513,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 57,
+     "id": "77aeee8a776440daa2311a3f259ab00c",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a0000019ead02a13b6f02d8a01fd6495f82/640x360",
+     "url": null,
+     "duration_sec": 1208,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 58,
+     "id": "5f36c9efb4f74dc9afbc2dcb497116fa",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17687051/2a0000019ead02d104212a64069eeadfe1cf/640x360",
+     "url": null,
+     "duration_sec": 1207,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 59,
+     "id": "fe41ad263bb246069f76a04fd5c60d15",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17687051/2a0000019ead02faec3bd34698630f692fb8/640x360",
+     "url": null,
+     "duration_sec": 984,
+     "air_date": "2026-06-08"
+    },
+    {
+     "number": 60,
+     "id": "d8e435cec7264d6f89d39634089e934a",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a0000019ead034f04cd1b2da9deb2990e24/640x360",
+     "url": null,
+     "duration_sec": 1429,
+     "air_date": "2026-06-08"
+    }
+   ],
+   "episodes_count": 60
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:38:08+00:00"
+ "fetched_at": "2026-12-15T13:31:13+00:00"
 }

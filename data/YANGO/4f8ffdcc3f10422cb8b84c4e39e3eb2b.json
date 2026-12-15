@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "4f8ffdcc3f10422cb8b84c4e39e3eb2b",
  "url": "https://play.yango.com/ar/movies/film/4f8ffdcc3f10422cb8b84c4e39e3eb2b",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "ذا تيرور: ديفل إن سيلفر",
   "en": null
@@ -15,11 +15,80 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/2419418/2a0000019f224579c3b7b81cc5f95600e2e1/816x459",
  "year": 2026,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 6,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "c2aa46af7edb4d8cbac0d3a7000d325e",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "805ac9d326db472bae67238ff3385747",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a0000019f23b8e47d28e51fcf88c8f40e64/640x360",
+     "url": null,
+     "duration_sec": 2752,
+     "air_date": "2026-07-01"
+    },
+    {
+     "number": 2,
+     "id": "81a42df333404152b4867277d2f38410",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/2a0000019f23b93fc81eed2348688ab686e8/640x360",
+     "url": null,
+     "duration_sec": 2570,
+     "air_date": "2026-07-01"
+    },
+    {
+     "number": 3,
+     "id": "72901190da054750b64f400b6ab3b69c",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a0000019f23b9731d47855db0da827e60b7/640x360",
+     "url": null,
+     "duration_sec": 2677,
+     "air_date": "2026-07-01"
+    },
+    {
+     "number": 4,
+     "id": "6e5c20bd582c45cd869674c36f6c1e14",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17702706/2a0000019f23b9d1edb0857aaac41840ba8b/640x360",
+     "url": null,
+     "duration_sec": 2612,
+     "air_date": "2026-07-01"
+    },
+    {
+     "number": 5,
+     "id": "a66c235990d044adb9090cc34648a4a7",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/2a0000019f23ba21e3af2967e6267801cfb7/640x360",
+     "url": null,
+     "duration_sec": 2533,
+     "air_date": "2026-07-01"
+    },
+    {
+     "number": 6,
+     "id": "b8b772cce30c4f079f26ae9112a62ea8",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17702706/2a0000019f23ba826d52272ba562c0a1aa44/640x360",
+     "url": null,
+     "duration_sec": 2557,
+     "air_date": "2026-07-01"
+    }
+   ],
+   "episodes_count": 6
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:34:18+00:00"
+ "fetched_at": "2026-12-15T13:27:00+00:00"
 }

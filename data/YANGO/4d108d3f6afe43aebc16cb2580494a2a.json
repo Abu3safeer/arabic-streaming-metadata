@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "4d108d3f6afe43aebc16cb2580494a2a",
  "url": "https://play.yango.com/ar/movies/film/4d108d3f6afe43aebc16cb2580494a2a",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "The Walking Dead: Dead City",
   "en": null
@@ -15,11 +15,256 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/17636663/2a0000019f950766674be18a8d6b0707887d/816x459",
  "year": 2023,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 3,
+ "episodes_count": 22,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "b1a983c465c64b99a0793235a44d7c08",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "1e55e180dd5c4d33ae369ef8f55f9582",
+     "title": "Old Acquaintances",
+     "description": "Maggie finds Negan and they travel to Manhattan, meeting a quiet young girl named Ginny. A marshal named Armstrong follows Negan.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a0000018d59616731e398b8ca8308aaf8f1/640x360",
+     "url": null,
+     "duration_sec": 2978,
+     "air_date": "2024-02-01"
+    },
+    {
+     "number": 2,
+     "id": "04ac673354e64e33870f52ab2a3a778e",
+     "title": "Who's There?",
+     "description": "Maggie and Negan encounter native New Yorkers. Armstrong revisits a trauma, and Ginny attempts to adapt to change.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2419418/2a0000018d5961b09e3e83901956a4afdfd2/640x360",
+     "url": null,
+     "duration_sec": 2311,
+     "air_date": "2024-02-01"
+    },
+    {
+     "number": 3,
+     "id": "eb0b5e1ea60645aea5640ffdc9a1f7da",
+     "title": "People Are a Resource",
+     "description": "Dark instincts reveal themselves as Maggie and Negan form a strategy. Armstrong is tested, and Ginny embarks on a daring journey.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/223007/2a0000018d5961dd7f9bf2cd69670fab055e/640x360",
+     "url": null,
+     "duration_sec": 2623,
+     "air_date": "2024-02-01"
+    },
+    {
+     "number": 4,
+     "id": "14a1b678592c4770b4901567e27b581b",
+     "title": "Everybody Wins a Prize",
+     "description": "Maggie and Negan carry out an attack, but not everything unfolds according to plan. Ginny and Armstrong each make unexpected contact with others.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a0000018d5961f8b669e9772b069176bd4f/640x360",
+     "url": null,
+     "duration_sec": 2425,
+     "air_date": "2024-02-01"
+    },
+    {
+     "number": 5,
+     "id": "d52b906903d043098f3c2ab00510e14d",
+     "title": "Stories We Tell Ourselves",
+     "description": "Truths are unearthed and motives are revealed as Maggie, Negan and the others travel further into the city's depths.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a0000018d596293eb3a3c6a4b9c53fe078c/640x360",
+     "url": null,
+     "duration_sec": 2798,
+     "air_date": "2024-02-01"
+    },
+    {
+     "number": 6,
+     "id": "bc3b789a9daa4cd3af552d6f62d8a1be",
+     "title": "Doma Smo",
+     "description": "Tensions between Maggie and Negan come to a head. Ginny's search continues, and questions arise around Armstrong's path forward.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/224348/2a0000018d596382c3ec3073e45f864d836e/640x360",
+     "url": null,
+     "duration_sec": 2560,
+     "air_date": "2024-02-01"
+    }
+   ],
+   "episodes_count": 6
+  },
+  {
+   "number": 2,
+   "id": "c99e479cf8554273806043992065c118",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "77daa62e1eaf43119311d2f96010b878",
+     "title": "Power Equals Power",
+     "description": "Maggie and Negan are trapped.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2439731/2a000001969b4485a6be01cf927043542ee2/640x360",
+     "url": null,
+     "duration_sec": 3033,
+     "air_date": "2025-05-05"
+    },
+    {
+     "number": 2,
+     "id": "d1bdd7f64274475b900ff47e4ff9cd55",
+     "title": "Another Shitty Lesson",
+     "description": "The war over the city begins.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000196bfd9a1b9651e4e1c347971a7ab/640x360",
+     "url": null,
+     "duration_sec": 2591,
+     "air_date": "2025-05-12"
+    },
+    {
+     "number": 3,
+     "id": "7c55ec178b5740ec9778bc7573845383",
+     "title": "Why Did the Mainlanders Cross the River",
+     "description": "We find something new.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a00000196e407547e80dc01f21c0fbfce6f/640x360",
+     "url": null,
+     "duration_sec": 2949,
+     "air_date": "2025-05-19"
+    },
+    {
+     "number": 4,
+     "id": "172b357ca303496e848524b9e8a8cb4b",
+     "title": "Feisty Friendly",
+     "description": "Information is uncovered.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1534341/2a0000019709203e95e702cd48203c5a420d/640x360",
+     "url": null,
+     "duration_sec": 2870,
+     "air_date": "2025-05-25"
+    },
+    {
+     "number": 5,
+     "id": "33250adb1d3e442b97f84539f015cc0b",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/2a000001972f4d2155c9874decbd7f77f4e2/640x360",
+     "url": null,
+     "duration_sec": 2923,
+     "air_date": "2025-06-02"
+    },
+    {
+     "number": 6,
+     "id": "5ea24f50089d4a6cb0504ab6db3ec7ca",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a0000019750d8bee735c86fec00323a5997/640x360",
+     "url": null,
+     "duration_sec": 2938,
+     "air_date": "2025-06-09"
+    },
+    {
+     "number": 7,
+     "id": "79fbb89bdffc472e924877df8359606d",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a000001977440f337c00d9751540e02663d/640x360",
+     "url": null,
+     "duration_sec": 2841,
+     "air_date": "2025-06-16"
+    },
+    {
+     "number": 8,
+     "id": "83964ed396cb42939a2eb1bc5ae02dfd",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a00000197987be90b9e3f3a276f0be6373b/640x360",
+     "url": null,
+     "duration_sec": 2579,
+     "air_date": "2025-06-23"
+    }
+   ],
+   "episodes_count": 8
+  },
+  {
+   "number": 3,
+   "id": "4c2912a6456c434795a51e48000889e1",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "982022d05dab458297d975e40c33f219",
+     "title": "Trillium",
+     "description": "A desperate mission.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a0000019f9fa2813563d88c2e5cb8b4a816/640x360",
+     "url": null,
+     "duration_sec": 2974,
+     "air_date": "2026-07-26"
+    },
+    {
+     "number": 2,
+     "id": "42729b80e3ed4b639e0b8db29c6c75a4",
+     "title": "Haven",
+     "description": "Old enemies return.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a0000019fc6274d8af5a8c8584acb3167cf/640x360",
+     "url": null,
+     "duration_sec": 2763,
+     "air_date": "2026-08-03"
+    },
+    {
+     "number": 3,
+     "id": "c538e4a2348647e5b5f495a01685a16a",
+     "title": "Emigrants",
+     "description": "Survivors arrive.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17636663/2a0000019fddbd92c87399c4fde4a9c0ffd4/640x360",
+     "url": null,
+     "duration_sec": 2405,
+     "air_date": "2026-08-09"
+    },
+    {
+     "number": 4,
+     "id": "9c77ee38bfc94c8c8ba53dd2c7fcad31",
+     "title": "Found/Lost",
+     "description": "A trip outside the city.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a000001a00a71d9709464a330c781a5d6f9/640x360",
+     "url": null,
+     "duration_sec": 2494,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "805fba27904741b8baa40790f3478927",
+     "title": "إمبيرياليس",
+     "description": "تشتد الأزمة مع تناقص الإمدادات الحيوية",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a000001a025969fcedb68b1dc3be35f3b99/640x360",
+     "url": null,
+     "duration_sec": 2553,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "68d705c4d3ad45379e44f7d25721eb68",
+     "title": "جينيسيس",
+     "description": "تجارب جديدة تفتح آفاقاً غير متوقعة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/18701600/2a000001a049b555f5a6eab6d899cc7ef272/640x360",
+     "url": null,
+     "duration_sec": 2874,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "f696cb3dc94b47cdbe88cfb6420ec2db",
+     "title": "آورغلاس",
+     "description": "تتوسل “ماغي” إلى “نيغان”.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a000001a06e8b7f834b60c78b21a6aa00d3/640x360",
+     "url": null,
+     "duration_sec": 2610,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "6f999d47c71e48abb199a42bcf936071",
+     "title": "تينيبري",
+     "description": "مهمة الإنقاذ الحاسمة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/f0d282ea-1678-4b6f-9234-1f91c5c99786/640x360",
+     "url": null,
+     "duration_sec": 2632,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 8
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:34:08+00:00"
+ "fetched_at": "2026-12-15T13:26:48+00:00"
 }

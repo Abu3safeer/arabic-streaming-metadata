@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "75bf9129433140da9be0a450005ebb40",
  "url": "https://play.yango.com/ar/movies/film/75bf9129433140da9be0a450005ebb40",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "دكتور ديث: ذي آندوكتورد ستوري",
   "en": null
@@ -15,11 +15,60 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/212840/2a0000018c9c080ad8edd201b77136ef3bd7/816x459",
  "year": 2021,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 4,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "0e1c48e3a3a846a49d1364198c8ffd2c",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "ae4ae671960142498ae132c66dcf6881",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/224348/2a0000018d09ab3c3610d833f563f7c0b1ba/640x360",
+     "url": null,
+     "duration_sec": 2861,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "5127cf6f312f4142858458bf4efdfa0e",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/223007/2a0000018cfd3e7de820f0a3b6302b0aabc9/640x360",
+     "url": null,
+     "duration_sec": 2561,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "1fb71edc31404063853469f3f45bfca3",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a0000018cfd3e8284567f2092ae0a0d5710/640x360",
+     "url": null,
+     "duration_sec": 2545,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "21d5c0542ce64355beaf8f251fe9714f",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/239697/2a0000018cfd3e86542be9e9a3e490458711/640x360",
+     "url": null,
+     "duration_sec": 2895,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 4
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:37:09+00:00"
+ "fetched_at": "2026-12-15T13:30:08+00:00"
 }

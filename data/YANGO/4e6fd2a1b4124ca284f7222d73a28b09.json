@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "4e6fd2a1b4124ca284f7222d73a28b09",
  "url": "https://play.yango.com/ar/movies/film/4e6fd2a1b4124ca284f7222d73a28b09",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "The Promised Neverland",
   "en": null
@@ -15,11 +15,130 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/2385704/2a00000195f7347989235cf17b687b156f80/816x459",
  "year": 2019,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 11,
+ "seasons": [
+  {
+   "number": 2,
+   "id": "ab6136be2eb349dc8e67f9fb66d23a9f",
+   "title": null,
+   "episodes": [
+    {
+     "number": 13,
+     "id": "453e36319128461f8128461ab12995b4",
+     "title": "الحلقة 01",
+     "description": "يلتقي الأطفال بشخصين غامضين يساعدانهم في الهرب من الشياطين ويقدّمان لهم مأوى وطعاما",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a00000196c90ecc9bd722c98e007b50f9b6/640x360",
+     "url": null,
+     "duration_sec": 1375,
+     "air_date": null
+    },
+    {
+     "number": 14,
+     "id": "a58f0837ead64af0a310d1dee9d951fa",
+     "title": "الحلقة 02",
+     "description": "يروي سونجو القصة الحقيقية للبشر والشياطين على إيما وري لمنحهما مزيدا من الأمل في الوصول لعال مالبشر الذي يخلو من الشياطين",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/2a00000195fafcb22906b5da692e7acabc1f/640x360",
+     "url": null,
+     "duration_sec": 1375,
+     "air_date": null
+    },
+    {
+     "number": 15,
+     "id": "9925ab50333440b6b804ef32a71736f1",
+     "title": "الحلقة 03",
+     "description": "تقوم موجيكا رفقة سونجو بدلّ الأطفال على الطريق نحو الموقع الذي تركه لهم مينيرفا",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a000001966271d247759fd245f639f1536e/640x360",
+     "url": null,
+     "duration_sec": 1375,
+     "air_date": null
+    },
+    {
+     "number": 16,
+     "id": "f64e33e4b7c5446586dcd06e92954dbd",
+     "title": "الحلقة 04",
+     "description": "يعتاد الأطفال على الملجأ الذي تركه مينيرفا ويستقرون فيه إلى أن يزعزع أمنهم هجوم مفاجئ من الملاحقين",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/2a00000196c90f066f22ded2395309022635/640x360",
+     "url": null,
+     "duration_sec": 1375,
+     "air_date": null
+    },
+    {
+     "number": 17,
+     "id": "07082e2e1c6a4fa3bf27b85b83d3ce75",
+     "title": "الحلقة 05",
+     "description": "يستقرّ الأطفال في معبد مهجور بالقرب من قرية شياطين بينما يفكّرون فيما يمكنه فعلهم تاليا",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1534341/2a000001963e3840b6232cd7069e0f70d702/640x360",
+     "url": null,
+     "duration_sec": 1375,
+     "air_date": null
+    },
+    {
+     "number": 19,
+     "id": "b2fb555423644edda6b3a9c5242900b2",
+     "title": "الحلقة 06",
+     "description": "بعدما تلتقي إيما وري بنورمان الذي لا يزال عل قيد الحياة، يروي لهم قصة ما حدث معه وخطته التالية في القضاء على الشياطين",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1534341/2a000001963e38959632547b9d17fe235728/640x360",
+     "url": null,
+     "duration_sec": 1375,
+     "air_date": null
+    },
+    {
+     "number": 20,
+     "id": "8c6a162914544343a52d82bc1a423ab8",
+     "title": "الحلقة 07",
+     "description": "بعدما تبرم إيما اتفاقا مع نورمان، تذهب للبحث عن موجيكا وسونجو من أجل تحقيق السلم الذي تسعى خلفه",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/374297/2a0000019662712ec708bc6fb52b19061a10/640x360",
+     "url": null,
+     "duration_sec": 1375,
+     "air_date": null
+    },
+    {
+     "number": 21,
+     "id": "c9e0333a9e3b41488c789b131f0eae4c",
+     "title": "الحلقة 08",
+     "description": "يروي نورمان قصة ما حدث في مختبر لامبدا بينما يعزم تحقيق خطّته بالرغم من الوعد الذي قطعه عل ىإيما",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a000001963e3bc603b2106e856038f85961/640x360",
+     "url": null,
+     "duration_sec": 1375,
+     "air_date": null
+    },
+    {
+     "number": 22,
+     "id": "89bde975b0e74bb7a3a42727ab6dfbec",
+     "title": "الحلقة 09",
+     "description": "تنقذ إيما الوضع الذي تسبّب فيه نورمان عن طريق إحضار موجيكا بينما يكشف الشيطان المسنّ عمّا تركه له مينيرفا قبل موته",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/212840/2a00000196627155a520464e94bbc1dd53d7/640x360",
+     "url": null,
+     "duration_sec": 1375,
+     "air_date": null
+    },
+    {
+     "number": 23,
+     "id": "a9abbf1290cb4313ab317d2206471596",
+     "title": "الحلقة 10",
+     "description": "تخطّط المزارع شحن جميع الأطفال من أجل استدراج نورمان، إيما وري نحو المزرعة بينما يقوم هؤلاء بتنفيذ خطتهم لإنقاذ جميع الأطفال من هناك",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a000001963e3b5b8b9fefe07d2c8c14cc54/640x360",
+     "url": null,
+     "duration_sec": 1375,
+     "air_date": null
+    },
+    {
+     "number": 24,
+     "id": "03a505aa19e74af885c054ac05fd4bbb",
+     "title": "الحلقة 11",
+     "description": "يصل الأطفال أخيرا للبوابة الفاصلة ما بينهم وبين عالم البشر لكنّ بيتر راتري يقف أمامهم كعقبة وإلى جانبه والدتهم إيزابيلا",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/212840/2a00000195fbaaad74d54c8a4aefd6485b9e/640x360",
+     "url": null,
+     "duration_sec": 1352,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 11
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:34:13+00:00"
+ "fetched_at": "2026-12-15T13:26:58+00:00"
 }

@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "3fe1f6dc956a4b5684dae85f4fcb2b3a",
  "url": "https://play.yango.com/ar/movies/film/3fe1f6dc956a4b5684dae85f4fcb2b3a",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "سايبرسلاف",
   "en": null
@@ -15,11 +15,60 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/1648503/2a0000019d72fc45427f5671ea5e84e706bd/816x459",
  "year": 2024,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 4,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "40315ead4eba499590f192bc3af242ac",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "1747a6ff8fa043e4a75e56bdfac94e61",
+     "title": "الأميرة النائمة",
+     "description": "يصبح سايبرسلاف، وهو نصف بشري، صياداً للأرواح الشريرة لدى الأمير دراغومير، ويكتشف جثة امرأة مقطوعة الرأس على السرير.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a0000019d6d0b3c8b19347e75b24be910c8/640x360",
+     "url": null,
+     "duration_sec": 1349,
+     "air_date": "2024-12-31"
+    },
+    {
+     "number": 2,
+     "id": "05632b37876a4094ac1d0397563cdf9a",
+     "title": "رجل الصقيع",
+     "description": "يساعد الوحش آرت سايبرسلاف في التحقيق بجريمة القتل، من ثم يقع سايبرسلاف وميلوسلافا، ابنة دراغومير، في فخ.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a0000019d6d46e2cfd0d27d4dc44989b06a/640x360",
+     "url": null,
+     "duration_sec": 1481,
+     "air_date": "2025-12-30"
+    },
+    {
+     "number": 3,
+     "id": "38aab2ab48194b559a29c1fa5ac9ca78",
+     "title": "الذئب الرمادي",
+     "description": "يقرر دراغومير إخفاء وفاة والدته، ويتوجه سايبرسلاف إلى سراديب القصر للعثور على مورّد المواد الكيميائية النادرة.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a0000019d6d473235bd0a033dba6d9a8b03/640x360",
+     "url": null,
+     "duration_sec": 1462,
+     "air_date": "2025-12-30"
+    },
+    {
+     "number": 4,
+     "id": "cf02ec1fb4f64e649896acd9ca079db2",
+     "title": "السمكة الذهبية",
+     "description": "تكتشف ميلوسلافا صاحب الدماء الموجودة على الخنجر. ويشتبه سايبرسلاف في تورط كبير الكهنة، فيداغور، بجريمة القتل.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/2a0000019d6d478c4ded03d8a6aa8e078f5a/640x360",
+     "url": null,
+     "duration_sec": 1393,
+     "air_date": "2025-12-30"
+    }
+   ],
+   "episodes_count": 4
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:33:12+00:00"
+ "fetched_at": "2026-12-15T13:25:24+00:00"
 }

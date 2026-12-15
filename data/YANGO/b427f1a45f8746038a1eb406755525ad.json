@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "b427f1a45f8746038a1eb406755525ad",
  "url": "https://play.yango.com/ar/movies/film/b427f1a45f8746038a1eb406755525ad",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "دوكتَر ديث",
   "en": null
@@ -15,11 +15,100 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/1652588/2a0000018c9c067bd6c6cfd3f2a68ec7d610/816x459",
  "year": 2021,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 8,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "09af9b50ef364fcaa58865d312ad6211",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "fde6ef0bb82b488bb942c8b1f46d52d6",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a0000018cf44e574f37181eeb635cebbb3b/640x360",
+     "url": null,
+     "duration_sec": 2609,
+     "air_date": "2024-01-10"
+    },
+    {
+     "number": 2,
+     "id": "c881c6276c284e0a8d834cc68d3a9674",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a0000018cf44f3ae3f0b94dff2b73396f57/640x360",
+     "url": null,
+     "duration_sec": 2807,
+     "air_date": "2024-01-10"
+    },
+    {
+     "number": 3,
+     "id": "22856a259f6e4ec5abbe4ac696832cd0",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/224348/2a0000018cf44f68a75e17938ef31839e242/640x360",
+     "url": null,
+     "duration_sec": 2840,
+     "air_date": "2024-01-10"
+    },
+    {
+     "number": 4,
+     "id": "6240a258368242c1ac27c039bbe211d0",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/374297/2a0000018cf44f8aeed0c716d8d94ddcbbda/640x360",
+     "url": null,
+     "duration_sec": 2921,
+     "air_date": "2024-01-10"
+    },
+    {
+     "number": 5,
+     "id": "a0b84ff35ae341f09e62de2f1ed3564e",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2419418/2a0000018cf45021ed4c92481e8137e949e7/640x360",
+     "url": null,
+     "duration_sec": 2778,
+     "air_date": "2024-01-10"
+    },
+    {
+     "number": 6,
+     "id": "949edd09b4af4b7c9f68bea7aacd48c3",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1534341/2a0000018cf450430f5c998ca9136eea2b90/640x360",
+     "url": null,
+     "duration_sec": 2957,
+     "air_date": "2024-01-10"
+    },
+    {
+     "number": 7,
+     "id": "6018fea9af344578bf0832befe037dfc",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a0000018cf4508d94693532f279ba3742fe/640x360",
+     "url": null,
+     "duration_sec": 3195,
+     "air_date": "2024-01-10"
+    },
+    {
+     "number": 8,
+     "id": "24a7f844e5dc42b58e5766c0724b74c5",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a0000018cf4513dee75bad24cf74f5fbde5/640x360",
+     "url": null,
+     "duration_sec": 3784,
+     "air_date": "2024-01-10"
+    }
+   ],
+   "episodes_count": 8
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:41:34+00:00"
+ "fetched_at": "2026-12-15T13:34:55+00:00"
 }

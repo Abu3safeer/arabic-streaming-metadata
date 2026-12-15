@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "d00d526acfe14fc1887eae931d8ea8c1",
  "url": "https://play.yango.com/ar/movies/film/d00d526acfe14fc1887eae931d8ea8c1",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "Yu-Gi-Oh! GX",
   "en": null
@@ -15,11 +15,1836 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/2385704/2a0000019610cc88bdc208cf3750e023de00/816x459",
  "year": 2004,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 3,
+ "episodes_count": 180,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "77447016ceb04c25925b62235db0e33c",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "000a3282c8be436c8ba5a98f722c1bf5",
+     "title": "The Next King of Games",
+     "description": "When Jaden arrives late to his entrance exam for Duel Academy, he has to go above and beyond expectations to prove that he deserves to make the cut!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/2a00000196a0ad2af0c8e30a9f9f4bad476d/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "88bb04bca2e24a1db79753ba3d3faae2",
+     "title": "Welcome to Duel Academy",
+     "description": "The incoming class is welcomed to Duel Academy, but Jaden finds a less-than-warm reception from freshman hot shot Chazz when he's challenged to a high-stakes duel!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/224348/2a00000196a0b64e2a309646a3e2fb9cc4e9/640x360",
+     "url": null,
+     "duration_sec": 1428,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "87a9cee113cc4f24b45f5a9b25158e99",
+     "title": "A Duel in Love",
+     "description": "When Syrus stumbles into the girls' dorm, he puts himself and Jaden in danger of being expelled, forcing Jaden to win a duel to win their freedom.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/374297/2a00000196a574548cab9165c08c2f2e70ae/640x360",
+     "url": null,
+     "duration_sec": 1427,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "c7f7830b86984d12a664b7cde748668d",
+     "title": "Raring to Go",
+     "description": "On test day at Duel Academy, Dr. Crowler steals a new card shipment so that he can stack the deck against Jaden and embarrass him in front of the entire school!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2419418/2a00000196a57478fbf5420c07c14d628d71/640x360",
+     "url": null,
+     "duration_sec": 1427,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "97751af3c61d46a896893632998a35de",
+     "title": "The Shadow Duelist, Part 1",
+     "description": "When Jaden and the crew wander into an abandoned dorm, they encounter a mysterious duelist who claims he's taken Alexis to the Shadow Realm, and unless Jaden duels him, he's going to keep her there.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/223007/2a00000196a574911665b502bb357dd63dc0/640x360",
+     "url": null,
+     "duration_sec": 1427,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "ec22f1f9d0614a00b6ebcf047a111007",
+     "title": "The Shadow Duelist, Part 2",
+     "description": "Jaden continues his duel with the mysterious Shadow Duelist, fighting now not just for Alexis' soul, but for his own as well!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a00000196a574a904fc25500973eb9d3ccc/640x360",
+     "url": null,
+     "duration_sec": 1428,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "aef979a15f014410b94cfc2667c3d7b8",
+     "title": "Duel and Unusual Punishment",
+     "description": "Having been caught for trespassing into the abandoned dorm, Jaden and Syrus are sentenced to a tag team duel where if they lose, they get expelled. Therefore, to prepare for the big match, they decide to duel each other!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000196a574f0e2b2467ecf58eeb4fe21/640x360",
+     "url": null,
+     "duration_sec": 1428,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "b5cc84915d4447c4ab51fb9a7a1ac0e6",
+     "title": "For the Sake of Syrus",
+     "description": "To help Syrus overcome some serious confidence issues, Jaden looks to duel Zane, Syrus' older brother and the best duelist at Duel Academy!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a00000196a5752bc1e275d1a47fbca47d06/640x360",
+     "url": null,
+     "duration_sec": 1427,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "b1ca0522b7fd4ed0bf76fec0926c9f08",
+     "title": "Family Business",
+     "description": "When Chumley's father comes to remove him from Duel Academy, Jaden and Syrus stand by their friend and root him on when he tries to out-duel his father in order to stay.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a00000196a5754c697c9651a212773a734a/640x360",
+     "url": null,
+     "duration_sec": 1427,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "a515ae9c37a94786bd9f9a1f640100e6",
+     "title": "Tag Team Trial, Part 1",
+     "description": "The tag match to determine Jaden and Syrus's fate at Duel Academy begins, but not just against any tag team: It's against the legendary Paradox Brothers!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000196a57563500fb2ea443506fccacd/640x360",
+     "url": null,
+     "duration_sec": 1428,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "b682b31afabc43e886296baef9d0380d",
+     "title": "Tag Team Trial, Part 2",
+     "description": "In the expulsion match against the Paradox Brothers, Syrus must overcome his issues with his older brother Zane in order win the match.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/212840/2a00000196a575746af8c64334d05eeb22f7/640x360",
+     "url": null,
+     "duration_sec": 1428,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "6db211237f3f48b9bad2aea1ddb7788d",
+     "title": "Formula for Success",
+     "description": "Instructor Cronos taps dueling whiz kid Daichi Misawa to be his new protégé, but first he must beat Obelisk Blue’s Jun Manjome to prove he’s got what it takes.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/223007/2a00000196a5758861119abd988e850ea7ab/640x360",
+     "url": null,
+     "duration_sec": 1428,
+     "air_date": null
+    },
+    {
+     "number": 13,
+     "id": "d1e69a29840841ab8056c17c681eb72b",
+     "title": "Monkey See, Monkey Duel",
+     "description": "When Chazz suddenly goes missing, Jaden and the crew go looking for him, but instead of finding Chazz, they find a dueling monkey who takes one of Alexis's friends hostage!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000196a575b050d043befa6f77916767/640x360",
+     "url": null,
+     "duration_sec": 1427,
+     "air_date": null
+    },
+    {
+     "number": 14,
+     "id": "e7cc4f376234418db2243561c0b5cd37",
+     "title": "A Spirit Summoned",
+     "description": "After some students accidentally summon a Duel Monster for real, it's up to Jaden to duel him and win their souls back.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/223007/2a00000196a575cf1fd651e3d020a53e2001/640x360",
+     "url": null,
+     "duration_sec": 1428,
+     "air_date": null
+    },
+    {
+     "number": 15,
+     "id": "6d6a1da891b94526ae6b0b2d1c9bc500",
+     "title": "Courting Alexis",
+     "description": "Jaden finds himself in an outrageously competitive duel against a sports nut who's bent winning Alexis's heart and making Jaden look bad.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a00000196a575e57621885d303087a34c2a/640x360",
+     "url": null,
+     "duration_sec": 1426,
+     "air_date": null
+    },
+    {
+     "number": 16,
+     "id": "5052298933124103b83bfb853e0b726a",
+     "title": "The Duel Giant",
+     "description": "After a menacing Duel Giant is seen around campus, Dr. Crowler convinces Jaden to track him down, but when Jaden catches up with the titan, he must beat him in a duel or become his next victim!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a00000196a575fa9be5bb671e3195b8bd84/640x360",
+     "url": null,
+     "duration_sec": 1428,
+     "air_date": null
+    },
+    {
+     "number": 17,
+     "id": "7b34e7d4e1ea451ea60ae48eb2894a93",
+     "title": "Nature of the Draw",
+     "description": "When someone is stealing from the Card Shack, Jaden and the crew go on a stakeout to catch the culprit, but when the thief turns out to be a former student who's been living in the jungle, a truly wild duel ensues.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000196a576523d40f13f415625260928/640x360",
+     "url": null,
+     "duration_sec": 1428,
+     "air_date": null
+    },
+    {
+     "number": 18,
+     "id": "d3922dc972624e3e8882fa2c70809d95",
+     "title": "The King of Copycats, Part 1",
+     "description": "A copycat duelist steals Yugi Muto's deck and mannerisms, and Jaden must duel him to win it back.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a00000196a576715a75084ea11842b67238/640x360",
+     "url": null,
+     "duration_sec": 1427,
+     "air_date": null
+    },
+    {
+     "number": 19,
+     "id": "d5b8c9f4c74748c3a5a613f36a686357",
+     "title": "The King of Copycats, Part 2",
+     "description": "Jaden continues his duel against the copycat duelist, trying his best to defeat the legendary and powerful deck that was used by the King of Games.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a00000196a57688a0e4c8462a92cc7258af/640x360",
+     "url": null,
+     "duration_sec": 1428,
+     "air_date": null
+    },
+    {
+     "number": 20,
+     "id": "b567e2d7d6404d439a48e9b7bb2e35eb",
+     "title": "The Maiden in Love",
+     "description": "When a love-struck girl sneaks into the boys' dorm, Jaden challenges her to a duel to find out exactly why she's there and what she wants.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000196a5769cea95e5f39303e27ea15b/640x360",
+     "url": null,
+     "duration_sec": 1427,
+     "air_date": null
+    },
+    {
+     "number": 21,
+     "id": "63294efa1bc44c0d90e5c86f667e2bf0",
+     "title": "The Duel Off, Part 1",
+     "description": "To decide who will be Duel Academy's representative at the high stakes School Duel with North Academy, Jaden and Bastion must battle it out.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/374297/2a00000196a576af756851d187df8fd28084/640x360",
+     "url": null,
+     "duration_sec": 1431,
+     "air_date": null
+    },
+    {
+     "number": 22,
+     "id": "e91a360cdd2145479fc21d3ccb05373d",
+     "title": "The Duel Off, Part 2",
+     "description": "Jaden and Bastion continue their duel to see who will win the honor of representing Duel Academy at the School Duel.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1534341/2a00000196a576d3060288364f257e777524/640x360",
+     "url": null,
+     "duration_sec": 1428,
+     "air_date": null
+    },
+    {
+     "number": 23,
+     "id": "efa9a13062184e6093aff9bf0de5ce5d",
+     "title": "The Little Belowski",
+     "description": "Not being able to stomach the thought of Jaden representing Duel Academy at the School Duel, Doctor Crowler arranges a duel where if Jaden loses, he'll end up in a lazy daze forever!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000196a577148262966a60fac9b27e8f/640x360",
+     "url": null,
+     "duration_sec": 1428,
+     "air_date": null
+    },
+    {
+     "number": 24,
+     "id": "9676d48db99a4c3e8ff55257d4773cf3",
+     "title": "The New Chazz",
+     "description": "When Chazz ends up shipwrecked at sea, he suddenly finds himself at the doors of North Academy and in a fifty-man duel gauntlet to prove his worth!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a00000196a5772c7c30f59f33bbc0f7c20d/640x360",
+     "url": null,
+     "duration_sec": 1428,
+     "air_date": null
+    },
+    {
+     "number": 25,
+     "id": "17141ab81a1a44179055e5a329a8e37a",
+     "title": "The School Duel, Part 1",
+     "description": "It's Jaden versus Chazz at the School Duel, and with Chazz's brothers in attendance ordering Chazz to win or else, the stakes have never been higher.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000196a57773033a1c83e4b5e5d5e58a/640x360",
+     "url": null,
+     "duration_sec": 1431,
+     "air_date": null
+    },
+    {
+     "number": 26,
+     "id": "8a31023176bc44f9ab372e6fedfd5795",
+     "title": "The School Duel, Part 2",
+     "description": "Freedom is on the line as Jaden and Chazz continue to duel it out for school - and personal - pride!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a00000196a5778530b590fd58612938effa/640x360",
+     "url": null,
+     "duration_sec": 1428,
+     "air_date": null
+    },
+    {
+     "number": 27,
+     "id": "00b28329ed484861a10a7fe907a712bc",
+     "title": "Grave Risk, Part 1",
+     "description": "When Jaden and the gang get trapped in an ancient world, it's up to Jaden to win a duel or be buried alive with the rest of his friends!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2419418/2a00000196a577a7c855a3665067b8643a8e/640x360",
+     "url": null,
+     "duration_sec": 1427,
+     "air_date": null
+    },
+    {
+     "number": 28,
+     "id": "75c95ca9db474c6a919a3ad8e809e304",
+     "title": "Grave Risk, Part 2",
+     "description": "Jaden continues to battle in the duel of his life to save his friends and the chance to make it back to his world.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/223007/2a00000196a577bdaf51a230bc81703f4b44/640x360",
+     "url": null,
+     "duration_sec": 1428,
+     "air_date": null
+    },
+    {
+     "number": 29,
+     "id": "e2aa0f69a3d947db95fe660001691a5e",
+     "title": "Doomsday Day, Part 1",
+     "description": "When the Shadow Riders descend upon Duel Academy to unleash the three Sacred Beast Cards, Jaden's up first to defend the school.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000196a577d9a7c855b669434c26e379/640x360",
+     "url": null,
+     "duration_sec": 1428,
+     "air_date": null
+    },
+    {
+     "number": 30,
+     "id": "02b3828f7c7d4641b77a0c3045571503",
+     "title": "Doomsday Day, Part 2",
+     "description": "Jaden continues his duel against the Shadow Rider known as Nightshroud, who has extra mysteries of his own!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/223007/2a00000196a5780de08a886e6ab9d8800e27/640x360",
+     "url": null,
+     "duration_sec": 1429,
+     "air_date": null
+    },
+    {
+     "number": 31,
+     "id": "507ed2a8901e41f984c3721fbf989ea8",
+     "title": "Field of Screams, Part 1",
+     "description": "A vampiress named Camula is the second Shadow Rider to arrive at Duel Academy, but she's not there to suck blood, she's there to suck up souls!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000196a5783b6ba8136f2a4f914a9385/640x360",
+     "url": null,
+     "duration_sec": 1424,
+     "air_date": null
+    },
+    {
+     "number": 32,
+     "id": "b62f3d179ae2475ea63f6006e4058836",
+     "title": "Field of Screams, Part 2",
+     "description": "Camula continues to wreak havoc at Duel Academy, this time setting her sights on Zane.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000196a5786c581d9d7cff96d3ab797b/640x360",
+     "url": null,
+     "duration_sec": 1424,
+     "air_date": null
+    },
+    {
+     "number": 33,
+     "id": "5cb273e26cd94ce48520018bcdd4025b",
+     "title": "Field of Screams, Part 3",
+     "description": "Jaden steps up to confront Camula with the souls of Dr. Crowler and Zane at stake.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000196a578842899fd569ed5bb865551/640x360",
+     "url": null,
+     "duration_sec": 1424,
+     "air_date": null
+    },
+    {
+     "number": 34,
+     "id": "8a75458d874248ec8c85523f4df06cea",
+     "title": "The Fear Factor",
+     "description": "Jaden and the gang get sucked into a strange vortex where a duelist who bears a striking resemblance to Kaiba forces Jaden to face his worst fears or be overcome by them!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000196a5789b59a6366769988d74ca88/640x360",
+     "url": null,
+     "duration_sec": 1424,
+     "air_date": null
+    },
+    {
+     "number": 35,
+     "id": "a68185eed7f64015b897357a4af54fa2",
+     "title": "Sibling Rivalry",
+     "description": "Chazz's brothers have come back to Duel Academy for revenge, forcing Chazz to face them in a duel where if he loses, the deed to Duel Academy will be passed to them!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000196a578b17efd6845b990e076d010/640x360",
+     "url": null,
+     "duration_sec": 1424,
+     "air_date": null
+    },
+    {
+     "number": 36,
+     "id": "6acb2edf5d75409081ec2248d5518cdd",
+     "title": "Duel Distractions, Part 1",
+     "description": "The third Shadow Rider arrives and uses all her feminine wiles and charms to distract Bastion.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000196a578c731e1af6710af0fb5950c/640x360",
+     "url": null,
+     "duration_sec": 1423,
+     "air_date": null
+    },
+    {
+     "number": 37,
+     "id": "5ff1b52a9d194e609d82f7a479a3713b",
+     "title": "Duel Distractions, Part 2",
+     "description": "Jaden must duel Tania to snap Bastion out of a lovestruck stupor and keep the Shadow Riders from winning another Spirit Key!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a00000196a578dd3fc6beca99bd423139f3/640x360",
+     "url": null,
+     "duration_sec": 1424,
+     "air_date": null
+    },
+    {
+     "number": 38,
+     "id": "f328494ef8ba4e75a1d2505921364f33",
+     "title": "Get Yarr Game On!",
+     "description": "A pirate challenges Jaden to a duel where if he loses, he'll be forced to become the first mate of a new Duel Academy at the bottom of the ocean!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000196a578f0a45733408aa5a9956863/640x360",
+     "url": null,
+     "duration_sec": 1423,
+     "air_date": null
+    },
+    {
+     "number": 39,
+     "id": "306eafba39fb48669d6d37cd10bc8724",
+     "title": "The Dark Scorpions",
+     "description": "In a desperate bid for the remaining Spirit Keys, a unit of the Shadow Riders called the Dark Scorpions steal them... but they end up having to face Chazz in a duel to unlock their magical powers.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a00000196a5790e9c12339db8ba8bb00df5/640x360",
+     "url": null,
+     "duration_sec": 1423,
+     "air_date": null
+    },
+    {
+     "number": 40,
+     "id": "9567ce36a0b641c4b63a642b87079c3a",
+     "title": "A Lying Legend",
+     "description": "The fifth Shadow Rider is unleashed upon Duel Academy, and with an undefeated dueling record and a legendary reputation, he's the most powerful one yet...or is he?",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000196a5792cfe1c6e21a7436a3b7d71/640x360",
+     "url": null,
+     "duration_sec": 1423,
+     "air_date": null
+    },
+    {
+     "number": 41,
+     "id": "643514f518214865aa53814e5c220eda",
+     "title": "A Reason to Win",
+     "description": "Titan the Shadow Duelist persuades Alexis to duel him to by promising to return her brother's memory is she wins& but if she loses, she'll be the one in need of rescue!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000196a57943b80ad0e39d6e503c7f12/640x360",
+     "url": null,
+     "duration_sec": 1424,
+     "air_date": null
+    },
+    {
+     "number": 42,
+     "id": "110cc4b9e3504457a0ded9d7b048d8b4",
+     "title": "Duel Monsters Spirit Day",
+     "description": "It's Duel Monsters Spirit Day at the Academy, but when someone who looks remarkably like Dark Magician Girl shows up for the annual Costume Duel, Syrus goes gaga.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1534341/2a00000196a579554e5895561451bc6f8caf/640x360",
+     "url": null,
+     "duration_sec": 1423,
+     "air_date": null
+    },
+    {
+     "number": 43,
+     "id": "fcd046fb05aa4a329b7cacddb29c48f0",
+     "title": "Hearts Are Wild",
+     "description": "A mysterious Gambler shows up at Duel Academy, and he's bent on dueling Alexis to prove his skills and his& love?",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1534341/2a00000196a579913ba7799b3a340514494f/640x360",
+     "url": null,
+     "duration_sec": 1422,
+     "air_date": null
+    },
+    {
+     "number": 44,
+     "id": "2bd0253653fd4937a79cee276df6e301",
+     "title": "The Seventh Shadow Rider",
+     "description": "When Jaden and the gang go searching for Professor Banner, they find the seventh Shadow Rider instead, and he's even more dangerous than they ever feared.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a00000196a579a97465156857feec248031/640x360",
+     "url": null,
+     "duration_sec": 1424,
+     "air_date": null
+    },
+    {
+     "number": 45,
+     "id": "a8670f4b3ca244a196807d6faec0a253",
+     "title": "Amnael's Endgame, Part 1",
+     "description": "Jaden must face Amnael, the seventh Shadow Rider, in a match that will decide not only his fate but the fate of all his friends!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000196a579cd07ad9851f607a0c866f0/640x360",
+     "url": null,
+     "duration_sec": 1424,
+     "air_date": null
+    },
+    {
+     "number": 46,
+     "id": "1a48e8aaca6043819828eae3c80714e0",
+     "title": "Amnael's Endgame, Part 2",
+     "description": "Upon learning that the seventh Shadow Rider is really Professor Banner, Jaden must rise to a whole new level of dueling expertise to win the high stakes match.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a00000196a579f526f0df429af4e1028da5/640x360",
+     "url": null,
+     "duration_sec": 1424,
+     "air_date": null
+    },
+    {
+     "number": 47,
+     "id": "c10762d6473e43cfba291e095ad32e92",
+     "title": "Chazz-anova",
+     "description": "Chazz arranges a duel with Alexis so that he can prove his love to her, but Alexis has other ideas.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a00000196a57a127d405055b069cb1ea610/640x360",
+     "url": null,
+     "duration_sec": 1424,
+     "air_date": null
+    },
+    {
+     "number": 48,
+     "id": "fc88870a950d427799bb5212959925e7",
+     "title": "Rise of the Sacred Beasts, Part 1",
+     "description": "Kagemaru, the leader of the Shadow Riders, descends on Duel Academy and demands a duel with Jaden so that he can raise the Sacred Beasts and win the power to rule the world!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000196a57a32dd10fb3e6ea7e047d07b/640x360",
+     "url": null,
+     "duration_sec": 1424,
+     "air_date": null
+    },
+    {
+     "number": 49,
+     "id": "4e7f08e21f3c4d2c9ee88f6a9c599ac1",
+     "title": "Rise of the Sacred Beasts, Part 2",
+     "description": "Kagemaru and Jaden duel each other with all their might as the fate of the world and Duel Monsters spirits everywhere hang in the balance!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000196a57a50ea38a5d4d48978fcfeee/640x360",
+     "url": null,
+     "duration_sec": 1423,
+     "air_date": null
+    },
+    {
+     "number": 50,
+     "id": "c3d95d7f687645a7b98df5ad6e3f7aab",
+     "title": "Magna Chum Laude",
+     "description": "When Chumley is accepted into Industrial Illusions's card design program, he must beat Dr. Crowler in a duel to win his consent!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000196a57a658b8f8a610ef6675d6b7e/640x360",
+     "url": null,
+     "duration_sec": 1423,
+     "air_date": null
+    },
+    {
+     "number": 51,
+     "id": "ccbb1e119f2246d894cd0c0024d9eba9",
+     "title": "The Graduation Match, Part 1",
+     "description": "Zane picks Jaden as his opponent at the prestigious Graduation Match, giving Jaden the chance to avenge his earlier loss.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1534341/2a00000196a57a9e7338f2ca009136acd03d/640x360",
+     "url": null,
+     "duration_sec": 1424,
+     "air_date": null
+    },
+    {
+     "number": 52,
+     "id": "d6416dffa46448f89d0b72c675ec99f0",
+     "title": "The Graduation Match, Part 2",
+     "description": "Zane and Jaden battle it out in the last duel of the school year, settling once and for all who truly is the Academy's best duelist.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a00000196a57aba10acb747333a33ee1c39/640x360",
+     "url": null,
+     "duration_sec": 1424,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 52
+  },
+  {
+   "number": 2,
+   "id": "b596f1dd96c14a98b7b77af61b2ca91e",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "4ebef8c703f443c8912f692a84efcf19",
+     "title": "Destiny Begins! New Student Edo Phoenix",
+     "description": "Year two at Duel Academia kicks off with a bang as an unknown freshman challenges Judai to a duel!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000196a57b01e3123111bb2d655cdf93/640x360",
+     "url": null,
+     "duration_sec": 1409,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "bf14b33366824e50ad7fac34cded3875",
+     "title": "Thunder Versus the Little Elite! Mecha Ojama King, Move Out",
+     "description": "In the first official duel of the school year, Jun faces the school’s top freshman for a chance to return to Obelisk Blue.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1534341/2a00000196a57b183aca515c3744f0247bc0/640x360",
+     "url": null,
+     "duration_sec": 1408,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "1028e325c5284b548b91937c35ed8b91",
+     "title": "Tyranno Kenzan Appears, Saurus!",
+     "description": "Judai throws down with a school bully to win back the Duel Disks he stole.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000196a57b2751aff47cb3ab259e94cb/640x360",
+     "url": null,
+     "duration_sec": 1409,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "8cb77b1831a349039c09f0bd4dd50fc7",
+     "title": "Sad But Truesdale",
+     "description": "Syrus squares off against Missy, the insect duelist, for a chance to advance to Ra Yellow!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000196a57b37e9f34edc86bf25f0bac4/640x360",
+     "url": null,
+     "duration_sec": 1409,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "55b365893046408ea84291a1fab5e272",
+     "title": "The Demon",
+     "description": "Zane, now a professional duelist, goes up against top-ranking pro Aster Phoenix as reports of a mysterious \"demon\" cause a local scare.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1534341/2a00000196a57b5a37435db7d3c4026b541b/640x360",
+     "url": null,
+     "duration_sec": 1409,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "3944b561165b4ec48f03d7137ba631ff",
+     "title": "Versus Edo (Part 1) E-HERO vs. E-HERO",
+     "description": "Top-ranking pro Edo Phoenix comes to Duel Academy to challenge Judai to a duel.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000196a57b6b8d999ea44064ac925b34/640x360",
+     "url": null,
+     "duration_sec": 1408,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "9480960e77f84683b66d4ce2c772b1b0",
+     "title": "Versus Edo (Part 2) The D-HEROs of Destiny",
+     "description": "As the duel between Edo and Judai continues, we learn about Edo’s secret past.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000196a57bd398486f64ece4b6e3bc6f/640x360",
+     "url": null,
+     "duration_sec": 1411,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "94eee3a18a4340e5a2eb4ae7fbaa3be4",
+     "title": "Pop Goes the Duel",
+     "description": "To drum-up publicity, Crowler tries to turn Alexis and her brother Atticus into a pop-star dueling duo!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/223007/2a00000196a57c004e6204cea2f65c191f88/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "163197874f3a459dad343764a6924907",
+     "title": "I've Seen the Light",
+     "description": "The always sinister and ever-creepy Sartorius arrives on Academy Island and sets his sights on Chazz Princeton.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a00000196a57c33fc38eac421a8ec2e9ac3/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "78ffcf6129c442eea29ec7d529bfe6c9",
+     "title": "New Elemental HERO Neos",
+     "description": "Unable to duel, Judai sets off in search of answers and ends up in a strange world inhabited by… talking dolphin-men!?",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000196a57c45a5f2f6d783fb83d44de1/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "620fb7ee3d0542dcb81d602c6aa6ec12",
+     "title": "Curry Worries",
+     "description": "A bizarre chef duels against Hassleberry for a taste of his Pot Roast Surprise!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000196a57c5bd8f0522b1ac71b8f3da2/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "7fc8dc78b6764190bc126340c685046c",
+     "title": "Sho Versus Kenzan! The Passionate Bro-ship Duel",
+     "description": "After fighting for weeks over who is Jaden’s true best friend, Syrus and Hassleberry decide to settle it with a duel!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000196a57c6cc1dce911c2203ef9409e/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 13,
+     "id": "68524ea8796643118ddce6dcc8f0d28b",
+     "title": "No Pain, No Game",
+     "description": "After hitting rock bottom, Zane encounters the sinister Mr. Shroud who convinces him to join a dangerous underground dueling league!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000196a57c7f5eeffe763c5f68df6656/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 14,
+     "id": "139298696b824dc9ace47ac56988599b",
+     "title": "Judai's First Dream Duel!",
+     "description": "After roaming Academy Island for days without eating, Judai begins to hallucinate about his past duels.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a00000196a57cd28d02e69bd0ee9a1c4331/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 15,
+     "id": "7d6ed1401b204ba48b0163baef008b63",
+     "title": "Versus Edo (Part 1) A New Power! Aqua Neos",
+     "description": "In his triumphant return to Duel Academy, Judai faces Edo Phoenix in a battle to save his dorm.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a00000196a57ce8f89773e38b81932c1fc1/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 16,
+     "id": "ebe854872ffd45ea9c743bf4771956e9",
+     "title": "Versus Edo (Part 2) Flare Neos of Fire",
+     "description": "Judai has a lot to learn about his new deck as Edo’s Destiny Heroes continue to devastate him!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000196a57d0865f78d6ed8032d6f1809/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 17,
+     "id": "a5f3c2c1917c4c489f2f9d56c12b4e82",
+     "title": "Dormitory Demolition",
+     "description": "The heads of the school go head-to-head as Crowler faces Bonaparte to protect the Slifer Red dorm from destruction!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/223007/2a00000196a57d20ad48f26873e6b2999233/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 18,
+     "id": "1aab4f767bd94a078a7c828c9c594f42",
+     "title": "Asuka Versus Manjome White Thunder!",
+     "description": "Chazz, now under the influence of the evil Master Sartorius, tries to convince Alexis to join the Society of Light.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/223007/2a00000196a57d3370c03df14229ad5f139b/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 19,
+     "id": "860f35bd7d6f42e2958a007416fb433c",
+     "title": "Versus Game Champ! B.E.S. Tetran, Launch",
+     "description": "Judai faces three-time video game champ Ryusei to protect his dorm. But is Ryusei working for the evil Master Saio!?",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a00000196a57d51348c5d5f61854164d859/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 20,
+     "id": "59f7e74a0b1f451aa9bcef5e6bf35dec",
+     "title": "Destroy the Deck-Destroyer",
+     "description": "Judai faces a sleazy attorney, known as X, who’s strategy is to destroy his opponent’s deck!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000196a57d6c7e0d9500e9a918195881/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 21,
+     "id": "1550466c87a14aed9645c88589ae01df",
+     "title": "Source of Strength",
+     "description": "In his ongoing search for powerful duelists, Sartorius sets his sights on Hassleberry. But little does Sartorius know that this dino duelist has a startling secret!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a00000196a57da40054035ea18a92640867/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 22,
+     "id": "391719f305e04067ba4ef27011a97a9a",
+     "title": "Treeborn Frog! Frog Resurrection! Des Frog!",
+     "description": "Judai faces Princess Rose and her Frog Princes in a fairytale frenzy! Will it be a happy ending for Judai?",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000196a57de1914a7a95c69353fa8e12/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 23,
+     "id": "a203060875994511ba19cf11976523a2",
+     "title": "Taken by Storm, Part 1",
+     "description": "Sartorius sends his elite team of duelists, known as the Light Brigade, to take down Jaden’s best friends!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a00000196a57e1fa898319dc8dd7b42c841/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 24,
+     "id": "aaa2fa6aceb1493191cf0d8c944118b4",
+     "title": "Taken by Storm, Part 2",
+     "description": "Syrus and Hassleberry are in for nasty weather as Frost and Thunder continue their onslaught.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2419418/2a00000196a57e2ea7ae00daac77fcd7c842/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 25,
+     "id": "046cdfc3c3144f76b5ebdd626215bf19",
+     "title": "The Terrifying Monarch! Demiurge Ema",
+     "description": "The last surviving member of the Light Brigade takes on Judai. But who’s really behind this duel?",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000196a57e398fbd886c502fef7b1007/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 26,
+     "id": "010a2932f17147dd86111606f327878a",
+     "title": "The Ultimate Tag Team?! Judai and Edo (Part 1)",
+     "description": "Judai and Edo enter a virtual labyrinth to battle Saio and her dueling partner... Saio!?",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1534341/2a00000196a57e48a87cb9079b17a34f90f1/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 27,
+     "id": "0b4db1805f724a9fbbd56b5638acf171",
+     "title": "The Ultimate Tag Team?! Judai and Edo (Part 2)",
+     "description": "The double duel continues as Edo and Judai battle Saio in a duel to determine who \"the chosen duelist\" is!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1534341/2a00000196a57e65b300e5a21547a3229ab9/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 28,
+     "id": "8d7bf9e184164e14b3506f5cba041e8e",
+     "title": "Alice in Despairland",
+     "description": "Judai is challenged to a duel by a mysterious young girl with a shocking secret!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/223007/2a00000196a57e7ccbb9eace4425eb06267b/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 29,
+     "id": "32f4711c70ec4239b92056896ee276b9",
+     "title": "A Quiz Duel? Versus Quizzer Panel 9",
+     "description": "Game show fanatic Tsugio Kanda challenges Judai to a duel in order to impress Asuka.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2439731/2a00000196a57e91b2645ad6a36afd535bf4/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 30,
+     "id": "5b7f2ed7db7b42cbba9b5c86fbed09ac",
+     "title": "Magnetic Personality",
+     "description": "Desperate for attention, Bastion breaks into the White Dorm and demands they admit him as a member.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1534341/2a00000196a57ea1f7ca9e3d43649a6e168f/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 31,
+     "id": "b2cfd467c684407ebc7ec8d74a8f00ca",
+     "title": "Schooling the Master",
+     "description": "Zane climbs to the \"top of the world\" to face his former master… Chancellor Sheppard!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1534341/2a00000196a57efdde3d8528bd8e6354b6ff/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 32,
+     "id": "4950d28c763f4b2c8d6b2f3900a9961f",
+     "title": "Generation Next",
+     "description": "Chancellor Sheppard returns to Duel Academy to announce the start of the GX Tournament!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a00000196a57f14674ef587d6ce4df0d32c/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 33,
+     "id": "b15f36a511274e4791dcfea8b4bbc9cb",
+     "title": "Rah, Rah, Ra!",
+     "description": "Someone has stolen The Winged Dragon of Ra and is using it to cause mayhem and destruction at Duel Academy!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a00000196a57f2406b149cff306b07513c3/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 34,
+     "id": "e697046fafa54c42a722a43f3297e9b4",
+     "title": "The Art of the Duel",
+     "description": "Pro duelist and Broadway star Orlando faces Jaden in a duel that’s a real showstopper!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2419418/2a00000196a57fa3f94001f7e029e71fa769/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 35,
+     "id": "990e9a858d5041cf8626141cb83df17f",
+     "title": "Fight, Ojama Trio! (Part 1)",
+     "description": "Judai duels Jun in an attempt to break Saio's hold over him.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2439731/2a00000196a5800b3fa61c19fcf75364489b/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 36,
+     "id": "6aec287f692d498eb5bb146297850abc",
+     "title": "Fight, Ojama Trio! (Part 2)",
+     "description": "Judai, with the help of the Ojamas, tries to bring Jun to his senses.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000196a58019e916cec516a83d43f973/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 37,
+     "id": "47fdb7abb7aa470a9f354063ace8a77c",
+     "title": "Hell Kaiser Versus Darkness Fubuki",
+     "description": "Fubuki’s alter ego Nightshroud returns to face Ryo in a Shadow Game!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a00000196a58037837f66caa62886d60530/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 38,
+     "id": "0108bead72344a8082d2d5db89cc535e",
+     "title": "Pro-Dueling",
+     "description": "In an attempt to save their careers, Crowler and Bonaparte enlist the help of two old friends – Damon and the Little Belowski!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a00000196a58044b0f375c177ae78d7c5f5/640x360",
+     "url": null,
+     "duration_sec": 1411,
+     "air_date": null
+    },
+    {
+     "number": 39,
+     "id": "ef25315cdff94436908d0e20e67e5832",
+     "title": "The Grim Reaper's One-Turn Kill",
+     "description": "A duelist from North Academy is using the power of the Grim Reaper to win duels in one move!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000196a5806607cdccac69da935836de/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 40,
+     "id": "6694a89de7884d2881d439e175cc3ddc",
+     "title": "Duel for Hire",
+     "description": "Crowler and Bonaparte face off against Pegasus to win a job at his company!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/224348/2a00000196a5809c1ed881e8ab9f5bc6fede/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 41,
+     "id": "d6b05f934b494ae2acf75fc826a19fcc",
+     "title": "A White Night Duel! Judai Versus Asuka (Part 1)",
+     "description": "Judai battles Asuka in an attempt to win back her friendship.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/374297/2a00000196a580b3487fdbca6f77ab8e859f/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 42,
+     "id": "aa4e8fe67db04ca8866a7bad0c40e14b",
+     "title": "White Night Dragon! Judai Versus Asuka (Part 2)",
+     "description": "Judai continues his fight to wake Asuka up from her brainwashed state.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a00000196a580d5c13e494f2d32cb2e478a/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 43,
+     "id": "6bfea1174075472eaefb194824da0a32",
+     "title": "Tough Love",
+     "description": "Syrus finally faces his big brother Zane in a duel that’s more painful than he ever imagined!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/223007/2a00000196a581020737b41fef2ffcd886ae/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 44,
+     "id": "6be9eb65356545e9b43fa440c72b6e55",
+     "title": "Relativity Field! Judai Versus the Genius Doctor",
+     "description": "World-renowned dueling physicist Zweinstein faces Judai to prove that science is more powerful than luck.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/223007/2a00000196a58121c6190459e0f978ea3f80/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 45,
+     "id": "7d95de71d6ec4bd3bcf0b2f49429239b",
+     "title": "The Dark Light",
+     "description": "Duelist League World Champion, The D, defends his title for the first time in 10 years against criminal mastermind, The Collector.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a00000196a581344ff9eb82dde88190f2fd/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 46,
+     "id": "0bada90fc36540669529bc09199f0973",
+     "title": "Activated at Last! The Ultimate D Card",
+     "description": "Edo faces-off against DD and discovers that his stepfather’s been hiding some inner demons!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2439731/2a00000196a5814b64f6a090fdf7fc1c6cc0/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 47,
+     "id": "b120b2a0ab7e4d6e983bc2aab4749133",
+     "title": "Judai Versus the Terror of the Laser Satellite",
+     "description": "Prince Ojin challenges Judai to a duel in which the winner receives the key to a destructive satellite!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1534341/2a00000196a58162e10b909a90ac8cbc8b73/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 48,
+     "id": "6d712f8d2e1344e8a78d7e45ac126d8c",
+     "title": "The Ultimate Arcana - The World",
+     "description": "Aster confronts his former manager Sartorius about the events surrounding his father’s mysterious disappearance.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2439731/2a00000196a581704a1da8b69ecb10d3888c/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 49,
+     "id": "d8d496b0956644778ff3e333ec729af6",
+     "title": "The Phoenix Has Landed, Part 2",
+     "description": "The battle between Aster and Sartorius continues, and the fate of the entire planet hangs in the balance!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/374297/2a00000196a581e6b224df9d269dcaa51df9/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 50,
+     "id": "174296350ded4627b0dd5de281747cd5",
+     "title": "The Hands of Justice, Part 1",
+     "description": "An evil alien has possessed Sartorius, and Jaden must defeat him in order to save the people of Earth from becoming mindless zombies!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a00000196a58239f1281758a1d057e767fa/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 51,
+     "id": "d2ea2b81f8c548ee9bc0a8370bc85425",
+     "title": "Judai in Trouble! Field Spell Light Barrier",
+     "description": "Judai is shown a disturbing vision of our planet’s fate should he lose to the Light of Destruction!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/374297/2a00000196a5827ba54c9ab0cbe89c1f8e07/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 52,
+     "id": "25b60a7a6f92484788d0208d2d30725d",
+     "title": "With Whom Does Victory Lie?! Judai Versus Saio",
+     "description": "The future looks bleak as the Light of Destruction continues to overwhelm Judai, and a brainwashing satellite pointing towards Earth is activated!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a00000196a582b47d4dbb8bab6f5bf1b2bb/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 52
+  },
+  {
+   "number": 3,
+   "id": "c01c18a822f341209a96f85037d75402",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "d842248c714647b196c87c703b82b76b",
+     "title": "The New Term Starts! A Premonition of Turmoil",
+     "description": "Judai reflects on last year’s adventures as he prepares for the third year at Duel Academia!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/374297/2a00000196a124304b67c22ceeda3b65d6a8/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "ecfacabd35a0492ba2d83876dc0db236",
+     "title": "A Jewel of a Duel: Part 1",
+     "description": "Jaden meets North Academy’s top student Jesse Anderson, a duelist who can speak to monster spirits - just like Jaden can!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2419418/2a00000196a12d45dc8c519c2cb9ecf58a92/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "d4f6f3e0517e487da3ca41310b31ea84",
+     "title": "Neo-Spacians Versus Crystal Beasts",
+     "description": "Judai’s duel against Johan continues as we learn the origins of Johan’s mysterious Crystal Beast cards.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000196a58386e5e9b2ccad2964e8620a/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "d5c79e27348c44d7bb29cba0cccbfd86",
+     "title": "Hanging With Axel: Part 1",
+     "description": "Sho is kidnapped by Duel Academia’s new bad boy Austin O'Brien, and only Judai can save him… by dueling Austin!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2439731/2a00000196a12d4b4fe182ed443ef106162b/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "2d86c816185442f097d4a64a86110975",
+     "title": "Judai and O'Brien of the Flame",
+     "description": "Judai’s duel against Austin continues as Sho’s life hangs by a thread… literally!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2419418/2a00000196a5839d41c92fe2edb8db0abdb6/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "2de8d4aa2f324eda8207df15d4d6303e",
+     "title": "Tyranno Kenzan Versus Fossil Dragon Jim",
+     "description": "Strange electromagnetic waves ignite Kenzan’s animal instincts as he battles Jim Cook and his pet crocodile Shirley!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a00000196a583b1ac4b6aac1ed64df12739/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "60acf70c961644dd9463c978b2b531ed",
+     "title": "Manjome and Amon of the Cloud Deck",
+     "description": "Furious that he’s no longer the richest kid in school, Jun challenges billionaire Amon Garam to a duel in the sky!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000196a12d5b1284f7ce346077496e7a/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "fe8218c5d3fd4970b60eb1b0c709fe87",
+     "title": "Thunder Versus Eye of the Typhoon",
+     "description": "With his powerful deck of cloud monsters, Amon takes Jun by storm!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2419418/2a00000196a12d5ea5745d0324ea831cc934/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "fae17d67bd614d7cbc72ab1b1ce178f3",
+     "title": "Win Mr. Stein's Duel, Part 1",
+     "description": "While searching for Viper, Jaden encounters a former teacher who has one final test for him!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000196a12d61e38d418124022c02c483/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "d497a7eb2cff43c6b124796390d87b13",
+     "title": "Absolute Despair! The Battered HERO",
+     "description": "Judai and Professor Stein’s duel continues as Judai tries to stay awake to learn one last lesson.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000196a12d65a5331c6383931a756fee/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "2431908d47e0499fbd86bf13354be821",
+     "title": "Giese, the Spirit-Hunter",
+     "description": "Johan and Judai are on the hunt for Cobra... until Johan’s Crystal Beasts become the hunted!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000196a12d68fb36b4fdc1b5e2b6180f/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "fc08e74596ba43bcbcf711f906c82119",
+     "title": "Crystal Beasts Versus Infernal Blasthound",
+     "description": "Johan’s duel against Giese continues as Johan fights to free his Crystal Beasts from Giese's traps!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/374297/2a00000196a12d6c74210b3ac95caa8ae004/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 13,
+     "id": "858b234c5e184fef868671b5047b9ca1",
+     "title": "A Snake in the Grass, Part 1",
+     "description": "Professor Viper raises the stakes by forcing Jaden to duel on a tower where the only way down is a 20-story drop!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a00000196a13672cfbcd354b44aab964f4c/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 14,
+     "id": "142b36f1a6724c63bdc0fb0c15fcb2cb",
+     "title": "Terror! Vennominon the King of Poisonous Snakes",
+     "description": "Judai continues his duel with Cobra but in a swamp full of serpents and snakes, will he be able to find victory?",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a00000196a13675c6dbd9353e8869d5bb3b/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 15,
+     "id": "50611b4fcbc045589259430cedd7e292",
+     "title": "Triple Contact Fusion! Magma Neos",
+     "description": "It’s now or never as Judai tries to defeat Cobra and his snakes before they swallow up Judai’s life points for good.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/2a00000196a136798a1f45f76c47a8872616/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 16,
+     "id": "5e8053fb8b474c60aaf5e2047f78de82",
+     "title": "Battle in Another World! Crystal Beasts Versus Harpie Ladies",
+     "description": "Judai and his friends find themselves in a different dimension where duel monsters are real, the ocean is a sea of sand and... Wait, class is still in session?",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/212840/2a00000196a583e0bad2c5fdcb7f9d1478f4/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 17,
+     "id": "28ff72fbddf94963823d7430450886d7",
+     "title": "Survival in the Desert! Johan Versus the Antlion Pit",
+     "description": "After one of their classmates becomes ill, the gang ventures off to find a deserted submarine in the desert. Can they find what they’re looking for, or is someone out to sink their plans before they get there?",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000196a583f663d21f4ba7ce967dc8d1/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 18,
+     "id": "136e13e207374f36b138d5936bc4926e",
+     "title": "Night of the Living Duelist",
+     "description": "As an army of Duel Ghouls slowly takes over Duel Academy, can Jaden and his friends figure out a way to duel these ghouls, or will they all get schooled in the process?",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/374297/2a00000196a584063a5535f6739b979325c4/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 19,
+     "id": "6008b1da456944b0aa2f7e4391dbc331",
+     "title": "The Plan to Save Rei! Elemental HEROs Versus Nurse the Fallen One",
+     "description": "It’s an all-out battle with the Duel Ghouls as Judai tries to get Rei the medicine she needs. Will she get the first aid in time, or have the Duel Ghouls prescribed a different kind of treatment for her?",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a00000196a5841f0ddb39fb78349037536d/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 20,
+     "id": "f0045a6111624c7fbf0a2c77f1100a50",
+     "title": "School Divided! The Hunger Duel",
+     "description": "When three rogue students go looking for food, they end up biting off more than they can chew. And when Judai gets challenged, it soon becomes a battle with triple the action, triple the duels and triple the danger!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1534341/2a00000196a13686ccc5319623a58a2f4337/640x360",
+     "url": null,
+     "duration_sec": 1417,
+     "air_date": null
+    },
+    {
+     "number": 21,
+     "id": "6adaeed5ff574cb095d0a674264826c9",
+     "title": "Johan, Jim, and O'Brien Versus the Three Masked Knights",
+     "description": "With Johan, Jim, and O'Brien facing off against three masked duelists, there’s no telling what might happen. It’s an all-out battle where the winners get their just desserts and the losers just get hungry!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000196a5859e448eae79629d33f09a6c/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 22,
+     "id": "dcd8393193db449399d00fe3b31f06d0",
+     "title": "Judai Versus Manjome and Dark Sword the Dragon Knight",
+     "description": "Judai finally confronts the student formally known as Martin. But before Judai can find out who’s who, a roaring rumble begins to unravel!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a00000196a0ff9e4ee5faca650b5353adee/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 23,
+     "id": "88c2b5a33c1b492abdd90739ce2e4c85",
+     "title": "He Who Breaks the Seal, Martin",
+     "description": "As Judai tries to stop the Three Sacred Beasts from being released, a battle for the beasts begins as Amon Garam decides to go for the cards himself!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000196a585b04b41ea6eec6054e8d80c/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 24,
+     "id": "2cb72916fe244e61a31e9180633ad426",
+     "title": "A Dimensional Duel",
+     "description": "It’s a duel between two dimensions as Zane and Jesse square off in a back-and-forth battle to get back home.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2385704/2a00000196a108b16a5ae8b98310d27bda7c/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 25,
+     "id": "753fde795b2243cb8b8ce50d2b0d3935",
+     "title": "The Threat of the Three Phantasms! Judai Versus Martin",
+     "description": "As Johan sets his sights on recovering the legendary Rainbow Dragon, Judai finds himself dueling an unfamiliar friend whose sights are set on revenge.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1534341/2a00000196a585e4e9db2c85f4e82e9e5411/640x360",
+     "url": null,
+     "duration_sec": 1421,
+     "air_date": null
+    },
+    {
+     "number": 26,
+     "id": "b12867ef57ce4fe7bf6d8f0a2058ea5b",
+     "title": "Rainbow Dragon Awakens",
+     "description": "It’s all or nothing as Johan and Judai team up against an enemy from Judai’s past. Can Johan’s Rainbow Dragon lead them to victory, or will their opponent’s deck slay this ultimate beast and any hopes they have of getting back home?",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2419418/2a00000196a13fa00cf27d9dac9a330c994a/640x360",
+     "url": null,
+     "duration_sec": 1422,
+     "air_date": null
+    },
+    {
+     "number": 27,
+     "id": "53c03ba0e0cd435495ddc816dd30057a",
+     "title": "All for One",
+     "description": "Most of the students have returned from the alternate universe only to find that a few of their friends were left behind. Full of guilt, Jaden concocts a dangerous plan to get them back.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a00000196a58614a8a5aeeb06f776749faa/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 28,
+     "id": "b4d3c63868924c3f9ae20c35fc4a3444",
+     "title": "Life or Death Duels",
+     "description": "Having agreed to go find Johan, Judai and the gang find themselves journeying through a strange dark world where getting your game on involves risking more than just your life points!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/212840/2a00000196a586266c5b07269d3d126aed38/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 29,
+     "id": "21483e1b65564ef18d5267b617a692a4",
+     "title": "Judai Versus Scarr, Scout of Dark World",
+     "description": "The search for Jesse continues as Judai battles a fiend named Scarr. Can Judai defeat this member of the Dark Army, or will this duel send him to the stars?",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/212840/2a00000196a586e7c638bebd8facc18f2a00/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 30,
+     "id": "b9320531e17b4505ba4e3f64c31e1202",
+     "title": "Judai Versus Zure, Knight of Dark World",
+     "description": "After hearing that Johan may be imprisoned in a camp nearby, Judai decides to risk everything to try and free his friend.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/224348/2a00000196a148ce4c79da700517f95e50e7/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 31,
+     "id": "ee02832929da42cba5bd3fef64d411a3",
+     "title": "Judai Versus Brron, Mad King of Dark World",
+     "description": "With the fate of his friends on the line, Judai looks to dethrone the Mad King of Dark World before his pals become a page in history!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/374297/2a00000196a586f9079f62c32351d8966649/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 32,
+     "id": "5bc2cd8a50dc4f4ca12535be8dd27669",
+     "title": "Wicked Canon Activates! Reign-Beaux, Overlord of Dark World",
+     "description": "The battle rages on as Judai looks to free his friends from the Mad King’s clutches. Can Judai end the reign of his opponent, or will the King end up giving him the royal treatment?",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a00000196a5870da82da164baf6f17f6b41/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 33,
+     "id": "9005fabfa95e4eb3a73135a3b148797c",
+     "title": "The State of Syrus",
+     "description": "After witnessing his closest friends being sent to the stars, Syrus finds himself questioning the actions of his best friend Jaden. Is it game over for this friendship, or will Syrus be willing to deal his friend a new hand?",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a00000196a587452851ec100ae1b4114179/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 34,
+     "id": "7fc450e1dcc94f9aa69ac967d7bb6c44",
+     "title": "The Darkness Revealed",
+     "description": "Axel and Jim set off to confront the Supreme King, and after challenging him to a duel, they soon discover that this mysterious ruler is an all-too-familiar… friend?!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a00000196a148dea518cd9164799929ac71/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 35,
+     "id": "8a4b2908a861422ba1d9a2751b55a276",
+     "title": "Dark Fusion! Inferno Wing!!",
+     "description": "After discovering that the Supreme King and Judai are one and the same, Jim looks to stare down the darkness controlling his friend and defeat it with a gift given to him long ago!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/223007/2a00000196a5875f555f8df7a9073cd6e06c/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 36,
+     "id": "e303e39fa3f646ab897c3a71983c57e4",
+     "title": "The First and Last  Super Polymerization Activates!",
+     "description": "With the help of the Eye of Orichalcum, Jim takes aim at the evil gripping Judai!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2419418/2a00000196a587755c93457d082a1760aa3b/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 37,
+     "id": "883ed2b565c14cf38e8120f66d5c82b5",
+     "title": "What Lies Beneath, Part 1",
+     "description": "After witnessing the dark powers of the Supreme King, Axel finds himself afraid for the first time in his life. Can Axel face his fears, or will the guilt of running scared force him to give up dueling for good?",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a00000196a5879791ef7cc59fe3b8ddfd99/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 38,
+     "id": "2165d86a81b544e7b6804b2d7626b0b1",
+     "title": "What Lies Beneath, Part 2",
+     "description": "Looking to conquer his fears and face them head-on, Axel teams up with Aster and Zane in a last ditch effort to save their friend Jaden!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000196a587acab77d52c5063e8d88d78/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 39,
+     "id": "244e57ae159a494ebcc8d2b2bf99a5f5",
+     "title": "Volcanic Doomfire Versus the Greatest Evil HERO",
+     "description": "With the Supreme King strengthening his grip over Judai, Austin unleashes an all-out assault in the hopes of finally freeing his friend from the depths of darkness!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/223007/2a00000196a587c1ec8076c55f0ee330be28/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 40,
+     "id": "9b3f49ccf5b04f2da9a33d929a0ad88d",
+     "title": "The Forbidden Ritual, Part 1",
+     "description": "In his quest for ultimate power, Adrian Gecko finds himself having to ask a dear friend to pay the ultimate price!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/2a00000196a587eaefd52e21e46c760dba28/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 41,
+     "id": "27f51e297d194e0fba59342d00becf8a",
+     "title": "Exodius the Ultimate Forbidden Lord Is Summoned",
+     "description": "With the last of Echo’s duel energy at stake, Edo Phoenix looks to change her fate with his deck of Destiny Heroes!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a00000196a58808c28c9239345fc79ae9ff/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 42,
+     "id": "e9d05ec666f34f5e957585162c2aef23",
+     "title": "Conquering the Past, Part 1",
+     "description": "Hoping to teach his friend a valuable lesson, Zane challenges Jaden to a duel of heart-pounding proportions!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/2a00000196a5882318d059a4f8e88d931a3f/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 43,
+     "id": "9feadaae488646959567f9be07433656",
+     "title": "The Battle of Destiny! Cyber Art Versus Crystal Beasts",
+     "description": "Under the guise of Johan, Yubel faces off against Ryo in a confrontation that ends up having heart-stopping consequences!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a00000196a5883e3fb3a103c9abcb625776/640x360",
+     "url": null,
+     "duration_sec": 1414,
+     "air_date": null
+    },
+    {
+     "number": 44,
+     "id": "188c8c08d87c4d89931f453c5d5a0344",
+     "title": "Conquering the Past, Part 3",
+     "description": "As the battle draws to a close, Zane looks to make one last push to free Jesse from Yubel’s mind-controlling clutches before his heart forces him to throw in the towel!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a00000196a58854c7fd168089885d4ca2ba/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 45,
+     "id": "15a3f623fdd64c42954a6aec90dace45",
+     "title": "Clash of Devils! Phantasms Versus Exodia",
+     "description": "With the power of Exodia by his side, Amon Garam takes on Yubel in a duel to rule!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/2a00000196a588a759221ee58a07210a7acb/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 46,
+     "id": "1d80d861a3424e39bfbe1e2463ca45ce",
+     "title": "I Summon Yubel!",
+     "description": "The clash between Amon and Yubel continues as Amon attempts to unleash the Ultimate Forbidden One!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a00000196a588cb9764865d2f4a16758232/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 47,
+     "id": "617c9eea010a4f72ae377b0e8ece9a51",
+     "title": "Neos Versus Advanced Crystal Beasts",
+     "description": "Judai duels Johan in an attempt to break Yubel’s hold over him.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a00000196a58c6c0b52c8aeb34ef2f31023/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 48,
+     "id": "845c7e8f013146d38f544930d0f7400d",
+     "title": "Super Polymerization Activates! Rainbow Neos",
+     "description": "Judai, with the help of his Elemental Heroes, tries to free Johan’s spirit from Yubel’s control.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a00000196a58c7f710265b4365a287fb953/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 49,
+     "id": "e89fb463da9547288916f8523ca26b2d",
+     "title": "Battle of Chosen Cards! Elemental HEROs Versus Yubel",
+     "description": "With Johan safe and sound, Judai agrees to settle the score once and for all with Yubel!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a00000196a58c9849719047e33bd69dd9e1/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 50,
+     "id": "d7adf0c34b67462bab5171360798e59e",
+     "title": "The Reborn Supreme King Judai!",
+     "description": "With the help of Johan’s deck and the power of the Supreme King, Judai looks to deal a final blow to Yubel and free his friends from their dimensional detentions!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a00000196a58cdd249a83e2d0a8d1baa7b4/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 51,
+     "id": "6fd4b85f7aab4f99a9584b6ee7a63577",
+     "title": "Rainbow Neos Versus the Ultimate Yubel",
+     "description": "In order to free his friends, Judai must first figure out a way to destroy Yubel’s ultimate incarnation! Can Judai stop the unstoppable, or will this nightmare of a beast put any and all dreams of a rescue to rest?!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2419418/2a00000196a58d053820a7bdf163af7f0df1/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 52,
+     "id": "61650c2be4874012aedee2aaf8b62b26",
+     "title": "Judai Reborn?! A New Journey",
+     "description": "Manjoume, Asuka, Kenzan, Shou, Fubuki, Chronos, O'Brien, Jim, and Johan have returned to Duel Academy. Juudai has not. A week later, he still hasn't come back and neither have Misawa and Ryou. A picture of the three of them hangs in the cafeteria of the Red Dorm. Manjoume looks at the picture and remembers the first time he dueled Juudai. While Manjoume tries to escape his feelings, Shou trusts that Juudai will come back, but...",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2439731/2a00000196a58d25ce038326cd953415cd6e/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 53,
+     "id": "9070e16b5a5744e88057687b1e8d6ee2",
+     "title": "The Approaching Threat! A Mysterious Visitor",
+     "description": "Juudai returns to Duel Academy, and a month goes by. Johan, O'Brien, Amon, and Jim return to their respective schools. Shou, Manjoume, and Rei move to the Blue Dorm and their new school lives start, but Juudai refuses to leave the Red Dorm, locking himself in instead. Amidst all this, a sudden malfunction occurs in the Duel System. Cards that don't respond in Solid Vision begin to appear. To find the cause, Manjoume, Asuka, and Fujiwara Yusuke investigate the computer room. Meanwhile, Juudai receives a cell phone from an unknown sender, and with it, certain information.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000196a58d5dd3b057f23634f46db0f9/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 54,
+     "id": "90e1e6d81b5e42c7b853b46008e3b5a7",
+     "title": "Goodbye, Duel Academia! The Road Judai Chooses",
+     "description": "Juudai's discovered the truth about the mysterious student, Fujiwara Yusuke. He's also made a weighty decision, turning in his letter of withdrawal from school to Principal Samejima. Samejima refuses to accept it, suggesting, instead, that Juudai meet with certain people - Kagemaru and Saiou. Kagemaru and Saiou have come to tell Juudai of the coming danger they sense. A man in a suit appears before the three of them.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1534341/2a00000196a58d7a3054c9589abbbf6a9bcc/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 55,
+     "id": "79b63daf3d6146168d5e89c2784105e9",
+     "title": "The Truth About Darkness! Judai Versus Fubuki",
+     "description": "It was O'Brien who saved Fubuki from Fujiwara Yusuke. O'Brien receives a new mission from the II Company and returns to Duel Academy. In order to solve the mystery of Darkness, Juudai decides to duel Fubuki. Fubuki calls on the powers of Darkness and summons the Red-eyes Black Dragon. He then sacrifices Red-eyes Black Dragon to special summon Red-eyes Darkness Dragon, and attacks Juudai.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000196a58d9f4d67f6defeba601c4fc5/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 56,
+     "id": "74917d1b5d444773a8b0c8159f28ecc9",
+     "title": "Fused Souls! Neos Versus Five-Headed Dragon",
+     "description": "Fujiwara Yusuke is actually the spirit of the card Honest. Confronted with this, Juudai uses the strength of Yubel, who lies within him, to withstand Honest's attacks. He asks Honest about the strange phenomenons and Honest begins explaining. Darkness' envoys Trueman and Mister T witness this and attack in an attempt to erase Juudai. The attack critically wounds Honest. Rage overtakes Juudai and he challenges Mister T to a Duel. On his first turn, Mister T summons F.G.D.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2419418/2a00000196a58db47e9221ea16d5254e0d4a/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 57,
+     "id": "bb8d72549e9c40caa15c6d11eb46a792",
+     "title": "Shall We Duel? An Invitation to a Pair Duel",
+     "description": "Kenzan and the other second-years plan a Duel party as a way to make some memories. Meanwhile, Asuka worries over what her future plans should be - stay at the Academy and become an instructor at the kids school, or go overseas to study. The Duel party becomes an event with boy-girl pairs where upper-classmen Duel lower-classmen. When Asuka finds out who she's paired with, her partner just happens to be Juudai.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/374297/2a00000196a58dc3e543d295fe2ec6a20a4e/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 58,
+     "id": "fcf1af996938400587da1921f04e20c6",
+     "title": "Judai Versus Asuka! A Set Card Full of Hidden Feelings",
+     "description": "It's the final round of the pair Duels. Juudai and Asuka will be fighting Kenzan and Rei. Asuka plans her strategy and lays out her cards. Meanwhile, Rei confirms that Juudai and Asuka aren't in sync with each other, and lays out cards in a very deliberate manner. Juudai checks with Asuka to see what cards she has, but completely ignores Asuka's intent as he moves forward in his Duel. This makes Asuka angry. In contrast, Rei reveals her face-down card, and it's...",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000196a15b2b2c1c92fa3fa66f231742/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 59,
+     "id": "bc6f14b7cfb947149e380a3ba00ade46",
+     "title": "A Challenge From Jinzo",
+     "description": "Someone attacks Principal Samejima. He's a man who can use the Psycho Arts which developed around the same time as the Cyber Arts, a man named Inotsume Makoto. He aims to crush the Cyber Arts to make the Psycho Arts the main school. After defeating Samejima, previously a Cyber Arts teacher, his next target is... the successor to the Cyber Arts school, Marufuji Ryou. Ryou is in the Academy infirmary attempting to recover. Inotsume appears before him in his weakened state with a letter of challenge. Ryou and Inotsume face off.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/224348/2a00000196a1366ba90b9fee11c804e8362d/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 60,
+     "id": "e4a4eeb66a344d1e8803bf8fdf580cd5",
+     "title": "The Inherited Cyberdark Dragon",
+     "description": "Shou declares that he'll take over the Duel from Ryou. He practices using Ryou's deck, but it doesn't go well. Juudai appears before Shou to tell him, \"you can't just try to copy Ryou. That deck's fought alongside Ryou all this time. It'll see through anyone trying to copy him. Listen to the deck and make it your own.\" Shou and Inotsume face off. At first, Shou fights using the same tactics as his older brother, and Inotsume fights the same way he did before. Then, Shou summons Cyber Dark Dragon and Inotsume special summons Psycho Shocker.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a00000196a58de54d97d057cd5adb24d031/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 61,
+     "id": "3c1dd3cba1c94f6a9f646d8710358dff",
+     "title": "Take Aim, Manjome! The Road to Being a Pro Duelist!",
+     "description": "Manjoume aims to become a pro Duelist without any help from his older brothers, but all he receives are rejection notifications. Unable to simply stand by and watch Manjoume like this, Chronos takes him to Ed's yacht. Once there, Chronos asks Ed to take Manjoume on as his apprentice. Manjoume does become Ed's apprentice, but the daily life of the pro Duelist \"Ed\" is something he never could have imagined - phones that start ringing at 7 am, asking for interviews, long lines at meet-and-greets... And the most surprising thing, the blood-stained Duel training that Ed, so often called a genius, puts himself through.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/224348/2a00000196a58e1c3a33f90560a9af4150a6/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 62,
+     "id": "0be25e25d9d942709ed26c60e979af88",
+     "title": "Armed Dragon Versus Destiny End Dragoon",
+     "description": "Having lost an important card, Ed retires from being a pro. Meanwhile, Manjoume teams up with Mike and he suddenly becomes a star. Ed's former secretary, Emeralda, appears and tells him who really stole the card. Thinking that Manjoume should be made an even bigger star, Mike arranges a rematch with his former mentor, Ed. Before the match, Manjoume visits Juudai and makes a request. Then, Manjoume and Ed's rematch begins.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/2a00000196a58e59ed956609e1f62ee98e39/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 63,
+     "id": "f04ad04a26b74df6970bfe9580e9609f",
+     "title": "Thank-You Duel! Cronos Versus the Original Drop-Out Boy",
+     "description": "When Chronos looks at the graduation album Kenzan and the others made, he shouts and holds an even more demanding lesson than usual, giving them math lessons, making them study kanji and do push-ups... When they boycott the lessons and the they get cancelled, he chases them around. Unable to watch any longer, Juudai challenges Chronos to a duel. The two of them face off in a way they haven't since the entrance exam. Chronos summons Antique Gear Soldier and Juudai summons Flame Wingman.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13074011/2a00000196a58e687dbea81115de82a00774/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 64,
+     "id": "df2e1958794544bda3e40319acebf07f",
+     "title": "The Graduation Duels Begin! Neos Versus Horus the Black Flame Dragon",
+     "description": "At last, Duel Academy's graduation duels begin. Juudai is ready to enjoy the duels, but there's a line of students with Duel requests for him. There's a second-year student named Sorano in the Blue Dorm who is said to be quite skilled, and things end up with Juudai dueling him. On his first turn, Sorano raises his Horus Black Flame Dragon from level 4 to level 8.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000196a58e80ce3626ecfff81cc84581/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 65,
+     "id": "df9bcd1abfed4557953ca77304a0e542",
+     "title": "The Price of Decisiveness! The Darkness in O'Brien's Flame",
+     "description": "Mister T appears in front of O'Brien. The two of them begin a Duel. O'Brien summons Volcanic Edge, and takes 500 life points. Mister T summons Dark Archetype, and Volcanic Edge's attack allows him to summon a new monster, Dark Psycho Eye. When he does, impossibly, O'Brien's father appears before him. Knowing that he can't let himself falter, O'Brien tries to stay calm, but...",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/212840/2a00000196a58e9c92f2c8a44cd6028a8b54/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 66,
+     "id": "fc9761ba6b56413989966cd84b910c09",
+     "title": "Saio Returns! The Decisive Power of Absolute Destiny!!",
+     "description": "A tremendous number of Mister Ts appear and surround Juudai. Juudai is left with nowhere to run. Suddenly a figure appears... it's Saiou. He has important information to relay to Juudai, who has escaped from Mister T - Mister T's target is Duel Academy. However, Saiou can't let Juudai go to the academy, so he challenges him to a Duel. Juudai has no choice but to accept. Saiou uses a combo of The Fool and Tour of the Dead cornering Juudai by rendering him unable to summon monsters.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/212840/2a00000196a58eb26144e2f34a19956d75d2/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 67,
+     "id": "8336095c166440eabb8139b1ce1d81a0",
+     "title": "The Final Stage of Destiny! Magma Neos Versus The Dark Ruler",
+     "description": "With the Sowing of the Fool, Juudai's deck is whittled away quickly, leaving him in a bind. Just then, he hears the voice of the Winged Kuribo and manages to counterattack, the upright position of the Dark Ruler allowing him to attack twice during battle phase 2. Cornered and left with only 13 cards, Juudai hears Mizuchi's voice asking him to save Saiou. Knowing that the only way to save Saiou is to defeat him, Juudai steels his nerve and confronts Saiou.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000196a58ecdf7098be45b11de49d1cf/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 68,
+     "id": "94a1d9f22c0447e284828a337658c383",
+     "title": "Duel Academia in Peril! The Crystal Beasts Block the Way",
+     "description": "His battle with Saiou finished, Juudai starts to head for Duel Academy, but before he can Mister T appears. Meanwhile, at Duel Academy, Mister T's evil influence spreads, and a Duel unfolds between Kenzan and Mister T in the guise of Sorano. Juudai duels Mister T, but Mister T starts using a Crystal Beasts deck, a deck only Johan should possess. Juudai worries that Johan might have fallen at Mister T's hand even as he desperately battles the Crystal Beasts...",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/223007/2a00000196a108a5906deb7c125d43ebc52b/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 69,
+     "id": "0304ceeb8d364adb95c94e23da90933a",
+     "title": "The Invasion of Darkness! Stolen Memories",
+     "description": "At Duel Academy, Sorano, hijacked by Mister T, attacks student after student, leading them into the world of Darkness. The only ones left at the academy are Fubuki and Manjoume, and Asuka, Junko, and Momoe. Finally, Mister T appears before them and attacks. The students defeated by Mister T are dragged into the world of Darkness, and those remaining lose their memories of the students who are gone. Manjoume and Asuka are defeated by Mister T, and Fubuki, who has lost his memory of them, prowls the empty academy campus. That's when Darkness appears before him.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1531675/2a00000196a111edb4a860d47af8cf451299/640x360",
+     "url": null,
+     "duration_sec": 1412,
+     "air_date": null
+    },
+    {
+     "number": 70,
+     "id": "d3d1d7f2601b443197fc0c6d52792d8d",
+     "title": "Clear World Activates! The Terrifying Negative Effects",
+     "description": "Darkness is actually Fujiwara Yusuke. Fujiwara speaks of the magnificence of the World of Darkness, but Fubuki opposes his thinking. Fujiwara activates the field magic Clear World, conferring a Negative Effect on Fubuki. On top of this, he summons a high level clear monster, Clear Vise Dragon. Clear Vise Dragon is a monster which increases it's fellow monsters' offensive abilities two-fold. Fubuki finds himself in a dire situation. And, unrelenting in his attacks, Fujiwara shows Fubuki the darkness in the hearts of Majoume, Asuka, Shou and the others.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a00000196a16442b7d1b55d5045536e67ae/640x360",
+     "url": null,
+     "duration_sec": 1414,
+     "air_date": null
+    },
+    {
+     "number": 71,
+     "id": "06c284401cbb4c0aac2ab763e305aec7",
+     "title": "Battle Royal! Judai Versus Johan Versus Fujiwara",
+     "description": "Juudai and Johan form a tag team and begin a Duel against Fujiwara. Fujiwara initiates field magic, Clear World, activating a Negative Effect. He launches a combo of Clear Rage Golem and Clear Phantom against Juudai. But with Johan's support, Juudai escapes the situation. Fujiwara realizes that won't win unless he can sever the bonds between Juudai and Johan, so he peers into Johan's heart to find the darkness within.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000196a58f17f0d7cb0df5c0c6eff41b/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 72,
+     "id": "b8da459a6638472483e154ceb4c5e767",
+     "title": "The Protector of Bonds! Rainbow Neos Versus Clear Vicious Knight",
+     "description": "Juudai and Johan versus Fujiwara, the conclusion. Fujiwara tries to break the strong bonds between Juudai and Johan by using the darkness within Johan's heart, and fails. Their bonds cause Fujiwara to fly into a rage and he activates Attribute Gravity. The effects cause Johan's monsters' attacks to hit Juudai's monsters. When it's time for Juudai to attack, Fujiwara activates Attribute Chameleon which makes Juudai's monsters attack Johan's monsters. As Fujiwara causes their monsters to attack each other in denial of their bonds, Honest appears and speaks of Fujiwara's tragic past.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a00000196a58f2e1ee8c5151ae85d342e88/640x360",
+     "url": null,
+     "duration_sec": 1413,
+     "air_date": null
+    },
+    {
+     "number": 73,
+     "id": "dda3d4ae19074292bb9e38a369f0b7af",
+     "title": "The Terrifying Combo! Zero and Infinity",
+     "description": "Juudai successfully separates Fujiwara from Darkness, but the world is still engulfed in the shadow of a solar eclipse. In this gloom, the real Darkness appears. He tells Juudai that the World of Darkness is made of the darkness that lies in duelists' hearts. To save everyone from the World of Darkness, Juudai challenges him to a duel. Darkness launches a terrifying combo of Nothingness and Infinity, while Juudai...",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a00000196a58f4b7a0f28bdf14a949719f5/640x360",
+     "url": null,
+     "duration_sec": 1414,
+     "air_date": null
+    },
+    {
+     "number": 74,
+     "id": "12d0f1743d3e4723a9d4cd8e3fadfafa",
+     "title": "The Final Hope! Judai Yuki",
+     "description": "Juudai combines Neos and Yubel to summon Neos Wiseman to attack Darkness. Darkness simply smiles and revives Darkness Eye activating the Nothingness and Infinity combo. As the offense and defense unfold, advancing and retreating, Juudai learns a shocking truth from Darkness - the shape of the future of humanity. Juudai fights with the fate of the human race in the balance.",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1652588/2a00000196a108aa16d114ade7523e328a55/640x360",
+     "url": null,
+     "duration_sec": 1414,
+     "air_date": null
+    },
+    {
+     "number": 75,
+     "id": "a8c6f80e5ee640e3af3d2eb9393867c2",
+     "title": "Farewell, Judai! The Tearful Graduation Ceremony",
+     "description": "In an ultimate contact fusion, Juudai summons God Neos and defeats Darkness. The world returns to the way it was and Shou and the others run to meet Juudai. Then...it's time for the graduation ceremony. Chronos wipes away tears and does a terrible job as the MC. As the representative of the underclassmen, Kenzan reads a farewell speech, but his tears make it impossible to understand. Asuka, Shou, Manjoume, Juudai and the others give the graduates their diplomas. That evening, they hold a thank-you party, but Juudai is nowhere to be seen. As Juudai packs, getting ready to go on a journey, a Winged Kurinbo appears to lead him to a particular place...",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/224348/2a00000196a1644d2002747cc8fed1eb85f7/640x360",
+     "url": null,
+     "duration_sec": 1414,
+     "air_date": null
+    },
+    {
+     "number": 76,
+     "id": "870b5eb182ab466585fc31304020a4e0",
+     "title": "The True Graduation Duel! Judai Versus the Legendary Duelist",
+     "description": "Yuuki Juudai versus Mutou Yuugi. With the Winged Kurinbo's guidance, Juudai flies to Mutou Yuugi's world. Yuugi holds the God card, and Dueling him will be Juudai's real graduation Duel. It will also be a fight where Juudai, who has fought continuously for three years, will find something he's lost. Juudai summons Neos and Yuugi summons Black Magician. It's the start of a furious Duel. How will it end?",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2419418/2a00000196a16450cd91e718cd166e8091a1/640x360",
+     "url": null,
+     "duration_sec": 1409,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 76
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:43:27+00:00"
+ "fetched_at": "2026-12-15T13:36:56+00:00"
 }

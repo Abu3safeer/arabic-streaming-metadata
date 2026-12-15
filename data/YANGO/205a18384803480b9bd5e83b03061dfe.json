@@ -2,7 +2,7 @@
  "platform": "YANGO",
  "id": "205a18384803480b9bd5e83b03061dfe",
  "url": "https://play.yango.com/ar/movies/film/205a18384803480b9bd5e83b03061dfe",
- "type": null,
+ "type": "series",
  "title": {
   "ar": "BLACK TORCH",
   "en": null
@@ -15,11 +15,140 @@
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/224348/2a0000019f28386b351e9ec4b368a06390ea/816x459",
  "year": 2026,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 12,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "3691e6febfc6488ab1c91ce1f9a9698b",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "da6d7c3fde924f20b071d50b5e802fbb",
+     "title": "المستقبل بين أيدينا",
+     "description": "لقاءٌ مصيري يجمع جيرو والمونونوكي راغو، لتندلع معركة ملحمية ستغير مصيرهما للأبد!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17735790/2a0000019f2865ff4a378814c43466616923/640x360",
+     "url": null,
+     "duration_sec": 1430,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "c6e32bc95b8f470d8e6656f70b37fb8a",
+     "title": "القرار قرارك",
+     "description": "صراع حماسي ينتظر جيرو وراغو ضد الجد الصارم! هل ينجح تحالفهما الجديد؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/224348/2a0000019f4e4bd40220dd61356ace504f65/640x360",
+     "url": null,
+     "duration_sec": 1430,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "2022296950254350b8d266464f2aa4a7",
+     "title": "ما اسمي؟",
+     "description": "هجومٌ مرعب يباغت جيرو وراغو وإيتشيكا، ليُشعل تأسيس فرقة \"الشعلة السوداء\" بصدامٍ ملحمي!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17735790/2a0000019f72a1a5ced5f55d0046270fa5fe/640x360",
+     "url": null,
+     "duration_sec": 1430,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "3524823eb99340a4bc35ee560a28d051",
+     "title": "اثنان ليسا كافيين",
+     "description": "ينطلق جيرو وريجي في مهمتهما الأولى لكشف ماضي راغو، ليصطدما بعدوٍ غامض ومرعب!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/236744/2a0000019f99104fed27300dfb14dea69edc/640x360",
+     "url": null,
+     "duration_sec": 1430,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "0941ccb7b11c4d55b1775e3c0f91873a",
+     "title": "الشّباب الواعد",
+     "description": "بعد معركة شرسة ضد كوغا، يواجه جيرو، راغو، وإيتشيكا اختبار أوهام مرعب يتلاعب بماضيهم!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/2a0000019fbd0dbe8d9a3fed8beea2639f8e/640x360",
+     "url": null,
+     "duration_sec": 1430,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "f3029cc1a4d24380b25f2d5cb4a1c54e",
+     "title": "حُضور",
+     "description": "يواجه ريجي وَهْمَ شينجي، بينما يتّحد جيرو وراغو لسحق ماضٍ مُظلمٍ يُهدّد بابتلاعهما!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1672343/2a0000019fe090e7b7ce5e27d80240b32eff/640x360",
+     "url": null,
+     "duration_sec": 1430,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "05f10e049a3b48b09ca44465fe0072c6",
+     "title": "بعد العدّ ثلاثة",
+     "description": "ضبابٌ مميت يبتلع هيراساكا! يخترق جيرو، راغو، وإيتشيكا المجهول لمواجهة المونونوكي في معارك ملحمية طاحنة!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/13051577/2a000001a004a7766cf618a96713eeaef968/640x360",
+     "url": null,
+     "duration_sec": 1430,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "5a439f59f0624d5abc1d7d6b4d1be3d8",
+     "title": "مُستضعف",
+     "description": "صراعٌ مميت يجمع ريجي وشينجي، بينما يقع جيرو وراغو تحت رحمة فخ أماغي المرعب!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17735790/2a000001a02879263a74e813cc9219209813/640x360",
+     "url": null,
+     "duration_sec": 1430,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "7f30f83bde9447f4b7e5b2270fdfdba4",
+     "title": "واحد",
+     "description": "لترويض قوى راغو، يخوض جيرو أزوما تدريبًا مميتًا في غابة أفيديا الموحشة... فهل سينجو؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/2419418/2a000001a04c7f5e9bb1c7318c22e923be93/640x360",
+     "url": null,
+     "duration_sec": 1430,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "aff2baa9f898450aa287be7221d6398e",
+     "title": "مهارات مميتة",
+     "description": "بمساعدة إيبوكي، يصارع جيرو لترويض طاقة راغو، بينما يبدأ أماغي تنفيذ خطته المرعبة!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/17702706/2a000001a0721c41f94cc79ced262e36fd38/640x360",
+     "url": null,
+     "duration_sec": 1430,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "8cd596935b4b4f989fd4745183fb4227",
+     "title": "أسود أو أبيض",
+     "description": "ينطلق جيرو في مواجهةٍ ملحمية لسحق طغيان أماغي وإنقاذ راغو... فهل يصمد للنهاية؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/1648503/0354d158-aa5e-4dca-bf90-15b85e906f2f/640x360",
+     "url": null,
+     "duration_sec": 1430,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "84f23bc013164f30874f2107b337922d",
+     "title": "مُجددًا",
+     "description": "يتحد أزوما جيرو وراغو في معركة ملحمية طاحنة ضد أماغي... فمن سيصمد للنهاية؟",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/200035/5c662cb8-7f4c-41bf-a91d-f26d16f4d639/640x360",
+     "url": null,
+     "duration_sec": 1430,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 12
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:31:14+00:00"
+ "fetched_at": "2026-12-15T13:23:12+00:00"
 }
