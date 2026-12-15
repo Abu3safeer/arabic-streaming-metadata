@@ -9,7 +9,7 @@ Updated 2026-12-15 ~11:45 Riyadh.
 - ORBIT links -> home?contentId=<id>&contentType=VOD (web app's own share link): 2da557dc
 - NF IncompleteRead retry: 14566bef
 
-### In progress
+### In progress (OSN data pushed 1136 series; remaining = site check)
 - OSN series (sources/osn.py): series sitemap -> page RSC -> TVSeries LD (also escaped __html variant), seasons + episodes (opened season cards, other seasons via episode pages). Local run on the box (geo-blocked from Actions): `python run.py --platform OSN --workers 8` writes data/OSN/series-<id>.json. 2234 catalog (1098 movies + 1136 series).
 
 ### Next steps
