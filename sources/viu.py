@@ -2,7 +2,9 @@
 (poster, description, cast, genres) comes from the server-rendered page data (__NEXT_DATA__ / JSON-LD)."""
 import json
 import re
+import threading
 import urllib.parse
+import uuid
 
 from core import Http, new_title, episode, sitemap_urls, finalize
 
@@ -10,12 +12,46 @@ SM = "https://www.viu.com/ott/sa/v1/sitemap/sa-ar-vod-01.xml"
 RX = re.compile(r"viu\.com/ott/sa/ar/vod/(\d+)/([^/?#]+)")
 
 
+GW = "https://api-gateway-global.viu.com/api/"
+GW_PARAMS = {"platform_flag_label": "web", "language_flag_id": "6", "ut": "0", "area_id": "1002", "os_flag_id": "1",
+             "countryCode": "SA"}
+
+
 class Source:
+    """Episode list: the web app's own gateway call (/vod/product-list by series_id) with the anonymous guest token
+    every visitor gets from /auth/token (no account). Falls back to the sitemap episode URLs."""
     code, name = "VIU", "Viu"
+    SCHEMA = 2
 
     def __init__(self):
-        self.http = Http(min_interval=0.5)
+        self.http = Http(min_interval=0.5, headers={"Origin": "https://www.viu.com", "Referer": "https://www.viu.com/"})
         self.groups = None
+        self._tok, self._lock = None, threading.Lock()
+
+    def _token(self, renew=False):
+        with self._lock:
+            if self._tok is None or renew:
+                r = self.http.s.post(GW + "auth/token", params=GW_PARAMS, timeout=30, json={
+                    "countryCode": "SA", "platform": "browser", "platformFlagLabel": "web", "language": "ar",
+                    "uuid": str(uuid.uuid4()), "carrierId": "0"})
+                self._tok = r.json().get("token") if r.status_code == 200 else ""
+            return self._tok
+
+    def _products(self, series_id):
+        for renew in (False, True):
+            tok = self._token(renew)
+            if not tok:
+                return []
+            r = self.http.get(GW + "mobile", params=dict(GW_PARAMS, r="/vod/product-list", series_id=series_id, size="1000"),
+                              headers={"Authorization": "Bearer " + tok})
+            if r.status_code == 200:
+                try:
+                    return (r.json().get("data") or {}).get("product_list") or []
+                except ValueError:
+                    return []
+            if r.status_code not in (401, 403):
+                return []
+        return []
 
     def _load(self):
         g = {}
@@ -66,5 +102,29 @@ class Source:
         last = eps[-1]
         last.update(number=cur.get("number"), title=cur.get("synopsis"), description=cur.get("description"),
                     thumbnail=cur.get("cover_image_url"), duration=cur.get("time_duration"))
+        prods = self._products(s.get("series_id")) if s.get("series_id") else []
+        if prods:
+            urls = {str(pid): u for pid, u in eps_urls}
+            slug = RX.search(url).group(2) if RX.search(url) else ""
+            sd = (s.get("description") or "").strip()
+            eps = []
+            for p in prods:
+                if (num_raw := str(p.get("number") or "0")) in ("0", "") and "إعلان" in (p.get("synopsis") or ""):
+                    continue  # trailer clip, not an episode
+                pid = str(p.get("product_id"))
+                d = (p.get("description") or "").strip()
+                try:
+                    num = int(p.get("number"))
+                except (TypeError, ValueError):
+                    num = None
+                try:
+                    dur = int(p.get("time_duration")) or None
+                except (TypeError, ValueError):
+                    dur = None
+                eps.append(episode(number=num, id=pid, title=(p.get("synopsis") or "").strip() or None,
+                                   description=d if d and d != sd else None,  # most episodes repeat the show synopsis
+                                   thumbnail=p.get("cover_image_url"), duration=dur,
+                                   url=urls.get(pid) or "https://www.viu.com/ott/sa/ar/vod/%s/%s" % (pid, slug)))
+            eps.sort(key=lambda e: e["number"] or 0)
         t["seasons"] = [{"number": 1, "id": s.get("series_id"), "title": None, "episodes": eps}]
         return finalize(t)
