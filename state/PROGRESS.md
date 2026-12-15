@@ -22,3 +22,9 @@ Updated 2026-12-15 ~11:55 Riyadh.
 1. Done: ORBIT share link verified in browser.
 2. NP: 35 titles still without portrait (not on any harvested listing page); optional more harvest pages.
 3. OSN re-seed from the box occasionally (geo-blocked from Actions): python run.py --platform OSN --workers 8
+
+## DSNP
+Root cause: catalog (1156) came from a partial listing on 2026-12-14 (old list_titles silently skipped failed child sitemaps), cached 3 days by run.py. Full sitemap scan = 3064 ar-sa entities. Medalist = entity bb33d0c2-b077-4bc0-a549-d2ca27d4afa8 (ar-sa title "البطلة", 2 seasons 13+9 eps); Eng Dub entity da70811f... is US-only.
+Done: 64061eac full sitemap streaming discovery + LIST_VERSION forced relist (run.py); b3021201 title.en from en-sa page (SCHEMA 3).
+Current step: DSNP backfill run 49503235949 dispatched 09:01 UTC (platforms=DSNP,AMZN,APTV,SHAHID chain=3). Each run fetches ~45 min worth; chain continues while DSNP has remaining.
+Next steps: 1) check run 49503235949 DSNP job log ("DSNP catalog: N titles" should be ~3064) 2) if chain stops before DSNP remaining=0, dispatch gh workflow run scrape.yml -f platforms=DSNP -f chain=1 3) verify data/DSNP/bb33d0c2-b077-4bc0-a549-d2ca27d4afa8.json and the site search "Medalist".
