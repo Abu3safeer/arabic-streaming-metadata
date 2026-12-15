@@ -20,13 +20,12 @@ def share_url(cid, ctype="VOD"):
 
 
 def title_url(cid, is_series, ctype="VOD"):
-    """Movies: the player route /watch/<contentId>/VOD (where the app goes when the movie is played; playback itself
-    needs a subscription, a guest is sent on to the sign-up/offers page).
-    Series: the details link built from the series' own contentId (from the API details response), never a season or
-    episode id."""
-    if is_series:
-        return share_url(cid, ctype)
-    return "%s/watch/%s/VOD" % (WEB, urllib.parse.quote(cid, safe="-_"))
+    """Details link built from the title's own contentId (from the API details response); for a series that is
+    the series id, never a season or episode id."""
+    # movies: /watch/<id>/VOD is the player route, but a guest opening it is redirected to plain /home
+    # (browser-verified), and pressing play sends a guest to /auth/offers (subscription). The details link is the
+    # only public link that opens the movie for everyone.
+    return share_url(cid, ctype)
 
 
 def _loc(x, name, lang="AR"):
