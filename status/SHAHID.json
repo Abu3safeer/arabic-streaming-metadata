@@ -1,24 +1,18 @@
 {
  "platform": "SHAHID",
  "name": "Shahid",
- "started_at": "2026-12-15T06:33:39+00:00",
+ "started_at": "2026-12-15T13:55:07+00:00",
  "runner": "github-actions",
  "ok": true,
  "error": null,
  "catalog": 4109,
- "fetched": 1971,
- "changed": 1971,
+ "fetched": 0,
+ "changed": 0,
  "unavailable": 15,
  "failed": 0,
- "errors_sample": [
-  "movie-423844: RuntimeError: GET https://api2.shahid.net/proxy/v2.1/product/id -> HTTP 400 {\"faults\":[{\"subErrors\":[],\"responseCode\":400,\"userMessage\":\"لم يتم عرض المحتوى بنجاح. الرجاء المحاولة مجدداً، أو مراجعة خدمة العملاء في ح",
-  "movie-49923589268273: RuntimeError: GET https://api2.shahid.net/proxy/v2.1/product/id -> HTTP 400 {\"faults\":[{\"subErrors\":[],\"responseCode\":400,\"userMessage\":\"لم يتم عرض المحتوى بنجاح. الرجاء المحاولة مجدداً، أو مراجعة خدمة العملاء في ح",
-  "movie-2352345527: RuntimeError: GET https://api2.shahid.net/proxy/v2.1/product/id -> HTTP 400 {\"faults\":[{\"subErrors\":[],\"responseCode\":400,\"userMessage\":\"لم يتم عرض المحتوى بنجاح. الرجاء المحاولة مجدداً، أو مراجعة خدمة العملاء في ح",
-  "movie-2244564527: RuntimeError: GET https://api2.shahid.net/proxy/v2.1/product/id -> HTTP 400 {\"faults\":[{\"subErrors\":[],\"responseCode\":400,\"userMessage\":\"لم يتم عرض المحتوى بنجاح. الرجاء المحاولة مجدداً، أو مراجعة خدمة العملاء في ح",
-  "movie-49923589269297: RuntimeError: GET https://api2.shahid.net/proxy/v2.1/product/id -> HTTP 400 {\"faults\":[{\"subErrors\":[],\"responseCode\":400,\"userMessage\":\"لم يتم عرض المحتوى بنجاح. الرجاء المحاولة مجدداً، أو مراجعة خدمة العملاء في ح"
- ],
+ "errors_sample": [],
  "remaining": 0,
  "titles_total": 4094,
- "finished_at": "2026-12-15T06:48:14+00:00",
- "duration_s": 874
+ "finished_at": "2026-12-15T13:55:13+00:00",
+ "duration_s": 5
 }
