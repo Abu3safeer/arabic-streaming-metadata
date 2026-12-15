@@ -2,6 +2,7 @@
 (no account). Full VOD catalog with Arabic names/descriptions, posters, cast; seasons and episodes via /children."""
 import threading
 import time
+import urllib.parse
 import uuid
 
 import requests
@@ -10,6 +11,12 @@ from core import UA, new_title, episode, finalize
 
 B = "https://watch.orbit-now.com/vcs/v1"
 WEB = "https://watch.orbit-now.com"
+
+
+def share_url(cid, ctype="VOD"):
+    """The link the web app itself copies for 'share' (helper.getShareLink): home?contentId=..&contentType=..,
+    which opens the title's details over the home page. (There is no /vod/<id> route: it redirects to not-found.)"""
+    return "%s/home?%s" % (WEB, urllib.parse.urlencode({"contentId": cid, "contentType": ctype or "VOD"}))
 
 
 def _loc(x, name, lang="AR"):
@@ -97,7 +104,7 @@ class Source:
     def list_titles(self):
         self._load()
         for x in self.items.values():
-            yield x["id"], "%s/vod/%s" % (WEB, x["id"]), "%s|%s" % (x.get("version") or "", x.get("vodType"))
+            yield x["id"], share_url(x["id"], x.get("contentType")), "%s|%s" % (x.get("version") or "", x.get("vodType"))
 
     def _children(self, vid):
         return self._post("/children", {"id": vid, "directChildren": 1}).get("children") or []
@@ -112,6 +119,7 @@ class Source:
             return None
         x = x or {}
         is_series = str(x.get("vodType")) == "1" or bool(kids)
+        url = share_url(tid, x.get("contentType"))
         t = new_title(self.code, tid, url, source="orbitnow-guest-api", type="series" if is_series else "movie")
         t["title"]["ar"], t["title"]["en"] = _loc(x, "name"), _loc(x, "name", "EN")
         t["description"]["ar"], t["description"]["en"] = _loc(x, "description"), _loc(x, "description", "EN")
