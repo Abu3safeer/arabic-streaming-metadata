@@ -1,23 +1,18 @@
 {
  "platform": "TOD",
  "name": "TOD",
- "started_at": "2026-12-14T21:19:05+00:00",
- "runner": "github-actions",
- "ok": false,
- "error": "RuntimeError: 25 consecutive failures, first: 5008325: RuntimeError: HTTP 403",
- "catalog": 964,
- "fetched": 0,
- "changed": 0,
+ "started_at": "2026-12-15T05:31:48+00:00",
+ "runner": "local",
+ "ok": true,
+ "error": null,
+ "catalog": 1258,
+ "fetched": 1208,
+ "changed": 1207,
  "unavailable": 0,
- "failed": 25,
- "errors_sample": [
-  "5008325: RuntimeError: HTTP 403",
-  "222758: RuntimeError: HTTP 403",
-  "321457: RuntimeError: HTTP 403",
-  "262444: RuntimeError: HTTP 403",
-  "5043362: RuntimeError: HTTP 403"
- ],
- "titles_total": 92,
- "finished_at": "2026-12-14T21:19:18+00:00",
- "duration_s": 13
+ "failed": 0,
+ "errors_sample": [],
+ "remaining": 0,
+ "titles_total": 1208,
+ "finished_at": "2026-12-15T05:42:10+00:00",
+ "duration_s": 621
 }
