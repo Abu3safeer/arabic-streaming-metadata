@@ -1,11 +1,24 @@
 """Netflix (SA catalog): public title page JSON-LD (ar + en) + no-login web GraphQL for seasons/episodes."""
+import atexit
+import json
+import os
 import re
+import threading
 
 from core import Http, new_title, episode, from_page, sitemap_urls, finalize
 from sources._netflix_client import NetflixClient, season_list, season_number
 
 
 # Generic grey artwork Netflix serves to non-SA (e.g. US runner) IPs for some titles; never keep it as a poster.
+BOX = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "state", "NF.boxshots.json")
+# "similar titles" rows on every title page carry that title's portrait boxshot (videoId -> url)
+BOX_RX = re.compile(r'"videoId":(\d+),"title":"(?:[^"\\]|\\.)*","boxshot300":\{[^}]*?"url":"(https:[^"]+)"')
+
+
+def _unescape(s):
+    return re.sub(r"\\x([0-9A-Fa-f]{2})", lambda m: chr(int(m.group(1), 16)), s)
+
+
 PLACEHOLDERS = ("37QsK15PXaizta7bPDhtTdm9IUKiyJvPI0TZ", "cPKQ_PL7t8lKv5ILdrygtmygLL")
 
 
@@ -15,6 +28,28 @@ class Source:
     def __init__(self):
         self.http = Http(min_interval=0.3)
         self.nf = NetflixClient(country="sa")
+        self.lock, self.dirty = threading.Lock(), 0
+        try:
+            self.boxes = json.load(open(BOX))
+        except (OSError, ValueError):
+            self.boxes = {}
+        atexit.register(self._save)
+
+    def _save(self):
+        with self.lock:
+            if self.dirty:
+                os.makedirs(os.path.dirname(BOX), exist_ok=True)
+                json.dump(self.boxes, open(BOX, "w"), sort_keys=True)
+                self.dirty = 0
+
+    def _harvest(self, page):
+        found = {vid: _unescape(u) for vid, u in BOX_RX.findall(page)}
+        with self.lock:
+            new = {k: v for k, v in found.items() if k not in self.boxes}
+            self.boxes.update(new)
+            self.dirty += len(new)
+        if self.dirty > 300:
+            self._save()
 
     def list_titles(self):
         seen = set()
@@ -30,8 +65,13 @@ class Source:
         if r.status_code != 200:
             return None  # not available in SA
         from_page(t, r.text, "ar")
+        self._harvest(r.text)
         if t["poster"] and any(p in t["poster"] for p in PLACEHOLDERS):
             t["poster"] = None
+        land, t["poster"] = t["poster"], self.boxes.get(tid)  # portrait boxshot when known, else landscape fallback
+        t["backdrop"] = land
+        if not t["poster"]:
+            t["poster"] = land
         r_en = self.http.get("https://www.netflix.com/sa-en/title/%s" % tid,
                              headers={"Accept-Language": "en-US,en;q=0.9"})
         if r_en.status_code == 200:
