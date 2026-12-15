@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/Abu3safeer/arabic-streaming-metadata/main/schema/index.schema.json",
+  "title": "Platform index: data/<CODE>/index.json",
+  "description": "Lists every title file currently published for one platform. Rebuilt at the end of each run of that platform.",
+  "type": "object",
+  "required": ["platform", "name", "count", "generated", "titles"],
+  "properties": {
+    "platform": {"type": "string", "description": "Platform code."},
+    "name": {"type": "string", "description": "Platform display name."},
+    "count": {"type": "integer", "description": "Number of entries in titles (= number of title files in the folder)."},
+    "generated": {"type": "string", "description": "UTC ISO 8601 time the index was rebuilt."},
+    "titles": {"type": "array", "items": {"$ref": "#/$defs/item"}, "description": "Sorted by file name."}
+  },
+  "$defs": {
+    "item": {
+      "type": "object",
+      "required": ["id", "file", "type", "title_ar", "title_en", "url", "poster", "seasons", "episodes", "updated"],
+      "properties": {
+        "id": {"type": "string"},
+        "file": {"type": "string", "description": "File name inside data/<CODE>/. Load data/<CODE>/<file>. Always <id>.json today, but use this field rather than building the name."},
+        "type": {"type": ["string", "null"]},
+        "title_ar": {"type": ["string", "null"], "description": "Copy of title.ar."},
+        "title_en": {"type": ["string", "null"], "description": "Copy of title.en."},
+        "url": {"type": "string"},
+        "poster": {"type": ["string", "null"]},
+        "seasons": {"type": ["integer", "null"], "description": "Copy of seasons_count."},
+        "episodes": {"type": ["integer", "null"], "description": "Copy of episodes_count."},
+        "updated": {"type": ["string", "null"], "description": "Copy of fetched_at: when the title file's content last changed."}
+      }
+    }
+  }
+}
