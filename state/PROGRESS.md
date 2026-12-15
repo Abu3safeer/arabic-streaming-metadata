@@ -23,6 +23,11 @@ Updated 2026-12-15 ~11:55 Riyadh.
 2. NP: 35 titles still without portrait (not on any harvested listing page); optional more harvest pages.
 3. OSN re-seed from the box occasionally (geo-blocked from Actions): python run.py --platform OSN --workers 8
 
+### ORBIT follow-up (user t142u, 2026-12-15 ~13:05 Riyadh) - 4ce326c9
+- Movies (375): links now https://watch.orbit-now.com/watch/<contentId>/VOD (the app's player route). Guest cannot play: app code canPlayContent() returns false for guests; clicking play on movie Um Ratiba opened the "Stream more! Enjoy more!" sign-up/subscribe page (screenshot /workspace/linkcheck/orbit_movie_play.png). Headless Chrome: /watch/<id>/VOD ends at /home.
+- Series (398): API /content/details contentId == stored series id for all 398 (vodType 1, no parent); links stay home?contentId=<series contentId>&contentType=VOD, which opens series details as guest (verified earlier for Kings of Sects).
+
+
 ## DSNP
 Root cause: catalog (1156) came from a partial listing on 2026-12-14 (old list_titles silently skipped failed child sitemaps), cached 3 days by run.py. Full sitemap scan = 3064 ar-sa entities. Medalist = entity bb33d0c2-b077-4bc0-a549-d2ca27d4afa8 (ar-sa title "البطلة", 2 seasons 13+9 eps); Eng Dub entity da70811f... is US-only.
 Done: 64061eac full sitemap streaming discovery + LIST_VERSION forced relist (run.py); b3021201 title.en from en-sa page (SCHEMA 3).
