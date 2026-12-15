@@ -66,7 +66,9 @@ class Source:
             return None  # not available in SA
         from_page(t, r.text, "ar")
         self._harvest(r.text)
-        if not t["title"]["ar"] and not t["description"]["ar"]:
+        if not (t["title"]["ar"] or "").strip() and not (t["description"]["ar"] or "").strip():
+            if '"name": " "' in r.text or '"name":" "' in r.text or "numberOfSeasons" in r.text or '"@type"' in r.text:
+                return None  # Netflix SA publishes this id as a blank shell (name " ", placeholder art): nothing to save
             # page came back without its title data (cut off / wrong variant): retry later, never save an empty record
             raise RuntimeError("title page without title/description")
         if t["poster"] and any(p in t["poster"] for p in PLACEHOLDERS):
