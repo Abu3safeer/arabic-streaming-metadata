@@ -368,8 +368,7 @@
    "id_example": "129170472357",
    "link_templates": [
     "https://starzplay.com/ar/series/<slug>/<id>",
-    "https://starzplay.com/ar/movies/<slug>/<id>",
-    "also with a channel segment, e.g. /ar/admn/movies/<slug>/<id> or /ar/jiohotstar/series/<slug>/<id>"
+    "https://starzplay.com/ar/movies/<slug>/<id>"
    ],
    "types": {
     "series": 987,
@@ -379,10 +378,11 @@
    "geo_blocked_on_actions": true,
    "last_run_runner": "github-actions",
    "notes": [
+    "Some URLs have an extra channel segment before series/movies, e.g. https://starzplay.com/ar/admn/movies/<slug>/<id> or https://starzplay.com/ar/jiohotstar/series/<slug>/<id>.",
     "Series have seasons_count and episodes_count but seasons is always an empty list (no episode list).",
     "Most posters are the landscape hero image (-hero-main-v2-*.jpg, often http://) with backdrop null; only some titles have a portrait poster with the hero image as backdrop.",
     "type is null for some titles.",
-    "Geo-blocked from GitHub Actions: seeded from a machine with a Saudi IP; can lag."
+    "Marked geo-blocked in the workflow. The owner lists STARZ among the platforms seeded from a machine with a Saudi IP; its last run was on github-actions."
    ]
   },
   {

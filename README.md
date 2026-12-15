@@ -661,7 +661,7 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 
 - **Saved titles:** 2097 (catalog ids: 2097). **Types:** movie 1083, series 987, null 27.
 - **Id format:** `^\d+$` (example `129170472357`).
-- **Link format:** `https://starzplay.com/ar/series/<slug>/<id>`; `https://starzplay.com/ar/movies/<slug>/<id>`; `also with a channel segment, e.g. /ar/admn/movies/<slug>/<id> or /ar/jiohotstar/series/<slug>/<id>`.
+- **Link format:** `https://starzplay.com/ar/series/<slug>/<id>`; `https://starzplay.com/ar/movies/<slug>/<id>`; some URLs add a channel segment, e.g. `https://starzplay.com/ar/admn/movies/<slug>/<id>` or `https://starzplay.com/ar/jiohotstar/series/<slug>/<id>`.
 - **Source value:** `page-jsonld/og`. **Last run:** 2026-12-15T05:47:46+00:00, runner `github-actions`, queue left 0.
 - **State statuses:** ok 2097.
 - **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 4%, year 52%, genres 96%, cast 44%, crew 44%. `poster == backdrop`: 0%. No image at all: 1.
