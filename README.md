@@ -347,3 +347,84 @@ Entries of titles that no longer exist are removed. Note `commit` uses git's own
 
 `{"generated", "platforms": [{"code","name","count"}], "status": [...], "titles": [...]}`. Each title: `p` (code), `id`, `file`, `t` (Arabic title, or English, or id), `te` (English title if different), `type` (inferred by the site when the data has none), `poster`, `year`, `seasons`, `episodes`, `added`, `updated`. Convenient for a single download, but the per-platform index files are the authoritative listing.
 
+
+## 8. How to read the data (recommended algorithm)
+
+1. **Discover platforms.** Read `schema/platforms.json`. Use entries with `"scraped": true`; each has a `code`. (`IT` and `WK` are listed but not scraped and have no folder.)
+2. **List titles.** For each code, GET `data/<CODE>/index.json`. Iterate `titles`. Each entry gives `id`, `file`, titles, `type`, `url`, `poster`, counts and `updated`.
+3. **Load details.** For each entry, GET `data/<CODE>/<file>` (URL-encode the file name). Do not build the file name from `id` yourself.
+4. **Handle missing values.** Treat `null`, missing optional keys and blank strings as "unknown". Never assume `type`; when it is null, use the platform section (e.g. WCHT ids start with `series-`) or leave it unknown.
+5. **Unavailable / failed titles.** They have no file. To know why a catalog id is missing, read `state/<CODE>.json` → `titles[id].status` (`unavailable` or `error`). Catalog ids never tried yet are absent from `titles`.
+6. **Incremental sync.** Keep your own copy keyed by `(platform, id)`, plus the `updated` value of each index entry (or `site/history.json`):
+   - new `id` in the index → new title, download it;
+   - same `id` with a different `updated` → changed, download it again;
+   - `id` that was in your copy but is no longer in the index → removed from the published data (see section 10).
+   - `index.generated` tells you when the listing was rebuilt; it changes on every run even if nothing changed.
+7. **Check freshness.** `status/<CODE>.json`: `ok`, `finished_at`, `remaining`, `runner`.
+
+Python sketch:
+
+```python
+import json, urllib.request, urllib.parse
+RAW = "https://raw.githubusercontent.com/Abu3safeer/arabic-streaming-metadata/main/"
+def get(path):
+    with urllib.request.urlopen(RAW + urllib.parse.quote(path)) as r:
+        return json.load(r)
+
+manifest = get("schema/platforms.json")
+known = {}  # your stored {(code, id): updated}
+for p in manifest["platforms"]:
+    if not p["scraped"]:
+        continue
+    code = p["code"]
+    index = get(f"data/{code}/index.json")
+    seen = set()
+    for e in index["titles"]:
+        key = (code, e["id"]); seen.add(key)
+        if known.get(key) != e["updated"]:
+            title = get(f"data/{code}/{e['file']}")
+            # ... store title ...
+            known[key] = e["updated"]
+    for key in [k for k in known if k[0] == code and k not in seen]:
+        # removed from published data
+        del known[key]
+```
+
+## 9. Platform overview
+
+Percentages are the share of saved titles (or of episodes, where marked) where the field has a non-empty value. Snapshot: commit `1ba3e52f`, 2026-12-15 11:29 UTC.
+
+| Code | Platform | Saved titles | Catalog ids | Types | title.ar | title.en | desc.ar | poster | backdrop | seasons listed (series) | Last run runner |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| AMZN | Amazon Prime Video | 7758 | 85298 | movie 5198, series 2560 | 100% | 0% | 100% | 100% | 100% | 100% | github-actions |
+| APTV | Apple TV | 4730 | 153444 | series 4617, movie 113 | 100% | 0% | 98% | 99% | 99% | 100% | github-actions |
+| ARBY | Alarabyplus | 246 | 271 | series 173, movie 73 | 100% | 70% | 100% | 100% | 100% | 100% | github-actions |
+| DP | Dubai Plus | 498 | 716 | series 493, movie 5 | 100% | 100% | 95% | 100% | 100% | 100% | github-actions |
+| DSNP | Disney+ | 3057 | 3064 | movie 2016, series 1041 | 100% | 100% | 100% | 100% | 100% | 100% | github-actions |
+| HP | Hilal Play | 165 | 165 | series 130, movie 35 | 100% | 0% | 100% | 100% | 100% | 98% | github-actions |
+| MRYA | Maraya | 1534 | 1537 | series 1096, movie 302, audio 136 | 100% | 0% | 100% | 100% | 100% | 100% | github-actions |
+| NF | Netflix | 13171 | 26614 | movie 8857, series 4312, null 2 | 99% | 99% | 98% | 79% | 70% | 42% | github-actions |
+| NP | Noor Play | 200 | 200 | null 200 | 100% | 0% | 100% | 100% | 82% | – | local |
+| ORBIT | Orbit Now | 773 | 773 | series 398, movie 375 | 100% | 0% | 99% | 100% | 100% | 100% | github-actions |
+| OSN | OSN+ | 2234 | 2234 | series 1136, movie 1098 | 100% | 0% | 100% | 100% | 100% | 100% | local |
+| OULA | Aloula | 452 | 452 | series 402, movie 50 | 100% | 0% | 100% | 100% | 100% | 100% | github-actions |
+| SHA | Shasha | 174 | 174 | series 174 | 100% | 100% | 52% | 100% | 100% | 99% | github-actions |
+| SHAHID | Shahid | 4094 | 4109 | series 2734, movie 1360 | 100% | 0% | 97% | 100% | 43% | 100% | github-actions |
+| STARZ | STARZPLAY | 2097 | 2097 | movie 1083, series 987, null 27 | 100% | 0% | 100% | 100% | 4% | 0% | github-actions |
+| STC | STC TV | 5089 | 5091 | movie 4237, series 852 | 100% | 100% | 100% | 100% | 100% | 100% | github-actions |
+| TOD | TOD | 1208 | 1258 | movie 789, series 415, null 4 | 100% | 0% | 100% | 100% | 100% | 100% | local |
+| VIU | Viu | 306 | 306 | series 249, movie 57 | 100% | 0% | 100% | 100% | 100% | 100% | local |
+| WCHT | Watch It | 680 | 680 | null 680 | 100% | 0% | 100% | 100% | 100% | – | local |
+| YANGO | Yango Play | 2068 | 2068 | null 2068 | 100% | 0% | 100% | 100% | 100% | – | github-actions |
+
+"seasons listed (series)" = share of series (and MRYA audio) titles that have a non-empty `seasons` list. Catalog ids include ids that turned out unavailable.
+
+## 10. Stability and removed titles
+
+- **Stable key:** `(platform, id)`. `id` is stable for a platform except VIU, where the id is the lowest episode product id of the series and can change (see VIU). Use `series_id` on VIU to follow a series.
+- **AMZN:** one show can be reached by several Prime ids; only the first one is kept. If that id disappears from Prime, the show can reappear under another id. Match AMZN shows by title + artwork if you need to follow them.
+- **WCHT:** subtitled versions (`... مترجم`) are separate ids from the original show.
+- **Not stable:** `url` can change when a platform changes its slug; `fetched_at`/`updated` change when content changes; image URLs can change.
+- **Removed titles:** the index lists exactly the title files present. A title that is no longer in `data/<CODE>/index.json` is no longer published. The scraper does not delete a saved file when a later fetch finds the title unavailable, so removal from the platform is not always reflected immediately; treat absence from the index as the removal signal, and compare with `state/<CODE>.json` for the reason an id has no data.
+- **Additive changes:** new optional fields may appear. Readers should ignore unknown keys (the schemas allow them).
+
