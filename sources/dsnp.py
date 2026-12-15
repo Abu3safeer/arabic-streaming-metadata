@@ -1,12 +1,16 @@
 """Disney+ (Saudi storefront, Arabic): public sitemap of entity pages -> public, server-rendered title page
 (__NEXT_DATA__ stitchDocument: hero, MediaDetails, Episodes with every season, schema.org TVSeries)."""
 import json
+import logging
 import re
+import time
 
 from core import Http, new_title, episode, finalize
 
 SM = "https://www.disneyplus.com/sitemap.xml"
 RX = re.compile(r"/browse/entity-([0-9a-f-]{36})")
+SA_RX = re.compile(rb"/ar-sa/browse/entity-([0-9a-f-]{36})")
+log = logging.getLogger("meta")
 IMG = "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/%s/compose?format=webp&width=%d"
 
 IMG_P = "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/%s/compose?format=jpeg&width=600"
@@ -20,26 +24,48 @@ def _num(s, word):
 class Source:
     code, name = "DSNP", "Disney+"
     SCHEMA = 2
+    LIST_VERSION = 2  # v2: full ar-sa sitemap scan (v1 silently skipped failed child sitemaps -> 1156 of ~3060)
 
     def __init__(self):
         self.http = Http(min_interval=0.6)
 
+    def _sitemap_ids(self, sm):
+        """Stream one (~45 MB) child sitemap and return every entity id that has an ar-sa URL, either as the
+        entry's own <loc> or as its hreflang alternate (an alternate lists every storefront that offers it)."""
+        last = None
+        for attempt in range(4):
+            try:
+                r = self.http.get(sm, stream=True)
+                if r.status_code != 200:
+                    raise RuntimeError("HTTP %s" % r.status_code)
+                ids, tail = set(), b""
+                for chunk in r.iter_content(chunk_size=1 << 20):
+                    buf = tail + chunk
+                    ids.update(m.decode() for m in SA_RX.findall(buf))
+                    tail = buf[-160:]
+                ids.update(m.decode() for m in SA_RX.findall(tail))
+                return ids
+            except Exception as e:  # noqa: BLE001
+                last = e
+                time.sleep(3 * (attempt + 1))
+        log.warning("DSNP sitemap %s failed after retries: %r", sm, last)
+        return None
+
     def list_titles(self):
-        """Only entities whose sitemap entry has an ar-sa alternate (= offered in Saudi Arabia)."""
+        """Every entity that Disney+ publishes for the Saudi storefront (ar-sa), across all 490+ child sitemaps
+        (movies, series, kids, anime, Star, Hulu, ...). Page-level availability is re-checked in fetch_title."""
         seen = set()
         maps = re.findall(r"<loc>([^<]+)</loc>", self.http.text(SM))
+        failed = 0
         for sm in maps:
-            try:
-                body = self.http.text(sm)
-            except Exception:  # noqa: BLE001
+            ids = self._sitemap_ids(sm)
+            if ids is None:
+                failed += 1
                 continue
-            for block in body.split("<url>")[1:]:
-                if "/ar-sa/" not in block:
-                    continue
-                m = RX.search(block)
-                if m and m.group(1) not in seen:
-                    seen.add(m.group(1))
-                    yield m.group(1), "https://www.disneyplus.com/ar-sa/browse/entity-" + m.group(1), None
+            for i in sorted(ids - seen):
+                seen.add(i)
+                yield i, "https://www.disneyplus.com/ar-sa/browse/entity-" + i, None
+        log.info("DSNP listing: %d child sitemaps, %d failed, %d ar-sa entities", len(maps), failed, len(seen))
 
     def fetch_title(self, tid, url):
         r = self.http.get(url)

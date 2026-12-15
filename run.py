@@ -90,6 +90,9 @@ def main():
         src = get_source(code)
         listed_at = state.get("listed_at")
         stale = not listed_at or (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(listed_at)).days >= a.relist_days
+        lv = getattr(src, "LIST_VERSION", None)  # a source bumps this when its discovery logic changed -> relist now
+        if lv and state.get("list_version") != lv:
+            stale = True
         if stale or not state["catalog"]:
             cat, truncated = [], False
             for i, item in enumerate(src.list_titles()):
@@ -103,6 +106,8 @@ def main():
                     have = {c[0] for c in cat}
                     cat += [c for c in state["catalog"] if c[0] not in have]
                 state["catalog"], state["listed_at"] = cat, now()
+                if lv and not truncated:
+                    state["list_version"] = lv
             elif not state["catalog"]:
                 raise RuntimeError("catalog listing returned 0 titles")
         status["catalog"] = len(state["catalog"])
