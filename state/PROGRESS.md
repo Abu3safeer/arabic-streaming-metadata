@@ -97,3 +97,9 @@ Plan change (user t160u): scraper runs on the HOME PC DESKTOP-BNK8GBF (Kuwaiti I
 - Full run started 21:57 Riyadh on PC with --no-push (PC has no GitHub credentials yet; user must run windows/signin.bat once).
 - scrape.yml removed (it also deployed Pages); new .github/workflows/pages.yml = deploy-only on push to main (site/data). Commit: this one.
 - Next steps: user signs in on PC (signin.bat) -> push local commits (run.bat or next scheduled run); verify full-run results.
+
+### Home PC: unattended-run proof + integrity (2026-12-16 ~01:20 Riyadh)
+- User signed in to GitHub (GCM); full run pushed (5 data commits, last e942499b).
+- Task ArabicStreamingMetadata proof: started via Start-ScheduledTask (pythonw, no console). With the 12h guard it logged the skip in logs/skips.log (c95087f9); with a limited real run (VIU,WCHT,AMZN max 3) it did pull -> scrape -> post -> build -> commit -> push headless: pushed e4200ab2, LastTaskResult 0, no processes left. Pages deploy-pages ran after the push.
+- Task settings now: WakeToRun, runs on battery, StartWhenAvailable, guard --skip-if-recent-hours 1 (12h would have skipped the 04:00 run after the late-night full run).
+- Integrity: all 20 platforms validate against schema/title.schema.json (0 errors), index == files (no orphans/missing), no duplicate ids, counts identical to before the move (AMZN 7,635 -> 8,067, 0 removed, +433 added; 774 records source primevideo-page-kw). URL formats OK (AMZN/SHA/ORBIT). Mojibake only in 7 AMZN English descriptions -> fixed ffe9769a (+ repaired on fetch). Pre-existing blank titles (source has none): NF 81351074/81351075, ORBIT vod-WalBPHJQeucJl5lSU_CCX, SHAHID show-1037929.

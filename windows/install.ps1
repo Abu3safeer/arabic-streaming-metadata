@@ -104,14 +104,14 @@ if ($canPush) { Say "GitHub push access: OK" } else {
 if (-not $NoTask) {
     $pyw = Join-Path $Dir ".venv\Scripts\pythonw.exe"
     $user = "$env:USERDOMAIN\$env:USERNAME"
-    $act = New-ScheduledTaskAction -Execute $pyw -Argument ('"' + (Join-Path $Dir "windows\cycle.py") + '" --skip-if-recent-hours 12') -WorkingDirectory $Dir
-    $set = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -ExecutionTimeLimit (New-TimeSpan -Hours 8) -MultipleInstances IgnoreNew
+    $act = New-ScheduledTaskAction -Execute $pyw -Argument ('"' + (Join-Path $Dir "windows\cycle.py") + '" --skip-if-recent-hours 1') -WorkingDirectory $Dir
+    $set = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -WakeToRun -ExecutionTimeLimit (New-TimeSpan -Hours 8) -MultipleInstances IgnoreNew
     $pr = New-ScheduledTaskPrincipal -UserId $user -LogonType Interactive -RunLevel Limited
     $daily = New-ScheduledTaskTrigger -Daily -At $Time
     try {
         $logon = New-ScheduledTaskTrigger -AtLogOn -User $user
         Register-ScheduledTask -TaskName $TaskName -Action $act -Trigger @($daily, $logon) -Settings $set -Principal $pr -Force -ErrorAction Stop | Out-Null
-        Say "Scheduled task '$TaskName': daily at $Time + at sign-in (skipped if a run finished in the last 12 h)"
+        Say "Scheduled task '$TaskName': daily at $Time + at sign-in (skipped if a run finished in the last hour)"
     } catch {
         try {
             Register-ScheduledTask -TaskName $TaskName -Action $act -Trigger $daily -Settings $set -Principal $pr -Force -ErrorAction Stop | Out-Null
