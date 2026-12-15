@@ -26,10 +26,10 @@ for code, name in PLATFORMS.items():
     total += n
     if st:
         state = "✅ working" if st.get("ok") and n else ("⚠️ " + (st.get("error") or "no titles yet"))
-        rows.append("| %s | %s | %s | %d | %s | %s |" % (code, name, state, n, st.get("catalog") or 0,
+        rows.append("| %s | %s | %s | %d | %s | %s | %s |" % (code, name, state, n, st.get("catalog") or 0, st.get("remaining") or 0,
                                                    (st.get("finished_at") or "")[:16].replace("T", " ")))
     else:
-        rows.append("| %s | %s | ⛔ not scraped: %s | 0 | – | – |" % (code, name, REASONS.get(code, "not implemented")))
+        rows.append("| %s | %s | ⛔ not scraped: %s | 0 | – | – | – |" % (code, name, REASONS.get(code, "not implemented")))
 
 readme = """# Arabic streaming metadata
 
@@ -41,13 +41,23 @@ episode descriptions and cast/crew where the platform publishes them. Images are
 
 * Data: `data/<PLATFORM>/<id>.json` (one file per title) + `data/<PLATFORM>/index.json`
 * Run status per platform: `status/<PLATFORM>.json` · incremental state: `state/<PLATFORM>.json`
-* Every run fetches only new titles + titles not refreshed for 14 days, capped per platform.
+* Every run fetches new titles first, then titles whose parser version is old, then titles not refreshed for 14 days.
+  No per-run title cap, only a ~47 min time budget; while a queue is left the workflow starts the next run itself (full backfill).
+* `poster` is the portrait image and `backdrop` the landscape one. Platforms that publish no portrait artwork keep the
+  landscape image as `poster` (see "Posters" below).
 
 Total titles: **%d** · last README build: %s UTC
 
-| Code | Platform | Status | Titles saved | Titles in catalog | Last run (UTC) |
-|---|---|---|---|---|---|
+| Code | Platform | Status | Titles saved | Titles in catalog | Queue left | Last run (UTC) |
+|---|---|---|---|---|---|---|
 %s
+
+## Posters
+Portrait `poster` + landscape `backdrop`: ARBY, DSNP, TOD, YANGO, NF (portrait where Netflix shows the title's boxshot in
+another title's page; others fall back to landscape), AMZN (movies; series only have a 4:3 key art), and the platforms whose
+own API/page publishes a vertical image (SHAHID, STC, ORBIT, SHA, DP, HP, MRYA, OULA, STARZ, VIU, APTV).
+No public portrait artwork: WCHT (its API is signed/encrypted, not used), OSN (title pages answer 406, only the sitemap thumbnail
+exists), NP.
 
 ## Schema (`data/<PLATFORM>/<id>.json`)
 ```json
