@@ -79,7 +79,7 @@ Every title file has the same 17 base keys, on every platform. Platform-specific
 |---|---|---|---|---|
 | `platform` | string | no | never | Platform code, equal to the folder name. |
 | `id` | string | no | never | Platform title id. Always a string, even if numeric. Unique within the platform. Stable key: (`platform`, `id`). |
-| `url` | string | no | never | Link to the title on the platform. Format differs per platform (section 8). For STC it is the public catalog feed entry (JSON), not a viewer page. |
+| `url` | string | no | never | Link to the title on the platform. Format differs per platform (section 8). For STC it is the web.stctv.com details link. |
 | `type` | string or null | yes | never | `movie`, `series`, `audio` (MRYA radio programs only), or `null` when the platform does not say (a few NF titles). |
 | `title` | object `{ar, en}` | — | never | Title. `ar` and `en` are string or null. `ar` is the text of the Arabic storefront and is sometimes still Latin script (most AMZN titles, many APTV/NF/SHAHID/TOD titles). `en` is filled only on ARBY (series), DP, DSNP, NF, SHA, STC. |
 | `description` | object `{ar, en}` | — | never | Synopsis, same language rules. `en` is filled only on NF, SHA, STC. |
