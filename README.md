@@ -13,12 +13,12 @@ episode descriptions and cast/crew where the platform publishes them. Images are
 * `poster` is the portrait image and `backdrop` the landscape one. Platforms that publish no portrait artwork keep the
   landscape image as `poster` (see "Posters" below).
 
-Total titles: **47411** · last README build: 2026-12-15 09:50 UTC
+Total titles: **49401** · last README build: 2026-12-15 10:39 UTC
 
 | Code | Platform | Status | Titles saved | Titles in catalog | Queue left | Last run (UTC) |
 |---|---|---|---|---|---|---|
-| AMZN | Amazon Prime Video | ✅ working | 6004 | 56450 | 56238 | 2026-12-15 09:49 |
-| APTV | Apple TV | ✅ working | 3361 | 153444 | 72091 | 2026-12-15 09:49 |
+| AMZN | Amazon Prime Video | ✅ working | 7320 | 65677 | 64627 | 2026-12-15 10:39 |
+| APTV | Apple TV | ✅ working | 4035 | 153444 | 53997 | 2026-12-15 10:39 |
 | ARBY | Alarabyplus | ✅ working | 246 | 271 | 0 | 2026-12-15 05:30 |
 | DP | Dubai Plus | ✅ working | 498 | 716 | 0 | 2026-12-15 05:38 |
 | DSNP | Disney+ | ✅ working | 3057 | 3064 | 0 | 2026-12-15 09:30 |
