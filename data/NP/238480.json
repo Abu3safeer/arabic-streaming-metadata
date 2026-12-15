@@ -2,9 +2,9 @@
  "platform": "NP",
  "id": "238480",
  "url": "https://noorplay.com/ar/show/238480/%D8%AD%D9%88%D8%A7%D8%AF%D8%AB-%D8%A7%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%A3%D8%B4%D9%87%D8%B1",
- "type": null,
+ "type": "series",
  "title": {
-  "ar": "نور بلاي - مسلسل حوادث الطيران الأشهر مترجم | شاهد جميع المواسم ...",
+  "ar": "حوادث الطيران الأشهر",
   "en": null
  },
  "description": {
@@ -15,11 +15,80 @@
  "backdrop": null,
  "year": null,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 6,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "239256",
+   "title": "الموسم 1",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "29657169",
+     "title": "1- خلل في النظام",
+     "description": "يعتمد الطيارون على الأدوات الآلية في توجيههم بدرجة كبيرة، وإذا تعرضت هذه الآليات لخلل فإن الكارثة ستكون كبيرة للغاية.",
+     "thumbnail": "https://admango.cdn.mangomolo.com/analytics/Recorder/199/2025-03-26/33e2db69adfc3cee9435ade55c0477da.jpg",
+     "url": "https://noorplay.com/ar/video/29657169/%D8%AD%D9%88%D8%A7%D8%AF%D8%AB-%D8%A7%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%A3%D8%B4%D9%87%D8%B1-1-%D8%AE%D9%84%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D9%85",
+     "duration_sec": 3009,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "29657168",
+     "title": "2- هبوط كارثي",
+     "description": "تعد الرحلات الجوية من عوامل المتعة لمعظم الأشخاص، لكن مع اقتراب الهبوط ونهاية الرحلة، قد يحدث ما لم يكن في الحسبان.",
+     "thumbnail": "https://admango.cdn.mangomolo.com/analytics/Recorder/199/2025-03-26/e0dde77b9ece1414796d67e450c6253e.jpg",
+     "url": "https://noorplay.com/ar/video/29657168/%D8%AD%D9%88%D8%A7%D8%AF%D8%AB-%D8%A7%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%A3%D8%B4%D9%87%D8%B1-2-%D9%87%D8%A8%D9%88%D8%B7-%D9%83%D8%A7%D8%B1%D8%AB%D9%8A",
+     "duration_sec": 3003,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "29657164",
+     "title": "3- عنف قاتل",
+     "description": "تعد إجراءات فحص السلامة في المطارات معقدة، لكن ماذا قد يحدث إن استطاع أحد المخربين تجاوزها؟",
+     "thumbnail": "https://admango.cdn.mangomolo.com/analytics/Recorder/199/2025-03-26/862c422f9c24437f27beba61ca3dce74.jpg",
+     "url": "https://noorplay.com/ar/video/29657164/%D8%AD%D9%88%D8%A7%D8%AF%D8%AB-%D8%A7%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%A3%D8%B4%D9%87%D8%B1-3-%D8%B9%D9%86%D9%81-%D9%82%D8%A7%D8%AA%D9%84",
+     "duration_sec": 3009,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "29657172",
+     "title": "4- هبوط اضطراري",
+     "description": "الهبوط الاضطراري كارثة لقائد الطائرة وركابها، وإذا ارتبط بفقدان كامل للطاقة وعدم وجود مكان للهبوط، فقد يكون الموت محقَّقًا.",
+     "thumbnail": "https://admango.cdn.mangomolo.com/analytics/Recorder/199/2025-03-26/c3bedf72bcdf7e05552603e0d2526166.jpg",
+     "url": "https://noorplay.com/ar/video/29657172/%D8%AD%D9%88%D8%A7%D8%AF%D8%AB-%D8%A7%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%A3%D8%B4%D9%87%D8%B1-4-%D9%87%D8%A8%D9%88%D8%B7-%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%B1%D9%8A",
+     "duration_sec": 3009,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "29657176",
+     "title": "5- مثلث نيفادا",
+     "description": "فُقدت أكثر من ألفي طائرة في مثلث نيفادا، ولأن كل الراحلين لا يعودون، بقي سبب الحوادث لغزًا للمحققين، إلى أن نجت راكبة واحدة شرحت كيف حدث تحطم طائرتها.",
+     "thumbnail": "https://admango.cdn.mangomolo.com/analytics/Recorder/199/2025-03-26/d6be95ee0116c1a6cce70302f148b70a.jpg",
+     "url": "https://noorplay.com/ar/video/29657176/%D8%AD%D9%88%D8%A7%D8%AF%D8%AB-%D8%A7%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%A3%D8%B4%D9%87%D8%B1-5-%D9%85%D8%AB%D9%84%D8%AB-%D9%86%D9%8A%D9%81%D8%A7%D8%AF%D8%A7",
+     "duration_sec": 3009,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "29657174",
+     "title": "6- تحليق أعمى",
+     "description": "يعمل برج المراقبة على منع تصادم الطائرات ببعضها، والخطأ البشري هنا سيؤدي إلى كارثة محققة، فما أشهر هذه الحوادث؟",
+     "thumbnail": "https://admango.cdn.mangomolo.com/analytics/Recorder/199/2025-03-26/e2a88b6aada735107c7cc53a321d64e2.jpg",
+     "url": "https://noorplay.com/ar/video/29657174/%D8%AD%D9%88%D8%A7%D8%AF%D8%AB-%D8%A7%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%A3%D8%B4%D9%87%D8%B1-6-%D8%AA%D8%AD%D9%84%D9%8A%D9%82-%D8%A3%D8%B9%D9%85%D9%89",
+     "duration_sec": 3009,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 6
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:30:24+00:00"
+ "fetched_at": "2026-12-15T13:13:02+00:00"
 }

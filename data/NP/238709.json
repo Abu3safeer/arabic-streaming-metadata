@@ -2,9 +2,9 @@
  "platform": "NP",
  "id": "238709",
  "url": "https://noorplay.com/ar/show/238709/%D8%B1%D8%AD%D9%84%D8%AA%D9%8A-%D9%85%D8%B9-%D8%A7%D9%84%D8%AD%D8%AC",
- "type": null,
+ "type": "series",
  "title": {
-  "ar": "نور بلاي - مسلسل رحلتي مع الحج مترجم | شاهد جميع المواسم و الحل ...",
+  "ar": "رحلتي مع الحج",
   "en": null
  },
  "description": {
@@ -15,11 +15,40 @@
  "backdrop": "https://admango.cdn.mangomolo.com/analytics/uploads/199/MTJ6MWNldDVmbXpfTEFORFNDQVBFX0hE.jpg",
  "year": null,
  "genres": [],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 2,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "239250",
+   "title": "الموسم 1",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "29657005",
+     "title": "حلقة 1",
+     "description": "رحلة فيض المشاعر إلى أقدس المشاعر، من بلدان وأعراق وألوان مختلفة.. اجتمعت قلوب مؤتلفة، تلهج بنداء واحد.. وترجو الرب الواحد",
+     "thumbnail": "https://admango.cdn.mangomolo.com/analytics/Recorder/199/2023-06-26/80440b8d3f9f71af108ec036968040b8.jpg",
+     "url": "https://noorplay.com/ar/video/29657005/%D8%B1%D8%AD%D9%84%D8%AA%D9%8A-%D9%85%D8%B9-%D8%A7%D9%84%D8%AD%D8%AC-%D8%AD%D9%84%D9%82%D8%A9-1",
+     "duration_sec": 2720,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "29657011",
+     "title": "حلقة 2",
+     "description": "كيف كانت مشاعر الشباب والشابات الذين أدوا مناسك الحج لأول مرة؟ .. وهل فعلا كانت أيام الحج مدرسة تعلموا فيها ما لم يتعلموه خلال سنوات حياتهم؟",
+     "thumbnail": "https://admango.cdn.mangomolo.com/analytics/Recorder/199/2023-06-26/64989485d15412bf43a3fa43449a78d6.jpg",
+     "url": "https://noorplay.com/ar/video/29657011/%D8%B1%D8%AD%D9%84%D8%AA%D9%8A-%D9%85%D8%B9-%D8%A7%D9%84%D8%AD%D8%AC-%D8%AD%D9%84%D9%82%D8%A9-2",
+     "duration_sec": 2690,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 2
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T08:02:11+00:00"
+ "fetched_at": "2026-12-15T13:18:36+00:00"
 }
