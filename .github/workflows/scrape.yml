@@ -30,7 +30,8 @@ permissions:
   actions: write
 
 concurrency:
-  group: scrape-metadata
+  # push runs (site deploy only) must not queue behind / replace the long chained scrape runs
+  group: scrape-metadata-${{ github.event_name == 'push' && 'deploy' || 'scrape' }}
   cancel-in-progress: false
 
 jobs:
