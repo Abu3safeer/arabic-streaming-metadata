@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/Abu3safeer/arabic-streaming-metadata/main/schema/title.schema.json",
+  "title": "Title file: data/<CODE>/<file>.json",
+  "description": "One streaming title (movie, series or audio program) as saved by the scraper. See README.md for field meanings and per-platform notes. Unknown extra keys are allowed so readers stay forward-compatible.",
+  "type": "object",
+  "required": ["platform", "id", "url", "type", "title", "description", "poster", "backdrop", "year", "genres", "seasons_count", "episodes_count", "seasons", "cast", "crew", "source", "fetched_at"],
+  "properties": {
+    "platform": {"type": "string", "description": "Platform code, equal to the folder name under data/ (e.g. NF).", "enum": ["AMZN", "APTV", "ARBY", "DP", "DSNP", "HP", "MRYA", "NF", "NP", "ORBIT", "OSN", "OULA", "SHA", "SHAHID", "STARZ", "STC", "TOD", "VIU", "WCHT", "YANGO"]},
+    "id": {"type": "string", "description": "Platform-native title id, always a string (even when numeric). Unique within the platform. The stable key is (platform, id)."},
+    "url": {"type": "string", "description": "Link to the title on the platform (see schema/platforms.json for each platform's link format). For STC this is the public catalog feed entry, not a web page."},
+    "type": {"type": ["string", "null"], "enum": ["movie", "series", "audio", null], "description": "movie, series, audio (MRYA radio programs) or null when the platform page does not say (all NP, WCHT, YANGO titles; a few NF, STARZ, TOD titles)."},
+    "title": {"$ref": "#/$defs/localized", "description": "Title text. 'ar' is the Arabic-storefront text, which for some platforms is often still in Latin script."},
+    "description": {"$ref": "#/$defs/localized", "description": "Synopsis."},
+    "poster": {"type": ["string", "null"], "description": "Portrait artwork URL. When the platform publishes no portrait, this holds the landscape image (then usually poster == backdrop)."},
+    "backdrop": {"type": ["string", "null"], "description": "Landscape artwork URL."},
+    "year": {"type": ["integer", "null"], "description": "Release year."},
+    "genres": {"type": "array", "items": {"type": "string"}, "description": "Genre names, usually Arabic. Empty array when unknown."},
+    "seasons_count": {"type": ["integer", "null"], "description": "Number of seasons. Derived from seasons.length when seasons is non-empty and the platform gave no count."},
+    "episodes_count": {"type": ["integer", "null"], "description": "Number of episodes (max of platform count and episodes listed in seasons)."},
+    "seasons": {"type": "array", "items": {"$ref": "#/$defs/season"}, "description": "Seasons with episodes. Always an array; empty for movies and when no episode list was collected. Never null in current data."},
+    "cast": {"type": "array", "items": {"$ref": "#/$defs/castMember"}},
+    "crew": {"type": "array", "items": {"$ref": "#/$defs/crewMember"}},
+    "source": {"type": "string", "description": "Which scraper path produced the record, e.g. shahid-api, page-jsonld/og."},
+    "fetched_at": {"type": "string", "description": "UTC ISO 8601 time (e.g. 2026-12-15T10:03:06+00:00) when this file was last written, i.e. when its content last changed. An unchanged re-fetch does not update it."},
+    "content_rating": {"type": ["string", "null"], "description": "Optional. Age rating as the platform writes it (ARBY, DP, DSNP, SHA; OSN series)."},
+    "tags": {"type": "array", "items": {"type": "string"}, "description": "Optional. ARBY tags; OSN movie video:tag values (include cast names)."},
+    "duration_sec": {"type": "number", "description": "Optional. Movie runtime in seconds (ARBY, DP, HP, ORBIT, OSN movies; STC movies, where it may be a float)."},
+    "channels": {"type": "array", "items": {"type": "string"}, "description": "Optional. MRYA and OULA channel names."},
+    "release_date": {"type": "string", "description": "Optional. OSN movies: publication date from the video sitemap."},
+    "guid": {"type": "string", "description": "Optional. STC: thePlatform guid of the entry."},
+    "series_id": {"type": "string", "description": "Optional. VIU series id (the record id itself is the lowest episode product id of the series)."}
+  },
+  "$defs": {
+    "localized": {
+      "type": "object",
+      "required": ["ar", "en"],
+      "properties": {
+        "ar": {"type": ["string", "null"]},
+        "en": {"type": ["string", "null"]}
+      }
+    },
+    "castMember": {
+      "type": "object",
+      "required": ["name"],
+      "properties": {
+        "name": {"type": "string"},
+        "character": {"type": "string", "description": "Only present when the platform gives the character (seen on APTV)."}
+      }
+    },
+    "crewMember": {
+      "type": "object",
+      "required": ["name", "job"],
+      "properties": {
+        "name": {"type": "string"},
+        "job": {"type": ["string", "null"], "description": "Role, e.g. Director, Producer, or the platform's Arabic label."}
+      }
+    },
+    "season": {
+      "type": "object",
+      "required": ["number", "id", "title", "episodes"],
+      "properties": {
+        "number": {"type": ["integer", "null"]},
+        "id": {"type": ["string", "integer", "null"], "description": "Platform season id. Integer on HP; null on STC and TOD."},
+        "title": {"type": ["string", "null"]},
+        "description": {"type": ["string", "null"], "description": "Optional. DP and nothing else currently."},
+        "episodes_count": {"type": ["integer", "null"], "description": "Optional. DP, MRYA, OULA, TOD."},
+        "episodes": {"type": "array", "items": {"$ref": "#/$defs/episode"}}
+      }
+    },
+    "episode": {
+      "type": "object",
+      "required": ["number", "id", "title", "description", "thumbnail", "url", "duration_sec", "air_date"],
+      "properties": {
+        "number": {"type": ["integer", "string", "null"], "description": "Episode number. String on the one VIU episode that carries details."},
+        "id": {"type": ["string", "null"]},
+        "title": {"type": ["string", "null"], "description": "May be a blank string (SHAHID)."},
+        "description": {"type": ["string", "null"], "description": "May be a blank string."},
+        "thumbnail": {"type": ["string", "null"]},
+        "url": {"type": ["string", "null"], "description": "Episode page/player link where the platform exposes one."},
+        "duration_sec": {"type": ["number", "null"]},
+        "air_date": {"type": ["string", "null"], "description": "YYYY-MM-DD on NF and SHAHID; Arabic date text such as '4 سبتمبر 1997' on AMZN; YYYY-MM-DD or YYYY on OSN; null elsewhere."},
+        "duration": {"type": "string", "description": "Optional. VIU only: duration in seconds as a string, on the one episode that carries details."}
+      }
+    }
+  }
+}
