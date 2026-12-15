@@ -64,11 +64,11 @@ File names: `<file>` is the title `id` with every character outside `[0-9A-Za-z.
 ## 4. Update schedule
 
 - `.github/workflows/scrape.yml` runs on schedule at **00:23 UTC** and **12:41 UTC** (03:23 and 15:41 Riyadh), and can be started manually.
-- Each run scrapes platforms in parallel, then a commit job merges results, runs the Amazon dedupe and the Netflix/OSN poster pass, rebuilds the site and pushes one commit `data: update <date> <time> UTC`.
-- A platform run has a time budget of about 47 minutes. If titles are still queued (`status/<CODE>.json` → `remaining` > 0 and something was fetched), the workflow starts the next run itself, up to 10 chained runs. Large catalogs (AMZN, APTV) are still being backfilled, so their title counts grow.
+- Each run scrapes platforms in parallel, then a commit job merges results onto the newest `main` with `merge_run.py` (3-way merge against the commit the run started from: a platform is skipped when its parser changed on `main` since then, files deleted on `main` stay deleted, a title changed on both sides keeps the newer `fetched_at` / state `ts`), runs the Amazon dedupe, the Netflix/OSN poster pass and `postfix.py` (data fixes applied with the current code), rebuilds the site and pushes one commit `data: update <date> <time> UTC`. If the push is rejected because `main` moved, the merge is redone on the new `main` (no blind overwrite).
+- A platform run has a time budget of about 47 minutes. If titles are still queued (`status/<CODE>.json` → `remaining` > 0 and something was fetched), the workflow starts the next run itself, up to 40 chained runs; it does not start one while another scrape run is queued or running, and each scheduled run starts a new chain. Large catalogs (AMZN, APTV) are still being backfilled, so their title counts grow.
 - Inside a platform, new titles are fetched first, then titles whose sitemap date changed, then titles fetched with an older parser version, then titles not refreshed for 14 days. The catalog list itself is re-listed about every 3 days.
 - A title file is rewritten only when its content changed; `fetched_at` is the time of that last change.
-- Some platforms are geo-blocked from GitHub's US runners (workflow flag `geo: true`: NF, STARZ, WCHT, VIU, TOD, AMZN, ORBIT, MRYA, OULA, DP, OSN). If a run fetches nothing, its output is discarded and the previous data stays. `status/<CODE>.json` → `runner` says whether the last run was `github-actions` or `local`. OSN, STARZ, VIU and TOD are seeded from a machine with a Saudi IP, so their data can lag behind the platform.
+- Some platforms are geo-blocked from GitHub's US runners (workflow flag `geo: true`: NF, STARZ, WCHT, VIU, TOD, AMZN, ORBIT, MRYA, OULA, DP, OSN). A run's output is discarded (previous data stays) only when it looks blocked: nothing fetched and every error is HTTP 403/451, everything came back unavailable (geo-blocked), or the catalog listing itself failed. Ordinary per-title errors are kept in state and retried after a day. `status/<CODE>.json` → `runner` says whether the last run was `github-actions` or `local`. OSN, STARZ, VIU, TOD and WCHT are seeded from a machine with a Saudi IP, so their data can lag behind the platform.
 
 
 ## 5. Title files: `data/<CODE>/<file>.json`
@@ -82,7 +82,7 @@ Every title file has the same 17 base keys, on every platform. Platform-specific
 | `platform` | string | no | never | Platform code, equal to the folder name. |
 | `id` | string | no | never | Platform title id. Always a string, even if numeric. Unique within the platform. Stable key: (`platform`, `id`). |
 | `url` | string | no | never | Link to the title on the platform. Format differs per platform (section 8). For STC it is the public catalog feed entry (JSON), not a viewer page. |
-| `type` | string or null | yes | never | `movie`, `series`, `audio` (MRYA radio programs only), or `null` when the platform page does not say (all NP, WCHT and YANGO titles; a few NF, STARZ, TOD titles). |
+| `type` | string or null | yes | never | `movie`, `series`, `audio` (MRYA radio programs only), or `null` when the platform does not say (a few NF titles). |
 | `title` | object `{ar, en}` | — | never | Title. `ar` and `en` are string or null. `ar` is the text of the Arabic storefront and is sometimes still Latin script (most AMZN titles, many APTV/NF/SHAHID/TOD titles). `en` is filled only on ARBY (series), DP, DSNP, NF, SHA, STC. |
 | `description` | object `{ar, en}` | — | never | Synopsis, same language rules. `en` is filled only on NF, SHA, STC. |
 | `poster` | string or null | yes | never | Portrait artwork URL. If the platform publishes no portrait for the title, it holds the landscape image (see 5.4). |
@@ -118,7 +118,7 @@ Season object:
 | Field | Type | Null? | Meaning |
 |---|---|---|---|
 | `number` | integer or null | yes | Season number. |
-| `id` | string, integer or null | yes | Platform season id. Integer on HP; always null on STC and TOD. |
+| `id` | string, integer or null | yes | Platform season id. Integer on HP; always null on STC, STARZ and TOD. |
 | `title` | string or null | yes | Season title. |
 | `description` | string or null | yes | Optional, DP only. |
 | `episodes_count` | integer | no | Optional, DP, MRYA, OULA, TOD. |
@@ -128,25 +128,25 @@ Episode object (all 8 keys always present):
 
 | Field | Type | Null? | Meaning |
 |---|---|---|---|
-| `number` | integer, string or null | yes | Episode number. String on the one VIU episode per title that carries details. |
+| `number` | integer or null | yes | Episode number (VIU trailers are not included; a VIU title whose episode list could not be loaded keeps one detailed episode with a string number). |
 | `id` | string or null | yes | Platform episode id. Always null on TOD. |
 | `title` | string or null | yes | Episode title. Can be a blank string (`" "`) on SHAHID. |
-| `description` | string or null | yes | Episode synopsis. Can be blank. |
+| `description` | string or null | yes | Episode synopsis. Can be blank. Never just a copy of the episode title (such copies are stored as null). On VIU only set when it differs from the show synopsis. |
 | `thumbnail` | string or null | yes | Episode image URL. |
 | `url` | string or null | yes | Episode link where the platform exposes one. |
 | `duration_sec` | number or null | yes | Seconds (float on STC). |
 | `air_date` | string or null | yes | `YYYY-MM-DD` on NF and SHAHID; Arabic date text such as `4 سبتمبر 1997` on AMZN; `YYYY-MM-DD` or year only `YYYY` on OSN; null on other platforms. |
-| `duration` | string | — | Optional extra key, VIU only: seconds as a string. |
+| `duration` | string | — | Optional extra key, VIU only, and only on the single detailed episode of a title whose episode list could not be loaded: seconds as a string. |
 
 Movies: `seasons` is `[]` and `seasons_count`/`episodes_count` are null, except VIU, where every title (movies too) has one season. MRYA `audio` titles have seasons like series.
 
-Series without episode lists: STARZ series have `seasons_count`/`episodes_count` but `seasons` is always `[]`. On NF only part of the series have episodes (see section 8). NP, WCHT and YANGO never have seasons.
+Series without episode lists: WCHT series never have `seasons` (Watch It's episode API needs app-signed requests and returns encrypted data). YANGO series have episodes only where Yango lists them (about 60%; the rest have only `seasons_count`). On NF only part of the series have episodes (see section 8).
 
 ### 5.4 Posters: `poster` vs `backdrop`
 
 - `poster` = portrait image, `backdrop` = landscape image.
-- If no portrait is available for a title, the landscape image is stored in `poster`. Then `poster == backdrop` (NF, OSN, and some MRYA, OULA, DP, VIU titles), or `backdrop` is null (most STARZ titles).
-- Rule for consumers: treat `poster` as portrait unless `poster == backdrop`, or unless the platform section says its posters are landscape (STARZ). Use `backdrop` when you need a landscape image; if `backdrop` is null, fall back to `poster`.
+- If no portrait is available for a title, the landscape image is stored in `poster`. Then `poster == backdrop` (NF, OSN, and some MRYA, OULA, DP, VIU titles), or `backdrop` is null (NP titles without a found portrait).
+- Rule for consumers: treat `poster` as portrait unless `poster == backdrop` or `backdrop` is null. Portraits are used on every platform where one is published: STARZ (`-portrait-poster-v2.jpg`), WCHT (1284x1716 phone rendition), NP (portrait show cards, most titles), OSN (harvested portraits), TOD, YANGO, NF (boxshots) and the API platforms. Use `backdrop` when you need a landscape image; if `backdrop` is null, fall back to `poster`.
 - Either field can be null; a few titles have no image at all (mostly NF).
 
 ### 5.5 Examples
@@ -593,9 +593,10 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - **Source value:** `page-jsonld/og`. **Last run:** 2026-12-15T08:22:50+00:00, runner `local`, queue left 0.
 - **State statuses:** ok 200.
 - **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 82%, year 0%, genres 0%, cast 0%, crew 0%. `poster == backdrop`: 0%. No image at all: 0.
-- type is always null; seasons are always empty.
-- title.ar is the page <title>: it starts with 'نور بلاي - ' and is cut off with ' ...'.
-- poster is the portrait card image when one was found on listing pages; otherwise poster is the landscape image and backdrop is null or landscape.
+- type: `series` when the page lists episodes, otherwise `movie`.
+- title.ar is the show name from the page heading (`<h1>`, without the suffix ' - جميع المواسم').
+- Seasons come from the page's season list (promo/trailer seasons skipped); all episodes of each season are read through the page's own "load more" endpoint. Season `id` is Noor Play's season id and `title` its label (e.g. 'الموسم 1'). Episodes have id, title ('حلقة N'), synopsis when given, thumbnail, url (`https://noorplay.com/ar/video/<id>/<slug>`) and duration.
+- poster is the portrait card image when one was found on other Noor Play pages; otherwise poster is the landscape image and backdrop is null or landscape.
 - year, genres, cast and crew are never filled.
 
 ### ORBIT — Orbit Now
@@ -676,7 +677,8 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - **Filled:** title.ar 100%, title.en 0%, description.ar 97%, description.en 0%, poster 100%, backdrop 43%, year 92%, genres 100%, cast 58%, crew 73%. `poster == backdrop`: 0%. No image at all: 0.
 - **Series with episode list:** 2734 of 2734 (100%); 3719 seasons, 111829 episodes.
 - **Episodes filled:** number 100%, id 100%, title 26%, description 26%, thumbnail 100%, url 100%, duration_sec 100%, air_date 100%.
-- Episode title and description are often null or blank.
+- Episode title and description are often null or blank. An episode description that only repeated the episode title is stored as null.
+- Ids that the API answers with HTTP 400 ('content could not be shown' for SA) are recorded as `unavailable` in state and not retried every run.
 - backdrop is missing for most titles.
 - Episode air_date is YYYY-MM-DD.
 
@@ -689,10 +691,10 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - **State statuses:** ok 2097.
 - **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 4%, year 52%, genres 96%, cast 44%, crew 44%. `poster == backdrop`: 0%. No image at all: 1.
 - **Series with episode list:** 0 of 987 (0%); 0 seasons, 0 episodes.
-- Series have seasons_count and episodes_count but seasons is always an empty list (no episode list).
-- Most posters are the landscape hero image (-hero-main-v2-*.jpg, often http://) with backdrop null; only some titles have a portrait poster with the hero image as backdrop.
-- type is null for some titles.
-- Marked geo-blocked in the workflow. The owner lists STARZ among the platforms seeded from a machine with a Saudi IP; its last run was on github-actions.
+- Seasons and episodes come from STARZPLAY's public catalog API (the one its website calls, `static-api.aws.playco.com`). Episode title is null when the catalog only repeats the show name; description is the episode synopsis; thumbnail is the landscape still; duration in seconds. Season `id` is null.
+- poster is the portrait artwork `<asset>-portrait-poster-v2.jpg` (https); backdrop is the landscape hero image `<asset>-hero-main-v2-<lang>.jpg`.
+- Generic pages listed in the sitemap (site default share image plus a generic title such as 'شاهد افضل واحدث الأفلام اونلاين | STARZPLAY', ADMN 'news-NN' clips, 'coming soon' placeholders) are not saved; they are `excluded` in state.
+- Geo-blocked from GitHub Actions: seeded from a machine with a Saudi IP; can lag.
 
 ### STC — STC TV
 
@@ -724,7 +726,8 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - Seasons carry episodes_count; season id/title and episode id/thumbnail/duration are null.
 - poster is the portrait rendition (400x600), backdrop the landscape one.
 - Geo-blocked from GitHub Actions: seeded from a machine with a Saudi IP; can lag.
-- Some catalog entries fail to parse and are recorded as error in state/TOD.json.
+- `/subcategory/` pages (promo banners and category listings) and removed titles whose page says 'تعذَّر إيجاد الصفحة' are not saved (`excluded` / unavailable in state).
+- title.ar is often a Latin name: TOD's Arabic page itself (title, og:title, page data) gives only the Latin title for many titles (e.g. 'Alimny Hubak'), so there is no Arabic name to take.
 
 ### VIU — Viu
 
@@ -739,7 +742,7 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - **Episodes filled:** number 5%, id 100%, title 5%, description 5%, thumbnail 5%, url 100%, duration_sec 0%, air_date 0%, duration 5%.
 - Episodes of a series are grouped by slug; the record id is the lowest episode product id in the group, so the id of a series can change if an episode with a lower id appears.
 - series_id holds Viu's series id.
-- Every title (movies too) has one season (number 1). Episodes carry id and url; only the last episode carries number, title, description, thumbnail and duration (extra key 'duration', seconds as a string).
+- Every title (movies too) has one season (number 1). The full episode list comes from Viu's own web gateway (`/vod/product-list` by series_id, anonymous guest token, no account): number, id, title (Viu's episode title, usually '<show> - الحلقة N'), description (only when it differs from the show synopsis), thumbnail, duration_sec and url. Trailers are skipped. If the list cannot be loaded, the old fallback applies: episodes from the sitemap, only the last one with details (extra key 'duration').
 - Geo-blocked from GitHub Actions: seeded from a machine with a Saudi IP; can lag.
 
 ### WCHT — Watch It
@@ -750,10 +753,11 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - **Source value:** `page-jsonld/og`. **Last run:** 2026-12-15T08:14:23+00:00, runner `local`, queue left 0.
 - **State statuses:** ok 680.
 - **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 0%, genres 0%, cast 0%, crew 0%. `poster == backdrop`: 0%. No image at all: 0.
-- type is always null; seasons always empty; year, genres, cast, crew never filled.
+- type comes from the id prefix (`series-` → series, `movie-` → movie, `show-` → series); the sitemaps currently list only series.
+- seasons are always empty: Watch It's episode API (`api.watchit.com`) answers 401 without app-signed headers and returns AES-encrypted bodies, so episodes are not read. year, genres, cast, crew are never filled.
+- Geo-blocked from GitHub Actions: seeded from a machine with a Saudi IP; can lag.
 - The same show can appear as two ids: the original and a subtitled version whose title ends with 'مترجم' (e.g. series-1184 'زوجين شابين' and series-1185 'زوجين شابين - مترجم'). They are separate records.
 - poster is the portrait rendition served to phones; backdrop is the landscape image.
-- Marked geo-blocked in the workflow.
 
 ### WK — Wide Khaliji
 
@@ -767,6 +771,8 @@ Not scraped: No web service: widekhaliji.com has no DNS record (dig returns noth
 - **Source value:** `page-jsonld/og`. **Last run:** 2026-12-15T05:47:29+00:00, runner `github-actions`, queue left 0.
 - **State statuses:** ok 2068.
 - **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 99%, genres 0%, cast 0%, crew 0%. `poster == backdrop`: 0%. No image at all: 0.
-- type is always null although the URL path says movies/film; seasons always empty; genres, cast, crew never filled.
+- Every title uses the path `/movies/film/`; type comes from the page data (`__typename` Film → movie, TvSeries/MiniSeries → series).
+- Series: seasons_count from the page; seasons and episodes from Yango's own anonymous GraphQL queries (SeasonsMetadata, SeasonWithEpisodes). Episode title/synopsis are often null (Yango has none for many local series); thumbnail is `https://ott-avatars.akamaized.net/.../640x360`; air_date is the planned availability date. Series that Yango lists without episodes keep `seasons` empty.
+- genres, cast, crew never filled. Posters are https (protocol-relative `//` URLs are prefixed).
 - poster is the vertical poster (600x900) when published, backdrop the landscape one (816x459).
 
