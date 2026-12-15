@@ -13,11 +13,11 @@ episode descriptions and cast/crew where the platform publishes them. Images are
 * `poster` is the portrait image and `backdrop` the landscape one. Platforms that publish no portrait artwork keep the
   landscape image as `poster` (see "Posters" below).
 
-Total titles: **24179** · last README build: 2026-12-15 06:30 UTC
+Total titles: **23365** · last README build: 2026-12-15 06:33 UTC
 
 | Code | Platform | Status | Titles saved | Titles in catalog | Queue left | Last run (UTC) |
 |---|---|---|---|---|---|---|
-| AMZN | Amazon Prime Video | ✅ working | 1213 | 351 | 14067 | 2026-12-15 06:17 |
+| AMZN | Amazon Prime Video | ✅ working | 1761 | 351 | 14067 | 2026-12-15 06:17 |
 | APTV | Apple TV | ✅ working | 684 | 153444 | 144360 | 2026-12-15 06:17 |
 | ARBY | Alarabyplus | ✅ working | 246 | 271 | 0 | 2026-12-15 05:30 |
 | DP | Dubai Plus | ✅ working | 498 | 716 | 0 | 2026-12-15 05:38 |
@@ -28,14 +28,14 @@ Total titles: **24179** · last README build: 2026-12-15 06:30 UTC
 | NF | Netflix | ✅ working | 3048 | 26614 | 20506 | 2026-12-15 06:17 |
 | NP | Noor Play | ✅ working | 200 | 200 | 0 | 2026-12-15 05:31 |
 | ORBIT | Orbit Now | ✅ working | 773 | 773 | 0 | 2026-12-15 05:33 |
-| OSN | OSN+ | ✅ working | 1098 | 1098 | 0 | 2026-12-15 06:16 |
+| OSN | OSN+ | ✅ working | 1098 | 1098 | 0 | 2026-12-15 05:32 |
 | OULA | Aloula | ✅ working | 452 | 452 | 0 | 2026-12-15 05:39 |
 | SHA | Shasha | ✅ working | 174 | 174 | 0 | 2026-12-15 05:30 |
 | SHAHID | Shahid | ✅ working | 2123 | 4109 | 1986 | 2026-12-15 06:17 |
 | STARZ | STARZPLAY | ✅ working | 2097 | 2097 | 0 | 2026-12-15 05:47 |
 | STC | STC TV | ✅ working | 5089 | 5091 | 0 | 2026-12-15 05:59 |
-| TOD | TOD | ✅ working | 1208 | 1258 | 0 | 2026-12-15 05:42 |
-| VIU | Viu | ✅ working | 306 | 306 | 0 | 2026-12-15 05:33 |
+| TOD | TOD | ⚠️ RuntimeError: 25 consecutive failures, first: 5065946: RuntimeError: HTTP 403 | 92 | 964 | 0 | 2026-12-15 05:30 |
+| VIU | Viu | ⚠️ every title unavailable from this runner (geo-blocked?) | 60 | 306 | 0 | 2026-12-15 05:32 |
 | WCHT | Watch It | ⚠️ RuntimeError: 25 consecutive failures, first: series-50: RuntimeError: HTTP 403 | 48 | 680 | 0 | 2026-12-15 05:30 |
 | WK | Wide Khaliji | ⛔ not scraped: No web service: widekhaliji.com has no DNS record (dig returns nothing) and wide.sa is an unrelated agency; Wide exists only as the Android app 'واجد Wide' (com.ims.widekhaliji). | 0 | – | – | – |
 | YANGO | Yango Play | ✅ working | 2068 | 2068 | 0 | 2026-12-15 05:47 |
