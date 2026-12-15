@@ -13,6 +13,11 @@ Updated 2026-12-15 ~11:55 Riyadh.
 ### Current step
 - Browser check done: ORBIT home?contentId=..&contentType=VOD opens the title details dialog (screenshot "Kings of Sects") -> OK. Shasha /videoDetails/s<id> -> not found; replaced by /?id=s<id>.
 
+### Browser verification (2026-12-15 ~11:56 Riyadh)
+- ORBIT: /vod/<id> = not-found page; home?contentId=..&contentType=VOD opens the details modal as guest (URL then drops the query). OK.
+- SHA: /videoDetails/s<id> and /videoDetails/<id> both redirect to /notFound. https://shasha.com/?id=s112240811197729 opens the show details - verified with headless Chrome (screenshot /workspace/linkcheck/sha_root_id.png). Clicking a card on /series gives /series?id=s<id>&title=...; the id query works the same on /.
+- All gap items done.
+
 ### Next steps
 1. Done: ORBIT share link verified in browser.
 2. NP: 35 titles still without portrait (not on any harvested listing page); optional more harvest pages.
