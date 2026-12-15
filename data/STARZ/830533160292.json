@@ -1,27 +1,116 @@
 {
-  "platform": "STARZ",
-  "id": "830533160292",
-  "url": "https://starzplay.com/ar/admn/series/adnoc-pro-league-20262027-r8/830533160292",
-  "type": "series",
-  "title": {
-    "ar": "دوري أدنوك للمحترفين 2026/2027 - الجولة 8",
-    "en": null
-  },
-  "description": {
-    "ar": "دوري أدنوك 2026/27 يشعل صراع الأندية على القمة وآسيا والبقاء بتنوع فني كبير.",
-    "en": null
-  },
-  "poster": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADNOCPROLEAGUE20262027R8Y2026S01E001AR/ADMNADNOCPROLEAGUE20262027R8Y2026S01E001AR-portrait-poster-v2.jpg",
-  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADNOCPROLEAGUE20262027R8Y2026S01E001AR/ADMNADNOCPROLEAGUE20262027R8Y2026S01E001AR-hero-main-v2-ar.jpg",
-  "year": null,
-  "genres": [
-    "كرة القدم"
-  ],
-  "seasons_count": 1,
-  "episodes_count": 8,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "page-jsonld/og",
-  "fetched_at": "2026-12-14T21:15:07+00:00"
+ "platform": "STARZ",
+ "id": "830533160292",
+ "url": "https://starzplay.com/ar/admn/series/adnoc-pro-league-20262027-r8/830533160292",
+ "type": "series",
+ "title": {
+  "ar": "دوري أدنوك للمحترفين 2026/2027 - الجولة 8",
+  "en": null
+ },
+ "description": {
+  "ar": "دوري أدنوك 2026/27 يشعل صراع الأندية على القمة وآسيا والبقاء بتنوع فني كبير.",
+  "en": null
+ },
+ "poster": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADNOCPROLEAGUE20262027R8Y2026S01E001AR/ADMNADNOCPROLEAGUE20262027R8Y2026S01E001AR-portrait-poster-v2.jpg",
+ "backdrop": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADNOCPROLEAGUE20262027R8Y2026S01E001AR/ADMNADNOCPROLEAGUE20262027R8Y2026S01E001AR-hero-main-v2-ar.jpg",
+ "year": null,
+ "genres": [
+  "كرة القدم"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 8,
+ "seasons": [
+  {
+   "number": 1,
+   "id": null,
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "830533160296",
+     "title": "الظفرة × كلباء",
+     "description": "الظفرة يواجه كلباء في مواجهة تنافسية ضمن الجولة الثامنة من دوري أدنوك للمحترفين.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADNOCPROLEAGUE20262027R8Y2026S01E001AR/ADMNADNOCPROLEAGUE20262027R8Y2026S01E001AR-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 6477,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "830534696167",
+     "title": "الشارقة × شباب الأهلي",
+     "description": "الشارقة يلتقي شباب الأهلي في مواجهة قوية ضمن الجولة الثامنة من دوري أدنوك للمحترفين.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADNOCPROLEAGUE20262027R8Y2026S01E002AR/ADMNADNOCPROLEAGUE20262027R8Y2026S01E002AR-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 6389,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "830532648100",
+     "title": "حتا × خورفكان",
+     "description": "حتا يواجه خورفكان في لقاء مهم ضمن الجولة الثامنة من دوري أدنوك للمحترفين.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADNOCPROLEAGUE20262027R8Y2026S01E003AR/ADMNADNOCPROLEAGUE20262027R8Y2026S01E003AR-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 6645,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "830534696161",
+     "title": "الجزيرة × الوصل",
+     "description": "الجزيرة يلتقي الوصل في مواجهة قوية ضمن الجولة الثامنة من دوري أدنوك للمحترفين.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADNOCPROLEAGUE20262027R8Y2026S01E004AR/ADMNADNOCPROLEAGUE20262027R8Y2026S01E004AR-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 6775,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "830534696158",
+     "title": "النصر × يونايتد",
+     "description": "النصر يلتقي يونايتد في مواجهة مهمة ضمن الجولة الثامنة من دوري أدنوك للمحترفين.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADNOCPROLEAGUE20262027R8Y2026S01E005AR/ADMNADNOCPROLEAGUE20262027R8Y2026S01E005AR-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 6302,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "830533672032",
+     "title": "الوحدة × العين",
+     "description": "الوحدة يواجه العين في قمة مرتقبة ضمن الجولة الثامنة من دوري أدنوك للمحترفين.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADNOCPROLEAGUE20262027R8Y2026S01E006AR/ADMNADNOCPROLEAGUE20262027R8Y2026S01E006AR-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 6201,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "830535208246",
+     "title": "عجمان × بني ياس",
+     "description": "عجمان يواجه بني ياس في لقاء تنافسي ضمن الجولة الثامنة من دوري أدنوك للمحترفين.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADNOCPROLEAGUE20262027R8Y2026S01E007AR/ADMNADNOCPROLEAGUE20262027R8Y2026S01E007AR-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 6773,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "830532648101",
+     "title": "الوحدة × العين **بالإنجليزي**",
+     "description": "الوحدة يواجه العين في قمة مرتقبة ضمن الجولة الثامنة من دوري أدنوك للمحترفين.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADNOCPROLEAGUE20262027R8Y2026S01E008AR/ADMNADNOCPROLEAGUE20262027R8Y2026S01E008AR-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 6210,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 8
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "page-jsonld/og",
+ "fetched_at": "2026-12-15T13:48:51+00:00"
 }

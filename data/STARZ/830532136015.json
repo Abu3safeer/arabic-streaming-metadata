@@ -1,28 +1,87 @@
 {
-  "platform": "STARZ",
-  "id": "830532136015",
-  "url": "https://starzplay.com/ar/admn/series/almankous/830532136015",
-  "type": "series",
-  "title": {
-    "ar": "المنكوس",
-    "en": null
-  },
-  "description": {
-    "ar": "مسابقة تحتفي بفن المنكوس، أحد الفنون الإماراتية والخليجية لغناء الشعر النبطي، يتنافس فيها أصحاب الأصوات المميزة لإحياء هذا الموروث ومد جسور التواصل بين الأجيال.",
-    "en": null
-  },
-  "poster": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNALMANKOUSY2026S05E001AR/ADMNALMANKOUSY2026S05E001AR-portrait-poster-v2.jpg",
-  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNALMANKOUSY2026S05E001AR/ADMNALMANKOUSY2026S05E001AR-hero-main-v2-ar.jpg",
-  "year": null,
-  "genres": [
-    "ثقافي",
-    "ترفيه"
-  ],
-  "seasons_count": 1,
-  "episodes_count": 5,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "page-jsonld/og",
-  "fetched_at": "2026-12-14T21:15:07+00:00"
+ "platform": "STARZ",
+ "id": "830532136015",
+ "url": "https://starzplay.com/ar/admn/series/almankous/830532136015",
+ "type": "series",
+ "title": {
+  "ar": "المنكوس",
+  "en": null
+ },
+ "description": {
+  "ar": "مسابقة تحتفي بفن المنكوس، أحد الفنون الإماراتية والخليجية لغناء الشعر النبطي، يتنافس فيها أصحاب الأصوات المميزة لإحياء هذا الموروث ومد جسور التواصل بين الأجيال.",
+  "en": null
+ },
+ "poster": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNALMANKOUSY2026S05E001AR/ADMNALMANKOUSY2026S05E001AR-portrait-poster-v2.jpg",
+ "backdrop": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNALMANKOUSY2026S05E001AR/ADMNALMANKOUSY2026S05E001AR-hero-main-v2-ar.jpg",
+ "year": null,
+ "genres": [
+  "ثقافي",
+  "ترفيه"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 5,
+ "seasons": [
+  {
+   "number": 5,
+   "id": null,
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "830532136019",
+     "title": "الحلقة 1",
+     "description": "من عراقة اللحن إلى جمال الأداء، نلتقي مشاركي المنكوس في أولى محطات الموسم الخامس.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNALMANKOUSY2026S05E001AR/ADMNALMANKOUSY2026S05E001AR-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 7270,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "833140775976",
+     "title": "الحلقة 2",
+     "description": "أصوات تتنافس على لحن المنكوس، وتعيد للشعر النبطي ألقه في رحلة تحتفي بأصالة الموروث.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNALMANKOUSY2026S05E002AR/ADMNALMANKOUSY2026S05E002AR-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 6775,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "834604072212",
+     "title": "الحلقة 3",
+     "description": "أصوات تتنافس على لحن المنكوس، وتعيد للشعر النبطي ألقه في رحلة تحتفي بأصالة الموروث.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNALMANKOUSY2026S05E003AR/ADMNALMANKOUSY2026S05E003AR-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 6938,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "838506536358",
+     "title": "الحلقة 4",
+     "description": "أصوات تتنافس على لحن المنكوس، وتعيد للشعر النبطي ألقه في رحلة تحتفي بأصالة الموروث.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNALMANKOUSY2026S05E004AR/ADMNALMANKOUSY2026S05E004AR-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 6737,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "838506024121",
+     "title": "الحلقة 5",
+     "description": "أصوات تتنافس على لحن المنكوس، وتعيد للشعر النبطي ألقه في رحلة تحتفي بأصالة الموروث.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNALMANKOUSY2026S05E005AR/ADMNALMANKOUSY2026S05E005AR-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 5921,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 5
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "page-jsonld/og",
+ "fetched_at": "2026-12-15T13:48:51+00:00"
 }

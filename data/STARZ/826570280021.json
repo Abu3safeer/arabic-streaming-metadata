@@ -1,28 +1,645 @@
 {
-  "platform": "STARZ",
-  "id": "826570280021",
-  "url": "https://starzplay.com/ar/jiohotstar/series/mannat-har-khushi-paane-ki/826570280021",
-  "type": "series",
-  "title": {
-    "ar": "Mannat - Har Khushi Paane Ki",
-    "en": null
+ "platform": "STARZ",
+ "id": "826570280021",
+ "url": "https://starzplay.com/ar/jiohotstar/series/mannat-har-khushi-paane-ki/826570280021",
+ "type": "series",
+ "title": {
+  "ar": "Mannat - Har Khushi Paane Ki",
+  "en": null
+ },
+ "description": {
+  "ar": "Abandoned by her mother, Mannat becomes a successful chef and finds love with Vikrant, only for destiny to separate them. Will she be able to reclaim her love?",
+  "en": null
+ },
+ "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S01E586HI/MANNATHARKHUSHIPAANEKIY2026S01E586HI-portrait-poster-v2.jpg",
+ "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S01E586HI/MANNATHARKHUSHIPAANEKIY2026S01E586HI-hero-main-v2-ar.jpg",
+ "year": null,
+ "genres": [
+  "دراما",
+  "عائلي"
+ ],
+ "seasons_count": 2,
+ "episodes_count": 60,
+ "seasons": [
+  {
+   "number": 1,
+   "id": null,
+   "title": null,
+   "episodes": [
+    {
+     "number": 586,
+     "id": "826570280024",
+     "title": "Dhairya Reaches Saluja House",
+     "description": "Samragi fakes memory loss as Mannat brings Dhairya home. Dua refuses to forgive him, while Ronny and Mallika oppose Mannat's decision to give him another chance.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S01E586HI/MANNATHARKHUSHIPAANEKIY2026S01E586HI-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1319,
+     "air_date": null
+    },
+    {
+     "number": 587,
+     "id": "826587688449",
+     "title": "Dhairya Plans to Trap Ankit",
+     "description": "Dhairya threatens as Mannat fights to prove Vikrant's innocence. While executing their plan, Mannat comforts Dua and explains her actions to a shocked Vikrant.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S01E587HI/MANNATHARKHUSHIPAANEKIY2026S01E587HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1339,
+     "air_date": null
+    },
+    {
+     "number": 588,
+     "id": "826592295951",
+     "title": "Dhairya Interrogates Ankit",
+     "description": "Mannat urges Vikrant to seek Dhairya's help as Dhairya tries to extract a confession from Ankit. Meanwhile, Ronny meets Vikrant and brings Dua to see him.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S01E588HI/MANNATHARKHUSHIPAANEKIY2026S01E588HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1339,
+     "air_date": null
+    },
+    {
+     "number": 589,
+     "id": "826588712182",
+     "title": "A Heartfelt Reunion Behind Bars",
+     "description": "Vikrant receives special permission to spend time with Dua in jail. Meanwhile, Samraghi exposes Dhairya's plot and vows to ensure Vikrant remains imprisoned for life.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S01E589HI/MANNATHARKHUSHIPAANEKIY2026S01E589HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1324,
+     "air_date": null
+    },
+    {
+     "number": 590,
+     "id": "826588712183",
+     "title": "Dhairya's New Plan",
+     "description": "Dua questions Dhairya's intentions and promises to forgive him if he helps free Vikrant from jail. Dhairya then tries to obtain Manyata's original autopsy report.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S01E590HI/MANNATHARKHUSHIPAANEKIY2026S01E590HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1324,
+     "air_date": null
+    },
+    {
+     "number": 591,
+     "id": "826589736201",
+     "title": "Dhairya, Mannat's Risky Plan",
+     "description": "Mannat and Dhairya disguise themselves to sneak into the Rajvanshi house and gather evidence. Meanwhile, Mannat uncovers a crucial clue.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S01E591HI/MANNATHARKHUSHIPAANEKIY2026S01E591HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1324,
+     "air_date": null
+    },
+    {
+     "number": 592,
+     "id": "826591784013",
+     "title": "Mannat Lays a Trap",
+     "description": "Mannat devises a new plan to prove Vikrant innocent, leaving Ankit and Samragi panicked. Dhairya vows to protect the Salujas, while Ankit attacks Mannat with goons.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S01E592HI/MANNATHARKHUSHIPAANEKIY2026S01E592HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1324,
+     "air_date": null
+    },
+    {
+     "number": 593,
+     "id": "826589736181",
+     "title": "Samragi's Threat",
+     "description": "Ankit confesses to framing Vikrant while Mallika records. Later, Samragi holds Mannat's family hostage, threatening execution unless Vikrant admits to the murder.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S01E593HI/MANNATHARKHUSHIPAANEKIY2026S01E593HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1287,
+     "air_date": null
+    },
+    {
+     "number": 594,
+     "id": "826603048371",
+     "title": "الحلقة 594",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S01E594HI/MANNATHARKHUSHIPAANEKIY2026S01E594HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1290,
+     "air_date": null
+    },
+    {
+     "number": 595,
+     "id": "826605096066",
+     "title": "الحلقة 595",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S01E595HI/MANNATHARKHUSHIPAANEKIY2026S01E595HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1291,
+     "air_date": null
+    },
+    {
+     "number": 596,
+     "id": "826607143998",
+     "title": "الحلقة 596",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S01E596HI/MANNATHARKHUSHIPAANEKIY2026S01E596HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1314,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 11
   },
-  "description": {
-    "ar": "Abandoned by her mother, Mannat becomes a successful chef and finds love with Vikrant, only for destiny to separate them. Will she be able to reclaim her love?",
-    "en": null
-  },
-  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S01E586HI/MANNATHARKHUSHIPAANEKIY2026S01E586HI-portrait-poster-v2.jpg",
-  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S01E586HI/MANNATHARKHUSHIPAANEKIY2026S01E586HI-hero-main-v2-ar.jpg",
-  "year": null,
-  "genres": [
-    "دراما",
-    "عائلي"
-  ],
-  "seasons_count": 2,
-  "episodes_count": 60,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "page-jsonld/og",
-  "fetched_at": "2026-12-14T21:15:24+00:00"
+  {
+   "number": 2,
+   "id": null,
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "826606632120",
+     "title": "الحلقة 1",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E001HI/MANNATHARKHUSHIPAANEKIY2026S02E001HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1796,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "827136552375",
+     "title": "الحلقة 2",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E002HI/MANNATHARKHUSHIPAANEKIY2026S02E002HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1339,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "827136040085",
+     "title": "الحلقة 3",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E003HI/MANNATHARKHUSHIPAANEKIY2026S02E003HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1340,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "827134504356",
+     "title": "الحلقة 4",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E004HI/MANNATHARKHUSHIPAANEKIY2026S02E004HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1350,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "827133992133",
+     "title": "الحلقة 5",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E005HI/MANNATHARKHUSHIPAANEKIY2026S02E005HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1339,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "827134504359",
+     "title": "الحلقة 6",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E006HI/MANNATHARKHUSHIPAANEKIY2026S02E006HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1344,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "827137063981",
+     "title": "الحلقة 7",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E007HI/MANNATHARKHUSHIPAANEKIY2026S02E007HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1343,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "827135016026",
+     "title": "الحلقة 8",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E008HI/MANNATHARKHUSHIPAANEKIY2026S02E008HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1306,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "827135016034",
+     "title": "الحلقة 9",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E009HI/MANNATHARKHUSHIPAANEKIY2026S02E009HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1303,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "827133992254",
+     "title": "الحلقة 10",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E010HI/MANNATHARKHUSHIPAANEKIY2026S02E010HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1357,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "827135527968",
+     "title": "الحلقة 11",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E011HI/MANNATHARKHUSHIPAANEKIY2026S02E011HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1193,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "827135016035",
+     "title": "الحلقة 12",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E012HI/MANNATHARKHUSHIPAANEKIY2026S02E012HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1346,
+     "air_date": null
+    },
+    {
+     "number": 13,
+     "id": "827693608234",
+     "title": "الحلقة 13",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E013HI/MANNATHARKHUSHIPAANEKIY2026S02E013HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1331,
+     "air_date": null
+    },
+    {
+     "number": 14,
+     "id": "827704872021",
+     "title": "الحلقة 14",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E014HI/MANNATHARKHUSHIPAANEKIY2026S02E014HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1331,
+     "air_date": null
+    },
+    {
+     "number": 15,
+     "id": "827689512306",
+     "title": "الحلقة 15",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E015HI/MANNATHARKHUSHIPAANEKIY2026S02E015HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1336,
+     "air_date": null
+    },
+    {
+     "number": 16,
+     "id": "827718183953",
+     "title": "الحلقة 16",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E016HI/MANNATHARKHUSHIPAANEKIY2026S02E016HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1331,
+     "air_date": null
+    },
+    {
+     "number": 17,
+     "id": "827714088093",
+     "title": "الحلقة 17",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E017HI/MANNATHARKHUSHIPAANEKIY2026S02E017HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1289,
+     "air_date": null
+    },
+    {
+     "number": 18,
+     "id": "827715624244",
+     "title": "الحلقة 18",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E018HI/MANNATHARKHUSHIPAANEKIY2026S02E018HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1339,
+     "air_date": null
+    },
+    {
+     "number": 19,
+     "id": "827766312438",
+     "title": "الحلقة 19",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E019HI/MANNATHARKHUSHIPAANEKIY2026S02E019HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1331,
+     "air_date": null
+    },
+    {
+     "number": 20,
+     "id": "827708968012",
+     "title": "الحلقة 20",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E020HI/MANNATHARKHUSHIPAANEKIY2026S02E020HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1359,
+     "air_date": null
+    },
+    {
+     "number": 21,
+     "id": "827696680259",
+     "title": "الحلقة 21",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E021HI/MANNATHARKHUSHIPAANEKIY2026S02E021HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1324,
+     "air_date": null
+    },
+    {
+     "number": 22,
+     "id": "827757607964",
+     "title": "الحلقة 22",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E022HI/MANNATHARKHUSHIPAANEKIY2026S02E022HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1339,
+     "air_date": null
+    },
+    {
+     "number": 23,
+     "id": "827759656098",
+     "title": "الحلقة 23",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E023HI/MANNATHARKHUSHIPAANEKIY2026S02E023HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1339,
+     "air_date": null
+    },
+    {
+     "number": 24,
+     "id": "827765288236",
+     "title": "الحلقة 24",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E024HI/MANNATHARKHUSHIPAANEKIY2026S02E024HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1364,
+     "air_date": null
+    },
+    {
+     "number": 25,
+     "id": "827711016345",
+     "title": "الحلقة 25",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E025HI/MANNATHARKHUSHIPAANEKIY2026S02E025HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1360,
+     "air_date": null
+    },
+    {
+     "number": 26,
+     "id": "827692584419",
+     "title": "الحلقة 26",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E026HI/MANNATHARKHUSHIPAANEKIY2026S02E026HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1354,
+     "air_date": null
+    },
+    {
+     "number": 27,
+     "id": "827703336349",
+     "title": "الحلقة 27",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E027HI/MANNATHARKHUSHIPAANEKIY2026S02E027HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1339,
+     "air_date": null
+    },
+    {
+     "number": 28,
+     "id": "827686440402",
+     "title": "الحلقة 28",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E028HI/MANNATHARKHUSHIPAANEKIY2026S02E028HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1339,
+     "air_date": null
+    },
+    {
+     "number": 29,
+     "id": "827715624211",
+     "title": "الحلقة 29",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E029HI/MANNATHARKHUSHIPAANEKIY2026S02E029HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1364,
+     "air_date": null
+    },
+    {
+     "number": 30,
+     "id": "827759144018",
+     "title": "الحلقة 30",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E030HI/MANNATHARKHUSHIPAANEKIY2026S02E030HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1317,
+     "air_date": null
+    },
+    {
+     "number": 31,
+     "id": "827714600291",
+     "title": "الحلقة 31",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E031HI/MANNATHARKHUSHIPAANEKIY2026S02E031HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1327,
+     "air_date": null
+    },
+    {
+     "number": 32,
+     "id": "827711016325",
+     "title": "الحلقة 32",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E032HI/MANNATHARKHUSHIPAANEKIY2026S02E032HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1354,
+     "air_date": null
+    },
+    {
+     "number": 33,
+     "id": "827705896343",
+     "title": "الحلقة 33",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E033HI/MANNATHARKHUSHIPAANEKIY2026S02E033HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1332,
+     "air_date": null
+    },
+    {
+     "number": 34,
+     "id": "827693608070",
+     "title": "الحلقة 34",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E034HI/MANNATHARKHUSHIPAANEKIY2026S02E034HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1339,
+     "air_date": null
+    },
+    {
+     "number": 35,
+     "id": "827711528200",
+     "title": "الحلقة 35",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E035HI/MANNATHARKHUSHIPAANEKIY2026S02E035HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1356,
+     "air_date": null
+    },
+    {
+     "number": 36,
+     "id": "827691560037",
+     "title": "الحلقة 36",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E036HI/MANNATHARKHUSHIPAANEKIY2026S02E036HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1339,
+     "air_date": null
+    },
+    {
+     "number": 37,
+     "id": "827698728185",
+     "title": "الحلقة 37",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E037HI/MANNATHARKHUSHIPAANEKIY2026S02E037HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1364,
+     "air_date": null
+    },
+    {
+     "number": 38,
+     "id": "827706408260",
+     "title": "الحلقة 38",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E038HI/MANNATHARKHUSHIPAANEKIY2026S02E038HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1339,
+     "air_date": null
+    },
+    {
+     "number": 39,
+     "id": "827692584427",
+     "title": "الحلقة 39",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E039HI/MANNATHARKHUSHIPAANEKIY2026S02E039HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1289,
+     "air_date": null
+    },
+    {
+     "number": 40,
+     "id": "827700264187",
+     "title": "الحلقة 40",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E040HI/MANNATHARKHUSHIPAANEKIY2026S02E040HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1302,
+     "air_date": null
+    },
+    {
+     "number": 41,
+     "id": "827705896282",
+     "title": "الحلقة 41",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E041HI/MANNATHARKHUSHIPAANEKIY2026S02E041HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1359,
+     "air_date": null
+    },
+    {
+     "number": 42,
+     "id": "827698215976",
+     "title": "الحلقة 42",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E042HI/MANNATHARKHUSHIPAANEKIY2026S02E042HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1374,
+     "air_date": null
+    },
+    {
+     "number": 43,
+     "id": "837623336200",
+     "title": "الحلقة 43",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E043HI/MANNATHARKHUSHIPAANEKIY2026S02E043HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1374,
+     "air_date": null
+    },
+    {
+     "number": 44,
+     "id": "837646888056",
+     "title": "الحلقة 44",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E044HI/MANNATHARKHUSHIPAANEKIY2026S02E044HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1379,
+     "air_date": null
+    },
+    {
+     "number": 45,
+     "id": "837643304208",
+     "title": "الحلقة 45",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E045HI/MANNATHARKHUSHIPAANEKIY2026S02E045HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1359,
+     "air_date": null
+    },
+    {
+     "number": 46,
+     "id": "837646376423",
+     "title": "الحلقة 46",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E046HI/MANNATHARKHUSHIPAANEKIY2026S02E046HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1361,
+     "air_date": null
+    },
+    {
+     "number": 47,
+     "id": "837641256199",
+     "title": "الحلقة 47",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E047HI/MANNATHARKHUSHIPAANEKIY2026S02E047HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1364,
+     "air_date": null
+    },
+    {
+     "number": 48,
+     "id": "837647912068",
+     "title": "الحلقة 48",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E048HI/MANNATHARKHUSHIPAANEKIY2026S02E048HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1519,
+     "air_date": null
+    },
+    {
+     "number": 49,
+     "id": "837643816192",
+     "title": "الحلقة 49",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E049HI/MANNATHARKHUSHIPAANEKIY2026S02E049HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1480,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 49
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "page-jsonld/og",
+ "fetched_at": "2026-12-15T13:49:48+00:00"
 }

@@ -1,28 +1,887 @@
 {
-  "platform": "STARZ",
-  "id": "823122472062",
-  "url": "https://starzplay.com/ar/jiohotstar/series/kumkum/823122472062",
-  "type": "series",
-  "title": {
-    "ar": "كومكوم",
-    "en": null
-  },
-  "description": {
-    "ar": "تتحدى الأرملة 'كومكوم' الصورة السلبية المحيطة بها وتتزوج 'إيشان'، ثم تستخدم موهبتها لتحويل شركة جلود متعثرة إلى نجاح عالمي.",
-    "en": null
-  },
-  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E097BN/KUMKUMY2026S01E097BN-portrait-poster-v2.jpg",
-  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E097BN/KUMKUMY2026S01E097BN-hero-main-v2-ar.jpg",
-  "year": null,
-  "genres": [
-    "رومانسي",
-    "دراما"
-  ],
-  "seasons_count": 1,
-  "episodes_count": 85,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "page-jsonld/og",
-  "fetched_at": "2026-12-14T21:15:30+00:00"
+ "platform": "STARZ",
+ "id": "823122472062",
+ "url": "https://starzplay.com/ar/jiohotstar/series/kumkum/823122472062",
+ "type": "series",
+ "title": {
+  "ar": "كومكوم",
+  "en": null
+ },
+ "description": {
+  "ar": "تتحدى الأرملة 'كومكوم' الصورة السلبية المحيطة بها وتتزوج 'إيشان'، ثم تستخدم موهبتها لتحويل شركة جلود متعثرة إلى نجاح عالمي.",
+  "en": null
+ },
+ "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E097BN/KUMKUMY2026S01E097BN-portrait-poster-v2.jpg",
+ "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E097BN/KUMKUMY2026S01E097BN-hero-main-v2-ar.jpg",
+ "year": null,
+ "genres": [
+  "رومانسي",
+  "دراما"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 85,
+ "seasons": [
+  {
+   "number": 1,
+   "id": null,
+   "title": null,
+   "episodes": [
+    {
+     "number": 97,
+     "id": "823122472067",
+     "title": "إيشان بلايز بينيفاكتور فور كومكوم",
+     "description": "يحتفل 'إيشان' مع العمال بعيد 'فيشواكارما بوجا'، فيما تدافع 'غيريجا' عن 'كومكوم' أمام 'أنكيتا'.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E097BN/KUMKUMY2026S01E097BN-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1234,
+     "air_date": null
+    },
+    {
+     "number": 98,
+     "id": "823334440155",
+     "title": "رافي هينتس آت أ بيغ موف",
+     "description": "تحزن 'كومكوم' لإهانة 'سوتشي'، بينما يخطط 'رافي' و'شيرلي' لإفساد الاحتفال.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E098BN/KUMKUMY2026S01E098BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1260,
+     "air_date": null
+    },
+    {
+     "number": 99,
+     "id": "823333928018",
+     "title": "ووركرز أونر إيشان أند كومكوم",
+     "description": "يكرّم العمال 'إيشان' و'كومكوم'، فيما ترفض 'شاوْلي' تعاطف 'كارتيك' بحدة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E099BN/KUMKUMY2026S01E099BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1246,
+     "air_date": null
+    },
+    {
+     "number": 100,
+     "id": "823335464329",
+     "title": "شيرلي سبايكس إيشانز بيفريدج",
+     "description": "تمنع 'كومكوم' 'شيرلي' من استغلال 'إيشان' بعد أن يصبح مخموراً.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E100BN/KUMKUMY2026S01E100BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1245,
+     "air_date": null
+    },
+    {
+     "number": 101,
+     "id": "823334440153",
+     "title": "كومكوم بروتيكتس إيشان فروم شيرلي",
+     "description": "تستجوب 'كومكوم' 'إيشان'، الذي يدرك أن 'شيرلي' دسّت شيئاً في شرابه.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E101BN/KUMKUMY2026S01E101BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1150,
+     "air_date": null
+    },
+    {
+     "number": 102,
+     "id": "823332904193",
+     "title": "رافي سيتس أ كونديشن فور شيرلي",
+     "description": "يوضح 'إيشان' الأمور لـ'كومكوم'، بينما يضغط 'رافي' على 'شيرلي' لتوريط 'إيشان' باتهام كاذب.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E102BN/KUMKUMY2026S01E102BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1152,
+     "air_date": null
+    },
+    {
+     "number": 103,
+     "id": "823335464330",
+     "title": "شيرليز ألتيريور موتيفز",
+     "description": "تحيك 'شيرلي' خطة لمساعدة 'إيشان'، فيما تتعرض 'كومكوم' للانتقاد بسبب منعها سفره مع 'شيرلي'.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E103BN/KUMKUMY2026S01E103BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1149,
+     "air_date": null
+    },
+    {
+     "number": 104,
+     "id": "823333928020",
+     "title": "إيشان إيغنورز كومكومز كوشنز",
+     "description": "يغضب 'إيشان' من اعتراضات 'كومكوم' ويغادر المنزل دون إبلاغها.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E104BN/KUMKUMY2026S01E104BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1162,
+     "air_date": null
+    },
+    {
+     "number": 105,
+     "id": "823332904194",
+     "title": "إيشان ريتيرنز هوم",
+     "description": "يتولى 'سابتارشي' ترتيبات زفاف 'شاوْلي'، فيما يعود 'إيشان' مستاءً من صمت 'كومكوم'.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E105BN/KUMKUMY2026S01E105BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1200,
+     "air_date": null
+    },
+    {
+     "number": 106,
+     "id": "823358504219",
+     "title": "كريتيكا بليمز إيشان",
+     "description": "تفسد 'كريتيكا' احتفال 'رافي' و'شاوْلي' باتهام 'إيشان' بأنه والد طفل 'شيرلي'.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E106BN/KUMKUMY2026S01E106BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1160,
+     "air_date": null
+    },
+    {
+     "number": 107,
+     "id": "823357480245",
+     "title": "كان إيشان بروف هز إينوسنس؟",
+     "description": "تتهم 'سوتشي' 'غيريجا'، وينفي 'إيشان' الادعاءات، بينما تطالب 'كريتيكا' بإجراء فحص جديد.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E107BN/KUMKUMY2026S01E107BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1138,
+     "air_date": null
+    },
+    {
+     "number": 108,
+     "id": "823332904238",
+     "title": "كومكوم تراستس إيشان",
+     "description": "تثق 'كومكوم' بـ'إيشان' وتستجوب العائلة بعد العثور على تقرير فحص الحمض النووي.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E108BN/KUMKUMY2026S01E108BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1157,
+     "air_date": null
+    },
+    {
+     "number": 109,
+     "id": "823333928016",
+     "title": "كومكوم إكسبوزز شيرلي",
+     "description": "تكشف 'كومكوم' تناقضاً في تقرير 'شيرلي'، فتتهم الأخيرة 'رافي' لكنه ينفي الأمر.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E109BN/KUMKUMY2026S01E109BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1142,
+     "air_date": null
+    },
+    {
+     "number": 110,
+     "id": "823355432315",
+     "title": "غيريجا هولتس شاوليز ريتشوالز",
+     "description": "تغادر 'شيرلي' بعد إنكار 'رافي'، وتؤجل 'غيريجا' مراسم ما قبل زفاف 'شاوْلي'.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E110BN/KUMKUMY2026S01E110BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1134,
+     "air_date": null
+    },
+    {
+     "number": 111,
+     "id": "823333928017",
+     "title": "رافي بلوتس أ ديدلي سايلنس",
+     "description": "يخطط 'رافي' للتخلص من 'شيرلي'، بينما يقرر 'إيشان' أن يثق بـ'كومكوم' تماماً.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E111BN/KUMKUMY2026S01E111BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1142,
+     "air_date": null
+    },
+    {
+     "number": 112,
+     "id": "823332904191",
+     "title": "كومكوم أند إيشان سسبكت رافي",
+     "description": "يختطف 'رافي' 'شيرلي'، فيما تحث 'كومكوم' 'إيشان' على العثور عليها ومساعدتها.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E112BN/KUMKUMY2026S01E112BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1149,
+     "air_date": null
+    },
+    {
+     "number": 113,
+     "id": "823356456399",
+     "title": "شيرلي هوبس فور أ ريسكيو",
+     "description": "توافق 'سوتشي' على زفاف سري مع 'رافي'، بينما تصلي 'شيرلي' المختطفة طلباً للنجاة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E113BN/KUMKUMY2026S01E113BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1155,
+     "air_date": null
+    },
+    {
+     "number": 114,
+     "id": "823334440154",
+     "title": "كومكوم كومز تو شيرليز إيد",
+     "description": "تحث 'سوتشي' 'شاوْلي' على الزواج سراً، بينما ينقذ 'إيشان' و'كومكوم' 'شيرلي' لكشف حقيقة 'رافي'.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E114BN/KUMKUMY2026S01E114BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1208,
+     "air_date": null
+    },
+    {
+     "number": 115,
+     "id": "823335464328",
+     "title": "كومكوم بلوتس أ كوفرت أوبيريشن",
+     "description": "توافق 'شيرلي' على فحص لإثبات أبوة 'رافي' لطفلها، فتخطط 'كومكوم' للتسلل متخفية إلى منزله.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E115BN/KUMKUMY2026S01E115BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1203,
+     "air_date": null
+    },
+    {
+     "number": 116,
+     "id": "823332392439",
+     "title": "كومكومز سيرتش فور ذا تروث",
+     "description": "يتنكر 'إيشان' و'كومكوم' بزي موظفي الضرائب للحصول على عينة من 'رافي'، وتوافق 'أورمي' على فحص 'شاوْلي'.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E116BN/KUMKUMY2026S01E116BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1264,
+     "air_date": null
+    },
+    {
+     "number": 117,
+     "id": "823333928024",
+     "title": "إيشان تيرز رافيز ماسك أواي",
+     "description": "تصل 'كومكوم' إلى حفل الزفاف ومعها نتيجة الفحص، فتوقف المراسم ويكشف 'إيشان' حقيقة 'رافي' أمام العائلة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E117BN/KUMKUMY2026S01E117BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1263,
+     "air_date": null
+    },
+    {
+     "number": 118,
+     "id": "823358504217",
+     "title": "كارتيك بروتيكتس شاوْلي",
+     "description": "يهدد 'راجيش' بتدمير عائلة 'إيشان' لمنع زواجه من 'شاوْلي'، ثم يدافع 'كارتيك' عنها حين يحاول مسلحون اختطافها.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E118BN/KUMKUMY2026S01E118BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1244,
+     "air_date": null
+    },
+    {
+     "number": 119,
+     "id": "823359016197",
+     "title": "شاوْلي ويدز كارتيك",
+     "description": "يجبر القرويون 'شاوْلي' و'كارتيك' على زواج مهين، فتلوم 'شاوْلي' 'كارتيك' وترفض الارتباط به.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E119BN/KUMKUMY2026S01E119BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1265,
+     "air_date": null
+    },
+    {
+     "number": 120,
+     "id": "823355432317",
+     "title": "شاولي فيسز باكلاش",
+     "description": "يدافع 'كارتيك' عن نفسه أمام 'شاوْلي'، التي تتعرض لاحقاً لهجوم إلكتروني وتُلغى عقودها التجارية.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E120BN/KUMKUMY2026S01E120BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1250,
+     "air_date": null
+    },
+    {
+     "number": 121,
+     "id": "823333928096",
+     "title": "كارتيك كومبيلز شاولي",
+     "description": "ترفض 'شاوْلي' طقوس ما بعد الزواج، لكن 'كارتيك' يجبرها على إتمام المراسم.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E121BN/KUMKUMY2026S01E121BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1257,
+     "air_date": null
+    },
+    {
+     "number": 122,
+     "id": "823332904242",
+     "title": "إيشان هيرتس كومكومز فيلينغز",
+     "description": "تحاول 'كومكوم' إقناع 'إيشان' بخصوص 'كارتيك' و'شاوْلي'، ثم تبتعد عنه بعد خلافهما.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E122BN/KUMKUMY2026S01E122BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1265,
+     "air_date": null
+    },
+    {
+     "number": 123,
+     "id": "823333416390",
+     "title": "شاولي ريجيكتس ويدينغ فستيفيتز",
+     "description": "يحذر 'إيشان' 'كارتيك' من قلة احترام 'شاوْلي'، التي تقاطع طقوس ما بعد الزفاف.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E123BN/KUMKUMY2026S01E123BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1251,
+     "air_date": null
+    },
+    {
+     "number": 124,
+     "id": "823333928097",
+     "title": "إيشان فيلز تو وين باك كومكوم",
+     "description": "يعتدي 'إيشان' على 'تاباس'، وترفض 'كومكوم' اعتذاره.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E124BN/KUMKUMY2026S01E124BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1265,
+     "air_date": null
+    },
+    {
+     "number": 125,
+     "id": "823333416389",
+     "title": "شاولي ستراغلز إن ذا فيليج",
+     "description": "تكافح 'شاوْلي' للتأقلم مع الحياة في القرية، ويساندها 'كارتيك' و'كومكوم'.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E125BN/KUMKUMY2026S01E125BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1143,
+     "air_date": null
+    },
+    {
+     "number": 126,
+     "id": "823334440175",
+     "title": "سوتشيز سادن فيزيت",
+     "description": "تقلق 'كومكوم' عندما تتجول 'شاوْلي' برداء الحمام، ويزداد قلقها مع وصول 'سوتشي' لإعادتها إلى المنزل.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E126BN/KUMKUMY2026S01E126BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1268,
+     "air_date": null
+    },
+    {
+     "number": 127,
+     "id": "823334440172",
+     "title": "الحلقة 127",
+     "description": "تتزوج الأرملة 'كومكوم' 'إيشان' متحدية الأحكام المسبقة، وتعيد إحياء تجارة الجلود المتعثرة بتصاميمها المبتكرة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E127BN/KUMKUMY2026S01E127BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1267,
+     "air_date": null
+    },
+    {
+     "number": 128,
+     "id": "823335464348",
+     "title": "الحلقة 128",
+     "description": "تتزوج الأرملة 'كومكوم' 'إيشان' متحدية الأحكام المسبقة، وتعيد إحياء تجارة الجلود المتعثرة بتصاميمها المبتكرة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E128BN/KUMKUMY2026S01E128BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1299,
+     "air_date": null
+    },
+    {
+     "number": 129,
+     "id": "823334952026",
+     "title": "الحلقة 129",
+     "description": "تتزوج الأرملة 'كومكوم' 'إيشان' متحدية الأحكام المسبقة، وتعيد إحياء تجارة الجلود المتعثرة بتصاميمها المبتكرة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E129BN/KUMKUMY2026S01E129BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1299,
+     "air_date": null
+    },
+    {
+     "number": 130,
+     "id": "823334440174",
+     "title": "الحلقة 130",
+     "description": "تتزوج الأرملة 'كومكوم' 'إيشان' متحدية الأحكام المسبقة، وتعيد إحياء تجارة الجلود المتعثرة بتصاميمها المبتكرة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E130BN/KUMKUMY2026S01E130BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1299,
+     "air_date": null
+    },
+    {
+     "number": 131,
+     "id": "825718824241",
+     "title": "الحلقة 131",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E131BN/KUMKUMY2026S01E131BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1299,
+     "air_date": null
+    },
+    {
+     "number": 132,
+     "id": "825720872089",
+     "title": "الحلقة 132",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E132BN/KUMKUMY2026S01E132BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1299,
+     "air_date": null
+    },
+    {
+     "number": 133,
+     "id": "825719336441",
+     "title": "الحلقة 133",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E133BN/KUMKUMY2026S01E133BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1299,
+     "air_date": null
+    },
+    {
+     "number": 134,
+     "id": "825720872038",
+     "title": "الحلقة 134",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E134BN/KUMKUMY2026S01E134BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1299,
+     "air_date": null
+    },
+    {
+     "number": 135,
+     "id": "825719848271",
+     "title": "الحلقة 135",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E135BN/KUMKUMY2026S01E135BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1299,
+     "air_date": null
+    },
+    {
+     "number": 136,
+     "id": "825720872099",
+     "title": "الحلقة 136",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E136BN/KUMKUMY2026S01E136BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1179,
+     "air_date": null
+    },
+    {
+     "number": 137,
+     "id": "825719336433",
+     "title": "الحلقة 137",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E137BN/KUMKUMY2026S01E137BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1299,
+     "air_date": null
+    },
+    {
+     "number": 138,
+     "id": "825720360327",
+     "title": "الحلقة 138",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E138BN/KUMKUMY2026S01E138BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1179,
+     "air_date": null
+    },
+    {
+     "number": 139,
+     "id": "825719848266",
+     "title": "الحلقة 139",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E139BN/KUMKUMY2026S01E139BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1179,
+     "air_date": null
+    },
+    {
+     "number": 140,
+     "id": "825719848233",
+     "title": "الحلقة 140",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E140BN/KUMKUMY2026S01E140BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1299,
+     "air_date": null
+    },
+    {
+     "number": 141,
+     "id": "827685415959",
+     "title": "الحلقة 141",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E141BN/KUMKUMY2026S01E141BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1179,
+     "air_date": null
+    },
+    {
+     "number": 142,
+     "id": "827686440427",
+     "title": "الحلقة 142",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E142BN/KUMKUMY2026S01E142BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1179,
+     "air_date": null
+    },
+    {
+     "number": 143,
+     "id": "827695656222",
+     "title": "الحلقة 143",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E143BN/KUMKUMY2026S01E143BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1299,
+     "air_date": null
+    },
+    {
+     "number": 144,
+     "id": "827695656055",
+     "title": "الحلقة 144",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E144BN/KUMKUMY2026S01E144BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1299,
+     "air_date": null
+    },
+    {
+     "number": 145,
+     "id": "827707944364",
+     "title": "الحلقة 145",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E145BN/KUMKUMY2026S01E145BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1179,
+     "air_date": null
+    },
+    {
+     "number": 146,
+     "id": "827684392114",
+     "title": "الحلقة 146",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E146BN/KUMKUMY2026S01E146BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1179,
+     "air_date": null
+    },
+    {
+     "number": 147,
+     "id": "827704872367",
+     "title": "الحلقة 147",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E147BN/KUMKUMY2026S01E147BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1299,
+     "air_date": null
+    },
+    {
+     "number": 148,
+     "id": "827711016322",
+     "title": "الحلقة 148",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E148BN/KUMKUMY2026S01E148BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1299,
+     "air_date": null
+    },
+    {
+     "number": 149,
+     "id": "827716136435",
+     "title": "الحلقة 149",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E149BN/KUMKUMY2026S01E149BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1359,
+     "air_date": null
+    },
+    {
+     "number": 150,
+     "id": "827711016147",
+     "title": "الحلقة 150",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E150BN/KUMKUMY2026S01E150BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1179,
+     "air_date": null
+    },
+    {
+     "number": 151,
+     "id": "827712552144",
+     "title": "الحلقة 151",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E151BN/KUMKUMY2026S01E151BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1359,
+     "air_date": null
+    },
+    {
+     "number": 152,
+     "id": "827693608083",
+     "title": "الحلقة 152",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E152BN/KUMKUMY2026S01E152BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1269,
+     "air_date": null
+    },
+    {
+     "number": 153,
+     "id": "827705896291",
+     "title": "الحلقة 153",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E153BN/KUMKUMY2026S01E153BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1254,
+     "air_date": null
+    },
+    {
+     "number": 154,
+     "id": "827757096129",
+     "title": "الحلقة 154",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E154BN/KUMKUMY2026S01E154BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1269,
+     "air_date": null
+    },
+    {
+     "number": 155,
+     "id": "827757608280",
+     "title": "الحلقة 155",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E155BN/KUMKUMY2026S01E155BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1269,
+     "air_date": null
+    },
+    {
+     "number": 156,
+     "id": "827760680206",
+     "title": "الحلقة 156",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E156BN/KUMKUMY2026S01E156BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2329,
+     "air_date": null
+    },
+    {
+     "number": 157,
+     "id": "827714088319",
+     "title": "الحلقة 157",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E157BN/KUMKUMY2026S01E157BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2329,
+     "air_date": null
+    },
+    {
+     "number": 158,
+     "id": "827704872212",
+     "title": "الحلقة 158",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E158BN/KUMKUMY2026S01E158BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1329,
+     "air_date": null
+    },
+    {
+     "number": 159,
+     "id": "827686439992",
+     "title": "الحلقة 159",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E159BN/KUMKUMY2026S01E159BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1329,
+     "air_date": null
+    },
+    {
+     "number": 160,
+     "id": "827696168402",
+     "title": "الحلقة 160",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E160BN/KUMKUMY2026S01E160BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1209,
+     "air_date": null
+    },
+    {
+     "number": 161,
+     "id": "827766824026",
+     "title": "الحلقة 161",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E161BN/KUMKUMY2026S01E161BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1239,
+     "air_date": null
+    },
+    {
+     "number": 162,
+     "id": "827756072205",
+     "title": "الحلقة 162",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E162BN/KUMKUMY2026S01E162BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1239,
+     "air_date": null
+    },
+    {
+     "number": 163,
+     "id": "827716136071",
+     "title": "الحلقة 163",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E163BN/KUMKUMY2026S01E163BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1239,
+     "air_date": null
+    },
+    {
+     "number": 164,
+     "id": "827715624239",
+     "title": "الحلقة 164",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E164BN/KUMKUMY2026S01E164BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1239,
+     "air_date": null
+    },
+    {
+     "number": 165,
+     "id": "827693608084",
+     "title": "الحلقة 165",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E165BN/KUMKUMY2026S01E165BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1239,
+     "air_date": null
+    },
+    {
+     "number": 166,
+     "id": "827704871991",
+     "title": "الحلقة 166",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E166BN/KUMKUMY2026S01E166BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1239,
+     "air_date": null
+    },
+    {
+     "number": 167,
+     "id": "827684392415",
+     "title": "الحلقة 167",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E167BN/KUMKUMY2026S01E167BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1239,
+     "air_date": null
+    },
+    {
+     "number": 168,
+     "id": "827708456121",
+     "title": "الحلقة 168",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E168BN/KUMKUMY2026S01E168BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1299,
+     "air_date": null
+    },
+    {
+     "number": 169,
+     "id": "827703847951",
+     "title": "الحلقة 169",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E169BN/KUMKUMY2026S01E169BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1299,
+     "air_date": null
+    },
+    {
+     "number": 170,
+     "id": "827769896107",
+     "title": "الحلقة 170",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E170BN/KUMKUMY2026S01E170BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1299,
+     "air_date": null
+    },
+    {
+     "number": 171,
+     "id": "836685352016",
+     "title": "الحلقة 171",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E171BN/KUMKUMY2026S01E171BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1299,
+     "air_date": null
+    },
+    {
+     "number": 172,
+     "id": "836687912003",
+     "title": "الحلقة 172",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E172BN/KUMKUMY2026S01E172BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1269,
+     "air_date": null
+    },
+    {
+     "number": 173,
+     "id": "836685352216",
+     "title": "الحلقة 173",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E173BN/KUMKUMY2026S01E173BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1269,
+     "air_date": null
+    },
+    {
+     "number": 174,
+     "id": "836687400310",
+     "title": "الحلقة 174",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E174BN/KUMKUMY2026S01E174BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1269,
+     "air_date": null
+    },
+    {
+     "number": 175,
+     "id": "836684840216",
+     "title": "الحلقة 175",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E175BN/KUMKUMY2026S01E175BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1299,
+     "air_date": null
+    },
+    {
+     "number": 176,
+     "id": "836686888358",
+     "title": "الحلقة 176",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E176BN/KUMKUMY2026S01E176BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1299,
+     "air_date": null
+    },
+    {
+     "number": 177,
+     "id": "836687400319",
+     "title": "الحلقة 177",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E177BN/KUMKUMY2026S01E177BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1299,
+     "air_date": null
+    },
+    {
+     "number": 178,
+     "id": "836685352215",
+     "title": "الحلقة 178",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E178BN/KUMKUMY2026S01E178BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1299,
+     "air_date": null
+    },
+    {
+     "number": 179,
+     "id": "836684840225",
+     "title": "الحلقة 179",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E179BN/KUMKUMY2026S01E179BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1299,
+     "air_date": null
+    },
+    {
+     "number": 180,
+     "id": "836686888355",
+     "title": "الحلقة 180",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E180BN/KUMKUMY2026S01E180BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1299,
+     "air_date": null
+    },
+    {
+     "number": 181,
+     "id": "836684840218",
+     "title": "الحلقة 181",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E181BN/KUMKUMY2026S01E181BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1299,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 85
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "page-jsonld/og",
+ "fetched_at": "2026-12-15T13:50:04+00:00"
 }

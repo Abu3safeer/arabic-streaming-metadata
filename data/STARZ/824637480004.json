@@ -1,28 +1,117 @@
 {
-  "platform": "STARZ",
-  "id": "824637480004",
-  "url": "https://starzplay.com/ar/series/hell-motel/824637480004",
-  "type": "series",
-  "title": {
-    "ar": "هيل موتيل",
-    "en": null
-  },
-  "description": {
-    "ar": "يجتمع عشرة من هواة الجرائم الحقيقية في نزل شهد مذبحة شيطانية قديمة، لكن التاريخ يعيد نفسه بصورة أكثر دموية.",
-    "en": null
-  },
-  "poster": "https://mena-img-cdn-lb.aws.playco.com/amcnetworks/HELLMOTELY2025S01E001/HELLMOTELY2025S01E001-portrait-poster-v2.jpg",
-  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/amcnetworks/HELLMOTELY2025S01E001/HELLMOTELY2025S01E001-hero-main-v2-ar.jpg",
-  "year": null,
-  "genres": [
-    "غموض",
-    "رعب"
-  ],
-  "seasons_count": 1,
-  "episodes_count": 8,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "page-jsonld/og",
-  "fetched_at": "2026-12-14T21:15:27+00:00"
+ "platform": "STARZ",
+ "id": "824637480004",
+ "url": "https://starzplay.com/ar/series/hell-motel/824637480004",
+ "type": "series",
+ "title": {
+  "ar": "هيل موتيل",
+  "en": null
+ },
+ "description": {
+  "ar": "يجتمع عشرة من هواة الجرائم الحقيقية في نزل شهد مذبحة شيطانية قديمة، لكن التاريخ يعيد نفسه بصورة أكثر دموية.",
+  "en": null
+ },
+ "poster": "https://mena-img-cdn-lb.aws.playco.com/amcnetworks/HELLMOTELY2025S01E001/HELLMOTELY2025S01E001-portrait-poster-v2.jpg",
+ "backdrop": "https://mena-img-cdn-lb.aws.playco.com/amcnetworks/HELLMOTELY2025S01E001/HELLMOTELY2025S01E001-hero-main-v2-ar.jpg",
+ "year": null,
+ "genres": [
+  "غموض",
+  "رعب"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 8,
+ "seasons": [
+  {
+   "number": 1,
+   "id": null,
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "824637480011",
+     "title": "بلاد باث",
+     "description": "يتلقى عشرة من عشاق قصص الجرائم الحقيقية دعوة لزيارة موقع جريمة قتل جماعي غامضة وقعت قبل 30 عامًا، ولا تزال بلا حل.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/amcnetworks/HELLMOTELY2025S01E001/HELLMOTELY2025S01E001-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 2871,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "825122344165",
+     "title": "نايت أوركيد",
+     "description": "يدفع اكتشاف مروّع أحد الضيوف الناجين إلى فقدان صوابه.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/amcnetworks/HELLMOTELY2025S01E002/HELLMOTELY2025S01E002-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 2538,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "825129512350",
+     "title": "ميرور موفز",
+     "description": "يدفع اكتشاف مروّع أحد الضيوف الناجين إلى فقدان صوابه.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/amcnetworks/HELLMOTELY2025S01E003/HELLMOTELY2025S01E003-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 2663,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "825130024204",
+     "title": "ديفل إن ذا ديتيلز",
+     "description": "يدفع اكتشاف مروّع أحد الضيوف الناجين إلى فقدان صوابه.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/amcnetworks/HELLMOTELY2025S01E004/HELLMOTELY2025S01E004-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 2782,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "825131048222",
+     "title": "جايل بيت",
+     "description": "يدفع اكتشاف مروّع أحد الضيوف الناجين إلى فقدان صوابه.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/amcnetworks/HELLMOTELY2025S01E005/HELLMOTELY2025S01E005-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 2462,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "825130536029",
+     "title": "غاتس أند غلوري",
+     "description": "يدفع اكتشاف مروّع أحد الضيوف الناجين إلى فقدان صوابه.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/amcnetworks/HELLMOTELY2025S01E006/HELLMOTELY2025S01E006-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 2454,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "825129000049",
+     "title": "كات أند ماوس",
+     "description": "يدفع اكتشاف مروّع أحد الضيوف الناجين إلى فقدان صوابه.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/amcnetworks/HELLMOTELY2025S01E007/HELLMOTELY2025S01E007-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 2651,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "825130536028",
+     "title": "غراند غينيول",
+     "description": "يدفع اكتشاف مروّع أحد الضيوف الناجين إلى فقدان صوابه.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/amcnetworks/HELLMOTELY2025S01E008/HELLMOTELY2025S01E008-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 2458,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 8
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "page-jsonld/og",
+ "fetched_at": "2026-12-15T13:49:54+00:00"
 }

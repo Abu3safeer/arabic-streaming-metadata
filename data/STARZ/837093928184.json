@@ -1,28 +1,67 @@
 {
-  "platform": "STARZ",
-  "id": "837093928184",
-  "url": "https://starzplay.com/ar/disney/series/europes-wild-marvels/837093928184",
-  "type": "series",
-  "title": {
-    "ar": "يوروبز وايلد مارفلز",
-    "en": null
-  },
-  "description": {
-    "ar": "يستكشف الوثائقي الحياة البرية في أوروبا، من أرخبيل سفالبارد الجليدي إلى البحر الأبيض المتوسط، ويكشف عن تنوع بيئاتها الطبيعية وسلوكيات حيواناتها المدهشة.",
-    "en": null
-  },
-  "poster": "https://mena-img-cdn-lb.aws.playco.com/Disney/EUROPESWILDMARVELSCATCHUPY2025S01E005/EUROPESWILDMARVELSCATCHUPY2025S01E005-portrait-poster-v2.jpg",
-  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/Disney/EUROPESWILDMARVELSCATCHUPY2025S01E005/EUROPESWILDMARVELSCATCHUPY2025S01E005-hero-main-v2-ar.jpg",
-  "year": null,
-  "genres": [
-    "وثائقي",
-    "تاريخي"
-  ],
-  "seasons_count": 1,
-  "episodes_count": 3,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "page-jsonld/og",
-  "fetched_at": "2026-12-14T21:14:57+00:00"
+ "platform": "STARZ",
+ "id": "837093928184",
+ "url": "https://starzplay.com/ar/disney/series/europes-wild-marvels/837093928184",
+ "type": "series",
+ "title": {
+  "ar": "يوروبز وايلد مارفلز",
+  "en": null
+ },
+ "description": {
+  "ar": "يستكشف الوثائقي الحياة البرية في أوروبا، من أرخبيل سفالبارد الجليدي إلى البحر الأبيض المتوسط، ويكشف عن تنوع بيئاتها الطبيعية وسلوكيات حيواناتها المدهشة.",
+  "en": null
+ },
+ "poster": "https://mena-img-cdn-lb.aws.playco.com/Disney/EUROPESWILDMARVELSCATCHUPY2025S01E005/EUROPESWILDMARVELSCATCHUPY2025S01E005-portrait-poster-v2.jpg",
+ "backdrop": "https://mena-img-cdn-lb.aws.playco.com/Disney/EUROPESWILDMARVELSCATCHUPY2025S01E005/EUROPESWILDMARVELSCATCHUPY2025S01E005-hero-main-v2-ar.jpg",
+ "year": null,
+ "genres": [
+  "وثائقي",
+  "تاريخي"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 3,
+ "seasons": [
+  {
+   "number": 1,
+   "id": null,
+   "title": null,
+   "episodes": [
+    {
+     "number": 4,
+     "id": "837094440068",
+     "title": "فورستس",
+     "description": "تحتضن غابات أوروبا حياة برية مذهلة، من البوم الرمادي الكبير إلى البيسون، وقد تكيف كل منها مع موطنه الفريد.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Disney/EUROPESWILDMARVELSCATCHUPY2025S01E004/EUROPESWILDMARVELSCATCHUPY2025S01E004-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 2640,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "837093928188",
+     "title": "فريش ووتر",
+     "description": "تكشف المياه العذبة في أوروبا عالما مدهشا من أسماك السلور والقنادس وذباب مايو، وكل منها متكيف مع الحياة في المياه وحولها.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Disney/EUROPESWILDMARVELSCATCHUPY2025S01E005/EUROPESWILDMARVELSCATCHUPY2025S01E005-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 2640,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "837093928189",
+     "title": "هيومن هابيتاتس",
+     "description": "تجذب البيئات البشرية في أوروبا حياة برية مدهشة، من الثعالب الحضرية والأفاعي الصيادة إلى البواشق ووعول الألب.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Disney/EUROPESWILDMARVELSCATCHUPY2025S01E006/EUROPESWILDMARVELSCATCHUPY2025S01E006-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 2639,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 3
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "page-jsonld/og",
+ "fetched_at": "2026-12-15T13:48:23+00:00"
 }

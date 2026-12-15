@@ -1,28 +1,77 @@
 {
-  "platform": "STARZ",
-  "id": "830299176306",
-  "url": "https://starzplay.com/ar/disney/series/big-city-greens/830299176306",
-  "type": "series",
-  "title": {
-    "ar": "بيغ سيتي غرينز",
-    "en": null
-  },
-  "description": {
-    "ar": "ينتقل الفتى الريفي المشاغب 'كريكيت غرين' مع عائلته الغريبة إلى المدينة الكبيرة، حيث تقودهم مغامراته وفضوله إلى مواقف غير متوقعة.",
-    "en": null
-  },
-  "poster": "https://mena-img-cdn-lb.aws.playco.com/Disney/BIGCITYGREENSCATCHUPY2018S05E111/BIGCITYGREENSCATCHUPY2018S05E111-portrait-poster-v2.jpg",
-  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/Disney/BIGCITYGREENSCATCHUPY2018S05E111/BIGCITYGREENSCATCHUPY2018S05E111-hero-main-v2-ar.jpg",
-  "year": null,
-  "genres": [
-    "كوميدي",
-    "رسوم متحركة"
-  ],
-  "seasons_count": 1,
-  "episodes_count": 4,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "page-jsonld/og",
-  "fetched_at": "2026-12-14T21:15:08+00:00"
+ "platform": "STARZ",
+ "id": "830299176306",
+ "url": "https://starzplay.com/ar/disney/series/big-city-greens/830299176306",
+ "type": "series",
+ "title": {
+  "ar": "بيغ سيتي غرينز",
+  "en": null
+ },
+ "description": {
+  "ar": "ينتقل الفتى الريفي المشاغب 'كريكيت غرين' مع عائلته الغريبة إلى المدينة الكبيرة، حيث تقودهم مغامراته وفضوله إلى مواقف غير متوقعة.",
+  "en": null
+ },
+ "poster": "https://mena-img-cdn-lb.aws.playco.com/Disney/BIGCITYGREENSCATCHUPY2018S05E111/BIGCITYGREENSCATCHUPY2018S05E111-portrait-poster-v2.jpg",
+ "backdrop": "https://mena-img-cdn-lb.aws.playco.com/Disney/BIGCITYGREENSCATCHUPY2018S05E111/BIGCITYGREENSCATCHUPY2018S05E111-hero-main-v2-ar.jpg",
+ "year": null,
+ "genres": [
+  "كوميدي",
+  "رسوم متحركة"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 4,
+ "seasons": [
+  {
+   "number": 5,
+   "id": null,
+   "title": null,
+   "episodes": [
+    {
+     "number": 111,
+     "id": "830299176310",
+     "title": "غلوريا غرين / دادي ديتي",
+     "description": "تحاول 'غلوريا' مغادرة منزل عائلة غرين، بينما تضغط العائلة على مغن ريفي لكتابة أغنية عن 'بيل'.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Disney/BIGCITYGREENSCATCHUPY2018S05E111/BIGCITYGREENSCATCHUPY2018S05E111-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1295,
+     "air_date": null
+    },
+    {
+     "number": 112,
+     "id": "830299176402",
+     "title": "فيتنس تيست",
+     "description": "يتهرب 'ريمي' من اختبار اللياقة الخاص بالعمدة، بينما يتحول 'كريكت' بشكل مفاجئ إلى جندي خارق.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Disney/BIGCITYGREENSCATCHUPY2018S05E112/BIGCITYGREENSCATCHUPY2018S05E112-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 661,
+     "air_date": null
+    },
+    {
+     "number": 113,
+     "id": "830299176401",
+     "title": "ميتال هيدز / بوتد ميت",
+     "description": "يشتري 'بيل' للأطفال جهاز كشف معادن، بينما يحاول 'كريكت' و'تيلي' إثبات قدرتهما على تحمل صعوبات طفولة 'غراما'.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Disney/BIGCITYGREENSCATCHUPY2018S05E113/BIGCITYGREENSCATCHUPY2018S05E113-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1267,
+     "air_date": null
+    },
+    {
+     "number": 114,
+     "id": "830300712030",
+     "title": "كايجينغ كريكت / ترينر تيلي",
+     "description": "يهرب 'كريكت' إلى مدينة ملاه بعد أن يفقد ثقة 'بيل'، بينما تعلمه 'تيلي' آداب التصرف استعدادا لحفل فاخر.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Disney/BIGCITYGREENSCATCHUPY2018S05E114/BIGCITYGREENSCATCHUPY2018S05E114-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1267,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 4
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "page-jsonld/og",
+ "fetched_at": "2026-12-15T13:48:52+00:00"
 }

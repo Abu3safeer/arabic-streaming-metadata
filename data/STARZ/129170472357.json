@@ -20,9 +20,610 @@
  ],
  "seasons_count": 5,
  "episodes_count": 56,
- "seasons": [],
+ "seasons": [
+  {
+   "number": 1,
+   "id": null,
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "129170472359",
+     "title": "تيل ديث دو آس آبارت",
+     "description": "تنطلق هارلي إلى غوثام لتنشر الرعب والفساد.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S01E001/HARLEYQUINNY2019S01E001-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1319,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "129168423971",
+     "title": "ايه هاي بار",
+     "description": "تحاول هارلي إثارة إعجاب ليجِن أوف دووم.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S01E002/HARLEYQUINNY2019S01E002-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1319,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "129178664132",
+     "title": "سو يو نِيد ايه كرو؟",
+     "description": "تنطلق هارلي لتوظيف فريقها.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S01E003/HARLEYQUINNY2019S01E003-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1318,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "129170472377",
+     "title": "فايندينغ مستر رايت",
+     "description": "للحصول على المزيد من الشهرة، تنطلق هارلي لتبحث وتجد الأعداء.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S01E004/HARLEYQUINNY2019S01E004-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1270,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "129168423974",
+     "title": "بيينغ هارلي كوين",
+     "description": "تعاني هارلي من صدمة نفسية، مما يدخلها في حالة من الجمود.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S01E005/HARLEYQUINNY2019S01E005-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1318,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "129172520304",
+     "title": "يور دام غوود كوب، جيم غوردن",
+     "description": "كلِفيس يفقد ذراعه خلال عملية سطو، مما يجعل الأمر دليلاً ضد هارلي وفريقها.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S01E006/HARLEYQUINNY2019S01E006-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1318,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "129172520303",
+     "title": "ذا لاين",
+     "description": "هارلي تطلب المساعدة من كوين أوف فيبلز، في سرقة مجال القوة من مختبرات (ستار).",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S01E007/HARLEYQUINNY2019S01E007-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1318,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "129170472378",
+     "title": "إل.أوو.دي.آر.إس.في.بي",
+     "description": "يتم دعوة هارلي لحضور حفلة تقيمها هيئة ليجِن أوف دووم.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S01E008/HARLEYQUINNY2019S01E008-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1318,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "129170472376",
+     "title": "ايه سيت آت ذا تيبل",
+     "description": "هارلي تترك فريقها بعد أن انضمت إلى ليجِن أوف دووم.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S01E009/HARLEYQUINNY2019S01E009-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1318,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "129177128334",
+     "title": "بينسِنهيرست",
+     "description": "تدرك هارلي أن بإمكانها الذهاب إلى موطنها، ولكن هناك خطر كبير عليها.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S01E010/HARLEYQUINNY2019S01E010-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1318,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "129177128329",
+     "title": "هارلي كوين هايواي",
+     "description": "يتحد الفريق من جديد، وينطلقون لإنقاذ آيفي.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S01E011/HARLEYQUINNY2019S01E011-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1318,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "129168423973",
+     "title": "ديفيلز سنير",
+     "description": "تحاول هارلي وفريقها إنقاذ غوثام من قبضة جوكر.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S01E012/HARLEYQUINNY2019S01E012-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1317,
+     "air_date": null
+    },
+    {
+     "number": 13,
+     "id": "129168423975",
+     "title": "ذا فاينال جوك",
+     "description": "الفريق يقع في الأسر، وآيفي تلاقي مصرعها. الجوكر يحصل على كل ما يريد؛ لكن هل يمكنه فعل ذلك من دون وقوف هارلي إلى جانبه ومساندتها له؟",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S01E013/HARLEYQUINNY2019S01E013-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1318,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 13
+  },
+  {
+   "number": 2,
+   "id": null,
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "143125544074",
+     "title": "نيو غوثام",
+     "description": "يحاول فريق إنجاستيس ليغ السيطرة على مدينة غوثام.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S02E001/HARLEYQUINNY2019S02E001-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1316,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "143125544073",
+     "title": "ريديل يو",
+     "description": "تنطلق آيفي وهارلي في مهمة تحت الخفاء إلى الجامعة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S02E002/HARLEYQUINNY2019S02E002-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1316,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "143146024396",
+     "title": "ترابد",
+     "description": "هارلي تطلب مساعدة كاتوومان لسرقة سلاح سيقضي على مستر فريز.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S02E003/HARLEYQUINNY2019S02E003-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1316,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "143146024394",
+     "title": "ثووينغ هارتس",
+     "description": "هارلي تلاحق مستر فريز، في الوقت الذي تبحث فيه آيفي على قاعة أفراح لإقامة حفل زفافها.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S02E004/HARLEYQUINNY2019S02E004-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1316,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "143146024389",
+     "title": "باتمانز باك ماك",
+     "description": "بروس مصاب وغير قادر على المحاربة، باين يصر على تو فايس أن يجعله شريك كامل.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S02E005/HARLEYQUINNY2019S02E005-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1316,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "143125544080",
+     "title": "أوول ذا بست إنميتس هاف دادي إيشوز",
+     "description": "هارلي وآيفي تقابلان جوكر وهو بكامل قواه العقلية، فتفكران إن كان من الممكن للشخص أن يتغير حقاً.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S02E006/HARLEYQUINNY2019S02E006-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1316,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "143125544081",
+     "title": "ذيرز نو بليس تو غو بات داون",
+     "description": "يعمل تو فيس على إرسال هارلي وآيفي إلي سجن (بين).",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S02E007/HARLEYQUINNY2019S02E007-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1316,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "143150120262",
+     "title": "إنر (بارا) ديمونز",
+     "description": "تذهب هارلي إلى أبوكاليبس لتطلب جيشاً للسيطرة على غوثام.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S02E008/HARLEYQUINNY2019S02E008-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1316,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "143150120263",
+     "title": "باتشوليريت",
+     "description": "تعمل هارلي على أخذ آيفي وصديقاتها في رحلة توديع العزوبية.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S02E009/HARLEYQUINNY2019S02E009-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1316,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "143125544075",
+     "title": "داي هرد",
+     "description": "بسبب وحدتها خلال عيد الميلاد، هارلي تتواصل مع جوكر العاقل من جديد.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S02E010/HARLEYQUINNY2019S02E010-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1316,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "143149095951",
+     "title": "إيه فايت وورث فايتينغ فور",
+     "description": "جوكر وهارلي يحاولان الوصول إلى فيبلز، مع وجود الجاستيس ليغ داخل المبنى.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S02E011/HARLEYQUINNY2019S02E011-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1316,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "143146024388",
+     "title": "لافرز كواريل",
+     "description": "يعمل سايكو على إرسال آيفي وكليفيس وكينغ شارك للقضاء على جاستيس ليغ.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S02E012/HARLEYQUINNY2019S02E012-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1316,
+     "air_date": null
+    },
+    {
+     "number": 13,
+     "id": "143145000334",
+     "title": "ذا رانواي برايدزمايد",
+     "description": "تقتحم هارلي حفل زفاف آيفي لإيقاف غوردون.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S02E013/HARLEYQUINNY2019S02E013-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1316,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 13
+  },
+  {
+   "number": 3,
+   "id": null,
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "306694184352",
+     "title": "هارليفي",
+     "description": "بعد الفرار من حفل الزفاف، تذهب هارلي وآيفي في جولة 'كل، اضرب، اقتل' التي تقودهم إلى مشروع سري تركته آيفي منذ سنوات.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S03E001/HARLEYQUINNY2019S03E001-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1315,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "306698792418",
+     "title": "ذيرز نو أيفي ان تيم",
+     "description": "بعد وقوع خطأ أثناء السرقة، تأخذ هارلي الطاقم إلى غرفة الهروب لتعزيز الصداقة وشحذ مهارات القائد لدى آيفي.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S03E002/HARLEYQUINNY2019S03E002-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1315,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "306701352093",
+     "title": "ذا 83رد أنيوال فيللي أواردس",
+     "description": "بعد ترشيحهما لجائزة أفضل ثنائي في حفل جوائز الشر، تجد آيفي نفسها بجانب حبيب هارلي السابق، بينما تخرج هارلي لوضع خطتها لضمان الفوز بالجائزة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S03E003/HARLEYQUINNY2019S03E003-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1315,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "308893735978",
+     "title": "أ ثيف، أ مول، أن أورجي",
+     "description": "عندما يختفي فرانك، تتبع هارلي وآيفي الأدلة التي تقودهما إلى حفلة غير تقليدية أبداً إلى جانب نخبة غوثام، بما في ذلك المفوض غوردون - المتعطش للتبرعات الانتخابية.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S03E004/HARLEYQUINNY2019S03E004-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1308,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "310467112278",
+     "title": "ايتس أ سوامب ثينغ",
+     "description": "تزور هارلي وآيفي ونورا، نيو أورلينز بحثاً عن سوامب ثينغ والذي قد يكون قادراً على مساعدتهم في العثور على فرانك.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S03E005/HARLEYQUINNY2019S03E005-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1315,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "312715816028",
+     "title": "جوكر: ذا كيلينغ فوت",
+     "description": "يحاول الجوكر الترشح لمنصب العمدة لمنح عائلته حياة أفضل. ولكن منافسه السياسي، المفوض جوردون، يحاول منعه.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S03E006/HARLEYQUINNY2019S03E006-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1321,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "314504744086",
+     "title": "أناذر شاركلي أدفنتشار",
+     "description": "تتسلل هارلي إلى حفل في مهمة لمواجهة الشخص الذي اختطف فرانك، ولكنها تتورط في مؤامرة جديدة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S03E007/HARLEYQUINNY2019S03E007-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1321,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "316548648406",
+     "title": "باتمان بيغينز فور ايفر",
+     "description": "بعدما تتمكن هارلي من الدخول إلى عقل بروس واين، تعلق في حلقة مفرغة من ذكرياته الرسمية.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S03E008/HARLEYQUINNY2019S03E008-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1315,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "318399528167",
+     "title": "كليماكس ات جازاباجزا",
+     "description": "عندما تحل كارثة النباتات الزومبي على مدينة غوثام، تقاتل هارلي لإنقاذ المدينة. بينما تتصالح ايفي مع الشرير الكامن في داخلها.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S03E009/HARLEYQUINNY2019S03E009-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1320,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "320756776415",
+     "title": "ذا هورس أند ذا سبارو",
+     "description": "تشعر ايفي بالانزعاج لأن هارلي أوقفت خطتها لجعل إيدن وهارلي غاضبة من نفسها لأنها فعلت ذلك أيضا. تطلب ايفي الابتعاد لفترة وتخبر هارلي أن تفكر في مصلحتها.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S03E010/HARLEYQUINNY2019S03E010-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1318,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 10
+  },
+  {
+   "number": 4,
+   "id": null,
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "426476584060",
+     "title": "غوثام هوتست نوتيز",
+     "description": "تكافح هارلي لاكتساب احترام باتمان ومن حوله، كما تواجه آيفي نفس التحدي ضمن فريق (ليجن أوف دووم).",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S04E001/HARLEYQUINNY2019S04E001-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1329,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "426475048061",
+     "title": "بي. آي. تي. سي. إتش",
+     "description": "يتجه كل من هارلي وآيفي إلى فيغاس لقضاء عطلة نهاية الأسبوع، حيث تواجه هارلي مشكلة في التصرف كـ (بطل خارق).",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S04E002/HARLEYQUINNY2019S04E002-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1317,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "426478119956",
+     "title": "آيكونز أونلي",
+     "description": "تُخفّض رتبة هارلي وعليها الآن أن تلاحق ألفريد، بينما تحضر آيفي حدثاً مهما يجمع سيدات الأعمال الشريرات.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S04E003/HARLEYQUINNY2019S04E003-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1315,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "428306984163",
+     "title": "فيرست بيرسون تو كام باك فروم بيزنس تريب ويذاوت كلاميديا",
+     "description": "تحضر آيفي مؤتمراً على سطح القمر، بينما تؤجر أسرة باتمان قصرها لمجموعة من السياح الاسكندنافيين.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S04E004/HARLEYQUINNY2019S04E004-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1310,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "430379560284",
+     "title": "دونت ويت أب",
+     "description": "تذهب هارلي في مغامرة مع رفيقة بات غيرل في السكن، وتبدأ آيفي في العمل مع فريق للعلاقات العامة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S04E005/HARLEYQUINNY2019S04E005-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1316,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "433688104004",
+     "title": "ميتامورفسيز",
+     "description": "تحقق هارلي في الموت المفاجئ لأحد الأبطال، ويعلن الجوكر عن تغيير في مساره المهني!",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S04E006/HARLEYQUINNY2019S04E006-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1309,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "435316264074",
+     "title": "موست كالتشاري إمباكتد فيلم فرنشايز أوف أول تايم",
+     "description": "تسافر هارلي وآيفي إلى المستقبل باستخدام كرة الزمن وتكتشفان نهاية وشيكة تهدد العالم.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S04E007/HARLEYQUINNY2019S04E007-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1317,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "437943336118",
+     "title": "إل بوفون",
+     "description": "يبحث بين عن حلول في إيطاليا، بينما تدافع نورا عن عصبة الأشرار ضد هجوم ليكس خلال عطلة نهاية الأسبوع.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S04E008/HARLEYQUINNY2019S04E008-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1319,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "440533032151",
+     "title": "بوتيتو بيزد كلوننغ إنسيدنت",
+     "description": "تشارك آيفي في بطولة غولف للمشاهير لإيقاف ليكس، بينما تكتشف هارلي حقيقة مظلمة عن نفسها.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S04E009/HARLEYQUINNY2019S04E009-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1318,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "443548712218",
+     "title": "كيلرز بلوك",
+     "description": "تقتحم آيفي حفلة عيد ميلاد على القمر، بينما تفكر هارلي في أفضل طريقة للانتقام لصديقتها.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S04E010/HARLEYQUINNY2019S04E010-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1315,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 10
+  },
+  {
+   "number": 5,
+   "id": null,
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "657875496112",
+     "title": "ذا بيگ أپريكوت",
+     "description": "تتوجه هارلي وآيفي إلى متروبوليس لحضور حفل سوبرمان، لكن رحلتهما تأخذ منعطفًا غير متوقع.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S05E001/HARLEYQUINNY2019S05E001-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1321,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "657883688273",
+     "title": "باك تو سكول",
+     "description": "تبدأ مغامرة جديدة مع انتقال هارلي وآيفي إلى شقتهما الجديدة، لكن التأقلم لن يكون سهلاً.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S05E002/HARLEYQUINNY2019S05E002-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1301,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "657883688297",
+     "title": "فلورونِك مان",
+     "description": "تواجه آيفي ماضيها، بينما يدخل كليفيس في مواجهة مع بيري وايت بعد مراجعة قاسية تهدد طموحاته.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S05E003/HARLEYQUINNY2019S05E003-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1274,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "657883176383",
+     "title": "بريكنگ برينياك",
+     "description": "تُكشف أصول برينياك، موضحة رحلته إلى الأرض والفوضى التي جلبها معه.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S05E004/HARLEYQUINNY2019S05E004-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1295,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "657883176385",
+     "title": "بيگ پاستا دنر",
+     "description": "لقاء تعارف في المبنى يثير مخاوف وآلامًا قديمة لهارلي وآيفي، ما يختبر قوة علاقتهما.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S05E005/HARLEYQUINNY2019S05E005-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1327,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "657882152271",
+     "title": "بوتل ماي هارت",
+     "description": "تكشف لينا عن خطط برينياك، مما يدفع هارلي وفريقها للتصدي له بطريقتهم الخاصة—عبر الموسيقى.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S05E006/HARLEYQUINNY2019S05E006-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1322,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "657883688274",
+     "title": "فرانكيت",
+     "description": "صدمة تهز متروبوليس مع حزن الأصدقاء على خسارة فرانك، لكن الخطر الحقيقي لم يبدأ بعد.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S05E007/HARLEYQUINNY2019S05E007-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1275,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "657882152266",
+     "title": "فاميلي فيود",
+     "description": "تواجه هارلي أزمة عائلية، بينما تسابق آيفي الزمن لإنقاذ فرانكيت والإطاحة بلينا.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S05E008/HARLEYQUINNY2019S05E008-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1278,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "657883688296",
+     "title": "بوتل اپيسود (بت نوت أ ‘بوتل اپيسود’)",
+     "description": "مع اقتراب الدمار، تتحد هارلي وآيفي لمواجهة أخيرة لإنقاذ متروبوليس من فوضى لينا",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S05E009/HARLEYQUINNY2019S05E009-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1325,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "657886760209",
+     "title": "ذا مس إذ ذا بوينت",
+     "description": "تواجه هارلي وآيفي عائلة لوثر في معركة أخيرة مجنونة، وتحتضنان الفوضى والعائلة والمستقبل المجهول في خاتمة نارية.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/WarnerBrothers/HARLEYQUINNY2019S05E010/HARLEYQUINNY2019S05E010-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1286,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 10
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:37:50+00:00"
+ "fetched_at": "2026-12-15T13:39:08+00:00"
 }

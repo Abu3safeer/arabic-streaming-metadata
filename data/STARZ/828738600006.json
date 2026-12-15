@@ -1,28 +1,565 @@
 {
-  "platform": "STARZ",
-  "id": "828738600006",
-  "url": "https://starzplay.com/ar/series/theodosia/828738600006",
-  "type": "series",
-  "title": {
-    "ar": "ثيودوسيا",
-    "en": null
+ "platform": "STARZ",
+ "id": "828738600006",
+ "url": "https://starzplay.com/ar/series/theodosia/828738600006",
+ "type": "series",
+ "title": {
+  "ar": "ثيودوسيا",
+  "en": null
+ },
+ "description": {
+  "ar": ".تخوض ثيو، وشقيقها هنري، وصديقهما ويل، والأميرة صفية، معركةً ضد منظمة سرية تستخدم سحرًا مصريًا قديمًا ومظلمًا لتدمير العالم.",
+  "en": null
+ },
+ "poster": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S01E001/THEODOSIAY2022S01E001-portrait-poster-v2.jpg",
+ "backdrop": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S01E001/THEODOSIAY2022S01E001-hero-main-v2-ar.jpg",
+ "year": null,
+ "genres": [
+  "آكشن",
+  "غموض"
+ ],
+ "seasons_count": 2,
+ "episodes_count": 52,
+ "seasons": [
+  {
+   "number": 1,
+   "id": null,
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "828738088008",
+     "title": "ذا آي أوف حورس",
+     "description": "تعثر 'ثيو' على تميمة مصرية غامضة تمنحها قوى سحرية، فتجد عائلتها نفسها وسط لغز يعود إلى العصور القديمة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S01E001/THEODOSIAY2022S01E001-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1432,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "828967976343",
+     "title": "ذا كيرس",
+     "description": "يبحث 'ثيو' و'هنري' و'ويل' و'صفية' عن علاج للعنة التي أصابت والد 'ثيو'، ليكتشفوا عالمًا خطيرًا من السحر.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S01E002/THEODOSIAY2022S01E002-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1478,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "828974120044",
+     "title": "ذا ميسينغ برينسيس",
+     "description": "تنقلب تجارب 'ثيو' السحرية ضدها، فتضطر إلى إنقاذ 'صفية' ووالدها من خطر يهددهما.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S01E003/THEODOSIAY2022S01E003-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1479,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "828961832230",
+     "title": "آن أكسيدنتال أوديسي",
+     "description": "تتعثر خطة 'ثيو' لحماية المتحف حين يختفي 'ويل' و'هنري' عبر بوابة أثرية قديمة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S01E004/THEODOSIAY2022S01E004-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1475,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "828963880099",
+     "title": "ذا غيمز بيبول بلاي",
+     "description": "تتحول بطولة تنس الطاولة في 'بيني أركيد' إلى مواجهة خطيرة مع ظهور قوى شريرة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S01E005/THEODOSIAY2022S01E005-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1460,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "828975656078",
+     "title": "كلينينغ كاتاستروفي",
+     "description": "تحقق 'ثيو' في تغيرات تطرأ على عين حورس، بينما يختبر 'هنري' اختراعًا جديدًا محفوفًا بالمخاطر.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S01E006/THEODOSIAY2022S01E006-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1471,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "828978216162",
+     "title": "ذا هيد أوف ذا سنيك",
+     "description": "تواجه 'ثيو' أفاعي الفوضى وزعيمتهم المقنّعة 'ياريت' لحماية عين حورس.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S01E007/THEODOSIAY2022S01E007-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1452,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "828967976338",
+     "title": "ذا ساوند أوف ماجيك",
+     "description": "يحاول 'ثيو' و'ويل' احتواء وحش خطير، بينما يبحث 'هنري' و'صفية' عن عين حورس المسروقة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S01E008/THEODOSIAY2022S01E008-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1465,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "828970024293",
+     "title": "دابل ترابل",
+     "description": "يلجأ 'ثيو' و'ويل' و'صفية' إلى تعويذة محفوفة بالمخاطر لاستعادة عين حورس من مخبأ الأفاعي السري.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S01E009/THEODOSIAY2022S01E009-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1467,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "828977704114",
+     "title": "ذا داركنينغ",
+     "description": "خلال حفل لجمع التبرعات للمتحف ومع اقتراب الكسوف، يحاول 'ثيو' وأصدقاؤها حماية عين حورس من الأفاعي.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S01E010/THEODOSIAY2022S01E010-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1441,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "828979239988",
+     "title": "ذا بيت أوف ديسبير",
+     "description": "تسافر 'ثيو' و'صفية' إلى مصر بحثًا عن صولجان أوزوريس، بينما يستخدم 'ويل' و'هنري' حبلًا سحريًا في لندن.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S01E011/THEODOSIAY2022S01E011-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1459,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "828968488166",
+     "title": "وايلد تشايلد",
+     "description": "تستعين 'ثيو' بالسحر لتحسين مهاراتها في علم النبات، بينما يواجه 'هنري' عدوًا خطيرًا.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S01E012/THEODOSIAY2022S01E012-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1466,
+     "air_date": null
+    },
+    {
+     "number": 13,
+     "id": "828975143991",
+     "title": "ذا آي أوف ذا نيدل",
+     "description": "تسابق 'ثيو' وأصدقاؤها الزمن لإيقاف تعاويذ 'ياريت' ومنع انتشار الفوضى في أنحاء العالم.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S01E013/THEODOSIAY2022S01E013-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1437,
+     "air_date": null
+    },
+    {
+     "number": 14,
+     "id": "828967464276",
+     "title": "أ ديت ويذ ديستيني",
+     "description": "بعد هزيمة الأفاعي، يقود تمثال غامض يتحرك من تلقاء نفسه 'ثيو' وأصدقاءها إلى مغامرة جديدة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S01E014/THEODOSIAY2022S01E014-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1473,
+     "air_date": null
+    },
+    {
+     "number": 15,
+     "id": "828970024204",
+     "title": "ذا ترابل ويذ تايم",
+     "description": "يعلق 'ويل' و'صفية' في غرفة سرية تتقلص مساحتها، فتضطر 'ثيو' إلى استخدام سحرها لإنقاذهما.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S01E015/THEODOSIAY2022S01E015-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1471,
+     "air_date": null
+    },
+    {
+     "number": 16,
+     "id": "828966952035",
+     "title": "ذا إيج أوف ويزدوم",
+     "description": "تلقي 'ثيو' تعويذة لفك رموز مذكرات جدها، لكنها تتسبب من دون قصد في فوضى سحرية.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S01E016/THEODOSIAY2022S01E016-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1409,
+     "air_date": null
+    },
+    {
+     "number": 17,
+     "id": "828968488302",
+     "title": "ذا نايت مير أت ذا ميوزيوم",
+     "description": "حين يعلق 'ويل' و'صفية' و'هنري' في عوالم الأحلام، تسابق 'ثيو' الزمن لإعادتهم سالمين.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S01E017/THEODOSIAY2022S01E017-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1483,
+     "air_date": null
+    },
+    {
+     "number": 18,
+     "id": "828978216093",
+     "title": "ذا أمايزينغ ويل",
+     "description": "يستعد 'ويل' لتقديم عرض سحري، لكن قوة حجر قمة الهرم تهدد بتحويل فرصته المنتظرة إلى كابوس.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S01E018/THEODOSIAY2022S01E018-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1472,
+     "air_date": null
+    },
+    {
+     "number": 19,
+     "id": "828968488010",
+     "title": "ذا ماجيك فلوت",
+     "description": "تفسد قوى سحرية هائلة حفلة عيد ميلاد 'ثيو' الخامس عشر، بينما يحاول أصدقاؤها حماية السر الخطير لحجر قمة الهرم.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S01E019/THEODOSIAY2022S01E019-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1467,
+     "air_date": null
+    },
+    {
+     "number": 20,
+     "id": "828967976020",
+     "title": "آن إمبوسيبل تشويس",
+     "description": "تسعى 'ثيو' لإنقاذ والديها من فخ مميت ومنع أفعى الفوضى 'آبيب' من الهروب من سجنه.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S01E020/THEODOSIAY2022S01E020-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1443,
+     "air_date": null
+    },
+    {
+     "number": 21,
+     "id": "828969512118",
+     "title": "وات بيغ تيث يو هاف",
+     "description": "بينما تحقق 'ثيو' و'ويل' في أمر الأفاعي، يواجه 'صفية' و'هنري' والسيدة 'ثروكمورتون' وحشًا مألوفًا.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S01E021/THEODOSIAY2022S01E021-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
+    },
+    {
+     "number": 22,
+     "id": "828963879993",
+     "title": "سنيك أند لادر",
+     "description": "تكتشف 'ثيو' أن شخصًا ما يسرق القوى السحرية من المتحف، مما يعرض الجميع للخطر.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S01E022/THEODOSIAY2022S01E022-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1477,
+     "air_date": null
+    },
+    {
+     "number": 23,
+     "id": "828970024289",
+     "title": "ماميز ألايف!",
+     "description": "يبحث 'آبيب' عن سوط 'هميونو'، بينما تدب الحياة في مومياوات المتحف على نحو غامض.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S01E023/THEODOSIAY2022S01E023-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1437,
+     "air_date": null
+    },
+    {
+     "number": 24,
+     "id": "828979240159",
+     "title": "إن هير شوز",
+     "description": "بعد تبادل جسديهما بفعل السحر، تضطر 'ثيو' و'صفية' إلى انتحال شخصية إحداهما الأخرى خلال زيارة والدي 'صفية'.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S01E024/THEODOSIAY2022S01E024-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1468,
+     "air_date": null
+    },
+    {
+     "number": 25,
+     "id": "828974632383",
+     "title": "وانس بيتن",
+     "description": "يعود 'ويل' إلى مخبأ 'آبيب'، بينما تُجبر 'نايجيلا' على القضاء على 'ثيو'. وفي باريس، تتعقب السيدة 'ثروكمورتون' أدلة جديدة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S01E025/THEODOSIAY2022S01E025-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1424,
+     "air_date": null
+    },
+    {
+     "number": 26,
+     "id": "828974120040",
+     "title": "ذا لاست سانرايز",
+     "description": "يواجه 'ثيو' وأصدقاؤها 'آبيب' في معركة يائسة لإنقاذ العالم ومنعه من ابتلاع الشمس.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S01E026/THEODOSIAY2022S01E026-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1367,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 26
   },
-  "description": {
-    "ar": ".تخوض ثيو، وشقيقها هنري، وصديقهما ويل، والأميرة صفية، معركةً ضد منظمة سرية تستخدم سحرًا مصريًا قديمًا ومظلمًا لتدمير العالم.",
-    "en": null
-  },
-  "poster": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S01E001/THEODOSIAY2022S01E001-portrait-poster-v2.jpg",
-  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S01E001/THEODOSIAY2022S01E001-hero-main-v2-ar.jpg",
-  "year": null,
-  "genres": [
-    "آكشن",
-    "غموض"
-  ],
-  "seasons_count": 2,
-  "episodes_count": 52,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "page-jsonld/og",
-  "fetched_at": "2026-12-14T21:15:11+00:00"
+  {
+   "number": 2,
+   "id": null,
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "828970024291",
+     "title": "ماجيك ميموريز",
+     "description": "حين يُعار مركب 'رمسيس الثاني' إلى المتحف، تتفاقم قوى 'ثيو' السحرية وتفقد السيطرة عليها.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S02E001/THEODOSIAY2022S02E001-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1478,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "828967976341",
+     "title": "نيو بلاد",
+     "description": "تواجه 'ثيو' تحديًا غير متوقع مع بدء حياتها في مدرسة جديدة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S02E002/THEODOSIAY2022S02E002-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1369,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "828975656271",
+     "title": "باغز أند كيسز",
+     "description": "يتسبب مركب 'رمسيس الثاني' بانتشار وباء سحري داخل المتحف الذي تعشقه 'ثيو'.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S02E003/THEODOSIAY2022S02E003-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1407,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "828963880178",
+     "title": "ذا روين",
+     "description": "ينقل سحر مركب 'رمسيس الثاني' كلاً من 'ثيو' و'مايا' إلى مصر.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S02E004/THEODOSIAY2022S02E004-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1335,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "828978216094",
+     "title": "ستوب ذا بريس",
+     "description": "تحاول 'مايا' نشر قصة رحلتها إلى مصر، لكن شخصيات غامضة تعرقل مساعيها.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S02E005/THEODOSIAY2022S02E005-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1422,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "828977704050",
+     "title": "إنتو داركنس",
+     "description": "تخرج قوى 'ثيو' السحرية عن السيطرة في المدرسة، فتتسبب بإيذاء 'داريوس' من دون قصد.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S02E006/THEODOSIAY2022S02E006-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1347,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "828968488168",
+     "title": "ذا نيمز أوف ذا غيم",
+     "description": "يقيم 'هنري' حفلة سرية في المتحف، لكن الحاضرين يبدأون بالاختفاء في ظروف غامضة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S02E007/THEODOSIAY2022S02E007-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1343,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "828974632216",
+     "title": "ذا زودياك",
+     "description": "في بحثها عن واحة السحر، تخوض 'ثيو' رحلة محفوفة بالمخاطر داخل معبد غارق.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S02E008/THEODOSIAY2022S02E008-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1483,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "828964904430",
+     "title": "ذا فينيكس",
+     "description": "تدفع الغيرة 'ويل' إلى تنفيذ خدعة تهدد حياته، بعدما يسمع عن مغامرات 'داريوس' مع 'ثيو' في مصر.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S02E009/THEODOSIAY2022S02E009-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1429,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "828966440251",
+     "title": "أ فيت وورس ذان ديث",
+     "description": "تخطط 'ثيو' لكشف هوية 'الشعلة الأبدية' نهائيًا خلال المهرجان المدرسي.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S02E010/THEODOSIAY2022S02E010-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1459,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "828975656425",
+     "title": "إن ذا بالانس",
+     "description": "تتسلل 'الشعلة الأبدية' بين الحاضرين في المهرجان المدرسي، وتتلاعب بعقولهم وتنشر الفوضى والارتباك.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S02E011/THEODOSIAY2022S02E011-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1400,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "828979240126",
+     "title": "مونسترز أوف ذا أندرورلد",
+     "description": "يسافر 'ثيو' و'داريوس' عبر العالم السفلي، حيث يضطران إلى مواجهة حراسه الخطرين.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S02E012/THEODOSIAY2022S02E012-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1433,
+     "air_date": null
+    },
+    {
+     "number": 13,
+     "id": "828967464231",
+     "title": "ذا أواسيس أوف ماجيك",
+     "description": "تقود 'ثيو' 'الشعلة الأبدية' إلى الواحة من دون أن تدرك ذلك، لتجد نفسها أمام محاكمة إله قديم.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S02E013/THEODOSIAY2022S02E013-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1478,
+     "air_date": null
+    },
+    {
+     "number": 14,
+     "id": "828970024290",
+     "title": "ذا سيستر هود",
+     "description": "تلمح 'ثيو' لصًا غامضًا في المتحف، فتجد نفسها متورطة في خطر يفوق قدرتها على مواجهته.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S02E014/THEODOSIAY2022S02E014-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1437,
+     "air_date": null
+    },
+    {
+     "number": 15,
+     "id": "828975143960",
+     "title": "نو ريست فور ذا ويكد",
+     "description": "تبدأ 'ثيو' التدريب مع جماعة الحارسات المختارات لتصبح ساحرة حقيقية تستمد قواها من رمز العنخ.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S02E015/THEODOSIAY2022S02E015-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1447,
+     "air_date": null
+    },
+    {
+     "number": 16,
+     "id": "828977191995",
+     "title": "إن بلاين سايت",
+     "description": "تتوجه 'ثيو' إلى مصر لمنع وقوع قطعة أثرية قوية في الأيدي الخطأ.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S02E016/THEODOSIAY2022S02E016-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1430,
+     "air_date": null
+    },
+    {
+     "number": 17,
+     "id": "828961832265",
+     "title": "ذا فوغ",
+     "description": "بينما يحاول 'داريوس' بناء آلة للسفر عبر الزمن، ينتشر ضباب زمني خطير في أنحاء لندن.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S02E017/THEODOSIAY2022S02E017-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1411,
+     "air_date": null
+    },
+    {
+     "number": 18,
+     "id": "828967464343",
+     "title": "ذا فروستي ساندز أوف تايم",
+     "description": "تنطلق 'ثيو' في مهمة إلى مقبرة صحراوية متجمدة، لكنها تتفاجأ بظهور وجوه مألوفة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S02E018/THEODOSIAY2022S02E018-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1460,
+     "air_date": null
+    },
+    {
+     "number": 19,
+     "id": "828969511974",
+     "title": "ويذر أور نوت، هير آي كام",
+     "description": "بعد فقدان قطع أثرية أساسية لآلة الزمن، تقرر جماعة الحارسات إعادة 'ثيو' إلى منزلها.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S02E019/THEODOSIAY2022S02E019-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1461,
+     "air_date": null
+    },
+    {
+     "number": 20,
+     "id": "828970024299",
+     "title": "ذا بروفيـسي",
+     "description": "يحتاج 'داريوس' إلى 'ثيو' لتشغيل آلة الزمن، فيجهز طعمًا مثاليًا للإيقاع بها.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S02E020/THEODOSIAY2022S02E020-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1460,
+     "air_date": null
+    },
+    {
+     "number": 21,
+     "id": "828968488164",
+     "title": "تايم وورب",
+     "description": "يحاول 'مايا' و'هنري' و'أليستير' تجاوز جماعة الحارسات والخروج من حلقة زمنية شديدة التعقيد.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S02E021/THEODOSIAY2022S02E021-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1469,
+     "air_date": null
+    },
+    {
+     "number": 22,
+     "id": "828973096383",
+     "title": "تو ماتش ماجيك",
+     "description": "تسعى 'ثيو' لإيقاف قوى 'جوزي' التي باتت لا تُقهر بعدما سرقت سحر الجميع.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S02E022/THEODOSIAY2022S02E022-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1466,
+     "air_date": null
+    },
+    {
+     "number": 23,
+     "id": "828963880095",
+     "title": "بريزن بريك",
+     "description": "لإصلاح آلة الزمن، يتعين على 'ثيو' و'ويل' تحرير 'داريوس' من قبضة جماعة الحارسات.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S02E023/THEODOSIAY2022S02E023-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1457,
+     "air_date": null
+    },
+    {
+     "number": 24,
+     "id": "828969000300",
+     "title": "باور موف",
+     "description": "تواجه 'ثيو' و'مايا' خصمتهما 'جوزي' ذات القوى الهائلة في صالة 'بيني أركيد'.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S02E024/THEODOSIAY2022S02E024-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1472,
+     "air_date": null
+    },
+    {
+     "number": 25,
+     "id": "828961832231",
+     "title": "فور بيتر أور وورس",
+     "description": "يسافر 'ثيو' و'ويل' مع 'داريوس' إلى مصر القديمة لاستعادة حجر الجد.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S02E025/THEODOSIAY2022S02E025-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1437,
+     "air_date": null
+    },
+    {
+     "number": 26,
+     "id": "828975656129",
+     "title": "كلايمت أوف فير",
+     "description": "تخوض 'ثيو' مواجهتها الأخيرة مع 'داريوس' في مصر، بينما تقتحم 'جوزي' حفل زفاف 'كلايف' و'إيلينا'.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/evision/THEODOSIAY2022S02E026/THEODOSIAY2022S02E026-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1389,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 26
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "page-jsonld/og",
+ "fetched_at": "2026-12-15T13:49:04+00:00"
 }

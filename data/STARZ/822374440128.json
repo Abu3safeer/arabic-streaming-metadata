@@ -1,27 +1,76 @@
 {
-  "platform": "STARZ",
-  "id": "822374440128",
-  "url": "https://starzplay.com/ar/admn/series/adib-cup-20262027-r3/822374440128",
-  "type": "series",
-  "title": {
-    "ar": "كأس مصرف أبوظبي الإسلامي 2026-2027 - الجولة 3",
-    "en": null
-  },
-  "description": {
-    "ar": "ثاني مسابقة ضمن اجندة رابطة دوري المحترفين الامارتية تتنافس الأندية لحصد اللقب",
-    "en": null
-  },
-  "poster": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADIBCUP20262027R3Y2026S01E001AR/ADMNADIBCUP20262027R3Y2026S01E001AR-portrait-poster-v2.jpg",
-  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADIBCUP20262027R3Y2026S01E001AR/ADMNADIBCUP20262027R3Y2026S01E001AR-hero-main-v2-ar.jpg",
-  "year": null,
-  "genres": [
-    "كرة القدم"
-  ],
-  "seasons_count": 1,
-  "episodes_count": 4,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "page-jsonld/og",
-  "fetched_at": "2026-12-14T21:15:31+00:00"
+ "platform": "STARZ",
+ "id": "822374440128",
+ "url": "https://starzplay.com/ar/admn/series/adib-cup-20262027-r3/822374440128",
+ "type": "series",
+ "title": {
+  "ar": "كأس مصرف أبوظبي الإسلامي 2026-2027 - الجولة 3",
+  "en": null
+ },
+ "description": {
+  "ar": "ثاني مسابقة ضمن اجندة رابطة دوري المحترفين الامارتية تتنافس الأندية لحصد اللقب",
+  "en": null
+ },
+ "poster": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADIBCUP20262027R3Y2026S01E001AR/ADMNADIBCUP20262027R3Y2026S01E001AR-portrait-poster-v2.jpg",
+ "backdrop": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADIBCUP20262027R3Y2026S01E001AR/ADMNADIBCUP20262027R3Y2026S01E001AR-hero-main-v2-ar.jpg",
+ "year": null,
+ "genres": [
+  "كرة القدم"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 4,
+ "seasons": [
+  {
+   "number": 1,
+   "id": null,
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "822374440132",
+     "title": "العين × كلباء",
+     "description": "العين وكلباء يلتقيان ضمن الجولة الثالثة من كأس مصرف أبوظبي الإسلامي 2026/2027.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADIBCUP20262027R3Y2026S01E001AR/ADMNADIBCUP20262027R3Y2026S01E001AR-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 6411,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "822376488050",
+     "title": "شباب الأهلي × يونايتد",
+     "description": "شباب الأهلي ويونايتد يلتقيان ضمن الجولة الثالثة من كأس مصرف أبوظبي الإسلامي 2026/2027.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADIBCUP20262027R3Y2026S01E002AR/ADMNADIBCUP20262027R3Y2026S01E002AR-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 6493,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "822376488051",
+     "title": "النصر × حتا",
+     "description": "النصر وحتا يلتقيان ضمن الجولة الثالثة من كأس مصرف أبوظبي الإسلامي 2026/2027.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADIBCUP20262027R3Y2026S01E003AR/ADMNADIBCUP20262027R3Y2026S01E003AR-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 6326,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "822372904422",
+     "title": "خورفكان × الوصل",
+     "description": "خورفكان والوصل يلتقيان ضمن الجولة الثالثة من كأس مصرف أبوظبي الإسلامي 2026/2027.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADIBCUP20262027R3Y2026S01E004AR/ADMNADIBCUP20262027R3Y2026S01E004AR-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 6444,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 4
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "page-jsonld/og",
+ "fetched_at": "2026-12-15T13:50:04+00:00"
 }

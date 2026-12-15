@@ -20,9 +20,822 @@
  ],
  "seasons_count": 4,
  "episodes_count": 78,
- "seasons": [],
+ "seasons": [
+  {
+   "number": 1,
+   "id": null,
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "288136744002",
+     "title": "بايلوت",
+     "description": "العميل الخاص سكوت فوريستر وفريقه يتوجهون لكرواتيا للمساعدة في القبض على هارب أمريكي مع فتاة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S01E001/FBIINTERNATIONALY2021S01E001-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2565,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "288729640092",
+     "title": "ذا ايدج",
+     "description": "أم شابة تهرب مع ابنها إلى المجر بعد أن فقدت الحضانة الجزئية لابنها في الولايات المتحدة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S01E002/FBIINTERNATIONALY2021S01E002-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2348,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "288730152118",
+     "title": "سيكريتس از ويبونز",
+     "description": "يحقق الفريق في قضية سرقة عملة مشفرة وفي طريق إيداعها في خزنة أمان في سويسرا تتسبب في مقتل مراسل أمريكي وهرب الآخر.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S01E003/FBIINTERNATIONALY2021S01E003-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2397,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "288729128398",
+     "title": "أمريكان أوبتيميزم",
+     "description": "يحقق الفريق مع مواطن أمريكي يعلن براءته بعد أن بحث عن ملاذ في سفارة الولايات المتحدة في مدريد بينما كان لا يزال مغطى بدماء صديقه الإسباني المقتول.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S01E004/FBIINTERNATIONALY2021S01E004-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2360,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "288729128395",
+     "title": "ذا سول أوف تسيش",
+     "description": "يحقق الفريق في وفاة صحفي أمريكي بالسم بعد محاولته مقابلة مصدر مجهول في بولندا.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S01E005/FBIINTERNATIONALY2021S01E005-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 2535,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "288729128403",
+     "title": "ذا سيكريتس شي نوز",
+     "description": "يهب الفريق للتحرك بعد اختفاء مفاوضة من المخابرات الأمريكية والعثور على شقتها في باريس مغطاة بالدماء، في سباق محموم لمنع وقوع الأسرار النووية في الأيدي الخطأ.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S01E006/FBIINTERNATIONALY2021S01E006-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2569,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "288724520419",
+     "title": "تراينغ تو غراب سموك",
+     "description": "عندما يُقتل مواطن أمريكي مؤسس لموقع غير قانوني مخصص للبالغين فقط في براغ، يُكلف الفريق بتحديد مكان شريكه، والذي لا يزال هارباً في جمهورية التشيك.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S01E007/FBIINTERNATIONALY2021S01E007-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2494,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "288729128402",
+     "title": "فويس أوف ذا بيبول",
+     "description": "عندما تكون مجموعة من الأمريكيين من بين ضحايا تفجير في أحد المهرجانات في بودابست، يتم إحضار الفريق للعثور على الجناة قبل أن يضربوا مرة أخرى.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S01E008/FBIINTERNATIONALY2021S01E008-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2483,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "288729640097",
+     "title": "وان كايند أوف مادمان",
+     "description": "يسافر الفريق إلى بلغاريا عندما يحتجز الإرهابيون رهائن ويطالبون بملايين من العملة المشفرة في قاعة حفلات مليئة بالطلاب متعددي الجنسيات وعائلاتهم.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S01E009/FBIINTERNATIONALY2021S01E009-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2562,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "288724520421",
+     "title": "كلوز تو ذا صان",
+     "description": "تنضم كيليت على مضض إلى فريق فلاي للتحقيق في أيرلندا الشمالية، بعد اعتقال أحد مخبريها المهمين بتهمتي السرقة والقتل، فتسعى لمساعدته وتبرئة اسمه.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S01E010/FBIINTERNATIONALY2021S01E010-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2595,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "288724520420",
+     "title": "تشو توي",
+     "description": "يحقق فريق فلاي في قضية ضابط نيويورك المحتجز في ترانسنيستريا، بعد كشف هويته خلال عمله السري داخل عصابة للاتجار بالبشر بتواطؤ من أصحاب النفوذ.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S01E011/FBIINTERNATIONALY2021S01E011-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2591,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "288729640086",
+     "title": "وان بوينت وان ميليون فولوارز",
+     "description": "يطارد فريق فلاي عبقري تكنولوجيا أمريكي متهمًا بالقتل في فرانكفورت، وسط احتجاجات يؤججها بخطاباته ونظريات المؤامرة على وسائل التواصل الاجتماعي.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S01E012/FBIINTERNATIONALY2021S01E012-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2498,
+     "air_date": null
+    },
+    {
+     "number": 13,
+     "id": "288729128394",
+     "title": "سنيكس",
+     "description": "يتعقب فريق فلاي وييغر زوجين فرا إلى ألبانيا بعد سرقة ملايين من أموال الإغاثة، ويواجهان عائلة الزوجة في مطاردة مثيرة قبل صدور الحكم.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S01E013/FBIINTERNATIONALY2021S01E013-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2513,
+     "air_date": null
+    },
+    {
+     "number": 14,
+     "id": "288724520416",
+     "title": "ذا كيل ليست",
+     "description": "يجب على فريق فلاي اكتشاف كيفية الحفاظ على أمان المدعي العام الأمريكي وسط خرق أمني محتمل أثناء وجودها في المجر لحضور اجتماع مهم.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S01E014/FBIINTERNATIONALY2021S01E014-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2567,
+     "air_date": null
+    },
+    {
+     "number": 15,
+     "id": "288730152119",
+     "title": "شودنت هاف ليفت هير",
+     "description": "عندما تختفي أخت رينز في كوسوفو، يذهب للعثور عليها، ويعرض وظيفته وحياته إلى الخطر.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S01E015/FBIINTERNATIONALY2021S01E015-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2507,
+     "air_date": null
+    },
+    {
+     "number": 16,
+     "id": "288730152120",
+     "title": "ليفت أوف بوم",
+     "description": "يقع الفريق في مأزق مع السلطات المحلية عندما يتم العثور على فو في مكان الحادث حيث قُتل منظم مقامرة مجري.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S01E016/FBIINTERNATIONALY2021S01E016-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2501,
+     "air_date": null
+    },
+    {
+     "number": 17,
+     "id": "288724520418",
+     "title": "أبروتينغ",
+     "description": "عندما يُقتل مزارع أمريكي في مزرعة خاصة به في فرنسا، يجب على الفريق تحديد ما إذا كانت جماعة الاحتجاج المحلية في المنطقة التي لها تاريخ من العنف ضد الأجانب، هي المسؤولة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S01E017/FBIINTERNATIONALY2021S01E017-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2447,
+     "air_date": null
+    },
+    {
+     "number": 18,
+     "id": "288729640096",
+     "title": "أون ذيز ووترز",
+     "description": "بعد هجوم عنيف من قبل مسلحين على متن سفينة سياحية نهرية مملوكة لأمريكا على نهر الدانوب، يتوجه فريق فلاي إلى فيينا للتحقيق في سبب استهداف القارب.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S01E018/FBIINTERNATIONALY2021S01E018-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2552,
+     "air_date": null
+    },
+    {
+     "number": 19,
+     "id": "288730152121",
+     "title": "غيت ذات ريفولوشان ستارتيد",
+     "description": "يعمل فريق فلاي على مطاردة القناص المسؤول عن قتل أمريكي خلال هجوم استهدف مختبرًا للطب الحيوي في بلجيكا.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S01E019/FBIINTERNATIONALY2021S01E019-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2471,
+     "air_date": null
+    },
+    {
+     "number": 20,
+     "id": "288729640085",
+     "title": "بلاك بينغوين",
+     "description": "عندما يعاني ابن ملياردير أمريكي يعيش في ألمانيا بسبب جرعة زائدة، يُكلف فوريستر بالعثور على الشخص الذي أعطى الابن الأدوية.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S01E020/FBIINTERNATIONALY2021S01E020-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2486,
+     "air_date": null
+    },
+    {
+     "number": 21,
+     "id": "288729640091",
+     "title": "كريستفولن",
+     "description": "عندما تُسقط طائرة خاصة تقل مواطنين أمريكيين خارج بلدة صغيرة في بولندا، يحقق فريق فلاي مع الرجل الذي فاته الرحلة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S01E021/FBIINTERNATIONALY2021S01E021-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2569,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 21
+  },
+  {
+   "number": 2,
+   "id": null,
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "323217448020",
+     "title": "انبيرديند",
+     "description": "فريق فلاي يحقق في مقتل ضابط أمريكي بباريس. يتتبعون شركة مشتبه ببيعها أسلحة غير مشروعة في فرنسا والشرق الأوسط.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S02E001/FBIINTERNATIONALY2021S02E001-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2376,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "325034024296",
+     "title": "دونت ساي هير نايم أغين",
+     "description": "عندما يبدأ مفترس محلي في ابتزاز فتيات أمريكيات قاصرات عبر الإنترنت، يحاول فريق فلاي تقديم الجاني إلى العدالة بمساعدة أحد الضحايا. تقرر كيليت أن تجد مَن يشاركها السكن.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S02E002/FBIINTERNATIONALY2021S02E002-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2412,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "326602280031",
+     "title": "ماني ايز مينينغليس",
+     "description": "يذهب فريق فلاي إلى مايوركا عندما يُعثر على أمريكي مقتول بوحشية.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S02E003/FBIINTERNATIONALY2021S02E003-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2570,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "329292840017",
+     "title": "كوبر بوتس أند داغرز",
+     "description": "يسابق الفريق عقارب الساعة لتنظيم الإفراج عن جندي سابق في مشاة البحرية الأمريكية محتجز في اسطنبول.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S02E004/FBIINTERNATIONALY2021S02E004-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2500,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "330590760198",
+     "title": "ياستردايز ميراكل",
+     "description": "يبحث فريق فلاي في بوخارست عن بديل روماني يختفي قبل فترة وجيزة من تنفيذ اتفاق كان بينه وبين زوجين أمريكيين. كما يتزايد قلق فوريستر بشأن سلامة جيرانه في بودابست.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S02E005/FBIINTERNATIONALY2021S02E005-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2570,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "333296680312",
+     "title": "كول ايت أناركي",
+     "description": "صديقة فو من البحرية الأمريكية تطلب مساعدة في العثور على ابن أخيها المفقود في جزيرة كريت باليونان.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S02E006/FBIINTERNATIONALY2021S02E006-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2416,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "341572136119",
+     "title": "إيه بروفن لاير",
+     "description": "يحقق فريق فلاي في اختطاف حارس شخصي وصديقة رجل أعمال أمريكي قربه في برشلونة، ويشكك في براءته المزعومة، بينما يقترب رينز من مايا صاحبة الحانة المفضلة للفريق.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S02E007/FBIINTERNATIONALY2021S02E007-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2493,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "347661352204",
+     "title": "هيل ماري",
+     "description": "تتخفى فو عندما يقوم فريق ذا فلاي بالتحقيق في جريمة قتل عارضة أزياء أمريكية في ميلان.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S02E008/FBIINTERNATIONALY2021S02E008-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2476,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "354555432075",
+     "title": "ويلمان",
+     "description": "يسارع فريق فلاي تيم لإيقاف عملية سطو على وشك أن يرتكبها مجرم أمريكي.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S02E009/FBIINTERNATIONALY2021S02E009-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2540,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "356796455991",
+     "title": "BHITW",
+     "description": "عندما يتعرض لاعب كرة سلة أمريكي يلعب لصالح الفريق الليتواني لسكتة قلبية، يبدأ الفريق بالتحقيق.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S02E010/FBIINTERNATIONALY2021S02E010-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2537,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "361486888302",
+     "title": "سوموان شي نيو",
+     "description": "يسارع الفريق  للعثور على مراهق أمريكي مختطف في النمسا.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S02E011/FBIINTERNATIONALY2021S02E011-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2523,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "366298152389",
+     "title": "غليمرز آند غوستس",
+     "description": "يلتقي الفريق مع جايجر في برلين ويتعمقون في قضية تتعلق بأمريكي مجهول قتل رجلًا ألمانيًا مسنًا.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S02E012/FBIINTERNATIONALY2021S02E012-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2593,
+     "air_date": null
+    },
+    {
+     "number": 13,
+     "id": "371600424170",
+     "title": "انديفنسيبول",
+     "description": "يتولى الفريق التحقيق في مقتل محامي أمريكي يعمل في بودابست، هنغاريا. بعد موته بسيارة مفخخة، وبينما تتطور القضية تتطور علاقة كيليت بالملازم الهنغاري بينيديك إردوس.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S02E013/FBIINTERNATIONALY2021S02E013-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2549,
+     "air_date": null
+    },
+    {
+     "number": 14,
+     "id": "375886888360",
+     "title": "هي هو سبيكس دايز",
+     "description": "يتوجه الفريق وسميتي إلى المغرب بعد اختفاء مواطن أمريكي من على متن طائرة تجارية هبطت في المغرب أثناء توجهها من نيويورك إلى أثينا. علاقة كيليت وإردوس تستمر في التطور.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S02E014/FBIINTERNATIONALY2021S02E014-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2460,
+     "air_date": null
+    },
+    {
+     "number": 15,
+     "id": "380930600119",
+     "title": "ترست",
+     "description": "يقدم الفريق يد المساعدة للشرطة الوطنية المجرية عندما يُتهم أحد ضباط الشرطة بقتل زوجين في بودابست. تشكك كيليت في علاقتها مع إردوس.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S02E015/FBIINTERNATIONALY2021S02E015-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2415,
+     "air_date": null
+    },
+    {
+     "number": 16,
+     "id": "390262824081",
+     "title": "إمننت ثرت: بارت ون",
+     "description": "ينضم جوبال فالنتين ونينا تشيس للفريق للتحقيق في اختطاف مهندس معماري أمريكي يرتبط بتهديد إرهابي محتمل.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S02E016/FBIINTERNATIONALY2021S02E016-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2444,
+     "air_date": null
+    },
+    {
+     "number": 17,
+     "id": "388211240239",
+     "title": "جيلوس مسترس",
+     "description": "يتجه فريق فلاي تيم إلى فيينا للعثور على الجاني الذي هجم بالحمض على راقصة الباليه الأمريكية. من جهة أخرى ، يتلقى سميتي بعض المعلومات المثيرة للقلق من شخص مقرّب.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S02E017/FBIINTERNATIONALY2021S02E017-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2527,
+     "air_date": null
+    },
+    {
+     "number": 18,
+     "id": "394613800226",
+     "title": "بلود فيد",
+     "description": "يحاول قاتل روسي الانتقام من فوريستر، فيقوم فريق فلاي تيم بالتحرك على الفور لحمايته، وفي نفس الوقت، يتعرض رينز لصدمة كبيرة بعد تعرّض شخص مقرب منه للإختطاف.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S02E018/FBIINTERNATIONALY2021S02E018-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2475,
+     "air_date": null
+    },
+    {
+     "number": 19,
+     "id": "396097576051",
+     "title": "ديد سبرينت",
+     "description": "يقتل سائح أمريكي أثناء زيارته لستوكهولم مع صديقته، فيتوجب على الفريق التعاون للقضاء على مجموعة سويدية مسؤولة عن جريمة العنصرية.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S02E019/FBIINTERNATIONALY2021S02E019-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2531,
+     "air_date": null
+    },
+    {
+     "number": 20,
+     "id": "399405096367",
+     "title": "إي ترادشن أوف سيكرت",
+     "description": "يُطلب من الفريق تتبع اللص الذي قام بسرقة أحد أكبر البنوك السويسرية السرية، وهو خبير في أمن المعلوماتية؛ ويتم اختبار ولاء سميتي في هذه العملية.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S02E020/FBIINTERNATIONALY2021S02E020-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2489,
+     "air_date": null
+    },
+    {
+     "number": 21,
+     "id": "401700903979",
+     "title": "فد تو ذا شارك",
+     "description": "يسافر الفريق إلى البرتغال بعدما تصبح ابنة أحد مالكي الفنادق الأمريكيين البارزين المشتبه بها الرئيسية في قتل موظف؛ في حين يبدأ رينز في القلق بشأن فو.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S02E021/FBIINTERNATIONALY2021S02E021-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2553,
+     "air_date": null
+    },
+    {
+     "number": 22,
+     "id": "403949608131",
+     "title": "فنسنغ ذا مونا ليزا",
+     "description": "تتم سرقة صاروخ روسي ليعرض بعدها في السوق السوداء في بودابست، فيتوجّب على الفريق إعادته قبل أن يسلّمه وسيط أمريكي غامض إلى أيدي غير أمينة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S02E022/FBIINTERNATIONALY2021S02E022-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2571,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 22
+  },
+  {
+   "number": 3,
+   "id": null,
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "614402600387",
+     "title": "جون",
+     "description": "تتعاون وحدة الطيران مع أماندا تايت للتعامل مع تداعيات انفجار مدمر في مقرهم.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S03E001/FBIINTERNATIONALY2021S03E001-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2469,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "614513192353",
+     "title": "ذا لاست ستوب",
+     "description": "يخاطر فورستر وباول بكل شيء بالتنكر كمسجونين لإنقاذ عميل سابق من الإف بي آي من سجن قاسٍ في طرابلس.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S03E002/FBIINTERNATIONALY2021S03E002-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2563,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "614511656163",
+     "title": "ماغباي",
+     "description": "تحقق الوحدة في وفاة غامضة لامرأة أمريكية خلال حفلة فخمة في موناكو.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S03E003/FBIINTERNATIONALY2021S03E003-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2474,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "614503464426",
+     "title": "كاوبوي بيهيفيور",
+     "description": "تطارد الوحدة مجرمًا يستغل الفتيات الأمريكيات القاصرات في بلغاريا، وتعمل ضد الزمن لتحقيق العدالة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S03E004/FBIINTERNATIONALY2021S03E004-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2523,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "614515240087",
+     "title": "ديث باي إنشز",
+     "description": "تحقق الوحدة في فيينا مع مسؤول أمريكي سابق متهم ببيع أسرار سرية.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S03E005/FBIINTERNATIONALY2021S03E005-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2584,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "614511144116",
+     "title": "فاير ستارتر",
+     "description": "تتدخل الوحدة في براغ بعد اعتقال طالب جامعي، مما يكشف عن تجاهل لادعاءات حول اعتداءات جنسية وفساد.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S03E006/FBIINTERNATIONALY2021S03E006-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2481,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "614514216036",
+     "title": "أنديامو!",
+     "description": "تبحث الوحدة بشكل محموم عن طفل أمريكي مختطف في توسكانا.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S03E007/FBIINTERNATIONALY2021S03E007-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2556,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "614508584331",
+     "title": "ريموف ذا كومبروميس",
+     "description": "ينضم جوبال فالنتاين للوحدة في بودابست للإطاحة بكارتيل خطير له صلة بماضيه الشخصي.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S03E008/FBIINTERNATIONALY2021S03E008-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2574,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "614505512032",
+     "title": "رولز أوف بلاك جاك",
+     "description": "يواجه تايت وراينز مرتزقًا أمريكيًا فاسدًا في رومانيا يدعي مكافحة الاتجار بالأطفال لكنه يخفي حقائق مظلمة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S03E009/FBIINTERNATIONALY2021S03E009-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2427,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "614508072343",
+     "title": "ريد لايت",
+     "description": "تكشف الوحدة عن مؤامرة مميتة أثناء التحقيق في جريمة قتل داخل صناعة الشحن في أمستردام.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S03E010/FBIINTERNATIONALY2021S03E010-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2482,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "614509608399",
+     "title": "توتس",
+     "description": "تحقق الوحدة في جريمة قتل لجندي سابق في الجيش الجمهوري الأيرلندي أصبح مواطنًا أمريكيًا أثناء رحلة عائلية إلى لندن.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S03E011/FBIINTERNATIONALY2021S03E011-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2570,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "614503464437",
+     "title": "غيفت",
+     "description": "تقود جريمة قتل لقطب في الأمن السيبراني وسرقة بيانات الوحدة إلى كشف مؤامرة تقنية عالمية في كوبنهاغن.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S03E012/FBIINTERNATIONALY2021S03E012-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2589,
+     "air_date": null
+    },
+    {
+     "number": 13,
+     "id": "614508583957",
+     "title": "توكسهورن",
+     "description": "تكشف الوحدة عن مأساة سجناء نرويجيين محتجزين في روسيا خلال مهمة عاجلة في أوسلو.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S03E013/FBIINTERNATIONALY2021S03E013-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2553,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 13
+  },
+  {
+   "number": 4,
+   "id": null,
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "614401576023",
+     "title": "أ ليدر، نوت أ توريست",
+     "description": "تنضم الوحدة إلى ويس ميتشل في بودابست لتعقب مشتبهين مرتبطين بعملية خطيرة من لوس أنجلوس.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S04E001/FBIINTERNATIONALY2021S04E001-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2355,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "614511656165",
+     "title": "ذا أذر هارد بارت",
+     "description": "تواجه الوحدة اختبارًا صعبًا في هولندا لإنقاذ سفير أمريكي محتجز كرهينة داخل محطة تلفزيونية.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S04E002/FBIINTERNATIONALY2021S04E002-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2353,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "614506024368",
+     "title": "ناثينغ سدن أباوت إت",
+     "description": "تعمل الوحدة في البرتغال على تعقب مراهقة أمريكية مفقودة أثناء حفلة شاطئية لرحلة تخرجها.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S04E003/FBIINTERNATIONALY2021S04E003-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2420,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "614503464438",
+     "title": "ذا أنوينبل وور",
+     "description": "تتنكر تايت في إسبانيا في أول مهمة ميدانية لها، للمساعدة في تفكيك شبكة إجرامية معقدة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S04E004/FBIINTERNATIONALY2021S04E004-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2550,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "614514216248",
+     "title": "ذا فيوتشرز لوكينغ برايت",
+     "description": "تطارد الوحدة رجلاً أمريكيًا مختطفًا ورفيقته الأوكرانية في وارسو، مما يكشف عن مؤامرة شريرة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S04E005/FBIINTERNATIONALY2021S04E005-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2310,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "614511656370",
+     "title": "ذاي بايد مور",
+     "description": "تنطلق الوحدة في مهمة جريئة لإنقاذ عمال إغاثة أمريكيين تم اختطافهم على متن حافلة في المغرب.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S04E006/FBIINTERNATIONALY2021S04E006-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2488,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "614509096354",
+     "title": "كين أز أ بين",
+     "description": "تنفذ الوحدة خطة محفوفة بالمخاطر لاستدراج مجرم مطلوب من روسيا إلى الأراضي الأمريكية.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S04E007/FBIINTERNATIONALY2021S04E007-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2480,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "614508584329",
+     "title": "يول نيفر سي إت كمنغ",
+     "description": "تحاول الوحدة إنقاذ قضية مرتبطة بماضي ويس، مستهدفة الرجل المسؤول عن وفاة شريكه المأساوية",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S04E008/FBIINTERNATIONALY2021S04E008-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2316,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "633185832000",
+     "title": "ذا كيل فلور",
+     "description": "يفقد أحد أفراد فريق الطيران أثره في باريس بينما تستمر المطاردة للقبض على غريغ تشونكا.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S04E009/FBIINTERNATIONALY2021S04E009-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2350,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "637883432053",
+     "title": "كيب كالم آند ديليفر ذا بيوتوكسن",
+     "description": "اغتيال عالم روسي يدفع الفريق لحماية ابنته وإيصال أبحاثه إلى عالم موثوق.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S04E010/FBIINTERNATIONALY2021S04E010-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2479,
+     "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "641627176227",
+     "title": "فيريتاس فيديليس",
+     "description": "فريق فلاي تيم يحقق في مقتل طالب أمريكي ويواجه ماضي سميتي مع الجامعة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S04E011/FBIINTERNATIONALY2021S04E011-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2438,
+     "air_date": null
+    },
+    {
+     "number": 12,
+     "id": "646360103977",
+     "title": "بلود دوزنت بيكُم واتر",
+     "description": "يطارد الفريق امرأة أميركية تهرب مع زوجها وابنها إلى إسطنبول بعد جريمة مروعة، بينما تتعاون “فو” مع العميلة الخاصة “رايلي كوين”.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S04E012/FBIINTERNATIONALY2021S04E012-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2452,
+     "air_date": null
+    },
+    {
+     "number": 13,
+     "id": "647354408301",
+     "title": "يوڤ بين غرينليت",
+     "description": "رجل أعمال يُقتل في براتيسلافا وفريق فلاي يتعاون مع محقق مشبوه لحماية شاهد.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S04E013/FBIINTERNATIONALY2021S04E013-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2426,
+     "air_date": null
+    },
+    {
+     "number": 14,
+     "id": "653097512025",
+     "title": "وينغد لايون فو بروتيكشن",
+     "description": "تُقتل شابة أمريكية بوحشية في البندقية، فتواجه الفرقة عداءً عندما تكتشف أن المشتبه به مرتبط بعائلة إيطالية نافذة. يزداد الضغط على كوين لتقديم معلومات عن ميتشل.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S04E014/FBIINTERNATIONALY2021S04E014-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2486,
+     "air_date": null
+    },
+    {
+     "number": 15,
+     "id": "654913576064",
+     "title": "ذي مي غت ذير وش",
+     "description": "عندما يظهر داعية تلفزيوني مطلوب لدى الاف بي آي في جبل طارق طلبًا للّجوء، تواجه فرقة الطيران عقبات سياسية تعرقل مهمتها منذ لحظة وصولها.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S04E015/FBIINTERNATIONALY2021S04E015-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2492,
+     "air_date": null
+    },
+    {
+     "number": 16,
+     "id": "659727912391",
+     "title": "ليتل أنجل",
+     "description": "ميتشل يتلقى زيارة من حبيبته السابقة التي تطلب مساعدته في قضية ابتزاز وخطف.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S04E016/FBIINTERNATIONALY2021S04E016-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2490,
+     "air_date": null
+    },
+    {
+     "number": 17,
+     "id": "661698600047",
+     "title": "ديد ديد",
+     "description": "يختفي طبيب نفسي يحمل معلومات أمنية حساسة خلال نزهة في جبال الألب السويسرية، ويتعاون الفريق مع العميل تايلر بوث للعثور عليه. يتلقى ميتشل خبرًا مقلقًا عن والده البيولوجي.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S04E017/FBIINTERNATIONALY2021S04E017-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2596,
+     "air_date": null
+    },
+    {
+     "number": 18,
+     "id": "663774248257",
+     "title": "لون وولف",
+     "description": "يُحقّق فريق فلاي في هجوم استهدف جنودًا أمريكيين في منشأة تابعة لحلف الناتو في جورجيا، بينما يدفع ميتشل فاو وراينز لتولي منصب إشرافي في قسم آخر من الاف بي آي في أوروبا.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S04E018/FBIINTERNATIONALY2021S04E018-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2414,
+     "air_date": null
+    },
+    {
+     "number": 19,
+     "id": "665766440025",
+     "title": "فاينش ناو… وانِتس أوڤَر",
+     "description": "عندما يظهر تاجر أسلحة أمريكي مشتبه به في فيينا وبحوزته أسلحة مسروقة، يُرسل الفريق ميتشل وسمِتي في مهمة سرية لاختراق عمليته.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S04E019/FBIINTERNATIONALY2021S04E019-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2490,
+     "air_date": null
+    },
+    {
+     "number": 20,
+     "id": "669756968385",
+     "title": "وير آوت أوف هير",
+     "description": "تنفّذ تبادل سجناء حساس في بلغراد، لكن الهجوم المفاجئ يُهدد المهمة ويضع الفريق في سباق مع الزمن.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S04E020/FBIINTERNATIONALY2021S04E020-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2485,
+     "air_date": null
+    },
+    {
+     "number": 21,
+     "id": "669760552158",
+     "title": "هيربفور مان",
+     "description": "تحقّق في جريمة قتل طالبة في بودابست، وتعمل مع محقّقين من طوكيو بعد ظهور قضية مشابهة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S04E021/FBIINTERNATIONALY2021S04E021-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2307,
+     "air_date": null
+    },
+    {
+     "number": 22,
+     "id": "674881576146",
+     "title": "غايجين",
+     "description": "يكتشف الفريق أنه يلاحق قاتلًا متسلسلًا، فيسافر إلى اليابان لإيقاف سلسلة الجرائم التي تجتاح دولًا عدة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Paramount/FBIINTERNATIONALY2021S04E022/FBIINTERNATIONALY2021S04E022-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2583,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 22
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T05:37:35+00:00"
+ "fetched_at": "2026-12-15T13:37:25+00:00"
 }

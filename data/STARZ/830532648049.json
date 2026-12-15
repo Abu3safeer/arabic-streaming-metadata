@@ -1,27 +1,66 @@
 {
-  "platform": "STARZ",
-  "id": "830532648049",
-  "url": "https://starzplay.com/ar/admn/series/sport-cafe/830532648049",
-  "type": "series",
-  "title": {
-    "ar": "برنامج: المقهى الرياضي",
-    "en": null
-  },
-  "description": {
-    "ar": "مجلس الروضة يناقش كرة القدم الإماراتية بتحليل معمق وأبرز القضايا والموضوعات الرياضية.",
-    "en": null
-  },
-  "poster": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNSPORTCAFY2026S01E001AR/ADMNSPORTCAFY2026S01E001AR-portrait-poster-v2.jpg",
-  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNSPORTCAFY2026S01E001AR/ADMNSPORTCAFY2026S01E001AR-hero-main-v2-ar.jpg",
-  "year": null,
-  "genres": [
-    "كرة القدم"
-  ],
-  "seasons_count": 1,
-  "episodes_count": 4,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "page-jsonld/og",
-  "fetched_at": "2026-12-14T21:15:07+00:00"
+ "platform": "STARZ",
+ "id": "830532648049",
+ "url": "https://starzplay.com/ar/admn/series/sport-cafe/830532648049",
+ "type": "series",
+ "title": {
+  "ar": "برنامج: المقهى الرياضي",
+  "en": null
+ },
+ "description": {
+  "ar": "مجلس الروضة يناقش كرة القدم الإماراتية بتحليل معمق وأبرز القضايا والموضوعات الرياضية.",
+  "en": null
+ },
+ "poster": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNSPORTCAFY2026S01E001AR/ADMNSPORTCAFY2026S01E001AR-portrait-poster-v2.jpg",
+ "backdrop": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNSPORTCAFY2026S01E001AR/ADMNSPORTCAFY2026S01E001AR-hero-main-v2-ar.jpg",
+ "year": null,
+ "genres": [
+  "كرة القدم"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 3,
+ "seasons": [
+  {
+   "number": 1,
+   "id": null,
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "830532648053",
+     "title": "الحلقة 1",
+     "description": "برنامج: مجلس الروضة 2026 - الحلقة 1",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNSPORTCAFY2026S01E001AR/ADMNSPORTCAFY2026S01E001AR-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 3672,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "834607144194",
+     "title": "الحلقة 2",
+     "description": "برنامج: مجلس الروضة 2026 - الحلقة 2",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNSPORTCAFY2026S01E002AR/ADMNSPORTCAFY2026S01E002AR-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 3610,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "836146728337",
+     "title": "الحلقة 3",
+     "description": "برنامج: المقهى الرياضي - الحلقة 3",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNSPORTCAFY2026S01E003AR/ADMNSPORTCAFY2026S01E003AR-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 3595,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 3
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "page-jsonld/og",
+ "fetched_at": "2026-12-15T13:48:51+00:00"
 }

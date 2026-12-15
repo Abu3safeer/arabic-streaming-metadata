@@ -1,27 +1,116 @@
 {
-  "platform": "STARZ",
-  "id": "837641256193",
-  "url": "https://starzplay.com/ar/admn/series/adnoc-pro-league-20262027-r10/837641256193",
-  "type": "series",
-  "title": {
-    "ar": "دوري أدنوك للمحترفين الجولة 10",
-    "en": null
-  },
-  "description": {
-    "ar": "دوري أدنوك للمحترفين هو أعلى قسم كرة قدم بالإمارات، يضم 14 نادياً ويعمل بنظام الصعود والهبوط.",
-    "en": null
-  },
-  "poster": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADNOCPROLEAGUE20262027R10Y2026S01E001AR/ADMNADNOCPROLEAGUE20262027R10Y2026S01E001AR-portrait-poster-v2.jpg",
-  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADNOCPROLEAGUE20262027R10Y2026S01E001AR/ADMNADNOCPROLEAGUE20262027R10Y2026S01E001AR-hero-main-v2-ar.jpg",
-  "year": null,
-  "genres": [
-    "كرة القدم"
-  ],
-  "seasons_count": 1,
-  "episodes_count": 8,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "page-jsonld/og",
-  "fetched_at": "2026-12-14T21:14:55+00:00"
+ "platform": "STARZ",
+ "id": "837641256193",
+ "url": "https://starzplay.com/ar/admn/series/adnoc-pro-league-20262027-r10/837641256193",
+ "type": "series",
+ "title": {
+  "ar": "دوري أدنوك للمحترفين الجولة 10",
+  "en": null
+ },
+ "description": {
+  "ar": "دوري أدنوك للمحترفين هو أعلى قسم كرة قدم بالإمارات، يضم 14 نادياً ويعمل بنظام الصعود والهبوط.",
+  "en": null
+ },
+ "poster": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADNOCPROLEAGUE20262027R10Y2026S01E001AR/ADMNADNOCPROLEAGUE20262027R10Y2026S01E001AR-portrait-poster-v2.jpg",
+ "backdrop": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADNOCPROLEAGUE20262027R10Y2026S01E001AR/ADMNADNOCPROLEAGUE20262027R10Y2026S01E001AR-hero-main-v2-ar.jpg",
+ "year": null,
+ "genres": [
+  "كرة القدم"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 8,
+ "seasons": [
+  {
+   "number": 1,
+   "id": null,
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "837641256196",
+     "title": "الوحدة × الوصل",
+     "description": "الوحدة يواجه الوصل في قمة تنافسية ضمن الجولة العاشرة من دوري أدنوك للمحترفين.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADNOCPROLEAGUE20262027R10Y2026S01E001AR/ADMNADNOCPROLEAGUE20262027R10Y2026S01E001AR-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 6405,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "837921320291",
+     "title": "الجزيرة × العين",
+     "description": "الجزيرة يلتقي العين في مواجهة مرتقبة ضمن الجولة العاشرة من دوري أدنوك للمحترفين.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADNOCPROLEAGUE20262027R10Y2026S01E002AR/ADMNADNOCPROLEAGUE20262027R10Y2026S01E002AR-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 6772,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "837920808342",
+     "title": "الجزيرة × العين",
+     "description": "الجزيرة يلتقي العين في مواجهة مرتقبة ضمن الجولة العاشرة من دوري أدنوك للمحترفين.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADNOCPROLEAGUE20262027R10Y2026S01E003AR/ADMNADNOCPROLEAGUE20262027R10Y2026S01E003AR-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 6837,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "837919272437",
+     "title": "عجمان × يونايتد",
+     "description": "عجمان يصطدم بيونايتد في لقاء مثير ضمن الجولة العاشرة من دوري أدنوك للمحترفين.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADNOCPROLEAGUE20262027R10Y2026S01E004AR/ADMNADNOCPROLEAGUE20262027R10Y2026S01E004AR-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 6357,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "837919272442",
+     "title": "النصر × شباب الأهلي",
+     "description": "النصر يواجه شباب الأهلي في قمة حماسية ضمن الجولة العاشرة من دوري أدنوك للمحترفين.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADNOCPROLEAGUE20262027R10Y2026S01E005AR/ADMNADNOCPROLEAGUE20262027R10Y2026S01E005AR-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 6001,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "837920808345",
+     "title": "حتا × كلباء",
+     "description": "حتا يلتقي كلباء في مواجهة مهمة ضمن الجولة العاشرة من دوري أدنوك للمحترفين.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADNOCPROLEAGUE20262027R10Y2026S01E006AR/ADMNADNOCPROLEAGUE20262027R10Y2026S01E006AR-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 6440,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "837919784338",
+     "title": "الظفرة × بني ياس",
+     "description": "الظفرة يصطدم ببني ياس في لقاء تنافسي ضمن الجولة العاشرة من دوري أدنوك للمحترفين.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADNOCPROLEAGUE20262027R10Y2026S01E007AR/ADMNADNOCPROLEAGUE20262027R10Y2026S01E007AR-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 6258,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "837920808344",
+     "title": "الشارقة × خورفكان",
+     "description": "الشارقة يواجه خورفكان في ديربي قوي ضمن الجولة العاشرة من دوري أدنوك للمحترفين.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADNOCPROLEAGUE20262027R10Y2026S01E008AR/ADMNADNOCPROLEAGUE20262027R10Y2026S01E008AR-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 6850,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 8
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "page-jsonld/og",
+ "fetched_at": "2026-12-15T13:48:16+00:00"
 }

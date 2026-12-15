@@ -1,28 +1,137 @@
 {
-  "platform": "STARZ",
-  "id": "820845096234",
-  "url": "https://starzplay.com/ar/jiohotstar/series/ishq-next-door/820845096234",
-  "type": "series",
-  "title": {
-    "ar": "عشق نكست دور",
-    "en": null
-  },
-  "description": {
-    "ar": "يخوض جيران في دلهي تجارب الحب والعلاقات في كوميديا رومانسية تمتزج فيها الضحكات بالدراما.",
-    "en": null
-  },
-  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/ISHQNEXTDOORY2023S01E001HI/ISHQNEXTDOORY2023S01E001HI-portrait-poster-v2.jpg",
-  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/ISHQNEXTDOORY2023S01E001HI/ISHQNEXTDOORY2023S01E001HI-hero-main-v2-ar.jpg",
-  "year": null,
-  "genres": [
-    "رومانسي",
-    "دراما"
-  ],
-  "seasons_count": 1,
-  "episodes_count": 10,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "page-jsonld/og",
-  "fetched_at": "2026-12-14T21:15:35+00:00"
+ "platform": "STARZ",
+ "id": "820845096234",
+ "url": "https://starzplay.com/ar/jiohotstar/series/ishq-next-door/820845096234",
+ "type": "series",
+ "title": {
+  "ar": "عشق نكست دور",
+  "en": null
+ },
+ "description": {
+  "ar": "يخوض جيران في دلهي تجارب الحب والعلاقات في كوميديا رومانسية تمتزج فيها الضحكات بالدراما.",
+  "en": null
+ },
+ "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/ISHQNEXTDOORY2023S01E001HI/ISHQNEXTDOORY2023S01E001HI-portrait-poster-v2.jpg",
+ "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/ISHQNEXTDOORY2023S01E001HI/ISHQNEXTDOORY2023S01E001HI-hero-main-v2-ar.jpg",
+ "year": null,
+ "genres": [
+  "رومانسي",
+  "دراما"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 10,
+ "seasons": [
+  {
+   "number": 1,
+   "id": null,
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "820845096238",
+     "title": "ديفز ماريج بريشر ميتس ميهرز جاغران بلانز!",
+     "description": "يتعرض 'ديف' لضغط والدته للزواج، فيما تنظم 'ميهر' سهرة دينية.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/ISHQNEXTDOORY2023S01E001HI/ISHQNEXTDOORY2023S01E001HI-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1040,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "820893223958",
+     "title": "ميهر تيكس أون ذا لوكال غونز!",
+     "description": "تتحدى 'ميهر' وعمها 'ساتو' في انتخابات المجمع السكني، فيما يعاني 'ديف' ضغط العمل.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/ISHQNEXTDOORY2023S01E002HI/ISHQNEXTDOORY2023S01E002HI-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 979,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "820889128053",
+     "title": "أشفين تشالنجز ديف تو أ كابادي ماتش!",
+     "description": "يتقرب 'ديف' و'ميهر'، فيما يتحداه 'أشفين' في مباراة كابادي.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/ISHQNEXTDOORY2023S01E003HI/ISHQNEXTDOORY2023S01E003HI-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1291,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "820865576276",
+     "title": "ديفز هابينس تيكس أن أنإكسبكتد تيرن!",
+     "description": "يستمتع 'ديف' بتحولات حياته الشخصية، فيما يلجأ 'ميهر' و'أشفين' إلى مساعدته.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/ISHQNEXTDOORY2023S01E004HI/ISHQNEXTDOORY2023S01E004HI-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1540,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "820891688144",
+     "title": "واي إز ديف أفويدينغ ميهر؟",
+     "description": "يتجنب 'ديف' 'ميهر' بعد اكتشاف جديد، فيما يخطط 'أشفين' لمفاجأة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/ISHQNEXTDOORY2023S01E005HI/ISHQNEXTDOORY2023S01E005HI-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1431,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "820888616311",
+     "title": "أ ويدينغ برينغز كونفليكت تو راجات فيهار!",
+     "description": "يتمسك 'ديف' بفلسفة تعلمها في طفولته، فيما يندلع خلاف خلال زفاف.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/ISHQNEXTDOORY2023S01E006HI/ISHQNEXTDOORY2023S01E006HI-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1161,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "820892712039",
+     "title": "ديف ستراغلز تو كونفيس هز فيلينغز!",
+     "description": "يفكر 'ديف' في مصارحة 'ميهر' بمشاعره، لكن 'أشفين' يواجهه.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/ISHQNEXTDOORY2023S01E007HI/ISHQNEXTDOORY2023S01E007HI-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1280,
+     "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "820867623981",
+     "title": "أشفين ترايز تو روين ديف أند ميهرز ريليشنشيب!",
+     "description": "يحاول 'ديف' و'ميهر' تقوية علاقتهما، فيما يواصل 'أشفين' تدخله.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/ISHQNEXTDOORY2023S01E008HI/ISHQNEXTDOORY2023S01E008HI-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1079,
+     "air_date": null
+    },
+    {
+     "number": 9,
+     "id": "820892200310",
+     "title": "ديف أند أشفين فيس أوف!",
+     "description": "تتعثر خطة 'ديف' لشراء تلفاز لـ'أما'، فيما تواجه 'ميهر' خيارا صعبا.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/ISHQNEXTDOORY2023S01E009HI/ISHQNEXTDOORY2023S01E009HI-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1110,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "820889640355",
+     "title": "ديف فيسز ذا كونسيكوينسز أوف هز أكشنز!",
+     "description": "يواجه 'ديف' تبعات أفعاله، فيما تتخذ 'ميهر' قرارا مهما.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/ISHQNEXTDOORY2023S01E010HI/ISHQNEXTDOORY2023S01E010HI-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1500,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 10
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "page-jsonld/og",
+ "fetched_at": "2026-12-15T13:50:15+00:00"
 }

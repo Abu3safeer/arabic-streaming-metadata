@@ -1,28 +1,887 @@
 {
-  "platform": "STARZ",
-  "id": "823120936181",
-  "url": "https://starzplay.com/ar/jiohotstar/series/pratigga/823120936181",
-  "type": "series",
-  "title": {
-    "ar": "براتيغيا",
-    "en": null
-  },
-  "description": {
-    "ar": "يفترق الصديقان 'بوري' و'أبهيمانيو' بعد حادث مدبر، ثم يلتقيان بعد سنوات، أحدهما خبير بلغة الإشارة والآخر محامٍ، لتعود علاقتهما إلى الواجهة.",
-    "en": null
-  },
-  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E166BN/PRATIGGAY2026S01E166BN-portrait-poster-v2.jpg",
-  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E166BN/PRATIGGAY2026S01E166BN-hero-main-v2-ar.jpg",
-  "year": null,
-  "genres": [
-    "رومانسي",
-    "دراما"
-  ],
-  "seasons_count": 1,
-  "episodes_count": 85,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "page-jsonld/og",
-  "fetched_at": "2026-12-14T21:15:29+00:00"
+ "platform": "STARZ",
+ "id": "823120936181",
+ "url": "https://starzplay.com/ar/jiohotstar/series/pratigga/823120936181",
+ "type": "series",
+ "title": {
+  "ar": "براتيغيا",
+  "en": null
+ },
+ "description": {
+  "ar": "يفترق الصديقان 'بوري' و'أبهيمانيو' بعد حادث مدبر، ثم يلتقيان بعد سنوات، أحدهما خبير بلغة الإشارة والآخر محامٍ، لتعود علاقتهما إلى الواجهة.",
+  "en": null
+ },
+ "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E166BN/PRATIGGAY2026S01E166BN-portrait-poster-v2.jpg",
+ "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E166BN/PRATIGGAY2026S01E166BN-hero-main-v2-ar.jpg",
+ "year": null,
+ "genres": [
+  "رومانسي",
+  "دراما"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 85,
+ "seasons": [
+  {
+   "number": 1,
+   "id": null,
+   "title": null,
+   "episodes": [
+    {
+     "number": 166,
+     "id": "823120936187",
+     "title": "جومكي مانيبيوليتس سوارنالاتا",
+     "description": "تستعيد 'جومكي' تعاطف 'سوارنالاتا'، بينما يحضر 'أبهيمانيو' ثملاً مراسم غمر التمثال.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E166BN/PRATIGGAY2026S01E166BN-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 1263,
+     "air_date": null
+    },
+    {
+     "number": 167,
+     "id": "823340584179",
+     "title": "روما ليرنز إندراز سيكريت",
+     "description": "تعثر 'روما' على أدلة أخفاها 'إندرا'، فيما تخطط 'شاتاروبا' لجلسة تصوير للثنائي.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E167BN/PRATIGGAY2026S01E167BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1281,
+     "air_date": null
+    },
+    {
+     "number": 168,
+     "id": "823339560027",
+     "title": "أبهيمانيو، تشوتيز ريل رومانس",
+     "description": "يتظاهر 'أبهيمانيو' و'تشوتي' بالرومانسية أثناء التصوير، وتدفع 'جومكي' 'سوارنالاتا' إلى الشعور بالندم.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E168BN/PRATIGGAY2026S01E168BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1298,
+     "air_date": null
+    },
+    {
+     "number": 169,
+     "id": "823339048317",
+     "title": "أبهيمانيو سابوتاجز تشوتيز بلان",
+     "description": "تغار 'تشوتي' بسبب الصور، فيما يخطط 'أبهيمانيو' للإضرار بمكانتها لدى 'سوارنالاتا'.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E169BN/PRATIGGAY2026S01E169BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1236,
+     "air_date": null
+    },
+    {
+     "number": 170,
+     "id": "823338536283",
+     "title": "أبهيمانيوز بلان باكفايرز",
+     "description": "تفشل مؤامرة 'أبهيمانيو' ضد 'تشوتي'، ويتساءل 'هيرانماي' إن كان قد التقى 'بيبـاشا' من قبل.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E170BN/PRATIGGAY2026S01E170BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1240,
+     "air_date": null
+    },
+    {
+     "number": 171,
+     "id": "823340584202",
+     "title": "تشوتي فايسز أ هارتبريك",
+     "description": "تتعهد 'سابيتري' بمساعدة 'أبهيمانيو' على إيقاف الزفاف، بينما تنكسر 'تشوتي' بسبب مؤامرة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E171BN/PRATIGGAY2026S01E171BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1238,
+     "air_date": null
+    },
+    {
+     "number": 172,
+     "id": "823339048311",
+     "title": "أبهيمانيو كونفيسز هز موتيف",
+     "description": "يعترف 'أبهيمانيو' باستهداف 'جومكي' ويخضع لاختبار قاسٍ بالفلفل ليستعيد ثقة 'تشوتي'.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E172BN/PRATIGGAY2026S01E172BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1203,
+     "air_date": null
+    },
+    {
+     "number": 173,
+     "id": "823340584186",
+     "title": "تشوتيز كونديشن فور ميرسي",
+     "description": "تضع 'تشوتي' شروطاً لمسامحة 'أبهيمانيو'، ثم يقنعان 'سوارنالاتا' بمشاركتهما الطعام.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E173BN/PRATIGGAY2026S01E173BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1235,
+     "air_date": null
+    },
+    {
+     "number": 174,
+     "id": "823338536297",
+     "title": "تشوتيز بريغنانسي سكير",
+     "description": "تظن 'شاتاروبا' أن المرض علامة على الحمل، لكن الفحص يؤكد عدم وجود حمل.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E174BN/PRATIGGAY2026S01E174BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1282,
+     "air_date": null
+    },
+    {
+     "number": 175,
+     "id": "823339560028",
+     "title": "سوارنالاتا أناونسز ذا نيوز",
+     "description": "تعلن 'سوارنالاتا' أمام الجيران أن 'تشوتي' حامل، ولا تتمكن الأخيرة من تصحيح سوء الفهم.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E175BN/PRATIGGAY2026S01E175BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1278,
+     "air_date": null
+    },
+    {
+     "number": 176,
+     "id": "823336488404",
+     "title": "جومكيز كانينغ بلوي",
+     "description": "تحتار 'تشوتي' في كيفية كشف الحقيقة وسط سوء فهم افتعلته 'جومكي'.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E176BN/PRATIGGAY2026S01E176BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1300,
+     "air_date": null
+    },
+    {
+     "number": 177,
+     "id": "823339048307",
+     "title": "تشوتي دراونز إن ريمورس",
+     "description": "يغضب 'أبهيمانيو' خلال جلسات اليوغا، وتشعر 'تشوتي' بالذنب أمام محبة 'سوارنالاتا'.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E177BN/PRATIGGAY2026S01E177BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1284,
+     "air_date": null
+    },
+    {
+     "number": 178,
+     "id": "823338536309",
+     "title": "تشوتي، أبهيمانيوز سيكريت بلان",
+     "description": "تتآمر 'جومكي' و'إيشا'، فيما يحاول 'أبهيمانيو' و'تشوتي' الحصول على تقرير طبي مزيف.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E178BN/PRATIGGAY2026S01E178BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1300,
+     "air_date": null
+    },
+    {
+     "number": 179,
+     "id": "823338536308",
+     "title": "تشوتيز فيوري هيتس جومكي",
+     "description": "تصفع 'تشوتي' 'جومكي'، وتكتشف 'شاتاروبا' أن خبر الحمل كان خدعة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E179BN/PRATIGGAY2026S01E179BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1284,
+     "air_date": null
+    },
+    {
+     "number": 180,
+     "id": "823338536327",
+     "title": "ماناليز سسبشن غروز",
+     "description": "تشك 'مانالي' في هوية 'جومكي'، ويصاب 'إندرا' بالذعر عندما يعثر 'أبهيمانيو' على مشبك شعر 'روما'.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E180BN/PRATIGGAY2026S01E180BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1300,
+     "air_date": null
+    },
+    {
+     "number": 181,
+     "id": "823339560025",
+     "title": "تشوتي فايسز سابيتريز أنغر",
+     "description": "تواجه 'سابيتري' 'تشوتي' بناء على أكاذيب 'جومكي'، ثم تعتذر حين تسمع توضيحها.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E181BN/PRATIGGAY2026S01E181BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1309,
+     "air_date": null
+    },
+    {
+     "number": 182,
+     "id": "823339560030",
+     "title": "أبهيمانيو دراونز إن أنسبوكن بين",
+     "description": "يتألم 'أبهيمانيو' بسبب كلمات 'تشوتي'، ويفاجئ 'إندرا' 'روما' وهي تفتح خزنته.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E182BN/PRATIGGAY2026S01E182BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1266,
+     "air_date": null
+    },
+    {
+     "number": 183,
+     "id": "823340072374",
+     "title": "أبهيمانيو ميكس أميندز",
+     "description": "تتوعد 'جومكي' بكشف زواج 'تشوتي' و'أبهيمانيو' المزيف، فيما تنظّم 'سوارنالاتا' مسابقة تنظيف يساعد فيها 'أبهيمانيو' 'تشوتي'.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E183BN/PRATIGGAY2026S01E183BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1296,
+     "air_date": null
+    },
+    {
+     "number": 184,
+     "id": "823338536300",
+     "title": "شاتاروبا سلابس أبهيمانيو",
+     "description": "تعثر 'جومكي' على ملف سري يثبت زيف زواج 'أبهيمانيو' و'تشوتي'، فتصفعه 'شاتاروبا' عند اكتشاف الحقيقة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E184BN/PRATIGGAY2026S01E184BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1270,
+     "air_date": null
+    },
+    {
+     "number": 185,
+     "id": "823340072318",
+     "title": "مانالي داوتس جومكيز آيدنتيتي",
+     "description": "تستيقظ 'مانالي' من كابوس ثم تفتش خزانة 'جومكي' لتعرف إن كانت في الحقيقة 'بوري'.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E185BN/PRATIGGAY2026S01E185BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1366,
+     "air_date": null
+    },
+    {
+     "number": 186,
+     "id": "823339048319",
+     "title": "جومكي هايدز بوريس ميموريز",
+     "description": "تخفي 'جومكي' و'جيوتي' ذكريات طفولة 'بوري' في مكان سري، ويصدم 'هيرانماي' حين يرى 'تشوتي' ترتدي ساري 'بيبـاشا'.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E186BN/PRATIGGAY2026S01E186BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1259,
+     "air_date": null
+    },
+    {
+     "number": 187,
+     "id": "823340584175",
+     "title": "أبهيمانيوز غيفت تو تشوتي",
+     "description": "تذكّر ملابس 'تشوتي' 'هيرانماي' بـ'بيبـاشا'، وتنهار 'تشوتي' بالبكاء حين يخرج 'أبهيمانيو' 'ديبدوتا' من السجن ليوم واحد.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E187BN/PRATIGGAY2026S01E187BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1339,
+     "air_date": null
+    },
+    {
+     "number": 188,
+     "id": "823339048308",
+     "title": "أبهيمانيو ديفيندز ديبدوتا",
+     "description": "يدافع 'أبهيمانيو' عن 'ديبدوتا' وسط تقارير إعلامية تزعم خروجه غير القانوني من السجن، وتكتشف 'جومكي' امتلاك 'تشوتي' فستان طفولتها.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E188BN/PRATIGGAY2026S01E188BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1344,
+     "air_date": null
+    },
+    {
+     "number": 189,
+     "id": "823336488413",
+     "title": "جومكيز سناك أتاك بلان",
+     "description": "يعاني 'أبهيمانيو' من أكياس تسوق 'تشوتي' الثقيلة، بينما تخطط 'جومكي' لقتلها بأفعى سامة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E189BN/PRATIGGAY2026S01E189BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1374,
+     "air_date": null
+    },
+    {
+     "number": 190,
+     "id": "823339560026",
+     "title": "جومكيز ديدلي كونسبيراسي",
+     "description": "تحضر 'تشوتي' هدايا 'دورغا بوجا'، لكن 'جومكي' تدس أفعى خفية داخل إحدى الأكياس.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E190BN/PRATIGGAY2026S01E190BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1285,
+     "air_date": null
+    },
+    {
+     "number": 191,
+     "id": "823339048313",
+     "title": "تشوتيز نارو إسكيب",
+     "description": "ينقذ 'أبهيمانيو' 'تشوتي' من فخ أفعى نصبته 'جومكي'، ويشتبه في ارتباطه بالاعتداءات السابقة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E191BN/PRATIGGAY2026S01E191BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1320,
+     "air_date": null
+    },
+    {
+     "number": 192,
+     "id": "823339048316",
+     "title": "تشوتي سربرايزز أبهيمانيو",
+     "description": "تحضر 'تشوتي' عشاءً رومانسياً لـ'أبهيمانيو' وتخفي غيابه عن العائلة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E192BN/PRATIGGAY2026S01E192BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1351,
+     "air_date": null
+    },
+    {
+     "number": 193,
+     "id": "823338536303",
+     "title": "تشوتي سيفز ريهانز لايف",
+     "description": "تتنامى المشاعر الرومانسية، وتنقذ 'تشوتي' 'ريحان' من محاولة الانتحار.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E193BN/PRATIGGAY2026S01E193BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1320,
+     "air_date": null
+    },
+    {
+     "number": 194,
+     "id": "823340584201",
+     "title": "تشوتي أند أبهيمانيو سبورت ريهان",
+     "description": "تمنع 'تشوتي' 'ريحان' من إيذاء نفسه، فيما تستعد العائلة لاحتفال 'دورغا بوجا'.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E194BN/PRATIGGAY2026S01E194BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1321,
+     "air_date": null
+    },
+    {
+     "number": 195,
+     "id": "823339048309",
+     "title": "رودرابراساد آيز دورغاز كراون",
+     "description": "يتآمر 'رودرابراساد' لسرقة تاج تمثال 'دورغا'، بينما يرقص 'أبهيمانيو' و'تشوتي' لإدخال السرور إلى قلب 'ريحان'.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E195BN/PRATIGGAY2026S01E195BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1312,
+     "air_date": null
+    },
+    {
+     "number": 196,
+     "id": "823340584185",
+     "title": "الحلقة 196",
+     "description": "يفترق الصديقان 'بوري' و'أبهيمانيو' بسبب حادث مدبر، ثم يجتمعان بعد سنوات وقد سلك كل منهما طريقاً مختلفاً، لتعود مشاعرهما.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E196BN/PRATIGGAY2026S01E196BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1318,
+     "air_date": null
+    },
+    {
+     "number": 197,
+     "id": "823340584174",
+     "title": "الحلقة 197",
+     "description": "يفترق الصديقان 'بوري' و'أبهيمانيو' بسبب حادث مدبر، ثم يجتمعان بعد سنوات وقد سلك كل منهما طريقاً مختلفاً، لتعود مشاعرهما.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E197BN/PRATIGGAY2026S01E197BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1366,
+     "air_date": null
+    },
+    {
+     "number": 198,
+     "id": "823338536341",
+     "title": "الحلقة 198",
+     "description": "يفترق الصديقان 'بوري' و'أبهيمانيو' بسبب حادث مدبر، ثم يجتمعان بعد سنوات وقد سلك كل منهما طريقاً مختلفاً، لتعود مشاعرهما.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E198BN/PRATIGGAY2026S01E198BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1385,
+     "air_date": null
+    },
+    {
+     "number": 199,
+     "id": "823336488402",
+     "title": "الحلقة 199",
+     "description": "يفترق الصديقان 'بوري' و'أبهيمانيو' بسبب حادث مدبر، ثم يجتمعان بعد سنوات وقد سلك كل منهما طريقاً مختلفاً، لتعود مشاعرهما.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E199BN/PRATIGGAY2026S01E199BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1419,
+     "air_date": null
+    },
+    {
+     "number": 200,
+     "id": "825718312187",
+     "title": "الحلقة 200",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E200BN/PRATIGGAY2026S01E200BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1375,
+     "air_date": null
+    },
+    {
+     "number": 201,
+     "id": "825721384165",
+     "title": "الحلقة 201",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E201BN/PRATIGGAY2026S01E201BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1379,
+     "air_date": null
+    },
+    {
+     "number": 202,
+     "id": "825718824197",
+     "title": "الحلقة 202",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E202BN/PRATIGGAY2026S01E202BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1284,
+     "air_date": null
+    },
+    {
+     "number": 203,
+     "id": "825720360306",
+     "title": "الحلقة 203",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E203BN/PRATIGGAY2026S01E203BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1299,
+     "air_date": null
+    },
+    {
+     "number": 204,
+     "id": "825720360325",
+     "title": "الحلقة 204",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E204BN/PRATIGGAY2026S01E204BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1284,
+     "air_date": null
+    },
+    {
+     "number": 205,
+     "id": "825718824208",
+     "title": "الحلقة 205",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E205BN/PRATIGGAY2026S01E205BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1284,
+     "air_date": null
+    },
+    {
+     "number": 206,
+     "id": "825718312144",
+     "title": "الحلقة 206",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E206BN/PRATIGGAY2026S01E206BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1299,
+     "air_date": null
+    },
+    {
+     "number": 207,
+     "id": "825720360308",
+     "title": "الحلقة 207",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E207BN/PRATIGGAY2026S01E207BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1373,
+     "air_date": null
+    },
+    {
+     "number": 208,
+     "id": "825719848275",
+     "title": "الحلقة 208",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E208BN/PRATIGGAY2026S01E208BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1404,
+     "air_date": null
+    },
+    {
+     "number": 209,
+     "id": "825719336435",
+     "title": "الحلقة 209",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E209BN/PRATIGGAY2026S01E209BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1419,
+     "air_date": null
+    },
+    {
+     "number": 210,
+     "id": "827718183951",
+     "title": "الحلقة 210",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E210BN/PRATIGGAY2026S01E210BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1404,
+     "air_date": null
+    },
+    {
+     "number": 211,
+     "id": "827712552141",
+     "title": "الحلقة 211",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E211BN/PRATIGGAY2026S01E211BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1404,
+     "air_date": null
+    },
+    {
+     "number": 212,
+     "id": "827692584407",
+     "title": "الحلقة 212",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E212BN/PRATIGGAY2026S01E212BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1419,
+     "air_date": null
+    },
+    {
+     "number": 213,
+     "id": "827710504029",
+     "title": "الحلقة 213",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E213BN/PRATIGGAY2026S01E213BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1419,
+     "air_date": null
+    },
+    {
+     "number": 214,
+     "id": "827691560001",
+     "title": "الحلقة 214",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E214BN/PRATIGGAY2026S01E214BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1419,
+     "air_date": null
+    },
+    {
+     "number": 215,
+     "id": "827689000047",
+     "title": "الحلقة 215",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E215BN/PRATIGGAY2026S01E215BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1403,
+     "air_date": null
+    },
+    {
+     "number": 216,
+     "id": "827702824221",
+     "title": "الحلقة 216",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E216BN/PRATIGGAY2026S01E216BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1404,
+     "air_date": null
+    },
+    {
+     "number": 217,
+     "id": "827697704448",
+     "title": "الحلقة 217",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E217BN/PRATIGGAY2026S01E217BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1384,
+     "air_date": null
+    },
+    {
+     "number": 218,
+     "id": "827705384385",
+     "title": "الحلقة 218",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E218BN/PRATIGGAY2026S01E218BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1464,
+     "air_date": null
+    },
+    {
+     "number": 219,
+     "id": "827687464409",
+     "title": "الحلقة 219",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E219BN/PRATIGGAY2026S01E219BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1449,
+     "air_date": null
+    },
+    {
+     "number": 220,
+     "id": "827697704450",
+     "title": "الحلقة 220",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E220BN/PRATIGGAY2026S01E220BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1414,
+     "air_date": null
+    },
+    {
+     "number": 221,
+     "id": "827704360031",
+     "title": "الحلقة 221",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E221BN/PRATIGGAY2026S01E221BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1389,
+     "air_date": null
+    },
+    {
+     "number": 222,
+     "id": "827686440406",
+     "title": "الحلقة 222",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E222BN/PRATIGGAY2026S01E222BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1358,
+     "air_date": null
+    },
+    {
+     "number": 223,
+     "id": "827703336103",
+     "title": "الحلقة 223",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E223BN/PRATIGGAY2026S01E223BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1389,
+     "air_date": null
+    },
+    {
+     "number": 224,
+     "id": "827704360271",
+     "title": "الحلقة 224",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E224BN/PRATIGGAY2026S01E224BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1362,
+     "air_date": null
+    },
+    {
+     "number": 225,
+     "id": "827697704442",
+     "title": "الحلقة 225",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E225BN/PRATIGGAY2026S01E225BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1359,
+     "air_date": null
+    },
+    {
+     "number": 226,
+     "id": "827702312142",
+     "title": "الحلقة 226",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E226BN/PRATIGGAY2026S01E226BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1359,
+     "air_date": null
+    },
+    {
+     "number": 227,
+     "id": "827687464258",
+     "title": "الحلقة 227",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E227BN/PRATIGGAY2026S01E227BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 2449,
+     "air_date": null
+    },
+    {
+     "number": 228,
+     "id": "827691560186",
+     "title": "الحلقة 228",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E228BN/PRATIGGAY2026S01E228BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1449,
+     "air_date": null
+    },
+    {
+     "number": 229,
+     "id": "827706920340",
+     "title": "الحلقة 229",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E229BN/PRATIGGAY2026S01E229BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1449,
+     "air_date": null
+    },
+    {
+     "number": 230,
+     "id": "827701800369",
+     "title": "الحلقة 230",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E230BN/PRATIGGAY2026S01E230BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1479,
+     "air_date": null
+    },
+    {
+     "number": 231,
+     "id": "827704360070",
+     "title": "الحلقة 231",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E231BN/PRATIGGAY2026S01E231BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1453,
+     "air_date": null
+    },
+    {
+     "number": 232,
+     "id": "827705384376",
+     "title": "الحلقة 232",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E232BN/PRATIGGAY2026S01E232BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1453,
+     "air_date": null
+    },
+    {
+     "number": 233,
+     "id": "827699752202",
+     "title": "الحلقة 233",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E233BN/PRATIGGAY2026S01E233BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1479,
+     "air_date": null
+    },
+    {
+     "number": 234,
+     "id": "827702312058",
+     "title": "الحلقة 234",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E234BN/PRATIGGAY2026S01E234BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1479,
+     "air_date": null
+    },
+    {
+     "number": 235,
+     "id": "827691560015",
+     "title": "الحلقة 235",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E235BN/PRATIGGAY2026S01E235BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1432,
+     "air_date": null
+    },
+    {
+     "number": 236,
+     "id": "827686440374",
+     "title": "الحلقة 236",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E236BN/PRATIGGAY2026S01E236BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1219,
+     "air_date": null
+    },
+    {
+     "number": 237,
+     "id": "827716136044",
+     "title": "الحلقة 237",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E237BN/PRATIGGAY2026S01E237BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1451,
+     "air_date": null
+    },
+    {
+     "number": 238,
+     "id": "827697704445",
+     "title": "الحلقة 238",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E238BN/PRATIGGAY2026S01E238BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1408,
+     "air_date": null
+    },
+    {
+     "number": 239,
+     "id": "827706920140",
+     "title": "الحلقة 239",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E239BN/PRATIGGAY2026S01E239BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1479,
+     "air_date": null
+    },
+    {
+     "number": 240,
+     "id": "836684839976",
+     "title": "الحلقة 240",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E240BN/PRATIGGAY2026S01E240BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1449,
+     "air_date": null
+    },
+    {
+     "number": 241,
+     "id": "836689448197",
+     "title": "الحلقة 241",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E241BN/PRATIGGAY2026S01E241BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1434,
+     "air_date": null
+    },
+    {
+     "number": 242,
+     "id": "836689960134",
+     "title": "الحلقة 242",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E242BN/PRATIGGAY2026S01E242BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1399,
+     "air_date": null
+    },
+    {
+     "number": 243,
+     "id": "836688936234",
+     "title": "الحلقة 243",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E243BN/PRATIGGAY2026S01E243BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1376,
+     "air_date": null
+    },
+    {
+     "number": 244,
+     "id": "836689448248",
+     "title": "الحلقة 244",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E244BN/PRATIGGAY2026S01E244BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1194,
+     "air_date": null
+    },
+    {
+     "number": 245,
+     "id": "836689448156",
+     "title": "الحلقة 245",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E245BN/PRATIGGAY2026S01E245BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1464,
+     "air_date": null
+    },
+    {
+     "number": 246,
+     "id": "836689448158",
+     "title": "الحلقة 246",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E246BN/PRATIGGAY2026S01E246BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1444,
+     "air_date": null
+    },
+    {
+     "number": 247,
+     "id": "836690472227",
+     "title": "الحلقة 247",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E247BN/PRATIGGAY2026S01E247BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1406,
+     "air_date": null
+    },
+    {
+     "number": 248,
+     "id": "836690984343",
+     "title": "الحلقة 248",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E248BN/PRATIGGAY2026S01E248BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1466,
+     "air_date": null
+    },
+    {
+     "number": 249,
+     "id": "836689960252",
+     "title": "الحلقة 249",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E249BN/PRATIGGAY2026S01E249BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1411,
+     "air_date": null
+    },
+    {
+     "number": 250,
+     "id": "836688936242",
+     "title": "الحلقة 250",
+     "description": "Torn apart by a staged accident, best friends Pori and Abhimanyu reunite years later as a sign language expert and a lawyer. Will their bond blossom into love?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PRATIGGAY2026S01E250BN/PRATIGGAY2026S01E250BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1479,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 85
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "page-jsonld/og",
+ "fetched_at": "2026-12-15T13:49:57+00:00"
 }

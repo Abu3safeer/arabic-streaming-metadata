@@ -1,27 +1,106 @@
 {
-  "platform": "STARZ",
-  "id": "832349736258",
-  "url": "https://starzplay.com/ar/admn/series/adib-cup-20262027-r4/832349736258",
-  "type": "series",
-  "title": {
-    "ar": "كأس مصرف أبوظبي الإسلامي 2026-2027 - الجولة 4",
-    "en": null
-  },
-  "description": {
-    "ar": "ثاني مسابقة ضمن اجندة رابطة دوري المحترفين الامارتية تتنافس الأندية لحصد اللقب",
-    "en": null
-  },
-  "poster": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADIBCUP20262027R4Y2026S01E001AR/ADMNADIBCUP20262027R4Y2026S01E001AR-portrait-poster-v2.jpg",
-  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADIBCUP20262027R4Y2026S01E001AR/ADMNADIBCUP20262027R4Y2026S01E001AR-hero-main-v2-ar.jpg",
-  "year": null,
-  "genres": [
-    "كرة القدم"
-  ],
-  "seasons_count": 1,
-  "episodes_count": 7,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "page-jsonld/og",
-  "fetched_at": "2026-12-14T21:15:00+00:00"
+ "platform": "STARZ",
+ "id": "832349736258",
+ "url": "https://starzplay.com/ar/admn/series/adib-cup-20262027-r4/832349736258",
+ "type": "series",
+ "title": {
+  "ar": "كأس مصرف أبوظبي الإسلامي 2026-2027 - الجولة 4",
+  "en": null
+ },
+ "description": {
+  "ar": "ثاني مسابقة ضمن اجندة رابطة دوري المحترفين الامارتية تتنافس الأندية لحصد اللقب",
+  "en": null
+ },
+ "poster": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADIBCUP20262027R4Y2026S01E001AR/ADMNADIBCUP20262027R4Y2026S01E001AR-portrait-poster-v2.jpg",
+ "backdrop": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADIBCUP20262027R4Y2026S01E001AR/ADMNADIBCUP20262027R4Y2026S01E001AR-hero-main-v2-ar.jpg",
+ "year": null,
+ "genres": [
+  "كرة القدم"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 7,
+ "seasons": [
+  {
+   "number": 1,
+   "id": null,
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "832349736262",
+     "title": "الظفرة × عجمان",
+     "description": "الظفرة يواجه عجمان في مواجهة تنافسية ضمن الجولة الرابعة من كأس مصرف أبوظبي الإسلامي.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADIBCUP20262027R4Y2026S01E001AR/ADMNADIBCUP20262027R4Y2026S01E001AR-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 6298,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "832353832414",
+     "title": "حتا × العين",
+     "description": "حتا يلتقي العين في مواجهة قوية ضمن الجولة الرابعة من كأس مصرف أبوظبي الإسلامي.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADIBCUP20262027R4Y2026S01E002AR/ADMNADIBCUP20262027R4Y2026S01E002AR-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 6453,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "832352808341",
+     "title": "الوصل × النصر",
+     "description": "الوصل يواجه النصر في لقاء مرتقب ضمن الجولة الرابعة من كأس مصرف أبوظبي الإسلامي.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADIBCUP20262027R4Y2026S01E003AR/ADMNADIBCUP20262027R4Y2026S01E003AR-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 6372,
+     "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "832355880262",
+     "title": "الوحدة × خورفكان",
+     "description": "الوحدة يلتقي خورفكان في مواجهة تنافسية ضمن الجولة الرابعة من كأس مصرف أبوظبي الإسلامي.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADIBCUP20262027R4Y2026S01E004AR/ADMNADIBCUP20262027R4Y2026S01E004AR-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 6321,
+     "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "832357927960",
+     "title": "يونايتد × الشارقة",
+     "description": "الجزيرة يواجه بني ياس في لقاء مهم ضمن الجولة الرابعة من كأس مصرف أبوظبي الإسلامي.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADIBCUP20262027R4Y2026S01E005AR/ADMNADIBCUP20262027R4Y2026S01E005AR-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 6302,
+     "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "832354856010",
+     "title": "الجزيرة × بني ياس",
+     "description": "يونايتد يلتقي الشارقة في مواجهة قوية ضمن الجولة الرابعة من كأس مصرف أبوظبي الإسلامي.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADIBCUP20262027R4Y2026S01E006AR/ADMNADIBCUP20262027R4Y2026S01E006AR-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 6519,
+     "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "832356392417",
+     "title": "كلباء × شباب الأهلي",
+     "description": "كلباء يواجه شباب الأهلي في صدام مرتقب ضمن الجولة الرابعة من كأس مصرف أبوظبي الإسلامي.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADIBCUP20262027R4Y2026S01E007AR/ADMNADIBCUP20262027R4Y2026S01E007AR-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 6454,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 7
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "page-jsonld/og",
+ "fetched_at": "2026-12-15T13:48:32+00:00"
 }

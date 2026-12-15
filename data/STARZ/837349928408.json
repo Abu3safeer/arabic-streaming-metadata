@@ -1,27 +1,46 @@
 {
-  "platform": "STARZ",
-  "id": "837349928408",
-  "url": "https://starzplay.com/ar/disney/series/the-incredible-dr-pol-reindeer-games/837349928408",
-  "type": "series",
-  "title": {
-    "ar": "ذا إنكريديبل دكتور بول: ريندير غيمز",
-    "en": null
-  },
-  "description": {
-    "ar": "يحتفل الطبيبان البيطريان 'بول' و'بريندا' بعيد الميلاد من خلال علاج حيوانات الرنة التي تعاني من مشكلات صحية مختلفة، وسط زيارة مميزة من سانتا كلوز.",
-    "en": null
-  },
-  "poster": "https://mena-img-cdn-lb.aws.playco.com/Disney/THEINCREDIBLEDRPOLREINDEERGAMES2026COMPILATIONCATCHUPY2026S01E001/THEINCREDIBLEDRPOLREINDEERGAMES2026COMPILATIONCATCHUPY2026S01E001-portrait-poster-v2.jpg",
-  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/Disney/THEINCREDIBLEDRPOLREINDEERGAMES2026COMPILATIONCATCHUPY2026S01E001/THEINCREDIBLEDRPOLREINDEERGAMES2026COMPILATIONCATCHUPY2026S01E001-hero-main-v2-ar.jpg",
-  "year": null,
-  "genres": [
-    "تلفزيون الواقع"
-  ],
-  "seasons_count": 1,
-  "episodes_count": 1,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "page-jsonld/og",
-  "fetched_at": "2026-12-14T21:14:56+00:00"
+ "platform": "STARZ",
+ "id": "837349928408",
+ "url": "https://starzplay.com/ar/disney/series/the-incredible-dr-pol-reindeer-games/837349928408",
+ "type": "series",
+ "title": {
+  "ar": "ذا إنكريديبل دكتور بول: ريندير غيمز",
+  "en": null
+ },
+ "description": {
+  "ar": "يحتفل الطبيبان البيطريان 'بول' و'بريندا' بعيد الميلاد من خلال علاج حيوانات الرنة التي تعاني من مشكلات صحية مختلفة، وسط زيارة مميزة من سانتا كلوز.",
+  "en": null
+ },
+ "poster": "https://mena-img-cdn-lb.aws.playco.com/Disney/THEINCREDIBLEDRPOLREINDEERGAMES2026COMPILATIONCATCHUPY2026S01E001/THEINCREDIBLEDRPOLREINDEERGAMES2026COMPILATIONCATCHUPY2026S01E001-portrait-poster-v2.jpg",
+ "backdrop": "https://mena-img-cdn-lb.aws.playco.com/Disney/THEINCREDIBLEDRPOLREINDEERGAMES2026COMPILATIONCATCHUPY2026S01E001/THEINCREDIBLEDRPOLREINDEERGAMES2026COMPILATIONCATCHUPY2026S01E001-hero-main-v2-ar.jpg",
+ "year": null,
+ "genres": [
+  "تلفزيون الواقع"
+ ],
+ "seasons_count": 1,
+ "episodes_count": 1,
+ "seasons": [
+  {
+   "number": 1,
+   "id": null,
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "837349928413",
+     "title": "ران ران ريندير",
+     "description": "يعالج فريق 'د. بول' حيوانات الرنة في 'روفتوب لاندينغ' من مشكلات الحوافر وفقدان الوزن والالتهابات، استعدادا لموسم عيد الميلاد.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Disney/THEINCREDIBLEDRPOLREINDEERGAMES2026COMPILATIONCATCHUPY2026S01E001/THEINCREDIBLEDRPOLREINDEERGAMES2026COMPILATIONCATCHUPY2026S01E001-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 2534,
+     "air_date": null
+    }
+   ],
+   "episodes_count": 1
+  }
+ ],
+ "cast": [],
+ "crew": [],
+ "source": "page-jsonld/og",
+ "fetched_at": "2026-12-15T13:48:23+00:00"
 }
