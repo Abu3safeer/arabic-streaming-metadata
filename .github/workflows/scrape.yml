@@ -78,6 +78,7 @@ jobs:
           # (e.g. http://user:pass@host:port, a Saudi IP) to route only those platforms through it.
           HTTPS_PROXY: ${{ matrix.geo && secrets.SA_PROXY || '' }}
           HTTP_PROXY: ${{ matrix.geo && secrets.SA_PROXY || '' }}
+          INTERVAL_SCALE: ${{ (inputs.chain || '0') != '0' && '0.5' || '1' }}   # backfill runs go faster
         run: python run.py --platform ${{ matrix.p }} --workers 6 --budget-min 47 ${{ inputs.max && format('--max {0}', inputs.max) || '' }}
       - name: Drop output of a run that fetched nothing because it failed (e.g. geo-blocked without proxy)
         if: always()

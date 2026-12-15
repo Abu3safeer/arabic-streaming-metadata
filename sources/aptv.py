@@ -17,8 +17,9 @@ def img(i, w=600, h=900):
 class Source:
     code, name = "APTV", "Apple TV"
     INDEXES = ["https://tv.apple.com/sitemaps_tv_index_original-show_1.xml",
-               "https://tv.apple.com/sitemaps_tv_index_original-movie_1.xml",
-               "https://tv.apple.com/sitemaps_tv_index_show_1.xml"]
+               "https://tv.apple.com/sitemaps_tv_index_original-movie_1.xml"]
+    # Scope: Apple TV+ originals (shows + movies), all of them. The general licensed-show sitemap (~150k titles,
+    # mostly not offered in Saudi Arabia) is deliberately not crawled: it would add ~1 GB of repo data.
 
     def __init__(self):
         self.http = Http(min_interval=0.3)
