@@ -23,7 +23,7 @@ def _num(s, word):
 
 class Source:
     code, name = "DSNP", "Disney+"
-    SCHEMA = 2
+    SCHEMA = 3  # v3: title.en from the en-sa page
     LIST_VERSION = 2  # v2: full ar-sa sitemap scan (v1 silently skipped failed child sitemaps -> 1156 of ~3060)
 
     def __init__(self):
@@ -67,6 +67,24 @@ class Source:
                 yield i, "https://www.disneyplus.com/ar-sa/browse/entity-" + i, None
         log.info("DSNP listing: %d child sitemaps, %d failed, %d ar-sa entities", len(maps), failed, len(seen))
 
+    def _english_title(self, url, ar_title):
+        """Arabic storefront titles are often translated (Medalist -> البطلة); the en-sa page of the same entity carries
+        the original name so the catalog can be found by it. Best effort, one extra request only when needed."""
+        if not ar_title or re.search(r"[A-Za-z]", ar_title):
+            return ar_title or None
+        try:
+            r = self.http.get(url.replace("/ar-sa/", "/en-sa/"), tries=2)
+            m = re.search(r'id="__NEXT_DATA__"[^>]*>(.*?)<\/script>', r.text, re.S) if r.status_code == 200 else None
+            if not m:
+                return None
+            doc = json.loads(m.group(1)).get("props", {}).get("pageProps", {}).get("stitchDocument") or {}
+            for c in doc.get("mainContent") or []:
+                if c.get("_type") == "MediaDetails" and c.get("title"):
+                    return c["title"]
+        except Exception:  # noqa: BLE001
+            return None
+        return None
+
     def fetch_title(self, tid, url):
         r = self.http.get(url)
         if r.status_code in (404, 410):
@@ -87,6 +105,7 @@ class Source:
         t = new_title(self.code, tid, url, source="disneyplus-page",
                       type="series" if eps or ld.get("@type") == "TVSeries" else "movie")
         t["title"]["ar"] = md.get("title") or eps.get("seriesTitle")
+        t["title"]["en"] = self._english_title(url, t["title"]["ar"])
         desc = md.get("summary") or hero.get("synopsisText") or ld.get("description")
         t["description"]["ar"] = re.sub(r"<br\s*/?>", "\n", desc) if desc else None
         # the page's og/twitter image is the portrait artwork (ripcut id); ld.image is the landscape one
