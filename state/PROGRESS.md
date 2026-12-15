@@ -35,3 +35,9 @@ Root cause: catalog (1156) came from a partial listing on 2026-12-14 (old list_t
 Done: 64061eac full sitemap streaming discovery + LIST_VERSION forced relist (run.py); b3021201 title.en from en-sa page (SCHEMA 3).
 Current step: DONE 12:52 Riyadh. Run 49503235949: DSNP catalog 3064 (list_version 2), 3057 fetched, 6 unavailable, 0 failed, remaining 0. Medalist bb33d0c2 in data/DSNP and live site feed.json (t=البطلة, te=Medalist, 2 seasons, 22 eps); site search matches te.
 Next steps: none.
+
+## Bot-facing data guide (README + schema/) - started 2026-12-15 ~15:00 Riyadh
+- Done: schema/title.schema.json d180c6a5; schema/index.schema.json b640098a; schema/platforms.json 979a7970 (validated: 50,554 data files, 0 errors).
+- Current step: write README.md data guide.
+- Next steps: README.md (then make build_readme.py keep the guide and only refresh the stats table), push, final check.
+- Note: work happens in worktree /workspace/readme-guide (detached, pushed to origin/main); /workspace/arabic-streaming-metadata has old uncommitted local changes and was left untouched.
