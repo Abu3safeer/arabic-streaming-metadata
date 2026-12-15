@@ -10,6 +10,7 @@ from core import Http, new_title, episode, finalize
 BASE = "https://www.primevideo.com"
 PREFIX = "/-/ar/region/eu"
 FRONTS = ["/storefront", "/storefront/tv", "/storefront/movie", "/storefront/kids"]
+SHOWS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "state", "AMZN.shows.json")
 SEEN = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "state", "AMZN.discovered.json")
 DET = re.compile(r"/detail/([0-9A-Z]{10,})")
 
@@ -24,11 +25,26 @@ def _hydration(page):
 
 class Source:
     code, name = "AMZN", "Amazon Prime Video"
-    SCHEMA = 2
+    SCHEMA = 3
 
     def __init__(self):
         self.http = Http(min_interval=0.8)
         self.known, self.queue, self.lock = set(), [], threading.Lock()
+
+    def _claim(self, key, tid):
+        """Prime reaches one show/movie through many ids (season pages, episode pages, ASIN and GTI forms).
+        Record it once: the first id that resolves to a given show key owns the record, later ids are duplicates."""
+        with self.lock:
+            if not hasattr(self, "owners"):
+                try:
+                    self.owners = json.load(open(SHOWS))
+                except (OSError, ValueError):
+                    self.owners = {}
+            if self.owners.setdefault(key, tid) != tid:
+                return False
+            os.makedirs(os.path.dirname(SHOWS), exist_ok=True)
+            json.dump(self.owners, open(SHOWS, "w"), sort_keys=True)
+            return True
 
     def pop_new(self):
         with self.lock:
@@ -87,10 +103,6 @@ class Source:
         if not hd.get("title"):
             return None
         is_series = hd.get("titleType") in ("season", "series", "SEASON") or bool((atf.get("seasons") or {}).get(gti))
-        if is_series:  # one record per show: only the first season's page id is kept (it lists every season)
-            ss = sorted((atf.get("seasons") or {}).get(gti) or [], key=lambda s: s.get("sequenceNumber") or 0)
-            if ss and ss[0].get("seasonId") not in (None, gti):
-                return None
         t = new_title(self.code, tid, url, source="primevideo-page", type="series" if is_series else "movie")
         name = hd.get("parentTitle") or hd.get("title")
         t["title"]["ar"] = re.sub(r"\s*[-–]\s*الموسم\s*\S+$", "", name) if is_series else name
@@ -125,4 +137,8 @@ class Source:
                                        air_date=e.get("releaseDate")))
                 t["seasons"].append({"number": s.get("sequenceNumber"), "id": s.get("seasonId"),
                                      "title": s.get("displayName"), "episodes": eps})
+        first = t["seasons"][0]["id"] if t["seasons"] else None
+        key = ("s|%s" % first) if first else ("m|%s|%s" % (t["title"]["ar"], t["poster"]))
+        if not self._claim(key, tid):
+            return None  # same show/movie already saved under another id
         return finalize(t)

@@ -1,0 +1,23 @@
+"""Remove duplicate Prime Video records (same show/movie reached through several ids) and seed state/AMZN.shows.json."""
+import glob, json, os
+files = [f for f in sorted(glob.glob("data/AMZN/*.json")) if not f.endswith("index.json")]
+owners, drop = {}, []
+for f in files:
+    t = json.load(open(f))
+    first = t["seasons"][0]["id"] if t.get("seasons") else None
+    key = ("s|%s" % first) if first else ("m|%s|%s" % (t["title"]["ar"], t["poster"]))
+    if key in owners:
+        drop.append((f, t["id"]))
+    else:
+        owners[key] = t["id"]
+for f, _ in drop:
+    os.remove(f)
+json.dump(owners, open("state/AMZN.shows.json", "w"), sort_keys=True)
+st = json.load(open("state/AMZN.json"))
+gone = {i for _, i in drop}
+for i in gone:
+    st["titles"].pop(i, None)
+json.dump(st, open("state/AMZN.json", "w"))
+print("before", len(files), "after", len(files) - len(drop), "removed", len(drop))
+from run import build_index  # noqa: E402
+print("index rebuilt:", build_index("AMZN"))
