@@ -56,6 +56,10 @@ Done:
 - e96e7c86 NF: warm-up tolerates IncompleteRead (cookies already set).
 - 8dea08dc NF: +2576 portrait boxshots, portrait posters 3,978 -> 6,311 of 13,171.
 - 07846196 AMZN: SA-only (territory check, not-available titles skipped), links https://www.primevideo.com/-/ar/detail/<id>, discovery only from SA-available titles minus own season/episode ids, B0 ASIN ids ignored; queue reset 88,875 -> 7,984 (saved titles, re-verified with SCHEMA 4).
+- e2548cfc NF: blank SA shells not saved; removed 766 records Netflix SA no longer offers (404 from SA) + 71 blank shells (Netflix SA serves name " ", placeholder art).
+- NF box backfill runs 9372963e..fecfd785: 2,752 targeted ids refetched from SA (1,978 fetched, 773 unavailable in SA, 1 error). Series without episodes 2,487 -> 492; all 492 have numberOfSeasons 0 on Netflix SA's own page (nothing published).
+- b6c6f701 NF boxshots from title pages; 47d16cfa AMZN/NF notes in schema/platforms.json + dedupe_amzn.py rewrites stored AMZN links to /-/ar/detail/<id>.
+- AMZN box loop: run 1 01df4276 (1,648 not-in-SA records removed), run 2 6d4f443f. ~46% of newly discovered ids are SA-available unique titles; catalog grows by BFS until the SA catalog is covered.
 Current step: one-time SA box backfill loops (AMZN: run.py 20-min runs x<=12 + dedupe_amzn.py removes not-in-SA files; NF: 2,752 targeted ids). Each loop iteration commits "AMZN|NF: SA box backfill run N".
 Next steps: when loops end -> measure Arabic %, episodes, posters; update README AMZN/NF sections + schema/platforms.json; AMZN must be re-seeded from a Saudi IP (Actions refuses non-SA territory).
 
