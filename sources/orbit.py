@@ -19,6 +19,16 @@ def share_url(cid, ctype="VOD"):
     return "%s/home?%s" % (WEB, urllib.parse.urlencode({"contentId": cid, "contentType": ctype or "VOD"}))
 
 
+def title_url(cid, is_series, ctype="VOD"):
+    """Movies: the player route /watch/<contentId>/VOD (where the app goes when the movie is played; playback itself
+    needs a subscription, a guest is sent on to the sign-up/offers page).
+    Series: the details link built from the series' own contentId (from the API details response), never a season or
+    episode id."""
+    if is_series:
+        return share_url(cid, ctype)
+    return "%s/watch/%s/VOD" % (WEB, urllib.parse.quote(cid, safe="-_"))
+
+
 def _loc(x, name, lang="AR"):
     for l in x.get("localization") or []:
         if l.get("name") == name and l.get("language") == lang:
@@ -104,7 +114,7 @@ class Source:
     def list_titles(self):
         self._load()
         for x in self.items.values():
-            yield x["id"], share_url(x["id"], x.get("contentType")), "%s|%s" % (x.get("version") or "", x.get("vodType"))
+            yield x["id"], title_url(x["id"], str(x.get("vodType")) == "1", x.get("contentType")), "%s|%s" % (x.get("version") or "", x.get("vodType"))
 
     def _children(self, vid):
         return self._post("/children", {"id": vid, "directChildren": 1}).get("children") or []
@@ -119,7 +129,7 @@ class Source:
             return None
         x = x or {}
         is_series = str(x.get("vodType")) == "1" or bool(kids)
-        url = share_url(tid, x.get("contentType"))
+        url = title_url(x.get("contentId") or tid, is_series, x.get("contentType"))
         t = new_title(self.code, tid, url, source="orbitnow-guest-api", type="series" if is_series else "movie")
         t["title"]["ar"], t["title"]["en"] = _loc(x, "name"), _loc(x, "name", "EN")
         t["description"]["ar"], t["description"]["en"] = _loc(x, "description"), _loc(x, "description", "EN")
