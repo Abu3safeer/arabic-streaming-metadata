@@ -8,8 +8,8 @@
  "catalog": 4109,
  "fetched": 1971,
  "changed": 1971,
- "unavailable": 0,
- "failed": 15,
+ "unavailable": 15,
+ "failed": 0,
  "errors_sample": [
   "movie-423844: RuntimeError: GET https://api2.shahid.net/proxy/v2.1/product/id -> HTTP 400 {\"faults\":[{\"subErrors\":[],\"responseCode\":400,\"userMessage\":\"لم يتم عرض المحتوى بنجاح. الرجاء المحاولة مجدداً، أو مراجعة خدمة العملاء في ح",
   "movie-49923589268273: RuntimeError: GET https://api2.shahid.net/proxy/v2.1/product/id -> HTTP 400 {\"faults\":[{\"subErrors\":[],\"responseCode\":400,\"userMessage\":\"لم يتم عرض المحتوى بنجاح. الرجاء المحاولة مجدداً، أو مراجعة خدمة العملاء في ح",
@@ -17,7 +17,7 @@
   "movie-2244564527: RuntimeError: GET https://api2.shahid.net/proxy/v2.1/product/id -> HTTP 400 {\"faults\":[{\"subErrors\":[],\"responseCode\":400,\"userMessage\":\"لم يتم عرض المحتوى بنجاح. الرجاء المحاولة مجدداً، أو مراجعة خدمة العملاء في ح",
   "movie-49923589269297: RuntimeError: GET https://api2.shahid.net/proxy/v2.1/product/id -> HTTP 400 {\"faults\":[{\"subErrors\":[],\"responseCode\":400,\"userMessage\":\"لم يتم عرض المحتوى بنجاح. الرجاء المحاولة مجدداً، أو مراجعة خدمة العملاء في ح"
  ],
- "remaining": 15,
+ "remaining": 0,
  "titles_total": 4094,
  "finished_at": "2026-12-15T06:48:14+00:00",
  "duration_s": 874

@@ -78,7 +78,8 @@ class Source:
                         break  # playlist not available in this country
                     for e in pl.get("products") or []:
                         eps.append(episode(number=e.get("number"), id=e.get("id"), title=e.get("title") or None,
-                                           description=e.get("description") or None,
+                                           description=(e.get("description") or None)
+                                           if (e.get("description") or "").strip() != (e.get("title") or "").strip() else None,
                                            thumbnail=img(e.get("thumbnailImage"), 640, 360),
                                            url=(e.get("productUrl") or {}).get("url"), duration=e.get("duration"),
                                            air_date=(e.get("createdDate") or "")[:10] or None))
