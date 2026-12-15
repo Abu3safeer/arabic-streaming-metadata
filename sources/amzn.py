@@ -1,9 +1,20 @@
 """Amazon Prime Video (Arabic): public storefront pages list titles; each public detail page embeds its data
-(dv-web-page-hydration-data: header detail, seasons, episode list with synopsis/thumbnails)."""
+(dv-web-page-hydration-data: header detail, seasons, episode list with synopsis/thumbnails).
+
+Two modes, picked from the territory Prime Video gives the caller's IP:
+- SA (a Saudi IP, e.g. the maintainer machine): storefront + breadth-first discovery, and the page's own play/
+  "غير متاح" buttons decide Saudi availability (full catalog, incl. rent/buy titles).
+- remote (any other territory, e.g. GitHub's US runners): Prime pages still return the Arabic text (the /-/ar/
+  path sets the language), but their availability is the caller's country, not Saudi Arabia. Saudi availability
+  then comes from JustWatch's public catalog API for country SA (package prv = Prime Video, flatrate + free),
+  which links each title by its Prime GTI. Records saved by an SA run are left untouched (can't re-check them
+  here); JustWatch titles are fetched/refreshed; no discovery from US pages."""
 import json
 import os
 import re
 import threading
+
+import requests
 
 from core import Http, new_title, episode, finalize
 
@@ -15,6 +26,50 @@ SEEN = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
 DET = re.compile(r"/detail/(0[0-9A-Z]{25})")  # GTI-form ids only; B0 ASIN ids never resolve to a title page
 TERR = re.compile(r'"currentTerritory":"(\w+)"')
 LINK = "https://www.primevideo.com/-/ar/detail/%s"  # public link; Prime Video picks the viewer's region itself
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+JW = "https://apis.justwatch.com/graphql"
+JW_Q = """query($after:String,$t:[ObjectType!]){popularTitles(country:SA,first:100,after:$after,
+filter:{packages:["prv"],objectTypes:$t}){pageInfo{hasNextPage endCursor} edges{node{
+offers(country:SA,platform:WEB){standardWebURL package{shortName}}}}}}"""
+B36 = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+JW_MIN = 500  # sanity floor: fewer SA Prime titles than this from JustWatch = broken answer, not a real catalog
+
+
+def gti_to_id(gti):
+    """amzn1.dv.gti.<uuid> -> the 26-char page id: base36 of (1 << 128 | uuid), zero-padded."""
+    x, o = (1 << 128) | int(gti.split(".")[-1].replace("-", ""), 16), ""
+    while x:
+        x, r = divmod(x, 36)
+        o = B36[r] + o
+    return o.zfill(26)
+
+
+def jw_sa_ids():
+    """Page ids of every title JustWatch lists on Prime Video in Saudi Arabia (public GraphQL API, country=SA)."""
+    ids = set()
+    for typ in (["MOVIE"], ["SHOW"]):
+        after = None
+        while True:
+            for k in range(4):
+                try:
+                    r = requests.post(JW, json={"query": JW_Q, "variables": {"after": after, "t": typ}},
+                                      headers={"User-Agent": "Mozilla/5.0"}, timeout=30)
+                    d = r.json()["data"]["popularTitles"]
+                    break
+                except Exception:  # noqa: BLE001
+                    if k == 3:
+                        raise
+            for e in d["edges"]:
+                for o in e["node"]["offers"] or []:
+                    m = re.search(r"amzn1\.dv\.gti\.[0-9a-f-]{36}", o.get("standardWebURL") or "")
+                    if o["package"]["shortName"] == "prv" and m:
+                        ids.add(gti_to_id(m.group(0)))
+            if not d["pageInfo"]["hasNextPage"]:
+                break
+            after = d["pageInfo"]["endCursor"]
+    if len(ids) < JW_MIN:
+        raise RuntimeError("JustWatch returned only %d SA Prime Video titles" % len(ids))
+    return ids
 
 
 def _hydration(page):
@@ -28,11 +83,32 @@ def _hydration(page):
 class Source:
     code, name = "AMZN", "Amazon Prime Video"
     SCHEMA = 4  # 4: SA availability check, region-free links, discovery only from SA-available titles
-    LIST_VERSION = 2
 
     def __init__(self):
         self.http = Http(min_interval=0.8)
         self.known, self.queue, self.lock = set(), [], threading.Lock()
+        self._terr, self._jw = None, None
+
+    @property
+    def territory(self):
+        if self._terr is None:
+            m = TERR.search(self.http.text(BASE + PREFIX + "/storefront"))
+            self._terr = m.group(1) if m else "?"
+        return self._terr
+
+    @property
+    def remote(self):
+        return self.territory != "SA"
+
+    @property
+    def LIST_VERSION(self):  # noqa: N802  (run.py relists when this changes, i.e. also when the mode switches)
+        return "3-remote" if self.remote else "3-sa"
+
+    def jw(self):
+        with self.lock:
+            if self._jw is None:
+                self._jw = jw_sa_ids()
+            return self._jw
 
     def _claim(self, key, tid):
         """Prime reaches one show/movie through many ids (season pages, episode pages, ASIN and GTI forms).
@@ -55,6 +131,17 @@ class Source:
         return out
 
     def list_titles(self):
+        if self.remote:
+            # Saudi availability from JustWatch (SA); plus every record an SA run already saved, kept as-is
+            st = {}
+            try:
+                st = json.load(open(os.path.join(ROOT, "state", self.code + ".json"))).get("titles", {})
+            except (OSError, ValueError):
+                pass
+            ids = sorted(self.jw()) + sorted(i for i, v in st.items() if v.get("status") == "ok")
+            for i in dict.fromkeys(ids):
+                yield i, BASE + PREFIX + "/detail/" + i, None
+            return
         ids = []
         try:
             ids = json.load(open(SEEN))
@@ -100,13 +187,24 @@ class Source:
         if r.status_code != 200:
             raise RuntimeError("HTTP %s" % r.status_code)
         m = TERR.search(r.text)
-        if m and m.group(1) != "SA":
-            # Prime Video serves the catalog of the caller's IP country (GitHub runners get US / region na);
-            # that is not the Saudi catalog, so refuse instead of saving US availability as Saudi data.
+        if m and m.group(1) != "SA" and not self.remote:
+            # Prime Video serves the catalog of the caller's IP country; an SA-mode run must never save another
+            # country's availability as Saudi data.
             raise RuntimeError("Prime Video territory is %s, not SA (needs a Saudi IP)" % m.group(1))
         return r.text, _hydration(r.text)
 
     def fetch_title(self, tid, url):
+        sa = not self.remote
+        if not sa:
+            fp = os.path.join(ROOT, "data", self.code, tid + ".json")
+            try:
+                old = json.load(open(fp))
+            except (OSError, ValueError):
+                old = None
+            if old and old.get("source") == "primevideo-page":
+                return old  # saved by an SA run (page-checked availability): keep, a US page can't re-check it
+            if tid not in self.jw():
+                return None  # not on Prime Video in Saudi Arabia (per JustWatch SA), or not a JustWatch id
         page, b = self._page(url)
         if not b:
             return None
@@ -117,9 +215,10 @@ class Source:
             return None
         is_series = hd.get("titleType") in ("season", "series", "SEASON") or bool((atf.get("seasons") or {}).get(gti))
         act = ((atf.get("action") or {}).get("atf") or {}).get(gti) or {}
-        if not any("message" not in (a.get("payload") or {}) for a in act.get("primaryActions") or []):
+        if sa and not any("message" not in (a.get("payload") or {}) for a in act.get("primaryActions") or []):
             return None  # "هذا الفيديو غير متاح حاليًا": listed on Prime Video but not available in Saudi Arabia
-        t = new_title(self.code, tid, LINK % tid, source="primevideo-page", type="series" if is_series else "movie")
+        t = new_title(self.code, tid, LINK % tid, source="primevideo-page" if sa else "primevideo-page+justwatch-sa",
+                      type="series" if is_series else "movie")
         name = hd.get("parentTitle") or hd.get("title")
         t["title"]["ar"] = re.sub(r"\s*[-–]\s*الموسم\s*\S+$", "", name) if is_series else name
         t["description"]["ar"] = hd.get("synopsis")
@@ -157,6 +256,7 @@ class Source:
         key = ("s|%s" % first) if first else ("m|%s|%s" % (t["title"]["ar"], t["poster"]))
         if not self._claim(key, tid):
             return None  # same show/movie already saved under another id
-        own = json.dumps(atf.get("seasons") or {}) + json.dumps((btf.get("episodeList") or {}))
-        self._remember(page, covered=DET.findall(own))
+        if sa:  # breadth-first discovery only from Saudi pages (a US page links US titles)
+            own = json.dumps(atf.get("seasons") or {}) + json.dumps((btf.get("episodeList") or {}))
+            self._remember(page, covered=DET.findall(own))
         return finalize(t)
