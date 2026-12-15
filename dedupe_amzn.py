@@ -21,3 +21,12 @@ json.dump(st, open("state/AMZN.json", "w"))
 print("before", len(files), "after", len(files) - len(drop), "removed", len(drop))
 from run import build_index  # noqa: E402
 print("index rebuilt:", build_index("AMZN"))
+
+# Titles the last SA run found unavailable in Saudi Arabia (or that turned out to be another id of a saved show)
+# keep no data file.
+st = json.load(open("state/AMZN.json"))
+stale = [f for f in glob.glob("data/AMZN/*.json") if not f.endswith("index.json")
+         and st["titles"].get(os.path.basename(f)[:-5], {}).get("status") == "unavailable"]
+for f in stale:
+    os.remove(f)
+print("removed %d records not available in SA" % len(stale), "index:", build_index("AMZN"))

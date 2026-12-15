@@ -12,7 +12,9 @@ PREFIX = "/-/ar/region/eu"
 FRONTS = ["/storefront", "/storefront/tv", "/storefront/movie", "/storefront/kids"]
 SHOWS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "state", "AMZN.shows.json")
 SEEN = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "state", "AMZN.discovered.json")
-DET = re.compile(r"/detail/([0-9A-Z]{10,})")
+DET = re.compile(r"/detail/(0[0-9A-Z]{25})")  # GTI-form ids only; B0 ASIN ids never resolve to a title page
+TERR = re.compile(r'"currentTerritory":"(\w+)"')
+LINK = "https://www.primevideo.com/-/ar/detail/%s"  # public link; Prime Video picks the viewer's region itself
 
 
 def _hydration(page):
@@ -25,7 +27,8 @@ def _hydration(page):
 
 class Source:
     code, name = "AMZN", "Amazon Prime Video"
-    SCHEMA = 3
+    SCHEMA = 4  # 4: SA availability check, region-free links, discovery only from SA-available titles
+    LIST_VERSION = 2
 
     def __init__(self):
         self.http = Http(min_interval=0.8)
@@ -59,18 +62,24 @@ class Source:
             pass
         for f in FRONTS:
             try:
-                ids += DET.findall(self.http.text(BASE + PREFIX + f))
+                page = self.http.text(BASE + PREFIX + f)
             except Exception:  # noqa: BLE001
-                pass
+                continue
+            m = TERR.search(page)
+            if m and m.group(1) != "SA":
+                raise RuntimeError("Prime Video territory is %s, not SA (needs a Saudi IP)" % m.group(1))
+            ids += DET.findall(page)
         seen = self.known
         for i in ids:
             if i not in seen:
                 seen.add(i)
                 yield i, BASE + PREFIX + "/detail/" + i, None
 
-    def _remember(self, page):
-        """Breadth-first discovery: every /detail/ link on a fetched page is a title to fetch too."""
+    def _remember(self, page, covered=()):
+        """Breadth-first discovery: /detail/ links on an SA-available title page are titles to fetch too.
+        Ids of this title's own seasons/episodes (covered) are skipped: they resolve to the same show."""
         with self.lock:
+            self.known |= set(covered)
             new = set(DET.findall(page)) - self.known
             if not new:
                 return
@@ -90,20 +99,27 @@ class Source:
             return None, None
         if r.status_code != 200:
             raise RuntimeError("HTTP %s" % r.status_code)
+        m = TERR.search(r.text)
+        if m and m.group(1) != "SA":
+            # Prime Video serves the catalog of the caller's IP country (GitHub runners get US / region na);
+            # that is not the Saudi catalog, so refuse instead of saving US availability as Saudi data.
+            raise RuntimeError("Prime Video territory is %s, not SA (needs a Saudi IP)" % m.group(1))
         return r.text, _hydration(r.text)
 
     def fetch_title(self, tid, url):
         page, b = self._page(url)
         if not b:
             return None
-        self._remember(page)
         atf, btf = b.get("atf", {}).get("state", {}), b.get("btf", {}).get("state", {})
         gti = atf.get("pageTitleId")
         hd = (atf.get("detail", {}).get("headerDetail") or {}).get(gti) or {}
         if not hd.get("title"):
             return None
         is_series = hd.get("titleType") in ("season", "series", "SEASON") or bool((atf.get("seasons") or {}).get(gti))
-        t = new_title(self.code, tid, url, source="primevideo-page", type="series" if is_series else "movie")
+        act = ((atf.get("action") or {}).get("atf") or {}).get(gti) or {}
+        if not any("message" not in (a.get("payload") or {}) for a in act.get("primaryActions") or []):
+            return None  # "هذا الفيديو غير متاح حاليًا": listed on Prime Video but not available in Saudi Arabia
+        t = new_title(self.code, tid, LINK % tid, source="primevideo-page", type="series" if is_series else "movie")
         name = hd.get("parentTitle") or hd.get("title")
         t["title"]["ar"] = re.sub(r"\s*[-–]\s*الموسم\s*\S+$", "", name) if is_series else name
         t["description"]["ar"] = hd.get("synopsis")
@@ -141,4 +157,6 @@ class Source:
         key = ("s|%s" % first) if first else ("m|%s|%s" % (t["title"]["ar"], t["poster"]))
         if not self._claim(key, tid):
             return None  # same show/movie already saved under another id
+        own = json.dumps(atf.get("seasons") or {}) + json.dumps((btf.get("episodeList") or {}))
+        self._remember(page, covered=DET.findall(own))
         return finalize(t)
