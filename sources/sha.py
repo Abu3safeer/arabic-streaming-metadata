@@ -22,12 +22,14 @@ class Source:
                 for x in res.get("data") or []:
                     if x["id"] not in seen:
                         seen.add(x["id"])
-                        yield str(x["id"]), "https://shasha.com/videoDetails/%s" % x["id"], None
+                        yield str(x["id"]), "https://shasha.com/videoDetails/s%s" % x["id"], None
                 if page >= (res.get("totalPages") or 0):
                     break
                 page += 1
 
     def fetch_title(self, tid, url):
+        # the web app opens a show's page at /videoDetails/s<id> (no "s" = looked up as a movie id)
+        url = "https://shasha.com/videoDetails/s%s" % tid
         r = self.http.get(A + "video/detailsElastic/s" + tid)
         if r.status_code in (404, 410):
             return None

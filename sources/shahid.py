@@ -40,7 +40,12 @@ class Source:
 
     def fetch_title(self, tid, url):
         ptype, pid = tid.split("-", 1)
-        pm = self._get("product/id", "request", {"id": pid, "productType": ptype.upper()})["productModel"]
+        try:
+            pm = self._get("product/id", "request", {"id": pid, "productType": ptype.upper()})["productModel"]
+        except RuntimeError as e:
+            if "HTTP 400" in str(e):  # sitemap entry the API no longer serves for SA ("content could not be shown")
+                return None
+            raise
         im = pm.get("image") or {}
         t = new_title(self.code, tid, url or (pm.get("productUrl") or {}).get("url"), source="shahid-api",
                       type="movie" if ptype == "movie" else "series")
