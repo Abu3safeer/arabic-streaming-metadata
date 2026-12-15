@@ -92,5 +92,8 @@ AMZN + NF belong to worker T-22 (section above). Worktree for commits: /workspac
 ## Windows home PC runner (T-24, started 2026-12-15 ~21:45 Riyadh)
 Plan change (user t160u): scraper runs on the HOME PC DESKTOP-BNK8GBF (Kuwaiti IP, user accepts KW catalogs), not the shop PC.
 - Done: windows/ (cycle.py, status.py, install.ps1/.bat, run.bat, status.bat, signin.bat, Arabic README); AMZN accepts SA+KW local territories (source primevideo-page-kw; a title missing in KW keeps its record). Commit: see next line.
-- Current step: install on the home PC.
-- Next steps: smoke run -> full run -> verify -> push; scheduled task ArabicStreamingMetadata; keep scrape Actions off (Pages deploy stays).
+- dceb51d0: windows/ runner + AMZN KW. Installed on home PC (Python 3.12.10 per-user via winget, clone C:/Users/Abu3safeer/arabic-streaming-metadata, .venv, task ArabicStreamingMetadata daily 04:00 + at logon, pythonw, --skip-if-recent-hours 12).
+- Smoke run on PC (max 5/platform, no push): all 20 platforms ok, none blocked; local commit 28cdcebf.
+- Full run started 21:57 Riyadh on PC with --no-push (PC has no GitHub credentials yet; user must run windows/signin.bat once).
+- scrape.yml removed (it also deployed Pages); new .github/workflows/pages.yml = deploy-only on push to main (site/data). Commit: this one.
+- Next steps: user signs in on PC (signin.bat) -> push local commits (run.bat or next scheduled run); verify full-run results.
