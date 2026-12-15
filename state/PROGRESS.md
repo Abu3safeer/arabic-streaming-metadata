@@ -28,6 +28,7 @@ Updated 2026-12-15 ~11:55 Riyadh.
 - Series (398): API /content/details contentId == stored series id for all 398 (vodType 1, no parent); links stay home?contentId=<series contentId>&contentType=VOD, which opens series details as guest (verified earlier for Kings of Sects).
 - Browser result (computerUse): pressing play on Um Ratiba goes to https://watch.orbit-now.com/auth/offers (subscription page); direct /watch/<id>/VOD redirects to plain https://watch.orbit-now.com/home; movie details link opens "Um Ratiba"; series details link opens "Kings of Sects".
 - Decision 77ca3ffb: movie links reverted to home?contentId=<id>&contentType=VOD (375 movies), the only public link that opens the movie. Series unchanged (398).
+- Update c54c2915 (parent instruction, user explicitly asked for the playback link): 375 movie links set back to https://watch.orbit-now.com/watch/<contentId>/VOD; 398 series stay on home?contentId=<series contentId>&contentType=VOD. Site rebuilt.
 
 ## DSNP
 Root cause: catalog (1156) came from a partial listing on 2026-12-14 (old list_titles silently skipped failed child sitemaps), cached 3 days by run.py. Full sitemap scan = 3064 ar-sa entities. Medalist = entity bb33d0c2-b077-4bc0-a549-d2ca27d4afa8 (ar-sa title "البطلة", 2 seasons 13+9 eps); Eng Dub entity da70811f... is US-only.
