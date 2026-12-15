@@ -81,22 +81,35 @@ jobs:
           HTTP_PROXY: ${{ matrix.geo && secrets.SA_PROXY || '' }}
           INTERVAL_SCALE: ${{ (inputs.chain || '0') != '0' && '0.5' || '1' }}   # backfill runs go faster
         run: python run.py --platform ${{ matrix.p }} --workers 6 --budget-min 47 ${{ inputs.max && format('--max {0}', inputs.max) || '' }}
-      - name: Drop output of a run that fetched nothing because it failed (e.g. geo-blocked without proxy)
+      - name: Drop output only when the runner was blocked (geo-block signature), keep real per-title errors
         if: always()
         run: |
           python - <<'PY'
-          import json, os, shutil, glob
+          import json, os, shutil, glob, re
           p = "${{ matrix.p }}"
           try:
               s = json.load(open("status/%s.json" % p))
           except (OSError, ValueError):
               s = {}
-          if not s or (not s.get("fetched") and (s.get("failed") or s.get("unavailable") or not s.get("ok"))):
-              print("discarding", p, s.get("error"))
+          err = s.get("error") or ""
+          samples = s.get("errors_sample") or []
+          blocked_http = re.compile(r"HTTP (403|451)\b|Forbidden|geo|not available in your (region|country)", re.I)
+          blocked = (
+              not s  # run crashed before writing a status
+              or (not s.get("fetched") and (
+                  "geo-blocked" in err  # run.py: everything unavailable from this runner
+                  or (samples and all(blocked_http.search(x) for x in samples))  # every failure is a 403/451
+                  or (err and err != "all fetches failed" and not s.get("failed") and not s.get("unavailable"))  # listing failed
+              ))
+          )
+          if blocked:
+              print("discarding", p, err, samples[:1])
               shutil.rmtree("data/" + p, ignore_errors=True)
-              for f in glob.glob("state/%s.*json" % p) + ["status/%s.json" % p]:
+              for f in glob.glob("state/%s.*json" % p) + ["state/%s.json" % p, "status/%s.json" % p]:
                   if os.path.exists(f):
                       os.remove(f)
+          else:
+              print("keeping", p, {k: s.get(k) for k in ("fetched", "unavailable", "failed", "error")})
           PY
       - uses: actions/upload-artifact@v4
         with:
@@ -122,24 +135,32 @@ jobs:
         with:
           pattern: out-*
           merge-multiple: true
-          path: .
+          path: _art
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python dedupe_amzn.py
-      - run: python apply_boxshots.py
-      - run: python build_readme.py
-      - run: python build_site.py
-      - name: Commit and push (rebase-safe retries)
+      - name: Merge run output onto the latest main (stale runs cannot clobber newer data or code fixes) and push
+        env:
+          RUN_SHA: ${{ github.sha }}
         run: |
           git config user.name "metadata-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A data state status README.md site
-          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
-          git commit -q -m "data: update $(date -u +'%Y-%m-%d %H:%M') UTC"
-          for i in 1 2 3 4 5; do
-            git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
-            echo "push failed, retry $i"; sleep $((i*10))
+          for i in 1 2 3 4 5 6; do
+            # always start from the newest main and redo the merge + post-processing on it (no "-X theirs")
+            git fetch -q origin "${GITHUB_REF_NAME}"
+            git checkout -q -B work "origin/${GITHUB_REF_NAME}"
+            git reset -q --hard "origin/${GITHUB_REF_NAME}"
+            python merge_run.py _art "$RUN_SHA"
+            python dedupe_amzn.py
+            python apply_boxshots.py
+            python postfix.py
+            python build_readme.py
+            python build_site.py
+            git add -A data state status README.md site
+            if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+            git commit -q -m "data: update $(date -u +'%Y-%m-%d %H:%M') UTC"
+            git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            echo "push rejected (main moved), redoing merge on the new main, try $i"; sleep $((i*10))
           done
           exit 1
 
@@ -177,7 +198,7 @@ jobs:
         uses: actions/deploy-pages@v4
 
   chain:
-    # Full backfill: while any platform still has titles left in its queue, start the next run (max 10 chained runs)
+    # Full backfill: while any platform still has titles left in its queue, start the next run (max 40 chained runs; a scheduled run starts a new chain at 0)
     needs: [commit, deploy]
     if: always() && !cancelled() && needs.commit.result == 'success' && github.event_name != 'push'
     runs-on: ubuntu-latest
@@ -202,6 +223,10 @@ jobs:
           PY
           )
           echo "platforms with queue left: $left (chain=$CHAIN)"
-          if [ -n "$left" ] && [ "$CHAIN" -lt 10 ]; then
+          # never start a second chain next to a scrape run that is already queued/running (e.g. a scheduled one)
+          busy=$(gh run list --workflow scrape.yml --json databaseId,status,event -L 20 \
+                 --jq "[.[] | select(.databaseId != ${GITHUB_RUN_ID} and .event != \"push\" and (.status == \"queued\" or .status == \"in_progress\" or .status == \"waiting\" or .status == \"pending\"))] | length")
+          echo "other scrape runs queued/running: $busy"
+          if [ -n "$left" ] && [ "$CHAIN" -lt 40 ] && [ "$busy" = "0" ]; then
             gh workflow run scrape.yml --ref "${GITHUB_REF_NAME}" -f platforms="$left" -f chain=$((CHAIN+1))
           fi
