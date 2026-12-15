@@ -1,18 +1,18 @@
 {
  "platform": "VIU",
  "name": "Viu",
- "started_at": "2026-12-15T05:30:08+00:00",
- "runner": "github-actions",
- "ok": false,
- "error": "every title unavailable from this runner (geo-blocked?)",
+ "started_at": "2026-12-15T05:30:51+00:00",
+ "runner": "local",
+ "ok": true,
+ "error": null,
  "catalog": 306,
- "fetched": 0,
- "changed": 0,
- "unavailable": 246,
+ "fetched": 246,
+ "changed": 246,
+ "unavailable": 0,
  "failed": 0,
  "errors_sample": [],
  "remaining": 0,
- "titles_total": 60,
- "finished_at": "2026-12-15T05:32:17+00:00",
- "duration_s": 129
+ "titles_total": 306,
+ "finished_at": "2026-12-15T05:33:03+00:00",
+ "duration_s": 131
 }

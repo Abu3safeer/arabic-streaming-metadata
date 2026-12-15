@@ -79,6 +79,23 @@ jobs:
           HTTPS_PROXY: ${{ matrix.geo && secrets.SA_PROXY || '' }}
           HTTP_PROXY: ${{ matrix.geo && secrets.SA_PROXY || '' }}
         run: python run.py --platform ${{ matrix.p }} --workers 6 --budget-min 47 ${{ inputs.max && format('--max {0}', inputs.max) || '' }}
+      - name: Drop output of a run that fetched nothing because it failed (e.g. geo-blocked without proxy)
+        if: always()
+        run: |
+          python - <<'PY'
+          import json, os, shutil, glob
+          p = "${{ matrix.p }}"
+          try:
+              s = json.load(open("status/%s.json" % p))
+          except (OSError, ValueError):
+              s = {}
+          if not s or (not s.get("fetched") and (s.get("failed") or s.get("unavailable") or not s.get("ok"))):
+              print("discarding", p, s.get("error"))
+              shutil.rmtree("data/" + p, ignore_errors=True)
+              for f in glob.glob("state/%s.*json" % p) + ["status/%s.json" % p]:
+                  if os.path.exists(f):
+                      os.remove(f)
+          PY
       - uses: actions/upload-artifact@v4
         with:
           name: out-${{ matrix.p }}
