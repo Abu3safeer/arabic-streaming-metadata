@@ -41,3 +41,8 @@ Next steps: none.
 - Current step: write README.md data guide.
 - Next steps: README.md (then make build_readme.py keep the guide and only refresh the stats table), push, final check.
 - Note: work happens in worktree /workspace/readme-guide (detached, pushed to origin/main); /workspace/arabic-streaming-metadata has old uncommitted local changes and was left untouched.
+- Done: README.md guide sections 1-4 796bac29; section 5 a585406b; sections 6-7 0da0ed08; sections 8-10 175683af; section 11 per-platform cc7a32dc; STARZ wording b998a7ff, 18ef7b2f.
+- Done: build_readme.py no longer overwrites README.md when it contains the data guide (725710a4). Scraper behavior unchanged.
+- Checked: all 50,554 data/index files validate against the schemas; every platform id matches its pattern in platforms.json.
+- Current step: DONE.
+- Next steps: none for the guide. (Percentages in README are a snapshot of 1ba3e52f; refresh them if needed.)
