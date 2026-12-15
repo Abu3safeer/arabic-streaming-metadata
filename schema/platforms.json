@@ -392,7 +392,8 @@
    "id_pattern": "^(movie|series)-\\d+$",
    "id_example": "movie-106833448347",
    "link_templates": [
-    "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=<numeric id>"
+    "https://web.stctv.com/?movie=<base64(http://data.entertainment.tv.theplatform.eu/entertainment/data/ProgramAvailability/<numeric id>)>&guid=<base64(guid)>",
+    "https://web.stctv.com/?series=<base64(ProgramAvailability URI)>&guid=<base64(guid)>"
    ],
    "types": {
     "movie": 4237,
@@ -401,10 +402,10 @@
    "geo_blocked_on_actions": false,
    "last_run_runner": "github-actions",
    "notes": [
-    "url is the public catalog feed entry (JSON), not a web page for viewers. No viewer page link is stored.",
     "Optional fields: guid (always), duration_sec (movies, may be a float).",
     "Season id and title are always null.",
-    "Arabic and English titles and descriptions."
+    "Arabic and English titles and descriptions.",
+    "url opens the title details pop-up on web.stctv.com; base64 values are URL-encoded. The JSON feed entry is https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&byId=<numeric id>."
    ]
   },
   {
