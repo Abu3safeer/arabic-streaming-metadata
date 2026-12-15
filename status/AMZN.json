@@ -1,18 +1,18 @@
 {
  "platform": "AMZN",
  "name": "Amazon Prime Video",
- "started_at": "2026-12-15T12:20:56+00:00",
- "runner": "github-actions",
+ "started_at": "2026-12-15T13:12:18+00:00",
+ "runner": "local",
  "ok": true,
  "error": null,
- "catalog": 88514,
- "fetched": 14,
- "changed": 14,
- "unavailable": 510,
+ "catalog": 8121,
+ "fetched": 976,
+ "changed": 976,
+ "unavailable": 1705,
  "failed": 0,
  "errors_sample": [],
- "remaining": 73577,
- "titles_total": 7984,
- "finished_at": "2026-12-15T13:08:21+00:00",
- "duration_s": 2845
+ "remaining": 10606,
+ "titles_total": 8064,
+ "finished_at": "2026-12-15T13:32:20+00:00",
+ "duration_s": 1202
 }
