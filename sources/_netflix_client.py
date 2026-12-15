@@ -55,7 +55,14 @@ class NetflixClient:
         with self._warm_lock:
             if self._warmed and not title_id:
                 return
-            self._get("https://www.netflix.com/%s/title/%s" % (self.country, title_id or self.warm_id))
+            try:
+                self._get("https://www.netflix.com/%s/title/%s" % (self.country, title_id or self.warm_id))
+            except (http.client.IncompleteRead, http.client.HTTPException, OSError) as e:
+                # Only the session cookies from the response headers are needed; a body cut off mid-way
+                # (IncompleteRead, common on large title pages from GitHub runners) still set them.
+                if not any(c.domain.endswith("netflix.com") for c in self.jar):
+                    raise
+                log.info("warm page cut off (%r), cookies already set", e)
             self._warmed = True
 
     def page(self, path, lang="ar-SA,ar;q=0.9"):
