@@ -238,3 +238,112 @@ Movie — `data/ORBIT/vod--GXKs55MMqJ2bAsosemRR.json`
 }
 ```
 
+
+## 6. Index files: `data/<CODE>/index.json`
+
+One per platform, rebuilt at the end of every run of that platform. Schema: [`schema/index.schema.json`](schema/index.schema.json).
+
+| Field | Type | Null? | Meaning |
+|---|---|---|---|
+| `platform` | string | no | Platform code. |
+| `name` | string | no | Platform display name. |
+| `count` | integer | no | Number of entries in `titles` = number of title files in the folder. |
+| `generated` | string | no | UTC ISO 8601 time the index was rebuilt. |
+| `titles` | array | no | One entry per title file, sorted by file name. |
+
+Each entry in `titles`:
+
+| Field | Type | Null? | Meaning |
+|---|---|---|---|
+| `id` | string | no | Title id. |
+| `file` | string | no | File name inside `data/<CODE>/`. Load `data/<CODE>/<file>`. |
+| `type` | string or null | yes | Copy of `type`. |
+| `title_ar` | string or null | yes | Copy of `title.ar`. |
+| `title_en` | string or null | yes | Copy of `title.en`. |
+| `url` | string | no | Copy of `url`. |
+| `poster` | string or null | yes | Copy of `poster`. |
+| `seasons` | integer or null | yes | Copy of `seasons_count`. |
+| `episodes` | integer or null | yes | Copy of `episodes_count`. |
+| `updated` | string or null | yes | Copy of `fetched_at`: when the title's content last changed. |
+
+The index has no `backdrop`, description, episodes or cast; load the title file for those.
+
+Example — `data/DSNP/index.json` (one entry shown):
+
+```json
+{
+ "platform": "DSNP",
+ "name": "Disney+",
+ "count": 3057,
+ "generated": "2026-12-15T09:30:13+00:00",
+ "titles": [
+  {
+   "id": "bb33d0c2-b077-4bc0-a549-d2ca27d4afa8",
+   "file": "bb33d0c2-b077-4bc0-a549-d2ca27d4afa8.json",
+   "type": "series",
+   "title_ar": "البطلة",
+   "title_en": "Medalist",
+   "url": "https://www.disneyplus.com/ar-sa/browse/entity-bb33d0c2-b077-4bc0-a549-d2ca27d4afa8",
+   "poster": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/019d7782-ead7-7c07-b983-2ae694f2eab8/compose?format=jpeg&width=600",
+   "seasons": 2,
+   "episodes": 22,
+   "updated": "2026-12-15T09:20:06+00:00"
+  }
+ ]
+}
+```
+
+## 7. Status, state, history and feed files
+
+### 7.1 `status/<CODE>.json` — last run of a platform
+
+| Field | Type | Meaning |
+|---|---|---|
+| `platform`, `name` | string | Code and display name. |
+| `started_at`, `finished_at` | string | UTC ISO 8601 run times. |
+| `runner` | string | `github-actions` or `local`. |
+| `ok` | boolean | `false` if the run failed (e.g. blocked, listing failed). |
+| `error` | string or null | Error message when the run failed. |
+| `catalog` | integer | Titles in the platform's discovered catalog. |
+| `fetched` | integer | Titles fetched successfully in this run. |
+| `changed` | integer | Title files written (new or changed content) in this run. |
+| `unavailable` | integer | Titles this run found unavailable (see 7.2). |
+| `failed` | integer | Titles whose fetch failed with an error in this run. |
+| `errors_sample` | array of strings | Up to 5 error messages. |
+| `remaining` | integer | New titles, or titles fetched by an older parser version, still queued. `0` means the backfill of that platform is complete. |
+| `titles_total` | integer | Title files saved after the run (= index `count`). |
+| `duration_s` | integer | Run duration in seconds. |
+
+### 7.2 `state/<CODE>.json` — per-title fetch status
+
+| Field | Type | Meaning |
+|---|---|---|
+| `catalog` | array of `[id, url, lastmod]` | Discovered catalog. `url` and `lastmod` can be null. |
+| `listed_at` | string | When the catalog was last listed. |
+| `list_version` | integer | Optional (DSNP). |
+| `titles` | object id → record | One record per catalog id that was tried. |
+
+Record fields: `ts` (number, Unix seconds of the last attempt), `status` (`ok`, `unavailable` or `error`), `lastmod` (string or null), `hash` (only when `ok`), `v` (parser version, only when `ok`).
+
+- `ok`: the title is saved; a file exists.
+- `unavailable`: the platform answered that the title is not available (not found, not offered in Saudi Arabia, or, for AMZN, a duplicate of a show already saved). No file exists.
+- `error`: the fetch failed (network or parse error). No file exists unless an earlier successful fetch saved one. It is retried later.
+
+Unavailable and failed entries are therefore **not** in `data/` and not in the index. There is no "unavailable" flag inside title files.
+
+### 7.3 `site/history.json` — first seen and last change
+
+`{"titles": {"<CODE>/<id>": {"added": ..., "commit": ..., "updated": ...}}}`
+
+| Field | Type | Null? | Meaning |
+|---|---|---|---|
+| `added` | string | no | When the title file first appeared (git commit time, or `fetched_at` if git history is unavailable). |
+| `commit` | string or null | yes | Commit time of the last git commit that touched the file. |
+| `updated` | string | no | When the content last changed. |
+
+Entries of titles that no longer exist are removed. Note `commit` uses git's own offset (e.g. `...Z`).
+
+### 7.4 `site/feed.json` — merged list for the viewer
+
+`{"generated", "platforms": [{"code","name","count"}], "status": [...], "titles": [...]}`. Each title: `p` (code), `id`, `file`, `t` (Arabic title, or English, or id), `te` (English title if different), `type` (inferred by the site when the data has none), `poster`, `year`, `seasons`, `episodes`, `added`, `updated`. Convenient for a single download, but the per-platform index files are the authoritative listing.
+
