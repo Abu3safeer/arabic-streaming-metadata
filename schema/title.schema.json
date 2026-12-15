@@ -8,7 +8,7 @@
   "properties": {
     "platform": {"type": "string", "description": "Platform code, equal to the folder name under data/ (e.g. NF).", "enum": ["AMZN", "APTV", "ARBY", "DP", "DSNP", "HP", "MRYA", "NF", "NP", "ORBIT", "OSN", "OULA", "SHA", "SHAHID", "STARZ", "STC", "TOD", "VIU", "WCHT", "YANGO"]},
     "id": {"type": "string", "description": "Platform-native title id, always a string (even when numeric). Unique within the platform. The stable key is (platform, id)."},
-    "url": {"type": "string", "description": "Link to the title on the platform (see schema/platforms.json for each platform's link format). For STC it is the web.stctv.com details link."},
+    "url": {"type": "string", "description": "Link to the title on the platform (see schema/platforms.json for each platform's link format). For STC it is the public catalog feed entry (JSON); STC has no directly openable title page."},
     "type": {"type": ["string", "null"], "enum": ["movie", "series", "audio", null], "description": "movie, series, audio (MRYA radio programs) or null when the platform page does not say (all NP, WCHT, YANGO titles; a few NF, STARZ, TOD titles)."},
     "title": {"$ref": "#/$defs/localized", "description": "Title text. 'ar' is the Arabic-storefront text, which for some platforms is often still in Latin script."},
     "description": {"$ref": "#/$defs/localized", "description": "Synopsis."},

@@ -79,3 +79,8 @@ AMZN + NF belong to worker T-22 (section above). Worktree for commits: /workspac
 ### Next steps
 1. STC: if https://web.stctv.com/play?id=<b64 num>&guid=<b64 guid> opens the title as guest -> sources/stc.py + postfix.py url, README STC + platforms.json link_templates. Else keep feed url, document.
 2. Check run 49556336405 commit job log (merge_run applied/kept/SKIPPED) and data not clobbered.
+
+### T-21 follow-up (STC link + verification run)
+- 7b1a0749 switched STC url to the web.stctv.com details link (/?series=<b64>&guid=<b64>). Browser test as a guest: loading it directly returns an empty binary/octet-stream file (any query on / does); /home?.. and /index.html?.. redirect to the home page. The link only works inside a running app session, so the url was switched back to the public JSON feed entry (feed_url in sources/stc.py; postfix enforces it). README / platforms.json / title schema document this. STC has no directly openable title page.
+- Verification run 49556336405 (workflow_dispatch): all 20 scrape jobs succeeded. The commit job retried after a push race, logged "STC: SKIPPED, parser changed on main" as expected, applied APTV (2 files) and pushed 46b68c7e2. Data on main was unchanged afterwards (STARZ 2070 / 34,582 eps / 0 hero; NP 4,666 eps; YANGO 17,463 eps; VIU 6,305 eps; SHAHID 111,829 eps). deploy-pages first failed with GitHub "Fetching artifact metadata failed"; a rerun of the failed jobs succeeded. The chain ran and started no new run: no platform has remaining>0 with fetched>0, so the backfill is finished (AMZN is owned by T-22).
+- All 50,312 data files validate against schema/title.schema.json and schema/index.schema.json.

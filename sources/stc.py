@@ -18,6 +18,13 @@ FEED = "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form
 PAGE = 500
 
 
+def feed_url(num):
+    """Public catalog feed entry (JSON). web.stctv.com has no directly openable title page: its
+    /?series=..&guid=.. details link only works inside a running app session (a direct load of / with a
+    query string returns an empty binary/octet-stream file)."""
+    return FEED + "&byId=" + str(num)
+
+
 def _thumb(e, *kinds):
     th = e.get("thumbnails") or {}
     for k in kinds:
@@ -56,7 +63,7 @@ class Source:
         if not ents:
             return None
         e = ents[0]
-        t = new_title(self.code, tid, web_url(typ, num, e.get("guid")), source="stctv-mpx-feed", type=typ)
+        t = new_title(self.code, tid, feed_url(num), source="stctv-mpx-feed", type=typ)
         t["title"]["ar"], t["title"]["en"] = _loc(e, "title") or _loc(e, "sortTitle"), e.get("title")
         t["description"]["ar"] = _loc(e, "longDescription") or _loc(e, "description")
         t["description"]["en"] = e.get("longDescription") or e.get("description")

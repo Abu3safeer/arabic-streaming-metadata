@@ -79,7 +79,7 @@ Every title file has the same 17 base keys, on every platform. Platform-specific
 |---|---|---|---|---|
 | `platform` | string | no | never | Platform code, equal to the folder name. |
 | `id` | string | no | never | Platform title id. Always a string, even if numeric. Unique within the platform. Stable key: (`platform`, `id`). |
-| `url` | string | no | never | Link to the title on the platform. Format differs per platform (section 8). For STC it is the web.stctv.com details link. |
+| `url` | string | no | never | Link to the title on the platform. Format differs per platform (section 8). For STC it is the public catalog feed entry (JSON): web.stctv.com has no title page that opens from a link. |
 | `type` | string or null | yes | never | `movie`, `series`, `audio` (MRYA radio programs only), or `null` when the platform does not say (a few NF titles). |
 | `title` | object `{ar, en}` | — | never | Title. `ar` and `en` are string or null. `ar` is the text of the Arabic storefront and is sometimes still Latin script (most AMZN titles, many APTV/NF/SHAHID/TOD titles). `en` is filled only on ARBY (series), DP, DSNP, NF, SHA, STC. |
 | `description` | object `{ar, en}` | — | never | Synopsis, same language rules. `en` is filled only on NF, SHA, STC. |
@@ -701,14 +701,14 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 
 - **Saved titles:** 5089 (catalog ids: 5091). **Types:** movie 4237, series 852.
 - **Id format:** `^(movie|series)-\d+$` (example `movie-106833448347`).
-- **Link format:** `https://web.stctv.com/?<movie|series>=<base64 of http://data.entertainment.tv.theplatform.eu/entertainment/data/ProgramAvailability/<numeric id>>&guid=<base64 of guid>` (URL-encoded base64). Opens the title's details pop-up on the public web app, the same link a card's 'more info' button produces.
+- **Link format:** `https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=<numeric id>` (public JSON catalog entry).
 - **Source value:** `stctv-mpx-feed`. **Last run:** 2026-12-15T05:59:26+00:00, runner `github-actions`, queue left 0.
 - **State statuses:** ok 5089, unavailable 2.
 - **Filled:** title.ar 100%, title.en 100%, description.ar 100%, description.en 100%, poster 100%, backdrop 100%, year 100%, genres 100%, cast 0%, crew 0%. `poster == backdrop`: 0%. No image at all: 0.
 - **Optional fields filled:** duration_sec 83% (present on 4237), guid 100% (present on 5089).
 - **Series with episode list:** 850 of 852 (100%); 1282 seasons, 16800 episodes.
 - **Episodes filled:** number 100%, id 100%, title 100%, description 100%, thumbnail 100%, url 0%, duration_sec 100%, air_date 0%.
-- url is the viewer link on web.stctv.com (details pop-up). The catalog feed entry is `https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&byId=<numeric id>`. Episode url is null (the web app's play links need a subscription).
+- url is the public catalog feed entry (JSON). There is no viewer page to link: inside the web app a title's details pop-up shows `https://web.stctv.com/?series=<base64 ProgramAvailability URI>&guid=<base64 guid>`, but loading that URL directly returns an empty binary/octet-stream file (any query string on / does), and /home?... or /index.html?... just redirect to the home page. Episode url is null (play links need a subscription).
 - Optional fields: guid (always), duration_sec (movies, may be a float).
 - Season id and title are always null.
 - Arabic and English titles and descriptions.
