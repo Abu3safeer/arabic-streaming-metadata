@@ -1,0 +1,517 @@
+{
+ "description": "Platform manifest for arabic-streaming-metadata. One entry per platform code. Link templates describe the stored url; placeholders in <> vary. Percentages of filled fields are in README.md.",
+ "data_path": "data/<code>/<file>",
+ "index_path": "data/<code>/index.json",
+ "platforms": [
+  {
+   "code": "AMZN",
+   "name": "Amazon Prime Video",
+   "scraped": true,
+   "titles_saved": 7758,
+   "catalog": 85298,
+   "id_pattern": "^[0-9A-Z]{26}$",
+   "id_example": "0F5PIYIVMRFRAKPMMOQG9U53CG",
+   "link_templates": [
+    "https://www.primevideo.com/-/ar/region/eu/detail/<id>"
+   ],
+   "types": {
+    "movie": 5198,
+    "series": 2560
+   },
+   "geo_blocked_on_actions": true,
+   "last_run_runner": "github-actions",
+   "notes": [
+    "A series or movie can be reached through many Prime ids (season pages, episode pages, ASIN/GTI forms). Each show is stored once, under the first id that resolved to it: series are keyed by the id of their first season, movies by (title.ar, poster). Other ids are recorded as unavailable in state/AMZN.json and have no file.",
+    "title.ar and description.ar hold the Arabic-storefront text, which is often in English (title.ar is Latin-script for most titles). title.en and description.en are always null.",
+    "Series title is the parent show title with a trailing ' - الموسم N' removed.",
+    "poster is the portrait packshot for movies; series packshots are 4:3 key art. backdrop is the landscape heroshot.",
+    "Episode air_date is Arabic date text, e.g. '4 سبتمبر 1997', not ISO.",
+    "Catalog is still being backfilled (large queue); the count grows with every run."
+   ]
+  },
+  {
+   "code": "APTV",
+   "name": "Apple TV",
+   "scraped": true,
+   "titles_saved": 4730,
+   "catalog": 153444,
+   "id_pattern": "^(show|movie)-umc\\.cmc\\.[0-9a-z]+$",
+   "id_example": "show-umc.cmc.103uvcrrghttyn93pwq9ctqnd",
+   "link_templates": [
+    "https://tv.apple.com/sa/show/<slug>/<umc id>",
+    "https://tv.apple.com/sa/movie/<slug>/<umc id>"
+   ],
+   "types": {
+    "series": 4617,
+    "movie": 113
+   },
+   "geo_blocked_on_actions": false,
+   "last_run_runner": "github-actions",
+   "notes": [
+    "id = 'show-' or 'movie-' + the Apple umc.cmc id; the URL ends with the umc.cmc id.",
+    "Covers the Apple catalog; IT (iTunes) is not scraped separately.",
+    "Most of the listed catalog is marked unavailable (titles not offered on the Saudi storefront), so saved titles are far fewer than catalog entries.",
+    "poster 600x900 (portrait), backdrop 1920x1080.",
+    "Catalog is still being backfilled."
+   ]
+  },
+  {
+   "code": "ARBY",
+   "name": "Alarabyplus",
+   "scraped": true,
+   "titles_saved": 246,
+   "catalog": 271,
+   "id_pattern": "^(shows|movies)-[0-9a-f]{24}$",
+   "id_example": "shows-0816c2c34101fe0ecc87ec9e",
+   "link_templates": [
+    "https://www.alarabyplus.com/ar/shows/<slug>",
+    "https://www.alarabyplus.com/ar/movies/<slug>"
+   ],
+   "types": {
+    "series": 173,
+    "movie": 73
+   },
+   "geo_blocked_on_actions": false,
+   "last_run_runner": "github-actions",
+   "notes": [
+    "The URL uses a slug, not the id; always use the stored url.",
+    "Optional fields: content_rating, tags, and duration_sec (movies)."
+   ]
+  },
+  {
+   "code": "DP",
+   "name": "Dubai Plus",
+   "scraped": true,
+   "titles_saved": 498,
+   "catalog": 716,
+   "id_pattern": "^(series|movie)-\\d+$",
+   "id_example": "series-691618344307",
+   "link_templates": [
+    "https://www.dubaiplus.net/web/ar-AE/s/series/<numeric id>_<slug>",
+    "https://www.dubaiplus.net/web/ar-AE/m/movie/<numeric id>_<slug>"
+   ],
+   "types": {
+    "series": 493,
+    "movie": 5
+   },
+   "geo_blocked_on_actions": true,
+   "last_run_runner": "github-actions",
+   "notes": [
+    "Seasons carry description and episodes_count.",
+    "Optional fields: content_rating, duration_sec (movies)."
+   ]
+  },
+  {
+   "code": "DSNP",
+   "name": "Disney+",
+   "scraped": true,
+   "titles_saved": 3057,
+   "catalog": 3064,
+   "id_pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$",
+   "id_example": "bb33d0c2-b077-4bc0-a549-d2ca27d4afa8",
+   "link_templates": [
+    "https://www.disneyplus.com/ar-sa/browse/entity-<id>"
+   ],
+   "types": {
+    "movie": 2016,
+    "series": 1041
+   },
+   "geo_blocked_on_actions": false,
+   "last_run_runner": "github-actions",
+   "notes": [
+    "title.ar is the ar-sa page title; title.en is the en-sa page title (often identical to title.ar when Disney keeps the Latin title).",
+    "Optional field: content_rating (always filled).",
+    "Episodes have no url, duration or air_date."
+   ]
+  },
+  {
+   "code": "HP",
+   "name": "Hilal Play",
+   "scraped": true,
+   "titles_saved": 165,
+   "catalog": 165,
+   "id_pattern": "^[a-z0-9-]+$",
+   "id_example": "a-bunch-of-lives",
+   "link_templates": [
+    "https://hilalplay.com/ar/detail/<id>"
+   ],
+   "types": {
+    "series": 130,
+    "movie": 35
+   },
+   "geo_blocked_on_actions": false,
+   "last_run_runner": "github-actions",
+   "notes": [
+    "id is a slug.",
+    "Season id is an integer (other platforms use strings).",
+    "Optional field: duration_sec (movies)."
+   ]
+  },
+  {
+   "code": "IT",
+   "name": "iTunes",
+   "scraped": false,
+   "reason": "iTunes Search API returns no TV seasons for the Saudi store (country=sa); Apple catalog is covered by APTV.",
+   "notes": [
+    "No data/<code>/ folder exists."
+   ]
+  },
+  {
+   "code": "MRYA",
+   "name": "Maraya",
+   "scraped": true,
+   "titles_saved": 1534,
+   "catalog": 1537,
+   "id_pattern": "^\\d+$",
+   "id_example": "104",
+   "link_templates": [
+    "https://maraya.sba.net.ae/ar/title/<id>"
+   ],
+   "types": {
+    "audio": 136,
+    "series": 1096,
+    "movie": 302
+   },
+   "geo_blocked_on_actions": true,
+   "last_run_runner": "github-actions",
+   "notes": [
+    "type can be 'audio' (radio programs) besides movie and series.",
+    "Optional field: channels.",
+    "Seasons carry episodes_count.",
+    "Long daily shows are capped at 300 episodes per season by the scraper.",
+    "poster equals backdrop for some titles (no separate portrait).",
+    "Marked geo-blocked in the workflow (needs SA_PROXY on Actions).",
+    "Ids are numeric strings of 1-4 digits; MRYA and OULA ids are independent namespaces."
+   ]
+  },
+  {
+   "code": "NF",
+   "name": "Netflix",
+   "scraped": true,
+   "titles_saved": 13171,
+   "catalog": 26614,
+   "id_pattern": "^\\d+$",
+   "id_example": "81676358",
+   "link_templates": [
+    "https://www.netflix.com/sa/title/<id>"
+   ],
+   "types": {
+    "series": 4312,
+    "movie": 8857,
+    "None": 2
+   },
+   "geo_blocked_on_actions": true,
+   "last_run_runner": "github-actions",
+   "notes": [
+    "poster is the portrait boxshot when known; otherwise poster holds the landscape image and poster == backdrop. Many titles have no image at all (poster and backdrop null).",
+    "Only part of the series have a season/episode list.",
+    "Episode url is https://www.netflix.com/watch/<episode id>; air_date is YYYY-MM-DD.",
+    "About half of the catalog is marked unavailable (not offered in Saudi Arabia).",
+    "Marked geo-blocked in the workflow."
+   ]
+  },
+  {
+   "code": "NP",
+   "name": "Noor Play",
+   "scraped": true,
+   "titles_saved": 200,
+   "catalog": 200,
+   "id_pattern": "^\\d+$",
+   "id_example": "238440",
+   "link_templates": [
+    "https://noorplay.com/ar/show/<id>/<slug>"
+   ],
+   "types": {
+    "None": 200
+   },
+   "geo_blocked_on_actions": false,
+   "last_run_runner": "local",
+   "notes": [
+    "type is always null; seasons are always empty.",
+    "title.ar is the page <title>: it starts with 'نور بلاي - ' and is cut off with ' ...'.",
+    "poster is the portrait card image when one was found on listing pages; otherwise poster is the landscape image and backdrop is null or landscape.",
+    "year, genres, cast and crew are never filled."
+   ]
+  },
+  {
+   "code": "ORBIT",
+   "name": "Orbit Now",
+   "scraped": true,
+   "titles_saved": 773,
+   "catalog": 773,
+   "id_pattern": "^vod-[A-Za-z0-9_-]+$",
+   "id_example": "vod-MLuExn3205uRb7sHgAJhM",
+   "link_templates": [
+    "movies: https://watch.orbit-now.com/watch/<contentId>/VOD",
+    "series: https://watch.orbit-now.com/home?contentId=<series contentId>&contentType=VOD"
+   ],
+   "types": {
+    "series": 398,
+    "movie": 375
+   },
+   "geo_blocked_on_actions": true,
+   "last_run_runner": "github-actions",
+   "notes": [
+    "Movie links are playback links (the player route). A guest opening one is redirected to the home page; playback needs a subscription. This is intentional, per the owner.",
+    "Series links use the series' own contentId from the API details and open the series details.",
+    "id == contentId.",
+    "Optional field: duration_sec (movies).",
+    "Marked geo-blocked in the workflow."
+   ]
+  },
+  {
+   "code": "OSN",
+   "name": "OSN+",
+   "scraped": true,
+   "titles_saved": 2234,
+   "catalog": 2234,
+   "id_pattern": "^(\\d+|series-\\d+)$",
+   "id_example": "series-77762",
+   "link_templates": [
+    "movies: https://osnplus.com/ar-sa/movie/<slug>-<id>",
+    "series: https://osnplus.com/ar-sa/series/<slug>-<numeric series id>"
+   ],
+   "types": {
+    "series": 1136,
+    "movie": 1098
+   },
+   "geo_blocked_on_actions": true,
+   "last_run_runner": "local",
+   "notes": [
+    "Movie ids are numeric strings; series ids are 'series-<number>' and the file is series-<number>.json.",
+    "Movies come from the video sitemap (source osn-video-sitemap); series from series pages (source osn-series-page).",
+    "poster is portrait artwork when harvested; otherwise poster holds the landscape image (poster == backdrop).",
+    "Optional fields: content_rating (series); duration_sec, release_date, tags (movies).",
+    "Episode air_date is YYYY-MM-DD or a year only (YYYY).",
+    "Geo-blocked from GitHub Actions: data is seeded from a machine with a Saudi IP and can lag behind the platform."
+   ]
+  },
+  {
+   "code": "OULA",
+   "name": "Aloula",
+   "scraped": true,
+   "titles_saved": 452,
+   "catalog": 452,
+   "id_pattern": "^\\d+$",
+   "id_example": "12",
+   "link_templates": [
+    "https://aloula.sba.sa/ar/title/<id>"
+   ],
+   "types": {
+    "series": 402,
+    "movie": 50
+   },
+   "geo_blocked_on_actions": true,
+   "last_run_runner": "github-actions",
+   "notes": [
+    "Same platform software as MRYA.",
+    "Optional field: channels.",
+    "Seasons carry episodes_count.",
+    "poster equals backdrop for some titles.",
+    "Long daily shows are capped at 300 episodes per season.",
+    "Marked geo-blocked in the workflow."
+   ]
+  },
+  {
+   "code": "SHA",
+   "name": "Shasha",
+   "scraped": true,
+   "titles_saved": 174,
+   "catalog": 174,
+   "id_pattern": "^\\d+$",
+   "id_example": "112240811197729",
+   "link_templates": [
+    "https://shasha.com/?id=s<id>"
+   ],
+   "types": {
+    "series": 174
+   },
+   "geo_blocked_on_actions": false,
+   "last_run_runner": "github-actions",
+   "notes": [
+    "Only series. The 's' prefix in the link is not part of the id.",
+    "Arabic and English titles and descriptions.",
+    "Optional field: content_rating."
+   ]
+  },
+  {
+   "code": "SHAHID",
+   "name": "Shahid",
+   "scraped": true,
+   "titles_saved": 4094,
+   "catalog": 4109,
+   "id_pattern": "^(show|movie)-\\d+$",
+   "id_example": "show-1000112",
+   "link_templates": [
+    "series: https://shahid.mbc.net/ar/series/<slug>/series-<n> or https://shahid.mbc.net/ar/shows/<slug>/show-<n>",
+    "movies: https://shahid.mbc.net/ar/player/movies/<slug>/id-<n>"
+   ],
+   "types": {
+    "movie": 1360,
+    "series": 2734
+   },
+   "geo_blocked_on_actions": false,
+   "last_run_runner": "github-actions",
+   "notes": [
+    "Episode title and description are often null or blank.",
+    "backdrop is missing for most titles.",
+    "Episode air_date is YYYY-MM-DD."
+   ]
+  },
+  {
+   "code": "STARZ",
+   "name": "STARZPLAY",
+   "scraped": true,
+   "titles_saved": 2097,
+   "catalog": 2097,
+   "id_pattern": "^\\d+$",
+   "id_example": "129170472357",
+   "link_templates": [
+    "https://starzplay.com/ar/series/<slug>/<id>",
+    "https://starzplay.com/ar/movies/<slug>/<id>",
+    "also with a channel segment, e.g. /ar/admn/movies/<slug>/<id> or /ar/jiohotstar/series/<slug>/<id>"
+   ],
+   "types": {
+    "series": 987,
+    "movie": 1083,
+    "None": 27
+   },
+   "geo_blocked_on_actions": true,
+   "last_run_runner": "github-actions",
+   "notes": [
+    "Series have seasons_count and episodes_count but seasons is always an empty list (no episode list).",
+    "Most posters are the landscape hero image (-hero-main-v2-*.jpg, often http://) with backdrop null; only some titles have a portrait poster with the hero image as backdrop.",
+    "type is null for some titles.",
+    "Geo-blocked from GitHub Actions: seeded from a machine with a Saudi IP; can lag."
+   ]
+  },
+  {
+   "code": "STC",
+   "name": "STC TV",
+   "scraped": true,
+   "titles_saved": 5089,
+   "catalog": 5091,
+   "id_pattern": "^(movie|series)-\\d+$",
+   "id_example": "movie-106833448347",
+   "link_templates": [
+    "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=<numeric id>"
+   ],
+   "types": {
+    "movie": 4237,
+    "series": 852
+   },
+   "geo_blocked_on_actions": false,
+   "last_run_runner": "github-actions",
+   "notes": [
+    "url is the public catalog feed entry (JSON), not a web page for viewers. No viewer page link is stored.",
+    "Optional fields: guid (always), duration_sec (movies, may be a float).",
+    "Season id and title are always null.",
+    "Arabic and English titles and descriptions."
+   ]
+  },
+  {
+   "code": "TOD",
+   "name": "TOD",
+   "scraped": true,
+   "titles_saved": 1208,
+   "catalog": 1258,
+   "id_pattern": "^\\d+$",
+   "id_example": "101450",
+   "link_templates": [
+    "https://www.tod.tv/ar/series/<category>/<slug>-<id>",
+    "https://www.tod.tv/ar/movies/<category>/<slug>-<id>"
+   ],
+   "types": {
+    "series": 415,
+    "movie": 789,
+    "None": 4
+   },
+   "geo_blocked_on_actions": true,
+   "last_run_runner": "local",
+   "notes": [
+    "year is never filled.",
+    "Seasons carry episodes_count; season id/title and episode id/thumbnail/duration are null.",
+    "poster is the portrait rendition (400x600), backdrop the landscape one.",
+    "Geo-blocked from GitHub Actions: seeded from a machine with a Saudi IP; can lag.",
+    "Some catalog entries fail to parse and are recorded as error in state/TOD.json."
+   ]
+  },
+  {
+   "code": "VIU",
+   "name": "Viu",
+   "scraped": true,
+   "titles_saved": 306,
+   "catalog": 306,
+   "id_pattern": "^\\d+$",
+   "id_example": "1116589",
+   "link_templates": [
+    "https://www.viu.com/ott/sa/ar/vod/<id>/<slug>"
+   ],
+   "types": {
+    "series": 249,
+    "movie": 57
+   },
+   "geo_blocked_on_actions": true,
+   "last_run_runner": "local",
+   "notes": [
+    "Episodes of a series are grouped by slug; the record id is the lowest episode product id in the group, so the id of a series can change if an episode with a lower id appears.",
+    "series_id holds Viu's series id.",
+    "Every title (movies too) has one season (number 1). Episodes carry id and url; only the last episode carries number, title, description, thumbnail and duration (extra key 'duration', seconds as a string).",
+    "Geo-blocked from GitHub Actions: seeded from a machine with a Saudi IP; can lag."
+   ]
+  },
+  {
+   "code": "WCHT",
+   "name": "Watch It",
+   "scraped": true,
+   "titles_saved": 680,
+   "catalog": 680,
+   "id_pattern": "^series-\\d+$",
+   "id_example": "series-1184",
+   "link_templates": [
+    "https://www.watchit.com/watch/ar/series/<slug>/<id>"
+   ],
+   "types": {
+    "None": 680
+   },
+   "geo_blocked_on_actions": true,
+   "last_run_runner": "local",
+   "notes": [
+    "type is always null; seasons always empty; year, genres, cast, crew never filled.",
+    "The same show can appear as two ids: the original and a subtitled version whose title ends with 'مترجم' (e.g. series-1184 'زوجين شابين' and series-1185 'زوجين شابين - مترجم'). They are separate records.",
+    "poster is the portrait rendition served to phones; backdrop is the landscape image.",
+    "Marked geo-blocked in the workflow."
+   ]
+  },
+  {
+   "code": "WK",
+   "name": "Wide Khaliji",
+   "scraped": false,
+   "reason": "No web service: widekhaliji.com has no DNS record (dig returns nothing) and wide.sa is an unrelated agency; Wide exists only as the Android app 'واجد Wide' (com.ims.widekhaliji).",
+   "notes": [
+    "No data/<code>/ folder exists."
+   ]
+  },
+  {
+   "code": "YANGO",
+   "name": "Yango Play",
+   "scraped": true,
+   "titles_saved": 2068,
+   "catalog": 2068,
+   "id_pattern": "^[0-9a-f]{32}$",
+   "id_example": "002d1ffb3b7d480ca21f72d1d98592b7",
+   "link_templates": [
+    "https://play.yango.com/ar/movies/film/<id>"
+   ],
+   "types": {
+    "None": 2068
+   },
+   "geo_blocked_on_actions": false,
+   "last_run_runner": "github-actions",
+   "notes": [
+    "type is always null although the URL path says movies/film; seasons always empty; genres, cast, crew never filled.",
+    "poster is the vertical poster (600x900) when published, backdrop the landscape one (816x459)."
+   ]
+  }
+ ]
+}
