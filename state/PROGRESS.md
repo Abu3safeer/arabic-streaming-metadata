@@ -46,3 +46,14 @@ Next steps: none.
 - Checked: all 50,554 data/index files validate against the schemas; every platform id matches its pattern in platforms.json.
 - Current step: DONE.
 - Next steps: none for the guide. (Percentages in README are a snapshot of 1ba3e52f; refresh them if needed.)
+
+## Review fixes (user t145u "fix all problems") - started 2026-12-15 ~16:00 Riyadh, worktree /workspace/asm-fix
+AMZN + NF are handled by another worker: do not touch.
+### Done
+- 07e866cc workflow: commit job = merge_run.py (3-way merge onto newest main, base = run sha; platform skipped if its parser changed since; files deleted on main stay deleted; newer fetched_at/ts wins) + postfix.py, retry from fresh main (no -X theirs). Discard rule only for geo-block signatures (all 403/451, "geo-blocked", listing failure). Chain limit 40, no second chain while another scrape run is queued/running.
+- 07e866cc postfix.py: STARZ 1992 hero->portrait https, 27 placeholder pages dropped; STC 12 https; YANGO 10 '//' posters; WCHT type=series (680); SHAHID 1973 titles had ep description == title -> emptied; TOD 54 subcategory/not-found pages dropped (state "excluded").
+- 923fd8d2 generic.py: STARZ episodes (public static-api.aws.playco.com catalog, header client-type: website), NP h1 title + seasons/episodes (load-more JSON), YANGO type/seasons_count, WCHT type, TOD skip.
+### Current step
+- Box seeding running (logs /workspace/asm-logs/*.log): STARZ NP WCHT TOD(+50 error retries) YANGO. When done: python3 postfix.py; git add data state status; commit; pull --rebase; push.
+### Next steps
+1. STC real page URL. 2. SHAHID HTTP 400 -> unavailable. 3. VIU episodes. 4. TOD Arabic titles. 5. WCHT/YANGO episodes if public. 6. README + schema/platforms.json. 7. trigger workflow, verify.
