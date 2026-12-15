@@ -66,6 +66,9 @@ class Source:
             return None  # not available in SA
         from_page(t, r.text, "ar")
         self._harvest(r.text)
+        if not t["title"]["ar"] and not t["description"]["ar"]:
+            # page came back without its title data (cut off / wrong variant): retry later, never save an empty record
+            raise RuntimeError("title page without title/description")
         if t["poster"] and any(p in t["poster"] for p in PLACEHOLDERS):
             t["poster"] = None
         land, t["poster"] = t["poster"], self.boxes.get(tid)  # portrait boxshot when known, else landscape fallback
@@ -95,4 +98,17 @@ class Source:
                                      "title": sn.get("title"), "episodes": eps})
             if t["seasons"]:
                 t["type"] = "series"
+            else:
+                # The no-login GraphQL answers for the caller's IP country: from a non-SA runner (GitHub Actions)
+                # SA-only series come back with no seasons. Keep the episode lists fetched earlier from an SA IP.
+                old = self._old(tid)
+                if old and old.get("seasons"):
+                    t["seasons"], t["type"] = old["seasons"], old.get("type") or "series"
         return finalize(t)
+
+    @staticmethod
+    def _old(tid):
+        try:
+            return json.load(open(os.path.join(os.path.dirname(BOX), "..", "data", "NF", "%s.json" % tid)))
+        except (OSError, ValueError):
+            return None
