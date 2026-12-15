@@ -13,15 +13,15 @@ episode descriptions and cast/crew where the platform publishes them. Images are
 * `poster` is the portrait image and `backdrop` the landscape one. Platforms that publish no portrait artwork keep the
   landscape image as `poster` (see "Posters" below).
 
-Total titles: **43724** · last README build: 2026-12-15 09:01 UTC
+Total titles: **47411** · last README build: 2026-12-15 09:50 UTC
 
 | Code | Platform | Status | Titles saved | Titles in catalog | Queue left | Last run (UTC) |
 |---|---|---|---|---|---|---|
-| AMZN | Amazon Prime Video | ✅ working | 4875 | 43405 | 48931 | 2026-12-15 08:59 |
-| APTV | Apple TV | ✅ working | 2705 | 153444 | 90225 | 2026-12-15 08:59 |
+| AMZN | Amazon Prime Video | ✅ working | 6004 | 56450 | 56238 | 2026-12-15 09:49 |
+| APTV | Apple TV | ✅ working | 3361 | 153444 | 72091 | 2026-12-15 09:49 |
 | ARBY | Alarabyplus | ✅ working | 246 | 271 | 0 | 2026-12-15 05:30 |
 | DP | Dubai Plus | ✅ working | 498 | 716 | 0 | 2026-12-15 05:38 |
-| DSNP | Disney+ | ✅ working | 1155 | 1156 | 0 | 2026-12-15 05:41 |
+| DSNP | Disney+ | ✅ working | 3057 | 3064 | 0 | 2026-12-15 09:30 |
 | HP | Hilal Play | ✅ working | 165 | 165 | 0 | 2026-12-15 05:33 |
 | IT | iTunes | ⛔ not scraped: iTunes Search API returns no TV seasons for the Saudi store (country=sa); Apple catalog is covered by APTV. | 0 | – | – | – |
 | MRYA | Maraya | ✅ working | 1534 | 1537 | 0 | 2026-12-15 06:00 |
