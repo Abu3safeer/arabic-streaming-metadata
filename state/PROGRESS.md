@@ -59,3 +59,19 @@ Done:
 Current step: one-time SA box backfill loops (AMZN: run.py 20-min runs x<=12 + dedupe_amzn.py removes not-in-SA files; NF: 2,752 targeted ids). Each loop iteration commits "AMZN|NF: SA box backfill run N".
 Next steps: when loops end -> measure Arabic %, episodes, posters; update README AMZN/NF sections + schema/platforms.json; AMZN must be re-seeded from a Saudi IP (Actions refuses non-SA territory).
 
+
+## Review fixes (worker T-21, user t145u "fix all problems") - started 2026-12-15 ~16:00 Riyadh
+AMZN + NF belong to worker T-22 (section above). Worktree for commits: /workspace/asm-code (branch code -> origin/main). Logs /workspace/asm-logs.
+### Done
+- 07e866cc workflow: merge_run.py 3-way merge commit job + postfix.py; discard only geo-block signatures; chain max 40, no parallel chains. cb9bcd0e: commit job pip install (run 49547955072 failed on missing requests).
+- 07e866cc postfix.py: STARZ 1992 hero->portrait https, 27 placeholders dropped; STC 12 https; YANGO 10 '//'; WCHT type; SHAHID 1973 titles ep desc==title emptied; TOD 54 promo/not-found dropped.
+- 923fd8d2 / 64f6a9f0 / 08fc0aa9 generic.py: STARZ episodes API, NP title/type/episodes, YANGO type + GraphQL episodes, WCHT type, TOD skip.
+- 78237b35 SHAHID 15 HTTP-400 -> unavailable; ep desc != title. 3f9133f9 VIU gateway episode list.
+- Data: eac159ef NP+WCHT, 7925e756 TOD+VIU, 08fc0aa9 YANGO, 427136f4 STARZ (987/987 series, 34,582 eps, 2069 portrait).
+- ced72799, 2964bb89 README + schema/platforms.json.
+- Not possible: WCHT episodes (api.watchit.com 401 without app-signed headers; bodies AES-encrypted). TOD Arabic titles (Arabic page only has Latin names).
+### Current step
+- Run 49556336405 (dispatched 13:54 UTC) to verify merge; STC web link check in browser.
+### Next steps
+1. STC: if https://web.stctv.com/play?id=<b64 num>&guid=<b64 guid> opens the title as guest -> sources/stc.py + postfix.py url, README STC + platforms.json link_templates. Else keep feed url, document.
+2. Check run 49556336405 commit job log (merge_run applied/kept/SKIPPED) and data not clobbered.
