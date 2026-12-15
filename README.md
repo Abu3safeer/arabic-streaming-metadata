@@ -1,5 +1,7 @@
 # Arabic streaming metadata — data guide for programs and bots
 
+> التشغيل على ويندوز (بدل GitHub Actions): [windows/README.md](windows/README.md)
+
 This file is the contract for reading this repository. It describes every file, every field and every platform, so a program never has to guess. Machine-readable companions are in [`schema/`](schema/): [`title.schema.json`](schema/title.schema.json), [`index.schema.json`](schema/index.schema.json) and [`platforms.json`](schema/platforms.json).
 
 ## 1. What this repository is

@@ -4,6 +4,8 @@
 Two modes, picked from the territory Prime Video gives the caller's IP:
 - SA (a Saudi IP, e.g. the maintainer machine): storefront + breadth-first discovery, and the page's own play/
   "غير متاح" buttons decide Saudi availability (full catalog, incl. rent/buy titles).
+- KW (a Kuwaiti IP: the maintainer's home PC) works like SA with the Kuwaiti catalog (LOCAL_TERRITORIES); records
+  get source "primevideo-page-kw", and a title missing/unavailable in KW keeps its existing record (only add/update).
 - remote (any other territory, e.g. GitHub's US runners): Prime pages still return the Arabic text (the /-/ar/
   path sets the language), but their availability is the caller's country, not Saudi Arabia. Saudi availability
   then comes from JustWatch's public catalog API for country SA (package prv = Prime Video, flatrate + free),
@@ -25,6 +27,9 @@ SHOWS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SEEN = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "state", "AMZN.discovered.json")
 DET = re.compile(r"/detail/(0[0-9A-Z]{25})")  # GTI-form ids only; B0 ASIN ids never resolve to a title page
 TERR = re.compile(r'"currentTerritory":"(\w+)"')
+# Territories whose Prime Video pages are scraped directly (storefront + discovery). SA = Saudi Arabia; KW = Kuwait
+# (the maintainer's home PC has a Kuwaiti IP; the user accepts that catalog). Any other territory -> remote mode.
+LOCAL_TERRITORIES = {x.strip().upper() for x in os.environ.get("AMZN_LOCAL_TERRITORIES", "SA,KW").split(",") if x.strip()}
 LINK = "https://www.primevideo.com/-/ar/detail/%s"  # public link; Prime Video picks the viewer's region itself
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 JW = "https://apis.justwatch.com/graphql"
@@ -98,11 +103,11 @@ class Source:
 
     @property
     def remote(self):
-        return self.territory != "SA"
+        return self.territory not in LOCAL_TERRITORIES
 
     @property
     def LIST_VERSION(self):  # noqa: N802  (run.py relists when this changes, i.e. also when the mode switches)
-        return "3-remote" if self.remote else "3-sa"
+        return "3-remote" if self.remote else "3-" + self.territory.lower()
 
     def jw(self):
         with self.lock:
@@ -153,8 +158,8 @@ class Source:
             except Exception:  # noqa: BLE001
                 continue
             m = TERR.search(page)
-            if m and m.group(1) != "SA":
-                raise RuntimeError("Prime Video territory is %s, not SA (needs a Saudi IP)" % m.group(1))
+            if m and m.group(1) != self.territory:
+                raise RuntimeError("Prime Video territory changed to %s during the run (was %s)" % (m.group(1), self.territory))
             ids += DET.findall(page)
         seen = self.known
         for i in ids:
@@ -187,11 +192,20 @@ class Source:
         if r.status_code != 200:
             raise RuntimeError("HTTP %s" % r.status_code)
         m = TERR.search(r.text)
-        if m and m.group(1) != "SA" and not self.remote:
-            # Prime Video serves the catalog of the caller's IP country; an SA-mode run must never save another
-            # country's availability as Saudi data.
-            raise RuntimeError("Prime Video territory is %s, not SA (needs a Saudi IP)" % m.group(1))
+        if m and m.group(1) != self.territory and not self.remote:
+            # Prime Video serves the catalog of the caller's IP country; a local-mode run must never mix two countries.
+            raise RuntimeError("Prime Video territory changed to %s during the run (was %s)" % (m.group(1), self.territory))
         return r.text, _hydration(r.text)
+
+    def _keep(self, tid):
+        """Unavailable/empty page. In Saudi Arabia that means gone (None). From another local territory (KW) it only
+        means not offered there: keep an existing record unchanged instead of dropping it."""
+        if self.territory == "SA" or self.remote:
+            return None
+        try:
+            return json.load(open(os.path.join(ROOT, "data", self.code, tid + ".json"), encoding="utf-8"))
+        except (OSError, ValueError):
+            return None
 
     def fetch_title(self, tid, url):
         sa = not self.remote
@@ -201,23 +215,26 @@ class Source:
                 old = json.load(open(fp))
             except (OSError, ValueError):
                 old = None
-            if old and old.get("source") == "primevideo-page":
+            if old and str(old.get("source", "")).startswith("primevideo-page") and "justwatch" not in old.get("source", ""):
                 return old  # saved by an SA run (page-checked availability): keep, a US page can't re-check it
             if tid not in self.jw():
                 return None  # not on Prime Video in Saudi Arabia (per JustWatch SA), or not a JustWatch id
         page, b = self._page(url)
         if not b:
-            return None
+            return self._keep(tid)
         atf, btf = b.get("atf", {}).get("state", {}), b.get("btf", {}).get("state", {})
         gti = atf.get("pageTitleId")
         hd = (atf.get("detail", {}).get("headerDetail") or {}).get(gti) or {}
         if not hd.get("title"):
-            return None
+            return self._keep(tid)
         is_series = hd.get("titleType") in ("season", "series", "SEASON") or bool((atf.get("seasons") or {}).get(gti))
         act = ((atf.get("action") or {}).get("atf") or {}).get(gti) or {}
         if sa and not any("message" not in (a.get("payload") or {}) for a in act.get("primaryActions") or []):
-            return None  # "هذا الفيديو غير متاح حاليًا": listed on Prime Video but not available in Saudi Arabia
-        t = new_title(self.code, tid, LINK % tid, source="primevideo-page" if sa else "primevideo-page+justwatch-sa",
+            # "هذا الفيديو غير متاح حاليًا": listed on Prime Video but not available in this territory
+            return self._keep(tid)
+        src = ("primevideo-page" if self.territory == "SA" else "primevideo-page-" + self.territory.lower()) if sa \
+            else "primevideo-page+justwatch-sa"
+        t = new_title(self.code, tid, LINK % tid, source=src,
                       type="series" if is_series else "movie")
         name = hd.get("parentTitle") or hd.get("title")
         t["title"]["ar"] = re.sub(r"\s*[-–]\s*الموسم\s*\S+$", "", name) if is_series else name
@@ -256,7 +273,7 @@ class Source:
         key = ("s|%s" % first) if first else ("m|%s|%s" % (t["title"]["ar"], t["poster"]))
         if not self._claim(key, tid):
             return None  # same show/movie already saved under another id
-        if sa:  # breadth-first discovery only from Saudi pages (a US page links US titles)
+        if sa:  # breadth-first discovery only from local-territory pages (a US page links US titles)
             own = json.dumps(atf.get("seasons") or {}) + json.dumps((btf.get("episodeList") or {}))
             self._remember(page, covered=DET.findall(own))
         return finalize(t)
