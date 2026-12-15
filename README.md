@@ -13,29 +13,29 @@ episode descriptions and cast/crew where the platform publishes them. Images are
 * `poster` is the portrait image and `backdrop` the landscape one. Platforms that publish no portrait artwork keep the
   landscape image as `poster` (see "Posters" below).
 
-Total titles: **32311** · last README build: 2026-12-15 07:21 UTC
+Total titles: **39927** · last README build: 2026-12-15 08:10 UTC
 
 | Code | Platform | Status | Titles saved | Titles in catalog | Queue left | Last run (UTC) |
 |---|---|---|---|---|---|---|
-| AMZN | Amazon Prime Video | ✅ working | 1590 | 16022 | 22699 | 2026-12-15 07:20 |
-| APTV | Apple TV | ✅ working | 1419 | 153444 | 126303 | 2026-12-15 07:20 |
+| AMZN | Amazon Prime Video | ✅ working | 3493 | 24476 | 38190 | 2026-12-15 08:09 |
+| APTV | Apple TV | ✅ working | 2070 | 153444 | 108166 | 2026-12-15 08:09 |
 | ARBY | Alarabyplus | ✅ working | 246 | 271 | 0 | 2026-12-15 05:30 |
 | DP | Dubai Plus | ✅ working | 498 | 716 | 0 | 2026-12-15 05:38 |
 | DSNP | Disney+ | ✅ working | 1155 | 1156 | 0 | 2026-12-15 05:41 |
 | HP | Hilal Play | ✅ working | 165 | 165 | 0 | 2026-12-15 05:33 |
 | IT | iTunes | ⛔ not scraped: iTunes Search API returns no TV seasons for the Saudi store (country=sa); Apple catalog is covered by APTV. | 0 | – | – | – |
 | MRYA | Maraya | ✅ working | 1534 | 1537 | 0 | 2026-12-15 06:00 |
-| NF | Netflix | ✅ working | 8097 | 26614 | 10151 | 2026-12-15 07:20 |
+| NF | Netflix | ✅ working | 13159 | 26614 | 23 | 2026-12-15 08:09 |
 | NP | Noor Play | ✅ working | 200 | 200 | 0 | 2026-12-15 05:31 |
 | ORBIT | Orbit Now | ✅ working | 773 | 773 | 0 | 2026-12-15 05:33 |
-| OSN | OSN+ | ✅ working | 1098 | 1098 | 0 | 2026-12-15 05:32 |
+| OSN | OSN+ | ✅ working | 1098 | 1098 | 0 | 2026-12-15 06:16 |
 | OULA | Aloula | ✅ working | 452 | 452 | 0 | 2026-12-15 05:39 |
 | SHA | Shasha | ✅ working | 174 | 174 | 0 | 2026-12-15 05:30 |
 | SHAHID | Shahid | ✅ working | 4094 | 4109 | 15 | 2026-12-15 06:48 |
 | STARZ | STARZPLAY | ✅ working | 2097 | 2097 | 0 | 2026-12-15 05:47 |
 | STC | STC TV | ✅ working | 5089 | 5091 | 0 | 2026-12-15 05:59 |
-| TOD | TOD | ⚠️ RuntimeError: 25 consecutive failures, first: 5065946: RuntimeError: HTTP 403 | 92 | 964 | 0 | 2026-12-15 05:30 |
-| VIU | Viu | ⚠️ every title unavailable from this runner (geo-blocked?) | 60 | 306 | 0 | 2026-12-15 05:32 |
+| TOD | TOD | ✅ working | 1208 | 1258 | 0 | 2026-12-15 05:42 |
+| VIU | Viu | ✅ working | 306 | 306 | 0 | 2026-12-15 05:33 |
 | WCHT | Watch It | ⚠️ RuntimeError: 25 consecutive failures, first: series-50: RuntimeError: HTTP 403 | 48 | 680 | 0 | 2026-12-15 05:30 |
 | WK | Wide Khaliji | ⛔ not scraped: No web service: widekhaliji.com has no DNS record (dig returns nothing) and wide.sa is an unrelated agency; Wide exists only as the Android app 'واجد Wide' (com.ims.widekhaliji). | 0 | – | – | – |
 | YANGO | Yango Play | ✅ working | 2068 | 2068 | 0 | 2026-12-15 05:47 |
