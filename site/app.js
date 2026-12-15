@@ -215,14 +215,24 @@
           var meta = [];
           if (e.duration_sec) meta.push(Math.round(e.duration_sec / 60) + " د");
           if (e.air_date) meta.push(e.air_date);
-          var inner = '<div class="th">' + img(e.thumbnail, "") + '</div><div class="b"><div class="et">' +
+          var inner = '<div class="th">' + img(e.thumbnail, "") + '</div><div class="b"><div class="et" dir="auto">' +
             (e.number != null ? esc(e.number) + ". " : "") + esc(e.title || "حلقة " + (e.number || "")) + "</div>" +
-            (meta.length ? '<div class="muted" style="font-size:.78rem">' + esc(meta.join(" · ")) + "</div>" : "") +
-            (e.description ? '<div class="ed" dir="auto">' + esc(e.description) + "</div>" : "") + "</div>";
+            (meta.length ? '<div class="em">' + (e.air_date ? "<span>" + esc(e.air_date) + "</span>" : "") +
+              (e.air_date && e.duration_sec ? "<span>·</span>" : "") +
+              (e.duration_sec ? "<span>" + Math.round(e.duration_sec / 60) + " د</span>" : "") + "</div>" : "") +
+            (e.description ? '<div class="ed" dir="auto">' + esc(e.description) + '</div><button type="button" class="edx" aria-expanded="false">المزيد</button>' : "") + "</div>";
           return '<div class="ep">' + inner + "</div>";
         }).join("") + "</div>";
         box.innerHTML = x;
-        box.querySelectorAll(".ep").forEach(function (el) { el.onclick = function () { el.classList.toggle("open"); }; });
+        box.querySelectorAll(".ep").forEach(function (el) {
+          var ed = el.querySelector(".ed"), btn = el.querySelector(".edx");
+          if (ed && ed.scrollHeight > ed.clientHeight + 2) el.classList.add("clampable");
+          el.onclick = function () {
+            if (!el.classList.contains("clampable")) return;
+            var open = el.classList.toggle("open");
+            if (btn) { btn.textContent = open ? "أقل" : "المزيد"; btn.setAttribute("aria-expanded", open ? "true" : "false"); }
+          };
+        });
       };
       show(0);
       app.querySelectorAll(".seasons-tabs .chip").forEach(function (b) {

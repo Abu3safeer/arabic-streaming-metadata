@@ -56,14 +56,18 @@ h2{font-size:1.1rem;margin:1.2em 0 .5em}
 .desc{white-space:pre-line;margin:10px 0}
 .people{display:flex;gap:6px;flex-wrap:wrap}
 .seasons-tabs{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 12px}
-.eps{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
-.ep{display:flex;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
-.ep .th{flex:0 0 140px;aspect-ratio:16/9;background:var(--card2)}
+.eps{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:12px}
+.ep{display:flex;align-items:flex-start;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;padding:10px;cursor:pointer}
+.ep .th{flex:none;width:160px;aspect-ratio:16/9;background:var(--card2);border-radius:8px;overflow:hidden;position:relative}
 .ep .th img{width:100%;height:100%;object-fit:cover}
-.ep .b{padding:8px 8px 8px 0;min-width:0}
-.ep .et{font-weight:600;font-size:.92rem}
-.ep .ed{font-size:.82rem;color:var(--mut);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.ep.open .ed{-webkit-line-clamp:unset}
+.ep .th .ph{position:absolute;inset:0}
+.ep .b{flex:1 1 auto;min-width:0;padding:0}
+.ep .et{font-weight:600;font-size:.95rem;line-height:1.4;overflow-wrap:break-word}
+.ep .em{font-size:.8rem;color:var(--mut);margin-top:2px;display:flex;gap:6px;flex-wrap:wrap}
+.ep .ed{font-size:.84rem;color:var(--mut);margin-top:4px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:break-word}
+.ep.open .ed{display:block;-webkit-line-clamp:unset;overflow:visible}
+.ep .edx{display:none;margin-top:4px;padding:0;border:0;background:none;color:#7fb3ff;font:inherit;font-size:.8rem;cursor:pointer}
+.ep.clampable .edx{display:inline-block}
 /* status */
 table{width:100%;border-collapse:collapse;background:var(--card);border-radius:10px;overflow:hidden;font-size:.9rem}
 th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:start;vertical-align:top}
@@ -78,5 +82,9 @@ th{background:var(--card2);font-weight:600}
   .hero .po{flex-basis:auto;width:150px}
   .meta,.people{justify-content:center}
   .search{order:3;max-width:none;flex-basis:100%}
-  .ep .th{flex-basis:110px}
+}
+@media (max-width:519px){
+  .eps{grid-template-columns:1fr;gap:10px}
+  .ep{flex-direction:column;gap:8px}
+  .ep .th{width:100%}
 }
