@@ -11,27 +11,28 @@ import os
 import re
 import threading
 
-from core import Http, new_title, from_page, sitemap_urls, finalize
+from core import Http, new_title, from_page, sitemap_urls, finalize, episode
 
 CONFIGS = {
     # code: sitemaps, regex (group 1 = id), url rewrite, notes
     "STARZ": {"sitemaps": ["https://starzplay.com/tv-shows-sitemap-ar.xml", "https://starzplay.com/movies-sitemap-ar.xml"],
-              "re": r"starzplay\.com/ar/(?:[^/]+/)?(?:series|movies?)/[^/]+/(\d+)"},
-    "YANGO": {"sitemaps": ["https://play.yango.com/sitemap.xml"], "re": r"/ar/movies/film/([0-9a-f]{32})"},
+              "re": r"starzplay\.com/ar/(?:[^/]+/)?(?:series|movies?)/[^/]+/(\d+)", "schema": 3},
+    "YANGO": {"sitemaps": ["https://play.yango.com/sitemap.xml"], "re": r"/ar/movies/film/([0-9a-f]{32})", "schema": 3},
     "WCHT": {"sitemaps": ["https://www.watchit.com/watch-assets/sitemaps/series.xml",
                           "https://www.watchit.com/watch-assets/sitemaps/movie.xml",
                           "https://www.watchit.com/watch-assets/sitemaps/show.xml"],
-             "re": r"watchit\.com/watch/ar/[^/]+/[^/]+/((?:series|movie|show)-\d+)", "schema": 3},
+             "re": r"watchit\.com/watch/ar/[^/]+/[^/]+/((?:series|movie|show)-\d+)", "schema": 4},
     "NP": {"sitemaps": ["https://noorplay.com/sitemap.xml"], "re": r"noorplay\.com/(?:en|ar)/(?:show|movie)/(\d+)",
            "rewrite": ("/en/", "/ar/"), "harvest_pages": [
                "https://noorplay.com/ar", "https://noorplay.com/ar/kids",
                "https://noorplay.com/ar/%D9%85%D8%B3%D9%84%D8%B3%D9%84%D8%A7%D8%AA/371",
                "https://noorplay.com/ar/%D8%A3%D9%81%D9%84%D8%A7%D9%85/372",
                "https://noorplay.com/ar/%D8%B9%D8%B1%D9%88%D8%B6-%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86%D9%8A%D8%A9/373",
-               "https://noorplay.com/ar/%D8%A3%D8%B7%D9%81%D8%A7%D9%84/381"], "schema": 3},
+               "https://noorplay.com/ar/%D8%A3%D8%B7%D9%81%D8%A7%D9%84/381"], "schema": 4},
     "TOD": {"sitemaps": ["https://www.tod.tv/sitemap-ar-series.xml", "https://www.tod.tv/sitemap-ar-movies.xml",
                          "https://www.tod.tv/sitemap-ar-kids.xml"],
-            "re": r"tod\.tv/ar/(?:series|movies?)/[^?#]*?-(\d+)/?(?:[?#]|$)", "browser": True},
+            "re": r"tod\.tv/ar/(?:series|movies?)/[^?#]*?-(\d+)/?(?:[?#]|$)", "browser": True, "schema": 3,
+            "skip": r"/subcategory/"},  # promo banners + category listing pages, not titles
 }
 
 BROWSER_HEADERS = {"Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
@@ -41,7 +42,16 @@ BROWSER_HEADERS = {"Accept": "text/html,application/xhtml+xml,application/xml;q=
                    "sec-ch-ua-platform": '"Windows"'}
 
 
-def _tod_portrait(t, page):
+TOD_NOT_FOUND = re.compile(r"تعذ.{0,3}ر إيجاد الصفحة|page not found", re.I)
+
+
+def _tod_portrait(t, page, src=None):
+    if TOD_NOT_FOUND.search(t["title"]["ar"] or ""):
+        return "drop"  # the sitemap still lists a removed title
+    _tod_art(t, page)
+
+
+def _tod_art(t, page):
     """TOD's ld image is a landscape rendition of a portrait crop; the resizer path segment sets the output size."""
     u = t["poster"] or ""
     n = re.sub(r"/\d+(?:\.\d+)?x\d+(?:\.\d+)?/([^/]+)$", r"/400x600/\1", u)
@@ -49,22 +59,92 @@ def _tod_portrait(t, page):
         t["backdrop"], t["poster"] = u, n
 
 
-def _yango_portrait(t, page):
+def _yango_portrait(t, page, src=None):
     """Yango publishes the vertical poster as an avatars base URL; the landscape one stays as backdrop."""
     m = re.search(r'"posters":\{"vertical":\{"avatarsUrl":"(?:https?:)?(//[^"]+)"', page)
     if m:
         t["backdrop"], t["poster"] = t["poster"], "https:" + m.group(1) + "/600x900"
+    t["backdrop"] = _https(t["backdrop"])
+    # all titles live under /movies/film/<id>; the page's Apollo state says what it is
+    m = re.search(r'"__typename":"(Film|TvSeries|MiniSeries|TvShow)"', page)
+    if m:
+        t["type"] = "movie" if m.group(1) == "Film" else "series"
+        if t["type"] == "series":
+            n = re.search(r'"seasonsAll":\{"total":(\d+)', page)
+            t["seasons_count"] = int(n.group(1)) if n and int(n.group(1)) else t["seasons_count"]
 
 
-def _starz_portrait(t, page):
-    """STARZPLAY's CDN serves <asset>-portrait-poster-v2.jpg next to the <asset>-hero-main-v2-ar.jpg used by og:image."""
-    u = t["poster"] or ""
+STARZ_API = "https://static-api.aws.playco.com/api/"
+STARZ_GENERIC = re.compile(r"\| *(STARZPLAY|ADMN on)|أونلاين على STARZPLAY|^شاهد افضل|^مشاهدة مسلسلات أجنبية", re.I)
+
+
+def _https(u):
+    if u and u.startswith("//"):
+        return "https:" + u
+    return "https://" + u[7:] if u and u.startswith("http://") else u
+
+
+def _starz_portrait(t, page, src=None):
+    """STARZPLAY's CDN serves <asset>-portrait-poster-v2.jpg next to the <asset>-hero-main-v2-ar.jpg used by og:image.
+    Series: seasons + episodes from the public catalog API the website itself calls (no login; header client-type)."""
+    u = _https(t["poster"] or "")
+    if "/default/images/social/" in u:  # site default share image = generic page, not a title
+        if not t["type"] or STARZ_GENERIC.search(t["title"]["ar"] or ""):
+            return "drop"
+        u = ""
+    if not t["type"] and STARZ_GENERIC.search(t["title"]["ar"] or ""):
+        return "drop"
+    t["poster"] = u or None
     if "-hero-main-v2-" in u:
-        u = u.replace("http://", "https://")
         t["backdrop"], t["poster"] = u, re.sub(r"-hero-main-v2-[a-z]+\.jpg$", "-portrait-poster-v2.jpg", u)
+    if t["type"] == "series" and src is not None:
+        _starz_episodes(t, src)
 
 
-def _wcht_portrait(t, page):
+def _starz_episodes(t, src):
+    sid = t["id"]
+    try:
+        seasons = src.http.json(STARZ_API + "v1.0/mediaCatalog/titles/series/%s/seasons?lang=ar" % sid).get("titles") or []
+    except Exception:  # noqa: BLE001
+        return
+    out = []
+    for s in seasons:
+        n = s.get("tvSeasonNumber")
+        if not n:
+            continue
+        r = src.http.get(STARZ_API + "v1.1/mediaCatalog/titles/series/%s/seasons/%s/episodes?lang=ar" % (sid, n),
+                         headers={"client-type": "website"})
+        if r.status_code != 200:
+            continue
+        try:
+            eps = r.json()
+        except ValueError:
+            continue
+        lst = []
+        for e in eps if isinstance(eps, list) else []:
+            pi, im, sy = e.get("programInfo") or {}, e.get("images") or {}, e.get("synopsis") or {}
+            ti = (e.get("title") or "").strip()
+            if ti == (t["title"]["ar"] or "").strip():
+                ti = None  # the catalog repeats the show name as episode title
+            d = (sy.get("long") or sy.get("short") or "").strip() or None
+            lst.append(episode(number=pi.get("episodeNumber"), id=e.get("id"), title=ti or None,
+                               description=d if d != ti else None,
+                               thumbnail=_https(im.get("thumbnailLandscape") or im.get("screenshot") or im.get("bg")),
+                               duration=e.get("duration")))
+        lst.sort(key=lambda x: x["number"] or 0)
+        out.append({"number": n, "id": None, "title": None, "episodes": lst, "episodes_count": len(lst) or None})
+    if any(s["episodes"] for s in out):
+        t["seasons"] = out
+        t["seasons_count"] = len(out)
+        t["episodes_count"] = None
+
+
+def _wcht_portrait(t, page, src=None):
+    t["type"] = {"series": "series", "show": "series", "movie": "movie"}.get(t["id"].split("-")[0], t["type"])
+    _wcht_art(t, page)
+
+
+def _wcht_art(t, page):
     """Watch It's title page serves a portrait rendition (1284x1716) of the key art to phones via <picture><source>."""
     m = re.search(r'<source media="\(max-width: 550px\)"[^>]*?(?:lazyload|srcset)="(https://[^"]+)"', html.unescape(page))
     if m:
@@ -149,7 +229,105 @@ def np_harvest(page):
                 m[sid], _np["dirty"] = url, True
 
 
-def _np_portrait(t, page):
+NP_EP = re.compile(r'<a href="(https://noorplay\.com/ar/video/(\d+)/[^"]*)">\s*<div class="f_show_img">\s*<img data-src="([^"]+)"'
+                   r'[^>]*>\s*<div class="season_wrap">(?:(?!</div>).)*?<span class="duration">([\d:]*)</span>.*?<div class="show_content">\s*'
+                   r'<h3>(.*?)</h3>\s*(?:<p>(.*?)</p>)?', re.S)
+
+
+def _dur(v):
+    try:
+        parts = [int(x) for x in v.split(":")]
+    except ValueError:
+        return None
+    sec = 0
+    for x in parts:
+        sec = sec * 60 + x
+    return sec or None
+
+
+NP_SEASON = re.compile(r'<li data-season-id="(\d+)">([^<]*)</li>')
+NP_MORE = re.compile(r'url:\s*"(https://noorplay\.com/ar/show/\d+/[^"]*?)/(\d+)",\s*data:\s*\{\s*page:\s*page,\s*season_id:\s*"(\d+)",\s*promo:\s*""')
+
+
+def _np_items(page):
+    eps, seen = [], set()
+    for url, vid, img, dur, ti, de in NP_EP.findall(page):
+        if vid in seen:
+            continue
+        seen.add(vid)
+        ti, de = html.unescape(ti).strip() or None, html.unescape(re.sub(r"<[^>]+>", "", de or "")).strip() or None
+        n = re.search(r"(\d+)\s*$", ti or "")
+        eps.append(episode(number=int(n.group(1)) if n else None, id=vid, title=ti, description=de if de != ti else None,
+                           thumbnail=img, url=url, duration=_dur(dur)))
+    return eps
+
+
+def _snum(x):
+    m = re.search(r"(\d+)", x[1])
+    return int(m.group(1)) if m else 0
+
+
+def _np_season(src, base, sid):
+    """All episodes of one season through the page's own "load more" endpoint (JSON {html, has_more})."""
+    eps = []
+    for pg in range(1, 60):
+        r = src.http.get("%s/%s" % (base, sid), params={"page": pg, "season_id": sid, "promo": ""},
+                         headers={"X-Requested-With": "XMLHttpRequest", "Accept": "application/json"})
+        if r.status_code != 200:
+            break
+        try:
+            d = r.json()
+        except ValueError:
+            break
+        got = _np_items(d.get("html") or "")
+        eps += got
+        if not d.get("has_more") or not got:
+            break
+    return eps
+
+
+def _np_episodes(t, page, src=None):
+    """The show page lists its seasons (dropdown) and renders the first episodes; the rest come from the page's own
+    "load more" endpoint. Promo/trailer seasons are skipped."""
+    h1 = re.search(r"<h1[^>]*>(.*?)</h1>", page, re.S)
+    if h1:
+        name = re.sub(r"\s*-\s*جميع المواسم\s*$", "", html.unescape(re.sub(r"<[^>]+>", "", h1.group(1))).strip())
+        if name:
+            t["title"]["ar"] = name
+    seasons = []
+    more = NP_MORE.search(page)
+    if more and src is not None:
+        base = more.group(1)
+        lst = NP_SEASON.findall(page) or [(more.group(3), "")]
+        real = [(i, html.unescape(l).strip()) for i, l in lst if not re.search(r"promo|برومو|إعلان|اعلان", l, re.I)]
+        for k, (sid, label) in enumerate(sorted(real, key=_snum), 1):
+            eps = _np_season(src, base, sid)
+            if not eps:
+                continue
+            num = re.search(r"(\d+)", label)
+            seasons.append({"number": int(num.group(1)) if num else k, "id": sid, "title": label or None, "episodes": eps})
+    else:
+        eps = _np_items(page)
+        if eps:
+            seasons = [{"number": 1, "id": None, "title": None, "episodes": eps}]
+    for s in seasons:
+        eps = s["episodes"]
+        if all(e["number"] for e in eps):
+            eps.sort(key=lambda e: e["number"])
+        else:
+            eps.reverse()
+            for i, e in enumerate(eps, 1):
+                e["number"] = e["number"] or i
+        s["episodes_count"] = len(eps)
+    n = sum(len(s["episodes"]) for s in seasons)
+    if n >= 2 or (n and re.search(r"حلقة", seasons[0]["episodes"][0]["title"] or "")):
+        t["type"], t["seasons"] = "series", seasons
+    else:
+        t["type"] = "movie"
+
+
+def _np_portrait(t, page, src=None):
+    _np_episodes(t, page, src)
     np_harvest(page)
     with _np["lock"]:
         p = _np_load().get(t["id"])
@@ -182,7 +360,7 @@ class GenericSource:
         for sm in self.cfg["sitemaps"]:
             for u in sitemap_urls(self.http, sm):
                 m = rx.search(u)
-                if not m:
+                if not m or (self.cfg.get("skip") and re.search(self.cfg["skip"], u)):
                     continue
                 tid = m.group(1).replace("/", "-")
                 if tid in seen:
@@ -204,8 +382,8 @@ class GenericSource:
             t["poster"] = None
             if (t["title"]["ar"] or "").strip() == self.cfg.get("placeholder_title"):
                 return None  # broken redirect to the site's generic page
-        if self.code in POST:
-            POST[self.code](t, r.text)
+        if self.code in POST and POST[self.code](t, r.text, self) == "drop":
+            return None  # not a title page (generic/placeholder/removed)
         if not (t["title"]["ar"] or t["description"]["ar"]):
             raise RuntimeError("no metadata in page (client-side rendered)")
         return finalize(t)
