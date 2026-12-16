@@ -52,6 +52,17 @@ class FaulioSource:
         t = new_title(self.code, tid, url, source="faulio-public-api",
                       type="movie" if typ in ("movie", "film") else "series" if typ in ("series",) else typ)
         t["title"]["ar"], t["description"]["ar"] = po.get("title"), po.get("description") or (po.get("seo") or {}).get("description")
+        # English name/synopsis: the same public endpoint with the site's "lang: en" header (its English UI)
+        try:
+            re_ = self.http.get("%s/project/%s" % (self.API, tid), headers={"lang": "en"})
+            be = {b.get("block_type"): b for b in ((re_.json() or {}).get("blocks") or [])} if re_.status_code == 200 else {}
+            pe = (be.get("block_project") or {}).get("project") or {}
+        except (RuntimeError, ValueError):
+            pe = {}
+        te = (pe.get("title") or "").strip() or None
+        de = (pe.get("description") or "").strip() or None
+        t["title"]["en"] = te if te and te != (po.get("title") or "").strip() else None
+        t["description"]["en"] = de if de and de != (t["description"]["ar"] or "").strip() else None
         imgs = po.get("covers_own") or po.get("allimages") or {}
         t["poster"] = _img(imgs, "portrait", "poster23", "tvportrait", "ilandscape") or po.get("image")
         t["backdrop"] = _img(imgs, "ilandscape", "landscape", "tvlandscape")
