@@ -5,6 +5,8 @@ import os
 import re
 import threading
 
+ARABIC_RX = re.compile(r"[\u0600-\u06FF]")
+
 from core import Http, new_title, episode, from_page, sitemap_urls, finalize, _people
 from sources._netflix_client import NetflixClient, season_list, season_number
 
@@ -24,7 +26,7 @@ PLACEHOLDERS = ("37QsK15PXaizta7bPDhtTdm9IUKiyJvPI0TZ", "cPKQ_PL7t8lKv5ILdrygtmy
 
 class Source:
     code, name = "NF", "Netflix"
-    SCHEMA = 3  # v3: crew from JSON-LD directors/creators, movie year from latestYear, en episode fallback (marked lang "en")
+    SCHEMA = 4  # v4: crew/year fixes, en episode fallback (lang "en"), Arabic text via direct ar-SA season query
 
     def __init__(self):
         self.http = Http(min_interval=0.3)
@@ -109,6 +111,11 @@ class Source:
                 else:
                     en_seasons = self._seasons(tid, "en-US", lang="en")
                     if any(sn["episodes"] for sn in en_seasons):
+                        # The ar-SA show query lists no seasons for these shows, but asking a season id directly
+                        # with locale ar-SA returns Arabic episode titles/synopses for some of them (verified
+                        # 2026-12-16 from the box and the home PC). Take the Arabic text per episode id; episodes
+                        # without Arabic text keep the English text and lang "en".
+                        self._arabic_by_season(en_seasons)
                         t["seasons"] = en_seasons
             if t["seasons"]:
                 t["type"] = "series"
@@ -119,6 +126,33 @@ class Source:
                 if old and old.get("seasons"):
                     t["seasons"], t["type"] = old["seasons"], old.get("type") or "series"
         return finalize(t)
+
+    def _arabic_by_season(self, seasons):
+        for sn in seasons:
+            if not sn["episodes"] or not sn.get("id"):
+                continue
+            ar = {}
+            for e in self.nf.season_episodes(sn["id"], "ar-SA"):
+                ar[str(e.get("videoId"))] = e
+            if not ar:
+                continue
+            for ep in sn["episodes"]:
+                a = ar.get(ep["id"])
+                if not a:
+                    continue
+                got = False
+                if ARABIC_RX.search(a.get("title") or ""):
+                    ep["title"] = a["title"]
+                    got = True
+                syn = a.get("contextualSynopsis") or {}
+                text = syn.get("text") if isinstance(syn, dict) else None
+                if text and ARABIC_RX.search(text):
+                    ep["description"] = text
+                    got = True
+                if got:
+                    ep.pop("lang", None)
+            if not all(ep.get("lang") == "en" for ep in sn["episodes"]):
+                sn.pop("lang", None)
 
     def _seasons(self, tid, locale, lang=None):
         out = []

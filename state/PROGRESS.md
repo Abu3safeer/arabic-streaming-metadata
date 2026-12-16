@@ -139,3 +139,13 @@ STC follow-up (user t172u/t173u: find another route, stc tv's own sources only):
 - sources/nf.py: series whose ar-SA GraphQL list has no episodes now take the en-US list (English episode titles/synopses). Arabic keeps priority: English only when Arabic has no episodes. English-sourced seasons and episodes are marked `"lang": "en"`. The earlier en-page `"__typename":"Episode"` gate was dropped (the en GraphQL list itself decides). If Arabic is empty now but the saved file already has Arabic (unmarked) episodes, the saved Arabic episodes are kept instead of switching to English. NF SCHEMA 2 -> 3.
 - Tested from the box (KW IP) on all 448 NF series that have no seasons in main data: 298 get English episodes, 150 still have none (no episode list in en either). All 448 outputs validate against schema/title.schema.json. Control series with Arabic episodes (81130576, 81312464, 81975106, 81018709) stay Arabic and unchanged, no lang field. Samples: /workspace/audit/nf-en/ (scan_all.json, *.after.json).
 - No data/ files changed; main untouched; not merged (merge needs Abdulaziz's approval).
+
+## T-26 NF: Arabic episodes check after Abdulaziz said "ولكنها تفتح في الوطن العربي" (2026-12-16 ~11:50 Riyadh) - branch audit-fixes only
+- Live re-check of 15 sampled series (8 with English fallback, 7 still empty), from the box and from the home PC (both KW):
+  - Title pages /kw /sa /ae /eg (all redirect to /kw), ?locale=ar, /title/ID?locale=ar: Arabic pages (lang ar-KW) list 0 seasons/episodes for all 15. Control 81130576 Arabic page lists its 4 episodes.
+  - /sa-en, /kw-en pages: English episode lists for the 8; 0 for the 7 (those 7 have isAvailable:false on the public page).
+  - GraphQL show query with ar, ar-SA, ar-EG, ar-KW, ar-AE, ar-LB, ar-MA: 0 seasons for all 15.
+  - GraphQL season query by season id (season ids from the en list) with ar-SA/ar: returns Arabic episode text for some shows, e.g. 81766555 "Love Is A Poison" -> "حلقة 1"..; 80176842 Arabic synopses.
+- sources/nf.py: when the ar-SA show list has no episodes, take the English season/episode list, then query each season id with ar-SA and use the Arabic title/description per episode id where the text is Arabic. Episodes without Arabic text stay English with lang "en"; seasons keep lang "en" only if all their episodes are English. NF SCHEMA 3 -> 4.
+- Re-run over all 448: 63 series now have Arabic episode text (57 all episodes, 6 partly), 235 English only, 150 none. 7,533 episodes: 1,299 with Arabic text, 6,234 English. All 448 schema-valid. No episodes lost vs the English fallback. Controls with Arabic episodes unchanged.
+- Evidence: /workspace/audit/nf-ar/. No data/ files changed; main untouched.
