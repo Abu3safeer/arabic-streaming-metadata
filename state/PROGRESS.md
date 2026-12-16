@@ -103,3 +103,17 @@ Plan change (user t160u): scraper runs on the HOME PC DESKTOP-BNK8GBF (Kuwaiti I
 - Task ArabicStreamingMetadata proof: started via Start-ScheduledTask (pythonw, no console). With the 12h guard it logged the skip in logs/skips.log (c95087f9); with a limited real run (VIU,WCHT,AMZN max 3) it did pull -> scrape -> post -> build -> commit -> push headless: pushed e4200ab2, LastTaskResult 0, no processes left. Pages deploy-pages ran after the push.
 - Task settings now: WakeToRun, runs on battery, StartWhenAvailable, guard --skip-if-recent-hours 1 (12h would have skipped the 04:00 run after the late-night full run).
 - Integrity: all 20 platforms validate against schema/title.schema.json (0 errors), index == files (no orphans/missing), no duplicate ids, counts identical to before the move (AMZN 7,635 -> 8,067, 0 removed, +433 added; 774 records source primevideo-page-kw). URL formats OK (AMZN/SHA/ORBIT). Mojibake only in 7 AMZN English descriptions -> fixed ffe9769a (+ repaired on fetch). Pre-existing blank titles (source has none): NF 81351074/81351075, ORBIT vod-WalBPHJQeucJl5lSU_CCX, SHAHID show-1037929.
+
+## Re-verify limits from home PC (T-25, started 2026-12-16 ~06:05 Riyadh)
+User t169u: re-test the "limits" hands-on from the home PC (Kuwaiti IP), no old conclusions.
+Findings:
+- WCHT episodes: series page HTML (www.watchit.com/watch/ar/series/x/series-1000, 200 from PC; 403 Cloudflare from box) is server-rendered with no JSON-LD/embedded data and no episode list; its "الحلقات" button goes to the SPA /#/details/series/<id>. sitemap.xml lists series/movie/play/clip/show only (episode.xml/season.xml 403). The SPA (main.5dae66acac4df6b9.js) gets episodes from api.watchit.com/api/series/seasons/episodes with HMAC-signed headers and decrypts AES-CFB responses; plain GET from PC -> 401 {"message":"UnAuthorized!"}. Still impossible without forging the app signature/decrypting -> not done.
+- WCHT discovery bug found: sitemap ids are movies-N/shows-N/plays-N, old regex wanted movie-/show- -> 969 movies, 197 shows, 47 plays were never listed (only 680 series). Fixed + details tab parsed (full description, year, seasons count, genres, cast, writer/director): b6fda600.
+- NF 81351074/81351075: source now gives names ("المصير: ملحمة وينكس - الاحتفالية", "ماما وصندوقها الأسود - الاحتفالية").
+- ORBIT vod-WalBPHJQeucJl5lSU_CCX: series object has no name localization; its season child has AR name "تلت التلاتة". Fix: nameless series take first season name (b6fda600).
+- SHAHID show-1037929: Arabic API title "" (Shahid's own Arabic page og:title "شاهد undefined"); language=en gives "Pure Japan Season 1" and slug pure-japan-season-1. Fix: empty Arabic name -> title.en + slug in link (b6fda600).
+- TOD: Arabic page SSR data (web-content.tod.tv/api/v1/contents/... record embedded in /ar page) has title "Alawela Fe Algharam" with an Arabic summary; visible heading and JSON-LD same; /en page same title. TOD's own Arabic record holds the Latin name -> nothing to fix from TOD.
+- STC: https://web.stctv.com/?series=.. still returns empty binary/octet-stream; /ar?series=..&guid=.. returns the SPA HTML (200) but the browser shows the Log In page for a guest. No public title page.
+- refetch.py added (fetch a few ids now with run.py save/state logic).
+Current step: run on home PC: refetch NF x2, ORBIT x1, SHAHID x1; windows/cycle.py --platforms WCHT (relist v2 + schema 5). PC went offline at ~06:40 Riyadh before this ran.
+
