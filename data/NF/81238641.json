@@ -1,37 +1,42 @@
 {
-  "platform": "NF",
-  "id": "81238641",
-  "url": "https://www.netflix.com/sa/title/81238641",
-  "type": "movie",
-  "title": {
-    "ar": "مالينتشي: كواليس العرض الموسيقي مع ناتشو كانو",
-    "en": "Making Malinche: A Documentary by Nacho Cano"
+ "platform": "NF",
+ "id": "81238641",
+ "url": "https://www.netflix.com/sa/title/81238641",
+ "type": "movie",
+ "title": {
+  "ar": "مالينتشي: كواليس العرض الموسيقي مع ناتشو كانو",
+  "en": "Making Malinche: A Documentary by Nacho Cano"
+ },
+ "description": {
+  "ar": "انضمّ إلى العملية الإبداعية وراء المسرحية الموسيقية الجديدة لـ\"ناتشو كانو\" المستوحاة من قصة حبّ \"مالينتشي\" و\"هيرنان كورتيس\" واتحاد عالميهما.",
+  "en": "Join the creative process behind Nacho Cano’s new musical based on the love story of Malinche and Hernán Cortés and the merging of their two worlds."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQ0XN8Ea6vb0kmYhv5kQVG-wa1MXPIsra35UBGYmHmeCQNSaSS6iYyxH5E7L5giXL9GYDKSaQw6TTuPs9Yrzo287iOVl9WYKEnc6whjk9PvLEU48wmlag9Ck6Ewg7W7rwU_e4g.jpg?r=a38",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUHmoLKbGlsS4rlw1-XS4AWwLiveixn4vUWwQ3V-ikP4GPFt0FW_If2gRrf1Rg1dw1g-Kzdkm1_PdcUhDAFChGEOm5cS1LwVDvg-.jpg?r=38b",
+ "year": 2021,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ناتشو كانو"
   },
-  "description": {
-    "ar": "انضمّ إلى العملية الإبداعية وراء المسرحية الموسيقية الجديدة لـ\"ناتشو كانو\" المستوحاة من قصة حبّ \"مالينتشي\" و\"هيرنان كورتيس\" واتحاد عالميهما.",
-    "en": "Join the creative process behind Nacho Cano’s new musical based on the love story of Malinche and Hernán Cortés and the merging of their two worlds."
+  {
+   "name": "ميليسا باريرا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQ0XN8Ea6vb0kmYhv5kQVG-wa1MXPIsra35UBGYmHmeCQNSaSS6iYyxH5E7L5giXL9GYDKSaQw6TTuPs9Yrzo287iOVl9WYKEnc6whjk9PvLEU48wmlag9Ck6Ewg7W7rwU_e4g.jpg?r=a38",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUHmoLKbGlsS4rlw1-XS4AWwLiveixn4vUWwQ3V-ikP4GPFt0FW_If2gRrf1Rg1dw1g-Kzdkm1_PdcUhDAFChGEOm5cS1LwVDvg-.jpg?r=38b",
-  "year": 2021,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ناتشو كانو"
-    },
-    {
-      "name": "ميليسا باريرا"
-    },
-    {
-      "name": "ثاديوس بيرسون"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:49:01+00:00"
+  {
+   "name": "ثاديوس بيرسون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مارتا إيرميدا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:05:31+00:00"
 }

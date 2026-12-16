@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80239565",
-  "url": "https://www.netflix.com/sa/title/80239565",
-  "type": "movie",
-  "title": {
-    "ar": "تجارة الشيطان",
-    "en": "Errementari: The Blacksmith and the Devil"
+ "platform": "NF",
+ "id": "80239565",
+ "url": "https://www.netflix.com/sa/title/80239565",
+ "type": "movie",
+ "title": {
+  "ar": "تجارة الشيطان",
+  "en": "Errementari: The Blacksmith and the Devil"
+ },
+ "description": {
+  "ar": "يلوم حدّاد شرس شيطانًا على معاناته فيُقدم على تعذيبه، غير مُدرك أن يتيمة مُتسلّلة توشك أن تغيّر كلّ شيء... مستوحًى من تراث \"الباسك\" الشعبي.",
+  "en": "A brutal blacksmith tortures a demon he blames for his misery, unaware a trespassing orphan is about to change everything. Based on Basque folklore."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRtp7VkXK9o9MmNWpQxU8GTKHcPDCn1mmm1iDb60WLVYTyQNU5Xuus2qt8_TKHBFTfd3dSLarjM1EG01IcMM2_g4NrVXtGU_bZAp4z_fyAwToGn4-lCylRrvhzsb-7U4Kh6yHQ.jpg?r=7d4",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVE0RgWSlwA508a1q_CsUbYOA-gvwR60WToagn7eE5yziDafD5Y5f3DaAiaY8k8NbtUiFmaxcpJQqTfMY7t25j30_M01qD8p0HOO.jpg?r=959",
+ "year": 2018,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كانديدو أورانغا"
   },
-  "description": {
-    "ar": "يلوم حدّاد شرس شيطانًا على معاناته فيُقدم على تعذيبه، غير مُدرك أن يتيمة مُتسلّلة توشك أن تغيّر كلّ شيء... مستوحًى من تراث \"الباسك\" الشعبي.",
-    "en": "A brutal blacksmith tortures a demon he blames for his misery, unaware a trespassing orphan is about to change everything. Based on Basque folklore."
+  {
+   "name": "أوما براكاغليا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRtp7VkXK9o9MmNWpQxU8GTKHcPDCn1mmm1iDb60WLVYTyQNU5Xuus2qt8_TKHBFTfd3dSLarjM1EG01IcMM2_g4NrVXtGU_bZAp4z_fyAwToGn4-lCylRrvhzsb-7U4Kh6yHQ.jpg?r=7d4",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كانديدو أورانغا"
-    },
-    {
-      "name": "أوما براكاغليا"
-    },
-    {
-      "name": "إنيكو ساغاردوي"
-    },
-    {
-      "name": "رامون أغيري"
-    },
-    {
-      "name": "جوسيان بنغوتسكي"
-    },
-    {
-      "name": "غوتزون سانشيز"
-    },
-    {
-      "name": "خوسيه رامون أرغويتيا"
-    },
-    {
-      "name": "غوركا أغويناغالدي"
-    },
-    {
-      "name": "إينيو دي لا أغليسيا"
-    },
-    {
-      "name": "أيتور أورتزيلاي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:50:16+00:00"
+  {
+   "name": "إنيكو ساغاردوي"
+  },
+  {
+   "name": "رامون أغيري"
+  },
+  {
+   "name": "جوسيان بنغوتسكي"
+  },
+  {
+   "name": "غوتزون سانشيز"
+  },
+  {
+   "name": "خوسيه رامون أرغويتيا"
+  },
+  {
+   "name": "غوركا أغويناغالدي"
+  },
+  {
+   "name": "إينيو دي لا أغليسيا"
+  },
+  {
+   "name": "أيتور أورتزيلاي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "باول أوركيخو أليجو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:06:55+00:00"
 }

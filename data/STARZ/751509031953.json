@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-bilibili-avod/AVODMYHEROICHUSBANDY2023S01E001ZH/AVODMYHEROICHUSBANDY2023S01E001ZH-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-bilibili-avod/AVODMYHEROICHUSBANDY2023S01E001ZH/AVODMYHEROICHUSBANDY2023S01E001ZH-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2023,
  "genres": [
   "دراما",
   "كوميدي"
@@ -318,8 +318,24 @@
    "episodes_count": 16
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "شنق لوو"
+  },
+  {
+   "name": "لو زييو"
+  },
+  {
+   "name": "ينق زي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أو شو",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:18:56+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:21:21+00:00"
 }

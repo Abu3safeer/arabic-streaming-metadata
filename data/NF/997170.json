@@ -11,9 +11,9 @@
   "ar": "يقود الربان \"جين لوك بيكارد\" أحدث طراز للسفينة \"يو إس إس إنتربرايز\"، محققًا في كارثة حلّت بمستعمرة نائية.",
   "en": "Capt. Picard's mission aboard the USS Enterprise brings him together with James T. Kirk to stop Dr. Soran, whose plan threatens entire worlds."
  },
- "poster": null,
- "backdrop": null,
- "year": null,
+ "poster": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdzME7mV3uBKrR7UognAMwxv58DPvert_gfFICx_kUnBqk68bwXeB5rz3RGhF-K0N4wS9JgwjEVHGjfXujfmtj5u2ma_jE3ZTp6c.jpg?r=748",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdzME7mV3uBKrR7UognAMwxv58DPvert_gfFICx_kUnBqk68bwXeB5rz3RGhF-K0N4wS9JgwjEVHGjfXujfmtj5u2ma_jE3ZTp6c.jpg?r=748",
+ "year": 1994,
  "genres": [
   "حركة"
  ],
@@ -52,7 +52,16 @@
    "name": "والتر كونيغ"
   }
  ],
- "crew": [],
+ "crew": [
+  {
+   "name": "ديفيد كارسون",
+   "job": "Director"
+  },
+  {
+   "name": "ريك بيرمان",
+   "job": "Creator"
+  }
+ ],
  "source": "netflix-web+graphql",
- "fetched_at": "2026-12-15T06:46:04+00:00"
+ "fetched_at": "2026-12-16T15:02:06+00:00"
 }

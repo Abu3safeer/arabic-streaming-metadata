@@ -5,11 +5,11 @@
  "type": "movie",
  "title": {
   "ar": "فخر واعتزاز",
-  "en": null
+  "en": "Pride & Glory"
  },
  "description": {
   "ar": "تغطية في يوم الشهيد",
-  "en": null
+  "en": "Coverage on Martyr's Day"
  },
  "poster": "https://maraya.faulio.com/storage/mediagallery/2f/01/bf34370e08121d636b0dae9a628aaf4c7322b530.jpg",
  "backdrop": "https://maraya.faulio.com/storage/mediagallery/49/0e/bc6bceb2c34f0d0789e391bd59d5e0a338ff5931.jpg",
@@ -20,24 +20,6 @@
  "seasons_count": 2,
  "episodes_count": 2,
  "seasons": [
-  {
-   "number": 1,
-   "id": "3325",
-   "title": "2023",
-   "episodes_count": 1,
-   "episodes": [
-    {
-     "number": 1,
-     "id": "98374",
-     "title": "فخر واعتزاز",
-     "description": null,
-     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/1800000/Poster-xL51qdaYQpmEiua7zygtg-3-826360404-1.jpg",
-     "url": "https://maraya.sba.net.ae/ar/episode/98374",
-     "duration_sec": 7350,
-     "air_date": null
-    }
-   ]
-  },
   {
    "number": 2,
    "id": "4118",
@@ -55,6 +37,24 @@
      "air_date": null
     }
    ]
+  },
+  {
+   "number": 1,
+   "id": "3325",
+   "title": "2023",
+   "episodes_count": 1,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "98374",
+     "title": "فخر واعتزاز",
+     "description": null,
+     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/1800000/Poster-xL51qdaYQpmEiua7zygtg-3-826360404-1.jpg",
+     "url": "https://maraya.sba.net.ae/ar/title/3324?audio=98374",
+     "duration_sec": 7350,
+     "air_date": null
+    }
+   ]
   }
  ],
  "cast": [],
@@ -63,5 +63,5 @@
  "channels": [
   "قناة الشرقية من كلباء"
  ],
- "fetched_at": "2026-12-15T05:46:13+00:00"
+ "fetched_at": "2026-12-16T14:39:05+00:00"
 }

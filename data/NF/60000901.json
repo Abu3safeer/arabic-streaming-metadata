@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "60000901",
-  "url": "https://www.netflix.com/sa/title/60000901",
-  "type": "movie",
-  "title": {
-    "ar": "How the Grinch Stole Christmas",
-    "en": "How the Grinch Stole Christmas"
+ "platform": "NF",
+ "id": "60000901",
+ "url": "https://www.netflix.com/sa/title/60000901",
+ "type": "movie",
+ "title": {
+  "ar": "How the Grinch Stole Christmas",
+  "en": "How the Grinch Stole Christmas"
+ },
+ "description": {
+  "ar": "يخطط الكائن الغريب الأطوار والفظّ \"غرينش\" لإفساد أجواء عيد الميلاد المجيد على جيرانه السعداء الذين يسكنون \"هوفيل\"… ولكن هل يمكن لطيبة قلب فتاة صغيرة أن تغيّر موقفه؟",
+  "en": "The cranky, cantankerous Grinch plots to ruin Christmas for his happy neighbors in Whoville. But could a little girl's kindness change his heart?"
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABchKgkJ_zktOnzzcYvDkNgpkruMpnMB5Sk5uyqgroUmp7NWs2jeaLjM3WQG9cJgl4xVo7YL9Rt3RhHmU_aqx1wtZmL5dWPegMIsI.jpg?r=f0b",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfHpm0RJqJNGZL3utGlYW_gKtJEwC2yAX53lzWhUQAk0NGg00r9mlpLFR4K_zZHyig_mMeQSSatu3Tp1avbPcbJ53a9mBdFk-dkL.jpg?r=0ad",
+ "year": 2000,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جيم كاري"
   },
-  "description": {
-    "ar": "يخطط الكائن الغريب الأطوار والفظّ \"غرينش\" لإفساد أجواء عيد الميلاد المجيد على جيرانه السعداء الذين يسكنون \"هوفيل\"… ولكن هل يمكن لطيبة قلب فتاة صغيرة أن تغيّر موقفه؟",
-    "en": "The cranky, cantankerous Grinch plots to ruin Christmas for his happy neighbors in Whoville. But could a little girl's kindness change his heart?"
+  {
+   "name": "تايلور مومسن"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABchKgkJ_zktOnzzcYvDkNgpkruMpnMB5Sk5uyqgroUmp7NWs2jeaLjM3WQG9cJgl4xVo7YL9Rt3RhHmU_aqx1wtZmL5dWPegMIsI.jpg?r=f0b",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfHpm0RJqJNGZL3utGlYW_gKtJEwC2yAX53lzWhUQAk0NGg00r9mlpLFR4K_zZHyig_mMeQSSatu3Tp1avbPcbJ53a9mBdFk-dkL.jpg?r=0ad",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جيم كاري"
-    },
-    {
-      "name": "تايلور مومسن"
-    },
-    {
-      "name": "جيفري تامبور"
-    },
-    {
-      "name": "كريستين بارانسكي"
-    },
-    {
-      "name": "بيل  ايروين"
-    },
-    {
-      "name": "مولي شانون"
-    },
-    {
-      "name": "كلينت هوارد"
-    },
-    {
-      "name": "جوش ريان إيفانز"
-    },
-    {
-      "name": "ميندي سترلينغ"
-    },
-    {
-      "name": "أنثوني هوبكينز"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:57:38+00:00"
+  {
+   "name": "جيفري تامبور"
+  },
+  {
+   "name": "كريستين بارانسكي"
+  },
+  {
+   "name": "بيل  ايروين"
+  },
+  {
+   "name": "مولي شانون"
+  },
+  {
+   "name": "كلينت هوارد"
+  },
+  {
+   "name": "جوش ريان إيفانز"
+  },
+  {
+   "name": "ميندي سترلينغ"
+  },
+  {
+   "name": "أنثوني هوبكينز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "رون هاورد",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:15:43+00:00"
 }

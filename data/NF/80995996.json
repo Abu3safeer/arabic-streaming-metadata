@@ -1,31 +1,40 @@
 {
-  "platform": "NF",
-  "id": "80995996",
-  "url": "https://www.netflix.com/sa/title/80995996",
-  "type": "movie",
-  "title": {
-    "ar": "Vir Das: For India",
-    "en": "Vir Das: For India"
+ "platform": "NF",
+ "id": "80995996",
+ "url": "https://www.netflix.com/sa/title/80995996",
+ "type": "movie",
+ "title": {
+  "ar": "Vir Das: For India",
+  "en": "Vir Das: For India"
+ },
+ "description": {
+  "ar": "يحتفي الكوميدي \"فير داس\" بتاريخ الهند من منظوره الخاص والفريد. فما هي حكاية كتاب \"فيدا\" و\"فاسكو دي غاما\" وحبكات أفلام \"بوليوود\" السطحية؟",
+  "en": "From the Vedas to Vasco da Gama to vacuous Bollywood plotlines, comedian Vir Das celebrates the history of India with his one-of-a-kind perspective."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdoxu7dxxmzKduKs0KTeYTEfneh4Ai1Ofad-mG4V8SeNw-6g3W4sEr5owvC286XDpW4z10OeXHxNn3eSkCzuEuPWXsyAsOOgToivuE8xb2UOr44EtTfrP0QusUMDrKLGd3IrcQ.jpg?r=148",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSrTns9HyQkaUR9BfZ7Po763qtERCyatDl6BSUjwfMXpRccuf0NVydkN0kRaDOY6h-8Xi8PREq4N1iowAYnp--j1wvlkzt79BZIU.jpg?r=855",
+ "year": 2020,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "فير داس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فير داس",
+   "job": "Director"
   },
-  "description": {
-    "ar": "يحتفي الكوميدي \"فير داس\" بتاريخ الهند من منظوره الخاص والفريد. فما هي حكاية كتاب \"فيدا\" و\"فاسكو دي غاما\" وحبكات أفلام \"بوليوود\" السطحية؟",
-    "en": "From the Vedas to Vasco da Gama to vacuous Bollywood plotlines, comedian Vir Das celebrates the history of India with his one-of-a-kind perspective."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdoxu7dxxmzKduKs0KTeYTEfneh4Ai1Ofad-mG4V8SeNw-6g3W4sEr5owvC286XDpW4z10OeXHxNn3eSkCzuEuPWXsyAsOOgToivuE8xb2UOr44EtTfrP0QusUMDrKLGd3IrcQ.jpg?r=148",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "فير داس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:44:52+00:00"
+  {
+   "name": "أجاي بهويان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:00:33+00:00"
 }

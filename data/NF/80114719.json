@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "80114719",
-  "url": "https://www.netflix.com/sa/title/80114719",
-  "type": "movie",
-  "title": {
-    "ar": "قوانين الديناميكا الحرارية",
-    "en": "The Laws of Thermodynamics"
+ "platform": "NF",
+ "id": "80114719",
+ "url": "https://www.netflix.com/sa/title/80114719",
+ "type": "movie",
+ "title": {
+  "ar": "قوانين الديناميكا الحرارية",
+  "en": "The Laws of Thermodynamics"
+ },
+ "description": {
+  "ar": "يستخدم عالم فيزياء قوانين الديناميكا الحراريّة لوصف الرومانسيّة والعلاقات، ولكنّ نظرياته تثبت فشلها عند تطبيقها على حياته العاطفيّة الخاصّة.",
+  "en": "A physicist uses the laws of thermodynamics to describe romance and relationships, but his theories prove faulty when it comes to his own love life."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZK_yye2BaiQ7HjADbqLdO3FUfBLJicowG_2NDt9IDRNlo5ydDe89JH28o-kzHOvTQ3XIrwC2RCdl6JnctyTJVgR797hR570Qt-Ul9uVEm0QPsX1SR8OQb6GP_Jt1FTR1UDJLw.jpg?r=6e8",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdVnv5nWc95FqX-7pzkDM8YcwQwyjwTNtAP0L_vcykIT_he4nNPL2tH4YNBzvAkysjD9_5N59O-WZuMbEtgPI3MJeNy2twe5FI3w.jpg?r=e22",
+ "year": 2018,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "فيتو سانز"
   },
-  "description": {
-    "ar": "يستخدم عالم فيزياء قوانين الديناميكا الحراريّة لوصف الرومانسيّة والعلاقات، ولكنّ نظرياته تثبت فشلها عند تطبيقها على حياته العاطفيّة الخاصّة.",
-    "en": "A physicist uses the laws of thermodynamics to describe romance and relationships, but his theories prove faulty when it comes to his own love life."
+  {
+   "name": "بيرتا فاسكيز"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZK_yye2BaiQ7HjADbqLdO3FUfBLJicowG_2NDt9IDRNlo5ydDe89JH28o-kzHOvTQ3XIrwC2RCdl6JnctyTJVgR797hR570Qt-Ul9uVEm0QPsX1SR8OQb6GP_Jt1FTR1UDJLw.jpg?r=6e8",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdVnv5nWc95FqX-7pzkDM8YcwQwyjwTNtAP0L_vcykIT_he4nNPL2tH4YNBzvAkysjD9_5N59O-WZuMbEtgPI3MJeNy2twe5FI3w.jpg?r=e22",
-  "year": 2018,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "فيتو سانز"
-    },
-    {
-      "name": "بيرتا فاسكيز"
-    },
-    {
-      "name": "تشينو دارين"
-    },
-    {
-      "name": "فيكي لوينغو"
-    },
-    {
-      "name": "أندريا روس"
-    },
-    {
-      "name": "إيرين إسكولار"
-    },
-    {
-      "name": "جوسيب ماريا بو"
-    },
-    {
-      "name": "دانييل سانشيز أريفالو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:26:32+00:00"
+  {
+   "name": "تشينو دارين"
+  },
+  {
+   "name": "فيكي لوينغو"
+  },
+  {
+   "name": "أندريا روس"
+  },
+  {
+   "name": "إيرين إسكولار"
+  },
+  {
+   "name": "جوسيب ماريا بو"
+  },
+  {
+   "name": "دانييل سانشيز أريفالو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ماتيو جيل",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:44:39+00:00"
 }

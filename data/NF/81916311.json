@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81916311",
-  "url": "https://www.netflix.com/sa/title/81916311",
-  "type": "movie",
-  "title": {
-    "ar": "Closing Dynasty",
-    "en": "Closing Dynasty"
+ "platform": "NF",
+ "id": "81916311",
+ "url": "https://www.netflix.com/sa/title/81916311",
+ "type": "movie",
+ "title": {
+  "ar": "Closing Dynasty",
+  "en": "Closing Dynasty"
+ },
+ "description": {
+  "ar": "تحت مسمّى جمع التبرعات للمدرسة، تستخدم فتاة في \"نيويورك\" الحيل التجارية بإصرار لإثارة تعاطف الغرباء قبل أن تصل إلى اكتشاف قد يغيّر كل شيء.",
+  "en": "Claiming to be raising funds for school, a girl in New York hustles hard to charm strangers before she makes a discovery that could change everything."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWCtKAVUS1kLI6P6rXTLs4lMY9SfdSKYuP8QSAE-08-bQr5XobiNlDr4xj8Jzc9HENi9OIFb9BRgwbVXNyvLXECupvV6_j1tC30w.jpg?r=84b",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUY32pkS0FcBE5bV9FAvl1rGQEHaFGnShFDCe94idCbwrrXxoL_bhBWud1EJLr2273vfe891sIpvSs6zLTja09i70890WwoP38-u.jpg?r=3ba",
+ "year": 2023,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ميلينكا ويناتا"
   },
-  "description": {
-    "ar": "تحت مسمّى جمع التبرعات للمدرسة، تستخدم فتاة في \"نيويورك\" الحيل التجارية بإصرار لإثارة تعاطف الغرباء قبل أن تصل إلى اكتشاف قد يغيّر كل شيء.",
-    "en": "Claiming to be raising funds for school, a girl in New York hustles hard to charm strangers before she makes a discovery that could change everything."
+  {
+   "name": "إيلفين لي"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWCtKAVUS1kLI6P6rXTLs4lMY9SfdSKYuP8QSAE-08-bQr5XobiNlDr4xj8Jzc9HENi9OIFb9BRgwbVXNyvLXECupvV6_j1tC30w.jpg?r=84b",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUY32pkS0FcBE5bV9FAvl1rGQEHaFGnShFDCe94idCbwrrXxoL_bhBWud1EJLr2273vfe891sIpvSs6zLTja09i70890WwoP38-u.jpg?r=3ba",
-  "year": 2024,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ميلينكا ويناتا"
-    },
-    {
-      "name": "إيلفين لي"
-    },
-    {
-      "name": "آلن تشين"
-    },
-    {
-      "name": "ماغي لو"
-    },
-    {
-      "name": "خديجة محمد"
-    },
-    {
-      "name": "جو تشان"
-    },
-    {
-      "name": "إيمي كازيل"
-    },
-    {
-      "name": "داني تشين"
-    },
-    {
-      "name": "كريستوفر تشان"
-    },
-    {
-      "name": "إيمن جو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:36:43+00:00"
+  {
+   "name": "آلن تشين"
+  },
+  {
+   "name": "ماغي لو"
+  },
+  {
+   "name": "خديجة محمد"
+  },
+  {
+   "name": "جو تشان"
+  },
+  {
+   "name": "إيمي كازيل"
+  },
+  {
+   "name": "داني تشين"
+  },
+  {
+   "name": "كريستوفر تشان"
+  },
+  {
+   "name": "إيمن جو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "لويد لي تشوي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:21:31+00:00"
 }

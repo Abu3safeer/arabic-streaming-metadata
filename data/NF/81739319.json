@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81739319",
-  "url": "https://www.netflix.com/sa/title/81739319",
-  "type": "movie",
-  "title": {
-    "ar": "العالم الخارجي",
-    "en": "Outside"
+ "platform": "NF",
+ "id": "81739319",
+ "url": "https://www.netflix.com/sa/title/81739319",
+ "type": "movie",
+ "title": {
+  "ar": "العالم الخارجي",
+  "en": "Outside"
+ },
+ "description": {
+  "ar": "يجد أفراد عائلة ملاذهم في مزرعة نائية أثناء اجتياح الزومبي، لكن سنوات من الأسرار المؤلمة تترك عبئًا يثقل كاهلهم وهم يواجهون عالمهم الذي دمّره الخراب.",
+  "en": "A family retreats to an isolated farm during a zombie outbreak, but years of painful secrets take a toll as they navigate their desolate world."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQShq0eniq86c8RUO7qfuWhNZV3vCJVRvZ3HnhGV3nSOSGQneYlqVvJiBHzU23DBBXBZabn8YLN4sxxwIMMU3zYAzsDi_tzcMV6JdWOqfAwaeU90Q-KHUwP1hPl0wM41laEqSA.jpg?r=630",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfQfR6I3W54tjpeHhw-NDepn_xz2uHIcXj84iyzN6ce4EVFjY0bhHc3GcV2XIldJBUlftKoX0DsEuKaP5Jyl48SL1KRc9rE4wJ3-.jpg?r=a63",
+ "year": 2024,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "سيد لوسيرو"
   },
-  "description": {
-    "ar": "يجد أفراد عائلة ملاذهم في مزرعة نائية أثناء اجتياح الزومبي، لكن سنوات من الأسرار المؤلمة تترك عبئًا يثقل كاهلهم وهم يواجهون عالمهم الذي دمّره الخراب.",
-    "en": "A family retreats to an isolated farm during a zombie outbreak, but years of painful secrets take a toll as they navigate their desolate world."
+  {
+   "name": "بيوتي غونزاليس"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQShq0eniq86c8RUO7qfuWhNZV3vCJVRvZ3HnhGV3nSOSGQneYlqVvJiBHzU23DBBXBZabn8YLN4sxxwIMMU3zYAzsDi_tzcMV6JdWOqfAwaeU90Q-KHUwP1hPl0wM41laEqSA.jpg?r=630",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfQfR6I3W54tjpeHhw-NDepn_xz2uHIcXj84iyzN6ce4EVFjY0bhHc3GcV2XIldJBUlftKoX0DsEuKaP5Jyl48SL1KRc9rE4wJ3-.jpg?r=a63",
-  "year": 2024,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "سيد لوسيرو"
-    },
-    {
-      "name": "بيوتي غونزاليس"
-    },
-    {
-      "name": "ماركو ماسا"
-    },
-    {
-      "name": "إيدن باتدو"
-    },
-    {
-      "name": "جيمس بلانكو"
-    },
-    {
-      "name": "إنتشونغ دي"
-    },
-    {
-      "name": "جويل توريه"
-    },
-    {
-      "name": "بينغ بيمنتل"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:13:37+00:00"
+  {
+   "name": "ماركو ماسا"
+  },
+  {
+   "name": "إيدن باتدو"
+  },
+  {
+   "name": "جيمس بلانكو"
+  },
+  {
+   "name": "إنتشونغ دي"
+  },
+  {
+   "name": "جويل توريه"
+  },
+  {
+   "name": "بينغ بيمنتل"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كارلو ليديسما",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:45:22+00:00"
 }

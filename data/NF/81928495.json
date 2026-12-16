@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81928495",
-  "url": "https://www.netflix.com/sa/title/81928495",
-  "type": "movie",
-  "title": {
-    "ar": "Fruitcake",
-    "en": "Fruitcake"
+ "platform": "NF",
+ "id": "81928495",
+ "url": "https://www.netflix.com/sa/title/81928495",
+ "type": "movie",
+ "title": {
+  "ar": "Fruitcake",
+  "en": "Fruitcake"
+ },
+ "description": {
+  "ar": "The colorful lives and destinies of a group of young strangers grow increasingly entangled during a comical train ride through chaotic Manila.",
+  "en": "The colorful lives and destinies of a group of young strangers grow increasingly entangled during a comical train ride through chaotic Manila."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcqEKDG501LXwLgwKvuniEA5-R-HWS36EXWqseDdhpXRpTDs8wY2ddxq-S5uxetWtq2wvSaagDrjLPxdSCEEXmg-4LXiNGbbwzKd.jpg?r=104",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZgfn8v5t8NuPVQP_hjrEVlDe-LaDDTAnHrWZ-xKWv1Uy6H5eb6SXDgNzS_chYGimp5zw73V3CW9YcUjY_kfQ4ZBA0FnjlCkogay.jpg?r=887",
+ "year": 2024,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جوشوا غارسيا"
   },
-  "description": {
-    "ar": "The colorful lives and destinies of a group of young strangers grow increasingly entangled during a comical train ride through chaotic Manila.",
-    "en": "The colorful lives and destinies of a group of young strangers grow increasingly entangled during a comical train ride through chaotic Manila."
+  {
+   "name": "Heaven Peralejo"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcqEKDG501LXwLgwKvuniEA5-R-HWS36EXWqseDdhpXRpTDs8wY2ddxq-S5uxetWtq2wvSaagDrjLPxdSCEEXmg-4LXiNGbbwzKd.jpg?r=104",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZgfn8v5t8NuPVQP_hjrEVlDe-LaDDTAnHrWZ-xKWv1Uy6H5eb6SXDgNzS_chYGimp5zw73V3CW9YcUjY_kfQ4ZBA0FnjlCkogay.jpg?r=887",
-  "year": 2024,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جوشوا غارسيا"
-    },
-    {
-      "name": "Heaven Peralejo"
-    },
-    {
-      "name": "دومينيك أوتشوا"
-    },
-    {
-      "name": "ريا أتايدي"
-    },
-    {
-      "name": "أليكس دياز"
-    },
-    {
-      "name": "KD Estrada"
-    },
-    {
-      "name": "فيكتور أنستاشو"
-    },
-    {
-      "name": "إمبوي ماركيز"
-    },
-    {
-      "name": "إنتشونغ دي"
-    },
-    {
-      "name": "جين اوينزا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:32:25+00:00"
+  {
+   "name": "دومينيك أوتشوا"
+  },
+  {
+   "name": "ريا أتايدي"
+  },
+  {
+   "name": "أليكس دياز"
+  },
+  {
+   "name": "KD Estrada"
+  },
+  {
+   "name": "فيكتور أنستاشو"
+  },
+  {
+   "name": "إمبوي ماركيز"
+  },
+  {
+   "name": "إنتشونغ دي"
+  },
+  {
+   "name": "جين اوينزا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "Joel Ferrer",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:18:25+00:00"
 }

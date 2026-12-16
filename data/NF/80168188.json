@@ -1,27 +1,32 @@
 {
-  "platform": "NF",
-  "id": "80168188",
-  "url": "https://www.netflix.com/sa/title/80168188",
-  "type": "movie",
-  "title": {
-    "ar": "Chasing Coral",
-    "en": "Chasing Coral"
-  },
-  "description": {
-    "ar": "يشنّ الغواصون والعلماء والمصوّرون من شتّى أنحاء العالم حملة ملحمية تحت الماء لتوثيق ظاهرة اختفاء الشعاب المرجانية.",
-    "en": "Divers, scientists and photographers around the world mount an epic underwater campaign to document the disappearance of coral reefs."
-  },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABffSjEIm7z0jnYxtV1qaVK57BGVPylSRbZUtwkNaAYVSYUGL2xoooPBEiQs2hvd4B6dW62Qm0du-L3RqQR7om6zLegH6zKmKbM_ZWv9GOV_GyG12-rVESlZdMxrAArj2aYjqww.jpg?r=c70",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABfrxpsjYrDdFCfabiBiPncGqzHg9UBwa1rZvq4PtG3ii3oqaNORshgUNHLNJiXQ-brGLyb8yzL9Nfu0AuPd1Tr94YQGoBBhsHL3h.jpg?r=8a5",
-  "year": 2017,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:02:51+00:00"
+ "platform": "NF",
+ "id": "80168188",
+ "url": "https://www.netflix.com/sa/title/80168188",
+ "type": "movie",
+ "title": {
+  "ar": "Chasing Coral",
+  "en": "Chasing Coral"
+ },
+ "description": {
+  "ar": "يشنّ الغواصون والعلماء والمصوّرون من شتّى أنحاء العالم حملة ملحمية تحت الماء لتوثيق ظاهرة اختفاء الشعاب المرجانية.",
+  "en": "Divers, scientists and photographers around the world mount an epic underwater campaign to document the disappearance of coral reefs."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABffSjEIm7z0jnYxtV1qaVK57BGVPylSRbZUtwkNaAYVSYUGL2xoooPBEiQs2hvd4B6dW62Qm0du-L3RqQR7om6zLegH6zKmKbM_ZWv9GOV_GyG12-rVESlZdMxrAArj2aYjqww.jpg?r=c70",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABfrxpsjYrDdFCfabiBiPncGqzHg9UBwa1rZvq4PtG3ii3oqaNORshgUNHLNJiXQ-brGLyb8yzL9Nfu0AuPd1Tr94YQGoBBhsHL3h.jpg?r=8a5",
+ "year": 2017,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [],
+ "crew": [
+  {
+   "name": "جيف أورلوسكي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:21:30+00:00"
 }

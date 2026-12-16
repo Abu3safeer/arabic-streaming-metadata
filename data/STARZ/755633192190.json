@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNELBAKHTY2026S01E001AR/ADMNELBAKHTY2026S01E001AR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNELBAKHTY2026S01E001AR/ADMNELBAKHTY2026S01E001AR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2026,
  "genres": [
   "دراما"
  ],
@@ -329,8 +329,24 @@
    "episodes_count": 30
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "عبير صبري"
+  },
+  {
+   "name": "مروان عبد الله"
+  },
+  {
+   "name": "نسرين أمين"
+  }
+ ],
+ "crew": [
+  {
+   "name": "معتز حسام",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:18:23+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:20:47+00:00"
 }

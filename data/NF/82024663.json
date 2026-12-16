@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "82024663",
-  "url": "https://www.netflix.com/sa/title/82024663",
-  "type": "movie",
-  "title": {
-    "ar": "حُر مثل النجوم",
-    "en": "Saiyaara"
+ "platform": "NF",
+ "id": "82024663",
+ "url": "https://www.netflix.com/sa/title/82024663",
+ "type": "movie",
+ "title": {
+  "ar": "حُر مثل النجوم",
+  "en": "Saiyaara"
+ },
+ "description": {
+  "ar": "عندما يقع موسيقي موهوب وكاتبة شغوفة في الحب، يهدد نجاحٌ في بداياته وتشخيص طبي كارثي بالتفريق بينهما.",
+  "en": "When a talented musician and a passionate writer fall for each other, burgeoning success and a devastating medical diagnosis threaten to pull them apart."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXqDh3s2I5Shco3e2lC6Mg0rlGw66k3w0H78bT58GdMqDiVqZQvpv1y9NwSl0vWlFSWjNOTMgOVM18zeT9ISU9Jc2ZBkPNfk0l0o.jpg?r=976",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABc60OF8K4RWAuMocevMId-5mcrhoHleaNFhYtpJQT3G-uyeehuZjJQZFTkixcVJ2_PtbsDE0hyup3uwjUlFfRbFPz2-y3DaSYNLR.jpg?r=bfc",
+ "year": 2025,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أهان بانداي"
   },
-  "description": {
-    "ar": "عندما يقع موسيقي موهوب وكاتبة شغوفة في الحب، يهدد نجاحٌ في بداياته وتشخيص طبي كارثي بالتفريق بينهما.",
-    "en": "When a talented musician and a passionate writer fall for each other, burgeoning success and a devastating medical diagnosis threaten to pull them apart."
+  {
+   "name": "أنيت بادا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXqDh3s2I5Shco3e2lC6Mg0rlGw66k3w0H78bT58GdMqDiVqZQvpv1y9NwSl0vWlFSWjNOTMgOVM18zeT9ISU9Jc2ZBkPNfk0l0o.jpg?r=976",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABc60OF8K4RWAuMocevMId-5mcrhoHleaNFhYtpJQT3G-uyeehuZjJQZFTkixcVJ2_PtbsDE0hyup3uwjUlFfRbFPz2-y3DaSYNLR.jpg?r=bfc",
-  "year": null,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أهان بانداي"
-    },
-    {
-      "name": "أنيت بادا"
-    },
-    {
-      "name": "راجيش كومار"
-    },
-    {
-      "name": "غيتا أغراويل شارما"
-    },
-    {
-      "name": "فارون بادولا"
-    },
-    {
-      "name": "شاد رانداوا"
-    },
-    {
-      "name": "سيد مكار"
-    },
-    {
-      "name": "شان غروفر"
-    },
-    {
-      "name": "علم كان"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:58:12+00:00"
+  {
+   "name": "راجيش كومار"
+  },
+  {
+   "name": "غيتا أغراويل شارما"
+  },
+  {
+   "name": "فارون بادولا"
+  },
+  {
+   "name": "شاد رانداوا"
+  },
+  {
+   "name": "سيد مكار"
+  },
+  {
+   "name": "شان غروفر"
+  },
+  {
+   "name": "علم كان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "موهيت سوري",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:16:29+00:00"
 }

@@ -1,58 +1,67 @@
 {
-  "platform": "NF",
-  "id": "70060010",
-  "url": "https://www.netflix.com/sa/title/70060010",
-  "type": "movie",
-  "title": {
-    "ar": "فيلم النحلة",
-    "en": "Bee Movie"
+ "platform": "NF",
+ "id": "70060010",
+ "url": "https://www.netflix.com/sa/title/70060010",
+ "type": "movie",
+ "title": {
+  "ar": "فيلم النحلة",
+  "en": "Bee Movie"
+ },
+ "description": {
+  "ar": "تقرر نحلة عاملة عالقة في وظيفة لا مستقبل لها أن تقاضي البشرية عندما تكتشف أنهم كانوا يسرقون عسل النحل طوال الوقت.",
+  "en": "A worker bee stuck in a dead-end job sues humanity when he learns that they've been stealing bees' honey all along."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABerbc3Q5ApPtQ_8umCVYv3iDOhRx7-mQHgk8lckec8UnYcL7ym5Mah4pOjHqoYUwHrLfTBgzy4wjN42G5d-ECofYu1cvSL_46yLI.jpg?r=a95",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZwzRRV_BtZ6117a8Rc6QE6mKbcsNpb6Q9v5l10gqQYKOYMM9hekQFIGIl5v829H89WcvvNP0Ipl-4jSgu-5rYG9GCSsnGEnhRuP.jpg?r=32a",
+ "year": 2007,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جيري ساينفيلد"
   },
-  "description": {
-    "ar": "تقرر نحلة عاملة عالقة في وظيفة لا مستقبل لها أن تقاضي البشرية عندما تكتشف أنهم كانوا يسرقون عسل النحل طوال الوقت.",
-    "en": "A worker bee stuck in a dead-end job sues humanity when he learns that they've been stealing bees' honey all along."
+  {
+   "name": "رينيه زيلويغر"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABerbc3Q5ApPtQ_8umCVYv3iDOhRx7-mQHgk8lckec8UnYcL7ym5Mah4pOjHqoYUwHrLfTBgzy4wjN42G5d-ECofYu1cvSL_46yLI.jpg?r=a95",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZwzRRV_BtZ6117a8Rc6QE6mKbcsNpb6Q9v5l10gqQYKOYMM9hekQFIGIl5v829H89WcvvNP0Ipl-4jSgu-5rYG9GCSsnGEnhRuP.jpg?r=32a",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جيري ساينفيلد"
-    },
-    {
-      "name": "رينيه زيلويغر"
-    },
-    {
-      "name": "ماثيو برودريك"
-    },
-    {
-      "name": "باتريك واربورتون"
-    },
-    {
-      "name": "جون غودمان"
-    },
-    {
-      "name": "كريس روك"
-    },
-    {
-      "name": "كاثي بيتس"
-    },
-    {
-      "name": "باري ليفنسون"
-    },
-    {
-      "name": "لاري كينغ"
-    },
-    {
-      "name": "راي ليوتا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:44:10+00:00"
+  {
+   "name": "ماثيو برودريك"
+  },
+  {
+   "name": "باتريك واربورتون"
+  },
+  {
+   "name": "جون غودمان"
+  },
+  {
+   "name": "كريس روك"
+  },
+  {
+   "name": "كاثي بيتس"
+  },
+  {
+   "name": "باري ليفنسون"
+  },
+  {
+   "name": "لاري كينغ"
+  },
+  {
+   "name": "راي ليوتا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ستيف هيكنر",
+   "job": "Director"
+  },
+  {
+   "name": "سيمون جيه سميث",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:59:41+00:00"
 }

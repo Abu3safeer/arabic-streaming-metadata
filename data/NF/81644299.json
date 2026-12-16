@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81644299",
-  "url": "https://www.netflix.com/sa/title/81644299",
-  "type": "movie",
-  "title": {
-    "ar": "حب خالد",
-    "en": "Theera Kadhal"
+ "platform": "NF",
+ "id": "81644299",
+ "url": "https://www.netflix.com/sa/title/81644299",
+ "type": "movie",
+ "title": {
+  "ar": "حب خالد",
+  "en": "Theera Kadhal"
+ },
+ "description": {
+  "ar": "تعاود مشاعر قديمة الظهور حين يجمع القدر من جديد بين شخصين متزوجين كانا يحبان بعضهما في الجامعة. فهل سيتمكنان من طيّ صفحة الماضي؟ أم سيكون للعشق رأي آخر؟",
+  "en": "Old feelings emerge when two college sweethearts — now married to other people — meet again. Can they leave the past behind, or will obsession take over?"
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVhhHJ51YXgQbLKDnd5X4s8m4IHI7oBOjXwXKp7x6ic2o1zJgQJg8rS9FVBN2xBueEC-C6lrN3oAD8_LBlmcUSFIDozbURXzWfug.jpg?r=75e",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdDI3-7X1HkLo3idpfUXFowHTqfemf3EidZmAO97Mm8yIxVVrsysYdUDfuGjZkO-2ECcavPCMudAQhPykHM-vgYCv9twLl7s8wL5.jpg?r=d27",
+ "year": 2023,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جاي"
   },
-  "description": {
-    "ar": "تعاود مشاعر قديمة الظهور حين يجمع القدر من جديد بين شخصين متزوجين كانا يحبان بعضهما في الجامعة. فهل سيتمكنان من طيّ صفحة الماضي؟ أم سيكون للعشق رأي آخر؟",
-    "en": "Old feelings emerge when two college sweethearts — now married to other people — meet again. Can they leave the past behind, or will obsession take over?"
+  {
+   "name": "أيشواريا راجيش"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVhhHJ51YXgQbLKDnd5X4s8m4IHI7oBOjXwXKp7x6ic2o1zJgQJg8rS9FVBN2xBueEC-C6lrN3oAD8_LBlmcUSFIDozbURXzWfug.jpg?r=75e",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABRt3fOxRqkzF6vLEgRtKsqudfXU9mGuL-CJ3VAsLsx9WZMK01neYDbj9rdyiIDn4QR8Mtc2V-jzISdGqzzxsitK-5fAu-sX5Jq0K.jpg?r=c68",
-  "year": null,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جاي"
-    },
-    {
-      "name": "أيشواريا راجيش"
-    },
-    {
-      "name": "سيفادا"
-    },
-    {
-      "name": "فيردي فيشال"
-    },
-    {
-      "name": "عبدول لي"
-    },
-    {
-      "name": "أمجد خان"
-    },
-    {
-      "name": "سريجا رافي"
-    },
-    {
-      "name": "مانوبالا"
-    },
-    {
-      "name": "آر جاي أنانتي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:36:16+00:00"
+  {
+   "name": "سيفادا"
+  },
+  {
+   "name": "فيردي فيشال"
+  },
+  {
+   "name": "عبدول لي"
+  },
+  {
+   "name": "أمجد خان"
+  },
+  {
+   "name": "سريجا رافي"
+  },
+  {
+   "name": "مانوبالا"
+  },
+  {
+   "name": "آر جاي أنانتي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "روهين فينكاتيسان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:49:38+00:00"
 }

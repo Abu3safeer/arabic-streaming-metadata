@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81162073",
-  "url": "https://www.netflix.com/sa/title/81162073",
-  "type": "movie",
-  "title": {
-    "ar": "الوحوش اللطفاء: الفصل الجديد",
-    "en": "Super Monsters: The New Class"
+ "platform": "NF",
+ "id": "81162073",
+ "url": "https://www.netflix.com/sa/title/81162073",
+ "type": "movie",
+ "title": {
+  "ar": "الوحوش اللطفاء: الفصل الجديد",
+  "en": "Super Monsters: The New Class"
+ },
+ "description": {
+  "ar": "يصل صفّ جديد من تلاميذ الروضة الصغار إلى مدرسة \"بيتشفورك باينز\"، ويأخذ \"الوحوش اللطفاء\" قواهم الخارقة للمستوى التالي في الغرفة البنفسجية.",
+  "en": "A new class of pint-sized preschoolers arrives at Pitchfork Pines, and the Super Monsters take their superpowers to the next level — the Purple Room!"
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdqOLih7F-FQBI1ZTHlsxvHP0ISpKWAOFiG6Rhgw0kvVFKe1V-MiOlW3jIWoYhADuwyb6QWmJVogjVyoHCfi00TRO8ykGsoJsEI4pO-XPI6Q-kW0zSXSnzwGJqo4aQgJfqsf-Q.jpg?r=c64",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABds1TJbvFUM_LSu5MVyMSSHjLnMQ3DqwyOgtbWBD9Effv22-bqSoEc8MpRL4P-FevJuc89DlvYfXwaevoOHZ-0rkOGafPCxSaT2H.jpg?r=f24",
+ "year": 2020,
+ "genres": [
+  "أطفال"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "إليز مالواي"
   },
-  "description": {
-    "ar": "يصل صفّ جديد من تلاميذ الروضة الصغار إلى مدرسة \"بيتشفورك باينز\"، ويأخذ \"الوحوش اللطفاء\" قواهم الخارقة للمستوى التالي في الغرفة البنفسجية.",
-    "en": "A new class of pint-sized preschoolers arrives at Pitchfork Pines, and the Super Monsters take their superpowers to the next level — the Purple Room!"
+  {
+   "name": "فنسنت تونغ"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdqOLih7F-FQBI1ZTHlsxvHP0ISpKWAOFiG6Rhgw0kvVFKe1V-MiOlW3jIWoYhADuwyb6QWmJVogjVyoHCfi00TRO8ykGsoJsEI4pO-XPI6Q-kW0zSXSnzwGJqo4aQgJfqsf-Q.jpg?r=c64",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABds1TJbvFUM_LSu5MVyMSSHjLnMQ3DqwyOgtbWBD9Effv22-bqSoEc8MpRL4P-FevJuc89DlvYfXwaevoOHZ-0rkOGafPCxSaT2H.jpg?r=f24",
-  "year": 2020,
-  "genres": [
-    "أطفال"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "إليز مالواي"
-    },
-    {
-      "name": "فنسنت تونغ"
-    },
-    {
-      "name": "إرين ماثيوز"
-    },
-    {
-      "name": "أندريا ليبمان"
-    },
-    {
-      "name": "اليساندرو جولياني"
-    },
-    {
-      "name": "نيكول أنتوني"
-    },
-    {
-      "name": "ديانا كارينا"
-    },
-    {
-      "name": "جيجي سول غيريرو"
-    },
-    {
-      "name": "إشيا ماتو"
-    },
-    {
-      "name": "رقية برنارد"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:16:40+00:00"
+  {
+   "name": "إرين ماثيوز"
+  },
+  {
+   "name": "أندريا ليبمان"
+  },
+  {
+   "name": "اليساندرو جولياني"
+  },
+  {
+   "name": "نيكول أنتوني"
+  },
+  {
+   "name": "ديانا كارينا"
+  },
+  {
+   "name": "جيجي سول غيريرو"
+  },
+  {
+   "name": "إشيا ماتو"
+  },
+  {
+   "name": "رقية برنارد"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ستيف بول",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:47:02+00:00"
 }

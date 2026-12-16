@@ -1,34 +1,39 @@
 {
-  "platform": "NF",
-  "id": "80168079",
-  "url": "https://www.netflix.com/sa/title/80168079",
-  "type": "movie",
-  "title": {
-    "ar": "Icarus",
-    "en": "Icarus"
+ "platform": "NF",
+ "id": "80168079",
+ "url": "https://www.netflix.com/sa/title/80168079",
+ "type": "movie",
+ "title": {
+  "ar": "Icarus",
+  "en": "Icarus"
+ },
+ "description": {
+  "ar": "في هذا الوثائقي الذي أشاد به النُقاد، ينغمس درّاج أمريكي في فضيحة منشطات ضخمة تضم عالِمًا روسيًا يعد من أكثر المطلوبين على قائمة \"بوتين\" لفاضحي الفساد.",
+  "en": "In this acclaimed documentary, an American cyclist plunges into a vast doping scandal involving a Russian scientist -- Putin's most-wanted whistleblower."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdtMHgtl_8llnVq02-ljiDRJo4BuvYDmBhEMiXSxZN7QzZUO8e5SHSVSRMtY465KoK2r23L4E2oeeHuQDx1aJhmQvG8nzGP9oxQTucU9_0FMJxoYm_QPkgQLsTY_4YX_GjqAsQ.jpg?r=cdb",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABYGU25x1gEZINJvxFt1D8laIrASlOJYqTA0HhAoXmATSxkMb8FJZfdruwYyW6q9vGaZb3MAfG891qrerWmwjePWwaZUtPkBDbPdI.jpg?r=bf2",
+ "year": 2017,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "برايان فوغل"
   },
-  "description": {
-    "ar": "في هذا الوثائقي الذي أشاد به النُقاد، ينغمس درّاج أمريكي في فضيحة منشطات ضخمة تضم عالِمًا روسيًا يعد من أكثر المطلوبين على قائمة \"بوتين\" لفاضحي الفساد.",
-    "en": "In this acclaimed documentary, an American cyclist plunges into a vast doping scandal involving a Russian scientist -- Putin's most-wanted whistleblower."
-  },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdtMHgtl_8llnVq02-ljiDRJo4BuvYDmBhEMiXSxZN7QzZUO8e5SHSVSRMtY465KoK2r23L4E2oeeHuQDx1aJhmQvG8nzGP9oxQTucU9_0FMJxoYm_QPkgQLsTY_4YX_GjqAsQ.jpg?r=cdb",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABYGU25x1gEZINJvxFt1D8laIrASlOJYqTA0HhAoXmATSxkMb8FJZfdruwYyW6q9vGaZb3MAfG891qrerWmwjePWwaZUtPkBDbPdI.jpg?r=bf2",
-  "year": 2017,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "برايان فوغل"
-    },
-    {
-      "name": "غريغوري رودتشينكوف"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:00:12+00:00"
+  {
+   "name": "غريغوري رودتشينكوف"
+  }
+ ],
+ "crew": [
+  {
+   "name": "برايان فوغل",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:18:43+00:00"
 }

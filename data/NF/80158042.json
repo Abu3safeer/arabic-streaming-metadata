@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80158042",
-  "url": "https://www.netflix.com/sa/title/80158042",
-  "type": "movie",
-  "title": {
-    "ar": "عزيزتي الحياة",
-    "en": "Dear Zindagi"
+ "platform": "NF",
+ "id": "80158042",
+ "url": "https://www.netflix.com/sa/title/80158042",
+ "type": "movie",
+ "title": {
+  "ar": "عزيزتي الحياة",
+  "en": "Dear Zindagi"
+ },
+ "description": {
+  "ar": "تدرك مصورة فوتوغرافية شابة تفتقر إلى التعاطف وينتظرها مستقبل مهني مشرق وواعد، أهمية الموازنة بين الطموح والإنسانية.",
+  "en": "A young cinematographer with a bright professional future and a lack of empathy learns the importance of balancing ambition with humanity."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABW9kyLy46FRb4dN5e3WXxe_OWyXXsRqSRAVzKLJB9rlFyaD7TC8IfREriuGi3nYoBLR4JXA6EaAcGnY6O-KPwLIhIEEdhQhd8AY3.jpg?r=0ae",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVtgNKWAff6ldA7b946ZmWzL2ywxwBbHoA0oVTt4-sRcTpTj3dDlFziAxCJDSsLgQf-Tvp8uAYwu0N-7pCG32KGiUREU0JAGSO89.jpg?r=bea",
+ "year": 2016,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "عليا بهات"
   },
-  "description": {
-    "ar": "تدرك مصورة فوتوغرافية شابة تفتقر إلى التعاطف وينتظرها مستقبل مهني مشرق وواعد، أهمية الموازنة بين الطموح والإنسانية.",
-    "en": "A young cinematographer with a bright professional future and a lack of empathy learns the importance of balancing ambition with humanity."
+  {
+   "name": "شاه روخ خان"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABW9kyLy46FRb4dN5e3WXxe_OWyXXsRqSRAVzKLJB9rlFyaD7TC8IfREriuGi3nYoBLR4JXA6EaAcGnY6O-KPwLIhIEEdhQhd8AY3.jpg?r=0ae",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABV89sUG5TDg3TtIldZt3sIEiBNNLcwXckPSLnQDeuw1XRPlu6KaYv8RoUtZJnguIPaWmvxwK82SHBmJivHRQgNikUWW0OMA_VAlh.jpg?r=e24",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "عليا بهات"
-    },
-    {
-      "name": "شاه روخ خان"
-    },
-    {
-      "name": "إيرا دوباي"
-    },
-    {
-      "name": "ياشاسويني دياما"
-    },
-    {
-      "name": "غوتميك"
-    },
-    {
-      "name": "راج بهانزالي"
-    },
-    {
-      "name": "روهيت سراف"
-    },
-    {
-      "name": "أتول كالي"
-    },
-    {
-      "name": "كونال كابور"
-    },
-    {
-      "name": "أنجاد بيدي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:14:05+00:00"
+  {
+   "name": "إيرا دوباي"
+  },
+  {
+   "name": "ياشاسويني دياما"
+  },
+  {
+   "name": "غوتميك"
+  },
+  {
+   "name": "راج بهانزالي"
+  },
+  {
+   "name": "روهيت سراف"
+  },
+  {
+   "name": "أتول كالي"
+  },
+  {
+   "name": "كونال كابور"
+  },
+  {
+   "name": "أنجاد بيدي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "غوري شيندا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:33:32+00:00"
 }

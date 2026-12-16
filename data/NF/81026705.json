@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81026705",
-  "url": "https://www.netflix.com/sa/title/81026705",
-  "type": "movie",
-  "title": {
-    "ar": "المجتمع الراقي",
-    "en": "High Society"
+ "platform": "NF",
+ "id": "81026705",
+ "url": "https://www.netflix.com/sa/title/81026705",
+ "type": "movie",
+ "title": {
+  "ar": "المجتمع الراقي",
+  "en": "High Society"
+ },
+ "description": {
+  "ar": "لن تتورع نائبة أمين معرض فنّي تموّله عائلة غنيّة، وزوجها أستاذ الاقتصاد الجامعي صاحب الطموح السياسي، عن فعل أي شيء لينضمّا إلى صفوة المجتمع.",
+  "en": "A deputy curator of a chaebol-funded art gallery and her husband, a politically ambitious economics professor, will do anything to join the über-elite."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZ8AZkgR-MFgDff8GKvGKCQBZDSOFXtY7mpYKolVbine05OivdGON88TFQWWtPMus_Bpb2Rd6nOIUHI3VT0VTvjO21DsUAk-GZAfvFOVO_8BjlgvC2EpQSl5ibqelHAOzei7CQ.jpg?r=241",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABW-znggD0q7YI-QYTLVOpWOhcKiF1MOE0KHxcQ_fwxvNZiSnS816E4pxIkKMw0J1-IT-WU3Ivv5V5FMSS8zN-OWTXprXyAo45y60.jpg?r=456",
+ "year": 2018,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "بارك هاي-لي"
   },
-  "description": {
-    "ar": "لن تتورع نائبة أمين معرض فنّي تموّله عائلة غنيّة، وزوجها أستاذ الاقتصاد الجامعي صاحب الطموح السياسي، عن فعل أي شيء لينضمّا إلى صفوة المجتمع.",
-    "en": "A deputy curator of a chaebol-funded art gallery and her husband, a politically ambitious economics professor, will do anything to join the über-elite."
+  {
+   "name": "سو آي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZ8AZkgR-MFgDff8GKvGKCQBZDSOFXtY7mpYKolVbine05OivdGON88TFQWWtPMus_Bpb2Rd6nOIUHI3VT0VTvjO21DsUAk-GZAfvFOVO_8BjlgvC2EpQSl5ibqelHAOzei7CQ.jpg?r=241",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABTCRh1r3K_ILs-FuuB1pgy8SE-Ys_Vc3O3XBnnwo6HN-FFrx_lA-AVrtYbUevTfdUd90KapIVwOMFT-H5DP_JtUMDhbt-9lXGakq.jpg?r=9e6",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "بارك هاي-لي"
-    },
-    {
-      "name": "سو آي"
-    },
-    {
-      "name": "يون جي-مون"
-    },
-    {
-      "name": "را مي-ران"
-    },
-    {
-      "name": "لي جين أوك"
-    },
-    {
-      "name": "كيم غيون-صن"
-    },
-    {
-      "name": "هان جو-يونغ"
-    },
-    {
-      "name": "كيم هاي غون"
-    },
-    {
-      "name": "نام مون-تشول"
-    },
-    {
-      "name": "جانغ سو-يون"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:17:38+00:00"
+  {
+   "name": "يون جي-مون"
+  },
+  {
+   "name": "را مي-ران"
+  },
+  {
+   "name": "لي جين أوك"
+  },
+  {
+   "name": "كيم غيون-صن"
+  },
+  {
+   "name": "هان جو-يونغ"
+  },
+  {
+   "name": "كيم هاي غون"
+  },
+  {
+   "name": "نام مون-تشول"
+  },
+  {
+   "name": "جانغ سو-يون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "بيون هيوك",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:38:00+00:00"
 }

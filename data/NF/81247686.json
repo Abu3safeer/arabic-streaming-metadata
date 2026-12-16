@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81247686",
-  "url": "https://www.netflix.com/sa/title/81247686",
-  "type": "movie",
-  "title": {
-    "ar": "Face Off",
-    "en": "Face Off"
+ "platform": "NF",
+ "id": "81247686",
+ "url": "https://www.netflix.com/sa/title/81247686",
+ "type": "movie",
+ "title": {
+  "ar": "Face Off",
+  "en": "Face Off"
+ },
+ "description": {
+  "ar": "After unearthing diamonds in the wilderness, a man is hunted by a murderous gang and must outrun them with the help of a newfound friend.",
+  "en": "After unearthing diamonds in the wilderness, a man is hunted by a murderous gang and must outrun them with the help of a newfound friend."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUSVAuFZcEx9qBwQEqKhID0EwrMi86FBaadx0e8AvQm_W4ZfSIgcs42ii_RtGZlYddtcHrE1zHvFcq0KKi4ohn1_kYIVH4UmArx9.jpg?r=031",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABX_SaTKeEKNkbjuqXuEfce6CGjaJYfY2dAWDKJEGb8ifjK9QNNMwrbVMgJqPKbezLaP-zpAJpcsTJRUAkjWaCzXgyPmwELsT9zOS.jpg?r=c8b",
+ "year": 2015,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "Ly Hai"
   },
-  "description": {
-    "ar": "After unearthing diamonds in the wilderness, a man is hunted by a murderous gang and must outrun them with the help of a newfound friend.",
-    "en": "After unearthing diamonds in the wilderness, a man is hunted by a murderous gang and must outrun them with the help of a newfound friend."
+  {
+   "name": "Truong Giang"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUSVAuFZcEx9qBwQEqKhID0EwrMi86FBaadx0e8AvQm_W4ZfSIgcs42ii_RtGZlYddtcHrE1zHvFcq0KKi4ohn1_kYIVH4UmArx9.jpg?r=031",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABX_SaTKeEKNkbjuqXuEfce6CGjaJYfY2dAWDKJEGb8ifjK9QNNMwrbVMgJqPKbezLaP-zpAJpcsTJRUAkjWaCzXgyPmwELsT9zOS.jpg?r=c8b",
-  "year": 2023,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "Ly Hai"
-    },
-    {
-      "name": "Truong Giang"
-    },
-    {
-      "name": "Vo Thanh Tam"
-    },
-    {
-      "name": "Lam Minh Thang"
-    },
-    {
-      "name": "My Hoa"
-    },
-    {
-      "name": "Long Dep Trai"
-    },
-    {
-      "name": "Hua Minh Dat"
-    },
-    {
-      "name": "Quach Ngoc Tuyen"
-    },
-    {
-      "name": "كيم شوان"
-    },
-    {
-      "name": "Trong Hai"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:35:51+00:00"
+  {
+   "name": "Vo Thanh Tam"
+  },
+  {
+   "name": "Lam Minh Thang"
+  },
+  {
+   "name": "My Hoa"
+  },
+  {
+   "name": "Long Dep Trai"
+  },
+  {
+   "name": "Hua Minh Dat"
+  },
+  {
+   "name": "Quach Ngoc Tuyen"
+  },
+  {
+   "name": "كيم شوان"
+  },
+  {
+   "name": "Trong Hai"
+  }
+ ],
+ "crew": [
+  {
+   "name": "Ly Hai",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:49:18+00:00"
 }

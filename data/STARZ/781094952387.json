@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNPROGRAMUAETEAM2026Y2025S01E003AR/ADMNPROGRAMUAETEAM2026Y2025S01E003AR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNPROGRAMUAETEAM2026Y2025S01E003AR/ADMNPROGRAMUAETEAM2026Y2025S01E003AR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2025,
  "genres": [
   "كرة القدم"
  ],
@@ -109,8 +109,18 @@
    "episodes_count": 8
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "متعدد"
+  }
+ ],
+ "crew": [
+  {
+   "name": "متعدد",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:17:17+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:19:41+00:00"
 }

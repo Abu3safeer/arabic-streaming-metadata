@@ -1,58 +1,67 @@
 {
-  "platform": "NF",
-  "id": "82012956",
-  "url": "https://www.netflix.com/sa/title/82012956",
-  "type": "movie",
-  "title": {
-    "ar": "فيلم مونونوكي: فصل 3 - لعنة الأفعى",
-    "en": "Mononoke The Movie: Chapter Ⅲ - The Curse of the Serpent"
+ "platform": "NF",
+ "id": "82012956",
+ "url": "https://www.netflix.com/sa/title/82012956",
+ "type": "movie",
+ "title": {
+  "ar": "فيلم مونونوكي: فصل 3 - لعنة الأفعى",
+  "en": "Mononoke The Movie: Chapter Ⅲ - The Curse of the Serpent"
+ },
+ "description": {
+  "ar": "حين تضرب المأساة أروقة \"أوكو\"، تُظهِر شهوات البشر المشوّهة والأحقاد المتجذرة ألدّ خصوم \"بائع الدواء\" على الإطلاق.",
+  "en": "When tragedy strikes within the walls of the Ōoku, twisted human passions and festering grudges spawn the Medicine Seller's most fearsome opponent yet."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABR0SqFsczbwo1PPDSWO1q8ZLreRqip3_7mAYiEpDlGJXJ90quXoBs1svJ42grU15bAfTM_SzHQM1dvq623Zewo3OCMYB3INfzVtKCu0sRB_TKi4rwCQccMvxyptqpblKWVtlxg.jpg?r=552",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABddQmjfs8Hq0Z20VolZcS25cQVRFK-pVD_3FnXRaApAfDKfwN_WyMR0ZkgdSH5I6bxD-ITFDpb9wc_TMsVhZm-_Ugj1AzSN35SJf.jpg?r=b72",
+ "year": 2026,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "هيروشي كامييا"
   },
-  "description": {
-    "ar": "حين تضرب المأساة أروقة \"أوكو\"، تُظهِر شهوات البشر المشوّهة والأحقاد المتجذرة ألدّ خصوم \"بائع الدواء\" على الإطلاق.",
-    "en": "When tragedy strikes within the walls of the Ōoku, twisted human passions and festering grudges spawn the Medicine Seller's most fearsome opponent yet."
+  {
+   "name": "أتسومي تينازاكي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABR0SqFsczbwo1PPDSWO1q8ZLreRqip3_7mAYiEpDlGJXJ90quXoBs1svJ42grU15bAfTM_SzHQM1dvq623Zewo3OCMYB3INfzVtKCu0sRB_TKi4rwCQccMvxyptqpblKWVtlxg.jpg?r=552",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABddQmjfs8Hq0Z20VolZcS25cQVRFK-pVD_3FnXRaApAfDKfwN_WyMR0ZkgdSH5I6bxD-ITFDpb9wc_TMsVhZm-_Ugj1AzSN35SJf.jpg?r=b72",
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "هيروشي كامييا"
-    },
-    {
-      "name": "أتسومي تينازاكي"
-    },
-    {
-      "name": "ميو إيرينو"
-    },
-    {
-      "name": "كنجيرو تسودا"
-    },
-    {
-      "name": "يوشيكو ساكاكيبارا"
-    },
-    {
-      "name": "تومويو كوروساوا"
-    },
-    {
-      "name": "يوكو هيكاسا"
-    },
-    {
-      "name": "هاروكا توماتسو"
-    },
-    {
-      "name": "يوكي كاجي"
-    },
-    {
-      "name": "جون فوكوياما"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:04:47+00:00"
+  {
+   "name": "ميو إيرينو"
+  },
+  {
+   "name": "كنجيرو تسودا"
+  },
+  {
+   "name": "يوشيكو ساكاكيبارا"
+  },
+  {
+   "name": "تومويو كوروساوا"
+  },
+  {
+   "name": "يوكو هيكاسا"
+  },
+  {
+   "name": "هاروكا توماتسو"
+  },
+  {
+   "name": "يوكي كاجي"
+  },
+  {
+   "name": "جون فوكوياما"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كينجي ناكامورا",
+   "job": "Director"
+  },
+  {
+   "name": "تومواكي كوشيدا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:23:31+00:00"
 }

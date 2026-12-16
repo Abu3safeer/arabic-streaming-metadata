@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81416661",
-  "url": "https://www.netflix.com/sa/title/81416661",
-  "type": "movie",
-  "title": {
-    "ar": "The Guardian",
-    "en": "The Guardian"
+ "platform": "NF",
+ "id": "81416661",
+ "url": "https://www.netflix.com/sa/title/81416661",
+ "type": "movie",
+ "title": {
+  "ar": "The Guardian",
+  "en": "The Guardian"
+ },
+ "description": {
+  "ar": "A tragedy surrounding a pop star propels her backup singer to fame, but the new star is plagued by supernatural occurrences.",
+  "en": "A tragedy surrounding a pop star propels her backup singer to fame, but the new star is plagued by supernatural occurrences."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABerw5qz8gGsRb8UGv82RGKKdalwImcn-MFnnpiM5VzyjXm7bRbJL_XXbjfEGbdlb608yZJXy7lsujEgW-FSLVXyKEKIrwHfldUQC.jpg?r=657",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABbz12FMzgRfrCNaKToM_qQ-U3DokgVTp_r1CYpH9XZ8x0ZO133ZpoPCAYbtgB66ur2K_6_09BprgGi3TjdNdYwQ_ZZkiyfLBlXKi.jpg?r=7d1",
+ "year": 2021,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "تروك آن"
   },
-  "description": {
-    "ar": "A tragedy surrounding a pop star propels her backup singer to fame, but the new star is plagued by supernatural occurrences.",
-    "en": "A tragedy surrounding a pop star propels her backup singer to fame, but the new star is plagued by supernatural occurrences."
+  {
+   "name": "آمي"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABerw5qz8gGsRb8UGv82RGKKdalwImcn-MFnnpiM5VzyjXm7bRbJL_XXbjfEGbdlb608yZJXy7lsujEgW-FSLVXyKEKIrwHfldUQC.jpg?r=657",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABbz12FMzgRfrCNaKToM_qQ-U3DokgVTp_r1CYpH9XZ8x0ZO133ZpoPCAYbtgB66ur2K_6_09BprgGi3TjdNdYwQ_ZZkiyfLBlXKi.jpg?r=7d1",
-  "year": 2021,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "تروك آن"
-    },
-    {
-      "name": "آمي"
-    },
-    {
-      "name": "ساليم"
-    },
-    {
-      "name": "صامويل آن"
-    },
-    {
-      "name": "ترونغ ترين"
-    },
-    {
-      "name": "تان توي"
-    },
-    {
-      "name": "نوين آن دونغ"
-    },
-    {
-      "name": "تو فو"
-    },
-    {
-      "name": "تران لي نوين"
-    },
-    {
-      "name": "توي كيو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:10:19+00:00"
+  {
+   "name": "ساليم"
+  },
+  {
+   "name": "صامويل آن"
+  },
+  {
+   "name": "ترونغ ترين"
+  },
+  {
+   "name": "تان توي"
+  },
+  {
+   "name": "نوين آن دونغ"
+  },
+  {
+   "name": "تو فو"
+  },
+  {
+   "name": "تران لي نوين"
+  },
+  {
+   "name": "توي كيو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فيكتور فو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:43:15+00:00"
 }

@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "82034831",
-  "url": "https://www.netflix.com/sa/title/82034831",
-  "type": "movie",
-  "title": {
-    "ar": "متجر الإيدلي",
-    "en": "Idli Kadai"
+ "platform": "NF",
+ "id": "82034831",
+ "url": "https://www.netflix.com/sa/title/82034831",
+ "type": "movie",
+ "title": {
+  "ar": "متجر الإيدلي",
+  "en": "Idli Kadai"
+ },
+ "description": {
+  "ar": "يتخلى مدير تنفيذي عن حياة الرفاهية المُربحة ليتفرّغ لإدارة متجر عائلته الريفي المتخصص في تحضير طبق الإيدلي، لكن قوًى انتقامية من الماضي تهدد المسار الجديد الذي اختاره.",
+  "en": "An executive forgoes a lucrative life of comfort to run his family's rural idli shop, but vengeful forces from the past threaten his newly chosen path."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfNaWWrNTmA4uFNEh7gC7XMyNQzHmGtmIqgeUC5AB09fhQsQ41e1QXdQdfislxOX4f8R0SijED5PMymmNev2ixbp5prDkerfUSZM.jpg?r=f0b",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQfuzTXJmCUGk1jomI65gT28XsfXjUNi5eQBtEUUE_W7O8rPSuPSLm3khcL4nOUyLViiTqec4fit49zM6ucF4LUZHHsbnRO--s0o.jpg?r=1eb",
+ "year": 2025,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "دانوش"
   },
-  "description": {
-    "ar": "يتخلى مدير تنفيذي عن حياة الرفاهية المُربحة ليتفرّغ لإدارة متجر عائلته الريفي المتخصص في تحضير طبق الإيدلي، لكن قوًى انتقامية من الماضي تهدد المسار الجديد الذي اختاره.",
-    "en": "An executive forgoes a lucrative life of comfort to run his family's rural idli shop, but vengeful forces from the past threaten his newly chosen path."
+  {
+   "name": "آرون فيجاي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfNaWWrNTmA4uFNEh7gC7XMyNQzHmGtmIqgeUC5AB09fhQsQ41e1QXdQdfislxOX4f8R0SijED5PMymmNev2ixbp5prDkerfUSZM.jpg?r=f0b",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQfuzTXJmCUGk1jomI65gT28XsfXjUNi5eQBtEUUE_W7O8rPSuPSLm3khcL4nOUyLViiTqec4fit49zM6ucF4LUZHHsbnRO--s0o.jpg?r=1eb",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "دانوش"
-    },
-    {
-      "name": "آرون فيجاي"
-    },
-    {
-      "name": "ساثياراج"
-    },
-    {
-      "name": "ساموثيراكاني"
-    },
-    {
-      "name": "نيثيا مينين"
-    },
-    {
-      "name": "شاليني باندي"
-    },
-    {
-      "name": "راجكيران"
-    },
-    {
-      "name": "رادهاكريشنان بارتيبان"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:41:16+00:00"
+  {
+   "name": "ساثياراج"
+  },
+  {
+   "name": "ساموثيراكاني"
+  },
+  {
+   "name": "نيثيا مينين"
+  },
+  {
+   "name": "شاليني باندي"
+  },
+  {
+   "name": "راجكيران"
+  },
+  {
+   "name": "رادهاكريشنان بارتيبان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "دانوش",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:55:41+00:00"
 }

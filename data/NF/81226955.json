@@ -1,31 +1,36 @@
 {
-  "platform": "NF",
-  "id": "81226955",
-  "url": "https://www.netflix.com/sa/title/81226955",
-  "type": "movie",
-  "title": {
-    "ar": "WHAT DID JACK DO?‎",
-    "en": "WHAT DID JACK DO?"
-  },
-  "description": {
-    "ar": "يستجوب محقّق قردًا متّهمًا بارتكاب جريمة قتل... فهل هو مذنب حقًّا أم أنّه بريء ممّا نُسب إليه؟ استمع إلى قصّته لتعرف الإجابة!",
-    "en": "A detective interrogates a monkey who is suspected of murder."
-  },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZ8EF8ucH3ubMjP2SF5jT6aXf5fRMNd9aVWZMnUUPeeSvuLpZhAqFNWYRqIXo1shBEqTaL97IUA4-3IPpw23cX6gVNredOwSp2vAhbthvwQkOQmDiTxT7qM1quuYqzvgU7IIpg.jpg?r=f78",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRwpIoGM9WiiroT3p0KQBPw2P7DvNBAMXJEV8zidBhdwxRN0jc6gknBI3msn9rSiq4QMf91qp8FNrDAe3_BiKyi_BYmpwIew6qLw.jpg?r=60f",
-  "year": 2020,
-  "genres": [
-    "أعمال غموض"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ديفيد لينتش"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:39:59+00:00"
+ "platform": "NF",
+ "id": "81226955",
+ "url": "https://www.netflix.com/sa/title/81226955",
+ "type": "movie",
+ "title": {
+  "ar": "WHAT DID JACK DO?‎",
+  "en": "WHAT DID JACK DO?"
+ },
+ "description": {
+  "ar": "يستجوب محقّق قردًا متّهمًا بارتكاب جريمة قتل... فهل هو مذنب حقًّا أم أنّه بريء ممّا نُسب إليه؟ استمع إلى قصّته لتعرف الإجابة!",
+  "en": "A detective interrogates a monkey who is suspected of murder."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZ8EF8ucH3ubMjP2SF5jT6aXf5fRMNd9aVWZMnUUPeeSvuLpZhAqFNWYRqIXo1shBEqTaL97IUA4-3IPpw23cX6gVNredOwSp2vAhbthvwQkOQmDiTxT7qM1quuYqzvgU7IIpg.jpg?r=f78",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRwpIoGM9WiiroT3p0KQBPw2P7DvNBAMXJEV8zidBhdwxRN0jc6gknBI3msn9rSiq4QMf91qp8FNrDAe3_BiKyi_BYmpwIew6qLw.jpg?r=60f",
+ "year": 2020,
+ "genres": [
+  "أعمال غموض"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ديفيد لينتش"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ديفيد لينتش",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:53:55+00:00"
 }

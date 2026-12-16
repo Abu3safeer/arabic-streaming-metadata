@@ -1,58 +1,67 @@
 {
-  "platform": "NF",
-  "id": "82630592",
-  "url": "https://www.netflix.com/sa/title/82630592",
-  "type": "movie",
-  "title": {
-    "ar": "الإخوة الكبار",
-    "en": "Gatao: Big Brothers"
+ "platform": "NF",
+ "id": "82630592",
+ "url": "https://www.netflix.com/sa/title/82630592",
+ "type": "movie",
+ "title": {
+  "ar": "الإخوة الكبار",
+  "en": "Gatao: Big Brothers"
+ },
+ "description": {
+  "ar": "بعد أن يشعل والده شرارة الحرب بين العصابات المتناحرة، القديمة منها والجديدة، يحاول رجل بسط سيطرته على عالم الجريمة الملطخ بالدماء في \"تايوان\".",
+  "en": "When his father sparks an explosive turf war between old and new rival gangs, a man tries to take over Taiwan's blood-soaked criminal underworld."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcEn62sHO2pHrtm57V1YCcd-mvRgfYMTbcC-A0UGlk81cy9YLEZV7Qhu888Dt9FDm56SqnjIBzOAYQV5XZ3Z4c0qyHLS4UxF8VDs.jpg?r=596",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABawGtEYtlrtCivKzZM2pyvEMdDBSCMEw-1m6JAOMl8B2C7aD5Mana30Z6bkaeT5ZujYkioeF5uV9z1hYMih4tlbzz8xjYcNFbyvL.jpg?r=ca6",
+ "year": 2025,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جاك كاو"
   },
-  "description": {
-    "ar": "بعد أن يشعل والده شرارة الحرب بين العصابات المتناحرة، القديمة منها والجديدة، يحاول رجل بسط سيطرته على عالم الجريمة الملطخ بالدماء في \"تايوان\".",
-    "en": "When his father sparks an explosive turf war between old and new rival gangs, a man tries to take over Taiwan's blood-soaked criminal underworld."
+  {
+   "name": "تساي تشين-نان"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcEn62sHO2pHrtm57V1YCcd-mvRgfYMTbcC-A0UGlk81cy9YLEZV7Qhu888Dt9FDm56SqnjIBzOAYQV5XZ3Z4c0qyHLS4UxF8VDs.jpg?r=596",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABec9IGMrLjo4fL3SCVhA5Iykj8-ABazp-JmdjFwxZuwVRxxdnMsyziE9E5BvRlcqN0qq7M1QvtRZ3TfOiOouCJ0GFU4SbAzBEm-O.jpg?r=141",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جاك كاو"
-    },
-    {
-      "name": "تساي تشين-نان"
-    },
-    {
-      "name": "تاي بو"
-    },
-    {
-      "name": "جيسون كينغ"
-    },
-    {
-      "name": "لونغ تيان سيانغ"
-    },
-    {
-      "name": "تسوي هاو جان"
-    },
-    {
-      "name": "جيسون وانغ"
-    },
-    {
-      "name": "شيا تشينغ تينغ"
-    },
-    {
-      "name": "صن بينغ"
-    },
-    {
-      "name": "براندو هوانغ"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:42:21+00:00"
+  {
+   "name": "تاي بو"
+  },
+  {
+   "name": "جيسون كينغ"
+  },
+  {
+   "name": "لونغ تيان سيانغ"
+  },
+  {
+   "name": "تسوي هاو جان"
+  },
+  {
+   "name": "جيسون وانغ"
+  },
+  {
+   "name": "شيا تشينغ تينغ"
+  },
+  {
+   "name": "صن بينغ"
+  },
+  {
+   "name": "براندو هوانغ"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ياو هونغ آي",
+   "job": "Director"
+  },
+  {
+   "name": "راي جيانغ",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:25:06+00:00"
 }

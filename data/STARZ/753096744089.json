@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-bilibili-avod/WORDOFHONORY2022S01E001ZH/WORDOFHONORY2022S01E001ZH-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-bilibili-avod/WORDOFHONORY2022S01E001ZH/WORDOFHONORY2022S01E001ZH-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2022,
  "genres": [
   "آكشن",
   "مغامرة"
@@ -270,8 +270,24 @@
    "episodes_count": 24
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "لي لنلنق"
+  },
+  {
+   "name": "وي وي"
+  },
+  {
+   "name": "تنق زيكسي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "تنق ين",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:18:44+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:21:09+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81519233",
-  "url": "https://www.netflix.com/sa/title/81519233",
-  "type": "movie",
-  "title": {
-    "ar": "ظواهر غريبة",
-    "en": "Phenomena"
+ "platform": "NF",
+ "id": "81519233",
+ "url": "https://www.netflix.com/sa/title/81519233",
+ "type": "movie",
+ "title": {
+  "ar": "ظواهر غريبة",
+  "en": "Phenomena"
+ },
+ "description": {
+  "ar": "تخضع قدرات ثلاث نساء في منتصف العمر، يستكشفن الأحداث الخارقة، للاختبار حين يختفي قائدهنّ القسيس \"بيلون\"… مستوحًى من مجموعة \"هيبتا\" الحقيقية.",
+  "en": "Three middle-aged women who investigate paranormal events are put to the test when their leader Father Pilón disappears. Inspired by the real Hepta Group."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbChcI9dFjFG_xa123QP0RSBMUIyCCZIrs-yLBSce_r8APq3XJ579JrWcRazAsE23VBrzwGyWqcoxWnF0_WuE2FZ4iITUxdNGNUJIr8-PRK2Hml2Im8SBCxac9AMpo6W1OsCZg.jpg?r=8ce",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABW2_tBHHcFsxGROMz0ku2lauxd7Z7S58gVxIHSuUY0kbVu9FPSyxg_NGaiR4uL4TGKfzX6ylSdz1W_suqlUF1FQjum3hSDPf4w2B.jpg?r=1c7",
+ "year": 2023,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "بيلين رودا"
   },
-  "description": {
-    "ar": "تخضع قدرات ثلاث نساء في منتصف العمر، يستكشفن الأحداث الخارقة، للاختبار حين يختفي قائدهنّ القسيس \"بيلون\"… مستوحًى من مجموعة \"هيبتا\" الحقيقية.",
-    "en": "Three middle-aged women who investigate paranormal events are put to the test when their leader Father Pilón disappears. Inspired by the real Hepta Group."
+  {
+   "name": "غراسيا أولايو"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbChcI9dFjFG_xa123QP0RSBMUIyCCZIrs-yLBSce_r8APq3XJ579JrWcRazAsE23VBrzwGyWqcoxWnF0_WuE2FZ4iITUxdNGNUJIr8-PRK2Hml2Im8SBCxac9AMpo6W1OsCZg.jpg?r=8ce",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABW2_tBHHcFsxGROMz0ku2lauxd7Z7S58gVxIHSuUY0kbVu9FPSyxg_NGaiR4uL4TGKfzX6ylSdz1W_suqlUF1FQjum3hSDPf4w2B.jpg?r=1c7",
-  "year": 2023,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "بيلين رودا"
-    },
-    {
-      "name": "غراسيا أولايو"
-    },
-    {
-      "name": "توني أكوستا"
-    },
-    {
-      "name": "إيميليو غوتيريز كابا"
-    },
-    {
-      "name": "مايرين إيبرغورين"
-    },
-    {
-      "name": "إيفان ماساغويه"
-    },
-    {
-      "name": "أوسكار أورتونيو"
-    },
-    {
-      "name": "أنتونيو باغودو"
-    },
-    {
-      "name": "لورينا لوبيز"
-    },
-    {
-      "name": "ماريا خيل"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:51:27+00:00"
+  {
+   "name": "توني أكوستا"
+  },
+  {
+   "name": "إيميليو غوتيريز كابا"
+  },
+  {
+   "name": "مايرين إيبرغورين"
+  },
+  {
+   "name": "إيفان ماساغويه"
+  },
+  {
+   "name": "أوسكار أورتونيو"
+  },
+  {
+   "name": "أنتونيو باغودو"
+  },
+  {
+   "name": "لورينا لوبيز"
+  },
+  {
+   "name": "ماريا خيل"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كارلوس ثيرون",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:30:42+00:00"
 }

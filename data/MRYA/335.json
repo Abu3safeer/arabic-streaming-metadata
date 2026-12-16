@@ -5,11 +5,11 @@
  "type": "movie",
  "title": {
   "ar": "مهرجان الطفل",
-  "en": null
+  "en": "Mehrajan Al-Tifl"
  },
  "description": {
   "ar": "البرنامج المحلي للأطفال يعرض فعاليات مهرجان الطفل في الشارقة ويوجد عدة فقرات في البرنامج تعبر عن فرحة الاطفال التي كانت في تلك الفترة /البرنامج من تقديم وأعداد جميل الرفاعي",
-  "en": null
+  "en": "The local program for children presents the activities of the Children’s Festival in Sharjah. There are several paragraphs in the program that express the joy of the children that was during that period / The program is presented and prepared by Jamil Al-Rifai"
  },
  "poster": "https://maraya.faulio.com/storage/mediagallery/98/93/e5b4de34d6f6e64a311b7e46be187699aac814d1.jpg",
  "backdrop": "https://maraya.faulio.com/storage/mediagallery/47/25/1447303895d56b26aa2afde39fb542fccdb97baf.jpg",
@@ -20,6 +20,24 @@
  "seasons_count": 2,
  "episodes_count": 37,
  "seasons": [
+  {
+   "number": 2,
+   "id": "1311",
+   "title": "الموسم الثاني",
+   "episodes_count": 1,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "37621",
+     "title": "مهرجان الطفل - 03",
+     "description": null,
+     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/1100000/Poster-1143567-3-6980147-1.jpg",
+     "url": "https://maraya.sba.net.ae/ar/title/335?audio=37621",
+     "duration_sec": 937,
+     "air_date": null
+    }
+   ]
+  },
   {
    "number": 1,
    "id": "994",
@@ -387,24 +405,6 @@
      "air_date": null
     }
    ]
-  },
-  {
-   "number": 2,
-   "id": "1311",
-   "title": "الموسم الثاني",
-   "episodes_count": 1,
-   "episodes": [
-    {
-     "number": 1,
-     "id": "37621",
-     "title": "مهرجان الطفل - 03",
-     "description": null,
-     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/1100000/Poster-1143567-3-6980147-1.jpg",
-     "url": "https://maraya.sba.net.ae/ar/episode/37621",
-     "duration_sec": 937,
-     "air_date": null
-    }
-   ]
   }
  ],
  "cast": [],
@@ -418,5 +418,5 @@
  "channels": [
   "الشارقة"
  ],
- "fetched_at": "2026-12-15T05:31:55+00:00"
+ "fetched_at": "2026-12-16T14:20:34+00:00"
 }

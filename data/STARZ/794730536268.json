@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-humtv-avod/AVODMUAMMAY2025S01E001UR/AVODMUAMMAY2025S01E001UR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-humtv-avod/AVODMUAMMAY2025S01E001UR/AVODMUAMMAY2025S01E001UR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2025,
  "genres": [
   "دراما"
  ],
@@ -379,8 +379,24 @@
    "episodes_count": 35
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "عثمان مختار"
+  },
+  {
+   "name": "ماريا واستي"
+  },
+  {
+   "name": "صبا قمر"
+  }
+ ],
+ "crew": [
+  {
+   "name": "شاكيل خان",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:16:56+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:19:20+00:00"
 }

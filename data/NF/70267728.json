@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70267728",
-  "url": "https://www.netflix.com/sa/title/70267728",
-  "type": "movie",
-  "title": {
-    "ar": "تربو",
-    "en": "Turbo"
+ "platform": "NF",
+ "id": "70267728",
+ "url": "https://www.netflix.com/sa/title/70267728",
+ "type": "movie",
+ "title": {
+  "ar": "تربو",
+  "en": "Turbo"
+ },
+ "description": {
+  "ar": "هو حلزون يعشق السرعة يحلم بأن يصبح أعظم متسابق سيارات في العالم، ويحظى بالفرصة لتحقيق أحلامه عندما يتعرّض لحادث يُكسبه سرعة خارقة.",
+  "en": "A speed-loving snail, who dreams of being the world's greatest race car driver, gets his chance when an accident imbues him with high-octane speed."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXUjsg4UgqJk5L5EGUbjL8gbZHw6gAgDqebAZfkR2Ig8DD5jZ3_yhDk8n51WjcflqF_vA6BhAr6gpFQMe43tWS1e-IehvtIDIE6yNSuA10W2wsd5LoCrwMFGvKqjEf_JWjgk3Dtbw1yFsosmW_Ha-vhIC6HlL9hiYkPFKzGW4Fn4pGIvtLhNov8GAhzdZSvWPNSdeWeXACVjDs8tNQKXBXT0Ew37R-f6S1tbeTednxeOyUxCHS70if64aOOX5_f3PNyJ2Mp1VqDGcdIgDrzGM7vAgt6YK-JmdT3IG0-iumGCwj5wllww88evJqm_QcF2iiisFCZCB8jvwgE.jpg?r=f73",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABX1DctazKEMZfp1eCL1KO8r-Gdf4s5ZFKtWtuLhUyV0J-YjK026Aw9gYc-8NctD9FPPGQCZ-cA3KAnlpShiOFWJ11gQPOC48rdqj.jpg?r=ab9",
+ "year": 2013,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "رايان رينولدز"
   },
-  "description": {
-    "ar": "هو حلزون يعشق السرعة يحلم بأن يصبح أعظم متسابق سيارات في العالم، ويحظى بالفرصة لتحقيق أحلامه عندما يتعرّض لحادث يُكسبه سرعة خارقة.",
-    "en": "A speed-obsessed snail who dreams of being the world's greatest race car driver gets his chance when an accident imbues him with high-octane speed."
+  {
+   "name": "بول جياماتي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXUjsg4UgqJk5L5EGUbjL8gbZHw6gAgDqebAZfkR2Ig8DD5jZ3_yhDk8n51WjcflqF_vA6BhAr6gpFQMe43tWS1e-IehvtIDIE6yNSuA10W2wsd5LoCrwMFGvKqjEf_JWjgk3Dtbw1yFsosmW_Ha-vhIC6HlL9hiYkPFKzGW4Fn4pGIvtLhNov8GAhzdZSvWPNSdeWeXACVjDs8tNQKXBXT0Ew37R-f6S1tbeTednxeOyUxCHS70if64aOOX5_f3PNyJ2Mp1VqDGcdIgDrzGM7vAgt6YK-JmdT3IG0-iumGCwj5wllww88evJqm_QcF2iiisFCZCB8jvwgE.jpg?r=f73",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABX1DctazKEMZfp1eCL1KO8r-Gdf4s5ZFKtWtuLhUyV0J-YjK026Aw9gYc-8NctD9FPPGQCZ-cA3KAnlpShiOFWJ11gQPOC48rdqj.jpg?r=ab9",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "رايان رينولدز"
-    },
-    {
-      "name": "بول جياماتي"
-    },
-    {
-      "name": "صامويل جاكسون"
-    },
-    {
-      "name": "مايكل بينيا"
-    },
-    {
-      "name": "لويس غوزمان"
-    },
-    {
-      "name": "بيل هادر"
-    },
-    {
-      "name": "سنوب دوغ"
-    },
-    {
-      "name": "مايا رودولف"
-    },
-    {
-      "name": "بين شوارتز"
-    },
-    {
-      "name": "ريتشارد جينكينز"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:43:23+00:00"
+  {
+   "name": "صامويل جاكسون"
+  },
+  {
+   "name": "مايكل بينيا"
+  },
+  {
+   "name": "لويس غوزمان"
+  },
+  {
+   "name": "بيل هادر"
+  },
+  {
+   "name": "سنوب دوغ"
+  },
+  {
+   "name": "مايا رودولف"
+  },
+  {
+   "name": "بين شوارتز"
+  },
+  {
+   "name": "ريتشارد جينكينز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ديفيد سورين",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:58:44+00:00"
 }

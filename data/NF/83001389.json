@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "83001389",
-  "url": "https://www.netflix.com/sa/title/83001389",
-  "type": "movie",
-  "title": {
-    "ar": "ثمن الكرامة",
-    "en": "Enna Vilai : The Price of Dignity"
+ "platform": "NF",
+ "id": "83001389",
+ "url": "https://www.netflix.com/sa/title/83001389",
+ "type": "movie",
+ "title": {
+  "ar": "ثمن الكرامة",
+  "en": "Enna Vilai : The Price of Dignity"
+ },
+ "description": {
+  "ar": "يعثر صياد على ميدالية ذهبية أثناء بحثه عن العملات في عرض البحر، لكن اتهامه بسرقتها يجرّه إلى معركة قضائية مع الدولة لحسم ملكيتها.",
+  "en": "After a fisherman finds a gold medallion while diving for coins, a theft accusation thrusts him into a legal battle with the state over its ownership."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaaRhrwn1i47Q4KjSlzT_Chx2WjdVqkMlbfbrJMhwKxhE0HPbFBonecfHk-WQWeo7kHX26S1t6MtWteFNfIrGVmnuKj0KW8bpcPQ.jpg?r=010",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTsQU16EuwSivo5MeeqwPLET0BZq6MrVHJbBFtEGtnoHEdAdIiZmEpG1ubWgS5mxEHWFPbXqu-7kKkaK7HmdecAktyJGhYrM1dew.jpg?r=f1b",
+ "year": 2026,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كاروناس"
   },
-  "description": {
-    "ar": "يعثر صياد على ميدالية ذهبية أثناء بحثه عن العملات في عرض البحر، لكن اتهامه بسرقتها يجرّه إلى معركة قضائية مع الدولة لحسم ملكيتها.",
-    "en": "After a fisherman finds a gold medallion while diving for coins, a theft accusation thrusts him into a legal battle with the state over its ownership."
+  {
+   "name": "نيميشا ساجايان"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaaRhrwn1i47Q4KjSlzT_Chx2WjdVqkMlbfbrJMhwKxhE0HPbFBonecfHk-WQWeo7kHX26S1t6MtWteFNfIrGVmnuKj0KW8bpcPQ.jpg?r=010",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTsQU16EuwSivo5MeeqwPLET0BZq6MrVHJbBFtEGtnoHEdAdIiZmEpG1ubWgS5mxEHWFPbXqu-7kKkaK7HmdecAktyJGhYrM1dew.jpg?r=f1b",
-  "year": 2026,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كاروناس"
-    },
-    {
-      "name": "نيميشا ساجايان"
-    },
-    {
-      "name": "فيجايلاكشمي فيراماني"
-    },
-    {
-      "name": "شاشا شيفاكومار"
-    },
-    {
-      "name": "كاماليش جاغان"
-    },
-    {
-      "name": "هيشا"
-    },
-    {
-      "name": "باندي"
-    },
-    {
-      "name": "تشيتان تشينو"
-    },
-    {
-      "name": "فيفيا سانت"
-    },
-    {
-      "name": "موهان رامان"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:01:44+00:00"
+  {
+   "name": "فيجايلاكشمي فيراماني"
+  },
+  {
+   "name": "شاشا شيفاكومار"
+  },
+  {
+   "name": "كاماليش جاغان"
+  },
+  {
+   "name": "هيشا"
+  },
+  {
+   "name": "باندي"
+  },
+  {
+   "name": "تشيتان تشينو"
+  },
+  {
+   "name": "فيفيا سانت"
+  },
+  {
+   "name": "موهان رامان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ساجيف باجور",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:37:20+00:00"
 }

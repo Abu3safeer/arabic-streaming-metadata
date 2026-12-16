@@ -5,11 +5,11 @@
  "type": "movie",
  "title": {
   "ar": "مهرجان خورفكان المسرحي",
-  "en": null
+  "en": "Khorfakkan Theatrical Festival"
  },
  "description": {
   "ar": "أضخم تظاهرة فنية تفاعلية تنظم في فضاء مفتوح على مدار يوم واحد",
-  "en": null
+  "en": "The largest interactive artistic event, held in an open space over the course of one day"
  },
  "poster": "https://maraya.faulio.com/storage/mediagallery/df/e4/bdaf83917e83e1e9e19c4d1835d94ce936198751.jpg",
  "backdrop": "https://maraya.faulio.com/storage/mediagallery/39/7c/2c958c1c44630521b4639aed8114565745ba9501.jpg",
@@ -20,6 +20,42 @@
  "seasons_count": 3,
  "episodes_count": 3,
  "seasons": [
+  {
+   "number": 3,
+   "id": "4978",
+   "title": "الموسم الثالث",
+   "episodes_count": 1,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "135643",
+     "title": "مهرجان خورفكان المسرحي بدورته 11",
+     "description": "ضيوف الحلقة : \nمنى إبراهيم بن يعروف - كاتب ومخرج مسرحي \nعبدالله الحريبي - مخرج مسرحي \nجمعة علي - ممثل ومخرج \nإبراهيم القحومي - ممثل ومخرج \nفيصل موسى -ممثل ومخرج مسرحي \nهبة ديب - ممثل ومخرج مسرحي",
+     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/2500000/Poster-73U3F9o3yvdU1cZCXd4mpg-3-505424835-1.jpg",
+     "url": "https://maraya.sba.net.ae/ar/title/3431?audio=135643",
+     "duration_sec": 8981,
+     "air_date": null
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "id": "4268",
+   "title": "الموسم الثاني",
+   "episodes_count": 1,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "118598",
+     "title": "مهرجان خورفكان المسرحي - الدورة العاشرة",
+     "description": "ضيوف الحلقة : \nمحمد عبدالله - مخرج مسرحية الضيف \nالرائد الدكتور جابر علي الريسي - مدير فرع الشرطة المجتمعية - مركز شرطة خورفكان الشامل \nفيصل موسى -مخرج وممثل مسرحي \nأشجان - ممثلة \nأحمد إبراهيم - ممثل مسرحي \nمحمد حاجي - مخرج مسرحي",
+     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/2100000/Poster-qZVwMfrdexLxUYNe7kau2A-3-505213553-1.jpg",
+     "url": "https://maraya.sba.net.ae/ar/title/3431?audio=118598",
+     "duration_sec": 10367,
+     "air_date": null
+    }
+   ]
+  },
   {
    "number": 1,
    "id": "3432",
@@ -37,42 +73,6 @@
      "air_date": null
     }
    ]
-  },
-  {
-   "number": 2,
-   "id": "4268",
-   "title": "الموسم الثاني",
-   "episodes_count": 1,
-   "episodes": [
-    {
-     "number": 1,
-     "id": "118598",
-     "title": "مهرجان خورفكان المسرحي - الدورة العاشرة",
-     "description": "ضيوف الحلقة : \nمحمد عبدالله - مخرج مسرحية الضيف \nالرائد الدكتور جابر علي الريسي - مدير فرع الشرطة المجتمعية - مركز شرطة خورفكان الشامل \nفيصل موسى -مخرج وممثل مسرحي \nأشجان - ممثلة \nأحمد إبراهيم - ممثل مسرحي \nمحمد حاجي - مخرج مسرحي",
-     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/2100000/Poster-qZVwMfrdexLxUYNe7kau2A-3-505213553-1.jpg",
-     "url": "https://maraya.sba.net.ae/ar/episode/118598",
-     "duration_sec": 10367,
-     "air_date": null
-    }
-   ]
-  },
-  {
-   "number": 3,
-   "id": "4978",
-   "title": "الموسم الثالث",
-   "episodes_count": 1,
-   "episodes": [
-    {
-     "number": 1,
-     "id": "135643",
-     "title": "مهرجان خورفكان المسرحي بدورته 11",
-     "description": "ضيوف الحلقة : \nمنى إبراهيم بن يعروف - كاتب ومخرج مسرحي \nعبدالله الحريبي - مخرج مسرحي \nجمعة علي - ممثل ومخرج \nإبراهيم القحومي - ممثل ومخرج \nفيصل موسى -ممثل ومخرج مسرحي \nهبة ديب - ممثل ومخرج مسرحي",
-     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/2500000/Poster-73U3F9o3yvdU1cZCXd4mpg-3-505424835-1.jpg",
-     "url": "https://maraya.sba.net.ae/ar/episode/135643",
-     "duration_sec": 8981,
-     "air_date": null
-    }
-   ]
   }
  ],
  "cast": [],
@@ -81,5 +81,5 @@
  "channels": [
   "قناة الشرقية من كلباء"
  ],
- "fetched_at": "2026-12-15T05:46:33+00:00"
+ "fetched_at": "2026-12-16T14:39:36+00:00"
 }

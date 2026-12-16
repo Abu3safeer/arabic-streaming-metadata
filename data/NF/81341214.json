@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81341214",
-  "url": "https://www.netflix.com/sa/title/81341214",
-  "type": "movie",
-  "title": {
-    "ar": "الغابة المأساوية",
-    "en": "Tragic Jungle"
+ "platform": "NF",
+ "id": "81341214",
+ "url": "https://www.netflix.com/sa/title/81341214",
+ "type": "movie",
+ "title": {
+  "ar": "الغابة المأساوية",
+  "en": "Tragic Jungle"
+ },
+ "description": {
+  "ar": "هربًا من زواج مدبّر، تفرّ شابّة إلى أعماق غابة \"المايا\"... وهناك تمزج طبيعة الأدغال الجامحة ما بين البشر والظواهر الخارقة.",
+  "en": "To escape an arranged marriage, a woman flees into the depths of the Mayan jungle, where untamed nature merges the human and the supernatural."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfE5vK2QLHZbosdUZOdUwnjmVhMDI2ZlO0hkGBTh3fM_qyUA64NFnRmiYwUxguZqZcgLp0OHk56PgAB2-bNTU-E5dkZkvtVBtUjGKDDVebZgfx8KpG3ZnjpAv3FVpB6QPdbkRg.jpg?r=0ab",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfjFJPPjYj_roUaGcG3cRwcFK9knEExlI1zWr0zDYzn71owx4gR1oiAi6c_MQFMMXNETS2ZhW9iFfUStT9-MuRUSXzMzK5CpElcF.jpg?r=d38",
+ "year": 2021,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "إنديرا أندريوين"
   },
-  "description": {
-    "ar": "هربًا من زواج مدبّر، تفرّ شابّة إلى أعماق غابة \"المايا\"... وهناك تمزج طبيعة الأدغال الجامحة ما بين البشر والظواهر الخارقة.",
-    "en": "To escape an arranged marriage, a woman flees into the depths of the Mayan jungle, where untamed nature merges the human and the supernatural."
+  {
+   "name": "غيلبيرتو باراسا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfE5vK2QLHZbosdUZOdUwnjmVhMDI2ZlO0hkGBTh3fM_qyUA64NFnRmiYwUxguZqZcgLp0OHk56PgAB2-bNTU-E5dkZkvtVBtUjGKDDVebZgfx8KpG3ZnjpAv3FVpB6QPdbkRg.jpg?r=0ab",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "إنديرا أندريوين"
-    },
-    {
-      "name": "غيلبيرتو باراسا"
-    },
-    {
-      "name": "غابينو رودريغيز"
-    },
-    {
-      "name": "إليجيو ميلينديز"
-    },
-    {
-      "name": "ماريانو تون سول"
-    },
-    {
-      "name": "ديل كارلي"
-    },
-    {
-      "name": "خوسيه ألفريدو غونزاليس دزول"
-    },
-    {
-      "name": "إليسيو مانسيليا دي لا كروز"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:07:15+00:00"
+  {
+   "name": "غابينو رودريغيز"
+  },
+  {
+   "name": "إليجيو ميلينديز"
+  },
+  {
+   "name": "ماريانو تون سول"
+  },
+  {
+   "name": "ديل كارلي"
+  },
+  {
+   "name": "خوسيه ألفريدو غونزاليس دزول"
+  },
+  {
+   "name": "إليسيو مانسيليا دي لا كروز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "يوليني أولايزولا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:41:01+00:00"
 }

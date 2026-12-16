@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70262639",
-  "url": "https://www.netflix.com/sa/title/70262639",
-  "type": "movie",
-  "title": {
-    "ar": "World War Z",
-    "en": "World War Z"
+ "platform": "NF",
+ "id": "70262639",
+ "url": "https://www.netflix.com/sa/title/70262639",
+ "type": "movie",
+ "title": {
+  "ar": "World War Z",
+  "en": "World War Z"
+ },
+ "description": {
+  "ar": "عندما يهدد اجتياح وباء الزومبي بتدمير البشرية، ينطلق محقق سابق في \"الأمم المتحدة\" لأداء مهمة عالمية خطرة من أجل اكتشاف مصدر الفيروس.",
+  "en": "When a zombie pandemic threatens to destroy humanity, a former UN investigator goes on a perilous global mission to find the source of the virus."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcNxXALn-NrXEk9EeSqDDGJ4jpz8jm_kyY0A87ujDLidqTPTE5c_-pkY2l_o5kfpA1TLJuIERSlV_GWKskI4A5xNUvYKs226-c6VOSzTUODDZt_E-eApDVBMKLagPEEz6gAS-rIhfkQQEBmHBb1lUoqM7S_kuT3ORlRevBkF0zHyVG5pPgGmdAccuCyOc9x0gIlwTOkKaEbj-PpNDU8Hj8jm5iiu4SLNF-gKo1wDokAoK94W_1xHyuL-vWkk51qDRR5cNJCOW8jpiaH01VQwt-d9WBsIdOisFH9gOM45nPwGoDedvGU67Az5n995PCNLDkMO_YZhctRUMq0.jpg?r=541",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYbabh3bHgDPiY2qzzMsLX8MlQfKm21Vl3T5WZ3urd2NhrSA1EKEkz_sDxPLCzPG_UPAxZirvlJWNYLUVxeN7xonRrXuQMIvXO_j.jpg?r=8c0",
+ "year": 2013,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "براد بيت"
   },
-  "description": {
-    "ar": "عندما يهدد اجتياح وباء الزومبي بتدمير البشرية، ينطلق محقق سابق في \"الأمم المتحدة\" لأداء مهمة عالمية خطرة من أجل اكتشاف مصدر الفيروس.",
-    "en": "When a zombie pandemic threatens to destroy humanity, a former UN investigator goes on a perilous global mission to find the source of the virus."
+  {
+   "name": "ميرايل اينوس"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcNxXALn-NrXEk9EeSqDDGJ4jpz8jm_kyY0A87ujDLidqTPTE5c_-pkY2l_o5kfpA1TLJuIERSlV_GWKskI4A5xNUvYKs226-c6VOSzTUODDZt_E-eApDVBMKLagPEEz6gAS-rIhfkQQEBmHBb1lUoqM7S_kuT3ORlRevBkF0zHyVG5pPgGmdAccuCyOc9x0gIlwTOkKaEbj-PpNDU8Hj8jm5iiu4SLNF-gKo1wDokAoK94W_1xHyuL-vWkk51qDRR5cNJCOW8jpiaH01VQwt-d9WBsIdOisFH9gOM45nPwGoDedvGU67Az5n995PCNLDkMO_YZhctRUMq0.jpg?r=541",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYbabh3bHgDPiY2qzzMsLX8MlQfKm21Vl3T5WZ3urd2NhrSA1EKEkz_sDxPLCzPG_UPAxZirvlJWNYLUVxeN7xonRrXuQMIvXO_j.jpg?r=8c0",
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "براد بيت"
-    },
-    {
-      "name": "ميرايل اينوس"
-    },
-    {
-      "name": "دانييلا كيرتيس"
-    },
-    {
-      "name": "جيمس بادغ دايل"
-    },
-    {
-      "name": "ديفيد مورس"
-    },
-    {
-      "name": "لودي بوكين"
-    },
-    {
-      "name": "فانا مكونا"
-    },
-    {
-      "name": "أبيغيل هارغروف"
-    },
-    {
-      "name": "ستيرلينج جيرينس"
-    },
-    {
-      "name": "فابريزيو غويدو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:32:45+00:00"
+  {
+   "name": "دانييلا كيرتيس"
+  },
+  {
+   "name": "جيمس بادغ دايل"
+  },
+  {
+   "name": "ديفيد مورس"
+  },
+  {
+   "name": "لودي بوكين"
+  },
+  {
+   "name": "فانا مكونا"
+  },
+  {
+   "name": "أبيغيل هارغروف"
+  },
+  {
+   "name": "ستيرلينج جيرينس"
+  },
+  {
+   "name": "فابريزيو غويدو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مارك فورستر",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:18:41+00:00"
 }

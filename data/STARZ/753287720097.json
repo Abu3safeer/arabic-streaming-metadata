@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-bilibili-avod/AVODFAIRIESALBUMSY2020S01E001ZH/AVODFAIRIESALBUMSY2020S01E001ZH-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-bilibili-avod/AVODFAIRIESALBUMSY2020S01E001ZH/AVODFAIRIESALBUMSY2020S01E001ZH-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2020,
  "genres": [
   "رسوم متحركة",
   "خيال علمي"
@@ -278,8 +278,24 @@
    "episodes_count": 12
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "رنقشن شنق"
+  },
+  {
+   "name": "زهو شونق"
+  },
+  {
+   "name": "كو يونتو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "دونغ يي",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:18:44+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:21:09+00:00"
 }

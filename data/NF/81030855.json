@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "81030855",
-  "url": "https://www.netflix.com/sa/title/81030855",
-  "type": "movie",
-  "title": {
-    "ar": "على ما يرام",
-    "en": "All Is Well"
+ "platform": "NF",
+ "id": "81030855",
+ "url": "https://www.netflix.com/sa/title/81030855",
+ "type": "movie",
+ "title": {
+  "ar": "على ما يرام",
+  "en": "All Is Well"
+ },
+ "description": {
+  "ar": "رغم اعتداء صهر مديرها الجديد عليها، إلا أنّها تحاول تجاوز الصدمة وكأنّ شيئًا لم يكن... ولكن من يُسكت أنين جراح الفكر والجسد في ظلمة الليالي؟",
+  "en": "A woman sexually assaulted by her new boss's brother-in-law tries to move on as if nothing happened, but the night weighs heavily on her mind and body."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWq9Jf_lfeuBGyMPXfTW-a-R5BE9I72_juH1pcRg3dskHYkpEo7DDVQB5FU5j9yqIZ5y2XBd01Y63xQ3EtH8U4D0vnHn4NS0W_tyCwNivIjsyolExzWO8CyGBt6JYG3NfPj4Yw.jpg?r=8df",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUoBsL8UHZjYutebwZEIMr_GN8zEZxb7_8IQ_9S_DvKMyB3n7jop6RgORiQZUHAke6LtU0G2E4Q4DnkemQX4efIHDlGq71cWROrb.jpg?r=49e",
+ "year": 2019,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "إيني شوارز"
   },
-  "description": {
-    "ar": "رغم اعتداء صهر مديرها الجديد عليها، إلا أنّها تحاول تجاوز الصدمة وكأنّ شيئًا لم يكن... ولكن من يُسكت أنين جراح الفكر والجسد في ظلمة الليالي؟",
-    "en": "A woman sexually assaulted by her new boss's brother-in-law tries to move on as if nothing happened, but the night weighs heavily on her mind and body."
+  {
+   "name": "آندرياس دولر"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWq9Jf_lfeuBGyMPXfTW-a-R5BE9I72_juH1pcRg3dskHYkpEo7DDVQB5FU5j9yqIZ5y2XBd01Y63xQ3EtH8U4D0vnHn4NS0W_tyCwNivIjsyolExzWO8CyGBt6JYG3NfPj4Yw.jpg?r=8df",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABa0MQ_VFn28hVkRFcNYfyF5xqOThvsLw2uCDuZxWkZa8zsI2RFK9htafxUkDahAGN4XiqDgt3fSd2CwJJJb-JcOKZJvDXszhE4Kc.jpg?r=72d",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "إيني شوارز"
-    },
-    {
-      "name": "آندرياس دولر"
-    },
-    {
-      "name": "هانز لو"
-    },
-    {
-      "name": "تيلو نيست"
-    },
-    {
-      "name": "لينا ويندل"
-    },
-    {
-      "name": "ليزا هاغامايستر"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:10:14+00:00"
+  {
+   "name": "هانز لو"
+  },
+  {
+   "name": "تيلو نيست"
+  },
+  {
+   "name": "لينا ويندل"
+  },
+  {
+   "name": "ليزا هاغامايستر"
+  }
+ ],
+ "crew": [
+  {
+   "name": "إيفا تروبيش",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:43:10+00:00"
 }

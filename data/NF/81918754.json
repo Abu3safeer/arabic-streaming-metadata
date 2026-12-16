@@ -1,40 +1,45 @@
 {
-  "platform": "NF",
-  "id": "81918754",
-  "url": "https://www.netflix.com/sa/title/81918754",
-  "type": "movie",
-  "title": {
-    "ar": "السيد باتشان",
-    "en": "Mr. Bachchan"
+ "platform": "NF",
+ "id": "81918754",
+ "url": "https://www.netflix.com/sa/title/81918754",
+ "type": "movie",
+ "title": {
+  "ar": "السيد باتشان",
+  "en": "Mr. Bachchan"
+ },
+ "description": {
+  "ar": "يعرّض مأمور ضرائب شجاع حياته الشخصية ومسيرته المهنية للخطر من أجل تنفيذ هجوم محفوف بالمخاطر على سياسي مشتبه في تورطه في الفساد… من وحي قصة حقيقية.",
+  "en": "A heroic tax officer puts his life and career on the line to carry out a dangerous raid on a politician suspected of corruption. Based on a true story."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRl-lC_g1xQ0h3JhYJjGv6TQiyDZqqtXuiiOM4aoNL2HjfkRpnYFR6SdZdEZOJCZ3aACDNsuYs7CSl-VPeqeIg6h2S4rYhNRgLT6.jpg?r=9b3",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABWb9t2RA4-5a6vjuSYOUV2YtXr4ea55q7mdPbn2rRTlaD316Ub0FqlQshlmA4LWWyKBiRH2cfcJOVPigLlqYWbpTo39am1yxrGvW.jpg?r=178",
+ "year": 2024,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "رافي تيجا"
   },
-  "description": {
-    "ar": "يعرّض مأمور ضرائب شجاع حياته الشخصية ومسيرته المهنية للخطر من أجل تنفيذ هجوم محفوف بالمخاطر على سياسي مشتبه في تورطه في الفساد… من وحي قصة حقيقية.",
-    "en": "A heroic tax officer puts his life and career on the line to carry out a dangerous raid on a politician suspected of corruption. Based on a true story."
+  {
+   "name": "باغياشري بورس"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRl-lC_g1xQ0h3JhYJjGv6TQiyDZqqtXuiiOM4aoNL2HjfkRpnYFR6SdZdEZOJCZ3aACDNsuYs7CSl-VPeqeIg6h2S4rYhNRgLT6.jpg?r=9b3",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABWb9t2RA4-5a6vjuSYOUV2YtXr4ea55q7mdPbn2rRTlaD316Ub0FqlQshlmA4LWWyKBiRH2cfcJOVPigLlqYWbpTo39am1yxrGvW.jpg?r=178",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "رافي تيجا"
-    },
-    {
-      "name": "باغياشري بورس"
-    },
-    {
-      "name": "جاغاباثي بابو"
-    },
-    {
-      "name": "ساشين خيديكار"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:43:45+00:00"
+  {
+   "name": "جاغاباثي بابو"
+  },
+  {
+   "name": "ساشين خيديكار"
+  }
+ ],
+ "crew": [
+  {
+   "name": "هاريش شانكار",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:25:56+00:00"
 }

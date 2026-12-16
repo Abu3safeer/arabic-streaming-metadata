@@ -1,31 +1,40 @@
 {
-  "platform": "NF",
-  "id": "80233611",
-  "url": "https://www.netflix.com/sa/title/80233611",
-  "type": "movie",
-  "title": {
-    "ar": "Hannah Gadsby: Nanette",
-    "en": "Hannah Gadsby: Nanette"
+ "platform": "NF",
+ "id": "80233611",
+ "url": "https://www.netflix.com/sa/title/80233611",
+ "type": "movie",
+ "title": {
+  "ar": "Hannah Gadsby: Nanette",
+  "en": "Hannah Gadsby: Nanette"
+ },
+ "description": {
+  "ar": "تمزج الكوميدية الأسترالية \"هانا غادسبي\" بين النكات ورؤيتها الخاصّة للجنسانيّة والجنس واضطراب الطفولة، مغيّرة من نمط عروض الكوميديا العاديّة.",
+  "en": "Australian comic Hannah Gadsby reshapes standard stand-up by pairing punchlines with personal revelations on gender, sexuality and childhood turmoil."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRFhoaV0bRSpaOfSfnOyFzFyA-rDVkkBk8ST1JgV7T3243N2hj0G5l-8R4tuk4zOCGb0qNNZ950kLfJBpjatzMZhPT5U0FLEOjltD8Ds6vPn5Sl7qDDWeEv8FV1CsnChitnEgA.jpg?r=24f",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbA3ZPkgK68XCsYUwRyP0LDfe7Bacr9HX5XyEoeEL6PfpcyqIdbCBzJA7jqy15W2R2-OXvy5SsC4ux590LsiFrTNG18XIT0dV8GV.jpg?r=b8a",
+ "year": 2018,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "هانا غادسبي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مادلين باري",
+   "job": "Director"
   },
-  "description": {
-    "ar": "تمزج الكوميدية الأسترالية \"هانا غادسبي\" بين النكات ورؤيتها الخاصّة للجنسانيّة والجنس واضطراب الطفولة، مغيّرة من نمط عروض الكوميديا العاديّة.",
-    "en": "Australian comic Hannah Gadsby reshapes standard stand-up by pairing punchlines with personal revelations on gender, sexuality and childhood turmoil."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRFhoaV0bRSpaOfSfnOyFzFyA-rDVkkBk8ST1JgV7T3243N2hj0G5l-8R4tuk4zOCGb0qNNZ950kLfJBpjatzMZhPT5U0FLEOjltD8Ds6vPn5Sl7qDDWeEv8FV1CsnChitnEgA.jpg?r=24f",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABTQLDcUsRUMG36Q4Vq4XUHgtxQ-KpltwIW7CZv__DgOy_uYiG1cgH-yw-IYTbyh64rTjoLVFV1SDC8BllfxTQb69xVi3BmMHTlcG.jpg?r=b58",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "هانا غادسبي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:48:34+00:00"
+  {
+   "name": "جون أولب",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:28:58+00:00"
 }

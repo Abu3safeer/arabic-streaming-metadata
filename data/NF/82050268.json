@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "82050268",
-  "url": "https://www.netflix.com/sa/title/82050268",
-  "type": "movie",
-  "title": {
-    "ar": "الحبيبة",
-    "en": "The Girlfriend"
+ "platform": "NF",
+ "id": "82050268",
+ "url": "https://www.netflix.com/sa/title/82050268",
+ "type": "movie",
+ "title": {
+  "ar": "الحبيبة",
+  "en": "The Girlfriend"
+ },
+ "description": {
+  "ar": "توافق طالبة آداب مجتهدة على مواعدة الفتى اللعوب في الكلية على مضض، لكن حياتها تنقلب رأسًا على عقب عندما تخرج طبيعته المتسلطة عن السيطرة.",
+  "en": "A diligent literature student reluctantly agrees to date the college bad boy, but her life unravels when his controlling nature takes over."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcujHr9l2M2tbLypNxwQPe0TlbyYcMGqIYiOLUjXTMgbvtBl13bgZfTbGXF3JgQDarY_JtGdaGzKVVxkSLC6LeigFLNUzgGC1Zwh.jpg?r=24f",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZAtkRf6RCJ9NauzCU1dLkCneOCxP_ODgGbkF5FtRldmmBpS1wPi-OVZO8rTcBPtgFsdm61p91WDcJn3gQ8jeKjN_PUWEO01qiKk.jpg?r=f67",
+ "year": 2025,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "راشميكا ماندانا"
   },
-  "description": {
-    "ar": "توافق طالبة آداب مجتهدة على مواعدة الفتى اللعوب في الكلية على مضض، لكن حياتها تنقلب رأسًا على عقب عندما تخرج طبيعته المتسلطة عن السيطرة.",
-    "en": "A diligent literature student reluctantly agrees to date the college bad boy, but her life unravels when his controlling nature takes over."
+  {
+   "name": "ديكشيت شيتي"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcujHr9l2M2tbLypNxwQPe0TlbyYcMGqIYiOLUjXTMgbvtBl13bgZfTbGXF3JgQDarY_JtGdaGzKVVxkSLC6LeigFLNUzgGC1Zwh.jpg?r=24f",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABbKRhTg4n2n8OODb2FV9o4YsyQM0j5H5iyCDD_PLn53iXT400jEGeThf34dvzVP5fEXdK0r7xLqWbws2DTNgWjZIljv6za10S6XR.jpg?r=e19",
-  "year": 2025,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "راشميكا ماندانا"
-    },
-    {
-      "name": "ديكشيت شيتي"
-    },
-    {
-      "name": "آنو إيمانويل"
-    },
-    {
-      "name": "راو راميش"
-    },
-    {
-      "name": "روهينى"
-    },
-    {
-      "name": "راهول رافيندرن"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:43:51+00:00"
+  {
+   "name": "آنو إيمانويل"
+  },
+  {
+   "name": "راو راميش"
+  },
+  {
+   "name": "روهينى"
+  },
+  {
+   "name": "راهول رافيندرن"
+  }
+ ],
+ "crew": [
+  {
+   "name": "راهول رافيندرن",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:26:00+00:00"
 }

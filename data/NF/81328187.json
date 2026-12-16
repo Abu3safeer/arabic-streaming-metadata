@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81328187",
-  "url": "https://www.netflix.com/sa/title/81328187",
-  "type": "movie",
-  "title": {
-    "ar": "الرقص على زجاج هشّ",
-    "en": "Dancing on Glass"
+ "platform": "NF",
+ "id": "81328187",
+ "url": "https://www.netflix.com/sa/title/81328187",
+ "type": "movie",
+ "title": {
+  "ar": "الرقص على زجاج هشّ",
+  "en": "Dancing on Glass"
+ },
+ "description": {
+  "ar": "حين تقع راقصة باليه تولّت دورًا رئيسيًّا جديدًا تحت وطأة الضغط الهائل، تهرب بصحبة راقصة أخرى إلى كنف علاقة صداقة تعزلهما عن العالم الحقيقي.",
+  "en": "When immense pressure threatens a ballerina in a new lead role, she and another dancer escape into a friendship that isolates them from the real world."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbwKdWBx92JbRkfJngxys6zE9EXgCAan63a-PnRJkLQj6FGCk6aT5o_SnRl4d6Nelu-JYkOjt5RWLRms-FakW9Tz1Ro2TXndTmiBTUDxvD9lgP7qI-pJDKRPVM_gjp2_zx3HFw.jpg?r=516",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYboWwWT8AxbasIALwqvkRKm1rlAwJzeXs7RQZxl62Rv_8orH8h98sCSFc8B0O37cTX-2vlkn9r_L6IxUsnzMAdQv-YqOLiT0aYn.jpg?r=6cc",
+ "year": 2022,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ماريا بيدرازا"
   },
-  "description": {
-    "ar": "حين تقع راقصة باليه تولّت دورًا رئيسيًّا جديدًا تحت وطأة الضغط الهائل، تهرب بصحبة راقصة أخرى إلى كنف علاقة صداقة تعزلهما عن العالم الحقيقي.",
-    "en": "When immense pressure threatens a ballerina in a new lead role, she and another dancer escape into a friendship that isolates them from the real world."
+  {
+   "name": "باولا لوسادا"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbwKdWBx92JbRkfJngxys6zE9EXgCAan63a-PnRJkLQj6FGCk6aT5o_SnRl4d6Nelu-JYkOjt5RWLRms-FakW9Tz1Ro2TXndTmiBTUDxvD9lgP7qI-pJDKRPVM_gjp2_zx3HFw.jpg?r=516",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYboWwWT8AxbasIALwqvkRKm1rlAwJzeXs7RQZxl62Rv_8orH8h98sCSFc8B0O37cTX-2vlkn9r_L6IxUsnzMAdQv-YqOLiT0aYn.jpg?r=6cc",
-  "year": 2022,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ماريا بيدرازا"
-    },
-    {
-      "name": "باولا لوسادا"
-    },
-    {
-      "name": "مونا مارتينيس"
-    },
-    {
-      "name": "خوانخو ألميدا"
-    },
-    {
-      "name": "أوليفيا باجليفي"
-    },
-    {
-      "name": "خافيير لاغو"
-    },
-    {
-      "name": "إريا ديل ريو"
-    },
-    {
-      "name": "أندريس ليما"
-    },
-    {
-      "name": "آنا واغنر"
-    },
-    {
-      "name": "مارتا هيزس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:04:38+00:00"
+  {
+   "name": "مونا مارتينيس"
+  },
+  {
+   "name": "خوانخو ألميدا"
+  },
+  {
+   "name": "أوليفيا باجليفي"
+  },
+  {
+   "name": "خافيير لاغو"
+  },
+  {
+   "name": "إريا ديل ريو"
+  },
+  {
+   "name": "أندريس ليما"
+  },
+  {
+   "name": "آنا واغنر"
+  },
+  {
+   "name": "مارتا هيزس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "خوتا ليناريس",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:39:16+00:00"
 }

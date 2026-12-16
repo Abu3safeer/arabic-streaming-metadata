@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81616656",
-  "url": "https://www.netflix.com/sa/title/81616656",
-  "type": "movie",
-  "title": {
-    "ar": "ابتسم",
-    "en": "Smile"
+ "platform": "NF",
+ "id": "81616656",
+ "url": "https://www.netflix.com/sa/title/81616656",
+ "type": "movie",
+ "title": {
+  "ar": "ابتسم",
+  "en": "Smile"
+ },
+ "description": {
+  "ar": "تنهار حياة طبيبة نفسية حين يعرّضها لقاء مزعج مع مريضة لهيمنة كيان شرير قاسٍ ترتسم على وجهه ابتسامة مخيفة.",
+  "en": "A psychiatrist's life unravels when a disturbing encounter with a patient exposes her to a relentless evil presence marked by a terrifying grin."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABayEVm0IgkC5_hS17sPo2BE-1ndevWZ8cdNMFz7MElbq12NTKeuGG81E-dGvJ2ceEt9R4enaPlupbS4BCc-pk4iAHPa5GGKiqyvm.jpg?r=fff",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbj4oXfh8cKY1kAtlWoQ5QK27K6WzZ9e7k0sTGYHRGmNTBvTJnaZYawylLySRUeeRq4iYo4-mjD_z6mBL4G5Dho-oAjURofDt0s5.jpg?r=722",
+ "year": 2022,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "سوسي بيكون"
   },
-  "description": {
-    "ar": "تنهار حياة طبيبة نفسية حين يعرّضها لقاء مزعج مع مريضة لهيمنة كيان شرير قاسٍ ترتسم على وجهه ابتسامة مخيفة.",
-    "en": "A psychiatrist's life unravels when a disturbing encounter with a patient exposes her to a relentless evil presence marked by a terrifying grin."
+  {
+   "name": "كايل غالنر"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABayEVm0IgkC5_hS17sPo2BE-1ndevWZ8cdNMFz7MElbq12NTKeuGG81E-dGvJ2ceEt9R4enaPlupbS4BCc-pk4iAHPa5GGKiqyvm.jpg?r=fff",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbj4oXfh8cKY1kAtlWoQ5QK27K6WzZ9e7k0sTGYHRGmNTBvTJnaZYawylLySRUeeRq4iYo4-mjD_z6mBL4G5Dho-oAjURofDt0s5.jpg?r=722",
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "سوسي بيكون"
-    },
-    {
-      "name": "كايل غالنر"
-    },
-    {
-      "name": "جيسي تي أوشر"
-    },
-    {
-      "name": "روبين وايغارت"
-    },
-    {
-      "name": "كيتلين ستايزي"
-    },
-    {
-      "name": "كال بين"
-    },
-    {
-      "name": "روب مورغان"
-    },
-    {
-      "name": "جيليان زينسر"
-    },
-    {
-      "name": "جودي رييس"
-    },
-    {
-      "name": "جاك سوكيت"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:15:14+00:00"
+  {
+   "name": "جيسي تي أوشر"
+  },
+  {
+   "name": "روبين وايغارت"
+  },
+  {
+   "name": "كيتلين ستايزي"
+  },
+  {
+   "name": "كال بين"
+  },
+  {
+   "name": "روب مورغان"
+  },
+  {
+   "name": "جيليان زينسر"
+  },
+  {
+   "name": "جودي رييس"
+  },
+  {
+   "name": "جاك سوكيت"
+  }
+ ],
+ "crew": [
+  {
+   "name": "باركر فين",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:34:55+00:00"
 }

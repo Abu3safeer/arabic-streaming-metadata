@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "80184676",
-  "url": "https://www.netflix.com/sa/title/80184676",
-  "type": "movie",
-  "title": {
-    "ar": "Juanita",
-    "en": "Juanita"
+ "platform": "NF",
+ "id": "80184676",
+ "url": "https://www.netflix.com/sa/title/80184676",
+ "type": "movie",
+ "title": {
+  "ar": "Juanita",
+  "en": "Juanita"
+ },
+ "description": {
+  "ar": "بعدما أعيتها متاعب الحياة والعلاقات العابرة، تبحث أمّ لثلاثة أبناء يافعين في رحلة عفويّة إلى \"بيبر مون\" في \"مونتانا\" عن الأمل والتعافي.",
+  "en": "Burdened by troubles in life and love, a mother of three grown children searches for hope and healing on an impromptu trip to Paper Moon, Montana."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABan42xB9M-PdMG9Bu62oFUlGl0oCcXOUkkUfGqJ6Fg4_R3mVJmwNLnaUAC2dAP9Jhz8IzaDn-F8DZcxpH5zrJjU8VHmPItrve2Y2k4048djoeLbkgZ5psRwCCi1qidmIa39Byg.jpg?r=a02",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTOROxXg4n7PlTAWmVFat9e-7pkyMdcpYt1-unziFhOm4_fVvuPapf2eJMnIJ9I_1JxG0SBC6ZeZBgbMfWsBHw17ROuIaZq5ITIA.jpg?r=ab9",
+ "year": 2019,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "الفري وودارد"
   },
-  "description": {
-    "ar": "بعدما أعيتها متاعب الحياة والعلاقات العابرة، تبحث أمّ لثلاثة أبناء يافعين في رحلة عفويّة إلى \"بيبر مون\" في \"مونتانا\" عن الأمل والتعافي.",
-    "en": "Burdened by troubles in life and love, a mother of three grown children searches for hope and healing on an impromptu trip to Paper Moon, Montana."
+  {
+   "name": "آدم بيتش"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABan42xB9M-PdMG9Bu62oFUlGl0oCcXOUkkUfGqJ6Fg4_R3mVJmwNLnaUAC2dAP9Jhz8IzaDn-F8DZcxpH5zrJjU8VHmPItrve2Y2k4048djoeLbkgZ5psRwCCi1qidmIa39Byg.jpg?r=a02",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTOROxXg4n7PlTAWmVFat9e-7pkyMdcpYt1-unziFhOm4_fVvuPapf2eJMnIJ9I_1JxG0SBC6ZeZBgbMfWsBHw17ROuIaZq5ITIA.jpg?r=ab9",
-  "year": 2019,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "الفري وودارد"
-    },
-    {
-      "name": "آدم بيتش"
-    },
-    {
-      "name": "لاتانيا ريكاردسون جيكسون"
-    },
-    {
-      "name": "ماركوس هندرسون"
-    },
-    {
-      "name": "بلير اندروود"
-    },
-    {
-      "name": "آشلي أتكينسون"
-    },
-    {
-      "name": "تسولان كوبر"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:34:44+00:00"
+  {
+   "name": "لاتانيا ريكاردسون جيكسون"
+  },
+  {
+   "name": "ماركوس هندرسون"
+  },
+  {
+   "name": "بلير اندروود"
+  },
+  {
+   "name": "آشلي أتكينسون"
+  },
+  {
+   "name": "تسولان كوبر"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كلارك جونسون",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:20:17+00:00"
 }

@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "80157072",
-  "url": "https://www.netflix.com/sa/title/80157072",
-  "type": "movie",
-  "title": {
-    "ar": "Hold the Dark",
-    "en": "Hold the Dark"
+ "platform": "NF",
+ "id": "80157072",
+ "url": "https://www.netflix.com/sa/title/80157072",
+ "type": "movie",
+ "title": {
+  "ar": "Hold the Dark",
+  "en": "Hold the Dark"
+ },
+ "description": {
+  "ar": "في الشتاء الألاسكيّ المُتجهّم، يُطارد عالِم في الطبيعة ذئابًا مُتّهمة بقتل طفل من سكّان المنطقة، لكنّه يجد نفسه قد انجرف نحو لغز مُخيف.",
+  "en": "In the grim Alaskan winter, a naturalist hunts for wolves blamed for killing a local boy, but he soon finds himself swept into a chilling mystery."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABR0G_43PmBr9vbjbm97i99_X-HgSft1U0b7uc5jBtGhJsZkiYzLI9qCGeUwUD-hc54_B57oOrSY4ohaxxcg_1H5r4xoi1Tt2AVj8LOVZxymtSH9mtM8RF-DdfrIRFXpGRNukcA.jpg?r=2cf",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaavtIz7N1nY9-3IbD_3Z3W2l8bn8rKi3XWq87EIW4Y8mPpIBXSQbpjFPG7DZqCi3VpC00Y4Tcjid9WTI9SG6F4qmYOfk8BVSVOY.jpg?r=1cf",
+ "year": 2018,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جيفري رايت"
   },
-  "description": {
-    "ar": "في الشتاء الألاسكيّ المُتجهّم، يُطارد عالِم في الطبيعة ذئابًا مُتّهمة بقتل طفل من سكّان المنطقة، لكنّه يجد نفسه قد انجرف نحو لغز مُخيف.",
-    "en": "In the grim Alaskan winter, a naturalist hunts for wolves blamed for killing a local boy, but he soon finds himself swept into a chilling mystery."
+  {
+   "name": "ألكسندر سكارسغارد"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABR0G_43PmBr9vbjbm97i99_X-HgSft1U0b7uc5jBtGhJsZkiYzLI9qCGeUwUD-hc54_B57oOrSY4ohaxxcg_1H5r4xoi1Tt2AVj8LOVZxymtSH9mtM8RF-DdfrIRFXpGRNukcA.jpg?r=2cf",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaavtIz7N1nY9-3IbD_3Z3W2l8bn8rKi3XWq87EIW4Y8mPpIBXSQbpjFPG7DZqCi3VpC00Y4Tcjid9WTI9SG6F4qmYOfk8BVSVOY.jpg?r=1cf",
-  "year": 2018,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جيفري رايت"
-    },
-    {
-      "name": "ألكسندر سكارسغارد"
-    },
-    {
-      "name": "جيمس بادغ دايل"
-    },
-    {
-      "name": "رايلي كيو"
-    },
-    {
-      "name": "جوليان بلاك أنتيلوب"
-    },
-    {
-      "name": "تانتو كاردينال"
-    },
-    {
-      "name": "ماكون بلير"
-    },
-    {
-      "name": "جوناثان وايتسل"
-    },
-    {
-      "name": "بيتر مكروبي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:34:35+00:00"
+  {
+   "name": "جيمس بادغ دايل"
+  },
+  {
+   "name": "رايلي كيو"
+  },
+  {
+   "name": "جوليان بلاك أنتيلوب"
+  },
+  {
+   "name": "تانتو كاردينال"
+  },
+  {
+   "name": "ماكون بلير"
+  },
+  {
+   "name": "جوناثان وايتسل"
+  },
+  {
+   "name": "بيتر مكروبي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جيريمي سولنييه",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:20:08+00:00"
 }

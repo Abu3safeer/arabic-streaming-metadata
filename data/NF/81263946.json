@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81263946",
-  "url": "https://www.netflix.com/sa/title/81263946",
-  "type": "movie",
-  "title": {
-    "ar": "الخطايا السبع المُميتة: لعنة الضوء",
-    "en": "The Seven Deadly Sins: Cursed by Light"
+ "platform": "NF",
+ "id": "81263946",
+ "url": "https://www.netflix.com/sa/title/81263946",
+ "type": "movie",
+ "title": {
+  "ar": "الخطايا السبع المُميتة: لعنة الضوء",
+  "en": "The Seven Deadly Sins: Cursed by Light"
+ },
+ "description": {
+  "ar": "يعود \"ميليوداس\" وأصدقاؤه إلى ساحة المعركة حين يتعرّض عهد جديد من السلام للتهديد من قِبل تحالف سحريّ قويّ قد يؤدّي إلى هلاك الجميع.",
+  "en": "Meliodas and his friends jump back into action when the new era of peace is threatened by a powerful magical alliance that could spell the end for all."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSDXac_Y9ynTuB15uWdpjSIciwBrvj1n7ioH3askU6XVYd-EmLi_wD7OKSDrsVG7ukmp-JJXLWpP3WE5_x339GAqxeqxqeOxzHfPNVXHt50wyetGr3rDSZcKuuEH0V1xi7muRg.jpg?r=641",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaP7gIhN4SxYZpunhdUvD_705QrReZM48O4aJj5Yiwize-7Ph6qDNBOAznqpE0Na7z9SNOO6MRhoN3LoCT11I4DB032X91lP0DJt.jpg?r=ab5",
+ "year": 2021,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "يوكي كاجي"
   },
-  "description": {
-    "ar": "يعود \"ميليوداس\" وأصدقاؤه إلى ساحة المعركة حين يتعرّض عهد جديد من السلام للتهديد من قِبل تحالف سحريّ قويّ قد يؤدّي إلى هلاك الجميع.",
-    "en": "Meliodas and his friends jump back into action when the new era of peace is threatened by a powerful magical alliance that could spell the end for all."
+  {
+   "name": "سورا أماميا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSDXac_Y9ynTuB15uWdpjSIciwBrvj1n7ioH3askU6XVYd-EmLi_wD7OKSDrsVG7ukmp-JJXLWpP3WE5_x339GAqxeqxqeOxzHfPNVXHt50wyetGr3rDSZcKuuEH0V1xi7muRg.jpg?r=641",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "يوكي كاجي"
-    },
-    {
-      "name": "سورا أماميا"
-    },
-    {
-      "name": "ميساكي كونو"
-    },
-    {
-      "name": "أوي يوكي"
-    },
-    {
-      "name": "تاتسهيسا سوزوكي"
-    },
-    {
-      "name": "جون فوكوياما"
-    },
-    {
-      "name": "يوهي تاكاغي"
-    },
-    {
-      "name": "مايا ساكاموتو"
-    },
-    {
-      "name": "توموكازو سوجيتا"
-    },
-    {
-      "name": "يويتشي ناكامورا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:39:56+00:00"
+  {
+   "name": "ميساكي كونو"
+  },
+  {
+   "name": "أوي يوكي"
+  },
+  {
+   "name": "تاتسهيسا سوزوكي"
+  },
+  {
+   "name": "جون فوكوياما"
+  },
+  {
+   "name": "يوهي تاكاغي"
+  },
+  {
+   "name": "مايا ساكاموتو"
+  },
+  {
+   "name": "توموكازو سوجيتا"
+  },
+  {
+   "name": "يويتشي ناكامورا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "تاكايوكي هامانا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:53:53+00:00"
 }

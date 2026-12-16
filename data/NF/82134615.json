@@ -1,43 +1,48 @@
 {
-  "platform": "NF",
-  "id": "82134615",
-  "url": "https://www.netflix.com/sa/title/82134615",
-  "type": "movie",
-  "title": {
-    "ar": "الفردوس",
-    "en": "The Paradise"
+ "platform": "NF",
+ "id": "82134615",
+ "url": "https://www.netflix.com/sa/title/82134615",
+ "type": "movie",
+ "title": {
+  "ar": "الفردوس",
+  "en": "The Paradise"
+ },
+ "description": {
+  "ar": "خلال ثمانينيات القرن الماضي في \"الهند\"، يقود بطل، على غير رغبته، نضال مجتمع مهمّش ضد مضطهديه سعيًا لانتزاع حق أفراده في المواطنة والعيش بكرامة.",
+  "en": "In 1980s India, a reluctant hero leads a marginalized community to fight against their oppressors for citizenship and dignity."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXBl8H8MS4iHhIbEAJF33AQGtFEG0oq0Dp-H1fyWw0EEtyth5ZoSGyKr109YOuRBFPy0h-7C8YnJG520d2vwO9oRVArw1Rwo2Zis.jpg?r=992",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABR84YtrLPWvoyMgaB1ZKlO4oZGrgIz_64CiekpWSUSiXc0oBRuZjSXbTaXxDNR8aFJCRCTsrE0TejRmKeAIHLHlafP5Wyos9G4Iw.jpg?r=26c",
+ "year": 2026,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ناني"
   },
-  "description": {
-    "ar": "خلال ثمانينيات القرن الماضي في \"الهند\"، يقود بطل، على غير رغبته، نضال مجتمع مهمّش ضد مضطهديه سعيًا لانتزاع حق أفراده في المواطنة والعيش بكرامة.",
-    "en": "In 1980s India, a reluctant hero leads a marginalized community to fight against their oppressors for citizenship and dignity."
+  {
+   "name": "كايادو لوهار"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXBl8H8MS4iHhIbEAJF33AQGtFEG0oq0Dp-H1fyWw0EEtyth5ZoSGyKr109YOuRBFPy0h-7C8YnJG520d2vwO9oRVArw1Rwo2Zis.jpg?r=992",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABR84YtrLPWvoyMgaB1ZKlO4oZGrgIz_64CiekpWSUSiXc0oBRuZjSXbTaXxDNR8aFJCRCTsrE0TejRmKeAIHLHlafP5Wyos9G4Iw.jpg?r=26c",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ناني"
-    },
-    {
-      "name": "كايادو لوهار"
-    },
-    {
-      "name": "موهان بابو"
-    },
-    {
-      "name": "راغاف جويال"
-    },
-    {
-      "name": "سونالي كولكارني"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:19:50+00:00"
+  {
+   "name": "موهان بابو"
+  },
+  {
+   "name": "راغاف جويال"
+  },
+  {
+   "name": "سونالي كولكارني"
+  }
+ ],
+ "crew": [
+  {
+   "name": "شريكانت أوديلا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:40:22+00:00"
 }

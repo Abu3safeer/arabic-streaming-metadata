@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "70259085",
-  "url": "https://www.netflix.com/sa/title/70259085",
-  "type": "movie",
-  "title": {
-    "ar": "English Vinglish",
-    "en": "English Vinglish"
+ "platform": "NF",
+ "id": "70259085",
+ "url": "https://www.netflix.com/sa/title/70259085",
+ "type": "movie",
+ "title": {
+  "ar": "English Vinglish",
+  "en": "English Vinglish"
+ },
+ "description": {
+  "ar": "In New York for a family wedding, a small-business owner from India secretly learns English to embrace new opportunities on her own terms.",
+  "en": "In New York for a family wedding, a small-business owner from India secretly learns English to embrace new opportunities on her own terms."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVJWBybJNTkUbPnmk1bbmoZZiKbb4w8K-rKciKSfRmYZn8A9cHORjVj6V513G2VEnn-pyOXWaU5b_pGChLnJOiTbxvjKZT-Zz-9m.jpg?r=3f5",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXU7RX0R9BL73mWEcvAzlSyQdhs0Be7KI9x1U4WtNWm42tw2I_rVaEwPCdYDjrVgeRGFv0ufkFs9__Yg-J-2gsdMpwnK-Qh_Ze4q.jpg?r=54d",
+ "year": 2012,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "شريديفي"
   },
-  "description": {
-    "ar": "In New York for a family wedding, a small-business owner from India secretly learns English to embrace new opportunities on her own terms.",
-    "en": "In New York for a family wedding, a small-business owner from India secretly learns English to embrace new opportunities on her own terms."
+  {
+   "name": "عادل حسين"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVJWBybJNTkUbPnmk1bbmoZZiKbb4w8K-rKciKSfRmYZn8A9cHORjVj6V513G2VEnn-pyOXWaU5b_pGChLnJOiTbxvjKZT-Zz-9m.jpg?r=3f5",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXU7RX0R9BL73mWEcvAzlSyQdhs0Be7KI9x1U4WtNWm42tw2I_rVaEwPCdYDjrVgeRGFv0ufkFs9__Yg-J-2gsdMpwnK-Qh_Ze4q.jpg?r=54d",
-  "year": 2026,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "شريديفي"
-    },
-    {
-      "name": "عادل حسين"
-    },
-    {
-      "name": "مهدي نيببو"
-    },
-    {
-      "name": "بريا أناند"
-    },
-    {
-      "name": "Sulabha Deshpande"
-    },
-    {
-      "name": "Sujatha Kumar"
-    },
-    {
-      "name": "Navika Kotia"
-    },
-    {
-      "name": "Shivansh Kotia"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:33:32+00:00"
+  {
+   "name": "مهدي نيببو"
+  },
+  {
+   "name": "بريا أناند"
+  },
+  {
+   "name": "Sulabha Deshpande"
+  },
+  {
+   "name": "Sujatha Kumar"
+  },
+  {
+   "name": "Navika Kotia"
+  },
+  {
+   "name": "Shivansh Kotia"
+  }
+ ],
+ "crew": [
+  {
+   "name": "غوري شيندا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:19:35+00:00"
 }

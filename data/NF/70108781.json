@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70108781",
-  "url": "https://www.netflix.com/sa/title/70108781",
-  "type": "movie",
-  "title": {
-    "ar": "عالم الضحك",
-    "en": "Funny People"
+ "platform": "NF",
+ "id": "70108781",
+ "url": "https://www.netflix.com/sa/title/70108781",
+ "type": "movie",
+ "title": {
+  "ar": "عالم الضحك",
+  "en": "Funny People"
+ },
+ "description": {
+  "ar": "بعدما يعلم بإصابته بمرض عضال، يجد نجم سينمائي حادّ الطباع طريقه مجددًا إلى عالم الكوميديا الارتجالية، ويكتشف ما تضفيه العلاقات الإنسانية الصادقة على الحياة من قيمة.",
+  "en": "A cantankerous movie star rediscovers stand-up comedy and the value of meaningful relationships after learning he has a terminal illness."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSHEBsyuWcVtiln2a4iml-c-oknOGHP1ATZGk_HMo-gLCH61TuPCqeTmL6sJDJNUkY0Kp48hTSMtbwsiA00IvWtXhJp09BcFysZh.jpg?r=10c",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSIYsgklh07qsMWe16Wx1m1OnYzD5ijFyNEAAZElzkGabPoDNTpRdR3bkWWnTxb-vDWB4OEtNUhu_XuZxh5rZOcxeOExl4G8t2Np.jpg?r=461",
+ "year": 2009,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "آدم ساندلر"
   },
-  "description": {
-    "ar": "بعدما يعلم بإصابته بمرض عضال، يجد نجم سينمائي حادّ الطباع طريقه مجددًا إلى عالم الكوميديا الارتجالية، ويكتشف ما تضفيه العلاقات الإنسانية الصادقة على الحياة من قيمة.",
-    "en": "A cantankerous movie star rediscovers stand-up comedy and the value of meaningful relationships after learning he has a terminal illness."
+  {
+   "name": "سيث روغن"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSHEBsyuWcVtiln2a4iml-c-oknOGHP1ATZGk_HMo-gLCH61TuPCqeTmL6sJDJNUkY0Kp48hTSMtbwsiA00IvWtXhJp09BcFysZh.jpg?r=10c",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSIYsgklh07qsMWe16Wx1m1OnYzD5ijFyNEAAZElzkGabPoDNTpRdR3bkWWnTxb-vDWB4OEtNUhu_XuZxh5rZOcxeOExl4G8t2Np.jpg?r=461",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "آدم ساندلر"
-    },
-    {
-      "name": "سيث روغن"
-    },
-    {
-      "name": "ليزلي مان"
-    },
-    {
-      "name": "إريك بانا"
-    },
-    {
-      "name": "جونا هيل"
-    },
-    {
-      "name": "جيسون شوارتزمان"
-    },
-    {
-      "name": "أوبري بلازا"
-    },
-    {
-      "name": "مود أباتاو"
-    },
-    {
-      "name": "أيريس أباتاو"
-    },
-    {
-      "name": "آر زي اي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:04:23+00:00"
+  {
+   "name": "ليزلي مان"
+  },
+  {
+   "name": "إريك بانا"
+  },
+  {
+   "name": "جونا هيل"
+  },
+  {
+   "name": "جيسون شوارتزمان"
+  },
+  {
+   "name": "أوبري بلازا"
+  },
+  {
+   "name": "مود أباتاو"
+  },
+  {
+   "name": "أيريس أباتاو"
+  },
+  {
+   "name": "آر زي اي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جاد أباتاو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:23:09+00:00"
 }

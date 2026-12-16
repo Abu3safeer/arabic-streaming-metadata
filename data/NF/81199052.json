@@ -1,52 +1,61 @@
 {
-  "platform": "NF",
-  "id": "81199052",
-  "url": "https://www.netflix.com/sa/title/81199052",
-  "type": "movie",
-  "title": {
-    "ar": "فيفو",
-    "en": "Vivo"
+ "platform": "NF",
+ "id": "81199052",
+ "url": "https://www.netflix.com/sa/title/81199052",
+ "type": "movie",
+ "title": {
+  "ar": "فيفو",
+  "en": "Vivo"
+ },
+ "description": {
+  "ar": "ينطلق حيوان مُحبّ للموسيقى من فصيلة \"الكينكاجو\" في رحلة العمر لتحقيق قدَره وإيصال أغنية حبّ نيابةً عن صديق قديم.",
+  "en": "A music-loving kinkajou embarks on the journey of a lifetime to fulfill his destiny and deliver a love song for an old friend."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQx4jXGOdH4ufzBbTbTgvGSVVI_aUEpOb3fRdqd3QUzZAaUX-trW-msCLOSra7XuGQeedgvnhWr0MhSYQ-G2K6YYZ6pflxiLS5Ov5c3YgvI1VOtpuI39VoL5zQ_-mi6WHWRO0A.jpg?r=ba8",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfx9LzXENcdRdOmSkdrfanKXRFcIobz9uBsoOExkZeKSYSYNRs83nyyGHClV6CVWL6FVEkB-ykNIwfxmcqUX4yw1ik_TaGrPlGWE.jpg?r=570",
+ "year": 2021,
+ "genres": [
+  "أطفال"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "لين مانويل ميراندا"
   },
-  "description": {
-    "ar": "ينطلق حيوان مُحبّ للموسيقى من فصيلة \"الكينكاجو\" في رحلة العمر لتحقيق قدَره وإيصال أغنية حبّ نيابةً عن صديق قديم.",
-    "en": "A music-loving kinkajou embarks on the journey of a lifetime to fulfill his destiny and deliver a love song for an old friend."
+  {
+   "name": "ينارلي سيمو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQx4jXGOdH4ufzBbTbTgvGSVVI_aUEpOb3fRdqd3QUzZAaUX-trW-msCLOSra7XuGQeedgvnhWr0MhSYQ-G2K6YYZ6pflxiLS5Ov5c3YgvI1VOtpuI39VoL5zQ_-mi6WHWRO0A.jpg?r=ba8",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أطفال"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "لين مانويل ميراندا"
-    },
-    {
-      "name": "ينارلي سيمو"
-    },
-    {
-      "name": "زوي سالدانا"
-    },
-    {
-      "name": "خوان دي ماركوس"
-    },
-    {
-      "name": "بريان تيري هنري"
-    },
-    {
-      "name": "غلوريا إستيفان"
-    },
-    {
-      "name": "مايكل روكر"
-    },
-    {
-      "name": "نيكول باير"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:43:55+00:00"
+  {
+   "name": "زوي سالدانا"
+  },
+  {
+   "name": "خوان دي ماركوس"
+  },
+  {
+   "name": "بريان تيري هنري"
+  },
+  {
+   "name": "غلوريا إستيفان"
+  },
+  {
+   "name": "مايكل روكر"
+  },
+  {
+   "name": "نيكول باير"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كرك ديميكو",
+   "job": "Director"
+  },
+  {
+   "name": "براندون جيفوردز",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:59:24+00:00"
 }

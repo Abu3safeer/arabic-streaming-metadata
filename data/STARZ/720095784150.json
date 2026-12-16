@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNMINASSATWATANY2020S01E001AR/ADMNMINASSATWATANY2020S01E001AR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNMINASSATWATANY2020S01E001AR/ADMNMINASSATWATANY2020S01E001AR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2020,
  "genres": [
   "برنامج حواري"
  ],
@@ -139,8 +139,21 @@
    "episodes_count": 11
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "محمد الوهيبي"
+  },
+  {
+   "name": "محمد عبد الكريم"
+  }
+ ],
+ "crew": [
+  {
+   "name": "هشام الشوني",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:24:18+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:26:42+00:00"
 }

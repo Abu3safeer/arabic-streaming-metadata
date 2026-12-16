@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "81749780",
-  "url": "https://www.netflix.com/sa/title/81749780",
-  "type": "movie",
-  "title": {
-    "ar": "‎عريس وعروستين‎",
-    "en": "Groom & Two Brides"
+ "platform": "NF",
+ "id": "81749780",
+ "url": "https://www.netflix.com/sa/title/81749780",
+ "type": "movie",
+ "title": {
+  "ar": "عريس وعروستين",
+  "en": "Groom & Two Brides"
+ },
+ "description": {
+  "ar": "آدم والحب لا يلتقيان. ورغم ذلك، يجد نفسه مخطوبًا لامرأتين في الوقت ذاته: ابنةِ رئيسه، وحبِّه الأول. والآن، يتعين عليه أن يُبقي حياته المزدوجة سرًّا.",
+  "en": "Adam is allergic to love, but somehow ends up engaged to both his boss's daughter and his first love. Now he must try to keep his double life a secret."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUpNqI3HLSRtxLeNpSRkvJgYri4MKX9Rhw4aka5FSa8QIysBR_494macafDejtZPTLVISkgL3l_jKZAhJOHJrfKtBLDd5o7n1ykn21xZilsvxG8hQKf7D80nRDUQ8W3kb6JGuw.jpg?r=e5c",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYsQQJMVow6ZQbu1M673yaDgnn5SZ8glugujlRb3c6L8wchb_OjRGnMBrSMsz2CW8z39Bm4W4GCQ5S0FKOCvHkQx0sOYPfmiNrV5.jpg?r=659",
+ "year": 2025,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "عبدالله بوشهري"
   },
-  "description": {
-    "ar": "آدم والحب لا يلتقيان. ورغم ذلك، يجد نفسه مخطوبًا لامرأتين في الوقت ذاته: ابنةِ رئيسه، وحبِّه الأول. والآن، يتعين عليه أن يُبقي حياته المزدوجة سرًّا.",
-    "en": "Adam is allergic to love, but somehow ends up engaged to both his boss's daughter and his first love. Now he must try to keep his double life a secret."
+  {
+   "name": "ليلى عبدالله"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUpNqI3HLSRtxLeNpSRkvJgYri4MKX9Rhw4aka5FSa8QIysBR_494macafDejtZPTLVISkgL3l_jKZAhJOHJrfKtBLDd5o7n1ykn21xZilsvxG8hQKf7D80nRDUQ8W3kb6JGuw.jpg?r=e5c",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYsQQJMVow6ZQbu1M673yaDgnn5SZ8glugujlRb3c6L8wchb_OjRGnMBrSMsz2CW8z39Bm4W4GCQ5S0FKOCvHkQx0sOYPfmiNrV5.jpg?r=659",
-  "year": 2025,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "عبدالله بوشهري"
-    },
-    {
-      "name": "ليلى عبدالله"
-    },
-    {
-      "name": "لولوة الملا"
-    },
-    {
-      "name": "حمد أشكناني"
-    },
-    {
-      "name": "سارة أبي كنعان"
-    },
-    {
-      "name": "شهاب حاجيه"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:40:38+00:00"
+  {
+   "name": "لولوة الملا"
+  },
+  {
+   "name": "حمد أشكناني"
+  },
+  {
+   "name": "سارة أبي كنعان"
+  },
+  {
+   "name": "شهاب حاجيه"
+  }
+ ],
+ "crew": [
+  {
+   "name": "إيلي السمعان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:24:06+00:00"
 }

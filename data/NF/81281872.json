@@ -1,55 +1,64 @@
 {
-  "platform": "NF",
-  "id": "81281872",
-  "url": "https://www.netflix.com/sa/title/81281872",
-  "type": "movie",
-  "title": {
-    "ar": "A Whisker Away",
-    "en": "A Whisker Away"
+ "platform": "NF",
+ "id": "81281872",
+ "url": "https://www.netflix.com/sa/title/81281872",
+ "type": "movie",
+ "title": {
+  "ar": "A Whisker Away",
+  "en": "A Whisker Away"
+ },
+ "description": {
+  "ar": "تتحوّل فتاة تتمتّع بشخصية مميّزة إلى قطّة لتحظى بعناية حبيبها ورعايته، ولكن سرعان ما يبدأ الخطّ الفارق ما بين الطبيعتين بالتلاشي.",
+  "en": "A peculiar girl transforms into a cat to catch her crush's attention. But before she realizes it, the line between human and animal starts to blur."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWJbg5vz6d7Lv0LpCb-11dt5g4d6vUHAic9s-LdC-cy4cajMLb80Nb4TuqdArsMfXxlQaK77KtdEE5dOoCIkoi7YD3aiFMTbSAAB0scCb2Oo9XKcucfhmXCaMU4nccyvHXo-Jw.jpg?r=baf",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZ1k2y-z-KY2HRx9MOmZin2w7zs94gDGjP8xEMTpvXgW46n_L4p_bd993ZtKLvgf5ZPlxUESK_2jI9ifo0wydHr6FC1cfTtP2gT8.jpg?r=2a3",
+ "year": 2020,
+ "genres": [
+  "أنيمي"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ميراي شيدا"
   },
-  "description": {
-    "ar": "تتحوّل فتاة تتمتّع بشخصية مميّزة إلى قطّة لتحظى بعناية حبيبها ورعايته، ولكن سرعان ما يبدأ الخطّ الفارق ما بين الطبيعتين بالتلاشي.",
-    "en": "A peculiar girl transforms into a cat to catch her crush's attention. But before she realizes it, the line between human and animal starts to blur."
+  {
+   "name": "ناتسوكي هني"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWJbg5vz6d7Lv0LpCb-11dt5g4d6vUHAic9s-LdC-cy4cajMLb80Nb4TuqdArsMfXxlQaK77KtdEE5dOoCIkoi7YD3aiFMTbSAAB0scCb2Oo9XKcucfhmXCaMU4nccyvHXo-Jw.jpg?r=baf",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABSqu8vbctl4td_Qy0irH81bPCYjk-QBi428iBh9ycJKdbPMRnyI8D39_Bd-XEE6JXFSPrbvZGInGFupr89by6ZlSUb63VpkqLB3A.jpg?r=ef7",
-  "year": null,
-  "genres": [
-    "أنيمي"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ميراي شيدا"
-    },
-    {
-      "name": "ناتسوكي هني"
-    },
-    {
-      "name": "هيرواكي أوجي"
-    },
-    {
-      "name": "كويتشي ياماديرا"
-    },
-    {
-      "name": "ميناكو كوتوبوكي"
-    },
-    {
-      "name": "سوسومو شيبا"
-    },
-    {
-      "name": "أياكو كاواسومي"
-    },
-    {
-      "name": "ساياكا أوهارا"
-    },
-    {
-      "name": "دايسكي ناميكاوا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:13:48+00:00"
+  {
+   "name": "هيرواكي أوجي"
+  },
+  {
+   "name": "كويتشي ياماديرا"
+  },
+  {
+   "name": "ميناكو كوتوبوكي"
+  },
+  {
+   "name": "سوسومو شيبا"
+  },
+  {
+   "name": "أياكو كاواسومي"
+  },
+  {
+   "name": "ساياكا أوهارا"
+  },
+  {
+   "name": "دايسكي ناميكاوا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جونيتشي ساتو",
+   "job": "Director"
+  },
+  {
+   "name": "توموتاكا شيباياما",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:33:07+00:00"
 }

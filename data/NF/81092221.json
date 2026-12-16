@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81092221",
-  "url": "https://www.netflix.com/sa/title/81092221",
-  "type": "movie",
-  "title": {
-    "ar": "الجوكر",
-    "en": "Joker"
+ "platform": "NF",
+ "id": "81092221",
+ "url": "https://www.netflix.com/sa/title/81092221",
+ "type": "movie",
+ "title": {
+  "ar": "الجوكر",
+  "en": "Joker"
+ },
+ "description": {
+  "ar": "في مدينة \"غوثام\" عام 1981، يكافح فنان كوميدي يعاني اضطرابًا نفسيًّا كي يثبت وجوده، غير أن حياته تأخذ منعطفًا مظلمًا ومؤلمًا إثر رده بعنف على مهاجميه.",
+  "en": "In 1981 Gotham City, a struggling, mentally ill comic battles to be seen. His life takes a dark, gut-wrenching turn after he lashes back at attackers."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZSfPsm5JZ3rO0rlfnVAfmychHG6OzeLO1wRjXfPFBO1ojMCeBfCzOWGa4M09sWmfOgMdfP3O8PyFPOZMNiuH-QDZihsws2X66b6.jpg?r=b13",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZfrmJPUNLgVvUXRNq2WRdWU_oRVzfwN-Mm0Ov893JxDACbxjVGaGH18ExGK4JtrL3MuJ5BbDz0fjFJ8c82DRo8xLDj6wQ3eksac.jpg?r=ce2",
+ "year": 2019,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "واكين فينيكس"
   },
-  "description": {
-    "ar": "في مدينة \"غوثام\" عام 1981، يكافح فنان كوميدي يعاني اضطرابًا نفسيًّا كي يثبت وجوده، غير أن حياته تأخذ منعطفًا مظلمًا ومؤلمًا إثر رده بعنف على مهاجميه.",
-    "en": "In 1981 Gotham City, a struggling, mentally ill comic battles to be seen. His life takes a dark, gut-wrenching turn after he lashes back at attackers."
+  {
+   "name": "روبرت دي نيرو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZSfPsm5JZ3rO0rlfnVAfmychHG6OzeLO1wRjXfPFBO1ojMCeBfCzOWGa4M09sWmfOgMdfP3O8PyFPOZMNiuH-QDZihsws2X66b6.jpg?r=b13",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZfrmJPUNLgVvUXRNq2WRdWU_oRVzfwN-Mm0Ov893JxDACbxjVGaGH18ExGK4JtrL3MuJ5BbDz0fjFJ8c82DRo8xLDj6wQ3eksac.jpg?r=ce2",
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "واكين فينيكس"
-    },
-    {
-      "name": "روبرت دي نيرو"
-    },
-    {
-      "name": "زازي بيتز"
-    },
-    {
-      "name": "فرانسيس كونروي"
-    },
-    {
-      "name": "بريت كولين"
-    },
-    {
-      "name": "غلين فليشلر"
-    },
-    {
-      "name": "بيل كامب"
-    },
-    {
-      "name": "شاي ويغام"
-    },
-    {
-      "name": "مارك مارون"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:44:53+00:00"
+  {
+   "name": "زازي بيتز"
+  },
+  {
+   "name": "فرانسيس كونروي"
+  },
+  {
+   "name": "بريت كولين"
+  },
+  {
+   "name": "غلين فليشلر"
+  },
+  {
+   "name": "بيل كامب"
+  },
+  {
+   "name": "شاي ويغام"
+  },
+  {
+   "name": "مارك مارون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "تود فيليبس",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:00:35+00:00"
 }

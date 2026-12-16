@@ -1,31 +1,36 @@
 {
-  "platform": "NF",
-  "id": "80117811",
-  "url": "https://www.netflix.com/sa/title/80117811",
-  "type": "movie",
-  "title": {
-    "ar": "Jim Gaffigan: Cinco",
-    "en": "Jim Gaffigan: Cinco"
-  },
-  "description": {
-    "ar": "يقدم ملك الكوميديا النظيفة في أمريكا نكات مرحة وماكرة في عرضه الخاص الخامس على مدار ساعة كاملة.",
-    "en": "America's king of clean comedy delivers wickedly funny jokes in his fifth hour-long special."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQ89snLo_LyhXcruL1ebIAMvVvjp7Ehc56ZdTVb0FKNHD3wNb0jVtibeL-jlF3iECiHH9A0c9uVDdywz0hAYUyFfrMgfL9lUL2ROLUyXJCmzpuTkf_Org626orOs0JqsvR0OaA.jpg?r=ea0",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جيم غافيغان"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:37:39+00:00"
+ "platform": "NF",
+ "id": "80117811",
+ "url": "https://www.netflix.com/sa/title/80117811",
+ "type": "movie",
+ "title": {
+  "ar": "Jim Gaffigan: Cinco",
+  "en": "Jim Gaffigan: Cinco"
+ },
+ "description": {
+  "ar": "يقدم ملك الكوميديا النظيفة في أمريكا نكات مرحة وماكرة في عرضه الخاص الخامس على مدار ساعة كاملة.",
+  "en": "America's king of clean comedy delivers wickedly funny jokes in his fifth hour-long special."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQ89snLo_LyhXcruL1ebIAMvVvjp7Ehc56ZdTVb0FKNHD3wNb0jVtibeL-jlF3iECiHH9A0c9uVDdywz0hAYUyFfrMgfL9lUL2ROLUyXJCmzpuTkf_Org626orOs0JqsvR0OaA.jpg?r=ea0",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABWHhK4djvjFB2WI907w3OcQK1PQbykC_b_lfe29uzNLvvuPEGCVH_fmG_3neeb1rVZ7D8GFo8CKKmG209QLWTROFze_Yh9kEDHJ-.jpg?r=b31",
+ "year": 2017,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جيم غافيغان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جيني غافيغان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:50:56+00:00"
 }

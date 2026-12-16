@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81762714",
-  "url": "https://www.netflix.com/sa/title/81762714",
-  "type": "movie",
-  "title": {
-    "ar": "الأعظم على الإطلاق",
-    "en": "GOAT - The Greatest of All Time"
+ "platform": "NF",
+ "id": "81762714",
+ "url": "https://www.netflix.com/sa/title/81762714",
+ "type": "movie",
+ "title": {
+  "ar": "الأعظم على الإطلاق",
+  "en": "GOAT - The Greatest of All Time"
+ },
+ "description": {
+  "ar": "خلال عمله في الوكالة، كان هو أفضل مفاوض رهائن وعميل ميداني وجاسوس… ولكن بعد سنوات على تقاعده، تعيد مهمة واحدة ماضيه ليطارده هو وعائلته من جديد.",
+  "en": "He was his agency's top hostage negotiator, field agent and spy — but years after retiring, one mission brings his past back to haunt him and his family."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWCHtHhKz0M7ImMZ5izhmDmCaQllI0lbNV2BM0zoz1gxxTPyDj1Al-7_QtLbPFGEEnCZjeVCY2SXQ_nKLkgmfdF5bPRspm66e0Ai.jpg?r=4e6",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcAqvhvs6PJmafCPQC5b8JUkBOi5Bfbop90G7MwmjdFYPor01dGi5Lq-frjBBLv-w6zgQedp4v1uG6a5Nj-IDCSgpxf4PFIsocFj.jpg?r=fc3",
+ "year": 2024,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "فيجاي"
   },
-  "description": {
-    "ar": "خلال عمله في الوكالة، كان هو أفضل مفاوض رهائن وعميل ميداني وجاسوس… ولكن بعد سنوات على تقاعده، تعيد مهمة واحدة ماضيه ليطارده هو وعائلته من جديد.",
-    "en": "He was his agency's top hostage negotiator, field agent and spy — but years after retiring, one mission brings his past back to haunt him and his family."
+  {
+   "name": "براشانت"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWCHtHhKz0M7ImMZ5izhmDmCaQllI0lbNV2BM0zoz1gxxTPyDj1Al-7_QtLbPFGEEnCZjeVCY2SXQ_nKLkgmfdF5bPRspm66e0Ai.jpg?r=4e6",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABdMRwqMS6D3Qiretnn8g2olFuOzbiUqhUgLzJKDXjL8PBE7x-qjv1JPBb6AvLZRsiI2o9RJsJfDuI4dLVFbmR06S3wFS7IpmoMZu.jpg?r=8f3",
-  "year": 2025,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "فيجاي"
-    },
-    {
-      "name": "براشانت"
-    },
-    {
-      "name": "برابهو ديفا"
-    },
-    {
-      "name": "موهان"
-    },
-    {
-      "name": "جايارام"
-    },
-    {
-      "name": "أجمل أمير"
-    },
-    {
-      "name": "فايباف ريدي"
-    },
-    {
-      "name": "يوغي بابو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:40:31+00:00"
+  {
+   "name": "برابهو ديفا"
+  },
+  {
+   "name": "موهان"
+  },
+  {
+   "name": "جايارام"
+  },
+  {
+   "name": "أجمل أمير"
+  },
+  {
+   "name": "فايباف ريدي"
+  },
+  {
+   "name": "يوغي بابو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فينكات برابهو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:24:02+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81598307",
-  "url": "https://www.netflix.com/sa/title/81598307",
-  "type": "movie",
-  "title": {
-    "ar": "علاقات معقّدة: منظم حفلات الزفاف",
-    "en": "Disconnect: The Wedding Planner"
+ "platform": "NF",
+ "id": "81598307",
+ "url": "https://www.netflix.com/sa/title/81598307",
+ "type": "movie",
+ "title": {
+  "ar": "علاقات معقّدة: منظم حفلات الزفاف",
+  "en": "Disconnect: The Wedding Planner"
+ },
+ "description": {
+  "ar": "بعد وقوعه ضحيّة لعملية احتيال، يسابق رجل يائس عقارب الزمن وهو يحاول التخطيط لحفل زفاف في وجهة فاخرة لأجل مستثمر مهمّ.",
+  "en": "After falling victim to a scam, a desperate man races the clock as he attempts to plan a luxurious destination wedding for an important investor."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdWiydKZkZPV2f1GZpDNw08cad-EvCKqskOqeRHz3CRdiDSe_8SZsvTr8rbLsDK7hEWNKrFC3IHBJul23x9PHZSeGv9zdjJH8e47QYp1AEJePGlYqf2BL9NdcrJuvpURk3mLvA.jpg?r=316",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVRVN3KjvHbkIxbn8_GpwdSvQSqGrGLLcYO4DEcZ-ZKwQphDVkBb7da6O8T6VZhcM04toMJbdeQw84SciOqteXxAANGlHjyr_Pe4.jpg?r=60a",
+ "year": 2023,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كاثرين كاماو"
   },
-  "description": {
-    "ar": "بعد وقوعه ضحيّة لعملية احتيال، يسابق رجل يائس عقارب الزمن وهو يحاول التخطيط لحفل زفاف في وجهة فاخرة لأجل مستثمر مهمّ.",
-    "en": "After falling victim to a scam, a desperate man races the clock as he attempts to plan a luxurious destination wedding for an important investor."
+  {
+   "name": "باسكال توكودي"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdWiydKZkZPV2f1GZpDNw08cad-EvCKqskOqeRHz3CRdiDSe_8SZsvTr8rbLsDK7hEWNKrFC3IHBJul23x9PHZSeGv9zdjJH8e47QYp1AEJePGlYqf2BL9NdcrJuvpURk3mLvA.jpg?r=316",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVRVN3KjvHbkIxbn8_GpwdSvQSqGrGLLcYO4DEcZ-ZKwQphDVkBb7da6O8T6VZhcM04toMJbdeQw84SciOqteXxAANGlHjyr_Pe4.jpg?r=60a",
-  "year": 2023,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كاثرين كاماو"
-    },
-    {
-      "name": "باسكال توكودي"
-    },
-    {
-      "name": "بريندا وايريمو"
-    },
-    {
-      "name": "براين أوغولا"
-    },
-    {
-      "name": "باتريشا كيهورو"
-    },
-    {
-      "name": "جاستن ميريتشي"
-    },
-    {
-      "name": "ميج أوتانوا"
-    },
-    {
-      "name": "توب تيديلا"
-    },
-    {
-      "name": "فرانسيس أونووتشي"
-    },
-    {
-      "name": "أيرين بول"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:37:13+00:00"
+  {
+   "name": "بريندا وايريمو"
+  },
+  {
+   "name": "براين أوغولا"
+  },
+  {
+   "name": "باتريشا كيهورو"
+  },
+  {
+   "name": "جاستن ميريتشي"
+  },
+  {
+   "name": "ميج أوتانوا"
+  },
+  {
+   "name": "توب تيديلا"
+  },
+  {
+   "name": "فرانسيس أونووتشي"
+  },
+  {
+   "name": "أيرين بول"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ديفيد 'توش' غيتونغا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:50:20+00:00"
 }

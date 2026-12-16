@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80998174",
-  "url": "https://www.netflix.com/sa/title/80998174",
-  "type": "movie",
-  "title": {
-    "ar": "مصّاصو الدماء في برونكس",
-    "en": "Vampires vs. the Bronx"
+ "platform": "NF",
+ "id": "80998174",
+ "url": "https://www.netflix.com/sa/title/80998174",
+ "type": "movie",
+ "title": {
+  "ar": "مصّاصو الدماء في برونكس",
+  "en": "Vampires vs. the Bronx"
+ },
+ "description": {
+  "ar": "يكتشف ثلاثة فتيان جريئين، يعيشون في حيّ يشهد تطوّرًا سريعًا في \"برونكس\"، خطّة شرّيرة تهدف إلى استنزاف حياة مجتمعهم العزيز على قلوبهم.",
+  "en": "Three gutsy kids from a rapidly gentrifying Bronx neighborhood stumble upon a sinister plot to suck all the life from their beloved community."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZpbL_5znm2prEOI2Zw94gxbbWaNg3YiSmYbbXvwoFzpl78MxrDbAh0I44eh0dCZPnjNf7qbuMy71t1cGaIMJ0R_Hc_Edxp-Zmbo3FVX_ZWrPWc0UyuovWiYOT-IdZT86kg7ug.jpg?r=6b2",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYgdnePAitWL-C3evUKJ9oJmDZpS5vhz8Hx-qUT2dYHf0IqyX94uHi0gmPGkC9UTqyriyF7vt2DEuJgPkw168ZqqyumxMpKqwYvT.jpg?r=7d3",
+ "year": 2020,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جيدن مايكل"
   },
-  "description": {
-    "ar": "يكتشف ثلاثة فتيان جريئين، يعيشون في حيّ يشهد تطوّرًا سريعًا في \"برونكس\"، خطّة شرّيرة تهدف إلى استنزاف حياة مجتمعهم العزيز على قلوبهم.",
-    "en": "Three gutsy kids from a rapidly gentrifying Bronx neighborhood stumble upon a sinister plot to suck all the life from their beloved community."
+  {
+   "name": "جيرلد دبليو جونز الثالث"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZpbL_5znm2prEOI2Zw94gxbbWaNg3YiSmYbbXvwoFzpl78MxrDbAh0I44eh0dCZPnjNf7qbuMy71t1cGaIMJ0R_Hc_Edxp-Zmbo3FVX_ZWrPWc0UyuovWiYOT-IdZT86kg7ug.jpg?r=6b2",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جيدن مايكل"
-    },
-    {
-      "name": "جيرلد دبليو جونز الثالث"
-    },
-    {
-      "name": "غريغوري دياز الرابع"
-    },
-    {
-      "name": "سارة جادون"
-    },
-    {
-      "name": "مثود مان"
-    },
-    {
-      "name": "شاي ويغام"
-    },
-    {
-      "name": "كوكو جونز"
-    },
-    {
-      "name": "ذا كيد ميرو"
-    },
-    {
-      "name": "كريس ريد"
-    },
-    {
-      "name": "فلاديمير كامانيو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:25:14+00:00"
+  {
+   "name": "غريغوري دياز الرابع"
+  },
+  {
+   "name": "سارة جادون"
+  },
+  {
+   "name": "مثود مان"
+  },
+  {
+   "name": "شاي ويغام"
+  },
+  {
+   "name": "كوكو جونز"
+  },
+  {
+   "name": "ذا كيد ميرو"
+  },
+  {
+   "name": "كريس ريد"
+  },
+  {
+   "name": "فلاديمير كامانيو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أوز رودريغيز",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:43:31+00:00"
 }

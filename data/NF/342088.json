@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "342088",
-  "url": "https://www.netflix.com/sa/title/342088",
-  "type": "movie",
-  "title": {
-    "ar": "وداعًا بيردي",
-    "en": "Bye Bye Birdie"
+ "platform": "NF",
+ "id": "342088",
+ "url": "https://www.netflix.com/sa/title/342088",
+ "type": "movie",
+ "title": {
+  "ar": "وداعًا بيردي",
+  "en": "Bye Bye Birdie"
+ },
+ "description": {
+  "ar": "عندما يُستدعى محبوب المراهقات \"كونراد بيردي\" للخدمة العسكرية، ينظّم مؤلف أغانيه مسابقة تفوز فيها فتاة محظوظة بفرصة منحه قبلة وداع.",
+  "en": "When teen heartthrob Conrad Birdie gets drafted, his songwriter organizes a contest in which one lucky girl will give Birdie a farewell smooch."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaE2aU65h1M1V12b4x-PDIfkzrR5Jm0XgS8ZiJYtIxkbR9wtax0jULnPhpL60LF3uNW6Kuh_jcNwFJjMvj9EeEjGyPyrDAvwgAtb.jpg?r=311",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABStlUWq2_bxGDEOhn4BGCKN0T0rhkqOAtFxNP0SbK-cze2w2_OQDgBmWE2DjGkwtkD3NEPgPy1l5WH8bBkwF4b3QLPmpTMrgSg2B.jpg?r=c30",
+ "year": 1963,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جانيت ليه"
   },
-  "description": {
-    "ar": "عندما يُستدعى محبوب المراهقات \"كونراد بيردي\" للخدمة العسكرية، ينظّم مؤلف أغانيه مسابقة تفوز فيها فتاة محظوظة بفرصة منحه قبلة وداع.",
-    "en": "When teen heartthrob Conrad Birdie gets drafted, his songwriter organizes a contest in which one lucky girl will give Birdie a farewell smooch."
+  {
+   "name": "ديك فان دايك"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaE2aU65h1M1V12b4x-PDIfkzrR5Jm0XgS8ZiJYtIxkbR9wtax0jULnPhpL60LF3uNW6Kuh_jcNwFJjMvj9EeEjGyPyrDAvwgAtb.jpg?r=311",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جانيت ليه"
-    },
-    {
-      "name": "ديك فان دايك"
-    },
-    {
-      "name": "آن مارغريت"
-    },
-    {
-      "name": "مورين ستابيلتون"
-    },
-    {
-      "name": "بوبي رايدل"
-    },
-    {
-      "name": "جيسي بيرسون"
-    },
-    {
-      "name": "بول ليند"
-    },
-    {
-      "name": "إد سوليفان"
-    },
-    {
-      "name": "إيلين جويس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:33:52+00:00"
+  {
+   "name": "آن مارغريت"
+  },
+  {
+   "name": "مورين ستابيلتون"
+  },
+  {
+   "name": "بوبي رايدل"
+  },
+  {
+   "name": "جيسي بيرسون"
+  },
+  {
+   "name": "بول ليند"
+  },
+  {
+   "name": "إد سوليفان"
+  },
+  {
+   "name": "إيلين جويس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جورج سيدني",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:47:32+00:00"
 }

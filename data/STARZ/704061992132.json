@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ALAALIMOUNY2018S01E001AR/ALAALIMOUNY2018S01E001AR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ALAALIMOUNY2018S01E001AR/ALAALIMOUNY2018S01E001AR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2018,
  "genres": [],
  "seasons_count": 1,
  "episodes_count": 26,
@@ -287,8 +287,18 @@
    "episodes_count": 26
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "د. محمد القاسم"
+  }
+ ],
+ "crew": [
+  {
+   "name": "عارف حارب",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:30:48+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:33:12+00:00"
 }

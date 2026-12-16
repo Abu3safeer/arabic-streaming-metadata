@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "492899",
-  "url": "https://www.netflix.com/sa/title/492899",
-  "type": "movie",
-  "title": {
-    "ar": "Far and Away",
-    "en": "Far and Away"
+ "platform": "NF",
+ "id": "492899",
+ "url": "https://www.netflix.com/sa/title/492899",
+ "type": "movie",
+ "title": {
+  "ar": "Far and Away",
+  "en": "Far and Away"
+ },
+ "description": {
+  "ar": "في القرن التاسع عشر، ينطلق مهاجران أيرلنديان في رحلة إلى \"الولايات المتحدة\" لأسباب مختلفة تمامًا، فتشتعل جذوة الحبّ بينهما وسط معاناتهما.",
+  "en": "Two 19th-century Irish immigrants journey to the United States for very different reasons, finding love amid the hardships they endure."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUFBzCHxpLFNp7ayrcFJMNrkBQy8idW9BpMMp7MFLiFoIo64ePOhZyGxyo59SfEJGmvV14TKMG3vyBo0egHJArn2nKYANs7_a6Ih.jpg?r=de7",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXp-azID_hU_Gm6DI7m-ZWoo2cXjCHjEee5r0PInRUEd6BzCw960y-ALz3cE6e5Vl-_plsGn2sKFxDXX0530P3SWhvcvk4kojtDl.jpg?r=944",
+ "year": 1992,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "توم كروز"
   },
-  "description": {
-    "ar": "في القرن التاسع عشر، ينطلق مهاجران أيرلنديان في رحلة إلى \"الولايات المتحدة\" لأسباب مختلفة تمامًا، فتشتعل جذوة الحبّ بينهما وسط معاناتهما.",
-    "en": "Two 19th-century Irish immigrants journey to the United States for very different reasons, finding love amid the hardships they endure."
+  {
+   "name": "نيكول كيدمان"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUFBzCHxpLFNp7ayrcFJMNrkBQy8idW9BpMMp7MFLiFoIo64ePOhZyGxyo59SfEJGmvV14TKMG3vyBo0egHJArn2nKYANs7_a6Ih.jpg?r=de7",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABch6Uq1A0UTfMpQnnW3LZ_FOz3gxEGDzohrhUKlTBgKr8fj6YAEOAw5N7Tx25zJqJNfpJ0ma2-GWbQJ4-5_bfIwmwUVDCbjJkily.jpg?r=c91",
-  "year": null,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "توم كروز"
-    },
-    {
-      "name": "نيكول كيدمان"
-    },
-    {
-      "name": "توماس غيبسون"
-    },
-    {
-      "name": "روبرت بروسكي"
-    },
-    {
-      "name": "باربرا بابكوك"
-    },
-    {
-      "name": "سيريل كيوزيك"
-    },
-    {
-      "name": "أيلين بولك"
-    },
-    {
-      "name": "كولم مياني"
-    },
-    {
-      "name": "دوغلاس جيليسون"
-    },
-    {
-      "name": "برندان غليسون"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:17:43+00:00"
+  {
+   "name": "توماس غيبسون"
+  },
+  {
+   "name": "روبرت بروسكي"
+  },
+  {
+   "name": "باربرا بابكوك"
+  },
+  {
+   "name": "سيريل كيوزيك"
+  },
+  {
+   "name": "أيلين بولك"
+  },
+  {
+   "name": "كولم مياني"
+  },
+  {
+   "name": "دوغلاس جيليسون"
+  },
+  {
+   "name": "برندان غليسون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "رون هاورد",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:38:04+00:00"
 }

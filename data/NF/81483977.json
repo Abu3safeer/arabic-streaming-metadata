@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81483977",
-  "url": "https://www.netflix.com/sa/title/81483977",
-  "type": "movie",
-  "title": {
-    "ar": "مجزرة منشار تكساس: من جديد",
-    "en": "Texas Chainsaw Massacre"
+ "platform": "NF",
+ "id": "81483977",
+ "url": "https://www.netflix.com/sa/title/81483977",
+ "type": "movie",
+ "title": {
+  "ar": "مجزرة منشار تكساس: من جديد",
+  "en": "Texas Chainsaw Massacre"
+ },
+ "description": {
+  "ar": "في جزء متمّم، يسعى مؤثّرون لإعادة الحياة إلى مدينة مهجورة في \"تكساس\" لكنّهم يواجهون \"ليذرفيس\"، وهو قاتل شائن يرتدي قناعًا من جلد بشري.",
+  "en": "In this sequel, influencers looking to breathe new life into a Texas ghost town encounter Leatherface, an infamous killer who wears a mask of human skin."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABc65MYQgIoUfeTWT8QmbHB1V7xkpJ7JfcS5-wXqPo1zPmppq2esDfVtyqRgM3w48fmrwWIdVDp4l9O8emSGU9pSxnMDjYwW5o8g28E81gQJERDmav6XCocK99OxfQDH1S73LSg.jpg?r=c11",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXHeS2AOWJ5LyyU06c4pOvFRQNv8NyCRVIJIAt-nfZ92YpURTuqvOJJDKxv2vmKc5owgBO4--sifsMwWl9ISfSE6VZ473D5QUpMT.jpg?r=562",
+ "year": 2022,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "سارا ياركين"
   },
-  "description": {
-    "ar": "في جزء متمّم، يسعى مؤثّرون لإعادة الحياة إلى مدينة مهجورة في \"تكساس\" لكنّهم يواجهون \"ليذرفيس\"، وهو قاتل شائن يرتدي قناعًا من جلد بشري.",
-    "en": "In this sequel, influencers looking to breathe new life into a Texas ghost town encounter Leatherface, an infamous killer who wears a mask of human skin."
+  {
+   "name": "إلسي فيشر"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABc65MYQgIoUfeTWT8QmbHB1V7xkpJ7JfcS5-wXqPo1zPmppq2esDfVtyqRgM3w48fmrwWIdVDp4l9O8emSGU9pSxnMDjYwW5o8g28E81gQJERDmav6XCocK99OxfQDH1S73LSg.jpg?r=c11",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "سارا ياركين"
-    },
-    {
-      "name": "إلسي فيشر"
-    },
-    {
-      "name": "مارك بورنام"
-    },
-    {
-      "name": "جيكوب لاتيمور"
-    },
-    {
-      "name": "مو دانفورد"
-    },
-    {
-      "name": "أولوين فويري"
-    },
-    {
-      "name": "أليس كريغه"
-    },
-    {
-      "name": "جيسيكا ألين"
-    },
-    {
-      "name": "نيل هادسون"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:57:19+00:00"
+  {
+   "name": "مارك بورنام"
+  },
+  {
+   "name": "جيكوب لاتيمور"
+  },
+  {
+   "name": "مو دانفورد"
+  },
+  {
+   "name": "أولوين فويري"
+  },
+  {
+   "name": "أليس كريغه"
+  },
+  {
+   "name": "جيسيكا ألين"
+  },
+  {
+   "name": "نيل هادسون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ديفيد بلو غارسيا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:15:20+00:00"
 }

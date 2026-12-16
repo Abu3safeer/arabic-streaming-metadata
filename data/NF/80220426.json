@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "80220426",
-  "url": "https://www.netflix.com/sa/title/80220426",
-  "type": "movie",
-  "title": {
-    "ar": "بلاك كراب",
-    "en": "Black Crab"
+ "platform": "NF",
+ "id": "80220426",
+ "url": "https://www.netflix.com/sa/title/80220426",
+ "type": "movie",
+ "title": {
+  "ar": "بلاك كراب",
+  "en": "Black Crab"
+ },
+ "description": {
+  "ar": "لإنهاء حرب كارثية وإنقاذ ابنتها، تنطلق جنديّة متردّدة في مهمّة يائسة لعبور بحر متجمّد وبحوزتها حمولة سرّية للغاية.",
+  "en": "To end an apocalyptic war and save her daughter, a reluctant soldier embarks on a desperate mission to cross a frozen sea carrying a top-secret cargo."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYewtQoZJVS_G4hm9Wf-JcYSdgwAaptkTeimg0aj1V8WB4oKG92PNZXozAOTELzb5rjo-hAPqpqs5QkW4kYT5XCkKfZEIgWV6KQscj7rJxrX_Mrf62W12qpu-Q773i3oHl2-GA.jpg?r=19c",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUhDhmW3nZWYndNiv4wevrI5uzgfZnVRPdZIL3GxDTvJK5Y2VG5secY7ZMNk1Pg5I4kQsZae0pH5ffIIOmWbFzVMKKAlGoRUD6y4.jpg?r=a1d",
+ "year": 2022,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "نومي راباس"
   },
-  "description": {
-    "ar": "لإنهاء حرب كارثية وإنقاذ ابنتها، تنطلق جنديّة متردّدة في مهمّة يائسة لعبور بحر متجمّد وبحوزتها حمولة سرّية للغاية.",
-    "en": "To end an apocalyptic war and save her daughter, a reluctant soldier embarks on a desperate mission to cross a frozen sea carrying a top-secret cargo."
+  {
+   "name": "جيكوب أوفتيبرو"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYewtQoZJVS_G4hm9Wf-JcYSdgwAaptkTeimg0aj1V8WB4oKG92PNZXozAOTELzb5rjo-hAPqpqs5QkW4kYT5XCkKfZEIgWV6KQscj7rJxrX_Mrf62W12qpu-Q773i3oHl2-GA.jpg?r=19c",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUhDhmW3nZWYndNiv4wevrI5uzgfZnVRPdZIL3GxDTvJK5Y2VG5secY7ZMNk1Pg5I4kQsZae0pH5ffIIOmWbFzVMKKAlGoRUD6y4.jpg?r=a1d",
-  "year": 2022,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "نومي راباس"
-    },
-    {
-      "name": "جيكوب أوفتيبرو"
-    },
-    {
-      "name": "إيريك إينغى"
-    },
-    {
-      "name": "دار سليم"
-    },
-    {
-      "name": "أردالان إسماعيلي"
-    },
-    {
-      "name": "آليات أوبهيم"
-    },
-    {
-      "name": "ديفيد دينسيك"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:16:49+00:00"
+  {
+   "name": "إيريك إينغى"
+  },
+  {
+   "name": "دار سليم"
+  },
+  {
+   "name": "أردالان إسماعيلي"
+  },
+  {
+   "name": "آليات أوبهيم"
+  },
+  {
+   "name": "ديفيد دينسيك"
+  }
+ ],
+ "crew": [
+  {
+   "name": "آدم بيرغ",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:37:01+00:00"
 }

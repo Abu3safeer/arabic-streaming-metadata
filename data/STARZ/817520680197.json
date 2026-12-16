@@ -13,12 +13,12 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/AYYANARTHUNAIY2026S01E470TA/AYYANARTHUNAIY2026S01E470TA-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/AYYANARTHUNAIY2026S01E470TA/AYYANARTHUNAIY2026S01E470TA-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2026,
  "genres": [
   "دراما"
  ],
  "seasons_count": 1,
- "episodes_count": 132,
+ "episodes_count": 133,
  "seasons": [
   {
    "number": 1,
@@ -1344,13 +1344,36 @@
      "url": null,
      "duration_sec": 1177,
      "air_date": null
+    },
+    {
+     "number": 602,
+     "id": "836943912057",
+     "title": "الحلقة 602",
+     "description": "تهرب 'نيلا' من سوء حظها فتدخل عائلة تحمل ماضيا مظلما، وتحاول إعادة الأمل إليها من دون أن تفقد أملها هي.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/AYYANARTHUNAIY2026S01E602TA/AYYANARTHUNAIY2026S01E602TA-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1172,
+     "air_date": null
     }
    ],
-   "episodes_count": 132
+   "episodes_count": 133
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "مادهوميتا هيرانايا"
+  },
+  {
+   "name": "أرافينت سيجو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "رامكومار داس",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:14:13+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:16:36+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "60011152",
-  "url": "https://www.netflix.com/sa/title/60011152",
-  "type": "movie",
-  "title": {
-    "ar": "The Godfather",
-    "en": "The Godfather"
+ "platform": "NF",
+ "id": "60011152",
+ "url": "https://www.netflix.com/sa/title/60011152",
+ "type": "movie",
+ "title": {
+  "ar": "The Godfather",
+  "en": "The Godfather"
+ },
+ "description": {
+  "ar": "ينضمّ \"مايكل كورليوني\"، بطل الحرب والابن الأصغر لزعيم جريمة قويّ في مدينة \"نيويورك\"، إلى أعمال العائلة حين يصبح والده هدفًا لمحاولة اغتيال.",
+  "en": "Michael Corleone, the war-hero youngest son of a powerful New York crime boss, joins the family business when his father is targeted for assassination."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSsEfRhPOth5r4RVwCc6FLv8emB_3JrNWNasdO-8GPZ6jDFEoaB76M9_7PckUfGN1Ure26hwVo0Dq7bWXcfHiAKolgB0VCBVlFq9.jpg?r=2ee",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXKkzVDwyRYIkQ1IDgDdVmpgifkbHOQSo7KsPPswWZruTwnaF8O52nhjjk0NDikK8meA0b21ncaqXK3BfDZe6ZuqXXkK75V41ii7.jpg?r=875",
+ "year": 1972,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "مارلون براندو"
   },
-  "description": {
-    "ar": "ينضمّ \"مايكل كورليوني\"، بطل الحرب والابن الأصغر لزعيم جريمة قويّ في مدينة \"نيويورك\"، إلى أعمال العائلة حين يصبح والده هدفًا لمحاولة اغتيال.",
-    "en": "Michael Corleone, the war-hero youngest son of a powerful New York crime boss, joins the family business when his father is targeted for assassination."
+  {
+   "name": "آل باتشينو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSsEfRhPOth5r4RVwCc6FLv8emB_3JrNWNasdO-8GPZ6jDFEoaB76M9_7PckUfGN1Ure26hwVo0Dq7bWXcfHiAKolgB0VCBVlFq9.jpg?r=2ee",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXKkzVDwyRYIkQ1IDgDdVmpgifkbHOQSo7KsPPswWZruTwnaF8O52nhjjk0NDikK8meA0b21ncaqXK3BfDZe6ZuqXXkK75V41ii7.jpg?r=875",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "مارلون براندو"
-    },
-    {
-      "name": "آل باتشينو"
-    },
-    {
-      "name": "جيمس كان"
-    },
-    {
-      "name": "ريتشارد كاستلانو"
-    },
-    {
-      "name": "روبرت دوفال"
-    },
-    {
-      "name": "سترلينغ هايدن"
-    },
-    {
-      "name": "جون مارلي"
-    },
-    {
-      "name": "ريتشارد كونتي"
-    },
-    {
-      "name": "آل لتيري"
-    },
-    {
-      "name": "ديان كيتون"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:23:39+00:00"
+  {
+   "name": "جيمس كان"
+  },
+  {
+   "name": "ريتشارد كاستلانو"
+  },
+  {
+   "name": "روبرت دوفال"
+  },
+  {
+   "name": "سترلينغ هايدن"
+  },
+  {
+   "name": "جون مارلي"
+  },
+  {
+   "name": "ريتشارد كونتي"
+  },
+  {
+   "name": "آل لتيري"
+  },
+  {
+   "name": "ديان كيتون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فرانسيس فورد كوبولا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:42:07+00:00"
 }

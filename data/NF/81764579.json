@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81764579",
-  "url": "https://www.netflix.com/sa/title/81764579",
-  "type": "movie",
-  "title": {
-    "ar": "رجل الجليد الجذاب",
-    "en": "Hot Frosty"
+ "platform": "NF",
+ "id": "81764579",
+ "url": "https://www.netflix.com/sa/title/81764579",
+ "type": "movie",
+ "title": {
+  "ar": "رجل الجليد الجذاب",
+  "en": "Hot Frosty"
+ },
+ "description": {
+  "ar": "يبث وشاح سحري لأرملة شابة الحياة في رجل ثلج أنيق، لكن هل يستطيع بدوره مساعدتها في العثور مجددًا على الحبّ والضحك وبهجة العيد قبل أن يذوب؟",
+  "en": "When a young widow's magic scarf brings a dashing snowman to life, can he help her rediscover romance, laughter and holiday cheer before he melts away?"
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeXRW6dguaxXp1NTwtKkVkqk6Sr6U75if1ywhQNLr3sl4sjHPneTStzTuJ6-ssy0LtoLj2SiIs3pH6LjjINiOCjpA-tRv-t9kZoy51_2yHzgp_DHeoFQn0r8UZYNoi6lVvB9LA.jpg?r=5c5",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXpNmDyQ0ukkQyA1cTNB_ECpM2VI9j8q2LszxjEcTUzz-ypHzwZmqd5wKzwSW0kqbKHvjPhMYFtT0NXDTFkzNuzRXF88uV0zHips.jpg?r=50e",
+ "year": 2024,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "لاسي تشابيرت"
   },
-  "description": {
-    "ar": "يبث وشاح سحري لأرملة شابة الحياة في رجل ثلج أنيق، لكن هل يستطيع بدوره مساعدتها في العثور مجددًا على الحبّ والضحك وبهجة العيد قبل أن يذوب؟",
-    "en": "When a young widow's magic scarf brings a dashing snowman to life, can he help her rediscover romance, laughter and holiday cheer before he melts away?"
+  {
+   "name": "دستن ميليغان"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeXRW6dguaxXp1NTwtKkVkqk6Sr6U75if1ywhQNLr3sl4sjHPneTStzTuJ6-ssy0LtoLj2SiIs3pH6LjjINiOCjpA-tRv-t9kZoy51_2yHzgp_DHeoFQn0r8UZYNoi6lVvB9LA.jpg?r=5c5",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXpNmDyQ0ukkQyA1cTNB_ECpM2VI9j8q2LszxjEcTUzz-ypHzwZmqd5wKzwSW0kqbKHvjPhMYFtT0NXDTFkzNuzRXF88uV0zHips.jpg?r=50e",
-  "year": 2024,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "لاسي تشابيرت"
-    },
-    {
-      "name": "دستن ميليغان"
-    },
-    {
-      "name": "كريغ روبنسون"
-    },
-    {
-      "name": "جو لو تراغليو"
-    },
-    {
-      "name": "كيتي ميكسون"
-    },
-    {
-      "name": "لورين هولي"
-    },
-    {
-      "name": "كريشيل ستاوس"
-    },
-    {
-      "name": "بوبي دانيالز"
-    },
-    {
-      "name": "شيري ميلر"
-    },
-    {
-      "name": "دان ليت"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:57:38+00:00"
+  {
+   "name": "كريغ روبنسون"
+  },
+  {
+   "name": "جو لو تراغليو"
+  },
+  {
+   "name": "كيتي ميكسون"
+  },
+  {
+   "name": "لورين هولي"
+  },
+  {
+   "name": "كريشيل ستاوس"
+  },
+  {
+   "name": "بوبي دانيالز"
+  },
+  {
+   "name": "شيري ميلر"
+  },
+  {
+   "name": "دان ليت"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جيري شيكوريتي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:34:59+00:00"
 }

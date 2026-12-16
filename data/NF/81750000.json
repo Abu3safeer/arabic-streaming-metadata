@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "81750000",
-  "url": "https://www.netflix.com/sa/title/81750000",
-  "type": "movie",
-  "title": {
-    "ar": "You, Always",
-    "en": "You, Always"
+ "platform": "NF",
+ "id": "81750000",
+ "url": "https://www.netflix.com/sa/title/81750000",
+ "type": "movie",
+ "title": {
+  "ar": "You, Always",
+  "en": "You, Always"
+ },
+ "description": {
+  "ar": "Jen and Ethan have been best friends since high school. But when new romance enters their lives, their feelings for one another face the ultimate test.",
+  "en": "Jen and Ethan have been best friends since high school. But when new romance enters their lives, their feelings for one another face the ultimate test."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQXZe2E0zASj3kibnbb3bMWiX0n88ObhZmJwHJ8hJuQupyqXl1JL9YW-1ec83A564umnbeRpxRbVa5PgqcAUMO-oStWmSMUI2VM_.jpg?r=9ef",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABfMSgT74VXyisPIN16tLQYuAeHLFbfAXN0G5EJHdpHEvedUm6x3-Y4Xr-3x7vMty5N5fLHup7ry5xgYKXylp5blWWqPwAAS-YJeq.jpg?r=dcd",
+ "year": 2025,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أدريان غرينير"
   },
-  "description": {
-    "ar": "Jen and Ethan have been best friends since high school. But when new romance enters their lives, their feelings for one another face the ultimate test.",
-    "en": "Jen and Ethan have been best friends since high school. But when new romance enters their lives, their feelings for one another face the ultimate test."
+  {
+   "name": "جيسيكا دا غو"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQXZe2E0zASj3kibnbb3bMWiX0n88ObhZmJwHJ8hJuQupyqXl1JL9YW-1ec83A564umnbeRpxRbVa5PgqcAUMO-oStWmSMUI2VM_.jpg?r=9ef",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABfMSgT74VXyisPIN16tLQYuAeHLFbfAXN0G5EJHdpHEvedUm6x3-Y4Xr-3x7vMty5N5fLHup7ry5xgYKXylp5blWWqPwAAS-YJeq.jpg?r=dcd",
-  "year": 2026,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أدريان غرينير"
-    },
-    {
-      "name": "جيسيكا دا غو"
-    },
-    {
-      "name": "Desmond Chiam"
-    },
-    {
-      "name": "Aria Burton"
-    },
-    {
-      "name": "Spencer McLaren"
-    },
-    {
-      "name": "ياسمين قاسم"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:01:19+00:00"
+  {
+   "name": "Desmond Chiam"
+  },
+  {
+   "name": "Aria Burton"
+  },
+  {
+   "name": "Spencer McLaren"
+  },
+  {
+   "name": "ياسمين قاسم"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كريستين لوبي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:37:10+00:00"
 }

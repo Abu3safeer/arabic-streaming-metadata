@@ -1,43 +1,52 @@
 {
-  "platform": "NF",
-  "id": "82772383",
-  "url": "https://www.netflix.com/sa/title/82772383",
-  "type": "movie",
-  "title": {
-    "ar": "هابي باتيل: الجاسوس الخطير",
-    "en": "Happy Patel - Khatarnak Jasoos"
+ "platform": "NF",
+ "id": "82772383",
+ "url": "https://www.netflix.com/sa/title/82772383",
+ "type": "movie",
+ "title": {
+  "ar": "هابي باتيل: الجاسوس الخطير",
+  "en": "Happy Patel - Khatarnak Jasoos"
+ },
+ "description": {
+  "ar": "بعد أن يكتشف أنه وُلد في \"الهند\"، ينطلق جاسوس بريطاني أخرق لكنه طموح في مهمة إلى ولاية \"غوا\"، ليجد نفسه متورطًا في صراع إجرامي خطير بين أطراف متنافسة.",
+  "en": "After learning he was born in India, a clumsy but ambitious British spy embarks on a mission to Goa and stumbles into a dangerous criminal rivalry."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQpNCG40ehBKHkx7Nv9p8b1SCHF3-oiHzmbbuK1EenH9lBq5ZyIBvciMyAPOxf7SF31T_lVshUbXgylePJhJIJCf364ZM9pegrO8.jpg?r=6be",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVhNG0OvQacmMoo06UuPlqp72IblxHXEpf-y5G-igoHY33NOqwX9AGSULCn8lDt4PhfLSdHO9GVA52YEd4iUOm-SAXdhMBrfo-C0.jpg?r=3ea",
+ "year": 2026,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "فير داس"
   },
-  "description": {
-    "ar": "بعد أن يكتشف أنه وُلد في \"الهند\"، ينطلق جاسوس بريطاني أخرق لكنه طموح في مهمة إلى ولاية \"غوا\"، ليجد نفسه متورطًا في صراع إجرامي خطير بين أطراف متنافسة.",
-    "en": "After learning he was born in India, a clumsy but ambitious British spy embarks on a mission to Goa and stumbles into a dangerous criminal rivalry."
+  {
+   "name": "منى سينغ"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQpNCG40ehBKHkx7Nv9p8b1SCHF3-oiHzmbbuK1EenH9lBq5ZyIBvciMyAPOxf7SF31T_lVshUbXgylePJhJIJCf364ZM9pegrO8.jpg?r=6be",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABXvGqZErUWvUWtee7cSl6AYQ62_d05N683UmetSNfwqynww7vuTktTgDabuNH74AluqxtcPpPPgm4TnX3ofXnyX4X_rtIZk7EibY.jpg?r=7a3",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "فير داس"
-    },
-    {
-      "name": "منى سينغ"
-    },
-    {
-      "name": "ميثيلا بالكر"
-    },
-    {
-      "name": "شارب هاشمي"
-    },
-    {
-      "name": "سريشتي تاوادي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:46:38+00:00"
+  {
+   "name": "ميثيلا بالكر"
+  },
+  {
+   "name": "شارب هاشمي"
+  },
+  {
+   "name": "سريشتي تاوادي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فير داس",
+   "job": "Director"
+  },
+  {
+   "name": "كافي شاستري",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:27:54+00:00"
 }

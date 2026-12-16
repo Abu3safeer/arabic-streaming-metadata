@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81267965",
-  "url": "https://www.netflix.com/sa/title/81267965",
-  "type": "movie",
-  "title": {
-    "ar": "وكالة مراقبة السحر السرّية",
-    "en": "Secret Magic Control Agency"
+ "platform": "NF",
+ "id": "81267965",
+ "url": "https://www.netflix.com/sa/title/81267965",
+ "type": "movie",
+ "title": {
+  "ar": "وكالة مراقبة السحر السرّية",
+  "en": "Secret Magic Control Agency"
+ },
+ "description": {
+  "ar": "يخرج \"هانسل\" و\"غريتل\" من بين صفحات القصة الخيالية ليصبحا عميلين سريّين، وعليهما الاستعانة بالسحر والذكاء والعمل الجماعي للبحث عن ملك مفقود.",
+  "en": "Hansel and Gretel of fairy tale fame — now acting as secret agents — must use magic, clever thinking and teamwork on a mission to find a missing king."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXs5GbMlSB-B1Ud_myX1rVM3MEgAT6eyBLiOvXvzAauDTLU_xwjT3ZeWQFW7o3uN5YE4742hwkEPbM-vohZ224Q4iqZ9NKdtoNLAyztLH4kiugAeOTGJfBosYlsv_rPEPOU4lg.jpg?r=6e7",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYklLqgDCCgAYbkyIqVTi-sMULPHXppSGtm3pPxcnIdxBYsB1OmznDBDEnhUl8w3kDxHZN-POn-Ij9UFTUTD3M5DW2usH4K2j0ua.jpg?r=00f",
+ "year": 2021,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "نيكولاس كوردا"
   },
-  "description": {
-    "ar": "يخرج \"هانسل\" و\"غريتل\" من بين صفحات القصة الخيالية ليصبحا عميلين سريّين، وعليهما الاستعانة بالسحر والذكاء والعمل الجماعي للبحث عن ملك مفقود.",
-    "en": "Hansel and Gretel of fairy tale fame — now acting as secret agents — must use magic, clever thinking and teamwork on a mission to find a missing king."
+  {
+   "name": "سيلفانا جويس"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXs5GbMlSB-B1Ud_myX1rVM3MEgAT6eyBLiOvXvzAauDTLU_xwjT3ZeWQFW7o3uN5YE4742hwkEPbM-vohZ224Q4iqZ9NKdtoNLAyztLH4kiugAeOTGJfBosYlsv_rPEPOU4lg.jpg?r=6e7",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "نيكولاس كوردا"
-    },
-    {
-      "name": "سيلفانا جويس"
-    },
-    {
-      "name": "أليسون لي روزنفيلد"
-    },
-    {
-      "name": "كورتني شو"
-    },
-    {
-      "name": "إيريكا شرودر"
-    },
-    {
-      "name": "جورجيت تيموني"
-    },
-    {
-      "name": "ميري أوبريدي"
-    },
-    {
-      "name": "مارك تومسون"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:03:20+00:00"
+  {
+   "name": "أليسون لي روزنفيلد"
+  },
+  {
+   "name": "كورتني شو"
+  },
+  {
+   "name": "إيريكا شرودر"
+  },
+  {
+   "name": "جورجيت تيموني"
+  },
+  {
+   "name": "ميري أوبريدي"
+  },
+  {
+   "name": "مارك تومسون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أليكسي تسيتسيلين",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:21:57+00:00"
 }

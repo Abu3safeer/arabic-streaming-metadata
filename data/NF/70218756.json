@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70218756",
-  "url": "https://www.netflix.com/sa/title/70218756",
-  "type": "movie",
-  "title": {
-    "ar": "Ted",
-    "en": "Ted"
+ "platform": "NF",
+ "id": "70218756",
+ "url": "https://www.netflix.com/sa/title/70218756",
+ "type": "movie",
+ "title": {
+  "ar": "Ted",
+  "en": "Ted"
+ },
+ "description": {
+  "ar": "بعد أن تدب الحياة في دمية الدب، يصبح سليط اللسان ومغرمًا بالحفلات، ويهدد بعرقلة محاولات صاحبه البشري من النضج والزواج بحبيبته.",
+  "en": "A hard-partying, foulmouthed teddy bear come to life threatens to derail his human companion's attempts to enter adulthood and marry his girlfriend."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdehM776Ctd-ikPGoXKo2CBtjRPUBULdDgO3z4VoNTpqY0iC1DYudPmAUpXltzE_9c397YuSziN3e27tZW9nh3VFFAA0Xe6Ppav0.jpg?r=c10",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdp55HvwH39VSXHdthbKy4zBa5c_UEdPONu1YcUeMZc4bKRnqH6Pzl9RmlkgrDHv8CweytwYvj1JHXhgEfHwxTWCXorFyOvXuMlT.jpg?r=845",
+ "year": 2012,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "مارك والبيرغ"
   },
-  "description": {
-    "ar": "بعد أن تدب الحياة في دمية الدب، يصبح سليط اللسان ومغرمًا بالحفلات، ويهدد بعرقلة محاولات صاحبه البشري من النضج والزواج بحبيبته.",
-    "en": "A hard-partying, foulmouthed teddy bear come to life threatens to derail his human companion's attempts to enter adulthood and marry his girlfriend."
+  {
+   "name": "ميلا كونيس"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdehM776Ctd-ikPGoXKo2CBtjRPUBULdDgO3z4VoNTpqY0iC1DYudPmAUpXltzE_9c397YuSziN3e27tZW9nh3VFFAA0Xe6Ppav0.jpg?r=c10",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdp55HvwH39VSXHdthbKy4zBa5c_UEdPONu1YcUeMZc4bKRnqH6Pzl9RmlkgrDHv8CweytwYvj1JHXhgEfHwxTWCXorFyOvXuMlT.jpg?r=845",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "مارك والبيرغ"
-    },
-    {
-      "name": "ميلا كونيس"
-    },
-    {
-      "name": "سيث ماكفارلن"
-    },
-    {
-      "name": "جويل ماكهيل"
-    },
-    {
-      "name": "جيوفاني ريبيسي"
-    },
-    {
-      "name": "باتريك واربورتون"
-    },
-    {
-      "name": "مات والش"
-    },
-    {
-      "name": "جيسيكا بارث"
-    },
-    {
-      "name": "إيدن منكس"
-    },
-    {
-      "name": "بيل سميتروفش"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:42:42+00:00"
+  {
+   "name": "سيث ماكفارلن"
+  },
+  {
+   "name": "جويل ماكهيل"
+  },
+  {
+   "name": "جيوفاني ريبيسي"
+  },
+  {
+   "name": "باتريك واربورتون"
+  },
+  {
+   "name": "مات والش"
+  },
+  {
+   "name": "جيسيكا بارث"
+  },
+  {
+   "name": "إيدن منكس"
+  },
+  {
+   "name": "بيل سميتروفش"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سيث ماكفارلن",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:58:00+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81021806",
-  "url": "https://www.netflix.com/sa/title/81021806",
-  "type": "movie",
-  "title": {
-    "ar": "كيف تروض تنينك: العالم الخفي",
-    "en": "How to Train Your Dragon: The Hidden World"
+ "platform": "NF",
+ "id": "81021806",
+ "url": "https://www.netflix.com/sa/title/81021806",
+ "type": "movie",
+ "title": {
+  "ar": "كيف تروض تنينك: العالم الخفي",
+  "en": "How to Train Your Dragon: The Hidden World"
+ },
+ "description": {
+  "ar": "بعد ملاقاة كائن سحري، ينطلق \"حازوقة\" و\"أبو سن\" للعثور على جنة التنانين الأسطورية قبل أن يعثر الصياد الشرير \"غريمل\" عليهم أولًا.",
+  "en": "After meeting an enchanted creature, Hiccup and Toothless set out to find a legendary dragon paradise before evil hunter Grimmel catches them first."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYBtJFVzrqjEcS6xVnPCbjpBIqdy0SoDdDTHIGIKKae65pJMARK0jl0KpthQPZNGU-fm7bCE6zSjUuXHSCeI5Xj1f2E1CUkxew7L.jpg?r=04f",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYli8EP5TetH7psLMVd9RuuzWWN3ultQQZKQ35vEVF2En6CqIqzTGg9tV0uvLe7w2z0QOWgHZTiZx5G0HsE7ODjKc_KrzMUZIjSN.jpg?r=05b",
+ "year": 2019,
+ "genres": [
+  "أطفال"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جاي باروشيل"
   },
-  "description": {
-    "ar": "بعد ملاقاة كائن سحري، ينطلق \"حازوقة\" و\"أبو سن\" للعثور على جنة التنانين الأسطورية قبل أن يعثر الصياد الشرير \"غريمل\" عليهم أولًا.",
-    "en": "After meeting an enchanted creature, Hiccup and Toothless set out to find a legendary dragon paradise before evil hunter Grimmel catches them first."
+  {
+   "name": "أمريكا فيرارا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYBtJFVzrqjEcS6xVnPCbjpBIqdy0SoDdDTHIGIKKae65pJMARK0jl0KpthQPZNGU-fm7bCE6zSjUuXHSCeI5Xj1f2E1CUkxew7L.jpg?r=04f",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أطفال"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جاي باروشيل"
-    },
-    {
-      "name": "أمريكا فيرارا"
-    },
-    {
-      "name": "إف. موراي أبراهام"
-    },
-    {
-      "name": "كيت بلانشيت"
-    },
-    {
-      "name": "جيرارد بتلر"
-    },
-    {
-      "name": "كريغ فيرغسون"
-    },
-    {
-      "name": "جونا هيل"
-    },
-    {
-      "name": "كريستوفر مينتز-بلاس"
-    },
-    {
-      "name": "كريستن ويغ"
-    },
-    {
-      "name": "كيت هارينغتون"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:47:12+00:00"
+  {
+   "name": "إف. موراي أبراهام"
+  },
+  {
+   "name": "كيت بلانشيت"
+  },
+  {
+   "name": "جيرارد بتلر"
+  },
+  {
+   "name": "كريغ فيرغسون"
+  },
+  {
+   "name": "جونا هيل"
+  },
+  {
+   "name": "كريستوفر مينتز-بلاس"
+  },
+  {
+   "name": "كريستن ويغ"
+  },
+  {
+   "name": "كيت هارينغتون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "دين دي بلو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:03:31+00:00"
 }

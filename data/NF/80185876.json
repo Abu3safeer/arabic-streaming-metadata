@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80185876",
-  "url": "https://www.netflix.com/sa/title/80185876",
-  "type": "movie",
-  "title": {
-    "ar": "عطلة ترولز",
-    "en": "Trolls Holiday Special"
+ "platform": "NF",
+ "id": "80185876",
+ "url": "https://www.netflix.com/sa/title/80185876",
+ "type": "movie",
+ "title": {
+  "ar": "عطلة ترولز",
+  "en": "Trolls Holiday Special"
+ },
+ "description": {
+  "ar": "عندما تدرك الملكة \"بوبي\" أن \"بريدجيت\" وقوم \"برغن\" لا يحظون بأية أعياد، ترسم خطة لـ\"برانش\" و\"سناك باك\" للمساعدة في ابتكار عيد مبهج.",
+  "en": "When Queen Poppy realizes that Bridget and the Bergens don't have any holidays, she hatches a plan for Branch and the Snack Pack to help create one."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaW4Ip_8GxsRJ6VhmYtE3USFFzSTSs8Ihv0LRj1kr7ye7OhGgWALB6MC_q0PyG5vqJNlm716r3BwkKWU_XxuxUSMovoHL0o56_cP.jpg?r=cac",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdgBRHM6De0QUW6BzUuCMJb9aScZMboPf7oiTplKhl96T4yvwV96yYZ9jSI8czaHxVQ3mWY1acD4aXSK8vAmqsL5Rx0UNuY4t2_C.jpg?r=6ce",
+ "year": 2017,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "آنا كيندرك"
   },
-  "description": {
-    "ar": "عندما تدرك الملكة \"بوبي\" أن \"بريدجيت\" وقوم \"برغن\" لا يحظون بأية أعياد، ترسم خطة لـ\"برانش\" و\"سناك باك\" للمساعدة في ابتكار عيد مبهج.",
-    "en": "When Queen Poppy realizes that Bridget and the Bergens don't have any holidays, she hatches a plan for Branch and the Snack Pack to help create one."
+  {
+   "name": "جستين تيمبرليك"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaW4Ip_8GxsRJ6VhmYtE3USFFzSTSs8Ihv0LRj1kr7ye7OhGgWALB6MC_q0PyG5vqJNlm716r3BwkKWU_XxuxUSMovoHL0o56_cP.jpg?r=cac",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABSww993L0BluIr7AUtEfwQeMntIKGtfkYtuI6cs9P6FY5cvqAQNJ61YrbRJ6J5C9BpIV_ET_dI8uBcvlyOUvh6yRNUKfwnga5CVW.jpg?r=086",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "آنا كيندرك"
-    },
-    {
-      "name": "جستين تيمبرليك"
-    },
-    {
-      "name": "زوي ديشانيل"
-    },
-    {
-      "name": "كريستوفر مينتز-بلاس"
-    },
-    {
-      "name": "جيمس كوردن"
-    },
-    {
-      "name": "رون فونتشس"
-    },
-    {
-      "name": "كونال ناير"
-    },
-    {
-      "name": "إينو جوو"
-    },
-    {
-      "name": "كارولين هلت"
-    },
-    {
-      "name": "والت دورن"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:09:20+00:00"
+  {
+   "name": "زوي ديشانيل"
+  },
+  {
+   "name": "كريستوفر مينتز-بلاس"
+  },
+  {
+   "name": "جيمس كوردن"
+  },
+  {
+   "name": "رون فونتشس"
+  },
+  {
+   "name": "كونال ناير"
+  },
+  {
+   "name": "إينو جوو"
+  },
+  {
+   "name": "كارولين هلت"
+  },
+  {
+   "name": "والت دورن"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جويل كروفورد",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:28:29+00:00"
 }

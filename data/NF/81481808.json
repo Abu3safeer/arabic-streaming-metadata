@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81481808",
-  "url": "https://www.netflix.com/sa/title/81481808",
-  "type": "movie",
-  "title": {
-    "ar": "مع فائق الإخلاص",
-    "en": "Faithfully Yours"
+ "platform": "NF",
+ "id": "81481808",
+ "url": "https://www.netflix.com/sa/title/81481808",
+ "type": "movie",
+ "title": {
+  "ar": "مع فائق الإخلاص",
+  "en": "Faithfully Yours"
+ },
+ "description": {
+  "ar": "تستخدم صديقتان بعضهما بعضًا كحجة غياب وتنطلقان للانغماس في علاقتين سرّيتين… لكن عندما تختفي إحداهما، تتكشف سلسلة الأكاذيب المعقدة التي ابتكرتاها.",
+  "en": "Using each other as alibis, two friends sneak off to indulge in secret affairs — but their elaborate web of lies unravels when one of them goes missing."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZWtzem7-nD_p9oKV13hvZ9bJfCRfLSgGETS5AI8DS3sT56W2Qj0tlWMG0dNIDSD0Su09xiT0UxX3bbWxuXZZsaobkSfGHXm0YvZmeO-E2400ek9vUtNmhzic0cbVjvm03KXYw.jpg?r=0df",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVvnKRUd1WA2tSEWlYdTs8vBXEb-Mm3k8W1uFqHyUc8TcaIAKVaAg9O1yorUSjvfHoc1S8gdtb7Lr8HDlqcpxq1dzjn9En6fBYnt.jpg?r=047",
+ "year": 2022,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "براخا فان دويشبرخ"
   },
-  "description": {
-    "ar": "تستخدم صديقتان بعضهما بعضًا كحجة غياب وتنطلقان للانغماس في علاقتين سرّيتين… لكن عندما تختفي إحداهما، تتكشف سلسلة الأكاذيب المعقدة التي ابتكرتاها.",
-    "en": "Using each other as alibis, two friends sneak off to indulge in secret affairs — but their elaborate web of lies unravels when one of them goes missing."
+  {
+   "name": "إليز شاب"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZWtzem7-nD_p9oKV13hvZ9bJfCRfLSgGETS5AI8DS3sT56W2Qj0tlWMG0dNIDSD0Su09xiT0UxX3bbWxuXZZsaobkSfGHXm0YvZmeO-E2400ek9vUtNmhzic0cbVjvm03KXYw.jpg?r=0df",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "براخا فان دويشبرخ"
-    },
-    {
-      "name": "إليز شاب"
-    },
-    {
-      "name": "نصر الدين دشار"
-    },
-    {
-      "name": "خايس نابر"
-    },
-    {
-      "name": "هانا هوكسترا"
-    },
-    {
-      "name": "ماتيو سيموني"
-    },
-    {
-      "name": "صوفي ديكلير"
-    },
-    {
-      "name": "آنا دي كولار"
-    },
-    {
-      "name": "سفيان شيله"
-    },
-    {
-      "name": "داميانو إنكاني"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:50:37+00:00"
+  {
+   "name": "نصر الدين دشار"
+  },
+  {
+   "name": "خايس نابر"
+  },
+  {
+   "name": "هانا هوكسترا"
+  },
+  {
+   "name": "ماتيو سيموني"
+  },
+  {
+   "name": "صوفي ديكلير"
+  },
+  {
+   "name": "آنا دي كولار"
+  },
+  {
+   "name": "سفيان شيله"
+  },
+  {
+   "name": "داميانو إنكاني"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أندريه فان دورين",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:07:22+00:00"
 }

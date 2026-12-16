@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81760370",
-  "url": "https://www.netflix.com/sa/title/81760370",
-  "type": "movie",
-  "title": {
-    "ar": "أم",
-    "en": "Maa"
+ "platform": "NF",
+ "id": "81760370",
+ "url": "https://www.netflix.com/sa/title/81760370",
+ "type": "movie",
+ "title": {
+  "ar": "أم",
+  "en": "Maa"
+ },
+ "description": {
+  "ar": "يتعين على أمّ تسكن في قرية ملعونة أن تستعين بإلهة عندما تهدد قوة شيطانية تستحوذ على الأطفال حياة ابنتها.",
+  "en": "In a cursed village, a mother must summon the power of a goddess when a child-stealing demonic force threatens the life of her daughter."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUBZSx9Bu_vkEumaS2Rma0P8ixtfhFbar3eVV3angSShCLIPCnTDPuPwDA01Dk0LaDPgzpFQIPK6shtkyfbk7vzHadKoqYM7vmgJ.jpg?r=46f",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABS3cJOX32jCdw3FlAjVBu5uHkIlJgR_wAvTwOdF3a6u8teTQmZRUBd_aB6EDbyNj26VMOeGEVbYUEcsfvfUvkSuEzO0Y5i1_mMBe.jpg?r=54c",
+ "year": 2025,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كاجول"
   },
-  "description": {
-    "ar": "يتعين على أمّ تسكن في قرية ملعونة أن تستعين بإلهة عندما تهدد قوة شيطانية تستحوذ على الأطفال حياة ابنتها.",
-    "en": "In a cursed village, a mother must summon the power of a goddess when a child-stealing demonic force threatens the life of her daughter."
+  {
+   "name": "رونيت روي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUBZSx9Bu_vkEumaS2Rma0P8ixtfhFbar3eVV3angSShCLIPCnTDPuPwDA01Dk0LaDPgzpFQIPK6shtkyfbk7vzHadKoqYM7vmgJ.jpg?r=46f",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABaFH5oZbMM3pqsqd7J7s8gvel1r5wLAK_e_tiQ0NkhTd-ZKQi8VRZ2onl304zn8b2xX9foajLyCXsCiPGtijrkQke2Lo-YnUzz_Q.jpg?r=6d7",
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كاجول"
-    },
-    {
-      "name": "رونيت روي"
-    },
-    {
-      "name": "إندرانيل سينغوبتا"
-    },
-    {
-      "name": "جيتين غولاتي"
-    },
-    {
-      "name": "ديبياندو باتاشاريا"
-    },
-    {
-      "name": "كيرين شارما"
-    },
-    {
-      "name": "غوبال سينغ"
-    },
-    {
-      "name": "سورجاشيكا داس"
-    },
-    {
-      "name": "روبكاتا تشاكرابورتي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:33:20+00:00"
+  {
+   "name": "إندرانيل سينغوبتا"
+  },
+  {
+   "name": "جيتين غولاتي"
+  },
+  {
+   "name": "ديبياندو باتاشاريا"
+  },
+  {
+   "name": "كيرين شارما"
+  },
+  {
+   "name": "غوبال سينغ"
+  },
+  {
+   "name": "سورجاشيكا داس"
+  },
+  {
+   "name": "روبكاتا تشاكرابورتي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فيشال فوريا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:19:17+00:00"
 }

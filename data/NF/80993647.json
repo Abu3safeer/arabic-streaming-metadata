@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80993647",
-  "url": "https://www.netflix.com/sa/title/80993647",
-  "type": "movie",
-  "title": {
-    "ar": "آدو",
-    "en": "Adú"
+ "platform": "NF",
+ "id": "80993647",
+ "url": "https://www.netflix.com/sa/title/80993647",
+ "type": "movie",
+ "title": {
+  "ar": "آدو",
+  "en": "Adú"
+ },
+ "description": {
+  "ar": "بالقرب من بلدة إسبانية في شمال \"أفريقيا\"، نشاهد طفلًا يخوض رحلة شاقّة مؤلمة، وأبًا يتواصل مجدّدًا مع ابنته، وخفير سواحل يجلده شعور بالذنب.",
+  "en": "Near a Spanish town in northern Africa, a child takes a painful journey, a father reconnects with his daughter and a coast guard is guilt stricken."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSKhOOu6SOqo2pu5izlm30qzfCrChbritPp6LjFQCtMPdeht86C8t49TBqH64fFq07rLc5Z8v-y_IsrrfG04Ua63olX7-h1yzw6gpcoJnlDKmXsuGyqPZQsEFgrxgsH1PDMvyQ.jpg?r=787",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABX1yCQZUBGu0cGVLnxhdulXYuj8rc1KCRzxH0kHiApVxEJgz3DxxJxyTbrpwELqbJLu2IQeEg71b94UYK2MeJL5YK_DLqI2HPBIb.jpg?r=fc7",
+ "year": 2020,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "لويس توسار"
   },
-  "description": {
-    "ar": "بالقرب من بلدة إسبانية في شمال \"أفريقيا\"، نشاهد طفلًا يخوض رحلة شاقّة مؤلمة، وأبًا يتواصل مجدّدًا مع ابنته، وخفير سواحل يجلده شعور بالذنب.",
-    "en": "Near a Spanish town in northern Africa, a child takes a painful journey, a father reconnects with his daughter and a coast guard is guilt stricken."
+  {
+   "name": "آنا كاستيلو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSKhOOu6SOqo2pu5izlm30qzfCrChbritPp6LjFQCtMPdeht86C8t49TBqH64fFq07rLc5Z8v-y_IsrrfG04Ua63olX7-h1yzw6gpcoJnlDKmXsuGyqPZQsEFgrxgsH1PDMvyQ.jpg?r=787",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "لويس توسار"
-    },
-    {
-      "name": "آنا كاستيلو"
-    },
-    {
-      "name": "ألفارو سيرفانتيس"
-    },
-    {
-      "name": "ميكيل فرنانديز"
-    },
-    {
-      "name": "خيسوس كاروثا"
-    },
-    {
-      "name": "مصطفى أومارو"
-    },
-    {
-      "name": "آدم نورو"
-    },
-    {
-      "name": "زيدية ديسو"
-    },
-    {
-      "name": "آنا واغنر"
-    },
-    {
-      "name": "نورا نافاس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:56:52+00:00"
+  {
+   "name": "ألفارو سيرفانتيس"
+  },
+  {
+   "name": "ميكيل فرنانديز"
+  },
+  {
+   "name": "خيسوس كاروثا"
+  },
+  {
+   "name": "مصطفى أومارو"
+  },
+  {
+   "name": "آدم نورو"
+  },
+  {
+   "name": "زيدية ديسو"
+  },
+  {
+   "name": "آنا واغنر"
+  },
+  {
+   "name": "نورا نافاس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سلفادور كالفو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:14:46+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81513252",
-  "url": "https://www.netflix.com/sa/title/81513252",
-  "type": "movie",
-  "title": {
-    "ar": "الحب المزدوج: إلى الأبد",
-    "en": "Squared Love Everlasting"
+ "platform": "NF",
+ "id": "81513252",
+ "url": "https://www.netflix.com/sa/title/81513252",
+ "type": "movie",
+ "title": {
+  "ar": "الحب المزدوج: إلى الأبد",
+  "en": "Squared Love Everlasting"
+ },
+ "description": {
+  "ar": "في هذا الجزء الثالث من فيلم \"الحب المزدوج\"، تأخذ العلاقة الرومانسية العاصفة بين \"مونيكا\" و\"إنزو\" طابع قصة خيالية تنتهي كالروايات… إلى أن يغيّر اكتشاف صادم كل شيء.",
+  "en": "In this third \"Squared Love\" film, Monika and Enzo's whirlwind romance heads toward a fairy-tale ending until a bombshell revelation changes everything."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeWAD65tibG5vnQIoflPsyh9o0nTt8iAH5ucP4ZZFui71M4iw9VOuZud3uOoZjgR1K5m5SsI_i0ilAIHyO3hUxfjOOnsz-TqR1keophc5nCVkWmgGi31Bap9JYUVWu04engAjw.jpg?r=561",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABWG09oBgvkyEjRNZmRgEI1enKYN-ODZv050wJGek9hnP3vU3ZltpNQtuHjo_fGo5Skw2N6FGJMq_dmkVR9M0D43T5PjcTXJqrnHB.jpg?r=598",
+ "year": 2023,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أدريانا خليبيتسكا"
   },
-  "description": {
-    "ar": "في هذا الجزء الثالث من فيلم \"الحب المزدوج\"، تأخذ العلاقة الرومانسية العاصفة بين \"مونيكا\" و\"إنزو\" طابع قصة خيالية تنتهي كالروايات… إلى أن يغيّر اكتشاف صادم كل شيء.",
-    "en": "In this third \"Squared Love\" film, Monika and Enzo's whirlwind romance heads toward a fairy-tale ending until a bombshell revelation changes everything."
+  {
+   "name": "ماتوش باناشوك"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeWAD65tibG5vnQIoflPsyh9o0nTt8iAH5ucP4ZZFui71M4iw9VOuZud3uOoZjgR1K5m5SsI_i0ilAIHyO3hUxfjOOnsz-TqR1keophc5nCVkWmgGi31Bap9JYUVWu04engAjw.jpg?r=561",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABWG09oBgvkyEjRNZmRgEI1enKYN-ODZv050wJGek9hnP3vU3ZltpNQtuHjo_fGo5Skw2N6FGJMq_dmkVR9M0D43T5PjcTXJqrnHB.jpg?r=598",
-  "year": 2023,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أدريانا خليبيتسكا"
-    },
-    {
-      "name": "ماتوش باناشوك"
-    },
-    {
-      "name": "إينا سوبالا"
-    },
-    {
-      "name": "توماش كارولاك"
-    },
-    {
-      "name": "مونيكا كشيفكوفسكا"
-    },
-    {
-      "name": "ميروسواف باكا"
-    },
-    {
-      "name": "هيلينا مازور"
-    },
-    {
-      "name": "كريشتوف شيتشوت"
-    },
-    {
-      "name": "ياروسواف مارتشينياك"
-    },
-    {
-      "name": "ياتسيك كناب"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:39:09+00:00"
+  {
+   "name": "إينا سوبالا"
+  },
+  {
+   "name": "توماش كارولاك"
+  },
+  {
+   "name": "مونيكا كشيفكوفسكا"
+  },
+  {
+   "name": "ميروسواف باكا"
+  },
+  {
+   "name": "هيلينا مازور"
+  },
+  {
+   "name": "كريشتوف شيتشوت"
+  },
+  {
+   "name": "ياروسواف مارتشينياك"
+  },
+  {
+   "name": "ياتسيك كناب"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فيليب زيلبر",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:52:53+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81198900",
-  "url": "https://www.netflix.com/sa/title/81198900",
-  "type": "movie",
-  "title": {
-    "ar": "السريع والغاضب F9: الملحمة السريعة",
-    "en": "F9: The Fast Saga"
+ "platform": "NF",
+ "id": "81198900",
+ "url": "https://www.netflix.com/sa/title/81198900",
+ "type": "movie",
+ "title": {
+  "ar": "السريع والغاضب F9: الملحمة السريعة",
+  "en": "F9: The Fast Saga"
+ },
+ "description": {
+  "ar": "يهبّ \"دومينيك توريتو\" وفريقه لإحباط مخطّط يهدّد حضارة البشرية يقوده مجرم متمرّس… ويصدف أيضًا أن يكون شقيق \"دوم\".",
+  "en": "Dominic Toretto and the crew race to foil a civilization-threatening plot led by an elite criminal — who also happens to be Dom's own brother."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRwE_cflb5hhbsasy3Tcd_86zF_Ir5Qy4V8QKs6gug5WB87QRadYuSrxIMfQ7OHsLWAZNYOPgYQmcyNFU-7l2b9emgrQQRMizUk1JsjKlxVUaq3dpn1DYQHd9r9tG1yQ2Ef-DIq4WivI8G-QnNYvLa7KdIevaR-jlDwuxXpB4H_8jxcgNWJCPumhfKdumoO7s7n-arlqce_oY6YVJFdHDeJKLdU3t0yyUu6Q6vnFNWa4Sux7tZ5KZmMB1mqA24HKoELvXqoLg9k5n16amIc-pvsMgO6YRV1KKld_NIJTLwb3AwB-Nw9k4tyEPDCp-wiVM1j0gFap3B3ZxUU.jpg?r=217",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXXOetX93ypx0T9ugCk8mdZsItZYbs5FSDFnExRowdSARjbUOv2pcol5a1nRyyNzn2PDmJu38j-f0bjvhI9uZYQ1ywgyj-D198mH.jpg?r=445",
+ "year": 2021,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "فين ديزل"
   },
-  "description": {
-    "ar": "يهبّ \"دومينيك توريتو\" وفريقه لإحباط مخطّط يهدّد حضارة البشرية يقوده مجرم متمرّس… ويصدف أيضًا أن يكون شقيق \"دوم\".",
-    "en": "Dominic Toretto and the crew race to foil a civilization-threatening plot led by an elite criminal — who also happens to be Dom's own brother."
+  {
+   "name": "ميشيل رودريغز"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRwE_cflb5hhbsasy3Tcd_86zF_Ir5Qy4V8QKs6gug5WB87QRadYuSrxIMfQ7OHsLWAZNYOPgYQmcyNFU-7l2b9emgrQQRMizUk1JsjKlxVUaq3dpn1DYQHd9r9tG1yQ2Ef-DIq4WivI8G-QnNYvLa7KdIevaR-jlDwuxXpB4H_8jxcgNWJCPumhfKdumoO7s7n-arlqce_oY6YVJFdHDeJKLdU3t0yyUu6Q6vnFNWa4Sux7tZ5KZmMB1mqA24HKoELvXqoLg9k5n16amIc-pvsMgO6YRV1KKld_NIJTLwb3AwB-Nw9k4tyEPDCp-wiVM1j0gFap3B3ZxUU.jpg?r=217",
-  "backdrop": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaCEmTWbqHegOc-LS6DYbza36HfOunzyMUC43JLj75vSLFomqc8amWySEzj8FF9CgUCU-DbZ7AsU7FwZU9LnWcC0rD209J1cuZc-.jpg?r=217",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "فين ديزل"
-    },
-    {
-      "name": "ميشيل رودريغز"
-    },
-    {
-      "name": "تيريس جيبسون"
-    },
-    {
-      "name": "لوداكريس"
-    },
-    {
-      "name": "جون سينا"
-    },
-    {
-      "name": "ناتالي إيمانويل"
-    },
-    {
-      "name": "جوردانا بروستر"
-    },
-    {
-      "name": "سونغ كانغ"
-    },
-    {
-      "name": "مايكل روكر"
-    },
-    {
-      "name": "هيلين ميرين"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:51:46+00:00"
+  {
+   "name": "تيريس جيبسون"
+  },
+  {
+   "name": "لوداكريس"
+  },
+  {
+   "name": "جون سينا"
+  },
+  {
+   "name": "ناتالي إيمانويل"
+  },
+  {
+   "name": "جوردانا بروستر"
+  },
+  {
+   "name": "سونغ كانغ"
+  },
+  {
+   "name": "مايكل روكر"
+  },
+  {
+   "name": "هيلين ميرين"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جاستن لين",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:31:00+00:00"
 }

@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81953481",
-  "url": "https://www.netflix.com/sa/title/81953481",
-  "type": "movie",
-  "title": {
-    "ar": "باغيرا",
-    "en": "Bagheera"
+ "platform": "NF",
+ "id": "81953481",
+ "url": "https://www.netflix.com/sa/title/81953481",
+ "type": "movie",
+ "title": {
+  "ar": "باغيرا",
+  "en": "Bagheera"
+ },
+ "description": {
+  "ar": "يتحول ضابط شرطة صالح، يُقلقه الفساد والعنف الذي يحيط به، إلى مقتصّ مقنّع يطبق العدالة بأساليب قاتلة على المجرمين وعناصر الشرطة الفاسدة على حدّ سواء.",
+  "en": "Dismayed by corruption and violence, a virtuous police officer becomes a masked vigilante to deliver lethal justice to criminals and crooked cops alike."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcjo0-DZWePdltvM12dZlx_S60i42F1NDf_OPHmNyu_446ULEdGwQH-XLkaDTPI9TVv7HZO0PgJUzE5bmO7IKBRvjkFaHfootYF_.jpg?r=c25",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQhuKzdFNEzLkAO27eXg2QADh5F9K7Y9xEOuXx8otInwCar5CFuY2Ph7FckepuepVPfvtWkE-lLPfloPM2vpQu8-BL4EAOP_uTSl.jpg?r=b77",
+ "year": 2024,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "سري مورالي"
   },
-  "description": {
-    "ar": "يتحول ضابط شرطة صالح، يُقلقه الفساد والعنف الذي يحيط به، إلى مقتصّ مقنّع يطبق العدالة بأساليب قاتلة على المجرمين وعناصر الشرطة الفاسدة على حدّ سواء.",
-    "en": "Dismayed by corruption and violence, a virtuous police officer becomes a masked vigilante to deliver lethal justice to criminals and crooked cops alike."
+  {
+   "name": "روكميني فاسانت"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcjo0-DZWePdltvM12dZlx_S60i42F1NDf_OPHmNyu_446ULEdGwQH-XLkaDTPI9TVv7HZO0PgJUzE5bmO7IKBRvjkFaHfootYF_.jpg?r=c25",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQhuKzdFNEzLkAO27eXg2QADh5F9K7Y9xEOuXx8otInwCar5CFuY2Ph7FckepuepVPfvtWkE-lLPfloPM2vpQu8-BL4EAOP_uTSl.jpg?r=b77",
-  "year": 2024,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "سري مورالي"
-    },
-    {
-      "name": "روكميني فاسانت"
-    },
-    {
-      "name": "أشيوث كومار"
-    },
-    {
-      "name": "براكاش راج"
-    },
-    {
-      "name": "غارودا رام"
-    },
-    {
-      "name": "سودها راني"
-    },
-    {
-      "name": "أفيناش"
-    },
-    {
-      "name": "رانغيانا راغو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:34:59+00:00"
+  {
+   "name": "أشيوث كومار"
+  },
+  {
+   "name": "براكاش راج"
+  },
+  {
+   "name": "غارودا رام"
+  },
+  {
+   "name": "سودها راني"
+  },
+  {
+   "name": "أفيناش"
+  },
+  {
+   "name": "رانغيانا راغو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "دي آر سوري",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:20:29+00:00"
 }

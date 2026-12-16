@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81113919",
-  "url": "https://www.netflix.com/sa/title/81113919",
-  "type": "movie",
-  "title": {
-    "ar": "صنع في الصين",
-    "en": "Made in China"
+ "platform": "NF",
+ "id": "81113919",
+ "url": "https://www.netflix.com/sa/title/81113919",
+ "type": "movie",
+ "title": {
+  "ar": "صنع في الصين",
+  "en": "Made in China"
+ },
+ "description": {
+  "ar": "بعد رحلته إلى \"الصين\" يعود رجل أعمال مكافح إلى الهند ويعمل على توزيع عقار غير شرعي مثير للشهوة... لكن الأمر ينتهي به بإثارة الفوضى، لا أكثر.",
+  "en": "After a trip to China, a struggling entrepreneur returns to India as the supplier of an illegal aphrodisiac — but all he ends up stimulating is chaos."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdnZrlErBAtu3NtKyvCp2-ygIr1KRBEv4bUBBlNlZeoIlC0MyeRnWH0CiwlgdGe5hcNefhoSElMJhfi5shfHxydcuGMj_uQfg_Ad.jpg?r=503",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZm4EfBx1F9zRmFgt100AakltfQ5S45jKSG-1v-F15BaHoTxTScqEFbt2sHpAwTRyw3JDfgPhXZxgQ1QeK3vXqykyVvgPGZgfFdy.jpg?r=bae",
+ "year": 2019,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "راجكومار راو"
   },
-  "description": {
-    "ar": "بعد رحلته إلى \"الصين\" يعود رجل أعمال مكافح إلى الهند ويعمل على توزيع عقار غير شرعي مثير للشهوة... لكن الأمر ينتهي به بإثارة الفوضى، لا أكثر.",
-    "en": "After a trip to China, a struggling entrepreneur returns to India as the supplier of an illegal aphrodisiac — but all he ends up stimulating is chaos."
+  {
+   "name": "بومان إيراني"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdnZrlErBAtu3NtKyvCp2-ygIr1KRBEv4bUBBlNlZeoIlC0MyeRnWH0CiwlgdGe5hcNefhoSElMJhfi5shfHxydcuGMj_uQfg_Ad.jpg?r=503",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZm4EfBx1F9zRmFgt100AakltfQ5S45jKSG-1v-F15BaHoTxTScqEFbt2sHpAwTRyw3JDfgPhXZxgQ1QeK3vXqykyVvgPGZgfFdy.jpg?r=bae",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "راجكومار راو"
-    },
-    {
-      "name": "بومان إيراني"
-    },
-    {
-      "name": "موني روي"
-    },
-    {
-      "name": "سوميت فياس"
-    },
-    {
-      "name": "باريش راوال"
-    },
-    {
-      "name": "غاجراج راو"
-    },
-    {
-      "name": "مانوج جوشي"
-    },
-    {
-      "name": "سانجاي غوراديا"
-    },
-    {
-      "name": "أميرة داستور"
-    },
-    {
-      "name": "تشيتارانجان تريباتي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:34:08+00:00"
+  {
+   "name": "موني روي"
+  },
+  {
+   "name": "سوميت فياس"
+  },
+  {
+   "name": "باريش راوال"
+  },
+  {
+   "name": "غاجراج راو"
+  },
+  {
+   "name": "مانوج جوشي"
+  },
+  {
+   "name": "سانجاي غوراديا"
+  },
+  {
+   "name": "أميرة داستور"
+  },
+  {
+   "name": "تشيتارانجان تريباتي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ميكهيل موسالي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:19:53+00:00"
 }

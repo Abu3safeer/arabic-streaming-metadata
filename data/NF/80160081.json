@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "80160081",
-  "url": "https://www.netflix.com/sa/title/80160081",
-  "type": "movie",
-  "title": {
-    "ar": "Slam",
-    "en": "Slam"
+ "platform": "NF",
+ "id": "80160081",
+ "url": "https://www.netflix.com/sa/title/80160081",
+ "type": "movie",
+ "title": {
+  "ar": "Slam",
+  "en": "Slam"
+ },
+ "description": {
+  "ar": "يتخيل \"سام\" المراهق الذي سيصير أبًا قريبًا مستقبله كأب صغير السن ويجد معلّمًا مدهشًا أثناء قراءته عن معشوقه \"توني هوك\"، محترف التزلّج.",
+  "en": "Teen father-to-be Sam imagines his future as a young parent and finds a surprising mentor while reading about his idol, pro skateboarder Tony Hawk."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQqUmn7p-FThlEnfYtKqRp-87iJI0ql9rShCeckuQFZY_Hpx7CcwH-tY36N2A5A7zYX4bxXvyk_mCIA_FS57nJM1UbrbY5OYjFP8PWuSZj8sGoBm8f0LCbqOBweA0dPXpVUr9A.jpg?r=bb6",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABTnAcw0dk9mi19M5yG14DIvbrLlbAcJDcF4_cNeIhVxVDtg30CbWM5SJ9Ouzw7IiW1LY8vVvgh19Lb7m505SkDuZHMTa_qGydXLv.jpg?r=0fd",
+ "year": 2017,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "لودوفيكو تيرسينيي"
   },
-  "description": {
-    "ar": "يتخيل \"سام\" المراهق الذي سيصير أبًا قريبًا مستقبله كأب صغير السن ويجد معلّمًا مدهشًا أثناء قراءته عن معشوقه \"توني هوك\"، محترف التزلّج.",
-    "en": "Teen father-to-be Sam imagines his future as a young parent and finds a surprising mentor while reading about his idol, pro skateboarder Tony Hawk."
+  {
+   "name": "جاسمين ترينكا"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQqUmn7p-FThlEnfYtKqRp-87iJI0ql9rShCeckuQFZY_Hpx7CcwH-tY36N2A5A7zYX4bxXvyk_mCIA_FS57nJM1UbrbY5OYjFP8PWuSZj8sGoBm8f0LCbqOBweA0dPXpVUr9A.jpg?r=bb6",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABTnAcw0dk9mi19M5yG14DIvbrLlbAcJDcF4_cNeIhVxVDtg30CbWM5SJ9Ouzw7IiW1LY8vVvgh19Lb7m505SkDuZHMTa_qGydXLv.jpg?r=0fd",
-  "year": 2019,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "لودوفيكو تيرسينيي"
-    },
-    {
-      "name": "جاسمين ترينكا"
-    },
-    {
-      "name": "لوكا مارينيلي"
-    },
-    {
-      "name": "باربارا راميلا"
-    },
-    {
-      "name": "جانلوكا بروكاتيلي"
-    },
-    {
-      "name": "بياترو راغوسا"
-    },
-    {
-      "name": "فيورينزا تيساري"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:54:39+00:00"
+  {
+   "name": "لوكا مارينيلي"
+  },
+  {
+   "name": "باربارا راميلا"
+  },
+  {
+   "name": "جانلوكا بروكاتيلي"
+  },
+  {
+   "name": "بياترو راغوسا"
+  },
+  {
+   "name": "فيورينزا تيساري"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أندريا مولايولي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:33:11+00:00"
 }

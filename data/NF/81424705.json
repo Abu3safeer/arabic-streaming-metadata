@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81424705",
-  "url": "https://www.netflix.com/sa/title/81424705",
-  "type": "movie",
-  "title": {
-    "ar": "قَسَم العائلة",
-    "en": "A Family"
+ "platform": "NF",
+ "id": "81424705",
+ "url": "https://www.netflix.com/sa/title/81424705",
+ "type": "movie",
+ "title": {
+  "ar": "قَسَم العائلة",
+  "en": "A Family"
+ },
+ "description": {
+  "ar": "بعد أن احتضنته منظّمة الـ\"ياكوزا\" في سنّ صغيرة، يقسم \"كينجي\" بالولاء لزعيمه التقليدي متعهّدًا باتّباع قوانين العائلة مهما تبدّل الحال.",
+  "en": "Taken in by the yakuza at a young age, Kenji swears allegiance to his old-school boss, pledging to adhere to the family code amid ever-changing times."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABb2RWj2Nv_z7qA9ZuPTg5f4rV6isgL0eAxNBpfIjfC87E7nVJN5oWsjAU12ZzECpw3kmWc4QnCNrtHombkXGdhXE5wQ_9uSYu0XyZIe9q5v3OSwsb42xcAgvMoYq_Ii6wcFwOA.jpg?r=7bf",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABa5joUJjL5FkTiAjTQ2v_G6CTOXW5nfW_qQCyATDHeFSQnNvuMV0sdDyNqmgW0AMQOzvye8m-P-y_d1Z36vbuv774m5DkpCGMUs5.jpg?r=925",
+ "year": 2021,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "غو أيانو"
   },
-  "description": {
-    "ar": "بعد أن احتضنته منظّمة الـ\"ياكوزا\" في سنّ صغيرة، يقسم \"كينجي\" بالولاء لزعيمه التقليدي متعهّدًا باتّباع قوانين العائلة مهما تبدّل الحال.",
-    "en": "Taken in by the yakuza at a young age, Kenji swears allegiance to his old-school boss, pledging to adhere to the family code amid ever-changing times."
+  {
+   "name": "هيروشي تاتشي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABb2RWj2Nv_z7qA9ZuPTg5f4rV6isgL0eAxNBpfIjfC87E7nVJN5oWsjAU12ZzECpw3kmWc4QnCNrtHombkXGdhXE5wQ_9uSYu0XyZIe9q5v3OSwsb42xcAgvMoYq_Ii6wcFwOA.jpg?r=7bf",
-  "backdrop": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABb2RWj2Nv_z7qA9ZuPTg5f4rV6isgL0eAxNBpfIjfC87E7nVJN5oWsjAU12ZzECpw3kmWc4QnCNrtHombkXGdhXE5wQ_9uSYu0XyZIe9q5v3OSwsb42xcAgvMoYq_Ii6wcFwOA.jpg?r=7bf",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "غو أيانو"
-    },
-    {
-      "name": "هيروشي تاتشي"
-    },
-    {
-      "name": "ماشيكو أنو"
-    },
-    {
-      "name": "يوكيا كيتامورا"
-    },
-    {
-      "name": "هاياتو إتشيهارا"
-    },
-    {
-      "name": "هياتو أيسومورا"
-    },
-    {
-      "name": "شون سوغاتا"
-    },
-    {
-      "name": "سون كان"
-    },
-    {
-      "name": "ريوتارو نينوميا"
-    },
-    {
-      "name": "تارو سوروغا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:31:35+00:00"
+  {
+   "name": "ماشيكو أنو"
+  },
+  {
+   "name": "يوكيا كيتامورا"
+  },
+  {
+   "name": "هاياتو إتشيهارا"
+  },
+  {
+   "name": "هياتو أيسومورا"
+  },
+  {
+   "name": "شون سوغاتا"
+  },
+  {
+   "name": "سون كان"
+  },
+  {
+   "name": "ريوتارو نينوميا"
+  },
+  {
+   "name": "تارو سوروغا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ميشيهيتو فوجي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:17:41+00:00"
 }

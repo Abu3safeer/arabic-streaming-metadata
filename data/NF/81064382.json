@@ -1,40 +1,49 @@
 {
-  "platform": "NF",
-  "id": "81064382",
-  "url": "https://www.netflix.com/sa/title/81064382",
-  "type": "movie",
-  "title": {
-    "ar": "بيب بيب كوري: كريسي تمسك عجلة القيادة",
-    "en": "Go! Go! Cory Carson: Chrissy Takes the Wheel"
+ "platform": "NF",
+ "id": "81064382",
+ "url": "https://www.netflix.com/sa/title/81064382",
+ "type": "movie",
+ "title": {
+  "ar": "بيب بيب كوري: كريسي تمسك عجلة القيادة",
+  "en": "Go! Go! Cory Carson: Chrissy Takes the Wheel"
+ },
+ "description": {
+  "ar": "من صالة الألعاب إلى التزلّج وعلاجات الحازوقة، تنطلق أخت \"كوري كارسون\" الصغيرة الفضولية \"كريسي\" وحدها لتعيش المرح والمغامرة في أنحاء البلدة!",
+  "en": "From arcade games to sled days and hiccup cures, Cory Carson’s curious little sister Chrissy speeds off on her own for fun and adventure all over town!"
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeXj1nPc5vFBUBZF3MlwZVPa7OWVhKrG0bgbYshnpPRHc3GUJwkB2sIeXtAyMgZ8JAthIy_6UPl8d-VLbClxOoqSFmRBHhx5RxtL8zZN0uLPd_m_8z9ZLOIkLZUhUeMDkpgNvA.jpg?r=866",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQQnk-Rx5VggWJOnuLlQdATZUB-bWq8s8YMw_ObpIk6Vmrx75nrIrBSN2uLbiYaUZ8QC5oBkni34eyU9Ww8YmMjqGX2ZDxe3bggM.jpg?r=d65",
+ "year": 2021,
+ "genres": [
+  "أطفال"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "مايسي بينسون"
   },
-  "description": {
-    "ar": "من صالة الألعاب إلى التزلّج وعلاجات الحازوقة، تنطلق أخت \"كوري كارسون\" الصغيرة الفضولية \"كريسي\" وحدها لتعيش المرح والمغامرة في أنحاء البلدة!",
-    "en": "From arcade games to sled days and hiccup cures, Cory Carson’s curious little sister Chrissy speeds off on her own for fun and adventure all over town!"
+  {
+   "name": "بول كيلام"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeXj1nPc5vFBUBZF3MlwZVPa7OWVhKrG0bgbYshnpPRHc3GUJwkB2sIeXtAyMgZ8JAthIy_6UPl8d-VLbClxOoqSFmRBHhx5RxtL8zZN0uLPd_m_8z9ZLOIkLZUhUeMDkpgNvA.jpg?r=866",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQQnk-Rx5VggWJOnuLlQdATZUB-bWq8s8YMw_ObpIk6Vmrx75nrIrBSN2uLbiYaUZ8QC5oBkni34eyU9Ww8YmMjqGX2ZDxe3bggM.jpg?r=d65",
-  "year": 2021,
-  "genres": [
-    "أطفال"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "مايسي بينسون"
-    },
-    {
-      "name": "بول كيلام"
-    },
-    {
-      "name": "كيري غودجونسن"
-    },
-    {
-      "name": "إيه سي ليم"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:37:32+00:00"
+  {
+   "name": "كيري غودجونسن"
+  },
+  {
+   "name": "إيه سي ليم"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أليكس وو",
+   "job": "Director"
+  },
+  {
+   "name": "ستانلي مور",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:22:07+00:00"
 }

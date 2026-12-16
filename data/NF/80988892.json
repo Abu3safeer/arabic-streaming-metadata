@@ -1,46 +1,55 @@
 {
-  "platform": "NF",
-  "id": "80988892",
-  "url": "https://www.netflix.com/sa/title/80988892",
-  "type": "movie",
-  "title": {
-    "ar": "الجيل القادم",
-    "en": "Next Gen"
+ "platform": "NF",
+ "id": "80988892",
+ "url": "https://www.netflix.com/sa/title/80988892",
+ "type": "movie",
+ "title": {
+  "ar": "الجيل القادم",
+  "en": "Next Gen"
+ },
+ "description": {
+  "ar": "حين تُكوّن \"ماي\" الوحيدة صداقة غير متوقّعة مع آليّ فائق السرّيّة، ينطلقان في مغامرة مثيرة وحافلة بالحركة لإحباط مؤامرة أحد الأشرار الماكرين.",
+  "en": "When lonely Mai forms an unlikely bond with a top-secret robot, they embark on an intense, action-packed adventure to foil the plot of a vicious villain."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWQjQiaC7Bi_5UVfy2mHRo1zpTmwymJ2S3TRMUz9aRGylhxMy8b6RMX0m1lQbRSfhGV12UwGsy2kLq1Mrk1fME9zXytQOQhJy_-N-WYnYHEFv-NfMNUJOsal_wJJnWRSKbbrcQ.jpg?r=f36",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABX9b6RhLGFO7rVpzQAtFRr-fvqpoMEFT2Tb2BTsWrREdKi4DNJx969bF7WZR_bxSiMFsCO5cUAQFC023e3Ni85j1OtDHGL1-a8M5.jpg?r=97d",
+ "year": 2018,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جون كراسينسكي"
   },
-  "description": {
-    "ar": "حين تُكوّن \"ماي\" الوحيدة صداقة غير متوقّعة مع آليّ فائق السرّيّة، ينطلقان في مغامرة مثيرة وحافلة بالحركة لإحباط مؤامرة أحد الأشرار الماكرين.",
-    "en": "When lonely Mai forms an unlikely bond with a top-secret robot, they embark on an intense, action-packed adventure to foil the plot of a vicious villain."
+  {
+   "name": "تشارلين يي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWQjQiaC7Bi_5UVfy2mHRo1zpTmwymJ2S3TRMUz9aRGylhxMy8b6RMX0m1lQbRSfhGV12UwGsy2kLq1Mrk1fME9zXytQOQhJy_-N-WYnYHEFv-NfMNUJOsal_wJJnWRSKbbrcQ.jpg?r=f36",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABXNF3q57aQ_6248F-HywKtpqN3iUGQOr86-Xii0XxbmniH5IJGEQR3kEICu1CGLcfu76DKIvV0hBpDsTPEojeFYjd1Z_zZ_rmm_x.jpg?r=553",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جون كراسينسكي"
-    },
-    {
-      "name": "تشارلين يي"
-    },
-    {
-      "name": "جيسون سوديكس"
-    },
-    {
-      "name": "مايكل بينيا"
-    },
-    {
-      "name": "ديفيد كروس"
-    },
-    {
-      "name": "كونستانس وو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:16:54+00:00"
+  {
+   "name": "جيسون سوديكس"
+  },
+  {
+   "name": "مايكل بينيا"
+  },
+  {
+   "name": "ديفيد كروس"
+  },
+  {
+   "name": "كونستانس وو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كيفن آدمز",
+   "job": "Director"
+  },
+  {
+   "name": "جو كسندر",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:37:06+00:00"
 }

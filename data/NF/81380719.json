@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81380719",
-  "url": "https://www.netflix.com/sa/title/81380719",
-  "type": "movie",
-  "title": {
-    "ar": "زهرة الحب الذابلة",
-    "en": "Love Like the Falling Petals"
+ "platform": "NF",
+ "id": "81380719",
+ "url": "https://www.netflix.com/sa/title/81380719",
+ "type": "movie",
+ "title": {
+  "ar": "زهرة الحب الذابلة",
+  "en": "Love Like the Falling Petals"
+ },
+ "description": {
+  "ar": "يقع مصوّر فوتوغرافي شابّ طامح في غرام مصفّفة شعر نابضة بالحيوية، فترتسم أمامهما ملامح المستقبل المشرق… إلى أن تغيّر ألاعيب القدر كلّ شيء.",
+  "en": "An aspiring young photographer falls in love with a vibrant hairstylist. The future stretches before them — until a twist of fate changes everything."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXH3vndQJIFaV_9GcnX0GHUD040_It1IK9WlFeGfkBb_eJl0hY32uGVxN56PbgSZf9HRyZyCrGolJuyxaU-HdXYXlEuh-Z9yLtifeEk676IU0z86H1mQv3yiMzpde1ba89j6lA.jpg?r=6cb",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQ-WoZcFXZpg1Jmz1x3DoHaDFNp_BnduipqQRc6X4zCCAV8XDbloZ1rFTuWYkTzKK8KR1ksJnpTW1eeQta2QIotBS9FUP5AU26ZL.jpg?r=c50",
+ "year": 2022,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كينتو ناكاجيما"
   },
-  "description": {
-    "ar": "يقع مصوّر فوتوغرافي شابّ طامح في غرام مصفّفة شعر نابضة بالحيوية، فترتسم أمامهما ملامح المستقبل المشرق… إلى أن تغيّر ألاعيب القدر كلّ شيء.",
-    "en": "An aspiring young photographer falls in love with a vibrant hairstylist. The future stretches before them — until a twist of fate changes everything."
+  {
+   "name": "هونوكا ماتسوموتو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXH3vndQJIFaV_9GcnX0GHUD040_It1IK9WlFeGfkBb_eJl0hY32uGVxN56PbgSZf9HRyZyCrGolJuyxaU-HdXYXlEuh-Z9yLtifeEk676IU0z86H1mQv3yiMzpde1ba89j6lA.jpg?r=6cb",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQUZiI9ICm4gDPAQp4X_o60aKKpY99NtuJwM0b-GioBBaTT27JELi8gGhWkNUAeaJYKmotO4ty-zRs6kqtnxTcsiE43kjk7r9LtD.jpg?r=5d8",
-  "year": null,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كينتو ناكاجيما"
-    },
-    {
-      "name": "هونوكا ماتسوموتو"
-    },
-    {
-      "name": "كينتو ناغاياما"
-    },
-    {
-      "name": "يوكي ساكوراي"
-    },
-    {
-      "name": "شونتارو ياناغي"
-    },
-    {
-      "name": "يومي واكاتسوكي"
-    },
-    {
-      "name": "جون كانامي"
-    },
-    {
-      "name": "هيديكازو ماشيما"
-    },
-    {
-      "name": "ميتسوهيرو أويكاوا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:03:44+00:00"
+  {
+   "name": "كينتو ناغاياما"
+  },
+  {
+   "name": "يوكي ساكوراي"
+  },
+  {
+   "name": "شونتارو ياناغي"
+  },
+  {
+   "name": "يومي واكاتسوكي"
+  },
+  {
+   "name": "جون كانامي"
+  },
+  {
+   "name": "هيديكازو ماشيما"
+  },
+  {
+   "name": "ميتسوهيرو أويكاوا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "يوشيهيرو فوكاغاوا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:38:46+00:00"
 }

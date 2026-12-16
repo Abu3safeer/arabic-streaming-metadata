@@ -1,40 +1,45 @@
 {
-  "platform": "NF",
-  "id": "81157374",
-  "url": "https://www.netflix.com/sa/title/81157374",
-  "type": "movie",
-  "title": {
-    "ar": "اركضي",
-    "en": "Run"
+ "platform": "NF",
+ "id": "81157374",
+ "url": "https://www.netflix.com/sa/title/81157374",
+ "type": "movie",
+ "title": {
+  "ar": "اركضي",
+  "en": "Run"
+ },
+ "description": {
+  "ar": "حين تتملّك المراهقة \"كلوي\" الرغبة في نيل الحرّية بعد سنوات من الرعاية الصحّية المنعزلة، تشكّ أنّ والدتها تحتجزها وتخفي عنها أسرارًا مروّعة.",
+  "en": "Desiring freedom after years of isolated medical care, teenager Chloe suspects her mother might be holding her back — and harboring sinister secrets."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABegUifUu70oETZ2ROSFg-8A9jJ_HWDjBJmpOr_Kjw-htNodF7fI8iE5B41qjP3zAep-Qhv3fbpmLeJfwe2tDV96N1N1ZyCza0aEzkGsZiWWqUlFkrKAPsN6gqbVBmC02IMdr7w.jpg?r=4a3",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbWuk-F3GMsKiZ2JxG8Bx1JoyouNGzhKQs7QR5SikDA9MXJw2qn7kiHrcdcEOdT2B0BY0fXBIgbH9AKFnvfR1y01F44NOrW8tPE9.jpg?r=d9c",
+ "year": 2021,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "سارة بولسون"
   },
-  "description": {
-    "ar": "حين تتملّك المراهقة \"كلوي\" الرغبة في نيل الحرّية بعد سنوات من الرعاية الصحّية المنعزلة، تشكّ أنّ والدتها تحتجزها وتخفي عنها أسرارًا مروّعة.",
-    "en": "Desiring freedom after years of isolated medical care, teenager Chloe suspects her mother might be holding her back — and harboring sinister secrets."
+  {
+   "name": "كيرا ألين"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABegUifUu70oETZ2ROSFg-8A9jJ_HWDjBJmpOr_Kjw-htNodF7fI8iE5B41qjP3zAep-Qhv3fbpmLeJfwe2tDV96N1N1ZyCza0aEzkGsZiWWqUlFkrKAPsN6gqbVBmC02IMdr7w.jpg?r=4a3",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "سارة بولسون"
-    },
-    {
-      "name": "كيرا ألين"
-    },
-    {
-      "name": "بات هيلي"
-    },
-    {
-      "name": "سارا سون"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:56:57+00:00"
+  {
+   "name": "بات هيلي"
+  },
+  {
+   "name": "سارا سون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أنيش شاغانتي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:14:52+00:00"
 }

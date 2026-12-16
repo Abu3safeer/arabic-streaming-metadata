@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70044885",
-  "url": "https://www.netflix.com/sa/title/70044885",
-  "type": "movie",
-  "title": {
-    "ar": "السريع والغاضب: الانجراف في طوكيو",
-    "en": "The Fast and the Furious: Tokyo Drift"
+ "platform": "NF",
+ "id": "70044885",
+ "url": "https://www.netflix.com/sa/title/70044885",
+ "type": "movie",
+ "title": {
+  "ar": "السريع والغاضب: الانجراف في طوكيو",
+  "en": "The Fast and the Furious: Tokyo Drift"
+ },
+ "description": {
+  "ar": "بعد القبض عليه بسبب مشاركته في سباق سيارات الشوارع، يُرسل \"شون\" إلى \"طوكيو\"، حيث يسعى لإتقان أسلوب قيادة جديد وجريء استعدادًا لمواجهة خصم خطير.",
+  "en": "Shipped off to Tokyo after getting busted for street racing, Shaun works to perfect a daring new driving style to challenge a dangerous rival."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRrk9MWtDRvpeAgWBWvM5oeDmwuludGm2iR9LlcFagupfEjCSVdtrw8ExfjwnSvNZ2csjliATVdm7MGmtsT87Y8RNpKcEyUNXp7un424Nrt9onQA94MPDx4TJoqgAAbG7klp6ZxjRmmbE45jeDbANeyEWWqGws4MOPcrpsjlEDg33iE0_7Uyta8xtj12a-73IIpKcnSvOjYZCaRwqp2mDyFZ0IRgMIKK3Hk-ojuXstEQNdi9h-Ot7DD--9RorhhMrE-_1zQ1glvI3kU_sOfpegMV5kscvYaniC6BH1N0-CeG8fOtEHCCkm-TslXXyr9q7S4iM7F6QGNekMU.jpg?r=9eb",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABY_s2g5IP6k_jcYbNbK39MEWCcETYc2kJevxCpTCtIYLb6eGd9k1ndGlXkL7XgpzqA232RUmgcbageU343tZ65Kr-B1RYfzEnEuq.jpg?r=eac",
+ "year": 2006,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "لوكاس بلاك"
   },
-  "description": {
-    "ar": "بعد القبض عليه بسبب مشاركته في سباق سيارات الشوارع، يُرسل \"شون\" إلى \"طوكيو\"، حيث يسعى لإتقان أسلوب قيادة جديد وجريء استعدادًا لمواجهة خصم خطير.",
-    "en": "Shipped off to Tokyo after getting busted for street racing, Shaun works to perfect a daring new driving style to challenge a dangerous rival."
+  {
+   "name": "سونغ كانغ"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRrk9MWtDRvpeAgWBWvM5oeDmwuludGm2iR9LlcFagupfEjCSVdtrw8ExfjwnSvNZ2csjliATVdm7MGmtsT87Y8RNpKcEyUNXp7un424Nrt9onQA94MPDx4TJoqgAAbG7klp6ZxjRmmbE45jeDbANeyEWWqGws4MOPcrpsjlEDg33iE0_7Uyta8xtj12a-73IIpKcnSvOjYZCaRwqp2mDyFZ0IRgMIKK3Hk-ojuXstEQNdi9h-Ot7DD--9RorhhMrE-_1zQ1glvI3kU_sOfpegMV5kscvYaniC6BH1N0-CeG8fOtEHCCkm-TslXXyr9q7S4iM7F6QGNekMU.jpg?r=9eb",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABY_s2g5IP6k_jcYbNbK39MEWCcETYc2kJevxCpTCtIYLb6eGd9k1ndGlXkL7XgpzqA232RUmgcbageU343tZ65Kr-B1RYfzEnEuq.jpg?r=eac",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "لوكاس بلاك"
-    },
-    {
-      "name": "سونغ كانغ"
-    },
-    {
-      "name": "بو واو"
-    },
-    {
-      "name": "برايان تي"
-    },
-    {
-      "name": "ناتالي كيلي"
-    },
-    {
-      "name": "شينيتشي شيبا"
-    },
-    {
-      "name": "ليوناردو نام"
-    },
-    {
-      "name": "برايان غودمان"
-    },
-    {
-      "name": "زاكري تاي براين"
-    },
-    {
-      "name": "ليندا بويد"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:10:54+00:00"
+  {
+   "name": "بو واو"
+  },
+  {
+   "name": "برايان تي"
+  },
+  {
+   "name": "ناتالي كيلي"
+  },
+  {
+   "name": "شينيتشي شيبا"
+  },
+  {
+   "name": "ليوناردو نام"
+  },
+  {
+   "name": "برايان غودمان"
+  },
+  {
+   "name": "زاكري تاي براين"
+  },
+  {
+   "name": "ليندا بويد"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جاستن لين",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:43:44+00:00"
 }

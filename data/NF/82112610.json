@@ -1,31 +1,36 @@
 {
-  "platform": "NF",
-  "id": "82112610",
-  "url": "https://www.netflix.com/sa/title/82112610",
-  "type": "movie",
-  "title": {
-    "ar": "ثيو فون: أنا بخير",
-    "en": "Theo Von: I'm Doing Fine"
-  },
-  "description": {
-    "ar": "يتحدث \"ثيو فون\" بصراحة عن العالم الجامح الذي نشأ فيه، من طفولته في الأرياف النائية وصولًا إلى مغامراته مع عقار الهلوسة، في عرض كوميدي مليء بالمكاشفات مدّته ساعة.",
-    "en": "Theo Von opens up about the wild world that raised him, from his back-road upbringing to acid-filled adventures, in this revealing stand-up hour."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSwUqaJvxoKkY6yCJAG01b65aofZku_s2Q3CxWxCOzUrYl0c3bYleHLKJY7LYUxS2rWmutzGU7yOfAP_IiE3KD6jgeCded4TW2cTN19ugmHgQps2k55DYlTaIrJG7Bzkt9Haxw.jpg?r=c0d",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRIbyUMyAqVvOTglW1AqPY42RvsHviBTH8CqqekssGk-Ze6xrhYKjGusx0_IZIrVIWDzs3GvNBfoZhitoe9jTnFGXKQwNWHv9Zcq.jpg?r=d03",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ثيو فون"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:08:05+00:00"
+ "platform": "NF",
+ "id": "82112610",
+ "url": "https://www.netflix.com/sa/title/82112610",
+ "type": "movie",
+ "title": {
+  "ar": "ثيو فون: أنا بخير",
+  "en": "Theo Von: I'm Doing Fine"
+ },
+ "description": {
+  "ar": "يتحدث \"ثيو فون\" بصراحة عن العالم الجامح الذي نشأ فيه، من طفولته في الأرياف النائية وصولًا إلى مغامراته مع عقار الهلوسة، في عرض كوميدي مليء بالمكاشفات مدّته ساعة.",
+  "en": "Theo Von opens up about the wild world that raised him, from his back-road upbringing to acid-filled adventures, in this revealing stand-up hour."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSwUqaJvxoKkY6yCJAG01b65aofZku_s2Q3CxWxCOzUrYl0c3bYleHLKJY7LYUxS2rWmutzGU7yOfAP_IiE3KD6jgeCded4TW2cTN19ugmHgQps2k55DYlTaIrJG7Bzkt9Haxw.jpg?r=c0d",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRIbyUMyAqVvOTglW1AqPY42RvsHviBTH8CqqekssGk-Ze6xrhYKjGusx0_IZIrVIWDzs3GvNBfoZhitoe9jTnFGXKQwNWHv9Zcq.jpg?r=d03",
+ "year": 2026,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ثيو فون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كيفن مورا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:26:57+00:00"
 }

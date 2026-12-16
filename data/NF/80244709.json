@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "80244709",
-  "url": "https://www.netflix.com/sa/title/80244709",
-  "type": "movie",
-  "title": {
-    "ar": "Ali's Wedding",
-    "en": "Ali's Wedding"
+ "platform": "NF",
+ "id": "80244709",
+ "url": "https://www.netflix.com/sa/title/80244709",
+ "type": "movie",
+ "title": {
+  "ar": "Ali's Wedding",
+  "en": "Ali's Wedding"
+ },
+ "description": {
+  "ar": "يصبح ابن رجل الدين عراقيّ الأصل، الذي يعيش في \"ملبورن\"، مُشتتًا بين قلبه وواجبه تجاه عائلته، بعد أن تنقلب عليه كذبته البيضاء.",
+  "en": "After telling a white lie that spins out of control, the son of an Iraqi-born cleric in Melbourne becomes torn between family duty and his own heart."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWmblfi1fKF-CTTNMdgSC1ZIdsHUj1ccwNZXUFru_BZwB4xHAvJe1c0Tg_Yv1NtNWnc_BvVNIX2QuPeOoD0GtIHUuyX82ndBVDocRnS0RF0OV5-JamLbLhEQEynv4BUCCDNPTw.jpg?r=9e1",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXuoCnnJIaqmOY5VUtciEmeo2giywe4oG92GljjWx3SPDgwmjdUOkuhEpn8Q-OC8YBZfNWSdz1CbXUcOonOtYBH24D9qVRBw6xDf.jpg?r=291",
+ "year": 2018,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أسامة سامي"
   },
-  "description": {
-    "ar": "يصبح ابن رجل الدين عراقيّ الأصل، الذي يعيش في \"ملبورن\"، مُشتتًا بين قلبه وواجبه تجاه عائلته، بعد أن تنقلب عليه كذبته البيضاء.",
-    "en": "After telling a white lie that spins out of control, the son of an Iraqi-born cleric in Melbourne becomes torn between family duty and his own heart."
+  {
+   "name": "دون هاني"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWmblfi1fKF-CTTNMdgSC1ZIdsHUj1ccwNZXUFru_BZwB4xHAvJe1c0Tg_Yv1NtNWnc_BvVNIX2QuPeOoD0GtIHUuyX82ndBVDocRnS0RF0OV5-JamLbLhEQEynv4BUCCDNPTw.jpg?r=9e1",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أسامة سامي"
-    },
-    {
-      "name": "دون هاني"
-    },
-    {
-      "name": "هيلانا ساويرز"
-    },
-    {
-      "name": "فرانسيس دوكا"
-    },
-    {
-      "name": "ماجد شكور"
-    },
-    {
-      "name": "رودني عفيف"
-    },
-    {
-      "name": "غازي الكناني"
-    },
-    {
-      "name": "ريان كور"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:11:18+00:00"
+  {
+   "name": "هيلانا ساويرز"
+  },
+  {
+   "name": "فرانسيس دوكا"
+  },
+  {
+   "name": "ماجد شكور"
+  },
+  {
+   "name": "رودني عفيف"
+  },
+  {
+   "name": "غازي الكناني"
+  },
+  {
+   "name": "ريان كور"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جيفري ووكر",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:30:46+00:00"
 }

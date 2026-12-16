@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81762622",
-  "url": "https://www.netflix.com/sa/title/81762622",
-  "type": "movie",
-  "title": {
-    "ar": "غارفيلد",
-    "en": "The Garfield Movie"
+ "platform": "NF",
+ "id": "81762622",
+ "url": "https://www.netflix.com/sa/title/81762622",
+ "type": "movie",
+ "title": {
+  "ar": "غارفيلد",
+  "en": "The Garfield Movie"
+ },
+ "description": {
+  "ar": "بعد فشل مداهمة الوجبات الخفيفة في منتصف الليل مع \"أودي\"، يتعين على \"غارفيلد\" ووالده المفقود منذ زمن طويل تنفيذ عملية سرقة جريئة في محل ألبان لتسوية الحسابات مع قطة غاضبة.",
+  "en": "After a midnight snack raid with Odie goes awry, Garfield and his long-lost dad must pull off a daring dairy heist to settle the score with an angry cat."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeSG9QTgo9bb5K5emzA9IqDgp-E-exDMLXddaeQK5ssv7CdJIRoG27L9bpmbP4UN9CYjiAT6tspKzMJVync2Drv31A1UHOU6Ni6sfSnvGE8VHeDLLWgw2NlXVfjEyywyxhA0yY0cJbMZpfstz66cL50ozebnMnzNxoNnATyzRRALHUqvmv32-DQTBw.jpg?r=7aa",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXqZS5apEtftFaynGCQMlsfon8YZpknrzmviPrd0t3rScNRyf8Ng8f3OMb7jqVvQNvcbZCUIF3vVv_9mWIl0tLqcbJ6UEROfTTA4.jpg?r=c98",
+ "year": 2024,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كريس برات"
   },
-  "description": {
-    "ar": "بعد فشل مداهمة الوجبات الخفيفة في منتصف الليل مع \"أودي\"، يتعين على \"غارفيلد\" ووالده المفقود منذ زمن طويل تنفيذ عملية سرقة جريئة في محل ألبان لتسوية الحسابات مع قطة غاضبة.",
-    "en": "After a midnight snack raid with Odie goes awry, Garfield and his long-lost dad must pull off a daring dairy heist to settle the score with an angry cat."
+  {
+   "name": "صامويل جاكسون"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeSG9QTgo9bb5K5emzA9IqDgp-E-exDMLXddaeQK5ssv7CdJIRoG27L9bpmbP4UN9CYjiAT6tspKzMJVync2Drv31A1UHOU6Ni6sfSnvGE8VHeDLLWgw2NlXVfjEyywyxhA0yY0cJbMZpfstz66cL50ozebnMnzNxoNnATyzRRALHUqvmv32-DQTBw.jpg?r=7aa",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXqZS5apEtftFaynGCQMlsfon8YZpknrzmviPrd0t3rScNRyf8Ng8f3OMb7jqVvQNvcbZCUIF3vVv_9mWIl0tLqcbJ6UEROfTTA4.jpg?r=c98",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كريس برات"
-    },
-    {
-      "name": "صامويل جاكسون"
-    },
-    {
-      "name": "هانا وادينغام"
-    },
-    {
-      "name": "فينج راميز"
-    },
-    {
-      "name": "نيكولاس هولت"
-    },
-    {
-      "name": "سيسلي سترونغ"
-    },
-    {
-      "name": "هارفي غيين"
-    },
-    {
-      "name": "بريت غولدشتاين"
-    },
-    {
-      "name": "بوين يانغ"
-    },
-    {
-      "name": "سنوب دوغ"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:36:25+00:00"
+  {
+   "name": "هانا وادينغام"
+  },
+  {
+   "name": "فينج راميز"
+  },
+  {
+   "name": "نيكولاس هولت"
+  },
+  {
+   "name": "سيسلي سترونغ"
+  },
+  {
+   "name": "هارفي غيين"
+  },
+  {
+   "name": "بريت غولدشتاين"
+  },
+  {
+   "name": "بوين يانغ"
+  },
+  {
+   "name": "سنوب دوغ"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مارك ديندال",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:21:13+00:00"
 }

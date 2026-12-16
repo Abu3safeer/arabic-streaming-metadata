@@ -1,31 +1,44 @@
 {
-  "platform": "NF",
-  "id": "81399204",
-  "url": "https://www.netflix.com/sa/title/81399204",
-  "type": "movie",
-  "title": {
-    "ar": "شوماخر",
-    "en": "Schumacher"
+ "platform": "NF",
+ "id": "81399204",
+ "url": "https://www.netflix.com/sa/title/81399204",
+ "type": "movie",
+ "title": {
+  "ar": "شوماخر",
+  "en": "Schumacher"
+ },
+ "description": {
+  "ar": "من خلال اللقاءات الحصرية واللقطات الموثّقة، يرسم هذا الوثائقي لوحة شخصية عن قرب لبطل العالم سبع مرّات في سباق \"فورمولا 1\" \"مايكل شوماخر\".",
+  "en": "Through exclusive interviews and archival footage, this documentary traces an intimate portrait of seven-time Formula 1 champion Michael Schumacher."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbkMZISvtrveDDFfJ2tkdJLeCfhzbIzJg5NYXGSVkhKwW0XTgetbZ9m1DchMV_0uVoZUeVl-fAkTy_yUBqwo_9QHUMgha4AW1-xmjTwIZscmNrre9nu5tIx9XDvJatsV4HT_Hg.jpg?r=35d",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQ6OvVe11tZXOwCP5hE_Pz4nitzzFA6U0j1kwbkUWsoW1pcWzFkHWZCaCQ4atbM6wOqUmQioi2OlHAa3XlKDzeNLstBjmGSkcqnO.jpg?r=51d",
+ "year": 2021,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "مايكل شوماخر"
+  }
+ ],
+ "crew": [
+  {
+   "name": "هانز برونو كامرتونس",
+   "job": "Director"
   },
-  "description": {
-    "ar": "من خلال اللقاءات الحصرية واللقطات الموثّقة، يرسم هذا الوثائقي لوحة شخصية عن قرب لبطل العالم سبع مرّات في سباق \"فورمولا 1\" \"مايكل شوماخر\".",
-    "en": "Through exclusive interviews and archival footage, this documentary traces an intimate portrait of seven-time Formula 1 champion Michael Schumacher."
+  {
+   "name": "فانيسا ناكر",
+   "job": "Director"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbkMZISvtrveDDFfJ2tkdJLeCfhzbIzJg5NYXGSVkhKwW0XTgetbZ9m1DchMV_0uVoZUeVl-fAkTy_yUBqwo_9QHUMgha4AW1-xmjTwIZscmNrre9nu5tIx9XDvJatsV4HT_Hg.jpg?r=35d",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "مايكل شوماخر"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:33:33+00:00"
+  {
+   "name": "مايكل ويش",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:19:35+00:00"
 }

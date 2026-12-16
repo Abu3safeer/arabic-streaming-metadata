@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70045865",
-  "url": "https://www.netflix.com/sa/title/70045865",
-  "type": "movie",
-  "title": {
-    "ar": "Night at the Museum",
-    "en": "Night at the Museum"
+ "platform": "NF",
+ "id": "70045865",
+ "url": "https://www.netflix.com/sa/title/70045865",
+ "type": "movie",
+ "title": {
+  "ar": "Night at the Museum",
+  "en": "Night at the Museum"
+ },
+ "description": {
+  "ar": "تعمّ الفوضى أرجاء \"متحف التاريخ الطبيعي\" حين يطلق الحارس \"لاري\"، دون قصد، لعنة أسطورية تجعل الحياة تدب في المعروضات.",
+  "en": "Chaos reigns at the Museum of Natural History when security guard Larry accidentally unleashes a legendary curse that brings the exhibits to life."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXIS5cbqJ8mr-cV0eBOEFI2S75HwfOgcWokXNhgyQtwm9VJORhZQOT57bo2bfOoUFXz6_Jnri8A9Qk6OR6Os7AP1hsZIWGLfKSN6y33wdzDVV_iFIAJW3bBL9GozGVEyN31WseFHwiq5AHxkEObRgBzo5ZZJ9y79ObOUKVGLwONDzFn3uosVPWjw88qjLDd0uqhibdPVjwW837rxTvFfDahsvcz0zLquFk8jEcuASzTiBlPW3Ka1YDHRgZqQW00zyuCEgChgSJALaSQj3cPmQqGIeV4uBRaODWCEiT7F5fNmF0NhhQjMoSXHsqzeSC0zieKKNAKRsd86kbE.jpg?r=2b1",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABT7fCDXQlwVbVSqIgFYQFWVLCRCu3_xEt3kpogWMvtsZnxXbh8SF2nuPzLrehH95Mk69AmMfEw7A45HHqLbsiVSFlO5BOVAX4ULN.jpg?r=69d",
+ "year": 2006,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "بن ستيلر"
   },
-  "description": {
-    "ar": "تعمّ الفوضى أرجاء \"متحف التاريخ الطبيعي\" حين يطلق الحارس \"لاري\"، دون قصد، لعنة أسطورية تجعل الحياة تدب في المعروضات.",
-    "en": "Chaos reigns at the Museum of Natural History when security guard Larry accidentally unleashes a legendary curse that brings the exhibits to life."
+  {
+   "name": "ريكي جيرفيه"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXIS5cbqJ8mr-cV0eBOEFI2S75HwfOgcWokXNhgyQtwm9VJORhZQOT57bo2bfOoUFXz6_Jnri8A9Qk6OR6Os7AP1hsZIWGLfKSN6y33wdzDVV_iFIAJW3bBL9GozGVEyN31WseFHwiq5AHxkEObRgBzo5ZZJ9y79ObOUKVGLwONDzFn3uosVPWjw88qjLDd0uqhibdPVjwW837rxTvFfDahsvcz0zLquFk8jEcuASzTiBlPW3Ka1YDHRgZqQW00zyuCEgChgSJALaSQj3cPmQqGIeV4uBRaODWCEiT7F5fNmF0NhhQjMoSXHsqzeSC0zieKKNAKRsd86kbE.jpg?r=2b1",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABT7fCDXQlwVbVSqIgFYQFWVLCRCu3_xEt3kpogWMvtsZnxXbh8SF2nuPzLrehH95Mk69AmMfEw7A45HHqLbsiVSFlO5BOVAX4ULN.jpg?r=69d",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "بن ستيلر"
-    },
-    {
-      "name": "ريكي جيرفيه"
-    },
-    {
-      "name": "كارلا جوجينو"
-    },
-    {
-      "name": "ديك فان دايك"
-    },
-    {
-      "name": "باتريك غالاغر"
-    },
-    {
-      "name": "كيم ريفر"
-    },
-    {
-      "name": "ميكي روني"
-    },
-    {
-      "name": "ماثيو هاريسون"
-    },
-    {
-      "name": "بيل كوبس"
-    },
-    {
-      "name": "أوين ويلسون"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:10:51+00:00"
+  {
+   "name": "كارلا جوجينو"
+  },
+  {
+   "name": "ديك فان دايك"
+  },
+  {
+   "name": "باتريك غالاغر"
+  },
+  {
+   "name": "كيم ريفر"
+  },
+  {
+   "name": "ميكي روني"
+  },
+  {
+   "name": "ماثيو هاريسون"
+  },
+  {
+   "name": "بيل كوبس"
+  },
+  {
+   "name": "أوين ويلسون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "شون ليفي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:30:13+00:00"
 }

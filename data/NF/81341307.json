@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81341307",
-  "url": "https://www.netflix.com/sa/title/81341307",
-  "type": "movie",
-  "title": {
-    "ar": "المستشفى",
-    "en": "Hospital"
+ "platform": "NF",
+ "id": "81341307",
+ "url": "https://www.netflix.com/sa/title/81341307",
+ "type": "movie",
+ "title": {
+  "ar": "المستشفى",
+  "en": "Hospital"
+ },
+ "description": {
+  "ar": "في مستشفى مهجور في \"تاينان\"، تطارد أحداث مثيرة للقلق وخارقة للطبيعة زائرَين يسعيان إلى التواصل مع روحَي قريبيهما.",
+  "en": "In an abandoned hospital in Tainan, visitors seeking to communicate with their relatives' spirits are haunted by disturbing, supernatural occurrences."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZtCsBJLEA1gyG96XEaE8nc7sVmfX-ZvspIXghM_VmyaIDnJQe6vOSOr7qwUMZ5HhxiaZEQJS2IjcpSacxN1wy2l7wLRka6gsKEm.jpg?r=130",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABX9GkkFHjaJFaJh14ZTMrvvr4nT0_pq5GicDSf5_FbXPaHGi3JLBeImnP8EXhHCa4n3R5wghCvHCS0ow7lmH1lSr48ga2l_slF_s.jpg?r=c7c",
+ "year": 2020,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أوستن لين"
   },
-  "description": {
-    "ar": "في مستشفى مهجور في \"تاينان\"، تطارد أحداث مثيرة للقلق وخارقة للطبيعة زائرَين يسعيان إلى التواصل مع روحَي قريبيهما.",
-    "en": "In an abandoned hospital in Tainan, visitors seeking to communicate with their relatives' spirits are haunted by disturbing, supernatural occurrences."
+  {
+   "name": "تاي بو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZtCsBJLEA1gyG96XEaE8nc7sVmfX-ZvspIXghM_VmyaIDnJQe6vOSOr7qwUMZ5HhxiaZEQJS2IjcpSacxN1wy2l7wLRka6gsKEm.jpg?r=130",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABX9GkkFHjaJFaJh14ZTMrvvr4nT0_pq5GicDSf5_FbXPaHGi3JLBeImnP8EXhHCa4n3R5wghCvHCS0ow7lmH1lSr48ga2l_slF_s.jpg?r=c7c",
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أوستن لين"
-    },
-    {
-      "name": "تاي بو"
-    },
-    {
-      "name": "جاكلين تشو"
-    },
-    {
-      "name": "لي هونغ"
-    },
-    {
-      "name": "سو ليتشي"
-    },
-    {
-      "name": "يوكو يونغ"
-    },
-    {
-      "name": "صامويل غو"
-    },
-    {
-      "name": "يونيس لين"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:45:19+00:00"
+  {
+   "name": "جاكلين تشو"
+  },
+  {
+   "name": "لي هونغ"
+  },
+  {
+   "name": "سو ليتشي"
+  },
+  {
+   "name": "يوكو يونغ"
+  },
+  {
+   "name": "صامويل غو"
+  },
+  {
+   "name": "يونيس لين"
+  }
+ ],
+ "crew": [
+  {
+   "name": "برودي تشو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:27:02+00:00"
 }

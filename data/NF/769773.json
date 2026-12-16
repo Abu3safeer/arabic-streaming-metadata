@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "769773",
-  "url": "https://www.netflix.com/sa/title/769773",
-  "type": "movie",
-  "title": {
-    "ar": "قطار المال",
-    "en": "Money Train"
+ "platform": "NF",
+ "id": "769773",
+ "url": "https://www.netflix.com/sa/title/769773",
+ "type": "movie",
+ "title": {
+  "ar": "قطار المال",
+  "en": "Money Train"
+ },
+ "description": {
+  "ar": "تحت وطأة ديونه الطائلة لإحدى العصابات، يقرر شرطي متخفٍّ في شبكة المواصلات وأخيه السطو على قطار أنفاق شديد الحراسة ينقل حصيلة إيرادات اليوم.",
+  "en": "Facing crushing debts to the mob, an undercover transit cop and his brother decide to rob the high-security subway train carrying the day's fares."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWOQILeoerxcB0mFsG9SlBcmarr2UT0aBaqDFZo_eALSHjhTuc1evDUC774wUS-lPGCpTmYPsL71KXG_5a1yix7vuIBe7MYiJp7i.jpg?r=7ef",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUtQh0O_MqlXhftpxZXsSD2f8bsya6qWwRKOMmxkABYNa0No-tL09A1NZ7iLmemhqfjUNz2paEXWA2nGoh8E36El2B3YQMOvLJvJ.jpg?r=f72",
+ "year": 1995,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ويسلي سنايبس"
   },
-  "description": {
-    "ar": "تحت وطأة ديونه الطائلة لإحدى العصابات، يقرر شرطي متخفٍّ في شبكة المواصلات وأخيه السطو على قطار أنفاق شديد الحراسة ينقل حصيلة إيرادات اليوم.",
-    "en": "Facing crushing debts to the mob, an undercover transit cop and his brother decide to rob the high-security subway train carrying the day's fares."
+  {
+   "name": "وودي هارلسون"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWOQILeoerxcB0mFsG9SlBcmarr2UT0aBaqDFZo_eALSHjhTuc1evDUC774wUS-lPGCpTmYPsL71KXG_5a1yix7vuIBe7MYiJp7i.jpg?r=7ef",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ويسلي سنايبس"
-    },
-    {
-      "name": "وودي هارلسون"
-    },
-    {
-      "name": "جينيفر لوبيز"
-    },
-    {
-      "name": "Robert Blake"
-    },
-    {
-      "name": "كريس كوبر"
-    },
-    {
-      "name": "جو غريفيساي"
-    },
-    {
-      "name": "فنسنت باستور"
-    },
-    {
-      "name": "سكوت ساورز"
-    },
-    {
-      "name": "سكيب سودوث"
-    },
-    {
-      "name": "عايدة تورتورو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:50:13+00:00"
+  {
+   "name": "جينيفر لوبيز"
+  },
+  {
+   "name": "Robert Blake"
+  },
+  {
+   "name": "كريس كوبر"
+  },
+  {
+   "name": "جو غريفيساي"
+  },
+  {
+   "name": "فنسنت باستور"
+  },
+  {
+   "name": "سكوت ساورز"
+  },
+  {
+   "name": "سكيب سودوث"
+  },
+  {
+   "name": "عايدة تورتورو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جوزيف روبن",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:06:52+00:00"
 }

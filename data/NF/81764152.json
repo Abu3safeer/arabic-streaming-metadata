@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "81764152",
-  "url": "https://www.netflix.com/sa/title/81764152",
-  "type": "movie",
-  "title": {
-    "ar": "Mallari",
-    "en": "Mallari"
+ "platform": "NF",
+ "id": "81764152",
+ "url": "https://www.netflix.com/sa/title/81764152",
+ "type": "movie",
+ "title": {
+  "ar": "Mallari",
+  "en": "Mallari"
+ },
+ "description": {
+  "ar": "A doctor scours his family's occult history for a way to prevent his fiancee's death, only to find secrets that link to a series of 19th-century murders.",
+  "en": "A doctor scours his family's occult history for a way to prevent his fiancee's death, only to find secrets that link to a series of 19th-century murders."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABf3o562Luc717_YkgZqZaRy2aRMw_C2qtKKlIKiZBkLDevFahP6qbhjh-dmKVCQt25hk26ZSAUKY9-BFhoDb1IFkZsls7wEHjgfI.jpg?r=9ac",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABVs_pmMR2N0kp46gMXg0na0Sv68IjpxN-BUUjN2NzbdEnNhQBRPiwvuK5rpDpOtEsgzAN6toa5r6sJYQfVwzbFpjwDI5BPCFozvT.jpg?r=361",
+ "year": 2023,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "بيولو باسكوال"
   },
-  "description": {
-    "ar": "A doctor scours his family's occult history for a way to prevent his fiancee's death, only to find secrets that link to a series of 19th-century murders.",
-    "en": "A doctor scours his family's occult history for a way to prevent his fiancee's death, only to find secrets that link to a series of 19th-century murders."
+  {
+   "name": "جانيلا سلفادور"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABf3o562Luc717_YkgZqZaRy2aRMw_C2qtKKlIKiZBkLDevFahP6qbhjh-dmKVCQt25hk26ZSAUKY9-BFhoDb1IFkZsls7wEHjgfI.jpg?r=9ac",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABVs_pmMR2N0kp46gMXg0na0Sv68IjpxN-BUUjN2NzbdEnNhQBRPiwvuK5rpDpOtEsgzAN6toa5r6sJYQfVwzbFpjwDI5BPCFozvT.jpg?r=361",
-  "year": 2024,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "بيولو باسكوال"
-    },
-    {
-      "name": "جانيلا سلفادور"
-    },
-    {
-      "name": "جاي سي سانتوس"
-    },
-    {
-      "name": "إليس جوسون"
-    },
-    {
-      "name": "غلوريا دياز"
-    },
-    {
-      "name": "ميلان ديزون"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:11:55+00:00"
+  {
+   "name": "جاي سي سانتوس"
+  },
+  {
+   "name": "إليس جوسون"
+  },
+  {
+   "name": "غلوريا دياز"
+  },
+  {
+   "name": "ميلان ديزون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ديريك كابريدو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:44:27+00:00"
 }

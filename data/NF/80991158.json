@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80991158",
-  "url": "https://www.netflix.com/sa/title/80991158",
-  "type": "movie",
-  "title": {
-    "ar": "سراب",
-    "en": "Mirage"
+ "platform": "NF",
+ "id": "80991158",
+ "url": "https://www.netflix.com/sa/title/80991158",
+ "type": "movie",
+ "title": {
+  "ar": "سراب",
+  "en": "Mirage"
+ },
+ "description": {
+  "ar": "يُتيح خطأ في تسلسل الزمان المكانيّ أمام \"فيرا\" فرصة إنقاذ حياة صبيّ عاش قبل 25 عامًا... والنتيجة فقدانها لابنتها فتكافح كي تستعيدها.",
+  "en": "A space-time continuum glitch allows Vera to save a boy's life 25 years earlier, but results in the loss of her daughter, whom she fights to get back."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWKE-84rDjJJNBEOmjlkSVWmEVu-UEW7ePTTE0g2zMnURfeeGQsmYmJznHsKbr9rlvhLJoKZqLoubuStUSRCPJO7oKoMKMcHqjTpUh-LzSdBkaqopMojmEqqN2eh1BT0ZYik2w.jpg?r=6e9",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZBCuWLJzK2mSiKDE4m-PqrYZD7KAi9FmaotxdHIdDtukkEg-u5-3I4bnNZbZ0wEbocd0MNMGfUlgbrHV40cC4mAG_eivG-JgJL0.jpg?r=43d",
+ "year": 2018,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أدريانا أوغارتي"
   },
-  "description": {
-    "ar": "يُتيح خطأ في تسلسل الزمان المكانيّ أمام \"فيرا\" فرصة إنقاذ حياة صبيّ عاش قبل 25 عامًا... والنتيجة فقدانها لابنتها فتكافح كي تستعيدها.",
-    "en": "A space-time continuum glitch allows Vera to save a boy's life 25 years earlier, but results in the loss of her daughter, whom she fights to get back."
+  {
+   "name": "تشينو دارين"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWKE-84rDjJJNBEOmjlkSVWmEVu-UEW7ePTTE0g2zMnURfeeGQsmYmJznHsKbr9rlvhLJoKZqLoubuStUSRCPJO7oKoMKMcHqjTpUh-LzSdBkaqopMojmEqqN2eh1BT0ZYik2w.jpg?r=6e9",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أدريانا أوغارتي"
-    },
-    {
-      "name": "تشينو دارين"
-    },
-    {
-      "name": "خافيير غوتييريز"
-    },
-    {
-      "name": "ألفارو مورتي"
-    },
-    {
-      "name": "نورا نافاس"
-    },
-    {
-      "name": "ميكيل فرنانديز"
-    },
-    {
-      "name": "كلارا سيغورا"
-    },
-    {
-      "name": "ميما رييرا"
-    },
-    {
-      "name": "آينا كلوتيت"
-    },
-    {
-      "name": "ألبرت بيريز"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:51:30+00:00"
+  {
+   "name": "خافيير غوتييريز"
+  },
+  {
+   "name": "ألفارو مورتي"
+  },
+  {
+   "name": "نورا نافاس"
+  },
+  {
+   "name": "ميكيل فرنانديز"
+  },
+  {
+   "name": "كلارا سيغورا"
+  },
+  {
+   "name": "ميما رييرا"
+  },
+  {
+   "name": "آينا كلوتيت"
+  },
+  {
+   "name": "ألبرت بيريز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أوريول باولو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:08:31+00:00"
 }

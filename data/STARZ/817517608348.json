@@ -13,12 +13,12 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/EEPUZHAYUMKADANNUY2026S01E120ML/EEPUZHAYUMKADANNUY2026S01E120ML-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/EEPUZHAYUMKADANNUY2026S01E120ML/EEPUZHAYUMKADANNUY2026S01E120ML-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2026,
  "genres": [
   "دراما"
  ],
  "seasons_count": 1,
- "episodes_count": 113,
+ "episodes_count": 114,
  "seasons": [
   {
    "number": 1,
@@ -1154,13 +1154,36 @@
      "url": null,
      "duration_sec": 1287,
      "air_date": null
+    },
+    {
+     "number": 233,
+     "id": "827686952272",
+     "title": "الحلقة 233",
+     "description": "تواجه أربع شقيقات ووالدتهن الحزن وضغوط المجتمع والتضحيات بعد وفاة رب الأسرة المفاجئة، ويحاولن إعادة بناء حياتهن معا.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/EEPUZHAYUMKADANNUY2026S01E233ML/EEPUZHAYUMKADANNUY2026S01E233ML-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1276,
+     "air_date": null
     }
    ],
-   "episodes_count": 113
+   "episodes_count": 114
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "نيشا سارانغ"
+  },
+  {
+   "name": "هاريتا نائير"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فيشنو تشاندرا",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:14:15+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:16:39+00:00"
 }

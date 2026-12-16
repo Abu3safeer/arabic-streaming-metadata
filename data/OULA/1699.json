@@ -5,11 +5,11 @@
  "type": "series",
  "title": {
   "ar": "سبورت سنتر",
-  "en": null
+  "en": "Sports Center"
  },
  "description": {
   "ar": "تغطية شاملة لأبرز المستجدات والأحداث الرياضية, يضعك في قلب المشهد الرياضي عبر متابعة دقيقة لاَخر الأخبار",
-  "en": null
+  "en": "Comprehensive coverage of the latest sports updates and events, placing you at the heart of the action with precise, real-time news coverage."
  },
  "poster": "https://aloula.faulio.com/storage/mediagallery/9c/a8/e0cd81481ec4ff54cca71059589ffb17eaf3ccef.jpg",
  "backdrop": "https://aloula.faulio.com/storage/mediagallery/23/17/786642188a79ba650daa9d760561575447f3f0cf.jpg",
@@ -18,14 +18,24 @@
   "رياضي"
  ],
  "seasons_count": 1,
- "episodes_count": 74,
+ "episodes_count": 75,
  "seasons": [
   {
    "number": 3,
    "id": "1700",
    "title": "الموسم 3",
-   "episodes_count": 74,
+   "episodes_count": 75,
    "episodes": [
+    {
+     "number": 76,
+     "id": "34629",
+     "title": "الحلقة 78",
+     "description": null,
+     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/sba/2800000/Poster-wuWVnOow3vkzXayaEduw-67-170829097-1.jpg",
+     "url": "https://aloula.sba.sa/",
+     "duration_sec": 2683,
+     "air_date": null
+    },
     {
      "number": 75,
      "id": "34624",
@@ -775,5 +785,5 @@
  "channels": [
   "قناة الرياضية 1"
  ],
- "fetched_at": "2026-12-15T05:39:08+00:00"
+ "fetched_at": "2026-12-16T14:27:21+00:00"
 }

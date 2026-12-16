@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "81282091",
-  "url": "https://www.netflix.com/sa/title/81282091",
-  "type": "movie",
-  "title": {
-    "ar": "لصوص من الجنس اللطيف",
-    "en": "Wingwomen"
+ "platform": "NF",
+ "id": "81282091",
+ "url": "https://www.netflix.com/sa/title/81282091",
+ "type": "movie",
+ "title": {
+  "ar": "لصوص من الجنس اللطيف",
+  "en": "Wingwomen"
+ },
+ "description": {
+  "ar": "بعدما تسأم من حياة الهروب، تقرر لصة محترفة التقاعد… لكن ليس قبل تنفيذ مهمة سهلة أخيرة مع شريكتها في الجريمة وسائقة جديدة مشاكسة.",
+  "en": "Tired of life on the run, a pro thief decides to retire — but not before one easy last job with her partner in crime and a feisty new getaway driver."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWzyjtof044wmoJuVGD06DkyTRI_IfoqeMXIvIMXLI3sMdm_t-K3HMFZO-boZ_0-08bHhlI_6q7DYPHEK8M_UCgs8xoSwVbsLb4UonivCnosFZaaJo3uW-N3LyqJpKXeRmgJMg.jpg?r=054",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWaC9sJGBZFloDJgS6Sl4xRZ2PN7CoVqUCj9x6Cmsgf-Ihv4qMgUV_pQj35gxD3Br6xPU-PyH6jd9r7_LavGEW4IF8FIw4Xg4wZX.jpg?r=1c9",
+ "year": 2023,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أديل إغزاكوبولوس"
   },
-  "description": {
-    "ar": "بعدما تسأم من حياة الهروب، تقرر لصة محترفة التقاعد… لكن ليس قبل تنفيذ مهمة سهلة أخيرة مع شريكتها في الجريمة وسائقة جديدة مشاكسة.",
-    "en": "Tired of life on the run, a pro thief decides to retire — but not before one easy last job with her partner in crime and a feisty new getaway driver."
+  {
+   "name": "ميلاني لورون"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWzyjtof044wmoJuVGD06DkyTRI_IfoqeMXIvIMXLI3sMdm_t-K3HMFZO-boZ_0-08bHhlI_6q7DYPHEK8M_UCgs8xoSwVbsLb4UonivCnosFZaaJo3uW-N3LyqJpKXeRmgJMg.jpg?r=054",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWaC9sJGBZFloDJgS6Sl4xRZ2PN7CoVqUCj9x6Cmsgf-Ihv4qMgUV_pQj35gxD3Br6xPU-PyH6jd9r7_LavGEW4IF8FIw4Xg4wZX.jpg?r=1c9",
-  "year": 2023,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أديل إغزاكوبولوس"
-    },
-    {
-      "name": "ميلاني لورون"
-    },
-    {
-      "name": "مانون بريش"
-    },
-    {
-      "name": "إيزابيل أدجاني"
-    },
-    {
-      "name": "فيليكس مواتي"
-    },
-    {
-      "name": "فيليب كاتيرين"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:56:06+00:00"
+  {
+   "name": "مانون بريش"
+  },
+  {
+   "name": "إيزابيل أدجاني"
+  },
+  {
+   "name": "فيليكس مواتي"
+  },
+  {
+   "name": "فيليب كاتيرين"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ميلاني لورون",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:34:05+00:00"
 }

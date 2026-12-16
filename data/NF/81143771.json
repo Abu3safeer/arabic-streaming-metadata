@@ -1,40 +1,45 @@
 {
-  "platform": "NF",
-  "id": "81143771",
-  "url": "https://www.netflix.com/sa/title/81143771",
-  "type": "movie",
-  "title": {
-    "ar": "كواليس صناعة الأنيمي",
-    "en": "Enter the Anime"
+ "platform": "NF",
+ "id": "81143771",
+ "url": "https://www.netflix.com/sa/title/81143771",
+ "type": "movie",
+ "title": {
+  "ar": "كواليس صناعة الأنيمي",
+  "en": "Enter the Anime"
+ },
+ "description": {
+  "ar": "ما هو الأنيمي؟ من خلال هذه النظرة السريعة لما خلف الكواليس، سنحظى بإجابات عن سؤالنا عبر لقاءات متعمّقة مع أبرز صنّاع هذا الفنّ المثير.",
+  "en": "What is anime? Through deep-dives with notable masterminds of this electrifying genre, this fast-paced peek behind the curtain seeks to find the answers."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWKZA-cPbnx-QS-HL2QasXePeZMLaaXq_yoOaW-RPDuPPil9WmY80d685MJKFnI1tJ7Kd5Y7Nb_5v5dSyR0EQFn54HjF1TE4-RRB3xGitp5hWRQa_BD-DWH-w5sHj1UyHBUpCg.jpg?r=df0",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcJYI0sDCMxvjo35D65dFaG1nxjuvvD3z-Z8p-7tv6O0RVGNkW2Vo4fhzoHYv6y21aAwjrOWVzBHXvF9eYFCPUDwJ93jFWy7lTj5.jpg?r=314",
+ "year": 2019,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كوزو موريشيتا"
   },
-  "description": {
-    "ar": "ما هو الأنيمي؟ من خلال هذه النظرة السريعة لما خلف الكواليس، سنحظى بإجابات عن سؤالنا عبر لقاءات متعمّقة مع أبرز صنّاع هذا الفنّ المثير.",
-    "en": "What is anime? Through deep-dives with notable masterminds of this electrifying genre, this fast-paced peek behind the curtain seeks to find the answers."
+  {
+   "name": "يوكو تاكاهاشي"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWKZA-cPbnx-QS-HL2QasXePeZMLaaXq_yoOaW-RPDuPPil9WmY80d685MJKFnI1tJ7Kd5Y7Nb_5v5dSyR0EQFn54HjF1TE4-RRB3xGitp5hWRQa_BD-DWH-w5sHj1UyHBUpCg.jpg?r=df0",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcJYI0sDCMxvjo35D65dFaG1nxjuvvD3z-Z8p-7tv6O0RVGNkW2Vo4fhzoHYv6y21aAwjrOWVzBHXvF9eYFCPUDwJ93jFWy7lTj5.jpg?r=314",
-  "year": 2019,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كوزو موريشيتا"
-    },
-    {
-      "name": "يوكو تاكاهاشي"
-    },
-    {
-      "name": "شينجي أراماكي"
-    },
-    {
-      "name": "كينجي كامياما"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:40:25+00:00"
+  {
+   "name": "شينجي أراماكي"
+  },
+  {
+   "name": "كينجي كامياما"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أليكس برونوفا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:54:34+00:00"
 }

@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/Sony/KAUNBANEGACROREPATICATCHUPY2026S18E021/KAUNBANEGACROREPATICATCHUPY2026S18E021-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/Sony/KAUNBANEGACROREPATICATCHUPY2026S18E021/KAUNBANEGACROREPATICATCHUPY2026S18E021-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2026,
  "genres": [
   "إعادة العرض",
   "ألعاب ومنافسات"
@@ -26,16 +26,6 @@
    "id": null,
    "title": null,
    "episodes": [
-    {
-     "number": 88,
-     "id": "837432872364",
-     "title": "الحلقة 88",
-     "description": "يعود “أميتاب باتشان” بموسم جديد من برنامج المسابقات الشهير، حيث يواجه مشتركون من أنحاء الهند أسئلة صعبة للفوز بالجائزة الكبرى البالغة 7 كرور روبية.",
-     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Sony/KAUNBANEGACROREPATICATCHUPY2026S18E088/KAUNBANEGACROREPATICATCHUPY2026S18E088-576x324-LSD.jpg",
-     "url": null,
-     "duration_sec": 5220,
-     "air_date": null
-    },
     {
      "number": 89,
      "id": "837434408246",
@@ -65,13 +55,33 @@
      "url": null,
      "duration_sec": 4800,
      "air_date": null
+    },
+    {
+     "number": 92,
+     "id": "839236648082",
+     "title": "الحلقة 92",
+     "description": "يعود “أميتاب باتشان” بموسم جديد من برنامج المسابقات الشهير، حيث يواجه مشتركون من أنحاء الهند أسئلة صعبة للفوز بالجائزة الكبرى البالغة 7 كرور روبية.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Sony/KAUNBANEGACROREPATICATCHUPY2026S18E092/KAUNBANEGACROREPATICATCHUPY2026S18E092-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 5280,
+     "air_date": null
     }
    ],
    "episodes_count": 4
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "أميتاب باتشان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أرون شيشكومار",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:16:11+00:00"
+ "content_rating": "7",
+ "fetched_at": "2026-12-16T14:18:34+00:00"
 }

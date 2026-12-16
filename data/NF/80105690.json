@@ -1,37 +1,42 @@
 {
-  "platform": "NF",
-  "id": "80105690",
-  "url": "https://www.netflix.com/sa/title/80105690",
-  "type": "movie",
-  "title": {
-    "ar": "The Lighthouse of the Orcas",
-    "en": "The Lighthouse of the Orcas"
+ "platform": "NF",
+ "id": "80105690",
+ "url": "https://www.netflix.com/sa/title/80105690",
+ "type": "movie",
+ "title": {
+  "ar": "The Lighthouse of the Orcas",
+  "en": "The Lighthouse of the Orcas"
+ },
+ "description": {
+  "ar": "تسافر أمّ بصحبة ولدها المصاب بالتوحّد إلى إقليم \"باتاغونيا\" على أمل أن يساعده حارس وسرب من الحيتان المفترسة في إيجاد رابطة عاطفية.",
+  "en": "A mother travels to Patagonia with her autistic son with the hopes that a ranger and a pod of wild orcas can help him find an emotional connection."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUw4rEfOMtp4ZYIy0MB0OhBnxNwrJdgu7xcl6ZjGyJ_YdK5GjLv0sahJPfXaJxrsCz1M8c7AeUWlQcqu7dUfbKp2mjB4cO0ut28bK1LsUm37YsRF4IYjsvUwOU8wHDXjRDVSdg.jpg?r=532",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYg4gfMNskK0NYRpbn9ABXLetQVoVja8RxQsZK1yPIu-P14K2Va6EyrqLEK9-Lt7_a8_LEztd9zigE_V82c7LvypzXfVVIwHM1J0.jpg?r=ecf",
+ "year": 2016,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ماريبيل فيردو"
   },
-  "description": {
-    "ar": "تسافر أمّ بصحبة ولدها المصاب بالتوحّد إلى إقليم \"باتاغونيا\" على أمل أن يساعده حارس وسرب من الحيتان المفترسة في إيجاد رابطة عاطفية.",
-    "en": "A mother travels to Patagonia with her autistic son with the hopes that a ranger and a pod of wild orcas can help him find an emotional connection."
+  {
+   "name": "خواكين فوريال"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUw4rEfOMtp4ZYIy0MB0OhBnxNwrJdgu7xcl6ZjGyJ_YdK5GjLv0sahJPfXaJxrsCz1M8c7AeUWlQcqu7dUfbKp2mjB4cO0ut28bK1LsUm37YsRF4IYjsvUwOU8wHDXjRDVSdg.jpg?r=532",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ماريبيل فيردو"
-    },
-    {
-      "name": "خواكين فوريال"
-    },
-    {
-      "name": "خواكين راباليني"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:44:39+00:00"
+  {
+   "name": "خواكين راباليني"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جيراردو أوليفاريس",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:00:15+00:00"
 }

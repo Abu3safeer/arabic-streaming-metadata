@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "81035731",
-  "url": "https://www.netflix.com/sa/title/81035731",
-  "type": "movie",
-  "title": {
-    "ar": "الطبق السحري",
-    "en": "Aruna & Her Palate"
+ "platform": "NF",
+ "id": "81035731",
+ "url": "https://www.netflix.com/sa/title/81035731",
+ "type": "movie",
+ "title": {
+  "ar": "الطبق السحري",
+  "en": "Aruna & Her Palate"
+ },
+ "description": {
+  "ar": "تحوّل اختصاصية أوبئة تحريًا حول إنفلونزا الطيور على الصعيد الوطني إلى فرصة لتذوق الأكلات المحلّية طوال الطريق بصحبة ثلاثة أصدقاء.",
+  "en": "An epidemiologist turns her nationwide bird flu investigation into a chance to sample local delicacies en route, with three friends along for the ride."
+ },
+ "poster": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZ_ck2J0TT0F_7largO2iV5Z7NTZgL8U4x8w80Edi5sfLuDdrxW9IYPXTZf1MERiwEdPhx3Q8UvTyuKwBviToDa3afi-1CML3eLb.jpg?r=2e5",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbQUa5amu_I5LtGmJc-w_r3MZhNU_lJRGZNTTrZgDrp9m5wzA_9DJB6eATA96mgt4PEuCrjTv_DJRmdjioip49ykMU1xUf_JYEEv.jpg?r=ae6",
+ "year": 2018,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ديان ساستروارديويو"
   },
-  "description": {
-    "ar": "تحوّل اختصاصية أوبئة تحريًا حول إنفلونزا الطيور على الصعيد الوطني إلى فرصة لتذوق الأكلات المحلّية طوال الطريق بصحبة ثلاثة أصدقاء.",
-    "en": "An epidemiologist turns her nationwide bird flu investigation into a chance to sample local delicacies en route, with three friends along for the ride."
+  {
+   "name": "أوكا انتارا"
   },
-  "poster": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZ_ck2J0TT0F_7largO2iV5Z7NTZgL8U4x8w80Edi5sfLuDdrxW9IYPXTZf1MERiwEdPhx3Q8UvTyuKwBviToDa3afi-1CML3eLb.jpg?r=2e5",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABbNFfxm49S-1P7tfX5Bn7Dou5lt9T1WJrEhqDEqd4oKfg8Umgg5ZYxsGK5mi-3gHmqJUDXki4Q8665t_rvQ0s7YpBbu3K6NOSEOz.jpg?r=0c2",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ديان ساستروارديويو"
-    },
-    {
-      "name": "أوكا انتارا"
-    },
-    {
-      "name": "هنا الرشيد"
-    },
-    {
-      "name": "نيكولاس سابوترا"
-    },
-    {
-      "name": "ديدي ماهيندرا ديستا"
-    },
-    {
-      "name": "أيو أزهري"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:44:25+00:00"
+  {
+   "name": "هنا الرشيد"
+  },
+  {
+   "name": "نيكولاس سابوترا"
+  },
+  {
+   "name": "ديدي ماهيندرا ديستا"
+  },
+  {
+   "name": "أيو أزهري"
+  }
+ ],
+ "crew": [
+  {
+   "name": "إدوين",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:59:59+00:00"
 }

@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/DANCEDEEWANEY2024S04E001HI/DANCEDEEWANEY2024S04E001HI-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/DANCEDEEWANEY2024S04E001HI/DANCEDEEWANEY2024S04E001HI-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2024,
  "genres": [
   "موسيقي",
   "تلفزيون الواقع"
@@ -360,8 +360,24 @@
    "episodes_count": 33
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "مادوري ديكسيت"
+  },
+  {
+   "name": "بارتي سينج"
+  },
+  {
+   "name": "صانييل شاتي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "نيتين أنتوني",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:13:23+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:15:47+00:00"
 }

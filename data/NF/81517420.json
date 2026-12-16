@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81517420",
-  "url": "https://www.netflix.com/sa/title/81517420",
-  "type": "movie",
-  "title": {
-    "ar": "صديقتان طائشتان",
-    "en": "Do Your Worst"
+ "platform": "NF",
+ "id": "81517420",
+ "url": "https://www.netflix.com/sa/title/81517420",
+ "type": "movie",
+ "title": {
+  "ar": "صديقتان طائشتان",
+  "en": "Do Your Worst"
+ },
+ "description": {
+  "ar": "Regret and redemption take center stage as Sondra, struggling actor and professional mess, faces the consequences of a lifetime of her own bad decisions.",
+  "en": "Regret and redemption take center stage as Sondra, struggling actor and professional mess, faces the consequences of a lifetime of her own bad decisions."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbfuL4X95FZpYrAl9ebfzE7A16wN2Pbltfwbwxkq8JjO3UODUdjjgZkxULBl3G5nfshJEvFGjsWlzFfnW8_U5Nkv-B_s7ARqYJ8x.jpg?r=ea8",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABdcH1xnMRkQyCw94f-eCCnDHdrU2uQTAiFib7f6q7eYa5GRAq4N2Ada2lKOukpV017RMbbEjystweEvBKdPz1wDIHpRwbi9rwA1o.jpg?r=12d",
+ "year": 2023,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "Shannon Esra"
   },
-  "description": {
-    "ar": "Regret and redemption take center stage as Sondra, struggling actor and professional mess, faces the consequences of a lifetime of her own bad decisions.",
-    "en": "Regret and redemption take center stage as Sondra, struggling actor and professional mess, faces the consequences of a lifetime of her own bad decisions."
+  {
+   "name": "كيت ليكوريش"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbfuL4X95FZpYrAl9ebfzE7A16wN2Pbltfwbwxkq8JjO3UODUdjjgZkxULBl3G5nfshJEvFGjsWlzFfnW8_U5Nkv-B_s7ARqYJ8x.jpg?r=ea8",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABdcH1xnMRkQyCw94f-eCCnDHdrU2uQTAiFib7f6q7eYa5GRAq4N2Ada2lKOukpV017RMbbEjystweEvBKdPz1wDIHpRwbi9rwA1o.jpg?r=12d",
-  "year": 2023,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "Shannon Esra"
-    },
-    {
-      "name": "كيت ليكوريش"
-    },
-    {
-      "name": "Wayne van Rooyen"
-    },
-    {
-      "name": "ريا رانغاكا"
-    },
-    {
-      "name": "شارون سبيغل واغنر"
-    },
-    {
-      "name": "دوروثي آن غولد"
-    },
-    {
-      "name": "جيمس بورثويك"
-    },
-    {
-      "name": "Ayanda Seoka"
-    },
-    {
-      "name": "Khosi Mkhonza"
-    },
-    {
-      "name": "Sage Hlaodi"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:05:39+00:00"
+  {
+   "name": "Wayne van Rooyen"
+  },
+  {
+   "name": "ريا رانغاكا"
+  },
+  {
+   "name": "شارون سبيغل واغنر"
+  },
+  {
+   "name": "دوروثي آن غولد"
+  },
+  {
+   "name": "جيمس بورثويك"
+  },
+  {
+   "name": "Ayanda Seoka"
+  },
+  {
+   "name": "Khosi Mkhonza"
+  },
+  {
+   "name": "Sage Hlaodi"
+  }
+ ],
+ "crew": [
+  {
+   "name": "Samantha Nell",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:24:26+00:00"
 }

@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-protech-avod/AVODALHIRBAYAY2017S01E001AR/AVODALHIRBAYAY2017S01E001AR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-protech-avod/AVODALHIRBAYAY2017S01E001AR/AVODALHIRBAYAY2017S01E001AR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2017,
  "genres": [
   "إثارة وتشويق",
   "اجتماعي"
@@ -330,8 +330,21 @@
    "episodes_count": 30
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "هيفا وهبي"
+  },
+  {
+   "name": "خالد كمال"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مريم أحمدي",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:33:13+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:35:38+00:00"
 }

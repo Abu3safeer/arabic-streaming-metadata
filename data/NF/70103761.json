@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70103761",
-  "url": "https://www.netflix.com/sa/title/70103761",
-  "type": "movie",
-  "title": {
-    "ar": "Fast & Furious",
-    "en": "Fast & Furious"
+ "platform": "NF",
+ "id": "70103761",
+ "url": "https://www.netflix.com/sa/title/70103761",
+ "type": "movie",
+ "title": {
+  "ar": "Fast & Furious",
+  "en": "Fast & Furious"
+ },
+ "description": {
+  "ar": "يتعاون \"دوم توريتو\" الفارّ من العدالة مع عدوّه اللدود \"براين أوكونر\" ليتصدّيا لعدوّ مشترك في هذا الجزء المليء بالتشويق من سلسلة سباق السيارات.",
+  "en": "After six years on the lam, fugitive Dom Toretto returns to Los Angeles and teams up with rogue FBI agent Brian O'Conner to bring down a common enemy."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQMDMygaBW5KUl-SSvJaqucMdgGU8RixfPso3hrJgc5oBia_X0HgHO9Ves3pjCB7njBFSCvwpdQc-XYYyfipq56tToHrHGLQ5XYUwvzNRWW89_tajq49T0-P7rLzUtuatRGsqRhga0oPdnrAOgYlgCG93JxWJLSlEnr-GxlFPKXgSq3vUvnMV1JpfhS19v_EFw9Kwj29BAvugcwonpgpF2rj8U0QtDhK9O1Kku0OKs9H6GPAgiJKSjsoEP8gmf_FS0rBFsjJbYpbhCvPtLOZg2ba_ZOSs0TYkQZTVv2rstK-_CE-Q7UbZ9flTnbZ7BRtt-IEiZDrBeMb9pU.jpg?r=195",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTx3m6_wAnH1KwEKrMSRFEk0A4loNtiWVFKMKHadYFrqDOpZoXSTLcxRNxvG40MO63zP_Chp66fV_R4fLGE8rL-Q_WAJavWRrD4s.jpg?r=990",
+ "year": 2009,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "فين ديزل"
   },
-  "description": {
-    "ar": "يتعاون \"دوم توريتو\" الفارّ من العدالة مع عدوّه اللدود \"براين أوكونر\" ليتصدّيا لعدوّ مشترك في هذا الجزء المليء بالتشويق من سلسلة سباق السيارات.",
-    "en": "After six years on the lam, fugitive Dom Toretto returns to Los Angeles and teams up with rogue FBI agent Brian O'Conner to bring down a common enemy."
+  {
+   "name": "بول ووكر"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQMDMygaBW5KUl-SSvJaqucMdgGU8RixfPso3hrJgc5oBia_X0HgHO9Ves3pjCB7njBFSCvwpdQc-XYYyfipq56tToHrHGLQ5XYUwvzNRWW89_tajq49T0-P7rLzUtuatRGsqRhga0oPdnrAOgYlgCG93JxWJLSlEnr-GxlFPKXgSq3vUvnMV1JpfhS19v_EFw9Kwj29BAvugcwonpgpF2rj8U0QtDhK9O1Kku0OKs9H6GPAgiJKSjsoEP8gmf_FS0rBFsjJbYpbhCvPtLOZg2ba_ZOSs0TYkQZTVv2rstK-_CE-Q7UbZ9flTnbZ7BRtt-IEiZDrBeMb9pU.jpg?r=195",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTx3m6_wAnH1KwEKrMSRFEk0A4loNtiWVFKMKHadYFrqDOpZoXSTLcxRNxvG40MO63zP_Chp66fV_R4fLGE8rL-Q_WAJavWRrD4s.jpg?r=990",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "فين ديزل"
-    },
-    {
-      "name": "بول ووكر"
-    },
-    {
-      "name": "جوردانا بروستر"
-    },
-    {
-      "name": "ميشيل رودريغز"
-    },
-    {
-      "name": "جون أورتيز"
-    },
-    {
-      "name": "لاز ألونسو"
-    },
-    {
-      "name": "غال غادوت"
-    },
-    {
-      "name": "جاك كونلي"
-    },
-    {
-      "name": "شاي ويغام"
-    },
-    {
-      "name": "ليزا لابيرا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:09:27+00:00"
+  {
+   "name": "جوردانا بروستر"
+  },
+  {
+   "name": "ميشيل رودريغز"
+  },
+  {
+   "name": "جون أورتيز"
+  },
+  {
+   "name": "لاز ألونسو"
+  },
+  {
+   "name": "غال غادوت"
+  },
+  {
+   "name": "جاك كونلي"
+  },
+  {
+   "name": "شاي ويغام"
+  },
+  {
+   "name": "ليزا لابيرا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جاستن لين",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:42:36+00:00"
 }

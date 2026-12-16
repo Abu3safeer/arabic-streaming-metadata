@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81711292",
-  "url": "https://www.netflix.com/sa/title/81711292",
-  "type": "movie",
-  "title": {
-    "ar": "Grave Torture",
-    "en": "Grave Torture"
+ "platform": "NF",
+ "id": "81711292",
+ "url": "https://www.netflix.com/sa/title/81711292",
+ "type": "movie",
+ "title": {
+  "ar": "Grave Torture",
+  "en": "Grave Torture"
+ },
+ "description": {
+  "ar": "When a violent act kills her parents, Sita vows to debunk the idea of supernatural torment after death — a fixation that leads her on a dark quest.",
+  "en": "When a violent act kills her parents, Sita vows to debunk the idea of supernatural torment after death — a fixation that leads her on a dark quest."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABT0M2b0Kr8Q_-sQq3_qPBw_buvDhw7QNE9stBriwDsSr_SnkgQwCsxfxydWrQ5MHjxidDrN4mdu0rFUEgZ1HXTlFgxA8LXtZklPO.jpg?r=447",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABXLaeGLp37JjDxbIaRVmZ3WaJQGW6KCG5P_JRJ7uGKqqtixsFbPlwYiuUSTYQsm13fXGAyBuDR3qU2lFjQ58bt3iNyBiwZce06N7.jpg?r=01f",
+ "year": 2024,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "فارادينا مفتي"
   },
-  "description": {
-    "ar": "When a violent act kills her parents, Sita vows to debunk the idea of supernatural torment after death — a fixation that leads her on a dark quest.",
-    "en": "When a violent act kills her parents, Sita vows to debunk the idea of supernatural torment after death — a fixation that leads her on a dark quest."
+  {
+   "name": "ريزا راهاديان"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABT0M2b0Kr8Q_-sQq3_qPBw_buvDhw7QNE9stBriwDsSr_SnkgQwCsxfxydWrQ5MHjxidDrN4mdu0rFUEgZ1HXTlFgxA8LXtZklPO.jpg?r=447",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABXLaeGLp37JjDxbIaRVmZ3WaJQGW6KCG5P_JRJ7uGKqqtixsFbPlwYiuUSTYQsm13fXGAyBuDR3qU2lFjQ58bt3iNyBiwZce06N7.jpg?r=01f",
-  "year": 2024,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "فارادينا مفتي"
-    },
-    {
-      "name": "ريزا راهاديان"
-    },
-    {
-      "name": "ويدوري بوتري"
-    },
-    {
-      "name": "موزاكي رامدان"
-    },
-    {
-      "name": "فهري ألبر"
-    },
-    {
-      "name": "هابي سلمى"
-    },
-    {
-      "name": "سلامت راهاردجو"
-    },
-    {
-      "name": "كريستين حكيم"
-    },
-    {
-      "name": "Niniek L. Karim"
-    },
-    {
-      "name": "أرسويندي بينينغ سوارا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:30:55+00:00"
+  {
+   "name": "ويدوري بوتري"
+  },
+  {
+   "name": "موزاكي رامدان"
+  },
+  {
+   "name": "فهري ألبر"
+  },
+  {
+   "name": "هابي سلمى"
+  },
+  {
+   "name": "سلامت راهاردجو"
+  },
+  {
+   "name": "كريستين حكيم"
+  },
+  {
+   "name": "Niniek L. Karim"
+  },
+  {
+   "name": "أرسويندي بينينغ سوارا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جوكو أنور",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:17:17+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "439423",
-  "url": "https://www.netflix.com/sa/title/439423",
-  "type": "movie",
-  "title": {
-    "ar": "الشيطان في ثوب أزرق",
-    "en": "Devil in a Blue Dress"
+ "platform": "NF",
+ "id": "439423",
+ "url": "https://www.netflix.com/sa/title/439423",
+ "type": "movie",
+ "title": {
+  "ar": "الشيطان في ثوب أزرق",
+  "en": "Devil in a Blue Dress"
+ },
+ "description": {
+  "ar": "في \"لوس أنجلوس\" عام 1948، يستعين رجل غريب بالمحارب القديم \"إيزي رولينز\" للعثور على امرأة مفقودة... لكن هذه المهمة تقوده إلى التورط في قضية قتل غامضة.",
+  "en": "In 1948 Los Angeles, a stranger asks war veteran \"Easy\" Rawlins to help locate a missing woman — a task that gets him embroiled in a murder mystery."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcNXuAciGPsrMzxif8-8Wg5Brx7fLgmlkSeAtFBQZ2qUl6NobJ40VQfEs9cCbF6H1uj5TdXc0qvxAO3tN_NhbSTg6uhgGlYFbN__TFcN8jk1fZO3EUWCO0slpOpW7rcG3DoKt1ol_lno4_4u0BRxlmqSoGsABZQd1c_m.jpg?r=c72",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYawvR5NAb7GzHoIlsPsa-ZzYW2JxlvRJxOemRdhO3WoywSU5BXV_9llKW_juT-lGtwB1NhYQa1-xhbTPZ87zy9mcfK8QYow6taW.jpg?r=c50",
+ "year": 1995,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "دنزل واشنطن"
   },
-  "description": {
-    "ar": "في \"لوس أنجلوس\" عام 1948، يستعين رجل غريب بالمحارب القديم \"إيزي رولينز\" للعثور على امرأة مفقودة... لكن هذه المهمة تقوده إلى التورط في قضية قتل غامضة.",
-    "en": "In 1948 Los Angeles, a stranger asks war veteran \"Easy\" Rawlins to help locate a missing woman — a task that gets him embroiled in a murder mystery."
+  {
+   "name": "توم سيزمور"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcNXuAciGPsrMzxif8-8Wg5Brx7fLgmlkSeAtFBQZ2qUl6NobJ40VQfEs9cCbF6H1uj5TdXc0qvxAO3tN_NhbSTg6uhgGlYFbN__TFcN8jk1fZO3EUWCO0slpOpW7rcG3DoKt1ol_lno4_4u0BRxlmqSoGsABZQd1c_m.jpg?r=c72",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYawvR5NAb7GzHoIlsPsa-ZzYW2JxlvRJxOemRdhO3WoywSU5BXV_9llKW_juT-lGtwB1NhYQa1-xhbTPZ87zy9mcfK8QYow6taW.jpg?r=c50",
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "دنزل واشنطن"
-    },
-    {
-      "name": "توم سيزمور"
-    },
-    {
-      "name": "جنيفر بيلز"
-    },
-    {
-      "name": "دون شيدل"
-    },
-    {
-      "name": "موري تشايكن"
-    },
-    {
-      "name": "تيري كيني"
-    },
-    {
-      "name": "ميل وينكلر"
-    },
-    {
-      "name": "ألأبرت هول"
-    },
-    {
-      "name": "ليزا نيكول كارسون"
-    },
-    {
-      "name": "جيرنارد بيركس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:33:47+00:00"
+  {
+   "name": "جنيفر بيلز"
+  },
+  {
+   "name": "دون شيدل"
+  },
+  {
+   "name": "موري تشايكن"
+  },
+  {
+   "name": "تيري كيني"
+  },
+  {
+   "name": "ميل وينكلر"
+  },
+  {
+   "name": "ألأبرت هول"
+  },
+  {
+   "name": "ليزا نيكول كارسون"
+  },
+  {
+   "name": "جيرنارد بيركس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كارل فرانكلين",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:47:26+00:00"
 }

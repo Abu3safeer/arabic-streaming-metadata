@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81486809",
-  "url": "https://www.netflix.com/sa/title/81486809",
-  "type": "movie",
-  "title": {
-    "ar": "Re/Member",
-    "en": "Re/Member"
+ "platform": "NF",
+ "id": "81486809",
+ "url": "https://www.netflix.com/sa/title/81486809",
+ "type": "movie",
+ "title": {
+  "ar": "Re/Member",
+  "en": "Re/Member"
+ },
+ "description": {
+  "ar": "يعلَق ستّة من طلّاب المدرسة الثانوية في حلقة زمنية مميتة، فيتعيّن عليهم العثور على رفات مبعثر لضحية مجهولة كي يتمكّنوا من إبطال اللعنة والمضي قُدمًا في الحياة.",
+  "en": "Six high schoolers stuck in a murderous time loop must find the scattered remains of an unknown victim to break the curse and finally see another day."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXSvwKc-cvqFj4Poqf8r5hMGC8tZ_lmvPK8ef6N7HgtV-if1fmlmWxiWNqUdR7xL08MGSqlfqxLXuWgRzOPV4fvunzOeF7nEjka7RbOL1aYL8PeeH6xpll0Rv5sexWXHtIwT_g.jpg?r=16f",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABciuMUFR-7-UzgpH8wiJJzH3K8pklrZHuW4WlkneYdAyCXfnDqKTPaiSJajC6UeJl0oLP82hHRQxp5IhwpzQN2tDZXjLaJVxeXOH.jpg?r=60e",
+ "year": 2022,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كانا هاشيموتو"
   },
-  "description": {
-    "ar": "يعلَق ستّة من طلّاب المدرسة الثانوية في حلقة زمنية مميتة، فيتعيّن عليهم العثور على رفات مبعثر لضحية مجهولة كي يتمكّنوا من إبطال اللعنة والمضي قُدمًا في الحياة.",
-    "en": "Six high schoolers stuck in a murderous time loop must find the scattered remains of an unknown victim to break the curse and finally see another day."
+  {
+   "name": "غوردن مايدا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXSvwKc-cvqFj4Poqf8r5hMGC8tZ_lmvPK8ef6N7HgtV-if1fmlmWxiWNqUdR7xL08MGSqlfqxLXuWgRzOPV4fvunzOeF7nEjka7RbOL1aYL8PeeH6xpll0Rv5sexWXHtIwT_g.jpg?r=16f",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كانا هاشيموتو"
-    },
-    {
-      "name": "غوردن مايدا"
-    },
-    {
-      "name": "ميكا ياماموتو"
-    },
-    {
-      "name": "فوجو كاميو"
-    },
-    {
-      "name": "كوتارو دايغو"
-    },
-    {
-      "name": "مايو يوكوتا"
-    },
-    {
-      "name": "شونتارو ياناغي"
-    },
-    {
-      "name": "نايومي نيشيدا"
-    },
-    {
-      "name": "تاسوكو إيموتو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:10:00+00:00"
+  {
+   "name": "ميكا ياماموتو"
+  },
+  {
+   "name": "فوجو كاميو"
+  },
+  {
+   "name": "كوتارو دايغو"
+  },
+  {
+   "name": "مايو يوكوتا"
+  },
+  {
+   "name": "شونتارو ياناغي"
+  },
+  {
+   "name": "نايومي نيشيدا"
+  },
+  {
+   "name": "تاسوكو إيموتو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "إيتشيرو هاسومي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:29:22+00:00"
 }

@@ -1,37 +1,37 @@
 {
-  "platform": "NF",
-  "id": "81344331",
-  "url": "https://www.netflix.com/sa/title/81344331",
-  "type": "movie",
-  "title": {
-    "ar": null,
-    "en": "Cobra Kai - The Afterparty"
+ "platform": "NF",
+ "id": "81344331",
+ "url": "https://www.netflix.com/sa/title/81344331",
+ "type": "movie",
+ "title": {
+  "ar": "كوبرا كاي - الاحتفالية",
+  "en": "Cobra Kai - The Afterparty"
+ },
+ "description": {
+  "ar": "يهلّ \"رالف ماتشيو\" و\"وليام زابكا\" وآخرون من طاقم \"كوبرا كاي\" للتحدّث عن موسم 3، مع حرق للأحداث! ويتبعهم \"بيل بير\" من مسلسل F Is for Family.",
+  "en": "Ralph Macchio, William Zabka and more from the \"Cobra Kai\" cast drop by to chat Season 3 (spoilers ahead!), followed by Bill Burr of \"F Is for Family.\""
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeZtL1q3_mWWmiBrca1_FuRTHVW189mJYv6u93Zn85cKFsY7imDnoN5UsmjV7tWaXQzEBLOrIgqP2EtCLjiGqsdeoV0_8OANEE-wF5hc5_dHn0ZEZeYxVizG3f5-D6UABkgdhw.jpg?r=42a",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbe_XrI2wqgc-h-ZyR-OFAhPW0sU8qpp9DsIVce8lNcaeWb90VN1nukee2_iS_xlrlD0ApIe6mZ-rUxgDevcZymD5pjL_GxeyTGx.jpg?r=c0e",
+ "year": 2021,
+ "genres": [
+  "برامج حوارية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ديفيد سبيد"
   },
-  "description": {
-    "ar": null,
-    "en": null
+  {
+   "name": "لندن هيوز"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeZtL1q3_mWWmiBrca1_FuRTHVW189mJYv6u93Zn85cKFsY7imDnoN5UsmjV7tWaXQzEBLOrIgqP2EtCLjiGqsdeoV0_8OANEE-wF5hc5_dHn0ZEZeYxVizG3f5-D6UABkgdhw.jpg?r=42a",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "برامج حوارية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ديفيد سبيد"
-    },
-    {
-      "name": "لندن هيوز"
-    },
-    {
-      "name": "فورتشن فيمستر"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:42:51+00:00"
+  {
+   "name": "فورتشن فيمستر"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:58:09+00:00"
 }

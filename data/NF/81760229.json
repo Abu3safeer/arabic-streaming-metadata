@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81760229",
-  "url": "https://www.netflix.com/sa/title/81760229",
-  "type": "movie",
-  "title": {
-    "ar": "أي شخص غيرك",
-    "en": "Anyone But You"
+ "platform": "NF",
+ "id": "81760229",
+ "url": "https://www.netflix.com/sa/title/81760229",
+ "type": "movie",
+ "title": {
+  "ar": "أي شخص غيرك",
+  "en": "Anyone But You"
+ },
+ "description": {
+  "ar": "في حفل زفاف فخم يتطلب السفر، يتظاهر عازبان أنهما حبيبان رغم انتهاء موعدهما الغرامي الوحيد بشكل سيئ، كي تكسب الفتاة رضا والديها المتسلطين ويثير الشاب غيرة حبيبته السابقة.",
+  "en": "At a lavish destination wedding, two singles whose one date ended badly pretend to be a couple to pacify her interfering parents and make his ex jealous."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbQT-8SvsMxXv3FQ2AL3dZkUv-gfnC1Q8GCJjOripoV9xJml1pS32VzeddEKzo3hGueu5h4yaVIb7AgxlZT5EXJGbC4p2yChlD0l.jpg?r=25f",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaJrHEZcZy1KR37gZuhl4hPe4pG7u4R8LV8vjbL7Vc3SaL9PBHiCKT8bpTUpbZnZgPqgghw0XfMmx-5cphe4JZZuN30MsFqvy1Go.jpg?r=dfc",
+ "year": 2023,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "سيدني سويني"
   },
-  "description": {
-    "ar": "في حفل زفاف فخم يتطلب السفر، يتظاهر عازبان أنهما حبيبان رغم انتهاء موعدهما الغرامي الوحيد بشكل سيئ، كي تكسب الفتاة رضا والديها المتسلطين ويثير الشاب غيرة حبيبته السابقة.",
-    "en": "At a lavish destination wedding, two singles whose one date ended badly pretend to be a couple to pacify her interfering parents and make his ex jealous."
+  {
+   "name": "غلين باول"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbQT-8SvsMxXv3FQ2AL3dZkUv-gfnC1Q8GCJjOripoV9xJml1pS32VzeddEKzo3hGueu5h4yaVIb7AgxlZT5EXJGbC4p2yChlD0l.jpg?r=25f",
-  "backdrop": "https://occ-0-3012-3996.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaJrHEZcZy1KR37gZuhl4hPe4pG7u4R8LV8vjbL7Vc3SaL9PBHiCKT8bpTUpbZnZgPqgghw0XfMmx-5cphe4JZZuN30MsFqvy1Go.jpg?r=dfc",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "سيدني سويني"
-    },
-    {
-      "name": "غلين باول"
-    },
-    {
-      "name": "ألكسندرا شيب"
-    },
-    {
-      "name": "غيتا"
-    },
-    {
-      "name": "هادلي روبنسون"
-    },
-    {
-      "name": "ميشيل هيرد"
-    },
-    {
-      "name": "ديرموت مولروني"
-    },
-    {
-      "name": "دارين بارنيت"
-    },
-    {
-      "name": "راشيل غريفيث"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-14T21:04:44+00:00"
+  {
+   "name": "ألكسندرا شيب"
+  },
+  {
+   "name": "غيتا"
+  },
+  {
+   "name": "هادلي روبنسون"
+  },
+  {
+   "name": "ميشيل هيرد"
+  },
+  {
+   "name": "ديرموت مولروني"
+  },
+  {
+   "name": "دارين بارنيت"
+  },
+  {
+   "name": "راشيل غريفيث"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ويل غلوك",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:16:25+00:00"
 }

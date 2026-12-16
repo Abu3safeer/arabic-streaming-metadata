@@ -1,40 +1,45 @@
 {
-  "platform": "NF",
-  "id": "81644302",
-  "url": "https://www.netflix.com/sa/title/81644302",
-  "type": "movie",
-  "title": {
-    "ar": "شجاعة",
-    "en": "Thunivu"
+ "platform": "NF",
+ "id": "81644302",
+ "url": "https://www.netflix.com/sa/title/81644302",
+ "type": "movie",
+ "title": {
+  "ar": "شجاعة",
+  "en": "Thunivu"
+ },
+ "description": {
+  "ar": "تأخذ محاولة سرقة بنك كبير منعطفًا مثيرًا للقلق، عندما يبدأ متطفل غامض يُعرف باسم \"دارك ديفل\" بالاستيلاء على العملية.",
+  "en": "A major bank heist takes an unnerving turn when a mysterious interloper known only as Dark Devil begins to hijack the operation."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeGD6ala4dwGHq1lRjGAv3O3A2jUMvm3gxdhsex8oLF4QG14coqZlwxinx0Luu6ITE4qRPa-S1Cv2LLnIfGLg4sU2RZsy67kbQWl.jpg?r=5e6",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUXVgrOX4Yp_pqIQmJ9SndlAIWIEcar19HmHhl6F-s2Ih1VNeW-5bGPJcU_6Z4lOfQrDLrDtuDGtWsy82zB53Fd7PP7ikC1TPsA_.jpg?r=fd1",
+ "year": 2023,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أجيث كومار"
   },
-  "description": {
-    "ar": "تأخذ محاولة سرقة بنك كبير منعطفًا مثيرًا للقلق، عندما يبدأ متطفل غامض يُعرف باسم \"دارك ديفل\" بالاستيلاء على العملية.",
-    "en": "A major bank heist takes an unnerving turn when a mysterious interloper known only as Dark Devil begins to hijack the operation."
+  {
+   "name": "مانجو وارير"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeGD6ala4dwGHq1lRjGAv3O3A2jUMvm3gxdhsex8oLF4QG14coqZlwxinx0Luu6ITE4qRPa-S1Cv2LLnIfGLg4sU2RZsy67kbQWl.jpg?r=5e6",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABem7L3c3n3dQA2N4-hP3MyfByUQ9JnCNzpH-_VomH2GGTp201EddjUlHsnEqI63IoRDGi9FvfkWwqTWTz3TSUZd4rTF9CNxTPbp3.jpg?r=6b3",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أجيث كومار"
-    },
-    {
-      "name": "مانجو وارير"
-    },
-    {
-      "name": "ساموثيراكاني"
-    },
-    {
-      "name": "جون كوكين"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:09:59+00:00"
+  {
+   "name": "ساموثيراكاني"
+  },
+  {
+   "name": "جون كوكين"
+  }
+ ],
+ "crew": [
+  {
+   "name": "إتش فينوث",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:42:59+00:00"
 }

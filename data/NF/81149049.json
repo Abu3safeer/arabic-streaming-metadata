@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81149049",
-  "url": "https://www.netflix.com/sa/title/81149049",
-  "type": "movie",
-  "title": {
-    "ar": "لا أحد ينام في الغابة الليلة",
-    "en": "Nobody Sleeps in the Woods Tonight"
+ "platform": "NF",
+ "id": "81149049",
+ "url": "https://www.netflix.com/sa/title/81149049",
+ "type": "movie",
+ "title": {
+  "ar": "لا أحد ينام في الغابة الليلة",
+  "en": "Nobody Sleeps in the Woods Tonight"
+ },
+ "description": {
+  "ar": "تذهب مجموعة مراهقين من مدمني التكنولوجيا إلى مخيّم إعادة تأهيل في إحدى الغابات، لكن قوًى شرّيرة تداهمهم وهي تنوي فصلهم عن العالم إلى الأبد.",
+  "en": "Addicted to technology, a group of teens attends a rehabilitation camp in the forest, but a sinister force there intends to take them offline forever."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQSunhvF6vhtn1EmS-NYjhsJt8gros0ydXZjzIhuMf62NemjMdJAEmegojgN1_deU8zu3jefd0lfUUCKO3zmAGqxiMkGJdqySFcLxbi5sH1WGa3RYbcDBiNEqHi6kcLvAphwKA.jpg?r=347",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdFvwK2zCkOJCnmaMeksTJfWEl0B6SnDj5yy9WhCr1D3tB1Dv5I_O_5uAfhRRdktaIFVlk4cYYLkQWphT4gaCubQn_lpP0dNBhjO.jpg?r=613",
+ "year": 2020,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جوليا فينيافا ناركيفتش"
   },
-  "description": {
-    "ar": "تذهب مجموعة مراهقين من مدمني التكنولوجيا إلى مخيّم إعادة تأهيل في إحدى الغابات، لكن قوًى شرّيرة تداهمهم وهي تنوي فصلهم عن العالم إلى الأبد.",
-    "en": "Addicted to technology, a group of teens attends a rehabilitation camp in the forest, but a sinister force there intends to take them offline forever."
+  {
+   "name": "ميهو لوبا"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQSunhvF6vhtn1EmS-NYjhsJt8gros0ydXZjzIhuMf62NemjMdJAEmegojgN1_deU8zu3jefd0lfUUCKO3zmAGqxiMkGJdqySFcLxbi5sH1WGa3RYbcDBiNEqHi6kcLvAphwKA.jpg?r=347",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdFvwK2zCkOJCnmaMeksTJfWEl0B6SnDj5yy9WhCr1D3tB1Dv5I_O_5uAfhRRdktaIFVlk4cYYLkQWphT4gaCubQn_lpP0dNBhjO.jpg?r=613",
-  "year": 2020,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جوليا فينيافا ناركيفتش"
-    },
-    {
-      "name": "ميهو لوبا"
-    },
-    {
-      "name": "فيكتوريا غوشيفسكا"
-    },
-    {
-      "name": "ستانيسواف سيفكا"
-    },
-    {
-      "name": "سيباستيان ديلا"
-    },
-    {
-      "name": "غابرييلا موسكاوا"
-    },
-    {
-      "name": "ميخاو زبرويا"
-    },
-    {
-      "name": "ميروسواف زبرويافيتش"
-    },
-    {
-      "name": "بيوتر سيرفوس"
-    },
-    {
-      "name": "أولاف لوباشينكو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:02:32+00:00"
+  {
+   "name": "فيكتوريا غوشيفسكا"
+  },
+  {
+   "name": "ستانيسواف سيفكا"
+  },
+  {
+   "name": "سيباستيان ديلا"
+  },
+  {
+   "name": "غابرييلا موسكاوا"
+  },
+  {
+   "name": "ميخاو زبرويا"
+  },
+  {
+   "name": "ميروسواف زبرويافيتش"
+  },
+  {
+   "name": "بيوتر سيرفوس"
+  },
+  {
+   "name": "أولاف لوباشينكو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "بارتوش أم كوفالسكي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:37:47+00:00"
 }

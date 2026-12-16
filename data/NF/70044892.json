@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70044892",
-  "url": "https://www.netflix.com/sa/title/70044892",
-  "type": "movie",
-  "title": {
-    "ar": "قسم ميامي لمكافحة الرذيلة",
-    "en": "Miami Vice"
+ "platform": "NF",
+ "id": "70044892",
+ "url": "https://www.netflix.com/sa/title/70044892",
+ "type": "movie",
+ "title": {
+  "ar": "قسم ميامي لمكافحة الرذيلة",
+  "en": "Miami Vice"
+ },
+ "description": {
+  "ar": "في محاولة منهما للتعرف على مجموعة تقف وراء سلسلة من أعمال القتل، يعمل المحققان \"تابز\" و\"كروكيت\" مُتخفيين مع تاجر مخدرات من \"جنوب فلوريدا\".",
+  "en": "Renegade detectives Crockett and Tubbs go undercover to disrupt a vicious drug cartel's operation in this reimagining of the iconic television series."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRm7kO6oWdjKfFU-rzR7uvAAD8zbfXmyFX32Q4455tQOnvOdAkNVMhxBlHUVx7DclGxeYJUEI24ePCtfNqfXg8mjfsundSJmre3AAUpJhIIyri7jNW5WEcijkyPeSPeF3LzGtRE4LGziMkQGxt5kFJ4Pa_4Ym0ymHJLh1BMak3OmuIKqLk9IwSiEvCWtKPtr5CP6cZoaszQuo0ruZKZ1c6xyvkLqZJznbnbkMIHkMatCBs3PXGfJzZf_kNuuGiuD2mjmQIFMkQ4XuqavyWtt3j1T23UlVp5kUACJkEyU4Cmo3PO9EqdNpCw2VIfHt-2uBFrmG3n_e7H1wV8.jpg?r=f1c",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSxDnRFqxbmSIZDa0X47Bau0PF8BxTKGl2peUmGDgH94_g8YDZvZHJrJT4AnepmIseX9OZH8Xi25jMSDUFCJsgOzMIpAPF9HYl5u.jpg?r=cd1",
+ "year": 2006,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كولين فاريل"
   },
-  "description": {
-    "ar": "في محاولة منهما للتعرف على مجموعة تقف وراء سلسلة من أعمال القتل، يعمل المحققان \"تابز\" و\"كروكيت\" مُتخفيين مع تاجر مخدرات من \"جنوب فلوريدا\".",
-    "en": "Renegade detectives Crockett and Tubbs go undercover to disrupt a vicious drug cartel's operation in this reimagining of the iconic television series."
+  {
+   "name": "جيمي فوكس"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRm7kO6oWdjKfFU-rzR7uvAAD8zbfXmyFX32Q4455tQOnvOdAkNVMhxBlHUVx7DclGxeYJUEI24ePCtfNqfXg8mjfsundSJmre3AAUpJhIIyri7jNW5WEcijkyPeSPeF3LzGtRE4LGziMkQGxt5kFJ4Pa_4Ym0ymHJLh1BMak3OmuIKqLk9IwSiEvCWtKPtr5CP6cZoaszQuo0ruZKZ1c6xyvkLqZJznbnbkMIHkMatCBs3PXGfJzZf_kNuuGiuD2mjmQIFMkQ4XuqavyWtt3j1T23UlVp5kUACJkEyU4Cmo3PO9EqdNpCw2VIfHt-2uBFrmG3n_e7H1wV8.jpg?r=f1c",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSxDnRFqxbmSIZDa0X47Bau0PF8BxTKGl2peUmGDgH94_g8YDZvZHJrJT4AnepmIseX9OZH8Xi25jMSDUFCJsgOzMIpAPF9HYl5u.jpg?r=cd1",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كولين فاريل"
-    },
-    {
-      "name": "جيمي فوكس"
-    },
-    {
-      "name": "جونج لي"
-    },
-    {
-      "name": "ناعومي هاريس"
-    },
-    {
-      "name": "كيران هايندز"
-    },
-    {
-      "name": "جستن ثيرو"
-    },
-    {
-      "name": "باري شباكا هينلي"
-    },
-    {
-      "name": "لويس توسار"
-    },
-    {
-      "name": "جون أورتيز"
-    },
-    {
-      "name": "اليزابيث رودريجيز"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:10:41+00:00"
+  {
+   "name": "جونج لي"
+  },
+  {
+   "name": "ناعومي هاريس"
+  },
+  {
+   "name": "كيران هايندز"
+  },
+  {
+   "name": "جستن ثيرو"
+  },
+  {
+   "name": "باري شباكا هينلي"
+  },
+  {
+   "name": "لويس توسار"
+  },
+  {
+   "name": "جون أورتيز"
+  },
+  {
+   "name": "اليزابيث رودريجيز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مايكل مان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:43:31+00:00"
 }

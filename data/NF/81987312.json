@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81987312",
-  "url": "https://www.netflix.com/sa/title/81987312",
-  "type": "movie",
-  "title": {
-    "ar": "أشباح تبحث عن المجد",
-    "en": "Dead Talents Society"
+ "platform": "NF",
+ "id": "81987312",
+ "url": "https://www.netflix.com/sa/title/81987312",
+ "type": "movie",
+ "title": {
+  "ar": "أشباح تبحث عن المجد",
+  "en": "Dead Talents Society"
+ },
+ "description": {
+  "ar": "يواجه شبح مبتدئة خجولة تحديًا مخيفًا؛ فإما أن تفزع الأحياء أو تتلاشى إلى الأبد. وبمساعدة معلمتها المخضرمة التي كانت يومًا أسطورة في عالم الأشباح، تسعى لإتقان فن الترويع.",
+  "en": "A sheepish rookie ghost must scare the living or risk vanishing forever. With help from a once-lauded mentor, she works to master the art of haunting."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdJYxYRRC-qplDdcrJ2vVX1-0xCF7ue_hnbpCA972TWujMxcUnIaXjTQBbV7KgmfmxNZ-S0V5SMAI6evMBeNxKdE1klen8W7pAD9.jpg?r=ae5",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABSIoxBXBqZxTnuVtY9QHaPmiEQmmdfIHnschwAK1x1SLMyJvqPoIKWQhsMNiIStGuhmaqq3oGyOVeEm4COlzmOYZmcz6A86lKYEP.jpg?r=138",
+ "year": 2024,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "تشين بو لين"
   },
-  "description": {
-    "ar": "يواجه شبح مبتدئة خجولة تحديًا مخيفًا؛ فإما أن تفزع الأحياء أو تتلاشى إلى الأبد. وبمساعدة معلمتها المخضرمة التي كانت يومًا أسطورة في عالم الأشباح، تسعى لإتقان فن الترويع.",
-    "en": "A sheepish rookie ghost must scare the living or risk vanishing forever. With help from a once-lauded mentor, she works to master the art of haunting."
+  {
+   "name": "ساندرين بينا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdJYxYRRC-qplDdcrJ2vVX1-0xCF7ue_hnbpCA972TWujMxcUnIaXjTQBbV7KgmfmxNZ-S0V5SMAI6evMBeNxKdE1klen8W7pAD9.jpg?r=ae5",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABSIoxBXBqZxTnuVtY9QHaPmiEQmmdfIHnschwAK1x1SLMyJvqPoIKWQhsMNiIStGuhmaqq3oGyOVeEm4COlzmOYZmcz6A86lKYEP.jpg?r=138",
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "تشين بو لين"
-    },
-    {
-      "name": "ساندرين بينا"
-    },
-    {
-      "name": "غلينغ وانغ"
-    },
-    {
-      "name": "إيليفين ياو"
-    },
-    {
-      "name": "باي باي"
-    },
-    {
-      "name": "سوسو تسينغ"
-    },
-    {
-      "name": "لين هي سوان"
-    },
-    {
-      "name": "آر دي هوانغ"
-    },
-    {
-      "name": "ميليا لو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:58:23+00:00"
+  {
+   "name": "غلينغ وانغ"
+  },
+  {
+   "name": "إيليفين ياو"
+  },
+  {
+   "name": "باي باي"
+  },
+  {
+   "name": "سوسو تسينغ"
+  },
+  {
+   "name": "لين هي سوان"
+  },
+  {
+   "name": "آر دي هوانغ"
+  },
+  {
+   "name": "ميليا لو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جون شو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:16:35+00:00"
 }

@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "82027334",
-  "url": "https://www.netflix.com/sa/title/82027334",
-  "type": "movie",
-  "title": {
-    "ar": "Lasting Moments",
-    "en": "Lasting Moments"
+ "platform": "NF",
+ "id": "82027334",
+ "url": "https://www.netflix.com/sa/title/82027334",
+ "type": "movie",
+ "title": {
+  "ar": "Lasting Moments",
+  "en": "Lasting Moments"
+ },
+ "description": {
+  "ar": "A loving couple's plans for a happy future fall apart when financial difficulties and a devastating medical diagnosis test the strength of their bond.",
+  "en": "A loving couple's plans for a happy future fall apart when financial difficulties and a devastating medical diagnosis test the strength of their bond."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYoLsvhyHXJJNeY--2ZKMVD7FlVLMVg-YxFB0qJayq1oSFIdwi3ES5eLmhSTXE9Jq__ODktvw08Ly5vYYArJ5452EKgY4D81uHRJ.jpg?r=535",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABRHmcTfcEzIi4mxer7dR484C5mMKF8xHD1HcpWI7WlwOoeMSeoNwVvB4Lt8ViA4BG4AuB9OPzsCv5omC1C1wqy93fE_vVFauHcnY.jpg?r=992",
+ "year": 2025,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "سو راميريز"
   },
-  "description": {
-    "ar": "A loving couple's plans for a happy future fall apart when financial difficulties and a devastating medical diagnosis test the strength of their bond.",
-    "en": "A loving couple's plans for a happy future fall apart when financial difficulties and a devastating medical diagnosis test the strength of their bond."
+  {
+   "name": "جيه إم دي غوزمان"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYoLsvhyHXJJNeY--2ZKMVD7FlVLMVg-YxFB0qJayq1oSFIdwi3ES5eLmhSTXE9Jq__ODktvw08Ly5vYYArJ5452EKgY4D81uHRJ.jpg?r=535",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABRHmcTfcEzIi4mxer7dR484C5mMKF8xHD1HcpWI7WlwOoeMSeoNwVvB4Lt8ViA4BG4AuB9OPzsCv5omC1C1wqy93fE_vVFauHcnY.jpg?r=992",
-  "year": 2025,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "سو راميريز"
-    },
-    {
-      "name": "جيه إم دي غوزمان"
-    },
-    {
-      "name": "فيكتور سيلايان"
-    },
-    {
-      "name": "Wendy Villaroel"
-    },
-    {
-      "name": "كيتش مينيموتو"
-    },
-    {
-      "name": "OV Cunt"
-    },
-    {
-      "name": "Jilla Sara"
-    },
-    {
-      "name": "Ge Villamil"
-    },
-    {
-      "name": "Tommy Alejandrino"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:35:02+00:00"
+  {
+   "name": "فيكتور سيلايان"
+  },
+  {
+   "name": "Wendy Villaroel"
+  },
+  {
+   "name": "كيتش مينيموتو"
+  },
+  {
+   "name": "OV Cunt"
+  },
+  {
+   "name": "Jilla Sara"
+  },
+  {
+   "name": "Ge Villamil"
+  },
+  {
+   "name": "Tommy Alejandrino"
+  }
+ ],
+ "crew": [
+  {
+   "name": "Fifth Solomon",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:48:37+00:00"
 }

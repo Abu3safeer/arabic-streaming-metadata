@@ -5,11 +5,11 @@
  "type": "series",
  "title": {
   "ar": "عيد وقصيـد",
-  "en": null
+  "en": "Eid Wa Qasid"
  },
  "description": {
   "ar": "وهو برنامج شعري يستضيف مجموعة من شعراء المنطقة الشرقية، وسيعرض خلال أيام عيد الفطر المبارك",
-  "en": null
+  "en": "Poetry program hosting a group of young poets from the Eastern Province to talk about poetry and recite various poems"
  },
  "poster": "https://maraya.faulio.com/storage/mediagallery/9c/6f/f888bcc33e1c5dd4172a31f004dc151b87d552c4.jpg",
  "backdrop": "https://maraya.faulio.com/storage/mediagallery/eb/9a/86677af516644098951c5d50e7135b05c35e6a60.jpg",
@@ -20,44 +20,6 @@
  "seasons_count": 2,
  "episodes_count": 9,
  "seasons": [
-  {
-   "number": 2,
-   "id": "2546",
-   "title": "الموسم الأول",
-   "episodes_count": 3,
-   "episodes": [
-    {
-     "number": 4,
-     "id": "62170",
-     "title": "الشعر يحتفي بفرحة العيد",
-     "description": "ضيوف الحلقة : \nالشاعر مظفر الحمادي\nالشاعر عبدالله زينل",
-     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/1600000/Poster-o6ZW2lKRIzmjGCcqGT7GeQ-3-285954190-1.jpg",
-     "url": "https://maraya.sba.net.ae/ar/episode/62170",
-     "duration_sec": 1669,
-     "air_date": null
-    },
-    {
-     "number": 3,
-     "id": "62101",
-     "title": "العيد في وجدان الشعراء",
-     "description": "ضيوف الحلقة :\nالشاعر عمر العواني\nالشاعر راشد الطربان",
-     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/1600000/Poster-2zNqt0bIAmGUXfGAJ1FBA-3-869753578-1.jpg",
-     "url": "https://maraya.sba.net.ae/ar/episode/62101",
-     "duration_sec": 1681,
-     "air_date": null
-    },
-    {
-     "number": 2,
-     "id": "62105",
-     "title": "العيد في عيون الشعراء",
-     "description": "ضيوف الحلقة :\nالشاعر عبدالعزيز باروت \nالشاعرة عائشة بن دوستين",
-     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/1600000/Poster-SH1VW6XHPNJcW8ueaVSw-3-576665700-1.jpg",
-     "url": "https://maraya.sba.net.ae/ar/episode/62105",
-     "duration_sec": 1731,
-     "air_date": null
-    }
-   ]
-  },
   {
    "number": 3,
    "id": "3715",
@@ -100,7 +62,7 @@
      "title": "العيد حكاية في القصائد",
      "description": "ضيوف الحلقة : \nالشاعر مايد النقبي \nالشاعر أحمد الساحر",
      "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/1900000/Poster-yzoHffsRb5tjxd5Sm856Kg-3-585691452-1.jpg",
-     "url": "https://maraya.sba.net.ae/ar/episode/105254",
+     "url": "https://maraya.sba.net.ae/ar/title/1763?audio=105254",
      "duration_sec": 1624,
      "air_date": null
     },
@@ -110,7 +72,7 @@
      "title": "حين يتغنى الشعر بالعيد",
      "description": "ضيوف الحلقة :\nالشاعر سيف النقبي \nالشاعرة سندية الحمادي",
      "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/1900000/Poster-GQZXuOEek02RnM9YRHAqA-3-184509902-1.jpg",
-     "url": "https://maraya.sba.net.ae/ar/episode/105226",
+     "url": "https://maraya.sba.net.ae/ar/title/1763?audio=105226",
      "duration_sec": 1650,
      "air_date": null
     },
@@ -120,8 +82,46 @@
      "title": "فرحة العيد بلسان الشعر",
      "description": "ضيفة الحلقة :\nالشاعرة مريم النقبي",
      "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/1900000/Poster-cFT9fHNAIAefX8VDJwiROA-3-980567555-1.jpg",
-     "url": "https://maraya.sba.net.ae/ar/episode/105202",
+     "url": "https://maraya.sba.net.ae/ar/title/1763?audio=105202",
      "duration_sec": 1657,
+     "air_date": null
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "id": "2546",
+   "title": "الموسم الأول",
+   "episodes_count": 3,
+   "episodes": [
+    {
+     "number": 4,
+     "id": "62170",
+     "title": "الشعر يحتفي بفرحة العيد",
+     "description": "ضيوف الحلقة : \nالشاعر مظفر الحمادي\nالشاعر عبدالله زينل",
+     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/1600000/Poster-o6ZW2lKRIzmjGCcqGT7GeQ-3-285954190-1.jpg",
+     "url": "https://maraya.sba.net.ae/ar/title/1763?audio=62170",
+     "duration_sec": 1669,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "62101",
+     "title": "العيد في وجدان الشعراء",
+     "description": "ضيوف الحلقة :\nالشاعر عمر العواني\nالشاعر راشد الطربان",
+     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/1600000/Poster-2zNqt0bIAmGUXfGAJ1FBA-3-869753578-1.jpg",
+     "url": "https://maraya.sba.net.ae/ar/title/1763?audio=62101",
+     "duration_sec": 1681,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "62105",
+     "title": "العيد في عيون الشعراء",
+     "description": "ضيوف الحلقة :\nالشاعر عبدالعزيز باروت \nالشاعرة عائشة بن دوستين",
+     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/1600000/Poster-SH1VW6XHPNJcW8ueaVSw-3-576665700-1.jpg",
+     "url": "https://maraya.sba.net.ae/ar/title/1763?audio=62105",
+     "duration_sec": 1731,
      "air_date": null
     }
    ]
@@ -133,5 +133,5 @@
  "channels": [
   "قناة الشرقية من كلباء"
  ],
- "fetched_at": "2026-12-15T05:40:45+00:00"
+ "fetched_at": "2026-12-16T14:32:06+00:00"
 }

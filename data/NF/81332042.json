@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81332042",
-  "url": "https://www.netflix.com/sa/title/81332042",
-  "type": "movie",
-  "title": {
-    "ar": "فارس الملك",
-    "en": "Ẹlẹṣin Ọba: The King's Horseman"
+ "platform": "NF",
+ "id": "81332042",
+ "url": "https://www.netflix.com/sa/title/81332042",
+ "type": "movie",
+ "title": {
+  "ar": "فارس الملك",
+  "en": "Ẹlẹṣin Ọba: The King's Horseman"
+ },
+ "description": {
+  "ar": "بعد وفاة الملك، يتعيّن على أحد الفرسان أن يضحّي بنفسه ليكون في خدمة حاكمه في حياة ما بعد الموت… لكنّ أحداثًا جانبية مفاجئة تؤدي إلى مأساة غير متوقعة.",
+  "en": "After his king dies, a horseman must sacrifice himself to serve his ruler in the afterlife — but sudden distractions lead to unexpected tragedy."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABT-iDr-dCdJCZ_PRT_MZXHyr7bJpmjxCZwZql8Cm67yes_9PyIT-74CZnuTQ8he2jezcDgjzL_z0XJTRgBaSogXv14HZYE5_j5Suoi__2r5lQ277ypnX2bzBLnstsT_S04UJug.jpg?r=3c3",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfvzgYbTqQmYmyif2wMMy_BcUOTEQ7W-nW-Qn-MwigXYNh4JK_41wESimfG4zfEOu96OE779gtpvLs4E_xeF9epTr1wz9MbVruio.jpg?r=1f0",
+ "year": 2022,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أودونادي أديكولا"
   },
-  "description": {
-    "ar": "بعد وفاة الملك، يتعيّن على أحد الفرسان أن يضحّي بنفسه ليكون في خدمة حاكمه في حياة ما بعد الموت… لكنّ أحداثًا جانبية مفاجئة تؤدي إلى مأساة غير متوقعة.",
-    "en": "After his king dies, a horseman must sacrifice himself to serve his ruler in the afterlife — but sudden distractions lead to unexpected tragedy."
+  {
+   "name": "شافي بيلو"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABT-iDr-dCdJCZ_PRT_MZXHyr7bJpmjxCZwZql8Cm67yes_9PyIT-74CZnuTQ8he2jezcDgjzL_z0XJTRgBaSogXv14HZYE5_j5Suoi__2r5lQ277ypnX2bzBLnstsT_S04UJug.jpg?r=3c3",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfvzgYbTqQmYmyif2wMMy_BcUOTEQ7W-nW-Qn-MwigXYNh4JK_41wESimfG4zfEOu96OE779gtpvLs4E_xeF9epTr1wz9MbVruio.jpg?r=1f0",
-  "year": 2022,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أودونادي أديكولا"
-    },
-    {
-      "name": "شافي بيلو"
-    },
-    {
-      "name": "ديمي أوكونالون"
-    },
-    {
-      "name": "مارك إلدركين"
-    },
-    {
-      "name": "جيني ستيد"
-    },
-    {
-      "name": "أومونمي دادا"
-    },
-    {
-      "name": "جيدي كوسوكو"
-    },
-    {
-      "name": "كيفن أوشي"
-    },
-    {
-      "name": "لانغلي كيركوود"
-    },
-    {
-      "name": "أولاوالي \"برايمو\" أولوفورو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:37:26+00:00"
+  {
+   "name": "ديمي أوكونالون"
+  },
+  {
+   "name": "مارك إلدركين"
+  },
+  {
+   "name": "جيني ستيد"
+  },
+  {
+   "name": "أومونمي دادا"
+  },
+  {
+   "name": "جيدي كوسوكو"
+  },
+  {
+   "name": "كيفن أوشي"
+  },
+  {
+   "name": "لانغلي كيركوود"
+  },
+  {
+   "name": "أولاوالي \"برايمو\" أولوفورو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "بيي باندلي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:50:37+00:00"
 }

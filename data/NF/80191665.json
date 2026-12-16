@@ -1,31 +1,36 @@
 {
- "platform": "NF",
- "id": "80191665",
- "url": "https://www.netflix.com/sa/title/80191665",
- "type": "movie",
- "title": {
-  "ar": "Rodney Carrington: Here Comes the Truth",
-  "en": "Rodney Carrington: Here Comes the Truth"
- },
- "description": {
-  "ar": "يمزح ويغني الفنان الكوميدي والموسيقي سليط اللسان \"رودني كارينغتون\" عن الحياة في عقده الرابع، كما يسخر من الجنس والعلاقات وزيادة الوزن.",
-  "en": "Raunchy country comic and musician Rodney Carrington jokes and sings about life in his 40s, poking fun at sex, relationships and gaining weight."
- },
- "poster": null,
- "backdrop": null,
- "year": null,
- "genres": [
-  "أعمال كوميدية"
- ],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
- "cast": [
-  {
-   "name": "رودني كارينغتون"
-  }
- ],
- "crew": [],
- "source": "netflix-web+graphql",
- "fetched_at": "2026-12-15T06:43:25+00:00"
+  "platform": "NF",
+  "id": "80191665",
+  "url": "https://www.netflix.com/sa/title/80191665",
+  "type": "movie",
+  "title": {
+    "ar": "Rodney Carrington: Here Comes the Truth",
+    "en": "Rodney Carrington: Here Comes the Truth"
+  },
+  "description": {
+    "ar": "يمزح ويغني الفنان الكوميدي والموسيقي سليط اللسان \"رودني كارينغتون\" عن الحياة في عقده الرابع، كما يسخر من الجنس والعلاقات وزيادة الوزن.",
+    "en": "Raunchy country comic and musician Rodney Carrington jokes and sings about life in his 40s, poking fun at sex, relationships and gaining weight."
+  },
+  "poster": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfRzfubQY0Uq3MGC2oLih8YfJ9yFKYjd7ER8goAZ3EIEP2vJD4B_9VPtv7Z4RTms1eY-WmxTnYuqpc0_SJdHBH_bH4jk12oEvFpkxtqkUjxZgBFnh1XrciBxRqcsW6edF4PrGQ.jpg?r=21f",
+  "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWrWnd3_qSW4Vq1-vyDVHZynyJD73VUhGUJmru1lURWsp8FnAMmg-IZVvti8N10L8vsgZTBelvKtHw1aWAivILIiyNUmX1mWhRfM.jpg?r=03b",
+  "year": 2017,
+  "genres": [
+    "أعمال كوميدية"
+  ],
+  "seasons_count": null,
+  "episodes_count": null,
+  "seasons": [],
+  "cast": [
+    {
+      "name": "رودني كارينغتون"
+    }
+  ],
+  "crew": [
+    {
+      "name": "براندون جونز",
+      "job": "Director"
+    }
+  ],
+  "source": "netflix-web+graphql",
+  "fetched_at": "2026-12-16T14:58:49+00:00"
 }

@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "82020378",
-  "url": "https://www.netflix.com/sa/title/82020378",
-  "type": "movie",
-  "title": {
-    "ar": "أحلام قطار",
-    "en": "Train Dreams"
+ "platform": "NF",
+ "id": "82020378",
+ "url": "https://www.netflix.com/sa/title/82020378",
+ "type": "movie",
+ "title": {
+  "ar": "أحلام قطار",
+  "en": "Train Dreams"
+ },
+ "description": {
+  "ar": "يعيش حطّاب حياة هادئة متزنة فيما يخوض تجارب الحب والفَقد خلال حقبة من التغيير الجذري المهيمن على \"أمريكا\" في أوائل القرن العشرين.",
+  "en": "A logger leads a life of quiet grace as he experiences love and loss during an era of monumental change in early 20th-century America."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVqWoBrzXJuXdPqOgcJCNt4A2kYbIikOsDxTlcXm1Ftqs3IxrMWPISs69bs03kD8wA3WM2VA9PDyw4fsV6a0PUZqzuXikJu7PJtn6DXLfKnmGoyb3bGeDZqD4ntYQ5kDW4XoTg.jpg?r=6e0",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRhzrkOU5XWYGp7zsPQjADk800zVDKEy5kQH43pMs_aSzBx2v7QeiKrQDyYkt4APpi4iDxJ8lKJYjbDepXzyw9bpW1W-cs33nPVx.jpg?r=e69",
+ "year": 2025,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جويل إدجيرتون"
   },
-  "description": {
-    "ar": "يعيش حطّاب حياة هادئة متزنة فيما يخوض تجارب الحب والفَقد خلال حقبة من التغيير الجذري المهيمن على \"أمريكا\" في أوائل القرن العشرين.",
-    "en": "A logger leads a life of quiet grace as he experiences love and loss during an era of monumental change in early 20th-century America."
+  {
+   "name": "فليسيتي جونز"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVqWoBrzXJuXdPqOgcJCNt4A2kYbIikOsDxTlcXm1Ftqs3IxrMWPISs69bs03kD8wA3WM2VA9PDyw4fsV6a0PUZqzuXikJu7PJtn6DXLfKnmGoyb3bGeDZqD4ntYQ5kDW4XoTg.jpg?r=6e0",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRhzrkOU5XWYGp7zsPQjADk800zVDKEy5kQH43pMs_aSzBx2v7QeiKrQDyYkt4APpi4iDxJ8lKJYjbDepXzyw9bpW1W-cs33nPVx.jpg?r=e69",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جويل إدجيرتون"
-    },
-    {
-      "name": "فليسيتي جونز"
-    },
-    {
-      "name": "ويليام ميسي"
-    },
-    {
-      "name": "كيري كوندون"
-    },
-    {
-      "name": "ناثانيل اركاند"
-    },
-    {
-      "name": "كليفتون كولينز جونيور"
-    },
-    {
-      "name": "جون ديل"
-    },
-    {
-      "name": "بول شنايدر"
-    },
-    {
-      "name": "ويل باتون"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:45:51+00:00"
+  {
+   "name": "ويليام ميسي"
+  },
+  {
+   "name": "كيري كوندون"
+  },
+  {
+   "name": "ناثانيل اركاند"
+  },
+  {
+   "name": "كليفتون كولينز جونيور"
+  },
+  {
+   "name": "جون ديل"
+  },
+  {
+   "name": "بول شنايدر"
+  },
+  {
+   "name": "ويل باتون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كلينت بنتلي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:01:43+00:00"
 }

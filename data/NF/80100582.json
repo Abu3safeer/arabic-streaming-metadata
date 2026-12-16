@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80100582",
-  "url": "https://www.netflix.com/sa/title/80100582",
-  "type": "movie",
-  "title": {
-    "ar": "Mechanic: Resurrection",
-    "en": "Mechanic: Resurrection"
+ "platform": "NF",
+ "id": "80100582",
+ "url": "https://www.netflix.com/sa/title/80100582",
+ "type": "movie",
+ "title": {
+  "ar": "Mechanic: Resurrection",
+  "en": "Mechanic: Resurrection"
+ },
+ "description": {
+  "ar": "حينما يخطف عدوّه القديم المرأة التي يحبّها، يُجبر القاتل المحترف \"آرثر بيشوب\" على تنفيذ قائمة من مهام الاغتيالات العسيرة.",
+  "en": "When the woman he loves is kidnapped by an old enemy, retired hit man Arthur Bishop is forced to tackle a list of difficult assassination missions."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbu2CamBOYYwQ2ndecxmF4IuXB2CbJVk0DeXuiF5TX3jnKyVyVVa0V-0l_I5T7ZuKRBI1Z7e3OLNe1EYkv_8XYzWoVVuGORu-MMI.jpg?r=0c1",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdvljlva3MnbzRe388B9K-Mjn8OGbQabYWMaKPfYA4fr7t9eHGbBzhUn6TrupS869BvmkronygUSJaUaPZg0H-JpD2ATAaGHvHYx.jpg?r=e36",
+ "year": 2016,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جيسون ستاثام"
   },
-  "description": {
-    "ar": "حينما يخطف عدوّه القديم المرأة التي يحبّها، يُجبر القاتل المحترف \"آرثر بيشوب\" على تنفيذ قائمة من مهام الاغتيالات العسيرة.",
-    "en": "When the woman he loves is kidnapped by an old enemy, retired hit man Arthur Bishop is forced to tackle a list of difficult assassination missions."
+  {
+   "name": "جيسيكا ألبا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbu2CamBOYYwQ2ndecxmF4IuXB2CbJVk0DeXuiF5TX3jnKyVyVVa0V-0l_I5T7ZuKRBI1Z7e3OLNe1EYkv_8XYzWoVVuGORu-MMI.jpg?r=0c1",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جيسون ستاثام"
-    },
-    {
-      "name": "جيسيكا ألبا"
-    },
-    {
-      "name": "تومي لي جونز"
-    },
-    {
-      "name": "ميشيل يوه"
-    },
-    {
-      "name": "سام هازلدين"
-    },
-    {
-      "name": "جون سيناتيمبو"
-    },
-    {
-      "name": "توبي ادينغتون"
-    },
-    {
-      "name": "فيمي إلفوفووجو جونيور"
-    },
-    {
-      "name": "انتيو كوينتافالي"
-    },
-    {
-      "name": "راتا بونغام"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:16:30+00:00"
+  {
+   "name": "تومي لي جونز"
+  },
+  {
+   "name": "ميشيل يوه"
+  },
+  {
+   "name": "سام هازلدين"
+  },
+  {
+   "name": "جون سيناتيمبو"
+  },
+  {
+   "name": "توبي ادينغتون"
+  },
+  {
+   "name": "فيمي إلفوفووجو جونيور"
+  },
+  {
+   "name": "انتيو كوينتافالي"
+  },
+  {
+   "name": "راتا بونغام"
+  }
+ ],
+ "crew": [
+  {
+   "name": "دينيس غانسيل",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:36:34+00:00"
 }

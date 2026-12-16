@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81715677",
-  "url": "https://www.netflix.com/sa/title/81715677",
-  "type": "movie",
-  "title": {
-    "ar": "عصابات غودافوري",
-    "en": "Gangs of Godavari"
+ "platform": "NF",
+ "id": "81715677",
+ "url": "https://www.netflix.com/sa/title/81715677",
+ "type": "movie",
+ "title": {
+  "ar": "عصابات غودافوري",
+  "en": "Gangs of Godavari"
+ },
+ "description": {
+  "ar": "في عالم السياسة القاسي، يسعى رجل فاسد أخلاقيًا للحصول على السلطة والنفوذ، لكن أطماعه قد تُودي بحياته في نهاية المطاف.",
+  "en": "A morally-corrupt man seeks to rise within the gritty world of politics and power — but his ambition could ultimately cost him his life."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWcWGZc5Y1pSatT9BkKOka4ThVYTZrvZkExsoBdCNgWOf_yzpWqOolzjTSAOQ0SLweRFtBhWE5JuNn0k_Zn9IX4ce4k6Hd8ezNe6.jpg?r=fb4",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABTXIz3yvqo3ePQa1MHtLtignwGNbi2b_cQM7rsmcnZwqwmYXPl4mlFRC1MCFqcjLBcwxMHicFFUMByAIFJhWbOX4GmOZhqLccanu.jpg?r=736",
+ "year": 2024,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "فيشفاكسن نايدو"
   },
-  "description": {
-    "ar": "في عالم السياسة القاسي، يسعى رجل فاسد أخلاقيًا للحصول على السلطة والنفوذ، لكن أطماعه قد تُودي بحياته في نهاية المطاف.",
-    "en": "A morally-corrupt man seeks to rise within the gritty world of politics and power — but his ambition could ultimately cost him his life."
+  {
+   "name": "أنجالي"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWcWGZc5Y1pSatT9BkKOka4ThVYTZrvZkExsoBdCNgWOf_yzpWqOolzjTSAOQ0SLweRFtBhWE5JuNn0k_Zn9IX4ce4k6Hd8ezNe6.jpg?r=fb4",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABTXIz3yvqo3ePQa1MHtLtignwGNbi2b_cQM7rsmcnZwqwmYXPl4mlFRC1MCFqcjLBcwxMHicFFUMByAIFJhWbOX4GmOZhqLccanu.jpg?r=736",
-  "year": 2024,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "فيشفاكسن نايدو"
-    },
-    {
-      "name": "أنجالي"
-    },
-    {
-      "name": "نيها شيتي"
-    },
-    {
-      "name": "نصار"
-    },
-    {
-      "name": "هايبر آدي"
-    },
-    {
-      "name": "غوباراجو رامانا"
-    },
-    {
-      "name": "بي ساي كومار"
-    },
-    {
-      "name": "مادوناندان"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:57:49+00:00"
+  {
+   "name": "نيها شيتي"
+  },
+  {
+   "name": "نصار"
+  },
+  {
+   "name": "هايبر آدي"
+  },
+  {
+   "name": "غوباراجو رامانا"
+  },
+  {
+   "name": "بي ساي كومار"
+  },
+  {
+   "name": "مادوناندان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كريشنا شايتانيا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:35:02+00:00"
 }

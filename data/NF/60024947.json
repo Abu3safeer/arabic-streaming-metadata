@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "60024947",
-  "url": "https://www.netflix.com/sa/title/60024947",
-  "type": "movie",
-  "title": {
-    "ar": "اعترافات عقلية خطيرة",
-    "en": "Confessions of a Dangerous Mind"
+ "platform": "NF",
+ "id": "60024947",
+ "url": "https://www.netflix.com/sa/title/60024947",
+ "type": "movie",
+ "title": {
+  "ar": "اعترافات عقلية خطيرة",
+  "en": "Confessions of a Dangerous Mind"
+ },
+ "description": {
+  "ar": "يُخفي \"تشاك باريس\"، المخضرم في برامج تلفزيون الواقع، سرًّا خطيرًا. فهو قاتل محترف في الاستخبارات المركزية يعمد لقتل الفائزين في برنامجه أثناء مرافقته لهم في رحلاتهم التي فازوا بها.",
+  "en": "Reality-TV maven Chuck Barris has a big secret: He's a CIA assassin who kills while escorting his game show winners on their vacation prizes."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfGAri3qVvBI_dbtqYS924DH7ytZR_sZSDHDDqo7GYRQdk_ycMUdJcYrYSd_Kr3291sfFvhUNAq9BBolfAz5xlOySqSSxE9mKPNDoCXLYiuQATiC8Ze2dH3q6m3Vbi1-v27oJBGqAH_6F5YEvWSxt-WdfXb0wAd6lDnjMxopZW9oHqGGdxzuoKy-Kvkbl1Vs0Jf7NdwUwbryJRZcnTqvbb7BZUOz25ODNAZvrBHRJ64v9PZKxjIN08t3P4-zcZ5TndUBgR6Yr2xVl_W9yeugoVXJGHg22pp7zLRb0akf9fam71Qesh_FITr2BmyzvOwHsuAsTMl4MbzY0Rw.jpg?r=b2d",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTluKnaplBzLG9NUvp5BbJXhVHMQtFNSjv4bPBL4FZiJ1uQK5CBCcNJwcZM6dNto-52OSF9OZWQhQA2PLy05hNrlCbBeuPiE6k9-.jpg?r=9ac",
+ "year": 2002,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "سام روكويل"
   },
-  "description": {
-    "ar": "يُخفي \"تشاك باريس\"، المخضرم في برامج تلفزيون الواقع، سرًّا خطيرًا. فهو قاتل محترف في الاستخبارات المركزية يعمد لقتل الفائزين في برنامجه أثناء مرافقته لهم في رحلاتهم التي فازوا بها.",
-    "en": "Reality-TV maven Chuck Barris has a big secret: He's a CIA assassin who kills while escorting his game show winners on their vacation prizes."
+  {
+   "name": "درو باريمور"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfGAri3qVvBI_dbtqYS924DH7ytZR_sZSDHDDqo7GYRQdk_ycMUdJcYrYSd_Kr3291sfFvhUNAq9BBolfAz5xlOySqSSxE9mKPNDoCXLYiuQATiC8Ze2dH3q6m3Vbi1-v27oJBGqAH_6F5YEvWSxt-WdfXb0wAd6lDnjMxopZW9oHqGGdxzuoKy-Kvkbl1Vs0Jf7NdwUwbryJRZcnTqvbb7BZUOz25ODNAZvrBHRJ64v9PZKxjIN08t3P4-zcZ5TndUBgR6Yr2xVl_W9yeugoVXJGHg22pp7zLRb0akf9fam71Qesh_FITr2BmyzvOwHsuAsTMl4MbzY0Rw.jpg?r=b2d",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "سام روكويل"
-    },
-    {
-      "name": "درو باريمور"
-    },
-    {
-      "name": "جورج كلوني"
-    },
-    {
-      "name": "جوليا روبرتس"
-    },
-    {
-      "name": "راتغر هاور"
-    },
-    {
-      "name": "ماغي جيلنهال"
-    },
-    {
-      "name": "روبرت جون بيرك"
-    },
-    {
-      "name": "جينيفر هول"
-    },
-    {
-      "name": "كريستين ويلسون"
-    },
-    {
-      "name": "جاي تود أندرسون"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:52:08+00:00"
+  {
+   "name": "جورج كلوني"
+  },
+  {
+   "name": "جوليا روبرتس"
+  },
+  {
+   "name": "راتغر هاور"
+  },
+  {
+   "name": "ماغي جيلنهال"
+  },
+  {
+   "name": "روبرت جون بيرك"
+  },
+  {
+   "name": "جينيفر هول"
+  },
+  {
+   "name": "كريستين ويلسون"
+  },
+  {
+   "name": "جاي تود أندرسون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جورج كلوني",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:09:00+00:00"
 }

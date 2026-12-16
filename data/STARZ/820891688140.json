@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/INDIAKETOP1Y2026S01E001HI/INDIAKETOP1Y2026S01E001HI-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/INDIAKETOP1Y2026S01E001HI/INDIAKETOP1Y2026S01E001HI-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2026,
  "genres": [
   "تلفزيون الواقع",
   "ألعاب ومنافسات"
@@ -290,8 +290,18 @@
    "episodes_count": 26
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "أنيل كابور"
+  }
+ ],
+ "crew": [
+  {
+   "name": "متعدد",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:50:05+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:52:31+00:00"
 }

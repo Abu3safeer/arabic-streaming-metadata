@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "82134630",
-  "url": "https://www.netflix.com/sa/title/82134630",
-  "type": "movie",
-  "title": {
-    "ar": "أنت أو أنا",
-    "en": "Tu Yaa Main"
+ "platform": "NF",
+ "id": "82134630",
+ "url": "https://www.netflix.com/sa/title/82134630",
+ "type": "movie",
+ "title": {
+  "ar": "أنت أو أنا",
+  "en": "Tu Yaa Main"
+ },
+ "description": {
+  "ar": "يواجه مؤدي راب من \"نالا سوبارا\" وشخصية مؤثرة من جنوب \"مومباي\" اختبارًا قاسيًا لعلاقتهما، حين تتحول عطلتهما الرومانسية إلى كابوس يحاصرهما فيه تمساح قاتل.",
+  "en": "A rapper from Nalasopara and a South Bombay influencer see their relationship tested when a romantic getaway traps them with a killer crocodile."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfc_Af2jM8-vxdN4P3ywYOcHf8dGTbNjDmXKk7txVqrDZuryR9qlNfIldQvyFBP3yxfPF4AYCG5doEVPr1_lRC9sYzoXBKTBkW1o.jpg?r=6fa",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYbs9e6rWJ0Z4vn2GARO-hyI2Ew_F5gzi72WA56fRRsPwHyI6bufnw-_JrtoHixfKkj3aE-pB2-FVazKDyWY4msCqRwoupJSdZLz.jpg?r=f93",
+ "year": 2026,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أدارش غوراف"
   },
-  "description": {
-    "ar": "يواجه مؤدي راب من \"نالا سوبارا\" وشخصية مؤثرة من جنوب \"مومباي\" اختبارًا قاسيًا لعلاقتهما، حين تتحول عطلتهما الرومانسية إلى كابوس يحاصرهما فيه تمساح قاتل.",
-    "en": "A rapper from Nalasopara and a South Bombay influencer see their relationship tested when a romantic getaway traps them with a killer crocodile."
+  {
+   "name": "شانايا كابور"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfc_Af2jM8-vxdN4P3ywYOcHf8dGTbNjDmXKk7txVqrDZuryR9qlNfIldQvyFBP3yxfPF4AYCG5doEVPr1_lRC9sYzoXBKTBkW1o.jpg?r=6fa",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABVttMQuooFUGHKzvc0UrK0ITW5ANx-tx672kjYKAUTqkEIBSJq8Bx22ESEyW25DajlgOuR3wGus2glM5iqFETBsrtf_weHZ24RR9.jpg?r=41f",
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أدارش غوراف"
-    },
-    {
-      "name": "شانايا كابور"
-    },
-    {
-      "name": "أمروتا شرينيفاسان"
-    },
-    {
-      "name": "راجات كول"
-    },
-    {
-      "name": "بارول غولاتي"
-    },
-    {
-      "name": "أنش تشوبرا"
-    },
-    {
-      "name": "شريكانت ياداف"
-    },
-    {
-      "name": "كشيتي جوغ"
-    },
-    {
-      "name": "راجسي كينجالاسكر"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:19:41+00:00"
+  {
+   "name": "أمروتا شرينيفاسان"
+  },
+  {
+   "name": "راجات كول"
+  },
+  {
+   "name": "بارول غولاتي"
+  },
+  {
+   "name": "أنش تشوبرا"
+  },
+  {
+   "name": "شريكانت ياداف"
+  },
+  {
+   "name": "كشيتي جوغ"
+  },
+  {
+   "name": "راجسي كينجالاسكر"
+  }
+ ],
+ "crew": [
+  {
+   "name": "بيجوي نامبيار",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:40:03+00:00"
 }

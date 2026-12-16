@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81620555",
-  "url": "https://www.netflix.com/sa/title/81620555",
-  "type": "movie",
-  "title": {
-    "ar": "بيت الدمى",
-    "en": "Doll House"
+ "platform": "NF",
+ "id": "81620555",
+ "url": "https://www.netflix.com/sa/title/81620555",
+ "type": "movie",
+ "title": {
+  "ar": "بيت الدمى",
+  "en": "Doll House"
+ },
+ "description": {
+  "ar": "ينطلق مغنٍّ رئيسي في فرقة روك مُحاط بالصعوبات لإحياء علاقته، التي لم يختبرها من قبل، مع ابنته الغائب عنها منذ زمن.",
+  "en": "A troubled lead singer of a rock band sets out to rekindle the relationship he never had with his long-lost daughter."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcN1yE2xdsMJyERKRGMsWpLH0FiK7xYOM-aO1zhPh1zKvbZ5T3GEaZdYfsB18aDydltHDclRmKAn1cxHj8OAa2duMA0wdDwUTol_ugzoNUg1xReSl3_rIaOfBkhmtEvDrdqhWQ.jpg?r=228",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABb1E5fuvZwAJcrETLfe22rlNiNYuzgxaSV2xwTz5uct4dJ0UiLze54r28USUKcERIw3JqEqd8MildAjWqVSOw8jnO0SUSe6npkOz.jpg?r=f36",
+ "year": 2022,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "بارون غيزلر"
   },
-  "description": {
-    "ar": "ينطلق مغنٍّ رئيسي في فرقة روك مُحاط بالصعوبات لإحياء علاقته، التي لم يختبرها من قبل، مع ابنته الغائب عنها منذ زمن.",
-    "en": "A troubled lead singer of a rock band sets out to rekindle the relationship he never had with his long-lost daughter."
+  {
+   "name": "ألثيا رويداس"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcN1yE2xdsMJyERKRGMsWpLH0FiK7xYOM-aO1zhPh1zKvbZ5T3GEaZdYfsB18aDydltHDclRmKAn1cxHj8OAa2duMA0wdDwUTol_ugzoNUg1xReSl3_rIaOfBkhmtEvDrdqhWQ.jpg?r=228",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABb1E5fuvZwAJcrETLfe22rlNiNYuzgxaSV2xwTz5uct4dJ0UiLze54r28USUKcERIw3JqEqd8MildAjWqVSOw8jnO0SUSe6npkOz.jpg?r=f36",
-  "year": 2022,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "بارون غيزلر"
-    },
-    {
-      "name": "ألثيا رويداس"
-    },
-    {
-      "name": "ماري جوي أبوستول"
-    },
-    {
-      "name": "في بالموس"
-    },
-    {
-      "name": "كاترينا بيرون"
-    },
-    {
-      "name": "آيزا هينكامر"
-    },
-    {
-      "name": "الوين يوتنكو"
-    },
-    {
-      "name": "ريكاردو سيبيدو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:03:14+00:00"
+  {
+   "name": "ماري جوي أبوستول"
+  },
+  {
+   "name": "في بالموس"
+  },
+  {
+   "name": "كاترينا بيرون"
+  },
+  {
+   "name": "آيزا هينكامر"
+  },
+  {
+   "name": "الوين يوتنكو"
+  },
+  {
+   "name": "ريكاردو سيبيدو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مارلا آنشيتا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:38:19+00:00"
 }

@@ -1,58 +1,67 @@
 {
-  "platform": "NF",
-  "id": "81404810",
-  "url": "https://www.netflix.com/sa/title/81404810",
-  "type": "movie",
-  "title": {
-    "ar": "Bird Box Barcelona",
-    "en": "Bird Box Barcelona"
+ "platform": "NF",
+ "id": "81404810",
+ "url": "https://www.netflix.com/sa/title/81404810",
+ "type": "movie",
+ "title": {
+  "ar": "Bird Box Barcelona",
+  "en": "Bird Box Barcelona"
+ },
+ "description": {
+  "ar": "بينما تتسبب قوًى غامضة في هلاك البشرية، ينمو تهديد جديد يتوعد بالشر في هذا الفيلم الذي تدور أحداثه في \"برشلونة\" ويمثل امتدادًا لقصة العمل الناجح Bird Box.",
+  "en": "As a mysterious force decimates humanity, a sinister new threat grows in this Barcelona-set film that expands the story of the blockbuster \"Bird Box.\""
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcqxgTJ5aEysrsT3y2C6-GVkoOwjsNIcFM0vdTEb2qP9cG5HA81HZJRS6BqDhCJosQyU9YxAkH6Gg-N4wi3Zk7bHfulgUoqpcOfcqEJRDlVZ03unQfTktDnJCwa6WM5LYyLC4A.jpg?r=902",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSPELz5op5u0Of2AhguBmEmpegQhnBL5l2_tlYkqHzaVW5Tp2Cyr0wFtVACGCghfmEcryEu4Gn-T7jjzvEbTOPq4oQsWBwebaP2H.jpg?r=717",
+ "year": 2023,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ماريو كاساس"
   },
-  "description": {
-    "ar": "بينما تتسبب قوًى غامضة في هلاك البشرية، ينمو تهديد جديد يتوعد بالشر في هذا الفيلم الذي تدور أحداثه في \"برشلونة\" ويمثل امتدادًا لقصة العمل الناجح Bird Box.",
-    "en": "As a mysterious force decimates humanity, a sinister new threat grows in this Barcelona-set film that expands the story of the blockbuster \"Bird Box.\""
+  {
+   "name": "جورجينا كامبل"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcqxgTJ5aEysrsT3y2C6-GVkoOwjsNIcFM0vdTEb2qP9cG5HA81HZJRS6BqDhCJosQyU9YxAkH6Gg-N4wi3Zk7bHfulgUoqpcOfcqEJRDlVZ03unQfTktDnJCwa6WM5LYyLC4A.jpg?r=902",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSPELz5op5u0Of2AhguBmEmpegQhnBL5l2_tlYkqHzaVW5Tp2Cyr0wFtVACGCghfmEcryEu4Gn-T7jjzvEbTOPq4oQsWBwebaP2H.jpg?r=717",
-  "year": 2023,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ماريو كاساس"
-    },
-    {
-      "name": "جورجينا كامبل"
-    },
-    {
-      "name": "دييغو كالفا هيرنانديز"
-    },
-    {
-      "name": "نيلا شوبرث"
-    },
-    {
-      "name": "أليهاندرا هوارد"
-    },
-    {
-      "name": "باتريك كريادو"
-    },
-    {
-      "name": "سيليا فريجيرو"
-    },
-    {
-      "name": "لولا دوينياس"
-    },
-    {
-      "name": "غونزالو دي كاسترو"
-    },
-    {
-      "name": "ميشيل جينير"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:15:36+00:00"
+  {
+   "name": "دييغو كالفا هيرنانديز"
+  },
+  {
+   "name": "نيلا شوبرث"
+  },
+  {
+   "name": "أليهاندرا هوارد"
+  },
+  {
+   "name": "باتريك كريادو"
+  },
+  {
+   "name": "سيليا فريجيرو"
+  },
+  {
+   "name": "لولا دوينياس"
+  },
+  {
+   "name": "غونزالو دي كاسترو"
+  },
+  {
+   "name": "ميشيل جينير"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أليكس باستور",
+   "job": "Director"
+  },
+  {
+   "name": "ديفيد باستور",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:46:34+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81570254",
-  "url": "https://www.netflix.com/sa/title/81570254",
-  "type": "movie",
-  "title": {
-    "ar": "فيريوزا",
-    "en": "Furioza"
+ "platform": "NF",
+ "id": "81570254",
+ "url": "https://www.netflix.com/sa/title/81570254",
+ "type": "movie",
+ "title": {
+  "ar": "فيريوزا",
+  "en": "Furioza"
+ },
+ "description": {
+  "ar": "تُقدّم شرطية إلى حبيبها السابق عرضًا لا يستطيع ردّه… فإمّا أن يخترق عصابة من المخرّبين ليدلي بمعلومات عن أفرادها، أو أن يُسجَن أخوه.",
+  "en": "A policewoman makes her ex-boyfriend an offer he can't refuse: Either he infiltrates and informs on a gang of hooligans, or his brother goes to jail."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABehDRonqW93YxBvlphsSTlEfbTZ0tmjg0rKimXESp00xoT1bHrPv3HwTywJAWHRrQoje7DbGLLOd85JRKepElrkuYEMCJBQiJd4NGl56xH-u9TweXve-Wm8n0OMc0BSgmiaTOg.jpg?r=f92",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSuU3t8imIpLgM5D3mXDWrLcKD1A_fXJ18AAbPC4oAlDq0kMZslIN0sN1P8KRO5M6qS7IHUXFs1OW49GOrl1BMn2GEOsf9w65gmL.jpg?r=ce5",
+ "year": 2022,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ماتوش باناشوك"
   },
-  "description": {
-    "ar": "تُقدّم شرطية إلى حبيبها السابق عرضًا لا يستطيع ردّه… فإمّا أن يخترق عصابة من المخرّبين ليدلي بمعلومات عن أفرادها، أو أن يُسجَن أخوه.",
-    "en": "A policewoman makes her ex-boyfriend an offer he can't refuse: Either he infiltrates and informs on a gang of hooligans, or his brother goes to jail."
+  {
+   "name": "فيرونيكا كشونشكيفيتش ناتانيال"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABehDRonqW93YxBvlphsSTlEfbTZ0tmjg0rKimXESp00xoT1bHrPv3HwTywJAWHRrQoje7DbGLLOd85JRKepElrkuYEMCJBQiJd4NGl56xH-u9TweXve-Wm8n0OMc0BSgmiaTOg.jpg?r=f92",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ماتوش باناشوك"
-    },
-    {
-      "name": "فيرونيكا كشونشكيفيتش ناتانيال"
-    },
-    {
-      "name": "ماتوش دايمنتسكي"
-    },
-    {
-      "name": "ووكاش سيملات"
-    },
-    {
-      "name": "فويتيك جيلينسكي"
-    },
-    {
-      "name": "شيمون بوبروفسكي"
-    },
-    {
-      "name": "يانوش خابير"
-    },
-    {
-      "name": "سيباستيان ستانكيفيتش"
-    },
-    {
-      "name": "كونراد إيليرك"
-    },
-    {
-      "name": "بولينا غاووسكا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:18:56+00:00"
+  {
+   "name": "ماتوش دايمنتسكي"
+  },
+  {
+   "name": "ووكاش سيملات"
+  },
+  {
+   "name": "فويتيك جيلينسكي"
+  },
+  {
+   "name": "شيمون بوبروفسكي"
+  },
+  {
+   "name": "يانوش خابير"
+  },
+  {
+   "name": "سيباستيان ستانكيفيتش"
+  },
+  {
+   "name": "كونراد إيليرك"
+  },
+  {
+   "name": "بولينا غاووسكا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سبريان تي أولنكي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:39:21+00:00"
 }

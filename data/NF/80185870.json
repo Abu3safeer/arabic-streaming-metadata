@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80185870",
-  "url": "https://www.netflix.com/sa/title/80185870",
-  "type": "movie",
-  "title": {
-    "ar": "قضية مارشال",
-    "en": "Marshall"
+ "platform": "NF",
+ "id": "80185870",
+ "url": "https://www.netflix.com/sa/title/80185870",
+ "type": "movie",
+ "title": {
+  "ar": "قضية مارشال",
+  "en": "Marshall"
+ },
+ "description": {
+  "ar": "سيرة ذاتية لأول قاضٍ أسود في محكمة الولايات المتحدة العليا \"ثورغود مارشال\" ودوره في قضيّة مثيرة كمحامٍ في الجمعية الوطنية للنهوض بالملوّنين.",
+  "en": "This biopic of Thurgood Marshall, the first Black U.S. Supreme Court justice, centers on his pivotal work in a sensational case as an NAACP lawyer."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRNL4m_YNatbOoJHfnOWbOicYtPjOkptFJRgXVJrrFT_hAGbQxYtszu-YLJy2fhocOPKAbkK6QHdk7Ie1b9gqXLs-uF2CUUHE5NM.jpg?r=726",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbO0cRYIKWJxNARS4rf0xN0T02hilU9BnOH_s-bTB1gJ3jUPA6fW4MEnV1o-WnWgovqY76QVrvHPke4V--OjAqXxK7dkYLUKX4Cn.jpg?r=d8f",
+ "year": 2017,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "شادويك بوسمان"
   },
-  "description": {
-    "ar": "سيرة ذاتية لأول قاضٍ أسود في محكمة الولايات المتحدة العليا \"ثورغود مارشال\" ودوره في قضيّة مثيرة كمحامٍ في الجمعية الوطنية للنهوض بالملوّنين.",
-    "en": "This biopic of Thurgood Marshall, the first Black U.S. Supreme Court justice, centers on his pivotal work in a sensational case as an NAACP lawyer."
+  {
+   "name": "جوش غاد"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRNL4m_YNatbOoJHfnOWbOicYtPjOkptFJRgXVJrrFT_hAGbQxYtszu-YLJy2fhocOPKAbkK6QHdk7Ie1b9gqXLs-uF2CUUHE5NM.jpg?r=726",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABeh1istPCI05KasQYLhY2pk8wacpiCV1VZcbZPQq08rmh4_OUJYXLHnHc74e16RGxadzaAfDHDgBtzj5e-qdlDFN5kg7m7ImCIl1.jpg?r=9db",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "شادويك بوسمان"
-    },
-    {
-      "name": "جوش غاد"
-    },
-    {
-      "name": "كيت هادسون"
-    },
-    {
-      "name": "ستيرلنغ ك. براون"
-    },
-    {
-      "name": "دان ستيفنز"
-    },
-    {
-      "name": "جيمس كرومويل"
-    },
-    {
-      "name": "كيشا شارب"
-    },
-    {
-      "name": "روجر سميث"
-    },
-    {
-      "name": "ديريك باسكين"
-    },
-    {
-      "name": "باريت دورس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:09:21+00:00"
+  {
+   "name": "كيت هادسون"
+  },
+  {
+   "name": "ستيرلنغ ك. براون"
+  },
+  {
+   "name": "دان ستيفنز"
+  },
+  {
+   "name": "جيمس كرومويل"
+  },
+  {
+   "name": "كيشا شارب"
+  },
+  {
+   "name": "روجر سميث"
+  },
+  {
+   "name": "ديريك باسكين"
+  },
+  {
+   "name": "باريت دورس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ريجينالد هودلين",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:28:39+00:00"
 }

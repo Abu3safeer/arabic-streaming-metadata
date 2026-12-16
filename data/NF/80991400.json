@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "80991400",
-  "url": "https://www.netflix.com/sa/title/80991400",
-  "type": "movie",
-  "title": {
-    "ar": "High Flying Bird",
-    "en": "High Flying Bird"
+ "platform": "NF",
+ "id": "80991400",
+ "url": "https://www.netflix.com/sa/title/80991400",
+ "type": "movie",
+ "title": {
+  "ar": "High Flying Bird",
+  "en": "High Flying Bird"
+ },
+ "description": {
+  "ar": "حين تتمّ تنحية عميله الصاعد جرّاء انقطاع الرابطة الوطنيّة عن العمل، يحوك أحد الوكلاء خطّة جريئة لإنقاذ عملهما... وتعطيل هيكل سُلطة الرابطة.",
+  "en": "When an NBA lockout sidelines his big rookie client, an agent hatches a bold plan to save their careers -- and disrupt the league's power structure."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaJGNLkndfurojv1ZB0amZc13NkjC2MnPMkgixYPmG-d6Xs7DtUS1Ou1dkOzBk6LHKTTQ6XTpUxFnyAcQ3qddHvazB-gzlSc0YksB_fmlNpERmkS2avdYZ5c8Y5j03si7M6TQA.jpg?r=30c",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYg0_sYlJWN5UVy04RMg54O7CPwrhK-cBFQyCk8aIESBbHvkQtD-rdouqauYvsPjqDdwUdg-OGWyha1XsDLlGwQTjS4472YzWnFW.jpg?r=04a",
+ "year": 2019,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "آندريه هولاند"
   },
-  "description": {
-    "ar": "حين تتمّ تنحية عميله الصاعد جرّاء انقطاع الرابطة الوطنيّة عن العمل، يحوك أحد الوكلاء خطّة جريئة لإنقاذ عملهما... وتعطيل هيكل سُلطة الرابطة.",
-    "en": "When an NBA lockout sidelines his big rookie client, an agent hatches a bold plan to save their careers -- and disrupt the league's power structure."
+  {
+   "name": "زازي بيتز"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaJGNLkndfurojv1ZB0amZc13NkjC2MnPMkgixYPmG-d6Xs7DtUS1Ou1dkOzBk6LHKTTQ6XTpUxFnyAcQ3qddHvazB-gzlSc0YksB_fmlNpERmkS2avdYZ5c8Y5j03si7M6TQA.jpg?r=30c",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYg0_sYlJWN5UVy04RMg54O7CPwrhK-cBFQyCk8aIESBbHvkQtD-rdouqauYvsPjqDdwUdg-OGWyha1XsDLlGwQTjS4472YzWnFW.jpg?r=04a",
-  "year": 2019,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "آندريه هولاند"
-    },
-    {
-      "name": "زازي بيتز"
-    },
-    {
-      "name": "بيل ديوك"
-    },
-    {
-      "name": "كايل ماكلاكلان"
-    },
-    {
-      "name": "ميلفين غريغ"
-    },
-    {
-      "name": "سونيا سون"
-    },
-    {
-      "name": "زاكري كينتو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:05:11+00:00"
+  {
+   "name": "بيل ديوك"
+  },
+  {
+   "name": "كايل ماكلاكلان"
+  },
+  {
+   "name": "ميلفين غريغ"
+  },
+  {
+   "name": "سونيا سون"
+  },
+  {
+   "name": "زاكري كينتو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ستيفن سودربرغ",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:24:02+00:00"
 }

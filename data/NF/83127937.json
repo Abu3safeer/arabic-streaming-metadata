@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "83127937",
-  "url": "https://www.netflix.com/sa/title/83127937",
-  "type": "movie",
-  "title": {
-    "ar": "Meethe Mein Kya Hai",
-    "en": "Meethe Mein Kya Hai"
+ "platform": "NF",
+ "id": "83127937",
+ "url": "https://www.netflix.com/sa/title/83127937",
+ "type": "movie",
+ "title": {
+  "ar": "Meethe Mein Kya Hai",
+  "en": "Meethe Mein Kya Hai"
+ },
+ "description": {
+  "ar": "A young widower's grief eases at a joyful Diwali reunion — until his sister's surprise marriage throws the family into chaos.",
+  "en": "A young widower's grief eases at a joyful Diwali reunion — until his sister's surprise marriage throws the family into chaos."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZGBRwYplSppl8tR-sRppmCwqVKIGMspgImr3lw_JGZx9KBmk1_iTOiybfXLogW6SdPNB8HqTLI0--mvPg_QHQ-XLtXCpkWkiIHs.jpg?r=299",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABST6clqs5jfJ5Me_NZj3z1QyxFUi9G8jbkluVsYytsR5tEVIobSrhBBG2tHU_-2WGQkiyL0Aq0H3pBwiyMSzK8_wjk1WJvSpkpCC.jpg?r=aa6",
+ "year": 2026,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ريتويك بوميك"
   },
-  "description": {
-    "ar": "A young widower's grief eases at a joyful Diwali reunion — until his sister's surprise marriage throws the family into chaos.",
-    "en": "A young widower's grief eases at a joyful Diwali reunion — until his sister's surprise marriage throws the family into chaos."
+  {
+   "name": "روهيني هاتانغادي"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZGBRwYplSppl8tR-sRppmCwqVKIGMspgImr3lw_JGZx9KBmk1_iTOiybfXLogW6SdPNB8HqTLI0--mvPg_QHQ-XLtXCpkWkiIHs.jpg?r=299",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABST6clqs5jfJ5Me_NZj3z1QyxFUi9G8jbkluVsYytsR5tEVIobSrhBBG2tHU_-2WGQkiyL0Aq0H3pBwiyMSzK8_wjk1WJvSpkpCC.jpg?r=aa6",
-  "year": 2026,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ريتويك بوميك"
-    },
-    {
-      "name": "روهيني هاتانغادي"
-    },
-    {
-      "name": "آيشا رازا"
-    },
-    {
-      "name": "غوراف شارما"
-    },
-    {
-      "name": "ترانا راجا"
-    },
-    {
-      "name": "Abhay Kaul"
-    },
-    {
-      "name": "Dalai"
-    },
-    {
-      "name": "Vikram Bakshi"
-    },
-    {
-      "name": "Ayuushman Ghai"
-    },
-    {
-      "name": "Kiara Chouhan"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:44:07+00:00"
+  {
+   "name": "آيشا رازا"
+  },
+  {
+   "name": "غوراف شارما"
+  },
+  {
+   "name": "ترانا راجا"
+  },
+  {
+   "name": "Abhay Kaul"
+  },
+  {
+   "name": "Dalai"
+  },
+  {
+   "name": "Vikram Bakshi"
+  },
+  {
+   "name": "Ayuushman Ghai"
+  },
+  {
+   "name": "Kiara Chouhan"
+  }
+ ],
+ "crew": [
+  {
+   "name": "Radhika Bansal",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:26:11+00:00"
 }

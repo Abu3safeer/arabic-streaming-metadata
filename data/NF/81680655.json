@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81680655",
-  "url": "https://www.netflix.com/sa/title/81680655",
-  "type": "movie",
-  "title": {
-    "ar": "الجار العنيد",
-    "en": "Ayalvaashi"
+ "platform": "NF",
+ "id": "81680655",
+ "url": "https://www.netflix.com/sa/title/81680655",
+ "type": "movie",
+ "title": {
+  "ar": "الجار العنيد",
+  "en": "Ayalvaashi"
+ },
+ "description": {
+  "ar": "تعم الفوضى المليئة بالكوميديا الأجواء حين يتسبب سوء فهم بسيط في تحوّل جارين من صديقين إلى عدوّين.",
+  "en": "Comic chaos abounds when a simple misunderstanding causes two neighbors to transform from friends into enemies."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRvaO_CDq5AWuOQrhGJ_Rcampv2V1t4Og-l0kVvUFCY5SCXkTmLMbP7rl5yQz274oveDavyn77fXb-w6_-owR7SsjE05l0jzzjE4.jpg?r=972",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZiMT9YTg947CvXppG9F9UBHKGXqgThY1NhIsKJZvI9rlk_095yNIG8oEF_vYYxi9jGA7Nlw6Fyuu-4K_2b1PA5kgiEgmIL9k_XW.jpg?r=875",
+ "year": 2023,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "سوبين شاهير"
   },
-  "description": {
-    "ar": "تعم الفوضى المليئة بالكوميديا الأجواء حين يتسبب سوء فهم بسيط في تحوّل جارين من صديقين إلى عدوّين.",
-    "en": "Comic chaos abounds when a simple misunderstanding causes two neighbors to transform from friends into enemies."
+  {
+   "name": "بينو بابو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRvaO_CDq5AWuOQrhGJ_Rcampv2V1t4Og-l0kVvUFCY5SCXkTmLMbP7rl5yQz274oveDavyn77fXb-w6_-owR7SsjE05l0jzzjE4.jpg?r=972",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABVir0_PC1q1MjqknhIrw8FmrwjdesmaQ6w5LRxfwI8MENFxDqWZ5LP2tVMxaPlAlRLGg7HBvw2WM2gJctHGWyUYjgLkd_pCdrKVj.jpg?r=c83",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "سوبين شاهير"
-    },
-    {
-      "name": "بينو بابو"
-    },
-    {
-      "name": "غوكولان"
-    },
-    {
-      "name": "ليجومول جوز"
-    },
-    {
-      "name": "نيكيلا فيمال"
-    },
-    {
-      "name": "أكيلا بارغافان"
-    },
-    {
-      "name": "ناسلين"
-    },
-    {
-      "name": "جيا كوروب"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:20:12+00:00"
+  {
+   "name": "غوكولان"
+  },
+  {
+   "name": "ليجومول جوز"
+  },
+  {
+   "name": "نيكيلا فيمال"
+  },
+  {
+   "name": "أكيلا بارغافان"
+  },
+  {
+   "name": "ناسلين"
+  },
+  {
+   "name": "جيا كوروب"
+  }
+ ],
+ "crew": [
+  {
+   "name": "إرشاد باراري",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:40:47+00:00"
 }

@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81251628",
-  "url": "https://www.netflix.com/sa/title/81251628",
-  "type": "movie",
-  "title": {
-    "ar": "رجل من تورنتو",
-    "en": "The Man from Toronto"
+ "platform": "NF",
+ "id": "81251628",
+ "url": "https://www.netflix.com/sa/title/81251628",
+ "type": "movie",
+ "title": {
+  "ar": "رجل من تورنتو",
+  "en": "The Man from Toronto"
+ },
+ "description": {
+  "ar": "تُجبر حالة التباس في الهويّة رائد أعمال متخبّط على التعاون مع قاتل سيّئ السمعة معروف بـ\"الرجل من تورنتو\" أملًا في البقاء على قيد الحياة.",
+  "en": "A case of mistaken identity forces a bumbling entrepreneur to team up with a notorious assassin known as The Man from Toronto in hopes of staying alive."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUz98zu_3h8B2bayHNCXJC-hGnz5xeLNE0OzymOa8vVAbY1Sz-cYGNeFY2iuToYGB14by5-QX614UUt9YmhivlcljWd8SbWnkITVrKo3QFltRhcpobutSOD3P8EotZ1wnhzASA.jpg?r=e93",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABapxVbhOJUz4xkEWf6u8mZJqRDJDn1zqx5cYQ4OKuZ1_T4-_LHXxQji5QMZpE1gfdLmylfsLij47PRkONlVEgW_dvIMGDoBXdaCC.jpg?r=f18",
+ "year": 2022,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كيفن هارت"
   },
-  "description": {
-    "ar": "تُجبر حالة التباس في الهويّة رائد أعمال متخبّط على التعاون مع قاتل سيّئ السمعة معروف بـ\"الرجل من تورنتو\" أملًا في البقاء على قيد الحياة.",
-    "en": "A case of mistaken identity forces a bumbling entrepreneur to team up with a notorious assassin known as The Man from Toronto in hopes of staying alive."
+  {
+   "name": "وودي هارلسون"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUz98zu_3h8B2bayHNCXJC-hGnz5xeLNE0OzymOa8vVAbY1Sz-cYGNeFY2iuToYGB14by5-QX614UUt9YmhivlcljWd8SbWnkITVrKo3QFltRhcpobutSOD3P8EotZ1wnhzASA.jpg?r=e93",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABSycU0Eq8fAxEG_iqD-cmzqpiNmlIfPoFjyiKYCQWgcebv-a-4PHULla1sI_KVoAatN-o9UUTRXK2ujNqLY6xaYw4QDbNnefhAAA.jpg?r=6ea",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كيفن هارت"
-    },
-    {
-      "name": "وودي هارلسون"
-    },
-    {
-      "name": "كالي كوكو"
-    },
-    {
-      "name": "جاسمين ماثيوز"
-    },
-    {
-      "name": "ليلا لورين"
-    },
-    {
-      "name": "بيرسون فودي"
-    },
-    {
-      "name": "جينكارلوس كانيلا"
-    },
-    {
-      "name": "إلين باركين"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:50:23+00:00"
+  {
+   "name": "كالي كوكو"
+  },
+  {
+   "name": "جاسمين ماثيوز"
+  },
+  {
+   "name": "ليلا لورين"
+  },
+  {
+   "name": "بيرسون فودي"
+  },
+  {
+   "name": "جينكارلوس كانيلا"
+  },
+  {
+   "name": "إلين باركين"
+  }
+ ],
+ "crew": [
+  {
+   "name": "باتريك هيوز",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:07:07+00:00"
 }

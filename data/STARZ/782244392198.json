@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/AVODTHESOCIETYY2025S01E001HI/AVODTHESOCIETYY2025S01E001HI-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/AVODTHESOCIETYY2025S01E001HI/AVODTHESOCIETYY2025S01E001HI-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2025,
  "genres": [
   "تلفزيون الواقع"
  ],
@@ -457,8 +457,21 @@
    "episodes_count": 22
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "شريا كالرا"
+  },
+  {
+   "name": "منور فاروقي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "متعدد",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:17:16+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:19:40+00:00"
 }

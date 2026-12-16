@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "80173606",
-  "url": "https://www.netflix.com/sa/title/80173606",
-  "type": "movie",
-  "title": {
-    "ar": "إلهام",
-    "en": "The Motive"
+ "platform": "NF",
+ "id": "80173606",
+ "url": "https://www.netflix.com/sa/title/80173606",
+ "type": "movie",
+ "title": {
+  "ar": "إلهام",
+  "en": "The Motive"
+ },
+ "description": {
+  "ar": "يسعى كاتب طموح يفتقر لملَكة الخيال إلى استلهام أفكار لروايته باستغلال تفاصيل تتعلق بحياة جيرانه ليتمكن من الكتابة عنهم.",
+  "en": "An aspiring writer with no imagination seeks inspiration for his novel by manipulating the lives of his neighbors so that he can write about them."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSIoqbLQLz5MIH6j7095_b0BHwuSikZ-vqn5OB1kmf0E2XY9I55f-XixgYYqN8M7I12f1F5Wt4NXsO8J0AW6RtLEKB-bwVVhCJWTVgRhlN2GH8PkWr2PdgCOz16QyOIVrqhjtQ.jpg?r=5ec",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTSeZ2Q2sEIoDoKwe8kocG21dXBdzwW3ufA8fnZu226eyW4UQLKMFp_-1iQDRpk-l5WIX04MdeX5zbbKOaw3kGmCRML1kcXIRJ-z.jpg?r=7f4",
+ "year": 2017,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "خافيير غوتييريز"
   },
-  "description": {
-    "ar": "يسعى كاتب طموح يفتقر لملَكة الخيال إلى استلهام أفكار لروايته باستغلال تفاصيل تتعلق بحياة جيرانه ليتمكن من الكتابة عنهم.",
-    "en": "An aspiring writer with no imagination seeks inspiration for his novel by manipulating the lives of his neighbors so that he can write about them."
+  {
+   "name": "ماريا ليون"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSIoqbLQLz5MIH6j7095_b0BHwuSikZ-vqn5OB1kmf0E2XY9I55f-XixgYYqN8M7I12f1F5Wt4NXsO8J0AW6RtLEKB-bwVVhCJWTVgRhlN2GH8PkWr2PdgCOz16QyOIVrqhjtQ.jpg?r=5ec",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "خافيير غوتييريز"
-    },
-    {
-      "name": "ماريا ليون"
-    },
-    {
-      "name": "أديلفا كالفو"
-    },
-    {
-      "name": "أدريانا باز"
-    },
-    {
-      "name": "تينوتش أويرتا"
-    },
-    {
-      "name": "رافائيل تيليز"
-    },
-    {
-      "name": "أنطونيو دي لا توري"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:18:07+00:00"
+  {
+   "name": "أديلفا كالفو"
+  },
+  {
+   "name": "أدريانا باز"
+  },
+  {
+   "name": "تينوتش أويرتا"
+  },
+  {
+   "name": "رافائيل تيليز"
+  },
+  {
+   "name": "أنطونيو دي لا توري"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مانويل مارتن كوينكا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:38:29+00:00"
 }

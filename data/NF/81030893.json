@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81030893",
-  "url": "https://www.netflix.com/sa/title/81030893",
-  "type": "movie",
-  "title": {
-    "ar": "في كنف الشيطان",
-    "en": "May the Devil Take You"
+ "platform": "NF",
+ "id": "81030893",
+ "url": "https://www.netflix.com/sa/title/81030893",
+ "type": "movie",
+ "title": {
+  "ar": "في كنف الشيطان",
+  "en": "May the Devil Take You"
+ },
+ "description": {
+  "ar": "أملًا في العثور على إجابات بشأن المرض الغامض الذي أصاب والدها المُجافي لها، تزور شابّة فيلّا والدها القديمة وتكتشف حقيقة مروعة من الماضي.",
+  "en": "Hoping to find answers to her estranged father's mysterious illness, a young woman visits his old villa and uncovers a horrifying truth from the past."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdvMWMyQT4npoqKTH3dB2Elznw67nVJKC27f-zPOz5_Eg4Dziq6baUvlxGnQXVqRsRwCfKwqTH-bHipCd7bZzJ-JnhIjBm1g1kPLsepvELCJuq6j1rQpplAXLNa_77mIgMeRdQ.jpg?r=710",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQzGYp1ycc_n1wR_gkplx8cjVYjJdnMgUe0uv3Qo7lCEtI47JW8Y6Gl2zRFt_WEv6T6LgQkH4VhIuDSJWaIcMljCyxN_ZJBZykTR.jpg?r=1d9",
+ "year": 2018,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "تشيلسي إيسلان"
   },
-  "description": {
-    "ar": "أملًا في العثور على إجابات بشأن المرض الغامض الذي أصاب والدها المُجافي لها، تزور شابّة فيلّا والدها القديمة وتكتشف حقيقة مروعة من الماضي.",
-    "en": "Hoping to find answers to her estranged father's mysterious illness, a young woman visits his old villa and uncovers a horrifying truth from the past."
+  {
+   "name": "بيفيتا بيرس"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdvMWMyQT4npoqKTH3dB2Elznw67nVJKC27f-zPOz5_Eg4Dziq6baUvlxGnQXVqRsRwCfKwqTH-bHipCd7bZzJ-JnhIjBm1g1kPLsepvELCJuq6j1rQpplAXLNa_77mIgMeRdQ.jpg?r=710",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABYS8HgCAnvShJribFV2UwWyBPSNneD5drSFhLM926SjA5kzAmcJvm7UoKwUKpras3RGwqGX6OsfqE-4Q1Fb_4wyRJKzwmnhUAqyn.jpg?r=9f2",
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "تشيلسي إيسلان"
-    },
-    {
-      "name": "بيفيتا بيرس"
-    },
-    {
-      "name": "سامو رافائيل"
-    },
-    {
-      "name": "كارينا سواندي"
-    },
-    {
-      "name": "راي ساهيتابي"
-    },
-    {
-      "name": "روث ماريني"
-    },
-    {
-      "name": "خديجة شهاب"
-    },
-    {
-      "name": "كلارا بيرناديث"
-    },
-    {
-      "name": "كيناريوسي"
-    },
-    {
-      "name": "نيكول روسي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:10:55+00:00"
+  {
+   "name": "سامو رافائيل"
+  },
+  {
+   "name": "كارينا سواندي"
+  },
+  {
+   "name": "راي ساهيتابي"
+  },
+  {
+   "name": "روث ماريني"
+  },
+  {
+   "name": "خديجة شهاب"
+  },
+  {
+   "name": "كلارا بيرناديث"
+  },
+  {
+   "name": "كيناريوسي"
+  },
+  {
+   "name": "نيكول روسي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "تيمو جاهيانتو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:43:44+00:00"
 }

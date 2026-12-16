@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "81644284",
-  "url": "https://www.netflix.com/sa/title/81644284",
-  "type": "movie",
-  "title": {
-    "ar": "كويكو",
-    "en": "Kuiko"
+ "platform": "NF",
+ "id": "81644284",
+ "url": "https://www.netflix.com/sa/title/81644284",
+ "type": "movie",
+ "title": {
+  "ar": "كويكو",
+  "en": "Kuiko"
+ },
+ "description": {
+  "ar": "تتبدل نظرة معلّم سابق نحو الحياة عندما يشرع في رحلة لتوصيل صندوق تجميد… إذ يستمتع خلالها بلحظات تمس القلب ويصادف أحداثًا غير معهودة ويلتقي بأشخاص غريبي الأطوار.",
+  "en": "An ex-teacher's outlook on life shifts when he embarks on a journey to deliver a freezer — enjoying heartfelt moments and quirky encounters on the way."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUKLR7_CN4nFR0BHL_IgE5FiNGP0oIXdQzcM35kF7IY0ZA9qmS_um5nRuAyQOLVeSzqMnMIsDcQEhfTHeBW1uEme6ioXAzErXFl2.jpg?r=bd8",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUJLXSnUDB-1_VNe3ZlrvF1TUvEvKzvlLHFepk9AzQEGitKfU5Xzq_LAhEsjiPLlEi2njXnv6zW28rZNDEnBcYEr1NaDBMQvuAni.jpg?r=668",
+ "year": 2023,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "فيدهارت"
   },
-  "description": {
-    "ar": "تتبدل نظرة معلّم سابق نحو الحياة عندما يشرع في رحلة لتوصيل صندوق تجميد… إذ يستمتع خلالها بلحظات تمس القلب ويصادف أحداثًا غير معهودة ويلتقي بأشخاص غريبي الأطوار.",
-    "en": "An ex-teacher's outlook on life shifts when he embarks on a journey to deliver a freezer — enjoying heartfelt moments and quirky encounters on the way."
+  {
+   "name": "يوغي بابو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUKLR7_CN4nFR0BHL_IgE5FiNGP0oIXdQzcM35kF7IY0ZA9qmS_um5nRuAyQOLVeSzqMnMIsDcQEhfTHeBW1uEme6ioXAzErXFl2.jpg?r=bd8",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABY0aYHn1KH6-cNGREynyzhkST_Ji4uR3o2qSfH7VtUTh6BPbCjUgQGNd4oclPvqXpnGk8TwOMYYOs_DT4aUtzv8QVznih3zJHQbI.jpg?r=fc7",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "فيدهارت"
-    },
-    {
-      "name": "يوغي بابو"
-    },
-    {
-      "name": "سري بريانكا"
-    },
-    {
-      "name": "إيلفارسو"
-    },
-    {
-      "name": "فينودهيني"
-    },
-    {
-      "name": "دورغا"
-    },
-    {
-      "name": "فيتاي موتوكومار"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:35:40+00:00"
+  {
+   "name": "سري بريانكا"
+  },
+  {
+   "name": "إيلفارسو"
+  },
+  {
+   "name": "فينودهيني"
+  },
+  {
+   "name": "دورغا"
+  },
+  {
+   "name": "فيتاي موتوكومار"
+  }
+ ],
+ "crew": [
+  {
+   "name": "تي أرول ساشين",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:49:03+00:00"
 }

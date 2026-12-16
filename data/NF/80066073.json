@@ -1,31 +1,36 @@
 {
-  "platform": "NF",
-  "id": "80066073",
-  "url": "https://www.netflix.com/sa/title/80066073",
-  "type": "movie",
-  "title": {
-    "ar": "Into the Inferno",
-    "en": "Into the Inferno"
-  },
-  "description": {
-    "ar": "مع مشاهد مذهلة لثورات البراكين وتدفق الحمم، يصور \"فرنر هرتزوغ\" القوة الغاشمة للبراكين وصلتها بالممارسات الروحية الفطرية.",
-    "en": "With stunning views of eruptions and lava flows, Werner Herzog captures the raw power of volcanoes and their ties to indigenous spiritual practices."
-  },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdshRxMKLEoaoaT1EpO-f7TKajAkixzYkAoweLL4IEho2Yt0Toosv7jsai80_OtvbVeoLHRFdU34iAfa1SOYQNTTqf26jotsWZWFp7WvvdUXzNy5lUctyJ5S-5frKuXIGZ4jXg.jpg?r=049",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABepwUgX54FlgArzFnrKanQb6BS9irx6PbTy4mB_atfh4lfAgh4vovvBjkq3pANWMu-Hd4lRIDzpE6neczBATc4ctloVWE8caxB9k.jpg?r=4e6",
-  "year": 2016,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "فرنر هرتزوغ"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:36:14+00:00"
+ "platform": "NF",
+ "id": "80066073",
+ "url": "https://www.netflix.com/sa/title/80066073",
+ "type": "movie",
+ "title": {
+  "ar": "Into the Inferno",
+  "en": "Into the Inferno"
+ },
+ "description": {
+  "ar": "مع مشاهد مذهلة لثورات البراكين وتدفق الحمم، يصور \"فرنر هرتزوغ\" القوة الغاشمة للبراكين وصلتها بالممارسات الروحية الفطرية.",
+  "en": "With stunning views of eruptions and lava flows, Werner Herzog captures the raw power of volcanoes and their ties to indigenous spiritual practices."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdshRxMKLEoaoaT1EpO-f7TKajAkixzYkAoweLL4IEho2Yt0Toosv7jsai80_OtvbVeoLHRFdU34iAfa1SOYQNTTqf26jotsWZWFp7WvvdUXzNy5lUctyJ5S-5frKuXIGZ4jXg.jpg?r=049",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABepwUgX54FlgArzFnrKanQb6BS9irx6PbTy4mB_atfh4lfAgh4vovvBjkq3pANWMu-Hd4lRIDzpE6neczBATc4ctloVWE8caxB9k.jpg?r=4e6",
+ "year": 2016,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "فرنر هرتزوغ"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فرنر هرتزوغ",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:49:38+00:00"
 }

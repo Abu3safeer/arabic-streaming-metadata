@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81713705",
-  "url": "https://www.netflix.com/sa/title/81713705",
-  "type": "movie",
-  "title": {
-    "ar": "حياة حمراء",
-    "en": "RedLife"
+ "platform": "NF",
+ "id": "81713705",
+ "url": "https://www.netflix.com/sa/title/81713705",
+ "type": "movie",
+ "title": {
+  "ar": "حياة حمراء",
+  "en": "RedLife"
+ },
+ "description": {
+  "ar": "في محاولة يائسة لبدء حياة جديدة، يتشبث أحد المجرمين وطالبة شابة بتطلعاتهما تجاه الحب والعلاقات الانتمائية وهما يحاولان الانفصال عن الأحياء الفقيرة في \"بانكوك\".",
+  "en": "Desperate to start anew, a criminal and a young student cling to their dreams of love and belonging as they try to break free from Bangkok's slums."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXmIkTSCBWe8pStru6o4JzTNFq95_9ZGsN_HbmV3qqzyUimJhZlmzoH2_IHquuzHuuLFExqhz893b4MJ-BFCRSAPouTUK4BdisW-.jpg?r=498",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSCC_bWActdWUU57Kk1iZQA32jk4LLVBFzXRJtQb3b3xgsEb-1FLWuFwZ64aWy5mHaTxa3vfrD9AtNwAStXP49quwytYYbjSmjUU.jpg?r=c54",
+ "year": 2023,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ثيتي ماياوتاروك"
   },
-  "description": {
-    "ar": "في محاولة يائسة لبدء حياة جديدة، يتشبث أحد المجرمين وطالبة شابة بتطلعاتهما تجاه الحب والعلاقات الانتمائية وهما يحاولان الانفصال عن الأحياء الفقيرة في \"بانكوك\".",
-    "en": "Desperate to start anew, a criminal and a young student cling to their dreams of love and belonging as they try to break free from Bangkok's slums."
+  {
+   "name": "سوبيتشا سونغكاجيندا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXmIkTSCBWe8pStru6o4JzTNFq95_9ZGsN_HbmV3qqzyUimJhZlmzoH2_IHquuzHuuLFExqhz893b4MJ-BFCRSAPouTUK4BdisW-.jpg?r=498",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABceNzPqxtMfBtCdnevgU49iQ_O7Z8fYaQcwH5IItMh3DUOY2xC87F40W6cazJmQcmIJroUqWfbEFHUrn29jbvXisJDBz3-SORKu6.jpg?r=5dc",
-  "year": null,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ثيتي ماياوتاروك"
-    },
-    {
-      "name": "سوبيتشا سونغكاجيندا"
-    },
-    {
-      "name": "كرونغثونغ راتشاتاوان"
-    },
-    {
-      "name": "كانبيتشا بونغبانيت"
-    },
-    {
-      "name": "سوميتا دوانغكايو"
-    },
-    {
-      "name": "يوكريت ويليبرورد دونغابريل"
-    },
-    {
-      "name": "واتشارا نا رانونغ"
-    },
-    {
-      "name": "مانوب ميجامراس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:39:50+00:00"
+  {
+   "name": "كرونغثونغ راتشاتاوان"
+  },
+  {
+   "name": "كانبيتشا بونغبانيت"
+  },
+  {
+   "name": "سوميتا دوانغكايو"
+  },
+  {
+   "name": "يوكريت ويليبرورد دونغابريل"
+  },
+  {
+   "name": "واتشارا نا رانونغ"
+  },
+  {
+   "name": "مانوب ميجامراس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "إيكالك كلونسون",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:23:38+00:00"
 }

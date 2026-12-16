@@ -1,58 +1,67 @@
 {
-  "platform": "NF",
-  "id": "70047102",
-  "url": "https://www.netflix.com/sa/title/70047102",
-  "type": "movie",
-  "title": {
-    "ar": "شريك الثالث",
-    "en": "Shrek the Third"
+ "platform": "NF",
+ "id": "70047102",
+ "url": "https://www.netflix.com/sa/title/70047102",
+ "type": "movie",
+ "title": {
+  "ar": "شريك الثالث",
+  "en": "Shrek the Third"
+ },
+ "description": {
+  "ar": "في ظلّ احتياج المملكة إلى وريث، يبحر \"شريك\" و\"حمار\" و\"بوس\" بحثًا عنه… في الوقت الذي يعلم فيه \"شريك\" أنه على وشك أن يصبح أبًا.",
+  "en": "With the kingdom in need of an heir, Shrek, Donkey and Puss set sail on a search to find one — just as Shrek learns he's about to become a father."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWs-I6WXXn2vTTUfHqXl7bSV-_cJ5Il2WmxzmwuCWKmC8MzGz53dHiYt7zevyIN7yqhcHsm0Am1l1YluXf7K6x916W9Vd4XHkbGG.jpg?r=0e2",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfUqRL04Uy_AuWF9G0kt_khawukNA4yBj4IDGoQRxrnt6jeFi88eehFxro-N8z8vlTINZA4mXdQkVqAWrY_hLKKG8n0MHrjojoBE.jpg?r=93f",
+ "year": 2007,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "مايك مايرز"
   },
-  "description": {
-    "ar": "في ظلّ احتياج المملكة إلى وريث، يبحر \"شريك\" و\"حمار\" و\"بوس\" بحثًا عنه… في الوقت الذي يعلم فيه \"شريك\" أنه على وشك أن يصبح أبًا.",
-    "en": "With the kingdom in need of an heir, Shrek, Donkey and Puss set sail on a search to find one — just as Shrek learns he's about to become a father."
+  {
+   "name": "إيدي ميرفي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWs-I6WXXn2vTTUfHqXl7bSV-_cJ5Il2WmxzmwuCWKmC8MzGz53dHiYt7zevyIN7yqhcHsm0Am1l1YluXf7K6x916W9Vd4XHkbGG.jpg?r=0e2",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfUqRL04Uy_AuWF9G0kt_khawukNA4yBj4IDGoQRxrnt6jeFi88eehFxro-N8z8vlTINZA4mXdQkVqAWrY_hLKKG8n0MHrjojoBE.jpg?r=93f",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "مايك مايرز"
-    },
-    {
-      "name": "إيدي ميرفي"
-    },
-    {
-      "name": "كاميرون دياز"
-    },
-    {
-      "name": "أنتونيو بانديراس"
-    },
-    {
-      "name": "جولي آندروز"
-    },
-    {
-      "name": "جون كليز"
-    },
-    {
-      "name": "روبرت إيفرت"
-    },
-    {
-      "name": "ريجيس فيلبين"
-    },
-    {
-      "name": "جستين تيمبرليك"
-    },
-    {
-      "name": "إيريك آيدل"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:59:52+00:00"
+  {
+   "name": "كاميرون دياز"
+  },
+  {
+   "name": "أنتونيو بانديراس"
+  },
+  {
+   "name": "جولي آندروز"
+  },
+  {
+   "name": "جون كليز"
+  },
+  {
+   "name": "روبرت إيفرت"
+  },
+  {
+   "name": "ريجيس فيلبين"
+  },
+  {
+   "name": "جستين تيمبرليك"
+  },
+  {
+   "name": "إيريك آيدل"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كريس ميلر",
+   "job": "Director"
+  },
+  {
+   "name": "رامان هوى",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:18:19+00:00"
 }

@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81784087",
-  "url": "https://www.netflix.com/sa/title/81784087",
-  "type": "movie",
-  "title": {
-    "ar": "رجل القارب",
-    "en": "Thandel"
+ "platform": "NF",
+ "id": "81784087",
+ "url": "https://www.netflix.com/sa/title/81784087",
+ "type": "movie",
+ "title": {
+  "ar": "رجل القارب",
+  "en": "Thandel"
+ },
+ "description": {
+  "ar": "يُلقى القبض على صياد السمك الهندي \"راجو\" بعد أن يضل طريقه وينجرف بالخطأ إلى مياه أجنبية، ليخوض إثر ذلك رحلة محفوفة بالمخاطر للعودة إلى دياره وحبيبته \"ساتيا\".",
+  "en": "Raju, an Indian fisherman, is arrested after accidentally straying into foreign waters and faces a fraught journey home to his beloved Sathya."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUobVyA1sOvI4ET5DSzuJBwxZ9r62Bv27RcTjDePNL7UTBKQTaK7s-hCnW7l3IVTV6BE9iaYr06SrSR6gKBEGOwddpFYD0TE4TGZ.jpg?r=7c1",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbAb6lpH-8A4_bcYm2lk2cYRHXzF1tqqNbsytvPk-7ZIWkLTfZ6zIKw-ThpZZBRkBB_wxaYTyJVobDvwE6lNFzFoPIgVnXcYmV3t.jpg?r=107",
+ "year": 2025,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ناغا تشايتانيا أكينيني"
   },
-  "description": {
-    "ar": "يُلقى القبض على صياد السمك الهندي \"راجو\" بعد أن يضل طريقه وينجرف بالخطأ إلى مياه أجنبية، ليخوض إثر ذلك رحلة محفوفة بالمخاطر للعودة إلى دياره وحبيبته \"ساتيا\".",
-    "en": "Raju, an Indian fisherman, is arrested after accidentally straying into foreign waters and faces a fraught journey home to his beloved Sathya."
+  {
+   "name": "ساي بالافي"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUobVyA1sOvI4ET5DSzuJBwxZ9r62Bv27RcTjDePNL7UTBKQTaK7s-hCnW7l3IVTV6BE9iaYr06SrSR6gKBEGOwddpFYD0TE4TGZ.jpg?r=7c1",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABWdHS9O8mewYyQEhpI6Q5130bkwPduUo22UfhHw8FW1Zmc4wvozemtI1L9BxdB1uYicbnodRVV6kyg__ooHcukPirrxX1vvmExYE.jpg?r=7b8",
-  "year": 2026,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ناغا تشايتانيا أكينيني"
-    },
-    {
-      "name": "ساي بالافي"
-    },
-    {
-      "name": "براكاش بلاوادي"
-    },
-    {
-      "name": "أدوكالم نارين"
-    },
-    {
-      "name": "ديفيا بيلاي"
-    },
-    {
-      "name": "كاروناكاران"
-    },
-    {
-      "name": "بابلو بريتفيراج"
-    },
-    {
-      "name": "كالبا لاتا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:42:55+00:00"
+  {
+   "name": "براكاش بلاوادي"
+  },
+  {
+   "name": "أدوكالم نارين"
+  },
+  {
+   "name": "ديفيا بيلاي"
+  },
+  {
+   "name": "كاروناكاران"
+  },
+  {
+   "name": "بابلو بريتفيراج"
+  },
+  {
+   "name": "كالبا لاتا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "تشاندو مونديتي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:25:23+00:00"
 }

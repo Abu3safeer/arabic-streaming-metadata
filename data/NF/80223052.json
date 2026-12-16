@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80223052",
-  "url": "https://www.netflix.com/sa/title/80223052",
-  "type": "movie",
-  "title": {
-    "ar": "Polar",
-    "en": "Polar"
+ "platform": "NF",
+ "id": "80223052",
+ "url": "https://www.netflix.com/sa/title/80223052",
+ "type": "movie",
+ "title": {
+  "ar": "Polar",
+  "en": "Polar"
+ },
+ "description": {
+  "ar": "يتعيّن على قاتل يوشك أن يعتزل إرجاء خططه لعيش حياة هانئة حين يُرسل زعيمه الجشع مجموعة قتلة من الشباب عديمي الرحمة للقضاء عليه.",
+  "en": "An assassin on the verge of retirement must put the good life on hold when his greedy boss sends a squad of young, ruthless killers to take him out."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTdQ0e7PwWDSeTYU8GxG2K1F8017fS7ZD7o6m_MO1uAKSjolaimZh8lNp72SRP1HGSELdSP2sNYsRhiwujKykNlp6u67oB-A2nJ2EZjBEbW_jpgGAOBCupPnVh2DLNI9oEnTYA.jpg?r=1c6",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaNUPCxoO18JJdAnJRbl9FJvWq2OFSJQLyOoEAmY7qot1G0AO0-ksKj6HBDG6MM9u_apI1LA-Rz_XC4oxXJRpAIj4V2YezujUArU.jpg?r=3cd",
+ "year": 2019,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "مادس ميكلسن"
   },
-  "description": {
-    "ar": "يتعيّن على قاتل يوشك أن يعتزل إرجاء خططه لعيش حياة هانئة حين يُرسل زعيمه الجشع مجموعة قتلة من الشباب عديمي الرحمة للقضاء عليه.",
-    "en": "An assassin on the verge of retirement must put the good life on hold when his greedy boss sends a squad of young, ruthless killers to take him out."
+  {
+   "name": "فانيسا هادجنز"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTdQ0e7PwWDSeTYU8GxG2K1F8017fS7ZD7o6m_MO1uAKSjolaimZh8lNp72SRP1HGSELdSP2sNYsRhiwujKykNlp6u67oB-A2nJ2EZjBEbW_jpgGAOBCupPnVh2DLNI9oEnTYA.jpg?r=1c6",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABYQFYSTdbgg2xfmXqKDxfYnPLlbvXZaa8wNQRRIlRhO9sTi5fwvYBTfuGojoCG5N6y-rLss3krDchPzfzPQAUF4WaoJgRdObArea.jpg?r=a79",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "مادس ميكلسن"
-    },
-    {
-      "name": "فانيسا هادجنز"
-    },
-    {
-      "name": "كاثرين وينيك"
-    },
-    {
-      "name": "مات لوكاس"
-    },
-    {
-      "name": "فاي رين"
-    },
-    {
-      "name": "روبي في"
-    },
-    {
-      "name": "روبرت مايليت"
-    },
-    {
-      "name": "أنتوني غرانت"
-    },
-    {
-      "name": "جوش كروداس"
-    },
-    {
-      "name": "عائشة عيسى"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:37:20+00:00"
+  {
+   "name": "كاثرين وينيك"
+  },
+  {
+   "name": "مات لوكاس"
+  },
+  {
+   "name": "فاي رين"
+  },
+  {
+   "name": "روبي في"
+  },
+  {
+   "name": "روبرت مايليت"
+  },
+  {
+   "name": "أنتوني غرانت"
+  },
+  {
+   "name": "جوش كروداس"
+  },
+  {
+   "name": "عائشة عيسى"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جوناس أكرلوند",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:50:31+00:00"
 }

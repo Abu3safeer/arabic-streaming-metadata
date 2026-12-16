@@ -1,31 +1,40 @@
 {
-  "platform": "NF",
-  "id": "80158802",
-  "url": "https://www.netflix.com/sa/title/80158802",
-  "type": "movie",
-  "title": {
-    "ar": "Demetri Martin: The Overthinker",
-    "en": "Demetri Martin: The Overthinker"
+ "platform": "NF",
+ "id": "80158802",
+ "url": "https://www.netflix.com/sa/title/80158802",
+ "type": "movie",
+ "title": {
+  "ar": "Demetri Martin: The Overthinker",
+  "en": "Demetri Martin: The Overthinker"
+ },
+ "description": {
+  "ar": "يتأمّل \"ديميتري مارتن\" بدعاباته البارعة ورسوماته المميّزة فجوات الكعك المحلّى والكلاب والحانات الرياضية وأكثر حروف الأبجدية عدوانية والمزيد.",
+  "en": "With his signature one-liners and drawings, Demetri Martin muses on doughnut holes, dogs, sports bars, the alphabet's most aggressive letters and more."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQQxNj0yeADX1JbFY1G11ISSS97rTx3xGH-rMbQovrVmFumljviJ6APAUjJnq8PE6VxmeMkS1xvKT88i4hV0Rca4ETAo8H6u2i1P5C66xukj1isMablq8Q-TGQC_sxC6ky2YxA.jpg?r=027",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABe34HHr2q6Kv4KwXvpOYwxVdBpGlxYAtlqcvnokOgoWXSuWa1tTi80zY2BscZ-ftwlnPGFUYayRpXMDSTXmavJuKbungRUVC2CMx.jpg?r=5c7",
+ "year": 2018,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ديمتري مارتن"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جاي كاراس",
+   "job": "Director"
   },
-  "description": {
-    "ar": "يتأمّل \"ديميتري مارتن\" بدعاباته البارعة ورسوماته المميّزة فجوات الكعك المحلّى والكلاب والحانات الرياضية وأكثر حروف الأبجدية عدوانية والمزيد.",
-    "en": "With his signature one-liners and drawings, Demetri Martin muses on doughnut holes, dogs, sports bars, the alphabet's most aggressive letters and more."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQQxNj0yeADX1JbFY1G11ISSS97rTx3xGH-rMbQovrVmFumljviJ6APAUjJnq8PE6VxmeMkS1xvKT88i4hV0Rca4ETAo8H6u2i1P5C66xukj1isMablq8Q-TGQC_sxC6ky2YxA.jpg?r=027",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABa85S-vAmBkuxhLNdCZq_j5WT8GhpTkPLHUm8pXnurH0gmPUCusQIZFlbeJoZfH2CdHp9S3Lv0hXNO11LFU4Hg5acIteww2G7b-v.jpg?r=93a",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ديمتري مارتن"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:01:27+00:00"
+  {
+   "name": "ديمتري مارتن",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:19:47+00:00"
 }

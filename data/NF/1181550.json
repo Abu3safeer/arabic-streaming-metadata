@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "1181550",
-  "url": "https://www.netflix.com/sa/title/1181550",
-  "type": "movie",
-  "title": {
-    "ar": "Scream 2‎",
-    "en": "Scream 2"
+ "platform": "NF",
+ "id": "1181550",
+ "url": "https://www.netflix.com/sa/title/1181550",
+ "type": "movie",
+ "title": {
+  "ar": "Scream 2‎",
+  "en": "Scream 2"
+ },
+ "description": {
+  "ar": "بعد النجاة من الهجوم المروع الذي شنّه \"قناع الشبح\"، تنطلق \"سيدني بريسكوت\" إلى الكلية على أمل طي صفحة ماضيها المظلم… دعونا نتمنى لها حظًا موفقًا!",
+  "en": "After surviving Ghostface's terrifying rampage, Sidney Prescott sets out for college, hoping to leave her dark past behind. Hey, good luck with that."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABY_YOk1PPwWT63dz1gomxMwKDX4XTNp1xFilar5mphPwz7n64BFccUWSSwoOLB2QMygOvVhApu9PnPZP_fvjHMOXDDVLcK62_pey.jpg?r=3dc",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABb71dXHfzKO-1Go4OiMHw9JrVJmodxdvVY5ACZ5gC5YAgmp6mM7CSwK-S4OGyte6p8MrdFrGQAMW0s2Uf7reV7hubX8PthmtXJao.jpg?r=760",
+ "year": 1997,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "نيف كامبل"
   },
-  "description": {
-    "ar": "بعد النجاة من الهجوم المروع الذي شنّه \"قناع الشبح\"، تنطلق \"سيدني بريسكوت\" إلى الكلية على أمل طي صفحة ماضيها المظلم… دعونا نتمنى لها حظًا موفقًا!",
-    "en": "After surviving Ghostface's terrifying rampage, Sidney Prescott sets out for college, hoping to leave her dark past behind. Hey, good luck with that."
+  {
+   "name": "ديفيد أركيت"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABY_YOk1PPwWT63dz1gomxMwKDX4XTNp1xFilar5mphPwz7n64BFccUWSSwoOLB2QMygOvVhApu9PnPZP_fvjHMOXDDVLcK62_pey.jpg?r=3dc",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABb71dXHfzKO-1Go4OiMHw9JrVJmodxdvVY5ACZ5gC5YAgmp6mM7CSwK-S4OGyte6p8MrdFrGQAMW0s2Uf7reV7hubX8PthmtXJao.jpg?r=760",
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "نيف كامبل"
-    },
-    {
-      "name": "ديفيد أركيت"
-    },
-    {
-      "name": "كورتني كوكس"
-    },
-    {
-      "name": "سارة ميشيل غيلار"
-    },
-    {
-      "name": "جيمي كينيدي"
-    },
-    {
-      "name": "لوري ميتكالف"
-    },
-    {
-      "name": "إليز نيل"
-    },
-    {
-      "name": "جيري أوكونيل"
-    },
-    {
-      "name": "تيموثي أوليفانت"
-    },
-    {
-      "name": "جادا بينكيت سميث"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:59:50+00:00"
+  {
+   "name": "كورتني كوكس"
+  },
+  {
+   "name": "سارة ميشيل غيلار"
+  },
+  {
+   "name": "جيمي كينيدي"
+  },
+  {
+   "name": "لوري ميتكالف"
+  },
+  {
+   "name": "إليز نيل"
+  },
+  {
+   "name": "جيري أوكونيل"
+  },
+  {
+   "name": "تيموثي أوليفانت"
+  },
+  {
+   "name": "جادا بينكيت سميث"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ويس كرافن",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:18:17+00:00"
 }

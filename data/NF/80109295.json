@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "80109295",
-  "url": "https://www.netflix.com/sa/title/80109295",
-  "type": "movie",
-  "title": {
-    "ar": "لوح الروح",
-    "en": "Veronica"
+ "platform": "NF",
+ "id": "80109295",
+ "url": "https://www.netflix.com/sa/title/80109295",
+ "type": "movie",
+ "title": {
+  "ar": "لوح الروح",
+  "en": "Veronica"
+ },
+ "description": {
+  "ar": "في مدريد في عام 1991، وبعد إقامة جلسة استحضار أرواح في المدرسة، تشك فتاة مراهقة تعتني بأشقائها الصغار في المنزل بوجود قوًى شريرة داخل شقتهم.",
+  "en": "In 1991 Madrid, after holding a séance at school, a teen girl minding her younger siblings at home suspects an evil force has entered their apartment."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABa2VQh5Ncv3JmhYzXV9nGmfnyN_vhchfhYZ4IxtV7yArrJjiPzDejz8gXkimIrSXLbc9UReT283Mu675_kD5KXdAtE6ERoBuHm12.jpg?r=fee",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUTbp959FHX5Q7Ffgtj7Wy4U4VPBvGhoxsLBum399v2L2xT76Vdgt_t6r8fXHMqm6YXnGsYJJ6fTVEtv1RPMiUGvw5V8AEPVq9Zf.jpg?r=6a4",
+ "year": 2017,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ساندرا إسكاثينا"
   },
-  "description": {
-    "ar": "في مدريد في عام 1991، وبعد إقامة جلسة استحضار أرواح في المدرسة، تشك فتاة مراهقة تعتني بأشقائها الصغار في المنزل بوجود قوًى شريرة داخل شقتهم.",
-    "en": "In 1991 Madrid, after holding a séance at school, a teen girl minding her younger siblings at home suspects an evil force has entered their apartment."
+  {
+   "name": "كلوديا بلاثير"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABa2VQh5Ncv3JmhYzXV9nGmfnyN_vhchfhYZ4IxtV7yArrJjiPzDejz8gXkimIrSXLbc9UReT283Mu675_kD5KXdAtE6ERoBuHm12.jpg?r=fee",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABa6j_Tq0ZiFukzmF5ynYTL2AMau6HCg9rXvDanDMmkNRBiSqg13qqKzgk6svDBPu2Yhk4qVwVKCKNWAEgrd44DMSiF4_jwrzkIKW.jpg?r=08f",
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ساندرا إسكاثينا"
-    },
-    {
-      "name": "كلوديا بلاثير"
-    },
-    {
-      "name": "برونا غونزاليس"
-    },
-    {
-      "name": "إيبان تشابيرو"
-    },
-    {
-      "name": "آنا تورنت"
-    },
-    {
-      "name": "كونسويلو تروخيو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:14:48+00:00"
+  {
+   "name": "برونا غونزاليس"
+  },
+  {
+   "name": "إيبان تشابيرو"
+  },
+  {
+   "name": "آنا تورنت"
+  },
+  {
+   "name": "كونسويلو تروخيو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "باكو بلازا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:34:23+00:00"
 }

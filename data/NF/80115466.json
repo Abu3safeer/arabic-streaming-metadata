@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80115466",
-  "url": "https://www.netflix.com/sa/title/80115466",
-  "type": "movie",
-  "title": {
-    "ar": "BLAME!‎",
-    "en": "BLAME!"
+ "platform": "NF",
+ "id": "80115466",
+ "url": "https://www.netflix.com/sa/title/80115466",
+ "type": "movie",
+ "title": {
+  "ar": "BLAME!‎",
+  "en": "BLAME!"
+ },
+ "description": {
+  "ar": "في قلب مدينة هائلة تتكاثر ذاتيًا ولا همّ لها سوى إبادة كل أشكال الحياة، يخرج المقاتل الوحيد \"كيلي\" ليقود ثلّة من البشر الساعين للنجاة.",
+  "en": "Inside a vast, self-replicating city bent on eliminating all life, mysterious loner Killy emerges to guide a remnant of humanity desperate to survive."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYhTJF9rW4XtUtwP_P1CMlnOrbkwQCPau0WMNNlV20lO13DmLcw3XG_zBnjJzASZxkl6fSGaPVOUygEmET-saepgzkdmx3XR1z0p2ShAkGLf2FVn_B4M0uhf6x2-Q_x8zG31tA.jpg?r=675",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABa3HJzDMG1wF5W3Vv-j0P_Rq1zmLCD3ARh1RTHk6O1jwuIRWGyk4EEZohk-iKOR_JCe_AtBF6RNh-8Tq0Lpez7Tg2ozGuqyQmFIR.jpg?r=896",
+ "year": 2017,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "تاكاهيرو ساكوراي"
   },
-  "description": {
-    "ar": "في قلب مدينة هائلة تتكاثر ذاتيًا ولا همّ لها سوى إبادة كل أشكال الحياة، يخرج المقاتل الوحيد \"كيلي\" ليقود ثلّة من البشر الساعين للنجاة.",
-    "en": "Inside a vast, self-replicating city bent on eliminating all life, mysterious loner Killy emerges to guide a remnant of humanity desperate to survive."
+  {
+   "name": "كانا هانازاوا"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYhTJF9rW4XtUtwP_P1CMlnOrbkwQCPau0WMNNlV20lO13DmLcw3XG_zBnjJzASZxkl6fSGaPVOUygEmET-saepgzkdmx3XR1z0p2ShAkGLf2FVn_B4M0uhf6x2-Q_x8zG31tA.jpg?r=675",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABa3HJzDMG1wF5W3Vv-j0P_Rq1zmLCD3ARh1RTHk6O1jwuIRWGyk4EEZohk-iKOR_JCe_AtBF6RNh-8Tq0Lpez7Tg2ozGuqyQmFIR.jpg?r=896",
-  "year": 2017,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "تاكاهيرو ساكوراي"
-    },
-    {
-      "name": "كانا هانازاوا"
-    },
-    {
-      "name": "سورا أماميا"
-    },
-    {
-      "name": "كازوهيرو ياماجي"
-    },
-    {
-      "name": "مامورو ميانو"
-    },
-    {
-      "name": "أيا سوزاكي"
-    },
-    {
-      "name": "نوبوناغا شيمازاكي"
-    },
-    {
-      "name": "يوكي كاجي"
-    },
-    {
-      "name": "أكي تويوساكي"
-    },
-    {
-      "name": "ساوري هايامي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:36:10+00:00"
+  {
+   "name": "سورا أماميا"
+  },
+  {
+   "name": "كازوهيرو ياماجي"
+  },
+  {
+   "name": "مامورو ميانو"
+  },
+  {
+   "name": "أيا سوزاكي"
+  },
+  {
+   "name": "نوبوناغا شيمازاكي"
+  },
+  {
+   "name": "يوكي كاجي"
+  },
+  {
+   "name": "أكي تويوساكي"
+  },
+  {
+   "name": "ساوري هايامي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "هيرويوكي سيشيتا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:49:32+00:00"
 }

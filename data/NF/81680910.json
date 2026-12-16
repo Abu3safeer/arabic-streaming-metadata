@@ -1,27 +1,36 @@
 {
-  "platform": "NF",
-  "id": "81680910",
-  "url": "https://www.netflix.com/sa/title/81680910",
-  "type": "movie",
-  "title": {
-    "ar": "وجهًا لوجه مع منظمة \"إيتا\" الباسكية: أحاديث مع إرهابي",
-    "en": "Face to Face with ETA: Conversations with a Terrorist"
+ "platform": "NF",
+ "id": "81680910",
+ "url": "https://www.netflix.com/sa/title/81680910",
+ "type": "movie",
+ "title": {
+  "ar": "وجهًا لوجه مع منظمة \"إيتا\" الباسكية: أحاديث مع إرهابي",
+  "en": "Face to Face with ETA: Conversations with a Terrorist"
+ },
+ "description": {
+  "ar": "يتحدّث \"يوسو إيروتوكويتسيا\"، المعروف أيضًا باسم \"يوسو تيرنيرا\"، عن تورّطه مع الجماعة الإرهابية \"إيتا\" خلال مقابلة مستفيضة مع الصحفي \"جوردي إيفولي\".",
+  "en": "Josu Urrutikoetxea, also known as Josu Ternera, gives an exhaustive interview to journalist Jordi Évole about his involvement in the terrorist group ETA."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABamzX70fJ51auvMam2Lm2Btihxjkf4h_CxM7ObcO55u6KY_CtZfKoGmBfoYsTm3g_QcGpFGu_nyeSozkHTDG9uX1kFjfQQ4haP68ElT0rdDhD31Vq_w0exFYNnAKRA-ngQ619Q.jpg?r=c9a",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABct1pJ3-CZ1KhGaHM36sDTGRreHmFOxSKpkaEYo52WhydN5l6JjxuY0tuHWM2F99fiax20fmkfhVG6en34hSzpKZT2c7kH30mo3c.jpg?r=1af",
+ "year": 2023,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [],
+ "crew": [
+  {
+   "name": "جوردي إيفولي",
+   "job": "Director"
   },
-  "description": {
-    "ar": "يتحدّث \"يوسو إيروتوكويتسيا\"، المعروف أيضًا باسم \"يوسو تيرنيرا\"، عن تورّطه مع الجماعة الإرهابية \"إيتا\" خلال مقابلة مستفيضة مع الصحفي \"جوردي إيفولي\".",
-    "en": "Josu Urrutikoetxea, also known as Josu Ternera, gives an exhaustive interview to journalist Jordi Évole about his involvement in the terrorist group ETA."
-  },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABamzX70fJ51auvMam2Lm2Btihxjkf4h_CxM7ObcO55u6KY_CtZfKoGmBfoYsTm3g_QcGpFGu_nyeSozkHTDG9uX1kFjfQQ4haP68ElT0rdDhD31Vq_w0exFYNnAKRA-ngQ619Q.jpg?r=c9a",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABct1pJ3-CZ1KhGaHM36sDTGRreHmFOxSKpkaEYo52WhydN5l6JjxuY0tuHWM2F99fiax20fmkfhVG6en34hSzpKZT2c7kH30mo3c.jpg?r=1af",
-  "year": 2023,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:17:23+00:00"
+  {
+   "name": "ماريوس سانشيز",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:37:45+00:00"
 }

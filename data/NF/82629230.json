@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "82629230",
-  "url": "https://www.netflix.com/sa/title/82629230",
-  "type": "movie",
-  "title": {
-    "ar": "مع الحب",
-    "en": "With Love"
+ "platform": "NF",
+ "id": "82629230",
+ "url": "https://www.netflix.com/sa/title/82629230",
+ "type": "movie",
+ "title": {
+  "ar": "مع الحب",
+  "en": "With Love"
+ },
+ "description": {
+  "ar": "حين يلتقي زميلان سابقان على مقاعد الدراسة في موعد غرامي مُدبَّر، يقرران إحياء علاقتهما القديمة والبوح بمشاعر لم يُفصِحا عنها من قبل، فيما يزدادان قربًا من بعضهما.",
+  "en": "When old schoolmates meet on a blind date, they resolve to reconnect with past flames and express unspoken feelings, while growing closer to each other."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWY3ruQ-GTuu3HJpY4nV2WjHO2dZ1ByJFy1-gNvYve7DGR66Df_so1-zvmM8nADdNzGFmeXNp4HHVZ0OKRBQwVCN0O8xOKnJlvN9.jpg?r=ac9",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSWj_YqQuwZnZyDkRzN8gjdNfBEPKo00XZOrdcG8yiOHX895VbiMzIlPK9rUTVcBFDTq021iWpdjL6_48W6GY27k_hzSG2UiAXLy.jpg?r=a13",
+ "year": 2026,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أبيشان جيفنت"
   },
-  "description": {
-    "ar": "حين يلتقي زميلان سابقان على مقاعد الدراسة في موعد غرامي مُدبَّر، يقرران إحياء علاقتهما القديمة والبوح بمشاعر لم يُفصِحا عنها من قبل، فيما يزدادان قربًا من بعضهما.",
-    "en": "When old schoolmates meet on a blind date, they resolve to reconnect with past flames and express unspoken feelings, while growing closer to each other."
+  {
+   "name": "أنسوارا راجان"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWY3ruQ-GTuu3HJpY4nV2WjHO2dZ1ByJFy1-gNvYve7DGR66Df_so1-zvmM8nADdNzGFmeXNp4HHVZ0OKRBQwVCN0O8xOKnJlvN9.jpg?r=ac9",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABVvbpGWH73hciIT66pjT5AYb8MK9-NmLDQNn3uYWW2xKzZNUzfEyZghOcrqRKZLeLbleHik-s5g0AVezYGvL-4IsM9LCrR44zuWu.jpg?r=696",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أبيشان جيفنت"
-    },
-    {
-      "name": "أنسوارا راجان"
-    },
-    {
-      "name": "سارافانان"
-    },
-    {
-      "name": "تيني موروغان"
-    },
-    {
-      "name": "كافيا أنيل"
-    },
-    {
-      "name": "هاريش كومار"
-    },
-    {
-      "name": "ساتشين ناتشيابان"
-    },
-    {
-      "name": "ساتشانا ناميداس"
-    },
-    {
-      "name": "آر جاي أنانتي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:33:50+00:00"
+  {
+   "name": "سارافانان"
+  },
+  {
+   "name": "تيني موروغان"
+  },
+  {
+   "name": "كافيا أنيل"
+  },
+  {
+   "name": "هاريش كومار"
+  },
+  {
+   "name": "ساتشين ناتشيابان"
+  },
+  {
+   "name": "ساتشانا ناميداس"
+  },
+  {
+   "name": "آر جاي أنانتي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مادهان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:47:32+00:00"
 }

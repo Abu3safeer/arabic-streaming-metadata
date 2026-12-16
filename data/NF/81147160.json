@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81147160",
-  "url": "https://www.netflix.com/sa/title/81147160",
-  "type": "movie",
-  "title": {
-    "ar": "رسائل لولدي",
-    "en": "Notes for My Son"
+ "platform": "NF",
+ "id": "81147160",
+ "url": "https://www.netflix.com/sa/title/81147160",
+ "type": "movie",
+ "title": {
+  "ar": "رسائل لولدي",
+  "en": "Notes for My Son"
+ },
+ "description": {
+  "ar": "تصارع امرأة سرطانًا قاتلًا، فتدوّن مذكّراتها الفريدة من نوعها عن الحياة والموت والحبّ كي يتذكّرها ابنها… عمل مستوحًى من قصّة حقيقية.",
+  "en": "Battling terminal cancer, a woman writes a one of a kind notebook about life, death and love for her son to remember her by. Based on a true story."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbGyt-VD10vGqKeYu9F6IY_1wizs1iTmULxil1ZjbcxAfjm7h1r-P6nf9T8sEfwebfREbkpAH9Dj2qlKDVH2QXhlf5CD2BLn2MPFFv9Lq8pI_cchaNRSaQMBOHflNcwFqjQzig.jpg?r=28f",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABW5waLSK65e5SOkNCCdbVzg2hb0Od7WyIzOd5tnh7EOzRbb1F9WCF9rOfK8wu0yWgseO-6u5p7I9Ycs0wmWKg4OwOb15WXUEUBQa.jpg?r=5d1",
+ "year": 2020,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "باليريا بيرتوتشيلي"
   },
-  "description": {
-    "ar": "تصارع امرأة سرطانًا قاتلًا، فتدوّن مذكّراتها الفريدة من نوعها عن الحياة والموت والحبّ كي يتذكّرها ابنها… عمل مستوحًى من قصّة حقيقية.",
-    "en": "Battling terminal cancer, a woman writes a one of a kind notebook about life, death and love for her son to remember her by. Based on a true story."
+  {
+   "name": "إستيبان لاموتيه"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbGyt-VD10vGqKeYu9F6IY_1wizs1iTmULxil1ZjbcxAfjm7h1r-P6nf9T8sEfwebfREbkpAH9Dj2qlKDVH2QXhlf5CD2BLn2MPFFv9Lq8pI_cchaNRSaQMBOHflNcwFqjQzig.jpg?r=28f",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABW5waLSK65e5SOkNCCdbVzg2hb0Od7WyIzOd5tnh7EOzRbb1F9WCF9rOfK8wu0yWgseO-6u5p7I9Ycs0wmWKg4OwOb15WXUEUBQa.jpg?r=5d1",
-  "year": 2020,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "باليريا بيرتوتشيلي"
-    },
-    {
-      "name": "إستيبان لاموتيه"
-    },
-    {
-      "name": "خوليان سورين"
-    },
-    {
-      "name": "ماوريسيو دايوب"
-    },
-    {
-      "name": "مالينا بيتشوت"
-    },
-    {
-      "name": "كاتارينا سبينيتا"
-    },
-    {
-      "name": "كارلا كيفيدو"
-    },
-    {
-      "name": "أنيتا باولس"
-    },
-    {
-      "name": "مونيكا أنتوبولوس"
-    },
-    {
-      "name": "باولا باريينتوس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:39:18+00:00"
+  {
+   "name": "خوليان سورين"
+  },
+  {
+   "name": "ماوريسيو دايوب"
+  },
+  {
+   "name": "مالينا بيتشوت"
+  },
+  {
+   "name": "كاتارينا سبينيتا"
+  },
+  {
+   "name": "كارلا كيفيدو"
+  },
+  {
+   "name": "أنيتا باولس"
+  },
+  {
+   "name": "مونيكا أنتوبولوس"
+  },
+  {
+   "name": "باولا باريينتوس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كارلوس سورين",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:23:18+00:00"
 }

@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81468397",
-  "url": "https://www.netflix.com/sa/title/81468397",
-  "type": "movie",
-  "title": {
-    "ar": "بعيد المنال إلى الأبد",
-    "en": "Forever Out of My League"
+ "platform": "NF",
+ "id": "81468397",
+ "url": "https://www.netflix.com/sa/title/81468397",
+ "type": "movie",
+ "title": {
+  "ar": "بعيد المنال إلى الأبد",
+  "en": "Forever Out of My League"
+ },
+ "description": {
+  "ar": "تصبح الحياة على المحكّ بعد عملية \"مارتا\"، ويبدو الحبّ الحقيقي قريب المنال… ولكن هل تستطيع المشاعر التغلّب على أسرار قديمة ومصير مُتقلّب؟",
+  "en": "Life hangs in the balance after Marta's operation, with true love just within reach. But can the heart prevail against old secrets — and fickle fate?"
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQ6uRw5usrRfCTKk-wjoqV11jM90WX9YvWXQx89RK3sdNRJ10I2CJ7AMlyTLU7HqzOvPA6QgfHQ1xvK2PmsT6U8vYgCbN_odDdAMXuKtJ3683MH5nFK0hM0pvrSz47CmxvxyZA.jpg?r=d58",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVAZ_y95CeSKIpxIRvnR-Q4qyTnHAioEtex19j_4qqNoumm29l5Ao_shyY6s4x2oBTImL6wDIEQHUljc2T-xEMVhuvIN3EJnwtdL.jpg?r=cba",
+ "year": 2022,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "لودوفيكا فرانشيسكوني"
   },
-  "description": {
-    "ar": "تصبح الحياة على المحكّ بعد عملية \"مارتا\"، ويبدو الحبّ الحقيقي قريب المنال… ولكن هل تستطيع المشاعر التغلّب على أسرار قديمة ومصير مُتقلّب؟",
-    "en": "Life hangs in the balance after Marta's operation, with true love just within reach. But can the heart prevail against old secrets — and fickle fate?"
+  {
+   "name": "جانكارلو كوماري"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQ6uRw5usrRfCTKk-wjoqV11jM90WX9YvWXQx89RK3sdNRJ10I2CJ7AMlyTLU7HqzOvPA6QgfHQ1xvK2PmsT6U8vYgCbN_odDdAMXuKtJ3683MH5nFK0hM0pvrSz47CmxvxyZA.jpg?r=d58",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVAZ_y95CeSKIpxIRvnR-Q4qyTnHAioEtex19j_4qqNoumm29l5Ao_shyY6s4x2oBTImL6wDIEQHUljc2T-xEMVhuvIN3EJnwtdL.jpg?r=cba",
-  "year": 2022,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "لودوفيكا فرانشيسكوني"
-    },
-    {
-      "name": "جانكارلو كوماري"
-    },
-    {
-      "name": "غايا مشالي"
-    },
-    {
-      "name": "جوزيف جورا"
-    },
-    {
-      "name": "جيني دي نوتشي"
-    },
-    {
-      "name": "دروسيلا فوير"
-    },
-    {
-      "name": "ريكاردو نيتشايفورو"
-    },
-    {
-      "name": "دييغو جانغراسو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:56:34+00:00"
+  {
+   "name": "غايا مشالي"
+  },
+  {
+   "name": "جوزيف جورا"
+  },
+  {
+   "name": "جيني دي نوتشي"
+  },
+  {
+   "name": "دروسيلا فوير"
+  },
+  {
+   "name": "ريكاردو نيتشايفورو"
+  },
+  {
+   "name": "دييغو جانغراسو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كلاوديو نورزا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:14:28+00:00"
 }

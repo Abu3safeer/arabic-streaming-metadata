@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "82034833",
-  "url": "https://www.netflix.com/sa/title/82034833",
-  "type": "movie",
-  "title": {
-    "ar": "جات",
-    "en": "Jaat"
+ "platform": "NF",
+ "id": "82034833",
+ "url": "https://www.netflix.com/sa/title/82034833",
+ "type": "movie",
+ "title": {
+  "ar": "جات",
+  "en": "Jaat"
+ },
+ "description": {
+  "ar": "يسافر غريب غامض إلى بلدة نائية يسيطر عليها زعيم جريمة قاسٍ، وهو عازم على تنفيذ مهمة عنيفة يسعى من خلالها إلى استعادة العدالة لشعبها.",
+  "en": "A mysterious stranger journeys to a remote town controlled by a callous crime lord, with one violent mission — restoring justice to its people."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeN8wViDOKCj8O7YJ2NmSnime0zD6xdZoNNmbNhw6a3GrC6RHi5ag3fYNJUK70_X3BI3Pu97zM8TS3R-h-Hq1aPiEq4ObUIgzwZs.jpg?r=062",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABffkiLLz_-kSEOXEayKh_MHbHAcLUnekFuhbHHVxR9lXMk84e6CkG38l_HudtwuFjwcar21G7Rb5c4XLiQDmKEhgLhv3kDJO-dKt.jpg?r=dc4",
+ "year": 2025,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "سوني ديول"
   },
-  "description": {
-    "ar": "يسافر غريب غامض إلى بلدة نائية يسيطر عليها زعيم جريمة قاسٍ، وهو عازم على تنفيذ مهمة عنيفة يسعى من خلالها إلى استعادة العدالة لشعبها.",
-    "en": "A mysterious stranger journeys to a remote town controlled by a callous crime lord, with one violent mission — restoring justice to its people."
+  {
+   "name": "رانديب هودا"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeN8wViDOKCj8O7YJ2NmSnime0zD6xdZoNNmbNhw6a3GrC6RHi5ag3fYNJUK70_X3BI3Pu97zM8TS3R-h-Hq1aPiEq4ObUIgzwZs.jpg?r=062",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABVFFalEi1UXPyXZN-k04yI_2OPjuRJg_Ub7yR7zhnOznKfSnTP2oIvXSnanb3MP4eSfxKRABTLX2BLnieiGE4l7JZhMva7glWtLO.jpg?r=35a",
-  "year": 2025,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "سوني ديول"
-    },
-    {
-      "name": "رانديب هودا"
-    },
-    {
-      "name": "فينيت كومار سينغ"
-    },
-    {
-      "name": "سيآمي كير"
-    },
-    {
-      "name": "جاغاباثي بابو"
-    },
-    {
-      "name": "ريجينا كاساندرا"
-    },
-    {
-      "name": "راميا كريشنان"
-    },
-    {
-      "name": "زارينا وهاب"
-    },
-    {
-      "name": "أورفاشي روتيلا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:41:21+00:00"
+  {
+   "name": "فينيت كومار سينغ"
+  },
+  {
+   "name": "سيآمي كير"
+  },
+  {
+   "name": "جاغاباثي بابو"
+  },
+  {
+   "name": "ريجينا كاساندرا"
+  },
+  {
+   "name": "راميا كريشنان"
+  },
+  {
+   "name": "زارينا وهاب"
+  },
+  {
+   "name": "أورفاشي روتيلا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "غوبيشاند مالينيني",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:55:50+00:00"
 }

@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81740214",
-  "url": "https://www.netflix.com/sa/title/81740214",
-  "type": "movie",
-  "title": {
-    "ar": "Hi Papa (Hindi)‎",
-    "en": "Hi Papa (Hindi)"
+ "platform": "NF",
+ "id": "81740214",
+ "url": "https://www.netflix.com/sa/title/81740214",
+ "type": "movie",
+ "title": {
+  "ar": "Hi Papa (Hindi)‎",
+  "en": "Hi Papa (Hindi)"
+ },
+ "description": {
+  "ar": "A 6-year-old with cystic fibrosis recruits the help of an enigmatic new friend to convince her single dad to tell her about her mother.",
+  "en": "A 6-year-old with cystic fibrosis recruits the help of an enigmatic new friend to convince her single dad to tell her about her mother."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQb2ekh6h-yBtpRP4FnDx_MqWFvNU1XgcUk5y1j-vtRRc4gyFAno_PNScrkMYDbbgOf7hlwEmHnvC6R6ZH2n_W1gE_90EZQ6TXKi.jpg?r=2d5",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABSBSu7YGHeznKDrS7mP9NvH5TRAathmS4L-tgq3usyet2DmlNA3rIyWMxiYZwPe2ve1hPoAHzaEYBs72mxyaJ3Pr-f-dehYNKoTi.jpg?r=3f5",
+ "year": 2023,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ناني"
   },
-  "description": {
-    "ar": "A 6-year-old with cystic fibrosis recruits the help of an enigmatic new friend to convince her single dad to tell her about her mother.",
-    "en": "A 6-year-old with cystic fibrosis recruits the help of an enigmatic new friend to convince her single dad to tell her about her mother."
+  {
+   "name": "مرونال تاكور"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQb2ekh6h-yBtpRP4FnDx_MqWFvNU1XgcUk5y1j-vtRRc4gyFAno_PNScrkMYDbbgOf7hlwEmHnvC6R6ZH2n_W1gE_90EZQ6TXKi.jpg?r=2d5",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ناني"
-    },
-    {
-      "name": "مرونال تاكور"
-    },
-    {
-      "name": "كيارا كانا"
-    },
-    {
-      "name": "جايارام"
-    },
-    {
-      "name": "نصار"
-    },
-    {
-      "name": "أنجاد بيدي"
-    },
-    {
-      "name": "شيلبا تولاسكار"
-    },
-    {
-      "name": "بريادارشي بوليكوندا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:13:54+00:00"
+  {
+   "name": "كيارا كانا"
+  },
+  {
+   "name": "جايارام"
+  },
+  {
+   "name": "نصار"
+  },
+  {
+   "name": "أنجاد بيدي"
+  },
+  {
+   "name": "شيلبا تولاسكار"
+  },
+  {
+   "name": "بريادارشي بوليكوندا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "شوريوف",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:45:37+00:00"
 }

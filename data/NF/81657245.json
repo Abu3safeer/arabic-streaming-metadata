@@ -1,34 +1,39 @@
 {
-  "platform": "NF",
-  "id": "81657245",
-  "url": "https://www.netflix.com/sa/title/81657245",
-  "type": "movie",
-  "title": {
-    "ar": "الضوء الذي نحمله: ميشيل أوباما وأوبرا وينفري",
-    "en": "The Light We Carry: Michelle Obama and Oprah Winfrey"
+ "platform": "NF",
+ "id": "81657245",
+ "url": "https://www.netflix.com/sa/title/81657245",
+ "type": "movie",
+ "title": {
+  "ar": "الضوء الذي نحمله: ميشيل أوباما وأوبرا وينفري",
+  "en": "The Light We Carry: Michelle Obama and Oprah Winfrey"
+ },
+ "description": {
+  "ar": "تسبر \"ميشيل أوباما\" أغوار التحديات ودروس الحياة التي شكّلت خطوط كتابها الثاني الأكثر مبيعًا في حوار مثرٍ مع \"أوبرا وينفري\".",
+  "en": "Michelle Obama delves into the challenges and life lessons that shaped her second bestselling book in an illuminating conversation with Oprah Winfrey."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeWe70rfGxlXjjaZN091CtDeOkouzv1wjdy0pniRJs3IXVY1JGLVO6i10Lu3Eq2eg7bbc_vr4I6KOkx--uKnIg7qwwHcQNxUCL16zgdA2iCMkNxpPRrr2_iw3kMpt83J6VL4VA.jpg?r=153",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVPCCMdmwIzatofq2hUvdzHwy3sKFbAzQwXBzG7RLwUEpbRHV7ZXvuUY_7Kc4ZzVuSxRa4A4tdC5ka4jKms1RffK9ro6d9p1XrjE.jpg?r=777",
+ "year": 2023,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ميشيل أوباما"
   },
-  "description": {
-    "ar": "تسبر \"ميشيل أوباما\" أغوار التحديات ودروس الحياة التي شكّلت خطوط كتابها الثاني الأكثر مبيعًا في حوار مثرٍ مع \"أوبرا وينفري\".",
-    "en": "Michelle Obama delves into the challenges and life lessons that shaped her second bestselling book in an illuminating conversation with Oprah Winfrey."
-  },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeWe70rfGxlXjjaZN091CtDeOkouzv1wjdy0pniRJs3IXVY1JGLVO6i10Lu3Eq2eg7bbc_vr4I6KOkx--uKnIg7qwwHcQNxUCL16zgdA2iCMkNxpPRrr2_iw3kMpt83J6VL4VA.jpg?r=153",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVPCCMdmwIzatofq2hUvdzHwy3sKFbAzQwXBzG7RLwUEpbRHV7ZXvuUY_7Kc4ZzVuSxRa4A4tdC5ka4jKms1RffK9ro6d9p1XrjE.jpg?r=777",
-  "year": 2023,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ميشيل أوباما"
-    },
-    {
-      "name": "أوبرا وينفري"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:38:22+00:00"
+  {
+   "name": "أوبرا وينفري"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ليندا مندوزا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:51:45+00:00"
 }

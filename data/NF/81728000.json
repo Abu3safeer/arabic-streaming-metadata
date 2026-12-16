@@ -1,31 +1,40 @@
 {
-  "platform": "NF",
-  "id": "81728000",
-  "url": "https://www.netflix.com/sa/title/81728000",
-  "type": "movie",
-  "title": {
-    "ar": "لاريسا: جانب أنيتا الآخر",
-    "en": "Larissa: The Other Side of Anitta"
+ "platform": "NF",
+ "id": "81728000",
+ "url": "https://www.netflix.com/sa/title/81728000",
+ "type": "movie",
+ "title": {
+  "ar": "لاريسا: جانب أنيتا الآخر",
+  "en": "Larissa: The Other Side of Anitta"
+ },
+ "description": {
+  "ar": "تكشف نجمة البوب البرازيلية \"أنيتا\" عن عالمها الأكثر حميمية في هذا الفيلم الوثائقي الذي يستكشف هويتها المزدوجة وصراعاتها الشخصية وسعيها للبحث عن البهجة.",
+  "en": "Brazilian pop star Anitta reveals her most intimate world yet in this documentary that explores her dual identity, personal struggles and search for joy."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYZ8ohkYJDYnj56cQ2K_C8Xcr4BowmwkNe5iqUuCUcM_kv-g7nmsWhrOY8jUYIXbO5o6KXVN9TXXbsb6qaPXhvB5Vygidj3mOImQU6qofXEERGSssD7CbaKMmMPRaXwervIb3g.jpg?r=ddc",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABW7gVcn0g_KWoM2BZ-Ft57n_5JcQSItVWqCsAg-tWlGSbmW7ArCgByfTNufGjbM_F9eRV-kY3ZNcoyAc1IVAoWxuf8K0KlzhFoxn.jpg?r=d2f",
+ "year": 2025,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أنيتا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جواو واينر",
+   "job": "Director"
   },
-  "description": {
-    "ar": "تكشف نجمة البوب البرازيلية \"أنيتا\" عن عالمها الأكثر حميمية في هذا الفيلم الوثائقي الذي يستكشف هويتها المزدوجة وصراعاتها الشخصية وسعيها للبحث عن البهجة.",
-    "en": "Brazilian pop star Anitta reveals her most intimate world yet in this documentary that explores her dual identity, personal struggles and search for joy."
-  },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYZ8ohkYJDYnj56cQ2K_C8Xcr4BowmwkNe5iqUuCUcM_kv-g7nmsWhrOY8jUYIXbO5o6KXVN9TXXbsb6qaPXhvB5Vygidj3mOImQU6qofXEERGSssD7CbaKMmMPRaXwervIb3g.jpg?r=ddc",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABW7gVcn0g_KWoM2BZ-Ft57n_5JcQSItVWqCsAg-tWlGSbmW7ArCgByfTNufGjbM_F9eRV-kY3ZNcoyAc1IVAoWxuf8K0KlzhFoxn.jpg?r=d2f",
-  "year": 2025,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أنيتا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:38:26+00:00"
+  {
+   "name": "بيدرو كانتيلمو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:51:52+00:00"
 }

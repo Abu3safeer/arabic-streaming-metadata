@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81280352",
-  "url": "https://www.netflix.com/sa/title/81280352",
-  "type": "movie",
-  "title": {
-    "ar": "غانغباي كاثياوادي",
-    "en": "Gangubai Kathiawadi"
+ "platform": "NF",
+ "id": "81280352",
+ "url": "https://www.netflix.com/sa/title/81280352",
+ "type": "movie",
+ "title": {
+  "ar": "غانغباي كاثياوادي",
+  "en": "Gangubai Kathiawadi"
+ },
+ "description": {
+  "ar": "تُخدع شابّة وتُباع لبيت هوًى، لكنّها تستردّ قوّتها بشجاعة مستغلّةً علاقات لها في الساحة الإجرامية لتحرّك العالم الذي كانت يومًا لعبة في يده.",
+  "en": "Duped and sold to a brothel, a young woman fearlessly reclaims her power, using underworld connections to preside over the world she was once a pawn in."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVeIUL5SDDJkvgu6NtfYlnHmROxynAJ9D7SMLtZ3AJ-LNsozAL9McTxf_oTMYGK6eH4I51f6xh7QS3dsfuWOKhf6D_QVQBURXVuc.jpg?r=eb9",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABW_UIgpOzEWl6reuIkilfRVbD7Yz3fw5nCLZnIdma_zfSk8_Gr3agENlVz_zS1m9Q20lTWwcNGnFn4eIsmKLM8PDxhFitZ3XLWuB.jpg?r=94f",
+ "year": 2022,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "عليا بهات"
   },
-  "description": {
-    "ar": "تُخدع شابّة وتُباع لبيت هوًى، لكنّها تستردّ قوّتها بشجاعة مستغلّةً علاقات لها في الساحة الإجرامية لتحرّك العالم الذي كانت يومًا لعبة في يده.",
-    "en": "Duped and sold to a brothel, a young woman fearlessly reclaims her power, using underworld connections to preside over the world she was once a pawn in."
+  {
+   "name": "فيجاي راز"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVeIUL5SDDJkvgu6NtfYlnHmROxynAJ9D7SMLtZ3AJ-LNsozAL9McTxf_oTMYGK6eH4I51f6xh7QS3dsfuWOKhf6D_QVQBURXVuc.jpg?r=eb9",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABW_UIgpOzEWl6reuIkilfRVbD7Yz3fw5nCLZnIdma_zfSk8_Gr3agENlVz_zS1m9Q20lTWwcNGnFn4eIsmKLM8PDxhFitZ3XLWuB.jpg?r=94f",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "عليا بهات"
-    },
-    {
-      "name": "فيجاي راز"
-    },
-    {
-      "name": "سيما باهوا"
-    },
-    {
-      "name": "أجاي ديفغان"
-    },
-    {
-      "name": "جيم سارب"
-    },
-    {
-      "name": "تشايا كادام"
-    },
-    {
-      "name": "شانتانو ماهيشواري"
-    },
-    {
-      "name": "إنديرا تيواري"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:30:34+00:00"
+  {
+   "name": "سيما باهوا"
+  },
+  {
+   "name": "أجاي ديفغان"
+  },
+  {
+   "name": "جيم سارب"
+  },
+  {
+   "name": "تشايا كادام"
+  },
+  {
+   "name": "شانتانو ماهيشواري"
+  },
+  {
+   "name": "إنديرا تيواري"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سانجاي ليلا بانسالي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:16:58+00:00"
 }

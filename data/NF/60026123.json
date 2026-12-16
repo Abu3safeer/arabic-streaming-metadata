@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "60026123",
-  "url": "https://www.netflix.com/sa/title/60026123",
-  "type": "movie",
-  "title": {
-    "ar": "ديردفيل",
-    "en": "Daredevil"
+ "platform": "NF",
+ "id": "60026123",
+ "url": "https://www.netflix.com/sa/title/60026123",
+ "type": "movie",
+ "title": {
+  "ar": "ديردفيل",
+  "en": "Daredevil"
+ },
+ "description": {
+  "ar": "عقب فقدانه البصر وهو طفل في حادث متعلق بالنفايات البيولوجية، يكتسب محامٍ في مدينة \"نيويورك\" حواسًا خارقة ويتبنّى هوية سرّية لمحاربة منظمة إجرامية قوية.",
+  "en": "Blinded as a child in a biowaste accident, a New York lawyer gains supernatural senses and adopts a secret identity to take down a powerful crime ring."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABW8iNZcx5JePlioBxoeYsHYFR3Rx6oqSCGj3y8u0jBHOvpDOItho6yxeKVkUS3N4vLw4Gn48vOCz6ehs8eLlWihPUxAOczuV9FDo.jpg?r=eea",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYCf6Oc5jFyVmmMLKYKzecaucs7FZrW1rJdxl4dvEN2T-EN4WfxIZ-ENM272-XjVrdLqPcrNVrFQdMpnoCfJvwrzDNSj9H8_NQHX.jpg?r=b52",
+ "year": 2003,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "بن أفليك"
   },
-  "description": {
-    "ar": "عقب فقدانه البصر وهو طفل في حادث متعلق بالنفايات البيولوجية، يكتسب محامٍ في مدينة \"نيويورك\" حواسًا خارقة ويتبنّى هوية سرّية لمحاربة منظمة إجرامية قوية.",
-    "en": "Blinded as a child in a biowaste accident, a New York lawyer gains supernatural senses and adopts a secret identity to take down a powerful crime ring."
+  {
+   "name": "جينيفر غارنر"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABW8iNZcx5JePlioBxoeYsHYFR3Rx6oqSCGj3y8u0jBHOvpDOItho6yxeKVkUS3N4vLw4Gn48vOCz6ehs8eLlWihPUxAOczuV9FDo.jpg?r=eea",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYCf6Oc5jFyVmmMLKYKzecaucs7FZrW1rJdxl4dvEN2T-EN4WfxIZ-ENM272-XjVrdLqPcrNVrFQdMpnoCfJvwrzDNSj9H8_NQHX.jpg?r=b52",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "بن أفليك"
-    },
-    {
-      "name": "جينيفر غارنر"
-    },
-    {
-      "name": "مايكل كلارك دانكن"
-    },
-    {
-      "name": "كولين فاريل"
-    },
-    {
-      "name": "جو بانتوليانو"
-    },
-    {
-      "name": "جون فافرو"
-    },
-    {
-      "name": "ديفيد كيث"
-    },
-    {
-      "name": "إريك أفاري"
-    },
-    {
-      "name": "بول بن فيكتور"
-    },
-    {
-      "name": "ديريك أوكونور"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:34:19+00:00"
+  {
+   "name": "مايكل كلارك دانكن"
+  },
+  {
+   "name": "كولين فاريل"
+  },
+  {
+   "name": "جو بانتوليانو"
+  },
+  {
+   "name": "جون فافرو"
+  },
+  {
+   "name": "ديفيد كيث"
+  },
+  {
+   "name": "إريك أفاري"
+  },
+  {
+   "name": "بول بن فيكتور"
+  },
+  {
+   "name": "ديريك أوكونور"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مارك ستيفن جونسون",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:48:00+00:00"
 }

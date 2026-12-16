@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81755775",
-  "url": "https://www.netflix.com/sa/title/81755775",
-  "type": "movie",
-  "title": {
-    "ar": "Dance Queen",
-    "en": "Dance Queen"
+ "platform": "NF",
+ "id": "81755775",
+ "url": "https://www.netflix.com/sa/title/81755775",
+ "type": "movie",
+ "title": {
+  "ar": "Dance Queen",
+  "en": "Dance Queen"
+ },
+ "description": {
+  "ar": "Confused about her future, a high schooler makes a wish on a shooting star and gets advice from an unexpected time traveler — her mom as a '90s teenager.",
+  "en": "Confused about her future, a high schooler makes a wish on a shooting star and gets advice from an unexpected time traveler — her mom as a '90s teenager."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVU8-QIP5vBGTqT7WBlxKDb31oV8ih4a1xxNpv0V3oDBNjvRLUEcTw4UZPvs4GN9Vgw5XkYjLqVxSVFBCIjJQAf0MXDduaHltR3l.jpg?r=113",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdmkEo8pP90HL5XZ-lGuTod_xRq78gzStkApryWrtB20aW7sPMPpF1I1uOwfmyqlAfOmTIIQUuk5pW222bfE6c14MqAsAOnTLDip.jpg?r=a9f",
+ "year": 2022,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "مارشا أروان"
   },
-  "description": {
-    "ar": "Confused about her future, a high schooler makes a wish on a shooting star and gets advice from an unexpected time traveler — her mom as a '90s teenager.",
-    "en": "Confused about her future, a high schooler makes a wish on a shooting star and gets advice from an unexpected time traveler — her mom as a '90s teenager."
+  {
+   "name": "دافينا كاراموني"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVU8-QIP5vBGTqT7WBlxKDb31oV8ih4a1xxNpv0V3oDBNjvRLUEcTw4UZPvs4GN9Vgw5XkYjLqVxSVFBCIjJQAf0MXDduaHltR3l.jpg?r=113",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdmkEo8pP90HL5XZ-lGuTod_xRq78gzStkApryWrtB20aW7sPMPpF1I1uOwfmyqlAfOmTIIQUuk5pW222bfE6c14MqAsAOnTLDip.jpg?r=a9f",
-  "year": 2024,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "مارشا أروان"
-    },
-    {
-      "name": "دافينا كاراموني"
-    },
-    {
-      "name": "دينيس أديسوارا"
-    },
-    {
-      "name": "ديبو أندريوس"
-    },
-    {
-      "name": "Nicho Bryant"
-    },
-    {
-      "name": "Sandy Pradana"
-    },
-    {
-      "name": "Gary Iskak"
-    },
-    {
-      "name": "روث ماريني"
-    },
-    {
-      "name": "Muhammad Irsyad Ardhi"
-    },
-    {
-      "name": "Kemilau Saturindu"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:40:30+00:00"
+  {
+   "name": "دينيس أديسوارا"
+  },
+  {
+   "name": "ديبو أندريوس"
+  },
+  {
+   "name": "Nicho Bryant"
+  },
+  {
+   "name": "Sandy Pradana"
+  },
+  {
+   "name": "Gary Iskak"
+  },
+  {
+   "name": "روث ماريني"
+  },
+  {
+   "name": "Muhammad Irsyad Ardhi"
+  },
+  {
+   "name": "Kemilau Saturindu"
+  }
+ ],
+ "crew": [
+  {
+   "name": "Dyan Sunu Prastowo",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:54:38+00:00"
 }

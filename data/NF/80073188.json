@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80073188",
-  "url": "https://www.netflix.com/sa/title/80073188",
-  "type": "movie",
-  "title": {
-    "ar": "عروس هامبتي شارما",
-    "en": "Humpty Sharma Ki Dulhania"
+ "platform": "NF",
+ "id": "80073188",
+ "url": "https://www.netflix.com/sa/title/80073188",
+ "type": "movie",
+ "title": {
+  "ar": "عروس هامبتي شارما",
+  "en": "Humpty Sharma Ki Dulhania"
+ },
+ "description": {
+  "ar": "تنطلق فتاة من بلدة صغيرة إلى \"دلهي\" للبحث عن فستان فاره ترتديه في حفل زفافها الذي رتّبه لها والدها المُتشدّد، لكنها تجد الحبّ بدلًا من ذلك.",
+  "en": "A small-town girl heads to Delhi to find a designer outfit for the wedding her orthodox father has arranged for her but ends up finding love instead."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABf1J073K6zPSjZ6huCZMON3jLU5nP5onHqg0eid3pbP4TUerrRgMKi6BnPCI7pZ76uffMxwdGzQlR1ukaPUMFGCX61qGi0TCMZtb.jpg?r=d63",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSeFq8YIK3jQRhtHZSTaVZznQyoSBk1PAdyScVWUcCtC7326EHBVmMXCGE_12Mwutx-5syekVr9Ee5BVJCEf_DrPjWDnz3rkM-zW.jpg?r=06b",
+ "year": 2014,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "فارون داوان"
   },
-  "description": {
-    "ar": "تنطلق فتاة من بلدة صغيرة إلى \"دلهي\" للبحث عن فستان فاره ترتديه في حفل زفافها الذي رتّبه لها والدها المُتشدّد، لكنها تجد الحبّ بدلًا من ذلك.",
-    "en": "A small-town girl heads to Delhi to find a designer outfit for the wedding her orthodox father has arranged for her but ends up finding love instead."
+  {
+   "name": "عليا بهات"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABf1J073K6zPSjZ6huCZMON3jLU5nP5onHqg0eid3pbP4TUerrRgMKi6BnPCI7pZ76uffMxwdGzQlR1ukaPUMFGCX61qGi0TCMZtb.jpg?r=d63",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSeFq8YIK3jQRhtHZSTaVZznQyoSBk1PAdyScVWUcCtC7326EHBVmMXCGE_12Mwutx-5syekVr9Ee5BVJCEf_DrPjWDnz3rkM-zW.jpg?r=06b",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "فارون داوان"
-    },
-    {
-      "name": "عليا بهات"
-    },
-    {
-      "name": "أشوتوش رانا"
-    },
-    {
-      "name": "سيدارت شوكلا"
-    },
-    {
-      "name": "ساهيل فيد"
-    },
-    {
-      "name": "غوراف باندي"
-    },
-    {
-      "name": "جاسوانت دامان"
-    },
-    {
-      "name": "كينيث ديساي"
-    },
-    {
-      "name": "ديبيكا أمين"
-    },
-    {
-      "name": "ماهناز دامانيا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:05:39+00:00"
+  {
+   "name": "أشوتوش رانا"
+  },
+  {
+   "name": "سيدارت شوكلا"
+  },
+  {
+   "name": "ساهيل فيد"
+  },
+  {
+   "name": "غوراف باندي"
+  },
+  {
+   "name": "جاسوانت دامان"
+  },
+  {
+   "name": "كينيث ديساي"
+  },
+  {
+   "name": "ديبيكا أمين"
+  },
+  {
+   "name": "ماهناز دامانيا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "شاشانك كيتان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:24:29+00:00"
 }

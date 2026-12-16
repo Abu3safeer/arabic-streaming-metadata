@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "70121711",
-  "url": "https://www.netflix.com/sa/title/70121711",
-  "type": "movie",
-  "title": {
-    "ar": "Remember Me",
-    "en": "Remember Me"
+ "platform": "NF",
+ "id": "70121711",
+ "url": "https://www.netflix.com/sa/title/70121711",
+ "type": "movie",
+ "title": {
+  "ar": "Remember Me",
+  "en": "Remember Me"
+ },
+ "description": {
+  "ar": "لا يزال \"تايلر\" يشعر بالضياع من جراء المأساة التي جعلت علاقته بأبيه مُتوتّرة، إلى أن التقى بـ\"آلي\"... الفتاة التي تتفهم ألمه.",
+  "en": "Tyler's still feeling lost following the tragedy that's strained his relationship with his father when he meets Ally, a girl who understands his pain."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdpZG39Y50iuTz7mMkWktJT0g-5v09Fp00boiVbVH20aw1HbkV0297Ol8pdgyt2V4uaiBbBWMc57ZnVj48y7b5MBNO8f1xINdWMW.jpg?r=d27",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWXrpPECwNcOsMl7u8OSuafkz5EE7cGxCEXNFooJzv_S-K7q9YI4iBNwrRQ1B-fXWKn0EjQR1Ns0rboBy-VPdgNbM6FVdOGEritC.jpg?r=b9a",
+ "year": 2010,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "روبرت باتينسون"
   },
-  "description": {
-    "ar": "لا يزال \"تايلر\" يشعر بالضياع من جراء المأساة التي جعلت علاقته بأبيه مُتوتّرة، إلى أن التقى بـ\"آلي\"... الفتاة التي تتفهم ألمه.",
-    "en": "Tyler's still feeling lost following the tragedy that's strained his relationship with his father when he meets Ally, a girl who understands his pain."
+  {
+   "name": "إيميلي دي رافين"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdpZG39Y50iuTz7mMkWktJT0g-5v09Fp00boiVbVH20aw1HbkV0297Ol8pdgyt2V4uaiBbBWMc57ZnVj48y7b5MBNO8f1xINdWMW.jpg?r=d27",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABbFCPZVr7wwC0J-JHQdTibiq9Zln-h8_sLncOsai2uY--r1deXZprWmH0Xs_4Q6LqOpsZ0AUKU-QHzf3HqFd9Hzou75tah4Zj1aX.jpg?r=265",
-  "year": null,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "روبرت باتينسون"
-    },
-    {
-      "name": "إيميلي دي رافين"
-    },
-    {
-      "name": "كريس كوبر"
-    },
-    {
-      "name": "لينا أولين"
-    },
-    {
-      "name": "بيرس بروسنان"
-    },
-    {
-      "name": "تيت إلينغتون"
-    },
-    {
-      "name": "روبي جيرينز"
-    },
-    {
-      "name": "غريغوري جبارة"
-    },
-    {
-      "name": "ميغان ماركل"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:05:07+00:00"
+  {
+   "name": "كريس كوبر"
+  },
+  {
+   "name": "لينا أولين"
+  },
+  {
+   "name": "بيرس بروسنان"
+  },
+  {
+   "name": "تيت إلينغتون"
+  },
+  {
+   "name": "روبي جيرينز"
+  },
+  {
+   "name": "غريغوري جبارة"
+  },
+  {
+   "name": "ميغان ماركل"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ألين كولتر",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:24:01+00:00"
 }

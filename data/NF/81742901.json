@@ -1,27 +1,36 @@
 {
-  "platform": "NF",
-  "id": "81742901",
-  "url": "https://www.netflix.com/sa/title/81742901",
-  "type": "movie",
-  "title": {
-    "ar": "المليونير",
-    "en": "Millionaire"
+ "platform": "NF",
+ "id": "81742901",
+ "url": "https://www.netflix.com/sa/title/81742901",
+ "type": "movie",
+ "title": {
+  "ar": "المليونير",
+  "en": "Millionaire"
+ },
+ "description": {
+  "ar": "في هذا الوثائقي، يثير رجل تشيلي ضجة إعلامية حين يثار تحقيق على مستوى الدولة بسبب تذكرة يانصيب تالفة يملكها ويزعم أنها تخوّله للفوز بجائزة كبرى تغيّر حياته.",
+  "en": "In this documentary, a Chilean man hits the headlines when his damaged lottery ticket claiming a life-changing jackpot sparks a national investigation."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXVBKGnolJGx6rs2ipAq2OFpUqyfXTBkZo-qPwFTE7p-VSYA8x47gEi55Oki678rR_x_RTVP2M9kbJr7lDvmimLbvq3w92_gx5FVIAvgwNmM-NYZGWbImpmceLax52rgbCLibg.jpg?r=9c0",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZ7AAZ-MqGJ_LWFTYZlA43wvSzCQdy4ySdxhCoryvKzjv7uQcUUcfaLVLBJXkE_0FyGhv_Ba_huiUJaqh2R7FLZJTVXmT5le6GL5.jpg?r=b04",
+ "year": 2025,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [],
+ "crew": [
+  {
+   "name": "خوسيه إيسلا",
+   "job": "Director"
   },
-  "description": {
-    "ar": "في هذا الوثائقي، يثير رجل تشيلي ضجة إعلامية حين يثار تحقيق على مستوى الدولة بسبب تذكرة يانصيب تالفة يملكها ويزعم أنها تخوّله للفوز بجائزة كبرى تغيّر حياته.",
-    "en": "In this documentary, a Chilean man hits the headlines when his damaged lottery ticket claiming a life-changing jackpot sparks a national investigation."
-  },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXVBKGnolJGx6rs2ipAq2OFpUqyfXTBkZo-qPwFTE7p-VSYA8x47gEi55Oki678rR_x_RTVP2M9kbJr7lDvmimLbvq3w92_gx5FVIAvgwNmM-NYZGWbImpmceLax52rgbCLibg.jpg?r=9c0",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZ7AAZ-MqGJ_LWFTYZlA43wvSzCQdy4ySdxhCoryvKzjv7uQcUUcfaLVLBJXkE_0FyGhv_Ba_huiUJaqh2R7FLZJTVXmT5le6GL5.jpg?r=b04",
-  "year": 2025,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:13:15+00:00"
+  {
+   "name": "فيليبي إيسلا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:45:10+00:00"
 }

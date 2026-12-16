@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81214289",
-  "url": "https://www.netflix.com/sa/title/81214289",
-  "type": "movie",
-  "title": {
-    "ar": "حرّ طليق",
-    "en": "Malang"
+ "platform": "NF",
+ "id": "81214289",
+ "url": "https://www.netflix.com/sa/title/81214289",
+ "type": "movie",
+ "title": {
+  "ar": "حرّ طليق",
+  "en": "Malang"
+ },
+ "description": {
+  "ar": "بعد سنوات من مواجهة مع الشرطة فرّقت بينه وبين حبيبته، يرتكب شابّ غاضب سلسلة جرائم قتل، فيما يتعقّبه شرطيّ لا يقلّ عنه رغبة في الانتقام.",
+  "en": "Years after a police encounter separates him from his lover, an angry young man goes on a killing spree, with an equally vengeful cop on his heels."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbqIf14y1ny8WreqhlDstXRbHX0RDRMioi83S-jcyWwycgTQLmMI4u0AIHjOz-gCeDuf7d8K47autG7656HB5eVDW0znI4lbu30s.jpg?r=589",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQeax8NE-mNFWHG2rZxTI96UWKK9NZPclOzODF-Swd_9ILhI_kRzaStgLXB3AuGrY-hfxpoaIocdjGRxpIE6GgMRqbuNWvsjfYaD.jpg?r=b4f",
+ "year": 2020,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أنيل كابور"
   },
-  "description": {
-    "ar": "بعد سنوات من مواجهة مع الشرطة فرّقت بينه وبين حبيبته، يرتكب شابّ غاضب سلسلة جرائم قتل، فيما يتعقّبه شرطيّ لا يقلّ عنه رغبة في الانتقام.",
-    "en": "Years after a police encounter separates him from his lover, an angry young man goes on a killing spree, with an equally vengeful cop on his heels."
+  {
+   "name": "أديتيا روي كابور"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbqIf14y1ny8WreqhlDstXRbHX0RDRMioi83S-jcyWwycgTQLmMI4u0AIHjOz-gCeDuf7d8K47autG7656HB5eVDW0znI4lbu30s.jpg?r=589",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQeax8NE-mNFWHG2rZxTI96UWKK9NZPclOzODF-Swd_9ILhI_kRzaStgLXB3AuGrY-hfxpoaIocdjGRxpIE6GgMRqbuNWvsjfYaD.jpg?r=b4f",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أنيل كابور"
-    },
-    {
-      "name": "أديتيا روي كابور"
-    },
-    {
-      "name": "ديشا باتني"
-    },
-    {
-      "name": "كونال كيمو"
-    },
-    {
-      "name": "ماكراند ديشباند"
-    },
-    {
-      "name": "فاستسال سيث"
-    },
-    {
-      "name": "أمروتا خانفيلكار"
-    },
-    {
-      "name": "شاد رانداوا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:57:15+00:00"
+  {
+   "name": "ديشا باتني"
+  },
+  {
+   "name": "كونال كيمو"
+  },
+  {
+   "name": "ماكراند ديشباند"
+  },
+  {
+   "name": "فاستسال سيث"
+  },
+  {
+   "name": "أمروتا خانفيلكار"
+  },
+  {
+   "name": "شاد رانداوا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "موهيت سوري",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:15:16+00:00"
 }

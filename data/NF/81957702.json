@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "81957702",
-  "url": "https://www.netflix.com/sa/title/81957702",
-  "type": "movie",
-  "title": {
-    "ar": "غرباء في الحديقة",
-    "en": "Strangers in the Park"
+ "platform": "NF",
+ "id": "81957702",
+ "url": "https://www.netflix.com/sa/title/81957702",
+ "type": "movie",
+ "title": {
+  "ar": "غرباء في الحديقة",
+  "en": "Strangers in the Park"
+ },
+ "description": {
+  "ar": "تنشأ صداقة مستبعدة بين مناضل شيوعي سابق ورجل يتبنى فلسفة \"عش على هواك ودع غيرك يعيش بحريته\" خلال جلوسهما معًا في أحد المتنزهات ومشاركتهما قصصًا حياتية تفيض بالدعابة ودفء المشاعر.",
+  "en": "A former communist militant and a \"live and let live\" man form an unlikely friendship on a park bench, sharing their life stories with humor and heart."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABd4HktJPhcyP7l72eODchVh8mrHzur9H9rFVER1hFKvQ_UFqqmFx8MovMp-Wrcidk_u2KggDcsxJeBp6hAWuEX7JKY1epOGcRMh9Mdy6pXQEIM62fOdWpNNaRUoP6MSiQLyWNw.jpg?r=be7",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABej3w10wka4uRc0MIY1BAzvWXzqBKNELpntGU2JjEsK9l2qWBEImQBPY3D-KypE8XQ4-KXVsQ9bBCY9Yu3Uj9g2Vy_9N9ahwNVk4.jpg?r=a03",
+ "year": 2026,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "لويس براندوني"
   },
-  "description": {
-    "ar": "تنشأ صداقة مستبعدة بين مناضل شيوعي سابق ورجل يتبنى فلسفة \"عش على هواك ودع غيرك يعيش بحريته\" خلال جلوسهما معًا في أحد المتنزهات ومشاركتهما قصصًا حياتية تفيض بالدعابة ودفء المشاعر.",
-    "en": "A former communist militant and a \"live and let live\" man form an unlikely friendship on a park bench, sharing their life stories with humor and heart."
+  {
+   "name": "إدواردو بلانكو"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABd4HktJPhcyP7l72eODchVh8mrHzur9H9rFVER1hFKvQ_UFqqmFx8MovMp-Wrcidk_u2KggDcsxJeBp6hAWuEX7JKY1epOGcRMh9Mdy6pXQEIM62fOdWpNNaRUoP6MSiQLyWNw.jpg?r=be7",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABej3w10wka4uRc0MIY1BAzvWXzqBKNELpntGU2JjEsK9l2qWBEImQBPY3D-KypE8XQ4-KXVsQ9bBCY9Yu3Uj9g2Vy_9N9ahwNVk4.jpg?r=a03",
-  "year": 2026,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "لويس براندوني"
-    },
-    {
-      "name": "إدواردو بلانكو"
-    },
-    {
-      "name": "فيرونيكا بيلاتشيني"
-    },
-    {
-      "name": "أغوستين أريستاران"
-    },
-    {
-      "name": "مانويلا مينينديز"
-    },
-    {
-      "name": "ألان فيرنانديز"
-    },
-    {
-      "name": "ماتياس ألاركون"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:06:18+00:00"
+  {
+   "name": "فيرونيكا بيلاتشيني"
+  },
+  {
+   "name": "أغوستين أريستاران"
+  },
+  {
+   "name": "مانويلا مينينديز"
+  },
+  {
+   "name": "ألان فيرنانديز"
+  },
+  {
+   "name": "ماتياس ألاركون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "خوان خوسيه كامبانيلا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:40:22+00:00"
 }

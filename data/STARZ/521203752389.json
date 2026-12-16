@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-disneystar-avod/MY3Y2023S01E001TA/MY3Y2023S01E001TA-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-disneystar-avod/MY3Y2023S01E001TA/MY3Y2023S01E001TA-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2023,
  "genres": [
   "رومانسي",
   "كوميدي"
@@ -120,8 +120,24 @@
    "episodes_count": 9
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "هانسيكا موتواني"
+  },
+  {
+   "name": "شانثنو بهاجياراج"
+  },
+  {
+   "name": "جاناني آير"
+  }
+ ],
+ "crew": [
+  {
+   "name": "إم. راجيش",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:35:09+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:37:34+00:00"
 }

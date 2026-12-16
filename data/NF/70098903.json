@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70098903",
-  "url": "https://www.netflix.com/sa/title/70098903",
-  "type": "movie",
-  "title": {
-    "ar": "Quarantine",
-    "en": "Quarantine"
+ "platform": "NF",
+ "id": "70098903",
+ "url": "https://www.netflix.com/sa/title/70098903",
+ "type": "movie",
+ "title": {
+  "ar": "Quarantine",
+  "en": "Quarantine"
+ },
+ "description": {
+  "ar": "أثناء قيامها بمرافقة رجال الإطفاء، تعلق مراسلة صحفية والمصور الخاص بها في مجمع سكني تحت الحَجْرِ الصحي مع قاتل متوحش مجهول.",
+  "en": "While on assignment shadowing firemen, a news reporter and her cameraman get trapped in a quarantined apartment complex with a vicious unknown killer."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABURWYP4l2W9SV8Br4W7rEyfDfWCXNu1eRKYuGiBfAJqxnMLy1WHhHPlGUMf57mKTGfOvUVKRJ1H_DhZaY0EjswiS7ukxPJecRhrqpyOywl9VBpyhbLtblW1f__gBQ2avx3q9r1IVKtyi0E4pNAJDNUgn1jyC8m6s4QrG6c5KSINVN4IluR_d2VYCv-Nl5CzpuSrgXncOlEjyNniqJ47zCDAHgeLvC8c_7B4VGr_fKoIRrFGsm4ZSDywN3FfofQtZpsJJBoeoloKYJG_mB6VSHz3gVo3wo3XV-Vc6qMBbp1UdpnCpSLGu8LBJY-4-kBJDOkJm7O4gNXKG1gk.jpg?r=db7",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQ2EL3DaHNqn3f9QL0eojM36n8VzcLuiuMj6J3cHcW9r-tXiYC31HHLFCzsRv_fnWjCV2TXm_ZBlNN2e9FmgWoAqjSRe-aTwM-4u.jpg?r=274",
+ "year": 2008,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جينيفر كاربنتر"
   },
-  "description": {
-    "ar": "أثناء قيامها بمرافقة رجال الإطفاء، تعلق مراسلة صحفية والمصور الخاص بها في مجمع سكني تحت الحَجْرِ الصحي مع قاتل متوحش مجهول.",
-    "en": "While on assignment shadowing firemen, a news reporter and her cameraman get trapped in a quarantined apartment complex with a vicious unknown killer."
+  {
+   "name": "جي هيرنانديز"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABURWYP4l2W9SV8Br4W7rEyfDfWCXNu1eRKYuGiBfAJqxnMLy1WHhHPlGUMf57mKTGfOvUVKRJ1H_DhZaY0EjswiS7ukxPJecRhrqpyOywl9VBpyhbLtblW1f__gBQ2avx3q9r1IVKtyi0E4pNAJDNUgn1jyC8m6s4QrG6c5KSINVN4IluR_d2VYCv-Nl5CzpuSrgXncOlEjyNniqJ47zCDAHgeLvC8c_7B4VGr_fKoIRrFGsm4ZSDywN3FfofQtZpsJJBoeoloKYJG_mB6VSHz3gVo3wo3XV-Vc6qMBbp1UdpnCpSLGu8LBJY-4-kBJDOkJm7O4gNXKG1gk.jpg?r=db7",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جينيفر كاربنتر"
-    },
-    {
-      "name": "جي هيرنانديز"
-    },
-    {
-      "name": "كولومبوس شورت"
-    },
-    {
-      "name": "غريغ غيرمان"
-    },
-    {
-      "name": "ستيف هاريس"
-    },
-    {
-      "name": "دانيا راميريز"
-    },
-    {
-      "name": "دوغ جونز"
-    },
-    {
-      "name": "دنيس أوهير"
-    },
-    {
-      "name": "بيرنارد وايت"
-    },
-    {
-      "name": "رادي سربدزيا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:05:25+00:00"
+  {
+   "name": "كولومبوس شورت"
+  },
+  {
+   "name": "غريغ غيرمان"
+  },
+  {
+   "name": "ستيف هاريس"
+  },
+  {
+   "name": "دانيا راميريز"
+  },
+  {
+   "name": "دوغ جونز"
+  },
+  {
+   "name": "دنيس أوهير"
+  },
+  {
+   "name": "بيرنارد وايت"
+  },
+  {
+   "name": "رادي سربدزيا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جون إريك دودل",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:24:11+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81221656",
-  "url": "https://www.netflix.com/sa/title/81221656",
-  "type": "movie",
-  "title": {
-    "ar": "جرائم بريسلاو",
-    "en": "The Plagues of Breslau"
+ "platform": "NF",
+ "id": "81221656",
+ "url": "https://www.netflix.com/sa/title/81221656",
+ "type": "movie",
+ "title": {
+  "ar": "جرائم بريسلاو",
+  "en": "The Plagues of Breslau"
+ },
+ "description": {
+  "ar": "بعد العثور على جثّة مخبّأة داخل جلد ثور، تكتشف محقّقة من \"روكلو\" قاتلًا يحاكي في جرائمه عقوبات جنائية اجتاحت البلاد في القرن الثامن عشر.",
+  "en": "After a body is found sewn inside a cow hide, a Wrocław detective discovers a killer is recreating an 18th-century \"plague\" of criminal punishments."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXpvzSyOb7jV1wdHh31DNNSqKxErkOcjUDv-wx9Zhs9FWg_cZKU-2ulAUayxwpzypxJk3_cecjjgVZTwd1XYmx_EYUw9Tps5W8g9asxjiOrp4vt2_7_r6dl9mKvMhlr-HBpkKg.jpg?r=d43",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUPIv7LHvozHUBATHxPsbcz5s089V5tREw_u0Jsc8N7_XGihobDgodwS4Kslitlm9S8A8410cXjJIN-MDCE21-pCswJGEuircKnI.jpg?r=ad1",
+ "year": 2018,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ماوغوجاتا كوجوخوفسكا"
   },
-  "description": {
-    "ar": "بعد العثور على جثّة مخبّأة داخل جلد ثور، تكتشف محقّقة من \"روكلو\" قاتلًا يحاكي في جرائمه عقوبات جنائية اجتاحت البلاد في القرن الثامن عشر.",
-    "en": "After a body is found sewn inside a cow hide, a Wrocław detective discovers a killer is recreating an 18th-century \"plague\" of criminal punishments."
+  {
+   "name": "داريا فيدافسكا"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXpvzSyOb7jV1wdHh31DNNSqKxErkOcjUDv-wx9Zhs9FWg_cZKU-2ulAUayxwpzypxJk3_cecjjgVZTwd1XYmx_EYUw9Tps5W8g9asxjiOrp4vt2_7_r6dl9mKvMhlr-HBpkKg.jpg?r=d43",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUPIv7LHvozHUBATHxPsbcz5s089V5tREw_u0Jsc8N7_XGihobDgodwS4Kslitlm9S8A8410cXjJIN-MDCE21-pCswJGEuircKnI.jpg?r=ad1",
-  "year": 2020,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ماوغوجاتا كوجوخوفسكا"
-    },
-    {
-      "name": "داريا فيدافسكا"
-    },
-    {
-      "name": "كيتازينا بوياكيفيتش"
-    },
-    {
-      "name": "ماريا ديجميك"
-    },
-    {
-      "name": "أندريا غرابوفسكي"
-    },
-    {
-      "name": "إيفا كاسبشيك"
-    },
-    {
-      "name": "ياسيك بيلير"
-    },
-    {
-      "name": "فويتشيخ كالينوفسكي"
-    },
-    {
-      "name": "إيغور كويافسكي"
-    },
-    {
-      "name": "إيفونا بييلسكا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:46:43+00:00"
+  {
+   "name": "كيتازينا بوياكيفيتش"
+  },
+  {
+   "name": "ماريا ديجميك"
+  },
+  {
+   "name": "أندريا غرابوفسكي"
+  },
+  {
+   "name": "إيفا كاسبشيك"
+  },
+  {
+   "name": "ياسيك بيلير"
+  },
+  {
+   "name": "فويتشيخ كالينوفسكي"
+  },
+  {
+   "name": "إيغور كويافسكي"
+  },
+  {
+   "name": "إيفونا بييلسكا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "باتريك فيغا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:27:55+00:00"
 }

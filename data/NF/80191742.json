@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80191742",
-  "url": "https://www.netflix.com/sa/title/80191742",
-  "type": "movie",
-  "title": {
-    "ar": "Meri Pyaari Bindu",
-    "en": "Meri Pyaari Bindu"
+ "platform": "NF",
+ "id": "80191742",
+ "url": "https://www.netflix.com/sa/title/80191742",
+ "type": "movie",
+ "title": {
+  "ar": "Meri Pyaari Bindu",
+  "en": "Meri Pyaari Bindu"
+ },
+ "description": {
+  "ar": "Abhi has always loved Bindu. But when she leaves him behind to pursue her dreams, he must decide if their love story is worth writing about.",
+  "en": "Abhi has always loved Bindu. But when she leaves him behind to pursue her dreams, he must decide if their love story is worth writing about."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUtG-Um4FIUtmHxZjO6iC1HFiYvDl747HezEX_h6My0Qo5akg-g7W2fmvVKjz1q6Egd4j-H7Xm98F63-2G51i2rCx_m1oBGWNu9j.jpg?r=31a",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABcoiHX_hCCvz4MdS22YG45oGtctr4ZcGFpHP9kfb05yLOgDBHUxEnUiQYJsWV7VyX3yjZpGgR6IRcrm6qMC0Lf0Mu0lWrDau_zYg.jpg?r=347",
+ "year": 2017,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أيوشمان كورانا"
   },
-  "description": {
-    "ar": "Abhi has always loved Bindu. But when she leaves him behind to pursue her dreams, he must decide if their love story is worth writing about.",
-    "en": "Abhi has always loved Bindu. But when she leaves him behind to pursue her dreams, he must decide if their love story is worth writing about."
+  {
+   "name": "بارنيتي شوبرا"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUtG-Um4FIUtmHxZjO6iC1HFiYvDl747HezEX_h6My0Qo5akg-g7W2fmvVKjz1q6Egd4j-H7Xm98F63-2G51i2rCx_m1oBGWNu9j.jpg?r=31a",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABcoiHX_hCCvz4MdS22YG45oGtctr4ZcGFpHP9kfb05yLOgDBHUxEnUiQYJsWV7VyX3yjZpGgR6IRcrm6qMC0Lf0Mu0lWrDau_zYg.jpg?r=347",
-  "year": 2026,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أيوشمان كورانا"
-    },
-    {
-      "name": "بارنيتي شوبرا"
-    },
-    {
-      "name": "براكاش بلاوادي"
-    },
-    {
-      "name": "كاماليكا بانيرجي"
-    },
-    {
-      "name": "راجاتابا دوتا"
-    },
-    {
-      "name": "أباراجيتا أدهيا"
-    },
-    {
-      "name": "كراج موكرجي"
-    },
-    {
-      "name": "برابال بانجابي"
-    },
-    {
-      "name": "Abish Mathew"
-    },
-    {
-      "name": "تشاندراكور راي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:37:37+00:00"
+  {
+   "name": "براكاش بلاوادي"
+  },
+  {
+   "name": "كاماليكا بانيرجي"
+  },
+  {
+   "name": "راجاتابا دوتا"
+  },
+  {
+   "name": "أباراجيتا أدهيا"
+  },
+  {
+   "name": "كراج موكرجي"
+  },
+  {
+   "name": "برابال بانجابي"
+  },
+  {
+   "name": "Abish Mathew"
+  },
+  {
+   "name": "تشاندراكور راي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أكشاي روي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:50:54+00:00"
 }

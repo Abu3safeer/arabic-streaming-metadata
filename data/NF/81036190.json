@@ -1,58 +1,67 @@
 {
-  "platform": "NF",
-  "id": "81036190",
-  "url": "https://www.netflix.com/sa/title/81036190",
-  "type": "movie",
-  "title": {
-    "ar": "بيسبول على نغمة ونصف",
-    "en": "The Lonely Island Presents: The Unauthorized Bash Brothers Experience"
+ "platform": "NF",
+ "id": "81036190",
+ "url": "https://www.netflix.com/sa/title/81036190",
+ "type": "movie",
+ "title": {
+  "ar": "بيسبول على نغمة ونصف",
+  "en": "The Lonely Island Presents: The Unauthorized Bash Brothers Experience"
+ },
+ "description": {
+  "ar": "تكرّم فرقة The Lonely Island نجمي البيسبول السابقين \"خوسيه كانسيكو\" و\"مارك ماغواير\" في ألبوم راب مصوّر وهما في ذروة تألقهما في الثمانينيّات.",
+  "en": "The Lonely Island honors notorious baseball stars Jose Canseco and Mark McGwire in this visual rap album set in the Bash Brothers' 1980s heyday."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbZaJ0qxbCY9Dexa286QxLYpr_7_3BMmCqgnS_sI0-1VC-cHkLTHuk9sbNmz5VgN9D_WRVC0YE11NmX5QW4gEC1tGQPLYgGfP92wgB2yCy2-otEGAYmhjq3ceSW31HBuYJvaAw.jpg?r=40e",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbgTlxfSIOZ0wp8isvjejxtISJdVyZNyL1xALs1GA-9yUtZX8GIWAFNpysTqCtj7OjWuKjhj8xXRippbcWqFTRo0bsPadPOPUGPc.jpg?r=703",
+ "year": 2019,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "آندي سامبيرغ"
   },
-  "description": {
-    "ar": "تكرّم فرقة The Lonely Island نجمي البيسبول السابقين \"خوسيه كانسيكو\" و\"مارك ماغواير\" في ألبوم راب مصوّر وهما في ذروة تألقهما في الثمانينيّات.",
-    "en": "The Lonely Island honors notorious baseball stars Jose Canseco and Mark McGwire in this visual rap album set in the Bash Brothers' 1980s heyday."
+  {
+   "name": "أكيفا شيفر"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbZaJ0qxbCY9Dexa286QxLYpr_7_3BMmCqgnS_sI0-1VC-cHkLTHuk9sbNmz5VgN9D_WRVC0YE11NmX5QW4gEC1tGQPLYgGfP92wgB2yCy2-otEGAYmhjq3ceSW31HBuYJvaAw.jpg?r=40e",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbgTlxfSIOZ0wp8isvjejxtISJdVyZNyL1xALs1GA-9yUtZX8GIWAFNpysTqCtj7OjWuKjhj8xXRippbcWqFTRo0bsPadPOPUGPc.jpg?r=703",
-  "year": 2019,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "آندي سامبيرغ"
-    },
-    {
-      "name": "أكيفا شيفر"
-    },
-    {
-      "name": "جورما تاكوني"
-    },
-    {
-      "name": "هانا سيمون"
-    },
-    {
-      "name": "جيني سليت"
-    },
-    {
-      "name": "ستيرلنغ ك. براون"
-    },
-    {
-      "name": "جيم أوهير"
-    },
-    {
-      "name": "مايا رودولف"
-    },
-    {
-      "name": "ستيفاني بيترز"
-    },
-    {
-      "name": "ألانا هاييم"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:16:41+00:00"
+  {
+   "name": "جورما تاكوني"
+  },
+  {
+   "name": "هانا سيمون"
+  },
+  {
+   "name": "جيني سليت"
+  },
+  {
+   "name": "ستيرلنغ ك. براون"
+  },
+  {
+   "name": "جيم أوهير"
+  },
+  {
+   "name": "مايا رودولف"
+  },
+  {
+   "name": "ستيفاني بيترز"
+  },
+  {
+   "name": "ألانا هاييم"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مايك ديفا",
+   "job": "Director"
+  },
+  {
+   "name": "أكيفا شيفر",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:36:46+00:00"
 }

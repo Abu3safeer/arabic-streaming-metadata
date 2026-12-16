@@ -1,31 +1,36 @@
 {
-  "platform": "NF",
-  "id": "80046779",
-  "url": "https://www.netflix.com/sa/title/80046779",
-  "type": "movie",
-  "title": {
-    "ar": "Anjelah Johnson: Not Fancy",
-    "en": "Anjelah Johnson: Not Fancy"
-  },
-  "description": {
-    "ar": "تقدم الممثلة والكوميدية تقليدًا مرحًا تنتقد فيه كل شيء تقريبًا كالغجر وصالونات تجميل الأظافر والأمهات المكسيكيات والتحري\"ليام نيسون\".",
-    "en": "The actress, comedian and YouTube sensation riffs on everything from nail salons and Gypsies to Mexican moms and super-sleuthing Liam Neeson."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSPo3NJBy4Vp5SsiJxjyA0xRLrSX1rTPX-Z5J6aAEmAMq4o9oS8-zG2jXxItzVPY9kK4vnmX2DzQ_1bRr9xJ0_EBCtJIxLc3SQrVW5mr_f9bZRlvlrXdhDZ1p-7y_hRwNx6SYg.jpg?r=b63",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أنجيلا جونسون"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:42:22+00:00"
+ "platform": "NF",
+ "id": "80046779",
+ "url": "https://www.netflix.com/sa/title/80046779",
+ "type": "movie",
+ "title": {
+  "ar": "Anjelah Johnson: Not Fancy",
+  "en": "Anjelah Johnson: Not Fancy"
+ },
+ "description": {
+  "ar": "تقدم الممثلة والكوميدية تقليدًا مرحًا تنتقد فيه كل شيء تقريبًا كالغجر وصالونات تجميل الأظافر والأمهات المكسيكيات والتحري\"ليام نيسون\".",
+  "en": "The actress, comedian and YouTube sensation riffs on everything from nail salons and Gypsies to Mexican moms and super-sleuthing Liam Neeson."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSPo3NJBy4Vp5SsiJxjyA0xRLrSX1rTPX-Z5J6aAEmAMq4o9oS8-zG2jXxItzVPY9kK4vnmX2DzQ_1bRr9xJ0_EBCtJIxLc3SQrVW5mr_f9bZRlvlrXdhDZ1p-7y_hRwNx6SYg.jpg?r=b63",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABeeSOq9XqOt3Pi4xWh1aIy69oRiaDK4hRPcKpaDNzcAJpFvnW-qvpCXlz4GqNvg3HjZeehzpIzKOzv2haSQXC6fQrAsiNin5I7L0.jpg?r=98f",
+ "year": 2015,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أنجيلا جونسون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جاي كاراس",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:57:26+00:00"
 }

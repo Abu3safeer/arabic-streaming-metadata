@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81346827",
-  "url": "https://www.netflix.com/sa/title/81346827",
-  "type": "movie",
-  "title": {
-    "ar": "Monster Hunter: Legends of the Guild",
-    "en": "Monster Hunter: Legends of the Guild"
+ "platform": "NF",
+ "id": "81346827",
+ "url": "https://www.netflix.com/sa/title/81346827",
+ "type": "movie",
+ "title": {
+  "ar": "Monster Hunter: Legends of the Guild",
+  "en": "Monster Hunter: Legends of the Guild"
+ },
+ "description": {
+  "ar": "في عالَم يعيش فيه البشر والوحوش الشرسة ضمن توازن مضطرب، يقاتل الصيّاد الصغير \"آيدن\" لإنقاذ قريته من الدمار الذي يخلّفه تنّين معمّر.",
+  "en": "In a world where humans and fearsome monsters live in an uneasy balance, young hunter Aiden fights to save his village from destruction by a dragon."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYsBEcH397RpLaMhysfLgSxtA3atSjqAR-x2FOakQfzpYLUgNHKJD8BJgsxmK4KAXs0F7EAaOy674cgWjlI_97OgdPoXsRp3xeOlAM6kI2QRKf9zvq-cGm5LgX_7xeFU09hEzg.jpg?r=b48",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABe7kOssNYy-ol1cP5aajlz4uDLB8JZu9aQ6ROpFP9mXubWJDXgAemD8iHrGgNVQRBt4Hq1Ts8oHsz87kUTFxexrwac8lPCRMY2gK.jpg?r=2a0",
+ "year": 2021,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "بن روش"
   },
-  "description": {
-    "ar": "في عالَم يعيش فيه البشر والوحوش الشرسة ضمن توازن مضطرب، يقاتل الصيّاد الصغير \"آيدن\" لإنقاذ قريته من الدمار الذي يخلّفه تنّين معمّر.",
-    "en": "In a world where humans and fearsome monsters live in an uneasy balance, young hunter Aiden fights to save his village from destruction by a dragon."
+  {
+   "name": "إريكا ليندبيك"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYsBEcH397RpLaMhysfLgSxtA3atSjqAR-x2FOakQfzpYLUgNHKJD8BJgsxmK4KAXs0F7EAaOy674cgWjlI_97OgdPoXsRp3xeOlAM6kI2QRKf9zvq-cGm5LgX_7xeFU09hEzg.jpg?r=b48",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "بن روش"
-    },
-    {
-      "name": "إريكا ليندبيك"
-    },
-    {
-      "name": "دانتي باسكو"
-    },
-    {
-      "name": "براندو إيتون"
-    },
-    {
-      "name": "ستيفن كرامر غليكمان"
-    },
-    {
-      "name": "كارولين كاليستون"
-    },
-    {
-      "name": "جي كيه بوز"
-    },
-    {
-      "name": "دان ماكوي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:41:51+00:00"
+  {
+   "name": "دانتي باسكو"
+  },
+  {
+   "name": "براندو إيتون"
+  },
+  {
+   "name": "ستيفن كرامر غليكمان"
+  },
+  {
+   "name": "كارولين كاليستون"
+  },
+  {
+   "name": "جي كيه بوز"
+  },
+  {
+   "name": "دان ماكوي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ستيفين ياماموتو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:56:39+00:00"
 }

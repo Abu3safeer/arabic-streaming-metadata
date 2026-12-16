@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81001287",
-  "url": "https://www.netflix.com/sa/title/81001287",
-  "type": "movie",
-  "title": {
-    "ar": "اللعبة الجميلة",
-    "en": "The Beautiful Game"
+ "platform": "NF",
+ "id": "81001287",
+ "url": "https://www.netflix.com/sa/title/81001287",
+ "type": "movie",
+ "title": {
+  "ar": "اللعبة الجميلة",
+  "en": "The Beautiful Game"
+ },
+ "description": {
+  "ar": "عند توجّه فريق كرة قدم إنكليزي إلى روما للمشاركة في بطولة \"كأس العالم للمشرّدين\"، يُجبَر لاعب موهوب انضم مؤخرًا للفريق على تجاوز ما مرّ به في الماضي، وإدراك مسؤوليته نحو فريقه.",
+  "en": "As an English football squad heads to Rome for the Homeless World Cup, their talented new player must let go of his past and learn to be part of a team."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRb6aVVgYD07a6p1CwVykTzjOsGJDtnB5YjRiRYbr30ajQJTqHfWKSSBgS315GkbTGJO2W4ME45MUBLQEOf-BaNLw5tn0IoB1V101P6rLu0MYelvl_kuwiC7UPEJRc_kguMFoQ.jpg?r=012",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSkdYngq-X8ftDKr3tgumbzUziz9C54W7ahETJ3ObxEpdWbKxaxLFXBZwwelc17hw3Xe6h3hU64p-7-CMM68R6KewVusP7foHKBM.jpg?r=438",
+ "year": 2024,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "بيل ناي"
   },
-  "description": {
-    "ar": "عند توجّه فريق كرة قدم إنكليزي إلى روما للمشاركة في بطولة \"كأس العالم للمشرّدين\"، يُجبَر لاعب موهوب انضم مؤخرًا للفريق على تجاوز ما مرّ به في الماضي، وإدراك مسؤوليته نحو فريقه.",
-    "en": "As an English football squad heads to Rome for the Homeless World Cup, their talented new player must let go of his past and learn to be part of a team."
+  {
+   "name": "مايكل وارد"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRb6aVVgYD07a6p1CwVykTzjOsGJDtnB5YjRiRYbr30ajQJTqHfWKSSBgS315GkbTGJO2W4ME45MUBLQEOf-BaNLw5tn0IoB1V101P6rLu0MYelvl_kuwiC7UPEJRc_kguMFoQ.jpg?r=012",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSkdYngq-X8ftDKr3tgumbzUziz9C54W7ahETJ3ObxEpdWbKxaxLFXBZwwelc17hw3Xe6h3hU64p-7-CMM68R6KewVusP7foHKBM.jpg?r=438",
-  "year": 2027,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "بيل ناي"
-    },
-    {
-      "name": "مايكل وارد"
-    },
-    {
-      "name": "سوزان ووكوما"
-    },
-    {
-      "name": "فاليريا جولينو"
-    },
-    {
-      "name": "كالوم سكوت هاولز"
-    },
-    {
-      "name": "كيت يونغ"
-    },
-    {
-      "name": "شاي كول"
-    },
-    {
-      "name": "توم فون لولر"
-    },
-    {
-      "name": "روبن نزاري"
-    },
-    {
-      "name": "آوي أوكوياما"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:51:40+00:00"
+  {
+   "name": "سوزان ووكوما"
+  },
+  {
+   "name": "فاليريا جولينو"
+  },
+  {
+   "name": "كالوم سكوت هاولز"
+  },
+  {
+   "name": "كيت يونغ"
+  },
+  {
+   "name": "شاي كول"
+  },
+  {
+   "name": "توم فون لولر"
+  },
+  {
+   "name": "روبن نزاري"
+  },
+  {
+   "name": "آوي أوكوياما"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ثيا شاروك",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:30:52+00:00"
 }

@@ -1,27 +1,36 @@
 {
-  "platform": "NF",
-  "id": "81273453",
-  "url": "https://www.netflix.com/sa/title/81273453",
-  "type": "movie",
-  "title": {
-    "ar": "رحلة إلى اللانهاية",
-    "en": "A Trip to Infinity"
+ "platform": "NF",
+ "id": "81273453",
+ "url": "https://www.netflix.com/sa/title/81273453",
+ "type": "movie",
+ "title": {
+  "ar": "رحلة إلى اللانهاية",
+  "en": "A Trip to Infinity"
+ },
+ "description": {
+  "ar": "يتعمّق علماء بارزون في الرياضيات وفيزياء الجسيمات والكونيات في دراسة اللانهاية وآثارها المحيّرة للأذهان على الكون.",
+  "en": "Eminent mathematicians, particle physicists and cosmologists dive into infinity and its mind-bending implications for the universe."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVUn81pqsm6P7WULSTBOiVH-yr4IMrOWw7qqqtSOytwEpT7IvmwjLR3XK-zW0CEwju88RnHp3oHbKeJgtbPiEyV_0qPoG1AppT7qd7-C_OWpnF6fKjZgTZvBnPUVYgETDPmtQw.jpg?r=1d4",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbYoJzsOZ8MomJ1mFYyw9MMuKQzbLP80pGORmvM0wpiBL02HH_SwaF2uOMquFAMoVtTDAHWP71v6YR4k2vgdnPAKFEXCtSyAEBF1.jpg?r=998",
+ "year": 2022,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [],
+ "crew": [
+  {
+   "name": "جون هالبيرين",
+   "job": "Director"
   },
-  "description": {
-    "ar": "يتعمّق علماء بارزون في الرياضيات وفيزياء الجسيمات والكونيات في دراسة اللانهاية وآثارها المحيّرة للأذهان على الكون.",
-    "en": "Eminent mathematicians, particle physicists and cosmologists dive into infinity and its mind-bending implications for the universe."
-  },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVUn81pqsm6P7WULSTBOiVH-yr4IMrOWw7qqqtSOytwEpT7IvmwjLR3XK-zW0CEwju88RnHp3oHbKeJgtbPiEyV_0qPoG1AppT7qd7-C_OWpnF6fKjZgTZvBnPUVYgETDPmtQw.jpg?r=1d4",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbYoJzsOZ8MomJ1mFYyw9MMuKQzbLP80pGORmvM0wpiBL02HH_SwaF2uOMquFAMoVtTDAHWP71v6YR4k2vgdnPAKFEXCtSyAEBF1.jpg?r=998",
-  "year": 2022,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:43:25+00:00"
+  {
+   "name": "درو تاكاهاشي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:58:48+00:00"
 }

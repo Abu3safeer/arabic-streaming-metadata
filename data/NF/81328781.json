@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81328781",
-  "url": "https://www.netflix.com/sa/title/81328781",
-  "type": "movie",
-  "title": {
-    "ar": "ديار في قلب المحيط",
-    "en": "Drifting Home"
+ "platform": "NF",
+ "id": "81328781",
+ "url": "https://www.netflix.com/sa/title/81328781",
+ "type": "movie",
+ "title": {
+  "ar": "ديار في قلب المحيط",
+  "en": "Drifting Home"
+ },
+ "description": {
+  "ar": "خلال فصل صيف مصيري، تجرف الأمواج مجموعة أطفال في المرحلة الابتدائية إلى مبنًى سكني مهجور، فيتعيّن عليهم أن يغوصوا في أعماق أنفسهم للعثور على طريق العودة إلى الديار.",
+  "en": "One fateful summer, a group of elementary school kids set adrift on an abandoned apartment building must look within themselves to find a way back home."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABffjUyFI29DsTugRGJ_KGOy6Id9W3A5SeqGZC1raLyqm2ChF_DHOUb_uk6ZehCXQubHazZ6z76vUBgcAkzZlvqJWHfgc2Bjo4VW7i3nSJeHvU-WrrbA8gLdOO_LOW3W357LEPQ.jpg?r=cea",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQX-6vKDxVmVO_CrGnI5ua8SWb75ZJdLjpvQYMWXY2Z_HLHtPTfDiGDLx0XGWUQ02K8qKM_tC-PufFEffZC9Gdos6M6wJ2PecysM.jpg?r=72f",
+ "year": 2022,
+ "genres": [
+  "أنيمي"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "موتسومي تامورا"
   },
-  "description": {
-    "ar": "خلال فصل صيف مصيري، تجرف الأمواج مجموعة أطفال في المرحلة الابتدائية إلى مبنًى سكني مهجور، فيتعيّن عليهم أن يغوصوا في أعماق أنفسهم للعثور على طريق العودة إلى الديار.",
-    "en": "One fateful summer, a group of elementary school kids set adrift on an abandoned apartment building must look within themselves to find a way back home."
+  {
+   "name": "أسامي سيتو"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABffjUyFI29DsTugRGJ_KGOy6Id9W3A5SeqGZC1raLyqm2ChF_DHOUb_uk6ZehCXQubHazZ6z76vUBgcAkzZlvqJWHfgc2Bjo4VW7i3nSJeHvU-WrrbA8gLdOO_LOW3W357LEPQ.jpg?r=cea",
-  "backdrop": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVnCYJYoS1wFmzNOb5LQcV5hnSrknDwz40cmC16QYqNb9awkYkl5BJBDdkh-ctwGfYoSYd-H2uMbkvkFFdvi-zYcngiiqRe5pY8kONMOLGGsdIW2QZ8hbwWB8vuHAzCLG7MFxA.jpg?r=2ca",
-  "year": null,
-  "genres": [
-    "أنيمي"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "موتسومي تامورا"
-    },
-    {
-      "name": "أسامي سيتو"
-    },
-    {
-      "name": "دايكي ياماشيتا"
-    },
-    {
-      "name": "يوميكو كوباياشي"
-    },
-    {
-      "name": "إينوري مينيس"
-    },
-    {
-      "name": "كانا هانازاوا"
-    },
-    {
-      "name": "بين شيمادا"
-    },
-    {
-      "name": "نانا ميزكي"
-    },
-    {
-      "name": "أيومو موريس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:30:29+00:00"
+  {
+   "name": "دايكي ياماشيتا"
+  },
+  {
+   "name": "يوميكو كوباياشي"
+  },
+  {
+   "name": "إينوري مينيس"
+  },
+  {
+   "name": "كانا هانازاوا"
+  },
+  {
+   "name": "بين شيمادا"
+  },
+  {
+   "name": "نانا ميزكي"
+  },
+  {
+   "name": "أيومو موريس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "هيروياسو إيشيدا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:16:57+00:00"
 }

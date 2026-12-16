@@ -5,14 +5,14 @@
  "type": "series",
  "title": {
   "ar": "James Cameron's Story Of Science Fiction",
-  "en": null
+  "en": "James Cameron's Story Of Science Fiction"
  },
  "description": {
   "ar": "من مجرات بعيدة إلى مستقبل لم يكتب بعد، يغوص جيمس كاميرون برفقة أبرز صناع هوليوود في أسرار الخيال العلمي، مستكشفا جذور هذا الفن والأفكار التي صنعت عوالمه وما يخبئه من رؤى للمستقبل.",
-  "en": null
+  "en": "From galaxies far away to futures yet imagined, James Cameron explores science fiction's DNA alongside Hollywood's greatest visionaries, uncovering the stories that shaped the genre and the worlds it has yet to create."
  },
  "poster": "https://shahid.mbc.net/mediaObject/7d46586f-3f06-454b-86c5-b6b8806358ed?height=900&width=600&croppingPoint=mc&version=1",
- "backdrop": null,
+ "backdrop": "https://shahid.mbc.net/mediaObject/5784f166-d5e5-4d15-aa47-875dcf98eb67?height=1080&width=1920&croppingPoint=mc&version=1",
  "year": 2018,
  "genres": [
   "وثائقي",
@@ -30,7 +30,12 @@
   }
  ],
  "cast": [],
- "crew": [],
+ "crew": [
+  {
+   "name": "جيمس كاميرون",
+   "job": "Presenter"
+  }
+ ],
  "source": "shahid-api",
- "fetched_at": "2026-12-14T18:53:58+00:00"
+ "fetched_at": "2026-12-16T14:15:13+00:00"
 }

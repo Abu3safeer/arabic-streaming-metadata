@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "82719386",
-  "url": "https://www.netflix.com/sa/title/82719386",
-  "type": "movie",
-  "title": {
-    "ar": "غيفي",
-    "en": "Gevi"
+ "platform": "NF",
+ "id": "82719386",
+ "url": "https://www.netflix.com/sa/title/82719386",
+ "type": "movie",
+ "title": {
+  "ar": "غيفي",
+  "en": "Gevi"
+ },
+ "description": {
+  "ar": "في محاولة لإنقاذ امرأة في حالة مخاض، تنتفض قرية ريفية ضد النظام الذي جرّدها من أبسط سبل الرعاية الصحية... والسلطات الانتقامية التي تعمل على تنفيذه.",
+  "en": "To save a woman in labor, a rural village fights the system that left them without adequate medical care — and the vengeful authorities who enforce it."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaBn49egJpW3Cs7Ipmbq0QilXv0Q7EKlDXLPQY2AV-YmzvPrYo8ETbbAC5c1WINAt5YltaH4G983pENllAl5AIyT0LQ-4C-jZdrc.jpg?r=2ed",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbRPUOfyGl0YOeueG8CxNrNmbTHTAabIPBZEkvmKa3tod_qqQOAgL_FuorScg14Erwb_HUV2yzU0QnpT8Vj5X8WhrXobn_6hlhQQ.jpg?r=d9d",
+ "year": 2025,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "آدهافان"
   },
-  "description": {
-    "ar": "في محاولة لإنقاذ امرأة في حالة مخاض، تنتفض قرية ريفية ضد النظام الذي جرّدها من أبسط سبل الرعاية الصحية... والسلطات الانتقامية التي تعمل على تنفيذه.",
-    "en": "To save a woman in labor, a rural village fights the system that left them without adequate medical care — and the vengeful authorities who enforce it."
+  {
+   "name": "شيلا راجكومار"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaBn49egJpW3Cs7Ipmbq0QilXv0Q7EKlDXLPQY2AV-YmzvPrYo8ETbbAC5c1WINAt5YltaH4G983pENllAl5AIyT0LQ-4C-jZdrc.jpg?r=2ed",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABRirHtoGLBsjUeha2GWV9ieu-BICYWzDT1tpDAOnMrtNZlmjtmCZG5zBg_y57Kuau23uZJpDHM87e40FbftIzh_DEVvlzikt6lhl.jpg?r=082",
-  "year": 2026,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "آدهافان"
-    },
-    {
-      "name": "شيلا راجكومار"
-    },
-    {
-      "name": "جاكلين ليديا"
-    },
-    {
-      "name": "تشارلز فينوت"
-    },
-    {
-      "name": "فيفيك موهان"
-    },
-    {
-      "name": "جيفا سوبرامانيام"
-    },
-    {
-      "name": "غاياتيري"
-    },
-    {
-      "name": "جاغات رامان"
-    },
-    {
-      "name": "عمر فاروق"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:59:24+00:00"
+  {
+   "name": "جاكلين ليديا"
+  },
+  {
+   "name": "تشارلز فينوت"
+  },
+  {
+   "name": "فيفيك موهان"
+  },
+  {
+   "name": "جيفا سوبرامانيام"
+  },
+  {
+   "name": "غاياتيري"
+  },
+  {
+   "name": "جاغات رامان"
+  },
+  {
+   "name": "عمر فاروق"
+  }
+ ],
+ "crew": [
+  {
+   "name": "تاميل ديالان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:17:46+00:00"
 }

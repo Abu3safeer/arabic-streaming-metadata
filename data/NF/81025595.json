@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81025595",
-  "url": "https://www.netflix.com/sa/title/81025595",
-  "type": "movie",
-  "title": {
-    "ar": "نفسي الضائعة",
-    "en": "I'm No Longer Here"
+ "platform": "NF",
+ "id": "81025595",
+ "url": "https://www.netflix.com/sa/title/81025595",
+ "type": "movie",
+ "title": {
+  "ar": "نفسي الضائعة",
+  "en": "I'm No Longer Here"
+ },
+ "description": {
+  "ar": "بعد تزعم \"أوليسيس\" البالغ سبعة عشر عامًا لفرقة تعشق موسيقى الـ\"كومبيا\"، يسفر سوء تفاهم كبير مع عصابة محلية عن هروبه عبر الحدود لإنقاذ حياته.",
+  "en": "A terrible misunderstanding with a local gang sends 17-year-old Ulises, leader of a group hooked on cumbia music, across the border to save his life."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUoo0lveeDfyiP9u4JXY2hbYofHcb0pqw7rjheyDRHp6RxajZCV_I35Cogld9HGSlhMSkxU5VeVET7R0ROHweUxzmwFXZEL2obe6AorzY214drKPou2PhEnA2XtMyMZtAZscIg.jpg?r=5f1",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQo9vnd1fXQxaCgVvXvV9ujQsSiahHUEMULO0m5Dk5QE-uSEhLmej21qNjKIaNap2TepQMwHo9HUQLz_IpUu_L8GdrzmguHVzl20.jpg?r=8b7",
+ "year": 2019,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "خوان دانييل غارسيا"
   },
-  "description": {
-    "ar": "بعد تزعم \"أوليسيس\" البالغ سبعة عشر عامًا لفرقة تعشق موسيقى الـ\"كومبيا\"، يسفر سوء تفاهم كبير مع عصابة محلية عن هروبه عبر الحدود لإنقاذ حياته.",
-    "en": "A terrible misunderstanding with a local gang sends 17-year-old Ulises, leader of a group hooked on cumbia music, across the border to save his life."
+  {
+   "name": "أنجلينا تشين"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUoo0lveeDfyiP9u4JXY2hbYofHcb0pqw7rjheyDRHp6RxajZCV_I35Cogld9HGSlhMSkxU5VeVET7R0ROHweUxzmwFXZEL2obe6AorzY214drKPou2PhEnA2XtMyMZtAZscIg.jpg?r=5f1",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQo9vnd1fXQxaCgVvXvV9ujQsSiahHUEMULO0m5Dk5QE-uSEhLmej21qNjKIaNap2TepQMwHo9HUQLz_IpUu_L8GdrzmguHVzl20.jpg?r=8b7",
-  "year": 2020,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "خوان دانييل غارسيا"
-    },
-    {
-      "name": "أنجلينا تشين"
-    },
-    {
-      "name": "جوناتان إسبينوسا"
-    },
-    {
-      "name": "كورال بونتي"
-    },
-    {
-      "name": "تانيا ألفارادو"
-    },
-    {
-      "name": "فاني توار"
-    },
-    {
-      "name": "لويس ليوناردو ساباتا"
-    },
-    {
-      "name": "ياخير ألداي"
-    },
-    {
-      "name": "ليوناردو غارسا"
-    },
-    {
-      "name": "يوسيلين كورونادو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:56:57+00:00"
+  {
+   "name": "جوناتان إسبينوسا"
+  },
+  {
+   "name": "كورال بونتي"
+  },
+  {
+   "name": "تانيا ألفارادو"
+  },
+  {
+   "name": "فاني توار"
+  },
+  {
+   "name": "لويس ليوناردو ساباتا"
+  },
+  {
+   "name": "ياخير ألداي"
+  },
+  {
+   "name": "ليوناردو غارسا"
+  },
+  {
+   "name": "يوسيلين كورونادو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فرناندو فرياس دي لا بارا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:14:51+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80245357",
-  "url": "https://www.netflix.com/sa/title/80245357",
-  "type": "movie",
-  "title": {
-    "ar": "لا يزال البحث جاريًا",
-    "en": "Perdida"
+ "platform": "NF",
+ "id": "80245357",
+ "url": "https://www.netflix.com/sa/title/80245357",
+ "type": "movie",
+ "title": {
+  "ar": "لا يزال البحث جاريًا",
+  "en": "Perdida"
+ },
+ "description": {
+  "ar": "تبدأ شرطيّة، اختفت صديقة طفولتها في \"باتاغونيا\" منذ سنوات، بحثها للعثور على إجابات... ولكن سرعان ما تجد أنّ حياتها هي في خطر.",
+  "en": "A policewoman whose childhood friend disappeared in Patagonia years ago starts a new search to find answers, and soon finds her own life in danger."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZOJtsuhME-6amNaTMuhjF3Nm6Stl4rkgYIF74vKBV3B6HPh4z-ofCr7_XSraE3jdt6y1o5XMpCCt-rz4kGm2qbvHsXR-cf76t8dX9hIzfrucmxRpoWtss2FjqLLpWXbyIgUVQ.jpg?r=fd6",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVMKUBnfHrfwNtjHuFQP5U0_KYINDcuZLZ7BU9-Ng7_v83n9QxO11jHu8H3IZ9wRLDWl35BazsmNdWXGzUZb3gqm36Nu1XIUnccp.jpg?r=0a0",
+ "year": 2018,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "لويسانا لوبيلاتو"
   },
-  "description": {
-    "ar": "تبدأ شرطيّة، اختفت صديقة طفولتها في \"باتاغونيا\" منذ سنوات، بحثها للعثور على إجابات... ولكن سرعان ما تجد أنّ حياتها هي في خطر.",
-    "en": "A policewoman whose childhood friend disappeared in Patagonia years ago starts a new search to find answers, and soon finds her own life in danger."
+  {
+   "name": "أمايا سالامانكا"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZOJtsuhME-6amNaTMuhjF3Nm6Stl4rkgYIF74vKBV3B6HPh4z-ofCr7_XSraE3jdt6y1o5XMpCCt-rz4kGm2qbvHsXR-cf76t8dX9hIzfrucmxRpoWtss2FjqLLpWXbyIgUVQ.jpg?r=fd6",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVMKUBnfHrfwNtjHuFQP5U0_KYINDcuZLZ7BU9-Ng7_v83n9QxO11jHu8H3IZ9wRLDWl35BazsmNdWXGzUZb3gqm36Nu1XIUnccp.jpg?r=0a0",
-  "year": 2018,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "لويسانا لوبيلاتو"
-    },
-    {
-      "name": "أمايا سالامانكا"
-    },
-    {
-      "name": "رافايل سبريغيلبورد"
-    },
-    {
-      "name": "نيكولاس فرتادو"
-    },
-    {
-      "name": "أوريانا ساباتيني"
-    },
-    {
-      "name": "بيدرو كاسابلانك"
-    },
-    {
-      "name": "أرانشا مارتي"
-    },
-    {
-      "name": "كارلوس ألكانتارا"
-    },
-    {
-      "name": "ماريا أونيتو"
-    },
-    {
-      "name": "سارا سالامو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:58:22+00:00"
+  {
+   "name": "رافايل سبريغيلبورد"
+  },
+  {
+   "name": "نيكولاس فرتادو"
+  },
+  {
+   "name": "أوريانا ساباتيني"
+  },
+  {
+   "name": "بيدرو كاسابلانك"
+  },
+  {
+   "name": "أرانشا مارتي"
+  },
+  {
+   "name": "كارلوس ألكانتارا"
+  },
+  {
+   "name": "ماريا أونيتو"
+  },
+  {
+   "name": "سارا سالامو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أليخاندرو مونتيل",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:35:28+00:00"
 }

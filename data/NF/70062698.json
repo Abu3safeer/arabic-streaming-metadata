@@ -1,43 +1,48 @@
 {
-  "platform": "NF",
-  "id": "70062698",
-  "url": "https://www.netflix.com/sa/title/70062698",
-  "type": "movie",
-  "title": {
-    "ar": "Kabul Express",
-    "en": "Kabul Express"
+ "platform": "NF",
+ "id": "70062698",
+ "url": "https://www.netflix.com/sa/title/70062698",
+ "type": "movie",
+ "title": {
+  "ar": "Kabul Express",
+  "en": "Kabul Express"
+ },
+ "description": {
+  "ar": "While reporting in Afghanistan, three journalists and their guide are taken hostage by a former soldier who forces their cab on a perilous journey.",
+  "en": "While reporting in Afghanistan, three journalists and their guide are taken hostage by a former soldier who forces their cab on a perilous journey."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSSjAXpFqRM6oF8EK606m7jdcvwHQSQiiVf1CFer5X3b0KQX92aJONNlyKpK6RnJJTgs0Liqksfwiox2DHDwBg85bVAXwK3WLpQS.jpg?r=365",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABYh1W4U6iAx4q4YdKp_eqqc32o1kJTfG7p3-mep56CM27_8hLULf-cZ3RcPOutoZmZhKCsIOrsy2JiHGwAa1oFZYycRzvtaEGKnd.jpg?r=96c",
+ "year": 2006,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جون أبراهام"
   },
-  "description": {
-    "ar": "While reporting in Afghanistan, three journalists and their guide are taken hostage by a former soldier who forces their cab on a perilous journey.",
-    "en": "While reporting in Afghanistan, three journalists and their guide are taken hostage by a former soldier who forces their cab on a perilous journey."
+  {
+   "name": "أرشد وارسي"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSSjAXpFqRM6oF8EK606m7jdcvwHQSQiiVf1CFer5X3b0KQX92aJONNlyKpK6RnJJTgs0Liqksfwiox2DHDwBg85bVAXwK3WLpQS.jpg?r=365",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABYh1W4U6iAx4q4YdKp_eqqc32o1kJTfG7p3-mep56CM27_8hLULf-cZ3RcPOutoZmZhKCsIOrsy2JiHGwAa1oFZYycRzvtaEGKnd.jpg?r=96c",
-  "year": 2025,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جون أبراهام"
-    },
-    {
-      "name": "أرشد وارسي"
-    },
-    {
-      "name": "سلمان شهيد"
-    },
-    {
-      "name": "Hanif Hum Ghum"
-    },
-    {
-      "name": "Linda Arsenio"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:43:38+00:00"
+  {
+   "name": "سلمان شهيد"
+  },
+  {
+   "name": "Hanif Hum Ghum"
+  },
+  {
+   "name": "Linda Arsenio"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كبير خان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:59:06+00:00"
 }

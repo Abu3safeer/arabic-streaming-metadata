@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81704206",
-  "url": "https://www.netflix.com/sa/title/81704206",
-  "type": "movie",
-  "title": {
-    "ar": "كانّابان وعالم الأرواح",
-    "en": "Conjuring Kannappan"
+ "platform": "NF",
+ "id": "81704206",
+ "url": "https://www.netflix.com/sa/title/81704206",
+ "type": "movie",
+ "title": {
+  "ar": "كانّابان وعالم الأرواح",
+  "en": "Conjuring Kannappan"
+ },
+ "description": {
+  "ar": "بعد نتف ريش صائدة أحلام مخيفة بطريقة خرقاء، تجد عائلة نفسها في عالم مرعب حيث تتجلى الإصابات وحالات الموت في الواقع.",
+  "en": "After clumsily plucking feathers off a spooky dreamcatcher, a family finds itself in a nightmarish realm where injuries and death manifest in reality."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYBVklNy78LH2iptSCeW3ICacSVtdV04jVC8SoSrFPsOeeKFLCPoXARcgLRRIPxVRtez4KmU4VC9kGKFTgxrJP9L43Z3sOWif3jv.jpg?r=87c",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQTG0bl00m5Lnyr6KHq31cV3vKJd2fLQK1lHP0zr3pUQ-8U_pY1rA-2oXMjX2ybEWCyN6R8M8nSRITp2YNnFFZyFhRoQDiMry6Gr.jpg?r=1bd",
+ "year": 2023,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ساثيش"
   },
-  "description": {
-    "ar": "بعد نتف ريش صائدة أحلام مخيفة بطريقة خرقاء، تجد عائلة نفسها في عالم مرعب حيث تتجلى الإصابات وحالات الموت في الواقع.",
-    "en": "After clumsily plucking feathers off a spooky dreamcatcher, a family finds itself in a nightmarish realm where injuries and death manifest in reality."
+  {
+   "name": "ريجينا كاساندرا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYBVklNy78LH2iptSCeW3ICacSVtdV04jVC8SoSrFPsOeeKFLCPoXARcgLRRIPxVRtez4KmU4VC9kGKFTgxrJP9L43Z3sOWif3jv.jpg?r=87c",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABf20OqY0d4UBfYBoGhsov6GTcGtf0qz-W5TrgvKxBMLvHlaMJnN87ocYfl3BJU-YCQXudNnLW3O9XZhhc8TSB-1iiGCpvuIl7mJ-.jpg?r=df8",
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ساثيش"
-    },
-    {
-      "name": "ريجينا كاساندرا"
-    },
-    {
-      "name": "نصار"
-    },
-    {
-      "name": "أناندراج"
-    },
-    {
-      "name": "سارانيا بونفانان"
-    },
-    {
-      "name": "إيلي أفرام"
-    },
-    {
-      "name": "في تي في غانيش"
-    },
-    {
-      "name": "ريدن كينغسلي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:40:03+00:00"
+  {
+   "name": "نصار"
+  },
+  {
+   "name": "أناندراج"
+  },
+  {
+   "name": "سارانيا بونفانان"
+  },
+  {
+   "name": "إيلي أفرام"
+  },
+  {
+   "name": "في تي في غانيش"
+  },
+  {
+   "name": "ريدن كينغسلي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سيلفين راج سيفير",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:54:00+00:00"
 }

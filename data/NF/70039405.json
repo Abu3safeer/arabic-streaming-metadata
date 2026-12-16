@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "70039405",
-  "url": "https://www.netflix.com/sa/title/70039405",
-  "type": "movie",
-  "title": {
-    "ar": "اللغز",
-    "en": "Paheli"
+ "platform": "NF",
+ "id": "70039405",
+ "url": "https://www.netflix.com/sa/title/70039405",
+ "type": "movie",
+ "title": {
+  "ar": "اللغز",
+  "en": "Paheli"
+ },
+ "description": {
+  "ar": "تدبّ الحياة في الفولكلور الهندي الشعبي في ذلك الفيلم الساحر المستوحى من قصة كتبها \"ستاتوارت فيجايدان ديثا\".",
+  "en": "Traditional Indian folklore comes alive in this charming film based on a story by Statwart Vijaydan Detha."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQyejCbbHoyEpqwL5CIn79tssjc4jEHdEiXDeUdWmccyZaizVuvwOxhT5JedtBXlaTNo2HmYAo-DuBD_-KnZiwJHn0QtyULa-dZJ.jpg?r=bf7",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABed9BW11EmTFWC_kGPCoK4cHattkLsz_2JqDq2J5CgYwsW1tn02S4P-6xVeG4BgZodlrRzMyP-gROVUZZtKDyTqBRIz9Y5e2-Ib5.jpg?r=290",
+ "year": 2005,
+ "genres": [
+  "فانتازيا"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "شاه روخ خان"
   },
-  "description": {
-    "ar": "تدبّ الحياة في الفولكلور الهندي الشعبي في ذلك الفيلم الساحر المستوحى من قصة كتبها \"ستاتوارت فيجايدان ديثا\".",
-    "en": "Traditional Indian folklore comes alive in this charming film based on a story by Statwart Vijaydan Detha."
+  {
+   "name": "راني موكيرجي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQyejCbbHoyEpqwL5CIn79tssjc4jEHdEiXDeUdWmccyZaizVuvwOxhT5JedtBXlaTNo2HmYAo-DuBD_-KnZiwJHn0QtyULa-dZJ.jpg?r=bf7",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABaPDK-N3HtxDYoZqEpV7XC-eaVxcMKyzQ07bpp1matlcixkYF_Wq066Y0CQsURPaIEy9cDlgOiWVGhLFNWthrWn-aM1lNNOBt2wP.jpg?r=9b0",
-  "year": null,
-  "genres": [
-    "فانتازيا"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "شاه روخ خان"
-    },
-    {
-      "name": "راني موكيرجي"
-    },
-    {
-      "name": "أنوبام خير"
-    },
-    {
-      "name": "ديليب برابهافلكار"
-    },
-    {
-      "name": "أميتاب باتشان"
-    },
-    {
-      "name": "جوهي تشاولا"
-    },
-    {
-      "name": "نينا كولكارني"
-    },
-    {
-      "name": "راجبال ياداف"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:08:56+00:00"
+  {
+   "name": "أنوبام خير"
+  },
+  {
+   "name": "ديليب برابهافلكار"
+  },
+  {
+   "name": "أميتاب باتشان"
+  },
+  {
+   "name": "جوهي تشاولا"
+  },
+  {
+   "name": "نينا كولكارني"
+  },
+  {
+   "name": "راجبال ياداف"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أمول باليكار",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:42:16+00:00"
 }

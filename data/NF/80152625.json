@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "80152625",
-  "url": "https://www.netflix.com/sa/title/80152625",
-  "type": "movie",
-  "title": {
-    "ar": "Come Sunday",
-    "en": "Come Sunday"
+ "platform": "NF",
+ "id": "80152625",
+ "url": "https://www.netflix.com/sa/title/80152625",
+ "type": "movie",
+ "title": {
+  "ar": "Come Sunday",
+  "en": "Come Sunday"
+ },
+ "description": {
+  "ar": "تضع أزمة إيمان الواعظ المتعصب \"كارلتون بيرسون\" على طريق روحاني جديد يعرّضه وكل ما يعتنقه للخطر.",
+  "en": "A crisis of faith sets renowned fundamentalist preacher Carlton Pearson on a new spiritual path that jeopardizes everything he holds dear."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZGHC4VOa-EAJG4dIALPdMdHITNeiHxL_w9AvMQtcRYfRqulAj5zcj3uDK0ifLfy8A9y0DtPDfM8Pcqnzbr39O1L3diipw0XC3R5DDm2gNTNUrzdapBAdVwxkMew1VuCisqdZQ.jpg?r=83e",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRbCaKMU05PoJC1VEVs0eUglmSIi6S5V-Ak3WrYVBsq0VQskdeKCnLwpimPSKagbnF5v-loYWzmqcPqeRLOLs6bnrZc4OJgwVIq9.jpg?r=7f9",
+ "year": 2018,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "شويتل أجيفور"
   },
-  "description": {
-    "ar": "تضع أزمة إيمان الواعظ المتعصب \"كارلتون بيرسون\" على طريق روحاني جديد يعرّضه وكل ما يعتنقه للخطر.",
-    "en": "A crisis of faith sets renowned fundamentalist preacher Carlton Pearson on a new spiritual path that jeopardizes everything he holds dear."
+  {
+   "name": "مارتن شين"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZGHC4VOa-EAJG4dIALPdMdHITNeiHxL_w9AvMQtcRYfRqulAj5zcj3uDK0ifLfy8A9y0DtPDfM8Pcqnzbr39O1L3diipw0XC3R5DDm2gNTNUrzdapBAdVwxkMew1VuCisqdZQ.jpg?r=83e",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABVNQpe5d2PGokQnl5WHDzIdMoZGYsn7cMmxIGh2N9iLzQgLLwJYyeHxtrUJhJ-j-lpRxMY3mThmfxTL6cAw-DWtqdZJBB3LbOFlk.jpg?r=00b",
-  "year": 2018,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "شويتل أجيفور"
-    },
-    {
-      "name": "مارتن شين"
-    },
-    {
-      "name": "داني غلوفر"
-    },
-    {
-      "name": "جيسون سيغيل"
-    },
-    {
-      "name": "كوندولا رشاد"
-    },
-    {
-      "name": "لاكيث ستانفيلد"
-    },
-    {
-      "name": "ستيسي سارجينت"
-    },
-    {
-      "name": "فوندي كورتيس هول"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:14:51+00:00"
+  {
+   "name": "داني غلوفر"
+  },
+  {
+   "name": "جيسون سيغيل"
+  },
+  {
+   "name": "كوندولا رشاد"
+  },
+  {
+   "name": "لاكيث ستانفيلد"
+  },
+  {
+   "name": "ستيسي سارجينت"
+  },
+  {
+   "name": "فوندي كورتيس هول"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جوشوا مارستون",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:46:19+00:00"
 }

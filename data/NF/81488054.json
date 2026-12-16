@@ -1,27 +1,36 @@
 {
-  "platform": "NF",
-  "id": "81488054",
-  "url": "https://www.netflix.com/sa/title/81488054",
-  "type": "movie",
-  "title": {
-    "ar": "تأثير مارثا ميتشل",
-    "en": "The Martha Mitchell Effect"
+ "platform": "NF",
+ "id": "81488054",
+ "url": "https://www.netflix.com/sa/title/81488054",
+ "type": "movie",
+ "title": {
+  "ar": "تأثير مارثا ميتشل",
+  "en": "The Martha Mitchell Effect"
+ },
+ "description": {
+  "ar": "وثائقي يقدّم لمحة عن زوجة أحد كبار المسؤولين الحكوميين أدلت بتصريحات علنيّة خلال فضيحة \"ووترغيت\"، وتَحايُل حملة إدارة \"نيكسون\" لإخماد صوتها.",
+  "en": "This documentary profiles the Cabinet wife who spoke out during Watergate — and the Nixon administration's campaign to gaslight her into silence."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdwAXJ5TOLyqsJU8EA_QLw2RKlIM4jnDFq7bxQI__20GLyhdjVnS8kIj4oXUhHOey7JRLvnSX-x1xJdAUtL7H-yeHnkGoP2U1iW6uKawh6DBTBR4EvyoGhK4kzalDFIMwOZTYA.jpg?r=efd",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUvqKreQ5UzEO8iUteGHU2doAqavC9Gwefy5r12e5eOvcGmQqzQoVPYvmBXZiMdBmtpwRnAKSDYIpTaIMZtcEp7SQqyf2KPU_zNp.jpg?r=9b5",
+ "year": 2022,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [],
+ "crew": [
+  {
+   "name": "آن ألفيرغيه",
+   "job": "Director"
   },
-  "description": {
-    "ar": "وثائقي يقدّم لمحة عن زوجة أحد كبار المسؤولين الحكوميين أدلت بتصريحات علنيّة خلال فضيحة \"ووترغيت\"، وتَحايُل حملة إدارة \"نيكسون\" لإخماد صوتها.",
-    "en": "This documentary profiles the Cabinet wife who spoke out during Watergate — and the Nixon administration's campaign to gaslight her into silence."
-  },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdwAXJ5TOLyqsJU8EA_QLw2RKlIM4jnDFq7bxQI__20GLyhdjVnS8kIj4oXUhHOey7JRLvnSX-x1xJdAUtL7H-yeHnkGoP2U1iW6uKawh6DBTBR4EvyoGhK4kzalDFIMwOZTYA.jpg?r=efd",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUvqKreQ5UzEO8iUteGHU2doAqavC9Gwefy5r12e5eOvcGmQqzQoVPYvmBXZiMdBmtpwRnAKSDYIpTaIMZtcEp7SQqyf2KPU_zNp.jpg?r=9b5",
-  "year": 2022,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:41:33+00:00"
+  {
+   "name": "ديبرا مكلاتشي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:56:08+00:00"
 }

@@ -1,58 +1,63 @@
 {
- "platform": "NF",
- "id": "80042368",
- "url": "https://www.netflix.com/sa/title/80042368",
- "type": "movie",
- "title": {
-  "ar": "A Very Murray Christmas",
-  "en": "A Very Murray Christmas"
- },
- "description": {
-  "ar": "في فيلم العطلة الغير تقليدي، يجمع \"بيل موراي\" طاقمًا من النجوم في أمسية موسيقية تمتزج بالاحتدامات تارة وبالأجواء الحميمية تارة أخرى.",
-  "en": "Bill Murray rounds up an all-star cast for an evening of music, mischief and barroom camaraderie in this irreverent twist on holiday variety shows."
- },
- "poster": null,
- "backdrop": null,
- "year": null,
- "genres": [
-  "أعمال كوميدية"
- ],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
- "cast": [
-  {
-   "name": "بيل موري"
+  "platform": "NF",
+  "id": "80042368",
+  "url": "https://www.netflix.com/sa/title/80042368",
+  "type": "movie",
+  "title": {
+    "ar": "A Very Murray Christmas",
+    "en": "A Very Murray Christmas"
   },
-  {
-   "name": "مايلي سايرس"
+  "description": {
+    "ar": "في فيلم العطلة الغير تقليدي، يجمع \"بيل موراي\" طاقمًا من النجوم في أمسية موسيقية تمتزج بالاحتدامات تارة وبالأجواء الحميمية تارة أخرى.",
+    "en": "Bill Murray rounds up an all-star cast for an evening of music, mischief and barroom camaraderie in this irreverent twist on holiday variety shows."
   },
-  {
-   "name": "جورج كلوني"
-  },
-  {
-   "name": "كريس روك"
-  },
-  {
-   "name": "آيمي بولر"
-  },
-  {
-   "name": "مايكل سيرا"
-  },
-  {
-   "name": "مايا رودولف"
-  },
-  {
-   "name": "رشيدة جونز"
-  },
-  {
-   "name": "جيسون شوارتزمان"
-  },
-  {
-   "name": "بول شافير"
-  }
- ],
- "crew": [],
- "source": "netflix-web+graphql",
- "fetched_at": "2026-12-15T06:03:40+00:00"
+  "poster": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVCl02EOBRvc1Q_IKEHfvOoSfdbEXShGe60xk7voAgl4EqzQjI0iBGoCLhZnOmm4Up8xgGHNwxUY6jw0IsrMR_oGPufko2XXyodIbJ88_twmm5VGqyYUwMP4SpUnPtQofMHxdw.jpg?r=8d5",
+  "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABewiQK2ioKXHOWmXvkW4ZevaRcUpAg6jQbOJlaVaYz4L5Tt6lK6DiVeqC5lZV11l6oVB5ARH6P_3bOUBxc4t2QoZiNYJlVMkZYmN.jpg?r=16e",
+  "year": 2015,
+  "genres": [
+    "أعمال كوميدية"
+  ],
+  "seasons_count": null,
+  "episodes_count": null,
+  "seasons": [],
+  "cast": [
+    {
+      "name": "بيل موري"
+    },
+    {
+      "name": "مايلي سايرس"
+    },
+    {
+      "name": "جورج كلوني"
+    },
+    {
+      "name": "كريس روك"
+    },
+    {
+      "name": "آيمي بولر"
+    },
+    {
+      "name": "مايكل سيرا"
+    },
+    {
+      "name": "مايا رودولف"
+    },
+    {
+      "name": "رشيدة جونز"
+    },
+    {
+      "name": "جيسون شوارتزمان"
+    },
+    {
+      "name": "بول شافير"
+    }
+  ],
+  "crew": [
+    {
+      "name": "صوفيا كوبولا",
+      "job": "Director"
+    }
+  ],
+  "source": "netflix-web+graphql",
+  "fetched_at": "2026-12-16T14:38:43+00:00"
 }

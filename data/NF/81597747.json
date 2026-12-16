@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81597747",
-  "url": "https://www.netflix.com/sa/title/81597747",
-  "type": "movie",
-  "title": {
-    "ar": "مامانان",
-    "en": "Maamannan (Tamil)"
+ "platform": "NF",
+ "id": "81597747",
+ "url": "https://www.netflix.com/sa/title/81597747",
+ "type": "movie",
+ "title": {
+  "ar": "مامانان",
+  "en": "Maamannan (Tamil)"
+ },
+ "description": {
+  "ar": "يتورط رجل دولة مُخضرم وابنه في صراع عنيف على السُّلطة حين يسعى سليل سياسي متحجّر القلب إلى صعود السلم مدفوعًا برغبة الانتقام.",
+  "en": "A veteran statesman and his son are pulled into a violent power struggle when a cold-blooded political scion pursues a vengeful rise."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQ7WXz0EYePYiPhlpQGGCvIQosLnrRcmLgkwF2Ql1xfPkMvjUZkgIyGCs0p-hBK18IzbL6mJ5w__-YQG3m0UNl94a8PGPRutnLcM.jpg?r=b0b",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfNVgwiFWuYZwcQ0-vEpUYBRo6OoUwRmu9qh_yJ9-WcofI1EjfYXYTuaroHNODQIEuXruyiHFJxksZcsQUZDLd4zOWzWkXi7A1Or.jpg?r=f94",
+ "year": 2023,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "فاديفيلو"
   },
-  "description": {
-    "ar": "يتورط رجل دولة مُخضرم وابنه في صراع عنيف على السُّلطة حين يسعى سليل سياسي متحجّر القلب إلى صعود السلم مدفوعًا برغبة الانتقام.",
-    "en": "A veteran statesman and his son are pulled into a violent power struggle when a cold-blooded political scion pursues a vengeful rise."
+  {
+   "name": "فاهداه فاسيل"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQ7WXz0EYePYiPhlpQGGCvIQosLnrRcmLgkwF2Ql1xfPkMvjUZkgIyGCs0p-hBK18IzbL6mJ5w__-YQG3m0UNl94a8PGPRutnLcM.jpg?r=b0b",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABWJ1XH38R0sPUe1Ix-Mf8HEsHWokXn3c6lOQ_x7lKI9YL0YGKI0k6PNH52Sl_m6OMAqgF4Rm_njOpuo7q9NR-Nx-tsw26fCvr8Lz.jpg?r=705",
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "فاديفيلو"
-    },
-    {
-      "name": "فاهداه فاسيل"
-    },
-    {
-      "name": "كيرتي سوريش"
-    },
-    {
-      "name": "أوداينيدي ستالين"
-    },
-    {
-      "name": "لال"
-    },
-    {
-      "name": "آساغم بيرومل"
-    },
-    {
-      "name": "فيجاياكومار"
-    },
-    {
-      "name": "سونيل ريدي"
-    },
-    {
-      "name": "غيتا كايلاسم"
-    },
-    {
-      "name": "رافينا رافي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:00:10+00:00"
+  {
+   "name": "كيرتي سوريش"
+  },
+  {
+   "name": "أوداينيدي ستالين"
+  },
+  {
+   "name": "لال"
+  },
+  {
+   "name": "آساغم بيرومل"
+  },
+  {
+   "name": "فيجاياكومار"
+  },
+  {
+   "name": "سونيل ريدي"
+  },
+  {
+   "name": "غيتا كايلاسم"
+  },
+  {
+   "name": "رافينا رافي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ماري سيلفاراج",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:36:31+00:00"
 }

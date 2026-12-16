@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81033429",
-  "url": "https://www.netflix.com/sa/title/81033429",
-  "type": "movie",
-  "title": {
-    "ar": "15 أغسطس",
-    "en": "15 August"
+ "platform": "NF",
+ "id": "81033429",
+ "url": "https://www.netflix.com/sa/title/81033429",
+ "type": "movie",
+ "title": {
+  "ar": "15 أغسطس",
+  "en": "15 August"
+ },
+ "description": {
+  "ar": "في عيد استقلال الهند، تؤدي حادثة هزلية في أحد أحياء \"مومباي\" لعرقلة قصّة حبّ يافعة، فيما تُجبر القاطنين على التضامن معًا لمساعدة صبيّ صغير.",
+  "en": "On India's Independence Day, a zany mishap in a Mumbai chawl disrupts a young love story while compelling the residents to unite in aid of a little boy."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXkmx_2UZm5r8sAapykC_-ToOtcFwNJ7O1qIdDg3iFN-U4IlHIULmIROKMba85eoF82zBG1sqMhgHmP7mGOxXtGzErvAYyeGa1thLmmhfYfx8dSxZ-4jv-9S_W2MEaL0_rIpwA.jpg?r=0ee",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZtvIH8YsXiChlBcQqN03-FKzZsn0NhPZiSlZAPEECZzxTqo2XQEFzHm8XEnamUtD1aYYmpbLWfjmAX3CsRUVIpS61V9id6hoKKP.jpg?r=326",
+ "year": 2019,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "راهول بيث"
   },
-  "description": {
-    "ar": "في عيد استقلال الهند، تؤدي حادثة هزلية في أحد أحياء \"مومباي\" لعرقلة قصّة حبّ يافعة، فيما تُجبر القاطنين على التضامن معًا لمساعدة صبيّ صغير.",
-    "en": "On India's Independence Day, a zany mishap in a Mumbai chawl disrupts a young love story while compelling the residents to unite in aid of a little boy."
+  {
+   "name": "مرنماي ديشباندي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXkmx_2UZm5r8sAapykC_-ToOtcFwNJ7O1qIdDg3iFN-U4IlHIULmIROKMba85eoF82zBG1sqMhgHmP7mGOxXtGzErvAYyeGa1thLmmhfYfx8dSxZ-4jv-9S_W2MEaL0_rIpwA.jpg?r=0ee",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "راهول بيث"
-    },
-    {
-      "name": "مرنماي ديشباندي"
-    },
-    {
-      "name": "ادينات كوثر"
-    },
-    {
-      "name": "فايباف مانغيل"
-    },
-    {
-      "name": "جايوانت وادكار"
-    },
-    {
-      "name": "ساتيش بوليكار"
-    },
-    {
-      "name": "ناينا أبت"
-    },
-    {
-      "name": "عدي تيكيكار"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:38:42+00:00"
+  {
+   "name": "ادينات كوثر"
+  },
+  {
+   "name": "فايباف مانغيل"
+  },
+  {
+   "name": "جايوانت وادكار"
+  },
+  {
+   "name": "ساتيش بوليكار"
+  },
+  {
+   "name": "ناينا أبت"
+  },
+  {
+   "name": "عدي تيكيكار"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سوابنانيل جاياكار",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:52:15+00:00"
 }

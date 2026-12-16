@@ -1,43 +1,48 @@
 {
-  "platform": "NF",
-  "id": "82052782",
-  "url": "https://www.netflix.com/sa/title/82052782",
-  "type": "movie",
-  "title": {
-    "ar": "Pagtatag! The Documentary",
-    "en": "Pagtatag! The Documentary"
+ "platform": "NF",
+ "id": "82052782",
+ "url": "https://www.netflix.com/sa/title/82052782",
+ "type": "movie",
+ "title": {
+  "ar": "Pagtatag! The Documentary",
+  "en": "Pagtatag! The Documentary"
+ },
+ "description": {
+  "ar": "Follow the hustle and hype of pop group SB19's world tour as they navigate the pressures of self-management and global stardom in this documentary.",
+  "en": "Follow the hustle and hype of pop group SB19's world tour as they navigate the pressures of self-management and global stardom in this documentary."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTBIlHxPfFwRiHbqFXSu8ab4TyS-jEvZhDwmsEl_xvY-QC9PWdDvtPHQ9RRzxuGL4YGdWFl1C0RCTSP_Vp9Fe5mxsjKH_LkpEbkT.jpg?r=3c2",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABX7QRGZZsJktlTnuV7AA7RQSkhNcNRVaseI3HfrAw_iWtiaIIWq7tM9EEg6vMokNfYYm1jHbN_2KjXx_7Okp95uPHKkTQVrVZRAx.jpg?r=23e",
+ "year": 2024,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "John Paulo Nase"
   },
-  "description": {
-    "ar": "Follow the hustle and hype of pop group SB19's world tour as they navigate the pressures of self-management and global stardom in this documentary.",
-    "en": "Follow the hustle and hype of pop group SB19's world tour as they navigate the pressures of self-management and global stardom in this documentary."
+  {
+   "name": "Josh Cullen Santos"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTBIlHxPfFwRiHbqFXSu8ab4TyS-jEvZhDwmsEl_xvY-QC9PWdDvtPHQ9RRzxuGL4YGdWFl1C0RCTSP_Vp9Fe5mxsjKH_LkpEbkT.jpg?r=3c2",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABX7QRGZZsJktlTnuV7AA7RQSkhNcNRVaseI3HfrAw_iWtiaIIWq7tM9EEg6vMokNfYYm1jHbN_2KjXx_7Okp95uPHKkTQVrVZRAx.jpg?r=23e",
-  "year": 2025,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "John Paulo Nase"
-    },
-    {
-      "name": "Josh Cullen Santos"
-    },
-    {
-      "name": "Stellvester Ajero"
-    },
-    {
-      "name": "Felip Jhon Suson"
-    },
-    {
-      "name": "Justin De Dios"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:41:25+00:00"
+  {
+   "name": "Stellvester Ajero"
+  },
+  {
+   "name": "Felip Jhon Suson"
+  },
+  {
+   "name": "Justin De Dios"
+  }
+ ],
+ "crew": [
+  {
+   "name": "Jed Regala",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:24:41+00:00"
 }

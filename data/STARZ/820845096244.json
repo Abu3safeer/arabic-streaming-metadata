@@ -13,12 +13,12 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/SAYONEEEY2026S01E001HI/SAYONEEEY2026S01E001HI-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/SAYONEEEY2026S01E001HI/SAYONEEEY2026S01E001HI-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2026,
  "genres": [
   "دراما"
  ],
  "seasons_count": 1,
- "episodes_count": 83,
+ "episodes_count": 84,
  "seasons": [
   {
    "number": 1,
@@ -854,13 +854,39 @@
      "url": null,
      "duration_sec": 1308,
      "air_date": null
+    },
+    {
+     "number": 84,
+     "id": "836419112032",
+     "title": "الحلقة 84",
+     "description": "تحلم 'سانفي' بأمها الغائبة، وحين يقربهما القدر من اللقاء، يهدد وعد قديم لم شملهما.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/SAYONEEEY2026S01E084HI/SAYONEEEY2026S01E084HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1262,
+     "air_date": null
     }
    ],
-   "episodes_count": 83
+   "episodes_count": 84
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "جانفي سوني"
+  },
+  {
+   "name": "غوتام سينغ ويغ"
+  },
+  {
+   "name": "راشامي ديساي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أوتام بهيلافات",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:50:13+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:52:38+00:00"
 }

@@ -1,34 +1,39 @@
 {
-  "platform": "NF",
-  "id": "80117484",
-  "url": "https://www.netflix.com/sa/title/80117484",
-  "type": "movie",
-  "title": {
-    "ar": "Lucas Brothers: On Drugs",
-    "en": "Lucas Brothers: On Drugs"
+ "platform": "NF",
+ "id": "80117484",
+ "url": "https://www.netflix.com/sa/title/80117484",
+ "type": "movie",
+ "title": {
+  "ar": "Lucas Brothers: On Drugs",
+  "en": "Lucas Brothers: On Drugs"
+ },
+ "description": {
+  "ar": "يعتلي الكوميديان التوأم \"كيث وكيني لوكاس\" المسرح في بروكلين مع مواضيع تمس المخدرات والعِرق و \"ديون ساندرز\" والمعلمين و\"أو جاي سيمبسون\".",
+  "en": "Deadpan twin comics Keith and Kenny Lucas take the stage in Brooklyn with a set that touches on drugs, race, Deion Sanders, teachers and O.J. Simpson."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaT4nXz4_-B8eeXH3A2M5-Rq2oCvnefja9PBXrHv_zYS8yx2nCSO7_iBaRujDJ55sf-8H17tJdI2NflNylzvGMP7TOsY3Ir7XacjEkDC8FYtlPhZpIYjXE9OXWbPxwa8mpOT2g.jpg?r=347",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABb3vHPmq5UFRmz00a8BtuPxrh5deqOj0SJbhKAWFfUUkwmW6XnHKsws3mGofoYQF_fMLVsCUpSIUISJ-OcdftrrjzE8shKMcLsdl.jpg?r=1cd",
+ "year": 2017,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كيث لوكاس"
   },
-  "description": {
-    "ar": "يعتلي الكوميديان التوأم \"كيث وكيني لوكاس\" المسرح في بروكلين مع مواضيع تمس المخدرات والعِرق و \"ديون ساندرز\" والمعلمين و\"أو جاي سيمبسون\".",
-    "en": "Deadpan twin comics Keith and Kenny Lucas take the stage in Brooklyn with a set that touches on drugs, race, Deion Sanders, teachers and O.J. Simpson."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaT4nXz4_-B8eeXH3A2M5-Rq2oCvnefja9PBXrHv_zYS8yx2nCSO7_iBaRujDJ55sf-8H17tJdI2NflNylzvGMP7TOsY3Ir7XacjEkDC8FYtlPhZpIYjXE9OXWbPxwa8mpOT2g.jpg?r=347",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كيث لوكاس"
-    },
-    {
-      "name": "كيني لوكاس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:47:48+00:00"
+  {
+   "name": "كيني لوكاس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جاي تشابمان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:04:10+00:00"
 }

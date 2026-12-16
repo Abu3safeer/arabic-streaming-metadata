@@ -1,52 +1,61 @@
 {
-  "platform": "NF",
-  "id": "83198436",
-  "url": "https://www.netflix.com/sa/title/83198436",
-  "type": "movie",
-  "title": {
-    "ar": "سفن دوجز",
-    "en": "7 Dogs"
+ "platform": "NF",
+ "id": "83198436",
+ "url": "https://www.netflix.com/sa/title/83198436",
+ "type": "movie",
+ "title": {
+  "ar": "سفن دوجز",
+  "en": "7 Dogs"
+ },
+ "description": {
+  "ar": "حين تطرح منظمة إجرامية سيئة السمعة مخدّرًا جديدًا شديد الخطورة، يشكّل عميل من \"الإنتربول\" تحالفًا محفوفًا بالمخاطر مع عضو سابق في العصابة للإطاحة بها.",
+  "en": "When a notorious crime syndicate unleashes a dangerous new drug, an Interpol agent forms a risky alliance with a former member to bring down the gang."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbO90z7mqQjPDf_BtNnCnmoamdEY9Zl48n3oTaT9s11iyaQP1KNTl85zKd6Cc1P8o9va0QXMxRX1HJnPGlX9k0aB9TbJjgfL7BmVbpCfbV8YJuNDfUs5znsVDLlD7Q_5YA49Ee0XGHLoB26UqafxM50MKfQ6UrFGh2P6V3TNm_kRsu9mUu_weSJD4D9Z9OVuKmTNueUuAefjF9SgMvT7TtgU_3Vz94OHqeA0V2BktVbHGGSDyC9L.jpg?r=3c6",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXuFu9UQxxfRZ94mc9r7qSYW79qS03KAfW7l2m7UFAjm0mp8c51PqltUoRBzcRi_fUCJtaCgOnuItN6tgMaxu10T4Rfo7narTyfU.jpg?r=507",
+ "year": 2026,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أحمد عز"
   },
-  "description": {
-    "ar": "حين تطرح منظمة إجرامية سيئة السمعة مخدّرًا جديدًا شديد الخطورة، يشكّل عميل من \"الإنتربول\" تحالفًا محفوفًا بالمخاطر مع عضو سابق في العصابة للإطاحة بها.",
-    "en": "When a notorious crime syndicate unleashes a dangerous new drug, an Interpol agent forms a risky alliance with a former member to bring down the gang."
+  {
+   "name": "كريم عبد العزيز"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbO90z7mqQjPDf_BtNnCnmoamdEY9Zl48n3oTaT9s11iyaQP1KNTl85zKd6Cc1P8o9va0QXMxRX1HJnPGlX9k0aB9TbJjgfL7BmVbpCfbV8YJuNDfUs5znsVDLlD7Q_5YA49Ee0XGHLoB26UqafxM50MKfQ6UrFGh2P6V3TNm_kRsu9mUu_weSJD4D9Z9OVuKmTNueUuAefjF9SgMvT7TtgU_3Vz94OHqeA0V2BktVbHGGSDyC9L.jpg?r=3c6",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXuFu9UQxxfRZ94mc9r7qSYW79qS03KAfW7l2m7UFAjm0mp8c51PqltUoRBzcRi_fUCJtaCgOnuItN6tgMaxu10T4Rfo7narTyfU.jpg?r=507",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أحمد عز"
-    },
-    {
-      "name": "كريم عبد العزيز"
-    },
-    {
-      "name": "مونيكا بيلوتشي"
-    },
-    {
-      "name": "ناصر القصبي"
-    },
-    {
-      "name": "سيد رجب"
-    },
-    {
-      "name": "تارا عماد"
-    },
-    {
-      "name": "جيانكارلو اسبوزيتو"
-    },
-    {
-      "name": "مارتن لورنس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:48:26+00:00"
+  {
+   "name": "مونيكا بيلوتشي"
+  },
+  {
+   "name": "ناصر القصبي"
+  },
+  {
+   "name": "سيد رجب"
+  },
+  {
+   "name": "تارا عماد"
+  },
+  {
+   "name": "جيانكارلو اسبوزيتو"
+  },
+  {
+   "name": "مارتن لورنس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "عادل العربي",
+   "job": "Director"
+  },
+  {
+   "name": "بيلال فلاiuعه",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:28:55+00:00"
 }

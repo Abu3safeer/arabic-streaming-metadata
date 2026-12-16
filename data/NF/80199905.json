@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "80199905",
-  "url": "https://www.netflix.com/sa/title/80199905",
-  "type": "movie",
-  "title": {
-    "ar": "المستوى الأصعب",
-    "en": "Boss Level"
+ "platform": "NF",
+ "id": "80199905",
+ "url": "https://www.netflix.com/sa/title/80199905",
+ "type": "movie",
+ "title": {
+  "ar": "المستوى الأصعب",
+  "en": "Boss Level"
+ },
+ "description": {
+  "ar": "عندما يجد عميل سابق من القوات الخاصة نفسه عالقًا في حلقة زمنية تُعيد تكرار يوم مقتله بلا توقّف، يضطرّ إلى حلّ لغز وفاته المفاجئة.",
+  "en": "Trapped in a time loop that constantly repeats the day of his murder, a former special forces agent must unlock the mystery behind his untimely death."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeLTF3UDSA4mPyS7B_aSH1-BefQ0fh-bgbcippVeUFCh8vFN0IKnX2cfWcP4a-vvrvEcjCsJv-XNIB_msfm7mfz-_BGeWuINHsxy.jpg?r=d43",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABa7gl-1G5mWHLVdyL97Ls3LNqS9Q79TgttXqivjhNF4M17Uy_5TojK9FrXa3qql60EzPEk1BQ8PNibznvydDxfzLvXoYrhUOhE3p.jpg?r=ff2",
+ "year": 2021,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "فرانك غريلو"
   },
-  "description": {
-    "ar": "عندما يجد عميل سابق من القوات الخاصة نفسه عالقًا في حلقة زمنية تُعيد تكرار يوم مقتله بلا توقّف، يضطرّ إلى حلّ لغز وفاته المفاجئة.",
-    "en": "Trapped in a time loop that constantly repeats the day of his murder, a former special forces agent must unlock the mystery behind his untimely death."
+  {
+   "name": "ميل غيبسون"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeLTF3UDSA4mPyS7B_aSH1-BefQ0fh-bgbcippVeUFCh8vFN0IKnX2cfWcP4a-vvrvEcjCsJv-XNIB_msfm7mfz-_BGeWuINHsxy.jpg?r=d43",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "فرانك غريلو"
-    },
-    {
-      "name": "ميل غيبسون"
-    },
-    {
-      "name": "نعومي واتس"
-    },
-    {
-      "name": "ويل ساسو"
-    },
-    {
-      "name": "ميشيل يوه"
-    },
-    {
-      "name": "أنابيل واليس"
-    },
-    {
-      "name": "كين جيونغ"
-    },
-    {
-      "name": "شيون ماكيني"
-    },
-    {
-      "name": "سيلينا لو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:25:07+00:00"
+  {
+   "name": "نعومي واتس"
+  },
+  {
+   "name": "ويل ساسو"
+  },
+  {
+   "name": "ميشيل يوه"
+  },
+  {
+   "name": "أنابيل واليس"
+  },
+  {
+   "name": "كين جيونغ"
+  },
+  {
+   "name": "شيون ماكيني"
+  },
+  {
+   "name": "سيلينا لو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جو كارناهان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:43:18+00:00"
 }

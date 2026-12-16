@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNSHAERALMILLIONY2025S12E001AR/ADMNSHAERALMILLIONY2025S12E001AR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNSHAERALMILLIONY2025S12E001AR/ADMNSHAERALMILLIONY2025S12E001AR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2025,
  "genres": [
   "ترفيه"
  ],
@@ -199,8 +199,21 @@
    "episodes_count": 17
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "سلامة المهيري"
+  },
+  {
+   "name": "فيصل الجاسم"
+  }
+ ],
+ "crew": [
+  {
+   "name": "باسم كريستو",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:21:27+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:23:50+00:00"
 }

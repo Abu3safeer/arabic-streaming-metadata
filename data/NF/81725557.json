@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "81725557",
-  "url": "https://www.netflix.com/sa/title/81725557",
-  "type": "movie",
-  "title": {
-    "ar": "قصة هنري شوغر الرائعة وثلاث غيرها",
-    "en": "The Wonderful Story of Henry Sugar and Three More"
+ "platform": "NF",
+ "id": "81725557",
+ "url": "https://www.netflix.com/sa/title/81725557",
+ "type": "movie",
+ "title": {
+  "ar": "قصة هنري شوغر الرائعة وثلاث غيرها",
+  "en": "The Wonderful Story of Henry Sugar and Three More"
+ },
+ "description": {
+  "ar": "يعالج \"ويس أندرسون\" أربع قصص قصيرة لـ\"رولد دال\" بشكل دقيق، في هذه المقتطفات التي تتصدرها القصة الفائزة بالأوسكار Oscar، والتي تدور حول مقامر يجيد مهارة مدهشة.",
+  "en": "Wes Anderson faithfully adapts four Roald Dahl short stories in this anthology led by the Oscar-winning tale of a gambler who masters an amazing skill."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABU8jYBPVU_IBSM3-j0cU4stUz_C979j-NLnVcUFufetGWyJV06xASW7-DRHTlopUx2bwAa0F8fQM19PsueNcLmUFEd8VEJeI9Pp4Ljco1re0qwhmhgj_qFf9Oc-HDy7hrssLGw.jpg?r=37f",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdxaRKrhEoP8yhLMEM3ecVDj1jqHVGWH1QrWQ0MMl9qhzm5JcoFN5m4Rz_AX0Go97hshpZd7ofrCIb0OZqpEoS-Gw9MdiCJFjtMX.jpg?r=99b",
+ "year": 2024,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "بيندكت كامبرباتش"
   },
-  "description": {
-    "ar": "يعالج \"ويس أندرسون\" أربع قصص قصيرة لـ\"رولد دال\" بشكل دقيق، في هذه المقتطفات التي تتصدرها القصة الفائزة بالأوسكار Oscar، والتي تدور حول مقامر يجيد مهارة مدهشة.",
-    "en": "Wes Anderson faithfully adapts four Roald Dahl short stories in this anthology led by the Oscar-winning tale of a gambler who masters an amazing skill."
+  {
+   "name": "رالف فاينس"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABU8jYBPVU_IBSM3-j0cU4stUz_C979j-NLnVcUFufetGWyJV06xASW7-DRHTlopUx2bwAa0F8fQM19PsueNcLmUFEd8VEJeI9Pp4Ljco1re0qwhmhgj_qFf9Oc-HDy7hrssLGw.jpg?r=37f",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdxaRKrhEoP8yhLMEM3ecVDj1jqHVGWH1QrWQ0MMl9qhzm5JcoFN5m4Rz_AX0Go97hshpZd7ofrCIb0OZqpEoS-Gw9MdiCJFjtMX.jpg?r=99b",
-  "year": 2024,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "بيندكت كامبرباتش"
-    },
-    {
-      "name": "رالف فاينس"
-    },
-    {
-      "name": "ديف باتل"
-    },
-    {
-      "name": "بن كينغسلي"
-    },
-    {
-      "name": "ريتشارد ايوادي"
-    },
-    {
-      "name": "روبرت فريند"
-    },
-    {
-      "name": "إيسا جينينغ"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:47:03+00:00"
+  {
+   "name": "ديف باتل"
+  },
+  {
+   "name": "بن كينغسلي"
+  },
+  {
+   "name": "ريتشارد ايوادي"
+  },
+  {
+   "name": "روبرت فريند"
+  },
+  {
+   "name": "إيسا جينينغ"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ويس أندرسون",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:28:06+00:00"
 }

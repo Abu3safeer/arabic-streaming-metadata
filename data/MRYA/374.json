@@ -5,11 +5,11 @@
  "type": "series",
  "title": {
   "ar": "عروض الشارقة",
-  "en": null
+  "en": "Aroud Al Sharjah"
  },
  "description": {
   "ar": "الشارقة تحتفل كل عام بمواسم الأعياد بمفاجآت جميلة وجوائز قيمة تُقدم للمتسوقين في مراكزها المميزة.",
-  "en": null
+  "en": "Sharjah celebrates every Eid season with wonderful surprises, featuring valuable prizes for shoppers at its vibrant centers."
  },
  "poster": "https://maraya.faulio.com/storage/mediagallery/3a/79/ec0dd25be9bf7caf38c987f3f84e5335fc926aa3.jpg",
  "backdrop": "https://maraya.faulio.com/storage/mediagallery/2f/9b/a1a2be83b042403e788f06670efd3e5c2a3fff10.jpg",
@@ -20,6 +20,34 @@
  "seasons_count": 2,
  "episodes_count": 10,
  "seasons": [
+  {
+   "number": 2,
+   "id": "1726",
+   "title": "2022",
+   "episodes_count": 2,
+   "episodes": [
+    {
+     "number": 11,
+     "id": "48867",
+     "title": "برنامج عروض الشارقة | 03-05-2022",
+     "description": null,
+     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/1300000/Poster-OzIwgvu3ZwK7heng4CYzVA-3-269905446-1.jpg",
+     "url": "https://maraya.sba.net.ae/ar/title/374?audio=48867",
+     "duration_sec": 3571,
+     "air_date": null
+    },
+    {
+     "number": 10,
+     "id": "48844",
+     "title": "برنامج عروض الشارقة | 02-05-2022",
+     "description": null,
+     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/1300000/Poster-KxcLYeGi0HVtCNUhPWfA-3-930170673-1.jpg",
+     "url": "https://maraya.sba.net.ae/ar/title/374?audio=48844",
+     "duration_sec": 3566,
+     "air_date": null
+    }
+   ]
+  },
   {
    "number": 1,
    "id": "1033",
@@ -107,34 +135,6 @@
      "air_date": null
     }
    ]
-  },
-  {
-   "number": 2,
-   "id": "1726",
-   "title": "2022",
-   "episodes_count": 2,
-   "episodes": [
-    {
-     "number": 11,
-     "id": "48867",
-     "title": "برنامج عروض الشارقة | 03-05-2022",
-     "description": null,
-     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/1300000/Poster-OzIwgvu3ZwK7heng4CYzVA-3-269905446-1.jpg",
-     "url": "https://maraya.sba.net.ae/ar/title/374?audio=48867",
-     "duration_sec": 3571,
-     "air_date": null
-    },
-    {
-     "number": 10,
-     "id": "48844",
-     "title": "برنامج عروض الشارقة | 02-05-2022",
-     "description": null,
-     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/1300000/Poster-KxcLYeGi0HVtCNUhPWfA-3-930170673-1.jpg",
-     "url": "https://maraya.sba.net.ae/ar/title/374?audio=48844",
-     "duration_sec": 3566,
-     "air_date": null
-    }
-   ]
   }
  ],
  "cast": [],
@@ -148,5 +148,5 @@
  "channels": [
   "تلفزيون  الشارقة"
  ],
- "fetched_at": "2026-12-15T05:32:42+00:00"
+ "fetched_at": "2026-12-16T14:21:27+00:00"
 }

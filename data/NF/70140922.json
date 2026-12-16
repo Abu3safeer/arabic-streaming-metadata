@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "70140922",
-  "url": "https://www.netflix.com/sa/title/70140922",
-  "type": "movie",
-  "title": {
-    "ar": "Just Go With It",
-    "en": "Just Go With It"
+ "platform": "NF",
+ "id": "70140922",
+ "url": "https://www.netflix.com/sa/title/70140922",
+ "type": "movie",
+ "title": {
+  "ar": "Just Go With It",
+  "en": "Just Go With It"
+ },
+ "description": {
+  "ar": "بعد التظاهر بالزواج لسنوات، يقابل الجرّاح التجميلي المتحرّر حبّ حياته، ويطلب من مساعِدته لعب دور المرأة التي ستصبح قريبًا زوجته السابقة.",
+  "en": "After spending years pretending to be married, an unattached plastic surgeon meets The One — and enlists his assistant to pose as his soon-to-be ex-wife."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdTCshzZSWvKsQ-HX5T1u1kfd-f8yg6K7Eq1-Fj04aOXgehOMpmFJd5wB6byNIduYT5iUAdpK7kIjoyHVE_chTfLCqaTh6LXK_TP.jpg?r=a28",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTBE93fTZucsshH-l4HnKzDF1_gKDLZ4FMZGbYLT-C73vGEFv1T2lhVkpK5eQDqp3wHnBuJILJJoG_TD3X-9UgGECsV-b46SS7mA.jpg?r=996",
+ "year": 2011,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "آدم ساندلر"
   },
-  "description": {
-    "ar": "بعد التظاهر بالزواج لسنوات، يقابل الجرّاح التجميلي المتحرّر حبّ حياته، ويطلب من مساعِدته لعب دور المرأة التي ستصبح قريبًا زوجته السابقة.",
-    "en": "After spending years pretending to be married, an unattached plastic surgeon meets The One — and enlists his assistant to pose as his soon-to-be ex-wife."
+  {
+   "name": "جينيفر أنيستون"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdTCshzZSWvKsQ-HX5T1u1kfd-f8yg6K7Eq1-Fj04aOXgehOMpmFJd5wB6byNIduYT5iUAdpK7kIjoyHVE_chTfLCqaTh6LXK_TP.jpg?r=a28",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABYK0T3XFHdC6aADwEMn-JtFEmyPOhHLU-xYO5aRs5MuSACUoPSJPrk74Kn1iZptKC9OhiswVamaFTnEYj2VWHyD5tOl30PjE1fwH.jpg?r=471",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "آدم ساندلر"
-    },
-    {
-      "name": "جينيفر أنيستون"
-    },
-    {
-      "name": "نيكول كيدمان"
-    },
-    {
-      "name": "نيك سواردسون"
-    },
-    {
-      "name": "بروكلين ديكر دانييل"
-    },
-    {
-      "name": "ديف ماثيوز"
-    },
-    {
-      "name": "بايلي ماديسون"
-    },
-    {
-      "name": "كيفن نيلون"
-    },
-    {
-      "name": "غريفين غلوك"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:17:08+00:00"
+  {
+   "name": "نيكول كيدمان"
+  },
+  {
+   "name": "نيك سواردسون"
+  },
+  {
+   "name": "بروكلين ديكر دانييل"
+  },
+  {
+   "name": "ديف ماثيوز"
+  },
+  {
+   "name": "بايلي ماديسون"
+  },
+  {
+   "name": "كيفن نيلون"
+  },
+  {
+   "name": "غريفين غلوك"
+  }
+ ],
+ "crew": [
+  {
+   "name": "دينيس دوغان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:47:22+00:00"
 }

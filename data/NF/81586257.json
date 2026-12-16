@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81586257",
-  "url": "https://www.netflix.com/sa/title/81586257",
-  "type": "movie",
-  "title": {
-    "ar": "المزار السينمائي: مائة عام من مسرح غرومان المصري",
-    "en": "Temple of Film: 100 Years of the Egyptian Theatre"
+ "platform": "NF",
+ "id": "81586257",
+ "url": "https://www.netflix.com/sa/title/81586257",
+ "type": "movie",
+ "title": {
+  "ar": "المزار السينمائي: مائة عام من مسرح غرومان المصري",
+  "en": "Temple of Film: 100 Years of the Egyptian Theatre"
+ },
+ "description": {
+  "ar": "يستذكر \"غييرمو ديل تورو\" و\"رايان جونسون\" وغيرهما من نجوم السينما \"المسرح المصري\" التاريخي في \"لوس أنجلوس\" الذي يعود إلى أيام مجده المنصرمة كقصر للسينما.",
+  "en": "Guillermo del Toro, Rian Johnson and other film luminaries look back at LA's historic Egyptian Theatre as it returns to its former movie palace glory."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABervlJaqAMeoAB9j7gQetcwV0hoCY1C5MiYofHjtOSyB34qXh0x_8mz1GuMsyfht3QTWmxq_sPW55na4dn8rJ4A3oSJTXBbv73kSxDbeIHYwilD7ufYZs2_xFxRBCctLzcoPcA.jpg?r=c70",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABS89hSdSiMSGIIFafEWTh2WL44UKPIhKMHIoE9wzDSeCZ0sXu8o6Mduk2zwWHrmtarPVz-Jjk0Ad7Gkxc0Xf8wwaRiIuRcyW9NFo.jpg?r=8a7",
+ "year": 2023,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "غييرمو ديل تورو"
   },
-  "description": {
-    "ar": "يستذكر \"غييرمو ديل تورو\" و\"رايان جونسون\" وغيرهما من نجوم السينما \"المسرح المصري\" التاريخي في \"لوس أنجلوس\" الذي يعود إلى أيام مجده المنصرمة كقصر للسينما.",
-    "en": "Guillermo del Toro, Rian Johnson and other film luminaries look back at LA's historic Egyptian Theatre as it returns to its former movie palace glory."
+  {
+   "name": "أوتم دورالد أركابو"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABervlJaqAMeoAB9j7gQetcwV0hoCY1C5MiYofHjtOSyB34qXh0x_8mz1GuMsyfht3QTWmxq_sPW55na4dn8rJ4A3oSJTXBbv73kSxDbeIHYwilD7ufYZs2_xFxRBCctLzcoPcA.jpg?r=c70",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABS89hSdSiMSGIIFafEWTh2WL44UKPIhKMHIoE9wzDSeCZ0sXu8o6Mduk2zwWHrmtarPVz-Jjk0Ad7Gkxc0Xf8wwaRiIuRcyW9NFo.jpg?r=8a7",
-  "year": 2023,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "غييرمو ديل تورو"
-    },
-    {
-      "name": "أوتم دورالد أركابو"
-    },
-    {
-      "name": "ريان جونسون"
-    },
-    {
-      "name": "لينيت هاول تايلور"
-    },
-    {
-      "name": "بيت هاموند"
-    },
-    {
-      "name": "ليونارد مالتن"
-    },
-    {
-      "name": "رينيه لاغلر"
-    },
-    {
-      "name": "بيتون هول"
-    },
-    {
-      "name": "بين تاكر"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:39:29+00:00"
+  {
+   "name": "ريان جونسون"
+  },
+  {
+   "name": "لينيت هاول تايلور"
+  },
+  {
+   "name": "بيت هاموند"
+  },
+  {
+   "name": "ليونارد مالتن"
+  },
+  {
+   "name": "رينيه لاغلر"
+  },
+  {
+   "name": "بيتون هول"
+  },
+  {
+   "name": "بين تاكر"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أنغوس وول",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:53:20+00:00"
 }

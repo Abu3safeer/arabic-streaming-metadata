@@ -1,58 +1,67 @@
 {
-  "platform": "NF",
-  "id": "80191740",
-  "url": "https://www.netflix.com/sa/title/80191740",
-  "type": "movie",
-  "title": {
-    "ar": "سيف المحارب",
-    "en": "Blade of the Immortal"
+ "platform": "NF",
+ "id": "80191740",
+ "url": "https://www.netflix.com/sa/title/80191740",
+ "type": "movie",
+ "title": {
+  "ar": "سيف المحارب",
+  "en": "Blade of the Immortal"
+ },
+ "description": {
+  "ar": "بعد أن طالته لعنة الخلود، يوافق مُبارز لا يُشق له غبار يدعى \"مانجي\" على أن يكون الحارس الشخصي لفتاة صغيرة، متعهدًا بالانتقام لمقتل عائلتها.",
+  "en": "Cursed with immortality, skilled swordsman Manji agrees to become a young girl's bodyguard, swearing to avenge the slaying of her family."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaZQ3YWsCKA7Fcp2OlPPTUclYME7oFX3CUugr_jC-UGUwmlsL-DFtXPfTMQ7HmlTpY2WFT1bpQY-4UsBadtsnIcybeGNjEVWVGCQr8vp205BlVzhPPVYvVQPZO7rU9vPcQt2pQ.jpg?r=2a4",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTtZLJxi9HM-AptnW-Ygi-VkrMyiwdzPEyzf6ghplmGrjZuFrvxDETjqcaCWs40fDX6K2hvgijfgvZE1YLpG21gkuSf7Ci3az8fa.jpg?r=d7b",
+ "year": 2017,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "تاكويا كيمورا"
   },
-  "description": {
-    "ar": "بعد أن طالته لعنة الخلود، يوافق مُبارز لا يُشق له غبار يدعى \"مانجي\" على أن يكون الحارس الشخصي لفتاة صغيرة، متعهدًا بالانتقام لمقتل عائلتها.",
-    "en": "Cursed with immortality, skilled swordsman Manji agrees to become a young girl's bodyguard, swearing to avenge the slaying of her family."
+  {
+   "name": "هانا سوغيساكي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaZQ3YWsCKA7Fcp2OlPPTUclYME7oFX3CUugr_jC-UGUwmlsL-DFtXPfTMQ7HmlTpY2WFT1bpQY-4UsBadtsnIcybeGNjEVWVGCQr8vp205BlVzhPPVYvVQPZO7rU9vPcQt2pQ.jpg?r=2a4",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "تاكويا كيمورا"
-    },
-    {
-      "name": "هانا سوغيساكي"
-    },
-    {
-      "name": "سوتا فوكوشي"
-    },
-    {
-      "name": "هاياتو إتشيهارا"
-    },
-    {
-      "name": "إريكا تودا"
-    },
-    {
-      "name": "دانجورو إيتشيكاوا"
-    },
-    {
-      "name": "مين تاناكا"
-    },
-    {
-      "name": "تسوتومو يامازاكي"
-    },
-    {
-      "name": "كازوكي كيتامورا"
-    },
-    {
-      "name": "تشياكي كورياما"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:37:38+00:00"
+  {
+   "name": "سوتا فوكوشي"
+  },
+  {
+   "name": "هاياتو إتشيهارا"
+  },
+  {
+   "name": "إريكا تودا"
+  },
+  {
+   "name": "دانجورو إيتشيكاوا"
+  },
+  {
+   "name": "مين تاناكا"
+  },
+  {
+   "name": "تسوتومو يامازاكي"
+  },
+  {
+   "name": "كازوكي كيتامورا"
+  },
+  {
+   "name": "تشياكي كورياما"
+  }
+ ],
+ "crew": [
+  {
+   "name": "تاكاشي ميكي",
+   "job": "Director"
+  },
+  {
+   "name": "هيرواكي سامورا",
+   "job": "Creator"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:50:54+00:00"
 }

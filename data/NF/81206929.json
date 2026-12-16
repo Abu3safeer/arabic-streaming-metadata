@@ -1,58 +1,75 @@
 {
-  "platform": "NF",
-  "id": "81206929",
-  "url": "https://www.netflix.com/sa/title/81206929",
-  "type": "movie",
-  "title": {
-    "ar": "قصص عجيبة",
-    "en": "Ajeeb Daastaans"
+ "platform": "NF",
+ "id": "81206929",
+ "url": "https://www.netflix.com/sa/title/81206929",
+ "type": "movie",
+ "title": {
+  "ar": "قصص عجيبة",
+  "en": "Ajeeb Daastaans"
+ },
+ "description": {
+  "ar": "أربعة أفلام قصيرة تستكشف المفاجآت التي تحمل في طريقها محفّزات غير متوقّعة تستثير المشاعر المؤرّقة المستعرة في جوف علاقات واهنة.",
+  "en": "Four shorts explore the surprising ways in which unexpected catalysts inflame the uncomfortable emotions simmering under fractured relationships."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQT23vY05ydwjpfDyWmgi9xbgTlQULCPetet13W9tU9o92pwYm8LI5VC3KPti0Th7PkdIIaiiK4Qbr1eOzARVj3pdhNrSH81ueF_0QxbwOIg6JegCA3ZsrcFZVC3ra5I7V-jEg.jpg?r=840",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABb5HsqGsREzSO3Zu446qHRoF0V31cZVMs72Za4Jd248SWCtY81eUpxJcVr49NAA5ie50-YN_fEv8lzjX3RlwgW2ckf2tb0J1VgHL.jpg?r=cf3",
+ "year": 2021,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "فاطيما سانا شيخ"
   },
-  "description": {
-    "ar": "أربعة أفلام قصيرة تستكشف المفاجآت التي تحمل في طريقها محفّزات غير متوقّعة تستثير المشاعر المؤرّقة المستعرة في جوف علاقات واهنة.",
-    "en": "Four shorts explore the surprising ways in which unexpected catalysts inflame the uncomfortable emotions simmering under fractured relationships."
+  {
+   "name": "جايديب أهلاوات"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQT23vY05ydwjpfDyWmgi9xbgTlQULCPetet13W9tU9o92pwYm8LI5VC3KPti0Th7PkdIIaiiK4Qbr1eOzARVj3pdhNrSH81ueF_0QxbwOIg6JegCA3ZsrcFZVC3ra5I7V-jEg.jpg?r=840",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "فاطيما سانا شيخ"
-    },
-    {
-      "name": "جايديب أهلاوات"
-    },
-    {
-      "name": "أرمان رالهان"
-    },
-    {
-      "name": "ناشرت باروتشا"
-    },
-    {
-      "name": "ابهيشيك بانيرجي"
-    },
-    {
-      "name": "إينايات فيرما"
-    },
-    {
-      "name": "كونكونا سين شارما"
-    },
-    {
-      "name": "أديتي راو حيدري"
-    },
-    {
-      "name": "شيفالي شاه"
-    },
-    {
-      "name": "ماناب كول"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:02:21+00:00"
+  {
+   "name": "أرمان رالهان"
+  },
+  {
+   "name": "ناشرت باروتشا"
+  },
+  {
+   "name": "ابهيشيك بانيرجي"
+  },
+  {
+   "name": "إينايات فيرما"
+  },
+  {
+   "name": "كونكونا سين شارما"
+  },
+  {
+   "name": "أديتي راو حيدري"
+  },
+  {
+   "name": "شيفالي شاه"
+  },
+  {
+   "name": "ماناب كول"
+  }
+ ],
+ "crew": [
+  {
+   "name": "شاشانك كيتان",
+   "job": "Director"
+  },
+  {
+   "name": "راج ميهتا",
+   "job": "Director"
+  },
+  {
+   "name": "نيراج غايوان",
+   "job": "Director"
+  },
+  {
+   "name": "كي زون إيراني",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:21:00+00:00"
 }

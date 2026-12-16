@@ -1,43 +1,48 @@
 {
-  "platform": "NF",
-  "id": "81277430",
-  "url": "https://www.netflix.com/sa/title/81277430",
-  "type": "movie",
-  "title": {
-    "ar": "الحب والوحوش",
-    "en": "Love and Monsters"
+ "platform": "NF",
+ "id": "81277430",
+ "url": "https://www.netflix.com/sa/title/81277430",
+ "type": "movie",
+ "title": {
+  "ar": "الحب والوحوش",
+  "en": "Love and Monsters"
+ },
+ "description": {
+  "ar": "بعد سبع سنوات على نجاة \"جول\" غير المحظوظ عاطفيًا من كارثة اجتياح الوحوش، يترك مخبأه الآمن تحت الأرض سعيًا لإيجاد حبيبته السابقة ولمّ شملهما.",
+  "en": "Seven years after he survived the monster apocalypse, lovably hapless Joel leaves his cozy underground bunker behind on a quest to reunite with his ex."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZkQgfiy16B6QgtYLgA1vFLSWP7m5hgbsIJo5k41Nsmc9Q8S1gXvs_hRPeNtxbnZQzmH3vZf89Y77r1WgUKwaQZNQIsSPs8LuXz1w2NT0LZkwFtBKOMXhRertglHT0VCcPsLzg.jpg?r=03d",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZcT4IV7I_RA9J4bmWbwEqHW8IGJPqZRUUpgIgd-V0R9zbfTn03SFe3zIwncamsO0OpPrTKpAe5w_BcXEMyP-7hLahO8CQWAtOza.jpg?r=245",
+ "year": 2021,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ديلان أوبراين"
   },
-  "description": {
-    "ar": "بعد سبع سنوات على نجاة \"جول\" غير المحظوظ عاطفيًا من كارثة اجتياح الوحوش، يترك مخبأه الآمن تحت الأرض سعيًا لإيجاد حبيبته السابقة ولمّ شملهما.",
-    "en": "Seven years after he survived the monster apocalypse, lovably hapless Joel leaves his cozy underground bunker behind on a quest to reunite with his ex."
+  {
+   "name": "جيسيكا هينيك"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZkQgfiy16B6QgtYLgA1vFLSWP7m5hgbsIJo5k41Nsmc9Q8S1gXvs_hRPeNtxbnZQzmH3vZf89Y77r1WgUKwaQZNQIsSPs8LuXz1w2NT0LZkwFtBKOMXhRertglHT0VCcPsLzg.jpg?r=03d",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ديلان أوبراين"
-    },
-    {
-      "name": "جيسيكا هينيك"
-    },
-    {
-      "name": "مايكل روكر"
-    },
-    {
-      "name": "دان يوينغ"
-    },
-    {
-      "name": "أريانا غرينبلات"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:05:41+00:00"
+  {
+   "name": "مايكل روكر"
+  },
+  {
+   "name": "دان يوينغ"
+  },
+  {
+   "name": "أريانا غرينبلات"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مايكل ماثيوز",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:24:30+00:00"
 }

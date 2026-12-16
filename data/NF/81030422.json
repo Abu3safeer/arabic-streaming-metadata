@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "81030422",
-  "url": "https://www.netflix.com/sa/title/81030422",
-  "type": "movie",
-  "title": {
-    "ar": "الصفقة الثمينة",
-    "en": "The Perfect Find"
+ "platform": "NF",
+ "id": "81030422",
+ "url": "https://www.netflix.com/sa/title/81030422",
+ "type": "movie",
+ "title": {
+  "ar": "الصفقة الثمينة",
+  "en": "The Perfect Find"
+ },
+ "description": {
+  "ar": "تعود محررة أزياء إلى مزاولة مهنتها، فتواجه عقبة حين تكتشف أن الشاب الغريب الجذاب الذي قبَّلته في إحدى الحفلات ليس إلا زميلها الجديد في العمل… وابن مديرتها أيضًا.",
+  "en": "A fashion editor's career comeback hits a snag when she learns the charming young stranger she kissed at a party is her new coworker — and her boss' son."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbE_-530NhIVmlgA3lFlWc9WPjMwzQgGrh7SyiUcaWJVOoSk11mjnfBSqOcbhm6nvsXZOd1P4srpm_vR6xVzNa6MbgP-VqhxEV5cunNgCFaiU1I8qrymcp6mBmwSB4Gxzj7weA.jpg?r=11d",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQhBS2Wq8Hl0FbjNP8BGjQ7hJcTepkqJKQGk5MigsCmNfdNN33OIeyl3IJCJcuZIVTK6e96EOwEw15Md68nUGxTxnL7r3M7s6hko.jpg?r=0e7",
+ "year": 2023,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "غابرييل يونيون"
   },
-  "description": {
-    "ar": "تعود محررة أزياء إلى مزاولة مهنتها، فتواجه عقبة حين تكتشف أن الشاب الغريب الجذاب الذي قبَّلته في إحدى الحفلات ليس إلا زميلها الجديد في العمل… وابن مديرتها أيضًا.",
-    "en": "A fashion editor's career comeback hits a snag when she learns the charming young stranger she kissed at a party is her new coworker — and her boss' son."
+  {
+   "name": "كيث باورز"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbE_-530NhIVmlgA3lFlWc9WPjMwzQgGrh7SyiUcaWJVOoSk11mjnfBSqOcbhm6nvsXZOd1P4srpm_vR6xVzNa6MbgP-VqhxEV5cunNgCFaiU1I8qrymcp6mBmwSB4Gxzj7weA.jpg?r=11d",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQhBS2Wq8Hl0FbjNP8BGjQ7hJcTepkqJKQGk5MigsCmNfdNN33OIeyl3IJCJcuZIVTK6e96EOwEw15Md68nUGxTxnL7r3M7s6hko.jpg?r=0e7",
-  "year": 2023,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "غابرييل يونيون"
-    },
-    {
-      "name": "كيث باورز"
-    },
-    {
-      "name": "جينا توريس"
-    },
-    {
-      "name": "عائشة هيندز"
-    },
-    {
-      "name": "دي بي وودسايد"
-    },
-    {
-      "name": "جانيت هوبرت-ويتن"
-    },
-    {
-      "name": "لا لا أنتوني"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:35:58+00:00"
+  {
+   "name": "جينا توريس"
+  },
+  {
+   "name": "عائشة هيندز"
+  },
+  {
+   "name": "دي بي وودسايد"
+  },
+  {
+   "name": "جانيت هوبرت-ويتن"
+  },
+  {
+   "name": "لا لا أنتوني"
+  }
+ ],
+ "crew": [
+  {
+   "name": "نيوما بيرييه",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:49:21+00:00"
 }

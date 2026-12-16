@@ -1,34 +1,39 @@
 {
-  "platform": "NF",
-  "id": "81223599",
-  "url": "https://www.netflix.com/sa/title/81223599",
-  "type": "movie",
-  "title": {
-    "ar": "رحلة إلى الغد",
-    "en": "One-Way to Tomorrow"
+ "platform": "NF",
+ "id": "81223599",
+ "url": "https://www.netflix.com/sa/title/81223599",
+ "type": "movie",
+ "title": {
+  "ar": "رحلة إلى الغد",
+  "en": "One-Way to Tomorrow"
+ },
+ "description": {
+  "ar": "يلتقي غريبان على متن قطار متوجّه إلى \"إزمير\"، وتتوطّد العلاقة بينهما لاشتراكهما في ماضٍ عاطفي مضطرب ومتداخل على نحو غير متوقع.",
+  "en": "Two strangers cross paths on a train en route to Izmir, bonding over their turbulent — and unexpectedly intertwined — romantic pasts."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZ6cvv4rCJKAItD2_rOt6MD2MrBG4omZPQ-MyTvZDgwGJO3I0qXgBXulgRS0di0pKPY3FcHyjL7sRHpyH56wvxXdwpecO1yTQv20FYZLCfCsbQ0atOllwNA0vOU7MAjL0WQ-SA.jpg?r=179",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUPNedL0D1GHe02EhLUpMh7ZLyMzxmItoTNaRYNic69YUA7hIhtqTEjyT-bahMeg2oulBLdNBOdcQ3uE1NJVbwxhnFDZZZDuKk1b.jpg?r=17a",
+ "year": 2020,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ديلان تشيتشك دينيز"
   },
-  "description": {
-    "ar": "يلتقي غريبان على متن قطار متوجّه إلى \"إزمير\"، وتتوطّد العلاقة بينهما لاشتراكهما في ماضٍ عاطفي مضطرب ومتداخل على نحو غير متوقع.",
-    "en": "Two strangers cross paths on a train en route to Izmir, bonding over their turbulent — and unexpectedly intertwined — romantic pasts."
-  },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZ6cvv4rCJKAItD2_rOt6MD2MrBG4omZPQ-MyTvZDgwGJO3I0qXgBXulgRS0di0pKPY3FcHyjL7sRHpyH56wvxXdwpecO1yTQv20FYZLCfCsbQ0atOllwNA0vOU7MAjL0WQ-SA.jpg?r=179",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUPNedL0D1GHe02EhLUpMh7ZLyMzxmItoTNaRYNic69YUA7hIhtqTEjyT-bahMeg2oulBLdNBOdcQ3uE1NJVbwxhnFDZZZDuKk1b.jpg?r=17a",
-  "year": 2020,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ديلان تشيتشك دينيز"
-    },
-    {
-      "name": "ميتن أكدولجر"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:33:43+00:00"
+  {
+   "name": "ميتن أكدولجر"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أوزان أتشيكتان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:47:25+00:00"
 }

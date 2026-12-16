@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-abudhabimedia-avod/AVODALIQUNY2021S01E001AR/AVODALIQUNY2021S01E001AR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-abudhabimedia-avod/AVODALIQUNY2021S01E001AR/AVODALIQUNY2021S01E001AR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2021,
  "genres": [
   "إثارة وتشويق",
   "رومانسي"
@@ -110,8 +110,21 @@
    "episodes_count": 8
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "بثينة الرئيسي"
+  },
+  {
+   "name": "بشار الشطي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "عباس اليوسفي",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:27:57+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:30:21+00:00"
 }

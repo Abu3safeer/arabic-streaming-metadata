@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "82723106",
-  "url": "https://www.netflix.com/sa/title/82723106",
-  "type": "movie",
-  "title": {
-    "ar": "Demon Slayer: Kimetsu no Yaiba Infinity Castle I",
-    "en": "Demon Slayer: Kimetsu no Yaiba Infinity Castle I"
+ "platform": "NF",
+ "id": "82723106",
+ "url": "https://www.netflix.com/sa/title/82723106",
+ "type": "movie",
+ "title": {
+  "ar": "Demon Slayer: Kimetsu no Yaiba Infinity Castle I",
+  "en": "Demon Slayer: Kimetsu no Yaiba Infinity Castle I"
+ },
+ "description": {
+  "ar": "مع احتدام الاستعدادات للمعركة الأخيرة، يهاجم \"موزان كيبوتسوجي\" قصر \"أوبوياشيكي\"، ليدفع بـ\"تانجيرو\" و\"الهاشيرا\" إلى فضاء غامض.",
+  "en": "As preparations for the final battle intensify, Muzan Kibutsuji attacks the Ubuyashiki Mansion, plunging Tanjiro and the Hashira into a mysterious space."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXHj3tcXx-gI7Kd78Li8N4w8MLKd5RAmamsXWJfrpFnVxNh4tfKBhs5atznTSZjGSkLjb0wbuugEJGcCQ8O_E82zcHA0lsLl-R25.jpg?r=0a3",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYNqBo5QCIT44nkK6IiQNUgE-DAtyeapZ-3LVXGAe1ij-EaBoS84_HTG67okaNRuQepAdWaiMLcH-z6f5sBo-ICFpcsErRH2T1Ss.jpg?r=0e9",
+ "year": 2025,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ناتسوكي هني"
   },
-  "description": {
-    "ar": "مع احتدام الاستعدادات للمعركة الأخيرة، يهاجم \"موزان كيبوتسوجي\" قصر \"أوبوياشيكي\"، ليدفع بـ\"تانجيرو\" و\"الهاشيرا\" إلى فضاء غامض.",
-    "en": "As preparations for the final battle intensify, Muzan Kibutsuji attacks the Ubuyashiki Mansion, plunging Tanjiro and the Hashira into a mysterious space."
+  {
+   "name": "أكاري كيتو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXHj3tcXx-gI7Kd78Li8N4w8MLKd5RAmamsXWJfrpFnVxNh4tfKBhs5atznTSZjGSkLjb0wbuugEJGcCQ8O_E82zcHA0lsLl-R25.jpg?r=0a3",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYNqBo5QCIT44nkK6IiQNUgE-DAtyeapZ-3LVXGAe1ij-EaBoS84_HTG67okaNRuQepAdWaiMLcH-z6f5sBo-ICFpcsErRH2T1Ss.jpg?r=0e9",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ناتسوكي هني"
-    },
-    {
-      "name": "أكاري كيتو"
-    },
-    {
-      "name": "هيرو شيمونو"
-    },
-    {
-      "name": "يوشيتسوغو ماتسوكا"
-    },
-    {
-      "name": "رينا أويدا"
-    },
-    {
-      "name": "نوبوهيكو أوكاموتو"
-    },
-    {
-      "name": "تاكاهيرو ساكوراي"
-    },
-    {
-      "name": "كاتسيوكي كونيشي"
-    },
-    {
-      "name": "كينغو كوانيشي"
-    },
-    {
-      "name": "ساوري هايامي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:55:13+00:00"
+  {
+   "name": "هيرو شيمونو"
+  },
+  {
+   "name": "يوشيتسوغو ماتسوكا"
+  },
+  {
+   "name": "رينا أويدا"
+  },
+  {
+   "name": "نوبوهيكو أوكاموتو"
+  },
+  {
+   "name": "تاكاهيرو ساكوراي"
+  },
+  {
+   "name": "كاتسيوكي كونيشي"
+  },
+  {
+   "name": "كينغو كوانيشي"
+  },
+  {
+   "name": "ساوري هايامي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "هارو سوتوزاكي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:33:38+00:00"
 }

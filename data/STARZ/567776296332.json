@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-viacom18-avod/AVODTHEGONEGAMEY2020S01E001HI/AVODTHEGONEGAMEY2020S01E001HI-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-viacom18-avod/AVODTHEGONEGAMEY2020S01E001HI/AVODTHEGONEGAMEY2020S01E001HI-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2020,
  "genres": [
   "دراما",
   "غموض"
@@ -128,8 +128,27 @@
    "episodes_count": 5
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "شويتا تريباثي"
+  },
+  {
+   "name": "آرجون ماتور"
+  },
+  {
+   "name": "ابهيشيك سينغوبتا"
+  },
+  {
+   "name": "سانجاي كابور"
+  }
+ ],
+ "crew": [
+  {
+   "name": "نيخيل بهات",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:34:22+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:36:46+00:00"
 }

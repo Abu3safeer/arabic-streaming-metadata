@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81416977",
-  "url": "https://www.netflix.com/sa/title/81416977",
-  "type": "movie",
-  "title": {
-    "ar": "شرطيّان في مهمّة",
-    "en": "The Takedown"
+ "platform": "NF",
+ "id": "81416977",
+ "url": "https://www.netflix.com/sa/title/81416977",
+ "type": "movie",
+ "title": {
+  "ar": "شرطيّان في مهمّة",
+  "en": "The Takedown"
+ },
+ "description": {
+  "ar": "بعد عقد من الزمن، يضطرّ ضابطان غير متوافقين للعمل معًا من جديد ليُحقّقا في جريمة قتل في بلدة فرنسية منقسمة، حيث تلوح مؤامرة كبيرة في الأفق.",
+  "en": "Forced to reteam after a decade, two mismatched cops investigate a murder in a divided French town, where a wider conspiracy looms."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABf7bZ-Uw_TZ9ouxb0AwVGuaHOrJONI49YeqPncT5WfQ__uXH-4_haLUrr0gZ3ufGYvfotSHgPSUt3FnVnRcA9fyyfDQ1LIHhf3nj4xDbSoWxqLs7ncXRgcMgWUA9H1pAHN86sw.jpg?r=ed6",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABen6dc-tVIUTFvANcMKohEYTSNfiSlaGnIo7nDWSmgqRcoAaudvoJQjU6Momj-5Zlowhbo271a30p5Ik9492-2G7JNj1fyNl1SaJ.jpg?r=54f",
+ "year": 2022,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "عمر سي"
   },
-  "description": {
-    "ar": "بعد عقد من الزمن، يضطرّ ضابطان غير متوافقين للعمل معًا من جديد ليُحقّقا في جريمة قتل في بلدة فرنسية منقسمة، حيث تلوح مؤامرة كبيرة في الأفق.",
-    "en": "Forced to reteam after a decade, two mismatched cops investigate a murder in a divided French town, where a wider conspiracy looms."
+  {
+   "name": "لورون لافيت"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABf7bZ-Uw_TZ9ouxb0AwVGuaHOrJONI49YeqPncT5WfQ__uXH-4_haLUrr0gZ3ufGYvfotSHgPSUt3FnVnRcA9fyyfDQ1LIHhf3nj4xDbSoWxqLs7ncXRgcMgWUA9H1pAHN86sw.jpg?r=ed6",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABen6dc-tVIUTFvANcMKohEYTSNfiSlaGnIo7nDWSmgqRcoAaudvoJQjU6Momj-5Zlowhbo271a30p5Ik9492-2G7JNj1fyNl1SaJ.jpg?r=54f",
-  "year": 2022,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "عمر سي"
-    },
-    {
-      "name": "لورون لافيت"
-    },
-    {
-      "name": "إيزيا إيجلان"
-    },
-    {
-      "name": "ديميتري ستوروج"
-    },
-    {
-      "name": "ستيفان بيزيرا"
-    },
-    {
-      "name": "جو بريستيا"
-    },
-    {
-      "name": "فلافي بيون"
-    },
-    {
-      "name": "كاترين شواب أبكاريون"
-    },
-    {
-      "name": "دافيد بون"
-    },
-    {
-      "name": "ليا دوفيرني"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:00:39+00:00"
+  {
+   "name": "إيزيا إيجلان"
+  },
+  {
+   "name": "ديميتري ستوروج"
+  },
+  {
+   "name": "ستيفان بيزيرا"
+  },
+  {
+   "name": "جو بريستيا"
+  },
+  {
+   "name": "فلافي بيون"
+  },
+  {
+   "name": "كاترين شواب أبكاريون"
+  },
+  {
+   "name": "دافيد بون"
+  },
+  {
+   "name": "ليا دوفيرني"
+  }
+ ],
+ "crew": [
+  {
+   "name": "لويس ليترير",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:36:55+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80125979",
-  "url": "https://www.netflix.com/sa/title/80125979",
-  "type": "movie",
-  "title": {
-    "ar": "‎#realityhigh",
-    "en": "#realityhigh"
+ "platform": "NF",
+ "id": "80125979",
+ "url": "https://www.netflix.com/sa/title/80125979",
+ "type": "movie",
+ "title": {
+  "ar": "‎#realityhigh",
+  "en": "#realityhigh"
+ },
+ "description": {
+  "ar": "حين تجذب \"داني\"، طالبة الثانوية المتفوقة، أخيرًا انتباه الفتى الذي تحبه منذ فترة طويلة، تجد نفسها في مرمى نيران حبيبته السابقة الشهيرة.",
+  "en": "When nerdy high schooler Dani finally attracts the interest of her longtime crush, she lands in the cross hairs of his ex, a social media celebrity."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeoAqMDvwhPpkG6koRMhLcM24ih4vXlAjuYhn5nuF4RdiZczPGQZMVGzafVKcgC-l85jkuD4GDiEDgusqtoXRtYswY6ONPXQGu8eUVGzNLCaTwxBqNfd6DBhN987vTUJ-lI79g.jpg?r=f06",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQMGxpUp4-YyLYgON7QOO8_7IBV_kZ39YWs7DevjFYZrtI4UFQ4jAvtc3uh3g5klDdCzEsv2XcLzPk9KqMz36G9VUNzmtFAJq19-.jpg?r=a1b",
+ "year": 2017,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "نيستا مارلي كوبر"
   },
-  "description": {
-    "ar": "حين تجذب \"داني\"، طالبة الثانوية المتفوقة، أخيرًا انتباه الفتى الذي تحبه منذ فترة طويلة، تجد نفسها في مرمى نيران حبيبته السابقة الشهيرة.",
-    "en": "When nerdy high schooler Dani finally attracts the interest of her longtime crush, she lands in the cross hairs of his ex, a social media celebrity."
+  {
+   "name": "كايت والش"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeoAqMDvwhPpkG6koRMhLcM24ih4vXlAjuYhn5nuF4RdiZczPGQZMVGzafVKcgC-l85jkuD4GDiEDgusqtoXRtYswY6ONPXQGu8eUVGzNLCaTwxBqNfd6DBhN987vTUJ-lI79g.jpg?r=f06",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQMGxpUp4-YyLYgON7QOO8_7IBV_kZ39YWs7DevjFYZrtI4UFQ4jAvtc3uh3g5klDdCzEsv2XcLzPk9KqMz36G9VUNzmtFAJq19-.jpg?r=a1b",
-  "year": 2017,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "نيستا مارلي كوبر"
-    },
-    {
-      "name": "كايت والش"
-    },
-    {
-      "name": "جون مايكل هيغينز"
-    },
-    {
-      "name": "كيث باورز"
-    },
-    {
-      "name": "أليسيا سانز"
-    },
-    {
-      "name": "جيك بوريلي"
-    },
-    {
-      "name": "كيد إينك"
-    },
-    {
-      "name": "يوسف عريقات"
-    },
-    {
-      "name": "ريبيكا غراف"
-    },
-    {
-      "name": "آن وينترز"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:47:45+00:00"
+  {
+   "name": "جون مايكل هيغينز"
+  },
+  {
+   "name": "كيث باورز"
+  },
+  {
+   "name": "أليسيا سانز"
+  },
+  {
+   "name": "جيك بوريلي"
+  },
+  {
+   "name": "كيد إينك"
+  },
+  {
+   "name": "يوسف عريقات"
+  },
+  {
+   "name": "ريبيكا غراف"
+  },
+  {
+   "name": "آن وينترز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فرناندو ليبريجا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:28:29+00:00"
 }

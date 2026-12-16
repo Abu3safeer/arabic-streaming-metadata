@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81387256",
-  "url": "https://www.netflix.com/sa/title/81387256",
-  "type": "movie",
-  "title": {
-    "ar": "قلب النمر: ملحمة محمية بليبهت",
-    "en": "Sherdil: The Pilibhit Saga"
+ "platform": "NF",
+ "id": "81387256",
+ "url": "https://www.netflix.com/sa/title/81387256",
+ "type": "movie",
+ "title": {
+  "ar": "قلب النمر: ملحمة محمية بليبهت",
+  "en": "Sherdil: The Pilibhit Saga"
+ },
+ "description": {
+  "ar": "ينطلق زعيم قرية يمتلك العزيمة والإصرار في رحلة للبحث عن نمر خطير يشكّل وجوده عائقًا أمام مصدر رزق شعبه.",
+  "en": "A determined village leader embarks on a journey in search of a dangerous tiger that’s threatening the livelihood of his people."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQ_8BUuLR5FW1oZAqa5XvQNjSU6JG81AskFB4juUc9weKCp7IJ7FVA175FOSGIHfVSuzKkudzy21Y1YvyfCBdyRbqoOGZU8jdrZ_.jpg?r=028",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUVue1-mAmXLsW2pQUe4WeB5-oHZ3kcQ99dj3uKLkzKvP0eXTyLABhcETBAm-uzMyK-axJpo_R7gxsZVCVi1_ApvgWwqs_f5xJSM.jpg?r=cd1",
+ "year": 2022,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "بانكاج تريباتي"
   },
-  "description": {
-    "ar": "ينطلق زعيم قرية يمتلك العزيمة والإصرار في رحلة للبحث عن نمر خطير يشكّل وجوده عائقًا أمام مصدر رزق شعبه.",
-    "en": "A determined village leader embarks on a journey in search of a dangerous tiger that’s threatening the livelihood of his people."
+  {
+   "name": "نيراج كابي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQ_8BUuLR5FW1oZAqa5XvQNjSU6JG81AskFB4juUc9weKCp7IJ7FVA175FOSGIHfVSuzKkudzy21Y1YvyfCBdyRbqoOGZU8jdrZ_.jpg?r=028",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUVue1-mAmXLsW2pQUe4WeB5-oHZ3kcQ99dj3uKLkzKvP0eXTyLABhcETBAm-uzMyK-axJpo_R7gxsZVCVi1_ApvgWwqs_f5xJSM.jpg?r=cd1",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "بانكاج تريباتي"
-    },
-    {
-      "name": "نيراج كابي"
-    },
-    {
-      "name": "ساياني غوبتا"
-    },
-    {
-      "name": "مسعود أختر"
-    },
-    {
-      "name": "أشوك ميهرا"
-    },
-    {
-      "name": "ماداف جا"
-    },
-    {
-      "name": "سوهاغ سين"
-    },
-    {
-      "name": "فيشوانات شاترجي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:33:07+00:00"
+  {
+   "name": "ساياني غوبتا"
+  },
+  {
+   "name": "مسعود أختر"
+  },
+  {
+   "name": "أشوك ميهرا"
+  },
+  {
+   "name": "ماداف جا"
+  },
+  {
+   "name": "سوهاغ سين"
+  },
+  {
+   "name": "فيشوانات شاترجي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سيرجيت موكارجي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:19:02+00:00"
 }

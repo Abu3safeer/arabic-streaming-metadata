@@ -1,40 +1,49 @@
 {
-  "platform": "NF",
-  "id": "81045891",
-  "url": "https://www.netflix.com/sa/title/81045891",
-  "type": "movie",
-  "title": {
-    "ar": "حبيبنا المشترك",
-    "en": "Dear Ex"
+ "platform": "NF",
+ "id": "81045891",
+ "url": "https://www.netflix.com/sa/title/81045891",
+ "type": "movie",
+ "title": {
+  "ar": "حبيبنا المشترك",
+  "en": "Dear Ex"
+ },
+ "description": {
+  "ar": "يخوض أحد المراهقين غمار خلاف مرير بين أمّه المتصلّبة ورجل مُنطلق كان حبيبًا لأبيه المتوفى حديثًا، وأصبح المستفيد من تأمينه بعد وفاته.",
+  "en": "A teen navigates a bitter feud between his willful mom and a free-spirited man, who's the lover and insurance beneficiary of his recently deceased dad."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABS5WBE7D8jPavKBkYew3UrTVD_2BaRC32VqAUyAIcT_VdnmzglIHZCZp_idKJMpgPMgxFltIQw6zFtKbF4XgwHBoo1PRMailtNzUAzfO33Gj9mCW9nwO0U9SDytUiiQweyu9ZA.jpg?r=435",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfGHLoafW3pno8m9bhhw7UUQoFbHCu1X8vyL0c8eRVi9oZ8XMmNDuSRuWQvb5gOimSI6C90Kr-WqJ38iggTU29lDfnANH6sQSgct.jpg?r=057",
+ "year": 2018,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "روي تشيو"
   },
-  "description": {
-    "ar": "يخوض أحد المراهقين غمار خلاف مرير بين أمّه المتصلّبة ورجل مُنطلق كان حبيبًا لأبيه المتوفى حديثًا، وأصبح المستفيد من تأمينه بعد وفاته.",
-    "en": "A teen navigates a bitter feud between his willful mom and a free-spirited man, who's the lover and insurance beneficiary of his recently deceased dad."
+  {
+   "name": "سيه ينغ شوان"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABS5WBE7D8jPavKBkYew3UrTVD_2BaRC32VqAUyAIcT_VdnmzglIHZCZp_idKJMpgPMgxFltIQw6zFtKbF4XgwHBoo1PRMailtNzUAzfO33Gj9mCW9nwO0U9SDytUiiQweyu9ZA.jpg?r=435",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABaE2_7u39UYaM1HnmVjVjmzMiB1Mn_bT09dfCatSjKyqKthRViv3eaKxun4lL1vaHvh_HfNlQQXZHrDiySrgq_FQR-UWpUGu4XT2.jpg?r=893",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "روي تشيو"
-    },
-    {
-      "name": "سيه ينغ شوان"
-    },
-    {
-      "name": "جوزيف هوانغ"
-    },
-    {
-      "name": "سبارك تشين"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:46:10+00:00"
+  {
+   "name": "جوزيف هوانغ"
+  },
+  {
+   "name": "سبارك تشين"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سو شي-يان",
+   "job": "Director"
+  },
+  {
+   "name": "ماغ سو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:02:13+00:00"
 }

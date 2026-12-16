@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNSHUARAAFIALTHAKIRAY2023S02E001AR/ADMNSHUARAAFIALTHAKIRAY2023S02E001AR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNSHUARAAFIALTHAKIRAY2023S02E001AR/ADMNSHUARAAFIALTHAKIRAY2023S02E001AR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2023,
  "genres": [
   "ترفيه"
  ],
@@ -119,8 +119,18 @@
    "episodes_count": 9
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "صفية الشحي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أنطوني عزير",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:25:44+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:28:09+00:00"
 }

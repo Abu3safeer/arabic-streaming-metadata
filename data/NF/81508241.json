@@ -1,34 +1,39 @@
 {
-  "platform": "NF",
-  "id": "81508241",
-  "url": "https://www.netflix.com/sa/title/81508241",
-  "type": "movie",
-  "title": {
-    "ar": "Beast (Tamil)‎",
-    "en": "Beast (Tamil)"
+ "platform": "NF",
+ "id": "81508241",
+ "url": "https://www.netflix.com/sa/title/81508241",
+ "type": "movie",
+ "title": {
+  "ar": "Beast (Tamil)‎",
+  "en": "Beast (Tamil)"
+ },
+ "description": {
+  "ar": "ينجرف عميل استخبارات سابق مُنهك إلى أجواء العمل المُثيرة حين يتسبّب هجوم على مركز تجاري في أزمة رهائن حرجة.",
+  "en": "A jaded former intelligence agent is pulled back into action when an attack at a mall creates a tense hostage situation."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABY2OIiEauGU6yRSNKebWA8lYgNi40AmGeUCDlnGKvuhQMHtXyE6tFekqaP_vXBCNQLAsfnlXTxuS1aypvKE7YHM8agA-LSoi9L_5.jpg?r=a5d",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABU-phDdnQPjiw2J9wobKm5EHXh-B3YKq5_VR6JWYuq5CwOd3Y3YjPBDbXnvm1-uaaq2ygoSQd5WhkWJCk4IXv9fHDqly1rgVbtUC.jpg?r=2b1",
+ "year": 2022,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "فيجاي"
   },
-  "description": {
-    "ar": "ينجرف عميل استخبارات سابق مُنهك إلى أجواء العمل المُثيرة حين يتسبّب هجوم على مركز تجاري في أزمة رهائن حرجة.",
-    "en": "A jaded former intelligence agent is pulled back into action when an attack at a mall creates a tense hostage situation."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABY2OIiEauGU6yRSNKebWA8lYgNi40AmGeUCDlnGKvuhQMHtXyE6tFekqaP_vXBCNQLAsfnlXTxuS1aypvKE7YHM8agA-LSoi9L_5.jpg?r=a5d",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQT8ckumgjtPikaa69T0HCKVS_yyVcjti-KSQaSJrgb61sBw--f5vGOuMyfBEz4WLt6Uv8leAUnpYycBqZMXygU98hYKTOWhF2o9.jpg?r=c45",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "فيجاي"
-    },
-    {
-      "name": "بوجا هيغد"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:18:48+00:00"
+  {
+   "name": "بوجا هيغد"
+  }
+ ],
+ "crew": [
+  {
+   "name": "نيلسون ديليبكومار",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:39:16+00:00"
 }

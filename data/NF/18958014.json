@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "18958014",
-  "url": "https://www.netflix.com/sa/title/18958014",
-  "type": "movie",
-  "title": {
-    "ar": "انطلق",
-    "en": "Go"
+ "platform": "NF",
+ "id": "18958014",
+ "url": "https://www.netflix.com/sa/title/18958014",
+ "type": "movie",
+ "title": {
+  "ar": "انطلق",
+  "en": "Go"
+ },
+ "description": {
+  "ar": "في هذا العمل المفعم بالطاقة من مخرج فيلم Swingers، تتضافر الأحداث لتزجّ بمجموعة متباينة من الشخصيات في خضمّ يوم تتشابك فيه مسارات حياتهم.",
+  "en": "In this brisk follow-up to Swingers, events conspire to bring together a disparate group of characters as a day in their intertwining lives plays out."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWNTI3zwAsvVIO4I_veJTl8YzK6oU1YclCR3DiFSyoc__GfGdwv9lTllP6MsKbUyeKJHf3LPHeoEajYiOm_1h7UNC-JZLO4tYWME.jpg?r=dae",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZ0UDf7dAoVKyqNPqTHsky20VFZ51yFdBDz7p7VRwsQSY_EjigcYE8Da0zK68LmMbMO2eVBtuLfFc8iQTGMuMeXcHGq8Q9tg9aMc.jpg?r=4ea",
+ "year": 1999,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ديزموند أسكيو"
   },
-  "description": {
-    "ar": "في هذا العمل المفعم بالطاقة من مخرج فيلم Swingers، تتضافر الأحداث لتزجّ بمجموعة متباينة من الشخصيات في خضمّ يوم تتشابك فيه مسارات حياتهم.",
-    "en": "In this brisk follow-up to Swingers, events conspire to bring together a disparate group of characters as a day in their intertwining lives plays out."
+  {
+   "name": "تاي ديغز"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWNTI3zwAsvVIO4I_veJTl8YzK6oU1YclCR3DiFSyoc__GfGdwv9lTllP6MsKbUyeKJHf3LPHeoEajYiOm_1h7UNC-JZLO4tYWME.jpg?r=dae",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZ0UDf7dAoVKyqNPqTHsky20VFZ51yFdBDz7p7VRwsQSY_EjigcYE8Da0zK68LmMbMO2eVBtuLfFc8iQTGMuMeXcHGq8Q9tg9aMc.jpg?r=4ea",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ديزموند أسكيو"
-    },
-    {
-      "name": "تاي ديغز"
-    },
-    {
-      "name": "ويليام فيكنر"
-    },
-    {
-      "name": "جاي.اي. فريمان"
-    },
-    {
-      "name": "كايتي هولمز"
-    },
-    {
-      "name": "جيني كراكوسكي"
-    },
-    {
-      "name": "بريكين ماير"
-    },
-    {
-      "name": "جي مور"
-    },
-    {
-      "name": "تيموثي أوليفانت"
-    },
-    {
-      "name": "سارة بولي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:41:09+00:00"
+  {
+   "name": "ويليام فيكنر"
+  },
+  {
+   "name": "جاي.اي. فريمان"
+  },
+  {
+   "name": "كايتي هولمز"
+  },
+  {
+   "name": "جيني كراكوسكي"
+  },
+  {
+   "name": "بريكين ماير"
+  },
+  {
+   "name": "جي مور"
+  },
+  {
+   "name": "تيموثي أوليفانت"
+  },
+  {
+   "name": "سارة بولي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "دوغ لايمان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:24:27+00:00"
 }

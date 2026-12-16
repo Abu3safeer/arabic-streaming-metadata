@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81750553",
-  "url": "https://www.netflix.com/sa/title/81750553",
-  "type": "movie",
-  "title": {
-    "ar": "لولو وحفيده",
-    "en": "Lolo and the Kid"
+ "platform": "NF",
+ "id": "81750553",
+ "url": "https://www.netflix.com/sa/title/81750553",
+ "type": "movie",
+ "title": {
+  "ar": "لولو وحفيده",
+  "en": "Lolo and the Kid"
+ },
+ "description": {
+  "ar": "يعمل محتال وطفل يعيش تحت رعايته على خداع الأثرياء بشكل منتظم… لكن ثمة فرصة مصيرية قد تنهي رابطتهما المتينة.",
+  "en": "A hustler and the child he took in routinely con the wealthy — but a life-changing opportunity could end their inseparable bond."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeNrAjSaSvBL4inSom2zRbe8hiVLxSPn-z9rjPPlLe4O0bbXmedvDjysXtLSYKKh8mEKBUnJL3aVm7F6XKBwir2gNaNqwlUiJl6E0rmB_or0Uz-0pZAGLdt01xj0YxnHgdDw9g.jpg?r=92c",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcIwFpcbfmzNuBcbUENT-zEcpd8hIsnAcx8P1BAYSnj5C-HAfhAJcjOuWSgcGCixdHwuXjFteVoGrvINCZqjSw7KEqqEFVQXTyvA.jpg?r=5dd",
+ "year": 2024,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "إيووين ميكائيل"
   },
-  "description": {
-    "ar": "يعمل محتال وطفل يعيش تحت رعايته على خداع الأثرياء بشكل منتظم… لكن ثمة فرصة مصيرية قد تنهي رابطتهما المتينة.",
-    "en": "A hustler and the child he took in routinely con the wealthy — but a life-changing opportunity could end their inseparable bond."
+  {
+   "name": "جويل توريه"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeNrAjSaSvBL4inSom2zRbe8hiVLxSPn-z9rjPPlLe4O0bbXmedvDjysXtLSYKKh8mEKBUnJL3aVm7F6XKBwir2gNaNqwlUiJl6E0rmB_or0Uz-0pZAGLdt01xj0YxnHgdDw9g.jpg?r=92c",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcIwFpcbfmzNuBcbUENT-zEcpd8hIsnAcx8P1BAYSnj5C-HAfhAJcjOuWSgcGCixdHwuXjFteVoGrvINCZqjSw7KEqqEFVQXTyvA.jpg?r=5dd",
-  "year": 2024,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "إيووين ميكائيل"
-    },
-    {
-      "name": "جويل توريه"
-    },
-    {
-      "name": "خوان كارلوس لاباخو"
-    },
-    {
-      "name": "إيزا كالسادو"
-    },
-    {
-      "name": "ميريل سوريانو"
-    },
-    {
-      "name": "جويم باسكون"
-    },
-    {
-      "name": "نيكو أنطونيو"
-    },
-    {
-      "name": "ماركي ستروم"
-    },
-    {
-      "name": "شاينا ماغدياو"
-    },
-    {
-      "name": "ألفريد فارغاس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:47:23+00:00"
+  {
+   "name": "خوان كارلوس لاباخو"
+  },
+  {
+   "name": "إيزا كالسادو"
+  },
+  {
+   "name": "ميريل سوريانو"
+  },
+  {
+   "name": "جويم باسكون"
+  },
+  {
+   "name": "نيكو أنطونيو"
+  },
+  {
+   "name": "ماركي ستروم"
+  },
+  {
+   "name": "شاينا ماغدياو"
+  },
+  {
+   "name": "ألفريد فارغاس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "بينيدكت ميكيه",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:28:17+00:00"
 }

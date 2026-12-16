@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "80158750",
-  "url": "https://www.netflix.com/sa/title/80158750",
-  "type": "movie",
-  "title": {
-    "ar": "Lucid Dream",
-    "en": "Lucid Dream"
+ "platform": "NF",
+ "id": "80158750",
+ "url": "https://www.netflix.com/sa/title/80158750",
+ "type": "movie",
+ "title": {
+  "ar": "Lucid Dream",
+  "en": "Lucid Dream"
+ },
+ "description": {
+  "ar": "بعد أن أعياه البحث عن ابنه المُختطف طوال ثلاث سنوات، يحاول أب مكلوم تقفّي أثر ابنه الضائع من خلال الغوص في عالم الأحلام الجليّة.",
+  "en": "After searching for his abducted son for three years, a devastated father attempts to track down his missing child through lucid dreams."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQs1fkapOczSVlkjK7nGQMa7LeHE732d461lCFFVs5N6nakocitYVQtM4AyEQE6ygAu5hxsIQVObWCObhkQEYY4mU5VDSdLSLrtJbA_SZBjRz1ZShDd7eZxs5ExCMdGJC2uJmQ.jpg?r=639",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABcBHxYD_FlEnELHY8bS1siu6TbgNVOgMuoAAn3wzOzPTfblCNFI4MO0EnStCzI3AboM7UY_KrsWqVIsFyt7t_Zhc2ggF5LUzr-2C.jpg?r=2ce",
+ "year": 2017,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كو سو"
   },
-  "description": {
-    "ar": "بعد أن أعياه البحث عن ابنه المُختطف طوال ثلاث سنوات، يحاول أب مكلوم تقفّي أثر ابنه الضائع من خلال الغوص في عالم الأحلام الجليّة.",
-    "en": "After searching for his abducted son for three years, a devastated father attempts to track down his missing child through lucid dreams."
+  {
+   "name": "سول كيونغ غو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQs1fkapOczSVlkjK7nGQMa7LeHE732d461lCFFVs5N6nakocitYVQtM4AyEQE6ygAu5hxsIQVObWCObhkQEYY4mU5VDSdLSLrtJbA_SZBjRz1ZShDd7eZxs5ExCMdGJC2uJmQ.jpg?r=639",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABVo6mqwRcCrLV7gLcYFtdwE2a_z_rIlZOsQ6uI8w8n2fxksHyOpQ0XZCN6Z8yh5YfxoCOoU0Kk3beyOa9Hpx3BM-bCe1GnGGo4GF.jpg?r=427",
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كو سو"
-    },
-    {
-      "name": "سول كيونغ غو"
-    },
-    {
-      "name": "بارك يو تشون"
-    },
-    {
-      "name": "كانغ هي-جونغ"
-    },
-    {
-      "name": "بارك إن-هوان"
-    },
-    {
-      "name": "تشيون هو جين"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:59:21+00:00"
+  {
+   "name": "بارك يو تشون"
+  },
+  {
+   "name": "كانغ هي-جونغ"
+  },
+  {
+   "name": "بارك إن-هوان"
+  },
+  {
+   "name": "تشيون هو جين"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كيم جون-سونغ",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:17:43+00:00"
 }

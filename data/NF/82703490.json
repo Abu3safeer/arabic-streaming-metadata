@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "82703490",
-  "url": "https://www.netflix.com/sa/title/82703490",
-  "type": "movie",
-  "title": {
-    "ar": "قطار درب التبانة: فيلم قطار المجرة السريع",
-    "en": "Milky☆Subway: The Galactic Limited Express – the Movie"
+ "platform": "NF",
+ "id": "82703490",
+ "url": "https://www.netflix.com/sa/title/82703490",
+ "type": "movie",
+ "title": {
+  "ar": "قطار درب التبانة: فيلم قطار المجرة السريع",
+  "en": "Milky☆Subway: The Galactic Limited Express – the Movie"
+ },
+ "description": {
+  "ar": "يُكلَّف ستة جانحين بتنظيف عربات قطار ضمن برنامج خدمة المجتمع المفروضة عليهم، لكن مهمتهم تنقلب إلى فوضًى عارمة عندما ينطلق القطار فجأة وهم على متنه.",
+  "en": "Six delinquents are tasked with cleaning a train as part of a community service program. But when the train suddenly takes off, chaos ensues."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQe-KGl8EnvcqVFwMeTpPeSzyXEiNC01p513qKyVfSEiypj5NhWeN5AqY2hB9od3sBxLrE_GcFim98OJKcP-FyJCa7C7y_awyYHW.jpg?r=075",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUOFV8lEMLnm-vJ6-cFixIEFDHxO9Mf-5EiTiPxRln3cXyFNJZkZ3tgUOI6DMTrgkfHm8JSg4m2iyPQARH8WY8X94FuS4nAIGIey.jpg?r=f40",
+ "year": 2026,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "موموكا تيراساوا"
   },
-  "description": {
-    "ar": "يُكلَّف ستة جانحين بتنظيف عربات قطار ضمن برنامج خدمة المجتمع المفروضة عليهم، لكن مهمتهم تنقلب إلى فوضًى عارمة عندما ينطلق القطار فجأة وهم على متنه.",
-    "en": "Six delinquents are tasked with cleaning a train as part of a community service program. But when the train suddenly takes off, chaos ensues."
+  {
+   "name": "آنا ناغاسي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQe-KGl8EnvcqVFwMeTpPeSzyXEiNC01p513qKyVfSEiypj5NhWeN5AqY2hB9od3sBxLrE_GcFim98OJKcP-FyJCa7C7y_awyYHW.jpg?r=075",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUOFV8lEMLnm-vJ6-cFixIEFDHxO9Mf-5EiTiPxRln3cXyFNJZkZ3tgUOI6DMTrgkfHm8JSg4m2iyPQARH8WY8X94FuS4nAIGIey.jpg?r=f40",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "موموكا تيراساوا"
-    },
-    {
-      "name": "آنا ناغاسي"
-    },
-    {
-      "name": "هيساكو كانيموتو"
-    },
-    {
-      "name": "ماكوتو كويتشي"
-    },
-    {
-      "name": "كوكي يوشياما"
-    },
-    {
-      "name": "يوشيتاكا يامايا"
-    },
-    {
-      "name": "يوري فوجيوارا"
-    },
-    {
-      "name": "ميكاكو كوماتسو"
-    },
-    {
-      "name": "كينشو أونو"
-    },
-    {
-      "name": "روبرت واترمان"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:56:53+00:00"
+  {
+   "name": "هيساكو كانيموتو"
+  },
+  {
+   "name": "ماكوتو كويتشي"
+  },
+  {
+   "name": "كوكي يوشياما"
+  },
+  {
+   "name": "يوشيتاكا يامايا"
+  },
+  {
+   "name": "يوري فوجيوارا"
+  },
+  {
+   "name": "ميكاكو كوماتسو"
+  },
+  {
+   "name": "كينشو أونو"
+  },
+  {
+   "name": "روبرت واترمان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "يوهي كامياما",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:34:36+00:00"
 }

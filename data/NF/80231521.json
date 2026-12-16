@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "80231521",
-  "url": "https://www.netflix.com/sa/title/80231521",
-  "type": "movie",
-  "title": {
-    "ar": "The First Purge",
-    "en": "The First Purge"
+ "platform": "NF",
+ "id": "80231521",
+ "url": "https://www.netflix.com/sa/title/80231521",
+ "type": "movie",
+ "title": {
+  "ar": "The First Purge",
+  "en": "The First Purge"
+ },
+ "description": {
+  "ar": "في هذا العمل التمهيدي لسلسلة أفلام، يجري حزب سياسي جديد تجربة اجتماعية يتلقى فيها المشاركون تعويضات مالية من أجل ارتكاب الجرائم وتكشف عن تهديدات أكبر بكثير.",
+  "en": "In this prequel, a new political party begins a social experiment that compensates participants for committing crimes — and exposes much bigger threats."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVZjZnCD3Mu3XwwKFDEz_z9VzPAn6I2h2uO9FTFZbt565ewtqXPYOYZoh0dNxEBo6l6-wcK6azoPAS14PxZTS-7G9554xF23oRkn.jpg?r=2d4",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXDxnKAiu1_V2siQ7Jms2oyTSv24bw7ZvT6M_YVq0Pi3C13A6mFJ1RHZH6IOXoOwiR64QL0Ev8bxnMm0KEJ8LIU3Jfg-hJ2QXVFY.jpg?r=f2f",
+ "year": 2018,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "إيلان نويل"
   },
-  "description": {
-    "ar": "في هذا العمل التمهيدي لسلسلة أفلام، يجري حزب سياسي جديد تجربة اجتماعية يتلقى فيها المشاركون تعويضات مالية من أجل ارتكاب الجرائم وتكشف عن تهديدات أكبر بكثير.",
-    "en": "In this prequel, a new political party begins a social experiment that compensates participants for committing crimes — and exposes much bigger threats."
+  {
+   "name": "ليكس سكوت ديفيس"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVZjZnCD3Mu3XwwKFDEz_z9VzPAn6I2h2uO9FTFZbt565ewtqXPYOYZoh0dNxEBo6l6-wcK6azoPAS14PxZTS-7G9554xF23oRkn.jpg?r=2d4",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXDxnKAiu1_V2siQ7Jms2oyTSv24bw7ZvT6M_YVq0Pi3C13A6mFJ1RHZH6IOXoOwiR64QL0Ev8bxnMm0KEJ8LIU3Jfg-hJ2QXVFY.jpg?r=f2f",
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "إيلان نويل"
-    },
-    {
-      "name": "ليكس سكوت ديفيس"
-    },
-    {
-      "name": "جويفان ويد"
-    },
-    {
-      "name": "ستيف هاريس"
-    },
-    {
-      "name": "ماريسا تومي"
-    },
-    {
-      "name": "مو ماك راي"
-    },
-    {
-      "name": "لونا لورين فيليز"
-    },
-    {
-      "name": "باتش داراه"
-    },
-    {
-      "name": "كريستيان روبنسون"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:30:41+00:00"
+  {
+   "name": "جويفان ويد"
+  },
+  {
+   "name": "ستيف هاريس"
+  },
+  {
+   "name": "ماريسا تومي"
+  },
+  {
+   "name": "مو ماك راي"
+  },
+  {
+   "name": "لونا لورين فيليز"
+  },
+  {
+   "name": "باتش داراه"
+  },
+  {
+   "name": "كريستيان روبنسون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جيرار ماكموري",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:17:06+00:00"
 }

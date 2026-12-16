@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81435227",
-  "url": "https://www.netflix.com/sa/title/81435227",
-  "type": "movie",
-  "title": {
-    "ar": "الأب الأرمل",
-    "en": "Fatherhood"
+ "platform": "NF",
+ "id": "81435227",
+ "url": "https://www.netflix.com/sa/title/81435227",
+ "type": "movie",
+ "title": {
+  "ar": "الأب الأرمل",
+  "en": "Fatherhood"
+ },
+ "description": {
+  "ar": "يقرّر الوالد الجديد الأرمل تربية طفلته بمفرده، فيجد أنّ عليه التعامل مع لحظات الشكّ والخوف والحزن والحفاض المتّسخ… فيلم من وحي قصّة حقيقية.",
+  "en": "A widowed new dad copes with doubts, fears, heartache and dirty diapers as he sets out to raise his daughter on his own. Inspired by a true story."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTgJbPYdQCKb9Q-bEgKFjYspj1pRlbj5o1LJyu1yScoBPR4e9Qnk-yh7lIzeIXbl5G9t-Asz5oHHZCjRsus4DZwvMwmCAis4Wb3LaYyNeA4L-7YNhaXl1pIVmmCCuxaFUNVnlg.jpg?r=096",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbhkhXfuqoF8MvLimRaRB9eBkB2e2gE1zgnGrvOaK64yHjPvKl9GTAKaVsjnmJtbdHXnf2ZpsxAlKlXKVrduh0RZl5FPMyZvQmvl.jpg?r=0be",
+ "year": 2021,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كيفن هارت"
   },
-  "description": {
-    "ar": "يقرّر الوالد الجديد الأرمل تربية طفلته بمفرده، فيجد أنّ عليه التعامل مع لحظات الشكّ والخوف والحزن والحفاض المتّسخ… فيلم من وحي قصّة حقيقية.",
-    "en": "A widowed new dad copes with doubts, fears, heartache and dirty diapers as he sets out to raise his daughter on his own. Inspired by a true story."
+  {
+   "name": "الفري وودارد"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTgJbPYdQCKb9Q-bEgKFjYspj1pRlbj5o1LJyu1yScoBPR4e9Qnk-yh7lIzeIXbl5G9t-Asz5oHHZCjRsus4DZwvMwmCAis4Wb3LaYyNeA4L-7YNhaXl1pIVmmCCuxaFUNVnlg.jpg?r=096",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كيفن هارت"
-    },
-    {
-      "name": "الفري وودارد"
-    },
-    {
-      "name": "ليل ريل هاوري"
-    },
-    {
-      "name": "ديواندا وايز"
-    },
-    {
-      "name": "فرانكي فيزن"
-    },
-    {
-      "name": "أنتوني كاريغان"
-    },
-    {
-      "name": "بول ريزر"
-    },
-    {
-      "name": "ميلودي هرد"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:09:56+00:00"
+  {
+   "name": "ليل ريل هاوري"
+  },
+  {
+   "name": "ديواندا وايز"
+  },
+  {
+   "name": "فرانكي فيزن"
+  },
+  {
+   "name": "أنتوني كاريغان"
+  },
+  {
+   "name": "بول ريزر"
+  },
+  {
+   "name": "ميلودي هرد"
+  }
+ ],
+ "crew": [
+  {
+   "name": "بول ويتز",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:29:14+00:00"
 }

@@ -1,58 +1,67 @@
 {
-  "platform": "NF",
-  "id": "81715819",
-  "url": "https://www.netflix.com/sa/title/81715819",
-  "type": "movie",
-  "title": {
-    "ar": "الطلاب الجدد",
-    "en": "Incoming"
+ "platform": "NF",
+ "id": "81715819",
+ "url": "https://www.netflix.com/sa/title/81715819",
+ "type": "movie",
+ "title": {
+  "ar": "الطلاب الجدد",
+  "en": "Incoming"
+ },
+ "description": {
+  "ar": "في أسبوعهم الأول في المدرسة الثانوية وأثناء أكبر حفل يقام في العام، يرتكب أربعة أولاد مراهقين الأخطاء خلال ليلة تضجّ بالفوضى والإغراءات.",
+  "en": "Their first week of high school. The biggest party of the year. Mistakes will be made as four teenage boys navigate a night of mayhem and debauchery."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdZvdn1yoByy4XsMrrmqHzSKWA-_huQgF1bZWFWhlJmEAZAUpDu0WmW8CZ0aebo-Pp6idXhuoNnuzkc4vAGnwMflsi7lQ3wX6Qn2DU_pYgIOqiOeTO8HFv8EQjKmGvGUysrzQA.jpg?r=dd9",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQZRHjHGQdEDITx-PgpjBrUeZc-dt_nrMvU_B5bpzuzzH7NvELK_DiMupCWYX74GAe_G668g5F3cAOnpn-pI2jT5VsYsaormucwd.jpg?r=489",
+ "year": 2024,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ميسون تامز"
   },
-  "description": {
-    "ar": "في أسبوعهم الأول في المدرسة الثانوية وأثناء أكبر حفل يقام في العام، يرتكب أربعة أولاد مراهقين الأخطاء خلال ليلة تضجّ بالفوضى والإغراءات.",
-    "en": "Their first week of high school. The biggest party of the year. Mistakes will be made as four teenage boys navigate a night of mayhem and debauchery."
+  {
+   "name": "رامون ريد"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdZvdn1yoByy4XsMrrmqHzSKWA-_huQgF1bZWFWhlJmEAZAUpDu0WmW8CZ0aebo-Pp6idXhuoNnuzkc4vAGnwMflsi7lQ3wX6Qn2DU_pYgIOqiOeTO8HFv8EQjKmGvGUysrzQA.jpg?r=dd9",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQZRHjHGQdEDITx-PgpjBrUeZc-dt_nrMvU_B5bpzuzzH7NvELK_DiMupCWYX74GAe_G668g5F3cAOnpn-pI2jT5VsYsaormucwd.jpg?r=489",
-  "year": 2024,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ميسون تامز"
-    },
-    {
-      "name": "رامون ريد"
-    },
-    {
-      "name": "رافاييل أليهاندرو"
-    },
-    {
-      "name": "إيزابيلا فيريرا"
-    },
-    {
-      "name": "بارديا سيري"
-    },
-    {
-      "name": "لورين غراي"
-    },
-    {
-      "name": "آلي غالو"
-    },
-    {
-      "name": "سكوت ماكارثر"
-    },
-    {
-      "name": "توماس باربوسكا"
-    },
-    {
-      "name": "كيتلين أولسون"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:52:21+00:00"
+  {
+   "name": "رافاييل أليهاندرو"
+  },
+  {
+   "name": "إيزابيلا فيريرا"
+  },
+  {
+   "name": "بارديا سيري"
+  },
+  {
+   "name": "لورين غراي"
+  },
+  {
+   "name": "آلي غالو"
+  },
+  {
+   "name": "سكوت ماكارثر"
+  },
+  {
+   "name": "توماس باربوسكا"
+  },
+  {
+   "name": "كيتلين أولسون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ديف تشيرنين",
+   "job": "Director"
+  },
+  {
+   "name": "جون تشيرنين",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:31:37+00:00"
 }

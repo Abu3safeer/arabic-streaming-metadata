@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-ums-avod/AVODMAKTOUBAALIAY2022S01E001AR/AVODMAKTOUBAALIAY2022S01E001AR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-ums-avod/AVODMAKTOUBAALIAY2022S01E001AR/AVODMAKTOUBAALIAY2022S01E001AR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2022,
  "genres": [
   "كوميدي",
   "خيالي"
@@ -330,8 +330,21 @@
    "episodes_count": 30
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "عمرو عبد الجليل"
+  },
+  {
+   "name": "أكرم حسني"
+  }
+ ],
+ "crew": [
+  {
+   "name": "خالد الحلفاوي",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:27:52+00:00"
+ "content_rating": "7",
+ "fetched_at": "2026-12-16T14:30:17+00:00"
 }

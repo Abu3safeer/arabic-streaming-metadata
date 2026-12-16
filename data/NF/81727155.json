@@ -1,40 +1,45 @@
 {
-  "platform": "NF",
-  "id": "81727155",
-  "url": "https://www.netflix.com/sa/title/81727155",
-  "type": "movie",
-  "title": {
-    "ar": "سالار",
-    "en": "Salaar"
+ "platform": "NF",
+ "id": "81727155",
+ "url": "https://www.netflix.com/sa/title/81727155",
+ "type": "movie",
+ "title": {
+  "ar": "سالار",
+  "en": "Salaar"
+ },
+ "description": {
+  "ar": "يقع مصير مملكة متنازع عليها بعنف في يد علاقة مشحونة بالتوتر بين صديقين تحوّلا إلى عدوين في ملحمة السُّلطة وإراقة الدماء والخيانة هذه.",
+  "en": "The fate of a violently contested kingdom hangs on the fraught bond between two friends-turned-foes in this saga of power, bloodshed and betrayal."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRO3tkI3EESRdivU7OOhvC3sQfi0lc8slY_aVu0pQ1T4HFAkAv6rLkQnSkuvI5W-4EDl8djVOU_cRC3exLgnqNEz-CN4YcGTL0Tf.jpg?r=f73",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABeDZlY10DLjFwVXWuF4vcQ7_ky2WJOQCg9g-Qw0mRUWjjnaVJZOyiUvPfamKYy5QK6uzYaqDBrOIo2T6bueV89fSI3GynCxvU2Xu.jpg?r=8ce",
+ "year": 2023,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "براباس"
   },
-  "description": {
-    "ar": "يقع مصير مملكة متنازع عليها بعنف في يد علاقة مشحونة بالتوتر بين صديقين تحوّلا إلى عدوين في ملحمة السُّلطة وإراقة الدماء والخيانة هذه.",
-    "en": "The fate of a violently contested kingdom hangs on the fraught bond between two friends-turned-foes in this saga of power, bloodshed and betrayal."
+  {
+   "name": "بريثفيراج سوكوماران"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRO3tkI3EESRdivU7OOhvC3sQfi0lc8slY_aVu0pQ1T4HFAkAv6rLkQnSkuvI5W-4EDl8djVOU_cRC3exLgnqNEz-CN4YcGTL0Tf.jpg?r=f73",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABU4OwbUbWzsAYo8s1feJZf5pOXaDWnX_3JixOStdepr7xS3ekeXeydyy_obz862iwD4KHQevSDmhzHGnKso0GG6N-Wk2rlDqZ-u4.jpg?r=ca1",
-  "year": 2025,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "براباس"
-    },
-    {
-      "name": "بريثفيراج سوكوماران"
-    },
-    {
-      "name": "شروتي هاسان"
-    },
-    {
-      "name": "جاغاباثي بابو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:11:23+00:00"
+  {
+   "name": "شروتي هاسان"
+  },
+  {
+   "name": "جاغاباثي بابو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "براشانت نيل",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:44:07+00:00"
 }

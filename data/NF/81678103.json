@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81678103",
-  "url": "https://www.netflix.com/sa/title/81678103",
-  "type": "movie",
-  "title": {
-    "ar": "الحارس الغاضب",
-    "en": "Mad"
+ "platform": "NF",
+ "id": "81678103",
+ "url": "https://www.netflix.com/sa/title/81678103",
+ "type": "movie",
+ "title": {
+  "ar": "الحارس الغاضب",
+  "en": "Mad"
+ },
+ "description": {
+  "ar": "يشكّل طيش الشباب والرومانسية وصداقات العمر جزءًا من المنهج الدراسي مع محاولة \"مانوج\" و\"أشوك\" و\"دامودار\"، المعروفين باسم فريق \"ماد\"، التأقلم معها ضمن الأجواء الجامعية.",
+  "en": "Youthful hijinks, romance and lifelong friendships are all part of the curriculum as Manoj, Ashok and Damodar — aka the MAD squad — cope with college."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXyDRpVUgyEbc6A1-PL3FIGREMdDdkvXG-ClPfWFiJsJgJElgQSZI1zolUViu60nNMIczSjarNuYLQ_lO-UAOO_KQHiJDpeGtwco.jpg?r=d6c",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQloSuBKEvlDmiidq2RpXCuOg65tY1Of9vSW_HtaDDdDBaxld_GeWQPaK-_-5c1oWpwjwoNx-ga9d1ikSSBQt6_RB-w0yap4Uu9Y.jpg?r=63e",
+ "year": 2023,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "سانغيت شوبان"
   },
-  "description": {
-    "ar": "يشكّل طيش الشباب والرومانسية وصداقات العمر جزءًا من المنهج الدراسي مع محاولة \"مانوج\" و\"أشوك\" و\"دامودار\"، المعروفين باسم فريق \"ماد\"، التأقلم معها ضمن الأجواء الجامعية.",
-    "en": "Youthful hijinks, romance and lifelong friendships are all part of the curriculum as Manoj, Ashok and Damodar — aka the MAD squad — cope with college."
+  {
+   "name": "رام نيتن"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXyDRpVUgyEbc6A1-PL3FIGREMdDdkvXG-ClPfWFiJsJgJElgQSZI1zolUViu60nNMIczSjarNuYLQ_lO-UAOO_KQHiJDpeGtwco.jpg?r=d6c",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQloSuBKEvlDmiidq2RpXCuOg65tY1Of9vSW_HtaDDdDBaxld_GeWQPaK-_-5c1oWpwjwoNx-ga9d1ikSSBQt6_RB-w0yap4Uu9Y.jpg?r=63e",
-  "year": 2025,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "سانغيت شوبان"
-    },
-    {
-      "name": "رام نيتن"
-    },
-    {
-      "name": "نارني نيتن"
-    },
-    {
-      "name": "شري غوري"
-    },
-    {
-      "name": "أنانتيكا سانيلكومار"
-    },
-    {
-      "name": "غوبيكا أوديان"
-    },
-    {
-      "name": "راغ بابو"
-    },
-    {
-      "name": "راتشا رافي"
-    },
-    {
-      "name": "موراليدر غود"
-    },
-    {
-      "name": "فيشنو أوي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:56:46+00:00"
+  {
+   "name": "نارني نيتن"
+  },
+  {
+   "name": "شري غوري"
+  },
+  {
+   "name": "أنانتيكا سانيلكومار"
+  },
+  {
+   "name": "غوبيكا أوديان"
+  },
+  {
+   "name": "راغ بابو"
+  },
+  {
+   "name": "راتشا رافي"
+  },
+  {
+   "name": "موراليدر غود"
+  },
+  {
+   "name": "فيشنو أوي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كاليان شانكار",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:34:32+00:00"
 }

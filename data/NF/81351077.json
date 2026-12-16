@@ -1,27 +1,55 @@
 {
-  "platform": "NF",
-  "id": "81351077",
-  "url": "https://www.netflix.com/sa/title/81351077",
-  "type": "movie",
-  "title": {
-    "ar": "والدي العزيز، لا تحرجني! - الاحتفالية",
-    "en": "Dad Stop Embarrassing Me - The Afterparty"
+ "platform": "NF",
+ "id": "81351077",
+ "url": "https://www.netflix.com/sa/title/81351077",
+ "type": "movie",
+ "title": {
+  "ar": "والدي العزيز، لا تحرجني! - الاحتفالية",
+  "en": "Dad Stop Embarrassing Me - The Afterparty"
+ },
+ "description": {
+  "ar": "يتحدّث \"جيمي فوكس\" و\"ديفيد آلان غرير\" وغيرهما من طاقم الكوميديا العائلية عن المسلسل، ومواقف عائلية محرجة، وأطباق شواء سيئة، وافتتاحيات عروض.",
+  "en": "Jamie Foxx, David Alan Grier and more from the cast of the family comedy discuss the show, humiliating family moments, bad BBQ dishes and sitcom openings."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVuSpG5QPXgpKWEnZ8WMrFbNPyikFuNXFt9TzkEb1mkzZ7Lb0wf0WNaplZgrH0pGPSE9Y3nPjyoy6U_GeLPH42fuBQyrwddtY61qkoVlMDYM35CODVCzJacioj_iWTWALoPDqQ.jpg?r=d22",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABT8hBgsKtSA9VHg1BIay2opoU58VXjy1kBZIyAkG6ED6VJj1j1qqChrDUmdJsjx7uoFDuPn5Jukf7tAaJH2rAN9y_BdSYG9LBG5a.jpg?r=7fc",
+ "year": 2021,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ديفيد سبيد"
   },
-  "description": {
-    "ar": null,
-    "en": null
+  {
+   "name": "لندن هيوز"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVuSpG5QPXgpKWEnZ8WMrFbNPyikFuNXFt9TzkEb1mkzZ7Lb0wf0WNaplZgrH0pGPSE9Y3nPjyoy6U_GeLPH42fuBQyrwddtY61qkoVlMDYM35CODVCzJacioj_iWTWALoPDqQ.jpg?r=d22",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:53:42+00:00"
+  {
+   "name": "فورتشن فيمستر"
+  },
+  {
+   "name": "جيمي فوكس"
+  },
+  {
+   "name": "ديفيد آلان جرير"
+  },
+  {
+   "name": "كايلا درو"
+  },
+  {
+   "name": "بورسشا كولمان"
+  },
+  {
+   "name": "جوناثان كايت"
+  },
+  {
+   "name": "كورين فوكس"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:32:32+00:00"
 }

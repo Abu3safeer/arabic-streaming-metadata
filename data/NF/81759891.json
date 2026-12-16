@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81759891",
-  "url": "https://www.netflix.com/sa/title/81759891",
-  "type": "movie",
-  "title": {
-    "ar": "محاولة واحدة أخرى",
-    "en": "One More Shot"
+ "platform": "NF",
+ "id": "81759891",
+ "url": "https://www.netflix.com/sa/title/81759891",
+ "type": "movie",
+ "title": {
+  "ar": "محاولة واحدة أخرى",
+  "en": "One More Shot"
+ },
+ "description": {
+  "ar": "في سباق مع الزمن، يقاتل جندي في القوات البحرية الخاصة وسط مطار مُحاصر، لحماية الرجل الوحيد القادر على منع وقوع انفجار كارثي.",
+  "en": "Racing against the clock, a Navy SEAL fights his way through an airport siege to protect the one man who can stop a potentially catastrophic explosion."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWHinqwzXZwHj6dv_gxEm7Bj_LZqm-xjKHoF0VSKmFMS76XBxS_rUDVtxWPW85RPClkSN50IMDFUNAD_dwicMdoLAX-_pJFtVuo_.jpg?r=08c",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABa4I5dlHJOmMbVSG0GdbEA6QAPEbwDinJ81-ILxsWX0t9OdRLruBp3Vwg3iU97zgM7D-jcdxuWx-4zvxyqXFBV37qH1wCDtYmhez.jpg?r=d86",
+ "year": 2024,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "سكوت آدكنز"
   },
-  "description": {
-    "ar": "في سباق مع الزمن، يقاتل جندي في القوات البحرية الخاصة وسط مطار مُحاصر، لحماية الرجل الوحيد القادر على منع وقوع انفجار كارثي.",
-    "en": "Racing against the clock, a Navy SEAL fights his way through an airport siege to protect the one man who can stop a potentially catastrophic explosion."
+  {
+   "name": "مايكل جاي وايت"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWHinqwzXZwHj6dv_gxEm7Bj_LZqm-xjKHoF0VSKmFMS76XBxS_rUDVtxWPW85RPClkSN50IMDFUNAD_dwicMdoLAX-_pJFtVuo_.jpg?r=08c",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABa4I5dlHJOmMbVSG0GdbEA6QAPEbwDinJ81-ILxsWX0t9OdRLruBp3Vwg3iU97zgM7D-jcdxuWx-4zvxyqXFBV37qH1wCDtYmhez.jpg?r=d86",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "سكوت آدكنز"
-    },
-    {
-      "name": "مايكل جاي وايت"
-    },
-    {
-      "name": "الكسيس ناب"
-    },
-    {
-      "name": "توم بيرينجر"
-    },
-    {
-      "name": "وليد القاضي"
-    },
-    {
-      "name": "مينا رايان"
-    },
-    {
-      "name": "هانا آرتيرتون"
-    },
-    {
-      "name": "آرون توني"
-    },
-    {
-      "name": "جيل وينترنيتز"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:55:16+00:00"
+  {
+   "name": "الكسيس ناب"
+  },
+  {
+   "name": "توم بيرينجر"
+  },
+  {
+   "name": "وليد القاضي"
+  },
+  {
+   "name": "مينا رايان"
+  },
+  {
+   "name": "هانا آرتيرتون"
+  },
+  {
+   "name": "آرون توني"
+  },
+  {
+   "name": "جيل وينترنيتز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جيمس نان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:12:50+00:00"
 }

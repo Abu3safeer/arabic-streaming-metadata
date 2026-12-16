@@ -1,40 +1,45 @@
 {
-  "platform": "NF",
-  "id": "82687356",
-  "url": "https://www.netflix.com/sa/title/82687356",
-  "type": "movie",
-  "title": {
-    "ar": "حكاية ضبابية",
-    "en": "A Foggy Tale"
+ "platform": "NF",
+ "id": "82687356",
+ "url": "https://www.netflix.com/sa/title/82687356",
+ "type": "movie",
+ "title": {
+  "ar": "حكاية ضبابية",
+  "en": "A Foggy Tale"
+ },
+ "description": {
+  "ar": "بعد فقد شقيقها الذي أعدمته السلطات، تنطلق فتاة يافعة في رحلة خطيرة لاستعادة جثمانه، وجمع المال اللازم لدفنه بصورة لائقة.",
+  "en": "After losing her brother to a government execution, a young girl takes a dangerous journey to reclaim his body and raise the money for a proper burial."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABX0UdqlQGufhlGV8AZKYZaMD-T1tvKHO39Kl_wa-mXdmeVKCPZJ_s3muF4Pd-4hEFFK4VKnYbo5xluo1ZMEOOuSzJowhTrD9HOzM.jpg?r=422",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaOaiwzTcr_h3yEcJ_wLw63Tpta1IHxMiEsqVD_UVxDO6BnDXNdow8F-lArp3NGth7Ma_OlxptY0E-CiHGzdoIY_CSjbxiLldjTb.jpg?r=054",
+ "year": 2025,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كيتلين فانغ"
   },
-  "description": {
-    "ar": "بعد فقد شقيقها الذي أعدمته السلطات، تنطلق فتاة يافعة في رحلة خطيرة لاستعادة جثمانه، وجمع المال اللازم لدفنه بصورة لائقة.",
-    "en": "After losing her brother to a government execution, a young girl takes a dangerous journey to reclaim his body and raise the money for a proper burial."
+  {
+   "name": "ويل أور"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABX0UdqlQGufhlGV8AZKYZaMD-T1tvKHO39Kl_wa-mXdmeVKCPZJ_s3muF4Pd-4hEFFK4VKnYbo5xluo1ZMEOOuSzJowhTrD9HOzM.jpg?r=422",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaOaiwzTcr_h3yEcJ_wLw63Tpta1IHxMiEsqVD_UVxDO6BnDXNdow8F-lArp3NGth7Ma_OlxptY0E-CiHGzdoIY_CSjbxiLldjTb.jpg?r=054",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كيتلين فانغ"
-    },
-    {
-      "name": "ويل أور"
-    },
-    {
-      "name": "ناين ميترز إيتي إيت"
-    },
-    {
-      "name": "تسنغ جينغ هوا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:16:51+00:00"
+  {
+   "name": "ناين ميترز إيتي إيت"
+  },
+  {
+   "name": "تسنغ جينغ هوا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "تشين يو سون",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:37:03+00:00"
 }

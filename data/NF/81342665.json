@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "81342665",
-  "url": "https://www.netflix.com/sa/title/81342665",
-  "type": "movie",
-  "title": {
-    "ar": "الرحلة",
-    "en": "The Trip"
+ "platform": "NF",
+ "id": "81342665",
+ "url": "https://www.netflix.com/sa/title/81342665",
+ "type": "movie",
+ "title": {
+  "ar": "الرحلة",
+  "en": "The Trip"
+ },
+ "description": {
+  "ar": "يتوجّه رجل وامرأته إلى كوخ بعيد وهما متحمّسان لإنهاء زواجهما بقتل أحدهما للآخر… ولكن سرعان ما يوضع كلاهما في مواجهة تهديد أخطر.",
+  "en": "Eager to end their marriage by murdering each other, a husband and wife head to a remote cabin — but soon find themselves facing an even bigger threat."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVQAhVK1E7aax7g_iIJqnqqlCXMnkRC6eXtn2wHrUaNgGRqpfUy_OcK9SkJRgHN3Z6t7LKKDnRePW63UEKrYHjZqQNDJdw9qeXJbyWsDqSs2zs99o1OBMQeIs9AApb_HzZ-t7Q.jpg?r=f5f",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaCWcpMBa9N-g4RdtuFH7uvmpGoBI3PQNJF84iuAbJWQlTtvoH2-hI8WUZpzn-XOama23zLH4yM5aRTyBe0i6-NSGqiqgBjvOruw.jpg?r=70c",
+ "year": 2021,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "نومي راباس"
   },
-  "description": {
-    "ar": "يتوجّه رجل وامرأته إلى كوخ بعيد وهما متحمّسان لإنهاء زواجهما بقتل أحدهما للآخر… ولكن سرعان ما يوضع كلاهما في مواجهة تهديد أخطر.",
-    "en": "Eager to end their marriage by murdering each other, a husband and wife head to a remote cabin — but soon find themselves facing an even bigger threat."
+  {
+   "name": "أكسيل هيني"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVQAhVK1E7aax7g_iIJqnqqlCXMnkRC6eXtn2wHrUaNgGRqpfUy_OcK9SkJRgHN3Z6t7LKKDnRePW63UEKrYHjZqQNDJdw9qeXJbyWsDqSs2zs99o1OBMQeIs9AApb_HzZ-t7Q.jpg?r=f5f",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "نومي راباس"
-    },
-    {
-      "name": "أكسيل هيني"
-    },
-    {
-      "name": "أتلي أنتونسين"
-    },
-    {
-      "name": "كريستيان روبيك"
-    },
-    {
-      "name": "أندريه إريكسن"
-    },
-    {
-      "name": "نيلس أولي أوفتيبرو"
-    },
-    {
-      "name": "ستيغ فرود هنريكسن"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:16:26+00:00"
+  {
+   "name": "أتلي أنتونسين"
+  },
+  {
+   "name": "كريستيان روبيك"
+  },
+  {
+   "name": "أندريه إريكسن"
+  },
+  {
+   "name": "نيلس أولي أوفتيبرو"
+  },
+  {
+   "name": "ستيغ فرود هنريكسن"
+  }
+ ],
+ "crew": [
+  {
+   "name": "تومي ويركولا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:36:27+00:00"
 }

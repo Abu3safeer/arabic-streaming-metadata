@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-protech-avod/AVODBINTELSULTANY2021S01E001AR/AVODBINTELSULTANY2021S01E001AR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-protech-avod/AVODBINTELSULTANY2021S01E001AR/AVODBINTELSULTANY2021S01E001AR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2021,
  "genres": [
   "آكشن",
   "جريمة"
@@ -330,8 +330,24 @@
    "episodes_count": 30
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "احمد مجدي"
+  },
+  {
+   "name": "باسم سمرة"
+  },
+  {
+   "name": "روجينا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أحمد شفيق",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:33:11+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:35:36+00:00"
 }

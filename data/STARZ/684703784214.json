@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-ums-avod/AVODHAQQARABY2024S01E001AR/AVODHAQQARABY2024S01E001AR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-ums-avod/AVODHAQQARABY2024S01E001AR/AVODHAQQARABY2024S01E001AR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2024,
  "genres": [
   "إثارة وتشويق",
   "اجتماعي"
@@ -330,8 +330,24 @@
    "episodes_count": 30
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "رياض الخولي"
+  },
+  {
+   "name": "دينا فؤاد"
+  },
+  {
+   "name": "احمد العوضي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "إسماعيل فاروق",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:31:44+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:34:09+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80231156",
-  "url": "https://www.netflix.com/sa/title/80231156",
-  "type": "movie",
-  "title": {
-    "ar": "Kevin Hart's Guide to Black History",
-    "en": "Kevin Hart's Guide to Black History"
+ "platform": "NF",
+ "id": "80231156",
+ "url": "https://www.netflix.com/sa/title/80231156",
+ "type": "movie",
+ "title": {
+  "ar": "Kevin Hart's Guide to Black History",
+  "en": "Kevin Hart's Guide to Black History"
+ },
+ "description": {
+  "ar": "يسلّط \"كيفن هارت\" الضوء على المساهمات الرائعة لأبطال التاريخ المجهولين ذوي البشرة السمراء في هذه الكوميديا الترفيهية الخاصة... والتعليمية.",
+  "en": "Kevin Hart highlights the fascinating contributions of Black history’s unsung heroes in this entertaining — and educational — comedy special."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTwurhh2L0iTC3JEAurJYHiNefSMrzwHE2_XJH8W_dgiVb_hHqDQj2xORekZ6t1lJ6kita7pRsThgRnpfaE5eDtmHB51dPUiJuM9IONQdezgWCuOp11JP9UP99glv8HReiTxEg.jpg?r=e93",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTFByZo2I0E4pcBnRFOw5AyXrtsjBRbvh5FHUlJZRU6Bg503piq0Ys0nWgTk-awc3JHutLPen-knN44uXc8f_pNRzFU1zVnw7l3F.jpg?r=460",
+ "year": 2019,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كيفن هارت"
   },
-  "description": {
-    "ar": "يسلّط \"كيفن هارت\" الضوء على المساهمات الرائعة لأبطال التاريخ المجهولين ذوي البشرة السمراء في هذه الكوميديا الترفيهية الخاصة... والتعليمية.",
-    "en": "Kevin Hart highlights the fascinating contributions of Black history’s unsung heroes in this entertaining — and educational — comedy special."
+  {
+   "name": "سانيا سيدني"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTwurhh2L0iTC3JEAurJYHiNefSMrzwHE2_XJH8W_dgiVb_hHqDQj2xORekZ6t1lJ6kita7pRsThgRnpfaE5eDtmHB51dPUiJuM9IONQdezgWCuOp11JP9UP99glv8HReiTxEg.jpg?r=e93",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABS2lZu3FBNNEegKeXthr_1nrPf_NH1qfA3WACk5-Eh6qGFwxXD3uVudE-VJgKMnC8pn8JIddWASN1Z-LXRCWi9smNotMFs2Y06Pl.jpg?r=483",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كيفن هارت"
-    },
-    {
-      "name": "سانيا سيدني"
-    },
-    {
-      "name": "ليل ريل هاوري"
-    },
-    {
-      "name": "أوين توماس ميرفي"
-    },
-    {
-      "name": "تيفاني هاديش"
-    },
-    {
-      "name": "آل شيرر"
-    },
-    {
-      "name": "لوني تشافيس"
-    },
-    {
-      "name": "ألفونسو مكولي"
-    },
-    {
-      "name": "نكا ويليامز"
-    },
-    {
-      "name": "باري بريور"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:46:19+00:00"
+  {
+   "name": "ليل ريل هاوري"
+  },
+  {
+   "name": "أوين توماس ميرفي"
+  },
+  {
+   "name": "تيفاني هاديش"
+  },
+  {
+   "name": "آل شيرر"
+  },
+  {
+   "name": "لوني تشافيس"
+  },
+  {
+   "name": "ألفونسو مكولي"
+  },
+  {
+   "name": "نكا ويليامز"
+  },
+  {
+   "name": "باري بريور"
+  }
+ ],
+ "crew": [
+  {
+   "name": "توم ستيرن",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:27:41+00:00"
 }

@@ -5,30 +5,24 @@
  "type": "series",
  "title": {
   "ar": "بين أهلنا",
-  "en": null
+  "en": "Bayn Ahlna"
  },
  "description": {
   "ar": "يتجول مقدمو البرنامج في شوارع العراق مجددا للتعرف على الأجواء المحلية وطبيعة الحياة اليومية لأهل المنطقة من العامة.",
-  "en": null
+  "en": "Our hosts take to the streets of Iraq once more to learn about the local scene and everyday life from the public."
  },
  "poster": "https://shahid.mbc.net/mediaObject/17b443a7-f06f-47e8-85d8-5e7fec36b359?height=900&width=600&croppingPoint=mc&version=1",
- "backdrop": null,
+ "backdrop": "https://shahid.mbc.net/mediaObject/5e9a8114-5686-41d1-941b-a77518f2ea84?height=1080&width=1920&croppingPoint=mc&version=1",
  "year": 2019,
  "genres": [
-  "تلفزيون الواقع",
   "سفر",
+  "تلفزيون الواقع",
   "عراقي",
   "اجتماعي"
  ],
  "seasons_count": 9,
  "episodes_count": 297,
  "seasons": [
-  {
-   "number": 1,
-   "id": "358802",
-   "title": "بين أهلنا الموسم 1",
-   "episodes": []
-  },
   {
    "number": 1,
    "id": "2146147527",
@@ -365,6 +359,12 @@
      "air_date": "2019-06-07"
     }
    ]
+  },
+  {
+   "number": 1,
+   "id": "358802",
+   "title": "بين أهلنا الموسم 1",
+   "episodes": []
   },
   {
    "number": 2,
@@ -1349,7 +1349,7 @@
      "number": 31,
      "id": "943413",
      "title": null,
-     "description": null,
+     "description": "مغامرة مثيرة تجول بنا في معالم وآثار العراق السياحية لنتعرف عن كثب على ثقافة البلد وشخصيات من مفارق الحياة.",
      "thumbnail": "https://shahid.mbc.net/mediaObject/2022/Amr/ramadan/3000004402-TXMHD_Bayn-Ahlna-(4)-Ep-31_73689637_26299/original/3000004402-TXMHD_Bayn-Ahlna-(4)-Ep-31_73689637_26299.png?height=360&width=640&croppingPoint=mc&version=1",
      "url": "https://shahid.mbc.net/ar/player/episodes/بين-أهلنا-الموسم-4-الحلقة-31/id-943413",
      "duration_sec": 1468,
@@ -1696,7 +1696,7 @@
      "number": 32,
      "id": "984508",
      "title": null,
-     "description": null,
+     "description": "حلقة اليوم عن أعراس بغداد.",
      "thumbnail": "https://shahid.mbc.net/mediaObject/slider/Hatem_Slider/2022/Dec22/clean/3010013531/original/3010013531.jpg?height=360&width=640&croppingPoint=mc&version=1",
      "url": "https://shahid.mbc.net/ar/player/episodes/بين-أهلنا-الموسم-5-الحلقة-32/id-984508",
      "duration_sec": 1426,
@@ -1706,7 +1706,7 @@
      "number": 33,
      "id": "984526",
      "title": null,
-     "description": null,
+     "description": "حلقة اليوم عن الأيتام.",
      "thumbnail": "https://shahid.mbc.net/mediaObject/2023/Amjad/mar/3010013532-TXMHD_Bayn-Ahlna-(5)-Ep-33_88975013_11350/original/3010013532-TXMHD_Bayn-Ahlna-(5)-Ep-33_88975013_11350.jpg?height=360&width=640&croppingPoint=mc&version=1",
      "url": "https://shahid.mbc.net/ar/player/episodes/بين-أهلنا-الموسم-5-الحلقة-33/id-984526",
      "duration_sec": 1431,
@@ -2746,5 +2746,5 @@
   }
  ],
  "source": "shahid-api",
- "fetched_at": "2026-12-15T06:17:12+00:00"
+ "fetched_at": "2026-12-16T15:16:54+00:00"
 }

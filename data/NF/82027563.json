@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "82027563",
-  "url": "https://www.netflix.com/sa/title/82027563",
-  "type": "movie",
-  "title": {
-    "ar": "علاج نفسي على أصوله",
-    "en": "Therapy Done Right"
+ "platform": "NF",
+ "id": "82027563",
+ "url": "https://www.netflix.com/sa/title/82027563",
+ "type": "movie",
+ "title": {
+  "ar": "علاج نفسي على أصوله",
+  "en": "Therapy Done Right"
+ },
+ "description": {
+  "ar": "بعدما فقد إيمانه بالعلاج التقليدي، يتجاوز معالج نفسي كل الحدود لمساعدة روائي يعاني من أزمة إبداعية، في هذه الكوميديا السوداء الساخرة من الأرجنتين.",
+  "en": "A psychoanalyst who's lost faith in traditional therapy crosses every boundary to help a blocked novelist in this cutting Argentine dark comedy."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaSBal3oBnfQ4ULSkiPcCrOE4Ww_g_Ur_B1JIipK1zMCg5UB5d8VLS-5qSV7UwArKXuiLVlkEjGbT60UW38Bu5xPM_kCTqRBtsZjIDArglVRpn5YTrxZ2MlBOGNrLCdUU_ei1Q.jpg?r=041",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRL3LMQ9ZjDOxadfk1mJ1U2XZxhg1wlEjRl1vpf71QlboE6lo6Tc11H3BrgjmJHB2cTDWQFqIfAVn3MNIfvGjCm7fbmvLf_BvYHx.jpg?r=b9f",
+ "year": 2026,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ريكاردو دارين"
   },
-  "description": {
-    "ar": "بعدما فقد إيمانه بالعلاج التقليدي، يتجاوز معالج نفسي كل الحدود لمساعدة روائي يعاني من أزمة إبداعية، في هذه الكوميديا السوداء الساخرة من الأرجنتين.",
-    "en": "A psychoanalyst who's lost faith in traditional therapy crosses every boundary to help a blocked novelist in this cutting Argentine dark comedy."
+  {
+   "name": "دييغو بيريتي"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaSBal3oBnfQ4ULSkiPcCrOE4Ww_g_Ur_B1JIipK1zMCg5UB5d8VLS-5qSV7UwArKXuiLVlkEjGbT60UW38Bu5xPM_kCTqRBtsZjIDArglVRpn5YTrxZ2MlBOGNrLCdUU_ei1Q.jpg?r=041",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRL3LMQ9ZjDOxadfk1mJ1U2XZxhg1wlEjRl1vpf71QlboE6lo6Tc11H3BrgjmJHB2cTDWQFqIfAVn3MNIfvGjCm7fbmvLf_BvYHx.jpg?r=b9f",
-  "year": 2026,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ريكاردو دارين"
-    },
-    {
-      "name": "دييغو بيريتي"
-    },
-    {
-      "name": "أنطونيا بينغويتشيا"
-    },
-    {
-      "name": "إينيس إيفرون"
-    },
-    {
-      "name": "أندريا بوليتي"
-    },
-    {
-      "name": "باتريسيا إيتشيغوشان"
-    },
-    {
-      "name": "كارلوس سانتاماريا"
-    },
-    {
-      "name": "ميريام أودوريكو"
-    },
-    {
-      "name": "غونزالو إيرتيبيريا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:32:12+00:00"
+  {
+   "name": "أنطونيا بينغويتشيا"
+  },
+  {
+   "name": "إينيس إيفرون"
+  },
+  {
+   "name": "أندريا بوليتي"
+  },
+  {
+   "name": "باتريسيا إيتشيغوشان"
+  },
+  {
+   "name": "كارلوس سانتاماريا"
+  },
+  {
+   "name": "ميريام أودوريكو"
+  },
+  {
+   "name": "غونزالو إيرتيبيريا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "إيرنان غولدفريد",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:18:15+00:00"
 }

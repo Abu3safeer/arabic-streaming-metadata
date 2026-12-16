@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81043135",
-  "url": "https://www.netflix.com/sa/title/81043135",
-  "type": "movie",
-  "title": {
-    "ar": "حكاية بنت وولد",
-    "en": "Hot Gimmick: Girl Meets Boy"
+ "platform": "NF",
+ "id": "81043135",
+ "url": "https://www.netflix.com/sa/title/81043135",
+ "type": "movie",
+ "title": {
+  "ar": "حكاية بنت وولد",
+  "en": "Hot Gimmick: Girl Meets Boy"
+ },
+ "description": {
+  "ar": "يتعكّر صفو الحياة الهادئة لمراهقة حين تُجبَر على خدمة جارها المتغطرس... ورغم حبّه لها، فلا يزال أمامهما تعلّم الكثير لبناء الثقة بينهما.",
+  "en": "A quiet teen's life is shaken up when she's forced to be her arrogant neighbor's servant. He loves her, but they both have a lot to learn about trust."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfHyPLNTntgsjbLNKeEs-OKsQ6rXMndEntZ4WSIaVts_v3a92rQB6Qo9nyRtfH7LasRT4_LdxBnOg1HZEsFYA5RS-hbjvcNs0WtY4j2k26j7jLRJSWeyvu5Yhg0ZCc7Za1jogg.jpg?r=e13",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTrTKDp3AhHKl9yd8WF8etjVjz4n4ao3AJkurUAxUo-0DdWaYNUlr1bmOECXEoqemvc5QyYHxlVcOOn3vQ3jWvB0glNmF7F0CaEj.jpg?r=a57",
+ "year": 2019,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ميونا هوري"
   },
-  "description": {
-    "ar": "يتعكّر صفو الحياة الهادئة لمراهقة حين تُجبَر على خدمة جارها المتغطرس... ورغم حبّه لها، فلا يزال أمامهما تعلّم الكثير لبناء الثقة بينهما.",
-    "en": "A quiet teen's life is shaken up when she's forced to be her arrogant neighbor's servant. He loves her, but they both have a lot to learn about trust."
+  {
+   "name": "هيرويا شيميزو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfHyPLNTntgsjbLNKeEs-OKsQ6rXMndEntZ4WSIaVts_v3a92rQB6Qo9nyRtfH7LasRT4_LdxBnOg1HZEsFYA5RS-hbjvcNs0WtY4j2k26j7jLRJSWeyvu5Yhg0ZCc7Za1jogg.jpg?r=e13",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZCUZtIv8O7VwlSfPwY45vzw7kb1dMtonFL7xm4hAHg_V8XuCHWlKREXyEhZXDMibHF-ecVW11qENQF2vfzxUzfHwIG_PbiDLliR.jpg?r=539",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ميونا هوري"
-    },
-    {
-      "name": "هيرويا شيميزو"
-    },
-    {
-      "name": "شوتارو ماميا"
-    },
-    {
-      "name": "ميزوكي إيتاغاكي"
-    },
-    {
-      "name": "هيوري ساكورادا"
-    },
-    {
-      "name": "كايسي كاميمورا"
-    },
-    {
-      "name": "آي يوشيكاوا"
-    },
-    {
-      "name": "ريوهي شيما"
-    },
-    {
-      "name": "أسوكا كوروساوا"
-    },
-    {
-      "name": "كازوياه تاكاهاشي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:47:47+00:00"
+  {
+   "name": "شوتارو ماميا"
+  },
+  {
+   "name": "ميزوكي إيتاغاكي"
+  },
+  {
+   "name": "هيوري ساكورادا"
+  },
+  {
+   "name": "كايسي كاميمورا"
+  },
+  {
+   "name": "آي يوشيكاوا"
+  },
+  {
+   "name": "ريوهي شيما"
+  },
+  {
+   "name": "أسوكا كوروساوا"
+  },
+  {
+   "name": "كازوياه تاكاهاشي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "يو كي ياماتو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:04:05+00:00"
 }

@@ -13,13 +13,13 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E097BN/KUMKUMY2026S01E097BN-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E097BN/KUMKUMY2026S01E097BN-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2026,
  "genres": [
   "رومانسي",
   "دراما"
  ],
  "seasons_count": 1,
- "episodes_count": 85,
+ "episodes_count": 86,
  "seasons": [
   {
    "number": 1,
@@ -875,13 +875,36 @@
      "url": null,
      "duration_sec": 1299,
      "air_date": null
+    },
+    {
+     "number": 182,
+     "id": "836684840280",
+     "title": "الحلقة 182",
+     "description": "Branded 'ill-fated', widow Kumkum marries Ishan against all odds and transforms a fading leather empire into a global success through her visionary designs.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/KUMKUMY2026S01E182BN/KUMKUMY2026S01E182BN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1299,
+     "air_date": null
     }
    ],
-   "episodes_count": 85
+   "episodes_count": 86
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "أدريت روي"
+  },
+  {
+   "name": "أنوشكا غوسوامي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "شاميك بوس",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:50:04+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:52:30+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80157133",
-  "url": "https://www.netflix.com/sa/title/80157133",
-  "type": "movie",
-  "title": {
-    "ar": "Chamatkar",
-    "en": "Chamatkar"
+ "platform": "NF",
+ "id": "80157133",
+ "url": "https://www.netflix.com/sa/title/80157133",
+ "type": "movie",
+ "title": {
+  "ar": "Chamatkar",
+  "en": "Chamatkar"
+ },
+ "description": {
+  "ar": "يتعاون معلّم مدرسة في إحدى القرى مع شبح رجلٍ قتيلٍ لمساعدة بعضهما بعد تعرض كل منهما إلى خيانة أقرب الناس إليه.",
+  "en": "A village schoolteacher and the ghost of a murdered man, who were both betrayed by those closest to them, join forces to help each other."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXJUx7mXDAFlpoVKfpBbGndXUbEVZ4VA5tPjfB1nDjQN3HN2FjOmyga29rSbQKhn_EWVVYRdzO9Xem3bwZzZLx0Cdz1-WHHm8IeV.jpg?r=925",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYnWVGoSB355a_NvofMy8CF0Omp1P5Nd4n_uGka4Js-Bzl9uCCHlpoEpfj6aJqP0zmidJRCw4oCynHVGaGkQyKGcIADUAYMiGRmb.jpg?r=26a",
+ "year": 1992,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "شاه روخ خان"
   },
-  "description": {
-    "ar": "يتعاون معلّم مدرسة في إحدى القرى مع شبح رجلٍ قتيلٍ لمساعدة بعضهما بعد تعرض كل منهما إلى خيانة أقرب الناس إليه.",
-    "en": "A village schoolteacher and the ghost of a murdered man, who were both betrayed by those closest to them, join forces to help each other."
+  {
+   "name": "نصر الدين شاه"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXJUx7mXDAFlpoVKfpBbGndXUbEVZ4VA5tPjfB1nDjQN3HN2FjOmyga29rSbQKhn_EWVVYRdzO9Xem3bwZzZLx0Cdz1-WHHm8IeV.jpg?r=925",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABSy-TZpyHBJhXiO5VGB87y3e-daESWoNnXzCEQS5dNNmyqApQUBlNRD8lInFCkIvCVK7cai6fH8tfl1M5nQ7TlR_Ykcot8HjzUQo.jpg?r=7dd",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "شاه روخ خان"
-    },
-    {
-      "name": "نصر الدين شاه"
-    },
-    {
-      "name": "أورميلا ماتوندكار"
-    },
-    {
-      "name": "مالفيكا تيواري"
-    },
-    {
-      "name": "شامي كابور"
-    },
-    {
-      "name": "ديفين فيرما"
-    },
-    {
-      "name": "تينو أناند"
-    },
-    {
-      "name": "انجانا ممتاز"
-    },
-    {
-      "name": "أنجان سريفاستاف"
-    },
-    {
-      "name": "راكيش بيدي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:32:37+00:00"
+  {
+   "name": "أورميلا ماتوندكار"
+  },
+  {
+   "name": "مالفيكا تيواري"
+  },
+  {
+   "name": "شامي كابور"
+  },
+  {
+   "name": "ديفين فيرما"
+  },
+  {
+   "name": "تينو أناند"
+  },
+  {
+   "name": "انجانا ممتاز"
+  },
+  {
+   "name": "أنجان سريفاستاف"
+  },
+  {
+   "name": "راكيش بيدي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "راجيف ميهرا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:18:39+00:00"
 }

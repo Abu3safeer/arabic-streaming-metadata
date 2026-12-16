@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70019058",
-  "url": "https://www.netflix.com/sa/title/70019058",
-  "type": "movie",
-  "title": {
-    "ar": "The Cat Returns",
-    "en": "The Cat Returns"
+ "platform": "NF",
+ "id": "70019058",
+ "url": "https://www.netflix.com/sa/title/70019058",
+ "type": "movie",
+ "title": {
+  "ar": "The Cat Returns",
+  "en": "The Cat Returns"
+ },
+ "description": {
+  "ar": "تنقذ الطفلة \"هارو\" قطًّا قبل أن تدهسه شاحنة، ولكنها تكتشف بعد ذلك أنه ليس قطًّا عاديًّا، بل هو \"أمير القطط\".",
+  "en": "Young Haru rescues a cat from being run over, but soon learns it's no ordinary feline; it happens to be the Prince of the Cats."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaHQNLjZXyhyJE4_yi6S7LMQLqQGkWrIA7fwsg5jstYdQSjfHVHE93OT4b0CHuSnY_nHxpp9WP2CdiwtsQodIdT-njmJjWhSWj2s.jpg?r=9db",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVNyuEZ0llPHhqGqanh4VJYEyHeCKTkgeQWnl4_BYDcz4XNRNH5wLT0DX-f8_y6mz9GfmlmOGSQ-Jt2V3CfTQtVSCl8wn77H-dVt.jpg?r=0c6",
+ "year": 2002,
+ "genres": [
+  "أنيمي"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "شيزورو إيكيواكي"
   },
-  "description": {
-    "ar": "تنقذ الطفلة \"هارو\" قطًّا قبل أن تدهسه شاحنة، ولكنها تكتشف بعد ذلك أنه ليس قطًّا عاديًّا، بل هو \"أمير القطط\".",
-    "en": "Young Haru rescues a cat from being run over, but soon learns it's no ordinary feline; it happens to be the Prince of the Cats."
+  {
+   "name": "يوشيهيكو حكمادا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaHQNLjZXyhyJE4_yi6S7LMQLqQGkWrIA7fwsg5jstYdQSjfHVHE93OT4b0CHuSnY_nHxpp9WP2CdiwtsQodIdT-njmJjWhSWj2s.jpg?r=9db",
-  "backdrop": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaHQNLjZXyhyJE4_yi6S7LMQLqQGkWrIA7fwsg5jstYdQSjfHVHE93OT4b0CHuSnY_nHxpp9WP2CdiwtsQodIdT-njmJjWhSWj2s.jpg?r=9db",
-  "year": null,
-  "genres": [
-    "أنيمي"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "شيزورو إيكيواكي"
-    },
-    {
-      "name": "يوشيهيكو حكمادا"
-    },
-    {
-      "name": "آكي مايدا"
-    },
-    {
-      "name": "تاكايوكي يامادا"
-    },
-    {
-      "name": "هيتومي ساتو"
-    },
-    {
-      "name": "كينتا ساتوي"
-    },
-    {
-      "name": "ماري حمادة"
-    },
-    {
-      "name": "تيتسو واتانابي"
-    },
-    {
-      "name": "يوسكي سايتو"
-    },
-    {
-      "name": "كوميكو أوكايي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:44:10+00:00"
+  {
+   "name": "آكي مايدا"
+  },
+  {
+   "name": "تاكايوكي يامادا"
+  },
+  {
+   "name": "هيتومي ساتو"
+  },
+  {
+   "name": "كينتا ساتوي"
+  },
+  {
+   "name": "ماري حمادة"
+  },
+  {
+   "name": "تيتسو واتانابي"
+  },
+  {
+   "name": "يوسكي سايتو"
+  },
+  {
+   "name": "كوميكو أوكايي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "هيرويوكي موريتا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:26:12+00:00"
 }

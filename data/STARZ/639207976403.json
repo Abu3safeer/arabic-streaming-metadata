@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-geotv-avod/AVODQALANDARY2022S01E001UR/AVODQALANDARY2022S01E001UR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-geotv-avod/AVODQALANDARY2022S01E001UR/AVODQALANDARY2022S01E001UR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2022,
  "genres": [
   "رومانسي",
   "اجتماعي"
@@ -630,8 +630,24 @@
    "episodes_count": 60
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "علي عباس"
+  },
+  {
+   "name": "منيب بوت"
+  },
+  {
+   "name": "كومال مير"
+  }
+ ],
+ "crew": [
+  {
+   "name": "صايمة وسيم",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:32:42+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:35:07+00:00"
 }

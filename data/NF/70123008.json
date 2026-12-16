@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "70123008",
-  "url": "https://www.netflix.com/sa/title/70123008",
-  "type": "movie",
-  "title": {
-    "ar": "Dil Bole Hadippa!‎",
-    "en": "Dil Bole Hadippa!"
+ "platform": "NF",
+ "id": "70123008",
+ "url": "https://www.netflix.com/sa/title/70123008",
+ "type": "movie",
+ "title": {
+  "ar": "Dil Bole Hadippa!‎",
+  "en": "Dil Bole Hadippa!"
+ },
+ "description": {
+  "ar": "To fulfill her dream of playing cricket professionally, spirited Veera disguises herself as a man and tries out for a struggling team.",
+  "en": "To fulfill her dream of playing cricket professionally, spirited Veera disguises herself as a man and tries out for a struggling team."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaBPYjc17uhGI1ltu9ujIW3JFV-kJt852-gKKIXeKhS8YLTAga1pcQCQMiWwEKqTxS-6oIYLxhgft5EiObhq50EDCrfKGMMNn7wG.jpg?r=439",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABSuyrUpYrKAkycdFg6JW87sf7NS_c2bSrl-fggG78PQounvgDyVanIicZg-5p7XD3cSDl7hL8xQZYQ1XIu2ekB_sv_iS1kA4h5oT.jpg?r=ab7",
+ "year": 2009,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "شهيد كابور"
   },
-  "description": {
-    "ar": "To fulfill her dream of playing cricket professionally, spirited Veera disguises herself as a man and tries out for a struggling team.",
-    "en": "To fulfill her dream of playing cricket professionally, spirited Veera disguises herself as a man and tries out for a struggling team."
+  {
+   "name": "راني موكيرجي"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaBPYjc17uhGI1ltu9ujIW3JFV-kJt852-gKKIXeKhS8YLTAga1pcQCQMiWwEKqTxS-6oIYLxhgft5EiObhq50EDCrfKGMMNn7wG.jpg?r=439",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABSuyrUpYrKAkycdFg6JW87sf7NS_c2bSrl-fggG78PQounvgDyVanIicZg-5p7XD3cSDl7hL8xQZYQ1XIu2ekB_sv_iS1kA4h5oT.jpg?r=ab7",
-  "year": 2025,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "شهيد كابور"
-    },
-    {
-      "name": "راني موكيرجي"
-    },
-    {
-      "name": "أنوبام خير"
-    },
-    {
-      "name": "داليب تاهيل"
-    },
-    {
-      "name": "بونام ديلان"
-    },
-    {
-      "name": "Sherlyn Chopra"
-    },
-    {
-      "name": "راخي ساوانت"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:00:49+00:00"
+  {
+   "name": "أنوبام خير"
+  },
+  {
+   "name": "داليب تاهيل"
+  },
+  {
+   "name": "بونام ديلان"
+  },
+  {
+   "name": "Sherlyn Chopra"
+  },
+  {
+   "name": "راخي ساوانت"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أنوراغ سينغ",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:36:57+00:00"
 }

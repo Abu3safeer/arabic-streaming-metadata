@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81571134",
-  "url": "https://www.netflix.com/sa/title/81571134",
-  "type": "movie",
-  "title": {
-    "ar": "Thallumaala",
-    "en": "Thallumaala"
+ "platform": "NF",
+ "id": "81571134",
+ "url": "https://www.netflix.com/sa/title/81571134",
+ "type": "movie",
+ "title": {
+  "ar": "Thallumaala",
+  "en": "Thallumaala"
+ },
+ "description": {
+  "ar": "\"وازيم\" شاب غير مبالٍ، وكثيرًا ما ينجذب إلى العِراك، لكن عندما يقع في حبّ مدوّنة فيديو شهيرة، قد تُحدِث أفعاله أثرًا يؤدّي لعواقب وخيمة.",
+  "en": "Waseem is young, carefree and often drawn to fights. But when love blooms with a star vlogger, the impact of his fists could have disastrous effects."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABa_G7ghGaMp7AOGuysYqcXM6xFAawHua60EtuXJM3ta39Pk66jAu93BKNAZnKe9V78gWeA8SX68UX7XLk8fQN92Qk50VfC8GPKDs.jpg?r=cbf",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABX7GIPhvA_B8UKBrKydP2PbIQSa8KIl0GB-sJ3wNdOdnG08BLm-wspFs8U7NsnvCUNf3btIFdKJNEYOkye6jEqDhUvfn5yWbe3ql.jpg?r=884",
+ "year": 2022,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "توفينو توماس"
   },
-  "description": {
-    "ar": "\"وازيم\" شاب غير مبالٍ، وكثيرًا ما ينجذب إلى العِراك، لكن عندما يقع في حبّ مدوّنة فيديو شهيرة، قد تُحدِث أفعاله أثرًا يؤدّي لعواقب وخيمة.",
-    "en": "Waseem is young, carefree and often drawn to fights. But when love blooms with a star vlogger, the impact of his fists could have disastrous effects."
+  {
+   "name": "كالياني بريادرشين"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABa_G7ghGaMp7AOGuysYqcXM6xFAawHua60EtuXJM3ta39Pk66jAu93BKNAZnKe9V78gWeA8SX68UX7XLk8fQN92Qk50VfC8GPKDs.jpg?r=cbf",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABX7GIPhvA_B8UKBrKydP2PbIQSa8KIl0GB-sJ3wNdOdnG08BLm-wspFs8U7NsnvCUNf3btIFdKJNEYOkye6jEqDhUvfn5yWbe3ql.jpg?r=884",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "توفينو توماس"
-    },
-    {
-      "name": "كالياني بريادرشين"
-    },
-    {
-      "name": "شاين توم تشاكو"
-    },
-    {
-      "name": "لقمان لوكو"
-    },
-    {
-      "name": "سواتي داس برابو"
-    },
-    {
-      "name": "بينو بابو"
-    },
-    {
-      "name": "غوكولان"
-    },
-    {
-      "name": "تشيمبان فينود جوزيه"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:59:50+00:00"
+  {
+   "name": "شاين توم تشاكو"
+  },
+  {
+   "name": "لقمان لوكو"
+  },
+  {
+   "name": "سواتي داس برابو"
+  },
+  {
+   "name": "بينو بابو"
+  },
+  {
+   "name": "غوكولان"
+  },
+  {
+   "name": "تشيمبان فينود جوزيه"
+  }
+ ],
+ "crew": [
+  {
+   "name": "خالد رحمن",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:36:18+00:00"
 }

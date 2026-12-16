@@ -13,12 +13,12 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/ANUPAMAY2026S01E2127HI/ANUPAMAY2026S01E2127HI-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/ANUPAMAY2026S01E2127HI/ANUPAMAY2026S01E2127HI-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2026,
  "genres": [
   "دراما"
  ],
  "seasons_count": 1,
- "episodes_count": 106,
+ "episodes_count": 107,
  "seasons": [
   {
    "number": 1,
@@ -1084,13 +1084,36 @@
      "url": null,
      "duration_sec": 1276,
      "air_date": null
+    },
+    {
+     "number": 2233,
+     "id": "836421671973",
+     "title": "الحلقة 2233",
+     "description": "تبدأ 'أنوباما' رحلة جديدة في مومباي بعد طموحات محطمة وعلاقات متغيرة، وتسعى لمنح شغفها بداية جديدة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/ANUPAMAY2026S01E2233HI/ANUPAMAY2026S01E2233HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1273,
+     "air_date": null
     }
    ],
-   "episodes_count": 106
+   "episodes_count": 107
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "روبالـي جانغولي"
+  },
+  {
+   "name": "شيفام خاجوريا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "روميـش كالرا",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:14:22+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:16:46+00:00"
 }

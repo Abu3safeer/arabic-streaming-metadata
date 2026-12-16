@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81287844",
-  "url": "https://www.netflix.com/sa/title/81287844",
-  "type": "movie",
-  "title": {
-    "ar": "اسمك محفور هنا",
-    "en": "Your Name Engraved Herein"
+ "platform": "NF",
+ "id": "81287844",
+ "url": "https://www.netflix.com/sa/title/81287844",
+ "type": "movie",
+ "title": {
+  "ar": "اسمك محفور هنا",
+  "en": "Your Name Engraved Herein"
+ },
+ "description": {
+  "ar": "في عام 1987 ومع رفع القانون العرفي في \"تايوان\"، تنعقد أواصر الودّ بين \"جيا هان\" و\"بيردي\" وسط ضغط الأُسرة وعداء للمثلية ونفور من المجتمع.",
+  "en": "In 1987, as martial law ends in Taiwan, Jia-han and Birdy fall in love amid family pressure, homophobia and social stigma."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWF0JxjEEAcQTk2yNT2tICgWxuB4HB34L5FOACjNqGtNFuzdvwnomHDJYfZbn7coffHro-D0hNfACOWeRMaFbZ4d4xmPAfmkmIs3tmsHlM8UbSvF-qZyGRqor7zFRW5xx79QAQ.jpg?r=ac8",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABU1HfL-K42rZDTMIlLOSj_KMJuBXUxjbuyCTUfKlRPt5D1mGv--gC-Ri6jn0YONfx-kFpzTbesbrLUySmASJC9HqqQV2T0xHCgG9.jpg?r=82e",
+ "year": 2020,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "إدوارد تشين"
   },
-  "description": {
-    "ar": "في عام 1987 ومع رفع القانون العرفي في \"تايوان\"، تنعقد أواصر الودّ بين \"جيا هان\" و\"بيردي\" وسط ضغط الأُسرة وعداء للمثلية ونفور من المجتمع.",
-    "en": "In 1987, as martial law ends in Taiwan, Jia-han and Birdy fall in love amid family pressure, homophobia and social stigma."
+  {
+   "name": "تسنغ جينغ هوا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWF0JxjEEAcQTk2yNT2tICgWxuB4HB34L5FOACjNqGtNFuzdvwnomHDJYfZbn7coffHro-D0hNfACOWeRMaFbZ4d4xmPAfmkmIs3tmsHlM8UbSvF-qZyGRqor7zFRW5xx79QAQ.jpg?r=ac8",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "إدوارد تشين"
-    },
-    {
-      "name": "تسنغ جينغ هوا"
-    },
-    {
-      "name": "ليون داي"
-    },
-    {
-      "name": "جيسون وانغ"
-    },
-    {
-      "name": "فابيو جرونجون"
-    },
-    {
-      "name": "ميمي شاو"
-    },
-    {
-      "name": "باري تشو"
-    },
-    {
-      "name": "لين هوي مين"
-    },
-    {
-      "name": "هونغ شينغ تي"
-    },
-    {
-      "name": "لوتس وانغ"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:39:34+00:00"
+  {
+   "name": "ليون داي"
+  },
+  {
+   "name": "جيسون وانغ"
+  },
+  {
+   "name": "فابيو جرونجون"
+  },
+  {
+   "name": "ميمي شاو"
+  },
+  {
+   "name": "باري تشو"
+  },
+  {
+   "name": "لين هوي مين"
+  },
+  {
+   "name": "هونغ شينغ تي"
+  },
+  {
+   "name": "لوتس وانغ"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ليو كوانغ هوي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:53:29+00:00"
 }

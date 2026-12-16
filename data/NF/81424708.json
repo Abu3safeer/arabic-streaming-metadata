@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "81424708",
-  "url": "https://www.netflix.com/sa/title/81424708",
-  "type": "movie",
-  "title": {
-    "ar": "قلق على مدار الساعة",
-    "en": "Restless"
+ "platform": "NF",
+ "id": "81424708",
+ "url": "https://www.netflix.com/sa/title/81424708",
+ "type": "movie",
+ "title": {
+  "ar": "قلق على مدار الساعة",
+  "en": "Restless"
+ },
+ "description": {
+  "ar": "بعدما يتخطّى شرطي فاسد كلّ الحدود للتستّر على حادثة، تخرج أمور حياته عن زمام السيطرة حين يتلقّى تهديدات من شاهد غامض.",
+  "en": "After going to extremes to cover up an accident, a corrupt cop's life spirals out of control when he starts receiving threats from a mysterious witness."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABadY7ol0IFHUvkqVpozaYOWpvE95P8ZTBzL8M5-V6dcEY1lDMadwelud77wJ_JHZupYnl1jDsfustBFytjseRPRMRiU9Do6a6Y3TyKKoRHgxkbvb0zdl537QCU1rWl65LsyDQg.jpg?r=6fa",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTorvBkKarKmm0JHWMsQpPGHDNhsditjw-E78py-kytwSQ-BQc0fiAkIA50wDNyurlijeE2uWqj1J_I_M6PXC7p5fKar3ABFZ3SX.jpg?r=8b6",
+ "year": 2022,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "فرانك غاستامبيد"
   },
-  "description": {
-    "ar": "بعدما يتخطّى شرطي فاسد كلّ الحدود للتستّر على حادثة، تخرج أمور حياته عن زمام السيطرة حين يتلقّى تهديدات من شاهد غامض.",
-    "en": "After going to extremes to cover up an accident, a corrupt cop's life spirals out of control when he starts receiving threats from a mysterious witness."
+  {
+   "name": "سيمون أبكاريان"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABadY7ol0IFHUvkqVpozaYOWpvE95P8ZTBzL8M5-V6dcEY1lDMadwelud77wJ_JHZupYnl1jDsfustBFytjseRPRMRiU9Do6a6Y3TyKKoRHgxkbvb0zdl537QCU1rWl65LsyDQg.jpg?r=6fa",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTorvBkKarKmm0JHWMsQpPGHDNhsditjw-E78py-kytwSQ-BQc0fiAkIA50wDNyurlijeE2uWqj1J_I_M6PXC7p5fKar3ABFZ3SX.jpg?r=8b6",
-  "year": 2022,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "فرانك غاستامبيد"
-    },
-    {
-      "name": "سيمون أبكاريان"
-    },
-    {
-      "name": "ميشيل أبيتبول"
-    },
-    {
-      "name": "تريسي غوتواس"
-    },
-    {
-      "name": "جيميا ويست"
-    },
-    {
-      "name": "سيرغ هازانافيسيوس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:31:24+00:00"
+  {
+   "name": "ميشيل أبيتبول"
+  },
+  {
+   "name": "تريسي غوتواس"
+  },
+  {
+   "name": "جيميا ويست"
+  },
+  {
+   "name": "سيرغ هازانافيسيوس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ريجيس بلوندو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:17:37+00:00"
 }

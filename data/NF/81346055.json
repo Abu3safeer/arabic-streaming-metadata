@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81346055",
-  "url": "https://www.netflix.com/sa/title/81346055",
-  "type": "movie",
-  "title": {
-    "ar": "حكايا الحبّ (النسخة التاميلية)",
-    "en": "C/O Kaadhal"
+ "platform": "NF",
+ "id": "81346055",
+ "url": "https://www.netflix.com/sa/title/81346055",
+ "type": "movie",
+ "title": {
+  "ar": "حكايا الحبّ (النسخة التاميلية)",
+  "en": "C/O Kaadhal"
+ },
+ "description": {
+  "ar": "رغم مخالفة الأعراف وتجاوز كل التوقّعات، تُزهر أربع قصص حبّ جريئة في نسخة تاميلية جديدة من فيلم Care of Kancharapalem التيلوغوي لعام 2018.",
+  "en": "Cutting across conventions and expectations, four brave love stories blossom in this Tamil remake of the 2018 Telugu film \"Care of Kancharapalem.”"
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYZR2hl7ZeXV5uemtzZPs1g5ewQBDWu8oCLupEribJ74FVK4pymwrOGdy-KaLu3wW92p-ssEDqFlzFviEsCfoTmmUWRW-qzPW-0s.jpg?r=c75",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABbhpzLVZTSkDvUSVotnJ4PxgDbmJlDzjvpSy92pd3pvxCd0195i28AFbfExeJHl2o4GWBiyKsIqYFqtylixP8tS5M6HVQqs6UONN.jpg?r=1fc",
+ "year": 2021,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ديبان"
   },
-  "description": {
-    "ar": "رغم مخالفة الأعراف وتجاوز كل التوقّعات، تُزهر أربع قصص حبّ جريئة في نسخة تاميلية جديدة من فيلم Care of Kancharapalem التيلوغوي لعام 2018.",
-    "en": "Cutting across conventions and expectations, four brave love stories blossom in this Tamil remake of the 2018 Telugu film \"Care of Kancharapalem.”"
+  {
+   "name": "فيتري"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYZR2hl7ZeXV5uemtzZPs1g5ewQBDWu8oCLupEribJ74FVK4pymwrOGdy-KaLu3wW92p-ssEDqFlzFviEsCfoTmmUWRW-qzPW-0s.jpg?r=c75",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABbhpzLVZTSkDvUSVotnJ4PxgDbmJlDzjvpSy92pd3pvxCd0195i28AFbfExeJHl2o4GWBiyKsIqYFqtylixP8tS5M6HVQqs6UONN.jpg?r=1fc",
-  "year": null,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ديبان"
-    },
-    {
-      "name": "فيتري"
-    },
-    {
-      "name": "ممتاز سوركار"
-    },
-    {
-      "name": "آيرا"
-    },
-    {
-      "name": "كارتيك راثنم"
-    },
-    {
-      "name": "سونيا غيري"
-    },
-    {
-      "name": "نيشيش"
-    },
-    {
-      "name": "شويتا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:58:08+00:00"
+  {
+   "name": "ممتاز سوركار"
+  },
+  {
+   "name": "آيرا"
+  },
+  {
+   "name": "كارتيك راثنم"
+  },
+  {
+   "name": "سونيا غيري"
+  },
+  {
+   "name": "نيشيش"
+  },
+  {
+   "name": "شويتا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "هيمامبار جاستي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:16:17+00:00"
 }

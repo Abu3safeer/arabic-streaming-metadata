@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "80223997",
-  "url": "https://www.netflix.com/sa/title/80223997",
-  "type": "movie",
-  "title": {
-    "ar": "انكسار",
-    "en": "Fractured"
+ "platform": "NF",
+ "id": "80223997",
+ "url": "https://www.netflix.com/sa/title/80223997",
+ "type": "movie",
+ "title": {
+  "ar": "انكسار",
+  "en": "Fractured"
+ },
+ "description": {
+  "ar": "بعد اختفاء زوجته وابنته المصابة من غرفة الطوارئ، يبدأ رجلٌ عملية بحث محمومة، ويُصبح على يقينٍ من أنّ المستشفى يُخفي أمرًا ما.",
+  "en": "After his wife and injured daughter disappear from an ER, a man conducts a panicked search and becomes convinced the hospital is hiding something."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaU9Rc2H9x3r8xYOZVHLt9soYAk8ui-gtDBd0Qzrd7QhfBvHewC-9zeld-3Go7GO4jaTpMlbenRYjtyFlwwO6PJg-n5iTOoJkB9PBCGuHCadOT-lifwt9d1j8A7Nd61Q56ROfg.jpg?r=f35",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbzHtTtxKNXk6SE6cdux-Fzv7DqvbA5xeHqc9iy132pc_3QIhfbB2DY6ogiUtq4NqX1AaQZTzaHTyenP2AY03DENiRnXN2F8QzrC.jpg?r=60e",
+ "year": 2019,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "سام ورذينغتن"
   },
-  "description": {
-    "ar": "بعد اختفاء زوجته وابنته المصابة من غرفة الطوارئ، يبدأ رجلٌ عملية بحث محمومة، ويُصبح على يقينٍ من أنّ المستشفى يُخفي أمرًا ما.",
-    "en": "After his wife and injured daughter disappear from an ER, a man conducts a panicked search and becomes convinced the hospital is hiding something."
+  {
+   "name": "ليلي ريب"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaU9Rc2H9x3r8xYOZVHLt9soYAk8ui-gtDBd0Qzrd7QhfBvHewC-9zeld-3Go7GO4jaTpMlbenRYjtyFlwwO6PJg-n5iTOoJkB9PBCGuHCadOT-lifwt9d1j8A7Nd61Q56ROfg.jpg?r=f35",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbzHtTtxKNXk6SE6cdux-Fzv7DqvbA5xeHqc9iy132pc_3QIhfbB2DY6ogiUtq4NqX1AaQZTzaHTyenP2AY03DENiRnXN2F8QzrC.jpg?r=60e",
-  "year": 2019,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "سام ورذينغتن"
-    },
-    {
-      "name": "ليلي ريب"
-    },
-    {
-      "name": "ستيفين توبولوسكي"
-    },
-    {
-      "name": "أدجوا أندوه"
-    },
-    {
-      "name": "لوسي كابري"
-    },
-    {
-      "name": "لورين كوكرين"
-    },
-    {
-      "name": "شين دين"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:58:39+00:00"
+  {
+   "name": "ستيفين توبولوسكي"
+  },
+  {
+   "name": "أدجوا أندوه"
+  },
+  {
+   "name": "لوسي كابري"
+  },
+  {
+   "name": "لورين كوكرين"
+  },
+  {
+   "name": "شين دين"
+  }
+ ],
+ "crew": [
+  {
+   "name": "براد أندرسون",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:35:38+00:00"
 }

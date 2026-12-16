@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "60026122",
-  "url": "https://www.netflix.com/sa/title/60026122",
-  "type": "movie",
-  "title": {
-    "ar": "How to Lose a Guy in 10 Days",
-    "en": "How to Lose a Guy in 10 Days"
+ "platform": "NF",
+ "id": "60026122",
+ "url": "https://www.netflix.com/sa/title/60026122",
+ "type": "movie",
+ "title": {
+  "ar": "How to Lose a Guy in 10 Days",
+  "en": "How to Lose a Guy in 10 Days"
+ },
+ "description": {
+  "ar": "يراهن عابثٌ أصدقاءه بقدرته على إيقاع أي امرأة في حبه في عشرة أيام فقط، لكنه يراهن على الفتاة الخطأ... وهي كاتبة لديها مخطط خاص.",
+  "en": "Ben bets his coworkers that he can make a woman fall in love with him in just 10 days. But along comes Andie, a writer with her own agenda."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABewLWb_vXlgJZU_9carGbxtv_TXzoEec2PthX3B_lisfqkE2mtFlOXEkTyE9I6L0v8tOsc5uqYlUIR3jqALrYPWA2MZqY_fdfWKU.jpg?r=27b",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABR0NIc0o0R-gjSJ6h474C_FhUFDgK1ZOYgVtZAw6hGwDwP-QTx5Hkqxn3JaFEqfBxFg9vj31d2A4OfjltWRrabj_qKpPkApTVay_.jpg?r=803",
+ "year": 2003,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كيت هادسون"
   },
-  "description": {
-    "ar": "يراهن عابثٌ أصدقاءه بقدرته على إيقاع أي امرأة في حبه في عشرة أيام فقط، لكنه يراهن على الفتاة الخطأ... وهي كاتبة لديها مخطط خاص.",
-    "en": "Ben bets his coworkers that he can make a woman fall in love with him in just 10 days. But along comes Andie, a writer with her own agenda."
+  {
+   "name": "ماثيو ماكونهي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABewLWb_vXlgJZU_9carGbxtv_TXzoEec2PthX3B_lisfqkE2mtFlOXEkTyE9I6L0v8tOsc5uqYlUIR3jqALrYPWA2MZqY_fdfWKU.jpg?r=27b",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABR0NIc0o0R-gjSJ6h474C_FhUFDgK1ZOYgVtZAw6hGwDwP-QTx5Hkqxn3JaFEqfBxFg9vj31d2A4OfjltWRrabj_qKpPkApTVay_.jpg?r=803",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كيت هادسون"
-    },
-    {
-      "name": "ماثيو ماكونهي"
-    },
-    {
-      "name": "كاثرين هان"
-    },
-    {
-      "name": "آني باريس"
-    },
-    {
-      "name": "آدم غولدبرغ"
-    },
-    {
-      "name": "توماس لينون"
-    },
-    {
-      "name": "مايكل ميشال"
-    },
-    {
-      "name": "شالوم هارلو"
-    },
-    {
-      "name": "روبرت كلاين"
-    },
-    {
-      "name": "بيبي نيوويرث"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:34:21+00:00"
+  {
+   "name": "كاثرين هان"
+  },
+  {
+   "name": "آني باريس"
+  },
+  {
+   "name": "آدم غولدبرغ"
+  },
+  {
+   "name": "توماس لينون"
+  },
+  {
+   "name": "مايكل ميشال"
+  },
+  {
+   "name": "شالوم هارلو"
+  },
+  {
+   "name": "روبرت كلاين"
+  },
+  {
+   "name": "بيبي نيوويرث"
+  }
+ ],
+ "crew": [
+  {
+   "name": "دونالد بيتري",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:48:00+00:00"
 }

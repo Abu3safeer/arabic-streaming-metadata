@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81019888",
-  "url": "https://www.netflix.com/sa/title/81019888",
-  "type": "movie",
-  "title": {
-    "ar": "كيوبيد أون لاين",
-    "en": "The Perfect Date"
+ "platform": "NF",
+ "id": "81019888",
+ "url": "https://www.netflix.com/sa/title/81019888",
+ "type": "movie",
+ "title": {
+  "ar": "كيوبيد أون لاين",
+  "en": "The Perfect Date"
+ },
+ "description": {
+  "ar": "يبتكر طالب ثانويّة تطبيقًا يعرض خدماته كرفيق مواعدة زائف، بهدف جمع المال للدراسة الجامعيّة... لكنّ الأمور تتعقّد عندما تختلجه مشاعر حقيقيّة.",
+  "en": "To earn money for college, a high schooler launches an app offering his services as a fake date. But when real feelings emerge, things get complicated."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUGQOxZ3yDMhaCqHk6ZHEqykCpyS_qyfTz9n2c255S-6t9NqGK_k73HMPIPKxddPlcqnB-IfyHyfaz3o6NUpnpPG7guxb0jnLLGc_dQs3kj6QusLBJ0AXHGn6DqPPR_IJaViGA.jpg?r=99b",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdQVFKAKf12-f6N5nfQnLm-aPZCp-jZjFM_zuB3zz6B2LFN5SBJjX8gsgyNoWYT-MPUnkl5egSq7XSkoJWjTiN9PrrtOnu7c5yGv.jpg?r=977",
+ "year": 2019,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "نواه سنتينيو"
   },
-  "description": {
-    "ar": "يبتكر طالب ثانويّة تطبيقًا يعرض خدماته كرفيق مواعدة زائف، بهدف جمع المال للدراسة الجامعيّة... لكنّ الأمور تتعقّد عندما تختلجه مشاعر حقيقيّة.",
-    "en": "To earn money for college, a high schooler launches an app offering his services as a fake date. But when real feelings emerge, things get complicated."
+  {
+   "name": "لورا مارانو"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUGQOxZ3yDMhaCqHk6ZHEqykCpyS_qyfTz9n2c255S-6t9NqGK_k73HMPIPKxddPlcqnB-IfyHyfaz3o6NUpnpPG7guxb0jnLLGc_dQs3kj6QusLBJ0AXHGn6DqPPR_IJaViGA.jpg?r=99b",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdQVFKAKf12-f6N5nfQnLm-aPZCp-jZjFM_zuB3zz6B2LFN5SBJjX8gsgyNoWYT-MPUnkl5egSq7XSkoJWjTiN9PrrtOnu7c5yGv.jpg?r=977",
-  "year": 2019,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "نواه سنتينيو"
-    },
-    {
-      "name": "لورا مارانو"
-    },
-    {
-      "name": "كاميلا مندس"
-    },
-    {
-      "name": "أوديسيز جورجياديس"
-    },
-    {
-      "name": "مات والش"
-    },
-    {
-      "name": "جو كريست"
-    },
-    {
-      "name": "كاري لازار"
-    },
-    {
-      "name": "أليكس بيغلين"
-    },
-    {
-      "name": "بلين كيرن الثالث"
-    },
-    {
-      "name": "زاك ستاينر"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:01:05+00:00"
+  {
+   "name": "كاميلا مندس"
+  },
+  {
+   "name": "أوديسيز جورجياديس"
+  },
+  {
+   "name": "مات والش"
+  },
+  {
+   "name": "جو كريست"
+  },
+  {
+   "name": "كاري لازار"
+  },
+  {
+   "name": "أليكس بيغلين"
+  },
+  {
+   "name": "بلين كيرن الثالث"
+  },
+  {
+   "name": "زاك ستاينر"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كريس نيلسون",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:37:06+00:00"
 }

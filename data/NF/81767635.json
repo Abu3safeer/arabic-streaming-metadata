@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "81767635",
-  "url": "https://www.netflix.com/sa/title/81767635",
-  "type": "movie",
-  "title": {
-    "ar": "Godzilla Minus One",
-    "en": "Godzilla Minus One"
+ "platform": "NF",
+ "id": "81767635",
+ "url": "https://www.netflix.com/sa/title/81767635",
+ "type": "movie",
+ "title": {
+  "ar": "Godzilla Minus One",
+  "en": "Godzilla Minus One"
+ },
+ "description": {
+  "ar": "في \"اليابان\" بعد الحرب، ينضم طيار حربي سابق يعاني من الصدمة إلى جهود المدنيين في مواجهة وحش عملاق مطور نوويًّا يهاجم شواطئهم.",
+  "en": "In postwar Japan, a traumatized former fighter pilot joins the civilian effort to fight off a massive nuclear-enhanced monster attacking their shores."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeqw_R6ATFl1goICE8oyAC88UmAKmcu94IZ-nGx9rrQjZSNjupVS2N9AOGWnEhIzQ35DV4-dYDEVpFxMezarw4udOpm9AnIgjUVd.jpg?r=fe1",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABc-rYaDhJIFrdNvidljFOrzkVsuhNCRihInYgOlcuk5Vm2UYKRB6I8mTMpcRsn64nz9wKTAaVlVyZPMmL_0-srjX3fWR7za0QIUd.jpg?r=308",
+ "year": 2023,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ريونوسوكي كاميكي"
   },
-  "description": {
-    "ar": "في \"اليابان\" بعد الحرب، ينضم طيار حربي سابق يعاني من الصدمة إلى جهود المدنيين في مواجهة وحش عملاق مطور نوويًّا يهاجم شواطئهم.",
-    "en": "In postwar Japan, a traumatized former fighter pilot joins the civilian effort to fight off a massive nuclear-enhanced monster attacking their shores."
+  {
+   "name": "مينامي همابي"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeqw_R6ATFl1goICE8oyAC88UmAKmcu94IZ-nGx9rrQjZSNjupVS2N9AOGWnEhIzQ35DV4-dYDEVpFxMezarw4udOpm9AnIgjUVd.jpg?r=fe1",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABWjC7P6QGqbJE4-WNeQLIvxo2EbymKHOPzMks6hqRGEkmFTjkStmOG2JVuK9QQHL9essfGnEuOuEGlhTqvMwfq9Nosc2HNwzmyWR.jpg?r=381",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ريونوسوكي كاميكي"
-    },
-    {
-      "name": "مينامي همابي"
-    },
-    {
-      "name": "يوكي يامادا"
-    },
-    {
-      "name": "مونتاكا أوكي"
-    },
-    {
-      "name": "هيديتاكا يوشيوكا"
-    },
-    {
-      "name": "ساكورا أندو"
-    },
-    {
-      "name": "كورانوسكي ساساكي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:38:46+00:00"
+  {
+   "name": "يوكي يامادا"
+  },
+  {
+   "name": "مونتاكا أوكي"
+  },
+  {
+   "name": "هيديتاكا يوشيوكا"
+  },
+  {
+   "name": "ساكورا أندو"
+  },
+  {
+   "name": "كورانوسكي ساساكي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "تاكاشي يامازاكي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:52:22+00:00"
 }

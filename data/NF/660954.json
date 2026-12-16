@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "660954",
-  "url": "https://www.netflix.com/sa/title/660954",
-  "type": "movie",
-  "title": {
-    "ar": "Jumanji",
-    "en": "Jumanji"
+ "platform": "NF",
+ "id": "660954",
+ "url": "https://www.netflix.com/sa/title/660954",
+ "type": "movie",
+ "title": {
+  "ar": "Jumanji",
+  "en": "Jumanji"
+ },
+ "description": {
+  "ar": "يكتشف شقيقان لعبة لوحيّة مسحورة تفتح أمامهما بابًا يقودهما إلى عالم سحريّ، فيحرّران عن غير قصد رجلًا كان محبوسًا داخل اللعبة لعدّة سنوات.",
+  "en": "Two siblings discover an enchanted board game that opens a door to a magical world — and unwittingly release a man who's been trapped inside for years."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdYzPGrdDryF87BOrheBl8MbBE6PbF_a-CTyZjpFGZXSxePLDfAi4aNlPU7T-v9NjSF8p-cduwPY5PA9xwq1Ud_dODbAajb-dPku.jpg?r=7fb",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSXvxejM360YRReuA8GLWW3pNCqo8LYusmrJ54xkT3ON11tg-BsMUxo-UZEwj0O7r-4noDQs56ZFvth7WrAyJoSbYXNmb6caSvVQ.jpg?r=0a4",
+ "year": 1995,
+ "genres": [
+  "فانتازيا"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "روبن ويليامز"
   },
-  "description": {
-    "ar": "يكتشف شقيقان لعبة لوحيّة مسحورة تفتح أمامهما بابًا يقودهما إلى عالم سحريّ، فيحرّران عن غير قصد رجلًا كان محبوسًا داخل اللعبة لعدّة سنوات.",
-    "en": "Two siblings discover an enchanted board game that opens a door to a magical world — and unwittingly release a man who's been trapped inside for years."
+  {
+   "name": "جوناثان هايد"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdYzPGrdDryF87BOrheBl8MbBE6PbF_a-CTyZjpFGZXSxePLDfAi4aNlPU7T-v9NjSF8p-cduwPY5PA9xwq1Ud_dODbAajb-dPku.jpg?r=7fb",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSXvxejM360YRReuA8GLWW3pNCqo8LYusmrJ54xkT3ON11tg-BsMUxo-UZEwj0O7r-4noDQs56ZFvth7WrAyJoSbYXNmb6caSvVQ.jpg?r=0a4",
-  "year": null,
-  "genres": [
-    "فانتازيا"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "روبن ويليامز"
-    },
-    {
-      "name": "جوناثان هايد"
-    },
-    {
-      "name": "كريستين دانست"
-    },
-    {
-      "name": "برادلي بيرس"
-    },
-    {
-      "name": "بوني هنت"
-    },
-    {
-      "name": "بيبي نيوويرث"
-    },
-    {
-      "name": "ديفيد آلان جرير"
-    },
-    {
-      "name": "باتريشيا كلاركسون"
-    },
-    {
-      "name": "آدم هان بيرد"
-    },
-    {
-      "name": "لورا بيل باندي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:37:03+00:00"
+  {
+   "name": "كريستين دانست"
+  },
+  {
+   "name": "برادلي بيرس"
+  },
+  {
+   "name": "بوني هنت"
+  },
+  {
+   "name": "بيبي نيوويرث"
+  },
+  {
+   "name": "ديفيد آلان جرير"
+  },
+  {
+   "name": "باتريشيا كلاركسون"
+  },
+  {
+   "name": "آدم هان بيرد"
+  },
+  {
+   "name": "لورا بيل باندي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جو جونستون",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:21:46+00:00"
 }

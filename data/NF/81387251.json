@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81387251",
-  "url": "https://www.netflix.com/sa/title/81387251",
-  "type": "movie",
-  "title": {
-    "ar": "سيرك",
-    "en": "Cirkus"
+ "platform": "NF",
+ "id": "81387251",
+ "url": "https://www.netflix.com/sa/title/81387251",
+ "type": "movie",
+ "title": {
+  "ar": "سيرك",
+  "en": "Cirkus"
+ },
+ "description": {
+  "ar": "تدخل الفوضى والكوميديا دائرة الأضواء عندما يعمل مدير حلبة وفرقته من البهلوانات من أجل إعادة إحياء ثقافة حضور العروض الترفيهية للسيرك الكلاسيكي، الآخذة في الاندثار.",
+  "en": "Chaos and comedy take the spotlight when a ringmaster and his band of acrobats set out to revive the fading culture of classic circus entertainment."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQOmArbz8o_9GJlgHumJdcEj_F5_xwZSDw8Wnjl2-qHXxbM9jy_YfPlglAoq_pyZ-xBYkPhWJdt2BfJKs_SpRJQnW65HtXEQiVX4.jpg?r=534",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQXCXNkgqENKNZXSghoYSuRq2Au_fI53R1DTNHqYa8Git4ISiR20GWKAFLPnfmvzlWS20OxtZWwCSb1G7EXPYB3eZRmlBdOfb5Zy.jpg?r=a06",
+ "year": 2022,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "رانفير سينغ"
   },
-  "description": {
-    "ar": "تدخل الفوضى والكوميديا دائرة الأضواء عندما يعمل مدير حلبة وفرقته من البهلوانات من أجل إعادة إحياء ثقافة حضور العروض الترفيهية للسيرك الكلاسيكي، الآخذة في الاندثار.",
-    "en": "Chaos and comedy take the spotlight when a ringmaster and his band of acrobats set out to revive the fading culture of classic circus entertainment."
+  {
+   "name": "فارون شارما"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQOmArbz8o_9GJlgHumJdcEj_F5_xwZSDw8Wnjl2-qHXxbM9jy_YfPlglAoq_pyZ-xBYkPhWJdt2BfJKs_SpRJQnW65HtXEQiVX4.jpg?r=534",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABRgqcCbH90JNVMWJm7gV6qfHSlPLTD-CzD6p0Dc3pAS-loT7JyvS4p5-uG0jxldf5MBVvz4CdAPGP131Zu3KqtE1EcDeWPrJqMz1.jpg?r=1ff",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "رانفير سينغ"
-    },
-    {
-      "name": "فارون شارما"
-    },
-    {
-      "name": "بوجا هيغد"
-    },
-    {
-      "name": "جاكلين فرنانديز"
-    },
-    {
-      "name": "سانجاي ميشرا"
-    },
-    {
-      "name": "أنيل مانغيه"
-    },
-    {
-      "name": "مورلي شارما"
-    },
-    {
-      "name": "سيدارث جاداف"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:33:08+00:00"
+  {
+   "name": "بوجا هيغد"
+  },
+  {
+   "name": "جاكلين فرنانديز"
+  },
+  {
+   "name": "سانجاي ميشرا"
+  },
+  {
+   "name": "أنيل مانغيه"
+  },
+  {
+   "name": "مورلي شارما"
+  },
+  {
+   "name": "سيدارث جاداف"
+  }
+ ],
+ "crew": [
+  {
+   "name": "روهيت شيتي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:19:06+00:00"
 }

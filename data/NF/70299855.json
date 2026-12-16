@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70299855",
-  "url": "https://www.netflix.com/sa/title/70299855",
-  "type": "movie",
-  "title": {
-    "ar": "Transformers: Age of Extinction",
-    "en": "Transformers: Age of Extinction"
+ "platform": "NF",
+ "id": "70299855",
+ "url": "https://www.netflix.com/sa/title/70299855",
+ "type": "movie",
+ "title": {
+  "ar": "Transformers: Age of Extinction",
+  "en": "Transformers: Age of Extinction"
+ },
+ "description": {
+  "ar": "بعد مضيّ خمس سنوات على تدمير \"شيكاغو\"، يعادي البشر جميع الآليين... لكن والدًا عازبًا مخترعًا يعيد إحياء آليّ ربما ينقذ العالم.",
+  "en": "Five years after Chicago was destroyed, humans have turned against all robots. But a single dad and inventor resurrects one that may save the world."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABW3RdjvcfxlfMS9suuxIV4a542CBY6VqW4FK82x64p8093aHbTELAGzTVMu3vLMt3qMoNdX8waHvOlhLZdujSP0OaxdN3G0vyA02.jpg?r=111",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVsEEwELXp7FWzB3ZWK4DNxX99udyQ83oB3JV_jLAWaK4fq6ZYA0YbKwoXMuZOAqQtGwYCMkDQLYVUcgsBErh3Zv79PbIGLUdJbn.jpg?r=bf8",
+ "year": 2014,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "مارك والبيرغ"
   },
-  "description": {
-    "ar": "بعد مضيّ خمس سنوات على تدمير \"شيكاغو\"، يعادي البشر جميع الآليين... لكن والدًا عازبًا مخترعًا يعيد إحياء آليّ ربما ينقذ العالم.",
-    "en": "Five years after Chicago was destroyed, humans have turned against all robots. But a single dad and inventor resurrects one that may save the world."
+  {
+   "name": "ستانلي توتشي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABW3RdjvcfxlfMS9suuxIV4a542CBY6VqW4FK82x64p8093aHbTELAGzTVMu3vLMt3qMoNdX8waHvOlhLZdujSP0OaxdN3G0vyA02.jpg?r=111",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVsEEwELXp7FWzB3ZWK4DNxX99udyQ83oB3JV_jLAWaK4fq6ZYA0YbKwoXMuZOAqQtGwYCMkDQLYVUcgsBErh3Zv79PbIGLUdJbn.jpg?r=bf8",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "مارك والبيرغ"
-    },
-    {
-      "name": "ستانلي توتشي"
-    },
-    {
-      "name": "كيلسي غرامر"
-    },
-    {
-      "name": "نيكولا بيلتز"
-    },
-    {
-      "name": "جاك راينور"
-    },
-    {
-      "name": "تيتوس وليفر"
-    },
-    {
-      "name": "صوفايا مايلز"
-    },
-    {
-      "name": "لي بينغ بينغ"
-    },
-    {
-      "name": "تي جي ميلر"
-    },
-    {
-      "name": "جون غودمان"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:20:25+00:00"
+  {
+   "name": "كيلسي غرامر"
+  },
+  {
+   "name": "نيكولا بيلتز"
+  },
+  {
+   "name": "جاك راينور"
+  },
+  {
+   "name": "تيتوس وليفر"
+  },
+  {
+   "name": "صوفايا مايلز"
+  },
+  {
+   "name": "لي بينغ بينغ"
+  },
+  {
+   "name": "تي جي ميلر"
+  },
+  {
+   "name": "جون غودمان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مايكل باي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:41:01+00:00"
 }

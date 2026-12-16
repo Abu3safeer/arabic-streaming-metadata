@@ -1,27 +1,36 @@
 {
-  "platform": "NF",
-  "id": "81005044",
-  "url": "https://www.netflix.com/sa/title/81005044",
-  "type": "movie",
-  "title": {
-    "ar": "إلى متى؟",
-    "en": "What the F* Is Going On?"
+ "platform": "NF",
+ "id": "81005044",
+ "url": "https://www.netflix.com/sa/title/81005044",
+ "type": "movie",
+ "title": {
+  "ar": "إلى متى؟",
+  "en": "What the F* Is Going On?"
+ },
+ "description": {
+  "ar": "من خلال مقابلات مطوّلة، يُلقي هذا الوثائقي نظرة ناقدة على عدم المساواة بين الجنسين في \"إسبانيا\" فيما تهدف الحركة النسوية لتغيير هذا الواقع.",
+  "en": "Featuring extensive interviews, this documentary takes a critical look at the gender inequality in Spain as the feminist movement aims to shift reality."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbo6MaY-wKpslj9aH3hROCFKCkFw9fpKCxBqpk82p3VqL26S4aFs3vHjveNIuJi6Iq4AxLr5omzQwIYl9DonNHTZmewr8jIWry5F.jpg?r=90b",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABXbeCot2oVW21E3QurXJ0ks_1ZSaqyDV0XWzixwH3Kpxgh1i_F-PGI1pKBS2aQUbaOdz980uKR0Q8UCGLSG-Yh_bgxSFPdpoXSmz.jpg?r=2ab",
+ "year": 2019,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [],
+ "crew": [
+  {
+   "name": "مارتا خينز",
+   "job": "Director"
   },
-  "description": {
-    "ar": "من خلال مقابلات مطوّلة، يُلقي هذا الوثائقي نظرة ناقدة على عدم المساواة بين الجنسين في \"إسبانيا\" فيما تهدف الحركة النسوية لتغيير هذا الواقع.",
-    "en": "Featuring extensive interviews, this documentary takes a critical look at the gender inequality in Spain as the feminist movement aims to shift reality."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbo6MaY-wKpslj9aH3hROCFKCkFw9fpKCxBqpk82p3VqL26S4aFs3vHjveNIuJi6Iq4AxLr5omzQwIYl9DonNHTZmewr8jIWry5F.jpg?r=90b",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABXbeCot2oVW21E3QurXJ0ks_1ZSaqyDV0XWzixwH3Kpxgh1i_F-PGI1pKBS2aQUbaOdz980uKR0Q8UCGLSG-Yh_bgxSFPdpoXSmz.jpg?r=2ab",
-  "year": null,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:07:20+00:00"
+  {
+   "name": "روسا ماركيز",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:41:03+00:00"
 }

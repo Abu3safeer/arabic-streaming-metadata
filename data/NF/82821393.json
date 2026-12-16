@@ -1,40 +1,45 @@
 {
-  "platform": "NF",
-  "id": "82821393",
-  "url": "https://www.netflix.com/sa/title/82821393",
-  "type": "movie",
-  "title": {
-    "ar": "غناء جامح",
-    "en": "Wild Sing"
+ "platform": "NF",
+ "id": "82821393",
+ "url": "https://www.netflix.com/sa/title/82821393",
+ "type": "movie",
+ "title": {
+  "ar": "غناء جامح",
+  "en": "Wild Sing"
+ },
+ "description": {
+  "ar": "بعد عشرين عامًا من فضيحة دمرت فرقتهم، يجتمع ثلاثي شهير من نجوم البوب الكوري من مطلع الألفية مجددًا لإحياء حفل لمرة واحدة... لكن عليهم أولًا مواجهة سلسلة من الأزمات المتعاقبة.",
+  "en": "Twenty years after a scandal tears apart a popular 2000s K‑pop trio, the three reunite for a one-off gig — if they can overcome one snag after another."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABW9tpykR7e4tC1aPnkLBfTH--4yhM1pi12MH2vqDvYleDByzpVA3VktAttINJZCls17ADuhUKaArpk_p5qOOzHNjCYIjAeTZRmWrl1E1yONfAAgmM3pHYsRh2R4gPj5eZwWWMw.jpg?r=0cc",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaKXSn6yZqYav55e8zsq9nTfXJ7c4bflGfi9-2cmvPTHk1AqKFH6iQhyRimt9K7MUIvjzk0lnOlNfeJAbolOQUqrZjyidWOQ0q0h.jpg?r=5ec",
+ "year": 2026,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "غانغ دونغ وون"
   },
-  "description": {
-    "ar": "بعد عشرين عامًا من فضيحة دمرت فرقتهم، يجتمع ثلاثي شهير من نجوم البوب الكوري من مطلع الألفية مجددًا لإحياء حفل لمرة واحدة... لكن عليهم أولًا مواجهة سلسلة من الأزمات المتعاقبة.",
-    "en": "Twenty years after a scandal tears apart a popular 2000s K‑pop trio, the three reunite for a one-off gig — if they can overcome one snag after another."
+  {
+   "name": "أوم تاي غو"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABW9tpykR7e4tC1aPnkLBfTH--4yhM1pi12MH2vqDvYleDByzpVA3VktAttINJZCls17ADuhUKaArpk_p5qOOzHNjCYIjAeTZRmWrl1E1yONfAAgmM3pHYsRh2R4gPj5eZwWWMw.jpg?r=0cc",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaKXSn6yZqYav55e8zsq9nTfXJ7c4bflGfi9-2cmvPTHk1AqKFH6iQhyRimt9K7MUIvjzk0lnOlNfeJAbolOQUqrZjyidWOQ0q0h.jpg?r=5ec",
-  "year": 2026,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "غانغ دونغ وون"
-    },
-    {
-      "name": "أوم تاي غو"
-    },
-    {
-      "name": "بارك جي هيون"
-    },
-    {
-      "name": "أوه جونغ سي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:51:24+00:00"
+  {
+   "name": "بارك جي هيون"
+  },
+  {
+   "name": "أوه جونغ سي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سون جاي غون",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:30:40+00:00"
 }

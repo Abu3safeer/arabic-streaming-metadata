@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81328881",
-  "url": "https://www.netflix.com/sa/title/81328881",
-  "type": "movie",
-  "title": {
-    "ar": "الحرّاس الخالدون 2",
-    "en": "The Old Guard 2"
+ "platform": "NF",
+ "id": "81328881",
+ "url": "https://www.netflix.com/sa/title/81328881",
+ "type": "movie",
+ "title": {
+  "ar": "الحرّاس الخالدون 2",
+  "en": "The Old Guard 2"
+ },
+ "description": {
+  "ar": "تقاتل \"آندي\" وفريقها من المحاربين الخالدين بحماسة متجددة أثناء مواجهتهم عدوًا قويًا يهدد مهمتهم في حماية الإنسانية.",
+  "en": "Andy and her team of immortal warriors fight with renewed purpose as they face a powerful new foe threatening their mission to protect humanity."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVuV1FBSLIAoRmiBjQ61zxMV82ncyobPT8W5Z5Vw5r7lSTEUNp3OY81JJSO44zj_U4qC2HYny7QkVyTr_bDfWWYJq43AArYBNue6J0eqxixmWAowq2rrggCskFS64NNaV-o8kg.jpg?r=1a5",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbGouJN35Y6C4sc1D-wuX2eHZIcL6GekzNmtaJEhDyMwLQCFrCwggpHsjm-nTANn4EV1XXB5IjlDnjjgLffV_uZGBNbmzCkfgrGQ.jpg?r=020",
+ "year": 2025,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "تشارليز ثيرون"
   },
-  "description": {
-    "ar": "تقاتل \"آندي\" وفريقها من المحاربين الخالدين بحماسة متجددة أثناء مواجهتهم عدوًا قويًا يهدد مهمتهم في حماية الإنسانية.",
-    "en": "Andy and her team of immortal warriors fight with renewed purpose as they face a powerful new foe threatening their mission to protect humanity."
+  {
+   "name": "كيكي لاين"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVuV1FBSLIAoRmiBjQ61zxMV82ncyobPT8W5Z5Vw5r7lSTEUNp3OY81JJSO44zj_U4qC2HYny7QkVyTr_bDfWWYJq43AArYBNue6J0eqxixmWAowq2rrggCskFS64NNaV-o8kg.jpg?r=1a5",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbGouJN35Y6C4sc1D-wuX2eHZIcL6GekzNmtaJEhDyMwLQCFrCwggpHsjm-nTANn4EV1XXB5IjlDnjjgLffV_uZGBNbmzCkfgrGQ.jpg?r=020",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "تشارليز ثيرون"
-    },
-    {
-      "name": "كيكي لاين"
-    },
-    {
-      "name": "شويتل أجيفور"
-    },
-    {
-      "name": "أوما ثورمان"
-    },
-    {
-      "name": "ماتياس شونارتس"
-    },
-    {
-      "name": "مروان كنزاري"
-    },
-    {
-      "name": "لوكا مارينيلي"
-    },
-    {
-      "name": "فيرونيكا نغو"
-    },
-    {
-      "name": "هنري غولدينغ"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:33:43+00:00"
+  {
+   "name": "شويتل أجيفور"
+  },
+  {
+   "name": "أوما ثورمان"
+  },
+  {
+   "name": "ماتياس شونارتس"
+  },
+  {
+   "name": "مروان كنزاري"
+  },
+  {
+   "name": "لوكا مارينيلي"
+  },
+  {
+   "name": "فيرونيكا نغو"
+  },
+  {
+   "name": "هنري غولدينغ"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فيكتوريا ماهوني",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:19:38+00:00"
 }

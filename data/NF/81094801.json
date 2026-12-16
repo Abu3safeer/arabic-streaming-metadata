@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81094801",
-  "url": "https://www.netflix.com/sa/title/81094801",
-  "type": "movie",
-  "title": {
-    "ar": "مطلوب عريس",
-    "en": "Ready to Mingle"
+ "platform": "NF",
+ "id": "81094801",
+ "url": "https://www.netflix.com/sa/title/81094801",
+ "type": "movie",
+ "title": {
+  "ar": "مطلوب عريس",
+  "en": "Ready to Mingle"
+ },
+ "description": {
+  "ar": "بعد أن هجرها الرجل الذي ظنّت أنّه سيتزوجها، تنضمّ \"آنا\" إلى دورة للعازبات الباحثات عن أزواج... فالمثابرة أساس النجاح!",
+  "en": "After the man she thought she'd marry breaks up with her, Ana joins a class for single women who are in search of a husband."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWzaldmWNrT34wgmk-XU9l2ltsKAxyDZjxSBvkmCKr42a1UOI8a8MTLwqxlCY1w7dD0NoOSH3Um4SyhUKi7JW-boRPvYD-bssi4d77WNHei0oK9sbr-k82bH2XCsDG4oSqVHJQ.jpg?r=38a",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfXWMMsAIWLEITBlT1l2Y41Toz8QBePtN_CSCG3LlV5hSC7042I3J3lKIEQGmDZloZuuGugwTTxsR1KaIXSvsJbyIhf2xx7q_B_0.jpg?r=1a3",
+ "year": 2019,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كاساندرا تشانغيروتي"
   },
-  "description": {
-    "ar": "بعد أن هجرها الرجل الذي ظنّت أنّه سيتزوجها، تنضمّ \"آنا\" إلى دورة للعازبات الباحثات عن أزواج... فالمثابرة أساس النجاح!",
-    "en": "After the man she thought she'd marry breaks up with her, Ana joins a class for single women who are in search of a husband."
+  {
+   "name": "غابرييلا دي لا غارزا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWzaldmWNrT34wgmk-XU9l2ltsKAxyDZjxSBvkmCKr42a1UOI8a8MTLwqxlCY1w7dD0NoOSH3Um4SyhUKi7JW-boRPvYD-bssi4d77WNHei0oK9sbr-k82bH2XCsDG4oSqVHJQ.jpg?r=38a",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABWaP2mWjeUrtJhv-xQmnDci4Hwh1B95ey3RR3Xza2fowwKCd_DB5MyoDYi2WB2cW7oTKwANvBhfLCPOuXuGGhHaViacALxWqm2Mo.jpg?r=1e5",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كاساندرا تشانغيروتي"
-    },
-    {
-      "name": "غابرييلا دي لا غارزا"
-    },
-    {
-      "name": "إيران كاستيو"
-    },
-    {
-      "name": "صوفي أليكسندر-كاتز"
-    },
-    {
-      "name": "فلور إدواردا غيرولا"
-    },
-    {
-      "name": "ماريانا كابريرا"
-    },
-    {
-      "name": "خوان بابلو مدينا"
-    },
-    {
-      "name": "بابلو كروز غيريرو"
-    },
-    {
-      "name": "ديانا بوفيو"
-    },
-    {
-      "name": "أندريس ألميدا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:46:15+00:00"
+  {
+   "name": "إيران كاستيو"
+  },
+  {
+   "name": "صوفي أليكسندر-كاتز"
+  },
+  {
+   "name": "فلور إدواردا غيرولا"
+  },
+  {
+   "name": "ماريانا كابريرا"
+  },
+  {
+   "name": "خوان بابلو مدينا"
+  },
+  {
+   "name": "بابلو كروز غيريرو"
+  },
+  {
+   "name": "ديانا بوفيو"
+  },
+  {
+   "name": "أندريس ألميدا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "لويس خافيير إينايني",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:02:22+00:00"
 }

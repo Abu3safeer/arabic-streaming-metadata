@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81902061",
-  "url": "https://www.netflix.com/sa/title/81902061",
-  "type": "movie",
-  "title": {
-    "ar": "شبل الأسد",
-    "en": "Chhaava"
+ "platform": "NF",
+ "id": "81902061",
+ "url": "https://www.netflix.com/sa/title/81902061",
+ "type": "movie",
+ "title": {
+  "ar": "شبل الأسد",
+  "en": "Chhaava"
+ },
+ "description": {
+  "ar": "بعد أن غيّب الموت والده، يخوض الملك المحارب \"سامهاجي ماهاراج\" حربًا ضد قوات المغول التي يقودها \"أورنغزيب\" لحماية إمبراطورية \"ماراثا\" من السقوط.",
+  "en": "After the death of his father, warrior-king Sambhaji Maharaj battles Mughal forces led by Aurangzeb to keep the Maratha Empire alive."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABT-Xfelu6eLzQQkFundyANq0QYmUTCCeYR_Lted5Gr2qGpQVtDs5qooLyZoEJEzqj0yDilQOHklZW6BqU91QoPyz9fJWSLqPmOLr.jpg?r=173",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABRAMHNQ4xlCq3U2zn0xOs_Y7TQb3XfoOHCjyBnS3fxkv2Ztk4iRbHhZKLX3gFsqH6tM4GU5dMsPzTc4Reby3u13_vLCLAnlMeZki.jpg?r=d8e",
+ "year": 2025,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "فيكي كوشل"
   },
-  "description": {
-    "ar": "بعد أن غيّب الموت والده، يخوض الملك المحارب \"سامهاجي ماهاراج\" حربًا ضد قوات المغول التي يقودها \"أورنغزيب\" لحماية إمبراطورية \"ماراثا\" من السقوط.",
-    "en": "After the death of his father, warrior-king Sambhaji Maharaj battles Mughal forces led by Aurangzeb to keep the Maratha Empire alive."
+  {
+   "name": "أكشاي خانا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABT-Xfelu6eLzQQkFundyANq0QYmUTCCeYR_Lted5Gr2qGpQVtDs5qooLyZoEJEzqj0yDilQOHklZW6BqU91QoPyz9fJWSLqPmOLr.jpg?r=173",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABRAMHNQ4xlCq3U2zn0xOs_Y7TQb3XfoOHCjyBnS3fxkv2Ztk4iRbHhZKLX3gFsqH6tM4GU5dMsPzTc4Reby3u13_vLCLAnlMeZki.jpg?r=d8e",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "فيكي كوشل"
-    },
-    {
-      "name": "أكشاي خانا"
-    },
-    {
-      "name": "راشميكا ماندانا"
-    },
-    {
-      "name": "أشوتوش رانا"
-    },
-    {
-      "name": "ديفيا دوتا"
-    },
-    {
-      "name": "فينيت كومار سينغ"
-    },
-    {
-      "name": "نيل بوبالام"
-    },
-    {
-      "name": "ديانا بينتي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:05:39+00:00"
+  {
+   "name": "راشميكا ماندانا"
+  },
+  {
+   "name": "أشوتوش رانا"
+  },
+  {
+   "name": "ديفيا دوتا"
+  },
+  {
+   "name": "فينيت كومار سينغ"
+  },
+  {
+   "name": "نيل بوبالام"
+  },
+  {
+   "name": "ديانا بينتي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "لاكشمان أوتكار",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:24:24+00:00"
 }

@@ -13,12 +13,12 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/NUVVULEKANENULENUY2026S01E201TE/NUVVULEKANENULENUY2026S01E201TE-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/NUVVULEKANENULENUY2026S01E201TE/NUVVULEKANENULENUY2026S01E201TE-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2026,
  "genres": [
   "دراما"
  ],
  "seasons_count": 1,
- "episodes_count": 101,
+ "episodes_count": 102,
  "seasons": [
   {
    "number": 1,
@@ -1034,13 +1034,36 @@
      "url": null,
      "duration_sec": 1313,
      "air_date": null
+    },
+    {
+     "number": 302,
+     "id": "827704360269",
+     "title": "الحلقة 302",
+     "description": "تدخل 'رادها' الحالمة زواج مصلحة مع 'فيكرام' بعد مأساة، ويكتشفان قوة غير متوقعة في تحالف لم يخططا له.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/NUVVULEKANENULENUY2026S01E302TE/NUVVULEKANENULENUY2026S01E302TE-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1311,
+     "air_date": null
     }
    ],
-   "episodes_count": 101
+   "episodes_count": 102
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "نيشا بودار"
+  },
+  {
+   "name": "نافين"
+  }
+ ],
+ "crew": [
+  {
+   "name": "موكيش براجاباتي",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:15:46+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:18:10+00:00"
 }

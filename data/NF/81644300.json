@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81644300",
-  "url": "https://www.netflix.com/sa/title/81644300",
-  "type": "movie",
-  "title": {
-    "ar": "تشاندراموكي 2",
-    "en": "Chandramukhi 2"
+ "platform": "NF",
+ "id": "81644300",
+ "url": "https://www.netflix.com/sa/title/81644300",
+ "type": "movie",
+ "title": {
+  "ar": "تشاندراموكي 2",
+  "en": "Chandramukhi 2"
+ },
+ "description": {
+  "ar": "أثناء تكريمهم لأجدادهم، توقظ إحدى العائلات روح \"تشاندراموكي\"… فهل يمكنهم إنقاذ ابنتهم الممسوسة بمساعدة صديق لا يعرف معنى الخوف؟",
+  "en": "While honoring their ancestors, a family awakens the spirit of Chandramukhi. Can they save their possessed daughter with the help of a fearless friend?"
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVw9FaFJNh1rgZj_KtHKBfVKYy5Kg6iEDMr0mTpxKDvhCVWmyDnyrq_1vI52WbKSrYqII7zSPpUWZ94aGJq4OxxzPeaVqZOUohBc.jpg?r=fb1",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWRG1j6ceE5EBQOopFmRM7J6VMJ6BkKbizRsRF1k9u--eZEr6XYwRD8-WbkT7-z9p6h0xBwGbiSJLk8eAMJ7LXn54kpWk5qBPZnz.jpg?r=0cd",
+ "year": 2023,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "راغهافا لورانس"
   },
-  "description": {
-    "ar": "أثناء تكريمهم لأجدادهم، توقظ إحدى العائلات روح \"تشاندراموكي\"… فهل يمكنهم إنقاذ ابنتهم الممسوسة بمساعدة صديق لا يعرف معنى الخوف؟",
-    "en": "While honoring their ancestors, a family awakens the spirit of Chandramukhi. Can they save their possessed daughter with the help of a fearless friend?"
+  {
+   "name": "كانغانا رانوت"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVw9FaFJNh1rgZj_KtHKBfVKYy5Kg6iEDMr0mTpxKDvhCVWmyDnyrq_1vI52WbKSrYqII7zSPpUWZ94aGJq4OxxzPeaVqZOUohBc.jpg?r=fb1",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABW-p8aaFy8OYuolV59gRgXD7Td8hkPC9WSvkwUAjBZijADq5pADnGY3jDer6xKTrSQWsIId1wM6N2Qk1bZeQhp0JA_EUor89pyDg.jpg?r=806",
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "راغهافا لورانس"
-    },
-    {
-      "name": "كانغانا رانوت"
-    },
-    {
-      "name": "راديكا سارات كومار"
-    },
-    {
-      "name": "فاديفيلو"
-    },
-    {
-      "name": "لوكشمي مينون"
-    },
-    {
-      "name": "ماهيما نامبيار"
-    },
-    {
-      "name": "سروشتي دانغي"
-    },
-    {
-      "name": "سوبيكشا كريشنان"
-    },
-    {
-      "name": "ميتون شيام"
-    },
-    {
-      "name": "أيابا بي شارما"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:09:59+00:00"
+  {
+   "name": "راديكا سارات كومار"
+  },
+  {
+   "name": "فاديفيلو"
+  },
+  {
+   "name": "لوكشمي مينون"
+  },
+  {
+   "name": "ماهيما نامبيار"
+  },
+  {
+   "name": "سروشتي دانغي"
+  },
+  {
+   "name": "سوبيكشا كريشنان"
+  },
+  {
+   "name": "ميتون شيام"
+  },
+  {
+   "name": "أيابا بي شارما"
+  }
+ ],
+ "crew": [
+  {
+   "name": "بي فاسو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:42:59+00:00"
 }

@@ -1,58 +1,67 @@
 {
-  "platform": "NF",
-  "id": "81399614",
-  "url": "https://www.netflix.com/sa/title/81399614",
-  "type": "movie",
-  "title": {
-    "ar": "عائلة ميتشل في مواجهة الآلات",
-    "en": "The Mitchells vs. The Machines"
+ "platform": "NF",
+ "id": "81399614",
+ "url": "https://www.netflix.com/sa/title/81399614",
+ "type": "movie",
+ "title": {
+  "ar": "عائلة ميتشل في مواجهة الآلات",
+  "en": "The Mitchells vs. The Machines"
+ },
+ "description": {
+  "ar": "يفسد غزو الروبوتات للأرض رحلة آل \"ميتشل\" البرّية عبر البلاد… والآن يقع على عاتق أغرب عائلة في العالم مهمّة إنقاذ الجنس البشري.",
+  "en": "A robot apocalypse put the brakes on their cross-country road trip. Now it’s up to the Mitchells — the world’s weirdest family — to save the human race."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeOeL0019-wX5C-chNJ42uw1nzGEfd9cnY5_F2NjQqBi1VA86nFgir7R8b6GmRztxG53EQ8kjbzEUeY4zhVXTyg2E5zcD5FoIDQHSDSVo34PHDfUUTV9zvexGJwwgfSklngPXQ.jpg?r=631",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXfvJJ9GKy7zU5_lin8Cgdg-Qv2-b-gDG-Vx2HG63GyrEEMm4h_bRNmGg08-QzAIm7UlxPO6v_jRAXofuga9FwkxJzhX3HbdIz5k.jpg?r=6b9",
+ "year": 2021,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "داني مكبرايد"
   },
-  "description": {
-    "ar": "يفسد غزو الروبوتات للأرض رحلة آل \"ميتشل\" البرّية عبر البلاد… والآن يقع على عاتق أغرب عائلة في العالم مهمّة إنقاذ الجنس البشري.",
-    "en": "A robot apocalypse put the brakes on their cross-country road trip. Now it’s up to the Mitchells — the world’s weirdest family — to save the human race."
+  {
+   "name": "آبي جايكوبسون"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeOeL0019-wX5C-chNJ42uw1nzGEfd9cnY5_F2NjQqBi1VA86nFgir7R8b6GmRztxG53EQ8kjbzEUeY4zhVXTyg2E5zcD5FoIDQHSDSVo34PHDfUUTV9zvexGJwwgfSklngPXQ.jpg?r=631",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "داني مكبرايد"
-    },
-    {
-      "name": "آبي جايكوبسون"
-    },
-    {
-      "name": "مايا رودولف"
-    },
-    {
-      "name": "مايك رياندا"
-    },
-    {
-      "name": "إريك أندريه"
-    },
-    {
-      "name": "أوليفيا كولمان"
-    },
-    {
-      "name": "فريد آرميسين"
-    },
-    {
-      "name": "بيك بينيت"
-    },
-    {
-      "name": "جون لجند"
-    },
-    {
-      "name": "كريسي تيغان"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:02:04+00:00"
+  {
+   "name": "مايا رودولف"
+  },
+  {
+   "name": "مايك رياندا"
+  },
+  {
+   "name": "إريك أندريه"
+  },
+  {
+   "name": "أوليفيا كولمان"
+  },
+  {
+   "name": "فريد آرميسين"
+  },
+  {
+   "name": "بيك بينيت"
+  },
+  {
+   "name": "جون لجند"
+  },
+  {
+   "name": "كريسي تيغان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مايك رياندا",
+   "job": "Director"
+  },
+  {
+   "name": "جيف رو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:20:37+00:00"
 }

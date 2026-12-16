@@ -13,12 +13,12 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/AZHAGAEAZHAGUY2026S01E125TA/AZHAGAEAZHAGUY2026S01E125TA-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/AZHAGAEAZHAGUY2026S01E125TA/AZHAGAEAZHAGUY2026S01E125TA-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2026,
  "genres": [
   "دراما"
  ],
  "seasons_count": 1,
- "episodes_count": 109,
+ "episodes_count": 110,
  "seasons": [
   {
    "number": 1,
@@ -1114,13 +1114,36 @@
      "url": null,
      "duration_sec": 1204,
      "air_date": null
+    },
+    {
+     "number": 234,
+     "id": "827683368398",
+     "title": "الحلقة 234",
+     "description": "تدخل 'أزاغو مالار' و'ماثي' منزلا تحكمه سلطة ذكورية صارمة، فتتحدى شخصيتاهما المختلفتان التقاليد وتحدثان تغييرا غير متوقع.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/AZHAGAEAZHAGUY2026S01E234TA/AZHAGAEAZHAGUY2026S01E234TA-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1254,
+     "air_date": null
     }
    ],
-   "episodes_count": 109
+   "episodes_count": 110
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "ناكشاترا ناغيش"
+  },
+  {
+   "name": "أنشيتا أكبرشا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "برافين بينيت",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:14:51+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:17:14+00:00"
 }

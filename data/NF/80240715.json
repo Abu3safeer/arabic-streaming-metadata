@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80240715",
-  "url": "https://www.netflix.com/sa/title/80240715",
-  "type": "movie",
-  "title": {
-    "ar": "روما",
-    "en": "ROMA"
+ "platform": "NF",
+ "id": "80240715",
+ "url": "https://www.netflix.com/sa/title/80240715",
+ "type": "movie",
+ "title": {
+  "ar": "روما",
+  "en": "ROMA"
+ },
+ "description": {
+  "ar": "يقدّم \"ألفونسو كورون\" الفائز بالأوسكار صورة حيّة وعاطفية لحياة عاملة منزلية خلال الاضطراب الداخلي والسياسي في \"المكسيك\" أثناء السبعينيّات.",
+  "en": "Oscar winner Alfonso Cuarón delivers a vivid, emotional portrait of a domestic worker's journey set against domestic and political turmoil in 1970s Mexico."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSSqpgt6DHxYXadyxhAfpfUswdZN8IEXf0raHVA2ubM14LO02WmBORJ8YeqIAwAb2Ixt5DX4guYuo4dsvqagMlBuy0xfSaGT5adQJaXGOwYuZNMH0c5uKCooSdVrF35JKSmpww.jpg?r=233",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXk3SfyF5-0b5o_8ZkOSTEqF4YXBJtMnpZ_AR2EDPUuI1Gmcfa25EDagD1iCY00oh1T9yX1BAvoiJNqx5HSasfshdPef85vsa_ss.jpg?r=346",
+ "year": 2018,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ياليتزا أباريشيو"
   },
-  "description": {
-    "ar": "يقدّم \"ألفونسو كورون\" الفائز بالأوسكار صورة حيّة وعاطفية لحياة عاملة منزلية خلال الاضطراب الداخلي والسياسي في \"المكسيك\" أثناء السبعينيّات.",
-    "en": "Oscar winner Alfonso Cuarón delivers a vivid, emotional portrait of a domestic worker's journey set against domestic and political turmoil in 1970s Mexico."
+  {
+   "name": "مارينا دي تافيرا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSSqpgt6DHxYXadyxhAfpfUswdZN8IEXf0raHVA2ubM14LO02WmBORJ8YeqIAwAb2Ixt5DX4guYuo4dsvqagMlBuy0xfSaGT5adQJaXGOwYuZNMH0c5uKCooSdVrF35JKSmpww.jpg?r=233",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZb-ImExqB9V5__53O4tnmhGIktAW4oFVn_fSZZj4KerSW64BKpmjaFmluQF6SusbhG9XY_3Mn71x_O9U5lOv8nfMlCjzHZ8JXNw.jpg?r=fec",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ياليتزا أباريشيو"
-    },
-    {
-      "name": "مارينا دي تافيرا"
-    },
-    {
-      "name": "فرناندو غريدياغا"
-    },
-    {
-      "name": "نانسي غارسيا غارسيا"
-    },
-    {
-      "name": "فيرونيكا غارسيا"
-    },
-    {
-      "name": "دييغو كورتينا أوتري"
-    },
-    {
-      "name": "كارلوس بيرالتا"
-    },
-    {
-      "name": "ماركو غراف"
-    },
-    {
-      "name": "دانييلا ديميسا"
-    },
-    {
-      "name": "خورخي انطونيو خيريرو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:46:36+00:00"
+  {
+   "name": "فرناندو غريدياغا"
+  },
+  {
+   "name": "نانسي غارسيا غارسيا"
+  },
+  {
+   "name": "فيرونيكا غارسيا"
+  },
+  {
+   "name": "دييغو كورتينا أوتري"
+  },
+  {
+   "name": "كارلوس بيرالتا"
+  },
+  {
+   "name": "ماركو غراف"
+  },
+  {
+   "name": "دانييلا ديميسا"
+  },
+  {
+   "name": "خورخي انطونيو خيريرو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ألفونسو كورون",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:02:41+00:00"
 }

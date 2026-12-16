@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "81676305",
-  "url": "https://www.netflix.com/sa/title/81676305",
-  "type": "movie",
-  "title": {
-    "ar": "قيلولة",
-    "en": "Like An Afternoon Dream"
+ "platform": "NF",
+ "id": "81676305",
+ "url": "https://www.netflix.com/sa/title/81676305",
+ "type": "movie",
+ "title": {
+  "ar": "قيلولة",
+  "en": "Like An Afternoon Dream"
+ },
+ "description": {
+  "ar": "في هذه الدراما المالايالامية التاميلية، يستيقظ \"جيمس\" الحادّ بطبعه على متن حافلة وهو يظنّ أنّه \"سندرام\"، الرجل الذي اختفى من قرية هادئة منذ سنوات.",
+  "en": "In this Malayalam-Tamil drama, an irritable James wakes up on a bus believing he is Sundaram, a man who disappeared from a quiet village years ago."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABftIqy8J4ghnxecAU3ZuwD6KxuJ_psyc6GLtCUsIM7JnJg3ycVfqOVF_hUCoTBnde4I5j34CD7hWsyMIAUVmRNex57bYfdYhQLwy.jpg?r=dc8",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQ6pRSkYafTeQYTGwMeKHVN-SLd6-AVqhVNCfIrW03SJwVmX2ZaYYXj3t7PkwRUQ2kHbCrg5k4AxMTGyWznYlSzPiBXk8PxgnCy6.jpg?r=ba1",
+ "year": 2023,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "مامووتي"
   },
-  "description": {
-    "ar": "في هذه الدراما المالايالامية التاميلية، يستيقظ \"جيمس\" الحادّ بطبعه على متن حافلة وهو يظنّ أنّه \"سندرام\"، الرجل الذي اختفى من قرية هادئة منذ سنوات.",
-    "en": "In this Malayalam-Tamil drama, an irritable James wakes up on a bus believing he is Sundaram, a man who disappeared from a quiet village years ago."
+  {
+   "name": "راميا سوفي"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABftIqy8J4ghnxecAU3ZuwD6KxuJ_psyc6GLtCUsIM7JnJg3ycVfqOVF_hUCoTBnde4I5j34CD7hWsyMIAUVmRNex57bYfdYhQLwy.jpg?r=dc8",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQ6pRSkYafTeQYTGwMeKHVN-SLd6-AVqhVNCfIrW03SJwVmX2ZaYYXj3t7PkwRUQ2kHbCrg5k4AxMTGyWznYlSzPiBXk8PxgnCy6.jpg?r=ba1",
-  "year": 2023,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "مامووتي"
-    },
-    {
-      "name": "راميا سوفي"
-    },
-    {
-      "name": "راميا بانديان"
-    },
-    {
-      "name": "تي سوريش بابو"
-    },
-    {
-      "name": "راجيش شارما"
-    },
-    {
-      "name": "بو رامو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:43:03+00:00"
+  {
+   "name": "راميا بانديان"
+  },
+  {
+   "name": "تي سوريش بابو"
+  },
+  {
+   "name": "راجيش شارما"
+  },
+  {
+   "name": "بو رامو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ليجو خوسيه بيليسيري",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:25:23+00:00"
 }

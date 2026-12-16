@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70189294",
-  "url": "https://www.netflix.com/sa/title/70189294",
-  "type": "movie",
-  "title": {
-    "ar": "Quarantine 2: Terminal",
-    "en": "Quarantine 2: Terminal"
+ "platform": "NF",
+ "id": "70189294",
+ "url": "https://www.netflix.com/sa/title/70189294",
+ "type": "movie",
+ "title": {
+  "ar": "Quarantine 2: Terminal",
+  "en": "Quarantine 2: Terminal"
+ },
+ "description": {
+  "ar": "عندما يصيب فيروس مسافرين على متن طائرة ويحولهم إلى قتله مجانين ، تُخطط مضيفة الطيران وأحد الركاب للقيام بمحاولة هروب جريئة.",
+  "en": "A flight attendant and a crew of passengers plan a daring escape from a plane when a virus infects fellow travelers and turns them into violent killers."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABe1mtSesWnGECJpSAmFzt2z-AXrcdpEPgu_6bL7ISAO8ct7uKnulHu5KSU30ZZpbYodJKQV3tDUn8eYN80VM6AwWKMK-sSuFWodO.jpg?r=2bc",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVckzK9x1tILfUM0YJTnNokes-0Su98uF7wvmQCd1IApvi43-OgelwOV_6HWX9KtxLmfpT1PmkkJ-aaTHEag1SE0HQRNEqh09-ij.jpg?r=313",
+ "year": 2011,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "مرسيدس ماسون"
   },
-  "description": {
-    "ar": "عندما يصيب فيروس مسافرين على متن طائرة ويحولهم إلى قتله مجانين ، تُخطط مضيفة الطيران وأحد الركاب للقيام بمحاولة هروب جريئة.",
-    "en": "A flight attendant and a crew of passengers plan a daring escape from a plane when a virus infects fellow travelers and turns them into violent killers."
+  {
+   "name": "جوش كوك"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABe1mtSesWnGECJpSAmFzt2z-AXrcdpEPgu_6bL7ISAO8ct7uKnulHu5KSU30ZZpbYodJKQV3tDUn8eYN80VM6AwWKMK-sSuFWodO.jpg?r=2bc",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "مرسيدس ماسون"
-    },
-    {
-      "name": "جوش كوك"
-    },
-    {
-      "name": "ماتي ليبتاك"
-    },
-    {
-      "name": "إغناسيو سيريكيو"
-    },
-    {
-      "name": "نوري فيكتوريا"
-    },
-    {
-      "name": "بري بلير"
-    },
-    {
-      "name": "لامار ستيوارت"
-    },
-    {
-      "name": "جورج باك"
-    },
-    {
-      "name": "فيليب ديفونا"
-    },
-    {
-      "name": "جولي غريبل"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:18:32+00:00"
+  {
+   "name": "ماتي ليبتاك"
+  },
+  {
+   "name": "إغناسيو سيريكيو"
+  },
+  {
+   "name": "نوري فيكتوريا"
+  },
+  {
+   "name": "بري بلير"
+  },
+  {
+   "name": "لامار ستيوارت"
+  },
+  {
+   "name": "جورج باك"
+  },
+  {
+   "name": "فيليب ديفونا"
+  },
+  {
+   "name": "جولي غريبل"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جون بوغ",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:38:59+00:00"
 }

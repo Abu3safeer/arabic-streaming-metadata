@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "80993016",
-  "url": "https://www.netflix.com/sa/title/80993016",
-  "type": "movie",
-  "title": {
-    "ar": "ماتيلدا من رولد دال: الفيلم الموسيقي",
-    "en": "Roald Dahl's Matilda The Musical"
+ "platform": "NF",
+ "id": "80993016",
+ "url": "https://www.netflix.com/sa/title/80993016",
+ "type": "movie",
+ "title": {
+  "ar": "ماتيلدا من رولد دال: الفيلم الموسيقي",
+  "en": "Roald Dahl's Matilda The Musical"
+ },
+ "description": {
+  "ar": "تعرّفوا على \"ماتيلدا\"، الفتاة الاستثنائية، ذات الذكاء المتّقد والخيال الخصب، التي تتّخذ موقفًا جريئًا لتغيّر قصّتها… فتتمخّض عن الأمر نتائج مذهلة.",
+  "en": "An extraordinary girl with a sharp mind and a vivid imagination takes a daring stand to change her story — with miraculous results. Meet Matilda."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABW7N7Is0Lp88AEY_En4-Nw3KqwvKF-gmqXqYzAtozKNVNhI9PET8pCSSSX2hbrT5VoyViPw_ZeI1039raUWl3GXoUlO3-E6oHJFG_v8yTSov_wscdLWkwIOTNjUp84RjQAIg3A.jpg?r=75a",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYh2zxjmjtCvx6Zbg_gxYI9Ox2ZPZ6X1LFH5xS8yiGxjeyUA4k9dnmQfGZ8Eg4EULLlH1UumCPFTgoP1BgUtPMggvNrSyzOZkXF6.jpg?r=83c",
+ "year": 2022,
+ "genres": [
+  "أطفال"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أليشا وير"
   },
-  "description": {
-    "ar": "تعرّفوا على \"ماتيلدا\"، الفتاة الاستثنائية، ذات الذكاء المتّقد والخيال الخصب، التي تتّخذ موقفًا جريئًا لتغيّر قصّتها… فتتمخّض عن الأمر نتائج مذهلة.",
-    "en": "An extraordinary girl with a sharp mind and a vivid imagination takes a daring stand to change her story — with miraculous results. Meet Matilda."
+  {
+   "name": "إيما تومبسون"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABW7N7Is0Lp88AEY_En4-Nw3KqwvKF-gmqXqYzAtozKNVNhI9PET8pCSSSX2hbrT5VoyViPw_ZeI1039raUWl3GXoUlO3-E6oHJFG_v8yTSov_wscdLWkwIOTNjUp84RjQAIg3A.jpg?r=75a",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYh2zxjmjtCvx6Zbg_gxYI9Ox2ZPZ6X1LFH5xS8yiGxjeyUA4k9dnmQfGZ8Eg4EULLlH1UumCPFTgoP1BgUtPMggvNrSyzOZkXF6.jpg?r=83c",
-  "year": null,
-  "genres": [
-    "أطفال"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أليشا وير"
-    },
-    {
-      "name": "إيما تومبسون"
-    },
-    {
-      "name": "لاشنا لينتش"
-    },
-    {
-      "name": "ستيفن غراهام"
-    },
-    {
-      "name": "أندريا رايزبورو"
-    },
-    {
-      "name": "سيندو في"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:39:41+00:00"
+  {
+   "name": "لاشنا لينتش"
+  },
+  {
+   "name": "ستيفن غراهام"
+  },
+  {
+   "name": "أندريا رايزبورو"
+  },
+  {
+   "name": "سيندو في"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ماثيو وورتشس",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:53:40+00:00"
 }

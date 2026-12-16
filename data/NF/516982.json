@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "516982",
-  "url": "https://www.netflix.com/sa/title/516982",
-  "type": "movie",
-  "title": {
-    "ar": "القوّة العاشرة من نافارون",
-    "en": "Force 10 from Navarone"
+ "platform": "NF",
+ "id": "516982",
+ "url": "https://www.netflix.com/sa/title/516982",
+ "type": "movie",
+ "title": {
+  "ar": "القوّة العاشرة من نافارون",
+  "en": "Force 10 from Navarone"
+ },
+ "description": {
+  "ar": "تواجه وحدة قوّات خاصة في الحرب العالمية الثانية خطر الوقوع في الأسر أثناء توغلها في أراضٍ يسيطر عليها الألمان، للقضاء على جاسوس عرّض مهمتها السابقة للخطر.",
+  "en": "An elite World War II commando unit faces capture while venturing deep into German territory to eliminate a spy who compromised its previous mission."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUZjYM9T1Vy5n-S7i_0s_Cpdu4g5A5xWsV9DWDza7wriZ6Fq_Y5GOen5ZM655Y2i21jeS60LaWuOJThCvqsH71RmsqHrfyjRfVKT.jpg?r=7db",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABewsAOOdMVIFCCfqGmR11t2WEYGI7oKA0RM9UgNlTjjYgeyROfiBSCl4ujiN3x2FI2L-zlDo9lryJpVGVrf-F0_RtIBk4-2AVbQ3.jpg?r=654",
+ "year": 1978,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "روبرت شو"
   },
-  "description": {
-    "ar": "تواجه وحدة قوّات خاصة في الحرب العالمية الثانية خطر الوقوع في الأسر أثناء توغلها في أراضٍ يسيطر عليها الألمان، للقضاء على جاسوس عرّض مهمتها السابقة للخطر.",
-    "en": "An elite World War II commando unit faces capture while venturing deep into German territory to eliminate a spy who compromised its previous mission."
+  {
+   "name": "هاريسون فورد"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUZjYM9T1Vy5n-S7i_0s_Cpdu4g5A5xWsV9DWDza7wriZ6Fq_Y5GOen5ZM655Y2i21jeS60LaWuOJThCvqsH71RmsqHrfyjRfVKT.jpg?r=7db",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZqqyFMV37aobCk99HvJjskrpaKE0EIKydZq5x-NhWnqpDwjJrxl6xVgRfP3PxIvtxktteOGOj6oAETUPAySn_nh2_4Y8dXNUitj.jpg?r=0d4",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "روبرت شو"
-    },
-    {
-      "name": "هاريسون فورد"
-    },
-    {
-      "name": "باربرا باك"
-    },
-    {
-      "name": "إدوارد فوكس"
-    },
-    {
-      "name": "فرانكو نيرو"
-    },
-    {
-      "name": "كارل ويذرز"
-    },
-    {
-      "name": "ريتشارد كيل"
-    },
-    {
-      "name": "آلان بادل"
-    },
-    {
-      "name": "مايكل بايرن"
-    },
-    {
-      "name": "فيليب لايزام"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:23:52+00:00"
+  {
+   "name": "باربرا باك"
+  },
+  {
+   "name": "إدوارد فوكس"
+  },
+  {
+   "name": "فرانكو نيرو"
+  },
+  {
+   "name": "كارل ويذرز"
+  },
+  {
+   "name": "ريتشارد كيل"
+  },
+  {
+   "name": "آلان بادل"
+  },
+  {
+   "name": "مايكل بايرن"
+  },
+  {
+   "name": "فيليب لايزام"
+  }
+ ],
+ "crew": [
+  {
+   "name": "غاي هاميلتون",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:42:14+00:00"
 }

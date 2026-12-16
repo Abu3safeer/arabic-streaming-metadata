@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81035473",
-  "url": "https://www.netflix.com/sa/title/81035473",
-  "type": "movie",
-  "title": {
-    "ar": "ستار بيم: وميض في رأس السنة",
-    "en": "StarBeam: Beaming in the New Year"
+ "platform": "NF",
+ "id": "81035473",
+ "url": "https://www.netflix.com/sa/title/81035473",
+ "type": "movie",
+ "title": {
+  "ar": "ستار بيم: وميض في رأس السنة",
+  "en": "StarBeam: Beaming in the New Year"
+ },
+ "description": {
+  "ar": "يجتمع أخطر أشرار بلدة \"سومرسيت\" في ليلة رأس السنة لمحاربة \"زوي\" وفريق \"ستار بيم\"، لكنّ قريبتها الرائعة \"زارا\" تطوّر قوّتها وتنضمّ للمساعدة.",
+  "en": "Summersette's biggest baddies join forces on New Year’s Eve to battle Zoey and the Beam Team. But cool cousin Zara powers up to help save the day!"
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQ1UgED3u8dQOZojhixevoB6lmwmXrqldFPCmuK--EMwzCoQSAKmGklWkmjvjE4eIiX2edTlOZHpb_d1ROZmXymehSb8wigmxAa723AsAcW1K-0NVAXFQ7PSXfFjSxDhCPv6Wg.jpg?r=3c0",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZ2tpI6TH9jDOOC9ybGjm0ecnIZnjU31C4qpeCMualO5shuP1A2VPmKTsPKILcl-Iw_Byhxbe_mGXCW6lef6mHMTazEquyS8mQeC.jpg?r=ff7",
+ "year": 2021,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "نهاني ميتشل"
   },
-  "description": {
-    "ar": "يجتمع أخطر أشرار بلدة \"سومرسيت\" في ليلة رأس السنة لمحاربة \"زوي\" وفريق \"ستار بيم\"، لكنّ قريبتها الرائعة \"زارا\" تطوّر قوّتها وتنضمّ للمساعدة.",
-    "en": "Summersette's biggest baddies join forces on New Year’s Eve to battle Zoey and the Beam Team. But cool cousin Zara powers up to help save the day!"
+  {
+   "name": "دين بتريو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQ1UgED3u8dQOZojhixevoB6lmwmXrqldFPCmuK--EMwzCoQSAKmGklWkmjvjE4eIiX2edTlOZHpb_d1ROZmXymehSb8wigmxAa723AsAcW1K-0NVAXFQ7PSXfFjSxDhCPv6Wg.jpg?r=3c0",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "نهاني ميتشل"
-    },
-    {
-      "name": "دين بتريو"
-    },
-    {
-      "name": "تيري كلاسين"
-    },
-    {
-      "name": "ماريك هندريكس"
-    },
-    {
-      "name": "ديانا كارينا"
-    },
-    {
-      "name": "سام فنسنت"
-    },
-    {
-      "name": "نايلا بلاكمان"
-    },
-    {
-      "name": "شانون تشان كينت"
-    },
-    {
-      "name": "فنسنت تونغ"
-    },
-    {
-      "name": "لارا صادق"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:03:24+00:00"
+  {
+   "name": "تيري كلاسين"
+  },
+  {
+   "name": "ماريك هندريكس"
+  },
+  {
+   "name": "ديانا كارينا"
+  },
+  {
+   "name": "سام فنسنت"
+  },
+  {
+   "name": "نايلا بلاكمان"
+  },
+  {
+   "name": "شانون تشان كينت"
+  },
+  {
+   "name": "فنسنت تونغ"
+  },
+  {
+   "name": "لارا صادق"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جون إيزن",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:21:59+00:00"
 }

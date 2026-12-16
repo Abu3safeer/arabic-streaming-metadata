@@ -1,43 +1,48 @@
 {
-  "platform": "NF",
-  "id": "81509785",
-  "url": "https://www.netflix.com/sa/title/81509785",
-  "type": "movie",
-  "title": {
-    "ar": "المحيط",
-    "en": "Maha Samudram"
+ "platform": "NF",
+ "id": "81509785",
+ "url": "https://www.netflix.com/sa/title/81509785",
+ "type": "movie",
+ "title": {
+  "ar": "المحيط",
+  "en": "Maha Samudram"
+ },
+ "description": {
+  "ar": "عندما تورّطهما الظروف في عالم الجريمة، يواجه صديقان مقرّبان تختلف مبادئهما الأخلاقية تحدّيًا يختبر معتقداتهما والعلاقة التي تربطهما معًا.",
+  "en": "Two best friends with contrasting moral principles find their beliefs and relationship challenged when circumstances involve them with the underworld."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcIEc8fSUB_6Slbkir5g2pyBk0WhwMqe_lEUG0Iy6fAnRhRGTXwg7WLiIwx-XQD_C8aOB2P8SaKfjHHkJK_e-QjFFQ89MMZHCj3B.jpg?r=605",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABdCuore9FZY3oAdxWNlmKlcKu4eKVKU32u55228xQ2zT1Jnt-Rf1Vcz_2P7WtkfTMThhsmVpTsyOdNVpgdTjjadh36TIs4XgGf8V.jpg?r=583",
+ "year": 2021,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "شارواناند"
   },
-  "description": {
-    "ar": "عندما تورّطهما الظروف في عالم الجريمة، يواجه صديقان مقرّبان تختلف مبادئهما الأخلاقية تحدّيًا يختبر معتقداتهما والعلاقة التي تربطهما معًا.",
-    "en": "Two best friends with contrasting moral principles find their beliefs and relationship challenged when circumstances involve them with the underworld."
+  {
+   "name": "سيدارث"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcIEc8fSUB_6Slbkir5g2pyBk0WhwMqe_lEUG0Iy6fAnRhRGTXwg7WLiIwx-XQD_C8aOB2P8SaKfjHHkJK_e-QjFFQ89MMZHCj3B.jpg?r=605",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABdCuore9FZY3oAdxWNlmKlcKu4eKVKU32u55228xQ2zT1Jnt-Rf1Vcz_2P7WtkfTMThhsmVpTsyOdNVpgdTjjadh36TIs4XgGf8V.jpg?r=583",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "شارواناند"
-    },
-    {
-      "name": "سيدارث"
-    },
-    {
-      "name": "أديتي راو حيدري"
-    },
-    {
-      "name": "جاغاباثي بابو"
-    },
-    {
-      "name": "آنو إيمانويل"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:44:30+00:00"
+  {
+   "name": "أديتي راو حيدري"
+  },
+  {
+   "name": "جاغاباثي بابو"
+  },
+  {
+   "name": "آنو إيمانويل"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أجاي بوباتي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:26:26+00:00"
 }

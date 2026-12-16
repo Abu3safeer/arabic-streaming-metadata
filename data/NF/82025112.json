@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "82025112",
-  "url": "https://www.netflix.com/sa/title/82025112",
-  "type": "movie",
-  "title": {
-    "ar": "عملية إنقاذ الزوجة",
-    "en": "Husbands in Action"
+ "platform": "NF",
+ "id": "82025112",
+ "url": "https://www.netflix.com/sa/title/82025112",
+ "type": "movie",
+ "title": {
+  "ar": "عملية إنقاذ الزوجة",
+  "en": "Husbands in Action"
+ },
+ "description": {
+  "ar": "يتعاون محقق مع زوج طليقته الجديد لمطاردة خاطفيها... فهل يتمكن هذا الثنائي غير المتوقع من وضع خلافاتهما جانبًا لتنفيذ عملية إنقاذ جريئة؟",
+  "en": "A detective teams up with his ex-wife's new husband to chase down her kidnappers. Can this unlikely duo put aside their differences for one wild rescue?"
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABT3Khvfm60HMexclyJ-H99YsjFlL0e_YFaQnVaO96Q_X0g-Fb-ZcA7fgsOgpzcfWBqeTPwsIgKGi7YLaKGOoy0gYOdFr1fVeHgkjVsnKLfx40WjNyX_d_uL3Wwolr9CWXUi7Nw.jpg?r=739",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABW1k4zReIC_Z4ROyAVhbyrKiGUKdIkePlHMpTpVN11Uy4zayeBbuFNh1KXiulfI4Rs_p_ufjQJl1xgglB7tlKDNyv5AKqRiridiU.jpg?r=cb8",
+ "year": 2026,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جين صن كيو"
   },
-  "description": {
-    "ar": "يتعاون محقق مع زوج طليقته الجديد لمطاردة خاطفيها... فهل يتمكن هذا الثنائي غير المتوقع من وضع خلافاتهما جانبًا لتنفيذ عملية إنقاذ جريئة؟",
-    "en": "A detective teams up with his ex-wife's new husband to chase down her kidnappers. Can this unlikely duo put aside their differences for one wild rescue?"
+  {
+   "name": "غونغ ميونغ"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABT3Khvfm60HMexclyJ-H99YsjFlL0e_YFaQnVaO96Q_X0g-Fb-ZcA7fgsOgpzcfWBqeTPwsIgKGi7YLaKGOoy0gYOdFr1fVeHgkjVsnKLfx40WjNyX_d_uL3Wwolr9CWXUi7Nw.jpg?r=739",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABW1k4zReIC_Z4ROyAVhbyrKiGUKdIkePlHMpTpVN11Uy4zayeBbuFNh1KXiulfI4Rs_p_ufjQJl1xgglB7tlKDNyv5AKqRiridiU.jpg?r=cb8",
-  "year": 2026,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جين صن كيو"
-    },
-    {
-      "name": "غونغ ميونغ"
-    },
-    {
-      "name": "كيم جي سوك"
-    },
-    {
-      "name": "يون كيونغ هو"
-    },
-    {
-      "name": "كانغ هان نا"
-    },
-    {
-      "name": "لي دا هي"
-    },
-    {
-      "name": "جيون سو مين"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:40:13+00:00"
+  {
+   "name": "كيم جي سوك"
+  },
+  {
+   "name": "يون كيونغ هو"
+  },
+  {
+   "name": "كانغ هان نا"
+  },
+  {
+   "name": "لي دا هي"
+  },
+  {
+   "name": "جيون سو مين"
+  }
+ ],
+ "crew": [
+  {
+   "name": "بارك غيو تاي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:23:53+00:00"
 }

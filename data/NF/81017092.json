@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81017092",
-  "url": "https://www.netflix.com/sa/title/81017092",
-  "type": "movie",
-  "title": {
-    "ar": "برفقة الآلهة: آخر 49 يومًا",
-    "en": "Along with the Gods: The Last 49 Days"
+ "platform": "NF",
+ "id": "81017092",
+ "url": "https://www.netflix.com/sa/title/81017092",
+ "type": "movie",
+ "title": {
+  "ar": "برفقة الآلهة: آخر 49 يومًا",
+  "en": "Along with the Gods: The Last 49 Days"
+ },
+ "description": {
+  "ar": "في حين يدافع حُرّاس الآخرة عن رُوحٍ محلّ تساؤل، يُحقّقون مع رجل مُسنّ طال مكوثه على الأرض عن المُتوقّع، ويسبرون أغوار ماضيهم.",
+  "en": "While defending an unlikely soul, the afterlife Guardians investigate an elderly man who’s outstayed his time on Earth, and delve into their own past."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYDHH7QSK68B8NgbWSeF3m6u0pbtz4i63nucCQ2EczYQ-2YIK_jAtldbOIN-4_G2X3VJYLE8guEXAOMSU2hResZUNw1siIZdx_R3.jpg?r=72d",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABS_5lFtWDNVj0usrs1G3vUX2FwIgib3nx8UYOR6aYhOoU_6ZOtfzMGgoAp-pHFG-lEjinN2UIM2zfG9h4RHQAaEuRenXlBwqeYfK.jpg?r=35b",
+ "year": 2018,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ها جونغ-وو"
   },
-  "description": {
-    "ar": "في حين يدافع حُرّاس الآخرة عن رُوحٍ محلّ تساؤل، يُحقّقون مع رجل مُسنّ طال مكوثه على الأرض عن المُتوقّع، ويسبرون أغوار ماضيهم.",
-    "en": "While defending an unlikely soul, the afterlife Guardians investigate an elderly man who’s outstayed his time on Earth, and delve into their own past."
+  {
+   "name": "جو جي هون"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYDHH7QSK68B8NgbWSeF3m6u0pbtz4i63nucCQ2EczYQ-2YIK_jAtldbOIN-4_G2X3VJYLE8guEXAOMSU2hResZUNw1siIZdx_R3.jpg?r=72d",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ها جونغ-وو"
-    },
-    {
-      "name": "جو جي هون"
-    },
-    {
-      "name": "كيم هيانغ-غي"
-    },
-    {
-      "name": "دون لي"
-    },
-    {
-      "name": "كيم دونغ-ووك"
-    },
-    {
-      "name": "تشو هان شيول"
-    },
-    {
-      "name": "ليم وون هي"
-    },
-    {
-      "name": "نام إل وو"
-    },
-    {
-      "name": "جيون جي هون"
-    },
-    {
-      "name": "دوه كيونغ-سو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:08:47+00:00"
+  {
+   "name": "كيم هيانغ-غي"
+  },
+  {
+   "name": "دون لي"
+  },
+  {
+   "name": "كيم دونغ-ووك"
+  },
+  {
+   "name": "تشو هان شيول"
+  },
+  {
+   "name": "ليم وون هي"
+  },
+  {
+   "name": "نام إل وو"
+  },
+  {
+   "name": "جيون جي هون"
+  },
+  {
+   "name": "دوه كيونغ-سو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كيم يونغ-هوا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:42:10+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80235524",
-  "url": "https://www.netflix.com/sa/title/80235524",
-  "type": "movie",
-  "title": {
-    "ar": "الوحوش اللطفاء وإنقاذ عيد الميلاد",
-    "en": "Super Monsters Save Christmas"
+ "platform": "NF",
+ "id": "80235524",
+ "url": "https://www.netflix.com/sa/title/80235524",
+ "type": "movie",
+ "title": {
+  "ar": "الوحوش اللطفاء وإنقاذ عيد الميلاد",
+  "en": "Super Monsters Save Christmas"
+ },
+ "description": {
+  "ar": "مع حلول ليلة عيد الميلاد في \"بيتشفورك باينز\"، يوحّد \"الوحوش اللطفاء\" قواهم لتعليق الزينة، ومساعدة \"سانتا\" لإيجاد غزلان الرنّة، وإنقاذ العيد!",
+  "en": "It's Christmas Eve in Pitchfork Pines, and the Super Monsters are joining forces to deck the halls, find Santa's missing reindeer and save the holiday!"
+ },
+ "poster": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdo1cVcFW3PxMaAwRSfksXubtZpTuxwidqLMlklOoRqajLXxupS1ixW5XWU_UIYqSkN2xROZ-iacaUZ4cRATO8HYerlEhxa_HEXyyQnplOPgJALDYG0bt00WGzW68ZZp93pl6Q.jpg?r=f18",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWAvNuWbAWUB9yblbaUXV8-jGxW3KnEc3xT57-SUSFexKWcmWTGI5BCOlLUQoiUO7d0Pc-HBoimTfPaH19WHwTxKr1dRn17F__Dr.jpg?r=329",
+ "year": 2019,
+ "genres": [
+  "أطفال"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "إليز مالواي"
   },
-  "description": {
-    "ar": "مع حلول ليلة عيد الميلاد في \"بيتشفورك باينز\"، يوحّد \"الوحوش اللطفاء\" قواهم لتعليق الزينة، ومساعدة \"سانتا\" لإيجاد غزلان الرنّة، وإنقاذ العيد!",
-    "en": "It's Christmas Eve in Pitchfork Pines, and the Super Monsters are joining forces to deck the halls, find Santa's missing reindeer and save the holiday!"
+  {
+   "name": "فنسنت تونغ"
   },
-  "poster": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdo1cVcFW3PxMaAwRSfksXubtZpTuxwidqLMlklOoRqajLXxupS1ixW5XWU_UIYqSkN2xROZ-iacaUZ4cRATO8HYerlEhxa_HEXyyQnplOPgJALDYG0bt00WGzW68ZZp93pl6Q.jpg?r=f18",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWAvNuWbAWUB9yblbaUXV8-jGxW3KnEc3xT57-SUSFexKWcmWTGI5BCOlLUQoiUO7d0Pc-HBoimTfPaH19WHwTxKr1dRn17F__Dr.jpg?r=329",
-  "year": 2019,
-  "genres": [
-    "أطفال"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "إليز مالواي"
-    },
-    {
-      "name": "فنسنت تونغ"
-    },
-    {
-      "name": "إرين ماثيوز"
-    },
-    {
-      "name": "أندريا ليبمان"
-    },
-    {
-      "name": "اليساندرو جولياني"
-    },
-    {
-      "name": "نيكول أنتوني"
-    },
-    {
-      "name": "ديانا كارينا"
-    },
-    {
-      "name": "إيين جيمز كورليت"
-    },
-    {
-      "name": "بريت ماكيليب"
-    },
-    {
-      "name": "كاثلين بار"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:11:50+00:00"
+  {
+   "name": "إرين ماثيوز"
+  },
+  {
+   "name": "أندريا ليبمان"
+  },
+  {
+   "name": "اليساندرو جولياني"
+  },
+  {
+   "name": "نيكول أنتوني"
+  },
+  {
+   "name": "ديانا كارينا"
+  },
+  {
+   "name": "إيين جيمز كورليت"
+  },
+  {
+   "name": "بريت ماكيليب"
+  },
+  {
+   "name": "كاثلين بار"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ستيف بول",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:44:26+00:00"
 }

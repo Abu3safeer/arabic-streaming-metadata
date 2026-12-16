@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "70252882",
-  "url": "https://www.netflix.com/sa/title/70252882",
-  "type": "movie",
-  "title": {
-    "ar": "Ek Tha Tiger",
-    "en": "Ek Tha Tiger"
+ "platform": "NF",
+ "id": "70252882",
+ "url": "https://www.netflix.com/sa/title/70252882",
+ "type": "movie",
+ "title": {
+  "ar": "Ek Tha Tiger",
+  "en": "Ek Tha Tiger"
+ },
+ "description": {
+  "ar": "When a secret agent investigates a scientist suspected of leaking sensitive research, he doesn't expect to fall for the scientist's enigmatic caretaker.",
+  "en": "When a secret agent investigates a scientist suspected of leaking sensitive research, he doesn't expect to fall for the scientist's enigmatic caretaker."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUNrNkyrJSvdhVHn7ccdHSreXRaVeBEnuNGW00uI25m00EFw3JN745g3eY0OyLrFA0kj-RcHBNtTe_Nz4mOGoA28HmKaOi1iBu-Q.jpg?r=e35",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABbgubrK3KB-1QYWeyppOFLRPkKF9JHCODUUdDz8z71RTrI5yMuKjCFtIHniFZWl2x4FR1Y6-7GUR81BOMSCN8a4zYsr64KaBg2pi.jpg?r=57c",
+ "year": 2012,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "سلمان خان"
   },
-  "description": {
-    "ar": "When a secret agent investigates a scientist suspected of leaking sensitive research, he doesn't expect to fall for the scientist's enigmatic caretaker.",
-    "en": "When a secret agent investigates a scientist suspected of leaking sensitive research, he doesn't expect to fall for the scientist's enigmatic caretaker."
+  {
+   "name": "كاترينا كيف"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUNrNkyrJSvdhVHn7ccdHSreXRaVeBEnuNGW00uI25m00EFw3JN745g3eY0OyLrFA0kj-RcHBNtTe_Nz4mOGoA28HmKaOi1iBu-Q.jpg?r=e35",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABbgubrK3KB-1QYWeyppOFLRPkKF9JHCODUUdDz8z71RTrI5yMuKjCFtIHniFZWl2x4FR1Y6-7GUR81BOMSCN8a4zYsr64KaBg2pi.jpg?r=57c",
-  "year": 2025,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "سلمان خان"
-    },
-    {
-      "name": "كاترينا كيف"
-    },
-    {
-      "name": "رانفير شوري"
-    },
-    {
-      "name": "جيريش كرناد"
-    },
-    {
-      "name": "روشان سث"
-    },
-    {
-      "name": "غافي شاهال"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:46:42+00:00"
+  {
+   "name": "رانفير شوري"
+  },
+  {
+   "name": "جيريش كرناد"
+  },
+  {
+   "name": "روشان سث"
+  },
+  {
+   "name": "غافي شاهال"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كبير خان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:27:55+00:00"
 }

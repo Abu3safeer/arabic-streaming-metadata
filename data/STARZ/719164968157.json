@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNTELESCOPEY2022S01E001AR/ADMNTELESCOPEY2022S01E001AR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNTELESCOPEY2022S01E001AR/ADMNTELESCOPEY2022S01E001AR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2022,
  "genres": [],
  "seasons_count": 1,
  "episodes_count": 5,
@@ -77,8 +77,18 @@
    "episodes_count": 5
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "أميرة محمد"
+  }
+ ],
+ "crew": [
+  {
+   "name": "خالد مصطفى",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:24:58+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:27:23+00:00"
 }

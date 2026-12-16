@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81775792",
-  "url": "https://www.netflix.com/sa/title/81775792",
-  "type": "movie",
-  "title": {
-    "ar": "اختبار",
-    "en": "TEST"
+ "platform": "NF",
+ "id": "81775792",
+ "url": "https://www.netflix.com/sa/title/81775792",
+ "type": "movie",
+ "title": {
+  "ar": "اختبار",
+  "en": "TEST"
+ },
+ "description": {
+  "ar": "تتقاطع عوالم ثلاثة أشخاص من عامة الناس خلال مباراة كريكيت تاريخية، ما يدفعهم في النهاية لاتخاذ قرارات تغيّر مجرى حياتهم.",
+  "en": "The worlds of three ordinary people converge during a historic cricket match, ultimately forcing them to make life-altering decisions."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABY7HdKUEQ8d-67Jv27v4W2yfo-madqFL42OeJVnRrAvj2b1-0ptCdYspfY2gjL9bwQW42WcPIvI08Woa2EZr14HlKjtujxlPLS8y4klzGiDtDoOGWiXjRBleSI1mjIJ_uBatEQ.jpg?r=5fb",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcyB_0TGWMbUzt2HDxTFflA3zASyNaaWrcvDVV4YI3uOpVZATplaxjuW3eQUat5sAu6EvG2Oj5lSv8hIzzXX1KfdXjtIdhLsXP_i.jpg?r=c04",
+ "year": 2025,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "آر مادهافان"
   },
-  "description": {
-    "ar": "تتقاطع عوالم ثلاثة أشخاص من عامة الناس خلال مباراة كريكيت تاريخية، ما يدفعهم في النهاية لاتخاذ قرارات تغيّر مجرى حياتهم.",
-    "en": "The worlds of three ordinary people converge during a historic cricket match, ultimately forcing them to make life-altering decisions."
+  {
+   "name": "ناينتارا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABY7HdKUEQ8d-67Jv27v4W2yfo-madqFL42OeJVnRrAvj2b1-0ptCdYspfY2gjL9bwQW42WcPIvI08Woa2EZr14HlKjtujxlPLS8y4klzGiDtDoOGWiXjRBleSI1mjIJ_uBatEQ.jpg?r=5fb",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRmdJGESlcEcp2048wxkWl1g6qX7q3mLO3DcjUJEAM0PLNKU1DP0nIP_ggGdGxKGkQmw9TBmldRbApxOtsX-ucWe_ZdyckK81sUn.jpg?r=e74",
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "آر مادهافان"
-    },
-    {
-      "name": "ناينتارا"
-    },
-    {
-      "name": "سيدارث"
-    },
-    {
-      "name": "ميرا جاسمين"
-    },
-    {
-      "name": "ليريش رهاف"
-    },
-    {
-      "name": "كالي فينكات"
-    },
-    {
-      "name": "ميوروغادوس"
-    },
-    {
-      "name": "نصار"
-    },
-    {
-      "name": "موهان رامان"
-    },
-    {
-      "name": "فيناي فارما"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:18:35+00:00"
+  {
+   "name": "سيدارث"
+  },
+  {
+   "name": "ميرا جاسمين"
+  },
+  {
+   "name": "ليريش رهاف"
+  },
+  {
+   "name": "كالي فينكات"
+  },
+  {
+   "name": "ميوروغادوس"
+  },
+  {
+   "name": "نصار"
+  },
+  {
+   "name": "موهان رامان"
+  },
+  {
+   "name": "فيناي فارما"
+  }
+ ],
+ "crew": [
+  {
+   "name": "إس ساشيكانت",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:39:01+00:00"
 }

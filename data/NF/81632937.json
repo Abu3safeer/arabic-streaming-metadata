@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81632937",
-  "url": "https://www.netflix.com/sa/title/81632937",
-  "type": "movie",
-  "title": {
-    "ar": "Missing Home",
-    "en": "Missing Home"
+ "platform": "NF",
+ "id": "81632937",
+ "url": "https://www.netflix.com/sa/title/81632937",
+ "type": "movie",
+ "title": {
+  "ar": "Missing Home",
+  "en": "Missing Home"
+ },
+ "description": {
+  "ar": "A married couple stages their divorce in order to encourage their estranged adult children to return to their hometown.",
+  "en": "A married couple stages their divorce in order to encourage their estranged adult children to return to their hometown."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcJtURM5gIzsOk1usJk8fpttUaq9tWfNhyHspK1Zu4SzpAW5KYeysKCxojJphFEoQyogcUq9VqYEENDIzVEJ9nAvCNypHUP-N2K1.jpg?r=00e",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABXaGNkxT4H41JBc3bFX2HUiWwYAY8hXEKFmg6w_ohZTDT7IprfxPHrnBIIFM8yS3OWSMQNjrR4Wc2_95_TBrfzAXm4sBM0fFN1F4.jpg?r=ff2",
+ "year": 2022,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أرسويندي بينينغ سوارا"
   },
-  "description": {
-    "ar": "A married couple stages their divorce in order to encourage their estranged adult children to return to their hometown.",
-    "en": "A married couple stages their divorce in order to encourage their estranged adult children to return to their hometown."
+  {
+   "name": "تيكا بانغابين"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcJtURM5gIzsOk1usJk8fpttUaq9tWfNhyHspK1Zu4SzpAW5KYeysKCxojJphFEoQyogcUq9VqYEENDIzVEJ9nAvCNypHUP-N2K1.jpg?r=00e",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABXaGNkxT4H41JBc3bFX2HUiWwYAY8hXEKFmg6w_ohZTDT7IprfxPHrnBIIFM8yS3OWSMQNjrR4Wc2_95_TBrfzAXm4sBM0fFN1F4.jpg?r=ff2",
-  "year": 2022,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أرسويندي بينينغ سوارا"
-    },
-    {
-      "name": "تيكا بانغابين"
-    },
-    {
-      "name": "بوريس بوكير مانولانغ"
-    },
-    {
-      "name": "غيتا بيبيتا"
-    },
-    {
-      "name": "لولوكس"
-    },
-    {
-      "name": "إندرا جيغيل"
-    },
-    {
-      "name": "Rita Matu Mona"
-    },
-    {
-      "name": "Paulus Simangunsong"
-    },
-    {
-      "name": "إندا بيرماتاساري"
-    },
-    {
-      "name": "بريت تيموتي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:02:30+00:00"
+  {
+   "name": "بوريس بوكير مانولانغ"
+  },
+  {
+   "name": "غيتا بيبيتا"
+  },
+  {
+   "name": "لولوكس"
+  },
+  {
+   "name": "إندرا جيغيل"
+  },
+  {
+   "name": "Rita Matu Mona"
+  },
+  {
+   "name": "Paulus Simangunsong"
+  },
+  {
+   "name": "إندا بيرماتاساري"
+  },
+  {
+   "name": "بريت تيموتي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "بين ديون راجاغوكوك",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:37:45+00:00"
 }

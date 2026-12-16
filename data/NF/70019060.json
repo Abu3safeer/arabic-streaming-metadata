@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "70019060",
-  "url": "https://www.netflix.com/sa/title/70019060",
-  "type": "movie",
-  "title": {
-    "ar": "بوركو روسو",
-    "en": "Porco Rosso"
+ "platform": "NF",
+ "id": "70019060",
+ "url": "https://www.netflix.com/sa/title/70019060",
+ "type": "movie",
+ "title": {
+  "ar": "بوركو روسو",
+  "en": "Porco Rosso"
+ },
+ "description": {
+  "ar": "حين يثير قراصنة السماء الرعب في \"البحر الأدرياتيكي\"، وحده هذا الطيار الإيطالي من يملك الجرأة لمواجهتهم... إلا أنه نصف بشر ونصف خنزير.",
+  "en": "When sky pirates terrorize the Adriatic Sea, this Italian pilot is the only one brave enough to take them on. Only catch: he’s half-man, half-pig."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABc3-SnYw8Un8vlaWKLtaoLpcSLAvFu9_H0n7BNcjtVSV3IoTDTl0gMhQq0gXbUF7VGCzecA3myjbh0YJfOHAeLPTygCQEQodik0H.jpg?r=159",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABTONN233hlsbYQX5GbpZjhZ_l0tKsV2hGrfiOgB2ik793_y0i82EfIWAYuxMUfe47SJSSo9d8tF5051SymWzkIlQL4V08eDmC6Hh.jpg?r=7a4",
+ "year": 1992,
+ "genres": [
+  "أنيمي"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "شويتشيرو مورياما"
   },
-  "description": {
-    "ar": "حين يثير قراصنة السماء الرعب في \"البحر الأدرياتيكي\"، وحده هذا الطيار الإيطالي من يملك الجرأة لمواجهتهم... إلا أنه نصف بشر ونصف خنزير.",
-    "en": "When sky pirates terrorize the Adriatic Sea, this Italian pilot is the only one brave enough to take them on. Only catch: he’s half-man, half-pig."
+  {
+   "name": "توكيكو كاتو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABc3-SnYw8Un8vlaWKLtaoLpcSLAvFu9_H0n7BNcjtVSV3IoTDTl0gMhQq0gXbUF7VGCzecA3myjbh0YJfOHAeLPTygCQEQodik0H.jpg?r=159",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أنيمي"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "شويتشيرو مورياما"
-    },
-    {
-      "name": "توكيكو كاتو"
-    },
-    {
-      "name": "سانشي كاتسورا"
-    },
-    {
-      "name": "تسونيهيكو كاميجو"
-    },
-    {
-      "name": "أكيمي أوكامورا"
-    },
-    {
-      "name": "اكيو اوتسوكا"
-    },
-    {
-      "name": "هيروكو سيكي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:44:11+00:00"
+  {
+   "name": "سانشي كاتسورا"
+  },
+  {
+   "name": "تسونيهيكو كاميجو"
+  },
+  {
+   "name": "أكيمي أوكامورا"
+  },
+  {
+   "name": "اكيو اوتسوكا"
+  },
+  {
+   "name": "هيروكو سيكي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "هاياو ميازاكي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:26:12+00:00"
 }

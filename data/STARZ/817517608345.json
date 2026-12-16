@@ -13,12 +13,12 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MAZHATHORUMMUNPEY2026S01E360ML/MAZHATHORUMMUNPEY2026S01E360ML-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MAZHATHORUMMUNPEY2026S01E360ML/MAZHATHORUMMUNPEY2026S01E360ML-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2026,
  "genres": [
   "دراما"
  ],
  "seasons_count": 1,
- "episodes_count": 140,
+ "episodes_count": 141,
  "seasons": [
   {
    "number": 1,
@@ -1424,13 +1424,36 @@
      "url": null,
      "duration_sec": 1240,
      "air_date": null
+    },
+    {
+     "number": 500,
+     "id": "837643304271",
+     "title": "الحلقة 500",
+     "description": "تنشأ 'ألينا' محرومة من حب والديها، فتسعى للعودة إليهما والعثور على العائلة والسعادة اللتين حلمت بهما طويلا.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MAZHATHORUMMUNPEY2026S01E500ML/MAZHATHORUMMUNPEY2026S01E500ML-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1332,
+     "air_date": null
     }
    ],
-   "episodes_count": 140
+   "episodes_count": 141
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "نيكيتا راجيش"
+  },
+  {
+   "name": "راهول سوريش"
+  }
+ ],
+ "crew": [
+  {
+   "name": "بينو فيلاثوفا",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:14:22+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:16:46+00:00"
 }

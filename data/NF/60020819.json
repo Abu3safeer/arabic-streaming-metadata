@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "60020819",
-  "url": "https://www.netflix.com/sa/title/60020819",
-  "type": "movie",
-  "title": {
-    "ar": "جوانا مان",
-    "en": "Juwanna Mann"
+ "platform": "NF",
+ "id": "60020819",
+ "url": "https://www.netflix.com/sa/title/60020819",
+ "type": "movie",
+ "title": {
+  "ar": "جوانا مان",
+  "en": "Juwanna Mann"
+ },
+ "description": {
+  "ar": "عندما تتسبب تصرفاته السخيفة في استبعاده من دوري المحترفين للرجال، ينتحل لاعب كرة سلّة مشاغب شخصية بديلة وينضم إلى فريق للسيدات لمواصلة اللعب.",
+  "en": "When his antics get him suspended from men's pro basketball, a bad-boy hoopster takes on an alter ego and joins a women's team to stay in the game."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdBGDaZGLob6QnSBYUph1adXN9sqbZ_Uq4Bq9HHvzAyuMyKaN5sruTl4Fl11_JRc0rPRR-OgDA7IHYDAck3ktwZmWNbTPt4UW2CB.jpg?r=701",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfqdTZ_epQDT897R3UmmghaTr_LkvEX0n0oGeAA5KotY6_5xB5t5vBsOXLPZy9m8IG4cRJSVN4dTiJ0nW3nfTGGoWcVFVH5AvbnE.jpg?r=4e9",
+ "year": 2001,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ميغيل نونيز الابن"
   },
-  "description": {
-    "ar": "عندما تتسبب تصرفاته السخيفة في استبعاده من دوري المحترفين للرجال، ينتحل لاعب كرة سلّة مشاغب شخصية بديلة وينضم إلى فريق للسيدات لمواصلة اللعب.",
-    "en": "When his antics get him suspended from men's pro basketball, a bad-boy hoopster takes on an alter ego and joins a women's team to stay in the game."
+  {
+   "name": "فيفيكا أ. فوكس"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdBGDaZGLob6QnSBYUph1adXN9sqbZ_Uq4Bq9HHvzAyuMyKaN5sruTl4Fl11_JRc0rPRR-OgDA7IHYDAck3ktwZmWNbTPt4UW2CB.jpg?r=701",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQGeGBZvIW49FohbrocnbV1ioVo3iw47jywROQbfe9U5nOcvDpDAb-g-ee6DcTU-wAlNMvbqkGGfniUxWkDg0mvoL2pwVYQQhbOu.jpg?r=7af",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ميغيل نونيز الابن"
-    },
-    {
-      "name": "فيفيكا أ. فوكس"
-    },
-    {
-      "name": "كيفين بولاك"
-    },
-    {
-      "name": "تومي دافيدسون"
-    },
-    {
-      "name": "جينووين"
-    },
-    {
-      "name": "كيم وايانز"
-    },
-    {
-      "name": "ليتل كيم"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:49:18+00:00"
+  {
+   "name": "كيفين بولاك"
+  },
+  {
+   "name": "تومي دافيدسون"
+  },
+  {
+   "name": "جينووين"
+  },
+  {
+   "name": "كيم وايانز"
+  },
+  {
+   "name": "ليتل كيم"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جيسي ڨون",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:05:45+00:00"
 }

@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "81671922",
-  "url": "https://www.netflix.com/sa/title/81671922",
-  "type": "movie",
-  "title": {
-    "ar": "Jakarta vs Everybody",
-    "en": "Jakarta vs Everybody"
+ "platform": "NF",
+ "id": "81671922",
+ "url": "https://www.netflix.com/sa/title/81671922",
+ "type": "movie",
+ "title": {
+  "ar": "Jakarta vs Everybody",
+  "en": "Jakarta vs Everybody"
+ },
+ "description": {
+  "ar": "One man's dream to become an actor leads him to the big city of Jakarta — but the path to stardom isn't as easy as he originally thought.",
+  "en": "One man's dream to become an actor leads him to the big city of Jakarta — but the path to stardom isn't as easy as he originally thought."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQCnzzBZYVynzPDRyF3RoCRmxxbEWnkgz4O4MveA6HndNW6rhOMrDaVN0ixTfX_5Esm6ifq_tFpoNTZGtJspRjEgEaH8dAIOwSiS.jpg?r=a48",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABXdIyznP2Htz2hFRgGzFsLXxzDjE2UCjsOjoIx4LP39-Akmgi4-nbSpxhigGrbErUd3T8ZKe1FU4xGqSbCLDO4KnrEhD6cjTlpEJ.jpg?r=96f",
+ "year": 2020,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جيفري نيكول"
   },
-  "description": {
-    "ar": "One man's dream to become an actor leads him to the big city of Jakarta — but the path to stardom isn't as easy as he originally thought.",
-    "en": "One man's dream to become an actor leads him to the big city of Jakarta — but the path to stardom isn't as easy as he originally thought."
+  {
+   "name": "وولان غوريتنو"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQCnzzBZYVynzPDRyF3RoCRmxxbEWnkgz4O4MveA6HndNW6rhOMrDaVN0ixTfX_5Esm6ifq_tFpoNTZGtJspRjEgEaH8dAIOwSiS.jpg?r=a48",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABXdIyznP2Htz2hFRgGzFsLXxzDjE2UCjsOjoIx4LP39-Akmgi4-nbSpxhigGrbErUd3T8ZKe1FU4xGqSbCLDO4KnrEhD6cjTlpEJ.jpg?r=96f",
-  "year": 2023,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جيفري نيكول"
-    },
-    {
-      "name": "وولان غوريتنو"
-    },
-    {
-      "name": "غانيندرا بيمو"
-    },
-    {
-      "name": "ديا بانيندرا"
-    },
-    {
-      "name": "جاجانغ نوير"
-    },
-    {
-      "name": "تشيكو جيريكو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:09:42+00:00"
+  {
+   "name": "غانيندرا بيمو"
+  },
+  {
+   "name": "ديا بانيندرا"
+  },
+  {
+   "name": "جاجانغ نوير"
+  },
+  {
+   "name": "تشيكو جيريكو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "إرتانتو روبي سويديسكم",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:42:49+00:00"
 }

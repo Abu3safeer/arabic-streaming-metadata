@@ -1,27 +1,32 @@
 {
-  "platform": "NF",
-  "id": "81766865",
-  "url": "https://www.netflix.com/sa/title/81766865",
-  "type": "movie",
-  "title": {
-    "ar": "أريد قتل النمر",
-    "en": "To Kill a Tiger"
-  },
-  "description": {
-    "ar": "عندما تنجو الابنة المراهقة لفلاح بسيط من جريمة بشعة تعرّضت لها، يبدأ الأب سعيه في تحقيق العدالة بطريقة استثنائية متحديًا التعصب الأعمى لسكان قريتهما.",
-    "en": "When his teen daughter survives a harrowing crime, a humble farmer embarks on a remarkable pursuit of justice, defying deep intolerance in their village."
-  },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfLY8QNzIxAUfc8RmOM5Vf5QlvaHWwJmQWL4ibwBRkLJjOuJRAdbR9qpttzKxeZx2w0TP1uj8Ja-fa33r9Fvk5h_64Nba87D3jz3RZLxTRKgDLbuDBxfVdbfWoJh2mQGv2kRoQ.jpg?r=3e3",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdDo5ed2LeCf1ZpQ8QAXJfHeeC0t6RGDbN9i2HoZAZb4Z3qqNyVda399dicWR5kXpI0-uxX9LwwAaXEcq9omZGOXgFLBJePQiv4x.jpg?r=3ca",
-  "year": 2024,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:14:14+00:00"
+ "platform": "NF",
+ "id": "81766865",
+ "url": "https://www.netflix.com/sa/title/81766865",
+ "type": "movie",
+ "title": {
+  "ar": "أريد قتل النمر",
+  "en": "To Kill a Tiger"
+ },
+ "description": {
+  "ar": "عندما تنجو الابنة المراهقة لفلاح بسيط من جريمة بشعة تعرّضت لها، يبدأ الأب سعيه في تحقيق العدالة بطريقة استثنائية متحديًا التعصب الأعمى لسكان قريتهما.",
+  "en": "When his teen daughter survives a harrowing crime, a humble farmer embarks on a remarkable pursuit of justice, defying deep intolerance in their village."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfLY8QNzIxAUfc8RmOM5Vf5QlvaHWwJmQWL4ibwBRkLJjOuJRAdbR9qpttzKxeZx2w0TP1uj8Ja-fa33r9Fvk5h_64Nba87D3jz3RZLxTRKgDLbuDBxfVdbfWoJh2mQGv2kRoQ.jpg?r=3e3",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdDo5ed2LeCf1ZpQ8QAXJfHeeC0t6RGDbN9i2HoZAZb4Z3qqNyVda399dicWR5kXpI0-uxX9LwwAaXEcq9omZGOXgFLBJePQiv4x.jpg?r=3ca",
+ "year": 2024,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [],
+ "crew": [
+  {
+   "name": "نيشا باهوجا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:45:57+00:00"
 }

@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-geotv-avod/AVODRAAZEULFATY2020S01E001UR/AVODRAAZEULFATY2020S01E001UR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-geotv-avod/AVODRAAZEULFATY2020S01E001UR/AVODRAAZEULFATY2020S01E001UR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2020,
  "genres": [
   "رومانسي",
   "اجتماعي"
@@ -410,8 +410,24 @@
    "episodes_count": 38
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "انعم تنویر"
+  },
+  {
+   "name": "جوهر رشيد"
+  },
+  {
+   "name": "يمنى زيدي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "صايمة وسيم",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:32:25+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:34:50+00:00"
 }

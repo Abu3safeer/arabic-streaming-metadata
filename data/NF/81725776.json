@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81725776",
-  "url": "https://www.netflix.com/sa/title/81725776",
-  "type": "movie",
-  "title": {
-    "ar": "Primbon",
-    "en": "Primbon"
+ "platform": "NF",
+ "id": "81725776",
+ "url": "https://www.netflix.com/sa/title/81725776",
+ "type": "movie",
+ "title": {
+  "ar": "Primbon",
+  "en": "Primbon"
+ },
+ "description": {
+  "ar": "When a young woman unexpectedly returns home after going missing for seven days, her family casts doubts about her true nature.",
+  "en": "When a young woman unexpectedly returns home after going missing for seven days, her family casts doubts about her true nature."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdtM5e7_E7Wm7dNFIiD6KIcFjTSViAp4_wZu9dxoJRQhWk6J0aDIyI9eHHwUJ15M_RMpkBtDBC64N8sp7ZciS47Dc_7RGw0fiu38.jpg?r=12c",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUWJAqiAge4cQOZihpl_-v3frAAyD39vXu5_kFEzMKDtSW61lpwFlihKM8WhGPkbG1ZH3WDgj5khIYQjtuXlr0EvDyWHqWYETZ1L.jpg?r=31a",
+ "year": 2023,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "هابي سلمى"
   },
-  "description": {
-    "ar": "When a young woman unexpectedly returns home after going missing for seven days, her family casts doubts about her true nature.",
-    "en": "When a young woman unexpectedly returns home after going missing for seven days, her family casts doubts about her true nature."
+  {
+   "name": "نوغي"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdtM5e7_E7Wm7dNFIiD6KIcFjTSViAp4_wZu9dxoJRQhWk6J0aDIyI9eHHwUJ15M_RMpkBtDBC64N8sp7ZciS47Dc_7RGw0fiu38.jpg?r=12c",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUWJAqiAge4cQOZihpl_-v3frAAyD39vXu5_kFEzMKDtSW61lpwFlihKM8WhGPkbG1ZH3WDgj5khIYQjtuXlr0EvDyWHqWYETZ1L.jpg?r=31a",
-  "year": 2024,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "هابي سلمى"
-    },
-    {
-      "name": "نوغي"
-    },
-    {
-      "name": "Flavio Zaviera"
-    },
-    {
-      "name": "تشيكو كورنياوان"
-    },
-    {
-      "name": "Azela Putri"
-    },
-    {
-      "name": "جاجانغ نوير"
-    },
-    {
-      "name": "Oppie Andaresta"
-    },
-    {
-      "name": "Septian Dwi Cahyo"
-    },
-    {
-      "name": "Seroja Hafiedz"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:39:57+00:00"
+  {
+   "name": "Flavio Zaviera"
+  },
+  {
+   "name": "تشيكو كورنياوان"
+  },
+  {
+   "name": "Azela Putri"
+  },
+  {
+   "name": "جاجانغ نوير"
+  },
+  {
+   "name": "Oppie Andaresta"
+  },
+  {
+   "name": "Septian Dwi Cahyo"
+  },
+  {
+   "name": "Seroja Hafiedz"
+  }
+ ],
+ "crew": [
+  {
+   "name": "رودي سويدجاروو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:23:43+00:00"
 }

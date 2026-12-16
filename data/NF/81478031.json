@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81478031",
-  "url": "https://www.netflix.com/sa/title/81478031",
-  "type": "movie",
-  "title": {
-    "ar": "طفلة شهر كاميياري",
-    "en": "Child of Kamiari Month"
+ "platform": "NF",
+ "id": "81478031",
+ "url": "https://www.netflix.com/sa/title/81478031",
+ "type": "movie",
+ "title": {
+  "ar": "طفلة شهر كاميياري",
+  "en": "Child of Kamiari Month"
+ },
+ "description": {
+  "ar": "بعد مرور سنة على وفاة أمّها، تكتشف فتاة صغيرة أنّ عليها الذهاب في رحلة عبر \"اليابان\" لحضور تجمّع الآلهة السنوي على أرض \"إيزومو\" المقدّسة.",
+  "en": "A year after losing her mother, a young girl learns that she must journey across Japan to the annual gathering of gods in the sacred land of Izumo."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcH_Tl1hevaz9b0kUFc1LBxi18wAgaHqgQB66PUhTRESSuVmvjRAasF_lvC8Iu-PBxuVb9h_QvoWVk5mFLHCnnAs7zzdvnN9b_1dZ-izj1BLG7gFSllJ2wp8wYaz3o8pvQteig.jpg?r=307",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSVxVPHH-D53OFbhFgkuCYxsmc1VmKt04_W5ymGZvnwYDTRKBHJ39MM_pIJzEyCFpxuIkyNGmvowZ76mweE2e3idQV3ZvRCZAro0.jpg?r=506",
+ "year": 2021,
+ "genres": [
+  "أنيمي"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "آجو ماكيتا"
   },
-  "description": {
-    "ar": "بعد مرور سنة على وفاة أمّها، تكتشف فتاة صغيرة أنّ عليها الذهاب في رحلة عبر \"اليابان\" لحضور تجمّع الآلهة السنوي على أرض \"إيزومو\" المقدّسة.",
-    "en": "A year after losing her mother, a young girl learns that she must journey across Japan to the annual gathering of gods in the sacred land of Izumo."
+  {
+   "name": "مايا ساكاموتو"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcH_Tl1hevaz9b0kUFc1LBxi18wAgaHqgQB66PUhTRESSuVmvjRAasF_lvC8Iu-PBxuVb9h_QvoWVk5mFLHCnnAs7zzdvnN9b_1dZ-izj1BLG7gFSllJ2wp8wYaz3o8pvQteig.jpg?r=307",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أنيمي"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "آجو ماكيتا"
-    },
-    {
-      "name": "مايا ساكاموتو"
-    },
-    {
-      "name": "ميو إيرينو"
-    },
-    {
-      "name": "كو شيباساكي"
-    },
-    {
-      "name": "أراتا إيورا"
-    },
-    {
-      "name": "أكيرا كاميا"
-    },
-    {
-      "name": "تشيس نيتسو"
-    },
-    {
-      "name": "رينكو ناغيس"
-    },
-    {
-      "name": "واتارو تاكاغي"
-    },
-    {
-      "name": "تشافورين"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:45:31+00:00"
+  {
+   "name": "ميو إيرينو"
+  },
+  {
+   "name": "كو شيباساكي"
+  },
+  {
+   "name": "أراتا إيورا"
+  },
+  {
+   "name": "أكيرا كاميا"
+  },
+  {
+   "name": "تشيس نيتسو"
+  },
+  {
+   "name": "رينكو ناغيس"
+  },
+  {
+   "name": "واتارو تاكاغي"
+  },
+  {
+   "name": "تشافورين"
+  }
+ ],
+ "crew": [
+  {
+   "name": "تاكانا شيراي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:01:18+00:00"
 }

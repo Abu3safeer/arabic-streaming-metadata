@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-protech-avod/AVODALWASIYAY2018S01E001AR/AVODALWASIYAY2018S01E001AR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-protech-avod/AVODALWASIYAY2018S01E001AR/AVODALWASIYAY2018S01E001AR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2018,
  "genres": [
   "كوميدي",
   "عائلي"
@@ -330,8 +330,24 @@
    "episodes_count": 30
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "ريم مصطفى"
+  },
+  {
+   "name": "أحمد أمين"
+  },
+  {
+   "name": "أكرم حسني"
+  }
+ ],
+ "crew": [
+  {
+   "name": "خالد الحلفاوي",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:33:21+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:35:46+00:00"
 }

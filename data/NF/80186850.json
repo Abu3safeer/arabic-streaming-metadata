@@ -1,34 +1,39 @@
 {
-  "platform": "NF",
-  "id": "80186850",
-  "url": "https://www.netflix.com/sa/title/80186850",
-  "type": "movie",
-  "title": {
-    "ar": "Steve Martin and Martin Short: An Evening You Will Forget for the Rest of Your Life",
-    "en": "Steve Martin and Martin Short: An Evening You Will Forget for the Rest of Your Life"
+ "platform": "NF",
+ "id": "80186850",
+ "url": "https://www.netflix.com/sa/title/80186850",
+ "type": "movie",
+ "title": {
+  "ar": "Steve Martin and Martin Short: An Evening You Will Forget for the Rest of Your Life",
+  "en": "Steve Martin and Martin Short: An Evening You Will Forget for the Rest of Your Life"
+ },
+ "description": {
+  "ar": "يتشارك \"ستيف مارتن\" و\"مارتن شورت\" نجما الاستعراض ورفيقا الدرب، في تقديم نكات وألحان جذّابة وقصص مضحكة لا تُحصى عن حياتهما في مجال الكوميديا.",
+  "en": "Longtime pals and showbiz icons Steve Martin and Martin Short share countless quips, catchy tunes and hilarious stories about their lives in comedy."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdJ6vd0CNlNtJN1vD01S8TehUh3KxrmKLgVgnb91bKyWiqUaosiCbVH3sL3qqDlHrIJYXbWg_Y_oW_VxnGEeg-3bUEJ0b1FuiNrRUpmUXiMRmMtFuGub3t-sic3Jk-QcRTs0BQ.jpg?r=2b0",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfXRxl0josxlcaOllMgVKJ1jNLG04S2dmMlPzI3OAuYiLA2kuEAhIKvTBxN-iVBdtU49eJ5XX4r5vHypesK7MfkMeqLZ2818vPKq.jpg?r=564",
+ "year": 2018,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ستيف مارتن"
   },
-  "description": {
-    "ar": "يتشارك \"ستيف مارتن\" و\"مارتن شورت\" نجما الاستعراض ورفيقا الدرب، في تقديم نكات وألحان جذّابة وقصص مضحكة لا تُحصى عن حياتهما في مجال الكوميديا.",
-    "en": "Longtime pals and showbiz icons Steve Martin and Martin Short share countless quips, catchy tunes and hilarious stories about their lives in comedy."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdJ6vd0CNlNtJN1vD01S8TehUh3KxrmKLgVgnb91bKyWiqUaosiCbVH3sL3qqDlHrIJYXbWg_Y_oW_VxnGEeg-3bUEJ0b1FuiNrRUpmUXiMRmMtFuGub3t-sic3Jk-QcRTs0BQ.jpg?r=2b0",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABdQGarqqPjWCDjPbUe1QRIBG9jt9YSgzELX9TocQ_cVsgnAKI86s2bP2IdIBDVhbrC_n4jtBggAeAT6FnmvLIYQkBIkCDy7-9q0L.jpg?r=a39",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ستيف مارتن"
-    },
-    {
-      "name": "مارتن شورت"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:49:03+00:00"
+  {
+   "name": "مارتن شورت"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ماركوس رابوي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:29:19+00:00"
 }

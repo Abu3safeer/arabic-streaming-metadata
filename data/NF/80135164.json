@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "80135164",
-  "url": "https://www.netflix.com/sa/title/80135164",
-  "type": "movie",
-  "title": {
-    "ar": "‎1922‎",
-    "en": "1922"
+ "platform": "NF",
+ "id": "80135164",
+ "url": "https://www.netflix.com/sa/title/80135164",
+ "type": "movie",
+ "title": {
+  "ar": "‎1922‎",
+  "en": "1922"
+ },
+ "description": {
+  "ar": "يُدلي مزارع باعتراف يقر فيه بارتكابه جريمة قتل زوجته، لكن موتها ما هو إلا بداية فصول حكاية مروعة... فيلم مستوحًى من رواية \"ستيفن كينغ\".",
+  "en": "A farmer pens a confession admitting to his wife's murder, but her death is just the beginning of a macabre tale. Based on Stephen King's novella."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABa1HaE3a-RDIqbQ8wQ2Rlw010oxJSzZuEL5DXGch59hOTuK8SMcaDcdq0lGpj-Kz4VPgkxYh3WN6JTgREX4qKodkrSjEpdnBE18bLuvo1u5RCu13ltuP8v8P_aQVUuGGpQZYQA.jpg?r=1e7",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVHvn2vbX9wL9DIqbTxsZvElUTz8Nt1izfVY1CbK616BM8wXheSaRkV479FQpZuEgpgDHhbEzfeeGG743XY7y6k5Vc9m20QlsE8P.jpg?r=2d2",
+ "year": 2017,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "توماس جين"
   },
-  "description": {
-    "ar": "يُدلي مزارع باعتراف يقر فيه بارتكابه جريمة قتل زوجته، لكن موتها ما هو إلا بداية فصول حكاية مروعة... فيلم مستوحًى من رواية \"ستيفن كينغ\".",
-    "en": "A farmer pens a confession admitting to his wife's murder, but her death is just the beginning of a macabre tale. Based on Stephen King's novella."
+  {
+   "name": "مولي باركر"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABa1HaE3a-RDIqbQ8wQ2Rlw010oxJSzZuEL5DXGch59hOTuK8SMcaDcdq0lGpj-Kz4VPgkxYh3WN6JTgREX4qKodkrSjEpdnBE18bLuvo1u5RCu13ltuP8v8P_aQVUuGGpQZYQA.jpg?r=1e7",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVHvn2vbX9wL9DIqbTxsZvElUTz8Nt1izfVY1CbK616BM8wXheSaRkV479FQpZuEgpgDHhbEzfeeGG743XY7y6k5Vc9m20QlsE8P.jpg?r=2d2",
-  "year": 2017,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "توماس جين"
-    },
-    {
-      "name": "مولي باركر"
-    },
-    {
-      "name": "ديلان شميد"
-    },
-    {
-      "name": "كيتلين بيرنارد"
-    },
-    {
-      "name": "بوب فريزر"
-    },
-    {
-      "name": "برايان دارسي جيمس"
-    },
-    {
-      "name": "نيل ماكدونو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:45:18+00:00"
+  {
+   "name": "ديلان شميد"
+  },
+  {
+   "name": "كيتلين بيرنارد"
+  },
+  {
+   "name": "بوب فريزر"
+  },
+  {
+   "name": "برايان دارسي جيمس"
+  },
+  {
+   "name": "نيل ماكدونو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "زاك هيلديتش",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:26:57+00:00"
 }

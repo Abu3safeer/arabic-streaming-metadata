@@ -13,13 +13,13 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/DILKIBEWAFAIYAANY2026S01E001HI/DILKIBEWAFAIYAANY2026S01E001HI-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/DILKIBEWAFAIYAANY2026S01E001HI/DILKIBEWAFAIYAANY2026S01E001HI-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2026,
  "genres": [
   "رومانسي",
   "دراما"
  ],
  "seasons_count": 1,
- "episodes_count": 21,
+ "episodes_count": 22,
  "seasons": [
   {
    "number": 1,
@@ -235,13 +235,36 @@
      "url": null,
      "duration_sec": 1316,
      "air_date": null
+    },
+    {
+     "number": 22,
+     "id": "834105384437",
+     "title": "الحلقة 22",
+     "description": "Married to his best friend Janaki, Manav longs for the grand love story they never lived. Now in his forties, can he give their bond a romantic makeover?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/DILKIBEWAFAIYAANY2026S01E022HI/DILKIBEWAFAIYAANY2026S01E022HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1281,
+     "air_date": null
     }
    ],
-   "episodes_count": 21
+   "episodes_count": 22
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "شرادها آريا"
+  },
+  {
+   "name": "غوراف خانا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سيدهارثا فانكار",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:48:25+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:50:50+00:00"
 }

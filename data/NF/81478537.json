@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81478537",
-  "url": "https://www.netflix.com/sa/title/81478537",
-  "type": "movie",
-  "title": {
-    "ar": "إنفيستو",
-    "en": "Infiesto"
+ "platform": "NF",
+ "id": "81478537",
+ "url": "https://www.netflix.com/sa/title/81478537",
+ "type": "movie",
+ "title": {
+  "ar": "إنفيستو",
+  "en": "Infiesto"
+ },
+ "description": {
+  "ar": "بعدما يقلب فيروس كورونا حياتهما رأسًا على عقب، يتعقّب محققان بعزيمة وإصرار المسؤولين عن عملية اختطاف ويدركان أنها جزء من مخطّط شرّير.",
+  "en": "As the coronavirus upends their lives, two detectives doggedly pursue those responsible for an abduction they realize is part of a sinister pattern."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdN-ZfLrtqYhIZLi6BZNQ-v0LEJ5pLd0nki_5OF-VXY5fR8sfSDdoPAb5M4qRV2VLPywv_gN2pNZ1p2MFLc0xcXXBTbhFMnbyJkWVQqmEXJpClnKXrdDKWIrEHvdIYcN_2xISA.jpg?r=8a5",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABeS05jhEljs6iCwBTQVS5pt97cIvCLZYo1qHTqo13spqEBqSnrklzYYi-tQ3KgyLza3ars8iQVT2Xpu_YJ9flummnMRD69cDy2mL.jpg?r=eac",
+ "year": 2023,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "إيزاك فيريز"
   },
-  "description": {
-    "ar": "بعدما يقلب فيروس كورونا حياتهما رأسًا على عقب، يتعقّب محققان بعزيمة وإصرار المسؤولين عن عملية اختطاف ويدركان أنها جزء من مخطّط شرّير.",
-    "en": "As the coronavirus upends their lives, two detectives doggedly pursue those responsible for an abduction they realize is part of a sinister pattern."
+  {
+   "name": "إريا ديل ريو"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdN-ZfLrtqYhIZLi6BZNQ-v0LEJ5pLd0nki_5OF-VXY5fR8sfSDdoPAb5M4qRV2VLPywv_gN2pNZ1p2MFLc0xcXXBTbhFMnbyJkWVQqmEXJpClnKXrdDKWIrEHvdIYcN_2xISA.jpg?r=8a5",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABeS05jhEljs6iCwBTQVS5pt97cIvCLZYo1qHTqo13spqEBqSnrklzYYi-tQ3KgyLza3ars8iQVT2Xpu_YJ9flummnMRD69cDy2mL.jpg?r=eac",
-  "year": 2023,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "إيزاك فيريز"
-    },
-    {
-      "name": "إريا ديل ريو"
-    },
-    {
-      "name": "خوان فرنانديز"
-    },
-    {
-      "name": "إسماعيل فريتشي"
-    },
-    {
-      "name": "آنا فيا"
-    },
-    {
-      "name": "ماريا ميرا"
-    },
-    {
-      "name": "إيزابيل نافيرا"
-    },
-    {
-      "name": "خوسيه مانويل بوغا"
-    },
-    {
-      "name": "لويس زايرا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:38:23+00:00"
+  {
+   "name": "خوان فرنانديز"
+  },
+  {
+   "name": "إسماعيل فريتشي"
+  },
+  {
+   "name": "آنا فيا"
+  },
+  {
+   "name": "ماريا ميرا"
+  },
+  {
+   "name": "إيزابيل نافيرا"
+  },
+  {
+   "name": "خوسيه مانويل بوغا"
+  },
+  {
+   "name": "لويس زايرا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "باتشي أميسكوا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:51:49+00:00"
 }

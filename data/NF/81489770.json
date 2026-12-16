@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81489770",
-  "url": "https://www.netflix.com/sa/title/81489770",
-  "type": "movie",
-  "title": {
-    "ar": "لنقضِ الليلة معًا",
-    "en": "Tonight You're Sleeping with Me"
+ "platform": "NF",
+ "id": "81489770",
+ "url": "https://www.netflix.com/sa/title/81489770",
+ "type": "movie",
+ "title": {
+  "ar": "لنقضِ الليلة معًا",
+  "en": "Tonight You're Sleeping with Me"
+ },
+ "description": {
+  "ar": "يتحتّم على صحفية تعاني من فتور العاطفة في زواجها الاختيار بين زوجها المحبّ البعيد عنها مسافات وحبيبها السابق الذي يصغرها سنًّا بعد أن يدخل حياتها مرّة أخرى.",
+  "en": "Stuck in a passionless marriage, a journalist must choose between her distant but loving husband and a younger ex-boyfriend who has reentered her life."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfgxUin8RRC-iIG1DgsRFERHUNUhvUHR1EnFCdg88RwPlFmD2VQ6ROYruWu-jOg6QXtYO8J6oz8cyjRjuYfoEAb_r04PfGswLPfUMmotFX7TCVzdZAgsx_LsXIi-YmdkOJaSWw.jpg?r=906",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYdkrsBEG9kUgFrjwO_BjVDe6LwUrUf_UABUb6FFxc4I0WMSn_784J-fWpf3REnySBfivovUELqy9Oaw04FN9l3I-rM2E4aFg9mD.jpg?r=13d",
+ "year": 2023,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "روما غوشيوروفسكا"
   },
-  "description": {
-    "ar": "يتحتّم على صحفية تعاني من فتور العاطفة في زواجها الاختيار بين زوجها المحبّ البعيد عنها مسافات وحبيبها السابق الذي يصغرها سنًّا بعد أن يدخل حياتها مرّة أخرى.",
-    "en": "Stuck in a passionless marriage, a journalist must choose between her distant but loving husband and a younger ex-boyfriend who has reentered her life."
+  {
+   "name": "فويتيك جيلينسكي"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfgxUin8RRC-iIG1DgsRFERHUNUhvUHR1EnFCdg88RwPlFmD2VQ6ROYruWu-jOg6QXtYO8J6oz8cyjRjuYfoEAb_r04PfGswLPfUMmotFX7TCVzdZAgsx_LsXIi-YmdkOJaSWw.jpg?r=906",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYdkrsBEG9kUgFrjwO_BjVDe6LwUrUf_UABUb6FFxc4I0WMSn_784J-fWpf3REnySBfivovUELqy9Oaw04FN9l3I-rM2E4aFg9mD.jpg?r=13d",
-  "year": 2023,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "روما غوشيوروفسكا"
-    },
-    {
-      "name": "فويتيك جيلينسكي"
-    },
-    {
-      "name": "ماتشي ميوزيال"
-    },
-    {
-      "name": "إيفا فينسل"
-    },
-    {
-      "name": "ياكسيك كومان"
-    },
-    {
-      "name": "ماغدالينا غروشيك"
-    },
-    {
-      "name": "يادويغا زورافسكا"
-    },
-    {
-      "name": "ماوغوجاتا ميكووايتشاك"
-    },
-    {
-      "name": "كارولينا بوركاري"
-    },
-    {
-      "name": "مارتا كرول"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:35:54+00:00"
+  {
+   "name": "ماتشي ميوزيال"
+  },
+  {
+   "name": "إيفا فينسل"
+  },
+  {
+   "name": "ياكسيك كومان"
+  },
+  {
+   "name": "ماغدالينا غروشيك"
+  },
+  {
+   "name": "يادويغا زورافسكا"
+  },
+  {
+   "name": "ماوغوجاتا ميكووايتشاك"
+  },
+  {
+   "name": "كارولينا بوركاري"
+  },
+  {
+   "name": "مارتا كرول"
+  }
+ ],
+ "crew": [
+  {
+   "name": "روبرت فيخروفسكي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:49:19+00:00"
 }

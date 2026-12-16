@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-protech-avod/AVODWEOUDSAKHEYIAY2023S01E001AR/AVODWEOUDSAKHEYIAY2023S01E001AR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-protech-avod/AVODWEOUDSAKHEYIAY2023S01E001AR/AVODWEOUDSAKHEYIAY2023S01E001AR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2023,
  "genres": [
   "إثارة وتشويق",
   "دراما"
@@ -180,8 +180,24 @@
    "episodes_count": 15
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "محمد الصاوي"
+  },
+  {
+   "name": "محمد رضوان"
+  },
+  {
+   "name": "حنان مطاوع"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أحمد حسن",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:33:30+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:35:55+00:00"
 }

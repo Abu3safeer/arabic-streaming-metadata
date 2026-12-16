@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "81035474",
-  "url": "https://www.netflix.com/sa/title/81035474",
-  "type": "movie",
-  "title": {
-    "ar": "ستار بيم: بطلة الهالوين",
-    "en": "StarBeam: Halloween Hero"
+ "platform": "NF",
+ "id": "81035474",
+ "url": "https://www.netflix.com/sa/title/81035474",
+ "type": "movie",
+ "title": {
+  "ar": "ستار بيم: بطلة الهالوين",
+  "en": "StarBeam: Halloween Hero"
+ },
+ "description": {
+  "ar": "يسرق القبطان الجشع \"سمكمك\" حلوى الهالوين من الجميع ويُفسد فرحتهم... فهل لدى \"ستار بيم\" و\"بووست\" بعض الخدع لإنقاذ الموقف؟ هيّا لنكتشف!",
+  "en": "Greedy Captain Fishbeard is stealing everybody's Halloween treats for himself, but StarBeam and Boost have some tricks up their sleeves to save the day!"
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWL6nZ-RFZKvoPEirDZAXjbaiCoHeyHS1VFVoTHVFFTkrT3Hii7-vRmW7lpEoy02wab8ORAwRbTW3f_0MVelh7jQYqkfaJX1oqSjQqOt3qtV5BOXlU__JsF4oR-W-TKl5xoApA.jpg?r=b55",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWhFq63LEKKhgTt59APD-2c-8VBt-94nG7M02BTg4t5JkOHetAC6DeWZ-AiX_XIpz0pu1iZy5hJHR0OjUu_nAUu1T4QF1Om2KBRp.jpg?r=21a",
+ "year": 2020,
+ "genres": [
+  "أطفال"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "نهاني ميتشل"
   },
-  "description": {
-    "ar": "يسرق القبطان الجشع \"سمكمك\" حلوى الهالوين من الجميع ويُفسد فرحتهم... فهل لدى \"ستار بيم\" و\"بووست\" بعض الخدع لإنقاذ الموقف؟ هيّا لنكتشف!",
-    "en": "Greedy Captain Fishbeard is stealing everybody's Halloween treats for himself, but StarBeam and Boost have some tricks up their sleeves to save the day!"
+  {
+   "name": "دين بتريو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWL6nZ-RFZKvoPEirDZAXjbaiCoHeyHS1VFVoTHVFFTkrT3Hii7-vRmW7lpEoy02wab8ORAwRbTW3f_0MVelh7jQYqkfaJX1oqSjQqOt3qtV5BOXlU__JsF4oR-W-TKl5xoApA.jpg?r=b55",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أطفال"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "نهاني ميتشل"
-    },
-    {
-      "name": "دين بتريو"
-    },
-    {
-      "name": "تيري كلاسين"
-    },
-    {
-      "name": "سام فنسنت"
-    },
-    {
-      "name": "رونا ريس"
-    },
-    {
-      "name": "لارا صادق"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:03:26+00:00"
+  {
+   "name": "تيري كلاسين"
+  },
+  {
+   "name": "سام فنسنت"
+  },
+  {
+   "name": "رونا ريس"
+  },
+  {
+   "name": "لارا صادق"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جون إيزن",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:22:05+00:00"
 }

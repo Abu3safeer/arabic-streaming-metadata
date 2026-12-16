@@ -1,58 +1,67 @@
 {
-  "platform": "NF",
-  "id": "82040750",
-  "url": "https://www.netflix.com/sa/title/82040750",
-  "type": "movie",
-  "title": {
-    "ar": "Heartstopper Forever",
-    "en": "Heartstopper Forever"
+ "platform": "NF",
+ "id": "82040750",
+ "url": "https://www.netflix.com/sa/title/82040750",
+ "type": "movie",
+ "title": {
+  "ar": "Heartstopper Forever",
+  "en": "Heartstopper Forever"
+ },
+ "description": {
+  "ar": "يبدأ عام دراسي جديد لجماعة \"تروهام\" و\"هيغز\". وبينما تزداد علاقة \"نيك\" و\"تشارلي\" عمقًا، تبدأ أفكارهما بالتوجّه نحو الحياة بعد انتهاء المدرسة.",
+  "en": "It's a new school year for the Truham-Higgs gang. As Nick and Charlie's relationship deepens, their thoughts turn to life after the last bell rings."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQzLh_-PiSKpHmLjo_6IpFiTAi_RTujeLNgfLchsxU0JABAl0RIKmMc2Le20lhNQ7wICYB7_9IKUpJt8JhpeBwxuyjAiQlurqnTFImwUtazHcCLL4OlPewAkN9I339s9qMKtDA.jpg?r=ee6",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXK52DQUPd8xSWHQ3BZLYX8Ol9Fb9s51vwcsSDtdWn0PkJQWKiL7YgrvKyJ-PQuq_totpNHKBgh1JDHYFzokMJj1ay80zTXCreSf.jpg?r=961",
+ "year": 2026,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كيت كونر"
   },
-  "description": {
-    "ar": "يبدأ عام دراسي جديد لجماعة \"تروهام\" و\"هيغز\". وبينما تزداد علاقة \"نيك\" و\"تشارلي\" عمقًا، تبدأ أفكارهما بالتوجّه نحو الحياة بعد انتهاء المدرسة.",
-    "en": "It's a new school year for the Truham-Higgs gang. As Nick and Charlie's relationship deepens, their thoughts turn to life after the last bell rings."
+  {
+   "name": "جو لوك"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQzLh_-PiSKpHmLjo_6IpFiTAi_RTujeLNgfLchsxU0JABAl0RIKmMc2Le20lhNQ7wICYB7_9IKUpJt8JhpeBwxuyjAiQlurqnTFImwUtazHcCLL4OlPewAkN9I339s9qMKtDA.jpg?r=ee6",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZbvljXCuDF3J4QZQwVoKj8z0UuO33qQDGG9V4OrwVP8vYlteOEMHXieFDWgODZKztIsobAXj37ZXGq2IWLqFuEPcVYdvKFvVOgn.jpg?r=464",
-  "year": null,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كيت كونر"
-    },
-    {
-      "name": "جو لوك"
-    },
-    {
-      "name": "ويليام غاو"
-    },
-    {
-      "name": "يازمين فيني"
-    },
-    {
-      "name": "كورينا براون"
-    },
-    {
-      "name": "كيزي إيدجيل"
-    },
-    {
-      "name": "توبي دونوفان"
-    },
-    {
-      "name": "جيني والسر"
-    },
-    {
-      "name": "ريا نوروود"
-    },
-    {
-      "name": "ليلى خان"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:40:59+00:00"
+  {
+   "name": "ويليام غاو"
+  },
+  {
+   "name": "يازمين فيني"
+  },
+  {
+   "name": "كورينا براون"
+  },
+  {
+   "name": "كيزي إيدجيل"
+  },
+  {
+   "name": "توبي دونوفان"
+  },
+  {
+   "name": "جيني والسر"
+  },
+  {
+   "name": "ريا نوروود"
+  },
+  {
+   "name": "ليلى خان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "واش ويستمورلاند",
+   "job": "Director"
+  },
+  {
+   "name": "أليس أوزمان",
+   "job": "Creator"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:24:21+00:00"
 }

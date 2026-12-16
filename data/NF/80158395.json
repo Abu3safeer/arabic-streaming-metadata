@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "80158395",
-  "url": "https://www.netflix.com/sa/title/80158395",
-  "type": "movie",
-  "title": {
-    "ar": "Chaahat",
-    "en": "Chaahat"
+ "platform": "NF",
+ "id": "80158395",
+ "url": "https://www.netflix.com/sa/title/80158395",
+ "type": "movie",
+ "title": {
+  "ar": "Chaahat",
+  "en": "Chaahat"
+ },
+ "description": {
+  "ar": "يُرغم مطرب ضعيف شديد الحساسية على الاختيار بين الفتاة التي يحبها وأخرى أصابها هوس غير طبيعيّ به.",
+  "en": "A vulnerable singer is forced to choose between the girl he loves and another who has developed an unhealthy obsession with him."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABT0Ef283q2L3EbX3plMxvgqBWUS8msMsCLCnAlHE_9RMzeG0lHOSJZPl1VBCaUmspBeMoVUpE4VziyiFcR4bXb6FtNiOehDQvaJZ.jpg?r=8ca",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABSru6jxo_YfK55yb1IVhrTI-dCX1VUpvWtawa-ssV24rrfcVDZ0fk6gpY2qK2BjJ99fd798x91UpwvpBfWSG_NtPk1rPfD3IqpyW.jpg?r=649",
+ "year": 1996,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "نصر الدين شاه"
   },
-  "description": {
-    "ar": "يُرغم مطرب ضعيف شديد الحساسية على الاختيار بين الفتاة التي يحبها وأخرى أصابها هوس غير طبيعيّ به.",
-    "en": "A vulnerable singer is forced to choose between the girl he loves and another who has developed an unhealthy obsession with him."
+  {
+   "name": "شاه روخ خان"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABT0Ef283q2L3EbX3plMxvgqBWUS8msMsCLCnAlHE_9RMzeG0lHOSJZPl1VBCaUmspBeMoVUpE4VziyiFcR4bXb6FtNiOehDQvaJZ.jpg?r=8ca",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABSru6jxo_YfK55yb1IVhrTI-dCX1VUpvWtawa-ssV24rrfcVDZ0fk6gpY2qK2BjJ99fd798x91UpwvpBfWSG_NtPk1rPfD3IqpyW.jpg?r=649",
-  "year": null,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "نصر الدين شاه"
-    },
-    {
-      "name": "شاه روخ خان"
-    },
-    {
-      "name": "بوجا بات"
-    },
-    {
-      "name": "أنوبام خير"
-    },
-    {
-      "name": "راميا كريشنان"
-    },
-    {
-      "name": "افتار جيل"
-    },
-    {
-      "name": "مشتاق خان"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:11:43+00:00"
+  {
+   "name": "بوجا بات"
+  },
+  {
+   "name": "أنوبام خير"
+  },
+  {
+   "name": "راميا كريشنان"
+  },
+  {
+   "name": "افتار جيل"
+  },
+  {
+   "name": "مشتاق خان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ماهيش بات",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:31:13+00:00"
 }

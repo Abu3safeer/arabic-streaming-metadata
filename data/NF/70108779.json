@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70108779",
-  "url": "https://www.netflix.com/sa/title/70108779",
-  "type": "movie",
-  "title": {
-    "ar": "‎2012‎",
-    "en": "2012"
+ "platform": "NF",
+ "id": "70108779",
+ "url": "https://www.netflix.com/sa/title/70108779",
+ "type": "movie",
+ "title": {
+  "ar": "‎2012‎",
+  "en": "2012"
+ },
+ "description": {
+  "ar": "حين يجتاح سيل من الكوارث الطبيعية العالم ويبدأ في تدميره، يستميت أب مطلّق لإنقاذ عائلته عن طريق تجنّب فوضى الطبيعة الكارثية.",
+  "en": "When a flood of natural disasters begins to destroy the world, a divorced dad desperately tries to save his family by outrunning the cataclysmic chaos."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXjR_y6a3ut327KdRf1AZQLcZtQIYf6jWwVMVk6kXZ2SAeCHOEn2qSGIURPsbPOY8-EnvKXllGJS78t6SadAYMTL9Q3vGwxZSOit.jpg?r=800",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABTyQRHIfOKlCY4YsIYXpN5VucmeE3F3gJrt8f2kSE2trYo9JeTb_2J4sfhHBbLBCpoXoxIMK38dL-N-htYfInoTU1Xu2CaDA9dnK.jpg?r=c0a",
+ "year": 2009,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جون كيوزاك"
   },
-  "description": {
-    "ar": "حين يجتاح سيل من الكوارث الطبيعية العالم ويبدأ في تدميره، يستميت أب مطلّق لإنقاذ عائلته عن طريق تجنّب فوضى الطبيعة الكارثية.",
-    "en": "When a flood of natural disasters begins to destroy the world, a divorced dad desperately tries to save his family by outrunning the cataclysmic chaos."
+  {
+   "name": "أماندا بيت"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXjR_y6a3ut327KdRf1AZQLcZtQIYf6jWwVMVk6kXZ2SAeCHOEn2qSGIURPsbPOY8-EnvKXllGJS78t6SadAYMTL9Q3vGwxZSOit.jpg?r=800",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABTyQRHIfOKlCY4YsIYXpN5VucmeE3F3gJrt8f2kSE2trYo9JeTb_2J4sfhHBbLBCpoXoxIMK38dL-N-htYfInoTU1Xu2CaDA9dnK.jpg?r=c0a",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جون كيوزاك"
-    },
-    {
-      "name": "أماندا بيت"
-    },
-    {
-      "name": "شويتل أجيفور"
-    },
-    {
-      "name": "تانديواي نيوتن"
-    },
-    {
-      "name": "أوليفر بلات"
-    },
-    {
-      "name": "توماس مكارثي"
-    },
-    {
-      "name": "وودي هارلسون"
-    },
-    {
-      "name": "داني غلوفر"
-    },
-    {
-      "name": "ليام جيمس"
-    },
-    {
-      "name": "مورغان ليلي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:04:27+00:00"
+  {
+   "name": "شويتل أجيفور"
+  },
+  {
+   "name": "تانديواي نيوتن"
+  },
+  {
+   "name": "أوليفر بلات"
+  },
+  {
+   "name": "توماس مكارثي"
+  },
+  {
+   "name": "وودي هارلسون"
+  },
+  {
+   "name": "داني غلوفر"
+  },
+  {
+   "name": "ليام جيمس"
+  },
+  {
+   "name": "مورغان ليلي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "رولاند إمريش",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:23:14+00:00"
 }

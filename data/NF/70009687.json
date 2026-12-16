@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70009687",
-  "url": "https://www.netflix.com/sa/title/70009687",
-  "type": "movie",
-  "title": {
-    "ar": "Sawaal",
-    "en": "Sawaal"
+ "platform": "NF",
+ "id": "70009687",
+ "url": "https://www.netflix.com/sa/title/70009687",
+ "type": "movie",
+ "title": {
+  "ar": "Sawaal",
+  "en": "Sawaal"
+ },
+ "description": {
+  "ar": "When a powerful smuggler learns that his daughter plans to marry a police officer, he faces a critical choice between honor and corruption.",
+  "en": "When a powerful smuggler learns that his daughter plans to marry a police officer, he faces a critical choice between honor and corruption."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeRi-ocHukBVxTB52l749VganDTWXNVxQPBZVI-zTtMKdHYRVvWZiZitHmLvPpj54-ADCz4aXjcJn8-WxxGcxj4IHFWYFM0i6kmE.jpg?r=8a6",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABVae6FtDVXdfI6Kp2E2HaomCo_cxW80lnXQ_Im3JDaP6qLM0NNvhfL7xRKO_0LjnNSbk_tV1T7MpwZGwpfom_TWiA9WWp0mc4Mqe.jpg?r=bf7",
+ "year": 1982,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "وحيدة رحمان"
   },
-  "description": {
-    "ar": "When a powerful smuggler learns that his daughter plans to marry a police officer, he faces a critical choice between honor and corruption.",
-    "en": "When a powerful smuggler learns that his daughter plans to marry a police officer, he faces a critical choice between honor and corruption."
+  {
+   "name": "شاشي كابور"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeRi-ocHukBVxTB52l749VganDTWXNVxQPBZVI-zTtMKdHYRVvWZiZitHmLvPpj54-ADCz4aXjcJn8-WxxGcxj4IHFWYFM0i6kmE.jpg?r=8a6",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABVae6FtDVXdfI6Kp2E2HaomCo_cxW80lnXQ_Im3JDaP6qLM0NNvhfL7xRKO_0LjnNSbk_tV1T7MpwZGwpfom_TWiA9WWp0mc4Mqe.jpg?r=bf7",
-  "year": 2025,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "وحيدة رحمان"
-    },
-    {
-      "name": "شاشي كابور"
-    },
-    {
-      "name": "سانجيف كومار"
-    },
-    {
-      "name": "راندير كابور"
-    },
-    {
-      "name": "بونام ديلان"
-    },
-    {
-      "name": "بريم تشوبرا"
-    },
-    {
-      "name": "Swaroop Sampat"
-    },
-    {
-      "name": "هيلين"
-    },
-    {
-      "name": "بادما خانا"
-    },
-    {
-      "name": "كالبانا آيير"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:44:44+00:00"
+  {
+   "name": "سانجيف كومار"
+  },
+  {
+   "name": "راندير كابور"
+  },
+  {
+   "name": "بونام ديلان"
+  },
+  {
+   "name": "بريم تشوبرا"
+  },
+  {
+   "name": "Swaroop Sampat"
+  },
+  {
+   "name": "هيلين"
+  },
+  {
+   "name": "بادما خانا"
+  },
+  {
+   "name": "كالبانا آيير"
+  }
+ ],
+ "crew": [
+  {
+   "name": "راميش تالفار",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:26:32+00:00"
 }

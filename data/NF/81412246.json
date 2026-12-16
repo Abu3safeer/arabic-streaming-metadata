@@ -1,34 +1,39 @@
 {
-  "platform": "NF",
-  "id": "81412246",
-  "url": "https://www.netflix.com/sa/title/81412246",
-  "type": "movie",
-  "title": {
-    "ar": "كتاب فيراتا",
-    "en": "Virata Parvam"
+ "platform": "NF",
+ "id": "81412246",
+ "url": "https://www.netflix.com/sa/title/81412246",
+ "type": "movie",
+ "title": {
+  "ar": "كتاب فيراتا",
+  "en": "Virata Parvam"
+ },
+ "description": {
+  "ar": "بعد أن تأسرها قصائد محارب متمرّد في مهمّة شديدة الخطورة، ورغم روحها الأبيّة غير المُنقادة، تتّبع شابّة ساذجة قلبها إلى أغوار إحدى الثورات.",
+  "en": "Captivated by the poems of a renegade warrior on a lethal mission, a naive yet defiant young woman follows her heart into the depths of a revolution."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcadaZvud4iwajrgzHF0ZHOIYJzWfpf5pGCHbevqYvQFVlF3Fln72RwSr-Ke1D0yfdQiUtIPj4UZw4mcw3v58BZcEj2Obisqeb6A.jpg?r=23e",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABXR1-LV13h5t9I2hk6VoIp9knHBEdzMV1LeFYEU2FKupM0BQRWv5H_f-QMyEBmpyuluEEYTVfl3ld2cX41MizyMjwhNnf2McRTm7.jpg?r=ee4",
+ "year": 2022,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "رنا داغوباتي"
   },
-  "description": {
-    "ar": "بعد أن تأسرها قصائد محارب متمرّد في مهمّة شديدة الخطورة، ورغم روحها الأبيّة غير المُنقادة، تتّبع شابّة ساذجة قلبها إلى أغوار إحدى الثورات.",
-    "en": "Captivated by the poems of a renegade warrior on a lethal mission, a naive yet defiant young woman follows her heart into the depths of a revolution."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcadaZvud4iwajrgzHF0ZHOIYJzWfpf5pGCHbevqYvQFVlF3Fln72RwSr-Ke1D0yfdQiUtIPj4UZw4mcw3v58BZcEj2Obisqeb6A.jpg?r=23e",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABXR1-LV13h5t9I2hk6VoIp9knHBEdzMV1LeFYEU2FKupM0BQRWv5H_f-QMyEBmpyuluEEYTVfl3ld2cX41MizyMjwhNnf2McRTm7.jpg?r=ee4",
-  "year": null,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "رنا داغوباتي"
-    },
-    {
-      "name": "ساي بالافي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:43:39+00:00"
+  {
+   "name": "ساي بالافي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فينو أودوغولا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:25:51+00:00"
 }

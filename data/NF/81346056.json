@@ -1,34 +1,39 @@
 {
-  "platform": "NF",
-  "id": "81346056",
-  "url": "https://www.netflix.com/sa/title/81346056",
-  "type": "movie",
-  "title": {
-    "ar": "من أجل سوندار",
-    "en": "Ante Sundaraniki"
+ "platform": "NF",
+ "id": "81346056",
+ "url": "https://www.netflix.com/sa/title/81346056",
+ "type": "movie",
+ "title": {
+  "ar": "من أجل سوندار",
+  "en": "Ante Sundaraniki"
+ },
+ "description": {
+  "ar": "عندما تتّقد جذوة الحب بين \"سوندار\" و\"ليلا\"، يرسم صديقا الطفولة خطة لإقناع عائلتيهما المحافظتين بقبول حب عابر للأديان.",
+  "en": "When sparks fly between childhood friends Sundar and Leela, they hatch a plan to persuade their conservative families to accept an interfaith romance."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSadGRJo6krFAGgTyqqpc4ZctNJm9BYxcvjTCdi5h2hn0jV7wEk2ebF72HFac_AgNYzBMmnfjmmh74voqWuzwycAQhTgHlFVOnOb.jpg?r=dd6",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSFBJY4C9oW1vaDSFwhrrmPhplOrDGU1wpJ8wCfW6EIK3rXHi5Zo_BVgW6uEI0W2nHe1xAmXrEEACO-DoW_Nmp3X0WapZDwBlXLL.jpg?r=247",
+ "year": 2022,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ناني"
   },
-  "description": {
-    "ar": "عندما تتّقد جذوة الحب بين \"سوندار\" و\"ليلا\"، يرسم صديقا الطفولة خطة لإقناع عائلتيهما المحافظتين بقبول حب عابر للأديان.",
-    "en": "When sparks fly between childhood friends Sundar and Leela, they hatch a plan to persuade their conservative families to accept an interfaith romance."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSadGRJo6krFAGgTyqqpc4ZctNJm9BYxcvjTCdi5h2hn0jV7wEk2ebF72HFac_AgNYzBMmnfjmmh74voqWuzwycAQhTgHlFVOnOb.jpg?r=dd6",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABRBPIk8WZecnbTUWPwAbCFH7sDCF6FQRBSEHf2vKWxnDvvTw7-QeyVfzTOlbofZjNd44y7gk2f4-Ef4IP94RvFrY94bVvT755PjP.jpg?r=786",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ناني"
-    },
-    {
-      "name": "ناصرية ناظيم"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:58:08+00:00"
+  {
+   "name": "ناصرية ناظيم"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فيفيك أتريا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:16:17+00:00"
 }

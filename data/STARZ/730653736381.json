@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-hilalplay-avod/AVODHPAZIZMAHMUDHUDAYIY2024S01E001TR/AVODHPAZIZMAHMUDHUDAYIY2024S01E001TR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-hilalplay-avod/AVODHPAZIZMAHMUDHUDAYIY2024S01E001TR/AVODHPAZIZMAHMUDHUDAYIY2024S01E001TR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2024,
  "genres": [
   "سيرة ذاتية",
   "اجتماعي"
@@ -230,8 +230,24 @@
    "episodes_count": 20
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "دويغو غورجان"
+  },
+  {
+   "name": "جيم كورت أوغلو"
+  },
+  {
+   "name": "روزغار أكسوي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كميل آيدن",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:21:07+00:00"
+ "content_rating": "7",
+ "fetched_at": "2026-12-16T14:23:31+00:00"
 }

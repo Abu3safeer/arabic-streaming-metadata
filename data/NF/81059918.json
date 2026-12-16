@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81059918",
-  "url": "https://www.netflix.com/sa/title/81059918",
-  "type": "movie",
-  "title": {
-    "ar": "جنّني حبّها",
-    "en": "Crazy About Her"
+ "platform": "NF",
+ "id": "81059918",
+ "url": "https://www.netflix.com/sa/title/81059918",
+ "type": "movie",
+ "title": {
+  "ar": "جنّني حبّها",
+  "en": "Crazy About Her"
+ },
+ "description": {
+  "ar": "بعد قضاء ليلة جامحة معًا، يكتشف \"أدري\" أنّ الطريقة الوحيدة لرؤية \"كارلا\" مجدّدًا هي أن يصبح مريضًا في المصحّة النفسية التي تُعالَج فيها.",
+  "en": "After spending a wild night together, Adri discovers the only way to see Carla again is to become a patient at the psychiatric center where she resides."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeWFkuVccLWp8hfHixZ4Q75xDH4y_9NfnAxfWs7U_eP7Dt1eGOytqVa-3J72ih11oE4D7LadgTIIZzwaMJkb0uemnFpXpbDMHdRftYLs3JPMyPPDNL5h_eLW8LNOcHhnAgEX0w.jpg?r=4b2",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfQjmXdPjush_LDkLMA9rSOyS0qZY2N6VJxljibgby6j7qxmnnoS2jPMHkJVTgjKzXc-Kxs6y1dUERUyNs8DRiWbf7se36z6I2Md.jpg?r=b8a",
+ "year": 2021,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ألفارو سيرفانتيس"
   },
-  "description": {
-    "ar": "بعد قضاء ليلة جامحة معًا، يكتشف \"أدري\" أنّ الطريقة الوحيدة لرؤية \"كارلا\" مجدّدًا هي أن يصبح مريضًا في المصحّة النفسية التي تُعالَج فيها.",
-    "en": "After spending a wild night together, Adri discovers the only way to see Carla again is to become a patient at the psychiatric center where she resides."
+  {
+   "name": "سوزانا أبيتوا"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeWFkuVccLWp8hfHixZ4Q75xDH4y_9NfnAxfWs7U_eP7Dt1eGOytqVa-3J72ih11oE4D7LadgTIIZzwaMJkb0uemnFpXpbDMHdRftYLs3JPMyPPDNL5h_eLW8LNOcHhnAgEX0w.jpg?r=4b2",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfQjmXdPjush_LDkLMA9rSOyS0qZY2N6VJxljibgby6j7qxmnnoS2jPMHkJVTgjKzXc-Kxs6y1dUERUyNs8DRiWbf7se36z6I2Md.jpg?r=b8a",
-  "year": 2021,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ألفارو سيرفانتيس"
-    },
-    {
-      "name": "سوزانا أبيتوا"
-    },
-    {
-      "name": "لويس زايرا"
-    },
-    {
-      "name": "كلارا سيغورا"
-    },
-    {
-      "name": "آيشا بياغران"
-    },
-    {
-      "name": "باولا ماليا"
-    },
-    {
-      "name": "نيل كاردونير"
-    },
-    {
-      "name": "تشيل آيشندري"
-    },
-    {
-      "name": "البرتو سان خوان"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:40:35+00:00"
+  {
+   "name": "لويس زايرا"
+  },
+  {
+   "name": "كلارا سيغورا"
+  },
+  {
+   "name": "آيشا بياغران"
+  },
+  {
+   "name": "باولا ماليا"
+  },
+  {
+   "name": "نيل كاردونير"
+  },
+  {
+   "name": "تشيل آيشندري"
+  },
+  {
+   "name": "البرتو سان خوان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "داني دي لا أوردن",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:54:48+00:00"
 }

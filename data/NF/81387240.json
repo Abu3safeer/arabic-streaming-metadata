@@ -1,27 +1,32 @@
 {
-  "platform": "NF",
-  "id": "81387240",
-  "url": "https://www.netflix.com/sa/title/81387240",
-  "type": "movie",
-  "title": {
-    "ar": "هل يكفيكم هذا السواد؟!؟",
-    "en": "Is That Black Enough for You?!?"
-  },
-  "description": {
-    "ar": "يتتبّع المؤرّخ والناقد الثقافي \"إلفيس ميتشيل\" تطوّر السينما الأمريكية الأفريقية، وثورتها، من مهدها إلى الأفلام المؤثرة في حقبة السبعينيّات.",
-    "en": "Culture critic and historian Elvis Mitchell traces the evolution — and revolution — of Black cinema from its origins to the impactful films of the 1970s."
-  },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZJocPqDVZlRuWTX3gfiHdlid2ersaENOXzmckGGo1qx3SREa_lno4Sdt7vhwU2m1nfFqvJjM93grcQq2C7t3iFclDkNX6k0QQaAyn6jfcDf1LhUJgteW8vcLdISGKiGLOPmRw.jpg?r=539",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVTRYxh95o_2IMIYKLnCFkx3AIH3JxZ-iPtqXZ0hBfTmhW_PfWwjspwxQTKS7T6q5E7tAgHfT18BC57lXRcPQAg1h_xeO9ogDT7Q.jpg?r=57c",
-  "year": 2022,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:32:59+00:00"
+ "platform": "NF",
+ "id": "81387240",
+ "url": "https://www.netflix.com/sa/title/81387240",
+ "type": "movie",
+ "title": {
+  "ar": "هل يكفيكم هذا السواد؟!؟",
+  "en": "Is That Black Enough for You?!?"
+ },
+ "description": {
+  "ar": "يتتبّع المؤرّخ والناقد الثقافي \"إلفيس ميتشيل\" تطوّر السينما الأمريكية الأفريقية، وثورتها، من مهدها إلى الأفلام المؤثرة في حقبة السبعينيّات.",
+  "en": "Culture critic and historian Elvis Mitchell traces the evolution — and revolution — of Black cinema from its origins to the impactful films of the 1970s."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZJocPqDVZlRuWTX3gfiHdlid2ersaENOXzmckGGo1qx3SREa_lno4Sdt7vhwU2m1nfFqvJjM93grcQq2C7t3iFclDkNX6k0QQaAyn6jfcDf1LhUJgteW8vcLdISGKiGLOPmRw.jpg?r=539",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVTRYxh95o_2IMIYKLnCFkx3AIH3JxZ-iPtqXZ0hBfTmhW_PfWwjspwxQTKS7T6q5E7tAgHfT18BC57lXRcPQAg1h_xeO9ogDT7Q.jpg?r=57c",
+ "year": 2022,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [],
+ "crew": [
+  {
+   "name": "إلفيس ميتشيل",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:18:58+00:00"
 }

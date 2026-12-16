@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81032934",
-  "url": "https://www.netflix.com/sa/title/81032934",
-  "type": "movie",
-  "title": {
-    "ar": "رجل العصابات",
-    "en": "Gatao"
+ "platform": "NF",
+ "id": "81032934",
+ "url": "https://www.netflix.com/sa/title/81032934",
+ "type": "movie",
+ "title": {
+  "ar": "رجل العصابات",
+  "en": "Gatao"
+ },
+ "description": {
+  "ar": "بعد خروجه حديثًا من السجن، يجد أحد رجال العصابات نفسه وسط صراع على النفوذ بينما يقع في مثلث عاطفي يضم صديقًا مقربًا ضمن عصابته.",
+  "en": "Newly released from prison, a gangster is thrust into a fierce power struggle as he navigates a love triangle involving a close friend in his clan."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABR-ykb-X6IhQ9HCGMl_s0J3FAbp6YbebgwgMwzDzjzu0_2DJGOLOjRtAA1Ud-bXS0JbTQ1uBDSEENYxgGCczUmj-h2I3Qza2n-AF.jpg?r=5ab",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABeY0_xdLaNl9TUJUPF08LjVm2dSVWQiMixZsHg06L145-yogKDczDr_QlTz7dLVg0Fo4K_AFXGcrCI2lFXP4HF5YZgsuvum_ZfRn.jpg?r=eb4",
+ "year": 2015,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ألين هوانغ"
   },
-  "description": {
-    "ar": "بعد خروجه حديثًا من السجن، يجد أحد رجال العصابات نفسه وسط صراع على النفوذ بينما يقع في مثلث عاطفي يضم صديقًا مقربًا ضمن عصابته.",
-    "en": "Newly released from prison, a gangster is thrust into a fierce power struggle as he navigates a love triangle involving a close friend in his clan."
+  {
+   "name": "صاني وانغ"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABR-ykb-X6IhQ9HCGMl_s0J3FAbp6YbebgwgMwzDzjzu0_2DJGOLOjRtAA1Ud-bXS0JbTQ1uBDSEENYxgGCczUmj-h2I3Qza2n-AF.jpg?r=5ab",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABV8npqRttYUMUJCFW8SBc6DqovQrBVHIMU1iAbSpasjgjBNodIw318dYhKtKZtqzs8m4qwZwQPMaDih67jYwKJy-gGvFu9PxNcBN.jpg?r=dc6",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ألين هوانغ"
-    },
-    {
-      "name": "صاني وانغ"
-    },
-    {
-      "name": "صن بينغ"
-    },
-    {
-      "name": "تساي تشين-نان"
-    },
-    {
-      "name": "كريستينا موك"
-    },
-    {
-      "name": "جاك كاو"
-    },
-    {
-      "name": "لوتس وانغ"
-    },
-    {
-      "name": "تشونغ سين-لينغ"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:00:20+00:00"
+  {
+   "name": "صن بينغ"
+  },
+  {
+   "name": "تساي تشين-نان"
+  },
+  {
+   "name": "كريستينا موك"
+  },
+  {
+   "name": "جاك كاو"
+  },
+  {
+   "name": "لوتس وانغ"
+  },
+  {
+   "name": "تشونغ سين-لينغ"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جو لي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:36:44+00:00"
 }

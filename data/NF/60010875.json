@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "60010875",
-  "url": "https://www.netflix.com/sa/title/60010875",
-  "type": "movie",
-  "title": {
-    "ar": "سيربيكو",
-    "en": "Serpico"
+ "platform": "NF",
+ "id": "60010875",
+ "url": "https://www.netflix.com/sa/title/60010875",
+ "type": "movie",
+ "title": {
+  "ar": "سيربيكو",
+  "en": "Serpico"
+ },
+ "description": {
+  "ar": "الشرطي المتخفي \"فرانك سيربيكو\" رجل نزيه، لكنه يتعرّض للتهديد والإصابة جرّاء رفضه الانصياع لممارسات زملائه الفاسدين.",
+  "en": "Undercover cop Frank Serpico is an honest man who is threatened and wounded for refusing to go along with the activities of his corrupt colleagues."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXcgu4cLyFJYuToR3gWCcuEjGMqnPC6e-hu86zz-eArgR-NsPhucmVYZP9T9RefdADYUy5VHt_VPML7lR5xTc0HcjdAuaEN7G0gw.jpg?r=b6f",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVwlnHfIWosFj0L8MwC-OQG78eSlGE6AOHK1m8Bhoi7lNRLo5eTkGBv47YFfeDhvWI_gcUIp73oNH7Glu3dGf2VyorFTiBgZxX9-.jpg?r=3b2",
+ "year": 1973,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "آل باتشينو"
   },
-  "description": {
-    "ar": "الشرطي المتخفي \"فرانك سيربيكو\" رجل نزيه، لكنه يتعرّض للتهديد والإصابة جرّاء رفضه الانصياع لممارسات زملائه الفاسدين.",
-    "en": "Undercover cop Frank Serpico is an honest man who is threatened and wounded for refusing to go along with the activities of his corrupt colleagues."
+  {
+   "name": "جون راندولف"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXcgu4cLyFJYuToR3gWCcuEjGMqnPC6e-hu86zz-eArgR-NsPhucmVYZP9T9RefdADYUy5VHt_VPML7lR5xTc0HcjdAuaEN7G0gw.jpg?r=b6f",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABdQjYweSLJOL4qqgQ2cobqAdL9ionSJsvtersIvU7fylsx6rh_37rbBIyi8fGGISTiHbKaebBAFT3ve0R6OykjWlO5xdlDnd-dfW.jpg?r=4bc",
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "آل باتشينو"
-    },
-    {
-      "name": "جون راندولف"
-    },
-    {
-      "name": "جاك كيهو"
-    },
-    {
-      "name": "بيف ماغواير"
-    },
-    {
-      "name": "باربرا إيدا يونغ"
-    },
-    {
-      "name": "كورنيليا شارب"
-    },
-    {
-      "name": "توني روبرتس"
-    },
-    {
-      "name": "جون مديتشي"
-    },
-    {
-      "name": "آلان ريتش"
-    },
-    {
-      "name": "نورمان أورنيلاس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:59:47+00:00"
+  {
+   "name": "جاك كيهو"
+  },
+  {
+   "name": "بيف ماغواير"
+  },
+  {
+   "name": "باربرا إيدا يونغ"
+  },
+  {
+   "name": "كورنيليا شارب"
+  },
+  {
+   "name": "توني روبرتس"
+  },
+  {
+   "name": "جون مديتشي"
+  },
+  {
+   "name": "آلان ريتش"
+  },
+  {
+   "name": "نورمان أورنيلاس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سيدني لوميت",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:18:17+00:00"
 }

@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81581068",
-  "url": "https://www.netflix.com/sa/title/81581068",
-  "type": "movie",
-  "title": {
-    "ar": "إمبراطورية الموسيقى: أشرطة إرّي",
-    "en": "Mixed by Erry"
+ "platform": "NF",
+ "id": "81581068",
+ "url": "https://www.netflix.com/sa/title/81581068",
+ "type": "movie",
+ "title": {
+  "ar": "إمبراطورية الموسيقى: أشرطة إرّي",
+  "en": "Mixed by Erry"
+ },
+ "description": {
+  "ar": "بعد تهريب أشرطة منوعات محلية الصنع خلال حقبة الثمانينيات في \"نابولي\"، يصبح منسّق أغانٍ طامح وشقيقاه فجأة منتجي موسيقى مؤثرين… ومطلوبين للعدالة.",
+  "en": "Smuggling self-made mixtapes in 1980s Naples, an aspiring DJ and his two brothers become surprisingly powerful record producers wanted by the law."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVqo7-0J9fJbK68bs-makTgRIuwyWxTDUxdjbmwBL4vHq0-OKXEJVm-mqSnIruuZ0RgC9HjQ0I0XSpvlKsKvJAykTGK2HHDpSsV2ly6oWczftpcUpo5tMGDgJp8G2u_86p-KeA.jpg?r=9d1",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSmwE8dZ5wTgY74dstz1X1HLmgKwvNLtgbp7CpfffVewCvATXgYQRcVcw-m2c2qP2zDmWEee6qExr_1vT7YtU40hQpfzbQPaShMF.jpg?r=976",
+ "year": 2023,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "لويجي دوريانو"
   },
-  "description": {
-    "ar": "بعد تهريب أشرطة منوعات محلية الصنع خلال حقبة الثمانينيات في \"نابولي\"، يصبح منسّق أغانٍ طامح وشقيقاه فجأة منتجي موسيقى مؤثرين… ومطلوبين للعدالة.",
-    "en": "Smuggling self-made mixtapes in 1980s Naples, an aspiring DJ and his two brothers become surprisingly powerful record producers wanted by the law."
+  {
+   "name": "جوسيبي أرينا"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVqo7-0J9fJbK68bs-makTgRIuwyWxTDUxdjbmwBL4vHq0-OKXEJVm-mqSnIruuZ0RgC9HjQ0I0XSpvlKsKvJAykTGK2HHDpSsV2ly6oWczftpcUpo5tMGDgJp8G2u_86p-KeA.jpg?r=9d1",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSmwE8dZ5wTgY74dstz1X1HLmgKwvNLtgbp7CpfffVewCvATXgYQRcVcw-m2c2qP2zDmWEee6qExr_1vT7YtU40hQpfzbQPaShMF.jpg?r=976",
-  "year": 2025,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "لويجي دوريانو"
-    },
-    {
-      "name": "جوسيبي أرينا"
-    },
-    {
-      "name": "إيمانويلي بالومبو"
-    },
-    {
-      "name": "فابريسيو جيفوني"
-    },
-    {
-      "name": "فرانشيسكو دي ليفا"
-    },
-    {
-      "name": "كريستيانا ديلانا"
-    },
-    {
-      "name": "أدريانو بانتاليو"
-    },
-    {
-      "name": "كيارا تشيلوتو"
-    },
-    {
-      "name": "غريتا إسبوسيتو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:44:00+00:00"
+  {
+   "name": "إيمانويلي بالومبو"
+  },
+  {
+   "name": "فابريسيو جيفوني"
+  },
+  {
+   "name": "فرانشيسكو دي ليفا"
+  },
+  {
+   "name": "كريستيانا ديلانا"
+  },
+  {
+   "name": "أدريانو بانتاليو"
+  },
+  {
+   "name": "كيارا تشيلوتو"
+  },
+  {
+   "name": "غريتا إسبوسيتو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سيدني سيبيليا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:26:09+00:00"
 }

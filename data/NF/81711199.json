@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81711199",
-  "url": "https://www.netflix.com/sa/title/81711199",
-  "type": "movie",
-  "title": {
-    "ar": "جي تي ماكس",
-    "en": "GTMAX"
+ "platform": "NF",
+ "id": "81711199",
+ "url": "https://www.netflix.com/sa/title/81711199",
+ "type": "movie",
+ "title": {
+  "ar": "جي تي ماكس",
+  "en": "GTMAX"
+ },
+ "description": {
+  "ar": "حين تجنّد عصابة سيئة السمعة من راكبي الدراجات شقيقها للقيام بعملية سطو، يتعين على بطلة سباقات الدراجات النارية السابقة مواجهة أعمق مخاوفها للحفاظ على سلامة عائلتها.",
+  "en": "When a notorious gang of bikers recruits her brother for a heist, a former motocross champion must face her deepest fears to keep her family safe."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYbhtcS6oC9J04jK25u83FmuUeanNoofyhFABu2269rU3A8CZ2QUCnDP9vWu8laPb-p7OLJ481yS5eAJ8OiHqM7oy9vNwcUKeHUV1v0grv9azYkwjS9CYWg57f8XzhQJPk4OPQ.jpg?r=734",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcGeL3gCQbY-cIntETZNfdvx1ByZUMzK4c3lHzPVqhCkXjLRad-kBKUklPqpILVw2UQ9PmCzySgrgyLeAdAISxbXBTB_43MX7eSu.jpg?r=0e6",
+ "year": 2024,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "آفا بايا"
   },
-  "description": {
-    "ar": "حين تجنّد عصابة سيئة السمعة من راكبي الدراجات شقيقها للقيام بعملية سطو، يتعين على بطلة سباقات الدراجات النارية السابقة مواجهة أعمق مخاوفها للحفاظ على سلامة عائلتها.",
-    "en": "When a notorious gang of bikers recruits her brother for a heist, a former motocross champion must face her deepest fears to keep her family safe."
+  {
+   "name": "جليل ليسبير"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYbhtcS6oC9J04jK25u83FmuUeanNoofyhFABu2269rU3A8CZ2QUCnDP9vWu8laPb-p7OLJ481yS5eAJ8OiHqM7oy9vNwcUKeHUV1v0grv9azYkwjS9CYWg57f8XzhQJPk4OPQ.jpg?r=734",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcGeL3gCQbY-cIntETZNfdvx1ByZUMzK4c3lHzPVqhCkXjLRad-kBKUklPqpILVw2UQ9PmCzySgrgyLeAdAISxbXBTB_43MX7eSu.jpg?r=0e6",
-  "year": 2024,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "آفا بايا"
-    },
-    {
-      "name": "جليل ليسبير"
-    },
-    {
-      "name": "جيريمي لائرت"
-    },
-    {
-      "name": "تيبو إيفرار"
-    },
-    {
-      "name": "رياض بيليش"
-    },
-    {
-      "name": "جيرارد لانفان"
-    },
-    {
-      "name": "سمير دوكاتزا"
-    },
-    {
-      "name": "كليمينتين سيلاري"
-    },
-    {
-      "name": "سيلين جوريون"
-    },
-    {
-      "name": "ريان بوازا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:42:14+00:00"
+  {
+   "name": "جيريمي لائرت"
+  },
+  {
+   "name": "تيبو إيفرار"
+  },
+  {
+   "name": "رياض بيليش"
+  },
+  {
+   "name": "جيرارد لانفان"
+  },
+  {
+   "name": "سمير دوكاتزا"
+  },
+  {
+   "name": "كليمينتين سيلاري"
+  },
+  {
+   "name": "سيلين جوريون"
+  },
+  {
+   "name": "ريان بوازا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أوليفييه شنايدر",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:25:03+00:00"
 }

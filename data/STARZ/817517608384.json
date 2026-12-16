@@ -13,12 +13,12 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/SIRAGADIKKAAASAIY2026S01E1075TA/SIRAGADIKKAAASAIY2026S01E1075TA-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/SIRAGADIKKAAASAIY2026S01E1075TA/SIRAGADIKKAAASAIY2026S01E1075TA-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2026,
  "genres": [
   "دراما"
  ],
  "seasons_count": 1,
- "episodes_count": 132,
+ "episodes_count": 133,
  "seasons": [
   {
    "number": 1,
@@ -1344,13 +1344,36 @@
      "url": null,
      "duration_sec": 1275,
      "air_date": null
+    },
+    {
+     "number": 1207,
+     "id": "836941352210",
+     "title": "الحلقة 1207",
+     "description": "تجبر الظروف 'مينا' المحبة لعائلتها على الزواج من 'موثو' الخارج عن القانون، لتبدأ علاقة صعبة قد تتحول إلى حب.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/SIRAGADIKKAAASAIY2026S01E1207TA/SIRAGADIKKAAASAIY2026S01E1207TA-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1251,
+     "air_date": null
     }
    ],
-   "episodes_count": 132
+   "episodes_count": 133
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "فيتري فاسانث"
+  },
+  {
+   "name": "غوماتي بريا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "إس. كوماران",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:14:04+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:16:27+00:00"
 }

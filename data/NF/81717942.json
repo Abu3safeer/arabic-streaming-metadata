@@ -1,43 +1,48 @@
 {
-  "platform": "NF",
-  "id": "81717942",
-  "url": "https://www.netflix.com/sa/title/81717942",
-  "type": "movie",
-  "title": {
-    "ar": "كأس الحب",
-    "en": "Love and Wine"
+ "platform": "NF",
+ "id": "81717942",
+ "url": "https://www.netflix.com/sa/title/81717942",
+ "type": "movie",
+ "title": {
+  "ar": "كأس الحب",
+  "en": "Love and Wine"
+ },
+ "description": {
+  "ar": "يُبادل وريث مزرعة نبيذ مرموقة حياته مع صديق طفولته المتواضع، ليثبت أن جاذبيته للنساء ليس سببها المال وحده.",
+  "en": "A prestigious wine farm heir trades lives with his down-to-earth childhood friend to prove that his luck with the ladies is more than wallet deep."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABS9tHIc0LNrKXzmgqOxlfVrJnaxABsbxmSiGWBt52hcNDl4vLNCqDuKqtXjO83_g7r7BWr_yvpx1QOtCcFNSRRMeTq1w_bkzL8I3Z8PqqbWXPvrq9JLi9konjedWj6fZ0aaafg.jpg?r=924",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABd5ddi5liT2eQAV2ufoFCIGn1QyA_HzJZINxdvI7Y80n1pdjCVrgPPMtmfhVpk1-Jy8WOlx7uIqTt12H5GgJGD4eODKp6-NpfchA.jpg?r=c2d",
+ "year": 2025,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "نتوبيكو سيشي"
   },
-  "description": {
-    "ar": "يُبادل وريث مزرعة نبيذ مرموقة حياته مع صديق طفولته المتواضع، ليثبت أن جاذبيته للنساء ليس سببها المال وحده.",
-    "en": "A prestigious wine farm heir trades lives with his down-to-earth childhood friend to prove that his luck with the ladies is more than wallet deep."
+  {
+   "name": "ماسالي بادوزا"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABS9tHIc0LNrKXzmgqOxlfVrJnaxABsbxmSiGWBt52hcNDl4vLNCqDuKqtXjO83_g7r7BWr_yvpx1QOtCcFNSRRMeTq1w_bkzL8I3Z8PqqbWXPvrq9JLi9konjedWj6fZ0aaafg.jpg?r=924",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABd5ddi5liT2eQAV2ufoFCIGn1QyA_HzJZINxdvI7Y80n1pdjCVrgPPMtmfhVpk1-Jy8WOlx7uIqTt12H5GgJGD4eODKp6-NpfchA.jpg?r=c2d",
-  "year": 2025,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "نتوبيكو سيشي"
-    },
-    {
-      "name": "ماسالي بادوزا"
-    },
-    {
-      "name": "تاندولويتي زوندي"
-    },
-    {
-      "name": "ثاندو ثابيتي"
-    },
-    {
-      "name": "بونغيلي مانتساي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:14:19+00:00"
+  {
+   "name": "تاندولويتي زوندي"
+  },
+  {
+   "name": "ثاندو ثابيتي"
+  },
+  {
+   "name": "بونغيلي مانتساي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أماندا لين",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:45:58+00:00"
 }

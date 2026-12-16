@@ -1,27 +1,46 @@
 {
-  "platform": "NF",
-  "id": "82712017",
-  "url": "https://www.netflix.com/sa/title/82712017",
-  "type": "movie",
-  "title": {
-    "ar": "الفوز على لوك ليتلر",
-    "en": "Beat Luke Littler"
+ "platform": "NF",
+ "id": "82712017",
+ "url": "https://www.netflix.com/sa/title/82712017",
+ "type": "movie",
+ "title": {
+  "ar": "الفوز على لوك ليتلر",
+  "en": "Beat Luke Littler"
+ },
+ "description": {
+  "ar": "بطل عالمي واحد، وعشرون هاويًا مقدامًا، و501 ألف جنيه إسترليني على المحك. فهل ينجح لاعب مغمور في هزيمة المصنّف الأول عالميًا \"لوك ليتلر\" في مواجهة ملحمية من جولة واحدة لرمي السهام؟",
+  "en": "One world champion. 20 fearless amateurs. £501,000 on the line. Can an underdog beat world No. 1 Luke Littler in an epic, single-leg darts showdown?"
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRCnD2m6GTMAa_ZrscvjbDqyp0A4IvJdsT1kgSbBv-1v2uoEAWkvoBZ_sIF7cq8yZNngxx3KKb3dHZrWIchdmyS5K9WYBVa01JrfMUl-6ab1j7MYAkyJV0cioq-1TttRtdo_4g.jpg?r=ee8",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABeZWIvnZclt2p-rnWpD2qhOCJ5JRMdoBaAtqWxLvXlmR6rxsUrCFlY1xYXyewYJ3xj0l6JssnndH7llsbUm1P67A1H3zug-XxfL4.jpg?r=53a",
+ "year": 2026,
+ "genres": [
+  "رياضة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "لوك ليتلر"
   },
-  "description": {
-    "ar": "بطل عالمي واحد، وعشرون هاويًا مقدامًا، و501 ألف جنيه إسترليني على المحك. فهل ينجح لاعب مغمور في هزيمة المصنّف الأول عالميًا \"لوك ليتلر\" في مواجهة ملحمية من جولة واحدة لرمي السهام؟",
-    "en": "One world champion. 20 fearless amateurs. £501,000 on the line. Can an underdog beat world No. 1 Luke Littler in an epic, single-leg darts showdown?"
+  {
+   "name": "غاري لينكر"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRCnD2m6GTMAa_ZrscvjbDqyp0A4IvJdsT1kgSbBv-1v2uoEAWkvoBZ_sIF7cq8yZNngxx3KKb3dHZrWIchdmyS5K9WYBVa01JrfMUl-6ab1j7MYAkyJV0cioq-1TttRtdo_4g.jpg?r=ee8",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABeZWIvnZclt2p-rnWpD2qhOCJ5JRMdoBaAtqWxLvXlmR6rxsUrCFlY1xYXyewYJ3xj0l6JssnndH7llsbUm1P67A1H3zug-XxfL4.jpg?r=53a",
-  "year": null,
-  "genres": [
-    "رياضة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:14:42+00:00"
+  {
+   "name": "ريتشارد أوزمان"
+  },
+  {
+   "name": "لورا تيرنر"
+  },
+  {
+   "name": "لي ماك"
+  },
+  {
+   "name": "أنغري جينغ"
+  }
+ ],
+ "crew": [],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:34:19+00:00"
 }

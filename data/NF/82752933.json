@@ -1,43 +1,48 @@
 {
-  "platform": "NF",
-  "id": "82752933",
-  "url": "https://www.netflix.com/sa/title/82752933",
-  "type": "movie",
-  "title": {
-    "ar": "نساء فاضلات",
-    "en": "Virtuous Women"
+ "platform": "NF",
+ "id": "82752933",
+ "url": "https://www.netflix.com/sa/title/82752933",
+ "type": "movie",
+ "title": {
+  "ar": "نساء فاضلات",
+  "en": "Virtuous Women"
+ },
+ "description": {
+  "ar": "في منتجع فاخر تشرف عليه مدرّبة حياة آسرة الشخصية، تسعى ثلاث سيدات جاهدات إلى أن يصبحن زوجات وأمهات مثاليات وفاضلات، لكن سرعان ما يجدن أنفسهن في مواجهة الخطر.",
+  "en": "At a luxury retreat led by a charismatic life coach, three women striving to become perfect, pious mothers and wives soon find themselves in danger."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQip89MkIz2WP2s9s5Y55o53MUKIN4vp0NhzGcoG_f2RVHybePCl4_SFvfwutgh1x2KgfohFO1NIMN9IJT-LYC2AfVEy4hH7jIkl.jpg?r=dc9",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTE32noyY6uFR6s_FPQIQa-UaoOQ-ORnDm_O3I14XDiLPXmC3HFoiWFZhv6C_uv0YA4k3UYDeAJSfsHwayehoXpPW-8c33UYS57R.jpg?r=a1e",
+ "year": 2026,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "برونا لينزماير"
   },
-  "description": {
-    "ar": "في منتجع فاخر تشرف عليه مدرّبة حياة آسرة الشخصية، تسعى ثلاث سيدات جاهدات إلى أن يصبحن زوجات وأمهات مثاليات وفاضلات، لكن سرعان ما يجدن أنفسهن في مواجهة الخطر.",
-    "en": "At a luxury retreat led by a charismatic life coach, three women striving to become perfect, pious mothers and wives soon find themselves in danger."
+  {
+   "name": "ماريا غالانت"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQip89MkIz2WP2s9s5Y55o53MUKIN4vp0NhzGcoG_f2RVHybePCl4_SFvfwutgh1x2KgfohFO1NIMN9IJT-LYC2AfVEy4hH7jIkl.jpg?r=dc9",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTE32noyY6uFR6s_FPQIQa-UaoOQ-ORnDm_O3I14XDiLPXmC3HFoiWFZhv6C_uv0YA4k3UYDeAJSfsHwayehoXpPW-8c33UYS57R.jpg?r=a1e",
-  "year": 2026,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "برونا لينزماير"
-    },
-    {
-      "name": "ماريا غالانت"
-    },
-    {
-      "name": "جوليانا لورينساو"
-    },
-    {
-      "name": "سارا موتا"
-    },
-    {
-      "name": "بريزا ماركيس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:40:42+00:00"
+  {
+   "name": "جوليانا لورينساو"
+  },
+  {
+   "name": "سارا موتا"
+  },
+  {
+   "name": "بريزا ماركيس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سينشا دوميت بيتار",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:24:08+00:00"
 }

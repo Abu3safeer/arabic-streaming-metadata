@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "80130991",
-  "url": "https://www.netflix.com/sa/title/80130991",
-  "type": "movie",
-  "title": {
-    "ar": "عودة أصدقاء السوء",
-    "en": "T2 Trainspotting"
+ "platform": "NF",
+ "id": "80130991",
+ "url": "https://www.netflix.com/sa/title/80130991",
+ "type": "movie",
+ "title": {
+  "ar": "عودة أصدقاء السوء",
+  "en": "T2 Trainspotting"
+ },
+ "description": {
+  "ar": "تجمع الأقدار بين \"رينتون\" و\"سباد\" و\"سيك بوي\" و\"بيغبي\" بعد عشرين عامًا، وتحين الفرصة لـ\"مشروع\" صغير... لكنّهم لم ينسوا خيانة \"بنتون\" بعد.",
+  "en": "Renton, Spud, Sick Boy and Begbie cross paths 20 years later, and a small \"business\" opportunity crops up -- but no one's forgotten Renton's betrayal."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZRbSpPygnIXK3d3oLdzPVYletM3NyNdqMTefhRSHzNxZN_FPbIdKk6wMqNmD2FmnGuVEuInGOvJHz8BFK4mKv1_cT3J1Oi-_1GY.jpg?r=b39",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfVh1HblDNuojYNVWmnXH5KGriJDm5_uGuVNwzQcE72Iwcl3GvUUIK4TfUcRJQNqNU7mcf55VoyIHhPrLLPntSh4cd-uuA9uSPw3.jpg?r=5ce",
+ "year": 2017,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "إيوان مكغريغور"
   },
-  "description": {
-    "ar": "تجمع الأقدار بين \"رينتون\" و\"سباد\" و\"سيك بوي\" و\"بيغبي\" بعد عشرين عامًا، وتحين الفرصة لـ\"مشروع\" صغير... لكنّهم لم ينسوا خيانة \"بنتون\" بعد.",
-    "en": "Renton, Spud, Sick Boy and Begbie cross paths 20 years later, and a small \"business\" opportunity crops up -- but no one's forgotten Renton's betrayal."
+  {
+   "name": "إوين بريمنر"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZRbSpPygnIXK3d3oLdzPVYletM3NyNdqMTefhRSHzNxZN_FPbIdKk6wMqNmD2FmnGuVEuInGOvJHz8BFK4mKv1_cT3J1Oi-_1GY.jpg?r=b39",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfVh1HblDNuojYNVWmnXH5KGriJDm5_uGuVNwzQcE72Iwcl3GvUUIK4TfUcRJQNqNU7mcf55VoyIHhPrLLPntSh4cd-uuA9uSPw3.jpg?r=5ce",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "إيوان مكغريغور"
-    },
-    {
-      "name": "إوين بريمنر"
-    },
-    {
-      "name": "روبرت كارليل"
-    },
-    {
-      "name": "جوني لي ميلر"
-    },
-    {
-      "name": "كيلي ماكدونالد"
-    },
-    {
-      "name": "شيرلي هيندرسون"
-    },
-    {
-      "name": "جيمس كوزمو"
-    },
-    {
-      "name": "أنجيلا نيديالكوفا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:33:43+00:00"
+  {
+   "name": "روبرت كارليل"
+  },
+  {
+   "name": "جوني لي ميلر"
+  },
+  {
+   "name": "كيلي ماكدونالد"
+  },
+  {
+   "name": "شيرلي هيندرسون"
+  },
+  {
+   "name": "جيمس كوزمو"
+  },
+  {
+   "name": "أنجيلا نيديالكوفا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "داني بويل",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:47:25+00:00"
 }

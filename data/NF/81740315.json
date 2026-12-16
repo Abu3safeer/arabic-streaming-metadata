@@ -1,43 +1,48 @@
 {
-  "platform": "NF",
-  "id": "81740315",
-  "url": "https://www.netflix.com/sa/title/81740315",
-  "type": "movie",
-  "title": {
-    "ar": "Goodbye Farewell",
-    "en": "Goodbye Farewell"
+ "platform": "NF",
+ "id": "81740315",
+ "url": "https://www.netflix.com/sa/title/81740315",
+ "type": "movie",
+ "title": {
+  "ar": "Goodbye Farewell",
+  "en": "Goodbye Farewell"
+ },
+ "description": {
+  "ar": "A young woman searches for her missing boyfriend on the streets of Seoul and forms an unlikely bond with the one man willing to help her.",
+  "en": "A young woman searches for her missing boyfriend on the streets of Seoul and forms an unlikely bond with the one man willing to help her."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRX2VYSySMuXJC1sL70av6_DM6Uhagjvj49hSd-3cLQa4zycr4cN2SJFumB2mfEWgMw2Lx6UU3-YItxOEoIFG-8Z4DawTUxIgv8Y.jpg?r=235",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABa8WnB6j3urRETqXs92iC9JkG7kDeOezA2B844wZ5xnfwkZnUF9kWB3cDG8huj-i9_60mKAVfQ7_I7a-LLLjjPWOvSkPjemxJVqc.jpg?r=b22",
+ "year": 2024,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "بوتري مارينو"
   },
-  "description": {
-    "ar": "A young woman searches for her missing boyfriend on the streets of Seoul and forms an unlikely bond with the one man willing to help her.",
-    "en": "A young woman searches for her missing boyfriend on the streets of Seoul and forms an unlikely bond with the one man willing to help her."
+  {
+   "name": "جيروم كورنيا"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRX2VYSySMuXJC1sL70av6_DM6Uhagjvj49hSd-3cLQa4zycr4cN2SJFumB2mfEWgMw2Lx6UU3-YItxOEoIFG-8Z4DawTUxIgv8Y.jpg?r=235",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABa8WnB6j3urRETqXs92iC9JkG7kDeOezA2B844wZ5xnfwkZnUF9kWB3cDG8huj-i9_60mKAVfQ7_I7a-LLLjjPWOvSkPjemxJVqc.jpg?r=b22",
-  "year": 2025,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "بوتري مارينو"
-    },
-    {
-      "name": "جيروم كورنيا"
-    },
-    {
-      "name": "جوردي براناتا"
-    },
-    {
-      "name": "لوتيشا"
-    },
-    {
-      "name": "كيكي ناريندرا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:13:40+00:00"
+  {
+   "name": "جوردي براناتا"
+  },
+  {
+   "name": "لوتيشا"
+  },
+  {
+   "name": "كيكي ناريندرا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "Adriyanto Dewo",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:45:27+00:00"
 }

@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "81987107",
-  "url": "https://www.netflix.com/sa/title/81987107",
-  "type": "movie",
-  "title": {
-    "ar": "تحدّي ناطحة السحاب - حدث مباشر",
-    "en": "Skyscraper Live"
+ "platform": "NF",
+ "id": "81987107",
+ "url": "https://www.netflix.com/sa/title/81987107",
+ "type": "movie",
+ "title": {
+  "ar": "تحدّي ناطحة السحاب - حدث مباشر",
+  "en": "Skyscraper Live"
+ },
+ "description": {
+  "ar": "من دون حبال أو خوف، يعتلي أسطورة التسلق الحر الفردي \"أليكس أونولد\" إحدى أطول ناطحات السحاب في العالم، مغامرًا بكل شيء في حدث بالغ الخطورة، يُبث مباشرة من \"تايبيه\"، عاصمة \"تايوان\".",
+  "en": "No ropes. No fear. Free solo legend Alex Honnold risks it all in a high-stakes, live ascent of one of the world's tallest skyscrapers in Taipei, Taiwan."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQ7iS4mSTGhxEzhtIsoTs47Q2NaC19cV1rf9TIkQshkhcOi6-_pzZKdmsq9z4yrXV-OEG4_fcuYinUHL8yV8Dl3Ctfv1PtfqITzH6T-Gz4vavfCcNuU7ZxwKCzbKPY5dsyVcLw.jpg?r=d45",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYE9KRGCtE4iNbR94ro32qKb6tHfjQcsbPNLbcBNwDUL2RkTdF_W5e3zq9XhYHtLCM4uw1Mue6hmBiBEY4wzJg1btMCef2fW9m5u.jpg?r=947",
+ "year": 2026,
+ "genres": [
+  "رياضة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أليكس أونولد"
   },
-  "description": {
-    "ar": "من دون حبال أو خوف، يعتلي أسطورة التسلق الحر الفردي \"أليكس أونولد\" إحدى أطول ناطحات السحاب في العالم، مغامرًا بكل شيء في حدث بالغ الخطورة، يُبث مباشرة من \"تايبيه\"، عاصمة \"تايوان\".",
-    "en": "No ropes. No fear. Free solo legend Alex Honnold risks it all in a high-stakes, live ascent of one of the world's tallest skyscrapers in Taipei, Taiwan."
+  {
+   "name": "إل دانكن"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQ7iS4mSTGhxEzhtIsoTs47Q2NaC19cV1rf9TIkQshkhcOi6-_pzZKdmsq9z4yrXV-OEG4_fcuYinUHL8yV8Dl3Ctfv1PtfqITzH6T-Gz4vavfCcNuU7ZxwKCzbKPY5dsyVcLw.jpg?r=d45",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUn5iwbKEwID8kzsPUVwWZCal7FAeLaTf1gCXWLMNneyECGCSwzuRW718FWnkyTWGaMznojnrcmr2ArFQSdCiWEoSKa19L3jFuyT.jpg?r=327",
-  "year": null,
-  "genres": [
-    "رياضة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أليكس أونولد"
-    },
-    {
-      "name": "إل دانكن"
-    },
-    {
-      "name": "إميلي هارينغتون"
-    },
-    {
-      "name": "مارك روبر"
-    },
-    {
-      "name": "سيث رولينز"
-    },
-    {
-      "name": "بيت وودز"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:05:33+00:00"
+  {
+   "name": "إميلي هارينغتون"
+  },
+  {
+   "name": "مارك روبر"
+  },
+  {
+   "name": "سيث رولينز"
+  },
+  {
+   "name": "بيت وودز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جو ديمايو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:24:20+00:00"
 }

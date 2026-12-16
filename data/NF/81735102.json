@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "81735102",
-  "url": "https://www.netflix.com/sa/title/81735102",
-  "type": "movie",
-  "title": {
-    "ar": "المرأة الغامضة",
-    "en": "The Secret Woman"
+ "platform": "NF",
+ "id": "81735102",
+ "url": "https://www.netflix.com/sa/title/81735102",
+ "type": "movie",
+ "title": {
+  "ar": "المرأة الغامضة",
+  "en": "The Secret Woman"
+ },
+ "description": {
+  "ar": "تكتشف امرأة فقدت ذاكرتها أنّ لديها عائلة وإمبراطورية كبرى في مجال الشحن، فتعود إلى ماضيها المترف والمثالي ظاهريًا لتكشف السبب الذي حملها على مغادرة تلك الحياة.",
+  "en": "After discovering she has a family and a shipping empire, a woman with amnesia returns to a wealthy and seemingly perfect past to uncover why she left."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSisfcZslFhxXD1KjoWsg3jxqOmmuFMELyTRSWMavbd8akj13aJq5s4pSFzRj8kjizA6Zi90ZKyAS8CwDu3o3joCmNgXcmVs_IOeTcXgRKGQ0urHAHsKlOJVa7A1jxxvZzhfrQ.jpg?r=d4c",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUfPlsu_2OeDf-Y7AFNY9K_iStCnID5IzYd0apFMeEuy9skzQHunDadAp-645AZdAl3ha9Tc1MLu-3uSczR78qSqFQgekDJJkBcu.jpg?r=18c",
+ "year": 2026,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ناتالي مادوينيو"
   },
-  "description": {
-    "ar": "تكتشف امرأة فقدت ذاكرتها أنّ لديها عائلة وإمبراطورية كبرى في مجال الشحن، فتعود إلى ماضيها المترف والمثالي ظاهريًا لتكشف السبب الذي حملها على مغادرة تلك الحياة.",
-    "en": "After discovering she has a family and a shipping empire, a woman with amnesia returns to a wealthy and seemingly perfect past to uncover why she left."
+  {
+   "name": "كلايس بانغ"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSisfcZslFhxXD1KjoWsg3jxqOmmuFMELyTRSWMavbd8akj13aJq5s4pSFzRj8kjizA6Zi90ZKyAS8CwDu3o3joCmNgXcmVs_IOeTcXgRKGQ0urHAHsKlOJVa7A1jxxvZzhfrQ.jpg?r=d4c",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUfPlsu_2OeDf-Y7AFNY9K_iStCnID5IzYd0apFMeEuy9skzQHunDadAp-645AZdAl3ha9Tc1MLu-3uSczR78qSqFQgekDJJkBcu.jpg?r=18c",
-  "year": 2026,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ناتالي مادوينيو"
-    },
-    {
-      "name": "كلايس بانغ"
-    },
-    {
-      "name": "بول سفارا هاغن"
-    },
-    {
-      "name": "ستينا إكبلود"
-    },
-    {
-      "name": "إنغرد بولسو باردال"
-    },
-    {
-      "name": "لارس سيمونسين"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:40:02+00:00"
+  {
+   "name": "بول سفارا هاغن"
+  },
+  {
+   "name": "ستينا إكبلود"
+  },
+  {
+   "name": "إنغرد بولسو باردال"
+  },
+  {
+   "name": "لارس سيمونسين"
+  }
+ ],
+ "crew": [
+  {
+   "name": "باربرا توبسو روتينبورغ",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:23:47+00:00"
 }

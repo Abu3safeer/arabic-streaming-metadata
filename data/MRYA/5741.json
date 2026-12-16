@@ -5,11 +5,11 @@
  "type": "series",
  "title": {
   "ar": "حكاية المسرح",
-  "en": null
+  "en": "The Story of Theatre"
  },
  "description": {
   "ar": "برنامج يسلط الضوء على المسرح بالمنطقة الشرقية بوصفه تجربة ثقافية متكاملة من تاريخها وروادها ومهرجاناتها والمواهب الشبابية",
-  "en": null
+  "en": "A program that highlights theatre in the Eastern Region as a comprehensive cultural experience, exploring its history, pioneers, festivals, and emerging young talents"
  },
  "poster": "https://maraya.faulio.com/storage/mediagallery/7a/96/7f063505ba183443cc19ffbe270037d068a8bdff.jpg",
  "backdrop": "https://maraya.faulio.com/storage/mediagallery/62/42/db21955e13affa1ae85eb50d04d938f65cd9dc3b.jpg",
@@ -18,21 +18,31 @@
   "ثقافي"
  ],
  "seasons_count": 1,
- "episodes_count": 3,
+ "episodes_count": 4,
  "seasons": [
   {
    "number": 1,
    "id": "5742",
    "title": "الموسم الأول",
-   "episodes_count": 3,
+   "episodes_count": 4,
    "episodes": [
+    {
+     "number": 4,
+     "id": "154067",
+     "title": "أكاديمية الشارقة للفنون الأدائية",
+     "description": "ضيوف الحلقة:\nرجاء أحمد الهمش - نائب المدير التنفيذي في أكاديمية الشارقة للفنون الأدائية\nأيهم الصبيحي - أستاذ متخصص في التمثيل والتقنيات في أكاديمية الشارقة للفنون الأدائية\nنبيل النقبي - طالب في أكاديمية الشارقة للفنون الأدائية",
+     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/2800000/Poster-epNUqeqOTfWYm7JuMCS8FA-3-707617953-1.jpg",
+     "url": "https://maraya.sba.net.ae/ar/title/5741?audio=154067",
+     "duration_sec": 1238,
+     "air_date": null
+    },
     {
      "number": 3,
      "id": "153793",
      "title": "بصمة إماراتية تُضيء خشبة المسرح",
      "description": "ضيوف الحلقة :\nالفنانة عائشة عبدالرحمن \nالفنانة عذاري السويدي \nالمخرجة عائشة القصاب",
      "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/2800000/Poster-B3sk8qqBtFsRZ70SD6xQ-3-164083582-1.jpg",
-     "url": "https://maraya.sba.net.ae/ar/episode/153793",
+     "url": "https://maraya.sba.net.ae/ar/title/5741?audio=153793",
      "duration_sec": 1212,
      "air_date": null
     },
@@ -42,7 +52,7 @@
      "title": "أيام الشارقة المسرحية",
      "description": "ضيوف الحلقة:\nسارة محكوم - عضو اللجنة المنظمة لأيام الشارقة المسرحية\nالمخرج عبدالرحمن الملا\nالفنانة بدرية آل علي",
      "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/2800000/Poster-BI2f6JPmyfZjioHW3bguMg-3-74378911-1.jpg",
-     "url": "https://maraya.sba.net.ae/ar/episode/153195",
+     "url": "https://maraya.sba.net.ae/ar/title/5741?audio=153195",
      "duration_sec": 1248,
      "air_date": null
     },
@@ -52,7 +62,7 @@
      "title": "المسرح الثنائي.. شخصيتان تصنعان عالماً من الإبداع",
      "description": "ضيوف الحلقة :\nأحمد عبدالله راشد - مؤلف مسرحــــي \nالفنانة بدور محمد \nنوف الشاعر - عضو اللجنة المنظمة لمهرجان دبا الحصن للمسرح الثنائي",
      "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/2800000/Poster-XH5iT1pHagNoyK9O5soipw-3-341309643-1.jpg",
-     "url": "https://maraya.sba.net.ae/ar/episode/152852",
+     "url": "https://maraya.sba.net.ae/ar/title/5741?audio=152852",
      "duration_sec": 1205,
      "air_date": null
     }
@@ -65,5 +75,5 @@
  "channels": [
   "قناة الشرقية من كلباء"
  ],
- "fetched_at": "2026-12-15T06:00:17+00:00"
+ "fetched_at": "2026-12-16T14:58:59+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81750640",
-  "url": "https://www.netflix.com/sa/title/81750640",
-  "type": "movie",
-  "title": {
-    "ar": "جنون اللحظة",
-    "en": "The Follies"
+ "platform": "NF",
+ "id": "81750640",
+ "url": "https://www.netflix.com/sa/title/81750640",
+ "type": "movie",
+ "title": {
+  "ar": "جنون اللحظة",
+  "en": "The Follies"
+ },
+ "description": {
+  "ar": "تربط انهيارات عاطفية تمرّ بها ستّ نساء في مرحلة يُعرّفنها بـ\"الجنون\"، ذلك الزائر الذي يطرق أبوابنا جميعًا ويدفعنا لمواجهة الواقع بوضوح واتخاذ قرارات جريئة وتحويل مجرى حياتنا.",
+  "en": "Six women are bonded by a shared \"friend\"— madness. It visits us all, prompting us to distill reality, make bold decisions and transform our lives."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZ5JT4CmmIEhoaseFNDv0--qKsJtsyz7mqT6zCR0xw9wEhpITj6PhxgEf71DZjLXDxoqeHn4pd8drLUt3s4ZbfjxLfVVyC0G6eP0zUeDgW-aPRmre7EwMaa9QYgIsjPOwegyCA.jpg?r=f93",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYOge5u9M23zgUBfYozx34d_yYCPQmADAsplJ0Eb9fTkMI1iF314TftnbOG4sssV4IpVyWXFIbUJmBHEI5pO_211Y4t8COH3PKLt.jpg?r=0b4",
+ "year": 2025,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كاساندرا تشانغيروتي"
   },
-  "description": {
-    "ar": "تربط انهيارات عاطفية تمرّ بها ستّ نساء في مرحلة يُعرّفنها بـ\"الجنون\"، ذلك الزائر الذي يطرق أبوابنا جميعًا ويدفعنا لمواجهة الواقع بوضوح واتخاذ قرارات جريئة وتحويل مجرى حياتنا.",
-    "en": "Six women are bonded by a shared \"friend\"— madness. It visits us all, prompting us to distill reality, make bold decisions and transform our lives."
+  {
+   "name": "ألفريدو كاسترو"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZ5JT4CmmIEhoaseFNDv0--qKsJtsyz7mqT6zCR0xw9wEhpITj6PhxgEf71DZjLXDxoqeHn4pd8drLUt3s4ZbfjxLfVVyC0G6eP0zUeDgW-aPRmre7EwMaa9QYgIsjPOwegyCA.jpg?r=f93",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYOge5u9M23zgUBfYozx34d_yYCPQmADAsplJ0Eb9fTkMI1iF314TftnbOG4sssV4IpVyWXFIbUJmBHEI5pO_211Y4t8COH3PKLt.jpg?r=0b4",
-  "year": 2025,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كاساندرا تشانغيروتي"
-    },
-    {
-      "name": "ألفريدو كاسترو"
-    },
-    {
-      "name": "أنخيليس كروس"
-    },
-    {
-      "name": "نتاليا سوليان"
-    },
-    {
-      "name": "نايان غونزاليس نورفيند"
-    },
-    {
-      "name": "راؤول بريونيس"
-    },
-    {
-      "name": "إلسي سالاس"
-    },
-    {
-      "name": "فيرناندا كاستيلو"
-    },
-    {
-      "name": "فيكي أرايكو"
-    },
-    {
-      "name": "أدريانا بارازا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:36:28+00:00"
+  {
+   "name": "أنخيليس كروس"
+  },
+  {
+   "name": "نتاليا سوليان"
+  },
+  {
+   "name": "نايان غونزاليس نورفيند"
+  },
+  {
+   "name": "راؤول بريونيس"
+  },
+  {
+   "name": "إلسي سالاس"
+  },
+  {
+   "name": "فيرناندا كاستيلو"
+  },
+  {
+   "name": "فيكي أرايكو"
+  },
+  {
+   "name": "أدريانا بارازا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "رودريغو غارسيا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:21:18+00:00"
 }

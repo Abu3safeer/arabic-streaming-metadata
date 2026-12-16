@@ -1,31 +1,36 @@
 {
- "platform": "NF",
- "id": "80117443",
- "url": "https://www.netflix.com/sa/title/80117443",
- "type": "movie",
- "title": {
-  "ar": "Joe Rogan: Triggered",
-  "en": "Joe Rogan: Triggered"
- },
- "description": {
-  "ar": "يستكشف \"روغان\" كل شيء بدءًا من تربية الأطفال وبابا نويل إلى لبان الحشيش والتحدث إلى الدلافين مطلقًا العنان لأسلوبه الكوميدي الفضولي.",
-  "en": "Unleashing his inquisitive, intense comedic style, Rogan explores everything from raising kids and Santa Claus to pot gummies and talking to dolphins."
- },
- "poster": null,
- "backdrop": null,
- "year": null,
- "genres": [
-  "أعمال كوميدية"
- ],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
- "cast": [
-  {
-   "name": "جو روغان"
-  }
- ],
- "crew": [],
- "source": "netflix-web+graphql",
- "fetched_at": "2026-12-15T06:48:01+00:00"
+  "platform": "NF",
+  "id": "80117443",
+  "url": "https://www.netflix.com/sa/title/80117443",
+  "type": "movie",
+  "title": {
+    "ar": "Joe Rogan: Triggered",
+    "en": "Joe Rogan: Triggered"
+  },
+  "description": {
+    "ar": "يستكشف \"روغان\" كل شيء بدءًا من تربية الأطفال وبابا نويل إلى لبان الحشيش والتحدث إلى الدلافين مطلقًا العنان لأسلوبه الكوميدي الفضولي.",
+    "en": "Unleashing his inquisitive, intense comedic style, Rogan explores everything from raising kids and Santa Claus to pot gummies and talking to dolphins."
+  },
+  "poster": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZFcgYT17_2rXsYPFsLfM8w6AC_vNEkOUcJvB45_5_-6hinXo0g7DTPMJBGGm4p9hKUjqSpJgC5_ngjXjLzmCB76oGtbm0om38Z7kQTxeOBpP2ESXGX7Fy_58KIKJBl01Pzmow.jpg?r=830",
+  "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABf6MzDPTY8-xaZD_YIfVsKa0VOXa6cRHRvJNm2BiFblDlafquBhhbPGlLzAwEh-gXQbPi241Zkb3IMBjBEVU8toBWkJpZbrqRWhi.jpg?r=914",
+  "year": 2016,
+  "genres": [
+    "أعمال كوميدية"
+  ],
+  "seasons_count": null,
+  "episodes_count": null,
+  "seasons": [],
+  "cast": [
+    {
+      "name": "جو روغان"
+    }
+  ],
+  "crew": [
+    {
+      "name": "أنتوني جيوردانو",
+      "job": "Director"
+    }
+  ],
+  "source": "netflix-web+graphql",
+  "fetched_at": "2026-12-16T15:04:27+00:00"
 }

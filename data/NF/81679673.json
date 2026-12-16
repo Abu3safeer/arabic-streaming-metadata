@@ -1,31 +1,40 @@
 {
-  "platform": "NF",
-  "id": "81679673",
-  "url": "https://www.netflix.com/sa/title/81679673",
-  "type": "movie",
-  "title": {
-    "ar": "جيمي كار: قاتل بالفطرة",
-    "en": "Jimmy Carr: Natural Born Killer"
+ "platform": "NF",
+ "id": "81679673",
+ "url": "https://www.netflix.com/sa/title/81679673",
+ "type": "movie",
+ "title": {
+  "ar": "جيمي كار: قاتل بالفطرة",
+  "en": "Jimmy Carr: Natural Born Killer"
+ },
+ "description": {
+  "ar": "يدحض \"جيمي كار\" فكرة صعوبة المزاح حول مختلف الأمور هذه الأيام، وذلك عبر مواضيعه الجريئة التي تتناول تنظيم حيازة السلاح، والأديان، وثقافة الإلغاء، والإجماع.",
+  "en": "Jimmy Carr refutes the idea that you can't joke about anything these days with his edgy takes on gun control, religion, cancel culture and consent."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABd9NwDf6GMoEjHe_lc0esRGCT0F82G1mbFlLiCydhKs8naTyJaneKrUBhanKoTP65_eWiyAIIDXqE_HqjYqapfmjOPEANuAV1uBaex_YJhOaDLmnMUh_By35qIAhn1IVX6v5hQ.jpg?r=4eb",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTXULrv_mjSDK1T1wUC3sH5qlAWGFmiSvNAXPI0X4UmKpGvr8kXJQhMOMSUvhA6NAghVgdnAWm57v67BMnhAqu0kMK-eOT4forP4.jpg?r=f4f",
+ "year": 2024,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جيمي كار"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جيمي كار",
+   "job": "Director"
   },
-  "description": {
-    "ar": "يدحض \"جيمي كار\" فكرة صعوبة المزاح حول مختلف الأمور هذه الأيام، وذلك عبر مواضيعه الجريئة التي تتناول تنظيم حيازة السلاح، والأديان، وثقافة الإلغاء، والإجماع.",
-    "en": "Jimmy Carr refutes the idea that you can't joke about anything these days with his edgy takes on gun control, religion, cancel culture and consent."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABd9NwDf6GMoEjHe_lc0esRGCT0F82G1mbFlLiCydhKs8naTyJaneKrUBhanKoTP65_eWiyAIIDXqE_HqjYqapfmjOPEANuAV1uBaex_YJhOaDLmnMUh_By35qIAhn1IVX6v5hQ.jpg?r=4eb",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTXULrv_mjSDK1T1wUC3sH5qlAWGFmiSvNAXPI0X4UmKpGvr8kXJQhMOMSUvhA6NAghVgdnAWm57v67BMnhAqu0kMK-eOT4forP4.jpg?r=f4f",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جيمي كار"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:20:19+00:00"
+  {
+   "name": "براين كلاين",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:40:56+00:00"
 }

@@ -13,12 +13,12 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/BIGGBOSSTELUGUY2026S10E001TE/BIGGBOSSTELUGUY2026S10E001TE-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/BIGGBOSSTELUGUY2026S10E001TE/BIGGBOSSTELUGUY2026S10E001TE-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2026,
  "genres": [
   "تلفزيون الواقع"
  ],
  "seasons_count": 1,
- "episodes_count": 100,
+ "episodes_count": 101,
  "seasons": [
   {
    "number": 10,
@@ -1024,13 +1024,33 @@
      "url": null,
      "duration_sec": 3943,
      "air_date": null
+    },
+    {
+     "number": 101,
+     "id": "839537704381",
+     "title": "الحلقة 101",
+     "description": "The wait is over! King Nagarjuna returns with a brand new bunch of contestants, to host yet another dazzling season full of twists and thrills.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/BIGGBOSSTELUGUY2026S10E101TE/BIGGBOSSTELUGUY2026S10E101TE-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 4144,
+     "air_date": null
     }
    ],
-   "episodes_count": 100
+   "episodes_count": 101
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "ناغارجونا أكينين"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فيجاي بيني",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:13:28+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:15:51+00:00"
 }

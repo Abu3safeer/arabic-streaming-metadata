@@ -1,31 +1,40 @@
 {
-  "platform": "NF",
-  "id": "81294594",
-  "url": "https://www.netflix.com/sa/title/81294594",
-  "type": "movie",
-  "title": {
-    "ar": "ديوميديس دياز: شهرة وغموض ومأساة",
-    "en": "Broken Idol: The Undoing of Diomedes Díaz"
+ "platform": "NF",
+ "id": "81294594",
+ "url": "https://www.netflix.com/sa/title/81294594",
+ "type": "movie",
+ "title": {
+  "ar": "ديوميديس دياز: شهرة وغموض ومأساة",
+  "en": "Broken Idol: The Undoing of Diomedes Díaz"
+ },
+ "description": {
+  "ar": "يؤرّخ هذا الفيلم الوثائقي رحلة صعود \"ديوميديس دياز\" كأحد ألمع المغنّين في \"كولومبيا\"، ومن ثمّ سقوطه بعد اتّهامه بقتل واحدة من معجباته.",
+  "en": "This documentary chronicles Diomedes Díaz's rise as one of Colombia's most iconic singers, and his downfall after being accused of killing a fan."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABenQdyFdnoIgr-gBzl9_LBIqzgyBuMeyqSZ8Bn1ZdiTvknhPBMoOKDV_RKzhMETVu9HQR6JPVoOKasq_exq7tuHFY7BWlLQmdCrDbv_P_HRA8WSzQBOBPyscRGQ0zQUS4cIAcg.jpg?r=03d",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYInowPyntL7MCrIWF8G9NDW0IbT96nFVy-zryEMS5ty9nbzvp9k9yXFBpaWYgwfMr-bv90UHM8_eRuplA_d0nvt-5IcMvyNzdCU.jpg?r=c83",
+ "year": 2022,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ديوميديس دياز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "خورخي دوران",
+   "job": "Director"
   },
-  "description": {
-    "ar": "يؤرّخ هذا الفيلم الوثائقي رحلة صعود \"ديوميديس دياز\" كأحد ألمع المغنّين في \"كولومبيا\"، ومن ثمّ سقوطه بعد اتّهامه بقتل واحدة من معجباته.",
-    "en": "This documentary chronicles Diomedes Díaz's rise as one of Colombia's most iconic singers, and his downfall after being accused of killing a fan."
-  },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABenQdyFdnoIgr-gBzl9_LBIqzgyBuMeyqSZ8Bn1ZdiTvknhPBMoOKDV_RKzhMETVu9HQR6JPVoOKasq_exq7tuHFY7BWlLQmdCrDbv_P_HRA8WSzQBOBPyscRGQ0zQUS4cIAcg.jpg?r=03d",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYInowPyntL7MCrIWF8G9NDW0IbT96nFVy-zryEMS5ty9nbzvp9k9yXFBpaWYgwfMr-bv90UHM8_eRuplA_d0nvt-5IcMvyNzdCU.jpg?r=c83",
-  "year": 2022,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ديوميديس دياز"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:47:37+00:00"
+  {
+   "name": "خايمي باربوسا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:28:27+00:00"
 }

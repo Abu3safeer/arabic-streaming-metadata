@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70021641",
-  "url": "https://www.netflix.com/sa/title/70021641",
-  "type": "movie",
-  "title": {
-    "ar": "Mr. & Mrs. Smith",
-    "en": "Mr. & Mrs. Smith"
+ "platform": "NF",
+ "id": "70021641",
+ "url": "https://www.netflix.com/sa/title/70021641",
+ "type": "movie",
+ "title": {
+  "ar": "Mr. & Mrs. Smith",
+  "en": "Mr. & Mrs. Smith"
+ },
+ "description": {
+  "ar": "تتحول حياة زوجية في الضواحي من كونها رتيبة إلى حد مميت إلى مميتة بكل ما للكلمة من معنى عندما يكتشف \"جون سميث\" و\"جين سميث\" أن كليهما قاتلان مأجوران متخفيان.",
+  "en": "Married life in the suburbs turns from lethally dull to just lethal when John and Jane Smith discover they're both undercover assassins."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSepAiMTs21i2pmsjnWl18Q60JKgaJhbnc9pKKNxSQnVcvV4d-Kk2veK8hGQZEXIbi1HYICx8GtBzQcmLNPv3aOQMA-nW-yHuoXo.jpg?r=193",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABT-3ShYrK_vu16P8f-WPrRNzPY7bB5ZCvAhBrNXjZdTjPM1Fkp1JFb2JPluxJyb4iBu4pynwAhOfLHY9rKB7OJ-7wYIBYAgswVBm.jpg?r=ed6",
+ "year": 2005,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "براد بيت"
   },
-  "description": {
-    "ar": "تتحول حياة زوجية في الضواحي من كونها رتيبة إلى حد مميت إلى مميتة بكل ما للكلمة من معنى عندما يكتشف \"جون سميث\" و\"جين سميث\" أن كليهما قاتلان مأجوران متخفيان.",
-    "en": "Married life in the suburbs turns from lethally dull to just lethal when John and Jane Smith discover they're both undercover assassins."
+  {
+   "name": "أنجلينا جولي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSepAiMTs21i2pmsjnWl18Q60JKgaJhbnc9pKKNxSQnVcvV4d-Kk2veK8hGQZEXIbi1HYICx8GtBzQcmLNPv3aOQMA-nW-yHuoXo.jpg?r=193",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABXqCinUMGXcqlIwgByyPr0GXQfKP5M9djkiaG7XCUJfsj7i49yFSMla2aTfZXYh2Rch4bLV0roBX6Hu8Dalv3IRACmtK1EVRmCez.jpg?r=784",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "براد بيت"
-    },
-    {
-      "name": "أنجلينا جولي"
-    },
-    {
-      "name": "فينس فون"
-    },
-    {
-      "name": "آدم برودي"
-    },
-    {
-      "name": "كيري واشنطن"
-    },
-    {
-      "name": "كيث ديفيد"
-    },
-    {
-      "name": "كريس ويتز"
-    },
-    {
-      "name": "راشيل هنتلي"
-    },
-    {
-      "name": "ميشيل موناغان"
-    },
-    {
-      "name": "ستيفاني مارش"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:24:07+00:00"
+  {
+   "name": "فينس فون"
+  },
+  {
+   "name": "آدم برودي"
+  },
+  {
+   "name": "كيري واشنطن"
+  },
+  {
+   "name": "كيث ديفيد"
+  },
+  {
+   "name": "كريس ويتز"
+  },
+  {
+   "name": "راشيل هنتلي"
+  },
+  {
+   "name": "ميشيل موناغان"
+  },
+  {
+   "name": "ستيفاني مارش"
+  }
+ ],
+ "crew": [
+  {
+   "name": "دوغ لايمان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:42:29+00:00"
 }

@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-bilibili-avod/AVODTHEDAILYLIFEOFIMMORTALKINGY2020S01E001ZH/AVODTHEDAILYLIFEOFIMMORTALKINGY2020S01E001ZH-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-bilibili-avod/AVODTHEDAILYLIFEOFIMMORTALKINGY2020S01E001ZH/AVODTHEDAILYLIFEOFIMMORTALKINGY2020S01E001ZH-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2020,
  "genres": [
   "كوميدي",
   "رسوم متحركة"
@@ -180,8 +180,24 @@
    "episodes_count": 15
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "قين شن"
+  },
+  {
+   "name": "لولو"
+  },
+  {
+   "name": "زنق شو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "هاولينغ لي",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:19:20+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:21:44+00:00"
 }

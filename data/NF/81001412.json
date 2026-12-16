@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81001412",
-  "url": "https://www.netflix.com/sa/title/81001412",
-  "type": "movie",
-  "title": {
-    "ar": "Free Rein: The Twelve Neighs of Christmas",
-    "en": "Free Rein: The Twelve Neighs of Christmas"
+ "platform": "NF",
+ "id": "81001412",
+ "url": "https://www.netflix.com/sa/title/81001412",
+ "type": "movie",
+ "title": {
+  "ar": "Free Rein: The Twelve Neighs of Christmas",
+  "en": "Free Rein: The Twelve Neighs of Christmas"
+ },
+ "description": {
+  "ar": "بينما يُحضّر فريق \"برايت فيلدز\" لحفل \"ميسلتو\"، تقود قطعة زينة مكسورة \"زوي\" إلى سرّ عائلي، وتجد \"غابي\" نفسها تحت رحمة الرئيسة الجديدة \"ميا\".",
+  "en": "As Bright Fields preps for its Mistletoe Ball, a broken ornament leads Zoe to a family secret, while Gaby finds herself at the mercy of new boss Mia."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUVUm5JYV0r50DOX_kYAjmyg9XYYvftmzXsOt1KO7WECFa8Xy9m-rmzvJAndAkpo8aJR85VSGkwVAZhurvSOm287HTLeWZEDD13pRsT8On_F1eBbHGOSITPMRl8fMkGAjgdTiQ.jpg?r=04d",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXR8KSUQpYghZRUAXH1CnPHySBtHgaBDcCs8SR0jTnf3QwoBofGVHHgRSwWO9e1o914mNXP5RtnAca3K4i_9DncF0uVH2o_qzvpL.jpg?r=d80",
+ "year": 2018,
+ "genres": [
+  "أطفال"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جيلين بارون"
   },
-  "description": {
-    "ar": "بينما يُحضّر فريق \"برايت فيلدز\" لحفل \"ميسلتو\"، تقود قطعة زينة مكسورة \"زوي\" إلى سرّ عائلي، وتجد \"غابي\" نفسها تحت رحمة الرئيسة الجديدة \"ميا\".",
-    "en": "As Bright Fields preps for its Mistletoe Ball, a broken ornament leads Zoe to a family secret, while Gaby finds herself at the mercy of new boss Mia."
+  {
+   "name": "بيلي إينجل"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUVUm5JYV0r50DOX_kYAjmyg9XYYvftmzXsOt1KO7WECFa8Xy9m-rmzvJAndAkpo8aJR85VSGkwVAZhurvSOm287HTLeWZEDD13pRsT8On_F1eBbHGOSITPMRl8fMkGAjgdTiQ.jpg?r=04d",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXR8KSUQpYghZRUAXH1CnPHySBtHgaBDcCs8SR0jTnf3QwoBofGVHHgRSwWO9e1o914mNXP5RtnAca3K4i_9DncF0uVH2o_qzvpL.jpg?r=d80",
-  "year": 2018,
-  "genres": [
-    "أطفال"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جيلين بارون"
-    },
-    {
-      "name": "بيلي إينجل"
-    },
-    {
-      "name": "مانبريت بامبرا"
-    },
-    {
-      "name": "سيلين باكنز"
-    },
-    {
-      "name": "فريدي كارتر"
-    },
-    {
-      "name": "بروس هيربلين-أيرل"
-    },
-    {
-      "name": "كيري إنغرام"
-    },
-    {
-      "name": "شارلوت جوردان"
-    },
-    {
-      "name": "جيف ماكغيفرن"
-    },
-    {
-      "name": "مارتن بوب-سمبل"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:43:44+00:00"
+  {
+   "name": "مانبريت بامبرا"
+  },
+  {
+   "name": "سيلين باكنز"
+  },
+  {
+   "name": "فريدي كارتر"
+  },
+  {
+   "name": "بروس هيربلين-أيرل"
+  },
+  {
+   "name": "كيري إنغرام"
+  },
+  {
+   "name": "شارلوت جوردان"
+  },
+  {
+   "name": "جيف ماكغيفرن"
+  },
+  {
+   "name": "مارتن بوب-سمبل"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ماريك لوسي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:25:55+00:00"
 }

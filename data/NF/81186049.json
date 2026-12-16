@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81186049",
-  "url": "https://www.netflix.com/sa/title/81186049",
-  "type": "movie",
-  "title": {
-    "ar": "مناوبة نهارية",
-    "en": "Day Shift"
+ "platform": "NF",
+ "id": "81186049",
+ "url": "https://www.netflix.com/sa/title/81186049",
+ "type": "movie",
+ "title": {
+  "ar": "مناوبة نهارية",
+  "en": "Day Shift"
+ },
+ "description": {
+  "ar": "أمام صائد مصّاصي دماء في \"لوس أنجلوس\" أسبوع واحد لتوفير رسوم دراسة ابنته وتقويم أسنانها، لكنّ سعيه لتوفير لقمة عيشه قد يكلّفه حياته.",
+  "en": "An LA vampire hunter has a week to come up with the cash to pay for his kid's tuition and braces. Trying to make a living these days just might kill him."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaDIG-cohplexMpmb17Ax-2CFEgKFvjJRzDzY3tdpornlNrt5ClX5_UO8CsolVBmAPXHSSDaA8yynMth8zTsG55btP-C5v9TGYX-TmQnl5cf93zxW8uZhMaB2BiQWif-jnd98A.jpg?r=f0b",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcTzkHlbpgWKze7S5XlQYDBx7F57ORbb6otCA-GoWQfPCqge28FVfr7GHTl6bNFv_ACzXnzEFDu3G32iYurR_Ji-MKIxXby41FHj.jpg?r=7c1",
+ "year": 2022,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جيمي فوكس"
   },
-  "description": {
-    "ar": "أمام صائد مصّاصي دماء في \"لوس أنجلوس\" أسبوع واحد لتوفير رسوم دراسة ابنته وتقويم أسنانها، لكنّ سعيه لتوفير لقمة عيشه قد يكلّفه حياته.",
-    "en": "An LA vampire hunter has a week to come up with the cash to pay for his kid's tuition and braces. Trying to make a living these days just might kill him."
+  {
+   "name": "ديف فرانكو"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaDIG-cohplexMpmb17Ax-2CFEgKFvjJRzDzY3tdpornlNrt5ClX5_UO8CsolVBmAPXHSSDaA8yynMth8zTsG55btP-C5v9TGYX-TmQnl5cf93zxW8uZhMaB2BiQWif-jnd98A.jpg?r=f0b",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcTzkHlbpgWKze7S5XlQYDBx7F57ORbb6otCA-GoWQfPCqge28FVfr7GHTl6bNFv_ACzXnzEFDu3G32iYurR_Ji-MKIxXby41FHj.jpg?r=7c1",
-  "year": 2022,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جيمي فوكس"
-    },
-    {
-      "name": "ديف فرانكو"
-    },
-    {
-      "name": "ناتاشا ليو بورديزو"
-    },
-    {
-      "name": "ميغان غود"
-    },
-    {
-      "name": "كارلا سوزا"
-    },
-    {
-      "name": "ستيف هاوي"
-    },
-    {
-      "name": "سكوت آدكنز"
-    },
-    {
-      "name": "أوليفر ماسوتشي"
-    },
-    {
-      "name": "سنوب دوغ"
-    },
-    {
-      "name": "اريك لانج"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:16:43+00:00"
+  {
+   "name": "ناتاشا ليو بورديزو"
+  },
+  {
+   "name": "ميغان غود"
+  },
+  {
+   "name": "كارلا سوزا"
+  },
+  {
+   "name": "ستيف هاوي"
+  },
+  {
+   "name": "سكوت آدكنز"
+  },
+  {
+   "name": "أوليفر ماسوتشي"
+  },
+  {
+   "name": "سنوب دوغ"
+  },
+  {
+   "name": "اريك لانج"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جاي جاي بيري",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:47:04+00:00"
 }

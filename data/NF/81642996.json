@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81642996",
-  "url": "https://www.netflix.com/sa/title/81642996",
-  "type": "movie",
-  "title": {
-    "ar": "أكاديمية الأبطال: مهمة أبطال العالم",
-    "en": "My Hero Academia: World Heroes' Mission"
+ "platform": "NF",
+ "id": "81642996",
+ "url": "https://www.netflix.com/sa/title/81642996",
+ "type": "movie",
+ "title": {
+  "ar": "أكاديمية الأبطال: مهمة أبطال العالم",
+  "en": "My Hero Academia: World Heroes' Mission"
+ },
+ "description": {
+  "ar": "تشرع طائفة غامضة تستهدف مستخدمي الميزات في تنفيذ مخطط خبيث يطال العالم بأسره، لكن الأبطال يسابقون الزمن للحيلولة دون وقوع كارثة كبرى.",
+  "en": "When a mysterious cult targeting Quirk users launches a sinister plot across the globe, the Heroes race against time to prevent a major catastrophe."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdBXSVKq4R62OvORP3ua2nGzSsSSE5xkXkBs7Abuxr67Mb1e_MpK1tGHZ38SRIol6t1urnDRd9utqeKpjsfJMyfTfaWvHj1A6enM.jpg?r=f2d",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaYl7LSgIvo_FgKM8vUtKvkiJxZigT9byTSREvdNVp78n2WSWuaRgFOXZ4l_RSw-uFuZjRJusfQPXnQSqcu306RK86FjUbuQOvTk.jpg?r=d6d",
+ "year": 2021,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "دايكي ياماشيتا"
   },
-  "description": {
-    "ar": "تشرع طائفة غامضة تستهدف مستخدمي الميزات في تنفيذ مخطط خبيث يطال العالم بأسره، لكن الأبطال يسابقون الزمن للحيلولة دون وقوع كارثة كبرى.",
-    "en": "When a mysterious cult targeting Quirk users launches a sinister plot across the globe, the Heroes race against time to prevent a major catastrophe."
+  {
+   "name": "نوبوهيكو أوكاموتو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdBXSVKq4R62OvORP3ua2nGzSsSSE5xkXkBs7Abuxr67Mb1e_MpK1tGHZ38SRIol6t1urnDRd9utqeKpjsfJMyfTfaWvHj1A6enM.jpg?r=f2d",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUIiPImtQaMvz4IamstRMkz-CMr8AE27RCJIbjFd6yKttmezThc2wCrPW0E3haeibdx10Ppta7yBUqIcyIWSIcnVlA3D47Vy9q0E.jpg?r=10b",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "دايكي ياماشيتا"
-    },
-    {
-      "name": "نوبوهيكو أوكاموتو"
-    },
-    {
-      "name": "يوكي كاجي"
-    },
-    {
-      "name": "تيتسو إينادا"
-    },
-    {
-      "name": "يويتشي ناكامورا"
-    },
-    {
-      "name": "كينتا مياكي"
-    },
-    {
-      "name": "أياني ساكورا"
-    },
-    {
-      "name": "توشيكي ماسودا"
-    },
-    {
-      "name": "أوي يوكي"
-    },
-    {
-      "name": "يوشيماسا هوسويا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:43:25+00:00"
+  {
+   "name": "يوكي كاجي"
+  },
+  {
+   "name": "تيتسو إينادا"
+  },
+  {
+   "name": "يويتشي ناكامورا"
+  },
+  {
+   "name": "كينتا مياكي"
+  },
+  {
+   "name": "أياني ساكورا"
+  },
+  {
+   "name": "توشيكي ماسودا"
+  },
+  {
+   "name": "أوي يوكي"
+  },
+  {
+   "name": "يوشيماسا هوسويا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كينجي ناغاساكي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:25:39+00:00"
 }

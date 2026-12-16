@@ -1,37 +1,42 @@
 {
-  "platform": "NF",
-  "id": "80217569",
-  "url": "https://www.netflix.com/sa/title/80217569",
-  "type": "movie",
-  "title": {
-    "ar": "TAU",
-    "en": "TAU"
+ "platform": "NF",
+ "id": "80217569",
+ "url": "https://www.netflix.com/sa/title/80217569",
+ "type": "movie",
+ "title": {
+  "ar": "TAU",
+  "en": "TAU"
+ },
+ "description": {
+  "ar": "بعد أن اختطفها مخترع ليستخدمها كموضوع اختبار ليصل بذكائه الاصطناعي الآلي إلى المثالية، تحاول شابّة واسعة الحيلة الهرب من سجنها عالي التقنية.",
+  "en": "Kidnapped by an inventor who uses her as a test subject to perfect his robotic AI, a street-smart young woman tries to escape her high-tech prison."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeh1ldSk3DxPK8XWpHxBAWrxhwlUY10eLkhFhi21gFGrrzH-II-B5b03NseidAx25PIlfee71nwLHzXusymJiM-CXUyEJFWdehdVGisvaLzi3sLOArg-Ni3g-bRJ6T3C-JTGBw.jpg?r=c0d",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcP1x9dgL_xkcMi3xW5V7LJ73aNeyHgDJpsZcouhnHlFTlWYoudjBRvLsUtsJw9NDGnV5GV4goeOn9Wm-TvFkvvZgCaI4jGY7UC3.jpg?r=d9d",
+ "year": 2018,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "مايكا مونرو"
   },
-  "description": {
-    "ar": "بعد أن اختطفها مخترع ليستخدمها كموضوع اختبار ليصل بذكائه الاصطناعي الآلي إلى المثالية، تحاول شابّة واسعة الحيلة الهرب من سجنها عالي التقنية.",
-    "en": "Kidnapped by an inventor who uses her as a test subject to perfect his robotic AI, a street-smart young woman tries to escape her high-tech prison."
+  {
+   "name": "إد سكراين"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeh1ldSk3DxPK8XWpHxBAWrxhwlUY10eLkhFhi21gFGrrzH-II-B5b03NseidAx25PIlfee71nwLHzXusymJiM-CXUyEJFWdehdVGisvaLzi3sLOArg-Ni3g-bRJ6T3C-JTGBw.jpg?r=c0d",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "مايكا مونرو"
-    },
-    {
-      "name": "إد سكراين"
-    },
-    {
-      "name": "غاري أولدمان"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:01:35+00:00"
+  {
+   "name": "غاري أولدمان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فيديريكو داليساندرو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:19:59+00:00"
 }

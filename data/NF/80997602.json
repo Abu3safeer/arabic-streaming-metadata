@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80997602",
-  "url": "https://www.netflix.com/sa/title/80997602",
-  "type": "movie",
-  "title": {
-    "ar": "ظلمات الماضي",
-    "en": "Eye For An Eye"
+ "platform": "NF",
+ "id": "80997602",
+ "url": "https://www.netflix.com/sa/title/80997602",
+ "type": "movie",
+ "title": {
+  "ar": "ظلمات الماضي",
+  "en": "Eye For An Eye"
+ },
+ "description": {
+  "ar": "يخرج زعيم عصابة مخدرات من السجن ويوضع دون قصد تحت رعاية ممرّض يتعطش للانتقام منه بعدما تأثرت حياته بشكل مأساوي بسبب هذا المجرم.",
+  "en": "A cartel boss is released from prison and unknowingly put in the care of a vengeful nurse, whose life was tragically impacted by the drug lord."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABY_zfnB6q-xir1hpTVD9fiobUvEwFhwrM5xzAqTxU39nPsHKt4XsrBB84Y0yfKSYYBP-_9JSEHxjpp3WOU_yohadJZHTrraR7BKgwA9DbtAaC9JyrWmHX2SmBroyRHEluJaWyQ.jpg?r=d5d",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSDrbybNnVa1UhRAArwsudxiufmO6lZ7-zyuWyUZVTrdyQxry32dKxLEHcvd9Nt1DWSXnLTLDfEgnMUVeu_QZvsMi8D-UBjvSxqu.jpg?r=b93",
+ "year": 2019,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "لويس توسار"
   },
-  "description": {
-    "ar": "يخرج زعيم عصابة مخدرات من السجن ويوضع دون قصد تحت رعاية ممرّض يتعطش للانتقام منه بعدما تأثرت حياته بشكل مأساوي بسبب هذا المجرم.",
-    "en": "A cartel boss is released from prison and unknowingly put in the care of a vengeful nurse, whose life was tragically impacted by the drug lord."
+  {
+   "name": "سان سيخودو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABY_zfnB6q-xir1hpTVD9fiobUvEwFhwrM5xzAqTxU39nPsHKt4XsrBB84Y0yfKSYYBP-_9JSEHxjpp3WOU_yohadJZHTrraR7BKgwA9DbtAaC9JyrWmHX2SmBroyRHEluJaWyQ.jpg?r=d5d",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABfvvCPyZJiPkenZCHb13kAoBjUANlFzAUuL_oTTUCszDmTaXbwcc71FoYKXCfN0NrWwyuycg5vV_JLDQv_CX8YcjJwHfArnNDvgt.jpg?r=5df",
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "لويس توسار"
-    },
-    {
-      "name": "سان سيخودو"
-    },
-    {
-      "name": "إسماعيل مارتينيز"
-    },
-    {
-      "name": "إنريك أوكير"
-    },
-    {
-      "name": "ماريا فازكيس"
-    },
-    {
-      "name": "دانييل كوراس"
-    },
-    {
-      "name": "ريبيكا مونتيرو"
-    },
-    {
-      "name": "لويسا مايول"
-    },
-    {
-      "name": "جيسيكا سيرنا"
-    },
-    {
-      "name": "تامارا كانوسا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:35:46+00:00"
+  {
+   "name": "إسماعيل مارتينيز"
+  },
+  {
+   "name": "إنريك أوكير"
+  },
+  {
+   "name": "ماريا فازكيس"
+  },
+  {
+   "name": "دانييل كوراس"
+  },
+  {
+   "name": "ريبيكا مونتيرو"
+  },
+  {
+   "name": "لويسا مايول"
+  },
+  {
+   "name": "جيسيكا سيرنا"
+  },
+  {
+   "name": "تامارا كانوسا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "باكو بلازا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:49:12+00:00"
 }

@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-humtv-avod/AVODBAKHTAWARY2022S01E001UR/AVODBAKHTAWARY2022S01E001UR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-humtv-avod/AVODBAKHTAWARY2022S01E001UR/AVODBAKHTAWARY2022S01E001UR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2022,
  "genres": [
   "إثارة وتشويق",
   "اجتماعي"
@@ -280,8 +280,24 @@
    "episodes_count": 25
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "بابر علي"
+  },
+  {
+   "name": "يمنى زيدي"
+  },
+  {
+   "name": "زافيار نعمان إعجاز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "شاهيد شفاعت",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:23:55+00:00"
+ "content_rating": "7",
+ "fetched_at": "2026-12-16T14:26:19+00:00"
 }

@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNMAALAMALY2023S01E001AR/ADMNMAALAMALY2023S01E001AR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNMAALAMALY2023S01E001AR/ADMNMAALAMALY2023S01E001AR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2023,
  "genres": [],
  "seasons_count": 1,
  "episodes_count": 12,
@@ -147,8 +147,18 @@
    "episodes_count": 12
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "ناصر الحضرمي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "خليفة السعيدي",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:24:26+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:26:51+00:00"
 }

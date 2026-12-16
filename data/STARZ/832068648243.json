@@ -13,12 +13,12 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/QUEENY2026S01E001HI/QUEENY2026S01E001HI-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/QUEENY2026S01E001HI/QUEENY2026S01E001HI-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2026,
  "genres": [
   "دراما"
  ],
  "seasons_count": 1,
- "episodes_count": 21,
+ "episodes_count": 22,
  "seasons": [
   {
    "number": 1,
@@ -234,13 +234,42 @@
      "url": null,
      "duration_sec": 1564,
      "air_date": null
+    },
+    {
+     "number": 22,
+     "id": "839191080280",
+     "title": "الحلقة 22",
+     "description": "Love betrayed Neeti and an assault shattered her world. As fate leads her into a powerful political family, can she navigate this challenging new world?",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/QUEENY2026S01E022HI/QUEENY2026S01E022HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1386,
+     "air_date": null
     }
    ],
-   "episodes_count": 21
+   "episodes_count": 22
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "شروتي سيث"
+  },
+  {
+   "name": "زاكير حسين"
+  },
+  {
+   "name": "شاغون شارما"
+  },
+  {
+   "name": "كارتافيا ياداف"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مانجيش كانثالي",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:48:41+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:51:07+00:00"
 }

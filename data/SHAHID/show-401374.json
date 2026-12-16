@@ -5,20 +5,20 @@
  "type": "series",
  "title": {
   "ar": "Celebrity Scoop",
-  "en": null
+  "en": "Celebrity Scoop"
  },
  "description": {
   "ar": "يلقي سيليبريتي سكوب نظرة على حياة أشهر النجوم ليأتيكم بكل أخبارهم المثيرة للاهتمام.",
-  "en": null
+  "en": "Celebrity Scoop offers an insight into the lives of the world’s biggest celebrities, bringing all the juicy gossip straight to your screen."
  },
  "poster": "https://shahid.mbc.net/mediaObject/50af7501-6200-4fa1-bf9d-7ab2975a605c?height=900&width=600&croppingPoint=mc&version=1",
- "backdrop": null,
+ "backdrop": "https://shahid.mbc.net/mediaObject/eade62d4-cb0f-4459-a07a-2adf2fc24095?height=1080&width=1920&croppingPoint=mc&version=1",
  "year": 2018,
  "genres": [
   "معلومات ترفيهية"
  ],
  "seasons_count": 2,
- "episodes_count": 102,
+ "episodes_count": 103,
  "seasons": [
   {
    "number": 8,
@@ -1051,6 +1051,16 @@
      "url": "https://shahid.mbc.net/ar/player/episodes/Celebrity-Scoop-الموسم-9-الحلقة-50/id-4632535611527",
      "duration_sec": 1503,
      "air_date": "2026-12-08"
+    },
+    {
+     "number": 51,
+     "id": "4632535627527",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://shahid.mbc.net/mediaObject/a4ac4d12-441f-4d83-b0f9-e40b35f5e33b?height=360&width=640&croppingPoint=mc&version=1",
+     "url": "https://shahid.mbc.net/ar/player/episodes/Celebrity-Scoop-الموسم-9-الحلقة-51/id-4632535627527",
+     "duration_sec": 1502,
+     "air_date": "2026-12-15"
     }
    ]
   }
@@ -1071,5 +1081,5 @@
   }
  ],
  "source": "shahid-api",
- "fetched_at": "2026-12-15T06:39:39+00:00"
+ "fetched_at": "2026-12-16T15:30:30+00:00"
 }

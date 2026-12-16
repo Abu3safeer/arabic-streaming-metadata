@@ -1,49 +1,58 @@
 {
-  "platform": "NF",
-  "id": "81387839",
-  "url": "https://www.netflix.com/sa/title/81387839",
-  "type": "movie",
-  "title": {
-    "ar": "هذه ليست كوميديا",
-    "en": "This Is Not a Comedy"
+ "platform": "NF",
+ "id": "81387839",
+ "url": "https://www.netflix.com/sa/title/81387839",
+ "type": "movie",
+ "title": {
+  "ar": "هذه ليست كوميديا",
+  "en": "This Is Not a Comedy"
+ },
+ "description": {
+  "ar": "يعثر كوميدي على معنًى جديد لحياته عندما تطلب منه صديقته المقرّبة أن يتبرّع لها بسائله المنوي، ويلتقي فتاةً على اتصال بالفضائيين.",
+  "en": "A comedian finds new meaning in his life when his best friend asks him to be her sperm donor, and he meets a girl who connects with the cosmos."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeGEkJhs9Ty6wqjdEgnsoDLW48juzllB_z1S08oDbjqOsfe1GhU8N9ppWMCWv2tr9JL_X_Q4B6Qkiw2e3DuFHjdrTQTrhAJ5pkzsoTit9ACHyb1ZE2y5mjSCasM7HxsSTt9hEg.jpg?r=eb4",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcOuiJ_AG24UhkESujHA9Kcd6aEYL1TiS5gmd1oRy6O6vlKuiijIofJcdkgNtAVODz9l_GygudHnjAGpotpeNr3tNipm-EE_auJ0.jpg?r=11a",
+ "year": 2022,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "غابرييل نونسيو"
   },
-  "description": {
-    "ar": "يعثر كوميدي على معنًى جديد لحياته عندما تطلب منه صديقته المقرّبة أن يتبرّع لها بسائله المنوي، ويلتقي فتاةً على اتصال بالفضائيين.",
-    "en": "A comedian finds new meaning in his life when his best friend asks him to be her sperm donor, and he meets a girl who connects with the cosmos."
+  {
+   "name": "كاساندرا تشانغيروتي"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeGEkJhs9Ty6wqjdEgnsoDLW48juzllB_z1S08oDbjqOsfe1GhU8N9ppWMCWv2tr9JL_X_Q4B6Qkiw2e3DuFHjdrTQTrhAJ5pkzsoTit9ACHyb1ZE2y5mjSCasM7HxsSTt9hEg.jpg?r=eb4",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcOuiJ_AG24UhkESujHA9Kcd6aEYL1TiS5gmd1oRy6O6vlKuiijIofJcdkgNtAVODz9l_GygudHnjAGpotpeNr3tNipm-EE_auJ0.jpg?r=11a",
-  "year": 2022,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "غابرييل نونسيو"
-    },
-    {
-      "name": "كاساندرا تشانغيروتي"
-    },
-    {
-      "name": "أدريانا باز"
-    },
-    {
-      "name": "أليخاندرو سيفيتش"
-    },
-    {
-      "name": "إدواردو دون خوان"
-    },
-    {
-      "name": "سيسيليا سواريز"
-    },
-    {
-      "name": "تينوتش أويرتا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:06:55+00:00"
+  {
+   "name": "أدريانا باز"
+  },
+  {
+   "name": "أليخاندرو سيفيتش"
+  },
+  {
+   "name": "إدواردو دون خوان"
+  },
+  {
+   "name": "سيسيليا سواريز"
+  },
+  {
+   "name": "تينوتش أويرتا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "رودريغو غوارديولا",
+   "job": "Director"
+  },
+  {
+   "name": "غابرييل نونسيو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:25:54+00:00"
 }

@@ -1,58 +1,71 @@
 {
-  "platform": "NF",
-  "id": "81170086",
-  "url": "https://www.netflix.com/sa/title/81170086",
-  "type": "movie",
-  "title": {
-    "ar": "Dragon Quest: العالم الخاص",
-    "en": "Dragon Quest Your Story"
+ "platform": "NF",
+ "id": "81170086",
+ "url": "https://www.netflix.com/sa/title/81170086",
+ "type": "movie",
+ "title": {
+  "ar": "Dragon Quest: العالم الخاص",
+  "en": "Dragon Quest Your Story"
+ },
+ "description": {
+  "ar": "ينطلق \"لوكا\" متّبعًا خطى والده لإنقاذ والدته من \"لادجا\" الشرير، وأمله الوحيد لبلوغ ذلك هو العثور على البطل السماوي حامل سيف سلالة \"زينيثيا\".",
+  "en": "Luca follows in his father's footsteps to rescue his mother from evil Ladja. Finding the heavenly hero who wields the Zenithian sword is his only hope."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABR5JpnopLa80YdGRpqpSvD6kZi74UCAl8BdrAKGdYE7MYeG8Pdpzb7A0v1QS0YLB9aoFc79JPBNCvQoRZJA7fJhWu14Yryj34sCNMN61tAXsHDgmJ3565r9rA8vInc7HwmDNIg.jpg?r=a13",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXAARowlT7uX0aFUNbX7WKI0BqrJcEcdxCii_hV7VGl088TtjSGBe25W_e7zPpnxbrfQGyrSSpfDNuOhlZXNB34K2W01aTLYuedH.jpg?r=38f",
+ "year": 2019,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "تاكيرو ساتوه"
   },
-  "description": {
-    "ar": "ينطلق \"لوكا\" متّبعًا خطى والده لإنقاذ والدته من \"لادجا\" الشرير، وأمله الوحيد لبلوغ ذلك هو العثور على البطل السماوي حامل سيف سلالة \"زينيثيا\".",
-    "en": "Luca follows in his father's footsteps to rescue his mother from evil Ladja. Finding the heavenly hero who wields the Zenithian sword is his only hope."
+  {
+   "name": "كاسومي أريمورا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABR5JpnopLa80YdGRpqpSvD6kZi74UCAl8BdrAKGdYE7MYeG8Pdpzb7A0v1QS0YLB9aoFc79JPBNCvQoRZJA7fJhWu14Yryj34sCNMN61tAXsHDgmJ3565r9rA8vInc7HwmDNIg.jpg?r=a13",
-  "backdrop": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABR5JpnopLa80YdGRpqpSvD6kZi74UCAl8BdrAKGdYE7MYeG8Pdpzb7A0v1QS0YLB9aoFc79JPBNCvQoRZJA7fJhWu14Yryj34sCNMN61tAXsHDgmJ3565r9rA8vInc7HwmDNIg.jpg?r=a13",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "تاكيرو ساتوه"
-    },
-    {
-      "name": "كاسومي أريمورا"
-    },
-    {
-      "name": "هارو"
-    },
-    {
-      "name": "كينتارو ساكاغوتشي"
-    },
-    {
-      "name": "تاكايوكي يامادا"
-    },
-    {
-      "name": "كيندو كوباياتشي"
-    },
-    {
-      "name": "كين ياسودا"
-    },
-    {
-      "name": "أراتا فوروتا"
-    },
-    {
-      "name": "سوزوكي ماتسو"
-    },
-    {
-      "name": "كويتشي ياماديرا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:35:31+00:00"
+  {
+   "name": "هارو"
+  },
+  {
+   "name": "كينتارو ساكاغوتشي"
+  },
+  {
+   "name": "تاكايوكي يامادا"
+  },
+  {
+   "name": "كيندو كوباياتشي"
+  },
+  {
+   "name": "كين ياسودا"
+  },
+  {
+   "name": "أراتا فوروتا"
+  },
+  {
+   "name": "سوزوكي ماتسو"
+  },
+  {
+   "name": "كويتشي ياماديرا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "تاكاشي يامازاكي",
+   "job": "Director"
+  },
+  {
+   "name": "ريوتشي ياغي",
+   "job": "Director"
+  },
+  {
+   "name": "ماكوتو هانيفوزا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:20:49+00:00"
 }

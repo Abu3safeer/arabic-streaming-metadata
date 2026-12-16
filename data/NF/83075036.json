@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "83075036",
-  "url": "https://www.netflix.com/sa/title/83075036",
-  "type": "movie",
-  "title": {
-    "ar": "بيدي",
-    "en": "Peddi"
+ "platform": "NF",
+ "id": "83075036",
+ "url": "https://www.netflix.com/sa/title/83075036",
+ "type": "movie",
+ "title": {
+  "ar": "بيدي",
+  "en": "Peddi"
+ },
+ "description": {
+  "ar": "في قرية لا وجود لها رسميًا، يستغل عامل موهبته الرياضية الفذة كسلاح من أجل انتزاع اعتراف رسمي بشعبه.",
+  "en": "In a village that doesn't officially exist, a laborer's unmatched athletic talent becomes his weapon to fight for his people's right to be recognized."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYFFxeKajb9MhzfXs6x_Cp-yCrCcTSDHNv3_ru0IC3WkGvyafsOaerm_tc6ECW1RUPsB1xlGCglu7Zo3sjlxQQaXmsrhG-MGbomG.jpg?r=5e2",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUnViT1KrHvJz6PGr-KrQ_2-wi749PyRyX9ThFZK2ZroJHDV2-OQBAdq8Xx1nRKEzIyv-NRnQdcF2MmMfRIJ6y48bcz1RGLYnT7v.jpg?r=041",
+ "year": 2026,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "رام شاران"
   },
-  "description": {
-    "ar": "في قرية لا وجود لها رسميًا، يستغل عامل موهبته الرياضية الفذة كسلاح من أجل انتزاع اعتراف رسمي بشعبه.",
-    "en": "In a village that doesn't officially exist, a laborer's unmatched athletic talent becomes his weapon to fight for his people's right to be recognized."
+  {
+   "name": "جانفي كابور"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYFFxeKajb9MhzfXs6x_Cp-yCrCcTSDHNv3_ru0IC3WkGvyafsOaerm_tc6ECW1RUPsB1xlGCglu7Zo3sjlxQQaXmsrhG-MGbomG.jpg?r=5e2",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUnViT1KrHvJz6PGr-KrQ_2-wi749PyRyX9ThFZK2ZroJHDV2-OQBAdq8Xx1nRKEzIyv-NRnQdcF2MmMfRIJ6y48bcz1RGLYnT7v.jpg?r=041",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "رام شاران"
-    },
-    {
-      "name": "جانفي كابور"
-    },
-    {
-      "name": "شيفا راجكومار"
-    },
-    {
-      "name": "جاغاباثي بابو"
-    },
-    {
-      "name": "ديفييندو"
-    },
-    {
-      "name": "بومان إيراني"
-    },
-    {
-      "name": "رافي كيشان"
-    },
-    {
-      "name": "راو راميش"
-    },
-    {
-      "name": "يوبندرا لايميا"
-    },
-    {
-      "name": "جون فيجاي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:09:34+00:00"
+  {
+   "name": "شيفا راجكومار"
+  },
+  {
+   "name": "جاغاباثي بابو"
+  },
+  {
+   "name": "ديفييندو"
+  },
+  {
+   "name": "بومان إيراني"
+  },
+  {
+   "name": "رافي كيشان"
+  },
+  {
+   "name": "راو راميش"
+  },
+  {
+   "name": "يوبندرا لايميا"
+  },
+  {
+   "name": "جون فيجاي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "بوتشي بابو سانا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:28:49+00:00"
 }

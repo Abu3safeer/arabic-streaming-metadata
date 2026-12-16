@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81691348",
-  "url": "https://www.netflix.com/sa/title/81691348",
-  "type": "movie",
-  "title": {
-    "ar": "منسق الأغاني الحماسية",
-    "en": "Banger"
+ "platform": "NF",
+ "id": "81691348",
+ "url": "https://www.netflix.com/sa/title/81691348",
+ "type": "movie",
+ "title": {
+  "ar": "منسق الأغاني الحماسية",
+  "en": "Banger"
+ },
+ "description": {
+  "ar": "يوظف رجال الشرطة منسقَ موسيقى، كان ناجحًا يومًا ما، للإطاحة بعصابة إجرامية مراوغة تربطها علاقات بأحد منافسيه، فيرى في ذلك فرصة مواتية لشقّ طريقه للقمة بأغنية تحقق نجاحًا ساحقًا.",
+  "en": "When cops recruit a has-been DJ to bust a quirky criminal gang with ties to his rival, he spots a chance to mix his way back to the top with a banger."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUMEb80knNgrBf_7DHqlBWCvKcnvmkUQB5Hb2GemKJdyKdKDjK-USWdPC4gWQBMrIBeHvM0Wo1vyHAA_-AHd6gqmVnisWIvg970685DBwHmia6O-Fnzi1kTr48mSp-bY8x6vqA.jpg?r=fb6",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYhE4iOeUFW2ubtnbvSH2g5NcGt7WGxvLyqGcbd4OjoTIKQv2iQwqc99w_ZZ6pi0dP8G5HPLyfhUvJJXlQOVWQCWfo46Ci7F7rJd.jpg?r=414",
+ "year": 2025,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "فينسنت كاسل"
   },
-  "description": {
-    "ar": "يوظف رجال الشرطة منسقَ موسيقى، كان ناجحًا يومًا ما، للإطاحة بعصابة إجرامية مراوغة تربطها علاقات بأحد منافسيه، فيرى في ذلك فرصة مواتية لشقّ طريقه للقمة بأغنية تحقق نجاحًا ساحقًا.",
-    "en": "When cops recruit a has-been DJ to bust a quirky criminal gang with ties to his rival, he spots a chance to mix his way back to the top with a banger."
+  {
+   "name": "لورا فيلبا"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUMEb80knNgrBf_7DHqlBWCvKcnvmkUQB5Hb2GemKJdyKdKDjK-USWdPC4gWQBMrIBeHvM0Wo1vyHAA_-AHd6gqmVnisWIvg970685DBwHmia6O-Fnzi1kTr48mSp-bY8x6vqA.jpg?r=fb6",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYhE4iOeUFW2ubtnbvSH2g5NcGt7WGxvLyqGcbd4OjoTIKQv2iQwqc99w_ZZ6pi0dP8G5HPLyfhUvJJXlQOVWQCWfo46Ci7F7rJd.jpg?r=414",
-  "year": 2025,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "فينسنت كاسل"
-    },
-    {
-      "name": "لورا فيلبا"
-    },
-    {
-      "name": "ميستر في"
-    },
-    {
-      "name": "أليكسس ماننتي"
-    },
-    {
-      "name": "نينا زيم"
-    },
-    {
-      "name": "ديبورا لوكيموانا"
-    },
-    {
-      "name": "نيكولا موري"
-    },
-    {
-      "name": "فيليب كاتيرين"
-    },
-    {
-      "name": "بول ميرابيل"
-    },
-    {
-      "name": "توم دينغلر"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:50:25+00:00"
+  {
+   "name": "ميستر في"
+  },
+  {
+   "name": "أليكسس ماننتي"
+  },
+  {
+   "name": "نينا زيم"
+  },
+  {
+   "name": "ديبورا لوكيموانا"
+  },
+  {
+   "name": "نيكولا موري"
+  },
+  {
+   "name": "فيليب كاتيرين"
+  },
+  {
+   "name": "بول ميرابيل"
+  },
+  {
+   "name": "توم دينغلر"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سو مي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:30:01+00:00"
 }

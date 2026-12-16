@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81265958",
-  "url": "https://www.netflix.com/sa/title/81265958",
-  "type": "movie",
-  "title": {
-    "ar": "Bheed",
-    "en": "Bheed"
+ "platform": "NF",
+ "id": "81265958",
+ "url": "https://www.netflix.com/sa/title/81265958",
+ "type": "movie",
+ "title": {
+  "ar": "Bheed",
+  "en": "Bheed"
+ },
+ "description": {
+  "ar": "تتلخص مهمة شرطي على الحدود في إيقاف العمّال المهاجرين من العبور خلال فترة الإغلاق، لكنها تسفر عن قتال من أجل الإنسانية وسط موجة من التحيّز والمعاناة.",
+  "en": "A border cop’s assignment to stop migrant workers from crossing during a lockdown erupts into a fight for humanity amid prejudice and suffering."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeVSp569n8qUsb8x0-fkcvHZ7_Np6mD98ZcGf5tSlRxc_3KeyyG79yu3adCQzDLsozGZtqtUwXPgIyhDzNIOgdhsyJWX-pZAC90S.jpg?r=fd0",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABTWFnDaMy9GqhsOUyHW6fMhJR7IKHWo2rEAmb8T7jDIOsfC5POXsBgi4c6nHXKyOc5TxldMIxyBv2YNoVZmjzHI84iK_MYg-tPPz.jpg?r=a48",
+ "year": 2023,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "راجكومار راو"
   },
-  "description": {
-    "ar": "تتلخص مهمة شرطي على الحدود في إيقاف العمّال المهاجرين من العبور خلال فترة الإغلاق، لكنها تسفر عن قتال من أجل الإنسانية وسط موجة من التحيّز والمعاناة.",
-    "en": "A border cop’s assignment to stop migrant workers from crossing during a lockdown erupts into a fight for humanity amid prejudice and suffering."
+  {
+   "name": "بانكاج كابور"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeVSp569n8qUsb8x0-fkcvHZ7_Np6mD98ZcGf5tSlRxc_3KeyyG79yu3adCQzDLsozGZtqtUwXPgIyhDzNIOgdhsyJWX-pZAC90S.jpg?r=fd0",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABTWFnDaMy9GqhsOUyHW6fMhJR7IKHWo2rEAmb8T7jDIOsfC5POXsBgi4c6nHXKyOc5TxldMIxyBv2YNoVZmjzHI84iK_MYg-tPPz.jpg?r=a48",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "راجكومار راو"
-    },
-    {
-      "name": "بانكاج كابور"
-    },
-    {
-      "name": "بومي بدنيكار"
-    },
-    {
-      "name": "فيريندرا ساكسينا"
-    },
-    {
-      "name": "أشوتوش رانا"
-    },
-    {
-      "name": "ديا ميرزا"
-    },
-    {
-      "name": "سوسيل باندي"
-    },
-    {
-      "name": "أومكار داس مانيكبوري"
-    },
-    {
-      "name": "أديتيا سريفاستافا"
-    },
-    {
-      "name": "كاران بانديت"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:45:26+00:00"
+  {
+   "name": "بومي بدنيكار"
+  },
+  {
+   "name": "فيريندرا ساكسينا"
+  },
+  {
+   "name": "أشوتوش رانا"
+  },
+  {
+   "name": "ديا ميرزا"
+  },
+  {
+   "name": "سوسيل باندي"
+  },
+  {
+   "name": "أومكار داس مانيكبوري"
+  },
+  {
+   "name": "أديتيا سريفاستافا"
+  },
+  {
+   "name": "كاران بانديت"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أنوباف سينها",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:01:13+00:00"
 }

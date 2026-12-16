@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "82969780",
-  "url": "https://www.netflix.com/sa/title/82969780",
-  "type": "movie",
-  "title": {
-    "ar": "نبضة حب",
-    "en": "Romã​nchakam"
+ "platform": "NF",
+ "id": "82969780",
+ "url": "https://www.netflix.com/sa/title/82969780",
+ "type": "movie",
+ "title": {
+  "ar": "نبضة حب",
+  "en": "Romã​nchakam"
+ },
+ "description": {
+  "ar": "يسعى رائد أعمال للتربّح من الباحثين عن الرومانسية، لكنه يقع في الحب في نهاية المطاف. وحين تحظره الفتاة التي أحبّها على منصات التواصل الاجتماعي، يحاول إعادة إشعال جذوة الحب بينهما.",
+  "en": "An entrepreneur hoping to make money off romance ends up falling in love. But when she blocks him on social media, he tries to reignite their spark."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfFC2ceZxlRrhs3OSbALieFyINrLnO2PEZzfd5nSYwn3k1szlPM7WI89hfHCEJHt1k-Z32OkzMEGsPxw3eAUSdC_vF6kunErT6CR.jpg?r=e4b",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYaqjCuksXIgPdWZta7PqWt7tWd99HKHk3bkiaxTndv0Nx8ywcWwYaBNpswEB496supx5TCePTR42ZiZaqPfYZtLMKMhWelQOcAq.jpg?r=581",
+ "year": 2026,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "سومانت براباس"
   },
-  "description": {
-    "ar": "يسعى رائد أعمال للتربّح من الباحثين عن الرومانسية، لكنه يقع في الحب في نهاية المطاف. وحين تحظره الفتاة التي أحبّها على منصات التواصل الاجتماعي، يحاول إعادة إشعال جذوة الحب بينهما.",
-    "en": "An entrepreneur hoping to make money off romance ends up falling in love. But when she blocks him on social media, he tries to reignite their spark."
+  {
+   "name": "أنانتيكا سانيلكومار"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfFC2ceZxlRrhs3OSbALieFyINrLnO2PEZzfd5nSYwn3k1szlPM7WI89hfHCEJHt1k-Z32OkzMEGsPxw3eAUSdC_vF6kunErT6CR.jpg?r=e4b",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYaqjCuksXIgPdWZta7PqWt7tWd99HKHk3bkiaxTndv0Nx8ywcWwYaBNpswEB496supx5TCePTR42ZiZaqPfYZtLMKMhWelQOcAq.jpg?r=581",
-  "year": 2026,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "سومانت براباس"
-    },
-    {
-      "name": "أنانتيكا سانيلكومار"
-    },
-    {
-      "name": "يوبندرا لايميا"
-    },
-    {
-      "name": "ماني أغورلا"
-    },
-    {
-      "name": "ساي سوهان"
-    },
-    {
-      "name": "أنوباما كودوري"
-    },
-    {
-      "name": "نيلا بريا ديفولابالي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:55:58+00:00"
+  {
+   "name": "يوبندرا لايميا"
+  },
+  {
+   "name": "ماني أغورلا"
+  },
+  {
+   "name": "ساي سوهان"
+  },
+  {
+   "name": "أنوباما كودوري"
+  },
+  {
+   "name": "نيلا بريا ديفولابالي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فينو غوبال ريدي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:34:01+00:00"
 }

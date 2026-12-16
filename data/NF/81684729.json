@@ -1,58 +1,67 @@
 {
-  "platform": "NF",
-  "id": "81684729",
-  "url": "https://www.netflix.com/sa/title/81684729",
-  "type": "movie",
-  "title": {
-    "ar": "توأم وحب واحد",
-    "en": "You & Me & Me"
+ "platform": "NF",
+ "id": "81684729",
+ "url": "https://www.netflix.com/sa/title/81684729",
+ "type": "movie",
+ "title": {
+  "ar": "توأم وحب واحد",
+  "en": "You & Me & Me"
+ },
+ "description": {
+  "ar": "تربط بين الأختين التوأم \"يو\" و\"مي\" علاقة وثيقة لا مثيل لها… إلى أن يظهر في حياتهما بشكل مفاجئ مراهق وسيم يُدعى \"مارك\".",
+  "en": "Twin sisters You and Me share an intimate bond like no other — until a charming teenager named Mark abruptly enters their lives."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABb91eXSpfCFYY2bKWZNKwME5hpMwavSNwQEXAiW2zgvvuRb3xFfQmrQQ5tQVDJSNzzrET_a4zW6-uaRvVEMjT3J1qbHDscv2qoEx.jpg?r=c65",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZQVzz1JUYxYoBQFM7vNoNP2j1Sfn6Qibz5Lg7coWyx53PYIVlZ8pWKs27hglPYcw5qih7PvYyQBYiuTyoSg-6WxGfn-A9Tl4d0R.jpg?r=050",
+ "year": 2023,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ثيتيا جيرابورنسيلب"
   },
-  "description": {
-    "ar": "تربط بين الأختين التوأم \"يو\" و\"مي\" علاقة وثيقة لا مثيل لها… إلى أن يظهر في حياتهما بشكل مفاجئ مراهق وسيم يُدعى \"مارك\".",
-    "en": "Twin sisters You and Me share an intimate bond like no other — until a charming teenager named Mark abruptly enters their lives."
+  {
+   "name": "أنطوني بيسيريت"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABb91eXSpfCFYY2bKWZNKwME5hpMwavSNwQEXAiW2zgvvuRb3xFfQmrQQ5tQVDJSNzzrET_a4zW6-uaRvVEMjT3J1qbHDscv2qoEx.jpg?r=c65",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZQVzz1JUYxYoBQFM7vNoNP2j1Sfn6Qibz5Lg7coWyx53PYIVlZ8pWKs27hglPYcw5qih7PvYyQBYiuTyoSg-6WxGfn-A9Tl4d0R.jpg?r=050",
-  "year": null,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ثيتيا جيرابورنسيلب"
-    },
-    {
-      "name": "أنطوني بيسيريت"
-    },
-    {
-      "name": "سوباكسون تشايمونغكول"
-    },
-    {
-      "name": "ناتي نغامنيوبروم"
-    },
-    {
-      "name": "كارونا لوكتومثونغ"
-    },
-    {
-      "name": "نوتواسا سرينيوديك"
-    },
-    {
-      "name": "كنتابون جينداتويفول"
-    },
-    {
-      "name": "براتيا بيتونغ"
-    },
-    {
-      "name": "باساكورن سايسومبوت"
-    },
-    {
-      "name": "ياساكا تشايزورن"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:44:04+00:00"
+  {
+   "name": "سوباكسون تشايمونغكول"
+  },
+  {
+   "name": "ناتي نغامنيوبروم"
+  },
+  {
+   "name": "كارونا لوكتومثونغ"
+  },
+  {
+   "name": "نوتواسا سرينيوديك"
+  },
+  {
+   "name": "كنتابون جينداتويفول"
+  },
+  {
+   "name": "براتيا بيتونغ"
+  },
+  {
+   "name": "باساكورن سايسومبوت"
+  },
+  {
+   "name": "ياساكا تشايزورن"
+  }
+ ],
+ "crew": [
+  {
+   "name": "وانويا هونغفايفيتانا",
+   "job": "Director"
+  },
+  {
+   "name": "ويوان هونغفايفيتانا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:59:35+00:00"
 }

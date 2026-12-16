@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "60020557",
-  "url": "https://www.netflix.com/sa/title/60020557",
-  "type": "movie",
-  "title": {
-    "ar": "Heist",
-    "en": "Heist"
+ "platform": "NF",
+ "id": "60020557",
+ "url": "https://www.netflix.com/sa/title/60020557",
+ "type": "movie",
+ "title": {
+  "ar": "Heist",
+  "en": "Heist"
+ },
+ "description": {
+  "ar": "يوافق لص محترف على مضض أن يقوم بمهمة أخيرة، وهي سرقة شحنة جوية من الذهب السويسري... بعد ابتزازه على يد صديقه بائع السلع المسروقة.",
+  "en": "Master thief Joe Moore is blackmailed by his longtime partner into taking his nephew on one last dubious job: hitting a Swiss cargo plane full of gold."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABc_lklSR8IAuxs79vFOI8SSI4ySdM8-LA9Xuphdcm3bEKPUaRYCLeob8lZz7qzw78BA54qJ9_b8MvKH1gVswsjYlFJmwFU7k8yZ-.jpg?r=639",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRnZYMTdJWr99q0uGEQzvXVw20ZuL27QXdZEMa0IqCIqagrcwCNn5V4fr_3_kfC7IxgSf5SqMsVld9g6EJboRdwNEWrGUCUxYKoh.jpg?r=3a6",
+ "year": 2001,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جين هاكمان"
   },
-  "description": {
-    "ar": "يوافق لص محترف على مضض أن يقوم بمهمة أخيرة، وهي سرقة شحنة جوية من الذهب السويسري... بعد ابتزازه على يد صديقه بائع السلع المسروقة.",
-    "en": "Master thief Joe Moore is blackmailed by his longtime partner into taking his nephew on one last dubious job: hitting a Swiss cargo plane full of gold."
+  {
+   "name": "داني ديفيتو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABc_lklSR8IAuxs79vFOI8SSI4ySdM8-LA9Xuphdcm3bEKPUaRYCLeob8lZz7qzw78BA54qJ9_b8MvKH1gVswsjYlFJmwFU7k8yZ-.jpg?r=639",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRnZYMTdJWr99q0uGEQzvXVw20ZuL27QXdZEMa0IqCIqagrcwCNn5V4fr_3_kfC7IxgSf5SqMsVld9g6EJboRdwNEWrGUCUxYKoh.jpg?r=3a6",
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جين هاكمان"
-    },
-    {
-      "name": "داني ديفيتو"
-    },
-    {
-      "name": "ديلروي ليندو"
-    },
-    {
-      "name": "سام روكويل"
-    },
-    {
-      "name": "ريبيكا بيدغون"
-    },
-    {
-      "name": "ريكي جاي"
-    },
-    {
-      "name": "باتي لوبون"
-    },
-    {
-      "name": "كريستيان ماغوير"
-    },
-    {
-      "name": "أندرياس أبيرغيس"
-    },
-    {
-      "name": "توني كالابريتا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:44:13+00:00"
+  {
+   "name": "ديلروي ليندو"
+  },
+  {
+   "name": "سام روكويل"
+  },
+  {
+   "name": "ريبيكا بيدغون"
+  },
+  {
+   "name": "ريكي جاي"
+  },
+  {
+   "name": "باتي لوبون"
+  },
+  {
+   "name": "كريستيان ماغوير"
+  },
+  {
+   "name": "أندرياس أبيرغيس"
+  },
+  {
+   "name": "توني كالابريتا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ديفيد ماميت",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:59:46+00:00"
 }

@@ -1,31 +1,40 @@
 {
-  "platform": "NF",
-  "id": "81060096",
-  "url": "https://www.netflix.com/sa/title/81060096",
-  "type": "movie",
-  "title": {
-    "ar": "دانييل سوسا: نحن جيل فاسد",
-    "en": "Daniel Sosa: Maleducado"
+ "platform": "NF",
+ "id": "81060096",
+ "url": "https://www.netflix.com/sa/title/81060096",
+ "type": "movie",
+ "title": {
+  "ar": "دانييل سوسا: نحن جيل فاسد",
+  "en": "Daniel Sosa: Maleducado"
+ },
+ "description": {
+  "ar": "يسترجع \"دانييل سوسا\" أيام طفولته في عرضه الكوميدي الخاصّ الثاني، ويتأمّل التقاليد المكسيكيّة، ويكشف عن مشكلة فيلم \"كوكو\" الحقيقية.",
+  "en": "In his second stand-up special, Daniel Sosa reminisces about his childhood, ponders Mexican traditions and points out a major problem with \"Coco.\""
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYELR4iv5C03HWSG8bi6Lw072qvV7qQhjZA4aPLjHNtERuRJXimHRhGnNLOn5jS75u_gbT_mdcsJrSr1d76ZbR-dKnoXPaa01Ze6Du-jiRCMu385sKAHceLgrhcAsWTA4Q_8Ng.jpg?r=5ff",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaPlr-wpqq_OuELh_ZwzgJ7ifx4zPTVbh3k9VlEQONWlFhja90cGsJVCNbALHkGbJVzbVYjNslGWSQ50Eo3M8jpzbMxAe-iqMfP5.jpg?r=761",
+ "year": 2019,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "دانييل سوسا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أليكس دياز",
+   "job": "Director"
   },
-  "description": {
-    "ar": "يسترجع \"دانييل سوسا\" أيام طفولته في عرضه الكوميدي الخاصّ الثاني، ويتأمّل التقاليد المكسيكيّة، ويكشف عن مشكلة فيلم \"كوكو\" الحقيقية.",
-    "en": "In his second stand-up special, Daniel Sosa reminisces about his childhood, ponders Mexican traditions and points out a major problem with \"Coco.\""
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYELR4iv5C03HWSG8bi6Lw072qvV7qQhjZA4aPLjHNtERuRJXimHRhGnNLOn5jS75u_gbT_mdcsJrSr1d76ZbR-dKnoXPaa01Ze6Du-jiRCMu385sKAHceLgrhcAsWTA4Q_8Ng.jpg?r=5ff",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABbdClSFRUQCqCW4x6ZtPhZAJnvQ0pn-d59F2bxOVDug4m3vIi5jCyNf2VZbsqjb0n8TCMwyPn4qoedGPlvzNcq6vg1r6bx1a-hrv.jpg?r=0a5",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "دانييل سوسا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:54:17+00:00"
+  {
+   "name": "ماركوس بوكاي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:11:44+00:00"
 }

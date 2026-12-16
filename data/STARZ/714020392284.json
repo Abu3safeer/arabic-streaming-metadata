@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNMATBAKHHAYATY2023S01E001AR/ADMNMATBAKHHAYATY2023S01E001AR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNMATBAKHHAYATY2023S01E001AR/ADMNMATBAKHHAYATY2023S01E001AR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2023,
  "genres": [
   "طبخ"
  ],
@@ -359,8 +359,18 @@
    "episodes_count": 33
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "حياة الشيباني"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ألبرتو غايو",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:27:41+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:30:06+00:00"
 }

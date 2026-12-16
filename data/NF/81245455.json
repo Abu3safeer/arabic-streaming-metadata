@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81245455",
-  "url": "https://www.netflix.com/sa/title/81245455",
-  "type": "movie",
-  "title": {
-    "ar": "غول الجبل",
-    "en": "Troll"
+ "platform": "NF",
+ "id": "81245455",
+ "url": "https://www.netflix.com/sa/title/81245455",
+ "type": "movie",
+ "title": {
+  "ar": "غول الجبل",
+  "en": "Troll"
+ },
+ "description": {
+  "ar": "عندما يتسبّب انفجار في الجبال النرويجية بإيقاظ غول قديم، يُعيِّن المسؤولون عالِمة حفريات لا تهاب أي شيء لإيقافه قبل أن ينشر الدمار والموت.",
+  "en": "When an explosion in the Norwegian mountains awakens an ancient troll, officials appoint a fearless paleontologist to stop it from wreaking deadly havoc."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABb_JxvUmZeb-5H-igXYb-kcUPzi-el1OnOYohhLaxlLi-uVWveJN18_Zsx2ggFUx_tvAIMCnRzxdCammNFw5ZlNEDMOa3x1mUQrftzy5S66INh_rR1v2T1gvrCPGuIZh5V9XNw.jpg?r=b32",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABV8HPFifNO-YrBxIbjYiDywOd5qtlCFYBHIEw4Qd3dng3jYEuCp9wdtRGQmUiuS6MwcdKlXpWjMQB7xo8doEC6-fV7KDGkm6HRqT.jpg?r=f47",
+ "year": 2022,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "إيني ماريا فيلمان"
   },
-  "description": {
-    "ar": "عندما يتسبّب انفجار في الجبال النرويجية بإيقاظ غول قديم، يُعيِّن المسؤولون عالِمة حفريات لا تهاب أي شيء لإيقافه قبل أن ينشر الدمار والموت.",
-    "en": "When an explosion in the Norwegian mountains awakens an ancient troll, officials appoint a fearless paleontologist to stop it from wreaking deadly havoc."
+  {
+   "name": "كيم فالك"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABb_JxvUmZeb-5H-igXYb-kcUPzi-el1OnOYohhLaxlLi-uVWveJN18_Zsx2ggFUx_tvAIMCnRzxdCammNFw5ZlNEDMOa3x1mUQrftzy5S66INh_rR1v2T1gvrCPGuIZh5V9XNw.jpg?r=b32",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABV8HPFifNO-YrBxIbjYiDywOd5qtlCFYBHIEw4Qd3dng3jYEuCp9wdtRGQmUiuS6MwcdKlXpWjMQB7xo8doEC6-fV7KDGkm6HRqT.jpg?r=f47",
-  "year": 2022,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "إيني ماريا فيلمان"
-    },
-    {
-      "name": "كيم فالك"
-    },
-    {
-      "name": "مادس سيوغيرد بيتيرسن"
-    },
-    {
-      "name": "غور بي أيدزفول"
-    },
-    {
-      "name": "كارولينا فيكتوريا سليتينغ غارفانغ"
-    },
-    {
-      "name": "يوسف توش إيبرا"
-    },
-    {
-      "name": "بيارن يالدا"
-    },
-    {
-      "name": "أنيكي فون دير ليبي"
-    },
-    {
-      "name": "دينس تورهوي"
-    },
-    {
-      "name": "فريجو سوهايم"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:08:46+00:00"
+  {
+   "name": "مادس سيوغيرد بيتيرسن"
+  },
+  {
+   "name": "غور بي أيدزفول"
+  },
+  {
+   "name": "كارولينا فيكتوريا سليتينغ غارفانغ"
+  },
+  {
+   "name": "يوسف توش إيبرا"
+  },
+  {
+   "name": "بيارن يالدا"
+  },
+  {
+   "name": "أنيكي فون دير ليبي"
+  },
+  {
+   "name": "دينس تورهوي"
+  },
+  {
+   "name": "فريجو سوهايم"
+  }
+ ],
+ "crew": [
+  {
+   "name": "روار أوتاو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:42:06+00:00"
 }

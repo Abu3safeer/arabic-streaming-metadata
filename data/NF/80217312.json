@@ -1,40 +1,45 @@
 {
-  "platform": "NF",
-  "id": "80217312",
-  "url": "https://www.netflix.com/sa/title/80217312",
-  "type": "movie",
-  "title": {
-    "ar": "The Ritual",
-    "en": "The Ritual"
+ "platform": "NF",
+ "id": "80217312",
+ "url": "https://www.netflix.com/sa/title/80217312",
+ "type": "movie",
+ "title": {
+  "ar": "The Ritual",
+  "en": "The Ritual"
+ },
+ "description": {
+  "ar": "ينطلق أربعة أصدقاء تربطهم علاقة قديمة، لكنها متوترة، في رحلة مشي لمسافات طويلة في قلب الأدغال السويدية... وقد لا يعودون منها على الإطلاق.",
+  "en": "Four friends with a long-standing — but strained — connection take a hiking trip into the Swedish wilderness, from which they may never return."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABa27QDWmlgrPc8xPhKMQz70KGbut3x2yzMjjN-dTgyC_xqvW33jzOf4_G7j6I53arhPq4pIBGJku9lsN4-Aq-WNqFp_5px4nbSmNqKG4JN0cAY7IvL6uScpiS6638jVzGfLBYw.jpg?r=80c",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXBHIOu1bhlSfP-O72VTq-BVQEQsdAeeGKbTZWm8r6u7-CGGmtJU2W160sd7851ZKq5mND7eiv0ZYevvLibKFDo81zoQ7D5YEpbX.jpg?r=9ab",
+ "year": 2018,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أرشر علي"
   },
-  "description": {
-    "ar": "ينطلق أربعة أصدقاء تربطهم علاقة قديمة، لكنها متوترة، في رحلة مشي لمسافات طويلة في قلب الأدغال السويدية... وقد لا يعودون منها على الإطلاق.",
-    "en": "Four friends with a long-standing — but strained — connection take a hiking trip into the Swedish wilderness, from which they may never return."
+  {
+   "name": "روبرت جيمس كولير"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABa27QDWmlgrPc8xPhKMQz70KGbut3x2yzMjjN-dTgyC_xqvW33jzOf4_G7j6I53arhPq4pIBGJku9lsN4-Aq-WNqFp_5px4nbSmNqKG4JN0cAY7IvL6uScpiS6638jVzGfLBYw.jpg?r=80c",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أرشر علي"
-    },
-    {
-      "name": "روبرت جيمس كولير"
-    },
-    {
-      "name": "رافي سبال"
-    },
-    {
-      "name": "سام تروتون"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:06:18+00:00"
+  {
+   "name": "رافي سبال"
+  },
+  {
+   "name": "سام تروتون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ديفيد بروكنر",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:25:16+00:00"
 }

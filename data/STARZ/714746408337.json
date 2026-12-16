@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNTEKKGAMERSY2020S01E001AR/ADMNTEKKGAMERSY2020S01E001AR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNTEKKGAMERSY2020S01E001AR/ADMNTEKKGAMERSY2020S01E001AR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2020,
  "genres": [
   "ترفيه"
  ],
@@ -229,8 +229,18 @@
    "episodes_count": 20
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "عبد الله الغامدي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "داني صليبا",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:26:10+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:28:34+00:00"
 }

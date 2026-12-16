@@ -1,31 +1,40 @@
 {
-  "platform": "NF",
-  "id": "81111324",
-  "url": "https://www.netflix.com/sa/title/81111324",
-  "type": "movie",
-  "title": {
-    "ar": "العودة إلى الفضاء",
-    "en": "Return to Space"
+ "platform": "NF",
+ "id": "81111324",
+ "url": "https://www.netflix.com/sa/title/81111324",
+ "type": "movie",
+ "title": {
+  "ar": "العودة إلى الفضاء",
+  "en": "Return to Space"
+ },
+ "description": {
+  "ar": "ينطلق \"إيلون ماسك\" ومهندسو \"سبيس إكس\" في مهمّة تاريخية لإعادة روّاد فضاء وكالة ناسا إلى محطة الفضاء الدولية وإشعال ثورة في السفر إلى الفضاء.",
+  "en": "Elon Musk and SpaceX engineers embark on a historic mission to return NASA astronauts to the International Space Station and revolutionize space travel."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZtprR8yxbQqxtCKCbYDbPV6m9Je-QY-fhpiwzMBLhvn2gMtpOxhrpyjEyd3SkDa13ohfLEUiuXhwDoPovnC_jBC1mGp2MBzf_vVyehW9jU4IqPbKr-MI2lzsGzB4beoSTdbPA.jpg?r=902",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWrz8226inLF-F1etE5XfMCgXbm1mgaMp6PaEBDvOqDEGQy5x48ctJb0y6G66OR9036LsUkQfx5xE1wIJw0hoJAASz28RSC78mQD.jpg?r=f99",
+ "year": 2022,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "إيلون ماسك"
+  }
+ ],
+ "crew": [
+  {
+   "name": "إليزابيث تشاي فاسارهيلي",
+   "job": "Director"
   },
-  "description": {
-    "ar": "ينطلق \"إيلون ماسك\" ومهندسو \"سبيس إكس\" في مهمّة تاريخية لإعادة روّاد فضاء وكالة ناسا إلى محطة الفضاء الدولية وإشعال ثورة في السفر إلى الفضاء.",
-    "en": "Elon Musk and SpaceX engineers embark on a historic mission to return NASA astronauts to the International Space Station and revolutionize space travel."
-  },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZtprR8yxbQqxtCKCbYDbPV6m9Je-QY-fhpiwzMBLhvn2gMtpOxhrpyjEyd3SkDa13ohfLEUiuXhwDoPovnC_jBC1mGp2MBzf_vVyehW9jU4IqPbKr-MI2lzsGzB4beoSTdbPA.jpg?r=902",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWrz8226inLF-F1etE5XfMCgXbm1mgaMp6PaEBDvOqDEGQy5x48ctJb0y6G66OR9036LsUkQfx5xE1wIJw0hoJAASz28RSC78mQD.jpg?r=f99",
-  "year": 2022,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "إيلون ماسك"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:33:20+00:00"
+  {
+   "name": "جيمي تشين",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:19:16+00:00"
 }

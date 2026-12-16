@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81399298",
-  "url": "https://www.netflix.com/sa/title/81399298",
-  "type": "movie",
-  "title": {
-    "ar": "رحلة حبّي في عالم العصابات",
-    "en": "How I Fell in Love with a Gangster"
+ "platform": "NF",
+ "id": "81399298",
+ "url": "https://www.netflix.com/sa/title/81399298",
+ "type": "movie",
+ "title": {
+  "ar": "رحلة حبّي في عالم العصابات",
+  "en": "How I Fell in Love with a Gangster"
+ },
+ "description": {
+  "ar": "تروي امرأة غامضة قصّة سطوع وأفول نجم \"نيكوديم سكوتاركزاك\" (المعروف بـ\"نيكوش\")، أحد أكبر رجال العصابات في تاريخ \"بولندا\". من وحي قصّة حقيقية.",
+  "en": "A mysterious woman recounts the rise and fall of Nikodem \"Nikoś\" Skotarczak, one of the biggest gangsters in Poland's history. Inspired by a true story."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZwNn9QRqj7yLQl-RD2J-YuFNAOdjFDC8VstqUFeA_xteXpYJ2I2jt0RbLFNG1GlrWAj1Eif2rF6Q9rkoRQ5fGZpdQN9rH3snZh2Ns79fRk16H7qlT1I2BBQh5CzGdctdAIoGg.jpg?r=b57",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABabp9f5DGSaCVL-Xb9ERd0sagC9VjJhwX_UCJH7lB3k49vUOMkjf62t8K7QPmUllNK4RQlUAW9GZI9ZlXPS2k_qT6gN1pR0xO0mb.jpg?r=385",
+ "year": 2022,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "توماز فلوسوك"
   },
-  "description": {
-    "ar": "تروي امرأة غامضة قصّة سطوع وأفول نجم \"نيكوديم سكوتاركزاك\" (المعروف بـ\"نيكوش\")، أحد أكبر رجال العصابات في تاريخ \"بولندا\". من وحي قصّة حقيقية.",
-    "en": "A mysterious woman recounts the rise and fall of Nikodem \"Nikoś\" Skotarczak, one of the biggest gangsters in Poland's history. Inspired by a true story."
+  {
+   "name": "أنتوني كروليكوسكي"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZwNn9QRqj7yLQl-RD2J-YuFNAOdjFDC8VstqUFeA_xteXpYJ2I2jt0RbLFNG1GlrWAj1Eif2rF6Q9rkoRQ5fGZpdQN9rH3snZh2Ns79fRk16H7qlT1I2BBQh5CzGdctdAIoGg.jpg?r=b57",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABabp9f5DGSaCVL-Xb9ERd0sagC9VjJhwX_UCJH7lB3k49vUOMkjf62t8K7QPmUllNK4RQlUAW9GZI9ZlXPS2k_qT6gN1pR0xO0mb.jpg?r=385",
-  "year": 2022,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "توماز فلوسوك"
-    },
-    {
-      "name": "أنتوني كروليكوسكي"
-    },
-    {
-      "name": "أغنيشكا غروهوفسكا"
-    },
-    {
-      "name": "كريستينا ياندا"
-    },
-    {
-      "name": "سيباستيان فابيانسكي"
-    },
-    {
-      "name": "ماغدالينا لامبراسكا"
-    },
-    {
-      "name": "جوليا فينيافا ناركيفتش"
-    },
-    {
-      "name": "إريك لوبوس"
-    },
-    {
-      "name": "دافيد أوغرودنيك"
-    },
-    {
-      "name": "يانوش خابير"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:31:55+00:00"
+  {
+   "name": "أغنيشكا غروهوفسكا"
+  },
+  {
+   "name": "كريستينا ياندا"
+  },
+  {
+   "name": "سيباستيان فابيانسكي"
+  },
+  {
+   "name": "ماغدالينا لامبراسكا"
+  },
+  {
+   "name": "جوليا فينيافا ناركيفتش"
+  },
+  {
+   "name": "إريك لوبوس"
+  },
+  {
+   "name": "دافيد أوغرودنيك"
+  },
+  {
+   "name": "يانوش خابير"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ماتشي كافولسكي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:17:55+00:00"
 }

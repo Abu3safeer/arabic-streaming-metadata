@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADNOCPROLEAGUE20262027R10Y2026S01E001AR/ADMNADNOCPROLEAGUE20262027R10Y2026S01E001AR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADNOCPROLEAGUE20262027R10Y2026S01E001AR/ADMNADNOCPROLEAGUE20262027R10Y2026S01E001AR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2026,
  "genres": [
   "كرة القدم"
  ],
@@ -109,8 +109,18 @@
    "episodes_count": 8
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "متعدد"
+  }
+ ],
+ "crew": [
+  {
+   "name": "غير محدد",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:48:16+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:50:42+00:00"
 }

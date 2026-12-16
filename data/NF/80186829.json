@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "80186829",
-  "url": "https://www.netflix.com/sa/title/80186829",
-  "type": "movie",
-  "title": {
-    "ar": "راعي الأبرشية",
-    "en": "Nothing to Lose"
+ "platform": "NF",
+ "id": "80186829",
+ "url": "https://www.netflix.com/sa/title/80186829",
+ "type": "movie",
+ "title": {
+  "ar": "راعي الأبرشية",
+  "en": "Nothing to Lose"
+ },
+ "description": {
+  "ar": "تستعرض دراما السير الذاتية هذه رحلة صعود القائد البرازيلي البروتستانتي وعملاق الأعمال المثير للجدل \"إيدير ماسيدو\" إلى عالم الشهرة.",
+  "en": "This biographical drama traces the rise to fame of controversial Brazilian evangelical leader and business titan Edir Macedo."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXQ0WJ26U_WVMvog2zxLPMLrdX3IySbcjfPCJipqOqsFgG0JNsKT2iQCaB3B-DEsdV7y0ZY_0UdHogB7Ponci7RG_uYHXt5vqxJs.jpg?r=765",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWDxULi2qRbDb9nujT1HwW3ymBpTfPokY-NCWtpFF60IrB-WGrKVcxOS0hts8oVKojp-fiMDQHwFHuYVTcKn9pLZggus7d-AG2GK.jpg?r=351",
+ "year": 2018,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "بيترونيو غونتيجو"
   },
-  "description": {
-    "ar": "تستعرض دراما السير الذاتية هذه رحلة صعود القائد البرازيلي البروتستانتي وعملاق الأعمال المثير للجدل \"إيدير ماسيدو\" إلى عالم الشهرة.",
-    "en": "This biographical drama traces the rise to fame of controversial Brazilian evangelical leader and business titan Edir Macedo."
+  {
+   "name": "داي ميسكيتا"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXQ0WJ26U_WVMvog2zxLPMLrdX3IySbcjfPCJipqOqsFgG0JNsKT2iQCaB3B-DEsdV7y0ZY_0UdHogB7Ponci7RG_uYHXt5vqxJs.jpg?r=765",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABfR4vb-jj8q5y3rc5r2eoQtSBqgJnTIzXRJzfMlUlLhM7UH4W0sLVWaNQdCD0EZOsp8hvLJSDcr7vHIcqTNr0pOCjR54ISL5tTNW.jpg?r=b8a",
-  "year": 2025,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "بيترونيو غونتيجو"
-    },
-    {
-      "name": "داي ميسكيتا"
-    },
-    {
-      "name": "بيث غولارت"
-    },
-    {
-      "name": "دالتون فيغ"
-    },
-    {
-      "name": "إدواردو غالفاو"
-    },
-    {
-      "name": "أندريه غونسالفيس"
-    },
-    {
-      "name": "مارشللو آيرولدي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:48:50+00:00"
+  {
+   "name": "بيث غولارت"
+  },
+  {
+   "name": "دالتون فيغ"
+  },
+  {
+   "name": "إدواردو غالفاو"
+  },
+  {
+   "name": "أندريه غونسالفيس"
+  },
+  {
+   "name": "مارشللو آيرولدي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ألكسندر أفانسيني",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:29:11+00:00"
 }

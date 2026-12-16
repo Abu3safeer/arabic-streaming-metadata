@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70045021",
-  "url": "https://www.netflix.com/sa/title/70045021",
-  "type": "movie",
-  "title": {
-    "ar": "همس القلب",
-    "en": "Whisper of the Heart"
+ "platform": "NF",
+ "id": "70045021",
+ "url": "https://www.netflix.com/sa/title/70045021",
+ "type": "movie",
+ "title": {
+  "ar": "همس القلب",
+  "en": "Whisper of the Heart"
+ },
+ "description": {
+  "ar": "تكتشف التلميذة \"شيزوكو\" أن ثمة شخصًا قد استعار كل الكتب التي استعارتها من المكتبة قبلها، فتعزم على مقابلته وتحقيق أحلامها.",
+  "en": "After learning that all her library books were previously borrowed by the same person, schoolgirl Shizuku sets out to meet him and follow her dreams."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABX8Tf5tJNPavOumU9Rqc1eCZuqyjkY8lwSR1Q5eyyjvfOl9PHdTDuasZDwPdFQMzBgRLEZsPg1iYdgERJv6Fynl3cFwGi9lSfspR.jpg?r=42d",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZNhSHL7fd8rzGlIeydmhtXDxKyXx9J-Bi_m1jKQc2pjhYjfoPc4-sbh0-MtxtVhemjhOmFasw8QILbKiowBVoyJgJ7EyOpxwiEk.jpg?r=cb9",
+ "year": 1995,
+ "genres": [
+  "أنيمي"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "يوكو هونا"
   },
-  "description": {
-    "ar": "تكتشف التلميذة \"شيزوكو\" أن ثمة شخصًا قد استعار كل الكتب التي استعارتها من المكتبة قبلها، فتعزم على مقابلته وتحقيق أحلامها.",
-    "en": "After learning that all her library books were previously borrowed by the same person, schoolgirl Shizuku sets out to meet him and follow her dreams."
+  {
+   "name": "كازو تاكاهاشي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABX8Tf5tJNPavOumU9Rqc1eCZuqyjkY8lwSR1Q5eyyjvfOl9PHdTDuasZDwPdFQMzBgRLEZsPg1iYdgERJv6Fynl3cFwGi9lSfspR.jpg?r=42d",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أنيمي"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "يوكو هونا"
-    },
-    {
-      "name": "كازو تاكاهاشي"
-    },
-    {
-      "name": "تاكاشي تاتشيبانا"
-    },
-    {
-      "name": "شيغيرو موروي"
-    },
-    {
-      "name": "شيغيرو تسويوغوتشي"
-    },
-    {
-      "name": "كيجو كوباياشي"
-    },
-    {
-      "name": "يوري ياماشيتا"
-    },
-    {
-      "name": "مينامي تاكاياما"
-    },
-    {
-      "name": "مايكو كاياما"
-    },
-    {
-      "name": "يوشيمي ناكاجيما"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:54:47+00:00"
+  {
+   "name": "تاكاشي تاتشيبانا"
+  },
+  {
+   "name": "شيغيرو موروي"
+  },
+  {
+   "name": "شيغيرو تسويوغوتشي"
+  },
+  {
+   "name": "كيجو كوباياشي"
+  },
+  {
+   "name": "يوري ياماشيتا"
+  },
+  {
+   "name": "مينامي تاكاياما"
+  },
+  {
+   "name": "مايكو كاياما"
+  },
+  {
+   "name": "يوشيمي ناكاجيما"
+  }
+ ],
+ "crew": [
+  {
+   "name": "يوشيفومي كوندو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:12:15+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "82156122",
-  "url": "https://www.netflix.com/sa/title/82156122",
-  "type": "movie",
-  "title": {
-    "ar": "قوي البنية",
-    "en": "Dhurandhar"
+ "platform": "NF",
+ "id": "82156122",
+ "url": "https://www.netflix.com/sa/title/82156122",
+ "type": "movie",
+ "title": {
+  "ar": "قوي البنية",
+  "en": "Dhurandhar"
+ },
+ "description": {
+  "ar": "في مطلع الألفية الجديدة، يتسلل عميل متخفٍّ إلى عالم الجريمة في \"كراتشي\"، مخترقًا دوائر العصابات المتناحرة فيه للإطاحة بشبكة وحشية من الداخل.",
+  "en": "In the early 2000s, an undercover operative infiltrates Karachi's underworld, breaking into its inner circle to dismantle a violent nexus from within."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRq8qRagYKTfmwdUuj7SczxjZ81ZwbZQ27OWHHXq1_BI8mhMGYXw9UluYSC08nZ8p60-gd36qJZ-zY7i5DxIhfNZBMHfkmENtmpj.jpg?r=473",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcFHu_WwyAIKLq33wA3S6gUWQZ5Y5OO24Abe05P2qKkN5Ur_zvGRQ0CItDsTU10nUUK7kGxgtllaSS591p31vxlUALKJXzKB6PuC.jpg?r=61a",
+ "year": 2025,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "رانفير سينغ"
   },
-  "description": {
-    "ar": "في مطلع الألفية الجديدة، يتسلل عميل متخفٍّ إلى عالم الجريمة في \"كراتشي\"، مخترقًا دوائر العصابات المتناحرة فيه للإطاحة بشبكة وحشية من الداخل.",
-    "en": "In the early 2000s, an undercover operative infiltrates Karachi's underworld, breaking into its inner circle to dismantle a violent nexus from within."
+  {
+   "name": "أكشاي خانا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRq8qRagYKTfmwdUuj7SczxjZ81ZwbZQ27OWHHXq1_BI8mhMGYXw9UluYSC08nZ8p60-gd36qJZ-zY7i5DxIhfNZBMHfkmENtmpj.jpg?r=473",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcFHu_WwyAIKLq33wA3S6gUWQZ5Y5OO24Abe05P2qKkN5Ur_zvGRQ0CItDsTU10nUUK7kGxgtllaSS591p31vxlUALKJXzKB6PuC.jpg?r=61a",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "رانفير سينغ"
-    },
-    {
-      "name": "أكشاي خانا"
-    },
-    {
-      "name": "سانجاي دوت"
-    },
-    {
-      "name": "آر مادهافان"
-    },
-    {
-      "name": "أرجون رامبال"
-    },
-    {
-      "name": "سارا أرجون"
-    },
-    {
-      "name": "راكيش بيدي"
-    },
-    {
-      "name": "غوراف غيرا"
-    },
-    {
-      "name": "دانيش باندور"
-    },
-    {
-      "name": "ماناف غوهيل"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:53:55+00:00"
+  {
+   "name": "سانجاي دوت"
+  },
+  {
+   "name": "آر مادهافان"
+  },
+  {
+   "name": "أرجون رامبال"
+  },
+  {
+   "name": "سارا أرجون"
+  },
+  {
+   "name": "راكيش بيدي"
+  },
+  {
+   "name": "غوراف غيرا"
+  },
+  {
+   "name": "دانيش باندور"
+  },
+  {
+   "name": "ماناف غوهيل"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أديتيا دهار",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:11:14+00:00"
 }

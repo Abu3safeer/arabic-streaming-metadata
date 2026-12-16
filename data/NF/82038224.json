@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "82038224",
-  "url": "https://www.netflix.com/sa/title/82038224",
-  "type": "movie",
-  "title": {
-    "ar": "مغامرة أخيرة",
-    "en": "Fixed"
+ "platform": "NF",
+ "id": "82038224",
+ "url": "https://www.netflix.com/sa/title/82038224",
+ "type": "movie",
+ "title": {
+  "ar": "مغامرة أخيرة",
+  "en": "Fixed"
+ },
+ "description": {
+  "ar": "بعدما يكتشف كلب أنه سيخضع لعملية إخصاء، لا يتبقى أمامه سوى أربع وعشرين ساعة لخوض مغامرة أخيرة مع رفاقه كما لو أنه لن يعيش يومًا آخر، في هذه الكوميديا البذيئة للبالغين.",
+  "en": "After learning he's getting neutered, a dog has 24 hours to squeeze in one last balls-to-the-wall adventure with the boys in this raunchy adult comedy."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABW8QPVS5F-fOIWxQ3Rf7qCnLZXtT3aY-DSHU2OroBmlgdTmAIY_SfR-I5MGht0dKUOWW-s7VRoj9drSB7XNYAdyJeZOJC-MueCLFWDNkkntY-N-cWsSPjYK49gEg5ZJcgycIBQ.jpg?r=e8d",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfNmjGKfih0AynrFmV9nI4fCJc43cnmtLYe3g2N5gci_94kDtXxGJqeI19DcffLQIuY375a6nuoZgFFiFFplv8FEx1PiA-8nhF1b.jpg?r=26b",
+ "year": 2025,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "آدم ديفين"
   },
-  "description": {
-    "ar": "بعدما يكتشف كلب أنه سيخضع لعملية إخصاء، لا يتبقى أمامه سوى أربع وعشرين ساعة لخوض مغامرة أخيرة مع رفاقه كما لو أنه لن يعيش يومًا آخر، في هذه الكوميديا البذيئة للبالغين.",
-    "en": "After learning he's getting neutered, a dog has 24 hours to squeeze in one last balls-to-the-wall adventure with the boys in this raunchy adult comedy."
+  {
+   "name": "إدريس إلبا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABW8QPVS5F-fOIWxQ3Rf7qCnLZXtT3aY-DSHU2OroBmlgdTmAIY_SfR-I5MGht0dKUOWW-s7VRoj9drSB7XNYAdyJeZOJC-MueCLFWDNkkntY-N-cWsSPjYK49gEg5ZJcgycIBQ.jpg?r=e8d",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfNmjGKfih0AynrFmV9nI4fCJc43cnmtLYe3g2N5gci_94kDtXxGJqeI19DcffLQIuY375a6nuoZgFFiFFplv8FEx1PiA-8nhF1b.jpg?r=26b",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "آدم ديفين"
-    },
-    {
-      "name": "إدريس إلبا"
-    },
-    {
-      "name": "كاثرين هان"
-    },
-    {
-      "name": "فريد آرميسين"
-    },
-    {
-      "name": "بيك بينيت"
-    },
-    {
-      "name": "بوبي موينيهان"
-    },
-    {
-      "name": "ميشيل بوتو"
-    },
-    {
-      "name": "ريفر غالو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:10:46+00:00"
+  {
+   "name": "كاثرين هان"
+  },
+  {
+   "name": "فريد آرميسين"
+  },
+  {
+   "name": "بيك بينيت"
+  },
+  {
+   "name": "بوبي موينيهان"
+  },
+  {
+   "name": "ميشيل بوتو"
+  },
+  {
+   "name": "ريفر غالو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جيندي تارتاكوفسكي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:30:06+00:00"
 }

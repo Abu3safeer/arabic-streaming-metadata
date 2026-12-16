@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81212484",
-  "url": "https://www.netflix.com/sa/title/81212484",
-  "type": "movie",
-  "title": {
-    "ar": "مغامرات هيدي وكوكمان",
-    "en": "The Misadventures of Hedi and Cokeman"
+ "platform": "NF",
+ "id": "81212484",
+ "url": "https://www.netflix.com/sa/title/81212484",
+ "type": "movie",
+ "title": {
+  "ar": "مغامرات هيدي وكوكمان",
+  "en": "The Misadventures of Hedi and Cokeman"
+ },
+ "description": {
+  "ar": "كوميديا لاذعة مستوحاة من مسلسل الويب تدور أحداثها في \"باريس\"، حيث يستغلّ تاجرا مخدّرات مختلّان صلات قرابة ليحاولا رفع شأن عملهما الصغير.",
+  "en": "In Paris, two dysfunctional dealers use family ties to try to boost their small drug business in this crass comedy based on the webseries."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABY6yXg8d9Q5P6iYl3cwelIBskAbhOvZho-Rh7jwjjR1tJJey31bbMMJlNIpVV58pu6Ku3puUDhxvBDy6nVSjWCPmqn8AxUfgEIBg9A1SsooZ52PtV6-AxJCqIuUtxR0ZRdpkpA.jpg?r=fa1",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVzTofDe1-qnO90Ie7GrgJkrIwnbBue02i2L5SRAyHATUDemqz9YrgxVFoZrZLhbNd3bNmNooUFYJsZ9QffU7uIC5W1Oi3Eb8Ygq.jpg?r=aa8",
+ "year": 2021,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "إيدي بوشنافة"
   },
-  "description": {
-    "ar": "كوميديا لاذعة مستوحاة من مسلسل الويب تدور أحداثها في \"باريس\"، حيث يستغلّ تاجرا مخدّرات مختلّان صلات قرابة ليحاولا رفع شأن عملهما الصغير.",
-    "en": "In Paris, two dysfunctional dealers use family ties to try to boost their small drug business in this crass comedy based on the webseries."
+  {
+   "name": "ناسيم ليس"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABY6yXg8d9Q5P6iYl3cwelIBskAbhOvZho-Rh7jwjjR1tJJey31bbMMJlNIpVV58pu6Ku3puUDhxvBDy6nVSjWCPmqn8AxUfgEIBg9A1SsooZ52PtV6-AxJCqIuUtxR0ZRdpkpA.jpg?r=fa1",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVzTofDe1-qnO90Ie7GrgJkrIwnbBue02i2L5SRAyHATUDemqz9YrgxVFoZrZLhbNd3bNmNooUFYJsZ9QffU7uIC5W1Oi3Eb8Ygq.jpg?r=aa8",
-  "year": 2021,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "إيدي بوشنافة"
-    },
-    {
-      "name": "ناسيم ليس"
-    },
-    {
-      "name": "فريد تيستوت"
-    },
-    {
-      "name": "جولي فيرييه"
-    },
-    {
-      "name": "بينجامين ترانييه"
-    },
-    {
-      "name": "أوغ جوردان"
-    },
-    {
-      "name": "شارلوت غابريس"
-    },
-    {
-      "name": "فينسون ديسانيا"
-    },
-    {
-      "name": "نينا كيبيكيون"
-    },
-    {
-      "name": "حكيم جميلي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:42:16+00:00"
+  {
+   "name": "فريد تيستوت"
+  },
+  {
+   "name": "جولي فيرييه"
+  },
+  {
+   "name": "بينجامين ترانييه"
+  },
+  {
+   "name": "أوغ جوردان"
+  },
+  {
+   "name": "شارلوت غابريس"
+  },
+  {
+   "name": "فينسون ديسانيا"
+  },
+  {
+   "name": "نينا كيبيكيون"
+  },
+  {
+   "name": "حكيم جميلي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جوليان رويال",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:57:17+00:00"
 }

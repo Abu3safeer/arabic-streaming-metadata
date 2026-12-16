@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81509477",
-  "url": "https://www.netflix.com/sa/title/81509477",
-  "type": "movie",
-  "title": {
-    "ar": "سترومبولي",
-    "en": "Stromboli"
+ "platform": "NF",
+ "id": "81509477",
+ "url": "https://www.netflix.com/sa/title/81509477",
+ "type": "movie",
+ "title": {
+  "ar": "سترومبولي",
+  "en": "Stromboli"
+ },
+ "description": {
+  "ar": "تلتحق امرأة تطاردها ذكريات زواجها المحطم وشجار مع ابنتها بمنتجع للمساعدة الذاتية، يتسم بالصرامة، عندما تنحرف عطلتها عن مسارها.",
+  "en": "Haunted by memories of her broken marriage and a fight with her daughter, a woman joins an intense self-help retreat when her vacation goes awry."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVCoLSxd5TOLag3hUMzI4A96dXE5052EuyOVOBidOFYiCvq9eho4PfRlIVZSd-DUcReoZFQoTL9DevuR2icjeH7kTRPPgG-webomOh_ZDhc3oSee24N-c91Chkiy-4ecpUkJQA.jpg?r=197",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABURpnMLa-NhDek55I9a_bi2O3C8L7EZ6-AiZw8CACdzsRC4p_2BxVdFm_tCjMwmoY662ksqt9eAwvOoqSbIqn2C39IBWNAaEKLge.jpg?r=16e",
+ "year": 2022,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "إليز شاب"
   },
-  "description": {
-    "ar": "تلتحق امرأة تطاردها ذكريات زواجها المحطم وشجار مع ابنتها بمنتجع للمساعدة الذاتية، يتسم بالصرامة، عندما تنحرف عطلتها عن مسارها.",
-    "en": "Haunted by memories of her broken marriage and a fight with her daughter, a woman joins an intense self-help retreat when her vacation goes awry."
+  {
+   "name": "تيم مكينيري"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVCoLSxd5TOLag3hUMzI4A96dXE5052EuyOVOBidOFYiCvq9eho4PfRlIVZSd-DUcReoZFQoTL9DevuR2icjeH7kTRPPgG-webomOh_ZDhc3oSee24N-c91Chkiy-4ecpUkJQA.jpg?r=197",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABURpnMLa-NhDek55I9a_bi2O3C8L7EZ6-AiZw8CACdzsRC4p_2BxVdFm_tCjMwmoY662ksqt9eAwvOoqSbIqn2C39IBWNAaEKLge.jpg?r=16e",
-  "year": 2023,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "إليز شاب"
-    },
-    {
-      "name": "تيم مكينيري"
-    },
-    {
-      "name": "كريستيان هيلبورغ"
-    },
-    {
-      "name": "بيتر إيمريتس"
-    },
-    {
-      "name": "آنا تشانسلور"
-    },
-    {
-      "name": "نيرجا نيك"
-    },
-    {
-      "name": "تاز مونيانيتسا"
-    },
-    {
-      "name": "ماريسا فان أيلي"
-    },
-    {
-      "name": "أدريانو كياراميدا"
-    },
-    {
-      "name": "سيموني كوبو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:04:46+00:00"
+  {
+   "name": "كريستيان هيلبورغ"
+  },
+  {
+   "name": "بيتر إيمريتس"
+  },
+  {
+   "name": "آنا تشانسلور"
+  },
+  {
+   "name": "نيرجا نيك"
+  },
+  {
+   "name": "تاز مونيانيتسا"
+  },
+  {
+   "name": "ماريسا فان أيلي"
+  },
+  {
+   "name": "أدريانو كياراميدا"
+  },
+  {
+   "name": "سيموني كوبو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ميخيل فان إيرب",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:39:21+00:00"
 }

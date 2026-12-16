@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "82083479",
-  "url": "https://www.netflix.com/sa/title/82083479",
-  "type": "movie",
-  "title": {
-    "ar": "الدائرة",
-    "en": "Daayra"
+ "platform": "NF",
+ "id": "82083479",
+ "url": "https://www.netflix.com/sa/title/82083479",
+ "type": "movie",
+ "title": {
+  "ar": "الدائرة",
+  "en": "Daayra"
+ },
+ "description": {
+  "ar": "حين يُقتل أربعة مشتبه بهم أثناء احتجازهم لدى الشرطة، يتعيّن على محقّقة كشف ما إذا كانت العملية قانونية أم تحركًا مدبّرًا.",
+  "en": "When four suspects are killed in police custody, an investigator must unearth whether it was a lawful operation — or a calculated move."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABV7EhJTHNpFYwu0UktflO2qjFtiYS9MrUoyswRuVVIT5M2yKp0SQ7tRMwJfJar25toRd6Jnryt7df97eaOXaPXoIRos68iUl4G3S.jpg?r=515",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdFmiw7Gv2FUjh_dirOsbuXd9hux0GPbo49mB1FALa7Jv9Lj6dvcAnj0dTGB5emQZY2gip6Jqq6Q9m_a7SgRyUcUIoPrm3G4Tvz0.jpg?r=a55",
+ "year": 2026,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كارينا كابور"
   },
-  "description": {
-    "ar": "حين يُقتل أربعة مشتبه بهم أثناء احتجازهم لدى الشرطة، يتعيّن على محقّقة كشف ما إذا كانت العملية قانونية أم تحركًا مدبّرًا.",
-    "en": "When four suspects are killed in police custody, an investigator must unearth whether it was a lawful operation — or a calculated move."
+  {
+   "name": "بريثفيراج سوكوماران"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABV7EhJTHNpFYwu0UktflO2qjFtiYS9MrUoyswRuVVIT5M2yKp0SQ7tRMwJfJar25toRd6Jnryt7df97eaOXaPXoIRos68iUl4G3S.jpg?r=515",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdFmiw7Gv2FUjh_dirOsbuXd9hux0GPbo49mB1FALa7Jv9Lj6dvcAnj0dTGB5emQZY2gip6Jqq6Q9m_a7SgRyUcUIoPrm3G4Tvz0.jpg?r=a55",
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كارينا كابور"
-    },
-    {
-      "name": "بريثفيراج سوكوماران"
-    },
-    {
-      "name": "جيتيندرا جوشي"
-    },
-    {
-      "name": "كشيتي جوغ"
-    },
-    {
-      "name": "بيسوابتي ساركار"
-    },
-    {
-      "name": "سانديش كولكارني"
-    },
-    {
-      "name": "تروبتي كامكار"
-    },
-    {
-      "name": "أوبيندرا تشوهان"
-    },
-    {
-      "name": "يوجوال تشوبرا"
-    },
-    {
-      "name": "بريج بوشان شوكلا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:06:29+00:00"
+  {
+   "name": "جيتيندرا جوشي"
+  },
+  {
+   "name": "كشيتي جوغ"
+  },
+  {
+   "name": "بيسوابتي ساركار"
+  },
+  {
+   "name": "سانديش كولكارني"
+  },
+  {
+   "name": "تروبتي كامكار"
+  },
+  {
+   "name": "أوبيندرا تشوهان"
+  },
+  {
+   "name": "يوجوال تشوبرا"
+  },
+  {
+   "name": "بريج بوشان شوكلا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ميجنا غولزار",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:25:32+00:00"
 }

@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "70259170",
-  "url": "https://www.netflix.com/sa/title/70259170",
-  "type": "movie",
-  "title": {
-    "ar": "Oblivion",
-    "en": "Oblivion"
+ "platform": "NF",
+ "id": "70259170",
+ "url": "https://www.netflix.com/sa/title/70259170",
+ "type": "movie",
+ "title": {
+  "ar": "Oblivion",
+  "en": "Oblivion"
+ },
+ "description": {
+  "ar": "على أرض المستقبل التي مزّقتها الحرب، يحافظ القائد \"جاك هاربر\" على الطائرات الدفاعية لحماية الكوكب، بينما تدخل مركبة فضائيّة معطّلة إلى أرضه.",
+  "en": "A drone technician sets out to unlock the secrets of a nearly abandoned future Earth after finding a crashed spacecraft carrying a mysterious woman."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbSuI-kvLSLcVqVmMYzVEOiJUK3PfYDGHfXtru8z6eETPahINaHc1BRzZdEXg-aT4Sa0qR5RGBr-7-r9heA0rUe-IVdqeAcOFOJA.jpg?r=ce0",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfYXWM5NPayYlqBWTF6i5sZ3ccl0_q5K5w-7gRzzkQ7snij43gZQ1faHiR0UaHdgjkWguw2y1VdWMNDnb2exslJpet4Hotvvtmak.jpg?r=201",
+ "year": 2013,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "توم كروز"
   },
-  "description": {
-    "ar": "على أرض المستقبل التي مزّقتها الحرب، يحافظ القائد \"جاك هاربر\" على الطائرات الدفاعية لحماية الكوكب، بينما تدخل مركبة فضائيّة معطّلة إلى أرضه.",
-    "en": "A drone technician sets out to unlock the secrets of a nearly abandoned future Earth after finding a crashed spacecraft carrying a mysterious woman."
+  {
+   "name": "مورغان فريمان"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbSuI-kvLSLcVqVmMYzVEOiJUK3PfYDGHfXtru8z6eETPahINaHc1BRzZdEXg-aT4Sa0qR5RGBr-7-r9heA0rUe-IVdqeAcOFOJA.jpg?r=ce0",
-  "backdrop": "https://occ-0-989-1360.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfYXWM5NPayYlqBWTF6i5sZ3ccl0_q5K5w-7gRzzkQ7snij43gZQ1faHiR0UaHdgjkWguw2y1VdWMNDnb2exslJpet4Hotvvtmak.jpg?r=201",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "توم كروز"
-    },
-    {
-      "name": "مورغان فريمان"
-    },
-    {
-      "name": "أولغا كيريلينكو"
-    },
-    {
-      "name": "أندريا رايزبورو"
-    },
-    {
-      "name": "نيكولاي كوستر والداو"
-    },
-    {
-      "name": "ميليسا ليو"
-    },
-    {
-      "name": "زوي بيل"
-    },
-    {
-      "name": "أبيغيل لو"
-    },
-    {
-      "name": "إيزابيل لو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-14T18:53:28+00:00"
+  {
+   "name": "أولغا كيريلينكو"
+  },
+  {
+   "name": "أندريا رايزبورو"
+  },
+  {
+   "name": "نيكولاي كوستر والداو"
+  },
+  {
+   "name": "ميليسا ليو"
+  },
+  {
+   "name": "زوي بيل"
+  },
+  {
+   "name": "أبيغيل لو"
+  },
+  {
+   "name": "إيزابيل لو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جوزيف كوسينسكي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:15:09+00:00"
 }

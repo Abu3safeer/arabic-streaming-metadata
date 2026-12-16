@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-primetarget-avod/AVODSERALANYY2012S01E001AR/AVODSERALANYY2012S01E001AR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-primetarget-avod/AVODSERALANYY2012S01E001AR/AVODSERALANYY2012S01E001AR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2012,
  "genres": [
   "إثارة وتشويق",
   "جريمة"
@@ -330,8 +330,24 @@
    "episodes_count": 30
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "غادة عادل"
+  },
+  {
+   "name": "أحمد فهمي"
+  },
+  {
+   "name": "إياد نصار"
+  }
+ ],
+ "crew": [
+  {
+   "name": "غادة سليم",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:33:12+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:35:37+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81696795",
-  "url": "https://www.netflix.com/sa/title/81696795",
-  "type": "movie",
-  "title": {
-    "ar": "منزل للإيجار",
-    "en": "Home for Rent"
+ "platform": "NF",
+ "id": "81696795",
+ "url": "https://www.netflix.com/sa/title/81696795",
+ "type": "movie",
+ "title": {
+  "ar": "منزل للإيجار",
+  "en": "Home for Rent"
+ },
+ "description": {
+  "ar": "عندما يَظهر الجانب الشرير لمستأجرتي منزلها، تصاب صاحبة منزل بالذعر من طائفة يبدو أنها فتنت زوجها… وتستهدف ابنتها.",
+  "en": "When her good tenants go bad, a landlord finds herself terrorized by a cult that seemingly has her husband enthralled — and her daughter in its sights."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSGf9x-ajYiq5Y_s0XT_5g3bN4n8BmpV0wiYXU1KL4Z4eR5J1MowCi_VizGaFE2stdcGqjCoJVdEVnGd105HZW8BUaY2w8w81Ihf.jpg?r=c8c",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABR_hD2SRrWewDGcZC6ZLp8Xg_TUoPzBC6uMSTMG4L4QSF2bmShGnYf76xftPlZ4rNoLPSR7EeWSehDyXVtEEbfgEQ4t78r_hvFsE.jpg?r=7a1",
+ "year": 2023,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "نيثا جيرايونغيرن"
   },
-  "description": {
-    "ar": "عندما يَظهر الجانب الشرير لمستأجرتي منزلها، تصاب صاحبة منزل بالذعر من طائفة يبدو أنها فتنت زوجها… وتستهدف ابنتها.",
-    "en": "When her good tenants go bad, a landlord finds herself terrorized by a cult that seemingly has her husband enthralled — and her daughter in its sights."
+  {
+   "name": "سوكولاوات كانارو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSGf9x-ajYiq5Y_s0XT_5g3bN4n8BmpV0wiYXU1KL4Z4eR5J1MowCi_VizGaFE2stdcGqjCoJVdEVnGd105HZW8BUaY2w8w81Ihf.jpg?r=c8c",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABR_hD2SRrWewDGcZC6ZLp8Xg_TUoPzBC6uMSTMG4L4QSF2bmShGnYf76xftPlZ4rNoLPSR7EeWSehDyXVtEEbfgEQ4t78r_hvFsE.jpg?r=7a1",
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "نيثا جيرايونغيرن"
-    },
-    {
-      "name": "سوكولاوات كانارو"
-    },
-    {
-      "name": "بينباك سيريكول"
-    },
-    {
-      "name": "ثانيافات مايوراليلا"
-    },
-    {
-      "name": "نامفون باكدي"
-    },
-    {
-      "name": "سوفيثاك تشاتسورياوونغ"
-    },
-    {
-      "name": "ناتنيفابورن إنغامورنرات"
-    },
-    {
-      "name": "باواريسا سوراثين"
-    },
-    {
-      "name": "بيرانباتش تياوساكول"
-    },
-    {
-      "name": "توفا مانيبراسوبتشوك"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:44:38+00:00"
+  {
+   "name": "بينباك سيريكول"
+  },
+  {
+   "name": "ثانيافات مايوراليلا"
+  },
+  {
+   "name": "نامفون باكدي"
+  },
+  {
+   "name": "سوفيثاك تشاتسورياوونغ"
+  },
+  {
+   "name": "ناتنيفابورن إنغامورنرات"
+  },
+  {
+   "name": "باواريسا سوراثين"
+  },
+  {
+   "name": "بيرانباتش تياوساكول"
+  },
+  {
+   "name": "توفا مانيبراسوبتشوك"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سوفون ساكدافيسيت",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:00:15+00:00"
 }

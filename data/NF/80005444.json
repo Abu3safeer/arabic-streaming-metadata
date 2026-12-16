@@ -1,27 +1,36 @@
 {
-  "platform": "NF",
-  "id": "80005444",
-  "url": "https://www.netflix.com/sa/title/80005444",
-  "type": "movie",
-  "title": {
-    "ar": "Print the Legend",
-    "en": "Print the Legend"
+ "platform": "NF",
+ "id": "80005444",
+ "url": "https://www.netflix.com/sa/title/80005444",
+ "type": "movie",
+ "title": {
+  "ar": "Print the Legend",
+  "en": "Print the Legend"
+ },
+ "description": {
+  "ar": "يؤرِخ هذا الوثائقي الأصلي الفائز بالجائزة، المنافسة بين الشركات لريادة سوق الطباعة ثلاثية الأبعاد؛ كونها الطفرة التكنولوجية القادمة.",
+  "en": "This award-winning, original documentary chronicles the race for market leadership in 3D printing, the next wave of technological evolution."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaDRcjmAN_4HCTIrmP3jstP0J18kMu_PQKtru-6hKugWyaO2KGghbqWlC0WbGZMkcoIzhBJo0YTGe0kuioeHqhh6Upmwrs2-dmn_3HRT7yUiDfJGhs55nyPT10OFMuv-7IUjkA.jpg?r=bf3",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABRgiMMrp8y7sUoopFUgOcDwUB-FuQZJ2IrBMRZEPyyJcA0en526Nn4c1slsTfCRHPWQjKgalVjbs5-UcL06kWenN94EZ5r_RxchL.jpg?r=dff",
+ "year": 2014,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [],
+ "crew": [
+  {
+   "name": "لويس لوبيز",
+   "job": "Director"
   },
-  "description": {
-    "ar": "يؤرِخ هذا الوثائقي الأصلي الفائز بالجائزة، المنافسة بين الشركات لريادة سوق الطباعة ثلاثية الأبعاد؛ كونها الطفرة التكنولوجية القادمة.",
-    "en": "This award-winning, original documentary chronicles the race for market leadership in 3D printing, the next wave of technological evolution."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaDRcjmAN_4HCTIrmP3jstP0J18kMu_PQKtru-6hKugWyaO2KGghbqWlC0WbGZMkcoIzhBJo0YTGe0kuioeHqhh6Upmwrs2-dmn_3HRT7yUiDfJGhs55nyPT10OFMuv-7IUjkA.jpg?r=bf3",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:07:12+00:00"
+  {
+   "name": "كلاي تويل",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:41:01+00:00"
 }

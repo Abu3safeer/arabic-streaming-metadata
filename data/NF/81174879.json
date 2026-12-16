@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81174879",
-  "url": "https://www.netflix.com/sa/title/81174879",
-  "type": "movie",
-  "title": {
-    "ar": "منقذو ماليبو: المهمة الجديدة",
-    "en": "Malibu Rescue: The Next Wave"
+ "platform": "NF",
+ "id": "81174879",
+ "url": "https://www.netflix.com/sa/title/81174879",
+ "type": "movie",
+ "title": {
+  "ar": "منقذو ماليبو: المهمة الجديدة",
+  "en": "Malibu Rescue: The Next Wave"
+ },
+ "description": {
+  "ar": "حين تسطع شمس الصيف في سماء \"ماليبو\"، ينطلق فريق \"فلاوندر\" إلى الشاطئ لاستضافة مسابقة \"بيتش ماستر\" الدولية والمنافسة فيها على نحو غير متوقّع.",
+  "en": "As summer returns to Malibu, Team Flounder takes to the beach to host — and unexpectedly compete in — the International Beachmaster Competition."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWgmlZp4BTxfsFd7exnEduJKfaVf_WxGhx0ds0h19xJjQWhUXoQUQ2WNRhduqw_6el-BGRXmbl_n78_8IWFcBdPMOMfsyJyM0iakQLPCqK7J8XPM35HqB56_s7Pg3Ek7B7joLw.jpg?r=a82",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQWHERaPlRhHwyQbW0X-zybUOIE_2yiLG7vSel1znYFAXx5dYtvQd_4eX1tOlfNgV2X64YwZJH8Ra8OKbwT9zCBNN5Evhpfp2gg-.jpg?r=a3f",
+ "year": 2020,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ريكاردو أورتادو"
   },
-  "description": {
-    "ar": "حين تسطع شمس الصيف في سماء \"ماليبو\"، ينطلق فريق \"فلاوندر\" إلى الشاطئ لاستضافة مسابقة \"بيتش ماستر\" الدولية والمنافسة فيها على نحو غير متوقّع.",
-    "en": "As summer returns to Malibu, Team Flounder takes to the beach to host — and unexpectedly compete in — the International Beachmaster Competition."
+  {
+   "name": "بريانا إيدي"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWgmlZp4BTxfsFd7exnEduJKfaVf_WxGhx0ds0h19xJjQWhUXoQUQ2WNRhduqw_6el-BGRXmbl_n78_8IWFcBdPMOMfsyJyM0iakQLPCqK7J8XPM35HqB56_s7Pg3Ek7B7joLw.jpg?r=a82",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQWHERaPlRhHwyQbW0X-zybUOIE_2yiLG7vSel1znYFAXx5dYtvQd_4eX1tOlfNgV2X64YwZJH8Ra8OKbwT9zCBNN5Evhpfp2gg-.jpg?r=a3f",
-  "year": 2020,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ريكاردو أورتادو"
-    },
-    {
-      "name": "بريانا إيدي"
-    },
-    {
-      "name": "جاكي جيكوبسون"
-    },
-    {
-      "name": "آبي دونيلي"
-    },
-    {
-      "name": "ألكويا برونسون"
-    },
-    {
-      "name": "جيف ميتشام"
-    },
-    {
-      "name": "إيلا غروس"
-    },
-    {
-      "name": "كارلوس سانسون"
-    },
-    {
-      "name": "جيه تي نيل"
-    },
-    {
-      "name": "كامارون إنغلز"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:49:36+00:00"
+  {
+   "name": "جاكي جيكوبسون"
+  },
+  {
+   "name": "آبي دونيلي"
+  },
+  {
+   "name": "ألكويا برونسون"
+  },
+  {
+   "name": "جيف ميتشام"
+  },
+  {
+   "name": "إيلا غروس"
+  },
+  {
+   "name": "كارلوس سانسون"
+  },
+  {
+   "name": "جيه تي نيل"
+  },
+  {
+   "name": "كامارون إنغلز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سافاج ستيف هولاند",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:29:31+00:00"
 }

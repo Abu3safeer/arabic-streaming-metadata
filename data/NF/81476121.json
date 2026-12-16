@@ -1,27 +1,36 @@
 {
-  "platform": "NF",
-  "id": "81476121",
-  "url": "https://www.netflix.com/sa/title/81476121",
-  "type": "movie",
-  "title": {
-    "ar": "ملك الفرص الثانية",
-    "en": "The Saint of Second Chances"
+ "platform": "NF",
+ "id": "81476121",
+ "url": "https://www.netflix.com/sa/title/81476121",
+ "type": "movie",
+ "title": {
+  "ar": "ملك الفرص الثانية",
+  "en": "The Saint of Second Chances"
+ },
+ "description": {
+  "ar": "أسست أسرة إرثها في رياضة البيسبول بأسلوب مرح، وكادت أن تقضي عليه كارثة سببتها أسطوانات موسيقى الديسكو. استكشف العودة الاستثنائية للصدارة في هذا الوثائقي الذي يدور حول \"مايك فيك\".",
+  "en": "A baseball dynasty built on fun — and a disco disaster that nearly undid it all. Explore the comeback of a lifetime in this documentary about Mike Veeck."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZdTedw2Pv4-h73HU8nlJqtB4eGSAn5oF9YuuUMJWtwSoDsQeikoqFLPxlXJWicEBaHXIvJ7kx9xWfERaq7E3wTTMwTRyKuN_2Yg5EUZu4l5iOCh7GoAJ0KbFD6_QVCCP9cqnw.jpg?r=c54",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTH-TRFsPIIFy4h3aNe5XN4dknkaWFdvETJaLq0b3xvkn3SR7iKN2KSvv7BGdQkzlla-PaNYZR1ohXcUrfBee0Cwpk4yigxJIZ6r.jpg?r=48c",
+ "year": 2023,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [],
+ "crew": [
+  {
+   "name": "مورغان نيفيل",
+   "job": "Director"
   },
-  "description": {
-    "ar": "أسست أسرة إرثها في رياضة البيسبول بأسلوب مرح، وكادت أن تقضي عليه كارثة سببتها أسطوانات موسيقى الديسكو. استكشف العودة الاستثنائية للصدارة في هذا الوثائقي الذي يدور حول \"مايك فيك\".",
-    "en": "A baseball dynasty built on fun — and a disco disaster that nearly undid it all. Explore the comeback of a lifetime in this documentary about Mike Veeck."
-  },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZdTedw2Pv4-h73HU8nlJqtB4eGSAn5oF9YuuUMJWtwSoDsQeikoqFLPxlXJWicEBaHXIvJ7kx9xWfERaq7E3wTTMwTRyKuN_2Yg5EUZu4l5iOCh7GoAJ0KbFD6_QVCCP9cqnw.jpg?r=c54",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTH-TRFsPIIFy4h3aNe5XN4dknkaWFdvETJaLq0b3xvkn3SR7iKN2KSvv7BGdQkzlla-PaNYZR1ohXcUrfBee0Cwpk4yigxJIZ6r.jpg?r=48c",
-  "year": 2023,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:42:04+00:00"
+  {
+   "name": "جيف مالمبرغ",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:57:00+00:00"
 }

@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "81765140",
-  "url": "https://www.netflix.com/sa/title/81765140",
-  "type": "movie",
-  "title": {
-    "ar": "ناندو بين عالمين - فيلم من عالم \"حواري ساو باولو”",
-    "en": "Nando Between Two Worlds - A Sintonia Film"
+ "platform": "NF",
+ "id": "81765140",
+ "url": "https://www.netflix.com/sa/title/81765140",
+ "type": "movie",
+ "title": {
+  "ar": "ناندو بين عالمين - فيلم من عالم \"حواري ساو باولو”",
+  "en": "Nando Between Two Worlds - A Sintonia Film"
+ },
+ "description": {
+  "ar": "بين استقرار عائلته والتزامات عالم الجريمة الخفي، يواجه \"ناندو\" خيارًا مستحيلًا، ليحدد أخيرًا أين يكمن ولاؤه الحقيقي.",
+  "en": "Caught between family life and his obligations to the criminal underworld, Nando faces an impossible choice about where his true loyalties lie."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQ91Zugke3VICRE987tU7Wd5I0fvDSzYhUu5w1M9WMlQpqme6aUf4D-g7ONXVoTl1xtLPCQeLwuq4hrCISBJiY2YqjIxkpvH5RT3E8cH7L7D1UMBI-YhkJB1pPG_xTz3Ow0cKA.jpg?r=fec",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfCQuUo-3bpnGMm3iKnIGScYiSYPVlnDvGLlSy5eNAofQ1ac6BtfOuD3iILtGDNToC2PW3jXdole94vplZweP4YnVAkqkC6tZo8U.jpg?r=206",
+ "year": 2026,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كريستيان ماليروس"
   },
-  "description": {
-    "ar": "بين استقرار عائلته والتزامات عالم الجريمة الخفي، يواجه \"ناندو\" خيارًا مستحيلًا، ليحدد أخيرًا أين يكمن ولاؤه الحقيقي.",
-    "en": "Caught between family life and his obligations to the criminal underworld, Nando faces an impossible choice about where his true loyalties lie."
+  {
+   "name": "جوتابي"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQ91Zugke3VICRE987tU7Wd5I0fvDSzYhUu5w1M9WMlQpqme6aUf4D-g7ONXVoTl1xtLPCQeLwuq4hrCISBJiY2YqjIxkpvH5RT3E8cH7L7D1UMBI-YhkJB1pPG_xTz3Ow0cKA.jpg?r=fec",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfCQuUo-3bpnGMm3iKnIGScYiSYPVlnDvGLlSy5eNAofQ1ac6BtfOuD3iILtGDNToC2PW3jXdole94vplZweP4YnVAkqkC6tZo8U.jpg?r=206",
-  "year": 2026,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كريستيان ماليروس"
-    },
-    {
-      "name": "جوتابي"
-    },
-    {
-      "name": "برونا ماسكارينياس"
-    },
-    {
-      "name": "دودا بيمينتا"
-    },
-    {
-      "name": "جوليا ياماغوتشي"
-    },
-    {
-      "name": "إنريكي سانتانا"
-    },
-    {
-      "name": "بيدرو بيريرا فيسنتشي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:40:44+00:00"
+  {
+   "name": "برونا ماسكارينياس"
+  },
+  {
+   "name": "دودا بيمينتا"
+  },
+  {
+   "name": "جوليا ياماغوتشي"
+  },
+  {
+   "name": "إنريكي سانتانا"
+  },
+  {
+   "name": "بيدرو بيريرا فيسنتشي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جوني أراوجو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:55:04+00:00"
 }

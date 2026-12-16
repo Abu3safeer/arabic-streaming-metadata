@@ -1,46 +1,51 @@
 {
- "platform": "NF",
- "id": "70035035",
- "url": "https://www.netflix.com/sa/title/70035035",
- "type": "movie",
- "title": {
-  "ar": "جيراني من عائلة يامادا",
-  "en": "My Neighbors the Yamadas"
- },
- "description": {
-  "ar": "تُبحر \"نونوكو\" ذات الخمسة أعوام وباقي أسرة \"يامادا\" غريبة الأطوار في عالم المغامرات الخيالية والمعاناة اليومية للحياة في اليابان المعاصرة.",
-  "en": "Five-year-old Nonoko and the rest of the quirky Yamada family navigate the imaginative adventures and everyday struggles of life in contemporary Japan."
- },
- "poster": null,
- "backdrop": null,
- "year": null,
- "genres": [
-  "أعمال كوميدية"
- ],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
- "cast": [
-  {
-   "name": "يوكيجي أساوكا"
+  "platform": "NF",
+  "id": "70035035",
+  "url": "https://www.netflix.com/sa/title/70035035",
+  "type": "movie",
+  "title": {
+    "ar": "جيراني من عائلة يامادا",
+    "en": "My Neighbors the Yamadas"
   },
-  {
-   "name": "تورو ماسوكا"
+  "description": {
+    "ar": "تُبحر \"نونوكو\" ذات الخمسة أعوام وباقي أسرة \"يامادا\" غريبة الأطوار في عالم المغامرات الخيالية والمعاناة اليومية للحياة في اليابان المعاصرة.",
+    "en": "Five-year-old Nonoko and the rest of the quirky Yamada family navigate the imaginative adventures and everyday struggles of life in contemporary Japan."
   },
-  {
-   "name": "ماساكو أراكي"
-  },
-  {
-   "name": "ناعومي أونو"
-  },
-  {
-   "name": "هاياتو إيسوهاتا"
-  },
-  {
-   "name": "أكيكو يانو"
-  }
- ],
- "crew": [],
- "source": "netflix-web+graphql",
- "fetched_at": "2026-12-15T06:44:32+00:00"
+  "poster": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYs0vnH3tZSkeLS11_5znqgsgzJDP14vQJ2wNhPD42p94COam-1fMJ5Ik-fz-A0NwziUXRcbCRJX0EFRwzNLZlYns7GePHoD3puP.jpg?r=0bc",
+  "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABa7nO1B3liLYkmKENje1Mou2ppjMIYDchQg5QID6FsHyXMIRD4_NGgLEwSRyustRDW9gOegdMBcW34Xfjp4jqHspIIHZoEqzeVUw.jpg?r=37b",
+  "year": 1999,
+  "genres": [
+    "أعمال كوميدية"
+  ],
+  "seasons_count": null,
+  "episodes_count": null,
+  "seasons": [],
+  "cast": [
+    {
+      "name": "يوكيجي أساوكا"
+    },
+    {
+      "name": "تورو ماسوكا"
+    },
+    {
+      "name": "ماساكو أراكي"
+    },
+    {
+      "name": "ناعومي أونو"
+    },
+    {
+      "name": "هاياتو إيسوهاتا"
+    },
+    {
+      "name": "أكيكو يانو"
+    }
+  ],
+  "crew": [
+    {
+      "name": "إيساو تاكاهاتا",
+      "job": "Director"
+    }
+  ],
+  "source": "netflix-web+graphql",
+  "fetched_at": "2026-12-16T15:00:03+00:00"
 }

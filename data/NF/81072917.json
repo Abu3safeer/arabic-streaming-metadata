@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "81072917",
-  "url": "https://www.netflix.com/sa/title/81072917",
-  "type": "movie",
-  "title": {
-    "ar": "ألد الأصدقاء",
-    "en": "Gatao 2: Rise of the King"
+ "platform": "NF",
+ "id": "81072917",
+ "url": "https://www.netflix.com/sa/title/81072917",
+ "type": "movie",
+ "title": {
+  "ar": "ألد الأصدقاء",
+  "en": "Gatao 2: Rise of the King"
+ },
+ "description": {
+  "ar": "يُخطّط زعيم عصابة لإبعاد صديقه الذي ينقلب إلى مُنافس له بهدف السيطرة على منطقته، لكنّ التوتّرات الداخليّة تزيد من تعقيد الصراع على الزعامة.",
+  "en": "When a zealous gang leader plans to take out a friend-turned-rival for control of his turf, internal tensions complicate the battle to be the boss."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSSNicudMFmBVYCPq3es_NUMhk_u8dDntN2RLqqyD-NRUhmxDeo3vj3rGRclZgeq-0kCOIZJ8mofDC1-mwIUd1gxW7dutGxxxyFb.jpg?r=1e5",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUbHtKBv-3B0XNbzbdjlC19eA-g6lHbbDZXt230Jn9h-haKCT7MYMNZ5y-pKaV45OPYX8IVL4hnHQOaS6jx6qewtKQ0x4HPekU4B.jpg?r=bbf",
+ "year": 2018,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كولين تشاو"
   },
-  "description": {
-    "ar": "يُخطّط زعيم عصابة لإبعاد صديقه الذي ينقلب إلى مُنافس له بهدف السيطرة على منطقته، لكنّ التوتّرات الداخليّة تزيد من تعقيد الصراع على الزعامة.",
-    "en": "When a zealous gang leader plans to take out a friend-turned-rival for control of his turf, internal tensions complicate the battle to be the boss."
+  {
+   "name": "جيسون وانغ"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSSNicudMFmBVYCPq3es_NUMhk_u8dDntN2RLqqyD-NRUhmxDeo3vj3rGRclZgeq-0kCOIZJ8mofDC1-mwIUd1gxW7dutGxxxyFb.jpg?r=1e5",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABTySRnOtU-i3AL6PpFNPI1kGF-v8P2rqE3PZCFUrfe2InaFQzKSSTnOEaLtH0Xqt7nLpOkAl7C-R7kqQUrghlVeAz0hgpBFbFBR_.jpg?r=3e1",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كولين تشاو"
-    },
-    {
-      "name": "جيسون وانغ"
-    },
-    {
-      "name": "جاك كاو"
-    },
-    {
-      "name": "تساي تشين-نان"
-    },
-    {
-      "name": "لو سوه-فينغ"
-    },
-    {
-      "name": "صن بينغ"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:40:34+00:00"
+  {
+   "name": "جاك كاو"
+  },
+  {
+   "name": "تساي تشين-نان"
+  },
+  {
+   "name": "لو سوه-فينغ"
+  },
+  {
+   "name": "صن بينغ"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ين تشينغ-كو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:54:47+00:00"
 }

@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "80991326",
-  "url": "https://www.netflix.com/sa/title/80991326",
-  "type": "movie",
-  "title": {
-    "ar": "فيلم جزيرة اليرقات",
-    "en": "The Larva Island Movie"
+ "platform": "NF",
+ "id": "80991326",
+ "url": "https://www.netflix.com/sa/title/80991326",
+ "type": "movie",
+ "title": {
+  "ar": "فيلم جزيرة اليرقات",
+  "en": "The Larva Island Movie"
+ },
+ "description": {
+  "ar": "بعد قضاء خمسة أعوام ونصف على جزيرة صحراوية، يعود \"تشاك\" إلى موطنه، ويحكي لمراسِلة عن حياته مع رفيقيه المضحكين اليرقتين \"حمّور\" و\"صفّور\".",
+  "en": "After five and a half years on a desert island, Chuck returns home and talks to a reporter about his life with zany larva pals Red and Yellow."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaDeJ354kEJEfnWlkVrI1-MEPJx_Qzcj8hJkmO6sJ2wK99-8BGzn8lqO6gTdy-0Pn9oemWx61GpdgaWMOUgNiiei3ToaWpMwHwwoAlrxOqWWC26bTyVWnJpYEkz1pmHrKk72UQ.jpg?r=ce9",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQoLjKvattgYUlRlsAb__buMTQuWHB-gHQ5ec569qsx5NnQpph1uM57LcE46Yk-uZ2AaryL-JGR4RI3DIFw0xenxcXSBjEmvGYmJ.jpg?r=61a",
+ "year": 2020,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "هونغ بوم-كي"
   },
-  "description": {
-    "ar": "بعد قضاء خمسة أعوام ونصف على جزيرة صحراوية، يعود \"تشاك\" إلى موطنه، ويحكي لمراسِلة عن حياته مع رفيقيه المضحكين اليرقتين \"حمّور\" و\"صفّور\".",
-    "en": "After five and a half years on a desert island, Chuck returns home and talks to a reporter about his life with zany larva pals Red and Yellow."
+  {
+   "name": "إيدي لي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaDeJ354kEJEfnWlkVrI1-MEPJx_Qzcj8hJkmO6sJ2wK99-8BGzn8lqO6gTdy-0Pn9oemWx61GpdgaWMOUgNiiei3ToaWpMwHwwoAlrxOqWWC26bTyVWnJpYEkz1pmHrKk72UQ.jpg?r=ce9",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "هونغ بوم-كي"
-    },
-    {
-      "name": "إيدي لي"
-    },
-    {
-      "name": "كانغ سي هيون"
-    },
-    {
-      "name": "آن هيو-مين"
-    },
-    {
-      "name": "كيم يون وو"
-    },
-    {
-      "name": "تشوي ناك يون"
-    },
-    {
-      "name": "توم وايلاند"
-    },
-    {
-      "name": "إيريكا شرودر"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:54:42+00:00"
+  {
+   "name": "كانغ سي هيون"
+  },
+  {
+   "name": "آن هيو-مين"
+  },
+  {
+   "name": "كيم يون وو"
+  },
+  {
+   "name": "تشوي ناك يون"
+  },
+  {
+   "name": "توم وايلاند"
+  },
+  {
+   "name": "إيريكا شرودر"
+  }
+ ],
+ "crew": [
+  {
+   "name": "آن بيونغ ووك",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:12:11+00:00"
 }

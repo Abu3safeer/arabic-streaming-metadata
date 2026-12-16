@@ -1,49 +1,58 @@
 {
-  "platform": "NF",
-  "id": "81451264",
-  "url": "https://www.netflix.com/sa/title/81451264",
-  "type": "movie",
-  "title": {
-    "ar": "ابقَ بجانبي يا عبقور 2",
-    "en": "STAND BY ME Doraemon 2"
+ "platform": "NF",
+ "id": "81451264",
+ "url": "https://www.netflix.com/sa/title/81451264",
+ "type": "movie",
+ "title": {
+  "ar": "ابقَ بجانبي يا عبقور 2",
+  "en": "STAND BY ME Doraemon 2"
+ },
+ "description": {
+  "ar": "يسافر الفتى \"نوبيتا\" إلى المستقبل ليعرّف جدّته المحبوبة إلى عروسه، لكنّ \"نوبيتا\" البالغ يهرب من حفل زفافه… فهل يصبح زوجًا صالحًا لـ\"شيزوكا\"؟",
+  "en": "Nobita travels to the future to show his beloved grandma his bride, but adult Nobita has fled his own wedding. Can he ever be a good husband to Shizuka?"
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABV4CDq2F8euc71t7nImsENeFKZCbVNAIb2wSR25gv5YbWG6kRAq9c-C5As39c2_DU7RoCBfUqTvKYdCtEVqWQEH8metV8xxwNkm1.jpg?r=8fd",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdT0XWJJemaBjdHz9XB6VmL_X8Jv3FIADUI-v9nyJgQC70fKgIE5Of9FEyi-XphbLQeMyvhJwx0Te6za5vQn_SoQkIrp0fSA3vhd.jpg?r=492",
+ "year": 2020,
+ "genres": [
+  "أنيمي"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "واسابي ميزوتا"
   },
-  "description": {
-    "ar": "يسافر الفتى \"نوبيتا\" إلى المستقبل ليعرّف جدّته المحبوبة إلى عروسه، لكنّ \"نوبيتا\" البالغ يهرب من حفل زفافه… فهل يصبح زوجًا صالحًا لـ\"شيزوكا\"؟",
-    "en": "Nobita travels to the future to show his beloved grandma his bride, but adult Nobita has fled his own wedding. Can he ever be a good husband to Shizuka?"
+  {
+   "name": "ميغومي أوهارا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABV4CDq2F8euc71t7nImsENeFKZCbVNAIb2wSR25gv5YbWG6kRAq9c-C5As39c2_DU7RoCBfUqTvKYdCtEVqWQEH8metV8xxwNkm1.jpg?r=8fd",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أنيمي"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "واسابي ميزوتا"
-    },
-    {
-      "name": "ميغومي أوهارا"
-    },
-    {
-      "name": "يومي كاكازو"
-    },
-    {
-      "name": "سوبارو كيمورا"
-    },
-    {
-      "name": "توموكازو سكي"
-    },
-    {
-      "name": "نوبوكو مياموتو"
-    },
-    {
-      "name": "ساتوشي تسومابوكي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:34:43+00:00"
+  {
+   "name": "يومي كاكازو"
+  },
+  {
+   "name": "سوبارو كيمورا"
+  },
+  {
+   "name": "توموكازو سكي"
+  },
+  {
+   "name": "نوبوكو مياموتو"
+  },
+  {
+   "name": "ساتوشي تسومابوكي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ريوتشي ياغي",
+   "job": "Director"
+  },
+  {
+   "name": "تاكاشي يامازاكي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:48:20+00:00"
 }

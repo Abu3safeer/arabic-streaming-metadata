@@ -1,58 +1,67 @@
 {
-  "platform": "NF",
-  "id": "81414099",
-  "url": "https://www.netflix.com/sa/title/81414099",
-  "type": "movie",
-  "title": {
-    "ar": "الفريق صاحب الأرض",
-    "en": null
+ "platform": "NF",
+ "id": "81414099",
+ "url": "https://www.netflix.com/sa/title/81414099",
+ "type": "movie",
+ "title": {
+  "ar": "الفريق صاحب الأرض",
+  "en": "Home Team"
+ },
+ "description": {
+  "ar": "يأمل مدرّب كرة القدم المحترف والموقوف \"شون بايتون\" إصلاح علاقته بابنه من خلال تدريب فريقه اليافع البائس… كوميديا عائلية من وحي قصّة حقيقية.",
+  "en": "Suspended NFL coach Sean Payton hopes to reconnect with his son by coaching his hapless youth football team in this family comedy based on a true story."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdvFzxRJdSzCNtJNTQtBWjtZFiXo8qPVKG7KTnmgf2JXH1uOGleXHt-YqqyCoF3BhzhjiV4GFqiCqWPosRU3iR8IvJzrEjaCKngG3f1llseg_fYHlZ7tOoK_4m0HNudDfkxrtw.jpg?r=2d9",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZoSmBJaa1adEgyy2-4J2-Z2Im2BPdBXICucsiCT5VW-SV8rUfXSJjDuzxIXmL9LN21TLlMx93bba7HYY4b_d7VAlStTyNTXOmRU.jpg?r=1c4",
+ "year": 2022,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كيفن جيمس"
   },
-  "description": {
-    "ar": "يأمل مدرّب كرة القدم المحترف والموقوف \"شون بايتون\" إصلاح علاقته بابنه من خلال تدريب فريقه اليافع البائس… كوميديا عائلية من وحي قصّة حقيقية.",
-    "en": null
+  {
+   "name": "تايلور لوتنر"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdvFzxRJdSzCNtJNTQtBWjtZFiXo8qPVKG7KTnmgf2JXH1uOGleXHt-YqqyCoF3BhzhjiV4GFqiCqWPosRU3iR8IvJzrEjaCKngG3f1llseg_fYHlZ7tOoK_4m0HNudDfkxrtw.jpg?r=2d9",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZoSmBJaa1adEgyy2-4J2-Z2Im2BPdBXICucsiCT5VW-SV8rUfXSJjDuzxIXmL9LN21TLlMx93bba7HYY4b_d7VAlStTyNTXOmRU.jpg?r=1c4",
-  "year": 2022,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كيفن جيمس"
-    },
-    {
-      "name": "تايلور لوتنر"
-    },
-    {
-      "name": "روب شنايدر"
-    },
-    {
-      "name": "جاكي ساندلر"
-    },
-    {
-      "name": "غاري فالنتين"
-    },
-    {
-      "name": "لافيل كراوفورد"
-    },
-    {
-      "name": "كلوي فاينمان"
-    },
-    {
-      "name": "تيت بلوم"
-    },
-    {
-      "name": "ماكسويل سيمكينز"
-    },
-    {
-      "name": "جيكوب بيريز"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:10:58+00:00"
+  {
+   "name": "روب شنايدر"
+  },
+  {
+   "name": "جاكي ساندلر"
+  },
+  {
+   "name": "غاري فالنتين"
+  },
+  {
+   "name": "لافيل كراوفورد"
+  },
+  {
+   "name": "كلوي فاينمان"
+  },
+  {
+   "name": "تيت بلوم"
+  },
+  {
+   "name": "ماكسويل سيمكينز"
+  },
+  {
+   "name": "جيكوب بيريز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "تشارلز كينان",
+   "job": "Director"
+  },
+  {
+   "name": "دانييل كينان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:43:44+00:00"
 }

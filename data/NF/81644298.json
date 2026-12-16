@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "81644298",
-  "url": "https://www.netflix.com/sa/title/81644298",
-  "type": "movie",
-  "title": {
-    "ar": "ثيروفين كورال",
-    "en": "Thiruvin Kural"
+ "platform": "NF",
+ "id": "81644298",
+ "url": "https://www.netflix.com/sa/title/81644298",
+ "type": "movie",
+ "title": {
+  "ar": "ثيروفين كورال",
+  "en": "Thiruvin Kural"
+ },
+ "description": {
+  "ar": "يتعرض رجل من ذوي الإعاقة السمعية ويعاني من اضطراب الطلاقة اللغوية للخطر حين تبدأ عصابة معدومة الرحمة استهداف والده المصاب في المستشفى.",
+  "en": "A man with hearing and speech disabilities is drawn into danger when a ruthless gang starts targeting his injured father at a hospital."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbcmGuPR6dFPl-kpdqy0Zapsxz8MM_PvdD7iw_ink6fABY_tE796DJ2aybk5Ofvf4wv8V0-3EdU1Y9psKLtix871Tb7khPbjNFul.jpg?r=9b6",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdpEqbpX6atkrVY90p98yNt9Jcf9mZ4FlTlEG2H16wtQgK_MYcEgaEs66V7PdG5LhAxGvieFpeC5IVhBd64sdtge4Ee25ptA4Sxt.jpg?r=a6c",
+ "year": 2023,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أرولنيتي"
   },
-  "description": {
-    "ar": "يتعرض رجل من ذوي الإعاقة السمعية ويعاني من اضطراب الطلاقة اللغوية للخطر حين تبدأ عصابة معدومة الرحمة استهداف والده المصاب في المستشفى.",
-    "en": "A man with hearing and speech disabilities is drawn into danger when a ruthless gang starts targeting his injured father at a hospital."
+  {
+   "name": "بهاراتيراجا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbcmGuPR6dFPl-kpdqy0Zapsxz8MM_PvdD7iw_ink6fABY_tE796DJ2aybk5Ofvf4wv8V0-3EdU1Y9psKLtix871Tb7khPbjNFul.jpg?r=9b6",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABXijR7TkWZH6f3zlLqYi8XfGdBW1oGuG9P-LO4KD2WBp4hXsNHMMr-1NVI2vOBqZ51NOENloELAx7N9pJbtLSMtOQwUOrlUfkU8C.jpg?r=851",
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أرولنيتي"
-    },
-    {
-      "name": "بهاراتيراجا"
-    },
-    {
-      "name": "أتميكا"
-    },
-    {
-      "name": "سوباترا روبرت"
-    },
-    {
-      "name": "مونيكا شيفا"
-    },
-    {
-      "name": "أشرف ماليسيري"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:36:16+00:00"
+  {
+   "name": "أتميكا"
+  },
+  {
+   "name": "سوباترا روبرت"
+  },
+  {
+   "name": "مونيكا شيفا"
+  },
+  {
+   "name": "أشرف ماليسيري"
+  }
+ ],
+ "crew": [
+  {
+   "name": "هاريش برابو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:49:38+00:00"
 }

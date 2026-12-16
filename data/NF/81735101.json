@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81735101",
-  "url": "https://www.netflix.com/sa/title/81735101",
-  "type": "movie",
-  "title": {
-    "ar": "خارج المسار 2",
-    "en": "Off Track 2"
+ "platform": "NF",
+ "id": "81735101",
+ "url": "https://www.netflix.com/sa/title/81735101",
+ "type": "movie",
+ "title": {
+  "ar": "خارج المسار 2",
+  "en": "Off Track 2"
+ },
+ "description": {
+  "ar": "يستعد الشقيقان \"ليزا\" و\"دانييل\" للمشاركة في سباق الدراجات في \"فاترنروندان\"، حيث يواجهان منعطفات مفاجئة وعلاقات حب قديمة ومشاكل الزواج التي تضع عزمهما على المحك.",
+  "en": "Siblings Lisa and Daniel gear up for the Vätternrundan cycling race, where unexpected detours, old flames and marriage problems test their resolve."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXDUdW1kyWJzYw_rX-Y717ZvqbMxCaoM-fQe7_FjW9vywpcN78osSdz84-TDHiLWMS_5_UAbkLgfDcuE_w5Ail5Xl7VqOHyxNMdByVVZ1UQAR15IX8Z9YcOMtKB0_MBtT3krkA.jpg?r=875",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSB_DyIC7-7A5BwK1IKNXCqMy_cIfOMStka4tp1Ibj4_QUvJKSbFm8KcoX0bwurlySLg-A36-uGcsJLDoTboJAXD5dJgBKbM1tQs.jpg?r=42e",
+ "year": 2025,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كاتيا وينتر"
   },
-  "description": {
-    "ar": "يستعد الشقيقان \"ليزا\" و\"دانييل\" للمشاركة في سباق الدراجات في \"فاترنروندان\"، حيث يواجهان منعطفات مفاجئة وعلاقات حب قديمة ومشاكل الزواج التي تضع عزمهما على المحك.",
-    "en": "Siblings Lisa and Daniel gear up for the Vätternrundan cycling race, where unexpected detours, old flames and marriage problems test their resolve."
+  {
+   "name": "فريدريك هالغرين"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXDUdW1kyWJzYw_rX-Y717ZvqbMxCaoM-fQe7_FjW9vywpcN78osSdz84-TDHiLWMS_5_UAbkLgfDcuE_w5Ail5Xl7VqOHyxNMdByVVZ1UQAR15IX8Z9YcOMtKB0_MBtT3krkA.jpg?r=875",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSB_DyIC7-7A5BwK1IKNXCqMy_cIfOMStka4tp1Ibj4_QUvJKSbFm8KcoX0bwurlySLg-A36-uGcsJLDoTboJAXD5dJgBKbM1tQs.jpg?r=42e",
-  "year": 2025,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كاتيا وينتر"
-    },
-    {
-      "name": "فريدريك هالغرين"
-    },
-    {
-      "name": "أولف ستينباري"
-    },
-    {
-      "name": "روكل فارملاندر"
-    },
-    {
-      "name": "ألكسندر كريم"
-    },
-    {
-      "name": "سهام شُرفا"
-    },
-    {
-      "name": "بيتر بيرسكي"
-    },
-    {
-      "name": "كليز مانسون"
-    },
-    {
-      "name": "ستين ليونغرين"
-    },
-    {
-      "name": "كيلي فلوغيل"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:40:03+00:00"
+  {
+   "name": "أولف ستينباري"
+  },
+  {
+   "name": "روكل فارملاندر"
+  },
+  {
+   "name": "ألكسندر كريم"
+  },
+  {
+   "name": "سهام شُرفا"
+  },
+  {
+   "name": "بيتر بيرسكي"
+  },
+  {
+   "name": "كليز مانسون"
+  },
+  {
+   "name": "ستين ليونغرين"
+  },
+  {
+   "name": "كيلي فلوغيل"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مورتن كلينغبيرغ",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:23:47+00:00"
 }

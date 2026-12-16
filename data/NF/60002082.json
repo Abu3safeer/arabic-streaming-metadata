@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "60002082",
-  "url": "https://www.netflix.com/sa/title/60002082",
-  "type": "movie",
-  "title": {
-    "ar": "حُكم القدر",
-    "en": "Muqaddar ka Faisla"
+ "platform": "NF",
+ "id": "60002082",
+ "url": "https://www.netflix.com/sa/title/60002082",
+ "type": "movie",
+ "title": {
+  "ar": "حُكم القدر",
+  "en": "Muqaddar ka Faisla"
+ },
+ "description": {
+  "ar": "يخسر \"بانديت كريشنا كانت\" المتديّن كلّ شيء ويعود إلى حياة الجريمة بعدما يحاول مالك العقار الاعتداء على زوجته ويفرّق شمل عائلته.",
+  "en": "God-fearing Pandit Krishna Kant loses everything and turns to a life of crime after his landlord tries to rape his wife and tears his family apart."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVvYaVdtWCX3o6jZD6rgFb6VF5SrGqY2bomOnZuCs3AGq3uDlCuo65pH7FQKwa-TlZc0WRu2UjQv48T1UhkSXvK-VulXCiz_2ASu.jpg?r=504",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABU0Pm8W8aNFv8zxWn6bTsu1z39WBiFJkIy8gGS7BzgnEN87-L-x-JrsKFQlGgQGGVhZTlE7FM8fh47-FNsjzJixD-ikUbzAP6qIZ.jpg?r=1d0",
+ "year": 1987,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "راج كومار"
   },
-  "description": {
-    "ar": "يخسر \"بانديت كريشنا كانت\" المتديّن كلّ شيء ويعود إلى حياة الجريمة بعدما يحاول مالك العقار الاعتداء على زوجته ويفرّق شمل عائلته.",
-    "en": "God-fearing Pandit Krishna Kant loses everything and turns to a life of crime after his landlord tries to rape his wife and tears his family apart."
+  {
+   "name": "راكي غولزار"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVvYaVdtWCX3o6jZD6rgFb6VF5SrGqY2bomOnZuCs3AGq3uDlCuo65pH7FQKwa-TlZc0WRu2UjQv48T1UhkSXvK-VulXCiz_2ASu.jpg?r=504",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABTTQIslsdebhA6UFi-lMsy6inuox3nmHD1yMMOAEgGQOZerT22YtwTGhkThZkhDCa3gWvMNN1rppMlBy8goI1nCqo9AjenMCIc4S.jpg?r=69b",
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "راج كومار"
-    },
-    {
-      "name": "راكي غولزار"
-    },
-    {
-      "name": "راج بابار"
-    },
-    {
-      "name": "تينا مونيم"
-    },
-    {
-      "name": "بران"
-    },
-    {
-      "name": "رانجيت"
-    },
-    {
-      "name": "ميناكشي شيشادري"
-    },
-    {
-      "name": "أكبر خان"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:02:59+00:00"
+  {
+   "name": "راج بابار"
+  },
+  {
+   "name": "تينا مونيم"
+  },
+  {
+   "name": "بران"
+  },
+  {
+   "name": "رانجيت"
+  },
+  {
+   "name": "ميناكشي شيشادري"
+  },
+  {
+   "name": "أكبر خان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "براكاش ميهرا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:38:06+00:00"
 }

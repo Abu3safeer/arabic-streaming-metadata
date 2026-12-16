@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81361117",
-  "url": "https://www.netflix.com/sa/title/81361117",
-  "type": "movie",
-  "title": {
-    "ar": "غيز وآن",
-    "en": "Geez & Ann"
+ "platform": "NF",
+ "id": "81361117",
+ "url": "https://www.netflix.com/sa/title/81361117",
+ "type": "movie",
+ "title": {
+  "ar": "غيز وآن",
+  "en": "Geez & Ann"
+ },
+ "description": {
+  "ar": "تصيب سهام العشق قلب \"آن\" تجاه محبوب المدرسة \"غيز\"، وتتذوّق مرارة اعتراضات الأسرة وآلام الحبّ والخداع بينما تواجه علاقتهما العاطفية الصعوبات.",
+  "en": "After falling for Geez, a heartthrob at school, Ann must confront family opposition, heartache and deception as their romance struggles."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABV38o_cLLxynKqYlp_yZHQvW2evtMejUZ4dME15nsem33akby8UVBdGuR0wy2wNSh3ZhIjZsRBnK5BXO3lhZFUUqmJpAB05Z7RW5JrJaGswotkUPFWNEj57mKGQt8d4CsO9_8w.jpg?r=d11",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABY__PWDYkPUN1Gp-dgqHWsvjRWGiPIayK4WytZuL0Gc98K0zizbQ0JSGWPmoPP1zgPwVWYkOS-eyAl4-xUciGfWPu2Gjaa_oGhZD.jpg?r=e1c",
+ "year": 2021,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "هانغيني"
   },
-  "description": {
-    "ar": "تصيب سهام العشق قلب \"آن\" تجاه محبوب المدرسة \"غيز\"، وتتذوّق مرارة اعتراضات الأسرة وآلام الحبّ والخداع بينما تواجه علاقتهما العاطفية الصعوبات.",
-    "en": "After falling for Geez, a heartthrob at school, Ann must confront family opposition, heartache and deception as their romance struggles."
+  {
+   "name": "جونيور روبرتس"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABV38o_cLLxynKqYlp_yZHQvW2evtMejUZ4dME15nsem33akby8UVBdGuR0wy2wNSh3ZhIjZsRBnK5BXO3lhZFUUqmJpAB05Z7RW5JrJaGswotkUPFWNEj57mKGQt8d4CsO9_8w.jpg?r=d11",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "هانغيني"
-    },
-    {
-      "name": "جونيور روبرتس"
-    },
-    {
-      "name": "روي سونغكونو"
-    },
-    {
-      "name": "شينينا زينامون"
-    },
-    {
-      "name": "أشيرا زاميتا"
-    },
-    {
-      "name": "أمل كارلا"
-    },
-    {
-      "name": "دافينا كاراموني"
-    },
-    {
-      "name": "نعيمة ألجوفري"
-    },
-    {
-      "name": "أندي فيولا"
-    },
-    {
-      "name": "جاسمين إلفيرا برهان"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:04:21+00:00"
+  {
+   "name": "روي سونغكونو"
+  },
+  {
+   "name": "شينينا زينامون"
+  },
+  {
+   "name": "أشيرا زاميتا"
+  },
+  {
+   "name": "أمل كارلا"
+  },
+  {
+   "name": "دافينا كاراموني"
+  },
+  {
+   "name": "نعيمة ألجوفري"
+  },
+  {
+   "name": "أندي فيولا"
+  },
+  {
+   "name": "جاسمين إلفيرا برهان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "رزقي بالكي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:23:06+00:00"
 }

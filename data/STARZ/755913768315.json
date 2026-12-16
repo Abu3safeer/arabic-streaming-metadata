@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/twisttv/DALEELY2026S01E001AR/DALEELY2026S01E001AR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/twisttv/DALEELY2026S01E001AR/DALEELY2026S01E001AR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2026,
  "genres": [],
  "seasons_count": 1,
  "episodes_count": 25,
@@ -277,8 +277,18 @@
    "episodes_count": 25
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "عمرو خالد"
+  }
+ ],
+ "crew": [
+  {
+   "name": "محمد حسام",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:18:13+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:20:37+00:00"
 }

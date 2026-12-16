@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-ums-avod/AVODMASAREGBARYY2024S01E001AR/AVODMASAREGBARYY2024S01E001AR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-ums-avod/AVODMASAREGBARYY2024S01E001AR/AVODMASAREGBARYY2024S01E001AR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2024,
  "genres": [
   "جريمة",
   "غموض"
@@ -180,8 +180,24 @@
    "episodes_count": 15
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "صابرين"
+  },
+  {
+   "name": "أحمد داش"
+  },
+  {
+   "name": "عصام عمر"
+  }
+ ],
+ "crew": [
+  {
+   "name": "نادين خان",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:31:17+00:00"
+ "content_rating": "7",
+ "fetched_at": "2026-12-16T14:33:42+00:00"
 }

@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-geotv-avod/AVODAHRAAMEJUNOONY2023S01E001UR/AVODAHRAAMEJUNOONY2023S01E001UR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-geotv-avod/AVODAHRAAMEJUNOONY2023S01E001UR/AVODAHRAAMEJUNOONY2023S01E001UR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2023,
  "genres": [
   "رومانسي",
   "اجتماعي"
@@ -450,8 +450,24 @@
    "episodes_count": 42
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "إمران عباس"
+  },
+  {
+   "name": "محمد حسان"
+  },
+  {
+   "name": "نيلام منير"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سيد راميش رضوي",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:33:21+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:35:46+00:00"
 }

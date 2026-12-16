@@ -1,37 +1,42 @@
 {
-  "platform": "NF",
-  "id": "81320168",
-  "url": "https://www.netflix.com/sa/title/81320168",
-  "type": "movie",
-  "title": {
-    "ar": "خطايا الماضي",
-    "en": "Forgive Us Our Trespasses"
+ "platform": "NF",
+ "id": "81320168",
+ "url": "https://www.netflix.com/sa/title/81320168",
+ "type": "movie",
+ "title": {
+  "ar": "خطايا الماضي",
+  "en": "Forgive Us Our Trespasses"
+ },
+ "description": {
+  "ar": "يتّخذ فتًى يعاني من الإعاقة قرارًا شجاعًا، حين يحاول الفرار للنجاة بحياته من النازيين الذين يستهدفون أمثاله من ذوي الاحتياجات الخاصّة.",
+  "en": "Targeted by Nazis as they hunt down and murder people with disabilities, a boy with a limb difference makes a daring decision while running for his life."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVJCTp6KIPtyY5s5J7T9qcBBF9PbHCRPY5V9tuvBB8K3pm39OJbrbkF043s-DEqIt7u1Kug20qnv-m7JfO5pKY5VJNLyithwfOtcZnAoi0tXOCEyXtbQWVFVvNdDCqbdAcNoQw.jpg?r=2e7",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABeJPKcBxczzGe1kc62zCKj1Lyjh2gsrGLYfzYq3T-t5FpHEI55445o_l3iE0YVV72sX6yoshHtkeklR1jSk2D3I4IVecDcAjsZQK.jpg?r=593",
+ "year": 2022,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "نوكس غيبسون"
   },
-  "description": {
-    "ar": "يتّخذ فتًى يعاني من الإعاقة قرارًا شجاعًا، حين يحاول الفرار للنجاة بحياته من النازيين الذين يستهدفون أمثاله من ذوي الاحتياجات الخاصّة.",
-    "en": "Targeted by Nazis as they hunt down and murder people with disabilities, a boy with a limb difference makes a daring decision while running for his life."
+  {
+   "name": "هانيكا تالبوت"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVJCTp6KIPtyY5s5J7T9qcBBF9PbHCRPY5V9tuvBB8K3pm39OJbrbkF043s-DEqIt7u1Kug20qnv-m7JfO5pKY5VJNLyithwfOtcZnAoi0tXOCEyXtbQWVFVvNdDCqbdAcNoQw.jpg?r=2e7",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABeJPKcBxczzGe1kc62zCKj1Lyjh2gsrGLYfzYq3T-t5FpHEI55445o_l3iE0YVV72sX6yoshHtkeklR1jSk2D3I4IVecDcAjsZQK.jpg?r=593",
-  "year": 2022,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "نوكس غيبسون"
-    },
-    {
-      "name": "هانيكا تالبوت"
-    },
-    {
-      "name": "جاستن مادير"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:39:11+00:00"
+  {
+   "name": "جاستن مادير"
+  }
+ ],
+ "crew": [
+  {
+   "name": "آشلي إيكن",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:52:56+00:00"
 }

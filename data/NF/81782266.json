@@ -1,34 +1,39 @@
 {
-  "platform": "NF",
-  "id": "81782266",
-  "url": "https://www.netflix.com/sa/title/81782266",
-  "type": "movie",
-  "title": {
-    "ar": "ماشا والدب: أسطورة الاثني عشر شهرًا",
-    "en": "Masha and the Bear: The Legend of the 12 Months"
+ "platform": "NF",
+ "id": "81782266",
+ "url": "https://www.netflix.com/sa/title/81782266",
+ "type": "movie",
+ "title": {
+  "ar": "ماشا والدب: أسطورة الاثني عشر شهرًا",
+  "en": "Masha and the Bear: The Legend of the 12 Months"
+ },
+ "description": {
+  "ar": "تستحضر \"ماشا\" وصديقها الساحر \"جانيواري\" أرض عجائب عيد الميلاد المجيد حين يتسللان خلسة باستخدام عصا سحرية تعود للسحرة الاثني عشر المتحكْمين في جميع الفصول.",
+  "en": "Masha and her magical friend January conjure a Christmas wonderland when they sneak off with a wand belonging to the 12 wizards who control the seasons."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVLOA7loQam6ZEo6buZKXt8TstkRSBq6XnhZ4pVmdoszZCLqrf0WJljfy_Q57hR8kUpKcaE6sgBIL_nD3zG99tji5P8vKVnyzHb7.jpg?r=b24",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABa25CAyvqz1XbQuWaRsU5bLfRfcf9y51JkB2AOb7uhQygjSl3pKq_0B-zC3tP9hJuo-8X_lIYsaadvtXc_cefRdZIIX9_kN0T1zH.jpg?r=3d2",
+ "year": 2022,
+ "genres": [
+  "أطفال"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ويست روبين"
   },
-  "description": {
-    "ar": "تستحضر \"ماشا\" وصديقها الساحر \"جانيواري\" أرض عجائب عيد الميلاد المجيد حين يتسللان خلسة باستخدام عصا سحرية تعود للسحرة الاثني عشر المتحكْمين في جميع الفصول.",
-    "en": "Masha and her magical friend January conjure a Christmas wonderland when they sneak off with a wand belonging to the 12 wizards who control the seasons."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVLOA7loQam6ZEo6buZKXt8TstkRSBq6XnhZ4pVmdoszZCLqrf0WJljfy_Q57hR8kUpKcaE6sgBIL_nD3zG99tji5P8vKVnyzHb7.jpg?r=b24",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABa25CAyvqz1XbQuWaRsU5bLfRfcf9y51JkB2AOb7uhQygjSl3pKq_0B-zC3tP9hJuo-8X_lIYsaadvtXc_cefRdZIIX9_kN0T1zH.jpg?r=3d2",
-  "year": null,
-  "genres": [
-    "أطفال"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ويست روبين"
-    },
-    {
-      "name": "بوريس كوتنيفيتش"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:55:42+00:00"
+  {
+   "name": "بوريس كوتنيفيتش"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فاسيلي بيدوشفيلي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:13:26+00:00"
 }

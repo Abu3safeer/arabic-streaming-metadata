@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70284278",
-  "url": "https://www.netflix.com/sa/title/70284278",
-  "type": "movie",
-  "title": {
-    "ar": "Jack Ryan: Shadow Recruit",
-    "en": "Jack Ryan: Shadow Recruit"
+ "platform": "NF",
+ "id": "70284278",
+ "url": "https://www.netflix.com/sa/title/70284278",
+ "type": "movie",
+ "title": {
+  "ar": "Jack Ryan: Shadow Recruit",
+  "en": "Jack Ryan: Shadow Recruit"
+ },
+ "description": {
+  "ar": "أثناء العمل بشكل سريّ في \"وول ستريت\"، يكشف محلّل الاستخبارات المركزية الأمريكية \"جاك ريان\" عن مخطّط إرهابيّ لتدمير الاقتصاد الأمريكي.",
+  "en": "While working undercover on Wall Street, CIA analyst Jack Ryan uncovers a terrorist plot to bring down the American economy."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVQ7ZJJfzoDcFiUmL8guP9FDcTsrjWDR3KM71lBCp79-YfPNeFbXqOrlWpgQc1daGrsH14otYUgi_cHdyqsHpKt7dC6GGqiu6gzT.jpg?r=e7b",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfFAmudZbl7paisw3kklIX16-fumfuTRwD-36KB2kSpaALPosKu3S_eOr223p-xTBJQUXHSajWOHz8Z9LxBJNb6mykuO6u74OPQl.jpg?r=9eb",
+ "year": 2014,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كريس باين"
   },
-  "description": {
-    "ar": "أثناء العمل بشكل سريّ في \"وول ستريت\"، يكشف محلّل الاستخبارات المركزية الأمريكية \"جاك ريان\" عن مخطّط إرهابيّ لتدمير الاقتصاد الأمريكي.",
-    "en": "While working undercover on Wall Street, CIA analyst Jack Ryan uncovers a terrorist plot to bring down the American economy."
+  {
+   "name": "كيرا نايتلي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVQ7ZJJfzoDcFiUmL8guP9FDcTsrjWDR3KM71lBCp79-YfPNeFbXqOrlWpgQc1daGrsH14otYUgi_cHdyqsHpKt7dC6GGqiu6gzT.jpg?r=e7b",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABd9nMuTOQ6cJFS_cAcIyIunBuUk3TyE9JQS6Rucz0mhjAT7eMMVXr8gdv1bzbbowyTUqDISCdpwBjAyh761tK5AtqZI9rLPMxEme.jpg?r=d9f",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كريس باين"
-    },
-    {
-      "name": "كيرا نايتلي"
-    },
-    {
-      "name": "كيفن كوستنر"
-    },
-    {
-      "name": "كينيث براناه"
-    },
-    {
-      "name": "لين كودراويزكي"
-    },
-    {
-      "name": "أليك أوتغوف"
-    },
-    {
-      "name": "بيتر أندرسون"
-    },
-    {
-      "name": "ايلينا فيليكانوفا"
-    },
-    {
-      "name": "نونسو أنوزي"
-    },
-    {
-      "name": "سيث آيوت"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:39:26+00:00"
+  {
+   "name": "كيفن كوستنر"
+  },
+  {
+   "name": "كينيث براناه"
+  },
+  {
+   "name": "لين كودراويزكي"
+  },
+  {
+   "name": "أليك أوتغوف"
+  },
+  {
+   "name": "بيتر أندرسون"
+  },
+  {
+   "name": "ايلينا فيليكانوفا"
+  },
+  {
+   "name": "نونسو أنوزي"
+  },
+  {
+   "name": "سيث آيوت"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كينيث براناه",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:23:25+00:00"
 }

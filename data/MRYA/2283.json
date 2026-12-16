@@ -5,11 +5,11 @@
  "type": "movie",
  "title": {
   "ar": "حصاد القمح",
-  "en": null
+  "en": "Hasad al-Qamh"
  },
  "description": {
   "ar": "حفل حصاد مزرعة القمح «سبع سنابل» في منطقة مليحة",
-  "en": null
+  "en": "Harvest ceremony for the first phase of the “Seven Sanabel” wheat farm in the Mleiha area"
  },
  "poster": "https://maraya.faulio.com/storage/mediagallery/fb/42/651350520d2341817471f46458fbec65a15483bb.jpg",
  "backdrop": "https://maraya.faulio.com/storage/mediagallery/e9/1b/637d81a9d6ddcfe45f3db6769f8bf2481915e9b5.jpg",
@@ -21,37 +21,19 @@
  "episodes_count": 4,
  "seasons": [
   {
-   "number": 1,
-   "id": "2284",
-   "title": "2023",
-   "episodes_count": 1,
-   "episodes": [
-    {
-     "number": 3,
-     "id": "60095",
-     "title": "حصاد القمح 20-03-2022",
-     "description": null,
-     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/1600000/Poster-HTFTB1nBxxkYdbYd6MUDA-3-786663063-1.jpg",
-     "url": "https://maraya.sba.net.ae/ar/episode/60095",
-     "duration_sec": 5845,
-     "air_date": null
-    }
-   ]
-  },
-  {
-   "number": 2,
-   "id": "3510",
-   "title": "2024",
+   "number": 4,
+   "id": "5249",
+   "title": "2026",
    "episodes_count": 1,
    "episodes": [
     {
      "number": 1,
-     "id": "102265",
-     "title": "حصاد قمح الشارقة 26-02-2024",
-     "description": null,
-     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/1900000/Poster-pQKp4shKYZ65zb5K5fhg-3-325109777-1.jpg",
-     "url": "https://maraya.sba.net.ae/ar/episode/102265",
-     "duration_sec": 5848,
+     "id": "141100",
+     "title": "حصاد القمح للموسم الرابع - مزرعة مليحة",
+     "description": "حاكم الشارقة يشهد حصاد الموسم الرابع لمزرعة القمح بمليحة ويطلق علامة شكولاتة \"قَند\" الفاخرة ومنصة \"مزرعتي\" لتسهيل وصول المزارعين للخدمات الحكومية",
+     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/2600000/Poster-4Efvdw50QcCN79QvAyQQ-3-83403913-1.jpg",
+     "url": "https://maraya.sba.net.ae/ar/title/2283?audio=141100",
+     "duration_sec": 6523,
      "air_date": null
     }
    ]
@@ -68,26 +50,44 @@
      "title": "حصاد القمح للموسم الثالث - مزرعة مليحة",
      "description": "حفل حصاد المرحلة الأولى لمزرعة القمح «سبع سنابل» في منطقة مليحة",
      "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/2100000/Poster-GWT2bWgcZ6M577XodXDWdA-3-523333360-1.jpg",
-     "url": "https://maraya.sba.net.ae/ar/episode/120101",
+     "url": "https://maraya.sba.net.ae/ar/title/2283?audio=120101",
      "duration_sec": 4754,
      "air_date": null
     }
    ]
   },
   {
-   "number": 4,
-   "id": "5249",
-   "title": "2026",
+   "number": 2,
+   "id": "3510",
+   "title": "2024",
    "episodes_count": 1,
    "episodes": [
     {
      "number": 1,
-     "id": "141100",
-     "title": "حصاد القمح للموسم الرابع - مزرعة مليحة",
-     "description": "حاكم الشارقة يشهد حصاد الموسم الرابع لمزرعة القمح بمليحة ويطلق علامة شكولاتة \"قَند\" الفاخرة ومنصة \"مزرعتي\" لتسهيل وصول المزارعين للخدمات الحكومية",
-     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/2600000/Poster-4Efvdw50QcCN79QvAyQQ-3-83403913-1.jpg",
-     "url": "https://maraya.sba.net.ae/ar/episode/141100",
-     "duration_sec": 6523,
+     "id": "102265",
+     "title": "حصاد قمح الشارقة 26-02-2024",
+     "description": null,
+     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/1900000/Poster-pQKp4shKYZ65zb5K5fhg-3-325109777-1.jpg",
+     "url": "https://maraya.sba.net.ae/ar/title/2283?audio=102265",
+     "duration_sec": 5848,
+     "air_date": null
+    }
+   ]
+  },
+  {
+   "number": 1,
+   "id": "2284",
+   "title": "2023",
+   "episodes_count": 1,
+   "episodes": [
+    {
+     "number": 3,
+     "id": "60095",
+     "title": "حصاد القمح 20-03-2022",
+     "description": null,
+     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/1600000/Poster-HTFTB1nBxxkYdbYd6MUDA-3-786663063-1.jpg",
+     "url": "https://maraya.sba.net.ae/ar/title/2283?audio=60095",
+     "duration_sec": 5845,
      "air_date": null
     }
    ]
@@ -99,5 +99,5 @@
  "channels": [
   "تلفزيون  الشارقة"
  ],
- "fetched_at": "2026-12-15T05:43:13+00:00"
+ "fetched_at": "2026-12-16T14:35:17+00:00"
 }

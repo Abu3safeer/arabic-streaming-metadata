@@ -1,43 +1,52 @@
 {
-  "platform": "NF",
-  "id": "81062674",
-  "url": "https://www.netflix.com/sa/title/81062674",
-  "type": "movie",
-  "title": {
-    "ar": "سوزانا: المدفونة الحيّة",
-    "en": "Suzzanna: Buried Alive"
+ "platform": "NF",
+ "id": "81062674",
+ "url": "https://www.netflix.com/sa/title/81062674",
+ "type": "movie",
+ "title": {
+  "ar": "سوزانا: المدفونة الحيّة",
+  "en": "Suzzanna: Buried Alive"
+ },
+ "description": {
+  "ar": "بعد الإقدام على قتل امرأة حُبلى، تسعى روحها للانتقام من قتلتها الذين عقدوا العزم على القضاء عليها للأبد وسط هلعهم المُتزايد.",
+  "en": "After a pregnant woman is murdered, her spirit seeks revenge against her increasingly terrified killers, who are determined to finish her off for good."
+ },
+ "poster": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSpJ7UeFHzlEJOeu2C5AHUSmvYdKkgADfoRDDNXHf1zSlHoqpN-usbJUl0NkiCI7UMXZlHEuENjdbL1Ev2BjyMqz0A3vuYb7J0EABvTcydwW9B2gudpp_y5CUJ96E_OkuylpFQ.jpg?r=12c",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZAhGJJ7njcDtDG07k2DjMYAexFZ07FiXmKCvODsrTwhu4Ow6WF35ruRGWfEn2rtmduHhBxDZSCP7-d3BquJAyQirW1xoiSBWXK5.jpg?r=c61",
+ "year": 2018,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "لونا مايا"
   },
-  "description": {
-    "ar": "بعد الإقدام على قتل امرأة حُبلى، تسعى روحها للانتقام من قتلتها الذين عقدوا العزم على القضاء عليها للأبد وسط هلعهم المُتزايد.",
-    "en": "After a pregnant woman is murdered, her spirit seeks revenge against her increasingly terrified killers, who are determined to finish her off for good."
+  {
+   "name": "هيرجينوت علي"
   },
-  "poster": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSpJ7UeFHzlEJOeu2C5AHUSmvYdKkgADfoRDDNXHf1zSlHoqpN-usbJUl0NkiCI7UMXZlHEuENjdbL1Ev2BjyMqz0A3vuYb7J0EABvTcydwW9B2gudpp_y5CUJ96E_OkuylpFQ.jpg?r=12c",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABfkVc3sCB3n6QzjmvZV3VfW_Qz07Nw5YEXyDPibMjx99mgAFODPs65VwTzJ7UToh215c8UVyhQ_l93SGNgIdXTCZzlvJim_K9ymc.jpg?r=980",
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "لونا مايا"
-    },
-    {
-      "name": "هيرجينوت علي"
-    },
-    {
-      "name": "تيوكو ريفنو ويكانا"
-    },
-    {
-      "name": "فيردي سليمان"
-    },
-    {
-      "name": "أليكس أباد"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:55:29+00:00"
+  {
+   "name": "تيوكو ريفنو ويكانا"
+  },
+  {
+   "name": "فيردي سليمان"
+  },
+  {
+   "name": "أليكس أباد"
+  }
+ ],
+ "crew": [
+  {
+   "name": "روكي سورايا",
+   "job": "Director"
+  },
+  {
+   "name": "آنغي أمبارا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:13:05+00:00"
 }

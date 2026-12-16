@@ -5,11 +5,11 @@
  "type": "series",
  "title": {
   "ar": "الخط الرياضي",
-  "en": null
+  "en": "Al Khat Al Riyadi"
  },
  "description": {
   "ar": "برنامج يناقش شكاوى وآراء الشارع الرياضي",
-  "en": null
+  "en": "Program that discusses complaints and opinions from the sports community."
  },
  "poster": "https://maraya.faulio.com/storage/mediagallery/71/59/d0bb431a69c9713e4fd7ec92414b5832c55d3296.jpg",
  "backdrop": "https://maraya.faulio.com/storage/mediagallery/9e/48/c8f35546b019c3630acd654b3920c10b918628e9.jpg",
@@ -18,72 +18,34 @@
   "خليجي 27"
  ],
  "seasons_count": 2,
- "episodes_count": 74,
+ "episodes_count": 76,
  "seasons": [
-  {
-   "number": 1,
-   "id": "680",
-   "title": "الموسم الأول",
-   "episodes_count": 5,
-   "episodes": [
-    {
-     "number": 101,
-     "id": "111312",
-     "title": "مداخلة الأستاذ / ماجد العصيمي",
-     "description": null,
-     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/2000000/Poster-0dSPlqO053zQT05ikjfPg-3-130107821-1.jpg",
-     "url": "https://maraya.sba.net.ae/ar/title/35?audio=111312",
-     "duration_sec": 751,
-     "air_date": null
-    },
-    {
-     "number": 100,
-     "id": "96283",
-     "title": "مداخلة عيد باروت  ناقد ومحلل رياضي",
-     "description": null,
-     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/1700000/Poster-C5pTB82mGPpN1SaneU7Fw-3-257954396-1.jpg",
-     "url": "https://maraya.sba.net.ae/ar/title/35?audio=96283",
-     "duration_sec": 644,
-     "air_date": null
-    },
-    {
-     "number": 99,
-     "id": "96054",
-     "title": "مداخلة خميس اسماعيل لاعب منتخب الإمارات لكرة القدم سابقاً",
-     "description": null,
-     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/1700000/Poster-VAv82FggGVhtuDfHeM5Oqg-3-72708590-1.jpg",
-     "url": "https://maraya.sba.net.ae/ar/title/35?audio=96054",
-     "duration_sec": 508,
-     "air_date": null
-    },
-    {
-     "number": 98,
-     "id": "93789",
-     "title": "مداخلة سعادة سالم محمد راشد النقبي رئيس مجلس إدارة نادي خورفكان",
-     "description": null,
-     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/1700000/Poster-6XzVLKoeHI41oBhHtNMX5g-3-231029998-1.jpg",
-     "url": "https://maraya.sba.net.ae/ar/title/35?audio=93789",
-     "duration_sec": 302,
-     "air_date": null
-    },
-    {
-     "number": 97,
-     "id": "93782",
-     "title": "مداخلة سعادة راشد سعيد الكندي",
-     "description": null,
-     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/1700000/Poster-aaHsi2b0sCQz4wNpOuF3wg-3-579270825-1.jpg",
-     "url": "https://maraya.sba.net.ae/ar/title/35?audio=93782",
-     "duration_sec": 574,
-     "air_date": null
-    }
-   ]
-  },
   {
    "number": 3,
    "id": "5576",
    "title": "الموسم الثاني",
-   "episodes_count": 69,
+   "episodes_count": 71,
    "episodes": [
+    {
+     "number": 73,
+     "id": "154146",
+     "title": "الخط الرياضي 16-12-2026",
+     "description": null,
+     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/2800000/Poster-GOjYl04u5D7yxYGWsRfRNQ-3-424576635-1.jpg",
+     "url": "https://maraya.sba.net.ae/ar/title/35?audio=154146",
+     "duration_sec": 3386,
+     "air_date": null
+    },
+    {
+     "number": 72,
+     "id": "154100",
+     "title": "الخط الرياضي 15-12-2026",
+     "description": "برنامج يناقش شكاوى وآراء الشارع الرياضي",
+     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/2800000/Poster-cTyOVwXhg1CxqpqziACcUg-3-949233526-2.jpg",
+     "url": "https://maraya.sba.net.ae/ar/title/35?audio=154100",
+     "duration_sec": 3172,
+     "air_date": null
+    },
     {
      "number": 71,
      "id": "154038",
@@ -775,6 +737,64 @@
      "air_date": null
     }
    ]
+  },
+  {
+   "number": 1,
+   "id": "680",
+   "title": "الموسم الأول",
+   "episodes_count": 5,
+   "episodes": [
+    {
+     "number": 101,
+     "id": "111312",
+     "title": "مداخلة الأستاذ / ماجد العصيمي",
+     "description": null,
+     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/2000000/Poster-0dSPlqO053zQT05ikjfPg-3-130107821-1.jpg",
+     "url": "https://maraya.sba.net.ae/ar/title/35?audio=111312",
+     "duration_sec": 751,
+     "air_date": null
+    },
+    {
+     "number": 100,
+     "id": "96283",
+     "title": "مداخلة عيد باروت  ناقد ومحلل رياضي",
+     "description": null,
+     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/1700000/Poster-C5pTB82mGPpN1SaneU7Fw-3-257954396-1.jpg",
+     "url": "https://maraya.sba.net.ae/ar/title/35?audio=96283",
+     "duration_sec": 644,
+     "air_date": null
+    },
+    {
+     "number": 99,
+     "id": "96054",
+     "title": "مداخلة خميس اسماعيل لاعب منتخب الإمارات لكرة القدم سابقاً",
+     "description": null,
+     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/1700000/Poster-VAv82FggGVhtuDfHeM5Oqg-3-72708590-1.jpg",
+     "url": "https://maraya.sba.net.ae/ar/title/35?audio=96054",
+     "duration_sec": 508,
+     "air_date": null
+    },
+    {
+     "number": 98,
+     "id": "93789",
+     "title": "مداخلة سعادة سالم محمد راشد النقبي رئيس مجلس إدارة نادي خورفكان",
+     "description": null,
+     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/1700000/Poster-6XzVLKoeHI41oBhHtNMX5g-3-231029998-1.jpg",
+     "url": "https://maraya.sba.net.ae/ar/title/35?audio=93789",
+     "duration_sec": 302,
+     "air_date": null
+    },
+    {
+     "number": 97,
+     "id": "93782",
+     "title": "مداخلة سعادة راشد سعيد الكندي",
+     "description": null,
+     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/1700000/Poster-aaHsi2b0sCQz4wNpOuF3wg-3-579270825-1.jpg",
+     "url": "https://maraya.sba.net.ae/ar/title/35?audio=93782",
+     "duration_sec": 574,
+     "air_date": null
+    }
+   ]
   }
  ],
  "cast": [],
@@ -783,5 +803,5 @@
  "channels": [
   "قناة الشارقة الرياضية"
  ],
- "fetched_at": "2026-12-14T21:04:57+00:00"
+ "fetched_at": "2026-12-16T14:17:35+00:00"
 }

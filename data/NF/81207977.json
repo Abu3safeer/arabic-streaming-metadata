@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81207977",
-  "url": "https://www.netflix.com/sa/title/81207977",
-  "type": "movie",
-  "title": {
-    "ar": "لا أحد",
-    "en": "Nobody"
+ "platform": "NF",
+ "id": "81207977",
+ "url": "https://www.netflix.com/sa/title/81207977",
+ "type": "movie",
+ "title": {
+  "ar": "لا أحد",
+  "en": "Nobody"
+ },
+ "description": {
+  "ar": "وظيفة غير مجزية وطفلان يقللان من احترامه وزواج يفتقر إلى العاطفة، كلها أمور تثقل كاهل رجل بسيط في منتصف العمر… إلى أن يتسبّب اقتحام منزل في إيقاظ شخصيته العنيفة الجبّارة.",
+  "en": "A thankless job, disrespectful kids and passionless marriage suffocate a middle-aged everyman — until a home invasion awakens his lethal inner badass."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaQXXtVMin4tV126YBiXoWS4gZTUsflJgrjNbO_ugpqy7ua3vusm6VzaydTWT8jJrd6ymPgbJjK3LgAhGk717uqy1dqFUFflspDexs4BM1DXi2OAXSjzPhjgEouF3NRSZizLxhg156kz33Vhud4peCl2IlwBcAVP_ZDu.jpg?r=f5f",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSaVkWJjfimlEvdOz1dEH_xv5fs4j98uFGr-kbNgVup4dO8pV9qTAtZgy7NHgANCYKJv2njoAA6Uousqx_w9jeXxa1r84v0Aq78m.jpg?r=87b",
+ "year": 2021,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "بوب أودينكيرك"
   },
-  "description": {
-    "ar": "وظيفة غير مجزية وطفلان يقللان من احترامه وزواج يفتقر إلى العاطفة، كلها أمور تثقل كاهل رجل بسيط في منتصف العمر… إلى أن يتسبّب اقتحام منزل في إيقاظ شخصيته العنيفة الجبّارة.",
-    "en": "A thankless job, disrespectful kids and passionless marriage suffocate a middle-aged everyman — until a home invasion awakens his lethal inner badass."
+  {
+   "name": "كوني نيلسن"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaQXXtVMin4tV126YBiXoWS4gZTUsflJgrjNbO_ugpqy7ua3vusm6VzaydTWT8jJrd6ymPgbJjK3LgAhGk717uqy1dqFUFflspDexs4BM1DXi2OAXSjzPhjgEouF3NRSZizLxhg156kz33Vhud4peCl2IlwBcAVP_ZDu.jpg?r=f5f",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "بوب أودينكيرك"
-    },
-    {
-      "name": "كوني نيلسن"
-    },
-    {
-      "name": "أليكسي سيريبريكوف"
-    },
-    {
-      "name": "آر زي اي"
-    },
-    {
-      "name": "مايكل أيرونسايد"
-    },
-    {
-      "name": "كريستوفر لويد"
-    },
-    {
-      "name": "كولين سالمون"
-    },
-    {
-      "name": "بيلي ماكليلان"
-    },
-    {
-      "name": "غايج مونرو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:15:03+00:00"
+  {
+   "name": "أليكسي سيريبريكوف"
+  },
+  {
+   "name": "آر زي اي"
+  },
+  {
+   "name": "مايكل أيرونسايد"
+  },
+  {
+   "name": "كريستوفر لويد"
+  },
+  {
+   "name": "كولين سالمون"
+  },
+  {
+   "name": "بيلي ماكليلان"
+  },
+  {
+   "name": "غايج مونرو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "إيليا نيشيلر",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:34:43+00:00"
 }

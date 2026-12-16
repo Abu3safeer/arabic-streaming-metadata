@@ -1,34 +1,39 @@
 {
-  "platform": "NF",
-  "id": "81747800",
-  "url": "https://www.netflix.com/sa/title/81747800",
-  "type": "movie",
-  "title": {
-    "ar": "ضيفي التالي مع ديفيد ليترمان وجون موليني",
-    "en": "My Next Guest with David Letterman and John Mulaney"
+ "platform": "NF",
+ "id": "81747800",
+ "url": "https://www.netflix.com/sa/title/81747800",
+ "type": "movie",
+ "title": {
+  "ar": "ضيفي التالي مع ديفيد ليترمان وجون موليني",
+  "en": "My Next Guest with David Letterman and John Mulaney"
+ },
+ "description": {
+  "ar": "يعود \"جون موليني\" إلى مدرسته الثانوية في \"شيكاغو\" بصحبة \"ديفيد ليترمان\"، وفي الأثناء يتناقش الثنائي بصراحة حول الإدمان والأبوة وأحوال الكوميديا الارتجالية.",
+  "en": "John Mulaney returns to his Chicago high school with David Letterman as they candidly discuss addiction, fatherhood and the state of stand-up comedy."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYFH4sh3UbJmAMZ7IQAGg5GqguyauXWX-JMYd6Cc8NhXltVencGMOrutRkM4t72FVgn4WiLjxOu4ZlkMO9bbI8qHzW1HfpEX1GwEy10bYnFim9n6DslkzLO5iKKm4CsQlksAZQ.jpg?r=6e0",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABe7Xk-Twm2MnCYDi8foZltH-GeQoOaaqiStznSyebBQ22T0whJUIXtHi8wp7aB2_nGocZ9Xi4UK2MxNJ3tE6CUWVTVZG9gt2K6vE.jpg?r=88c",
+ "year": 2024,
+ "genres": [
+  "برامج حوارية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جون موليني"
   },
-  "description": {
-    "ar": "يعود \"جون موليني\" إلى مدرسته الثانوية في \"شيكاغو\" بصحبة \"ديفيد ليترمان\"، وفي الأثناء يتناقش الثنائي بصراحة حول الإدمان والأبوة وأحوال الكوميديا الارتجالية.",
-    "en": "John Mulaney returns to his Chicago high school with David Letterman as they candidly discuss addiction, fatherhood and the state of stand-up comedy."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYFH4sh3UbJmAMZ7IQAGg5GqguyauXWX-JMYd6Cc8NhXltVencGMOrutRkM4t72FVgn4WiLjxOu4ZlkMO9bbI8qHzW1HfpEX1GwEy10bYnFim9n6DslkzLO5iKKm4CsQlksAZQ.jpg?r=6e0",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABe7Xk-Twm2MnCYDi8foZltH-GeQoOaaqiStznSyebBQ22T0whJUIXtHi8wp7aB2_nGocZ9Xi4UK2MxNJ3tE6CUWVTVZG9gt2K6vE.jpg?r=88c",
-  "year": null,
-  "genres": [
-    "برامج حوارية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جون موليني"
-    },
-    {
-      "name": "ديفيد ليترمان"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:56:17+00:00"
+  {
+   "name": "ديفيد ليترمان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مايكل ستيد",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:14:09+00:00"
 }

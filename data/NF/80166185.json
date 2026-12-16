@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "80166185",
-  "url": "https://www.netflix.com/sa/title/80166185",
-  "type": "movie",
-  "title": {
-    "ar": "دانغال",
-    "en": "Dangal"
+ "platform": "NF",
+ "id": "80166185",
+ "url": "https://www.netflix.com/sa/title/80166185",
+ "type": "movie",
+ "title": {
+  "ar": "دانغال",
+  "en": "Dangal"
+ },
+ "description": {
+  "ar": "يسعى أب كان مصارعًا واعدًا في الماضي للفوز بميدالية ذهبية لم يحصدها من قبل عبر تدريب اثنتين من بناته للمنافسة في دورة ألعاب الكومنولث.",
+  "en": "A once-promising wrestler pursues the gold medal he never won by training two of his daughters to compete at the Commonwealth Games."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWiDt2Hzv4pZGnLExESS-UtWRpEyBg2xQ6-gplUtwVkPNAUKB4ckmFP-KngNEf1smUukvcIBBY-PaHzEB3p-ZMrbTkU545yehrzQ.jpg?r=bec",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdvcO8dX_DCb9ylZ8QhhWPscANtfybPXRke1ogjQlEBhc2Xn6QwUxB0cT7Rur9DUc8AbMH0AkiILcpo1prPkzvyirrXtkN5nbQ3e.jpg?r=fc5",
+ "year": 2016,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "عامر خان"
   },
-  "description": {
-    "ar": "يسعى أب كان مصارعًا واعدًا في الماضي للفوز بميدالية ذهبية لم يحصدها من قبل عبر تدريب اثنتين من بناته للمنافسة في دورة ألعاب الكومنولث.",
-    "en": "A once-promising wrestler pursues the gold medal he never won by training two of his daughters to compete at the Commonwealth Games."
+  {
+   "name": "ساكشي تانوار"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWiDt2Hzv4pZGnLExESS-UtWRpEyBg2xQ6-gplUtwVkPNAUKB4ckmFP-KngNEf1smUukvcIBBY-PaHzEB3p-ZMrbTkU545yehrzQ.jpg?r=bec",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdvcO8dX_DCb9ylZ8QhhWPscANtfybPXRke1ogjQlEBhc2Xn6QwUxB0cT7Rur9DUc8AbMH0AkiILcpo1prPkzvyirrXtkN5nbQ3e.jpg?r=fc5",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "عامر خان"
-    },
-    {
-      "name": "ساكشي تانوار"
-    },
-    {
-      "name": "فاطيما سانا شيخ"
-    },
-    {
-      "name": "سانيا مالهوترا"
-    },
-    {
-      "name": "أبارشاكتي كورانا"
-    },
-    {
-      "name": "زايرا وسيم"
-    },
-    {
-      "name": "سوهاني باتناغار"
-    },
-    {
-      "name": "ريتويك ساهور"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:48:10+00:00"
+  {
+   "name": "فاطيما سانا شيخ"
+  },
+  {
+   "name": "سانيا مالهوترا"
+  },
+  {
+   "name": "أبارشاكتي كورانا"
+  },
+  {
+   "name": "زايرا وسيم"
+  },
+  {
+   "name": "سوهاني باتناغار"
+  },
+  {
+   "name": "ريتويك ساهور"
+  }
+ ],
+ "crew": [
+  {
+   "name": "نيتش تيواري",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:04:45+00:00"
 }

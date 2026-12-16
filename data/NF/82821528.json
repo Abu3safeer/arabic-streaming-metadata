@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "82821528",
-  "url": "https://www.netflix.com/sa/title/82821528",
-  "type": "movie",
-  "title": {
-    "ar": "Bunny!‎",
-    "en": "Bunny!"
+ "platform": "NF",
+ "id": "82821528",
+ "url": "https://www.netflix.com/sa/title/82821528",
+ "type": "movie",
+ "title": {
+  "ar": "Bunny!‎",
+  "en": "Bunny!"
+ },
+ "description": {
+  "ar": "A popular TV host who gives relationship advice to women sees her idyllic life start to upend after a guest with an unsettling story appears on her show.",
+  "en": "A popular TV host who gives relationship advice to women sees her idyllic life start to upend after a guest with an unsettling story appears on her show."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbEV4xLz8h82DAlYQCcQc60g5eCnefcDsFCEwOvWWDhkp-4tNZteOlz0JiEuXtk4WqNy9MunY_A3ucDUDMsvT8lZAQyo5_9r62IS.jpg?r=8af",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABcDJI6ZvSxvNFy8EyS3TeMhHhLbJy64ANmrH043xdWfIg4CVN55XoLIHrjJQM_7RdUoGTK9PXQLpIZX1PdWDjymtaw4pIqGfbOy5.jpg?r=772",
+ "year": 2026,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "Tran Thanh"
   },
-  "description": {
-    "ar": "A popular TV host who gives relationship advice to women sees her idyllic life start to upend after a guest with an unsettling story appears on her show.",
-    "en": "A popular TV host who gives relationship advice to women sees her idyllic life start to upend after a guest with an unsettling story appears on her show."
+  {
+   "name": "Lyly"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbEV4xLz8h82DAlYQCcQc60g5eCnefcDsFCEwOvWWDhkp-4tNZteOlz0JiEuXtk4WqNy9MunY_A3ucDUDMsvT8lZAQyo5_9r62IS.jpg?r=8af",
-  "backdrop": "https://occ-0-989-1360.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABcDJI6ZvSxvNFy8EyS3TeMhHhLbJy64ANmrH043xdWfIg4CVN55XoLIHrjJQM_7RdUoGTK9PXQLpIZX1PdWDjymtaw4pIqGfbOy5.jpg?r=772",
-  "year": 2026,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "Tran Thanh"
-    },
-    {
-      "name": "Lyly"
-    },
-    {
-      "name": "Phao"
-    },
-    {
-      "name": "Van Mai Huong"
-    },
-    {
-      "name": "Quoc Anh"
-    },
-    {
-      "name": "Vinh Dam"
-    },
-    {
-      "name": "Phap Kieu"
-    },
-    {
-      "name": "Ali Hoang Duong"
-    },
-    {
-      "name": "Quang Thang"
-    },
-    {
-      "name": "Thanh Lam"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-14T18:53:49+00:00"
+  {
+   "name": "Phao"
+  },
+  {
+   "name": "Van Mai Huong"
+  },
+  {
+   "name": "Quoc Anh"
+  },
+  {
+   "name": "Vinh Dam"
+  },
+  {
+   "name": "Phap Kieu"
+  },
+  {
+   "name": "Ali Hoang Duong"
+  },
+  {
+   "name": "Quang Thang"
+  },
+  {
+   "name": "Thanh Lam"
+  }
+ ],
+ "crew": [
+  {
+   "name": "Tran Thanh",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:15:58+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "60011205",
-  "url": "https://www.netflix.com/sa/title/60011205",
-  "type": "movie",
-  "title": {
-    "ar": "The Karate Kid Part II",
-    "en": "The Karate Kid Part II"
+ "platform": "NF",
+ "id": "60011205",
+ "url": "https://www.netflix.com/sa/title/60011205",
+ "type": "movie",
+ "title": {
+  "ar": "The Karate Kid Part II",
+  "en": "The Karate Kid Part II"
+ },
+ "description": {
+  "ar": "يزور \"دانيال\" \"أوكيناوا\" مع مدرّبه على الفنون القتالية السيّد \"مياغي\" حيث ينافسان خصمًا جديدًا عنيفًا وعدوًّا سابقًا يسعى لتصفية حساب قديم.",
+  "en": "Daniel visits Okinawa with his martial-arts mentor Mr. Miyagi, where they battle a hostile new nemesis and a former foe looking to settle an old score."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWY497QLP9puJu95DXv3bMDJcRjxhmRfPCXj18ewqqxUSoJmos8qKp7efJP-d1VPBMRjcNrroRrKH-g0h2sduH7TQd4ACal-xXwA.jpg?r=0d1",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdcHIZ_VM_ps1ikSVl-ea9cxN2bXJIIrmU_M0jY2mj0rnVw3waZzQ_jUdHnqXseoueELpV3KNYyXRK0VFV9xrEFcif5l42YUi-ab.jpg?r=d40",
+ "year": 1986,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "رالف ماتشيو"
   },
-  "description": {
-    "ar": "يزور \"دانيال\" \"أوكيناوا\" مع مدرّبه على الفنون القتالية السيّد \"مياغي\" حيث ينافسان خصمًا جديدًا عنيفًا وعدوًّا سابقًا يسعى لتصفية حساب قديم.",
-    "en": "Daniel visits Okinawa with his martial-arts mentor Mr. Miyagi, where they battle a hostile new nemesis and a former foe looking to settle an old score."
+  {
+   "name": "بات موريتا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWY497QLP9puJu95DXv3bMDJcRjxhmRfPCXj18ewqqxUSoJmos8qKp7efJP-d1VPBMRjcNrroRrKH-g0h2sduH7TQd4ACal-xXwA.jpg?r=0d1",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdcHIZ_VM_ps1ikSVl-ea9cxN2bXJIIrmU_M0jY2mj0rnVw3waZzQ_jUdHnqXseoueELpV3KNYyXRK0VFV9xrEFcif5l42YUi-ab.jpg?r=d40",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "رالف ماتشيو"
-    },
-    {
-      "name": "بات موريتا"
-    },
-    {
-      "name": "نوبو مكارثي"
-    },
-    {
-      "name": "تاملين توميتا"
-    },
-    {
-      "name": "يوجي أوكوموتو"
-    },
-    {
-      "name": "جوي مياشيما"
-    },
-    {
-      "name": "مارك هاياشي"
-    },
-    {
-      "name": "داني كاميكونا"
-    },
-    {
-      "name": "توني أوديل"
-    },
-    {
-      "name": "مارتن كوف"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:16:43+00:00"
+  {
+   "name": "نوبو مكارثي"
+  },
+  {
+   "name": "تاملين توميتا"
+  },
+  {
+   "name": "يوجي أوكوموتو"
+  },
+  {
+   "name": "جوي مياشيما"
+  },
+  {
+   "name": "مارك هاياشي"
+  },
+  {
+   "name": "داني كاميكونا"
+  },
+  {
+   "name": "توني أوديل"
+  },
+  {
+   "name": "مارتن كوف"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جون جي افيلدسون",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:36:52+00:00"
 }

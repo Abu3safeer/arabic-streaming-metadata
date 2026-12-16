@@ -1,31 +1,40 @@
 {
-  "platform": "NF",
-  "id": "81194682",
-  "url": "https://www.netflix.com/sa/title/81194682",
-  "type": "movie",
-  "title": {
-    "ar": "تشياغو فينتورا: بوكاس",
-    "en": "Thiago Ventura: POKAS"
+ "platform": "NF",
+ "id": "81194682",
+ "url": "https://www.netflix.com/sa/title/81194682",
+ "type": "movie",
+ "title": {
+  "ar": "تشياغو فينتورا: بوكاس",
+  "en": "Thiago Ventura: POKAS"
+ },
+ "description": {
+  "ar": "في عرض خاص صاخب، يلقي \"تشياغو فينتورا\" دعابات حول المشاكل الاجتماعية ونشأته في أحياء فقيرة ومواضيع أخرى، موضّحًا أن الأفعال أبلغ من الأقوال.",
+  "en": "In a rollicking special, Thiago Ventura jokes about life in the hood, social issues and more, explaining how actions speak louder than words."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSpYxVl2xvA7WmueZFlVlPuEUi9vvL8YWhlGTyQ5OsOMppuJDmLxqRJk9gx2-hPqH6-QqDzPVmjkzpA2kOdl2n_SynKAA67WNuyr-rkH9JJ6OISO_k_HmBg7dbwXVDIjeqJ92w.jpg?r=532",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbwv1ekg12cX6hVYymwRWIxmx2YoGNTGy-50QUaG2bHeBK9pOS2hF9xYyEuLq13atp7Gl7N_xirdUCtMM8h02jm10HFC6DImpmDR.jpg?r=a8b",
+ "year": 2020,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "تشياغو فينتورا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فابيو أوك",
+   "job": "Director"
   },
-  "description": {
-    "ar": "في عرض خاص صاخب، يلقي \"تشياغو فينتورا\" دعابات حول المشاكل الاجتماعية ونشأته في أحياء فقيرة ومواضيع أخرى، موضّحًا أن الأفعال أبلغ من الأقوال.",
-    "en": "In a rollicking special, Thiago Ventura jokes about life in the hood, social issues and more, explaining how actions speak louder than words."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSpYxVl2xvA7WmueZFlVlPuEUi9vvL8YWhlGTyQ5OsOMppuJDmLxqRJk9gx2-hPqH6-QqDzPVmjkzpA2kOdl2n_SynKAA67WNuyr-rkH9JJ6OISO_k_HmBg7dbwXVDIjeqJ92w.jpg?r=532",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "تشياغو فينتورا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:07:29+00:00"
+  {
+   "name": "جوانا ماتزوكيلي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:26:26+00:00"
 }

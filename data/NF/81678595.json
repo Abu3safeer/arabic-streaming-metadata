@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81678595",
-  "url": "https://www.netflix.com/sa/title/81678595",
-  "type": "movie",
-  "title": {
-    "ar": "مهمّة النخبة",
-    "en": "Bade Miyan Chote Miyan"
+ "platform": "NF",
+ "id": "81678595",
+ "url": "https://www.netflix.com/sa/title/81678595",
+ "type": "movie",
+ "title": {
+  "ar": "مهمّة النخبة",
+  "en": "Bade Miyan Chote Miyan"
+ },
+ "description": {
+  "ar": "يوكَل إلى جنديين من النخبة، عاشا ماضيًا مضطربًا، مهمة تتطلب شجاعة وإقدامًا عندما يهدد شرير مقنّع فتاك دفاعات \"الهند\".",
+  "en": "Two elite soldiers with troubled pasts are enlisted for a daring mission when a deadly masked villain threatens India's defenses."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRHX0hy54WR2M4qN03f_eFZtIncnSvrM6Vh5rvHUqXAsfP86Ueo2OYoJiuDVZAW5cS20O1vVbM9Vo229UvzU6FqWj5atfJTm_C4p.jpg?r=965",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVx4F6ZCCR0BKDNe487a32C5L_ry1wem7ofzl0Td5dR9BEUoF6MBq1aqhPeVkxkrQPxnB9PNIysaxZn4dXC_-3VvrnVlZDln5YWc.jpg?r=dd5",
+ "year": 2024,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أكشاي كومار"
   },
-  "description": {
-    "ar": "يوكَل إلى جنديين من النخبة، عاشا ماضيًا مضطربًا، مهمة تتطلب شجاعة وإقدامًا عندما يهدد شرير مقنّع فتاك دفاعات \"الهند\".",
-    "en": "Two elite soldiers with troubled pasts are enlisted for a daring mission when a deadly masked villain threatens India's defenses."
+  {
+   "name": "تايغر شروف"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRHX0hy54WR2M4qN03f_eFZtIncnSvrM6Vh5rvHUqXAsfP86Ueo2OYoJiuDVZAW5cS20O1vVbM9Vo229UvzU6FqWj5atfJTm_C4p.jpg?r=965",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABXZRmQqv_2dMRJ-Cd5YdoM63OgP_OsqI_9LCPNVjJwNO1RmizSFwIXFjTyFHMt2QJ_4P2ZLZb1FNQShoDAfojlgf96v8eu-6r7pD.jpg?r=c05",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أكشاي كومار"
-    },
-    {
-      "name": "تايغر شروف"
-    },
-    {
-      "name": "بريثفيراج سوكوماران"
-    },
-    {
-      "name": "مانوشي تشيلار"
-    },
-    {
-      "name": "ألايا إف"
-    },
-    {
-      "name": "سوناكشي سينها"
-    },
-    {
-      "name": "رونيت روي"
-    },
-    {
-      "name": "مانيش تشودري"
-    },
-    {
-      "name": "بافان شوبرا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:44:45+00:00"
+  {
+   "name": "بريثفيراج سوكوماران"
+  },
+  {
+   "name": "مانوشي تشيلار"
+  },
+  {
+   "name": "ألايا إف"
+  },
+  {
+   "name": "سوناكشي سينها"
+  },
+  {
+   "name": "رونيت روي"
+  },
+  {
+   "name": "مانيش تشودري"
+  },
+  {
+   "name": "بافان شوبرا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "علي عباس ظفار",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:26:32+00:00"
 }

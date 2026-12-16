@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "80005320",
-  "url": "https://www.netflix.com/sa/title/80005320",
-  "type": "movie",
-  "title": {
-    "ar": "Mardaani",
-    "en": "Mardaani"
+ "platform": "NF",
+ "id": "80005320",
+ "url": "https://www.netflix.com/sa/title/80005320",
+ "type": "movie",
+ "title": {
+  "ar": "Mardaani",
+  "en": "Mardaani"
+ },
+ "description": {
+  "ar": "To find a missing teen and the man behind her abduction, a Mumbai police officer must venture deep into the world of human trafficking.",
+  "en": "To find a missing teen and the man behind her abduction, a Mumbai police officer must venture deep into the world of human trafficking."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABY5RdJhTS564XsOBC_8Oa_YnZVEV7vkEUID5rOyI0_Nl9o2MJ9CRuHO3fohkt6YOLZEFV2SH6E9Og6zJRMU3y8MX-nNWNiUHLbxc.jpg?r=457",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABSVvAzMGZqDKxXrmeLMVkmr4ZoxQlVoUR0G4_obNq8vqb-4uKS_zCpJFqjDKGBkqW7hKMZ3GVx1iaKxI2n5KAKbcd-SfxECnZadU.jpg?r=b27",
+ "year": 2014,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "راني موكيرجي"
   },
-  "description": {
-    "ar": "To find a missing teen and the man behind her abduction, a Mumbai police officer must venture deep into the world of human trafficking.",
-    "en": "To find a missing teen and the man behind her abduction, a Mumbai police officer must venture deep into the world of human trafficking."
+  {
+   "name": "طاهر راج باسين"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABY5RdJhTS564XsOBC_8Oa_YnZVEV7vkEUID5rOyI0_Nl9o2MJ9CRuHO3fohkt6YOLZEFV2SH6E9Og6zJRMU3y8MX-nNWNiUHLbxc.jpg?r=457",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABSVvAzMGZqDKxXrmeLMVkmr4ZoxQlVoUR0G4_obNq8vqb-4uKS_zCpJFqjDKGBkqW7hKMZ3GVx1iaKxI2n5KAKbcd-SfxECnZadU.jpg?r=b27",
-  "year": 2026,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "راني موكيرجي"
-    },
-    {
-      "name": "طاهر راج باسين"
-    },
-    {
-      "name": "جيشو سينغوبتا"
-    },
-    {
-      "name": "أنانت فيدهات"
-    },
-    {
-      "name": "منى أمبيغونكار"
-    },
-    {
-      "name": "أنيل جورج"
-    },
-    {
-      "name": "أمان أوبل"
-    },
-    {
-      "name": "ميخائيل ياوالكر"
-    },
-    {
-      "name": "بريانكا شارما"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:03:56+00:00"
+  {
+   "name": "جيشو سينغوبتا"
+  },
+  {
+   "name": "أنانت فيدهات"
+  },
+  {
+   "name": "منى أمبيغونكار"
+  },
+  {
+   "name": "أنيل جورج"
+  },
+  {
+   "name": "أمان أوبل"
+  },
+  {
+   "name": "ميخائيل ياوالكر"
+  },
+  {
+   "name": "بريانكا شارما"
+  }
+ ],
+ "crew": [
+  {
+   "name": "Pradeep Sarkar",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:38:51+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81571720",
-  "url": "https://www.netflix.com/sa/title/81571720",
-  "type": "movie",
-  "title": {
-    "ar": "حصانة دبلوماسية",
-    "en": "Exterritorial"
+ "platform": "NF",
+ "id": "81571720",
+ "url": "https://www.netflix.com/sa/title/81571720",
+ "type": "movie",
+ "title": {
+  "ar": "حصانة دبلوماسية",
+  "en": "Exterritorial"
+ },
+ "description": {
+  "ar": "حين يختفي ابنها داخل قنصلية أمريكية، تبذل الجندية السابقة في القوات الخاصة \"سارة\" قصارى جهدها للعثور عليه وتكشف عن مؤامرة دنيئة.",
+  "en": "When her son vanishes inside a US consulate, ex-special forces soldier Sara does everything in her power to find him — and uncovers a dark conspiracy."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQYfMVo3WUOakwVkIJ4Fl0uemOku0jYOx66zPsLIDItDhlZw4DczsWf8tlZRa6WxUICZvTRSmAISKMQVqH-1EYSqdSM4pKlCkP9Cb29QWONcdl2E8w49ae_gSlc_GMGWfPzEXQ.jpg?r=dd8",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQ1VRK-ixqD3jyLTI0P1CW4N_MJauzbcYJO0rAmF3BVC44XFH4Fg8E_szv1g7KmlGS8OgTx_1E8AARaz68Iw3DD8ll164Ut26uGh.jpg?r=226",
+ "year": 2025,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جان غورسو"
   },
-  "description": {
-    "ar": "حين يختفي ابنها داخل قنصلية أمريكية، تبذل الجندية السابقة في القوات الخاصة \"سارة\" قصارى جهدها للعثور عليه وتكشف عن مؤامرة دنيئة.",
-    "en": "When her son vanishes inside a US consulate, ex-special forces soldier Sara does everything in her power to find him — and uncovers a dark conspiracy."
+  {
+   "name": "دوجراي سكوت"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQYfMVo3WUOakwVkIJ4Fl0uemOku0jYOx66zPsLIDItDhlZw4DczsWf8tlZRa6WxUICZvTRSmAISKMQVqH-1EYSqdSM4pKlCkP9Cb29QWONcdl2E8w49ae_gSlc_GMGWfPzEXQ.jpg?r=dd8",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQ1VRK-ixqD3jyLTI0P1CW4N_MJauzbcYJO0rAmF3BVC44XFH4Fg8E_szv1g7KmlGS8OgTx_1E8AARaz68Iw3DD8ll164Ut26uGh.jpg?r=226",
-  "year": 2025,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جان غورسو"
-    },
-    {
-      "name": "دوجراي سكوت"
-    },
-    {
-      "name": "ليرا أبوفا"
-    },
-    {
-      "name": "كايودي أكينيامي"
-    },
-    {
-      "name": "أنابيل ماندينغ"
-    },
-    {
-      "name": "هيكسون غاي دا سيلفا"
-    },
-    {
-      "name": "رادا راي"
-    },
-    {
-      "name": "تايو شافرات"
-    },
-    {
-      "name": "كريس سادلر"
-    },
-    {
-      "name": "نينا لو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:54:28+00:00"
+  {
+   "name": "ليرا أبوفا"
+  },
+  {
+   "name": "كايودي أكينيامي"
+  },
+  {
+   "name": "أنابيل ماندينغ"
+  },
+  {
+   "name": "هيكسون غاي دا سيلفا"
+  },
+  {
+   "name": "رادا راي"
+  },
+  {
+   "name": "تايو شافرات"
+  },
+  {
+   "name": "كريس سادلر"
+  },
+  {
+   "name": "نينا لو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كريستيان زوبير",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:32:59+00:00"
 }

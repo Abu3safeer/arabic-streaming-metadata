@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81221337",
-  "url": "https://www.netflix.com/sa/title/81221337",
-  "type": "movie",
-  "title": {
-    "ar": "شمشون: الفيلم",
-    "en": "Plankton: The Movie"
+ "platform": "NF",
+ "id": "81221337",
+ "url": "https://www.netflix.com/sa/title/81221337",
+ "type": "movie",
+ "title": {
+  "ar": "شمشون: الفيلم",
+  "en": "Plankton: The Movie"
+ },
+ "description": {
+  "ar": "تتحول قصة الحب المتشابكة بين \"شمشون\" وزوجته الآلية مرهفة المشاعر إلى كارثة حين تتخذ موقفًا... وتقرر تدمير العالم من دونه.",
+  "en": "Plankton's tangled love story with his sentient computer wife goes sideways when she takes a stand — and decides to destroy the world without him."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYMkgxMTHsao-e5_KRDqCX5oeCWMCwx3TUTTXwLspfi-KXLgKV0Df5A4ilcC78WKaobVEWZLgmtYvzUOHIc5xqIv2SbHZxwso9J7vM1JW2Ll8zKex05RavuJyRh-Z2ZdQfy6KQ.jpg?r=cde",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABamoZp47Q8e7cKfG-yN2UDWIS2ioc4KYb_Q2k1vU5cyG38h7CxucgCimUhJdAFFXNu5Yr0JEowrcNEW77_6cEl2D3dq2y6xpzVK3.jpg?r=7b9",
+ "year": 2025,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "مستر لورنس"
   },
-  "description": {
-    "ar": "تتحول قصة الحب المتشابكة بين \"شمشون\" وزوجته الآلية مرهفة المشاعر إلى كارثة حين تتخذ موقفًا... وتقرر تدمير العالم من دونه.",
-    "en": "Plankton's tangled love story with his sentient computer wife goes sideways when she takes a stand — and decides to destroy the world without him."
+  {
+   "name": "جيل تالي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYMkgxMTHsao-e5_KRDqCX5oeCWMCwx3TUTTXwLspfi-KXLgKV0Df5A4ilcC78WKaobVEWZLgmtYvzUOHIc5xqIv2SbHZxwso9J7vM1JW2Ll8zKex05RavuJyRh-Z2ZdQfy6KQ.jpg?r=cde",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABamoZp47Q8e7cKfG-yN2UDWIS2ioc4KYb_Q2k1vU5cyG38h7CxucgCimUhJdAFFXNu5Yr0JEowrcNEW77_6cEl2D3dq2y6xpzVK3.jpg?r=7b9",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "مستر لورنس"
-    },
-    {
-      "name": "جيل تالي"
-    },
-    {
-      "name": "توم كيني"
-    },
-    {
-      "name": "بيل فاغيرباكي"
-    },
-    {
-      "name": "كلانسي براون"
-    },
-    {
-      "name": "رودجر بامباس"
-    },
-    {
-      "name": "كارولين لورنس"
-    },
-    {
-      "name": "لوري آلان"
-    },
-    {
-      "name": "ماري جو كاتليت"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:05:46+00:00"
+  {
+   "name": "توم كيني"
+  },
+  {
+   "name": "بيل فاغيرباكي"
+  },
+  {
+   "name": "كلانسي براون"
+  },
+  {
+   "name": "رودجر بامباس"
+  },
+  {
+   "name": "كارولين لورنس"
+  },
+  {
+   "name": "لوري آلان"
+  },
+  {
+   "name": "ماري جو كاتليت"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ديف نيدام",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:39:54+00:00"
 }

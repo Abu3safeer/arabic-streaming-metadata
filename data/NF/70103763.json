@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70103763",
-  "url": "https://www.netflix.com/sa/title/70103763",
-  "type": "movie",
-  "title": {
-    "ar": "المتحولون : ثأر الهاوي",
-    "en": "Transformers: Revenge of the Fallen"
+ "platform": "NF",
+ "id": "70103763",
+ "url": "https://www.netflix.com/sa/title/70103763",
+ "type": "movie",
+ "title": {
+  "ar": "المتحولون : ثأر الهاوي",
+  "en": "Transformers: Revenge of the Fallen"
+ },
+ "description": {
+  "ar": "يعود \"سام ويتويكي\" و\"ميكيلا باينس\" لمساعدة \"أوبتيموس برايم\" و\"الأوتوبوتس\" للقتال في معركة ضخمة لإيقاف \"الديسيبتيكون\" ومنعهم من تدمير الأرض.",
+  "en": "Sam Witwicky and Mikaela Banes are back to help Optimus Prime and the Autobots fight a colossal battle to stop the Decepticons from destroying Earth."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaemoaZAM0GvvRO72Bojg1IS8Q2LiskxEt22HfSXHZ1TQcfYE-fBOwFCC46PFbT5rGJAGncmXLf3xzCDMHnJ9aT94vvXYthx5T-i.jpg?r=80c",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTBhf1w_2EFS1metoUqdsO_7Gn7CFOfpt5aLcwiDxbc4xauKDaT-XjZlB2bg_LXWcIZcgvcb2Ng-QW7SjxTlKgh_pJcwDD1n88XL.jpg?r=037",
+ "year": 2009,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "شيا لابوف"
   },
-  "description": {
-    "ar": "يعود \"سام ويتويكي\" و\"ميكيلا باينس\" لمساعدة \"أوبتيموس برايم\" و\"الأوتوبوتس\" للقتال في معركة ضخمة لإيقاف \"الديسيبتيكون\" ومنعهم من تدمير الأرض.",
-    "en": "Sam Witwicky and Mikaela Banes are back to help Optimus Prime and the Autobots fight a colossal battle to stop the Decepticons from destroying Earth."
+  {
+   "name": "ميغان فوكس"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaemoaZAM0GvvRO72Bojg1IS8Q2LiskxEt22HfSXHZ1TQcfYE-fBOwFCC46PFbT5rGJAGncmXLf3xzCDMHnJ9aT94vvXYthx5T-i.jpg?r=80c",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTBhf1w_2EFS1metoUqdsO_7Gn7CFOfpt5aLcwiDxbc4xauKDaT-XjZlB2bg_LXWcIZcgvcb2Ng-QW7SjxTlKgh_pJcwDD1n88XL.jpg?r=037",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "شيا لابوف"
-    },
-    {
-      "name": "ميغان فوكس"
-    },
-    {
-      "name": "جوش دوهامل"
-    },
-    {
-      "name": "تيريس جيبسون"
-    },
-    {
-      "name": "جون تورتورو"
-    },
-    {
-      "name": "رامون رودريجيز"
-    },
-    {
-      "name": "كيفن دن"
-    },
-    {
-      "name": "جولي وايت"
-    },
-    {
-      "name": "إيزابيل لوكاس"
-    },
-    {
-      "name": "جون بنجامين هيكي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:09:28+00:00"
+  {
+   "name": "جوش دوهامل"
+  },
+  {
+   "name": "تيريس جيبسون"
+  },
+  {
+   "name": "جون تورتورو"
+  },
+  {
+   "name": "رامون رودريجيز"
+  },
+  {
+   "name": "كيفن دن"
+  },
+  {
+   "name": "جولي وايت"
+  },
+  {
+   "name": "إيزابيل لوكاس"
+  },
+  {
+   "name": "جون بنجامين هيكي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مايكل باي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:42:39+00:00"
 }

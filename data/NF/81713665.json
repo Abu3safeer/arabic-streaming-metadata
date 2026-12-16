@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81713665",
-  "url": "https://www.netflix.com/sa/title/81713665",
-  "type": "movie",
-  "title": {
-    "ar": "عيد ميلاد مجيد (اللغة الهندية)",
-    "en": "Merry Christmas (Hindi)"
+ "platform": "NF",
+ "id": "81713665",
+ "url": "https://www.netflix.com/sa/title/81713665",
+ "type": "movie",
+ "title": {
+  "ar": "عيد ميلاد مجيد (اللغة الهندية)",
+  "en": "Merry Christmas (Hindi)"
+ },
+ "description": {
+  "ar": "يُشعل لقاء بين شخصين غريبين غامضين جذوة الحب بينهما في ليلة عيد الميلاد المجيد، فيما تأخذ الأحداث منعطفًا مظلمًا يهدد بكشف ماضيهما المُبهم.",
+  "en": "A Christmas Eve encounter between two enigmatic strangers sparks a poignant connection — but a dark turn of events threatens to expose their murky pasts."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcYlyJuEntxMduk1djO3uGPOSIvYjjGc4NVDgVE3NeVyV_WGEOfPtvdSHktAV1Y7haPqlo1RSP7VPLhIsGdz8bBTYGJEhyc5ee5Y.jpg?r=a6b",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWBLyxNMytEsKzkh5v0WPsiu5ikWDCjR5hiaw-kKMsfEAcRLPEiSzylPpOrM2KIaxzxpEW6ZUMsG8JHnZ_ncnNEXzVEnL55Lfaoz.jpg?r=c94",
+ "year": 2023,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كاترينا كيف"
   },
-  "description": {
-    "ar": "يُشعل لقاء بين شخصين غريبين غامضين جذوة الحب بينهما في ليلة عيد الميلاد المجيد، فيما تأخذ الأحداث منعطفًا مظلمًا يهدد بكشف ماضيهما المُبهم.",
-    "en": "A Christmas Eve encounter between two enigmatic strangers sparks a poignant connection — but a dark turn of events threatens to expose their murky pasts."
+  {
+   "name": "فيجاي سيتيوباثي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcYlyJuEntxMduk1djO3uGPOSIvYjjGc4NVDgVE3NeVyV_WGEOfPtvdSHktAV1Y7haPqlo1RSP7VPLhIsGdz8bBTYGJEhyc5ee5Y.jpg?r=a6b",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABceX3OiDBD7AXnEaZ63qf50qOiUoeIVqposozKU_0FOifzqLh9cseIF_-LfbsPoQe_K-sgKdbT5cTZRPZiHvo_E9iMdI_3XLfQcn.jpg?r=f31",
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كاترينا كيف"
-    },
-    {
-      "name": "فيجاي سيتيوباثي"
-    },
-    {
-      "name": "تينو أناند"
-    },
-    {
-      "name": "سانجي كابور"
-    },
-    {
-      "name": "فيناي باثاك"
-    },
-    {
-      "name": "براتيما كانان"
-    },
-    {
-      "name": "اشويني كالسيكار"
-    },
-    {
-      "name": "باري ماهيشواري شارما"
-    },
-    {
-      "name": "راديكا أبتي"
-    },
-    {
-      "name": "لوك كيني"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:38:41+00:00"
+  {
+   "name": "تينو أناند"
+  },
+  {
+   "name": "سانجي كابور"
+  },
+  {
+   "name": "فيناي باثاك"
+  },
+  {
+   "name": "براتيما كانان"
+  },
+  {
+   "name": "اشويني كالسيكار"
+  },
+  {
+   "name": "باري ماهيشواري شارما"
+  },
+  {
+   "name": "راديكا أبتي"
+  },
+  {
+   "name": "لوك كيني"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سريرام راغفان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:22:50+00:00"
 }

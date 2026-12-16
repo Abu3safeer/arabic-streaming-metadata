@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81265959",
-  "url": "https://www.netflix.com/sa/title/81265959",
-  "type": "movie",
-  "title": {
-    "ar": "Afwaah",
-    "en": "Afwaah"
+ "platform": "NF",
+ "id": "81265959",
+ "url": "https://www.netflix.com/sa/title/81265959",
+ "type": "movie",
+ "title": {
+  "ar": "Afwaah",
+  "en": "Afwaah"
+ },
+ "description": {
+  "ar": "حين يساعد رجل غريب امرأة تحاول الهرب من خطيبها السياسي العنيف، يواجه الاثنان حملة من التعصب والكراهية.",
+  "en": "A woman seeks to escape her engagement to a violent politician, but when a stranger comes to her aid, the two face an onslaught of bigotry and hate."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZZdqThdu9NVGUp0Pk5tmOBE5Uy553Cvo6pfHhxMc5bfOJABmzZEIxl7qjr6KhOmGry4coQnX9o_nPo1VORwygLEQUHKzAZFplDs.jpg?r=7ed",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRqazCVR87nNAYBlgsv8Dzxm_Pui46ujYcmRoclDpLT1fp6lvw_HdaV503FtK8I1fxbj0igMLfVS3-xYh4HkbAAPtq2ekefI1JEI.jpg?r=5e6",
+ "year": 2023,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "نواز الدين صديقي"
   },
-  "description": {
-    "ar": "حين يساعد رجل غريب امرأة تحاول الهرب من خطيبها السياسي العنيف، يواجه الاثنان حملة من التعصب والكراهية.",
-    "en": "A woman seeks to escape her engagement to a violent politician, but when a stranger comes to her aid, the two face an onslaught of bigotry and hate."
+  {
+   "name": "بومي بدنيكار"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZZdqThdu9NVGUp0Pk5tmOBE5Uy553Cvo6pfHhxMc5bfOJABmzZEIxl7qjr6KhOmGry4coQnX9o_nPo1VORwygLEQUHKzAZFplDs.jpg?r=7ed",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABcbRIxULC2Frx32vwp9hCRwbpWAZMepRI9KhC35aulC_4bO8dSXX_6b6e9-B9CYM0UY6kxEa_p-CcZQdfk1uq4zK0JzTQ7J9G0U5.jpg?r=876",
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "نواز الدين صديقي"
-    },
-    {
-      "name": "بومي بدنيكار"
-    },
-    {
-      "name": "سوميت فياس"
-    },
-    {
-      "name": "شارب هاشمي"
-    },
-    {
-      "name": "سوميت كول"
-    },
-    {
-      "name": "تي جاي بهانو"
-    },
-    {
-      "name": "روكي راينا"
-    },
-    {
-      "name": "إيشا إيه تشوبرا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:45:26+00:00"
+  {
+   "name": "سوميت فياس"
+  },
+  {
+   "name": "شارب هاشمي"
+  },
+  {
+   "name": "سوميت كول"
+  },
+  {
+   "name": "تي جاي بهانو"
+  },
+  {
+   "name": "روكي راينا"
+  },
+  {
+   "name": "إيشا إيه تشوبرا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سودير ميشرا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:01:13+00:00"
 }

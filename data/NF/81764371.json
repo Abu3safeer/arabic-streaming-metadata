@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81764371",
-  "url": "https://www.netflix.com/sa/title/81764371",
-  "type": "movie",
-  "title": {
-    "ar": "على دروب الوصال",
-    "en": "People We Meet on Vacation"
+ "platform": "NF",
+ "id": "81764371",
+ "url": "https://www.netflix.com/sa/title/81764371",
+ "type": "movie",
+ "title": {
+  "ar": "على دروب الوصال",
+  "en": "People We Meet on Vacation"
+ },
+ "description": {
+  "ar": "تعيش \"بوبي\" حياتها بانطلاق وحرّية، بينما يفضّل \"أليكس\" التنظيم والتخطيط. وبعد سنوات من الرحلات الصيفية، يتساءل الصديقان المتناقضان إن كانا مؤهلين لعلاقة حب مثالية.",
+  "en": "Poppy's a free spirit. Alex loves a plan. After years of summer vacations, these polar-opposite pals wonder if they could be a perfect romantic match."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRja7OA1Jv323d-5zkyKCkhhDGn8O1-fkHtbDUsrgDpjYcZoGV3EPDVF3QN9klrxCqDKtG40E81QubIZw6bsel3Y_UnzGpb9CZZbUuvM4eMEgOtzXpORysCP_KouG1nh619JyQ.jpg?r=563",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABb3AwhKaqY00EMsDRw0nOqQjlhdH9ODirwUouurswsdeNP8lM0Bm-Ay0Tv4nrIVMWHxa7GwfqWFG_C1vSA1F0mLqg83WKr0HDxhj.jpg?r=5b7",
+ "year": 2026,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "إميلي بيدر"
   },
-  "description": {
-    "ar": "تعيش \"بوبي\" حياتها بانطلاق وحرّية، بينما يفضّل \"أليكس\" التنظيم والتخطيط. وبعد سنوات من الرحلات الصيفية، يتساءل الصديقان المتناقضان إن كانا مؤهلين لعلاقة حب مثالية.",
-    "en": "Poppy's a free spirit. Alex loves a plan. After years of summer vacations, these polar-opposite pals wonder if they could be a perfect romantic match."
+  {
+   "name": "توم بلايث"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRja7OA1Jv323d-5zkyKCkhhDGn8O1-fkHtbDUsrgDpjYcZoGV3EPDVF3QN9klrxCqDKtG40E81QubIZw6bsel3Y_UnzGpb9CZZbUuvM4eMEgOtzXpORysCP_KouG1nh619JyQ.jpg?r=563",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABb3AwhKaqY00EMsDRw0nOqQjlhdH9ODirwUouurswsdeNP8lM0Bm-Ay0Tv4nrIVMWHxa7GwfqWFG_C1vSA1F0mLqg83WKr0HDxhj.jpg?r=5b7",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "إميلي بيدر"
-    },
-    {
-      "name": "توم بلايث"
-    },
-    {
-      "name": "سارة كاثرين هووك"
-    },
-    {
-      "name": "لوسيان لافيسكاونت"
-    },
-    {
-      "name": "مايلز هايزر"
-    },
-    {
-      "name": "ألان راك"
-    },
-    {
-      "name": "مولي شانون"
-    },
-    {
-      "name": "جميلة جميل"
-    },
-    {
-      "name": "تومي دو"
-    },
-    {
-      "name": "لوكاس غيج"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:05:49+00:00"
+  {
+   "name": "سارة كاثرين هووك"
+  },
+  {
+   "name": "لوسيان لافيسكاونت"
+  },
+  {
+   "name": "مايلز هايزر"
+  },
+  {
+   "name": "ألان راك"
+  },
+  {
+   "name": "مولي شانون"
+  },
+  {
+   "name": "جميلة جميل"
+  },
+  {
+   "name": "تومي دو"
+  },
+  {
+   "name": "لوكاس غيج"
+  }
+ ],
+ "crew": [
+  {
+   "name": "بريت هالي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:39:54+00:00"
 }

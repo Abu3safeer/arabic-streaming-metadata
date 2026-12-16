@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "81945658",
-  "url": "https://www.netflix.com/sa/title/81945658",
-  "type": "movie",
-  "title": {
-    "ar": "الحب الخانق",
-    "en": "Suffocating Love"
+ "platform": "NF",
+ "id": "81945658",
+ "url": "https://www.netflix.com/sa/title/81945658",
+ "type": "movie",
+ "title": {
+  "ar": "الحب الخانق",
+  "en": "Suffocating Love"
+ },
+ "description": {
+  "ar": "يتوق شاب للعيش بحرية، بعد أن خنقته سيطرة حبيبته عليه... ليكتشف بعدها العواقب الوخيمة لذلك حين يصبح حلمه حقيقة!",
+  "en": "Feeling trapped by his controlling girlfriend, a young man wishes for freedom — only to discover the terrifying consequences when his dream comes true."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRj_8LhjbCqmF0DWa8QHJJrOuYGetJjLTnTEm5uuItX171uHgodLwxrY_enJkHnQ6-KaWOj5fhPrHo-brsz0mK--m15GmpyadEhw.jpg?r=28b",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABYaf_7wV2r2rtfqugcLvFFppQIM9L9bfbJojuJeljVGWIvXWzpaPwnbWXQkZ-pJVpiqnALefNWHJZmgES_n74xZSxWW8ZG__h52Y.jpg?r=9e6",
+ "year": 2024,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أوستن لين"
   },
-  "description": {
-    "ar": "يتوق شاب للعيش بحرية، بعد أن خنقته سيطرة حبيبته عليه... ليكتشف بعدها العواقب الوخيمة لذلك حين يصبح حلمه حقيقة!",
-    "en": "Feeling trapped by his controlling girlfriend, a young man wishes for freedom — only to discover the terrifying consequences when his dream comes true."
+  {
+   "name": "كلوي شيانغ"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRj_8LhjbCqmF0DWa8QHJJrOuYGetJjLTnTEm5uuItX171uHgodLwxrY_enJkHnQ6-KaWOj5fhPrHo-brsz0mK--m15GmpyadEhw.jpg?r=28b",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABYaf_7wV2r2rtfqugcLvFFppQIM9L9bfbJojuJeljVGWIvXWzpaPwnbWXQkZ-pJVpiqnALefNWHJZmgES_n74xZSxWW8ZG__h52Y.jpg?r=9e6",
-  "year": null,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أوستن لين"
-    },
-    {
-      "name": "كلوي شيانغ"
-    },
-    {
-      "name": "نيكي سيه"
-    },
-    {
-      "name": "لين آي سوان"
-    },
-    {
-      "name": "وو تشي تشينغ"
-    },
-    {
-      "name": "يلو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:08:42+00:00"
+  {
+   "name": "نيكي سيه"
+  },
+  {
+   "name": "لين آي سوان"
+  },
+  {
+   "name": "وو تشي تشينغ"
+  },
+  {
+   "name": "يلو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "لياو مينغ يي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:42:03+00:00"
 }

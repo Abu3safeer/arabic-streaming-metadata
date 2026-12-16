@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81605073",
-  "url": "https://www.netflix.com/sa/title/81605073",
-  "type": "movie",
-  "title": {
-    "ar": "كريشنا فريندا فيهاري",
-    "en": "Krishna Vrinda Vihari"
+ "platform": "NF",
+ "id": "81605073",
+ "url": "https://www.netflix.com/sa/title/81605073",
+ "type": "movie",
+ "title": {
+  "ar": "كريشنا فريندا فيهاري",
+  "en": "Krishna Vrinda Vihari"
+ },
+ "description": {
+  "ar": "ينسج ابن عائلة تقليدية للغاية وشديدة التديّن كذبة متقنة لنيل الإذن بالزواج من امرأة لا تستطيع الإنجاب.",
+  "en": "The son of a deeply religious and traditional family tells an elaborate lie to win their permission to marry a woman who cannot have children."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABchSXuXfgo2yCUHIJG_cg57bt_h2NYepjRNzlmUtQHAWQULVMgMLqvG7yBAKHvT9diGEZ6iR-ggb0Zw-94hx7z4z9Ej3bfoN_Cor.jpg?r=ea6",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABVFyeeq9Uw6eM04B_NP5l7rbpHyxfJ2Ksxf3zANxZ_icZUGuB92ORcUsAHacsS4aywdfQg8jlQG-rWbGb3iZ9L77Om6jwZRJ7Qjh.jpg?r=302",
+ "year": 2022,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ناغا شوريا"
   },
-  "description": {
-    "ar": "ينسج ابن عائلة تقليدية للغاية وشديدة التديّن كذبة متقنة لنيل الإذن بالزواج من امرأة لا تستطيع الإنجاب.",
-    "en": "The son of a deeply religious and traditional family tells an elaborate lie to win their permission to marry a woman who cannot have children."
+  {
+   "name": "شيرلي سيتيا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABchSXuXfgo2yCUHIJG_cg57bt_h2NYepjRNzlmUtQHAWQULVMgMLqvG7yBAKHvT9diGEZ6iR-ggb0Zw-94hx7z4z9Ej3bfoN_Cor.jpg?r=ea6",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABVFyeeq9Uw6eM04B_NP5l7rbpHyxfJ2Ksxf3zANxZ_icZUGuB92ORcUsAHacsS4aywdfQg8jlQG-rWbGb3iZ9L77Om6jwZRJ7Qjh.jpg?r=302",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ناغا شوريا"
-    },
-    {
-      "name": "شيرلي سيتيا"
-    },
-    {
-      "name": "راديكا"
-    },
-    {
-      "name": "راهول راماكريشنا"
-    },
-    {
-      "name": "ساتيا آكالا"
-    },
-    {
-      "name": "فينيلا كيشور"
-    },
-    {
-      "name": "براهماجي"
-    },
-    {
-      "name": "أميتاش برادهان"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:06:55+00:00"
+  {
+   "name": "راديكا"
+  },
+  {
+   "name": "راهول راماكريشنا"
+  },
+  {
+   "name": "ساتيا آكالا"
+  },
+  {
+   "name": "فينيلا كيشور"
+  },
+  {
+   "name": "براهماجي"
+  },
+  {
+   "name": "أميتاش برادهان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أنيش آر كريشنا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:40:44+00:00"
 }

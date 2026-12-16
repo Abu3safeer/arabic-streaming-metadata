@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "82175331",
-  "url": "https://www.netflix.com/sa/title/82175331",
-  "type": "movie",
-  "title": {
-    "ar": "السحر المسيطر 2",
-    "en": "Vash Level 2"
+ "platform": "NF",
+ "id": "82175331",
+ "url": "https://www.netflix.com/sa/title/82175331",
+ "type": "movie",
+ "title": {
+  "ar": "السحر المسيطر 2",
+  "en": "Vash Level 2"
+ },
+ "description": {
+  "ar": "بعد مرور اثني عشر عامًا على إنقاذ \"أثارفا\" لابنته من قوة خبيثة ماكرة، يتحتّم عليه مواجهة الشر مرة أخرى حين تعم الفوضى أرجاء مدرسة للبنات وتتملّكها سطوة العنف.",
+  "en": "Twelve years after saving his daughter from a dark force, Atharva must confront the evil once more when violence and chaos take over an all-girls school."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdEtZLuZBWtLA026lQLUI6o6QZrvMaBu_Pyj2whgc49EjMmX3ucpxq3dNtkK9fwcae2rRSvBAS3atVLYgA6N_wMuPndtMOSeCQNd.jpg?r=df4",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUeku47od1hXCGFgbOAv16OGS-eeIqqBIE4sVTZVt7iKt-8pDP1S0CidvcAyE0h5czti7O2LcDmRgYIvg1z8WIPZTYohthjf_7AN.jpg?r=0c2",
+ "year": 2025,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "هيتو كانوديا"
   },
-  "description": {
-    "ar": "بعد مرور اثني عشر عامًا على إنقاذ \"أثارفا\" لابنته من قوة خبيثة ماكرة، يتحتّم عليه مواجهة الشر مرة أخرى حين تعم الفوضى أرجاء مدرسة للبنات وتتملّكها سطوة العنف.",
-    "en": "Twelve years after saving his daughter from a dark force, Atharva must confront the evil once more when violence and chaos take over an all-girls school."
+  {
+   "name": "جانكي بوديوالا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdEtZLuZBWtLA026lQLUI6o6QZrvMaBu_Pyj2whgc49EjMmX3ucpxq3dNtkK9fwcae2rRSvBAS3atVLYgA6N_wMuPndtMOSeCQNd.jpg?r=df4",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABYgpXdvoOrog25FJ0we2u0h-y3ACsK77UmDTVF4aGCbyAz-VFp3Cc2msRV1b9SD3je4ThxFjPdqUBGzI49l5Ojo2oMvN9M3yeg0W.jpg?r=b9e",
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "هيتو كانوديا"
-    },
-    {
-      "name": "جانكي بوديوالا"
-    },
-    {
-      "name": "مونال غاجار"
-    },
-    {
-      "name": "تشيتان ديا"
-    },
-    {
-      "name": "بريم غادهفي"
-    },
-    {
-      "name": "هيتين كومار"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:26:11+00:00"
+  {
+   "name": "مونال غاجار"
+  },
+  {
+   "name": "تشيتان ديا"
+  },
+  {
+   "name": "بريم غادهفي"
+  },
+  {
+   "name": "هيتين كومار"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كريشناديف ياغنيك",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:44:16+00:00"
 }

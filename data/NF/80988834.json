@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80988834",
-  "url": "https://www.netflix.com/sa/title/80988834",
-  "type": "movie",
-  "title": {
-    "ar": "موعد في يوكاتان",
-    "en": "Yucatán"
+ "platform": "NF",
+ "id": "80988834",
+ "url": "https://www.netflix.com/sa/title/80988834",
+ "type": "movie",
+ "title": {
+  "ar": "موعد في يوكاتان",
+  "en": "Yucatán"
+ },
+ "description": {
+  "ar": "يسعى محتالان بارعان متنافسان بطرق مُبتكرة وبلا هوادة لخداع أب فائز باليانصيب أثناء رحلة بحريّة مفعمة بالحيويّة من \"إسبانيا\" إلى \"المكسيك\".",
+  "en": "Competing con artists attempt to creatively and ruthlessly swindle a fatherly lottery winner while on a lively cruise from Spain to Mexico."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYgRMzL-8EQkJfweNwkyrdNG-qoWNGWBR6nEEc7tHDqiTZA1vScTWyKumzovi0-b2fplpFT6tTxzSl1b8U8y7vMzQP2y9qX8gC_FstIVtCEk4H6YedsruUKxpQ9K_yHGlDRlaw.jpg?r=145",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXDyg3u0MbP1rQTThptx4_zNoex-GAMiP4i2CBRPPp_HTZHcyTNL72fP6L-ipnYGXpNszc09RSyveSS8c2bHNjOFPub_HiqUA0sA.jpg?r=f03",
+ "year": 2018,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "لويس توسار"
   },
-  "description": {
-    "ar": "يسعى محتالان بارعان متنافسان بطرق مُبتكرة وبلا هوادة لخداع أب فائز باليانصيب أثناء رحلة بحريّة مفعمة بالحيويّة من \"إسبانيا\" إلى \"المكسيك\".",
-    "en": "Competing con artists attempt to creatively and ruthlessly swindle a fatherly lottery winner while on a lively cruise from Spain to Mexico."
+  {
+   "name": "رودريغو دي لا سيرنا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYgRMzL-8EQkJfweNwkyrdNG-qoWNGWBR6nEEc7tHDqiTZA1vScTWyKumzovi0-b2fplpFT6tTxzSl1b8U8y7vMzQP2y9qX8gC_FstIVtCEk4H6YedsruUKxpQ9K_yHGlDRlaw.jpg?r=145",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "لويس توسار"
-    },
-    {
-      "name": "رودريغو دي لا سيرنا"
-    },
-    {
-      "name": "جوان بيرا"
-    },
-    {
-      "name": "ستيفاني كايو"
-    },
-    {
-      "name": "غلوريا مونوز"
-    },
-    {
-      "name": "أدريان نونيز"
-    },
-    {
-      "name": "أليسيا فرنانديز"
-    },
-    {
-      "name": "خورخي آسين"
-    },
-    {
-      "name": "أغوستين خيميني"
-    },
-    {
-      "name": "لوبي كارتي رودا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:16:21+00:00"
+  {
+   "name": "جوان بيرا"
+  },
+  {
+   "name": "ستيفاني كايو"
+  },
+  {
+   "name": "غلوريا مونوز"
+  },
+  {
+   "name": "أدريان نونيز"
+  },
+  {
+   "name": "أليسيا فرنانديز"
+  },
+  {
+   "name": "خورخي آسين"
+  },
+  {
+   "name": "أغوستين خيميني"
+  },
+  {
+   "name": "لوبي كارتي رودا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "دانييل مونزون",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:36:21+00:00"
 }

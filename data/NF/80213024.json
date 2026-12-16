@@ -1,31 +1,36 @@
 {
-  "platform": "NF",
-  "id": "80213024",
-  "url": "https://www.netflix.com/sa/title/80213024",
-  "type": "movie",
-  "title": {
-    "ar": "الشمال موطني",
-    "en": "Dany Boon: Des Hauts De France"
-  },
-  "description": {
-    "ar": "يتحدث النجم الفرنسي \"داني بون\" في برنامجه المتنوع عن مسقط رأسه وأولى عروضه الكوميدية وتحديات تربية المراهقين العدوانيين.",
-    "en": "In an eclectic one-man show, French superstar Dany Boon reflects on his homeland, his first comedy gig and the challenges of parenting hostile teens."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXZIVL83XKy5q9cby9ElnfVAGNheA3l0A7C809m8kjPTd2IdPO0qR8kQt2Hs7dB8PzwAIb0u6ljSeXn2Iaik6Y-aocvrCTjne-Y7m9XsdVlwgGU7lShQM2xHegg7juy1UOIigQ.jpg?r=3b0",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "داني بون"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:48:41+00:00"
+ "platform": "NF",
+ "id": "80213024",
+ "url": "https://www.netflix.com/sa/title/80213024",
+ "type": "movie",
+ "title": {
+  "ar": "الشمال موطني",
+  "en": "Dany Boon: Des Hauts De France"
+ },
+ "description": {
+  "ar": "يتحدث النجم الفرنسي \"داني بون\" في برنامجه المتنوع عن مسقط رأسه وأولى عروضه الكوميدية وتحديات تربية المراهقين العدوانيين.",
+  "en": "In an eclectic one-man show, French superstar Dany Boon reflects on his homeland, his first comedy gig and the challenges of parenting hostile teens."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXZIVL83XKy5q9cby9ElnfVAGNheA3l0A7C809m8kjPTd2IdPO0qR8kQt2Hs7dB8PzwAIb0u6ljSeXn2Iaik6Y-aocvrCTjne-Y7m9XsdVlwgGU7lShQM2xHegg7juy1UOIigQ.jpg?r=3b0",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRkrz6l4egtV5QidIijZQ2WTQJKkFtEvXbnC2j9iC-2_wPSVxSetGNbMPkfk_skdrgtYQUqN24SojKMPMaEzTlUR3kYLBMdNeuZ8.jpg?r=6d4",
+ "year": 2018,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "داني بون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "داني بون",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:05:06+00:00"
 }

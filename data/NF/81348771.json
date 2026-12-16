@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81348771",
-  "url": "https://www.netflix.com/sa/title/81348771",
-  "type": "movie",
-  "title": {
-    "ar": "إلى عنان السماء",
-    "en": "Sky High"
+ "platform": "NF",
+ "id": "81348771",
+ "url": "https://www.netflix.com/sa/title/81348771",
+ "type": "movie",
+ "title": {
+  "ar": "إلى عنان السماء",
+  "en": "Sky High"
+ },
+ "description": {
+  "ar": "بعدما يقع ميكانيكي من ضواحي \"مدريد\" يُدعى \"آنخل\" في غرام \"إستريا\"، يغوص في عالم مليء بالسرقات ويصبح هدفًا لمحقّق شديد البأس.",
+  "en": "After falling for Estrella, Ángel, a mechanic from the Madrid suburbs, dives into a world of heists and becomes the target of a relentless detective."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABc32590rTox4AQ_1qTCjsZFZ_EJawvf8NeyrxnDwP3G4Ly80JQ9NU2-M_5y29QFkQ9TTMJI1Y4Kyp6sxb-DE-EkGpOprcWVZwAjV3s6UW4GpbvTbhlVLFcNi1h44uLeEhro9hg.jpg?r=243",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRBjyfaumCsp3zjxnLGf6ANwrTBLXzliOYOJ846Bmq2RThHvAM_wakcNkXlfJYqEsHnTF7UaxGZ9fchK4YMojSge8iuB3dIvuhoh.jpg?r=b72",
+ "year": 2021,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ميغيل هيران"
   },
-  "description": {
-    "ar": "بعدما يقع ميكانيكي من ضواحي \"مدريد\" يُدعى \"آنخل\" في غرام \"إستريا\"، يغوص في عالم مليء بالسرقات ويصبح هدفًا لمحقّق شديد البأس.",
-    "en": "After falling for Estrella, Ángel, a mechanic from the Madrid suburbs, dives into a world of heists and becomes the target of a relentless detective."
+  {
+   "name": "لويس توسار"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABc32590rTox4AQ_1qTCjsZFZ_EJawvf8NeyrxnDwP3G4Ly80JQ9NU2-M_5y29QFkQ9TTMJI1Y4Kyp6sxb-DE-EkGpOprcWVZwAjV3s6UW4GpbvTbhlVLFcNi1h44uLeEhro9hg.jpg?r=243",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ميغيل هيران"
-    },
-    {
-      "name": "لويس توسار"
-    },
-    {
-      "name": "كارولينا يوستي"
-    },
-    {
-      "name": "باتريثيا فيكو"
-    },
-    {
-      "name": "فرناندو كايو"
-    },
-    {
-      "name": "ريتشارد هولمز"
-    },
-    {
-      "name": "أياكس بيدروسا"
-    },
-    {
-      "name": "آسيا أورتيغا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:46:20+00:00"
+  {
+   "name": "كارولينا يوستي"
+  },
+  {
+   "name": "باتريثيا فيكو"
+  },
+  {
+   "name": "فرناندو كايو"
+  },
+  {
+   "name": "ريتشارد هولمز"
+  },
+  {
+   "name": "أياكس بيدروسا"
+  },
+  {
+   "name": "آسيا أورتيغا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "دانييل كالبارسورو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:02:28+00:00"
 }

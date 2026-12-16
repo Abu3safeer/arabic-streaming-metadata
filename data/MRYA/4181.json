@@ -5,11 +5,11 @@
  "type": "movie",
  "title": {
   "ar": "احتفالات الشارقة بالعام الجديد",
-  "en": null
+  "en": "Sharjah New Year celebrations"
  },
  "description": {
   "ar": "برنامج ينقل لكم احتفالات السنة الميلادية الجديدة في إمارة الشارقة",
-  "en": null
+  "en": "A program that brings you New Year's celebrations in the Emirate of Sharjah"
  },
  "poster": "https://maraya.faulio.com/storage/mediagallery/0c/d8/0da5fadc21e46aa2dc140701b3778cbcb289243f.jpg",
  "backdrop": "https://maraya.faulio.com/storage/mediagallery/e8/c9/0f94de6707fe5d195f223a4a8952552e181b4db7.jpg",
@@ -20,24 +20,6 @@
  "seasons_count": 2,
  "episodes_count": 2,
  "seasons": [
-  {
-   "number": 1,
-   "id": "4182",
-   "title": "2025",
-   "episodes_count": 1,
-   "episodes": [
-    {
-     "number": 1,
-     "id": "117427",
-     "title": "احتفالات الشارقة بالعام الجديد 2025",
-     "description": null,
-     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/2100000/Poster-2161106-638712853765254566.png",
-     "url": "https://maraya.sba.net.ae/ar/episode/117427",
-     "duration_sec": 1611,
-     "air_date": null
-    }
-   ]
-  },
   {
    "number": 2,
    "id": "4921",
@@ -50,8 +32,26 @@
      "title": "احتفالات الشارقة بالعام الجديد 2026",
      "description": null,
      "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/2500000/Poster-SYHwgWqKSFDhbVF34u4z6Q-3-537826946-1.jpg",
-     "url": "https://maraya.sba.net.ae/ar/episode/134580",
+     "url": "https://maraya.sba.net.ae/ar/title/4181?audio=134580",
      "duration_sec": 1699,
+     "air_date": null
+    }
+   ]
+  },
+  {
+   "number": 1,
+   "id": "4182",
+   "title": "2025",
+   "episodes_count": 1,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "117427",
+     "title": "احتفالات الشارقة بالعام الجديد 2025",
+     "description": null,
+     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/2100000/Poster-2161106-638712853765254566.png",
+     "url": "https://maraya.sba.net.ae/ar/title/4181?audio=117427",
+     "duration_sec": 1611,
      "air_date": null
     }
    ]
@@ -63,5 +63,5 @@
  "channels": [
   "تلفزيون  الشارقة"
  ],
- "fetched_at": "2026-12-15T05:51:07+00:00"
+ "fetched_at": "2026-12-16T14:45:30+00:00"
 }

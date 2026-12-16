@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "80210932",
-  "url": "https://www.netflix.com/sa/title/80210932",
-  "type": "movie",
-  "title": {
-    "ar": "‎22 July",
-    "en": "22 July"
+ "platform": "NF",
+ "id": "80210932",
+ "url": "https://www.netflix.com/sa/title/80210932",
+ "type": "movie",
+ "title": {
+  "ar": "‎22 July",
+  "en": "22 July"
+ },
+ "description": {
+  "ar": "بعد هجومين إرهابيين مدمّرين في النرويج، يتكاتف شاب ناجٍ مع عائلات مكلومة وبلد بأسره لتحقيق العدالة وتضميد الجراح. فيلم مستوحى من قصة حقيقية.",
+  "en": "After devastating terror attacks in Norway, a young survivor, grieving families and the country rally for justice and healing. Based on a true story."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUcg3VsDqseR49itmKndXcgw6ub7U6QLWbwiciSip7ewfgWGIlf4bSgUInzuhKmQrGIwnMwnnLrNaOqIJCjGQ9Le1Wp6FR6OUeCNzIH36IHx6kef1XJakb5fSltUxRecy4qf3Q.jpg?r=045",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYl0R6oQC9tVDry1onhsw1K46-oGAmt6yBxCEWuEN3SUWk_Fk9h2DfAeowFx8kg8EGoDQdWC1A3eHjWdv2nLEckaa_gskrX2Zo_C.jpg?r=eb9",
+ "year": 2018,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جوناث ستراند غرافلي"
   },
-  "description": {
-    "ar": "بعد هجومين إرهابيين مدمّرين في النرويج، يتكاتف شاب ناجٍ مع عائلات مكلومة وبلد بأسره لتحقيق العدالة وتضميد الجراح. فيلم مستوحى من قصة حقيقية.",
-    "en": "After devastating terror attacks in Norway, a young survivor, grieving families and the country rally for justice and healing. Based on a true story."
+  {
+   "name": "آندرس دانييلسن لاي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUcg3VsDqseR49itmKndXcgw6ub7U6QLWbwiciSip7ewfgWGIlf4bSgUInzuhKmQrGIwnMwnnLrNaOqIJCjGQ9Le1Wp6FR6OUeCNzIH36IHx6kef1XJakb5fSltUxRecy4qf3Q.jpg?r=045",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYl0R6oQC9tVDry1onhsw1K46-oGAmt6yBxCEWuEN3SUWk_Fk9h2DfAeowFx8kg8EGoDQdWC1A3eHjWdv2nLEckaa_gskrX2Zo_C.jpg?r=eb9",
-  "year": 2018,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جوناث ستراند غرافلي"
-    },
-    {
-      "name": "آندرس دانييلسن لاي"
-    },
-    {
-      "name": "جون أوغاردن"
-    },
-    {
-      "name": "ماريا بوك"
-    },
-    {
-      "name": "ثوربيورن هار"
-    },
-    {
-      "name": "سيدا ويت"
-    },
-    {
-      "name": "إساك باكلي أغلين"
-    },
-    {
-      "name": "أولا فيوريسيث"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:18:20+00:00"
+  {
+   "name": "جون أوغاردن"
+  },
+  {
+   "name": "ماريا بوك"
+  },
+  {
+   "name": "ثوربيورن هار"
+  },
+  {
+   "name": "سيدا ويت"
+  },
+  {
+   "name": "إساك باكلي أغلين"
+  },
+  {
+   "name": "أولا فيوريسيث"
+  }
+ ],
+ "crew": [
+  {
+   "name": "بول غرينغراس",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:38:44+00:00"
 }

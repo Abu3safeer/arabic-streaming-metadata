@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81070890",
-  "url": "https://www.netflix.com/sa/title/81070890",
-  "type": "movie",
-  "title": {
-    "ar": "More the Merrier",
-    "en": "More the Merrier"
+ "platform": "NF",
+ "id": "81070890",
+ "url": "https://www.netflix.com/sa/title/81070890",
+ "type": "movie",
+ "title": {
+  "ar": "More the Merrier",
+  "en": "More the Merrier"
+ },
+ "description": {
+  "ar": "تشاهدون مرحًا جامحًا في خمس قصص متداخلة خلال أمسية من الحميمية والاحتمالات لا شيء فيها يسير وفق الخطّة… ومع ذلك، يلبّي الجميع احتياجاتهم.",
+  "en": "Five interspersed stories provide a fun romp through a night of sex and possibilities in which nothing goes as planned but everyone gets what they need."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQwPjpkaf7bchhPBTzcWXG7qbCHIHx9p1ieZkTM8mqOYMUr2XQWJ-mmHATg12-uL7JRP_yxZT7mge0t6xqfUnIhE8LZXKJfftK_sKmc6nMdiClm7BYkeh2vTp6Qz8mokY_kjtw.jpg?r=e53",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWm8JN_PGS0ewoVU_O_d3Ww27BZys5SXgyZkp2-Lx9pQ8SQ6_tG-5F4RbYEEch2qeBrAKkFhjtb1kdFtMT8RZOPY0jIIUuvsWP1f.jpg?r=b36",
+ "year": 2021,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "إرنستو ألتيريو"
   },
-  "description": {
-    "ar": "تشاهدون مرحًا جامحًا في خمس قصص متداخلة خلال أمسية من الحميمية والاحتمالات لا شيء فيها يسير وفق الخطّة… ومع ذلك، يلبّي الجميع احتياجاتهم.",
-    "en": "Five interspersed stories provide a fun romp through a night of sex and possibilities in which nothing goes as planned but everyone gets what they need."
+  {
+   "name": "راؤول أريفالو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQwPjpkaf7bchhPBTzcWXG7qbCHIHx9p1ieZkTM8mqOYMUr2XQWJ-mmHATg12-uL7JRP_yxZT7mge0t6xqfUnIhE8LZXKJfftK_sKmc6nMdiClm7BYkeh2vTp6Qz8mokY_kjtw.jpg?r=e53",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "إرنستو ألتيريو"
-    },
-    {
-      "name": "راؤول أريفالو"
-    },
-    {
-      "name": "لويس كاييخو"
-    },
-    {
-      "name": "آنا كاستيلو"
-    },
-    {
-      "name": "بيلار كاسترو"
-    },
-    {
-      "name": "ألفارو سيرفانتيس"
-    },
-    {
-      "name": "كارلوس كويفاس"
-    },
-    {
-      "name": "فيرونيكا إتشيغي"
-    },
-    {
-      "name": "ميكي إيسباربي"
-    },
-    {
-      "name": "ريكاردو غوميز"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:46:24+00:00"
+  {
+   "name": "لويس كاييخو"
+  },
+  {
+   "name": "آنا كاستيلو"
+  },
+  {
+   "name": "بيلار كاسترو"
+  },
+  {
+   "name": "ألفارو سيرفانتيس"
+  },
+  {
+   "name": "كارلوس كويفاس"
+  },
+  {
+   "name": "فيرونيكا إتشيغي"
+  },
+  {
+   "name": "ميكي إيسباربي"
+  },
+  {
+   "name": "ريكاردو غوميز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "باكو كاباييرو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:02:28+00:00"
 }

@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81678101",
-  "url": "https://www.netflix.com/sa/title/81678101",
-  "type": "movie",
-  "title": {
-    "ar": "طريق الخلاص",
-    "en": "Sorga Vaasal"
+ "platform": "NF",
+ "id": "81678101",
+ "url": "https://www.netflix.com/sa/title/81678101",
+ "type": "movie",
+ "title": {
+  "ar": "طريق الخلاص",
+  "en": "Sorga Vaasal"
+ },
+ "description": {
+  "ar": "يُسجن رجل بسيط، ليجد نفسه وقد وقع وسط نظام يكتنفه الفساد والوحشية فيما يكافح للنجاة بنفسه وحياته في هذه المحنة المريعة.",
+  "en": "When an ordinary man is imprisoned, he finds himself caught in a system of corruption and savagery as he fights to survive through the terrifying ordeal."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRNAcXY0KcYsewCOc5JSBsaiPvc7Xv7DG_cPhQbBPWGZkftHMuvAn0I45wPXqPHdEjb4jd8Y1kSqMIZVdEyh5bDlJ1_cXnyQ0pRP.jpg?r=1d9",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRzY9o3Aa94ow2zgt51D6_26Di6Q5F_H2Sjch-boah0O6jj8Du5BsVRMqqk4VMOm0uNPCYa_CJRnnvfti6VfKgpziBDz1hKcjIOp.jpg?r=239",
+ "year": 2024,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "آر جاي بالاجي"
   },
-  "description": {
-    "ar": "يُسجن رجل بسيط، ليجد نفسه وقد وقع وسط نظام يكتنفه الفساد والوحشية فيما يكافح للنجاة بنفسه وحياته في هذه المحنة المريعة.",
-    "en": "When an ordinary man is imprisoned, he finds himself caught in a system of corruption and savagery as he fights to survive through the terrifying ordeal."
+  {
+   "name": "كيه سيلفراغافان"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRNAcXY0KcYsewCOc5JSBsaiPvc7Xv7DG_cPhQbBPWGZkftHMuvAn0I45wPXqPHdEjb4jd8Y1kSqMIZVdEyh5bDlJ1_cXnyQ0pRP.jpg?r=1d9",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABTPPn9oTlpoDZWWMZZ7osRGZMqH0tNhTpoXPhdBogTpn19ZgJUuZ-MmrECBHLjiMrlQ2jclsqU7VfbV0gsQ6FRzwoJLmdVaScuMO.jpg?r=472",
-  "year": 2026,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "آر جاي بالاجي"
-    },
-    {
-      "name": "كيه سيلفراغافان"
-    },
-    {
-      "name": "كاروناس"
-    },
-    {
-      "name": "ناتاراجان سوبرامانيام"
-    },
-    {
-      "name": "سانيا أيوبين"
-    },
-    {
-      "name": "شرف الدين"
-    },
-    {
-      "name": "بالاجي ساكتيفيل"
-    },
-    {
-      "name": "حاكيم شاه"
-    },
-    {
-      "name": "صموئيل أبيولا روبنسون"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:56:46+00:00"
+  {
+   "name": "كاروناس"
+  },
+  {
+   "name": "ناتاراجان سوبرامانيام"
+  },
+  {
+   "name": "سانيا أيوبين"
+  },
+  {
+   "name": "شرف الدين"
+  },
+  {
+   "name": "بالاجي ساكتيفيل"
+  },
+  {
+   "name": "حاكيم شاه"
+  },
+  {
+   "name": "صموئيل أبيولا روبنسون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سيدهارت فيشوانات",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:34:32+00:00"
 }

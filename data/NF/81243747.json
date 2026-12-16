@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81243747",
-  "url": "https://www.netflix.com/sa/title/81243747",
-  "type": "movie",
-  "title": {
-    "ar": "المتاهة 2",
-    "en": "Bhool Bhulaiyaa 2"
+ "platform": "NF",
+ "id": "81243747",
+ "url": "https://www.netflix.com/sa/title/81243747",
+ "type": "movie",
+ "title": {
+  "ar": "المتاهة 2",
+  "en": "Bhool Bhulaiyaa 2"
+ },
+ "description": {
+  "ar": "حين يلتقي الغريبان \"ريت\" و\"روهان\" صدفة، تقودهما رحلتهما إلى منزل كبير مهجور وروح مخيفة محبوسة فيه منذ ثمانية عشر عامًا.",
+  "en": "When strangers Reet and Ruhan cross paths, their journey leads to an abandoned mansion and a dreaded spirit who has been trapped for 18 years."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABV8ReKD3VnxC9ICZZFlEKGrrqoTaDx82jDQjpscvUzPnig3TNL9IvMd_UlOAo-c-W8Ig-_Z-YjVMbK7nCZpvRZDZCfbRM32SwyGf.jpg?r=907",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdp9x__At4muwlkpAu7x8f29CEXy8a7MwbQA3qzESb0w1YUo01uuznbJD1JgXpHzlNf2Nt42EsySjOkQP5-JfCjGJYWhJREGuouE.jpg?r=8ca",
+ "year": 2022,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "تابو"
   },
-  "description": {
-    "ar": "حين يلتقي الغريبان \"ريت\" و\"روهان\" صدفة، تقودهما رحلتهما إلى منزل كبير مهجور وروح مخيفة محبوسة فيه منذ ثمانية عشر عامًا.",
-    "en": "When strangers Reet and Ruhan cross paths, their journey leads to an abandoned mansion and a dreaded spirit who has been trapped for 18 years."
+  {
+   "name": "كارتيك آريان"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABV8ReKD3VnxC9ICZZFlEKGrrqoTaDx82jDQjpscvUzPnig3TNL9IvMd_UlOAo-c-W8Ig-_Z-YjVMbK7nCZpvRZDZCfbRM32SwyGf.jpg?r=907",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUMSp_eJIsfs7_6O4oWegpNfjdZ3cnszD2xCujFKU-pe8mGI1spkOPBxoSwz6VdUyprdX7HpTeBMXxg3cCCVV5_wfkm8yEI8tWUL.jpg?r=e6a",
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "تابو"
-    },
-    {
-      "name": "كارتيك آريان"
-    },
-    {
-      "name": "كيارا أدفاني"
-    },
-    {
-      "name": "راجبال ياداف"
-    },
-    {
-      "name": "سانجاي ميشرا"
-    },
-    {
-      "name": "اشويني كالسيكار"
-    },
-    {
-      "name": "راجيش شارما"
-    },
-    {
-      "name": "أمار أوبادياي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:58:49+00:00"
+  {
+   "name": "كيارا أدفاني"
+  },
+  {
+   "name": "راجبال ياداف"
+  },
+  {
+   "name": "سانجاي ميشرا"
+  },
+  {
+   "name": "اشويني كالسيكار"
+  },
+  {
+   "name": "راجيش شارما"
+  },
+  {
+   "name": "أمار أوبادياي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أنيس بازمي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:17:02+00:00"
 }

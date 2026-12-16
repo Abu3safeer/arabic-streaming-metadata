@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81691576",
-  "url": "https://www.netflix.com/sa/title/81691576",
-  "type": "movie",
-  "title": {
-    "ar": "Black Rose",
-    "en": "Black Rose"
+ "platform": "NF",
+ "id": "81691576",
+ "url": "https://www.netflix.com/sa/title/81691576",
+ "type": "movie",
+ "title": {
+  "ar": "Black Rose",
+  "en": "Black Rose"
+ },
+ "description": {
+  "ar": "Ha hires a new caretaker to look after her son, upending the dynamics at home and forcing the family-owned business to confront unexpected challenges.",
+  "en": "Ha hires a new caretaker to look after her son, upending the dynamics at home and forcing the family-owned business to confront unexpected challenges."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWj7dD55D75LBEeNcIuibCZs3qU7GBDvZ4WacIyHwMdzB9GO-QcAJR3jjbYjVsJ49okzuZHU9JwmXMXUFIm2oxeSLkpa-bP9deJ5.jpg?r=51c",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQCVyHmdnwoOXALNJy-beS1yvFTy76l-emSipMDu-F1ucTybkvtd0YV0um0Bik1I8N0x5_8PLFbKWX9ZCQZeEoiJI6dhXXGce1KA.jpg?r=daa",
+ "year": 2023,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "Miu Le"
   },
-  "description": {
-    "ar": "Ha hires a new caretaker to look after her son, upending the dynamics at home and forcing the family-owned business to confront unexpected challenges.",
-    "en": "Ha hires a new caretaker to look after her son, upending the dynamics at home and forcing the family-owned business to confront unexpected challenges."
+  {
+   "name": "Lanh Thanh"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWj7dD55D75LBEeNcIuibCZs3qU7GBDvZ4WacIyHwMdzB9GO-QcAJR3jjbYjVsJ49okzuZHU9JwmXMXUFIm2oxeSLkpa-bP9deJ5.jpg?r=51c",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQCVyHmdnwoOXALNJy-beS1yvFTy76l-emSipMDu-F1ucTybkvtd0YV0um0Bik1I8N0x5_8PLFbKWX9ZCQZeEoiJI6dhXXGce1KA.jpg?r=daa",
-  "year": 2024,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "Miu Le"
-    },
-    {
-      "name": "Lanh Thanh"
-    },
-    {
-      "name": "Phuong Anh Dao"
-    },
-    {
-      "name": "Karik"
-    },
-    {
-      "name": "Luong Thuy Linh"
-    },
-    {
-      "name": "نوين ترونغ هاي"
-    },
-    {
-      "name": "Phuong Thanh"
-    },
-    {
-      "name": "Huu Thanh Nguyen"
-    },
-    {
-      "name": "Be Dien An"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:44:46+00:00"
+  {
+   "name": "Phuong Anh Dao"
+  },
+  {
+   "name": "Karik"
+  },
+  {
+   "name": "Luong Thuy Linh"
+  },
+  {
+   "name": "نوين ترونغ هاي"
+  },
+  {
+   "name": "Phuong Thanh"
+  },
+  {
+   "name": "Huu Thanh Nguyen"
+  },
+  {
+   "name": "Be Dien An"
+  }
+ ],
+ "crew": [
+  {
+   "name": "Thang Vu",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:26:34+00:00"
 }

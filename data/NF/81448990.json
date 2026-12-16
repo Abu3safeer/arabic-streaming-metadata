@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81448990",
-  "url": "https://www.netflix.com/sa/title/81448990",
-  "type": "movie",
-  "title": {
-    "ar": "بلاك كلوفر: سيف الملك الساحر",
-    "en": "Black Clover: Sword of the Wizard King"
+ "platform": "NF",
+ "id": "81448990",
+ "url": "https://www.netflix.com/sa/title/81448990",
+ "type": "movie",
+ "title": {
+  "ar": "بلاك كلوفر: سيف الملك الساحر",
+  "en": "Black Clover: Sword of the Wizard King"
+ },
+ "description": {
+  "ar": "ينضمّ صبي لا يملك أي قوًى سحرية إلى رفاقه بشجاعة لمواجهة أربعة ملوك سحرة منفيين يسعون إلى تدمير مملكة \"كلوفر\".",
+  "en": "A boy with no magic powers bravely joins his comrades to take on four banished Wizard Kings whose aim is to crush the Clover Kingdom."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeSiPmK9GApBXQfZpQ35reTZ7dIZkEQ4hGd7jnOj1NSqItvhb01TaxoDrkln5XFqyEj7ZK0aI5qaQlRcs8FHUdbZAPjjPB9on1v7t_Qovj_VhSY2UgJY5giV0408RiUZAs_QRw.jpg?r=ad1",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfQP46n3EvoSCka-ukjFPidNlnnX3OW9HdVmenAkCKcXhNp3dbP8uSCsMNtbjUUFb7ppy9S3sfjE1EU4ygGwGp4qbBLzW6vLEjni.jpg?r=629",
+ "year": 2023,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "غاكوتو كاجيوارا"
   },
-  "description": {
-    "ar": "ينضمّ صبي لا يملك أي قوًى سحرية إلى رفاقه بشجاعة لمواجهة أربعة ملوك سحرة منفيين يسعون إلى تدمير مملكة \"كلوفر\".",
-    "en": "A boy with no magic powers bravely joins his comrades to take on four banished Wizard Kings whose aim is to crush the Clover Kingdom."
+  {
+   "name": "نوبوناغا شيمازاكي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeSiPmK9GApBXQfZpQ35reTZ7dIZkEQ4hGd7jnOj1NSqItvhb01TaxoDrkln5XFqyEj7ZK0aI5qaQlRcs8FHUdbZAPjjPB9on1v7t_Qovj_VhSY2UgJY5giV0408RiUZAs_QRw.jpg?r=ad1",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfQP46n3EvoSCka-ukjFPidNlnnX3OW9HdVmenAkCKcXhNp3dbP8uSCsMNtbjUUFb7ppy9S3sfjE1EU4ygGwGp4qbBLzW6vLEjni.jpg?r=629",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "غاكوتو كاجيوارا"
-    },
-    {
-      "name": "نوبوناغا شيمازاكي"
-    },
-    {
-      "name": "جونيتشي سوويب"
-    },
-    {
-      "name": "كانا يوكي"
-    },
-    {
-      "name": "توشيهيكو سيكي"
-    },
-    {
-      "name": "جون فوكوياما"
-    },
-    {
-      "name": "غينكي مورو"
-    },
-    {
-      "name": "أيومو موريس"
-    },
-    {
-      "name": "ساتوشي هينو"
-    },
-    {
-      "name": "نانا ميزكي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:01:48+00:00"
+  {
+   "name": "جونيتشي سوويب"
+  },
+  {
+   "name": "كانا يوكي"
+  },
+  {
+   "name": "توشيهيكو سيكي"
+  },
+  {
+   "name": "جون فوكوياما"
+  },
+  {
+   "name": "غينكي مورو"
+  },
+  {
+   "name": "أيومو موريس"
+  },
+  {
+   "name": "ساتوشي هينو"
+  },
+  {
+   "name": "نانا ميزكي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أياتاكا تانيمورا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:20:21+00:00"
 }

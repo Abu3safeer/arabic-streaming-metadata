@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "70154929",
-  "url": "https://www.netflix.com/sa/title/70154929",
-  "type": "movie",
-  "title": {
-    "ar": "‎Open Season 3‎",
-    "en": "Open Season 3"
+ "platform": "NF",
+ "id": "70154929",
+ "url": "https://www.netflix.com/sa/title/70154929",
+ "type": "movie",
+ "title": {
+  "ar": "‎Open Season 3‎",
+  "en": "Open Season 3"
+ },
+ "description": {
+  "ar": "يتنصل أصدقاؤه من الرحلة الشبابية السنوية للبقاء مع أسرهم، فيسافر \"بوغ\" الدب وحده ليقضي وقتًا ممتعًا مع سيرك متجول.",
+  "en": "When his buddies skip the annual guys' trip to stay home with their families, Boog the bear heads out on his own and hooks up with a traveling circus."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaNMJW2wz7nt3Tnl9OGnCmCGAzMSVRiuNHv51TF7VtCOrmI3k_7MfQnN5nnfrwSAFfg-9I5vGEKQNLbS40D8Ff_Z5Pux_36022Gr.jpg?r=11b",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcQeK8jGb8MXiNn3KtLpzmVPy-vRB9oQgyEiVHtpinX_3rjM2RD4SoeDNa9SCmw0QiOFkqcVJabpMLh6XlnZixDvj7L1bTc-Lv9a.jpg?r=2f2",
+ "year": 2010,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ماثيو جاي. مون"
   },
-  "description": {
-    "ar": "يتنصل أصدقاؤه من الرحلة الشبابية السنوية للبقاء مع أسرهم، فيسافر \"بوغ\" الدب وحده ليقضي وقتًا ممتعًا مع سيرك متجول.",
-    "en": "When his buddies skip the annual guys' trip to stay home with their families, Boog the bear heads out on his own and hooks up with a traveling circus."
+  {
+   "name": "ماثيو دبليو تايلور"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaNMJW2wz7nt3Tnl9OGnCmCGAzMSVRiuNHv51TF7VtCOrmI3k_7MfQnN5nnfrwSAFfg-9I5vGEKQNLbS40D8Ff_Z5Pux_36022Gr.jpg?r=11b",
-  "backdrop": "https://occ-0-989-1360.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABTEIesbduEvis1HyfXGvTZIBZSF7CTMW3TFeB9EFFd8mGDF4OGEytlwv_5zDdh2kJd_3ObovdWc4TXe_kAC4wZR4dVyd0b8ZMfGT.jpg?r=8db",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ماثيو جاي. مون"
-    },
-    {
-      "name": "ماثيو دبليو تايلور"
-    },
-    {
-      "name": "ميليسا ستورم"
-    },
-    {
-      "name": "دانا سنايدر"
-    },
-    {
-      "name": "كارلي سكوت كولينز"
-    },
-    {
-      "name": "سيارا برافو"
-    },
-    {
-      "name": "هاريسون فان"
-    },
-    {
-      "name": "كودي كاميرون"
-    },
-    {
-      "name": "كريسبين غلوفر"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-14T18:54:23+00:00"
+  {
+   "name": "ميليسا ستورم"
+  },
+  {
+   "name": "دانا سنايدر"
+  },
+  {
+   "name": "كارلي سكوت كولينز"
+  },
+  {
+   "name": "سيارا برافو"
+  },
+  {
+   "name": "هاريسون فان"
+  },
+  {
+   "name": "كودي كاميرون"
+  },
+  {
+   "name": "كريسبين غلوفر"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كودي كاميرون",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:16:09+00:00"
 }

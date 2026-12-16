@@ -1,27 +1,36 @@
 {
-  "platform": "NF",
-  "id": "81098822",
-  "url": "https://www.netflix.com/sa/title/81098822",
-  "type": "movie",
-  "title": {
-    "ar": "البروفيسور: الظاهرة",
-    "en": "Money Heist: The Phenomenon"
+ "platform": "NF",
+ "id": "81098822",
+ "url": "https://www.netflix.com/sa/title/81098822",
+ "type": "movie",
+ "title": {
+  "ar": "البروفيسور: الظاهرة",
+  "en": "Money Heist: The Phenomenon"
+ },
+ "description": {
+  "ar": "لماذا وكيف أحدث مسلسل \"البروفيسور\" موجة عالمية من الحماسة والشعبية لمجموعة محبوبة من اللصوص وقائدهم؟ يقدّم لنا هذا الوثائقي الإجابة الشافية.",
+  "en": "A documentary on why and how \"Money Heist\" sparked a wave of enthusiasm around the world for a lovable group of thieves and their professor."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSE6PvaoohcWdCmcmUs9Yyz9DZVjF1JInwrIwyzobGdtFzVYIeLUNzJjTkC2ilew2OLQvPEO8nzwdavU1c36d9MS3hlYow8lbzKtEOvoKqbfbSfXY6K0kquArpURz_FUicj0Fg.jpg?r=439",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUpZjgnMRNtCEiwibVPOHKjkGyhnG51lTAdtc-WCmKQ_TVAnaKX5td2NOtlJjfGfnhwS5AZB2rrXlJbr3hqro8qpUGJxT6epu-8N.jpg?r=92e",
+ "year": 2020,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [],
+ "crew": [
+  {
+   "name": "بابلو لاهاريتا",
+   "job": "Director"
   },
-  "description": {
-    "ar": "لماذا وكيف أحدث مسلسل \"البروفيسور\" موجة عالمية من الحماسة والشعبية لمجموعة محبوبة من اللصوص وقائدهم؟ يقدّم لنا هذا الوثائقي الإجابة الشافية.",
-    "en": "A documentary on why and how \"Money Heist\" sparked a wave of enthusiasm around the world for a lovable group of thieves and their professor."
-  },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSE6PvaoohcWdCmcmUs9Yyz9DZVjF1JInwrIwyzobGdtFzVYIeLUNzJjTkC2ilew2OLQvPEO8nzwdavU1c36d9MS3hlYow8lbzKtEOvoKqbfbSfXY6K0kquArpURz_FUicj0Fg.jpg?r=439",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUpZjgnMRNtCEiwibVPOHKjkGyhnG51lTAdtc-WCmKQ_TVAnaKX5td2NOtlJjfGfnhwS5AZB2rrXlJbr3hqro8qpUGJxT6epu-8N.jpg?r=92e",
-  "year": 2020,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:52:11+00:00"
+  {
+   "name": "لويس ألفارو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:09:05+00:00"
 }

@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81767058",
-  "url": "https://www.netflix.com/sa/title/81767058",
-  "type": "movie",
-  "title": {
-    "ar": "اخي فوق الشجرة",
-    "en": "My Brother is up on the Tree"
+ "platform": "NF",
+ "id": "81767058",
+ "url": "https://www.netflix.com/sa/title/81767058",
+ "type": "movie",
+ "title": {
+  "ar": "اخي فوق الشجرة",
+  "en": "My Brother is up on the Tree"
+ },
+ "description": {
+  "ar": "بعد أن يكشف والده المحتضر عن حقيقة صادمة، يكافح موظف في أحد الفنادق للتكيف مع حياته إلى جانب أخيه المناقض له الذي علم بوجوده حديثًا بعد غياب طويل.",
+  "en": "After his dying father's revelation, a hotel employee struggles with navigating life alongside his newly discovered, starkly different long-lost brother."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABW9xrr864uR4sCOBHPIC9sXPC3mSYdJ2pcY2FORAFyDGVqJ1wWhcecvA3BES_3w_94jc2Jv9MdtE_FwN4P50AvChCQPHrPBoDzRc.jpg?r=c1a",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfXPJOpIfrgk7QyE6Qd7LdTDOyz9cMeEcXluMzwOmO4UmwUV7svthJFn358I8IZkb0mzWW6mzsgCbnL4Wia3f2c5VdLrg_HMj7xQ.jpg?r=89b",
+ "year": 2023,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "رامز جلال"
   },
-  "description": {
-    "ar": "بعد أن يكشف والده المحتضر عن حقيقة صادمة، يكافح موظف في أحد الفنادق للتكيف مع حياته إلى جانب أخيه المناقض له الذي علم بوجوده حديثًا بعد غياب طويل.",
-    "en": "After his dying father's revelation, a hotel employee struggles with navigating life alongside his newly discovered, starkly different long-lost brother."
+  {
+   "name": "تارا عماد"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABW9xrr864uR4sCOBHPIC9sXPC3mSYdJ2pcY2FORAFyDGVqJ1wWhcecvA3BES_3w_94jc2Jv9MdtE_FwN4P50AvChCQPHrPBoDzRc.jpg?r=c1a",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfXPJOpIfrgk7QyE6Qd7LdTDOyz9cMeEcXluMzwOmO4UmwUV7svthJFn358I8IZkb0mzWW6mzsgCbnL4Wia3f2c5VdLrg_HMj7xQ.jpg?r=89b",
-  "year": 2024,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "رامز جلال"
-    },
-    {
-      "name": "تارا عماد"
-    },
-    {
-      "name": "بيومي فؤاد"
-    },
-    {
-      "name": "حمدي الميرغني"
-    },
-    {
-      "name": "محمد ثروت"
-    },
-    {
-      "name": "دينا محسن"
-    },
-    {
-      "name": "ياسمين رحمي"
-    },
-    {
-      "name": "عبد الباسط حمودة"
-    },
-    {
-      "name": "نسرين طافش"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:48:11+00:00"
+  {
+   "name": "بيومي فؤاد"
+  },
+  {
+   "name": "حمدي الميرغني"
+  },
+  {
+   "name": "محمد ثروت"
+  },
+  {
+   "name": "دينا محسن"
+  },
+  {
+   "name": "ياسمين رحمي"
+  },
+  {
+   "name": "عبد الباسط حمودة"
+  },
+  {
+   "name": "نسرين طافش"
+  }
+ ],
+ "crew": [
+  {
+   "name": "محمود كريم",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:04:48+00:00"
 }

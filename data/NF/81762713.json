@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81762713",
-  "url": "https://www.netflix.com/sa/title/81762713",
-  "type": "movie",
-  "title": {
-    "ar": "عبر الجدران",
-    "en": "Wall to Wall"
+ "platform": "NF",
+ "id": "81762713",
+ "url": "https://www.netflix.com/sa/title/81762713",
+ "type": "movie",
+ "title": {
+  "ar": "عبر الجدران",
+  "en": "Wall to Wall"
+ },
+ "description": {
+  "ar": "بعدما ينفق رجل كل مدخرات حياته لشراء شقة جديدة، يكتشف أن جدرانها تصدر ضوضاء مزعجة وجيرانه عدائيون، إضافة إلى الأسرار الخفية المُقلقة التي تكتنف الحال برمّته.",
+  "en": "A man who poured his life savings into a new apartment discovers its walls are full of disturbing noises, hostile neighbors and unsettling secrets."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeJu7PEkvOKpedGtK7CjthDfB_eqrAeREB_dx5CGcrKiD_0JuZC9UARfRLPEZGoeQygq1XQKlREKgEC0x7gYc1lxhMph6gYrRy3S_YPFzXXKbBTfRn4C4Yd2MSYcI2gFY0hGmw.jpg?r=74c",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABU0LrrSuAHmLaG-6a2WWhW1c47Hs0Z0VY8_KvIvcwBXV9tnec4XOzY3rlRyPYijPdzdDfositZ8N6teTYFR-mMfMeEjWuCL78ImQ.jpg?r=735",
+ "year": 2025,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كانغ ها نيول"
   },
-  "description": {
-    "ar": "بعدما ينفق رجل كل مدخرات حياته لشراء شقة جديدة، يكتشف أن جدرانها تصدر ضوضاء مزعجة وجيرانه عدائيون، إضافة إلى الأسرار الخفية المُقلقة التي تكتنف الحال برمّته.",
-    "en": "A man who poured his life savings into a new apartment discovers its walls are full of disturbing noises, hostile neighbors and unsettling secrets."
+  {
+   "name": "يوم هاي ران"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeJu7PEkvOKpedGtK7CjthDfB_eqrAeREB_dx5CGcrKiD_0JuZC9UARfRLPEZGoeQygq1XQKlREKgEC0x7gYc1lxhMph6gYrRy3S_YPFzXXKbBTfRn4C4Yd2MSYcI2gFY0hGmw.jpg?r=74c",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABU0LrrSuAHmLaG-6a2WWhW1c47Hs0Z0VY8_KvIvcwBXV9tnec4XOzY3rlRyPYijPdzdDfositZ8N6teTYFR-mMfMeEjWuCL78ImQ.jpg?r=735",
-  "year": 2025,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كانغ ها نيول"
-    },
-    {
-      "name": "يوم هاي ران"
-    },
-    {
-      "name": "سيو هيون وو"
-    },
-    {
-      "name": "جيون جين أوه"
-    },
-    {
-      "name": "كيم هيون جيونغ"
-    },
-    {
-      "name": "بارك سيونغ إيل"
-    },
-    {
-      "name": "كانغ آي سيم"
-    },
-    {
-      "name": "لي جونغ غو"
-    },
-    {
-      "name": "يون جيونغ إيل"
-    },
-    {
-      "name": "تشو هان جون"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:39:48+00:00"
+  {
+   "name": "سيو هيون وو"
+  },
+  {
+   "name": "جيون جين أوه"
+  },
+  {
+   "name": "كيم هيون جيونغ"
+  },
+  {
+   "name": "بارك سيونغ إيل"
+  },
+  {
+   "name": "كانغ آي سيم"
+  },
+  {
+   "name": "لي جونغ غو"
+  },
+  {
+   "name": "يون جيونغ إيل"
+  },
+  {
+   "name": "تشو هان جون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كيم تاي جون",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:23:38+00:00"
 }

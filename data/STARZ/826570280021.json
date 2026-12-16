@@ -13,13 +13,13 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S01E586HI/MANNATHARKHUSHIPAANEKIY2026S01E586HI-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S01E586HI/MANNATHARKHUSHIPAANEKIY2026S01E586HI-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2026,
  "genres": [
   "دراما",
   "عائلي"
  ],
  "seasons_count": 2,
- "episodes_count": 60,
+ "episodes_count": 61,
  "seasons": [
   {
    "number": 1,
@@ -633,13 +633,42 @@
      "url": null,
      "duration_sec": 1480,
      "air_date": null
+    },
+    {
+     "number": 50,
+     "id": "837643816188",
+     "title": "الحلقة 50",
+     "description": "Chef Mannat, abandoned as a baby, falls for Vikrant, unaware he is the boy who saved her and that her own mother is his ruthless rival.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/MANNATHARKHUSHIPAANEKIY2026S02E050HI/MANNATHARKHUSHIPAANEKIY2026S02E050HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1536,
+     "air_date": null
     }
    ],
-   "episodes_count": 49
+   "episodes_count": 50
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "نامك باول"
+  },
+  {
+   "name": "تانفي دوجرا"
+  },
+  {
+   "name": "عدنان خان"
+  },
+  {
+   "name": "عائشة سينغ"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سهيل",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:49:48+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:52:14+00:00"
 }

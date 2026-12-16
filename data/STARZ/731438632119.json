@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNAMERICANCRIMEY2015S01E001/ADMNAMERICANCRIMEY2015S01E001-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNAMERICANCRIMEY2015S01E001/ADMNAMERICANCRIMEY2015S01E001-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2015,
  "genres": [
   "جريمة"
  ],
@@ -227,8 +227,27 @@
    "episodes_count": 8
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "فيليسيتي هوفمان"
+  },
+  {
+   "name": "ريتشارد كابرال"
+  },
+  {
+   "name": "تيموثي هوتن"
+  },
+  {
+   "name": "دابليو. ايرل براون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جون ريدلي",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:20:29+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:22:53+00:00"
 }

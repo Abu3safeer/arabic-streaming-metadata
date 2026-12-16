@@ -1,37 +1,42 @@
 {
-  "platform": "NF",
-  "id": "80117263",
-  "url": "https://www.netflix.com/sa/title/80117263",
-  "type": "movie",
-  "title": {
-    "ar": "The Mars Generation",
-    "en": "The Mars Generation"
+ "platform": "NF",
+ "id": "80117263",
+ "url": "https://www.netflix.com/sa/title/80117263",
+ "type": "movie",
+ "title": {
+  "ar": "The Mars Generation",
+  "en": "The Mars Generation"
+ },
+ "description": {
+  "ar": "يسعى المراهقون الذين يعترفون بأنهم \"مهووسون بالفضاء\" إلى تحقيق أحلامهم بالسفر إلى المريخ، بينما يتأمل خبراء في تاريخ ومستقبل \"ناسا\".",
+  "en": "Self-professed teenage \"space nerds\" at Space Camp chase their dreams of traveling to Mars, while experts reflect on NASA's history and future."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWte8pAVdG7gaSrtcvZzz9pUkasUEsK0gTDwQummUfTt6UvmvRJ13X-C9WqzZHxvIzKqzIYOFcdq7bvi0cmgS94O-jsx_adDtmEU6ZX2B2hf3yuEtUyyJ1J673nDcEyuNXBC2A.jpg?r=550",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABaMxX_IEYlCWE9pNiNlMVlcDER-eBJYtOFCL3oHmH_ZXUnYedegMZ59eoW9MdCqJ2wAxNKFWmbS6JEGda9VQ3okjxihkkWIDelc8.jpg?r=043",
+ "year": 2017,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "نيل ديغراس تايسون"
   },
-  "description": {
-    "ar": "يسعى المراهقون الذين يعترفون بأنهم \"مهووسون بالفضاء\" إلى تحقيق أحلامهم بالسفر إلى المريخ، بينما يتأمل خبراء في تاريخ ومستقبل \"ناسا\".",
-    "en": "Self-professed teenage \"space nerds\" at Space Camp chase their dreams of traveling to Mars, while experts reflect on NASA's history and future."
+  {
+   "name": "بيل ناي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWte8pAVdG7gaSrtcvZzz9pUkasUEsK0gTDwQummUfTt6UvmvRJ13X-C9WqzZHxvIzKqzIYOFcdq7bvi0cmgS94O-jsx_adDtmEU6ZX2B2hf3yuEtUyyJ1J673nDcEyuNXBC2A.jpg?r=550",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABaMxX_IEYlCWE9pNiNlMVlcDER-eBJYtOFCL3oHmH_ZXUnYedegMZ59eoW9MdCqJ2wAxNKFWmbS6JEGda9VQ3okjxihkkWIDelc8.jpg?r=043",
-  "year": 2017,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "نيل ديغراس تايسون"
-    },
-    {
-      "name": "بيل ناي"
-    },
-    {
-      "name": "ميتشيو كاكو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:51:04+00:00"
+  {
+   "name": "ميتشيو كاكو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مايكل بارنت",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:07:55+00:00"
 }

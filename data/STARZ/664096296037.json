@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-ums-avod/AVODWABAYNAAMIEADY2023S01E001AR/AVODWABAYNAAMIEADY2023S01E001AR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-ums-avod/AVODWABAYNAAMIEADY2023S01E001AR/AVODWABAYNAAMIEADY2023S01E001AR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2023,
  "genres": [
   "كوميدي",
   "اجتماعي"
@@ -638,8 +638,24 @@
    "episodes_count": 30
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "شيرين رضا"
+  },
+  {
+   "name": "مدحت صالح"
+  },
+  {
+   "name": "صبري فواز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "هاني كمال",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:32:16+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:34:42+00:00"
 }

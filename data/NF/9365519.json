@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "9365519",
-  "url": "https://www.netflix.com/sa/title/9365519",
-  "type": "movie",
-  "title": {
-    "ar": "قتال الشوارع",
-    "en": "Street Fighter"
+ "platform": "NF",
+ "id": "9365519",
+ "url": "https://www.netflix.com/sa/title/9365519",
+ "type": "movie",
+ "title": {
+  "ar": "قتال الشوارع",
+  "en": "Street Fighter"
+ },
+ "description": {
+  "ar": "عندما يختطف الجنرال \"إم بايسون\" حافلة تقل عددًا كبيرًا من عمال الإغاثة التابعين لدول التحالف مطالبًا بفدية لإطلاق سراحهم، يقود العقيد \"ويليام غايل\" مهمة جريئة لإنقاذهم.",
+  "en": "When General M. Bison kidnaps a busload of Allied Nations relief workers for ransom, Colonel William Guile leads an intrepid mission to save them."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABT8yU8i3UL4xgEyHzU1LRh1QgKahQUrNTkPTpip9SNT-9qqeOAOjLQMTX1JsjT32E9fCyT-pP26IKj_E7z4N0P_gjA70xQRYSZlR.jpg?r=f57",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVZDn4FSGcT2sdHTjwQeVLUeBeENCrzxm9aqV40IF0fMt6HzfOdQUgFnS98i5qElBy3lxJ6f_fpH8l3Z8z1CqXfSOJuZrG2zGfsx.jpg?r=905",
+ "year": 1994,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جون كلود فان دام"
   },
-  "description": {
-    "ar": "عندما يختطف الجنرال \"إم بايسون\" حافلة تقل عددًا كبيرًا من عمال الإغاثة التابعين لدول التحالف مطالبًا بفدية لإطلاق سراحهم، يقود العقيد \"ويليام غايل\" مهمة جريئة لإنقاذهم.",
-    "en": "When General M. Bison kidnaps a busload of Allied Nations relief workers for ransom, Colonel William Guile leads an intrepid mission to save them."
+  {
+   "name": "راؤول جوليا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABT8yU8i3UL4xgEyHzU1LRh1QgKahQUrNTkPTpip9SNT-9qqeOAOjLQMTX1JsjT32E9fCyT-pP26IKj_E7z4N0P_gjA70xQRYSZlR.jpg?r=f57",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVZDn4FSGcT2sdHTjwQeVLUeBeENCrzxm9aqV40IF0fMt6HzfOdQUgFnS98i5qElBy3lxJ6f_fpH8l3Z8z1CqXfSOJuZrG2zGfsx.jpg?r=905",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جون كلود فان دام"
-    },
-    {
-      "name": "راؤول جوليا"
-    },
-    {
-      "name": "مينغ نا ون"
-    },
-    {
-      "name": "داميان تشابا"
-    },
-    {
-      "name": "كايلي مينوغ"
-    },
-    {
-      "name": "سايمون كالو"
-    },
-    {
-      "name": "بايرون مان"
-    },
-    {
-      "name": "روشان سث"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:45:18+00:00"
+  {
+   "name": "مينغ نا ون"
+  },
+  {
+   "name": "داميان تشابا"
+  },
+  {
+   "name": "كايلي مينوغ"
+  },
+  {
+   "name": "سايمون كالو"
+  },
+  {
+   "name": "بايرون مان"
+  },
+  {
+   "name": "روشان سث"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ستيفن دي سوزا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:26:57+00:00"
 }

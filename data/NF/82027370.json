@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "82027370",
-  "url": "https://www.netflix.com/sa/title/82027370",
-  "type": "movie",
-  "title": {
-    "ar": "Qaidi Band",
-    "en": "Qaidi Band"
+ "platform": "NF",
+ "id": "82027370",
+ "url": "https://www.netflix.com/sa/title/82027370",
+ "type": "movie",
+ "title": {
+  "ar": "Qaidi Band",
+  "en": "Qaidi Band"
+ },
+ "description": {
+  "ar": "Seven inmates form a band in prison while awaiting court verdicts, but as their music gains popularity, their freedom comes under threat.",
+  "en": "Seven inmates form a band in prison while awaiting court verdicts, but as their music gains popularity, their freedom comes under threat."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSAyi1wlWpRhL0VDeKoFeXx6eg1xu11yOfy2oWBm86b_sS8xuKRYD9XpOIcGKCuwhHqb7wkCYOxiYWP3ERk20yeDtRXthTEhL2yU.jpg?r=556",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABfZbig_hAGmCKD7uuly482DrkJqv01FUnzJpjYV3OdVcDryGqCYpednwb6wHuXVnwmzEu-pM0SLeuEV9khtE7DZoX_VA0SZJUJ93.jpg?r=5e9",
+ "year": 2017,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "آدر جين"
   },
-  "description": {
-    "ar": "Seven inmates form a band in prison while awaiting court verdicts, but as their music gains popularity, their freedom comes under threat.",
-    "en": "Seven inmates form a band in prison while awaiting court verdicts, but as their music gains popularity, their freedom comes under threat."
+  {
+   "name": "أنيا سينغ"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSAyi1wlWpRhL0VDeKoFeXx6eg1xu11yOfy2oWBm86b_sS8xuKRYD9XpOIcGKCuwhHqb7wkCYOxiYWP3ERk20yeDtRXthTEhL2yU.jpg?r=556",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABfZbig_hAGmCKD7uuly482DrkJqv01FUnzJpjYV3OdVcDryGqCYpednwb6wHuXVnwmzEu-pM0SLeuEV9khtE7DZoX_VA0SZJUJ93.jpg?r=5e9",
-  "year": 2025,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "آدر جين"
-    },
-    {
-      "name": "أنيا سينغ"
-    },
-    {
-      "name": "Sachin Pilgaonkar"
-    },
-    {
-      "name": "ميخائيل ياوالكر"
-    },
-    {
-      "name": "Peter Muxka Manuel"
-    },
-    {
-      "name": "Prince Parvinder Singh"
-    },
-    {
-      "name": "Cyndy Khojol"
-    },
-    {
-      "name": "Anna Ador"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:35:46+00:00"
+  {
+   "name": "Sachin Pilgaonkar"
+  },
+  {
+   "name": "ميخائيل ياوالكر"
+  },
+  {
+   "name": "Peter Muxka Manuel"
+  },
+  {
+   "name": "Prince Parvinder Singh"
+  },
+  {
+   "name": "Cyndy Khojol"
+  },
+  {
+   "name": "Anna Ador"
+  }
+ ],
+ "crew": [
+  {
+   "name": "حبيب فيصل",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:49:11+00:00"
 }

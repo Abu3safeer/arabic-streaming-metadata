@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "81477746",
-  "url": "https://www.netflix.com/sa/title/81477746",
-  "type": "movie",
-  "title": {
-    "ar": "مررت من هنا",
-    "en": "I Came By"
+ "platform": "NF",
+ "id": "81477746",
+ "url": "https://www.netflix.com/sa/title/81477746",
+ "type": "movie",
+ "title": {
+  "ar": "مررت من هنا",
+  "en": "I Came By"
+ },
+ "description": {
+  "ar": "يكتشف رسّام جداريات، يستهدف منازل النخبة، سرًّا غامضًا في قبو خفيّ... ممّا يقود إلى أحداث تُعرّض المقرّبين منه للخطر.",
+  "en": "A graffiti artist who targets homes of the elite uncovers a twisted secret in a hidden basement — triggering events that put his loved ones in danger."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSxRaBmLqo3og8wUzM0a39THD7tykf5hjZ3l5Gg7YeVrSzovKBwkAZKmLYLboPcCyCaoocpkBgWDsi0IxWwae5naewL1WSEAgJp7EfrUDEf3GJ53mxkl7Aq5-xnol3g2HjoF8A.jpg?r=a6e",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdLYhWtQbVZUb7EbGVlOBaXJ2Tk2DjZhq5ZrV8v2HBwkle50f9xQ_-mwjBnHDzdcgqXl8zXQVFB8mHazw5MOKvmaqXmO5F44D2h4.jpg?r=593",
+ "year": 2022,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جورج ماكاي"
   },
-  "description": {
-    "ar": "يكتشف رسّام جداريات، يستهدف منازل النخبة، سرًّا غامضًا في قبو خفيّ... ممّا يقود إلى أحداث تُعرّض المقرّبين منه للخطر.",
-    "en": "A graffiti artist who targets homes of the elite uncovers a twisted secret in a hidden basement — triggering events that put his loved ones in danger."
+  {
+   "name": "كيلي ماكدونالد"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSxRaBmLqo3og8wUzM0a39THD7tykf5hjZ3l5Gg7YeVrSzovKBwkAZKmLYLboPcCyCaoocpkBgWDsi0IxWwae5naewL1WSEAgJp7EfrUDEf3GJ53mxkl7Aq5-xnol3g2HjoF8A.jpg?r=a6e",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdLYhWtQbVZUb7EbGVlOBaXJ2Tk2DjZhq5ZrV8v2HBwkle50f9xQ_-mwjBnHDzdcgqXl8zXQVFB8mHazw5MOKvmaqXmO5F44D2h4.jpg?r=593",
-  "year": 2022,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جورج ماكاي"
-    },
-    {
-      "name": "كيلي ماكدونالد"
-    },
-    {
-      "name": "هيو بونفيل"
-    },
-    {
-      "name": "بيرسيل أسكوت"
-    },
-    {
-      "name": "فارادا سيثو"
-    },
-    {
-      "name": "فرانك آشمين"
-    },
-    {
-      "name": "أنثوني كالف"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:37:03+00:00"
+  {
+   "name": "هيو بونفيل"
+  },
+  {
+   "name": "بيرسيل أسكوت"
+  },
+  {
+   "name": "فارادا سيثو"
+  },
+  {
+   "name": "فرانك آشمين"
+  },
+  {
+   "name": "أنثوني كالف"
+  }
+ ],
+ "crew": [
+  {
+   "name": "باباك أنفاري",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:50:12+00:00"
 }

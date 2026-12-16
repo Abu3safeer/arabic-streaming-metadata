@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "611444",
-  "url": "https://www.netflix.com/sa/title/611444",
-  "type": "movie",
-  "title": {
-    "ar": "The Hunt for Red October",
-    "en": "The Hunt for Red October"
+ "platform": "NF",
+ "id": "611444",
+ "url": "https://www.netflix.com/sa/title/611444",
+ "type": "movie",
+ "title": {
+  "ar": "The Hunt for Red October",
+  "en": "The Hunt for Red October"
+ },
+ "description": {
+  "ar": "حين تتجه غواصة نووية سوفيتية نحو المياه الأمريكية وتزرع أجهزة مسح فوق صوتية، يهرع الأمريكيون ومحلّل الاستخبارات المركزية \"جاك رايان\" للردّ.",
+  "en": "As a Soviet nuclear sub nears US shores, CIA analyst Jack Ryan tries to convince American leaders that the commander's motives aren't what they seem."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRtbufsXnD4xgT5xE4e9sbHYRGAdH0RzaFQbfHhDzwwKJ2boaMk-7ZeuVP1sN8uaau2GMd_FNYmbFHaVU9ORh3QL7znXIqgxArgs.jpg?r=92b",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQxnnbMKJdB_4xzoWM_rd2VJrFMJCBTFwN4bpZs5vKHmSvkibobXpA3eotaA9IORnjz0Oaj2QtZUsDqqi1Ebb9MzUysML_ubVEbr.jpg?r=925",
+ "year": 1990,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "شون كونري"
   },
-  "description": {
-    "ar": "حين تتجه غواصة نووية سوفيتية نحو المياه الأمريكية وتزرع أجهزة مسح فوق صوتية، يهرع الأمريكيون ومحلّل الاستخبارات المركزية \"جاك رايان\" للردّ.",
-    "en": "As a Soviet nuclear sub nears US shores, CIA analyst Jack Ryan tries to convince American leaders that the commander's motives aren't what they seem."
+  {
+   "name": "أليك بالدوين"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRtbufsXnD4xgT5xE4e9sbHYRGAdH0RzaFQbfHhDzwwKJ2boaMk-7ZeuVP1sN8uaau2GMd_FNYmbFHaVU9ORh3QL7znXIqgxArgs.jpg?r=92b",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQxnnbMKJdB_4xzoWM_rd2VJrFMJCBTFwN4bpZs5vKHmSvkibobXpA3eotaA9IORnjz0Oaj2QtZUsDqqi1Ebb9MzUysML_ubVEbr.jpg?r=925",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "شون كونري"
-    },
-    {
-      "name": "أليك بالدوين"
-    },
-    {
-      "name": "جوس أكلاند"
-    },
-    {
-      "name": "تيم كاري"
-    },
-    {
-      "name": "سكوت غلين"
-    },
-    {
-      "name": "بيتر فيرث"
-    },
-    {
-      "name": "جيمس إيرل جونز"
-    },
-    {
-      "name": "جيفري جونز"
-    },
-    {
-      "name": "ريتشارد جوردن"
-    },
-    {
-      "name": "سام نيل"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:55:36+00:00"
+  {
+   "name": "جوس أكلاند"
+  },
+  {
+   "name": "تيم كاري"
+  },
+  {
+   "name": "سكوت غلين"
+  },
+  {
+   "name": "بيتر فيرث"
+  },
+  {
+   "name": "جيمس إيرل جونز"
+  },
+  {
+   "name": "جيفري جونز"
+  },
+  {
+   "name": "ريتشارد جوردن"
+  },
+  {
+   "name": "سام نيل"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جون ماكتيرنان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:33:53+00:00"
 }

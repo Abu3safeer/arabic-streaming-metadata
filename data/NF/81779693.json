@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "81779693",
-  "url": "https://www.netflix.com/sa/title/81779693",
-  "type": "movie",
-  "title": {
-    "ar": "Mai",
-    "en": "Mai"
+ "platform": "NF",
+ "id": "81779693",
+ "url": "https://www.netflix.com/sa/title/81779693",
+ "type": "movie",
+ "title": {
+  "ar": "Mai",
+  "en": "Mai"
+ },
+ "description": {
+  "ar": "When a struggling single mother falls for a wealthy heartbreaker, their risky romance could just turn their lives around — or tear their worlds apart.",
+  "en": "When a struggling single mother falls for a wealthy heartbreaker, their risky romance could just turn their lives around — or tear their worlds apart."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQvohaNqPtrSyI3hz_IbMVdS9p0O2SbclYFe4tfNkBPrWP8kzrs6_aqh30KNTAAtAjB1EedkRSAHlv-qLjGd-wcnB0vktFXo9F27.jpg?r=2c0",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQw-fnsS3bk2YdA1_TiBQb8zJgONp9YDUiDdibOm67BGC_KoeXFy5INkuLGSCOdUqqLzqqpDBv1d2KUBwOaLlrrKAVEsn1CCxsW2.jpg?r=6b6",
+ "year": 2024,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "Phuong Anh Dao"
   },
-  "description": {
-    "ar": "When a struggling single mother falls for a wealthy heartbreaker, their risky romance could just turn their lives around — or tear their worlds apart.",
-    "en": "When a struggling single mother falls for a wealthy heartbreaker, their risky romance could just turn their lives around — or tear their worlds apart."
+  {
+   "name": "Tuan Tran"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQvohaNqPtrSyI3hz_IbMVdS9p0O2SbclYFe4tfNkBPrWP8kzrs6_aqh30KNTAAtAjB1EedkRSAHlv-qLjGd-wcnB0vktFXo9F27.jpg?r=2c0",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQw-fnsS3bk2YdA1_TiBQb8zJgONp9YDUiDdibOm67BGC_KoeXFy5INkuLGSCOdUqqLzqqpDBv1d2KUBwOaLlrrKAVEsn1CCxsW2.jpg?r=6b6",
-  "year": 2024,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "Phuong Anh Dao"
-    },
-    {
-      "name": "Tuan Tran"
-    },
-    {
-      "name": "Tran Thanh"
-    },
-    {
-      "name": "Hong Dao"
-    },
-    {
-      "name": "Uyen An"
-    },
-    {
-      "name": "Ngoc Giau"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:37:20+00:00"
+  {
+   "name": "Tran Thanh"
+  },
+  {
+   "name": "Hong Dao"
+  },
+  {
+   "name": "Uyen An"
+  },
+  {
+   "name": "Ngoc Giau"
+  }
+ ],
+ "crew": [
+  {
+   "name": "Tran Thanh",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:50:29+00:00"
 }

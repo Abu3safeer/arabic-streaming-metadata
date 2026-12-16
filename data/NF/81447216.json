@@ -1,55 +1,60 @@
 {
- "platform": "NF",
- "id": "81447216",
- "url": "https://www.netflix.com/sa/title/81447216",
- "type": "movie",
- "title": {
-  "ar": "عيد الميلاد في كاليفورنيا: أضواء المدينة",
-  "en": "A California Christmas: City Lights"
- },
- "description": {
-  "ar": "تُغادر \"كالي\" و\"جوسيف\" المزرعة لإدارة أعمال العائلة في \"سان فرانسيسكو\" بعد عام على علاقتهما العاطفية، فيما تلوح أنباء الزواج في الأفق.",
-  "en": "A year after their romance took root, Callie and Joseph are leaving the ranch for family business in San Francisco — with wedding bells on the horizon."
- },
- "poster": null,
- "backdrop": null,
- "year": null,
- "genres": [
-  "أعمال كوميدية"
- ],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
- "cast": [
-  {
-   "name": "لورين سويكرد"
+  "platform": "NF",
+  "id": "81447216",
+  "url": "https://www.netflix.com/sa/title/81447216",
+  "type": "movie",
+  "title": {
+    "ar": "عيد الميلاد في كاليفورنيا: أضواء المدينة",
+    "en": "A California Christmas: City Lights"
   },
-  {
-   "name": "جوش سويكرد"
+  "description": {
+    "ar": "تُغادر \"كالي\" و\"جوسيف\" المزرعة لإدارة أعمال العائلة في \"سان فرانسيسكو\" بعد عام على علاقتهما العاطفية، فيما تلوح أنباء الزواج في الأفق.",
+    "en": "A year after their romance took root, Callie and Joseph are leaving the ranch for family business in San Francisco — with wedding bells on the horizon."
   },
-  {
-   "name": "علي أفشر"
-  },
-  {
-   "name": "ديفيد ديل ريو"
-  },
-  {
-   "name": "ناتاليا مان"
-  },
-  {
-   "name": "غانر أندرسون"
-  },
-  {
-   "name": "نوا جيمس"
-  },
-  {
-   "name": "راكيل دومينغيز"
-  },
-  {
-   "name": "لاورا جيمس"
-  }
- ],
- "crew": [],
- "source": "netflix-web+graphql",
- "fetched_at": "2026-12-15T07:11:00+00:00"
+  "poster": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUqo2rqZZIHuxLgw4V1YuDSTyTL-Wpym3eFc91VVjyFi16D7vmCvm75FECfqjDdYpA0J6Z7bxQ-NP9pX49Jj-xSTDJOAzYd1fc4Ox8eLN0XYCGwKQu4I8mzUkor4lFjDw8-SgQ.jpg?r=d63",
+  "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQgEoVmhrGGRoewN-2e2OGnYuLWo00ZD5Qx0vcc1CeoPBx85hfhlP7R-RwiaWzZZhsHnPfz2w6I-Re8a0xm_XWEhLAySDxURdAqn.jpg?r=ea4",
+  "year": 2021,
+  "genres": [
+    "أعمال كوميدية"
+  ],
+  "seasons_count": null,
+  "episodes_count": null,
+  "seasons": [],
+  "cast": [
+    {
+      "name": "لورين سويكرد"
+    },
+    {
+      "name": "جوش سويكرد"
+    },
+    {
+      "name": "علي أفشر"
+    },
+    {
+      "name": "ديفيد ديل ريو"
+    },
+    {
+      "name": "ناتاليا مان"
+    },
+    {
+      "name": "غانر أندرسون"
+    },
+    {
+      "name": "نوا جيمس"
+    },
+    {
+      "name": "راكيل دومينغيز"
+    },
+    {
+      "name": "لاورا جيمس"
+    }
+  ],
+  "crew": [
+    {
+      "name": "شون بول بيتشينينو",
+      "job": "Director"
+    }
+  ],
+  "source": "netflix-web+graphql",
+  "fetched_at": "2026-12-16T15:30:21+00:00"
 }

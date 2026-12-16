@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81116486",
-  "url": "https://www.netflix.com/sa/title/81116486",
-  "type": "movie",
-  "title": {
-    "ar": "Guilty",
-    "en": "Guilty"
+ "platform": "NF",
+ "id": "81116486",
+ "url": "https://www.netflix.com/sa/title/81116486",
+ "type": "movie",
+ "title": {
+  "ar": "Guilty",
+  "en": "Guilty"
+ },
+ "description": {
+  "ar": "يُتّهم طالب جامعيّ وسيم يحظى بمحبّة واسعة باغتصاب فتاة أقلّ شعبية بين الطلّاب، فتتحرّى حبيبته في تفاصيل القضية سعيًا وراء الحقيقة الخفيّة.",
+  "en": "When a college heartthrob is accused of rape by a less popular student, his girlfriend navigates various versions of the story in search of the truth."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQphhXLSwEjQI3yE50VdNQOZphjP5bUuqqdl3WlRvBzsgkafeOoJg-XcoctmilP5F0ddHjOzslF5ar2w0KweaZwrhcFnFvP48gDhgXvbfsL-RctJM_o44O2-XANjQAAbXE13-A.jpg?r=354",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABf_rkBAFRTnDbsc6L7nw618hmPL8nyqCZTV4HuQZ2MzKwJbdew347bxHrJHf83ZRxm9IUpkz20orF1LXLArbCE_YtTNI0m05TKzQ.jpg?r=29a",
+ "year": 2020,
+ "genres": [
+  "أعمال غموض"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كيارا أدفاني"
   },
-  "description": {
-    "ar": "يُتّهم طالب جامعيّ وسيم يحظى بمحبّة واسعة باغتصاب فتاة أقلّ شعبية بين الطلّاب، فتتحرّى حبيبته في تفاصيل القضية سعيًا وراء الحقيقة الخفيّة.",
-    "en": "When a college heartthrob is accused of rape by a less popular student, his girlfriend navigates various versions of the story in search of the truth."
+  {
+   "name": "أكانشا رانجان كابور"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQphhXLSwEjQI3yE50VdNQOZphjP5bUuqqdl3WlRvBzsgkafeOoJg-XcoctmilP5F0ddHjOzslF5ar2w0KweaZwrhcFnFvP48gDhgXvbfsL-RctJM_o44O2-XANjQAAbXE13-A.jpg?r=354",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال غموض"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كيارا أدفاني"
-    },
-    {
-      "name": "أكانشا رانجان كابور"
-    },
-    {
-      "name": "غورفاتيه بيرزادا"
-    },
-    {
-      "name": "طاهر شابير"
-    },
-    {
-      "name": "نيكي واليا"
-    },
-    {
-      "name": "مانو ريشي تشادها"
-    },
-    {
-      "name": "داليب تاهيل"
-    },
-    {
-      "name": "كونال فيجايكار"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:49:22+00:00"
+  {
+   "name": "غورفاتيه بيرزادا"
+  },
+  {
+   "name": "طاهر شابير"
+  },
+  {
+   "name": "نيكي واليا"
+  },
+  {
+   "name": "مانو ريشي تشادها"
+  },
+  {
+   "name": "داليب تاهيل"
+  },
+  {
+   "name": "كونال فيجايكار"
+  }
+ ],
+ "crew": [
+  {
+   "name": "روتشي نارين",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:05:49+00:00"
 }

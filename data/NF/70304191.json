@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70304191",
-  "url": "https://www.netflix.com/sa/title/70304191",
-  "type": "movie",
-  "title": {
-    "ar": "Swearnet: The Movie",
-    "en": "Swearnet: The Movie"
+ "platform": "NF",
+ "id": "70304191",
+ "url": "https://www.netflix.com/sa/title/70304191",
+ "type": "movie",
+ "title": {
+  "ar": "Swearnet: The Movie",
+  "en": "Swearnet: The Movie"
+ },
+ "description": {
+  "ar": "بعد خسارتهم لصفقة مع شبكة تلفزيونية، أبطال Trailer Park Boys يطلقون مسلسلهم الخاص على الإنترنت، لكن سرعان ما يختلفون سويًا.",
+  "en": "After losing a TV network deal, the Trailer Park Boys launch their own Internet series, but they soon confront personal and creative differences."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZRF-_KWtMXQalfRqPkAHiPSR0LtwyTLUfYIqh8QuDYdPvdLnYJhaR2kz11fCRrGeUKO3M3IlrmnZQJY1XkjPcMnZNh7anw2K2Mm.jpg?r=bd5",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABae9nGziKxp1ZTXVmU8gjmdGYrsCfTQTfwNqJbeaHH52rrYcXCjnjX1NvQNJ3oWLuWCBxDjHLF5yEaJkiXjVGh1saWNjr9FZLdP3.jpg?r=287",
+ "year": 2014,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "مايك سميث"
   },
-  "description": {
-    "ar": "بعد خسارتهم لصفقة مع شبكة تلفزيونية، أبطال Trailer Park Boys يطلقون مسلسلهم الخاص على الإنترنت، لكن سرعان ما يختلفون سويًا.",
-    "en": "After losing a TV network deal, the Trailer Park Boys launch their own Internet series, but they soon confront personal and creative differences."
+  {
+   "name": "جون بول تريمبلاي"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZRF-_KWtMXQalfRqPkAHiPSR0LtwyTLUfYIqh8QuDYdPvdLnYJhaR2kz11fCRrGeUKO3M3IlrmnZQJY1XkjPcMnZNh7anw2K2Mm.jpg?r=bd5",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABae9nGziKxp1ZTXVmU8gjmdGYrsCfTQTfwNqJbeaHH52rrYcXCjnjX1NvQNJ3oWLuWCBxDjHLF5yEaJkiXjVGh1saWNjr9FZLdP3.jpg?r=287",
-  "year": 2022,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "مايك سميث"
-    },
-    {
-      "name": "جون بول تريمبلاي"
-    },
-    {
-      "name": "روب ويلز"
-    },
-    {
-      "name": "باتريك روتش"
-    },
-    {
-      "name": "ميشائيل مورغان"
-    },
-    {
-      "name": "سارة جورجنز"
-    },
-    {
-      "name": "شانون ليرو"
-    },
-    {
-      "name": "دانا وودز"
-    },
-    {
-      "name": "هوارد جيروم"
-    },
-    {
-      "name": "توم غرين"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:59:09+00:00"
+  {
+   "name": "روب ويلز"
+  },
+  {
+   "name": "باتريك روتش"
+  },
+  {
+   "name": "ميشائيل مورغان"
+  },
+  {
+   "name": "سارة جورجنز"
+  },
+  {
+   "name": "شانون ليرو"
+  },
+  {
+   "name": "دانا وودز"
+  },
+  {
+   "name": "هوارد جيروم"
+  },
+  {
+   "name": "توم غرين"
+  }
+ ],
+ "crew": [
+  {
+   "name": "وارن بيه سونودا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:35:54+00:00"
 }

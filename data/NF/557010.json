@@ -1,40 +1,45 @@
 {
-  "platform": "NF",
-  "id": "557010",
-  "url": "https://www.netflix.com/sa/title/557010",
-  "type": "movie",
-  "title": {
-    "ar": "قبر اليراعات",
-    "en": "Grave of the Fireflies"
+ "platform": "NF",
+ "id": "557010",
+ "url": "https://www.netflix.com/sa/title/557010",
+ "type": "movie",
+ "title": {
+  "ar": "قبر اليراعات",
+  "en": "Grave of the Fireflies"
+ },
+ "description": {
+  "ar": "إبان الحرب العالمية الثانية في اليابان، يصارع يتيمان للنجاة بنفسيهما في ظل قسوة المجتمع وصعوبة العثور على الطعام والهروب من مصاعب الحرب.",
+  "en": "Two orphans fight for survival in post-World War II Japan, but society is harsh and they struggle with finding food and escaping the hardships of war."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXYEklaX24DSqQdnfaYYfQ4p3EqZbCIG5MeTBmpVbABSh2hewgiXwbZmBbSdjynQsdAQAIOIV10N4HS3p2Kl7daGj9e7QLoG4yhh.jpg?r=232",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABaXspSk41-9UCDrHfELa_qREsuma54CqKBf4UWOHI1EpcNK62N8V-W6bajx5e_d_uRWm3qSKLQ8VjCzdcP8mRHeYxfWmT-yJ_p4_.jpg?r=bcc",
+ "year": 1988,
+ "genres": [
+  "أنيمي"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "تسوتومو تاتسومي"
   },
-  "description": {
-    "ar": "إبان الحرب العالمية الثانية في اليابان، يصارع يتيمان للنجاة بنفسيهما في ظل قسوة المجتمع وصعوبة العثور على الطعام والهروب من مصاعب الحرب.",
-    "en": "Two orphans fight for survival in post-World War II Japan, but society is harsh and they struggle with finding food and escaping the hardships of war."
+  {
+   "name": "أيانو شيرايشي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXYEklaX24DSqQdnfaYYfQ4p3EqZbCIG5MeTBmpVbABSh2hewgiXwbZmBbSdjynQsdAQAIOIV10N4HS3p2Kl7daGj9e7QLoG4yhh.jpg?r=232",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABaXspSk41-9UCDrHfELa_qREsuma54CqKBf4UWOHI1EpcNK62N8V-W6bajx5e_d_uRWm3qSKLQ8VjCzdcP8mRHeYxfWmT-yJ_p4_.jpg?r=bcc",
-  "year": null,
-  "genres": [
-    "أنيمي"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "تسوتومو تاتسومي"
-    },
-    {
-      "name": "أيانو شيرايشي"
-    },
-    {
-      "name": "يوشيكو شينوهارا"
-    },
-    {
-      "name": "أكيمي ياماغوتشي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:06:45+00:00"
+  {
+   "name": "يوشيكو شينوهارا"
+  },
+  {
+   "name": "أكيمي ياماغوتشي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "إيساو تاكاهاتا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:40:39+00:00"
 }

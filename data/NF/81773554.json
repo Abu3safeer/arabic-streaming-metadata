@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81773554",
-  "url": "https://www.netflix.com/sa/title/81773554",
-  "type": "movie",
-  "title": {
-    "ar": "سر العائلة المحرج",
-    "en": "Perusu"
+ "platform": "NF",
+ "id": "81773554",
+ "url": "https://www.netflix.com/sa/title/81773554",
+ "type": "movie",
+ "title": {
+  "ar": "سر العائلة المحرج",
+  "en": "Perusu"
+ },
+ "description": {
+  "ar": "يُلاحظ شقيقان أثناء جنازة والدهما وجود اختلاف غريب يؤثر على الجثة، ويهرعان إلى إصلاح الأمر قبل أن يلاحظ المعزون ذلك.",
+  "en": "At their father's funeral, two brothers notice a peculiar condition affecting the body and scramble to fix it before the mourners notice."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSubrX4YH2lI9HuI2ALOL5ueVMdRb8RIgqaV5Z9qIFbc2e8gOajzAbfdaCwdx-xLXSOmq-pP86FsiI_vqu24Xwe2rq_w62J35kCH.jpg?r=bc1",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZTxV3UKhvtjXfPKFZgJHewibA_Vo5uBMBT_rO-zHWUs-ey2wq6X6BsDYoaba78gpGGAyJn9Pj-0rsg_nD8vDFwXy2WCXV0QRqMX.jpg?r=8fa",
+ "year": 2025,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "فايباف ريدي"
   },
-  "description": {
-    "ar": "يُلاحظ شقيقان أثناء جنازة والدهما وجود اختلاف غريب يؤثر على الجثة، ويهرعان إلى إصلاح الأمر قبل أن يلاحظ المعزون ذلك.",
-    "en": "At their father's funeral, two brothers notice a peculiar condition affecting the body and scramble to fix it before the mourners notice."
+  {
+   "name": "سونيل ريدي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSubrX4YH2lI9HuI2ALOL5ueVMdRb8RIgqaV5Z9qIFbc2e8gOajzAbfdaCwdx-xLXSOmq-pP86FsiI_vqu24Xwe2rq_w62J35kCH.jpg?r=bc1",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZTxV3UKhvtjXfPKFZgJHewibA_Vo5uBMBT_rO-zHWUs-ey2wq6X6BsDYoaba78gpGGAyJn9Pj-0rsg_nD8vDFwXy2WCXV0QRqMX.jpg?r=8fa",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "فايباف ريدي"
-    },
-    {
-      "name": "سونيل ريدي"
-    },
-    {
-      "name": "نيهاريكا إن إم"
-    },
-    {
-      "name": "تشانديني تاميلاراسان"
-    },
-    {
-      "name": "بالا سارافانان"
-    },
-    {
-      "name": "مونيشكانت"
-    },
-    {
-      "name": "كارتيكيان إس"
-    },
-    {
-      "name": "ريدن كينغسلي"
-    },
-    {
-      "name": "في تي في غانيش"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:08:42+00:00"
+  {
+   "name": "نيهاريكا إن إم"
+  },
+  {
+   "name": "تشانديني تاميلاراسان"
+  },
+  {
+   "name": "بالا سارافانان"
+  },
+  {
+   "name": "مونيشكانت"
+  },
+  {
+   "name": "كارتيكيان إس"
+  },
+  {
+   "name": "ريدن كينغسلي"
+  },
+  {
+   "name": "في تي في غانيش"
+  }
+ ],
+ "crew": [
+  {
+   "name": "إيلانغو رام",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:27:42+00:00"
 }

@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "60022111",
-  "url": "https://www.netflix.com/sa/title/60022111",
-  "type": "movie",
-  "title": {
-    "ar": "Nakhuda",
-    "en": "Nakhuda"
+ "platform": "NF",
+ "id": "60022111",
+ "url": "https://www.netflix.com/sa/title/60022111",
+ "type": "movie",
+ "title": {
+  "ar": "Nakhuda",
+  "en": "Nakhuda"
+ },
+ "description": {
+  "ar": "Ravi's devotion to his poor, uneducated mentor borders on worship. But soon, they draw the disapproval of his wife and her father, a wealthy tycoon.",
+  "en": "Ravi's devotion to his poor, uneducated mentor borders on worship. But soon, they draw the disapproval of his wife and her father, a wealthy tycoon."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSjzOt7shzhjHnfgYMbKzvTh-fL0ai9-pk6QAM7fd138rM9VupPBM7UfhZLnyBvMy0ogAm_1QBYg3Cim04J2Xaf02p490STBeXBy.jpg?r=5fe",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABfpyOakOBgG_uADeRST23lopkj-3ZdJxOlWx6TQn5FAtXmHplWF8rkkVVLW_Dinem1RAuUaks8D24rKRSq__bCA_RhZS4v-l-A0S.jpg?r=402",
+ "year": 1981,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "Raj Kiran"
   },
-  "description": {
-    "ar": "Ravi's devotion to his poor, uneducated mentor borders on worship. But soon, they draw the disapproval of his wife and her father, a wealthy tycoon.",
-    "en": "Ravi's devotion to his poor, uneducated mentor borders on worship. But soon, they draw the disapproval of his wife and her father, a wealthy tycoon."
+  {
+   "name": "Swaroop Sampat"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSjzOt7shzhjHnfgYMbKzvTh-fL0ai9-pk6QAM7fd138rM9VupPBM7UfhZLnyBvMy0ogAm_1QBYg3Cim04J2Xaf02p490STBeXBy.jpg?r=5fe",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABfpyOakOBgG_uADeRST23lopkj-3ZdJxOlWx6TQn5FAtXmHplWF8rkkVVLW_Dinem1RAuUaks8D24rKRSq__bCA_RhZS4v-l-A0S.jpg?r=402",
-  "year": 2025,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "Raj Kiran"
-    },
-    {
-      "name": "Swaroop Sampat"
-    },
-    {
-      "name": "مادان بوري"
-    },
-    {
-      "name": "جافيد خان"
-    },
-    {
-      "name": "بهارات كابور"
-    },
-    {
-      "name": "كولبهوشان خارباندا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:55:39+00:00"
+  {
+   "name": "مادان بوري"
+  },
+  {
+   "name": "جافيد خان"
+  },
+  {
+   "name": "بهارات كابور"
+  },
+  {
+   "name": "كولبهوشان خارباندا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "Dilip Naik",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:13:18+00:00"
 }

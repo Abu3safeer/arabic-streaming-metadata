@@ -13,12 +13,12 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/CHINNAMARUMAGALY2026S01E660TA/CHINNAMARUMAGALY2026S01E660TA-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/CHINNAMARUMAGALY2026S01E660TA/CHINNAMARUMAGALY2026S01E660TA-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2026,
  "genres": [
   "دراما"
  ],
  "seasons_count": 1,
- "episodes_count": 107,
+ "episodes_count": 108,
  "seasons": [
   {
    "number": 1,
@@ -1094,13 +1094,36 @@
      "url": null,
      "duration_sec": 1284,
      "air_date": null
+    },
+    {
+     "number": 767,
+     "id": "827703848358",
+     "title": "الحلقة 767",
+     "description": "تدخل 'تاميلسيلفي' الطموحة زواجا مفروضا من ابن رب عائلة متسلط، وتواجه تحديات كونها أصغر كنات الأسرة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/CHINNAMARUMAGALY2026S01E767TA/CHINNAMARUMAGALY2026S01E767TA-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1247,
+     "air_date": null
     }
    ],
-   "episodes_count": 107
+   "episodes_count": 108
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "نافين كومار"
+  },
+  {
+   "name": "سويثا سوبرامانيان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "م. مانوج كومار",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:14:06+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:16:30+00:00"
 }

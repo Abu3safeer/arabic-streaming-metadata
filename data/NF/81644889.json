@@ -1,34 +1,39 @@
 {
-  "platform": "NF",
-  "id": "81644889",
-  "url": "https://www.netflix.com/sa/title/81644889",
-  "type": "movie",
-  "title": {
-    "ar": "روبرت داوني الأب",
-    "en": "\"Sr.\""
+ "platform": "NF",
+ "id": "81644889",
+ "url": "https://www.netflix.com/sa/title/81644889",
+ "type": "movie",
+ "title": {
+  "ar": "روبرت داوني الأب",
+  "en": "\"Sr.\""
+ },
+ "description": {
+  "ar": "يكرّم \"روبرت داوني الابن\" والده الراحل صانع الأفلام الرائد \"روبرت داوني الأب\" في هذا الوثائقي الذي يروي تفاصيل عن حياته وأعماله المتنوّعة.",
+  "en": "Robert Downey Jr. pays tribute to his late father in this documentary chronicling the life and eclectic career of pioneering filmmaker Robert Downey Sr."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeYlPKSQICnF95NZ73yrA0rgiundeBJJNnv667ornFLdCh3WWkPIxkfvVF8q_dQjsBu98zKVkrhbGbs5sOlYyXHQ375jngqoDhdMVUea8RPCZYIbtzl5f6Mm_UiiIcQ1C6zjcg.jpg?r=9f2",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABa8Wxb1lpNmE5ryAaSvez2jA9Kh6Ns0gSKKWrUqtSIqCg3Ef2lrpKXcfqD_riYxuWevZsQnpXPAOeN1txoSdrSjSX36axsoP7H99.jpg?r=5ca",
+ "year": 2022,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "روبرت داوني الأب"
   },
-  "description": {
-    "ar": "يكرّم \"روبرت داوني الابن\" والده الراحل صانع الأفلام الرائد \"روبرت داوني الأب\" في هذا الوثائقي الذي يروي تفاصيل عن حياته وأعماله المتنوّعة.",
-    "en": "Robert Downey Jr. pays tribute to his late father in this documentary chronicling the life and eclectic career of pioneering filmmaker Robert Downey Sr."
-  },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeYlPKSQICnF95NZ73yrA0rgiundeBJJNnv667ornFLdCh3WWkPIxkfvVF8q_dQjsBu98zKVkrhbGbs5sOlYyXHQ375jngqoDhdMVUea8RPCZYIbtzl5f6Mm_UiiIcQ1C6zjcg.jpg?r=9f2",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABa8Wxb1lpNmE5ryAaSvez2jA9Kh6Ns0gSKKWrUqtSIqCg3Ef2lrpKXcfqD_riYxuWevZsQnpXPAOeN1txoSdrSjSX36axsoP7H99.jpg?r=5ca",
-  "year": 2022,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "روبرت داوني الأب"
-    },
-    {
-      "name": "روبرت داوني جونيور"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:59:13+00:00"
+  {
+   "name": "روبرت داوني جونيور"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كريس سميث",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:35:57+00:00"
 }

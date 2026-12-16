@@ -1,58 +1,67 @@
 {
-  "platform": "NF",
-  "id": "81725616",
-  "url": "https://www.netflix.com/sa/title/81725616",
-  "type": "movie",
-  "title": {
-    "ar": "شاستري ضد شاستري",
-    "en": "Shastry Virudh Shastry"
+ "platform": "NF",
+ "id": "81725616",
+ "url": "https://www.netflix.com/sa/title/81725616",
+ "type": "movie",
+ "title": {
+  "ar": "شاستري ضد شاستري",
+  "en": "Shastry Virudh Shastry"
+ },
+ "description": {
+  "ar": "يكافح مدرس موسيقى في خضم صراع قضائي مشحون بالعواطف لضمان بقاء حق الوصاية على حفيده الصغير معه عندما يصرّ والد الطفل على الرحيل به خارج البلاد.",
+  "en": "A music teacher fights an emotional legal battle to retain guardianship of his young grandson when the boy’s father insists on moving overseas with him."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABa8KYQy1-gLduLnIYkV2QcF-YjvMH6YvsYOKm6_DR32pty_sIzfsdW_dcPd2G5nPLutw2D1KweKiy7xG-kPmNM1SEiFjUCytk511.jpg?r=cec",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWTxO2dnrrc8xx9VFIk6bhGkCUHt0i83VUqc0gH3tnAWPgl1EiEprEfI_-hX1oaXkZvujfr419L8ZK6p72z2wO5iF9raD9GZOQsW.jpg?r=ae1",
+ "year": 2023,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "باريش راوال"
   },
-  "description": {
-    "ar": "يكافح مدرس موسيقى في خضم صراع قضائي مشحون بالعواطف لضمان بقاء حق الوصاية على حفيده الصغير معه عندما يصرّ والد الطفل على الرحيل به خارج البلاد.",
-    "en": "A music teacher fights an emotional legal battle to retain guardianship of his young grandson when the boy’s father insists on moving overseas with him."
+  {
+   "name": "نينا كولكارني"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABa8KYQy1-gLduLnIYkV2QcF-YjvMH6YvsYOKm6_DR32pty_sIzfsdW_dcPd2G5nPLutw2D1KweKiy7xG-kPmNM1SEiFjUCytk511.jpg?r=cec",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABbi0doMFiJTEw0NSf-iMVjgV11dp4H8jdSB7LtxYJHpLoMZoV1F_H9MPKllIrvwgegpPrpubmce2ojgWjsMpGf8PTjDrgoEPnWDh.jpg?r=90a",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "باريش راوال"
-    },
-    {
-      "name": "نينا كولكارني"
-    },
-    {
-      "name": "شيف بانديت"
-    },
-    {
-      "name": "ميمي تشاكرابورتي"
-    },
-    {
-      "name": "مانوج جوشي"
-    },
-    {
-      "name": "كيه كيه رينا"
-    },
-    {
-      "name": "تيكو تالسانيا"
-    },
-    {
-      "name": "ادينات كوثر"
-    },
-    {
-      "name": "أمروتا سوبهاش"
-    },
-    {
-      "name": "كبير باهوا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:35:12+00:00"
+  {
+   "name": "شيف بانديت"
+  },
+  {
+   "name": "ميمي تشاكرابورتي"
+  },
+  {
+   "name": "مانوج جوشي"
+  },
+  {
+   "name": "كيه كيه رينا"
+  },
+  {
+   "name": "تيكو تالسانيا"
+  },
+  {
+   "name": "ادينات كوثر"
+  },
+  {
+   "name": "أمروتا سوبهاش"
+  },
+  {
+   "name": "كبير باهوا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "نانديتا روي",
+   "job": "Director"
+  },
+  {
+   "name": "شيبوبراشاد موكيرجي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:20:35+00:00"
 }

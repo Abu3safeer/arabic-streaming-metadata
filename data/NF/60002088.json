@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "60002088",
-  "url": "https://www.netflix.com/sa/title/60002088",
-  "type": "movie",
-  "title": {
-    "ar": "دنيا",
-    "en": "Duniya"
+ "platform": "NF",
+ "id": "60002088",
+ "url": "https://www.netflix.com/sa/title/60002088",
+ "type": "movie",
+ "title": {
+  "ar": "دنيا",
+  "en": "Duniya"
+ },
+ "description": {
+  "ar": "يدافع محامٍ عن صديق طفولته - وشقيق حبيبته في ذات الوقت - في قضية قتل دون أن يعلم بصلته القوية بالمدعي العام الذي يقف في مواجهته. فما صلتهما؟",
+  "en": "A lawyer defends his childhood friend – and girlfriend's brother – in a murder case, unaware of his own deep connection to the attorney he’s up against."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABd87zqnD6CEBM-iiIQFwKoh8ueoIAn6R3hyl7Uow69jhZnT6RjKy6vtZ0dZE4tk6FMIHU-odCrI7N41oRI3v06wwZNXduzcoEFeN.jpg?r=552",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZ5mdRb9f9zK8S2_l_W-X4HQVnI5n32f-FyTk-W432Bzl9ncEuu01GggZxXzxLoiXtxh8uFoiOFKj7j9eBjWT1ZqM70RrowbgdMz.jpg?r=631",
+ "year": 1984,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ديليب كومار"
   },
-  "description": {
-    "ar": "يدافع محامٍ عن صديق طفولته - وشقيق حبيبته في ذات الوقت - في قضية قتل دون أن يعلم بصلته القوية بالمدعي العام الذي يقف في مواجهته. فما صلتهما؟",
-    "en": "A lawyer defends his childhood friend – and girlfriend's brother – in a murder case, unaware of his own deep connection to the attorney he’s up against."
+  {
+   "name": "ريشي كابور"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABd87zqnD6CEBM-iiIQFwKoh8ueoIAn6R3hyl7Uow69jhZnT6RjKy6vtZ0dZE4tk6FMIHU-odCrI7N41oRI3v06wwZNXduzcoEFeN.jpg?r=552",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZ5mdRb9f9zK8S2_l_W-X4HQVnI5n32f-FyTk-W432Bzl9ncEuu01GggZxXzxLoiXtxh8uFoiOFKj7j9eBjWT1ZqM70RrowbgdMz.jpg?r=631",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ديليب كومار"
-    },
-    {
-      "name": "ريشي كابور"
-    },
-    {
-      "name": "بران"
-    },
-    {
-      "name": "أمريتا سينغ"
-    },
-    {
-      "name": "آشوك كومار"
-    },
-    {
-      "name": "بريم تشوبرا"
-    },
-    {
-      "name": "أمريش بوري"
-    },
-    {
-      "name": "ساتين كابو"
-    },
-    {
-      "name": "ماك موهان"
-    },
-    {
-      "name": "جافيد خان"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:02:56+00:00"
+  {
+   "name": "بران"
+  },
+  {
+   "name": "أمريتا سينغ"
+  },
+  {
+   "name": "آشوك كومار"
+  },
+  {
+   "name": "بريم تشوبرا"
+  },
+  {
+   "name": "أمريش بوري"
+  },
+  {
+   "name": "ساتين كابو"
+  },
+  {
+   "name": "ماك موهان"
+  },
+  {
+   "name": "جافيد خان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "راميش تالفار",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:38:03+00:00"
 }

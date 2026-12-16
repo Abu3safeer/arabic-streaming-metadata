@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "81503782",
-  "url": "https://www.netflix.com/sa/title/81503782",
-  "type": "movie",
-  "title": {
-    "ar": "عزيزتي آليس",
-    "en": "Alice, Darling"
+ "platform": "NF",
+ "id": "81503782",
+ "url": "https://www.netflix.com/sa/title/81503782",
+ "type": "movie",
+ "title": {
+  "ar": "عزيزتي آليس",
+  "en": "Alice, Darling"
+ },
+ "description": {
+  "ar": "يبدو أن \"آليس\" تمتلك كل شيء؛ من وظيفة وعلاقة عاطفية.. إلى أن تظهر حقائق مقلقة حول علاقتها أثناء خروجها في رحلة مع صديقتيها، تدفعهم لمحاولة تخليصها من شباكها.",
+  "en": "A job. A boyfriend. Alice seems to have it all — until alarming truths about her relationship emerge on a trip with friends, spurring them to action."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABX-80KQkabB9aRMc7ktNU4uNJ8dzEA6zkyQNKxD-yZaNH84F1vWLTePF3a6--h4Z1cUWDUnEUBieQw-cOdC-lpiBq9WLRdydNlgT.jpg?r=30e",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYpuKp2j7MnBOU8Y7BzVw6h2GFbNJaN4kqWPib2lSG0Mv-YdjPDLQq0Fs1S3e_Bc6X4EywG3dMbXaQvMQ2gmNad6cyK1ZIQKp1gS.jpg?r=fec",
+ "year": 2022,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "آنا كيندرك"
   },
-  "description": {
-    "ar": "يبدو أن \"آليس\" تمتلك كل شيء؛ من وظيفة وعلاقة عاطفية.. إلى أن تظهر حقائق مقلقة حول علاقتها أثناء خروجها في رحلة مع صديقتيها، تدفعهم لمحاولة تخليصها من شباكها.",
-    "en": "A job. A boyfriend. Alice seems to have it all — until alarming truths about her relationship emerge on a trip with friends, spurring them to action."
+  {
+   "name": "كانيهتيو هورن"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABX-80KQkabB9aRMc7ktNU4uNJ8dzEA6zkyQNKxD-yZaNH84F1vWLTePF3a6--h4Z1cUWDUnEUBieQw-cOdC-lpiBq9WLRdydNlgT.jpg?r=30e",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "آنا كيندرك"
-    },
-    {
-      "name": "كانيهتيو هورن"
-    },
-    {
-      "name": "تشارلي كاريك"
-    },
-    {
-      "name": "وونمي موساكو"
-    },
-    {
-      "name": "مارك وينيك"
-    },
-    {
-      "name": "دانييل ستولفي"
-    },
-    {
-      "name": "كارولين في"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:49:25+00:00"
+  {
+   "name": "تشارلي كاريك"
+  },
+  {
+   "name": "وونمي موساكو"
+  },
+  {
+   "name": "مارك وينيك"
+  },
+  {
+   "name": "دانييل ستولفي"
+  },
+  {
+   "name": "كارولين في"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ماري ناي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:05:50+00:00"
 }

@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-humtv-avod/AVODRANJHARANJHAKARDIY2018S01E001UR/AVODRANJHARANJHAKARDIY2018S01E001UR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-humtv-avod/AVODRANJHARANJHAKARDIY2018S01E001UR/AVODRANJHARANJHAKARDIY2018S01E001UR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2018,
  "genres": [
   "دراما",
   "عائلي"
@@ -340,8 +340,24 @@
    "episodes_count": 31
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "سيد جبران"
+  },
+  {
+   "name": "عمران اشرف"
+  },
+  {
+   "name": "إقرا عزيز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كاشف نصار",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:27:50+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:30:15+00:00"
 }

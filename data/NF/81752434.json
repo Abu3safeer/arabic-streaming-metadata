@@ -1,31 +1,40 @@
 {
-  "platform": "NF",
-  "id": "81752434",
-  "url": "https://www.netflix.com/sa/title/81752434",
-  "type": "movie",
-  "title": {
-    "ar": "قصص غير محكيّة - المملكة المتحدة: فيني جونز",
-    "en": "Untold UK: Vinnie Jones"
+ "platform": "NF",
+ "id": "81752434",
+ "url": "https://www.netflix.com/sa/title/81752434",
+ "type": "movie",
+ "title": {
+  "ar": "قصص غير محكيّة - المملكة المتحدة: فيني جونز",
+  "en": "Untold UK: Vinnie Jones"
+ },
+ "description": {
+  "ar": "هذه قصة صعود \"فيني جونز\" وسقوطه وعودته مجددًا رغم كل العقبات والبطاقات الحمراء، في قصة تحوّل أحد أشرس مشاغبي الملاعب إلى بطل كأس الاتحاد الإنكليزي.",
+  "en": "This is the story of Vinnie Jones' rise, fall and comeback against odds — and red cards — from one of football's most notorious hard men to FA cup winner."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeQJhqQXXkNB1oHIIdBHlcX_3aBg2yYBHh6VKGvKHRHAyrcB8mOz1DbkVZgEMBOJHHuEO87L-lCYtBiE2isiEeYsL15IfFMx-SlmCn10Wx9khaB7ylWnDBsdWSB0dskt1Esl5Q.jpg?r=4b3",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdM_cdZnBcyXQnT-R2Kvf5TNsqO3dHF_YgjhXkrn_u6H_uSJ4aq_EjLP-UN2LAKH6p-ACadPeUczMlyfqrqYnSGz0F8sRYKZySqN.jpg?r=2fc",
+ "year": 2026,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "فيني جونز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ديفيد ترايهورن",
+   "job": "Director"
   },
-  "description": {
-    "ar": "هذه قصة صعود \"فيني جونز\" وسقوطه وعودته مجددًا رغم كل العقبات والبطاقات الحمراء، في قصة تحوّل أحد أشرس مشاغبي الملاعب إلى بطل كأس الاتحاد الإنكليزي.",
-    "en": "This is the story of Vinnie Jones' rise, fall and comeback against odds — and red cards — from one of football's most notorious hard men to FA cup winner."
-  },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeQJhqQXXkNB1oHIIdBHlcX_3aBg2yYBHh6VKGvKHRHAyrcB8mOz1DbkVZgEMBOJHHuEO87L-lCYtBiE2isiEeYsL15IfFMx-SlmCn10Wx9khaB7ylWnDBsdWSB0dskt1Esl5Q.jpg?r=4b3",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdM_cdZnBcyXQnT-R2Kvf5TNsqO3dHF_YgjhXkrn_u6H_uSJ4aq_EjLP-UN2LAKH6p-ACadPeUczMlyfqrqYnSGz0F8sRYKZySqN.jpg?r=2fc",
-  "year": 2026,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "فيني جونز"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:07:40+00:00"
+  {
+   "name": "بن نيكولاس",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:41:15+00:00"
 }

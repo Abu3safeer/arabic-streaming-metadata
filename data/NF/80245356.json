@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80245356",
-  "url": "https://www.netflix.com/sa/title/80245356",
-  "type": "movie",
-  "title": {
-    "ar": "حكاية مذهلة",
-    "en": "A Remarkable Tale"
+ "platform": "NF",
+ "id": "80245356",
+ "url": "https://www.netflix.com/sa/title/80245356",
+ "type": "movie",
+ "title": {
+  "ar": "حكاية مذهلة",
+  "en": "A Remarkable Tale"
+ },
+ "description": {
+  "ar": "يسعى سكان بلدة منعزلة إلى إعادة إحياء هوية موطنهم حين تحلّ عليهم مجموعة من الغرباء بشكل مفاجئ، ويتسبّبون في إحداث صدمة حضارية.",
+  "en": "The residents of an isolated town look to revive their home's identity when a group of foreigners unexpectedly arrive, bringing culture shock with them."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRWuYLcuy1cqkm1YZzuJuD7zIWoFBRkogh-nIOLjI85mqATZ77yYt8Ntj6ojVhbZKNggxFy0BJkldUjPph9pSdDUMcyL15e060nh.jpg?r=077",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZ6BGGuISumYbzVC3kKJG8qkMoPz1qnyWQRCbiBFmbKZ4-mnuY9hJeaanOiTnYCcGVhJT7Khve8itLozCSS3qWovB7AmZp_EEqO0.jpg?r=e87",
+ "year": 2019,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كارمن ماتشي"
   },
-  "description": {
-    "ar": "يسعى سكان بلدة منعزلة إلى إعادة إحياء هوية موطنهم حين تحلّ عليهم مجموعة من الغرباء بشكل مفاجئ، ويتسبّبون في إحداث صدمة حضارية.",
-    "en": "The residents of an isolated town look to revive their home's identity when a group of foreigners unexpectedly arrive, bringing culture shock with them."
+  {
+   "name": "بيبون نييتو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRWuYLcuy1cqkm1YZzuJuD7zIWoFBRkogh-nIOLjI85mqATZ77yYt8Ntj6ojVhbZKNggxFy0BJkldUjPph9pSdDUMcyL15e060nh.jpg?r=077",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZ6BGGuISumYbzVC3kKJG8qkMoPz1qnyWQRCbiBFmbKZ4-mnuY9hJeaanOiTnYCcGVhJT7Khve8itLozCSS3qWovB7AmZp_EEqO0.jpg?r=e87",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كارمن ماتشي"
-    },
-    {
-      "name": "بيبون نييتو"
-    },
-    {
-      "name": "كيتي مانفر"
-    },
-    {
-      "name": "جون كورتاجارينا"
-    },
-    {
-      "name": "جيمي كاسترو"
-    },
-    {
-      "name": "ريكاردو نكوسي"
-    },
-    {
-      "name": "مونتسي بلا"
-    },
-    {
-      "name": "مالكولم تريفينيو سيتي"
-    },
-    {
-      "name": "بيبا تشارو"
-    },
-    {
-      "name": "إسبيرانفا إليبي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:58:20+00:00"
+  {
+   "name": "كيتي مانفر"
+  },
+  {
+   "name": "جون كورتاجارينا"
+  },
+  {
+   "name": "جيمي كاسترو"
+  },
+  {
+   "name": "ريكاردو نكوسي"
+  },
+  {
+   "name": "مونتسي بلا"
+  },
+  {
+   "name": "مالكولم تريفينيو سيتي"
+  },
+  {
+   "name": "بيبا تشارو"
+  },
+  {
+   "name": "إسبيرانفا إليبي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مارينا سيريسيسكي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:35:24+00:00"
 }

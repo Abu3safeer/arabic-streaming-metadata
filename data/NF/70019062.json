@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70019062",
-  "url": "https://www.netflix.com/sa/title/70019062",
-  "type": "movie",
-  "title": {
-    "ar": "ناوسيكا أميرة وادي الرياح",
-    "en": "Nausicaä of the Valley of the Wind"
+ "platform": "NF",
+ "id": "70019062",
+ "url": "https://www.netflix.com/sa/title/70019062",
+ "type": "movie",
+ "title": {
+  "ar": "ناوسيكا أميرة وادي الرياح",
+  "en": "Nausicaä of the Valley of the Wind"
+ },
+ "description": {
+  "ar": "عندما تواجه دمار الموارد الطبيعية على كوكبها، توحّد الأميرة المحاربة \"ناوسيكا\" شعبها لمقاومة الجيش الثائر للملكة الشريرة.",
+  "en": "Facing the destruction of her planet's natural resources, warrior princess Nausicaa rallies her people against an evil queen's rampaging army."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWDfKt0mdJoT5TqkHgecIVijL4EwoTW1lo1tE2saHbBOvhhE0UZ0_K_ZdokvO3Xglegz7H_MPOYoPwVzE1T0A25lDVUlTX3fnhEw.jpg?r=e0f",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABV2VrJ_7WN2BCr832cd3PwICWcdtYDI_-l-5TW8RBUTidpZGKEOM13rrxQ8TgJKyCps__KgZRZ5MJcqFA94PpPGJLv1DdXgU0iiK.jpg?r=3e3",
+ "year": 1984,
+ "genres": [
+  "أنيمي"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "سومي شيماموتو"
   },
-  "description": {
-    "ar": "عندما تواجه دمار الموارد الطبيعية على كوكبها، توحّد الأميرة المحاربة \"ناوسيكا\" شعبها لمقاومة الجيش الثائر للملكة الشريرة.",
-    "en": "Facing the destruction of her planet's natural resources, warrior princess Nausicaa rallies her people against an evil queen's rampaging army."
+  {
+   "name": "ماهيتو تسوجيمورا"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWDfKt0mdJoT5TqkHgecIVijL4EwoTW1lo1tE2saHbBOvhhE0UZ0_K_ZdokvO3Xglegz7H_MPOYoPwVzE1T0A25lDVUlTX3fnhEw.jpg?r=e0f",
-  "backdrop": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABd0E2qQN4hSYmKNjmfBgtCySjLm9uI7Mmg2IQUXjHaYF81mIGIS6Rq7I5kdbY1Fun0O-qGSU4G6lHPXvdRUdmh624ByIXDiQ1fuc.jpg?r=4d5",
-  "year": null,
-  "genres": [
-    "أنيمي"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "سومي شيماموتو"
-    },
-    {
-      "name": "ماهيتو تسوجيمورا"
-    },
-    {
-      "name": "هيساكو كيودا"
-    },
-    {
-      "name": "غورو نايا"
-    },
-    {
-      "name": "إتشيرو ناغاي"
-    },
-    {
-      "name": "كوهي ميوتشي"
-    },
-    {
-      "name": "جوجي يانامي"
-    },
-    {
-      "name": "مينورو يادا"
-    },
-    {
-      "name": "ريهوكو يوشيدا"
-    },
-    {
-      "name": "ماساكو سوغايا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:44:12+00:00"
+  {
+   "name": "هيساكو كيودا"
+  },
+  {
+   "name": "غورو نايا"
+  },
+  {
+   "name": "إتشيرو ناغاي"
+  },
+  {
+   "name": "كوهي ميوتشي"
+  },
+  {
+   "name": "جوجي يانامي"
+  },
+  {
+   "name": "مينورو يادا"
+  },
+  {
+   "name": "ريهوكو يوشيدا"
+  },
+  {
+   "name": "ماساكو سوغايا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "هاياو ميازاكي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:26:13+00:00"
 }

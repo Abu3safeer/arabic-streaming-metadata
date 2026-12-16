@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-evision-avod/AVODCOFFEECATUREY2025S01E001AR/AVODCOFFEECATUREY2025S01E001AR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-evision-avod/AVODCOFFEECATUREY2025S01E001AR/AVODCOFFEECATUREY2025S01E001AR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2025,
  "genres": [
   "كوميدي",
   "اجتماعي"
@@ -648,8 +648,18 @@
    "episodes_count": 27
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "متعدد"
+  }
+ ],
+ "crew": [
+  {
+   "name": "متعدد",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:32:24+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:34:49+00:00"
 }

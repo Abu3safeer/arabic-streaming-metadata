@@ -1,31 +1,40 @@
 {
-  "platform": "NF",
-  "id": "81711030",
-  "url": "https://www.netflix.com/sa/title/81711030",
-  "type": "movie",
-  "title": {
-    "ar": "إنقاذ مسابقة ملكة جمال إيطاليا",
-    "en": "Miss Italia Mustn’t Die"
+ "platform": "NF",
+ "id": "81711030",
+ "url": "https://www.netflix.com/sa/title/81711030",
+ "type": "movie",
+ "title": {
+  "ar": "إنقاذ مسابقة ملكة جمال إيطاليا",
+  "en": "Miss Italia Mustn’t Die"
+ },
+ "description": {
+  "ar": "خلف بريق ملكة جمال \"إيطاليا\"، تحاول المديرة \"باتريتسيا ميريلياني\" جاهدة إنقاذ المسابقة الشهيرة التي باتت تترنّح وسط الفضائح وتغيّر معايير الجمال.",
+  "en": "Behind the glitz of Miss Italia, director Patrizia Mirigliani fights to save the iconic pageant, now wavering amid scandals and changing beauty standards."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABc95FVzvdLyzpU_gRRb6hMsdi8jbJ_uJcce44iNWPYeINMr3lhpYMpnhIcxDNSaiyPYl9lU-QQccd9z6fX65vlmVJhQ-mHtEAoP9S_N7BWpMSILFkcHhITgOQvVWMAtQX5-ALQ.jpg?r=9ce",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRmi3jYEgn4NGCxk0_nKlLYuoy2-k1ovMuzhaCtpRzECAAB09EZoJqw2vkyVr6oR243ZH0zZAkayn3OFtSbA-uty_lG3ylzWHswC.jpg?r=b92",
+ "year": 2024,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "باتريتسيا ميريلياني"
+  }
+ ],
+ "crew": [
+  {
+   "name": "بييترو دافيدي",
+   "job": "Director"
   },
-  "description": {
-    "ar": "خلف بريق ملكة جمال \"إيطاليا\"، تحاول المديرة \"باتريتسيا ميريلياني\" جاهدة إنقاذ المسابقة الشهيرة التي باتت تترنّح وسط الفضائح وتغيّر معايير الجمال.",
-    "en": "Behind the glitz of Miss Italia, director Patrizia Mirigliani fights to save the iconic pageant, now wavering amid scandals and changing beauty standards."
-  },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABc95FVzvdLyzpU_gRRb6hMsdi8jbJ_uJcce44iNWPYeINMr3lhpYMpnhIcxDNSaiyPYl9lU-QQccd9z6fX65vlmVJhQ-mHtEAoP9S_N7BWpMSILFkcHhITgOQvVWMAtQX5-ALQ.jpg?r=9ce",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRmi3jYEgn4NGCxk0_nKlLYuoy2-k1ovMuzhaCtpRzECAAB09EZoJqw2vkyVr6oR243ZH0zZAkayn3OFtSbA-uty_lG3ylzWHswC.jpg?r=b92",
-  "year": 2025,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "باتريتسيا ميريلياني"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:38:14+00:00"
+  {
+   "name": "دافيد غاليرانو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:22:32+00:00"
 }

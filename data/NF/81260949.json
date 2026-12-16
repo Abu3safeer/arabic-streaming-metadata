@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81260949",
-  "url": "https://www.netflix.com/sa/title/81260949",
-  "type": "movie",
-  "title": {
-    "ar": "علي وملكات كوينز",
-    "en": "Ali & Ratu Ratu Queens"
+ "platform": "NF",
+ "id": "81260949",
+ "url": "https://www.netflix.com/sa/title/81260949",
+ "type": "movie",
+ "title": {
+  "ar": "علي وملكات كوينز",
+  "en": "Ali & Ratu Ratu Queens"
+ },
+ "description": {
+  "ar": "ينطلق مراهق في رحلة إلى \"نيويورك\" بعد وفاة والده بحثًا عن والدته المفارقة له، وسرعان ما يعثر على الحبّ والألفة والصداقة في أماكن غير متوقعة.",
+  "en": "After his father's passing, a teenager sets out for New York in search of his estranged mother and soon finds love and connection in unexpected places."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbPBP_XmKZfT4tGTnC0SSwlgyXwkgFg8y6-NCBLqaUt0z9AfjbBK_MQZwhe_p85ZZtVUIliRNZdXiho07vLasRtks7aztOYiBaB9j9W1LI1snvkJSPZy8muTG7mud2fTm6SRTA.jpg?r=fed",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfpdDepVM6YlJifiroovmQYapHb0cd7rSej5y4ug8-1YvmnsCC7L3971E9xzdW_fcrbBepj1BPECepc6rQp471cYX9qlJpbt9zZ9.jpg?r=701",
+ "year": 2021,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "إقبال رمضان"
   },
-  "description": {
-    "ar": "ينطلق مراهق في رحلة إلى \"نيويورك\" بعد وفاة والده بحثًا عن والدته المفارقة له، وسرعان ما يعثر على الحبّ والألفة والصداقة في أماكن غير متوقعة.",
-    "en": "After his father's passing, a teenager sets out for New York in search of his estranged mother and soon finds love and connection in unexpected places."
+  {
+   "name": "نيرينا زبير"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbPBP_XmKZfT4tGTnC0SSwlgyXwkgFg8y6-NCBLqaUt0z9AfjbBK_MQZwhe_p85ZZtVUIliRNZdXiho07vLasRtks7aztOYiBaB9j9W1LI1snvkJSPZy8muTG7mud2fTm6SRTA.jpg?r=fed",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfpdDepVM6YlJifiroovmQYapHb0cd7rSej5y4ug8-1YvmnsCC7L3971E9xzdW_fcrbBepj1BPECepc6rQp471cYX9qlJpbt9zZ9.jpg?r=701",
-  "year": 2021,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "إقبال رمضان"
-    },
-    {
-      "name": "نيرينا زبير"
-    },
-    {
-      "name": "أسري ويلاس"
-    },
-    {
-      "name": "تيكا بانغابين"
-    },
-    {
-      "name": "هابي سلمى"
-    },
-    {
-      "name": "أورورا ريبيرو"
-    },
-    {
-      "name": "ماريسا أنيتا"
-    },
-    {
-      "name": "بايو سكاك"
-    },
-    {
-      "name": "كات ميني ثيو"
-    },
-    {
-      "name": "إيبنو جميل"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:06:04+00:00"
+  {
+   "name": "أسري ويلاس"
+  },
+  {
+   "name": "تيكا بانغابين"
+  },
+  {
+   "name": "هابي سلمى"
+  },
+  {
+   "name": "أورورا ريبيرو"
+  },
+  {
+   "name": "ماريسا أنيتا"
+  },
+  {
+   "name": "بايو سكاك"
+  },
+  {
+   "name": "كات ميني ثيو"
+  },
+  {
+   "name": "إيبنو جميل"
+  }
+ ],
+ "crew": [
+  {
+   "name": "لاكي كوسواندي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:40:12+00:00"
 }

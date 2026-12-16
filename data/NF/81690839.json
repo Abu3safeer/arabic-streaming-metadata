@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81690839",
-  "url": "https://www.netflix.com/sa/title/81690839",
-  "type": "movie",
-  "title": {
-    "ar": "قاطع طريق",
-    "en": "Bandit"
+ "platform": "NF",
+ "id": "81690839",
+ "url": "https://www.netflix.com/sa/title/81690839",
+ "type": "movie",
+ "title": {
+  "ar": "قاطع طريق",
+  "en": "Bandit"
+ },
+ "description": {
+  "ar": "بعد هروبه من السجن، يبدأ مجرم ماهر في فنّ التنكّر بتنفيذ سلسلة من سرقات البنوك عبر أنحاء \"كندا\" لتمويل حياته السرّية الجديدة.",
+  "en": "After escaping from prison, a criminal with a flair for disguise begins robbing banks all over Canada to support his new secret life."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXiMsTYj5o1uXgPyLRvmUKosGVvnTN7wSblTZ1qpFeuHTG7SWGWyIXx6W6rehz0EqynTvstmboZC-TVYLmEnhSzh9onvZ5qhKZ9y.jpg?r=2b4",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABen1qPT9BencIJ2w0Oh4FQvjH4e6me1U4x7dmJSKYMsr0aqCRZjaSQF47XutZw5bSywtN8Sl-BGBGXSNd4ht3hwAi61QbyRfhoEF.jpg?r=d80",
+ "year": 2022,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جوش دوهامل"
   },
-  "description": {
-    "ar": "بعد هروبه من السجن، يبدأ مجرم ماهر في فنّ التنكّر بتنفيذ سلسلة من سرقات البنوك عبر أنحاء \"كندا\" لتمويل حياته السرّية الجديدة.",
-    "en": "After escaping from prison, a criminal with a flair for disguise begins robbing banks all over Canada to support his new secret life."
+  {
+   "name": "إليشا كثبيرت"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXiMsTYj5o1uXgPyLRvmUKosGVvnTN7wSblTZ1qpFeuHTG7SWGWyIXx6W6rehz0EqynTvstmboZC-TVYLmEnhSzh9onvZ5qhKZ9y.jpg?r=2b4",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABU3ILNOvP6onNif6mWuTscVpSlpt1-0QrLY1bOQlO775qrtxqS0ONJbhOU8zOOeeeaPECps398rQZSyybZTkI68j3Cs0JyXrCWdb.jpg?r=a51",
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جوش دوهامل"
-    },
-    {
-      "name": "إليشا كثبيرت"
-    },
-    {
-      "name": "ميل غيبسون"
-    },
-    {
-      "name": "نيستور كاربونيل"
-    },
-    {
-      "name": "سفين تيميل"
-    },
-    {
-      "name": "أوليفيا دابو"
-    },
-    {
-      "name": "ديلان فلاشنر"
-    },
-    {
-      "name": "كيث آرثر بولدن"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:11:37+00:00"
+  {
+   "name": "ميل غيبسون"
+  },
+  {
+   "name": "نيستور كاربونيل"
+  },
+  {
+   "name": "سفين تيميل"
+  },
+  {
+   "name": "أوليفيا دابو"
+  },
+  {
+   "name": "ديلان فلاشنر"
+  },
+  {
+   "name": "كيث آرثر بولدن"
+  }
+ ],
+ "crew": [
+  {
+   "name": "آلان أونغار",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:31:01+00:00"
 }

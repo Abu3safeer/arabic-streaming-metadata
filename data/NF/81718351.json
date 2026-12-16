@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81718351",
-  "url": "https://www.netflix.com/sa/title/81718351",
-  "type": "movie",
-  "title": {
-    "ar": "ضياع تحت الأضواء",
-    "en": "Lost in the Spotlight"
+ "platform": "NF",
+ "id": "81718351",
+ "url": "https://www.netflix.com/sa/title/81718351",
+ "type": "movie",
+ "title": {
+  "ar": "ضياع تحت الأضواء",
+  "en": "Lost in the Spotlight"
+ },
+ "description": {
+  "ar": "عندما يحصل ممثل مشهور على دور مرموق، يفقد قدرته على التمثيل بشكل غامض، مما يلهمه للانطلاق في رحلة لاكتشاف الذات وسط ضغط الجماهير.",
+  "en": "Just as he lands a prestigious role, a famous actor mysteriously loses his ability to act, sparking a journey of self-discovery amid public pressure."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUo6YLIbsfbv0agMJKi4aaJw0hf-zYE6sU37EXaJJpVKWzMaQMyAmUrF-g7hcIqDIHu-YkuQjiaeH8VYJLP4SuGE6Mk5cZ7kOvKV8wvjET-xjhiBwLr6thL5WE-auzdIU8TRqw.jpg?r=7e9",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUQivWdYximl_4MN8FlNk-uXc_X7TxZOTYHXbuZ9ZCNEIb37FINMuTnLcqv_cEkIQ-EtVxV6NsEcwqzfwvvA_H2L3Ypm2cuRorlS.jpg?r=04c",
+ "year": 2025,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "فينو غي باستيان"
   },
-  "description": {
-    "ar": "عندما يحصل ممثل مشهور على دور مرموق، يفقد قدرته على التمثيل بشكل غامض، مما يلهمه للانطلاق في رحلة لاكتشاف الذات وسط ضغط الجماهير.",
-    "en": "Just as he lands a prestigious role, a famous actor mysteriously loses his ability to act, sparking a journey of self-discovery amid public pressure."
+  {
+   "name": "ديا بانيندرا"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUo6YLIbsfbv0agMJKi4aaJw0hf-zYE6sU37EXaJJpVKWzMaQMyAmUrF-g7hcIqDIHu-YkuQjiaeH8VYJLP4SuGE6Mk5cZ7kOvKV8wvjET-xjhiBwLr6thL5WE-auzdIU8TRqw.jpg?r=7e9",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUQivWdYximl_4MN8FlNk-uXc_X7TxZOTYHXbuZ9ZCNEIb37FINMuTnLcqv_cEkIQ-EtVxV6NsEcwqzfwvvA_H2L3Ypm2cuRorlS.jpg?r=04c",
-  "year": 2025,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "فينو غي باستيان"
-    },
-    {
-      "name": "ديا بانيندرا"
-    },
-    {
-      "name": "أغوس كونشورو أدي"
-    },
-    {
-      "name": "إميل كوزومو"
-    },
-    {
-      "name": "سادا تريودا"
-    },
-    {
-      "name": "مايك لوكوك"
-    },
-    {
-      "name": "شيلا دارا عائشة"
-    },
-    {
-      "name": "مورغان أووي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:47:03+00:00"
+  {
+   "name": "أغوس كونشورو أدي"
+  },
+  {
+   "name": "إميل كوزومو"
+  },
+  {
+   "name": "سادا تريودا"
+  },
+  {
+   "name": "مايك لوكوك"
+  },
+  {
+   "name": "شيلا دارا عائشة"
+  },
+  {
+   "name": "مورغان أووي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "إرنست براكاسا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:03:14+00:00"
 }

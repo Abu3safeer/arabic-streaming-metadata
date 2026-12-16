@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81002312",
-  "url": "https://www.netflix.com/sa/title/81002312",
-  "type": "movie",
-  "title": {
-    "ar": "ثابت العزم",
-    "en": "Believer"
+ "platform": "NF",
+ "id": "81002312",
+ "url": "https://www.netflix.com/sa/title/81002312",
+ "type": "movie",
+ "title": {
+  "ar": "ثابت العزم",
+  "en": "Believer"
+ },
+ "description": {
+  "ar": "يلتقط محقّق مثابر ودؤوب، يطارد زعيم عصابة مخدرات مجهول، أنفاسه حين يقرر أحد الناجين من انفجار مصنع غامض تقديم المساعدة… فيجد الراحة التي يسعى إليها بشدة.",
+  "en": "A dogged detective in pursuit of a faceless drug kingpin gets a much-needed break when a survivor from a mysterious factory explosion decides to help."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTRvOwi1vlpAYjcpAjm5Lm6oeyf0-9Sc7d-5byVw_5uoEsR-n3-TAM31CjRnfRSZ421pcS5J8qkvQmn9-41gFyjNeCW2JRg80eDi.jpg?r=181",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcrovLQLu0SRe1P0zrUk4Cb75XRN-W-alM4O4Z_lz0N7OxE4OmWp0QVtBSU1LSuyL8lmTmrK4I7p3A_OeLpVURVbiHd2TICiZgWV.jpg?r=5db",
+ "year": 2018,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "تشو جن-وونغ"
   },
-  "description": {
-    "ar": "يلتقط محقّق مثابر ودؤوب، يطارد زعيم عصابة مخدرات مجهول، أنفاسه حين يقرر أحد الناجين من انفجار مصنع غامض تقديم المساعدة… فيجد الراحة التي يسعى إليها بشدة.",
-    "en": "A dogged detective in pursuit of a faceless drug kingpin gets a much-needed break when a survivor from a mysterious factory explosion decides to help."
+  {
+   "name": "ريو جون-يول"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTRvOwi1vlpAYjcpAjm5Lm6oeyf0-9Sc7d-5byVw_5uoEsR-n3-TAM31CjRnfRSZ421pcS5J8qkvQmn9-41gFyjNeCW2JRg80eDi.jpg?r=181",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABaC5x6PRyMiBf811eWZvTiYu_EIoulvP1aoLJC8fkFB82jyiPSlpIv6FbhH5lXU4DaCAfABzcaMIHvb_IfXFLtJdcYpCi2URzFCi.jpg?r=bfc",
-  "year": 2033,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "تشو جن-وونغ"
-    },
-    {
-      "name": "ريو جون-يول"
-    },
-    {
-      "name": "كيم سونغ-ريونغ"
-    },
-    {
-      "name": "بارك هاي جون"
-    },
-    {
-      "name": "تشا سونغ وون"
-    },
-    {
-      "name": "كيم جو-هيوك"
-    },
-    {
-      "name": "جين سيو يون"
-    },
-    {
-      "name": "جونغ غا رام"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:09:34+00:00"
+  {
+   "name": "كيم سونغ-ريونغ"
+  },
+  {
+   "name": "بارك هاي جون"
+  },
+  {
+   "name": "تشا سونغ وون"
+  },
+  {
+   "name": "كيم جو-هيوك"
+  },
+  {
+   "name": "جين سيو يون"
+  },
+  {
+   "name": "جونغ غا رام"
+  }
+ ],
+ "crew": [
+  {
+   "name": "لي هاي-يونغ",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:28:50+00:00"
 }

@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-geotv-avod/AVODJHOOMY2023S01E001UR/AVODJHOOMY2023S01E001UR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-geotv-avod/AVODJHOOMY2023S01E001UR/AVODJHOOMY2023S01E001UR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2023,
  "genres": [
   "رومانسي",
   "اجتماعي"
@@ -190,8 +190,24 @@
    "episodes_count": 16
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "عثمان بيرزادا"
+  },
+  {
+   "name": "زارا نور عباس"
+  },
+  {
+   "name": "هارون كدواني"
+  }
+ ],
+ "crew": [
+  {
+   "name": "علي فيزان",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:33:12+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:35:37+00:00"
 }

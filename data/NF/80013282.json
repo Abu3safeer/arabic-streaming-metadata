@@ -1,31 +1,36 @@
 {
-  "platform": "NF",
-  "id": "80013282",
-  "url": "https://www.netflix.com/sa/title/80013282",
-  "type": "movie",
-  "title": {
-    "ar": "Ralphie May: Unruly",
-    "en": "Ralphie May: Unruly"
-  },
-  "description": {
-    "ar": "أمام جمهور صاخب، الكوميديان \"رالفي ماي\" يطلق العنان لآرائه الساخرة في أول عرض كوميدي ارتجالي له مع Netflix.",
-    "en": "Filmed in front of a raucous crowd, comedian Ralphie May unleashes his hilariously raunchy perspective in his first Netflix original stand-up special."
-  },
-  "poster": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABY_4dKcx45hTDBUEv02HcgdXbfrrRQgx_F40wWJzB0_xTVxcnDPa6Er9UeuUjLHbSBv869rd-AxOLJ7ZyuNEZKRPclTjelQ9In-zDOpSmDYGdQVEEgGcqRIOuKu-GWkhUPnN2g.jpg?r=e39",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "رالفي مي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:32:55+00:00"
+ "platform": "NF",
+ "id": "80013282",
+ "url": "https://www.netflix.com/sa/title/80013282",
+ "type": "movie",
+ "title": {
+  "ar": "Ralphie May: Unruly",
+  "en": "Ralphie May: Unruly"
+ },
+ "description": {
+  "ar": "أمام جمهور صاخب، الكوميديان \"رالفي ماي\" يطلق العنان لآرائه الساخرة في أول عرض كوميدي ارتجالي له مع Netflix.",
+  "en": "Filmed in front of a raucous crowd, comedian Ralphie May unleashes his hilariously raunchy perspective in his first Netflix original stand-up special."
+ },
+ "poster": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABY_4dKcx45hTDBUEv02HcgdXbfrrRQgx_F40wWJzB0_xTVxcnDPa6Er9UeuUjLHbSBv869rd-AxOLJ7ZyuNEZKRPclTjelQ9In-zDOpSmDYGdQVEEgGcqRIOuKu-GWkhUPnN2g.jpg?r=e39",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABTIGKVgpNsYkckidq0E8fQS7qiG3xZIKSlhKZYAafA9LE34X73G5EogJUc90Fbnc9d8NTmeL4BTCBtNaZQrQMQDoLYee-DxbLofZ.jpg?r=d51",
+ "year": 2015,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "رالفي مي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جون آشر",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:18:54+00:00"
 }

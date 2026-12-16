@@ -5,7 +5,7 @@
  "type": "movie",
  "title": {
   "ar": "ليالي الشارقة في العيد",
-  "en": null
+  "en": "Sharjah nights during Eid"
  },
  "description": {
   "ar": ".",
@@ -20,6 +20,24 @@
  "seasons_count": 2,
  "episodes_count": 2,
  "seasons": [
+  {
+   "number": 2,
+   "id": "1309",
+   "title": "2000",
+   "episodes_count": 1,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "37566",
+     "title": "ليالي الشارقة في العيد",
+     "description": null,
+     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/1100000/Poster-1142318-3-3452127-1.jpg",
+     "url": "https://maraya.sba.net.ae/ar/title/312?audio=37566",
+     "duration_sec": 4249,
+     "air_date": null
+    }
+   ]
+  },
   {
    "number": 1,
    "id": "971",
@@ -37,24 +55,6 @@
      "air_date": null
     }
    ]
-  },
-  {
-   "number": 2,
-   "id": "1309",
-   "title": "2000",
-   "episodes_count": 1,
-   "episodes": [
-    {
-     "number": 1,
-     "id": "37566",
-     "title": "ليالي الشارقة في العيد",
-     "description": null,
-     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/1100000/Poster-1142318-3-3452127-1.jpg",
-     "url": "https://maraya.sba.net.ae/ar/episode/37566",
-     "duration_sec": 4249,
-     "air_date": null
-    }
-   ]
   }
  ],
  "cast": [],
@@ -63,5 +63,5 @@
  "channels": [
   "الشارقة"
  ],
- "fetched_at": "2026-12-15T05:31:35+00:00"
+ "fetched_at": "2026-12-16T14:19:57+00:00"
 }

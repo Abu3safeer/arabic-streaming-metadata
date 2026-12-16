@@ -1,43 +1,48 @@
 {
-  "platform": "NF",
-  "id": "81509213",
-  "url": "https://www.netflix.com/sa/title/81509213",
-  "type": "movie",
-  "title": {
-    "ar": "الرصاصة الشاردة 2",
-    "en": "Lost Bullet 2"
+ "platform": "NF",
+ "id": "81509213",
+ "url": "https://www.netflix.com/sa/title/81509213",
+ "type": "movie",
+ "title": {
+  "ar": "الرصاصة الشاردة 2",
+  "en": "Lost Bullet 2"
+ },
+ "description": {
+  "ar": "بعد تبرئة اسمه، يضع الميكانيكي العبقري \"لينو\" هدفًا واحدًا نصب عينيه… وهو الانتقام من رجال الشرطة الفاسدين الذين قتلوا شقيقه ومُعلّمه.",
+  "en": "Having cleared his name, genius mechanic Lino has only one goal in mind: getting revenge on the corrupt cops who killed his brother and his mentor."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdBSmkA1i7IqLI7cF-VB5oAV8x-HhzuHgoQ9ttH9vKM_fX3aATVtvB5h8T-PrzsQeTc3BmNjWJM3ZBgt9S6vgTW_yHnSdz9wnizd6proSv2atBQpV_WBV0YsPASy_rOF9FI_Dg.jpg?r=b28",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXMeqFWwRzCaotd6bM0FTVgVQZjyjbcPpsyYge907ELn3xGQJtubX1y2PY0zdX60rJ5WRueBmBB7KM6GwvVRp4RoENUj9ip8dQP6.jpg?r=2f0",
+ "year": 2022,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ألبون لونوار"
   },
-  "description": {
-    "ar": "بعد تبرئة اسمه، يضع الميكانيكي العبقري \"لينو\" هدفًا واحدًا نصب عينيه… وهو الانتقام من رجال الشرطة الفاسدين الذين قتلوا شقيقه ومُعلّمه.",
-    "en": "Having cleared his name, genius mechanic Lino has only one goal in mind: getting revenge on the corrupt cops who killed his brother and his mentor."
+  {
+   "name": "ستيفي سيلما"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdBSmkA1i7IqLI7cF-VB5oAV8x-HhzuHgoQ9ttH9vKM_fX3aATVtvB5h8T-PrzsQeTc3BmNjWJM3ZBgt9S6vgTW_yHnSdz9wnizd6proSv2atBQpV_WBV0YsPASy_rOF9FI_Dg.jpg?r=b28",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXMeqFWwRzCaotd6bM0FTVgVQZjyjbcPpsyYge907ELn3xGQJtubX1y2PY0zdX60rJ5WRueBmBB7KM6GwvVRp4RoENUj9ip8dQP6.jpg?r=2f0",
-  "year": 2022,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ألبون لونوار"
-    },
-    {
-      "name": "ستيفي سيلما"
-    },
-    {
-      "name": "باسكال أربيو"
-    },
-    {
-      "name": "سيباستيان لالان"
-    },
-    {
-      "name": "دييغو مارتن"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:58:01+00:00"
+  {
+   "name": "باسكال أربيو"
+  },
+  {
+   "name": "سيباستيان لالان"
+  },
+  {
+   "name": "دييغو مارتن"
+  }
+ ],
+ "crew": [
+  {
+   "name": "غيوم بيريه",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:35:09+00:00"
 }

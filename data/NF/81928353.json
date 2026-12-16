@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "81928353",
-  "url": "https://www.netflix.com/sa/title/81928353",
-  "type": "movie",
-  "title": {
-    "ar": "سرقة في عيد الميلاد المجيد",
-    "en": "Jingle Bell Heist"
+ "platform": "NF",
+ "id": "81928353",
+ "url": "https://www.netflix.com/sa/title/81928353",
+ "type": "movie",
+ "title": {
+  "ar": "سرقة في عيد الميلاد المجيد",
+  "en": "Jingle Bell Heist"
+ },
+ "description": {
+  "ar": "يتعاون عامل وعاملة عاثرا الحظ، يتلقيان أجرًا وفقا لعدد ساعات عملهما، من أجل سرقة متجر راقٍ متنوع السلع في \"لندن\" عشية عيد الميلاد المجيد… فهل يُغرم أحدهما بالآخر أثناء ذلك؟",
+  "en": "Two down-on-their-luck hourly workers team up to rob a posh London department store on Christmas Eve. Will they steal each other's hearts along the way?"
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABevkqz6Ywr9BkLgNHVH7HPmqaKFm-Z1B9qEqswsXtmix6c9FpiBJdWyzDag9jHSMUwqJ1L-M0Gsqm6YKsR1Wkn28_r33DiIIzqPokuII6_zQTk2lEgrEDYsOA1DxYrax9BYiMQ.jpg?r=c01",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTdbcxs-iWB8zY-ICw4iicNNwM4QJCM4XdXjOh08vgwvJEBd6uqKWsxmDEAW8uiqtURp-BZh8jgxMRILK4tKPpsrQcvttA4laENB.jpg?r=418",
+ "year": 2025,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أوليفيا هولت"
   },
-  "description": {
-    "ar": "يتعاون عامل وعاملة عاثرا الحظ، يتلقيان أجرًا وفقا لعدد ساعات عملهما، من أجل سرقة متجر راقٍ متنوع السلع في \"لندن\" عشية عيد الميلاد المجيد… فهل يُغرم أحدهما بالآخر أثناء ذلك؟",
-    "en": "Two down-on-their-luck hourly workers team up to rob a posh London department store on Christmas Eve. Will they steal each other's hearts along the way?"
+  {
+   "name": "كونور سويندلز"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABevkqz6Ywr9BkLgNHVH7HPmqaKFm-Z1B9qEqswsXtmix6c9FpiBJdWyzDag9jHSMUwqJ1L-M0Gsqm6YKsR1Wkn28_r33DiIIzqPokuII6_zQTk2lEgrEDYsOA1DxYrax9BYiMQ.jpg?r=c01",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTdbcxs-iWB8zY-ICw4iicNNwM4QJCM4XdXjOh08vgwvJEBd6uqKWsxmDEAW8uiqtURp-BZh8jgxMRILK4tKPpsrQcvttA4laENB.jpg?r=418",
-  "year": 2025,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أوليفيا هولت"
-    },
-    {
-      "name": "كونور سويندلز"
-    },
-    {
-      "name": "لوسي بنش"
-    },
-    {
-      "name": "بيتر سيرافينوفيتش"
-    },
-    {
-      "name": "بوبي درايتون"
-    },
-    {
-      "name": "ناتاشا جوزيف"
-    },
-    {
-      "name": "مايكل سلامي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:36:09+00:00"
+  {
+   "name": "لوسي بنش"
+  },
+  {
+   "name": "بيتر سيرافينوفيتش"
+  },
+  {
+   "name": "بوبي درايتون"
+  },
+  {
+   "name": "ناتاشا جوزيف"
+  },
+  {
+   "name": "مايكل سلامي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مايكل فيمونياري",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:21:08+00:00"
 }

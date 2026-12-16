@@ -1,34 +1,39 @@
 {
-  "platform": "NF",
-  "id": "81727396",
-  "url": "https://www.netflix.com/sa/title/81727396",
-  "type": "movie",
-  "title": {
-    "ar": "مقابلة مع فنان الكوميديا أودوم تيبانيتش",
-    "en": "Sit Down with Stand Up Udom Taephanich"
+ "platform": "NF",
+ "id": "81727396",
+ "url": "https://www.netflix.com/sa/title/81727396",
+ "type": "movie",
+ "title": {
+  "ar": "مقابلة مع فنان الكوميديا أودوم تيبانيتش",
+  "en": "Sit Down with Stand Up Udom Taephanich"
+ },
+ "description": {
+  "ar": "يشارك فنان الكوميديا الارتجالية التايلاندي الشهير \"أودوم تيبانيتش\" قصصه المميزة ووجهات نظره الفريدة في هذه المقابلة الرائدة مع \"يوثانا بونورم\".",
+  "en": "Thailand’s renowned stand-up comedian Udom Taephanich shares his unique stories and perspectives in this groundbreaking interview with Yuthana Boonorm."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABY4OnLvmFajsd2dUm1wdY80aryan7D_nWjKThaugr4YK8AficP8xfMiCxk1QHnH1zyY5_EKwwqX-V1-j-K_i5MR8K2XBh5uXLpaVg3qpVutHvo5RtgYJsVhp_j8x6rGr1c6C7g.jpg?r=148",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXrhC5dz9Ik3OMESKoxdhJAY3QIrqodIILouNbNfXIrtNgyThViuFB7phzPeI4ICd1gTZkzy5WZRiivGjnpUKGXvxWWTWUqlMFSJ.jpg?r=e45",
+ "year": 2024,
+ "genres": [
+  "برامج حوارية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أودوم تيبانيتش"
   },
-  "description": {
-    "ar": "يشارك فنان الكوميديا الارتجالية التايلاندي الشهير \"أودوم تيبانيتش\" قصصه المميزة ووجهات نظره الفريدة في هذه المقابلة الرائدة مع \"يوثانا بونورم\".",
-    "en": "Thailand’s renowned stand-up comedian Udom Taephanich shares his unique stories and perspectives in this groundbreaking interview with Yuthana Boonorm."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABY4OnLvmFajsd2dUm1wdY80aryan7D_nWjKThaugr4YK8AficP8xfMiCxk1QHnH1zyY5_EKwwqX-V1-j-K_i5MR8K2XBh5uXLpaVg3qpVutHvo5RtgYJsVhp_j8x6rGr1c6C7g.jpg?r=148",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXrhC5dz9Ik3OMESKoxdhJAY3QIrqodIILouNbNfXIrtNgyThViuFB7phzPeI4ICd1gTZkzy5WZRiivGjnpUKGXvxWWTWUqlMFSJ.jpg?r=e45",
-  "year": null,
-  "genres": [
-    "برامج حوارية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أودوم تيبانيتش"
-    },
-    {
-      "name": "يوثانا بونورم"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:05:17+00:00"
+  {
+   "name": "يوثانا بونورم"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أورافان أرجسامات",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:39:37+00:00"
 }

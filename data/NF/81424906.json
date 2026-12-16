@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81424906",
-  "url": "https://www.netflix.com/sa/title/81424906",
-  "type": "movie",
-  "title": {
-    "ar": "دليل سياحي للحب",
-    "en": "A Tourist's Guide to Love"
+ "platform": "NF",
+ "id": "81424906",
+ "url": "https://www.netflix.com/sa/title/81424906",
+ "type": "movie",
+ "title": {
+  "ar": "دليل سياحي للحب",
+  "en": "A Tourist's Guide to Love"
+ },
+ "description": {
+  "ar": "تقود رحلة عمل مديرة سفريات أمريكية إلى \"فيتنام\"، حيث يساعدها مرشد سياحي مفعم بالحيوية على تجربة أسلوب حياة تزينه المغامرات.",
+  "en": "Work brings an American travel executive to Vietnam, where a free-spirited tour guide helps open her eyes to a beautifully adventurous way of life."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbiuNM2FxXZK5EOYc6tALLamQ6bFr3P25xOLBh5U_T-iDfB2fRSBLjUn6TAxIP7cXm07-HA4nUU2F0bMbFsC7MpnVbHoJzOpHn2Ccclm9qYNYmfhMtTP6RJisd2EoTfwA2r-Kg.jpg?r=20b",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTRKQ5mOUbextLaC1atvEh-oNotEKMaBa5xWzYyGNT76qmF1lbD-frziFCbGl7yOXn9smpVjpDPWn1TFpRH3qnNyMabXDHn2AFet.jpg?r=79e",
+ "year": 2023,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "راشيل لي كوك"
   },
-  "description": {
-    "ar": "تقود رحلة عمل مديرة سفريات أمريكية إلى \"فيتنام\"، حيث يساعدها مرشد سياحي مفعم بالحيوية على تجربة أسلوب حياة تزينه المغامرات.",
-    "en": "Work brings an American travel executive to Vietnam, where a free-spirited tour guide helps open her eyes to a beautifully adventurous way of life."
+  {
+   "name": "سكوت لي"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbiuNM2FxXZK5EOYc6tALLamQ6bFr3P25xOLBh5U_T-iDfB2fRSBLjUn6TAxIP7cXm07-HA4nUU2F0bMbFsC7MpnVbHoJzOpHn2Ccclm9qYNYmfhMtTP6RJisd2EoTfwA2r-Kg.jpg?r=20b",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTRKQ5mOUbextLaC1atvEh-oNotEKMaBa5xWzYyGNT76qmF1lbD-frziFCbGl7yOXn9smpVjpDPWn1TFpRH3qnNyMabXDHn2AFet.jpg?r=79e",
-  "year": 2023,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "راشيل لي كوك"
-    },
-    {
-      "name": "سكوت لي"
-    },
-    {
-      "name": "ميسي بايل"
-    },
-    {
-      "name": "بين فيلدمان"
-    },
-    {
-      "name": "غلين سويت"
-    },
-    {
-      "name": "أليكسا بوفاه"
-    },
-    {
-      "name": "جاكلين كوريا"
-    },
-    {
-      "name": "نونوميسو تمبي"
-    },
-    {
-      "name": "أندرو بارث فيلدمان"
-    },
-    {
-      "name": "مورغان دادلي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:39:05+00:00"
+  {
+   "name": "ميسي بايل"
+  },
+  {
+   "name": "بين فيلدمان"
+  },
+  {
+   "name": "غلين سويت"
+  },
+  {
+   "name": "أليكسا بوفاه"
+  },
+  {
+   "name": "جاكلين كوريا"
+  },
+  {
+   "name": "نونوميسو تمبي"
+  },
+  {
+   "name": "أندرو بارث فيلدمان"
+  },
+  {
+   "name": "مورغان دادلي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ستيفين تسوتشيدا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:23:10+00:00"
 }

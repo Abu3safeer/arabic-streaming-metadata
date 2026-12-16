@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "80231419",
-  "url": "https://www.netflix.com/sa/title/80231419",
-  "type": "movie",
-  "title": {
-    "ar": "لم أعد وحيدًا",
-    "en": "Sextuplets"
+ "platform": "NF",
+ "id": "80231419",
+ "url": "https://www.netflix.com/sa/title/80231419",
+ "type": "movie",
+ "title": {
+  "ar": "لم أعد وحيدًا",
+  "en": "Sextuplets"
+ },
+ "description": {
+  "ar": "عندما يعلم الأب المنتظر بأنه واحد من ستة توائم، ينطلق في رحلة مثيرة للقاء عائلته المفقودة منذ زمن. يلعب \"مارلون وينس\" دور كل الأشقاء الستة.",
+  "en": "When a dad-to-be learns he's actually a sextuplet, he sets off on a wild journey to meet his long-lost family. Marlon Wayans stars as all six siblings."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABX4v57kSIu8nA2TCUCp_fgutrLSSOsd4dr-w6ccl5yxveIiXIVz8_A5nvUqWbFmyIv0_62n9C1VqZDfkH2v_BEW-RbXAww5yPOJOr33Q95P5N7lNsQ3Qmboo1chNYyL4714-cw.jpg?r=75d",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABf22Op1lIBlgpqCV6M6KITHFNmKrvxBZ4ybp2KudvLVbVjpe0Zu1MN69NXeEU-GKlI06SaoVeS9jMToI5Bl19UmCCBrgZ0KhWiY6.jpg?r=a8a",
+ "year": 2019,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "مارلون وينس"
   },
-  "description": {
-    "ar": "عندما يعلم الأب المنتظر بأنه واحد من ستة توائم، ينطلق في رحلة مثيرة للقاء عائلته المفقودة منذ زمن. يلعب \"مارلون وينس\" دور كل الأشقاء الستة.",
-    "en": "When a dad-to-be learns he's actually a sextuplet, he sets off on a wild journey to meet his long-lost family. Marlon Wayans stars as all six siblings."
+  {
+   "name": "بريشا ويب"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABX4v57kSIu8nA2TCUCp_fgutrLSSOsd4dr-w6ccl5yxveIiXIVz8_A5nvUqWbFmyIv0_62n9C1VqZDfkH2v_BEW-RbXAww5yPOJOr33Q95P5N7lNsQ3Qmboo1chNYyL4714-cw.jpg?r=75d",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABf22Op1lIBlgpqCV6M6KITHFNmKrvxBZ4ybp2KudvLVbVjpe0Zu1MN69NXeEU-GKlI06SaoVeS9jMToI5Bl19UmCCBrgZ0KhWiY6.jpg?r=a8a",
-  "year": 2019,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "مارلون وينس"
-    },
-    {
-      "name": "بريشا ويب"
-    },
-    {
-      "name": "مايكل ايان بلاك"
-    },
-    {
-      "name": "غلين تيرمان"
-    },
-    {
-      "name": "مولي شانون"
-    },
-    {
-      "name": "ديبي مورغان"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:34:09+00:00"
+  {
+   "name": "مايكل ايان بلاك"
+  },
+  {
+   "name": "غلين تيرمان"
+  },
+  {
+   "name": "مولي شانون"
+  },
+  {
+   "name": "ديبي مورغان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مايكل تيديس",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:19:55+00:00"
 }

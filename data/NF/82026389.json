@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "82026389",
-  "url": "https://www.netflix.com/sa/title/82026389",
-  "type": "movie",
-  "title": {
-    "ar": "تواصل مع وكيل أعمالي!: الفيلم",
-    "en": "Call My Agent! The Movie"
+ "platform": "NF",
+ "id": "82026389",
+ "url": "https://www.netflix.com/sa/title/82026389",
+ "type": "movie",
+ "title": {
+  "ar": "تواصل مع وكيل أعمالي!: الفيلم",
+  "en": "Call My Agent! The Movie"
+ },
+ "description": {
+  "ar": "بعد مرور خمس سنوات على إغلاق وكالة \"إي إس كي\"، تفقد \"أندريا\" ممثلها الرئيسي قبل أيام معدودة من بدء التصوير، حيث تلجأ إلى لمّ شمل فريقها القديم… بحلوه ومرّه.",
+  "en": "Five years after ASK Agency closed, debut director Andréa loses her lead actor just days before filming and reunites her old team — for better or worse."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABd4duMBrP7Ao1CPLfeYeSRXWG_xEYF5i0rqWIxw1Qkph8JudL3Sk2CirY3Jdx5ks7Heu7-Kdi6ymkrYa4UhBd_EN9Q1SFU6M3XRfVjuoV6W0XwmQ8DnX7fm4SaJ4OodVGRHW9w.jpg?r=298",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWsrJwHflnN17VE0scjXgoC4UsTuMSViR7zSpZkivalMgkNEmzNLq_CHiGAhJxqXdAFR6TsDezXrqnc-znVn6LM9F89oLmb1pALM.jpg?r=5c6",
+ "year": 2026,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كاميل كوتن"
   },
-  "description": {
-    "ar": "بعد مرور خمس سنوات على إغلاق وكالة \"إي إس كي\"، تفقد \"أندريا\" ممثلها الرئيسي قبل أيام معدودة من بدء التصوير، حيث تلجأ إلى لمّ شمل فريقها القديم… بحلوه ومرّه.",
-    "en": "Five years after ASK Agency closed, debut director Andréa loses her lead actor just days before filming and reunites her old team — for better or worse."
+  {
+   "name": "لوري كلامي"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABd4duMBrP7Ao1CPLfeYeSRXWG_xEYF5i0rqWIxw1Qkph8JudL3Sk2CirY3Jdx5ks7Heu7-Kdi6ymkrYa4UhBd_EN9Q1SFU6M3XRfVjuoV6W0XwmQ8DnX7fm4SaJ4OodVGRHW9w.jpg?r=298",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWsrJwHflnN17VE0scjXgoC4UsTuMSViR7zSpZkivalMgkNEmzNLq_CHiGAhJxqXdAFR6TsDezXrqnc-znVn6LM9F89oLmb1pALM.jpg?r=5c6",
-  "year": 2026,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كاميل كوتن"
-    },
-    {
-      "name": "لوري كلامي"
-    },
-    {
-      "name": "ثيبولت دي مونتاليمبيرت"
-    },
-    {
-      "name": "غريغوري مونتيل"
-    },
-    {
-      "name": "نيكولا موري"
-    },
-    {
-      "name": "ليليان روفير"
-    },
-    {
-      "name": "فاني سيدني"
-    },
-    {
-      "name": "فينسون ماكيني"
-    },
-    {
-      "name": "لاتيشا كاستا"
-    },
-    {
-      "name": "أوفيليا كولب"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:12:06+00:00"
+  {
+   "name": "ثيبولت دي مونتاليمبيرت"
+  },
+  {
+   "name": "غريغوري مونتيل"
+  },
+  {
+   "name": "نيكولا موري"
+  },
+  {
+   "name": "ليليان روفير"
+  },
+  {
+   "name": "فاني سيدني"
+  },
+  {
+   "name": "فينسون ماكيني"
+  },
+  {
+   "name": "لاتيشا كاستا"
+  },
+  {
+   "name": "أوفيليا كولب"
+  }
+ ],
+ "crew": [
+  {
+   "name": "إميلي نوبليه",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:31:33+00:00"
 }

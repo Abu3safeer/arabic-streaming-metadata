@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80231433",
-  "url": "https://www.netflix.com/sa/title/80231433",
-  "type": "movie",
-  "title": {
-    "ar": "ويندل ووايلد",
-    "en": "Wendell & Wild"
+ "platform": "NF",
+ "id": "80231433",
+ "url": "https://www.netflix.com/sa/title/80231433",
+ "type": "movie",
+ "title": {
+  "ar": "ويندل ووايلد",
+  "en": "Wendell & Wild"
+ },
+ "description": {
+  "ar": "يعقد اثنان ماكران من الشياطين صفقة مع مراهقة مُحبّة لموسيقى \"البانك روك\" كي يتمكّنا من مغادرة العالم السفلي وتحقيق أحلامهما على أرض الأحياء.",
+  "en": "Two scheming demons strike a deal with a punk rock-loving teen so they can leave the Underworld and live out their dreams in the Land of the Living."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABe31D0TP7FSpMRvOHERQIGJEyJKeq4modgfAIxLxuf1ec9UMIIvaXb39KD0jNWQPe0a2O3apW7hUk0o2C5M5d4eV2zn_Fdf-T83tSHsfuupVkK0EHvGAkI6Sx89qZsKcszRAtA.jpg?r=ee7",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYS9zrGMUBpdV7zvR9bQFl-aeSG_SKn1YKp_wyUxO9phFPXGuexE5oXSgoXthBfKuI8JFYk6TPl8dokq1m_eU3DvYWM4ly1_MubL.jpg?r=fda",
+ "year": 2022,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كيغان - مايكل كي"
   },
-  "description": {
-    "ar": "يعقد اثنان ماكران من الشياطين صفقة مع مراهقة مُحبّة لموسيقى \"البانك روك\" كي يتمكّنا من مغادرة العالم السفلي وتحقيق أحلامهما على أرض الأحياء.",
-    "en": "Two scheming demons strike a deal with a punk rock-loving teen so they can leave the Underworld and live out their dreams in the Land of the Living."
+  {
+   "name": "جوردان بيلي"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABe31D0TP7FSpMRvOHERQIGJEyJKeq4modgfAIxLxuf1ec9UMIIvaXb39KD0jNWQPe0a2O3apW7hUk0o2C5M5d4eV2zn_Fdf-T83tSHsfuupVkK0EHvGAkI6Sx89qZsKcszRAtA.jpg?r=ee7",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYS9zrGMUBpdV7zvR9bQFl-aeSG_SKn1YKp_wyUxO9phFPXGuexE5oXSgoXthBfKuI8JFYk6TPl8dokq1m_eU3DvYWM4ly1_MubL.jpg?r=fda",
-  "year": 2022,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كيغان - مايكل كي"
-    },
-    {
-      "name": "جوردان بيلي"
-    },
-    {
-      "name": "أنجيلا باسيت"
-    },
-    {
-      "name": "ليريك روس"
-    },
-    {
-      "name": "فينج راميز"
-    },
-    {
-      "name": "غابرييل دينيس"
-    },
-    {
-      "name": "غاري غيتوود"
-    },
-    {
-      "name": "تامارا سمارت"
-    },
-    {
-      "name": "ناتالي مارتينيز"
-    },
-    {
-      "name": "جيمس هونغ"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:34:07+00:00"
+  {
+   "name": "أنجيلا باسيت"
+  },
+  {
+   "name": "ليريك روس"
+  },
+  {
+   "name": "فينج راميز"
+  },
+  {
+   "name": "غابرييل دينيس"
+  },
+  {
+   "name": "غاري غيتوود"
+  },
+  {
+   "name": "تامارا سمارت"
+  },
+  {
+   "name": "ناتالي مارتينيز"
+  },
+  {
+   "name": "جيمس هونغ"
+  }
+ ],
+ "crew": [
+  {
+   "name": "هنري سيليك",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:19:49+00:00"
 }

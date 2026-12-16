@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80993105",
-  "url": "https://www.netflix.com/sa/title/80993105",
-  "type": "movie",
-  "title": {
-    "ar": "Mowgli: Legend of the Jungle",
-    "en": "Mowgli: Legend of the Jungle"
+ "platform": "NF",
+ "id": "80993105",
+ "url": "https://www.netflix.com/sa/title/80993105",
+ "type": "movie",
+ "title": {
+  "ar": "Mowgli: Legend of the Jungle",
+  "en": "Mowgli: Legend of the Jungle"
+ },
+ "description": {
+  "ar": "يقرّر فتًى يتيم ترعاه الحيوانات في الأدغال ما سيكون عليه مصيره من خلال مواجهته لعدوّ خطير... وأصوله البشرية.",
+  "en": "An orphaned boy raised by animals in the jungle seizes his destiny while confronting a dangerous enemy — and his own human origins."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTAakIGRg1gYBpnXMd3rgBlPoRDDCI1C8CtXa0bRdq55LtA5VtmhcxkB4YEd7tbsuu8Kr_DNEcvHdKq3HyveIG9CHJtUVyoJCGf-mS4r46jE_ExyUuJ7jpk5fxVDPvy1sYnlPg.jpg?r=7ae",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRN8w57lfIuZcf20pTPC9KUob80qV4Hgs9kUy2m1qpU8EggrPc8nuYnX2_yps3zGXeBv5dnE7M7AkwhZ6ce9wFJ0xFJXcpa6k1wA.jpg?r=e67",
+ "year": 2018,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كريستيان بيل"
   },
-  "description": {
-    "ar": "يقرّر فتًى يتيم ترعاه الحيوانات في الأدغال ما سيكون عليه مصيره من خلال مواجهته لعدوّ خطير... وأصوله البشرية.",
-    "en": "An orphaned boy raised by animals in the jungle seizes his destiny while confronting a dangerous enemy — and his own human origins."
+  {
+   "name": "كيت بلانشيت"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTAakIGRg1gYBpnXMd3rgBlPoRDDCI1C8CtXa0bRdq55LtA5VtmhcxkB4YEd7tbsuu8Kr_DNEcvHdKq3HyveIG9CHJtUVyoJCGf-mS4r46jE_ExyUuJ7jpk5fxVDPvy1sYnlPg.jpg?r=7ae",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كريستيان بيل"
-    },
-    {
-      "name": "كيت بلانشيت"
-    },
-    {
-      "name": "بيندكت كامبرباتش"
-    },
-    {
-      "name": "ناعومي هاريس"
-    },
-    {
-      "name": "أندي سركيس"
-    },
-    {
-      "name": "روهان تشاند"
-    },
-    {
-      "name": "بيتر مولان"
-    },
-    {
-      "name": "جاك راينور"
-    },
-    {
-      "name": "إدي مارسان"
-    },
-    {
-      "name": "توم هولاندر"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:48:03+00:00"
+  {
+   "name": "بيندكت كامبرباتش"
+  },
+  {
+   "name": "ناعومي هاريس"
+  },
+  {
+   "name": "أندي سركيس"
+  },
+  {
+   "name": "روهان تشاند"
+  },
+  {
+   "name": "بيتر مولان"
+  },
+  {
+   "name": "جاك راينور"
+  },
+  {
+   "name": "إدي مارسان"
+  },
+  {
+   "name": "توم هولاندر"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أندي سركيس",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:04:31+00:00"
 }

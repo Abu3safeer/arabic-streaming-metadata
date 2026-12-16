@@ -14,9 +14,14 @@
  "poster": "https://ott-avatars.akamaized.net/get-ott/18164279/fa183f23-90bf-4074-b7c4-7010654a43e7/600x900",
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/18164279/fa183f23-90bf-4074-b7c4-7010654a43e7/816x459",
  "year": 2024,
- "genres": [],
+ "genres": [
+  "أنيمي",
+  "مغامرات",
+  "فنتازيا",
+  "كوميديا"
+ ],
  "seasons_count": 2,
- "episodes_count": 10,
+ "episodes_count": 11,
  "seasons": [
   {
    "number": 1,
@@ -129,13 +134,23 @@
      "url": null,
      "duration_sec": 1425,
      "air_date": null
+    },
+    {
+     "number": 11,
+     "id": "2bcc2251fc1e4491aa326fb1989900ff",
+     "title": "طُرق قتل التنّين",
+     "description": "يُبرم ساساكي وبي-تشان تحالفاتٍ جريئةً برفقة شيزوكا في سباقٍ محمومٍ لصدّ زحف الكراكن العملاق!",
+     "thumbnail": "https://ott-avatars.akamaized.net/get-ott/12808873/29bf1512-7239-4dd1-b0f5-c1078c7e24f0/640x360",
+     "url": null,
+     "duration_sec": 1425,
+     "air_date": null
     }
    ],
-   "episodes_count": 10
+   "episodes_count": 11
   }
  ],
  "cast": [],
  "crew": [],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:30:17+00:00"
+ "fetched_at": "2026-12-16T15:05:02+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81294142",
-  "url": "https://www.netflix.com/sa/title/81294142",
-  "type": "movie",
-  "title": {
-    "ar": "عالقون في باريس",
-    "en": "Stuck Together"
+ "platform": "NF",
+ "id": "81294142",
+ "url": "https://www.netflix.com/sa/title/81294142",
+ "type": "movie",
+ "title": {
+  "ar": "عالقون في باريس",
+  "en": "Stuck Together"
+ },
+ "description": {
+  "ar": "عندما تدخل \"باريس\" في حالة إغلاق تامّ خلال الجائحة، يتعيّن على سكّان المبنى السكني غريبي الأطوار التكيّف مع الحياة الجديدة… ومع بعضهم أيضًا.",
+  "en": "When Paris goes into lockdown during the pandemic, the quirky residents of an apartment building must adjust to a new life — and one another."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVn06dojBMkPiKr7QfVM1t6bDaG0hXmb2K0FynJrLNPWxtXTiOpi2MLissaYYxAMs1Aos5nqCUGvFD8RTTgDlgIaLGMS0O2VyY3__VCMH_cpOYeyXStkPSsRxnq4yW06czs0Og.jpg?r=5b8",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcHJ_ftP2rZ2oReIPTcz7_e86lmCTXT4_P4obRsY4oapemX2pynLwxj29kRbUuBkILeviXShwp9q_2_bFVOLPO7LxVwxw-AS54tW.jpg?r=082",
+ "year": 2021,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "داني بون"
   },
-  "description": {
-    "ar": "عندما تدخل \"باريس\" في حالة إغلاق تامّ خلال الجائحة، يتعيّن على سكّان المبنى السكني غريبي الأطوار التكيّف مع الحياة الجديدة… ومع بعضهم أيضًا.",
-    "en": "When Paris goes into lockdown during the pandemic, the quirky residents of an apartment building must adjust to a new life — and one another."
+  {
+   "name": "فرانسوا داميان"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVn06dojBMkPiKr7QfVM1t6bDaG0hXmb2K0FynJrLNPWxtXTiOpi2MLissaYYxAMs1Aos5nqCUGvFD8RTTgDlgIaLGMS0O2VyY3__VCMH_cpOYeyXStkPSsRxnq4yW06czs0Og.jpg?r=5b8",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcHJ_ftP2rZ2oReIPTcz7_e86lmCTXT4_P4obRsY4oapemX2pynLwxj29kRbUuBkILeviXShwp9q_2_bFVOLPO7LxVwxw-AS54tW.jpg?r=082",
-  "year": 2021,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "داني بون"
-    },
-    {
-      "name": "فرانسوا داميان"
-    },
-    {
-      "name": "لورانس آرنيه"
-    },
-    {
-      "name": "إيفان أتال"
-    },
-    {
-      "name": "أليسون ويلر"
-    },
-    {
-      "name": "توم ليب"
-    },
-    {
-      "name": "ليليان روفير"
-    },
-    {
-      "name": "خورخي كالفو"
-    },
-    {
-      "name": "ميلو ماشادو غرينير"
-    },
-    {
-      "name": "روز دو كيرفينويل"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:00:14+00:00"
+  {
+   "name": "لورانس آرنيه"
+  },
+  {
+   "name": "إيفان أتال"
+  },
+  {
+   "name": "أليسون ويلر"
+  },
+  {
+   "name": "توم ليب"
+  },
+  {
+   "name": "ليليان روفير"
+  },
+  {
+   "name": "خورخي كالفو"
+  },
+  {
+   "name": "ميلو ماشادو غرينير"
+  },
+  {
+   "name": "روز دو كيرفينويل"
+  }
+ ],
+ "crew": [
+  {
+   "name": "داني بون",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:36:35+00:00"
 }

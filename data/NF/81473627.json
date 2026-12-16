@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81473627",
-  "url": "https://www.netflix.com/sa/title/81473627",
-  "type": "movie",
-  "title": {
-    "ar": "محاربو المستقبل",
-    "en": "Warriors of Future"
+ "platform": "NF",
+ "id": "81473627",
+ "url": "https://www.netflix.com/sa/title/81473627",
+ "type": "movie",
+ "title": {
+  "ar": "محاربو المستقبل",
+  "en": "Warriors of Future"
+ },
+ "description": {
+  "ar": "حين يضرب نيزك حاملًا نبتة مدمرةً العالم، تُمنح فرقة مهام انتحارية سويعات لإنقاذ مدينتهم التي تقف على مشارف نهاية العالم من الانهيار الشامل.",
+  "en": "When a meteor carrying a destructive plant strikes the world, a suicide squad is given hours to save their post-apocalyptic city from total collapse."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYECHnGWNOh7qf1aC1btXfRnrc1uUKeW8iCcWyFIaToMlGYBNYdJIM4y954X5SS0SBYJfykFZARNSXG3bNfDdsynQLsVEbXhdCXqru7Y_gUg_H2eSQXwig7HXC0BzLSItAb7EA.jpg?r=cb7",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXleceYUOulWrOeLBiQTfiBMig2UmLXis80cJ9O-AMPo6hfVcevsfMTt7p06upc7ZHnMwPpqiDnUGxJUTylMJNuAPFPeJLfwPqvN.jpg?r=d47",
+ "year": 2022,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "لويس كو"
   },
-  "description": {
-    "ar": "حين يضرب نيزك حاملًا نبتة مدمرةً العالم، تُمنح فرقة مهام انتحارية سويعات لإنقاذ مدينتهم التي تقف على مشارف نهاية العالم من الانهيار الشامل.",
-    "en": "When a meteor carrying a destructive plant strikes the world, a suicide squad is given hours to save their post-apocalyptic city from total collapse."
+  {
+   "name": "شون لو"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYECHnGWNOh7qf1aC1btXfRnrc1uUKeW8iCcWyFIaToMlGYBNYdJIM4y954X5SS0SBYJfykFZARNSXG3bNfDdsynQLsVEbXhdCXqru7Y_gUg_H2eSQXwig7HXC0BzLSItAb7EA.jpg?r=cb7",
-  "backdrop": "https://occ-0-989-1360.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXleceYUOulWrOeLBiQTfiBMig2UmLXis80cJ9O-AMPo6hfVcevsfMTt7p06upc7ZHnMwPpqiDnUGxJUTylMJNuAPFPeJLfwPqvN.jpg?r=d47",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "لويس كو"
-    },
-    {
-      "name": "شون لو"
-    },
-    {
-      "name": "كارينا لو"
-    },
-    {
-      "name": "فيليب كيونغ"
-    },
-    {
-      "name": "تسي كوان-هو"
-    },
-    {
-      "name": "جانيس وو"
-    },
-    {
-      "name": "وان غوابينغ"
-    },
-    {
-      "name": "نيك تشونغ"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-14T18:53:16+00:00"
+  {
+   "name": "كارينا لو"
+  },
+  {
+   "name": "فيليب كيونغ"
+  },
+  {
+   "name": "تسي كوان-هو"
+  },
+  {
+   "name": "جانيس وو"
+  },
+  {
+   "name": "وان غوابينغ"
+  },
+  {
+   "name": "نيك تشونغ"
+  }
+ ],
+ "crew": [
+  {
+   "name": "نغ يوين فاي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:15:02+00:00"
 }

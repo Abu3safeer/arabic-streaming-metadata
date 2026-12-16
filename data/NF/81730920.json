@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81730920",
-  "url": "https://www.netflix.com/sa/title/81730920",
-  "type": "movie",
-  "title": {
-    "ar": "مواجهة الكاهن الأكبر",
-    "en": "Maharaj"
+ "platform": "NF",
+ "id": "81730920",
+ "url": "https://www.netflix.com/sa/title/81730920",
+ "type": "movie",
+ "title": {
+  "ar": "مواجهة الكاهن الأكبر",
+  "en": "Maharaj"
+ },
+ "description": {
+  "ar": "يثير صحفي جريء الجدل حين يواجه سلوكًا غير أخلاقي لزعيم موقر، في هذه الدراما المستوحاة من دعوى قضائية تاريخية واقعية.",
+  "en": "A crusading journalist ignites controversy when he confronts a revered leader's immoral behavior in this drama based on a real-life historic court case."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbhz9rHvC-H-xocSQfC9gqq6gp1tidBw0nWpwDZGKObOjY3Tv1DRp6z7dtwOHBLj0mEoXjV6QbuEhUU6_5efSl50lk0R1CSRd6nN5LZh7pmC2Db_3APjk4OvqunnMLY1aGR8TQ.jpg?r=30e",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUGLR3aCz1YjNyOQ1v17nB1ToLbP6tp504Iz_w6AnWTJSt2pT-WvKaEhkEDQ_vmMvjPcAfO8V12t_GTmkrB0hJxMgXE5_OhnlLD_.jpg?r=470",
+ "year": 2024,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جنيد خان"
   },
-  "description": {
-    "ar": "يثير صحفي جريء الجدل حين يواجه سلوكًا غير أخلاقي لزعيم موقر، في هذه الدراما المستوحاة من دعوى قضائية تاريخية واقعية.",
-    "en": "A crusading journalist ignites controversy when he confronts a revered leader's immoral behavior in this drama based on a real-life historic court case."
+  {
+   "name": "جايديب أهلاوات"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbhz9rHvC-H-xocSQfC9gqq6gp1tidBw0nWpwDZGKObOjY3Tv1DRp6z7dtwOHBLj0mEoXjV6QbuEhUU6_5efSl50lk0R1CSRd6nN5LZh7pmC2Db_3APjk4OvqunnMLY1aGR8TQ.jpg?r=30e",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUGLR3aCz1YjNyOQ1v17nB1ToLbP6tp504Iz_w6AnWTJSt2pT-WvKaEhkEDQ_vmMvjPcAfO8V12t_GTmkrB0hJxMgXE5_OhnlLD_.jpg?r=470",
-  "year": 2024,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جنيد خان"
-    },
-    {
-      "name": "جايديب أهلاوات"
-    },
-    {
-      "name": "شاليني باندي"
-    },
-    {
-      "name": "شارفاري واغ"
-    },
-    {
-      "name": "جاي أوبادهياي"
-    },
-    {
-      "name": "سنيها ديساي"
-    },
-    {
-      "name": "فيراف باتيل"
-    },
-    {
-      "name": "دهارميندرا غوهيل"
-    },
-    {
-      "name": "سانجاي غوراديا"
-    },
-    {
-      "name": "ماهر فيج"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:13:08+00:00"
+  {
+   "name": "شاليني باندي"
+  },
+  {
+   "name": "شارفاري واغ"
+  },
+  {
+   "name": "جاي أوبادهياي"
+  },
+  {
+   "name": "سنيها ديساي"
+  },
+  {
+   "name": "فيراف باتيل"
+  },
+  {
+   "name": "دهارميندرا غوهيل"
+  },
+  {
+   "name": "سانجاي غوراديا"
+  },
+  {
+   "name": "ماهر فيج"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سيدهارت بي مالهوترا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:45:02+00:00"
 }

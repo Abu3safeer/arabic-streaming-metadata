@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81607651",
-  "url": "https://www.netflix.com/sa/title/81607651",
-  "type": "movie",
-  "title": {
-    "ar": "Barbie Mermaid Power",
-    "en": "Barbie Mermaid Power"
+ "platform": "NF",
+ "id": "81607651",
+ "url": "https://www.netflix.com/sa/title/81607651",
+ "type": "movie",
+ "title": {
+  "ar": "Barbie Mermaid Power",
+  "en": "Barbie Mermaid Power"
+ },
+ "description": {
+  "ar": "تتحول \"باربي بروكلين\" و\"باربي ماليبو\"، بالإضافة إلى \"سكيبر\" و\"ستاسي\" و\"تشيلسي\"، إلى حوريات بحر من أجل المساعدة في إنقاذ \"باسيفكا\"، في هذه المغامرة التي تجري تحت الماء.",
+  "en": "Brooklyn Barbie and Malibu Barbie — plus Skipper, Stacie and Chelsea — transform into mermaids to help save Pacifica in this underwater adventure."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfgjP81IShjCn-Ri2KrEEj23UnXnezzKxmHgLmU92XaelmqukLiQGDt-rrSwY0Ga6m2r4xy1UNWdwzjmElawKEfVuiaFBM3ye_Hy.jpg?r=436",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABULlAvh-8CBWNyhOrwEzBqhOp2YZD6NGA1tMqRxZzX9_Kf6d-_XQd81Kx1eBxFazWkC1AgQC2dyv7se0IlkpQwx8UMRuGpomUmeQ.jpg?r=31c",
+ "year": 2022,
+ "genres": [
+  "أطفال"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أمريكا يونغ"
   },
-  "description": {
-    "ar": "تتحول \"باربي بروكلين\" و\"باربي ماليبو\"، بالإضافة إلى \"سكيبر\" و\"ستاسي\" و\"تشيلسي\"، إلى حوريات بحر من أجل المساعدة في إنقاذ \"باسيفكا\"، في هذه المغامرة التي تجري تحت الماء.",
-    "en": "Brooklyn Barbie and Malibu Barbie — plus Skipper, Stacie and Chelsea — transform into mermaids to help save Pacifica in this underwater adventure."
+  {
+   "name": "تاتيانا فيريا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfgjP81IShjCn-Ri2KrEEj23UnXnezzKxmHgLmU92XaelmqukLiQGDt-rrSwY0Ga6m2r4xy1UNWdwzjmElawKEfVuiaFBM3ye_Hy.jpg?r=436",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABULlAvh-8CBWNyhOrwEzBqhOp2YZD6NGA1tMqRxZzX9_Kf6d-_XQd81Kx1eBxFazWkC1AgQC2dyv7se0IlkpQwx8UMRuGpomUmeQ.jpg?r=31c",
-  "year": null,
-  "genres": [
-    "أطفال"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أمريكا يونغ"
-    },
-    {
-      "name": "تاتيانا فيريا"
-    },
-    {
-      "name": "كيرستن داي"
-    },
-    {
-      "name": "تيانا كاماتشو"
-    },
-    {
-      "name": "ميلاني مينيكينو"
-    },
-    {
-      "name": "ماديلين كراتزر"
-    },
-    {
-      "name": "جوني يونغ بوش"
-    },
-    {
-      "name": "فيفيان لو"
-    },
-    {
-      "name": "ناتالي لاشكاري"
-    },
-    {
-      "name": "كاساندرا لي موريس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:06:14+00:00"
+  {
+   "name": "كيرستن داي"
+  },
+  {
+   "name": "تيانا كاماتشو"
+  },
+  {
+   "name": "ميلاني مينيكينو"
+  },
+  {
+   "name": "ماديلين كراتزر"
+  },
+  {
+   "name": "جوني يونغ بوش"
+  },
+  {
+   "name": "فيفيان لو"
+  },
+  {
+   "name": "ناتالي لاشكاري"
+  },
+  {
+   "name": "كاساندرا لي موريس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "رون مايريك",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:40:17+00:00"
 }

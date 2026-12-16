@@ -1,46 +1,55 @@
 {
-  "platform": "NF",
-  "id": "80239629",
-  "url": "https://www.netflix.com/sa/title/80239629",
-  "type": "movie",
-  "title": {
-    "ar": "برزخ الأرواح",
-    "en": "Animas"
+ "platform": "NF",
+ "id": "80239629",
+ "url": "https://www.netflix.com/sa/title/80239629",
+ "type": "movie",
+ "title": {
+  "ar": "برزخ الأرواح",
+  "en": "Animas"
+ },
+ "description": {
+  "ar": "عقب ارتباط صديق عمرها بحبيبة ومقتل والده المسيء الذي يحوم حوله الغموض، تتكرّر لدى مراهقة رؤًى غامضة مخيفة ومثيرة للرعب... بل وتزداد تواترًا.",
+  "en": "A teen's eerie visions become increasingly frequent and terrifying after her longtime friend gets a girlfriend and his abusive dad is strangely killed."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWEcHbNT5oEcePiGdgLZakb74bFH6dI3eDKl2Mi0npxfECPGeNUkCsCXOU-w-SjgOhO9JQitHfyUInUnItZ29OBtxKmY2-TaTdg_6IJOYQsuNpGlakHfYeL64fxpJejnSbIsNA.jpg?r=bf3",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABc1X_LUNpTqwWRQhuJkGKgW7zQ960ecwxW8JoPTB2tJJu41jKFQH2UlIiZ-D1vxS2bFXMnRMAbv-fzSF21Nfnr1gJ7D7XKlYIxDw.jpg?r=d5f",
+ "year": 2018,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كلير دورانت"
   },
-  "description": {
-    "ar": "عقب ارتباط صديق عمرها بحبيبة ومقتل والده المسيء الذي يحوم حوله الغموض، تتكرّر لدى مراهقة رؤًى غامضة مخيفة ومثيرة للرعب... بل وتزداد تواترًا.",
-    "en": "A teen's eerie visions become increasingly frequent and terrifying after her longtime friend gets a girlfriend and his abusive dad is strangely killed."
+  {
+   "name": "إيفان بيليسر"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWEcHbNT5oEcePiGdgLZakb74bFH6dI3eDKl2Mi0npxfECPGeNUkCsCXOU-w-SjgOhO9JQitHfyUInUnItZ29OBtxKmY2-TaTdg_6IJOYQsuNpGlakHfYeL64fxpJejnSbIsNA.jpg?r=bf3",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كلير دورانت"
-    },
-    {
-      "name": "إيفان بيليسر"
-    },
-    {
-      "name": "لويس بيرميجو"
-    },
-    {
-      "name": "ليز لوباتو"
-    },
-    {
-      "name": "تشاتشا هوانغ"
-    },
-    {
-      "name": "أنغيلا مولينا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:48:10+00:00"
+  {
+   "name": "لويس بيرميجو"
+  },
+  {
+   "name": "ليز لوباتو"
+  },
+  {
+   "name": "تشاتشا هوانغ"
+  },
+  {
+   "name": "أنغيلا مولينا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "لورا ألفيا",
+   "job": "Director"
+  },
+  {
+   "name": "خوسيه أورتونيو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:04:42+00:00"
 }

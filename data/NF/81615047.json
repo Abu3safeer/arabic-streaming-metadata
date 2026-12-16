@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81615047",
-  "url": "https://www.netflix.com/sa/title/81615047",
-  "type": "movie",
-  "title": {
-    "ar": "آريان",
-    "en": "Aaryan (Tamil)"
+ "platform": "NF",
+ "id": "81615047",
+ "url": "https://www.netflix.com/sa/title/81615047",
+ "type": "movie",
+ "title": {
+  "ar": "آريان",
+  "en": "Aaryan (Tamil)"
+ },
+ "description": {
+  "ar": "حين يتعهد قاتل متسلسل بارتكاب جريمة مثالية، يتعين على شرطي مثابر أن يتسابق مع الزمن لحل ألغاز المجرم الغامضة قبل أن يسفك الدماء مرة أخرى.",
+  "en": "When a serial killer vows to execute the perfect crime, a relentless cop must race against time to decipher his cryptic clues before he murders again."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWoQaG2R84M9DKhzS2TdqKvUl8osQCR3KbrWPKxOzqgsEOkoY22l9fcXR6hXJrxlAFEAIyexwTgVumHTpkAI3sl3KToQG1is2SD9.jpg?r=ced",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABc8-lqJa1Z3PdUyd9ZasQYvoSwl0tCpVn45_zGzkMLe-etH9_9e4YS1nI3KmZiA-jLa_MC4VPdWB7yfA_vIRyhGCip1N-6s1wCp4.jpg?r=e68",
+ "year": 2025,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "فيشنو فيشال"
   },
-  "description": {
-    "ar": "حين يتعهد قاتل متسلسل بارتكاب جريمة مثالية، يتعين على شرطي مثابر أن يتسابق مع الزمن لحل ألغاز المجرم الغامضة قبل أن يسفك الدماء مرة أخرى.",
-    "en": "When a serial killer vows to execute the perfect crime, a relentless cop must race against time to decipher his cryptic clues before he murders again."
+  {
+   "name": "كيه سيلفراغافان"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWoQaG2R84M9DKhzS2TdqKvUl8osQCR3KbrWPKxOzqgsEOkoY22l9fcXR6hXJrxlAFEAIyexwTgVumHTpkAI3sl3KToQG1is2SD9.jpg?r=ced",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABTb9VGz5sRhFF2MRoGHkb1n60YeIVsqMNL9n2e7LFVJTeUlW7fepLtuniOnlnXF2cSGfX9whgMl3bcO4Y2Bhnp237TxEnUpR6jG4.jpg?r=17f",
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "فيشنو فيشال"
-    },
-    {
-      "name": "كيه سيلفراغافان"
-    },
-    {
-      "name": "شرادا سريناث"
-    },
-    {
-      "name": "أفيناش واي إن"
-    },
-    {
-      "name": "مانسا تشودري"
-    },
-    {
-      "name": "كاروناكاران"
-    },
-    {
-      "name": "جاياكومار"
-    },
-    {
-      "name": "سامراغني راجان"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:46:03+00:00"
+  {
+   "name": "شرادا سريناث"
+  },
+  {
+   "name": "أفيناش واي إن"
+  },
+  {
+   "name": "مانسا تشودري"
+  },
+  {
+   "name": "كاروناكاران"
+  },
+  {
+   "name": "جاياكومار"
+  },
+  {
+   "name": "سامراغني راجان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "برافين كيه",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:27:30+00:00"
 }

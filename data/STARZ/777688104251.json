@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-humtv-avod/AVODMASOOMY2025S01E001UR/AVODMASOOMY2025S01E001UR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-humtv-avod/AVODMASOOMY2025S01E001UR/AVODMASOOMY2025S01E001UR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2025,
  "genres": [
   "رومانسي",
   "دراما"
@@ -410,8 +410,24 @@
    "episodes_count": 38
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "عمران اشرف"
+  },
+  {
+   "name": "ميكال ذو الفقار"
+  },
+  {
+   "name": "سونيا حسين"
+  }
+ ],
+ "crew": [
+  {
+   "name": "بركات صديقي",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:17:26+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:19:50+00:00"
 }

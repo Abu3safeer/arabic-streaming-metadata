@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "82776015",
-  "url": "https://www.netflix.com/sa/title/82776015",
-  "type": "movie",
-  "title": {
-    "ar": "أنت للأبد",
-    "en": "Nee Forever"
+ "platform": "NF",
+ "id": "82776015",
+ "url": "https://www.netflix.com/sa/title/82776015",
+ "type": "movie",
+ "title": {
+  "ar": "أنت للأبد",
+  "en": "Nee Forever"
+ },
+ "description": {
+  "ar": "بينما يعكف على تطوير تطبيق للمواعدة، يدرك رجل أن إتمام مشروعه يتطلب خوض تجربة حب حقيقية، لكنه يقع في غرام صانعة أفلام تُضمر نواياها الخاصة.",
+  "en": "While building a dating app, a man realizes he needs to experience love to finish it — but falls for a filmmaker with her own hidden agenda."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQmTw3VtYJjkkb1K2EwjKMdizilE-f70e-QoxOQrPHdLt4ZVvgoShgNKEOXLaf2HI9A_ak0TtsB0dPCq2kxv4HhTgHQKNq6cZzC8.jpg?r=ac5",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABekZEpA5pI5PaOTlHvRStTyN_1C7H2XWmZKahoM4DmG7yQb3WWYoPWz6ywbDP5rEsZBAbrtiYLGrB8X49PyYKfGb9irDJnh5x6LN.jpg?r=292",
+ "year": 2026,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "سودهارسان غوفيند"
   },
-  "description": {
-    "ar": "بينما يعكف على تطوير تطبيق للمواعدة، يدرك رجل أن إتمام مشروعه يتطلب خوض تجربة حب حقيقية، لكنه يقع في غرام صانعة أفلام تُضمر نواياها الخاصة.",
-    "en": "While building a dating app, a man realizes he needs to experience love to finish it — but falls for a filmmaker with her own hidden agenda."
+  {
+   "name": "أرشانا رافي"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQmTw3VtYJjkkb1K2EwjKMdizilE-f70e-QoxOQrPHdLt4ZVvgoShgNKEOXLaf2HI9A_ak0TtsB0dPCq2kxv4HhTgHQKNq6cZzC8.jpg?r=ac5",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABePQQ2SLiMrPq4P3B-cYzEze0nEx-VRS1SVuwK1GRtUoNER59dl-2kIqJsJXfcW4c9o0ltK56zDgwIsmuDFs2AeURH-httfe0yNb.jpg?r=7e4",
-  "year": 2026,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "سودهارسان غوفيند"
-    },
-    {
-      "name": "أرشانا رافي"
-    },
-    {
-      "name": "نيزالغال رافي"
-    },
-    {
-      "name": "واي جي ماهيندران"
-    },
-    {
-      "name": "سريجا رافي"
-    },
-    {
-      "name": "إم جاي شريرام"
-    },
-    {
-      "name": "ريتيكا شريفيناس"
-    },
-    {
-      "name": "براتوش"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:08:53+00:00"
+  {
+   "name": "نيزالغال رافي"
+  },
+  {
+   "name": "واي جي ماهيندران"
+  },
+  {
+   "name": "سريجا رافي"
+  },
+  {
+   "name": "إم جاي شريرام"
+  },
+  {
+   "name": "ريتيكا شريفيناس"
+  },
+  {
+   "name": "براتوش"
+  }
+ ],
+ "crew": [
+  {
+   "name": "آشوك كومار كالايفاني",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:42:12+00:00"
 }

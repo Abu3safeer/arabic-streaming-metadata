@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81652777",
-  "url": "https://www.netflix.com/sa/title/81652777",
-  "type": "movie",
-  "title": {
-    "ar": "The Teacher",
-    "en": "The Teacher"
+ "platform": "NF",
+ "id": "81652777",
+ "url": "https://www.netflix.com/sa/title/81652777",
+ "type": "movie",
+ "title": {
+  "ar": "The Teacher",
+  "en": "The Teacher"
+ },
+ "description": {
+  "ar": "تعاني معلّمة تربية بدنية من الآثار الوحشية التي لحقت بها في أعقاب تعرّضها لاعتداء جنسي بينما تواجه لا مبالاة زوجها وتعطّشها للانتقام.",
+  "en": "A physical education teacher navigates the brutal aftermath of a sexual assault as she grapples with her husband’s indifference and a thirst for revenge."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVKVrYro7-bqEPkhpa-lpTTk5hKlrs9wRKwPq4skBo-ckNFsIEVTLhtFU717EhD8MstgZB_srLAcKouH9C4J3YYdDLlaJRKc4etg.jpg?r=591",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQ81GRXmc8MC-oSuUNWnUuwGp5douHwPVYRr1hKOgpjPzlmCJVH_k73A6wGYN9wxsRYXWk6ge0UdMEm0reC5_AxMw8n_mHMR-fGl.jpg?r=932",
+ "year": 2022,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أمالا بول"
   },
-  "description": {
-    "ar": "تعاني معلّمة تربية بدنية من الآثار الوحشية التي لحقت بها في أعقاب تعرّضها لاعتداء جنسي بينما تواجه لا مبالاة زوجها وتعطّشها للانتقام.",
-    "en": "A physical education teacher navigates the brutal aftermath of a sexual assault as she grapples with her husband’s indifference and a thirst for revenge."
+  {
+   "name": "حاكيم شاه"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVKVrYro7-bqEPkhpa-lpTTk5hKlrs9wRKwPq4skBo-ckNFsIEVTLhtFU717EhD8MstgZB_srLAcKouH9C4J3YYdDLlaJRKc4etg.jpg?r=591",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQ81GRXmc8MC-oSuUNWnUuwGp5douHwPVYRr1hKOgpjPzlmCJVH_k73A6wGYN9wxsRYXWk6ge0UdMEm0reC5_AxMw8n_mHMR-fGl.jpg?r=932",
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أمالا بول"
-    },
-    {
-      "name": "حاكيم شاه"
-    },
-    {
-      "name": "تشيمبان فينود جوزيه"
-    },
-    {
-      "name": "مانجو بيلاي"
-    },
-    {
-      "name": "اينيفالابيل فيجايان"
-    },
-    {
-      "name": "براشانت مورالي"
-    },
-    {
-      "name": "أنومول"
-    },
-    {
-      "name": "شاجير بي بشير"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:07:13+00:00"
+  {
+   "name": "تشيمبان فينود جوزيه"
+  },
+  {
+   "name": "مانجو بيلاي"
+  },
+  {
+   "name": "اينيفالابيل فيجايان"
+  },
+  {
+   "name": "براشانت مورالي"
+  },
+  {
+   "name": "أنومول"
+  },
+  {
+   "name": "شاجير بي بشير"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فيفيك",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:26:16+00:00"
 }

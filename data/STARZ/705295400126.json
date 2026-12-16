@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/AWNAKY2018S04E001AR/AWNAKY2018S04E001AR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/AWNAKY2018S04E001AR/AWNAKY2018S04E001AR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2018,
  "genres": [
   "اجتماعي"
  ],
@@ -179,8 +179,18 @@
    "episodes_count": 15
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "أحمد اليماحي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "نمر أمين",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:30:08+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:32:33+00:00"
 }

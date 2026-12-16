@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81008142",
-  "url": "https://www.netflix.com/sa/title/81008142",
-  "type": "movie",
-  "title": {
-    "ar": "لولي",
-    "en": "Lulli"
+ "platform": "NF",
+ "id": "81008142",
+ "url": "https://www.netflix.com/sa/title/81008142",
+ "type": "movie",
+ "title": {
+  "ar": "لولي",
+  "en": "Lulli"
+ },
+ "description": {
+  "ar": "طالبة لامعة في كلّية الطبّ تتمحور حياتها حول ذاتها ويبدو أنّها تفتقر لمهارة الإنصات للآخرين… إلى أن تمنحها حادثة القدرة على قراءة أفكارهم.",
+  "en": "A brilliant but self-centered medical student seems incapable of listening to others — until an accident gives her the ability to hear people's thoughts."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYzjFDlOkP-jHqoJ1p4-TpAUfz13w1V1i5485T12D9s2B2AObDKXs-5z3YwUBhqCgc2L3C0GEdsGw1uTRsEzXya8Of3VARKufvryLi13rM-u6fGXoStfVTxdHsyp-89E27Rv-Q.jpg?r=745",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWg5SuTKTUEga3cmo4LiKI9EKMCqk_IKz1zycmr7IOFcbboTYPYF12Zz4Aq286UlT5eNy5jig9RSjcANmfMiJm_p-NHUQAwhmjta.jpg?r=b6d",
+ "year": 2021,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "لاريسا مانويلا"
   },
-  "description": {
-    "ar": "طالبة لامعة في كلّية الطبّ تتمحور حياتها حول ذاتها ويبدو أنّها تفتقر لمهارة الإنصات للآخرين… إلى أن تمنحها حادثة القدرة على قراءة أفكارهم.",
-    "en": "A brilliant but self-centered medical student seems incapable of listening to others — until an accident gives her the ability to hear people's thoughts."
+  {
+   "name": "فينيسيوس ريد"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYzjFDlOkP-jHqoJ1p4-TpAUfz13w1V1i5485T12D9s2B2AObDKXs-5z3YwUBhqCgc2L3C0GEdsGw1uTRsEzXya8Of3VARKufvryLi13rM-u6fGXoStfVTxdHsyp-89E27Rv-Q.jpg?r=745",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWg5SuTKTUEga3cmo4LiKI9EKMCqk_IKz1zycmr7IOFcbboTYPYF12Zz4Aq286UlT5eNy5jig9RSjcANmfMiJm_p-NHUQAwhmjta.jpg?r=b6d",
-  "year": 2021,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "لاريسا مانويلا"
-    },
-    {
-      "name": "فينيسيوس ريد"
-    },
-    {
-      "name": "أماندا دي جودوي"
-    },
-    {
-      "name": "سيرجيو ماليروس"
-    },
-    {
-      "name": "يارا شيري"
-    },
-    {
-      "name": "نيكولاس آنيرت"
-    },
-    {
-      "name": "باولا بوساني"
-    },
-    {
-      "name": "غابريال كونتينت"
-    },
-    {
-      "name": "آنا مانغيتي"
-    },
-    {
-      "name": "كارلوس أرتور تيريه"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:42:53+00:00"
+  {
+   "name": "أماندا دي جودوي"
+  },
+  {
+   "name": "سيرجيو ماليروس"
+  },
+  {
+   "name": "يارا شيري"
+  },
+  {
+   "name": "نيكولاس آنيرت"
+  },
+  {
+   "name": "باولا بوساني"
+  },
+  {
+   "name": "غابريال كونتينت"
+  },
+  {
+   "name": "آنا مانغيتي"
+  },
+  {
+   "name": "كارلوس أرتور تيريه"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سيزار رودريغز",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:58:09+00:00"
 }

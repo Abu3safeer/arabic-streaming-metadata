@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "81644287",
-  "url": "https://www.netflix.com/sa/title/81644287",
-  "type": "movie",
-  "title": {
-    "ar": "المثابرة",
-    "en": "VidaaMuyarchi"
+ "platform": "NF",
+ "id": "81644287",
+ "url": "https://www.netflix.com/sa/title/81644287",
+ "type": "movie",
+ "title": {
+  "ar": "المثابرة",
+  "en": "VidaaMuyarchi"
+ },
+ "description": {
+  "ar": "فيما يعاني من علاقته الزوجية المتدهورة، يجد \"أرجون\" نفسه في خضم بحث يائس عن زوجته \"كايال\"، بعد اختفائها أثناء رحلة على الطريق.",
+  "en": "While struggling with his broken marriage, Arjun is pulled into a desperate search for his wife, Kayal, when she goes missing during a road trip."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcwjqwmn06QRlOIia4jW0lB4PQrCrBSjYlxSaW-qNJ3kb84GX2wOBS2QwXdkPt2gI-PGuAws3gMr9EPCdrCWQswvZuOWuOrglmqE.jpg?r=1aa",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXS67cM3PZI0cLOFMBBVmDpqBLFby9DnDDuzWTrsqEikmPBungDU8ol82zVq5gjTWjp4F_6_O9XYLA6MEJYf86cfwqS8eaLh6LWN.jpg?r=003",
+ "year": 2025,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أجيث كومار"
   },
-  "description": {
-    "ar": "فيما يعاني من علاقته الزوجية المتدهورة، يجد \"أرجون\" نفسه في خضم بحث يائس عن زوجته \"كايال\"، بعد اختفائها أثناء رحلة على الطريق.",
-    "en": "While struggling with his broken marriage, Arjun is pulled into a desperate search for his wife, Kayal, when she goes missing during a road trip."
+  {
+   "name": "أرجون سارجا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcwjqwmn06QRlOIia4jW0lB4PQrCrBSjYlxSaW-qNJ3kb84GX2wOBS2QwXdkPt2gI-PGuAws3gMr9EPCdrCWQswvZuOWuOrglmqE.jpg?r=1aa",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABdekPbcjy59Md-nR7gG09fA3ZrIbbeA5W-rmbbgGenoU96yWTkdXtc5s2KOVzff3LQcVrCss4LI8TbYHCKO8i8qsq-i19FmNJEn2.jpg?r=03e",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أجيث كومار"
-    },
-    {
-      "name": "أرجون سارجا"
-    },
-    {
-      "name": "تريشا كريشنان"
-    },
-    {
-      "name": "ريجينا كاساندرا"
-    },
-    {
-      "name": "أراف"
-    },
-    {
-      "name": "راميا سوبرامانيان"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:35:39+00:00"
+  {
+   "name": "تريشا كريشنان"
+  },
+  {
+   "name": "ريجينا كاساندرا"
+  },
+  {
+   "name": "أراف"
+  },
+  {
+   "name": "راميا سوبرامانيان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ماغيز تيروميني",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:49:00+00:00"
 }

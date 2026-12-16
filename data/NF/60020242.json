@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "60020242",
-  "url": "https://www.netflix.com/sa/title/60020242",
-  "type": "movie",
-  "title": {
-    "ar": "The Tailor of Panama",
-    "en": "The Tailor of Panama"
+ "platform": "NF",
+ "id": "60020242",
+ "url": "https://www.netflix.com/sa/title/60020242",
+ "type": "movie",
+ "title": {
+  "ar": "The Tailor of Panama",
+  "en": "The Tailor of Panama"
+ },
+ "description": {
+  "ar": "يبتزّ جاسوس موصوم بالعار خياطًا محليًا لسرقة بعض الأسرار من هيئة قناة بنما في هذا الفيلم المثير المُقتبس من رواية \"جون لو كاريه\".",
+  "en": "A disgraced spy blackmails a local tailor into stealing secrets from the Panama Canal Commission in this gripping adaptation of John le Carré's novel."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSWNWsNHhwmeBfLGr0stqvDCivIMreTNfpBtcEE39kmqnl97VYk_BfofvC-eHE5NDibX6xQd_9ilxys3V78ORKHWg5QGXhe8DZ9r.jpg?r=54e",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQO2jdBc6yfHc33tPiLY_zhDL6nNghF1xynxyRCY-ciezxEZmlGuzYeN4Qqe7UXBBcd2dmJ201q9XjDOtZewhYou9CZ9O98AR_3d.jpg?r=93e",
+ "year": 2001,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "بيرس بروسنان"
   },
-  "description": {
-    "ar": "يبتزّ جاسوس موصوم بالعار خياطًا محليًا لسرقة بعض الأسرار من هيئة قناة بنما في هذا الفيلم المثير المُقتبس من رواية \"جون لو كاريه\".",
-    "en": "A disgraced spy blackmails a local tailor into stealing secrets from the Panama Canal Commission in this gripping adaptation of John le Carré's novel."
+  {
+   "name": "جيوفري راش"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSWNWsNHhwmeBfLGr0stqvDCivIMreTNfpBtcEE39kmqnl97VYk_BfofvC-eHE5NDibX6xQd_9ilxys3V78ORKHWg5QGXhe8DZ9r.jpg?r=54e",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "بيرس بروسنان"
-    },
-    {
-      "name": "جيوفري راش"
-    },
-    {
-      "name": "جيمي لي كرتيس"
-    },
-    {
-      "name": "ليونور فاريلا"
-    },
-    {
-      "name": "برندان غليسون"
-    },
-    {
-      "name": "هارولد بينتر"
-    },
-    {
-      "name": "كاثرين ماكورماك"
-    },
-    {
-      "name": "دانيال رادكليف"
-    },
-    {
-      "name": "ديفيد هيمان"
-    },
-    {
-      "name": "مارك مارغوليس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:01:36+00:00"
+  {
+   "name": "جيمي لي كرتيس"
+  },
+  {
+   "name": "ليونور فاريلا"
+  },
+  {
+   "name": "برندان غليسون"
+  },
+  {
+   "name": "هارولد بينتر"
+  },
+  {
+   "name": "كاثرين ماكورماك"
+  },
+  {
+   "name": "دانيال رادكليف"
+  },
+  {
+   "name": "ديفيد هيمان"
+  },
+  {
+   "name": "مارك مارغوليس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جون بورمان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:20:00+00:00"
 }

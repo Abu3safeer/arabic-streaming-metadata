@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "81199000",
-  "url": "https://www.netflix.com/sa/title/81199000",
-  "type": "movie",
-  "title": {
-    "ar": "الساحرات",
-    "en": "The Witches"
+ "platform": "NF",
+ "id": "81199000",
+ "url": "https://www.netflix.com/sa/title/81199000",
+ "type": "movie",
+ "title": {
+  "ar": "الساحرات",
+  "en": "The Witches"
+ },
+ "description": {
+  "ar": "يواجه صبي وجدَّتُه جماعةً من الساحرات الشريرات المتخفيات في مظهر برّاق، تقودهنّ زعيمة قاسية تكره الأطفال، فيتحتم عليهما الهروب من مخططاتهنّ الخبيثة.",
+  "en": "A boy and his grandmother encounter a coven of glamorously diabolical witches and their cruel, child-hating leader — and must evade their evil plans."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYxPvNKOpTgVJk9X2wXyZbDkFuka9Jtje6l_SlNx0eUWG5EsluNS6mFC90bwWGRTdEHxPBOj_iUHYdqxnhf7BuATlif9XLcXxDyV.jpg?r=7cc",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdWLealw2VUcBNQRLs8vSWj3lylF6Orgi4-zkAetesFROnKebPuTe0q4z9gmyvOrSppUJqRgRkFjvX2fp4rMnV3mLrfhMqlsIaRA.jpg?r=bf8",
+ "year": 2020,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "آن هاثاواي"
   },
-  "description": {
-    "ar": "يواجه صبي وجدَّتُه جماعةً من الساحرات الشريرات المتخفيات في مظهر برّاق، تقودهنّ زعيمة قاسية تكره الأطفال، فيتحتم عليهما الهروب من مخططاتهنّ الخبيثة.",
-    "en": "A boy and his grandmother encounter a coven of glamorously diabolical witches and their cruel, child-hating leader — and must evade their evil plans."
+  {
+   "name": "اوكتافيا سبنسر"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYxPvNKOpTgVJk9X2wXyZbDkFuka9Jtje6l_SlNx0eUWG5EsluNS6mFC90bwWGRTdEHxPBOj_iUHYdqxnhf7BuATlif9XLcXxDyV.jpg?r=7cc",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "آن هاثاواي"
-    },
-    {
-      "name": "اوكتافيا سبنسر"
-    },
-    {
-      "name": "ستانلي توتشي"
-    },
-    {
-      "name": "كريستين تشينوويث"
-    },
-    {
-      "name": "كريس روك"
-    },
-    {
-      "name": "جازير برونو"
-    },
-    {
-      "name": "كودي لي إيستك"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:43:29+00:00"
+  {
+   "name": "ستانلي توتشي"
+  },
+  {
+   "name": "كريستين تشينوويث"
+  },
+  {
+   "name": "كريس روك"
+  },
+  {
+   "name": "جازير برونو"
+  },
+  {
+   "name": "كودي لي إيستك"
+  }
+ ],
+ "crew": [
+  {
+   "name": "روبرت زمكيس",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:58:50+00:00"
 }

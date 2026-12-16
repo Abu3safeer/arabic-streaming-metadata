@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70273235",
-  "url": "https://www.netflix.com/sa/title/70273235",
-  "type": "movie",
-  "title": {
-    "ar": "البحث عن طفلتين",
-    "en": "Prisoners"
+ "platform": "NF",
+ "id": "70273235",
+ "url": "https://www.netflix.com/sa/title/70273235",
+ "type": "movie",
+ "title": {
+  "ar": "البحث عن طفلتين",
+  "en": "Prisoners"
+ },
+ "description": {
+  "ar": "بعد أن تختفي ابنته الصغيرة وصديقتها، يتصادم أب محبط مع المحقق المكلف بالقضية ويتولى زمام الأمور بنفسه.",
+  "en": "After his young daughter and her friend go missing, a desperate father clashes with the detective on the case and takes matters into his own hands."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfvfpiAow7M0EWPj37lZetc7Oojn2DJSGgFw4DsZzZOPCRSnB-yzhTuJGbuuNlJeOH177udFQzPVAgiFYEqVzD_9D7vFdrm5rrG4.jpg?r=5f4",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABalexCsTgnPZdi8SWZeBvy-ViESyBKVeUmTqGviBbnr-I3InIgu4A7ZQGDfRch900Vxa7iHiqS6F0C7LzDuepxDBvmHIsC86Gy0_.jpg?r=e36",
+ "year": 2013,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "هيو جاكمان"
   },
-  "description": {
-    "ar": "بعد أن تختفي ابنته الصغيرة وصديقتها، يتصادم أب محبط مع المحقق المكلف بالقضية ويتولى زمام الأمور بنفسه.",
-    "en": "After his young daughter and her friend go missing, a desperate father clashes with the detective on the case and takes matters into his own hands."
+  {
+   "name": "جايك جيلنهال"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfvfpiAow7M0EWPj37lZetc7Oojn2DJSGgFw4DsZzZOPCRSnB-yzhTuJGbuuNlJeOH177udFQzPVAgiFYEqVzD_9D7vFdrm5rrG4.jpg?r=5f4",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABeH41UvCvD7_cCl0aoO5HM_TOxfgM3DTKyP2e9O6e8TmM6pELshciX7jx07Z-7Nmgtu3FEiEFV22UirBppbx1a-qeIDbSu9gSetc.jpg?r=6f7",
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "هيو جاكمان"
-    },
-    {
-      "name": "جايك جيلنهال"
-    },
-    {
-      "name": "فيولا ديفيس"
-    },
-    {
-      "name": "ماريا بيلو"
-    },
-    {
-      "name": "تيرينس هوارد"
-    },
-    {
-      "name": "ميليسا ليو"
-    },
-    {
-      "name": "بول دانو"
-    },
-    {
-      "name": "ديلان مينيت"
-    },
-    {
-      "name": "زوي سول"
-    },
-    {
-      "name": "إيرين غيريسيموفيتش"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:19:37+00:00"
+  {
+   "name": "فيولا ديفيس"
+  },
+  {
+   "name": "ماريا بيلو"
+  },
+  {
+   "name": "تيرينس هوارد"
+  },
+  {
+   "name": "ميليسا ليو"
+  },
+  {
+   "name": "بول دانو"
+  },
+  {
+   "name": "ديلان مينيت"
+  },
+  {
+   "name": "زوي سول"
+  },
+  {
+   "name": "إيرين غيريسيموفيتش"
+  }
+ ],
+ "crew": [
+  {
+   "name": "دينيس فيلنوفو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:39:59+00:00"
 }

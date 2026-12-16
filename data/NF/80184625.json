@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80184625",
-  "url": "https://www.netflix.com/sa/title/80184625",
-  "type": "movie",
-  "title": {
-    "ar": "Irreplaceable You",
-    "en": "Irreplaceable You"
+ "platform": "NF",
+ "id": "80184625",
+ "url": "https://www.netflix.com/sa/title/80184625",
+ "type": "movie",
+ "title": {
+  "ar": "Irreplaceable You",
+  "en": "Irreplaceable You"
+ },
+ "description": {
+  "ar": "يدفع تشخيص صادم بمرض السرطان \"آبي\" إلى البحث عن حبيبة مستقبلية لخطيبها وحب الطفولة الأوحد \"سام\"... الذي يجهل أبسط قواعد المواعدة الغرامية.",
+  "en": "A stunning cancer diagnosis spurs Abbie to seek a future girlfriend for fiancé and childhood sweetheart Sam, who's clueless when it comes to dating."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTAvMddcl-jV2rhPI2bwB7BP8QhokZvVVp_qk5BhyH6h2uWGYDJ74sxJozghKo90S792BADCUsCvb8bZxF7xk9T267TcElQL8pM4Ryq0Nmp3Fmn9hrgkhPNS0hGZ6hdqYWltmQ.jpg?r=e1b",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABS1I0RFZ7UoYnz1IdlBejpah_-S13tIzN4vmdvHDW5toD-6b5bpI5HfUo-TfJgKufXBBa4mqVjtzDTn5N5uUzU9WwQI7-F6BPiqw.jpg?r=ad3",
+ "year": 2018,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "غوغو مباثا راو"
   },
-  "description": {
-    "ar": "يدفع تشخيص صادم بمرض السرطان \"آبي\" إلى البحث عن حبيبة مستقبلية لخطيبها وحب الطفولة الأوحد \"سام\"... الذي يجهل أبسط قواعد المواعدة الغرامية.",
-    "en": "A stunning cancer diagnosis spurs Abbie to seek a future girlfriend for fiancé and childhood sweetheart Sam, who's clueless when it comes to dating."
+  {
+   "name": "ميكيل هاوسمان"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTAvMddcl-jV2rhPI2bwB7BP8QhokZvVVp_qk5BhyH6h2uWGYDJ74sxJozghKo90S792BADCUsCvb8bZxF7xk9T267TcElQL8pM4Ryq0Nmp3Fmn9hrgkhPNS0hGZ6hdqYWltmQ.jpg?r=e1b",
-  "backdrop": "https://occ-0-989-1360.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABS1I0RFZ7UoYnz1IdlBejpah_-S13tIzN4vmdvHDW5toD-6b5bpI5HfUo-TfJgKufXBBa4mqVjtzDTn5N5uUzU9WwQI7-F6BPiqw.jpg?r=ad3",
-  "year": 2018,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "غوغو مباثا راو"
-    },
-    {
-      "name": "ميكيل هاوسمان"
-    },
-    {
-      "name": "كريستوفر واكن"
-    },
-    {
-      "name": "ستيف كوجان"
-    },
-    {
-      "name": "كيت ماكينون"
-    },
-    {
-      "name": "جاكي ويفر"
-    },
-    {
-      "name": "تيموثي سيمونز"
-    },
-    {
-      "name": "بريان تيري هنري"
-    },
-    {
-      "name": "ألانا ماسترسون"
-    },
-    {
-      "name": "غايل رانكن"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-14T18:54:14+00:00"
+  {
+   "name": "كريستوفر واكن"
+  },
+  {
+   "name": "ستيف كوجان"
+  },
+  {
+   "name": "كيت ماكينون"
+  },
+  {
+   "name": "جاكي ويفر"
+  },
+  {
+   "name": "تيموثي سيمونز"
+  },
+  {
+   "name": "بريان تيري هنري"
+  },
+  {
+   "name": "ألانا ماسترسون"
+  },
+  {
+   "name": "غايل رانكن"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ستيفاني لينغ",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:16:05+00:00"
 }

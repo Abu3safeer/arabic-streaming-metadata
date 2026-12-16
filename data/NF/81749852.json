@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "81749852",
-  "url": "https://www.netflix.com/sa/title/81749852",
-  "type": "movie",
-  "title": {
-    "ar": "في كل جسد حكاية",
-    "en": "Swapped"
+ "platform": "NF",
+ "id": "81749852",
+ "url": "https://www.netflix.com/sa/title/81749852",
+ "type": "movie",
+ "title": {
+  "ar": "في كل جسد حكاية",
+  "en": "Swapped"
+ },
+ "description": {
+  "ar": "يتبادل مخلوق ضئيل من سكان الغابة جسده فجأة مع أنثى طير مهيبة، فيتعين عليهما التعاون معًا للنجاة في أكبر مغامرات حياتهما.",
+  "en": "A tiny woodland creature and a majestic bird suddenly swap bodies, forcing them to team up to survive the wildest adventure of their lives."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYpt49fytDj9_qmsv2RQfZ8Hd87yEQnu9ganSxwNYqrM8drxo2ln6eIMPMyMXYinbV1_MNJGMvTOzA6VkO9iw16Uk_7cHWc_5WKSRM9Ye-gmZP5bjyjcdQ2wPo2mCXVhJg7etw.jpg?r=e24",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSqt8IvHrBeF1xEbC7VYYvGPd9m4yozz-Cml7vXUUYGnVm3F_nwdEboatmU3nriB3iiOo0QJwt0cfBZeqrxOLF1zYT0VMjU2fEeI.jpg?r=fe2",
+ "year": 2026,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "مايكل بي جوردان"
   },
-  "description": {
-    "ar": "يتبادل مخلوق ضئيل من سكان الغابة جسده فجأة مع أنثى طير مهيبة، فيتعين عليهما التعاون معًا للنجاة في أكبر مغامرات حياتهما.",
-    "en": "A tiny woodland creature and a majestic bird suddenly swap bodies, forcing them to team up to survive the wildest adventure of their lives."
+  {
+   "name": "جونو تمبل"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYpt49fytDj9_qmsv2RQfZ8Hd87yEQnu9ganSxwNYqrM8drxo2ln6eIMPMyMXYinbV1_MNJGMvTOzA6VkO9iw16Uk_7cHWc_5WKSRM9Ye-gmZP5bjyjcdQ2wPo2mCXVhJg7etw.jpg?r=e24",
-  "backdrop": "https://occ-0-989-1360.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABazeKSJSUzcto3icEfAwv8KdlfVq2xekUYLAWRCZmLxmuICsVC1c09Youqle1-1VHc7l8skNQ8St2Ga2zR7ATaZ6ui_dASaRwWgE.jpg?r=f82",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "مايكل بي جوردان"
-    },
-    {
-      "name": "جونو تمبل"
-    },
-    {
-      "name": "تريسي مورغان"
-    },
-    {
-      "name": "سيدريك ذا انترتينر"
-    },
-    {
-      "name": "يوستينا ماتشادو"
-    },
-    {
-      "name": "أمبيكا مود"
-    },
-    {
-      "name": "لولي أديفوب"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-14T18:54:06+00:00"
+  {
+   "name": "تريسي مورغان"
+  },
+  {
+   "name": "سيدريك ذا انترتينر"
+  },
+  {
+   "name": "يوستينا ماتشادو"
+  },
+  {
+   "name": "أمبيكا مود"
+  },
+  {
+   "name": "لولي أديفوب"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ناثان غرينو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:16:03+00:00"
 }

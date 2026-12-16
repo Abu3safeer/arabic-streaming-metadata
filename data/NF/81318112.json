@@ -1,43 +1,48 @@
 {
-  "platform": "NF",
-  "id": "81318112",
-  "url": "https://www.netflix.com/sa/title/81318112",
-  "type": "movie",
-  "title": {
-    "ar": "أهداف الحب",
-    "en": "Jaadugar"
+ "platform": "NF",
+ "id": "81318112",
+ "url": "https://www.netflix.com/sa/title/81318112",
+ "type": "movie",
+ "title": {
+  "ar": "أهداف الحب",
+  "en": "Jaadugar"
+ },
+ "description": {
+  "ar": "ساحر من بلدة صغيرة، لا يهتمّ بكرة القدم إطلاقًا، يتعيّن عليه قيادة فريقه المحلّي إلى نهائيات إحدى البطولات في سبيل الزواج من حبّ حياته.",
+  "en": "A small-town magician with zero interest in football must lead his local team to the finals of a tournament if he wishes to marry the love of his life."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTvC_i32olX1dj25klSGU3Ba751rTGwIF8U18Mfmco52wVJ-9A8YFzIQVlsQ1F9IXo6by77VGg-eHK-yhm_RmjXTwbk14noMPOIzAOGhRtqFHTRQXsxpOm-F17G2S09u1uMofA.jpg?r=f84",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZMIuGbtjfFSJggsbgyswrXACQTuXBdOG5o2iFhAmCawW1KSIhXUGm2-gtQY4MPN9gCFhCkv165O_cCBthPqMXtqLkRl2pBzTdK7.jpg?r=446",
+ "year": 2022,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جيتيندرا كومار"
   },
-  "description": {
-    "ar": "ساحر من بلدة صغيرة، لا يهتمّ بكرة القدم إطلاقًا، يتعيّن عليه قيادة فريقه المحلّي إلى نهائيات إحدى البطولات في سبيل الزواج من حبّ حياته.",
-    "en": "A small-town magician with zero interest in football must lead his local team to the finals of a tournament if he wishes to marry the love of his life."
+  {
+   "name": "أروشي شارما"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTvC_i32olX1dj25klSGU3Ba751rTGwIF8U18Mfmco52wVJ-9A8YFzIQVlsQ1F9IXo6by77VGg-eHK-yhm_RmjXTwbk14noMPOIzAOGhRtqFHTRQXsxpOm-F17G2S09u1uMofA.jpg?r=f84",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZMIuGbtjfFSJggsbgyswrXACQTuXBdOG5o2iFhAmCawW1KSIhXUGm2-gtQY4MPN9gCFhCkv165O_cCBthPqMXtqLkRl2pBzTdK7.jpg?r=446",
-  "year": 2022,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جيتيندرا كومار"
-    },
-    {
-      "name": "أروشي شارما"
-    },
-    {
-      "name": "جافيد جافري"
-    },
-    {
-      "name": "مانوج جوشي"
-    },
-    {
-      "name": "روكشار دهيلون"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:10:15+00:00"
+  {
+   "name": "جافيد جافري"
+  },
+  {
+   "name": "مانوج جوشي"
+  },
+  {
+   "name": "روكشار دهيلون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سمير ساكسينا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:43:10+00:00"
 }

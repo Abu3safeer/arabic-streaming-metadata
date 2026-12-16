@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81031178",
-  "url": "https://www.netflix.com/sa/title/81031178",
-  "type": "movie",
-  "title": {
-    "ar": "باسكال",
-    "en": "Paskal"
+ "platform": "NF",
+ "id": "81031178",
+ "url": "https://www.netflix.com/sa/title/81031178",
+ "type": "movie",
+ "title": {
+  "ar": "باسكال",
+  "en": "Paskal"
+ },
+ "description": {
+  "ar": "تواجه وحدة البحرية الماليزية الخاصة، \"باسكال\"، موقفًا صعبًا حين يسخّر أحد أفرادها السابقين مهاراته لصالح الخاطفين. فيلم من وحي أحداث حقيقية.",
+  "en": "Naval unit PASKAL is among the most elite special forces in Malaysia. But all bets are off when one of its own stages a hijacking. Based on true events."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABb7hZkNgAYB5ya0grMm_Oi9QtMSWNMXgr8jEi-iOAaasKCVAjmVofoxG633pQYpjUJBEQmqBjaDn8zPf1WSw6Mv-BvfC5vyj2dAIVASwBDHHlYJQpvslbRJnNqMeTKX56veIAw.jpg?r=049",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSUv6qf4E-a0MKbtVBU1WHj7Fv_p7tQswIG-JQe2xt2fa0mYN0lZI9pLtYjc34Gvs2L6xVJBddQ6SDibVcUL6TnN-DycDo77pd64.jpg?r=770",
+ "year": 2018,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "هيرول أزرين"
   },
-  "description": {
-    "ar": "تواجه وحدة البحرية الماليزية الخاصة، \"باسكال\"، موقفًا صعبًا حين يسخّر أحد أفرادها السابقين مهاراته لصالح الخاطفين. فيلم من وحي أحداث حقيقية.",
-    "en": "Naval unit PASKAL is among the most elite special forces in Malaysia. But all bets are off when one of its own stages a hijacking. Based on true events."
+  {
+   "name": "أمار ألفيان"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABb7hZkNgAYB5ya0grMm_Oi9QtMSWNMXgr8jEi-iOAaasKCVAjmVofoxG633pQYpjUJBEQmqBjaDn8zPf1WSw6Mv-BvfC5vyj2dAIVASwBDHHlYJQpvslbRJnNqMeTKX56veIAw.jpg?r=049",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "هيرول أزرين"
-    },
-    {
-      "name": "أمار ألفيان"
-    },
-    {
-      "name": "جازمين سورايا"
-    },
-    {
-      "name": "هينلي هاي"
-    },
-    {
-      "name": "هافيزول كمال"
-    },
-    {
-      "name": "ذيبان غوفيندسامي"
-    },
-    {
-      "name": "غامبت سيف الله"
-    },
-    {
-      "name": "توفيق حنفي"
-    },
-    {
-      "name": "نامرون"
-    },
-    {
-      "name": "أميرول أفندي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:47:55+00:00"
+  {
+   "name": "جازمين سورايا"
+  },
+  {
+   "name": "هينلي هاي"
+  },
+  {
+   "name": "هافيزول كمال"
+  },
+  {
+   "name": "ذيبان غوفيندسامي"
+  },
+  {
+   "name": "غامبت سيف الله"
+  },
+  {
+   "name": "توفيق حنفي"
+  },
+  {
+   "name": "نامرون"
+  },
+  {
+   "name": "أميرول أفندي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أدريان تيه",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:04:18+00:00"
 }

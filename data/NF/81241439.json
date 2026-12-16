@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81241439",
-  "url": "https://www.netflix.com/sa/title/81241439",
-  "type": "movie",
-  "title": {
-    "ar": "تحيا الأمهات",
-    "en": "Jai Mummy Di"
+ "platform": "NF",
+ "id": "81241439",
+ "url": "https://www.netflix.com/sa/title/81241439",
+ "type": "movie",
+ "title": {
+  "ar": "تحيا الأمهات",
+  "en": "Jai Mummy Di"
+ },
+ "description": {
+  "ar": "يسعى عاشقان، سئِما من إبقاء حبّهما سرًا عن والدتيهما المتشاحنتين على الدوام، لكشف السبب وراء الحرب القائمة منذ أمد بين المرأتين... فما السر؟",
+  "en": "Sick of keeping their love a secret from their constantly bickering mothers, a young couple seeks to uncover the cause of the women’s longstanding war."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdIZcdVKH111BDQY5FtcclvWw0LEQhWFps-_RzfsgPVfQNDr9fss8ZuO_9ouoBqZp_sZlOfnyt6wFmEA8xrUe_u7vVd2fCcK2Vj0.jpg?r=40d",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABX72uPh1GCOox9vUUJSbP40Eq8FpgwEuyxECrJU2M-b0hSg2x1m32hodH9k6NMo32V8P1s4cmAu-MYTdLliGQlzD7hNoM4UHmoV1.jpg?r=de3",
+ "year": 2020,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "بونام ديلان"
   },
-  "description": {
-    "ar": "يسعى عاشقان، سئِما من إبقاء حبّهما سرًا عن والدتيهما المتشاحنتين على الدوام، لكشف السبب وراء الحرب القائمة منذ أمد بين المرأتين... فما السر؟",
-    "en": "Sick of keeping their love a secret from their constantly bickering mothers, a young couple seeks to uncover the cause of the women’s longstanding war."
+  {
+   "name": "سوبريا باثاك"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdIZcdVKH111BDQY5FtcclvWw0LEQhWFps-_RzfsgPVfQNDr9fss8ZuO_9ouoBqZp_sZlOfnyt6wFmEA8xrUe_u7vVd2fCcK2Vj0.jpg?r=40d",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABX72uPh1GCOox9vUUJSbP40Eq8FpgwEuyxECrJU2M-b0hSg2x1m32hodH9k6NMo32V8P1s4cmAu-MYTdLliGQlzD7hNoM4UHmoV1.jpg?r=de3",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "بونام ديلان"
-    },
-    {
-      "name": "سوبريا باثاك"
-    },
-    {
-      "name": "سوني سينغ"
-    },
-    {
-      "name": "سونالي سيغال"
-    },
-    {
-      "name": "راجندرا سيتي"
-    },
-    {
-      "name": "فير راجوانت سينغ"
-    },
-    {
-      "name": "دانيش حسين"
-    },
-    {
-      "name": "ألوك ناث"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:06:06+00:00"
+  {
+   "name": "سوني سينغ"
+  },
+  {
+   "name": "سونالي سيغال"
+  },
+  {
+   "name": "راجندرا سيتي"
+  },
+  {
+   "name": "فير راجوانت سينغ"
+  },
+  {
+   "name": "دانيش حسين"
+  },
+  {
+   "name": "ألوك ناث"
+  }
+ ],
+ "crew": [
+  {
+   "name": "نافجوت غولاتي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:25:02+00:00"
 }

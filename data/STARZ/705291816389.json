@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/MAKTABAATWAASRARY2018S01E001AR/MAKTABAATWAASRARY2018S01E001AR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/MAKTABAATWAASRARY2018S01E001AR/MAKTABAATWAASRARY2018S01E001AR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2018,
  "genres": [],
  "seasons_count": 1,
  "episodes_count": 13,
@@ -157,8 +157,18 @@
    "episodes_count": 13
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "أسرار الأنصاري"
+  }
+ ],
+ "crew": [
+  {
+   "name": "هاني خشفة",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:29:34+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:31:58+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81314070",
-  "url": "https://www.netflix.com/sa/title/81314070",
-  "type": "movie",
-  "title": {
-    "ar": "سارة كوبر: الأمور بخير",
-    "en": "Sarah Cooper: Everything's Fine"
+ "platform": "NF",
+ "id": "81314070",
+ "url": "https://www.netflix.com/sa/title/81314070",
+ "type": "movie",
+ "title": {
+  "ar": "سارة كوبر: الأمور بخير",
+  "en": "Sarah Cooper: Everything's Fine"
+ },
+ "description": {
+  "ar": "تتحدّث \"سارة كوبر\" الكوميدية ونجمة تقليد \"ترامب\" بتحريك الشفاه، عن السياسة والعرق وموضوعات مبهجة أخرى في عرض هزلي خاص حافل بالضيوف المشاهير.",
+  "en": "Comedian and Trump lip-synching sensation Sarah Cooper tackles politics, race and other light topics in a sketch special packed with celebrity guests."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZWYoobYq7o5t6boo_QibAkF1mTv0EbChvOAd5gBHLibK3g9u_7Y7X1Hi5KhpXkyCCkLuudP8YhoH5S7Kt3nKIKRxwq_dOphZORy5-ak_wef5JEAcetiEIT4wuG5joRaJzIoew.jpg?r=464",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcLYFTTUCn6UdIdZzC3lDlHlHmViBmU81tTEzuYeRuW4p_0Mvrzoeja6Clw729F-0cDWXoko0QxLlaoAXQCd8htAOLxcUhnXpoce.jpg?r=28b",
+ "year": 2020,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "سارا كوبر"
   },
-  "description": {
-    "ar": "تتحدّث \"سارة كوبر\" الكوميدية ونجمة تقليد \"ترامب\" بتحريك الشفاه، عن السياسة والعرق وموضوعات مبهجة أخرى في عرض هزلي خاص حافل بالضيوف المشاهير.",
-    "en": "Comedian and Trump lip-synching sensation Sarah Cooper tackles politics, race and other light topics in a sketch special packed with celebrity guests."
+  {
+   "name": "فريد آرميسين"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZWYoobYq7o5t6boo_QibAkF1mTv0EbChvOAd5gBHLibK3g9u_7Y7X1Hi5KhpXkyCCkLuudP8YhoH5S7Kt3nKIKRxwq_dOphZORy5-ak_wef5JEAcetiEIT4wuG5joRaJzIoew.jpg?r=464",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcLYFTTUCn6UdIdZzC3lDlHlHmViBmU81tTEzuYeRuW4p_0Mvrzoeja6Clw729F-0cDWXoko0QxLlaoAXQCd8htAOLxcUhnXpoce.jpg?r=28b",
-  "year": 2020,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "سارا كوبر"
-    },
-    {
-      "name": "فريد آرميسين"
-    },
-    {
-      "name": "مايا رودولف"
-    },
-    {
-      "name": "بن ستيلر"
-    },
-    {
-      "name": "ميغان زي ستاليون"
-    },
-    {
-      "name": "جين لينش"
-    },
-    {
-      "name": "جون هام"
-    },
-    {
-      "name": "أوبري بلازا"
-    },
-    {
-      "name": "كوني تشانغ"
-    },
-    {
-      "name": "جوردان بلاك"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:54:50+00:00"
+  {
+   "name": "مايا رودولف"
+  },
+  {
+   "name": "بن ستيلر"
+  },
+  {
+   "name": "ميغان زي ستاليون"
+  },
+  {
+   "name": "جين لينش"
+  },
+  {
+   "name": "جون هام"
+  },
+  {
+   "name": "أوبري بلازا"
+  },
+  {
+   "name": "كوني تشانغ"
+  },
+  {
+   "name": "جوردان بلاك"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ناتاشا ليون",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:33:17+00:00"
 }

@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/ONARUCHIMELAMY2026S01E001ML/ONARUCHIMELAMY2026S01E001ML-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/ONARUCHIMELAMY2026S01E001ML/ONARUCHIMELAMY2026S01E001ML-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2026,
  "genres": [
   "لايف ستايل",
   "طبخ"
@@ -130,8 +130,18 @@
    "episodes_count": 10
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "سوبارنيكا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ديانا سيلفستر",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:49:36+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:52:02+00:00"
 }

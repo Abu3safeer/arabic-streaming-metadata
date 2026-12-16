@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "82787989",
-  "url": "https://www.netflix.com/sa/title/82787989",
-  "type": "movie",
-  "title": {
-    "ar": "⁧Kill Tony⁧: ‫فعالية WrestleMania",
-    "en": "KillTonyMania"
+ "platform": "NF",
+ "id": "82787989",
+ "url": "https://www.netflix.com/sa/title/82787989",
+ "type": "movie",
+ "title": {
+  "ar": "⁧Kill Tony⁧: ‫فعالية WrestleMania",
+  "en": "KillTonyMania"
+ },
+ "description": {
+  "ar": "يقدّم عرض Kill Tony تعاونًا مع فعالية WrestleMania 42، حيث يجتمع \"توني هينشكليف\" ومشاهير WWE وأبرز نجوم الكوميديا في \"لاس فيغاس\" لتقييم المواهب الصاعدة في العروض الارتجالية.",
+  "en": "Kill Tony tag teams with WrestleMania 42, as Tony Hinchcliffe, WWE icons and comedy heavyweights put upstart stand-ups to the test in Las Vegas."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZpscJu3kCEUlbDdDtIBoOH-eRPh0Ab7hPt85_7Z4Pm9EqZVhv5Cx_0-3w5q8mInPlyD1ECzKzj7qfTfxmiAUXAtbdZkqSCR7L-NgiwrdZMDHnk4zVPuMfwI2PUBLq2aEO7O4Q.jpg?r=b63",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZeBVGtRSLvnnEvxX2AMl_Z6bZGBEw9TsAU3jJp4M0CwQhRF-uOo5CcHzG8KIZnDtuLvYQZ3RsduZn9MqBQ4Z4lFcSrt7moocOZa.jpg?r=940",
+ "year": 2026,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "توني هينتشكليف"
   },
-  "description": {
-    "ar": "يقدّم عرض Kill Tony تعاونًا مع فعالية WrestleMania 42، حيث يجتمع \"توني هينشكليف\" ومشاهير WWE وأبرز نجوم الكوميديا في \"لاس فيغاس\" لتقييم المواهب الصاعدة في العروض الارتجالية.",
-    "en": "Kill Tony tag teams with WrestleMania 42, as Tony Hinchcliffe, WWE icons and comedy heavyweights put upstart stand-ups to the test in Las Vegas."
+  {
+   "name": "براين ريدبان"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZpscJu3kCEUlbDdDtIBoOH-eRPh0Ab7hPt85_7Z4Pm9EqZVhv5Cx_0-3w5q8mInPlyD1ECzKzj7qfTfxmiAUXAtbdZkqSCR7L-NgiwrdZMDHnk4zVPuMfwI2PUBLq2aEO7O4Q.jpg?r=b63",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZeBVGtRSLvnnEvxX2AMl_Z6bZGBEw9TsAU3jJp4M0CwQhRF-uOo5CcHzG8KIZnDtuLvYQZ3RsduZn9MqBQ4Z4lFcSrt7moocOZa.jpg?r=940",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "توني هينتشكليف"
-    },
-    {
-      "name": "براين ريدبان"
-    },
-    {
-      "name": "جيف روس"
-    },
-    {
-      "name": "أندرتيكر"
-    },
-    {
-      "name": "ديدريك فلين"
-    },
-    {
-      "name": "ويليام مونتغومري"
-    },
-    {
-      "name": "توني سكار"
-    },
-    {
-      "name": "كايسي روكيت"
-    },
-    {
-      "name": "تيمي نو بريكس"
-    },
-    {
-      "name": "أنكل ليزر"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:08:10+00:00"
+  {
+   "name": "جيف روس"
+  },
+  {
+   "name": "أندرتيكر"
+  },
+  {
+   "name": "ديدريك فلين"
+  },
+  {
+   "name": "ويليام مونتغومري"
+  },
+  {
+   "name": "توني سكار"
+  },
+  {
+   "name": "كايسي روكيت"
+  },
+  {
+   "name": "تيمي نو بريكس"
+  },
+  {
+   "name": "أنكل ليزر"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أنتوني جيوردانو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:27:03+00:00"
 }

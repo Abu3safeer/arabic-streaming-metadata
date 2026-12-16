@@ -1,34 +1,39 @@
 {
-  "platform": "NF",
-  "id": "81412247",
-  "url": "https://www.netflix.com/sa/title/81412247",
-  "type": "movie",
-  "title": {
-    "ar": "Most Eligible Bachelor",
-    "en": "Most Eligible Bachelor"
+ "platform": "NF",
+ "id": "81412247",
+ "url": "https://www.netflix.com/sa/title/81412247",
+ "type": "movie",
+ "title": {
+  "ar": "Most Eligible Bachelor",
+  "en": "Most Eligible Bachelor"
+ },
+ "description": {
+  "ar": "\"هارشا\" مغترب ذكي ناجح ومستعدّ للزواج من أيّ فتاة يختارها أبواه، إلى أن يقع في حبّ فنّانة كوميديا ارتجالية صريحة… لكنّها لا تحظى بموافقتهما.",
+  "en": "Harsha is a smart, successful expat ready to marry whomever his parents choose... until he falls for a candid stand-up comedian they don’t approve of."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXOZx4TPvLUQ4wU6lK3IQavZd25kperS7zpwZ793pq6lHAhfct69_2PCDbuvZ5zQ-GCx2K01ZBFTkRWrPQrOsKJulGTrXPxWyaHx.jpg?r=eb4",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVuFCAP-hzqxlk2t8QK44m7dpmHQrfmUn24cYcMLgUTJH8cuVgGvcOXpy-ulJl0IO7Qbyi4HTyiBve_hBdfTuovSM1igxkmcdBcW.jpg?r=203",
+ "year": 2021,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أكيل أكينيني"
   },
-  "description": {
-    "ar": "\"هارشا\" مغترب ذكي ناجح ومستعدّ للزواج من أيّ فتاة يختارها أبواه، إلى أن يقع في حبّ فنّانة كوميديا ارتجالية صريحة… لكنّها لا تحظى بموافقتهما.",
-    "en": "Harsha is a smart, successful expat ready to marry whomever his parents choose... until he falls for a candid stand-up comedian they don’t approve of."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXOZx4TPvLUQ4wU6lK3IQavZd25kperS7zpwZ793pq6lHAhfct69_2PCDbuvZ5zQ-GCx2K01ZBFTkRWrPQrOsKJulGTrXPxWyaHx.jpg?r=eb4",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABaueOJd99flO2GjEF1RTa25mZY6ZDBJBohx85UllpqiWlb9FgNXRaB_FQAEbeQ1OpfrVFSLA7kODoke9XLWU7s98gA4bbnRSKCOx.jpg?r=4e8",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أكيل أكينيني"
-    },
-    {
-      "name": "بوجا هيغد"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:43:38+00:00"
+  {
+   "name": "بوجا هيغد"
+  }
+ ],
+ "crew": [
+  {
+   "name": "بوماريلو باسكار",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:25:51+00:00"
 }

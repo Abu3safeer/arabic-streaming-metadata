@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "81021831",
-  "url": "https://www.netflix.com/sa/title/81021831",
-  "type": "movie",
-  "title": {
-    "ar": "دمية الشيطان",
-    "en": "Sabrina"
+ "platform": "NF",
+ "id": "81021831",
+ "url": "https://www.netflix.com/sa/title/81021831",
+ "type": "movie",
+ "title": {
+  "ar": "دمية الشيطان",
+  "en": "Sabrina"
+ },
+ "description": {
+  "ar": "يُصاب صانع دُمًى وزوجته بالذّعر بسبب رُوح شيطانيّة، بعد مُحاولة ابنة أخته اليتيمة استدعاء رُوح أمّها الراحلة. ثالث أجزاء سلسلة The Doll.",
+  "en": "A toy manufacturer and his wife are terrorized by a demon after their orphaned niece tries to call her late mother's spirit. Third in the \"Doll\" films."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeglHO5HeEXF3uWsERLUMqwVTrI8dSFWYSvBcGK0FCNWzUcbQES6vT0u062K13hzcKVkWwyS5VlgQkKgN2uRBAADOZu-A5ZuEUWb-KxSsDThitzw5p58pKd2C1ztx0bmP4B97w.jpg?r=a65",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQJsMBMl_njSnkKRNFQ0ZnnyFLIlBjXfkFBFkcZC78VDtVP734CCq1G-IhvduxrjtTAQJB0bZZyeN9DuGzlkzWkJA_XuLs1ZHFjQ.jpg?r=0eb",
+ "year": 2018,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "لونا مايا"
   },
-  "description": {
-    "ar": "يُصاب صانع دُمًى وزوجته بالذّعر بسبب رُوح شيطانيّة، بعد مُحاولة ابنة أخته اليتيمة استدعاء رُوح أمّها الراحلة. ثالث أجزاء سلسلة The Doll.",
-    "en": "A toy manufacturer and his wife are terrorized by a demon after their orphaned niece tries to call her late mother's spirit. Third in the \"Doll\" films."
+  {
+   "name": "كريستيان سوغيونو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeglHO5HeEXF3uWsERLUMqwVTrI8dSFWYSvBcGK0FCNWzUcbQES6vT0u062K13hzcKVkWwyS5VlgQkKgN2uRBAADOZu-A5ZuEUWb-KxSsDThitzw5p58pKd2C1ztx0bmP4B97w.jpg?r=a65",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABTqwZgXECo4UVQclSwPuHfGqYYNjVFDIrye10tmlfLZUWB9rT38dCJW9qqKQkBLWn0G13xK90rd6hyRPQHkk8tzR64B0uxc1w0pq.jpg?r=e80",
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "لونا مايا"
-    },
-    {
-      "name": "كريستيان سوغيونو"
-    },
-    {
-      "name": "سارا ويجيانتو"
-    },
-    {
-      "name": "جيريمي توماس"
-    },
-    {
-      "name": "ريشيل جورجيت سكورنيسكي"
-    },
-    {
-      "name": "رزقي هانغونو"
-    },
-    {
-      "name": "أسري هانداياني"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:45:40+00:00"
+  {
+   "name": "سارا ويجيانتو"
+  },
+  {
+   "name": "جيريمي توماس"
+  },
+  {
+   "name": "ريشيل جورجيت سكورنيسكي"
+  },
+  {
+   "name": "رزقي هانغونو"
+  },
+  {
+   "name": "أسري هانداياني"
+  }
+ ],
+ "crew": [
+  {
+   "name": "روكي سورايا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:01:33+00:00"
 }

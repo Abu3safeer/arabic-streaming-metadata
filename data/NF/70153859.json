@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70153859",
-  "url": "https://www.netflix.com/sa/title/70153859",
-  "type": "movie",
-  "title": {
-    "ar": "Transformers: Dark of the Moon",
-    "en": "Transformers: Dark of the Moon"
+ "platform": "NF",
+ "id": "70153859",
+ "url": "https://www.netflix.com/sa/title/70153859",
+ "type": "movie",
+ "title": {
+  "ar": "Transformers: Dark of the Moon",
+  "en": "Transformers: Dark of the Moon"
+ },
+ "description": {
+  "ar": "عندما يعلم \"أوبتيموس برايم\" عن إسقاط سفينة \"متحولين\" على القمر، يقود مهمة لإنقاذ الطيار الذي ترك هناك: وهو معلمه \"سينتينال برايم\".",
+  "en": "When Optimus Prime learns of a downed Transformers ship on the moon, he leads a mission to rescue the pilot left behind: his mentor, Sentinel Prime."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSAtwLE_Ihfsk1OzlkZ6yqeUkldszW1anwRKmBi9dreys3c54jcbVe9rr4IwNDQW8UIZNkGLQgV1JwcBMFAgDxvB4xiWKkVFnK4_.jpg?r=017",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABedNfK6PjjFepTsZpJWxxijQs0eMdkRHKlDceOAagL8KnunEyOvRoFrUNggBBC0QrDLq_ud_AwgA-y5du7cdEoTZravejyw_Jw61.jpg?r=888",
+ "year": 2011,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "شيا لابوف"
   },
-  "description": {
-    "ar": "عندما يعلم \"أوبتيموس برايم\" عن إسقاط سفينة \"متحولين\" على القمر، يقود مهمة لإنقاذ الطيار الذي ترك هناك: وهو معلمه \"سينتينال برايم\".",
-    "en": "When Optimus Prime learns of a downed Transformers ship on the moon, he leads a mission to rescue the pilot left behind: his mentor, Sentinel Prime."
+  {
+   "name": "روزي هنتنغتون وايتلي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSAtwLE_Ihfsk1OzlkZ6yqeUkldszW1anwRKmBi9dreys3c54jcbVe9rr4IwNDQW8UIZNkGLQgV1JwcBMFAgDxvB4xiWKkVFnK4_.jpg?r=017",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABedNfK6PjjFepTsZpJWxxijQs0eMdkRHKlDceOAagL8KnunEyOvRoFrUNggBBC0QrDLq_ud_AwgA-y5du7cdEoTZravejyw_Jw61.jpg?r=888",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "شيا لابوف"
-    },
-    {
-      "name": "روزي هنتنغتون وايتلي"
-    },
-    {
-      "name": "جوش دوهامل"
-    },
-    {
-      "name": "جون تورتورو"
-    },
-    {
-      "name": "تيريس جيبسون"
-    },
-    {
-      "name": "باتريك ديمبسي"
-    },
-    {
-      "name": "فرانسيس مكدورماند"
-    },
-    {
-      "name": "جون مالكوفيتش"
-    },
-    {
-      "name": "كيفن دن"
-    },
-    {
-      "name": "جولي وايت"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:15:29+00:00"
+  {
+   "name": "جوش دوهامل"
+  },
+  {
+   "name": "جون تورتورو"
+  },
+  {
+   "name": "تيريس جيبسون"
+  },
+  {
+   "name": "باتريك ديمبسي"
+  },
+  {
+   "name": "فرانسيس مكدورماند"
+  },
+  {
+   "name": "جون مالكوفيتش"
+  },
+  {
+   "name": "كيفن دن"
+  },
+  {
+   "name": "جولي وايت"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مايكل باي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:35:13+00:00"
 }

@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "82735085",
-  "url": "https://www.netflix.com/sa/title/82735085",
-  "type": "movie",
-  "title": {
-    "ar": "لغز بلا نهاية",
-    "en": "Mrithyunjay​"
+ "platform": "NF",
+ "id": "82735085",
+ "url": "https://www.netflix.com/sa/title/82735085",
+ "type": "movie",
+ "title": {
+  "ar": "لغز بلا نهاية",
+  "en": "Mrithyunjay​"
+ },
+ "description": {
+  "ar": "إثر تشككه في وفاة اعتُبرت حادثًا عرضيًا، يكشف صحفي جرائم طموح عن أسرار دفينة ومكائد خطيرة، ومجرم لطالما راوغ الجميع.",
+  "en": "Doubting a death ruled accidental, an aspiring crime reporter uncovers buried secrets, dangerous deception and a culprit who's always one step ahead."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQtoXEck8Wu46ojJFiuy545A97dtxiNIpt5lESpkKfEIHONIT1xwE_saD_8st0qmSF9915Aqt_npSeCLtR2hQhZ_LO91pmfTMXjZ.jpg?r=dc3",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWBUw3-NuCnBGd2S8X2-E1gs2xmbMeb3OZMxVaxWjR0C29XR9d_sNkDyDncOcn7JfsAmGdRXqxT7XEXkGdgQFb9X9zjfirLBffSq.jpg?r=762",
+ "year": 2026,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "سري فيشنو"
   },
-  "description": {
-    "ar": "إثر تشككه في وفاة اعتُبرت حادثًا عرضيًا، يكشف صحفي جرائم طموح عن أسرار دفينة ومكائد خطيرة، ومجرم لطالما راوغ الجميع.",
-    "en": "Doubting a death ruled accidental, an aspiring crime reporter uncovers buried secrets, dangerous deception and a culprit who's always one step ahead."
+  {
+   "name": "ريبا مونيكا جون"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQtoXEck8Wu46ojJFiuy545A97dtxiNIpt5lESpkKfEIHONIT1xwE_saD_8st0qmSF9915Aqt_npSeCLtR2hQhZ_LO91pmfTMXjZ.jpg?r=dc3",
-  "backdrop": "https://occ-0-3012-3996.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABem6m8DM1zUvwkIOw6wWG3GSazFWT2jNqscSLim4sOW5iM57uzClpk9dQ5vjeMFGOadWOqdRBZCsWqmAG_FDH3HvrndPDFnjWeei.jpg?r=eeb",
-  "year": 2026,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "سري فيشنو"
-    },
-    {
-      "name": "ريبا مونيكا جون"
-    },
-    {
-      "name": "سودارشان"
-    },
-    {
-      "name": "راتشا رافي"
-    },
-    {
-      "name": "فير أريان"
-    },
-    {
-      "name": "أيابا بي شارما"
-    },
-    {
-      "name": "تشينا"
-    },
-    {
-      "name": "بالاديتيا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-14T21:05:12+00:00"
+  {
+   "name": "سودارشان"
+  },
+  {
+   "name": "راتشا رافي"
+  },
+  {
+   "name": "فير أريان"
+  },
+  {
+   "name": "أيابا بي شارما"
+  },
+  {
+   "name": "تشينا"
+  },
+  {
+   "name": "بالاديتيا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "حسين شا كيران",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:16:43+00:00"
 }

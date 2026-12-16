@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "80132381",
-  "url": "https://www.netflix.com/sa/title/80132381",
-  "type": "movie",
-  "title": {
-    "ar": "شيء كبير",
-    "en": "Something Huge"
+ "platform": "NF",
+ "id": "80132381",
+ "url": "https://www.netflix.com/sa/title/80132381",
+ "type": "movie",
+ "title": {
+  "ar": "شيء كبير",
+  "en": "Something Huge"
+ },
+ "description": {
+  "ar": "يحاول مخرج وكوميدي دخول تاريخ السينما من خلال تصوير ما يسمى \"كوميديا المستقبل\"، ولكن سريعًا ما تنفذ مواردهم وتتغير الطموحات.",
+  "en": "A director and a comedian want to shoot the \"comedy of the future\" and make cinema history, but soon run out of resources and run into mission creep."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSLtDqG8MX6fCT9wa82p6JXg6FM5z4ErxXaA1DlK_YrhYauJL9dLG3a1DrNDG0cwpwTFMHSo3bsilpBSWEzfdHy89AkFa0oFXQKZ.jpg?r=1cc",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABdsjQbulcAQVDM9dXDap919B6ipOXbZOMk8PoZDyqKsYu_rsFrlx2_5QfIRra5dikztD9G42uatkB5NzFkQ7L7na2nw8y_CFJIo1.jpg?r=f5c",
+ "year": 2017,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "برتو روميرو"
   },
-  "description": {
-    "ar": "يحاول مخرج وكوميدي دخول تاريخ السينما من خلال تصوير ما يسمى \"كوميديا المستقبل\"، ولكن سريعًا ما تنفذ مواردهم وتتغير الطموحات.",
-    "en": "A director and a comedian want to shoot the \"comedy of the future\" and make cinema history, but soon run out of resources and run into mission creep."
+  {
+   "name": "كارولينا بانغ"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSLtDqG8MX6fCT9wa82p6JXg6FM5z4ErxXaA1DlK_YrhYauJL9dLG3a1DrNDG0cwpwTFMHSo3bsilpBSWEzfdHy89AkFa0oFXQKZ.jpg?r=1cc",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABdsjQbulcAQVDM9dXDap919B6ipOXbZOMk8PoZDyqKsYu_rsFrlx2_5QfIRra5dikztD9G42uatkB5NzFkQ7L7na2nw8y_CFJIo1.jpg?r=f5c",
-  "year": 2018,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "برتو روميرو"
-    },
-    {
-      "name": "كارولينا بانغ"
-    },
-    {
-      "name": "خافيير بوتيت"
-    },
-    {
-      "name": "كارلوس ارسيس"
-    },
-    {
-      "name": "ميغيل نوغيرا"
-    },
-    {
-      "name": "توني سفيلا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:55:48+00:00"
+  {
+   "name": "خافيير بوتيت"
+  },
+  {
+   "name": "كارلوس ارسيس"
+  },
+  {
+   "name": "ميغيل نوغيرا"
+  },
+  {
+   "name": "توني سفيلا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كارلو باديال",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:13:36+00:00"
 }

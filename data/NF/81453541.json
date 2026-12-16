@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81453541",
-  "url": "https://www.netflix.com/sa/title/81453541",
-  "type": "movie",
-  "title": {
-    "ar": "خطوط معوجة",
-    "en": "God's Crooked Lines"
+ "platform": "NF",
+ "id": "81453541",
+ "url": "https://www.netflix.com/sa/title/81453541",
+ "type": "movie",
+ "title": {
+  "ar": "خطوط معوجة",
+  "en": "God's Crooked Lines"
+ },
+ "description": {
+  "ar": "تدخل محققة خاصة تدّعي معاناتها من الارتياب إلى مستشفى للأمراض النفسية، وذلك بغرض التحقيق في موت مريض آخر بشكل غامض.",
+  "en": "A private detective who claims to be suffering from paranoia checks into a psychiatric hospital to investigate another patient's mysterious death."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfAVTmhOFb9Eni2uI2fxXMZguoipokfWLhzCVajSirlDOCYessFkF5gOlDkbwYh1rFRvE7D-1WsowyEsXlekxqNnWstnQHogGU-K3HBHOBTMbAA-sAIcwSPR3gfPE_DGpogs8g.jpg?r=12b",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZaxZGvP545wlBkVgOk9XltNmmcKf51CnDgfGUS-Q4sD1qK9jsYhARCNVFTg0mNS0ADGe0wuRCCaKxH9GV0A0IgIrWNQJktIZDMc.jpg?r=398",
+ "year": 2022,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "باربرا ليني"
   },
-  "description": {
-    "ar": "تدخل محققة خاصة تدّعي معاناتها من الارتياب إلى مستشفى للأمراض النفسية، وذلك بغرض التحقيق في موت مريض آخر بشكل غامض.",
-    "en": "A private detective who claims to be suffering from paranoia checks into a psychiatric hospital to investigate another patient's mysterious death."
+  {
+   "name": "إدوارد فرنانديز"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfAVTmhOFb9Eni2uI2fxXMZguoipokfWLhzCVajSirlDOCYessFkF5gOlDkbwYh1rFRvE7D-1WsowyEsXlekxqNnWstnQHogGU-K3HBHOBTMbAA-sAIcwSPR3gfPE_DGpogs8g.jpg?r=12b",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZaxZGvP545wlBkVgOk9XltNmmcKf51CnDgfGUS-Q4sD1qK9jsYhARCNVFTg0mNS0ADGe0wuRCCaKxH9GV0A0IgIrWNQJktIZDMc.jpg?r=398",
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "باربرا ليني"
-    },
-    {
-      "name": "إدوارد فرنانديز"
-    },
-    {
-      "name": "لوريتو ماوليون"
-    },
-    {
-      "name": "خافيير بلتران"
-    },
-    {
-      "name": "بابلو ديركي"
-    },
-    {
-      "name": "فيديريكو أغوادو"
-    },
-    {
-      "name": "أديلفا كالفو"
-    },
-    {
-      "name": "أنطونيو بويل"
-    },
-    {
-      "name": "دافنيش بالدوز"
-    },
-    {
-      "name": "لويس سولير"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:14:47+00:00"
+  {
+   "name": "لوريتو ماوليون"
+  },
+  {
+   "name": "خافيير بلتران"
+  },
+  {
+   "name": "بابلو ديركي"
+  },
+  {
+   "name": "فيديريكو أغوادو"
+  },
+  {
+   "name": "أديلفا كالفو"
+  },
+  {
+   "name": "أنطونيو بويل"
+  },
+  {
+   "name": "دافنيش بالدوز"
+  },
+  {
+   "name": "لويس سولير"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أوريول باولو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:46:12+00:00"
 }

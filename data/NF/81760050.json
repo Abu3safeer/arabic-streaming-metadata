@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81760050",
-  "url": "https://www.netflix.com/sa/title/81760050",
-  "type": "movie",
-  "title": {
-    "ar": "غارة 2",
-    "en": "Raid 2"
+ "platform": "NF",
+ "id": "81760050",
+ "url": "https://www.netflix.com/sa/title/81760050",
+ "type": "movie",
+ "title": {
+  "ar": "غارة 2",
+  "en": "Raid 2"
+ },
+ "description": {
+  "ar": "بعد أن يُنقل إلى بلدة صغيرة في \"راجستان\"، يبدأ ضابط ضرائب نزيه بملاحقة رجل سياسي محبوب تُخفي أعماله الخيرية شبكة فساد مستشرية.",
+  "en": "Transferred to a small town in Rajasthan, an honest income tax officer pursues a beloved politician whose public good deeds conceal rampant corruption."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABelKfc7KICAeLW4y7d2FH9bcVv_dgcz2hGTju_3LksrfaR6IH-N09QpnCXYZoRz7LuzjVzJpyUdBu1LHY4smtOcQWfs4RJ6PKHGe.jpg?r=456",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbYESt6pZgdQuXniaL1IGKmIxWfP_W-CjVznxjVBbpB6Wxq0h05Q6qM0aOVgxh3HxdUiMLXVwOpyFP478js_rMNyLliuO9tBQwZq.jpg?r=5f4",
+ "year": 2025,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أجاي ديفغان"
   },
-  "description": {
-    "ar": "بعد أن يُنقل إلى بلدة صغيرة في \"راجستان\"، يبدأ ضابط ضرائب نزيه بملاحقة رجل سياسي محبوب تُخفي أعماله الخيرية شبكة فساد مستشرية.",
-    "en": "Transferred to a small town in Rajasthan, an honest income tax officer pursues a beloved politician whose public good deeds conceal rampant corruption."
+  {
+   "name": "ريتيش ديشموك"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABelKfc7KICAeLW4y7d2FH9bcVv_dgcz2hGTju_3LksrfaR6IH-N09QpnCXYZoRz7LuzjVzJpyUdBu1LHY4smtOcQWfs4RJ6PKHGe.jpg?r=456",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABa1GyNJfFiqYgpcmvXigwCZEHj40ZvbnxVoy7QvSWxu60utx9RJQ0nPTLUD9WVjZpoAigSmUYsT3llutOKhpGSqk8Ebdwr63-EcY.jpg?r=d16",
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أجاي ديفغان"
-    },
-    {
-      "name": "ريتيش ديشموك"
-    },
-    {
-      "name": "فاني كابور"
-    },
-    {
-      "name": "سوراب شوكلا"
-    },
-    {
-      "name": "سوبريا باثاك"
-    },
-    {
-      "name": "راجات كابور"
-    },
-    {
-      "name": "أميت سيال"
-    },
-    {
-      "name": "بريجيندرا كالا"
-    },
-    {
-      "name": "ياشبال شارما"
-    },
-    {
-      "name": "جوفيند نامديف"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:41:33+00:00"
+  {
+   "name": "فاني كابور"
+  },
+  {
+   "name": "سوراب شوكلا"
+  },
+  {
+   "name": "سوبريا باثاك"
+  },
+  {
+   "name": "راجات كابور"
+  },
+  {
+   "name": "أميت سيال"
+  },
+  {
+   "name": "بريجيندرا كالا"
+  },
+  {
+   "name": "ياشبال شارما"
+  },
+  {
+   "name": "جوفيند نامديف"
+  }
+ ],
+ "crew": [
+  {
+   "name": "راج كومار غوبتا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:24:46+00:00"
 }

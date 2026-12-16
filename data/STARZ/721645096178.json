@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNEMARATIYYABIMTIYAZY2010S07E009AR/ADMNEMARATIYYABIMTIYAZY2010S07E009AR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNEMARATIYYABIMTIYAZY2010S07E009AR/ADMNEMARATIYYABIMTIYAZY2010S07E009AR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2010,
  "genres": [
   "اجتماعي"
  ],
@@ -830,7 +830,13 @@
   }
  ],
  "cast": [],
- "crew": [],
+ "crew": [
+  {
+   "name": "إيلي صابر",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:23:55+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:26:19+00:00"
 }

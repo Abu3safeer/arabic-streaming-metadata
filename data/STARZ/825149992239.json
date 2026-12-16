@@ -13,13 +13,13 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/APSARAY2026S01E001HI/APSARAY2026S01E001HI-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/APSARAY2026S01E001HI/APSARAY2026S01E001HI-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2026,
  "genres": [
   "إثارة وتشويق",
   "خيالي"
  ],
  "seasons_count": 1,
- "episodes_count": 55,
+ "episodes_count": 56,
  "seasons": [
   {
    "number": 1,
@@ -575,13 +575,45 @@
      "url": null,
      "duration_sec": 1346,
      "air_date": null
+    },
+    {
+     "number": 56,
+     "id": "835554344028",
+     "title": "الحلقة 56",
+     "description": "تتصدى “سونيهري” لشرور العصر بقواها الخارقة لحماية عشيرتها السماوية، لكن شقيقتها “دهارا” تقف في طريقها. فهل تستطيع مواجهتها؟",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/APSARAY2026S01E056HI/APSARAY2026S01E056HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1286,
+     "air_date": null
     }
    ],
-   "episodes_count": 55
+   "episodes_count": 56
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "أفيكا غور"
+  },
+  {
+   "name": "باراس كلنوات"
+  },
+  {
+   "name": "أدا خان"
+  },
+  {
+   "name": "ساميكشا جيسوال"
+  },
+  {
+   "name": "أنوشكا ميرشاند"
+  }
+ ],
+ "crew": [
+  {
+   "name": "موكتا دونت",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:49:48+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:52:14+00:00"
 }

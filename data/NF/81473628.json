@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81473628",
-  "url": "https://www.netflix.com/sa/title/81473628",
-  "type": "movie",
-  "title": {
-    "ar": "بطل رغم الصعاب",
-    "en": "Zero to Hero"
+ "platform": "NF",
+ "id": "81473628",
+ "url": "https://www.netflix.com/sa/title/81473628",
+ "type": "movie",
+ "title": {
+  "ar": "بطل رغم الصعاب",
+  "en": "Zero to Hero"
+ },
+ "description": {
+  "ar": "يسرد هذا الفيلم، المبني على أحداث واقعية، مسيرة اللاعب البارالمبي \"سو وا واي\" محطّم الأرقام القياسية، ويوثّق علاقته بأمّه.",
+  "en": "This film based on a true story follows record-breaking Paralympian So Wa-wai and chronicles his bond with his mother."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcUsFXrqNCnI5Zj-djzP-QPKmzSyeUQA_xjBGvuwoBgBdVnJi-yasz2dAKwZZnG4dG_YgWl5dLEiMNgKKQ8YYEh6Wks-ANx58qrAfoZ9VCNS5oZ7oGhI1C5bQsnL33v-B1mlNg.jpg?r=f45",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWKpvqoXAql4cFwLrMjLhNy4agKLFS7YfEOlW1JrD9hz44veKz4avxlYUOgUx-r7alXEPEbJKB7cx7QaD0jC1fojWuo6mn9SZ9yO.jpg?r=be0",
+ "year": 2021,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ساندرا إنغ"
   },
-  "description": {
-    "ar": "يسرد هذا الفيلم، المبني على أحداث واقعية، مسيرة اللاعب البارالمبي \"سو وا واي\" محطّم الأرقام القياسية، ويوثّق علاقته بأمّه.",
-    "en": "This film based on a true story follows record-breaking Paralympian So Wa-wai and chronicles his bond with his mother."
+  {
+   "name": "لويس تشيونغ"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcUsFXrqNCnI5Zj-djzP-QPKmzSyeUQA_xjBGvuwoBgBdVnJi-yasz2dAKwZZnG4dG_YgWl5dLEiMNgKKQ8YYEh6Wks-ANx58qrAfoZ9VCNS5oZ7oGhI1C5bQsnL33v-B1mlNg.jpg?r=f45",
-  "backdrop": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWKpvqoXAql4cFwLrMjLhNy4agKLFS7YfEOlW1JrD9hz44veKz4avxlYUOgUx-r7alXEPEbJKB7cx7QaD0jC1fojWuo6mn9SZ9yO.jpg?r=be0",
-  "year": 2021,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ساندرا إنغ"
-    },
-    {
-      "name": "لويس تشيونغ"
-    },
-    {
-      "name": "ليانغ تشونغ هانغ"
-    },
-    {
-      "name": "فانغ هو يونغ"
-    },
-    {
-      "name": "لو هوي-بانغ"
-    },
-    {
-      "name": "تشين سيو هو"
-    },
-    {
-      "name": "توني وو سز تونغ"
-    },
-    {
-      "name": "ماك بوي تونغ"
-    },
-    {
-      "name": "آلان يوينغ"
-    },
-    {
-      "name": "تشانغ سويت يينغ"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-14T21:03:28+00:00"
+  {
+   "name": "ليانغ تشونغ هانغ"
+  },
+  {
+   "name": "فانغ هو يونغ"
+  },
+  {
+   "name": "لو هوي-بانغ"
+  },
+  {
+   "name": "تشين سيو هو"
+  },
+  {
+   "name": "توني وو سز تونغ"
+  },
+  {
+   "name": "ماك بوي تونغ"
+  },
+  {
+   "name": "آلان يوينغ"
+  },
+  {
+   "name": "تشانغ سويت يينغ"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جيمي وان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:15:09+00:00"
 }

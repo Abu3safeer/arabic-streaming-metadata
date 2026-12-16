@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "60036735",
-  "url": "https://www.netflix.com/sa/title/60036735",
-  "type": "movie",
-  "title": {
-    "ar": "غدًا قد لا يأتي أبدًا",
-    "en": "Kal Ho Naa Ho"
+ "platform": "NF",
+ "id": "60036735",
+ "url": "https://www.netflix.com/sa/title/60036735",
+ "type": "movie",
+ "title": {
+  "ar": "غدًا قد لا يأتي أبدًا",
+  "en": "Kal Ho Naa Ho"
+ },
+ "description": {
+  "ar": "تُغرم طالبة ملتزمة، ملتحقة بالدراسات العليا في إدارة الأعمال، بجارها الجديد الذي تسحر شخصيته عائلتها المضطربة، لكن سرّه الغامض قد يجبره على دفعها بعيدًا.",
+  "en": "An uptight MBA student falls for the charismatic new neighbor who charms her troubled family — but his dark secret may force him to push her away."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSFjGeX08MY1bpHSVMiNdTQAPZTatsDAatkFPPaKUs1henOKTSBRL5OMyfEm34VsQ6UrcdJ-AwHx-vgfGeUVLG7S23Rf2Rvefn3I.jpg?r=0e7",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZ24hcdsfdXeSq7jK9gxcunaVV6wUpWZwB4baoU8E3STkV7gDvdMgoUZGnlpfKpojvMsnwpHVzI6f-UWJl7-bANY31OF7P-_uxjp.jpg?r=2b2",
+ "year": 2003,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "شاه روخ خان"
   },
-  "description": {
-    "ar": "تُغرم طالبة ملتزمة، ملتحقة بالدراسات العليا في إدارة الأعمال، بجارها الجديد الذي تسحر شخصيته عائلتها المضطربة، لكن سرّه الغامض قد يجبره على دفعها بعيدًا.",
-    "en": "An uptight MBA student falls for the charismatic new neighbor who charms her troubled family — but his dark secret may force him to push her away."
+  {
+   "name": "سيف علي خان"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSFjGeX08MY1bpHSVMiNdTQAPZTatsDAatkFPPaKUs1henOKTSBRL5OMyfEm34VsQ6UrcdJ-AwHx-vgfGeUVLG7S23Rf2Rvefn3I.jpg?r=0e7",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZ24hcdsfdXeSq7jK9gxcunaVV6wUpWZwB4baoU8E3STkV7gDvdMgoUZGnlpfKpojvMsnwpHVzI6f-UWJl7-bANY31OF7P-_uxjp.jpg?r=2b2",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "شاه روخ خان"
-    },
-    {
-      "name": "سيف علي خان"
-    },
-    {
-      "name": "بريتي زينتا"
-    },
-    {
-      "name": "جايا بادوري"
-    },
-    {
-      "name": "سوشما سيث"
-    },
-    {
-      "name": "ريما لاغو"
-    },
-    {
-      "name": "ليليت دوبي"
-    },
-    {
-      "name": "دلناز إيراني"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:55:47+00:00"
+  {
+   "name": "بريتي زينتا"
+  },
+  {
+   "name": "جايا بادوري"
+  },
+  {
+   "name": "سوشما سيث"
+  },
+  {
+   "name": "ريما لاغو"
+  },
+  {
+   "name": "ليليت دوبي"
+  },
+  {
+   "name": "دلناز إيراني"
+  }
+ ],
+ "crew": [
+  {
+   "name": "نيكيل أدفاني",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:13:36+00:00"
 }

@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ABNAAALQALAHY2017S01E001AR/ABNAAALQALAHY2017S01E001AR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ABNAAALQALAHY2017S01E001AR/ABNAAALQALAHY2017S01E001AR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2017,
  "genres": [
   "دراما"
  ],
@@ -629,8 +629,30 @@
    "episodes_count": 60
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "رشيد ملحس"
+  },
+  {
+   "name": "خالد القيش"
+  },
+  {
+   "name": "نادرة عمران"
+  },
+  {
+   "name": "ياسر المصري"
+  },
+  {
+   "name": "مديحة كنيفاتي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "إياد الخزوز",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:30:47+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:33:11+00:00"
 }

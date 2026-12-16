@@ -1,58 +1,75 @@
 {
-  "platform": "NF",
-  "id": "81507745",
-  "url": "https://www.netflix.com/sa/title/81507745",
-  "type": "movie",
-  "title": {
-    "ar": "حكايات من عصر السرعة",
-    "en": "Sa Balik Baju"
+ "platform": "NF",
+ "id": "81507745",
+ "url": "https://www.netflix.com/sa/title/81507745",
+ "type": "movie",
+ "title": {
+  "ar": "حكايات من عصر السرعة",
+  "en": "Sa Balik Baju"
+ },
+ "description": {
+  "ar": "في هذه القصص المتداخلة، تواجه ستّ سيّدات الضغوط المعاصرة التي ولّدتها وسائل التواصل الاجتماعي ومتطلّبات العمل والعلاقات في عصر الإنترنت.",
+  "en": "In these interconnected stories, six women brave the modern pressures of social media, work and relationships in the online age."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRD2tvf0dO3fbOXdBi10x4mbkWne7JeBQmmASQEczkUdOXCL5EGAeFGwW3io5MvbOl7hhHq1jxa_79ghXnqbKQ39Z9MSF8uGHaET.jpg?r=fd1",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABftVXAeeywiOU7MAG33NRFlZldRSwTEKdbehWF7od2q8x_Ts8NAvAJI-IOoPKg_hzQpv5P9vlxCAtLw6Meu4amsIgHGUD5u1Kex8.jpg?r=137",
+ "year": 2021,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ناديا نيسا"
   },
-  "description": {
-    "ar": "في هذه القصص المتداخلة، تواجه ستّ سيّدات الضغوط المعاصرة التي ولّدتها وسائل التواصل الاجتماعي ومتطلّبات العمل والعلاقات في عصر الإنترنت.",
-    "en": "In these interconnected stories, six women brave the modern pressures of social media, work and relationships in the online age."
+  {
+   "name": "إيلينا لوريل موجينغ"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRD2tvf0dO3fbOXdBi10x4mbkWne7JeBQmmASQEczkUdOXCL5EGAeFGwW3io5MvbOl7hhHq1jxa_79ghXnqbKQ39Z9MSF8uGHaET.jpg?r=fd1",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABftVXAeeywiOU7MAG33NRFlZldRSwTEKdbehWF7od2q8x_Ts8NAvAJI-IOoPKg_hzQpv5P9vlxCAtLw6Meu4amsIgHGUD5u1Kex8.jpg?r=137",
-  "year": 2022,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ناديا نيسا"
-    },
-    {
-      "name": "إيلينا لوريل موجينغ"
-    },
-    {
-      "name": "جوليانا إيفانز"
-    },
-    {
-      "name": "سارانكاك"
-    },
-    {
-      "name": "ميرا فيلزا"
-    },
-    {
-      "name": "كاكا أظرف"
-    },
-    {
-      "name": "جو كوكاتاس"
-    },
-    {
-      "name": "تشيلسي إنغ"
-    },
-    {
-      "name": "كاهو هون"
-    },
-    {
-      "name": "جاد هيدهير"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:35:16+00:00"
+  {
+   "name": "جوليانا إيفانز"
+  },
+  {
+   "name": "سارانكاك"
+  },
+  {
+   "name": "ميرا فيلزا"
+  },
+  {
+   "name": "كاكا أظرف"
+  },
+  {
+   "name": "جو كوكاتاس"
+  },
+  {
+   "name": "تشيلسي إنغ"
+  },
+  {
+   "name": "كاهو هون"
+  },
+  {
+   "name": "جاد هيدهير"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جوناد محمد نور",
+   "job": "Director"
+  },
+  {
+   "name": "سارا لويس",
+   "job": "Director"
+  },
+  {
+   "name": "أومي عمر",
+   "job": "Director"
+  },
+  {
+   "name": "أفيزا أشرم",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:20:41+00:00"
 }

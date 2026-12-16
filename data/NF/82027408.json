@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "82027408",
-  "url": "https://www.netflix.com/sa/title/82027408",
-  "type": "movie",
-  "title": {
-    "ar": "Sui Dhaaga: Made in India",
-    "en": "Sui Dhaaga: Made in India"
+ "platform": "NF",
+ "id": "82027408",
+ "url": "https://www.netflix.com/sa/title/82027408",
+ "type": "movie",
+ "title": {
+  "ar": "Sui Dhaaga: Made in India",
+  "en": "Sui Dhaaga: Made in India"
+ },
+ "description": {
+  "ar": "A small-town couple chase their dream of starting a garment business, but ridicule and setbacks mark every step of their journey.",
+  "en": "A small-town couple chase their dream of starting a garment business, but ridicule and setbacks mark every step of their journey."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVdbJE126o40x3JtR0t9NR3Imei7Wqi53UhrtAHxVq0CT56GNGWDqhZFfB8lj0FLcgHe2mm3O7xXpIoak9B8mbQgtc_okXUKMPfX.jpg?r=762",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABajizEIrfTZgKhunWZ1MHdHbnyLUQVa7c8iYjkwmkGqcKP8Q28BZempYaijsYgmqYPio71PPl9d42NgFjHfil7Ay0haa45exQzzs.jpg?r=0f7",
+ "year": 2018,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أنوشكا شارما"
   },
-  "description": {
-    "ar": "A small-town couple chase their dream of starting a garment business, but ridicule and setbacks mark every step of their journey.",
-    "en": "A small-town couple chase their dream of starting a garment business, but ridicule and setbacks mark every step of their journey."
+  {
+   "name": "فارون داوان"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVdbJE126o40x3JtR0t9NR3Imei7Wqi53UhrtAHxVq0CT56GNGWDqhZFfB8lj0FLcgHe2mm3O7xXpIoak9B8mbQgtc_okXUKMPfX.jpg?r=762",
-  "backdrop": "https://occ-0-989-1360.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABajizEIrfTZgKhunWZ1MHdHbnyLUQVa7c8iYjkwmkGqcKP8Q28BZempYaijsYgmqYPio71PPl9d42NgFjHfil7Ay0haa45exQzzs.jpg?r=0f7",
-  "year": 2025,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أنوشكا شارما"
-    },
-    {
-      "name": "فارون داوان"
-    },
-    {
-      "name": "راغوبير ياداف"
-    },
-    {
-      "name": "ياميني داس"
-    },
-    {
-      "name": "Sawan Tank"
-    },
-    {
-      "name": "Manukriti Pahwa"
-    },
-    {
-      "name": "ناميت داس"
-    },
-    {
-      "name": "Pooja Sarup"
-    },
-    {
-      "name": "Mahesh Sharma"
-    },
-    {
-      "name": "شريكانت فيرما"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-14T18:54:20+00:00"
+  {
+   "name": "راغوبير ياداف"
+  },
+  {
+   "name": "ياميني داس"
+  },
+  {
+   "name": "Sawan Tank"
+  },
+  {
+   "name": "Manukriti Pahwa"
+  },
+  {
+   "name": "ناميت داس"
+  },
+  {
+   "name": "Pooja Sarup"
+  },
+  {
+   "name": "Mahesh Sharma"
+  },
+  {
+   "name": "شريكانت فيرما"
+  }
+ ],
+ "crew": [
+  {
+   "name": "Sharat Katariya",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:16:08+00:00"
 }

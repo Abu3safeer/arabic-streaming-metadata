@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "409583",
-  "url": "https://www.netflix.com/sa/title/409583",
-  "type": "movie",
-  "title": {
-    "ar": "The Crush",
-    "en": "The Crush"
+ "platform": "NF",
+ "id": "409583",
+ "url": "https://www.netflix.com/sa/title/409583",
+ "type": "movie",
+ "title": {
+  "ar": "The Crush",
+  "en": "The Crush"
+ },
+ "description": {
+  "ar": "بحثًا عن مكان هادئ للعيش فيه، ينتقل الصحفي \"نيك\" إلى بيت الضيافة لإحدى العائلات... لكنه سرعان ما يجد نفسه هدفًا لمشاعر ابنتهم الجياشة.",
+  "en": "Looking for a quiet place to live, journalist Nick moves into a family's guesthouse but soon finds himself the object of their daughter's affection."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXSbdS-a_U2tHjYsmaoXbWjd2JVMHxWgAZjjekQKnsHJF4Todrjf0RxZSmx45ITRNSdQfINZhEQ7XUIOgABtBGR7vREgoZ_31UEc.jpg?r=009",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSXL86k8tr62SuqgfeZUjYlE3Y8U41HkxWkPgz4u2ZAnlW1onrUcCcQEgfgo8y66D841GbnCQopzfriqaTZA8mDreoM_niRV7b3T.jpg?r=45a",
+ "year": 1993,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كاري إلويس"
   },
-  "description": {
-    "ar": "بحثًا عن مكان هادئ للعيش فيه، ينتقل الصحفي \"نيك\" إلى بيت الضيافة لإحدى العائلات... لكنه سرعان ما يجد نفسه هدفًا لمشاعر ابنتهم الجياشة.",
-    "en": "Looking for a quiet place to live, journalist Nick moves into a family's guesthouse but soon finds himself the object of their daughter's affection."
+  {
+   "name": "أليسيا سيلفرستون"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXSbdS-a_U2tHjYsmaoXbWjd2JVMHxWgAZjjekQKnsHJF4Todrjf0RxZSmx45ITRNSdQfINZhEQ7XUIOgABtBGR7vREgoZ_31UEc.jpg?r=009",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كاري إلويس"
-    },
-    {
-      "name": "أليسيا سيلفرستون"
-    },
-    {
-      "name": "جينيفر روبن"
-    },
-    {
-      "name": "كورتود سميث"
-    },
-    {
-      "name": "أمبر بنسون"
-    },
-    {
-      "name": "غوينث والش"
-    },
-    {
-      "name": "مات ووكر"
-    },
-    {
-      "name": "ديبورا هانكوك"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:39:15+00:00"
+  {
+   "name": "جينيفر روبن"
+  },
+  {
+   "name": "كورتود سميث"
+  },
+  {
+   "name": "أمبر بنسون"
+  },
+  {
+   "name": "غوينث والش"
+  },
+  {
+   "name": "مات ووكر"
+  },
+  {
+   "name": "ديبورا هانكوك"
+  }
+ ],
+ "crew": [
+  {
+   "name": "آلان شابيرو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:52:59+00:00"
 }

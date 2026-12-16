@@ -1,58 +1,67 @@
 {
-  "platform": "NF",
-  "id": "81146370",
-  "url": "https://www.netflix.com/sa/title/81146370",
-  "type": "movie",
-  "title": {
-    "ar": "سبيريت حر طليق: سبيريت وعيد الميلاد",
-    "en": "Spirit Riding Free: Spirit of Christmas"
+ "platform": "NF",
+ "id": "81146370",
+ "url": "https://www.netflix.com/sa/title/81146370",
+ "type": "movie",
+ "title": {
+  "ar": "سبيريت حر طليق: سبيريت وعيد الميلاد",
+  "en": null
+ },
+ "description": {
+  "ar": "يجب على \"لاكي\" والصديقات اكتشاف طريق العودة للديار في الوقت المناسب للاحتفال بعيد الميلاد عندما يعرقل سقوط صخري وهبوب عاصفة ثلجية خطط السفر.",
+  "en": null
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYjbbWc5yLKNAK0om8JXkRASjPlB-p0UHdhJsHRAQaXadRAGyp0DbAJV0E45f1lkXBlzFNMetUhNf5AFepNwvfdcpIZ9o3WDPd1FKK0OR-n_mUm-wvlUDOMBa8BO7feci6RwLw.jpg?r=8e5",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaAgus8-SWimNcK1vniWWSnL1dgYZS6S1kXM9kZ06B7CaxncSAaT1xFIem-ph0-19rHYTq7zYhIy1x5sHj-Zpk9IOzTG6eVX889t.jpg?r=580",
+ "year": 2019,
+ "genres": [
+  "أطفال"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "آمبر فرانك"
   },
-  "description": {
-    "ar": "يجب على \"لاكي\" والصديقات اكتشاف طريق العودة للديار في الوقت المناسب للاحتفال بعيد الميلاد عندما يعرقل سقوط صخري وهبوب عاصفة ثلجية خطط السفر.",
-    "en": "Lucky and friends must figure out how to get home in time for Christmas when a falling boulder -- and a serious snowstorm -- derail their travel plans."
+  {
+   "name": "بيلي غامبرتوليو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYjbbWc5yLKNAK0om8JXkRASjPlB-p0UHdhJsHRAQaXadRAGyp0DbAJV0E45f1lkXBlzFNMetUhNf5AFepNwvfdcpIZ9o3WDPd1FKK0OR-n_mUm-wvlUDOMBa8BO7feci6RwLw.jpg?r=8e5",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أطفال"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "آمبر فرانك"
-    },
-    {
-      "name": "بيلي غامبرتوليو"
-    },
-    {
-      "name": "سيدني بارك"
-    },
-    {
-      "name": "إيفان آغوس"
-    },
-    {
-      "name": "كاي بيس"
-    },
-    {
-      "name": "دارسي روز بيرنز"
-    },
-    {
-      "name": "ديفيد فوستينو"
-    },
-    {
-      "name": "غابرييلا غرايفز"
-    },
-    {
-      "name": "دنكان جوينر"
-    },
-    {
-      "name": "كاثرين ماكنامارا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:19:56+00:00"
+  {
+   "name": "سيدني بارك"
+  },
+  {
+   "name": "إيفان آغوس"
+  },
+  {
+   "name": "كاي بيس"
+  },
+  {
+   "name": "دارسي روز بيرنز"
+  },
+  {
+   "name": "ديفيد فوستينو"
+  },
+  {
+   "name": "غابرييلا غرايفز"
+  },
+  {
+   "name": "دنكان جوينر"
+  },
+  {
+   "name": "كاثرين ماكنامارا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ألان جاكوبسون",
+   "job": "Director"
+  },
+  {
+   "name": "كيفن ووتون",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:40:27+00:00"
 }

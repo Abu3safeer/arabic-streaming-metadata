@@ -1,31 +1,40 @@
 {
-  "platform": "NF",
-  "id": "80203522",
-  "url": "https://www.netflix.com/sa/title/80203522",
-  "type": "movie",
-  "title": {
-    "ar": "Barbra: The Music ... The Mem'ries ... The Magic!‎",
-    "en": "Barbra: The Music ... The Mem'ries ... The Magic!"
+ "platform": "NF",
+ "id": "80203522",
+ "url": "https://www.netflix.com/sa/title/80203522",
+ "type": "movie",
+ "title": {
+  "ar": "Barbra: The Music ... The Mem'ries ... The Magic!‎",
+  "en": "Barbra: The Music ... The Mem'ries ... The Magic!"
+ },
+ "description": {
+  "ar": "تُتوج المطربة الأيقونية \"باربرا سترايساند\" جولتها عبر 13 مدينة لتبلغ ذروتها في ميامي بأغانٍ شعبية وعروض برودواي وقصص من وراء الكواليس.",
+  "en": "Iconic songstress Barbra Streisand culminates her 13-city tour in Miami with dazzling ballads, Broadway standards and stories from behind the scenes."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSEewLU286spor4fZlryGDeU484ZimnvkOovqLhE75bUr-JdlGPmwmcCf6jQI1dB7k46dOsoL0zQArWHk3eeOvFBO1KsAZ-rQVoWWosf3GxmL0WwyFGQD6iE-i1SQ63RMtosCQ.jpg?r=2ae",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUx6DEWF9LBZPrMd01L4O8EzWbdIWbpFlImRb8VXF4hr0HpBbLcLMlceEPL-sym0jvK4obzXWH81vNJUIGnGMQXjdHEbWvVRhI7x.jpg?r=10a",
+ "year": 2017,
+ "genres": [
+  "موسيقى"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "باربرا سترايساند"
+  }
+ ],
+ "crew": [
+  {
+   "name": "باربرا سترايساند",
+   "job": "Director"
   },
-  "description": {
-    "ar": "تُتوج المطربة الأيقونية \"باربرا سترايساند\" جولتها عبر 13 مدينة لتبلغ ذروتها في ميامي بأغانٍ شعبية وعروض برودواي وقصص من وراء الكواليس.",
-    "en": "Iconic songstress Barbra Streisand culminates her 13-city tour in Miami with dazzling ballads, Broadway standards and stories from behind the scenes."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSEewLU286spor4fZlryGDeU484ZimnvkOovqLhE75bUr-JdlGPmwmcCf6jQI1dB7k46dOsoL0zQArWHk3eeOvFBO1KsAZ-rQVoWWosf3GxmL0WwyFGQD6iE-i1SQ63RMtosCQ.jpg?r=2ae",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABdPeqXbvCMd3MawTJo_9Toi_lAAd6BeQ4a55d5JDp-Pv0BEQk2yFEFgHT5gwFh7jEM6Z_lIBrgDgEmXqs6knWzA3i6CaM2RCfkqq.jpg?r=4e5",
-  "year": null,
-  "genres": [
-    "موسيقى"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "باربرا سترايساند"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:49:53+00:00"
+  {
+   "name": "جيم غابل",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:06:31+00:00"
 }

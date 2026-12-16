@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81426931",
-  "url": "https://www.netflix.com/sa/title/81426931",
-  "type": "movie",
-  "title": {
-    "ar": "الفتاة المعجزة",
-    "en": "The Wonder"
+ "platform": "NF",
+ "id": "81426931",
+ "url": "https://www.netflix.com/sa/title/81426931",
+ "type": "movie",
+ "title": {
+  "ar": "الفتاة المعجزة",
+  "en": "The Wonder"
+ },
+ "description": {
+  "ar": "في عام 1862، تسافر ممرّضة يطاردها ماضيها من إنجلترا إلى قرية أيرلندية نائية للتحقق من مزاعم حول صوم فتاة صغيرة عن الأكل بأعجوبة.",
+  "en": "Haunted by her past, a nurse travels from England to a remote Irish village in 1862 to investigate a young girl's supposedly miraculous fast."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABf7dJd3NMMZMXX_NvBqN7uMnT5Fo5sjr22dvcxjlgJlZinm0eTwVRS4H600v0KixMofLi9uqEjFfCAEEeZ01YQ0FMaQ18hJWehvaAGuOL3H1MxpJIOyQ57W9NnpRj3GwrhVOfA.jpg?r=e3a",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfnsolkBf1DuKgn8iz_m2KJEi5-6qo4-XWGEfy4N3sMFDbZ8CcCSOHU3jSBX2Z1F9BLFIIIBB1eCxb8jO7lB2IW1WXaJmYnmofQc.jpg?r=3e7",
+ "year": 2022,
+ "genres": [
+  "أعمال غموض"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "فلورانس بيو"
   },
-  "description": {
-    "ar": "في عام 1862، تسافر ممرّضة يطاردها ماضيها من إنجلترا إلى قرية أيرلندية نائية للتحقق من مزاعم حول صوم فتاة صغيرة عن الأكل بأعجوبة.",
-    "en": "Haunted by her past, a nurse travels from England to a remote Irish village in 1862 to investigate a young girl's supposedly miraculous fast."
+  {
+   "name": "توم برك"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABf7dJd3NMMZMXX_NvBqN7uMnT5Fo5sjr22dvcxjlgJlZinm0eTwVRS4H600v0KixMofLi9uqEjFfCAEEeZ01YQ0FMaQ18hJWehvaAGuOL3H1MxpJIOyQ57W9NnpRj3GwrhVOfA.jpg?r=e3a",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfnsolkBf1DuKgn8iz_m2KJEi5-6qo4-XWGEfy4N3sMFDbZ8CcCSOHU3jSBX2Z1F9BLFIIIBB1eCxb8jO7lB2IW1WXaJmYnmofQc.jpg?r=3e7",
-  "year": 2022,
-  "genres": [
-    "أعمال غموض"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "فلورانس بيو"
-    },
-    {
-      "name": "توم برك"
-    },
-    {
-      "name": "كيلا لورد كاسيدي"
-    },
-    {
-      "name": "نيف أولغار"
-    },
-    {
-      "name": "كيران هايندز"
-    },
-    {
-      "name": "توبي جونز"
-    },
-    {
-      "name": "إيلين كاسيدي"
-    },
-    {
-      "name": "ديرموت كراولي"
-    },
-    {
-      "name": "بريان أف أوبايرن"
-    },
-    {
-      "name": "ديفيد ويلموت"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:53:15+00:00"
+  {
+   "name": "كيلا لورد كاسيدي"
+  },
+  {
+   "name": "نيف أولغار"
+  },
+  {
+   "name": "كيران هايندز"
+  },
+  {
+   "name": "توبي جونز"
+  },
+  {
+   "name": "إيلين كاسيدي"
+  },
+  {
+   "name": "ديرموت كراولي"
+  },
+  {
+   "name": "بريان أف أوبايرن"
+  },
+  {
+   "name": "ديفيد ويلموت"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سيباستيان ليليو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:32:16+00:00"
 }

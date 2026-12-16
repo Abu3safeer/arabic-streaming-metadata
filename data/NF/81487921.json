@@ -1,27 +1,36 @@
 {
- "platform": "NF",
- "id": "81487921",
- "url": "https://www.netflix.com/sa/title/81487921",
- "type": "movie",
- "title": {
-  "ar": "العائلة السيئة",
-  "en": "The Bad Family"
- },
- "description": {
-  "ar": "أثناء إذن خروجه من السجن لمدّة 48 ساعة، يلتقي \"أندريس\" بمجموعة أصدقائه المقرّبين، فيقضون نهاية الأسبوع في الاحتفال وتأمّل الحرّية والهويّة.",
-  "en": "During his 48-hour leave from prison, Andrés meets his inseparable group of friends for a weekend of partying and reflection on freedom and identity."
- },
- "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABbdSXNPlriUlmE3sbejfyFUEioqASnUJaCWSK5QE_UrXmGWOQjgkZgHWMJv7gKhvfV-T1TNvWKQ7qz5uvkg5n-Eb963vtTTZNH8P.jpg?r=a91",
- "backdrop": null,
- "year": null,
- "genres": [
-  "وثائقيات"
- ],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
- "cast": [],
- "crew": [],
- "source": "netflix-web+graphql",
- "fetched_at": "2026-12-15T05:52:45+00:00"
+  "platform": "NF",
+  "id": "81487921",
+  "url": "https://www.netflix.com/sa/title/81487921",
+  "type": "movie",
+  "title": {
+    "ar": "العائلة السيئة",
+    "en": "The Bad Family"
+  },
+  "description": {
+    "ar": "أثناء إذن خروجه من السجن لمدّة 48 ساعة، يلتقي \"أندريس\" بمجموعة أصدقائه المقرّبين، فيقضون نهاية الأسبوع في الاحتفال وتأمّل الحرّية والهويّة.",
+    "en": "During his 48-hour leave from prison, Andrés meets his inseparable group of friends for a weekend of partying and reflection on freedom and identity."
+  },
+  "poster": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABShIPRm4t8IV9QGji0kc1tdYBmnd8tKHy4AjiiDKU5KkiFjow2wXqNiBhm3AsrrcpsRAztF7edrTV9fUAXe2nvoDF_KEuOn3mwnp.jpg?r=9d0",
+  "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABbdSXNPlriUlmE3sbejfyFUEioqASnUJaCWSK5QE_UrXmGWOQjgkZgHWMJv7gKhvfV-T1TNvWKQ7qz5uvkg5n-Eb963vtTTZNH8P.jpg?r=a91",
+  "year": 2021,
+  "genres": [
+    "وثائقيات"
+  ],
+  "seasons_count": null,
+  "episodes_count": null,
+  "seasons": [],
+  "cast": [],
+  "crew": [
+    {
+      "name": "ناتشو إيه فيار",
+      "job": "Director"
+    },
+    {
+      "name": "لويس روخو",
+      "job": "Director"
+    }
+  ],
+  "source": "netflix-web+graphql",
+  "fetched_at": "2026-12-16T14:31:46+00:00"
 }

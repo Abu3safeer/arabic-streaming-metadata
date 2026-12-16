@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "60023251",
-  "url": "https://www.netflix.com/sa/title/60023251",
-  "type": "movie",
-  "title": {
-    "ar": "المزيد من المال",
-    "en": "Mo' Money"
+ "platform": "NF",
+ "id": "60023251",
+ "url": "https://www.netflix.com/sa/title/60023251",
+ "type": "movie",
+ "title": {
+  "ar": "المزيد من المال",
+  "en": "Mo' Money"
+ },
+ "description": {
+  "ar": "يأمل محتال في إثارة إعجاب فتاة، فيتولى وظيفة في شركة لخدمات البطاقات الائتمانية، حيث يجد فرص تحقيق الثراء السريع مغرية لدرجة لا تُقاوم.",
+  "en": "In hopes of impressing a girl, a con man takes a job at a credit card company, where the get-rich-quick prospects prove far too tempting."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABX5KZvonG5Iufqgpxo_MGuI2_gyJLc-AHXh3PPP8KnuJfAiN2vyB-GtSqETlB7hTdS8qCEDyrLy6uE9QjQLpqQ9BcItpVvuQQdjR.jpg?r=878",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRs4F46JsEXmrfUSF5lVMTMdyBZSj7p7-0B7PMZsHFnzf4j86JrvEgxf71-wlEwSF3docVRn6bKZJu8C7cKNGuqQ2L8FXyBtURI7.jpg?r=f05",
+ "year": 1992,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "دامون ويانز"
   },
-  "description": {
-    "ar": "يأمل محتال في إثارة إعجاب فتاة، فيتولى وظيفة في شركة لخدمات البطاقات الائتمانية، حيث يجد فرص تحقيق الثراء السريع مغرية لدرجة لا تُقاوم.",
-    "en": "In hopes of impressing a girl, a con man takes a job at a credit card company, where the get-rich-quick prospects prove far too tempting."
+  {
+   "name": "ستايسي داش"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABX5KZvonG5Iufqgpxo_MGuI2_gyJLc-AHXh3PPP8KnuJfAiN2vyB-GtSqETlB7hTdS8qCEDyrLy6uE9QjQLpqQ9BcItpVvuQQdjR.jpg?r=878",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRs4F46JsEXmrfUSF5lVMTMdyBZSj7p7-0B7PMZsHFnzf4j86JrvEgxf71-wlEwSF3docVRn6bKZJu8C7cKNGuqQ2L8FXyBtURI7.jpg?r=f05",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "دامون ويانز"
-    },
-    {
-      "name": "ستايسي داش"
-    },
-    {
-      "name": "مارلون وينس"
-    },
-    {
-      "name": "جو سانتوس"
-    },
-    {
-      "name": "جون ديل"
-    },
-    {
-      "name": "هاري لينيكس"
-    },
-    {
-      "name": "مارك بيلتزمان"
-    },
-    {
-      "name": "Quincy Wong"
-    },
-    {
-      "name": "بيرني ماك"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:15:52+00:00"
+  {
+   "name": "مارلون وينس"
+  },
+  {
+   "name": "جو سانتوس"
+  },
+  {
+   "name": "جون ديل"
+  },
+  {
+   "name": "هاري لينيكس"
+  },
+  {
+   "name": "مارك بيلتزمان"
+  },
+  {
+   "name": "Quincy Wong"
+  },
+  {
+   "name": "بيرني ماك"
+  }
+ ],
+ "crew": [
+  {
+   "name": "Peter MacDonald",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:35:31+00:00"
 }

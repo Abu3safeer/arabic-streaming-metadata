@@ -1,27 +1,36 @@
 {
-  "platform": "NF",
-  "id": "81582388",
-  "url": "https://www.netflix.com/sa/title/81582388",
-  "type": "movie",
-  "title": {
-    "ar": "قصص غير محكيّة: مقتل ستيف ماكنير",
-    "en": "Untold: The Murder of Air McNair"
+ "platform": "NF",
+ "id": "81582388",
+ "url": "https://www.netflix.com/sa/title/81582388",
+ "type": "movie",
+ "title": {
+  "ar": "قصص غير محكيّة: مقتل ستيف ماكنير",
+  "en": "Untold: The Murder of Air McNair"
+ },
+ "description": {
+  "ar": "يتتبع هذا الوثائقي ازدهار أسطورة الدوري الوطني لكرة القدم الأمريكية، الظهير الرباعي \"ستيف ماكنير\"، والتفاصيل المحيّرة التي تحيط بمقتله الصادم عام 2009.",
+  "en": "This documentary tracks the rise of legendary NFL quarterback Steve McNair and the perplexing details surrounding his shocking murder in 2009."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQJXB8xMhSdUYl51R1dtgd_k4awtUVAkP5wOlJ6DlPCOZH-tu8lQO0dKxvikdx2KiRBGiLBISWhq3QCV-AuAdGXXkjUPf8_2N1lXPOaUNmge_L_f_h-imdzkwX8PMdWhq4iKOQ.jpg?r=36d",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfH_sxvodCFU2FrkpAHH1z5Xn6DISIemJmZRW2bjlcUJKjH-FT3DnTsEvdabhJxoVDsCK_qgE2K7-aOC9-QSdXzKher_HuFMAq4u.jpg?r=274",
+ "year": 2024,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [],
+ "crew": [
+  {
+   "name": "رودني لوكاس",
+   "job": "Director"
   },
-  "description": {
-    "ar": "يتتبع هذا الوثائقي ازدهار أسطورة الدوري الوطني لكرة القدم الأمريكية، الظهير الرباعي \"ستيف ماكنير\"، والتفاصيل المحيّرة التي تحيط بمقتله الصادم عام 2009.",
-    "en": "This documentary tracks the rise of legendary NFL quarterback Steve McNair and the perplexing details surrounding his shocking murder in 2009."
-  },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQJXB8xMhSdUYl51R1dtgd_k4awtUVAkP5wOlJ6DlPCOZH-tu8lQO0dKxvikdx2KiRBGiLBISWhq3QCV-AuAdGXXkjUPf8_2N1lXPOaUNmge_L_f_h-imdzkwX8PMdWhq4iKOQ.jpg?r=36d",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfH_sxvodCFU2FrkpAHH1z5Xn6DISIemJmZRW2bjlcUJKjH-FT3DnTsEvdabhJxoVDsCK_qgE2K7-aOC9-QSdXzKher_HuFMAq4u.jpg?r=274",
-  "year": 2024,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:16:08+00:00"
+  {
+   "name": "تيلور وارد",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:36:00+00:00"
 }

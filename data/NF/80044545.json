@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "80044545",
-  "url": "https://www.netflix.com/sa/title/80044545",
-  "type": "movie",
-  "title": {
-    "ar": "Beasts of No Nation",
-    "en": "Beasts of No Nation"
+ "platform": "NF",
+ "id": "80044545",
+ "url": "https://www.netflix.com/sa/title/80044545",
+ "type": "movie",
+ "title": {
+  "ar": "Beasts of No Nation",
+  "en": "Beasts of No Nation"
+ },
+ "description": {
+  "ar": "عندما تمزق الحرب الأهلية عائلته، يضطر صبي من غرب إفريقيا إلى الانضمام إلى وحدة من المقاتلين المرتزقة ويتحول إلى طفل مجند.",
+  "en": "When civil war tears his family apart, a young West African boy is forced to join a unit of mercenary fighters and transform into a child soldier."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfdffmxxWjp-v2TFWuvOkpMrrPOHJJoIXSVI_FGFtu8REGbWkmay-O2njnpEXkMvlDoweU72fr2Qb81ccfWn-zTzzFf5LB0lHFSbdFsO9z2Xuu0Riktk1HmIgscB-nHo0ZaxBA.jpg?r=5f8",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABdliIbsduWIfqIJwO4bv7VLiKACmP4CDu8NW53BOKKuPDfvP66o5w7_v_f8KPJvEMxtxqFhLccYDmYqacQ_E4eOU3rspqS4BeH6Z.jpg?r=db0",
+ "year": 2015,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "إدريس إلبا"
   },
-  "description": {
-    "ar": "عندما تمزق الحرب الأهلية عائلته، يضطر صبي من غرب إفريقيا إلى الانضمام إلى وحدة من المقاتلين المرتزقة ويتحول إلى طفل مجند.",
-    "en": "When civil war tears his family apart, a young West African boy is forced to join a unit of mercenary fighters and transform into a child soldier."
+  {
+   "name": "إبراهيم عطا"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfdffmxxWjp-v2TFWuvOkpMrrPOHJJoIXSVI_FGFtu8REGbWkmay-O2njnpEXkMvlDoweU72fr2Qb81ccfWn-zTzzFf5LB0lHFSbdFsO9z2Xuu0Riktk1HmIgscB-nHo0ZaxBA.jpg?r=5f8",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABdliIbsduWIfqIJwO4bv7VLiKACmP4CDu8NW53BOKKuPDfvP66o5w7_v_f8KPJvEMxtxqFhLccYDmYqacQ_E4eOU3rspqS4BeH6Z.jpg?r=db0",
-  "year": 2016,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "إدريس إلبا"
-    },
-    {
-      "name": "إبراهيم عطا"
-    },
-    {
-      "name": "كورت إيغوايان"
-    },
-    {
-      "name": "جود أكوويديك"
-    },
-    {
-      "name": "إيمانويل \"كينغ كونغ\" ني أدوم كوي"
-    },
-    {
-      "name": "آمّا كي أبيبريسس"
-    },
-    {
-      "name": "كوبينا أميسه سام"
-    },
-    {
-      "name": "فرانسيس ويدي"
-    },
-    {
-      "name": "ريتشارد بيبل"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:16:11+00:00"
+  {
+   "name": "كورت إيغوايان"
+  },
+  {
+   "name": "جود أكوويديك"
+  },
+  {
+   "name": "إيمانويل \"كينغ كونغ\" ني أدوم كوي"
+  },
+  {
+   "name": "آمّا كي أبيبريسس"
+  },
+  {
+   "name": "كوبينا أميسه سام"
+  },
+  {
+   "name": "فرانسيس ويدي"
+  },
+  {
+   "name": "ريتشارد بيبل"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كاري جوجي فوكوناغا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:46:49+00:00"
 }

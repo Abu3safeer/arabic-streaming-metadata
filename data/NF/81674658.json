@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81674658",
-  "url": "https://www.netflix.com/sa/title/81674658",
-  "type": "movie",
-  "title": {
-    "ar": "The Equalizer 3‎",
-    "en": "The Equalizer 3"
+ "platform": "NF",
+ "id": "81674658",
+ "url": "https://www.netflix.com/sa/title/81674658",
+ "type": "movie",
+ "title": {
+  "ar": "The Equalizer 3‎",
+  "en": "The Equalizer 3"
+ },
+ "description": {
+  "ar": "يتعهد \"روبرت ماكال\" بمنع منظمة إجرامية إيطالية من ممارسة الابتزاز والوحشية ضد سكان مدينة ساحلية صغيرة صار مفتونًا بها.",
+  "en": "Robert McCall vows to stop an Italian crime syndicate from brutalizing and extorting the residents of a small coastal town that has won his heart."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfy5H4TiUhalD8bs7_uS1mDlGEGgW1ntf09Q2JFjaecT2kWn04ZS2kJVAtNyXvhZMDENGfs2ZSJdSarzE3xTzpkMR6MHe329d7bsD9oQo5NLjfKcI_mGQbJf2lbEXbhpProRha0EF4GhqzAxVxhBwMuriQbOZ7hFzBLCrJ__rmL2IpJ3hGf1NJ9ceh5ndCCVI1m6PkdHhAYftYI-esweTaBY7bULlOh0HVSwop0wzyCMqI8_jGxWL5_0pK8AxhmRXOZvlmBUhQoeE7XWG6_QlfxLffchovvUhBueIx2MXBKNvmaeO-fJJrFlr8bQ-H16SfND_RK6RWygzpA.jpg?r=8bd",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABeovdhqHz-7utM8zHyPn6lTCzDHDip802uDtc6-3SzDfIxPyddmhiDFhCTcKsjn6692GBR1kmwdE0UJhbxUbb3hYKsNPv6nFLB2W.jpg?r=625",
+ "year": 2023,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "دنزل واشنطن"
   },
-  "description": {
-    "ar": "يتعهد \"روبرت ماكال\" بمنع منظمة إجرامية إيطالية من ممارسة الابتزاز والوحشية ضد سكان مدينة ساحلية صغيرة صار مفتونًا بها.",
-    "en": "Robert McCall vows to stop an Italian crime syndicate from brutalizing and extorting the residents of a small coastal town that has won his heart."
+  {
+   "name": "داكوتا فانينغ"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfy5H4TiUhalD8bs7_uS1mDlGEGgW1ntf09Q2JFjaecT2kWn04ZS2kJVAtNyXvhZMDENGfs2ZSJdSarzE3xTzpkMR6MHe329d7bsD9oQo5NLjfKcI_mGQbJf2lbEXbhpProRha0EF4GhqzAxVxhBwMuriQbOZ7hFzBLCrJ__rmL2IpJ3hGf1NJ9ceh5ndCCVI1m6PkdHhAYftYI-esweTaBY7bULlOh0HVSwop0wzyCMqI8_jGxWL5_0pK8AxhmRXOZvlmBUhQoeE7XWG6_QlfxLffchovvUhBueIx2MXBKNvmaeO-fJJrFlr8bQ-H16SfND_RK6RWygzpA.jpg?r=8bd",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABeovdhqHz-7utM8zHyPn6lTCzDHDip802uDtc6-3SzDfIxPyddmhiDFhCTcKsjn6692GBR1kmwdE0UJhbxUbb3hYKsNPv6nFLB2W.jpg?r=625",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "دنزل واشنطن"
-    },
-    {
-      "name": "داكوتا فانينغ"
-    },
-    {
-      "name": "إيوجينيو ماستراندريا"
-    },
-    {
-      "name": "ديفيد دنمان"
-    },
-    {
-      "name": "غايا سكوديلارو"
-    },
-    {
-      "name": "ريمو جيروني"
-    },
-    {
-      "name": "أندريا سكاردوزيو"
-    },
-    {
-      "name": "أندريا دوديرو"
-    },
-    {
-      "name": "دانيال بيروني"
-    },
-    {
-      "name": "زكريا حمزة"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:53:03+00:00"
+  {
+   "name": "إيوجينيو ماستراندريا"
+  },
+  {
+   "name": "ديفيد دنمان"
+  },
+  {
+   "name": "غايا سكوديلارو"
+  },
+  {
+   "name": "ريمو جيروني"
+  },
+  {
+   "name": "أندريا سكاردوزيو"
+  },
+  {
+   "name": "أندريا دوديرو"
+  },
+  {
+   "name": "دانيال بيروني"
+  },
+  {
+   "name": "زكريا حمزة"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أنطوان فوكوا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:10:01+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80122209",
-  "url": "https://www.netflix.com/sa/title/80122209",
-  "type": "movie",
-  "title": {
-    "ar": "عِش بين النجوم",
-    "en": "Up Among  The Stars"
+ "platform": "NF",
+ "id": "80122209",
+ "url": "https://www.netflix.com/sa/title/80122209",
+ "type": "movie",
+ "title": {
+  "ar": "عِش بين النجوم",
+  "en": "Up Among  The Stars"
+ },
+ "description": {
+  "ar": "يناضل مخرج سينمائي مكلوم عقب وفاة زوجته ليحتفظ بحضانة ابنه الصغير فيستفيد من القصص السحرية والخيالية لتعزيز الرابط بينهما.",
+  "en": "A grieving filmmaker struggling to keep custody of his young son after his wife's death uses magical, imaginary stories to maintain their bond."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZ1Mh8KszTbdkQm91RnEBQcQ8AnlBQMtqgZpeHacrU3gzvedX2Ze09OQr28s-1jQV1lS-ECEx9OQuFDhSMiamVqX7IPWr0z2dK9N.jpg?r=8c1",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABevhOQQr-FSggvseRLD2q3Uv5w9RzKl3V6OU3TliGXijwttjvsdYTr9GnCxdcN_-ajHt0M95wPu-a74p5OEFzLBE_yIN_19s4BQz.jpg?r=a85",
+ "year": 2018,
+ "genres": [
+  "فانتازيا"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "لويس كاييخو"
   },
-  "description": {
-    "ar": "يناضل مخرج سينمائي مكلوم عقب وفاة زوجته ليحتفظ بحضانة ابنه الصغير فيستفيد من القصص السحرية والخيالية لتعزيز الرابط بينهما.",
-    "en": "A grieving filmmaker struggling to keep custody of his young son after his wife's death uses magical, imaginary stories to maintain their bond."
+  {
+   "name": "خورخي آندرو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZ1Mh8KszTbdkQm91RnEBQcQ8AnlBQMtqgZpeHacrU3gzvedX2Ze09OQr28s-1jQV1lS-ECEx9OQuFDhSMiamVqX7IPWr0z2dK9N.jpg?r=8c1",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABevhOQQr-FSggvseRLD2q3Uv5w9RzKl3V6OU3TliGXijwttjvsdYTr9GnCxdcN_-ajHt0M95wPu-a74p5OEFzLBE_yIN_19s4BQz.jpg?r=a85",
-  "year": null,
-  "genres": [
-    "فانتازيا"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "لويس كاييخو"
-    },
-    {
-      "name": "خورخي آندرو"
-    },
-    {
-      "name": "ماكارينا غوميز"
-    },
-    {
-      "name": "ماغوي ميرا"
-    },
-    {
-      "name": "ألفارو رويغ"
-    },
-    {
-      "name": "ماريا مورالس"
-    },
-    {
-      "name": "خوسيه لويس غارسيا بيريز"
-    },
-    {
-      "name": "كيتي مانفر"
-    },
-    {
-      "name": "إينغريد غارسيا جونسون"
-    },
-    {
-      "name": "ليز لوباتو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:14:15+00:00"
+  {
+   "name": "ماكارينا غوميز"
+  },
+  {
+   "name": "ماغوي ميرا"
+  },
+  {
+   "name": "ألفارو رويغ"
+  },
+  {
+   "name": "ماريا مورالس"
+  },
+  {
+   "name": "خوسيه لويس غارسيا بيريز"
+  },
+  {
+   "name": "كيتي مانفر"
+  },
+  {
+   "name": "إينغريد غارسيا جونسون"
+  },
+  {
+   "name": "ليز لوباتو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "زوي برياتشوا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:33:43+00:00"
 }

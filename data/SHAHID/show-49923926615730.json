@@ -5,21 +5,21 @@
  "type": "series",
  "title": {
   "ar": "ما وراء الصناعة",
-  "en": null
+  "en": "Ma Waraa Al Sina'a"
  },
  "description": {
   "ar": "توثق هذه السلسلة مسار التطور الصناعي في المملكة من الداخل مسلطة الضوء على الصناعات الوطنية بمختلف مجالاتها المتمثلة بالبحرية والتعدينية والغذائية والمياه والاستثمار الصناعي والبتروكيماويات وقدرتها التنافسية على مستوى العالم.",
-  "en": null
+  "en": "An inside look at Saudi Arabia's industrial transformation, showcasing its maritime, mining, food, water and petrochemical sectors alongside investment and the Kingdom's global competitiveness."
  },
  "poster": "https://shahid.mbc.net/mediaObject/b1004fb3-9c8b-4b19-8022-9d29112fbaa9?height=900&width=600&croppingPoint=mc&version=1",
- "backdrop": null,
+ "backdrop": "https://shahid.mbc.net/mediaObject/220d7d56-146a-4325-b8c0-84d5b00f9406?height=1080&width=1920&croppingPoint=mc&version=1",
  "year": 2026,
  "genres": [
   "ثقافي",
   "وثائقي"
  ],
  "seasons_count": 1,
- "episodes_count": 4,
+ "episodes_count": 5,
  "seasons": [
   {
    "number": 1,
@@ -65,6 +65,16 @@
      "url": "https://shahid.mbc.net/ar/player/episodes/ما-وراء-الصناعة-الموسم-1-الحلقة-4/id-49923926609874",
      "duration_sec": 1289,
      "air_date": "2026-12-12"
+    },
+    {
+     "number": 5,
+     "id": "49923926609900",
+     "title": "صناعة التعدين",
+     "description": null,
+     "thumbnail": "https://shahid.mbc.net/mediaObject/7587ca72-4c79-4508-ad42-d436c4b6ab9d?height=360&width=640&croppingPoint=mc&version=1",
+     "url": "https://shahid.mbc.net/ar/player/episodes/ما-وراء-الصناعة-الموسم-1-الحلقة-5/id-49923926609900",
+     "duration_sec": 1327,
+     "air_date": "2026-12-15"
     }
    ]
   }
@@ -77,5 +87,5 @@
   }
  ],
  "source": "shahid-api",
- "fetched_at": "2026-12-15T06:01:10+00:00"
+ "fetched_at": "2026-12-16T14:57:00+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "60036750",
-  "url": "https://www.netflix.com/sa/title/60036750",
-  "type": "movie",
-  "title": {
-    "ar": "في السراء والضراء",
-    "en": "Kabhi Khushi Kabhie Gham"
+ "platform": "NF",
+ "id": "60036750",
+ "url": "https://www.netflix.com/sa/title/60036750",
+ "type": "movie",
+ "title": {
+  "ar": "في السراء والضراء",
+  "en": "Kabhi Khushi Kabhie Gham"
+ },
+ "description": {
+  "ar": "بعد مرور سنوات على تبرّؤ والده من أخيه بالتبنّي لزواجه من امرأة تنتمي إلى طبقة اجتماعية متدنّية، يذهب شابّ في مهمّة لجمع شمل عائلته من جديد.",
+  "en": "Years after his father disowns his adopted brother for marrying a woman of lower social standing, a young man goes on a mission to reunite his family."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVprc2JmcKUrmSyRCpmu20l2c1NXBZYT6e4X3Ew3L68vttRSV_WiHTcf1Fm4VcLw8AJA_cf1XmV5UArHOCHdbFHBLTOt8wO5-qCT.jpg?r=26c",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYfE9siXvFe8XziDEwAU-USeBz3mjE7Avw7sSQEvRgor6hkPLkzYqx6u0JvxDrGfxxkZZmpZ6tluKuhRlUvTl2-4-3sP2UXCGclg.jpg?r=a6f",
+ "year": 2001,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أميتاب باتشان"
   },
-  "description": {
-    "ar": "بعد مرور سنوات على تبرّؤ والده من أخيه بالتبنّي لزواجه من امرأة تنتمي إلى طبقة اجتماعية متدنّية، يذهب شابّ في مهمّة لجمع شمل عائلته من جديد.",
-    "en": "Years after his father disowns his adopted brother for marrying a woman of lower social standing, a young man goes on a mission to reunite his family."
+  {
+   "name": "جايا بادوري"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVprc2JmcKUrmSyRCpmu20l2c1NXBZYT6e4X3Ew3L68vttRSV_WiHTcf1Fm4VcLw8AJA_cf1XmV5UArHOCHdbFHBLTOt8wO5-qCT.jpg?r=26c",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYfE9siXvFe8XziDEwAU-USeBz3mjE7Avw7sSQEvRgor6hkPLkzYqx6u0JvxDrGfxxkZZmpZ6tluKuhRlUvTl2-4-3sP2UXCGclg.jpg?r=a6f",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أميتاب باتشان"
-    },
-    {
-      "name": "جايا بادوري"
-    },
-    {
-      "name": "شاه روخ خان"
-    },
-    {
-      "name": "كاجول"
-    },
-    {
-      "name": "هريثيك روشان"
-    },
-    {
-      "name": "كارينا كابور"
-    },
-    {
-      "name": "راني موكيرجي"
-    },
-    {
-      "name": "فريده جلال"
-    },
-    {
-      "name": "هيماني شيفبوري"
-    },
-    {
-      "name": "ألوك ناث"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:55:38+00:00"
+  {
+   "name": "شاه روخ خان"
+  },
+  {
+   "name": "كاجول"
+  },
+  {
+   "name": "هريثيك روشان"
+  },
+  {
+   "name": "كارينا كابور"
+  },
+  {
+   "name": "راني موكيرجي"
+  },
+  {
+   "name": "فريده جلال"
+  },
+  {
+   "name": "هيماني شيفبوري"
+  },
+  {
+   "name": "ألوك ناث"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كاران جوهر",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:13:18+00:00"
 }

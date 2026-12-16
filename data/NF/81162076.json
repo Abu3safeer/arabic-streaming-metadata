@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81162076",
-  "url": "https://www.netflix.com/sa/title/81162076",
-  "type": "movie",
-  "title": {
-    "ar": "الوحوش اللطفاء: مساعدو سانتا",
-    "en": "Super Monsters: Santa’s Super Monster Helpers"
+ "platform": "NF",
+ "id": "81162076",
+ "url": "https://www.netflix.com/sa/title/81162076",
+ "type": "movie",
+ "title": {
+  "ar": "الوحوش اللطفاء: مساعدو سانتا",
+  "en": "Super Monsters: Santa’s Super Monster Helpers"
+ },
+ "description": {
+  "ar": "حين يحتاج \"سانتا\" مساعدة حقيقية في تجهيز كل هداياه، يمدّ \"الوحوش اللطفاء\" يد المساعدة مُستعينين بسحرهم الخاص لتوصيل كل هدية في الوقت المحدد.",
+  "en": "When Santa needs serious help prepping all of his presents, the Super Monsters lend a hand — and some monster magic — to get every gift out on time!"
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdWfNLfCd7BgsUih8XYZU-MvwxkL6iclcLibzC1EODH6ecXbv3b-tLxshvMNkA9bo7--WSfuK025PTw1Pezuwt0P3VJ-04V9eu5TL4BV79SCF1vLO3kXwfM2akG-yqfUOpTf0A.jpg?r=953",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABc4CNNP7glNQq71AiNeQiIO3KcCdDYxFKYmhF8rIamzS-nX6FGiobI_Dl90sGAY-VfDN0gNJWyJs2NfuwHAHI6l0pGT321Y2Cx-E.jpg?r=020",
+ "year": 2020,
+ "genres": [
+  "أطفال"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "إليز مالواي"
   },
-  "description": {
-    "ar": "حين يحتاج \"سانتا\" مساعدة حقيقية في تجهيز كل هداياه، يمدّ \"الوحوش اللطفاء\" يد المساعدة مُستعينين بسحرهم الخاص لتوصيل كل هدية في الوقت المحدد.",
-    "en": "When Santa needs serious help prepping all of his presents, the Super Monsters lend a hand — and some monster magic — to get every gift out on time!"
+  {
+   "name": "فنسنت تونغ"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdWfNLfCd7BgsUih8XYZU-MvwxkL6iclcLibzC1EODH6ecXbv3b-tLxshvMNkA9bo7--WSfuK025PTw1Pezuwt0P3VJ-04V9eu5TL4BV79SCF1vLO3kXwfM2akG-yqfUOpTf0A.jpg?r=953",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABc4CNNP7glNQq71AiNeQiIO3KcCdDYxFKYmhF8rIamzS-nX6FGiobI_Dl90sGAY-VfDN0gNJWyJs2NfuwHAHI6l0pGT321Y2Cx-E.jpg?r=020",
-  "year": 2020,
-  "genres": [
-    "أطفال"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "إليز مالواي"
-    },
-    {
-      "name": "فنسنت تونغ"
-    },
-    {
-      "name": "إرين ماثيوز"
-    },
-    {
-      "name": "أندريا ليبمان"
-    },
-    {
-      "name": "اليساندرو جولياني"
-    },
-    {
-      "name": "نيكول أنتوني"
-    },
-    {
-      "name": "ديانا كارينا"
-    },
-    {
-      "name": "جيجي سول غيريرو"
-    },
-    {
-      "name": "رقية برنارد"
-    },
-    {
-      "name": "إشيا ماتو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:16:40+00:00"
+  {
+   "name": "إرين ماثيوز"
+  },
+  {
+   "name": "أندريا ليبمان"
+  },
+  {
+   "name": "اليساندرو جولياني"
+  },
+  {
+   "name": "نيكول أنتوني"
+  },
+  {
+   "name": "ديانا كارينا"
+  },
+  {
+   "name": "جيجي سول غيريرو"
+  },
+  {
+   "name": "رقية برنارد"
+  },
+  {
+   "name": "إشيا ماتو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ستيف بول",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:47:03+00:00"
 }

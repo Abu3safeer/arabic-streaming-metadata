@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81113920",
-  "url": "https://www.netflix.com/sa/title/81113920",
-  "type": "movie",
-  "title": {
-    "ar": "الحب في الوقت الحاضر",
-    "en": "Love Aaj Kal"
+ "platform": "NF",
+ "id": "81113920",
+ "url": "https://www.netflix.com/sa/title/81113920",
+ "type": "movie",
+ "title": {
+  "ar": "الحب في الوقت الحاضر",
+  "en": "Love Aaj Kal"
+ },
+ "description": {
+  "ar": "عندما تقف الطموحات المهنية لحبيبين عصريين حجر عثرة أمام مشاعرهما الشخصية، تمنحهما قصّة حبّ من عقد مضى بعض البصيرة.",
+  "en": "When professional ambitions clash with personal feelings for a modern-day couple, a love story from a bygone decade may offer some wisdom."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABemauY-hSw8JoNPwT6luCFgDtncodscVNQyPg7JtdZC4BRd6NCLlSNQcacIVbubGDcKLOgDMwcMMkrCdVCA838BReqQ4xUREqM2g.jpg?r=876",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTilm4WCywJliHtkBdO5S6khG9jWFzInx7ndpXiMLMpuxKtNvLZwrERhjBAk1wuNfvTRMyu27f3BJ-RNg8I4hv-7_asNxx0Ix8p7.jpg?r=073",
+ "year": 2020,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كارتيك آريان"
   },
-  "description": {
-    "ar": "عندما تقف الطموحات المهنية لحبيبين عصريين حجر عثرة أمام مشاعرهما الشخصية، تمنحهما قصّة حبّ من عقد مضى بعض البصيرة.",
-    "en": "When professional ambitions clash with personal feelings for a modern-day couple, a love story from a bygone decade may offer some wisdom."
+  {
+   "name": "سارة علي خان"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABemauY-hSw8JoNPwT6luCFgDtncodscVNQyPg7JtdZC4BRd6NCLlSNQcacIVbubGDcKLOgDMwcMMkrCdVCA838BReqQ4xUREqM2g.jpg?r=876",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTilm4WCywJliHtkBdO5S6khG9jWFzInx7ndpXiMLMpuxKtNvLZwrERhjBAk1wuNfvTRMyu27f3BJ-RNg8I4hv-7_asNxx0Ix8p7.jpg?r=073",
-  "year": null,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كارتيك آريان"
-    },
-    {
-      "name": "سارة علي خان"
-    },
-    {
-      "name": "رانديب هودا"
-    },
-    {
-      "name": "أروشي شارما"
-    },
-    {
-      "name": "سايمون سينغ"
-    },
-    {
-      "name": "مونيكا باوار"
-    },
-    {
-      "name": "أمريتا أرورا"
-    },
-    {
-      "name": "سيدارث كاك"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:34:02+00:00"
+  {
+   "name": "رانديب هودا"
+  },
+  {
+   "name": "أروشي شارما"
+  },
+  {
+   "name": "سايمون سينغ"
+  },
+  {
+   "name": "مونيكا باوار"
+  },
+  {
+   "name": "أمريتا أرورا"
+  },
+  {
+   "name": "سيدارث كاك"
+  }
+ ],
+ "crew": [
+  {
+   "name": "امتياز علي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:19:49+00:00"
 }

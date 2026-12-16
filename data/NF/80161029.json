@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80161029",
-  "url": "https://www.netflix.com/sa/title/80161029",
-  "type": "movie",
-  "title": {
-    "ar": "Sahara",
-    "en": "Sahara"
+ "platform": "NF",
+ "id": "80161029",
+ "url": "https://www.netflix.com/sa/title/80161029",
+ "type": "movie",
+ "title": {
+  "ar": "Sahara",
+  "en": "Sahara"
+ },
+ "description": {
+  "ar": "عندما يقع حبه الجديد في براثن ثعبان شرير، ينطلق ثعبان الكوبرا الشاب برفقة العقرب صديقه المقرّب في مهمة إنقاذ جامحة في عرض الصحراء.",
+  "en": "When his new love is captured by an evil snake charmer, a young cobra and his scorpion best friend set out across the desert on a wild rescue mission."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZ2jQDAbVD5Yc2zCtaLyLfhnD2is_3CjAf3UOgQY_QcM5LJZKrHJlhSBd86YmS4u5QOxF9mSd2vXlfZO_sknrZuFkvyABwixnruNJgZmJp6LyxTe935JtHA2O-2eM80o8O-hzg.jpg?r=62f",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABcZyQwrY5d7IZog98A_cNKUGoYwcFXG75zWUVEgMwZbMS1NqvV6fim0V2bMpWsHXC9v4RdBn83In4hzsXvt435YQoyv4LWFFWWdq.jpg?r=97b",
+ "year": 2017,
+ "genres": [
+  "أطفال"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "روبرت نايلور"
   },
-  "description": {
-    "ar": "عندما يقع حبه الجديد في براثن ثعبان شرير، ينطلق ثعبان الكوبرا الشاب برفقة العقرب صديقه المقرّب في مهمة إنقاذ جامحة في عرض الصحراء.",
-    "en": "When his new love is captured by an evil snake charmer, a young cobra and his scorpion best friend set out across the desert on a wild rescue mission."
+  {
+   "name": "أنجيلا غالوبو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZ2jQDAbVD5Yc2zCtaLyLfhnD2is_3CjAf3UOgQY_QcM5LJZKrHJlhSBd86YmS4u5QOxF9mSd2vXlfZO_sknrZuFkvyABwixnruNJgZmJp6LyxTe935JtHA2O-2eM80o8O-hzg.jpg?r=62f",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أطفال"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "روبرت نايلور"
-    },
-    {
-      "name": "أنجيلا غالوبو"
-    },
-    {
-      "name": "دانيال بروتشو"
-    },
-    {
-      "name": "مارك هاوزر"
-    },
-    {
-      "name": "آندرو شيفر"
-    },
-    {
-      "name": "ماثيو ماكاي"
-    },
-    {
-      "name": "ريتشارد دومونت"
-    },
-    {
-      "name": "برادي موفات"
-    },
-    {
-      "name": "ريك جونز"
-    },
-    {
-      "name": "ناديا فيروتشي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:26:44+00:00"
+  {
+   "name": "دانيال بروتشو"
+  },
+  {
+   "name": "مارك هاوزر"
+  },
+  {
+   "name": "آندرو شيفر"
+  },
+  {
+   "name": "ماثيو ماكاي"
+  },
+  {
+   "name": "ريتشارد دومونت"
+  },
+  {
+   "name": "برادي موفات"
+  },
+  {
+   "name": "ريك جونز"
+  },
+  {
+   "name": "ناديا فيروتشي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "بيير كور",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:44:49+00:00"
 }

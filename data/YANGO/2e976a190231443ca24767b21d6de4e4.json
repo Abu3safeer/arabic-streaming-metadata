@@ -14,7 +14,11 @@
  "poster": "https://ott-avatars.akamaized.net/get-ott/236744/2a0000018e56bd416981df2dc963cc6abf4b/600x900",
  "backdrop": "https://ott-avatars.akamaized.net/get-ott/236744/2a0000018e56bd416981df2dc963cc6abf4b/816x459",
  "year": 2007,
- "genres": [],
+ "genres": [
+  "كوميديا",
+  "دراما",
+  "تاريخي"
+ ],
  "seasons_count": 1,
  "episodes_count": 28,
  "seasons": [
@@ -307,8 +311,20 @@
    "episodes_count": 28
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "أمل عرفة"
+  },
+  {
+   "name": "عابد فهد"
+  }
+ ],
+ "crew": [
+  {
+   "name": "عامر فهد",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:24:17+00:00"
+ "fetched_at": "2026-12-16T14:59:10+00:00"
 }

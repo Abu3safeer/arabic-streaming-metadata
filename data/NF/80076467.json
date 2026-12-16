@@ -1,31 +1,36 @@
 {
-  "platform": "NF",
-  "id": "80076467",
-  "url": "https://www.netflix.com/sa/title/80076467",
-  "type": "movie",
-  "title": {
-    "ar": "Jimmy Carr: Funny Business",
-    "en": "Jimmy Carr: Funny Business"
-  },
-  "description": {
-    "ar": "يطلق الكوميدي \"جيمي كار\" العنان لنكاته الماكرة مستعينًا بملامحه الجامدة في هذا العرض الذي بيعت تذاكره بالكامل في \"هامرسميث أبولو\" في المملكة المتحدة.",
-    "en": "British comedian Jimmy Carr unleashes his deadpan delivery and wickedly funny one-liners to a sold-out audience at the UK's Hammersmith Apollo."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABflTdx_lKe11U2omJLhoNXWybl-6BLJPaTaNKdCTqWJSNWylYk5yEGJYVzvMno6C2Po4KSGvlGIWFQ5sZg1gSjLF7ncYcJSZkX0WAncBeWz3gS-k7f7jNhOdeMpDO16tCEFJNw.jpg?r=186",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جيمي كار"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:46:24+00:00"
+ "platform": "NF",
+ "id": "80076467",
+ "url": "https://www.netflix.com/sa/title/80076467",
+ "type": "movie",
+ "title": {
+  "ar": "Jimmy Carr: Funny Business",
+  "en": "Jimmy Carr: Funny Business"
+ },
+ "description": {
+  "ar": "يطلق الكوميدي \"جيمي كار\" العنان لنكاته الماكرة مستعينًا بملامحه الجامدة في هذا العرض الذي بيعت تذاكره بالكامل في \"هامرسميث أبولو\" في المملكة المتحدة.",
+  "en": "British comedian Jimmy Carr unleashes his deadpan delivery and wickedly funny one-liners to a sold-out audience at the UK's Hammersmith Apollo."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABflTdx_lKe11U2omJLhoNXWybl-6BLJPaTaNKdCTqWJSNWylYk5yEGJYVzvMno6C2Po4KSGvlGIWFQ5sZg1gSjLF7ncYcJSZkX0WAncBeWz3gS-k7f7jNhOdeMpDO16tCEFJNw.jpg?r=186",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQKEws-8JU7l3qPojNeLqGAo-8zxaWFpWHKYXuJlJHCxTmVIdNyYY3Qvuer9z7UjTJDPiqiGvPtRRTsB03silTxhQCtFg2u_Fwdx.jpg?r=2c0",
+ "year": 2016,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جيمي كار"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سام رانتش",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:27:43+00:00"
 }

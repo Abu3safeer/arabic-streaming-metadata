@@ -1,31 +1,40 @@
 {
-  "platform": "NF",
-  "id": "81251389",
-  "url": "https://www.netflix.com/sa/title/81251389",
-  "type": "movie",
-  "title": {
-    "ar": "ثيو فون: عامّة الشعب",
-    "en": "Theo Von: Regular People"
+ "platform": "NF",
+ "id": "81251389",
+ "url": "https://www.netflix.com/sa/title/81251389",
+ "type": "movie",
+ "title": {
+  "ar": "ثيو فون: عامّة الشعب",
+  "en": "Theo Von: Regular People"
+ },
+ "description": {
+  "ar": "يشدّ الكوميدي، وصاحب البثّ الصوتي \"ثيو فون\"، معجبيه بقصص جامحة عن \"عامّة الشعب\" من وحي حياته في بلدة صغيرة ضمن هذا العرض الارتجالي الخاصّ.",
+  "en": "Comedian and podcaster Theo Von holds court with some wild tales about \"regular people\" from his small-town life in this stand-up special."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYpfcEFX7NAdpvcFXQJtce8dg6fs6z7YPM3zNB5CbTAOKfHPiUj3ZU21Xjxe1pdUSJEbcNbENTTp7Dktx3G2XTsoBsbnK6-I9OhoDaCopoVsI6NLZNmewLnrL_xJHNCbgZ-gag.jpg?r=815",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZi5tL_qFWDgVIP9e7ApS8SQfPTmFPIoKwBnl9QGDMSBSDrtS9eIlfn7x6-sWkq7xJGxKp_pR2HwOV6__jY9BDamMsR6C2e_bhw5.jpg?r=80a",
+ "year": 2021,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ثيو فون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "لويد ستانتون",
+   "job": "Director"
   },
-  "description": {
-    "ar": "يشدّ الكوميدي، وصاحب البثّ الصوتي \"ثيو فون\"، معجبيه بقصص جامحة عن \"عامّة الشعب\" من وحي حياته في بلدة صغيرة ضمن هذا العرض الارتجالي الخاصّ.",
-    "en": "Comedian and podcaster Theo Von holds court with some wild tales about \"regular people\" from his small-town life in this stand-up special."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYpfcEFX7NAdpvcFXQJtce8dg6fs6z7YPM3zNB5CbTAOKfHPiUj3ZU21Xjxe1pdUSJEbcNbENTTp7Dktx3G2XTsoBsbnK6-I9OhoDaCopoVsI6NLZNmewLnrL_xJHNCbgZ-gag.jpg?r=815",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ثيو فون"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:44:53+00:00"
+  {
+   "name": "بول توغود",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:00:36+00:00"
 }

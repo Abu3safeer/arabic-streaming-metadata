@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81400497",
-  "url": "https://www.netflix.com/sa/title/81400497",
-  "type": "movie",
-  "title": {
-    "ar": "تشيري وسمايل",
-    "en": "Words Bubble Up Like Soda Pop"
+ "platform": "NF",
+ "id": "81400497",
+ "url": "https://www.netflix.com/sa/title/81400497",
+ "type": "movie",
+ "title": {
+  "ar": "تشيري وسمايل",
+  "en": "Words Bubble Up Like Soda Pop"
+ },
+ "description": {
+  "ar": "في يوم مشمس ساطع، يلتقي فتًى خجول يعبّر عن نفسه بكتابة قصائد \"الهايكو\" بفتاة مرحة تفتقد إلى الثقة بذاتها، ومعًا يقضيان صيفًا قصيرًا ساحرًا.",
+  "en": "After meeting one bright, sunny day, a shy boy who expresses himself through haiku and a bubbly but self-conscious girl share a brief, magical summer."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABckl0sJMTYrxW8gNs5RfuVGdD7OS3674UREiIpc-GH-6xeoAk2zG_6wL1BiFrLhnSphEfi7zjso6NG_ydb_HULNF_iTJxPbCFJ-26Uq-5KfaiHorgnZtTLoKA7SvWOujnpW-XQ.jpg?r=a21",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcxdB8Qh3L2pEyksdI91rzyADIj5_kPk4viQ7GxoJ_wMwlnifVQ_z9SWK4bVo4XMLjfpxdV_dJwQGdC1wTnvGJ1w_39Fj1ODQyqd.jpg?r=56f",
+ "year": 2021,
+ "genres": [
+  "أنيمي"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "سوميغرو إيتشيكاوا"
   },
-  "description": {
-    "ar": "في يوم مشمس ساطع، يلتقي فتًى خجول يعبّر عن نفسه بكتابة قصائد \"الهايكو\" بفتاة مرحة تفتقد إلى الثقة بذاتها، ومعًا يقضيان صيفًا قصيرًا ساحرًا.",
-    "en": "After meeting one bright, sunny day, a shy boy who expresses himself through haiku and a bubbly but self-conscious girl share a brief, magical summer."
+  {
+   "name": "هانا سوغيساكي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABckl0sJMTYrxW8gNs5RfuVGdD7OS3674UREiIpc-GH-6xeoAk2zG_6wL1BiFrLhnSphEfi7zjso6NG_ydb_HULNF_iTJxPbCFJ-26Uq-5KfaiHorgnZtTLoKA7SvWOujnpW-XQ.jpg?r=a21",
-  "backdrop": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABckl0sJMTYrxW8gNs5RfuVGdD7OS3674UREiIpc-GH-6xeoAk2zG_6wL1BiFrLhnSphEfi7zjso6NG_ydb_HULNF_iTJxPbCFJ-26Uq-5KfaiHorgnZtTLoKA7SvWOujnpW-XQ.jpg?r=a21",
-  "year": null,
-  "genres": [
-    "أنيمي"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "سوميغرو إيتشيكاوا"
-    },
-    {
-      "name": "هانا سوغيساكي"
-    },
-    {
-      "name": "ميغومي هان"
-    },
-    {
-      "name": "ناتسوكي هني"
-    },
-    {
-      "name": "يويشيرو أومهارا"
-    },
-    {
-      "name": "ميغومي ناكاجيما"
-    },
-    {
-      "name": "سوميري موروهوشي"
-    },
-    {
-      "name": "هيروشي كامييا"
-    },
-    {
-      "name": "مايا ساكاموتو"
-    },
-    {
-      "name": "كويتشي ياماديرا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:49:53+00:00"
+  {
+   "name": "ميغومي هان"
+  },
+  {
+   "name": "ناتسوكي هني"
+  },
+  {
+   "name": "يويشيرو أومهارا"
+  },
+  {
+   "name": "ميغومي ناكاجيما"
+  },
+  {
+   "name": "سوميري موروهوشي"
+  },
+  {
+   "name": "هيروشي كامييا"
+  },
+  {
+   "name": "مايا ساكاموتو"
+  },
+  {
+   "name": "كويتشي ياماديرا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كيوهي إيشيغورو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:29:46+00:00"
 }

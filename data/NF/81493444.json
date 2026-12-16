@@ -1,27 +1,32 @@
 {
-  "platform": "NF",
-  "id": "81493444",
-  "url": "https://www.netflix.com/sa/title/81493444",
-  "type": "movie",
-  "title": {
-    "ar": "كباتن الزعتري",
-    "en": "Captains of Za'atari"
-  },
-  "description": {
-    "ar": "يحلم صديقان سوريّان، عالقان في مخيّم \"الزعتري\" للاجئين في \"الأردن\"، بأن يصبحا لاعبي كرة قدم محترفَين… إلى أن يحصلا على فرصة تغيّر حياتيهما.",
-    "en": "Stuck in Jordan’s Za'atari Refugee Camp, a pair of Syrian friends with dreams of becoming professional footballers score a life-changing opportunity."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfdXNQk8baIB5DQpEiuwVW1bVp8XNKnrF2oEvHyOn1tzq3WC0-giTMYsWK2brMScF07br8NLr3XCVh9X0VZMbhSjoaahA9AlYdrN.jpg?r=55a",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:55:36+00:00"
+ "platform": "NF",
+ "id": "81493444",
+ "url": "https://www.netflix.com/sa/title/81493444",
+ "type": "movie",
+ "title": {
+  "ar": "كباتن الزعتري",
+  "en": "Captains of Za'atari"
+ },
+ "description": {
+  "ar": "يحلم صديقان سوريّان، عالقان في مخيّم \"الزعتري\" للاجئين في \"الأردن\"، بأن يصبحا لاعبي كرة قدم محترفَين… إلى أن يحصلا على فرصة تغيّر حياتيهما.",
+  "en": "Stuck in Jordan’s Za'atari Refugee Camp, a pair of Syrian friends with dreams of becoming professional footballers score a life-changing opportunity."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfdXNQk8baIB5DQpEiuwVW1bVp8XNKnrF2oEvHyOn1tzq3WC0-giTMYsWK2brMScF07br8NLr3XCVh9X0VZMbhSjoaahA9AlYdrN.jpg?r=55a",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABU5VWqKbsSX-rMePiMMrVNazN25j2JW1bg6NR84mj5nnMyGkmkHJIiB7G3pwRv5W97d9a2NqPBaKAifbQs6jtubZ1QgPs370lPP4.jpg?r=b46",
+ "year": 2021,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [],
+ "crew": [
+  {
+   "name": "علي العربي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:13:13+00:00"
 }

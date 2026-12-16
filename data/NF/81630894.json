@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81630894",
-  "url": "https://www.netflix.com/sa/title/81630894",
-  "type": "movie",
-  "title": {
-    "ar": "خدعة الحب",
-    "en": "The Love Scam"
+ "platform": "NF",
+ "id": "81630894",
+ "url": "https://www.netflix.com/sa/title/81630894",
+ "type": "movie",
+ "title": {
+  "ar": "خدعة الحب",
+  "en": "The Love Scam"
+ },
+ "description": {
+  "ar": "حين يغرق شقيقان في الديون، يعمدان إلى وضع خطة لخداع وريثة ثرية وإنقاذ منزلهما في \"نابولي\"... لكن سرعان ما يعقّد الحب غير المتوقع ذلك المخطط الاحتيالي.",
+  "en": "Drowning in debt, two brothers concoct a plan to scam a wealthy heiress and save their home in Naples — but unexpected love soon complicates the scheme."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRzvpaTbJEkVEJU4J_pwulaM3KT_vlor_4Cl15ODKXz6JN_B8fIgpzy62QR92QI5YLIfWHKE6JhSyCGBKDJ18iayGcvwI-HjhBcAAKlBYnW-6liraBBrEDUAGDlROM-BNCEmbQ.jpg?r=c63",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVMYg5GWCJq03vmggGeU8Owk7tb1VjxiaxYRB9fBaZCtp0QXop63zPvzijEt49uQC3qenNS1I4rhybUj3LCnJG6XQ_A33WxF7iJw.jpg?r=3da",
+ "year": 2025,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أنطونيو فوليتو"
   },
-  "description": {
-    "ar": "حين يغرق شقيقان في الديون، يعمدان إلى وضع خطة لخداع وريثة ثرية وإنقاذ منزلهما في \"نابولي\"... لكن سرعان ما يعقّد الحب غير المتوقع ذلك المخطط الاحتيالي.",
-    "en": "Drowning in debt, two brothers concoct a plan to scam a wealthy heiress and save their home in Naples — but unexpected love soon complicates the scheme."
+  {
+   "name": "لاورا أدرياني"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRzvpaTbJEkVEJU4J_pwulaM3KT_vlor_4Cl15ODKXz6JN_B8fIgpzy62QR92QI5YLIfWHKE6JhSyCGBKDJ18iayGcvwI-HjhBcAAKlBYnW-6liraBBrEDUAGDlROM-BNCEmbQ.jpg?r=c63",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVMYg5GWCJq03vmggGeU8Owk7tb1VjxiaxYRB9fBaZCtp0QXop63zPvzijEt49uQC3qenNS1I4rhybUj3LCnJG6XQ_A33WxF7iJw.jpg?r=3da",
-  "year": 2025,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أنطونيو فوليتو"
-    },
-    {
-      "name": "لاورا أدرياني"
-    },
-    {
-      "name": "فينشينزو نيمولاتو"
-    },
-    {
-      "name": "سافيريو بيكوتسي"
-    },
-    {
-      "name": "فينشينسو بيكوتسي"
-    },
-    {
-      "name": "لوريس دي لونا"
-    },
-    {
-      "name": "بياجو مانا"
-    },
-    {
-      "name": "روبرتو دي فرانشيسكو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:38:59+00:00"
+  {
+   "name": "فينشينزو نيمولاتو"
+  },
+  {
+   "name": "سافيريو بيكوتسي"
+  },
+  {
+   "name": "فينشينسو بيكوتسي"
+  },
+  {
+   "name": "لوريس دي لونا"
+  },
+  {
+   "name": "بياجو مانا"
+  },
+  {
+   "name": "روبرتو دي فرانشيسكو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أومبيرتو ريتشوني كارتيني",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:23:04+00:00"
 }

@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "70272284",
-  "url": "https://www.netflix.com/sa/title/70272284",
-  "type": "movie",
-  "title": {
-    "ar": "العودة للوطن",
-    "en": "Home Run"
+ "platform": "NF",
+ "id": "70272284",
+ "url": "https://www.netflix.com/sa/title/70272284",
+ "type": "movie",
+ "title": {
+  "ar": "العودة للوطن",
+  "en": "Home Run"
+ },
+ "description": {
+  "ar": "بعد فترة قضاها في مركز إعادة التأهيل، يبدأ نجم بيسبول محترف سابق طريقه إلى الخلاص أثناء تدريبه فريق الصغار التابع لبلدته.",
+  "en": "After a stint in rehab, an ex-pro baseball star begins his road to redemption while coaching his hometown Little League team."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSxlzo4flaMro-poh15fsKHh9cc2ZMD7sc7GRim9VQdqjbPyrPl_UGhz5xQyzizIQkU6tTsjspWiRIbMsf3_0MBU4--F48n99fCS.jpg?r=457",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABW6jspclD6eVjVWBCVpT8_oMKfd6H4vZUfib5GtLayxhrFju_xV62ubcTb0Pt8k1cKhVMZeRWrcJEleWZyY47d27kLxiH5SUHT3U.jpg?r=2ca",
+ "year": 2013,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "سكوت إلرود"
   },
-  "description": {
-    "ar": "بعد فترة قضاها في مركز إعادة التأهيل، يبدأ نجم بيسبول محترف سابق طريقه إلى الخلاص أثناء تدريبه فريق الصغار التابع لبلدته.",
-    "en": "After a stint in rehab, an ex-pro baseball star begins his road to redemption while coaching his hometown Little League team."
+  {
+   "name": "دوريان براون فام"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSxlzo4flaMro-poh15fsKHh9cc2ZMD7sc7GRim9VQdqjbPyrPl_UGhz5xQyzizIQkU6tTsjspWiRIbMsf3_0MBU4--F48n99fCS.jpg?r=457",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABTF1fp-TIKyVNumSFIkDTWl1hogS8BqilQ-eAca8bUdDCfnKeng4nwwOpjnZx9PYCCKyFfubND4OoeiKDtXcFF9wDDUVVeGNQXOF.jpg?r=281",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "سكوت إلرود"
-    },
-    {
-      "name": "دوريان براون فام"
-    },
-    {
-      "name": "تشارلز هنري وايسون"
-    },
-    {
-      "name": "جيمس ديفوتي"
-    },
-    {
-      "name": "نيكول لي"
-    },
-    {
-      "name": "خوان مارتينيز"
-    },
-    {
-      "name": "درو واترز"
-    },
-    {
-      "name": "روبرت بيترز"
-    },
-    {
-      "name": "فيفيكا أ. فوكس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:41:28+00:00"
+  {
+   "name": "تشارلز هنري وايسون"
+  },
+  {
+   "name": "جيمس ديفوتي"
+  },
+  {
+   "name": "نيكول لي"
+  },
+  {
+   "name": "خوان مارتينيز"
+  },
+  {
+   "name": "درو واترز"
+  },
+  {
+   "name": "روبرت بيترز"
+  },
+  {
+   "name": "فيفيكا أ. فوكس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ديفيد بويد",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:24:44+00:00"
 }

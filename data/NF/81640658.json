@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81640658",
-  "url": "https://www.netflix.com/sa/title/81640658",
-  "type": "movie",
-  "title": {
-    "ar": "Spilt Gravy on Rice",
-    "en": "Spilt Gravy on Rice"
+ "platform": "NF",
+ "id": "81640658",
+ "url": "https://www.netflix.com/sa/title/81640658",
+ "type": "movie",
+ "title": {
+  "ar": "Spilt Gravy on Rice",
+  "en": "Spilt Gravy on Rice"
+ },
+ "description": {
+  "ar": "Turmoil ensues when a dying journalist hosts his five estranged children for dinner to chew over unresolved issues.",
+  "en": "Turmoil ensues when a dying journalist hosts his five estranged children for dinner to chew over unresolved issues."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABY2_0S4zd_h_TLmiej4hgx76x54_1Rt4t0vIFbswMGKhjzOdPSovmPQ5xlJKeBp8x3RLFP7myCflUgUMj65Dq_5Gof8hf3IvnNNx.jpg?r=7f6",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQqWw8cqKQozTm6CXQJRYCwQmAvJTnt6dUGVlxyXwCDeK9kQbP63a5DMsa0973uz5VkYyLMy065hGtFSjGkHSs1M2MTGShLlaGAI.jpg?r=f4e",
+ "year": 2022,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "رحيم رزالي"
   },
-  "description": {
-    "ar": "Turmoil ensues when a dying journalist hosts his five estranged children for dinner to chew over unresolved issues.",
-    "en": "Turmoil ensues when a dying journalist hosts his five estranged children for dinner to chew over unresolved issues."
+  {
+   "name": "Juliana Ibrahim"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABY2_0S4zd_h_TLmiej4hgx76x54_1Rt4t0vIFbswMGKhjzOdPSovmPQ5xlJKeBp8x3RLFP7myCflUgUMj65Dq_5Gof8hf3IvnNNx.jpg?r=7f6",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQqWw8cqKQozTm6CXQJRYCwQmAvJTnt6dUGVlxyXwCDeK9kQbP63a5DMsa0973uz5VkYyLMy065hGtFSjGkHSs1M2MTGShLlaGAI.jpg?r=f4e",
-  "year": 2022,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "رحيم رزالي"
-    },
-    {
-      "name": "Juliana Ibrahim"
-    },
-    {
-      "name": "Bernice Chauly"
-    },
-    {
-      "name": "Zahim Albakri"
-    },
-    {
-      "name": "Sean Ghazi"
-    },
-    {
-      "name": "Na'a Murad"
-    },
-    {
-      "name": "حارث إسكندر"
-    },
-    {
-      "name": "Junji Delfino"
-    },
-    {
-      "name": "Joelah Charles"
-    },
-    {
-      "name": "Bernie Chan"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:05:01+00:00"
+  {
+   "name": "Bernice Chauly"
+  },
+  {
+   "name": "Zahim Albakri"
+  },
+  {
+   "name": "Sean Ghazi"
+  },
+  {
+   "name": "Na'a Murad"
+  },
+  {
+   "name": "حارث إسكندر"
+  },
+  {
+   "name": "Junji Delfino"
+  },
+  {
+   "name": "Joelah Charles"
+  },
+  {
+   "name": "Bernie Chan"
+  }
+ ],
+ "crew": [
+  {
+   "name": "Zahim Albakri",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:23:50+00:00"
 }

@@ -13,12 +13,12 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/OHHUMNAVATUMDENASAATHMERAY2026S01E127HI/OHHUMNAVATUMDENASAATHMERAY2026S01E127HI-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/OHHUMNAVATUMDENASAATHMERAY2026S01E127HI/OHHUMNAVATUMDENASAATHMERAY2026S01E127HI-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2026,
  "genres": [
   "دراما"
  ],
  "seasons_count": 2,
- "episodes_count": 98,
+ "episodes_count": 100,
  "seasons": [
   {
    "number": 1,
@@ -884,9 +884,19 @@
      "url": null,
      "duration_sec": 1271,
      "air_date": null
+    },
+    {
+     "number": 213,
+     "id": "839191080343",
+     "title": "الحلقة 213",
+     "description": "تحمل الفنانة 'أباراجيتا' ماضيا مريرا، بينما يغلق رجل الأعمال 'راكشيت' قلبه أمام الحب، حتى تجمعهما الصدفة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/OHHUMNAVATUMDENASAATHMERAY2026S01E213HI/OHHUMNAVATUMDENASAATHMERAY2026S01E213HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1289,
+     "air_date": null
     }
    ],
-   "episodes_count": 86
+   "episodes_count": 87
   },
   {
    "number": 2,
@@ -1012,13 +1022,36 @@
      "url": null,
      "duration_sec": 1319,
      "air_date": null
+    },
+    {
+     "number": 13,
+     "id": "836686376320",
+     "title": "الحلقة 13",
+     "description": "تحمل الفنانة 'أباراجيتا' ماضيا مريرا، بينما يغلق رجل الأعمال 'راكشيت' قلبه أمام الحب، حتى تجمعهما الصدفة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/OHHUMNAVATUMDENASAATHMERAY2026S02E013HI/OHHUMNAVATUMDENASAATHMERAY2026S02E013HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1519,
+     "air_date": null
     }
    ],
-   "episodes_count": 12
+   "episodes_count": 13
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "سريتي جها"
+  },
+  {
+   "name": "شبير أهلوواليا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "براتيك شارما",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:15:21+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:17:45+00:00"
 }

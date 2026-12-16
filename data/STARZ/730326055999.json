@@ -13,12 +13,12 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNSHEIKHZAYEDFESTIVALY2025S02E001AR/ADMNSHEIKHZAYEDFESTIVALY2025S02E001AR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNSHEIKHZAYEDFESTIVALY2025S02E001AR/ADMNSHEIKHZAYEDFESTIVALY2025S02E001AR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2025,
  "genres": [
   "ثقافي"
  ],
  "seasons_count": 2,
- "episodes_count": 81,
+ "episodes_count": 82,
  "seasons": [
   {
    "number": 1,
@@ -842,13 +842,33 @@
      "url": null,
      "duration_sec": 3600,
      "air_date": null
+    },
+    {
+     "number": 27,
+     "id": "836405288429",
+     "title": "الحلقة 27",
+     "description": "اكتشف التراث الثقافي والتقاليد والفعاليات الترفيهية التي يقدمها مهرجان الشيخ زايد في أبوظبي.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNSHEIKHZAYEDFESTIVALY2025S02E027AR/ADMNSHEIKHZAYEDFESTIVALY2025S02E027AR-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 3600,
+     "air_date": null
     }
    ],
-   "episodes_count": 26
+   "episodes_count": 27
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "متعدد"
+  }
+ ],
+ "crew": [
+  {
+   "name": "غير محدد",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:21:13+00:00"
+ "content_rating": "7",
+ "fetched_at": "2026-12-16T14:23:36+00:00"
 }

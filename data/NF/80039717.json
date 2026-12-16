@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80039717",
-  "url": "https://www.netflix.com/sa/title/80039717",
-  "type": "movie",
-  "title": {
-    "ar": "Crouching Tiger, Hidden Dragon: Sword of Destiny",
-    "en": "Crouching Tiger, Hidden Dragon: Sword of Destiny"
+ "platform": "NF",
+ "id": "80039717",
+ "url": "https://www.netflix.com/sa/title/80039717",
+ "type": "movie",
+ "title": {
+  "ar": "Crouching Tiger, Hidden Dragon: Sword of Destiny",
+  "en": "Crouching Tiger, Hidden Dragon: Sword of Destiny"
+ },
+ "description": {
+  "ar": "تخرج المحاربة الشهيرة \"يو شو ليان\" من سباتها لتحمي السيف الأسطوري الأخضر من براثن سيد الحروب الدنيئ \"هايدز داي\".",
+  "en": "Renowned warrior Yu Shu-Lien comes out of retirement to keep the legendary Green Destiny sword away from villainous warlord Hades Dai."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABa4MeP3ZFYRpgaN6hMZm7S-0UBQhPAN4gtJmwKnuM_Ag3YdAlIHAh-_AXoFJqQ3L7XQyZOlxDlEWzVBH5iNvg5jv9wJsEIvvTHNYqfs5KClUxdzD-gsj4q52Be5NDGVy-V0NOQ.jpg?r=ee0",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABbjCFZawQ3gZDKRoqVH7B4i-DJr5-60CjIzc9clA3Py8UiCJ9f27VLQ-Dniggh8FMF2-voxxfNv4l6-lSM0nJRUfP96N1psj0djP.jpg?r=4d7",
+ "year": 2016,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ميشيل يوه"
   },
-  "description": {
-    "ar": "تخرج المحاربة الشهيرة \"يو شو ليان\" من سباتها لتحمي السيف الأسطوري الأخضر من براثن سيد الحروب الدنيئ \"هايدز داي\".",
-    "en": "Renowned warrior Yu Shu-Lien comes out of retirement to keep the legendary Green Destiny sword away from villainous warlord Hades Dai."
+  {
+   "name": "دوني ين"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABa4MeP3ZFYRpgaN6hMZm7S-0UBQhPAN4gtJmwKnuM_Ag3YdAlIHAh-_AXoFJqQ3L7XQyZOlxDlEWzVBH5iNvg5jv9wJsEIvvTHNYqfs5KClUxdzD-gsj4q52Be5NDGVy-V0NOQ.jpg?r=ee0",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABYD9o4-rPwoGJx9jeX55ExJlm9GIpRlbi8__Cdsf99WzKk5iRpjrs4_AD_WYtzzomAad6JFtbQWTdpByUlaA9r7PqlI_U0_aJJZj.jpg?r=2ec",
-  "year": 2016,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ميشيل يوه"
-    },
-    {
-      "name": "دوني ين"
-    },
-    {
-      "name": "هاري شم جونيور"
-    },
-    {
-      "name": "ناتاشا ليو بورديزو"
-    },
-    {
-      "name": "جيسون سكوت لي"
-    },
-    {
-      "name": "يوجينيا يوان"
-    },
-    {
-      "name": "روجر يوان"
-    },
-    {
-      "name": "جوجو تشان سيتو"
-    },
-    {
-      "name": "كريس بانغ"
-    },
-    {
-      "name": "وون يونغ بارك"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:41:31+00:00"
+  {
+   "name": "هاري شم جونيور"
+  },
+  {
+   "name": "ناتاشا ليو بورديزو"
+  },
+  {
+   "name": "جيسون سكوت لي"
+  },
+  {
+   "name": "يوجينيا يوان"
+  },
+  {
+   "name": "روجر يوان"
+  },
+  {
+   "name": "جوجو تشان سيتو"
+  },
+  {
+   "name": "كريس بانغ"
+  },
+  {
+   "name": "وون يونغ بارك"
+  }
+ ],
+ "crew": [
+  {
+   "name": "يوين وو بينغ",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:24:46+00:00"
 }

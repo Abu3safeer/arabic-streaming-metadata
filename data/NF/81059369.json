@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "81059369",
-  "url": "https://www.netflix.com/sa/title/81059369",
-  "type": "movie",
-  "title": {
-    "ar": "‏21 جسرًا",
-    "en": "21 Bridges"
+ "platform": "NF",
+ "id": "81059369",
+ "url": "https://www.netflix.com/sa/title/81059369",
+ "type": "movie",
+ "title": {
+  "ar": "‏21 جسرًا",
+  "en": "21 Bridges"
+ },
+ "description": {
+  "ar": "بعد وضع خطة جريئة ومُحكمة لإغلاق \"مانهاتن\"، يسابق محقق الزمن للقبض على مجرمَيْن أقدما على قتل شرطي... فيكتشف أمرًا صادمًا.",
+  "en": "Armed with a bold plan to lock down Manhattan, a detective on a mission races against time to catch two cop killers — and makes a shocking discovery."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcfSLFiWvwuJkfxwhC8kVEnZAJtPUkrvfMBW3hu543bPB172kx-lVlS-vxZBT0H72RTW78K6PAExgGbPYXgzMM9Q0TdnzQhGLbMz.jpg?r=eca",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTqdPyECJJU_dWPyMPFDev5R62K6LlS1qnkXqe1ZRMy9-Kgw0up-RIPaCSuV4uXJjnGXJzKSxUzt1NW8csB0wTwVhfRzyuudvzgZ.jpg?r=48a",
+ "year": 2019,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "شادويك بوسمان"
   },
-  "description": {
-    "ar": "بعد وضع خطة جريئة ومُحكمة لإغلاق \"مانهاتن\"، يسابق محقق الزمن للقبض على مجرمَيْن أقدما على قتل شرطي... فيكتشف أمرًا صادمًا.",
-    "en": "Armed with a bold plan to lock down Manhattan, a detective on a mission races against time to catch two cop killers — and makes a shocking discovery."
+  {
+   "name": "سينا ميلير"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcfSLFiWvwuJkfxwhC8kVEnZAJtPUkrvfMBW3hu543bPB172kx-lVlS-vxZBT0H72RTW78K6PAExgGbPYXgzMM9Q0TdnzQhGLbMz.jpg?r=eca",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "شادويك بوسمان"
-    },
-    {
-      "name": "سينا ميلير"
-    },
-    {
-      "name": "جاي. كاي. سيمنز"
-    },
-    {
-      "name": "تايلور كيتش"
-    },
-    {
-      "name": "ستيفان جيمس"
-    },
-    {
-      "name": "كيث ديفيد"
-    },
-    {
-      "name": "ألكسندر صديق"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:06:20+00:00"
+  {
+   "name": "جاي. كاي. سيمنز"
+  },
+  {
+   "name": "تايلور كيتش"
+  },
+  {
+   "name": "ستيفان جيمس"
+  },
+  {
+   "name": "كيث ديفيد"
+  },
+  {
+   "name": "ألكسندر صديق"
+  }
+ ],
+ "crew": [
+  {
+   "name": "بريان كيرك",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:25:16+00:00"
 }

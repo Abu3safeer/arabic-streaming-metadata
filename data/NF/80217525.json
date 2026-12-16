@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80217525",
-  "url": "https://www.netflix.com/sa/title/80217525",
-  "type": "movie",
-  "title": {
-    "ar": "سنة التخرّج",
-    "en": "Senior Year"
+ "platform": "NF",
+ "id": "80217525",
+ "url": "https://www.netflix.com/sa/title/80217525",
+ "type": "movie",
+ "title": {
+  "ar": "سنة التخرّج",
+  "en": "Senior Year"
+ },
+ "description": {
+  "ar": "تدخل مشجّعة في غيبوبة لعشرين عامًا بعد فشل حركة خطيرة، وتستفيق في السابعة والثلاثين مستعدة لتحقيق حلم الثانوية… أن تتوّج ملكة لحفل التخرّج.",
+  "en": "A cheerleading stunt gone wrong landed her in a 20-year coma. Now she's 37, newly awake and ready to live out her high school dream: becoming prom queen."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTMYPhavzudbxDZLtqYB8FDQWlEdV314SqBX18pEMn0a32yrJDGsIACqgCYd373OH0omYrtHFLkg-nYyNERMK_asc-OxUJX6AmgD0blPT_o5Ve-hniq-vPq4od9d-SMtZKqTxQ.jpg?r=b18",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABel0MiAQRn53gzaLPi0XHbqBIQKkTrmMmjE6cLp9F9X_y-1u7CAhfpUjkDjv2A2f3Z199RohEzlSOJEo5S1ZkKncwCmwyCTLhIUU.jpg?r=df5",
+ "year": 2022,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ريبل ويلسون"
   },
-  "description": {
-    "ar": "تدخل مشجّعة في غيبوبة لعشرين عامًا بعد فشل حركة خطيرة، وتستفيق في السابعة والثلاثين مستعدة لتحقيق حلم الثانوية… أن تتوّج ملكة لحفل التخرّج.",
-    "en": "A cheerleading stunt gone wrong landed her in a 20-year coma. Now she's 37, newly awake and ready to live out her high school dream: becoming prom queen."
+  {
+   "name": "زوي تشاو"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTMYPhavzudbxDZLtqYB8FDQWlEdV314SqBX18pEMn0a32yrJDGsIACqgCYd373OH0omYrtHFLkg-nYyNERMK_asc-OxUJX6AmgD0blPT_o5Ve-hniq-vPq4od9d-SMtZKqTxQ.jpg?r=b18",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABeD0ohA_sxeRaJcg5wH11j7aGu5xM7RvPrigeOf1qIIFS-qWlHg476NW7QQew0W-kqLEcJbhsz_-KzWursi-dofxPpjQ5qqaRKJ0.jpg?r=8f1",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ريبل ويلسون"
-    },
-    {
-      "name": "زوي تشاو"
-    },
-    {
-      "name": "سام ريتشاردسون"
-    },
-    {
-      "name": "ماري هولاند"
-    },
-    {
-      "name": "جاستين هارتلي"
-    },
-    {
-      "name": "كريس بارنيل"
-    },
-    {
-      "name": "أنغاري رايس"
-    },
-    {
-      "name": "مايكل سيمينو"
-    },
-    {
-      "name": "جيريمي راي تيلور"
-    },
-    {
-      "name": "براندون سكوت جونز"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:01:57+00:00"
+  {
+   "name": "سام ريتشاردسون"
+  },
+  {
+   "name": "ماري هولاند"
+  },
+  {
+   "name": "جاستين هارتلي"
+  },
+  {
+   "name": "كريس بارنيل"
+  },
+  {
+   "name": "أنغاري رايس"
+  },
+  {
+   "name": "مايكل سيمينو"
+  },
+  {
+   "name": "جيريمي راي تيلور"
+  },
+  {
+   "name": "براندون سكوت جونز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أليكس هاردكاسل",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:20:28+00:00"
 }

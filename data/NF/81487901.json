@@ -1,27 +1,36 @@
 {
-  "platform": "NF",
-  "id": "81487901",
-  "url": "https://www.netflix.com/sa/title/81487901",
-  "type": "movie",
-  "title": {
-    "ar": "Orgasm Inc: The Story of OneTaste",
-    "en": "Orgasm Inc: The Story of OneTaste"
+ "platform": "NF",
+ "id": "81487901",
+ "url": "https://www.netflix.com/sa/title/81487901",
+ "type": "movie",
+ "title": {
+  "ar": "Orgasm Inc: The Story of OneTaste",
+  "en": "Orgasm Inc: The Story of OneTaste"
+ },
+ "description": {
+  "ar": "تكتسب شركة تهتمّ بالصحّة الجنسية الشهرة والمتابعين لأجل ممارستها لـ\"تأمل النشوة\" حتى يتقدّم أعضاء بادّعاءات مقلقة.",
+  "en": "A sexual wellness company gains fame and followers for its practice of \"orgasmic meditation\" — until members come forward with disturbing allegations."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbSJqJdf8DiIWs2-JDC-ApuUU8-x9ZDnhjB0fUcSCaitzXBHlqrIG6NXLwzHjMrf4hxM3JL0SAJOkUC857wqmLmpMDN79gm4Af9hbiq1gKXVsJgZELoBvNAykM8kS6h3Q4ZJ4Q.jpg?r=f3e",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaa7WZU12oq9jYZZYCszOQpPKiaK0qgAJt2brrOlsW7dEjLF_VAO8sL-lF2u_Qxo6wB7_59joKwu3TRRWfUcASxyRHb25wtfc7SX.jpg?r=784",
+ "year": 2022,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [],
+ "crew": [
+  {
+   "name": "سارا غيبسون",
+   "job": "Director"
   },
-  "description": {
-    "ar": "تكتسب شركة تهتمّ بالصحّة الجنسية الشهرة والمتابعين لأجل ممارستها لـ\"تأمل النشوة\" حتى يتقدّم أعضاء بادّعاءات مقلقة.",
-    "en": "A sexual wellness company gains fame and followers for its practice of \"orgasmic meditation\" — until members come forward with disturbing allegations."
-  },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbSJqJdf8DiIWs2-JDC-ApuUU8-x9ZDnhjB0fUcSCaitzXBHlqrIG6NXLwzHjMrf4hxM3JL0SAJOkUC857wqmLmpMDN79gm4Af9hbiq1gKXVsJgZELoBvNAykM8kS6h3Q4ZJ4Q.jpg?r=f3e",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaa7WZU12oq9jYZZYCszOQpPKiaK0qgAJt2brrOlsW7dEjLF_VAO8sL-lF2u_Qxo6wB7_59joKwu3TRRWfUcASxyRHb25wtfc7SX.jpg?r=784",
-  "year": 2022,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:52:27+00:00"
+  {
+   "name": "سلون كلفين",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:31:39+00:00"
 }

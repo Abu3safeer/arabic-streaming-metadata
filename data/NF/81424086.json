@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "81424086",
-  "url": "https://www.netflix.com/sa/title/81424086",
-  "type": "movie",
-  "title": {
-    "ar": "أولئك الذين يتمنون موتي",
-    "en": "Those Who Wish Me Dead"
+ "platform": "NF",
+ "id": "81424086",
+ "url": "https://www.netflix.com/sa/title/81424086",
+ "type": "movie",
+ "title": {
+  "ar": "أولئك الذين يتمنون موتي",
+  "en": "Those Who Wish Me Dead"
+ },
+ "description": {
+  "ar": "تعمل مظلّية حرائق في الغابات، يطاردها ماضيها، على إرشاد صبي عبر العواصف الرعدية والحرائق البرية والتضاريس الوعرة لإنقاذه من قاتلين يُلاحقانه.",
+  "en": "A smokejumper haunted by her past guides a boy through lightning storms, wildfires and rough terrain to save him from a pair of assassins."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVk_WtbaZwZFyGN6HeLP-INs6p4PWkTC2Fg_S9kjuDm4fFkSvBHg0XstL1b28v-t96s5pdmSfPfDeG5WUbDRy7vz8-vGQFMuMe3DcCtDt7izdmsD7z8sw_OPF-_adiK8-rU6Wl36vnRImX0rYx5ZrFHLTvQATW-oCeMvLHLboKSgNwRVy5gmqA8tbIgjonBwdGfW8Au6KOxxKZ6V3C0P_5cvpi-LHY9CN8QXKrTPAKuDer8MWpG7iQXFdL-v-wYhVCJo3VAWc28hy_VsXSwuHj164_juOHkSqtHmbBHxjxVwFPDHpLl-QvBT1WacIRNz-3aH5zl_UpVeigw.jpg?r=618",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbw9mZQjiKM86cQ8snVjRQbX26t9i30XAiIN4IK5NzE1K-ONoizIhp95azYT1TUC4Jq13UT4E6bLFPlcyaPUOmXrJ8CAcGEPXoEs.jpg?r=733",
+ "year": 2021,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أنجلينا جولي"
   },
-  "description": {
-    "ar": "تعمل مظلّية حرائق في الغابات، يطاردها ماضيها، على إرشاد صبي عبر العواصف الرعدية والحرائق البرية والتضاريس الوعرة لإنقاذه من قاتلين يُلاحقانه.",
-    "en": "A smokejumper haunted by her past guides a boy through lightning storms, wildfires and rough terrain to save him from a pair of assassins."
+  {
+   "name": "فين ليتل"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVk_WtbaZwZFyGN6HeLP-INs6p4PWkTC2Fg_S9kjuDm4fFkSvBHg0XstL1b28v-t96s5pdmSfPfDeG5WUbDRy7vz8-vGQFMuMe3DcCtDt7izdmsD7z8sw_OPF-_adiK8-rU6Wl36vnRImX0rYx5ZrFHLTvQATW-oCeMvLHLboKSgNwRVy5gmqA8tbIgjonBwdGfW8Au6KOxxKZ6V3C0P_5cvpi-LHY9CN8QXKrTPAKuDer8MWpG7iQXFdL-v-wYhVCJo3VAWc28hy_VsXSwuHj164_juOHkSqtHmbBHxjxVwFPDHpLl-QvBT1WacIRNz-3aH5zl_UpVeigw.jpg?r=618",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbw9mZQjiKM86cQ8snVjRQbX26t9i30XAiIN4IK5NzE1K-ONoizIhp95azYT1TUC4Jq13UT4E6bLFPlcyaPUOmXrJ8CAcGEPXoEs.jpg?r=733",
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أنجلينا جولي"
-    },
-    {
-      "name": "فين ليتل"
-    },
-    {
-      "name": "جون بيرنثال"
-    },
-    {
-      "name": "نيكولاس هولت"
-    },
-    {
-      "name": "آيدن غيلن"
-    },
-    {
-      "name": "جيك ويبر"
-    },
-    {
-      "name": "ميدينا سنغور"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:05:38+00:00"
+  {
+   "name": "جون بيرنثال"
+  },
+  {
+   "name": "نيكولاس هولت"
+  },
+  {
+   "name": "آيدن غيلن"
+  },
+  {
+   "name": "جيك ويبر"
+  },
+  {
+   "name": "ميدينا سنغور"
+  }
+ ],
+ "crew": [
+  {
+   "name": "تايلور شيريدان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:39:50+00:00"
 }

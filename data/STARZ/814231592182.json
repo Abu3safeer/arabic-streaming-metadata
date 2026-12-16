@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/Sony/INDIANGAMESHOWCATCHUPY2026S02E013/INDIANGAMESHOWCATCHUPY2026S02E013-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/Sony/INDIANGAMESHOWCATCHUPY2026S02E013/INDIANGAMESHOWCATCHUPY2026S02E013-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2026,
  "genres": [
   "إعادة العرض",
   "ألعاب ومنافسات"
@@ -26,16 +26,6 @@
    "id": null,
    "title": null,
    "episodes": [
-    {
-     "number": 80,
-     "id": "836682791976",
-     "title": "الحلقة 80",
-     "description": "يتنافس نخبة من أشهر النجوم في سلسلة من الألعاب الغريبة والتحديات الكوميدية غير المتوقعة. من يستطيع الصمود أمام مقالب 'بهارتي وهارش' والعودة بالجوائز الكبرى؟",
-     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Sony/INDIANGAMESHOWCATCHUPY2026S02E080/INDIANGAMESHOWCATCHUPY2026S02E080-landscape-poster-v2.jpg",
-     "url": null,
-     "duration_sec": 3540,
-     "air_date": null
-    },
     {
      "number": 81,
      "id": "836682279975",
@@ -65,13 +55,36 @@
      "url": null,
      "duration_sec": 3360,
      "air_date": null
+    },
+    {
+     "number": 84,
+     "id": "836681768090",
+     "title": "الحلقة 84",
+     "description": "يتنافس نخبة من أشهر النجوم في سلسلة من الألعاب الغريبة والتحديات الكوميدية غير المتوقعة. من يستطيع الصمود أمام مقالب 'بهارتي وهارش' والعودة بالجوائز الكبرى؟",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/Sony/INDIANGAMESHOWCATCHUPY2026S02E084/INDIANGAMESHOWCATCHUPY2026S02E084-landscape-poster-v2.jpg",
+     "url": null,
+     "duration_sec": 3540,
+     "air_date": null
     }
    ],
    "episodes_count": 4
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "بارتي سينج"
+  },
+  {
+   "name": "هارش ليمباتشيا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "هارش ليمباتشيا",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:16:10+00:00"
+ "content_rating": "7",
+ "fetched_at": "2026-12-16T14:18:34+00:00"
 }

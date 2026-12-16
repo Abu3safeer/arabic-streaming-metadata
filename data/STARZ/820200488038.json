@@ -13,12 +13,12 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/BIGGBOSSKANNADAY2026S13E002KN/BIGGBOSSKANNADAY2026S13E002KN-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/BIGGBOSSKANNADAY2026S13E002KN/BIGGBOSSKANNADAY2026S13E002KN-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2026,
  "genres": [
   "تلفزيون الواقع"
  ],
  "seasons_count": 1,
- "episodes_count": 100,
+ "episodes_count": 101,
  "seasons": [
   {
    "number": 13,
@@ -1024,13 +1024,33 @@
      "url": null,
      "duration_sec": 3854,
      "air_date": null
+    },
+    {
+     "number": 101,
+     "id": "839541800426",
+     "title": "الحلقة 101",
+     "description": "Kiccha Sudeep returns to host a new season featuring contestants living together in the Bigg Boss house and competing through tasks, nominations and eliminations.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/BIGGBOSSKANNADAY2026S13E101KN/BIGGBOSSKANNADAY2026S13E101KN-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 3865,
+     "air_date": null
     }
    ],
-   "episodes_count": 100
+   "episodes_count": 101
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "كيتشا سوديب"
+  }
+ ],
+ "crew": [
+  {
+   "name": "براكاش",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:13:29+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:15:54+00:00"
 }

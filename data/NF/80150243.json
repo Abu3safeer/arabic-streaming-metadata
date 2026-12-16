@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80150243",
-  "url": "https://www.netflix.com/sa/title/80150243",
-  "type": "movie",
-  "title": {
-    "ar": "The Fate of the Furious",
-    "en": "The Fate of the Furious"
+ "platform": "NF",
+ "id": "80150243",
+ "url": "https://www.netflix.com/sa/title/80150243",
+ "type": "movie",
+ "title": {
+  "ar": "The Fate of the Furious",
+  "en": "The Fate of the Furious"
+ },
+ "description": {
+  "ar": "تجبر واحدة من القراصنة الإلكترونيين القساة \"دوم\" على الانقلاب ضدّ \"ليتي\" والطاقم، فيتعرّض كلّ ما شيّدوه للخطر... لكنّه لن ينجو بتلك السهولة.",
+  "en": "A ruthless cyberterrorist forces Dom to turn against Letty and the crew, endangering everything they've built. But they won't let him go so easily."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABV2UErnl9T8KO_zSOdCdDLeM0OUUFeS3HUOmjBuENQcVTqQj--9UJrLgsLm_6E_DtsKVNFS-wmNGjvnNhJ49wVqtMrYKy8BmhZZIVlYsurjpdNpDnsraOv-oy6gX79IFqVaAdBtF1TSXv_SIw-Xoi1cE8lcnkSK7gVmtxwkCFoBdLteDCnFaIGa16ZiNDLc4pX42OkpnREpJRXVeaQy5_7s4rDE4NFnpIXU4VkspRv2x4KhqCMlVJ9Kp1ODgz1uNkIJQTthdk0JV7AomDMSVlTng7PcQFQHtZpoSy_tW5TCFvSM1NyorgT5y6IZfrPKJ844J2nj9YdflGa4.jpg?r=7df",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQEGRxFM8hsaKIvDUlHvy6dCyHmjVoMH22YRahXtU7o98hgJBRdo6RkQh4QZegQYtrnSJz_qG0VsbPt2PuHI_m4TxRnrY4nAYaQs.jpg?r=8a4",
+ "year": 2017,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "فين ديزل"
   },
-  "description": {
-    "ar": "تجبر واحدة من القراصنة الإلكترونيين القساة \"دوم\" على الانقلاب ضدّ \"ليتي\" والطاقم، فيتعرّض كلّ ما شيّدوه للخطر... لكنّه لن ينجو بتلك السهولة.",
-    "en": "A ruthless cyberterrorist forces Dom to turn against Letty and the crew, endangering everything they've built. But they won't let him go so easily."
+  {
+   "name": "دوين جونسون"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABV2UErnl9T8KO_zSOdCdDLeM0OUUFeS3HUOmjBuENQcVTqQj--9UJrLgsLm_6E_DtsKVNFS-wmNGjvnNhJ49wVqtMrYKy8BmhZZIVlYsurjpdNpDnsraOv-oy6gX79IFqVaAdBtF1TSXv_SIw-Xoi1cE8lcnkSK7gVmtxwkCFoBdLteDCnFaIGa16ZiNDLc4pX42OkpnREpJRXVeaQy5_7s4rDE4NFnpIXU4VkspRv2x4KhqCMlVJ9Kp1ODgz1uNkIJQTthdk0JV7AomDMSVlTng7PcQFQHtZpoSy_tW5TCFvSM1NyorgT5y6IZfrPKJ844J2nj9YdflGa4.jpg?r=7df",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQEGRxFM8hsaKIvDUlHvy6dCyHmjVoMH22YRahXtU7o98hgJBRdo6RkQh4QZegQYtrnSJz_qG0VsbPt2PuHI_m4TxRnrY4nAYaQs.jpg?r=8a4",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "فين ديزل"
-    },
-    {
-      "name": "دوين جونسون"
-    },
-    {
-      "name": "جيسون ستاثام"
-    },
-    {
-      "name": "ميشيل رودريغز"
-    },
-    {
-      "name": "تيريس جيبسون"
-    },
-    {
-      "name": "لوداكريس"
-    },
-    {
-      "name": "سكوت إيستوود"
-    },
-    {
-      "name": "ناتالي إيمانويل"
-    },
-    {
-      "name": "إلسا باتاكي"
-    },
-    {
-      "name": "كيرت رسل"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:07:45+00:00"
+  {
+   "name": "جيسون ستاثام"
+  },
+  {
+   "name": "ميشيل رودريغز"
+  },
+  {
+   "name": "تيريس جيبسون"
+  },
+  {
+   "name": "لوداكريس"
+  },
+  {
+   "name": "سكوت إيستوود"
+  },
+  {
+   "name": "ناتالي إيمانويل"
+  },
+  {
+   "name": "إلسا باتاكي"
+  },
+  {
+   "name": "كيرت رسل"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فيليكس غاري غراي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:41:19+00:00"
 }

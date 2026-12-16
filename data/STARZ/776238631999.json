@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-humtv-avod/AVODCHANDTARAY2023S01E001UR/AVODCHANDTARAY2023S01E001UR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-humtv-avod/AVODCHANDTARAY2023S01E001UR/AVODCHANDTARAY2023S01E001UR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2023,
  "genres": [
   "رومانسي",
   "دراما",
@@ -331,8 +331,30 @@
    "episodes_count": 30
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "بهروز"
+  },
+  {
+   "name": "دانش تيمور"
+  },
+  {
+   "name": "صبا فيصل"
+  },
+  {
+   "name": "عايزة خان"
+  },
+  {
+   "name": "أشعر واجاهات"
+  }
+ ],
+ "crew": [
+  {
+   "name": "دانش نواز",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:17:33+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:19:57+00:00"
 }

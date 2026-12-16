@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81127997",
-  "url": "https://www.netflix.com/sa/title/81127997",
-  "type": "movie",
-  "title": {
-    "ar": "قوّة الكلب",
-    "en": "The Power of the Dog"
+ "platform": "NF",
+ "id": "81127997",
+ "url": "https://www.netflix.com/sa/title/81127997",
+ "type": "movie",
+ "title": {
+  "ar": "قوّة الكلب",
+  "en": "The Power of the Dog"
+ },
+ "description": {
+  "ar": "يشنّ مُزارع مستبدّ يتمتّع بشخصية جذّابة حربًا من الترهيب على زوجة شقيقه الجديدة وابنها المراهق… إلى أن تخرج للعلن أسرار مخفيّة منذ زمن بعيد.",
+  "en": "A domineering but charismatic rancher wages a war of intimidation on his brother's new wife and her teen son — until long-hidden secrets come to light."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbi2k2lKwSKf1XAh2TclNXgixeH1ZtCUtLNuZM8iOmkZV5FTZsFCrp75cppLGksDu89pw44uEVBlXa7ZNSbc83XlgRgtuEFC0Rt8q5BAZ4AI1Yk43FQnjGJ6sg9z22n4GtI3tg.jpg?r=49a",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQgmDEay9wiaSBHUr05rL8wyQlbDPhSg2oO-XlEB3ST5IEFR7FkS1mKL65mWfv_J_PqLHPmWdGXhHBiqV6TU9rhm6c-a45bAwykO.jpg?r=f32",
+ "year": 2021,
+ "genres": [
+  "أعمال الغرب الأمريكي"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "بيندكت كامبرباتش"
   },
-  "description": {
-    "ar": "يشنّ مُزارع مستبدّ يتمتّع بشخصية جذّابة حربًا من الترهيب على زوجة شقيقه الجديدة وابنها المراهق… إلى أن تخرج للعلن أسرار مخفيّة منذ زمن بعيد.",
-    "en": "A domineering but charismatic rancher wages a war of intimidation on his brother's new wife and her teen son — until long-hidden secrets come to light."
+  {
+   "name": "كريستين دانست"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbi2k2lKwSKf1XAh2TclNXgixeH1ZtCUtLNuZM8iOmkZV5FTZsFCrp75cppLGksDu89pw44uEVBlXa7ZNSbc83XlgRgtuEFC0Rt8q5BAZ4AI1Yk43FQnjGJ6sg9z22n4GtI3tg.jpg?r=49a",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQgmDEay9wiaSBHUr05rL8wyQlbDPhSg2oO-XlEB3ST5IEFR7FkS1mKL65mWfv_J_PqLHPmWdGXhHBiqV6TU9rhm6c-a45bAwykO.jpg?r=f32",
-  "year": 2024,
-  "genres": [
-    "أعمال الغرب الأمريكي"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "بيندكت كامبرباتش"
-    },
-    {
-      "name": "كريستين دانست"
-    },
-    {
-      "name": "جيسي بليمنز"
-    },
-    {
-      "name": "كودي سميت-ماكفي"
-    },
-    {
-      "name": "فرانسيس كونروي"
-    },
-    {
-      "name": "كيث كارادين"
-    },
-    {
-      "name": "توماسين ماكنزي"
-    },
-    {
-      "name": "جينيفيف ليمون"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:35:08+00:00"
+  {
+   "name": "جيسي بليمنز"
+  },
+  {
+   "name": "كودي سميت-ماكفي"
+  },
+  {
+   "name": "فرانسيس كونروي"
+  },
+  {
+   "name": "كيث كارادين"
+  },
+  {
+   "name": "توماسين ماكنزي"
+  },
+  {
+   "name": "جينيفيف ليمون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جين كامبيون",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:48:46+00:00"
 }

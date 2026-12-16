@@ -13,12 +13,12 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PANDIANSTORESY2026S02E840TA/PANDIANSTORESY2026S02E840TA-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PANDIANSTORESY2026S02E840TA/PANDIANSTORESY2026S02E840TA-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2026,
  "genres": [
   "دراما"
  ],
  "seasons_count": 1,
- "episodes_count": 139,
+ "episodes_count": 140,
  "seasons": [
   {
    "number": 2,
@@ -1414,13 +1414,36 @@
      "url": null,
      "duration_sec": 1260,
      "air_date": null
+    },
+    {
+     "number": 979,
+     "id": "837647912078",
+     "title": "الحلقة 979",
+     "description": "تدور حياة 'بانديان' حول عائلته الكبيرة السعيدة، لكن تورط أبنائه مع خصوم قد يضع روابطهم القوية أمام اختبار مصيري.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/PANDIANSTORESY2026S02E979TA/PANDIANSTORESY2026S02E979TA-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1305,
+     "air_date": null
     }
    ],
-   "episodes_count": 139
+   "episodes_count": 140
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "ستالين موثو"
+  },
+  {
+   "name": "نيروشا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ديفيد جون",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:14:14+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:16:37+00:00"
 }

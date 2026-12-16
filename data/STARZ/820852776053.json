@@ -13,13 +13,13 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/SHAYADYAHIHAIPYAARY2026S01E001HI/SHAYADYAHIHAIPYAARY2026S01E001HI-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/SHAYADYAHIHAIPYAARY2026S01E001HI/SHAYADYAHIHAIPYAARY2026S01E001HI-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2026,
  "genres": [
   "دراما",
   "عائلي"
  ],
  "seasons_count": 1,
- "episodes_count": 61,
+ "episodes_count": 62,
  "seasons": [
   {
    "number": 1,
@@ -635,13 +635,39 @@
      "url": null,
      "duration_sec": 1510,
      "air_date": null
+    },
+    {
+     "number": 62,
+     "id": "827711016117",
+     "title": "الحلقة 62",
+     "description": "تترك 'بريتي'، البالغة 35 عاما، علاقة مؤذية وتجد الحب مع 'آراف'، لكن فارق العمر يعرضهما لأحكام المجتمع وتحدياته.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/SHAYADYAHIHAIPYAARY2026S01E062HI/SHAYADYAHIHAIPYAARY2026S01E062HI-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1456,
+     "air_date": null
     }
    ],
-   "episodes_count": 61
+   "episodes_count": 62
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "روهيت بوروهيت"
+  },
+  {
+   "name": "سامريدهي شوكلا"
+  },
+  {
+   "name": "شروتي أولفات"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فيكرام لامبهي",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:50:06+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:52:31+00:00"
 }

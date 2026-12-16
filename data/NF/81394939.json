@@ -1,43 +1,52 @@
 {
-  "platform": "NF",
-  "id": "81394939",
-  "url": "https://www.netflix.com/sa/title/81394939",
-  "type": "movie",
-  "title": {
-    "ar": "الثرثار الصغير",
-    "en": "Little Big Mouth"
+ "platform": "NF",
+ "id": "81394939",
+ "url": "https://www.netflix.com/sa/title/81394939",
+ "type": "movie",
+ "title": {
+  "ar": "الثرثار الصغير",
+  "en": "Little Big Mouth"
+ },
+ "description": {
+  "ar": "بعد طرده من فرقته ومنزله، يجد عازف الغيتار اللعوب ملاذًا آمنًا لدى مُحاسِبة تعيش مع ابنها وأبيها… فهل يتمكّنون معًا من صنع موسيقًى عذبة؟",
+  "en": "Kicked out of his band and home, a playful guitarist takes refuge with a bookkeeper, her son and dad. Is it possible to make sweet music together?"
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQaREFjgYLu1wtUZ1FFcolUesTVwenF_X-4NNyYOyhEaWnZSbgmXTRCCmXZCRmgEiIU_CNIOe4xp4wvzYD06y8UQgBudsltEls1BwsEhU6TwhXIErVsWaUs7iMHDad2158nZBg.jpg?r=b1f",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABW8MEAzm3nNgMltmpXXR0BqSGnFuSypQj56RlG-bFKiZG-rfFoFNm4w0WkTiWTKm65py4YdBCjP6eMFN8tJXNJHbLEdD8wYf89K8.jpg?r=0d1",
+ "year": 2021,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أماندا دو بونت"
   },
-  "description": {
-    "ar": "بعد طرده من فرقته ومنزله، يجد عازف الغيتار اللعوب ملاذًا آمنًا لدى مُحاسِبة تعيش مع ابنها وأبيها… فهل يتمكّنون معًا من صنع موسيقًى عذبة؟",
-    "en": "Kicked out of his band and home, a playful guitarist takes refuge with a bookkeeper, her son and dad. Is it possible to make sweet music together?"
+  {
+   "name": "ناي مابس"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQaREFjgYLu1wtUZ1FFcolUesTVwenF_X-4NNyYOyhEaWnZSbgmXTRCCmXZCRmgEiIU_CNIOe4xp4wvzYD06y8UQgBudsltEls1BwsEhU6TwhXIErVsWaUs7iMHDad2158nZBg.jpg?r=b1f",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABW8MEAzm3nNgMltmpXXR0BqSGnFuSypQj56RlG-bFKiZG-rfFoFNm4w0WkTiWTKm65py4YdBCjP6eMFN8tJXNJHbLEdD8wYf89K8.jpg?r=0d1",
-  "year": 2021,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أماندا دو بونت"
-    },
-    {
-      "name": "ناي مابس"
-    },
-    {
-      "name": "جيمس بورثويك"
-    },
-    {
-      "name": "برادي هوفمير"
-    },
-    {
-      "name": "تشارلي بوجينو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:16:00+00:00"
+  {
+   "name": "جيمس بورثويك"
+  },
+  {
+   "name": "برادي هوفمير"
+  },
+  {
+   "name": "تشارلي بوجينو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "غراي هوفماير",
+   "job": "Director"
+  },
+  {
+   "name": "زيغي هوفمير",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:46:41+00:00"
 }

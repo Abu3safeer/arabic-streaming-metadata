@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-evision-avod/AVODTHEFOOTBALLREVIEW20252026Y2025S01E001/AVODTHEFOOTBALLREVIEW20252026Y2025S01E001-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-evision-avod/AVODTHEFOOTBALLREVIEW20252026Y2025S01E001/AVODTHEFOOTBALLREVIEW20252026Y2025S01E001-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2025,
  "genres": [
   "Sports"
  ],
@@ -839,8 +839,18 @@
    "episodes_count": 81
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "متعدد"
+  }
+ ],
+ "crew": [
+  {
+   "name": "متعدد",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:20:09+00:00"
+ "content_rating": "1",
+ "fetched_at": "2026-12-16T14:22:33+00:00"
 }

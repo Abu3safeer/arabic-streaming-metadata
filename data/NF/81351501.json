@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81351501",
-  "url": "https://www.netflix.com/sa/title/81351501",
-  "type": "movie",
-  "title": {
-    "ar": "عيوب زملاء الدراسة",
-    "en": "Classmates Minus"
+ "platform": "NF",
+ "id": "81351501",
+ "url": "https://www.netflix.com/sa/title/81351501",
+ "type": "movie",
+ "title": {
+  "ar": "عيوب زملاء الدراسة",
+  "en": "Classmates Minus"
+ },
+ "description": {
+  "ar": "مُخرج، وموظّف مؤقّت، وبائع تأمينات، وحِرفيّ ورق… هم أربعة زملاء دراسة واقعون في قبضة الأحلام التي لم تتحقّق والشعور بالعجز في منتصف العمر.",
+  "en": "Four school buddies — a director, a temp worker, an insurance salesman and a paper craftsman — grapple with unfulfilled dreams amid middle age ennui."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABR2kdKvH3PyE_s9jO6oJwnEhZzgnk3cd9lmtFyocoaQNpe54AFddN1gtU3OA6O0PrALDRTENpAnkVaKVh9LSMY6ypMABSbQreWs5EUQd0C1tW1yBUlD_GJhZ1z6Ol5u3eeQdTw.jpg?r=fb0",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXcNFLssPGSAyWMxi6TVhm3AzZaaQiBfydm6mnOiLhDmwOoG0NjR_M4b2G0gEEqU6BskYOSWeXjzLscDbCg6diQn4gn7mo8a71iP.jpg?r=658",
+ "year": 2020,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "شيه مينغ شواي"
   },
-  "description": {
-    "ar": "مُخرج، وموظّف مؤقّت، وبائع تأمينات، وحِرفيّ ورق… هم أربعة زملاء دراسة واقعون في قبضة الأحلام التي لم تتحقّق والشعور بالعجز في منتصف العمر.",
-    "en": "Four school buddies — a director, a temp worker, an insurance salesman and a paper craftsman — grapple with unfulfilled dreams amid middle age ennui."
+  {
+   "name": "ريسن تشينغ"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABR2kdKvH3PyE_s9jO6oJwnEhZzgnk3cd9lmtFyocoaQNpe54AFddN1gtU3OA6O0PrALDRTENpAnkVaKVh9LSMY6ypMABSbQreWs5EUQd0C1tW1yBUlD_GJhZ1z6Ol5u3eeQdTw.jpg?r=fb0",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "شيه مينغ شواي"
-    },
-    {
-      "name": "ريسن تشينغ"
-    },
-    {
-      "name": "نادو لين"
-    },
-    {
-      "name": "ليو كوان تينغ"
-    },
-    {
-      "name": "تشين يي وين"
-    },
-    {
-      "name": "لوتس وانغ"
-    },
-    {
-      "name": "آدا بان"
-    },
-    {
-      "name": "هونغ شياو لينغ"
-    },
-    {
-      "name": "جاكلين تشو"
-    },
-    {
-      "name": "إيفيلن جينغ يو تونغ"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:00:20+00:00"
+  {
+   "name": "نادو لين"
+  },
+  {
+   "name": "ليو كوان تينغ"
+  },
+  {
+   "name": "تشين يي وين"
+  },
+  {
+   "name": "لوتس وانغ"
+  },
+  {
+   "name": "آدا بان"
+  },
+  {
+   "name": "هونغ شياو لينغ"
+  },
+  {
+   "name": "جاكلين تشو"
+  },
+  {
+   "name": "إيفيلن جينغ يو تونغ"
+  }
+ ],
+ "crew": [
+  {
+   "name": "هوانغ هسين ياو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:18:51+00:00"
 }

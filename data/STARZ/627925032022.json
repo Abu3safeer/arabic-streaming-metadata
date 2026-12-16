@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-geotv-avod/AVODDILAWAIZY2022S01E001UR/AVODDILAWAIZY2022S01E001UR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-geotv-avod/AVODDILAWAIZY2022S01E001UR/AVODDILAWAIZY2022S01E001UR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2022,
  "genres": [
   "رومانسي",
   "اجتماعي"
@@ -440,8 +440,30 @@
    "episodes_count": 41
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "عفان وحيد"
+  },
+  {
+   "name": "فضيلة قاضي"
+  },
+  {
+   "name": "كنزة هاشمي"
+  },
+  {
+   "name": "سيمي رحيل"
+  },
+  {
+   "name": "كاشف محمود"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مظهر معين",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:32:53+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:35:18+00:00"
 }

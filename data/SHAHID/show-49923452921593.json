@@ -5,11 +5,11 @@
  "type": "series",
  "title": {
   "ar": "كأس إيطاليا",
-  "en": null
+  "en": "Coppa Italia"
  },
  "description": {
   "ar": "بث مباشر لبطولة كأس إيطاليا 2026\\27.",
-  "en": null
+  "en": "Live broadcast of the 2026/27 Coppa Italia."
  },
  "poster": "https://shahid.mbc.net/mediaObject/82ac7850-a8fd-4b14-9a0d-93d8c1812a48?height=900&width=600&croppingPoint=mc&version=1",
  "backdrop": "https://shahid.mbc.net/mediaObject/d7d377d2-d545-4f32-a43b-7bf085aed41e?height=1080&width=1920&croppingPoint=mc&version=1",
@@ -445,16 +445,6 @@
    "title": "كأس إيطاليا",
    "episodes": [
     {
-     "number": 28,
-     "id": "49924021060547",
-     "title": "بولونيا وباليرمو",
-     "description": null,
-     "thumbnail": "https://shahid.mbc.net/mediaObject/b502f3ed-0fb6-439c-9059-e85aef7d08e0?height=360&width=640&croppingPoint=mc&version=1",
-     "url": "https://shahid.mbc.net/ar/player/episodes/كأس-إيطاليا-الموسم-2026-الحلقة-28/id-49924021060547",
-     "duration_sec": 0,
-     "air_date": "2026-12-15"
-    },
-    {
      "number": 29,
      "id": "49924021060571",
      "title": "نابولي وفيورنتينا",
@@ -463,6 +453,16 @@
      "url": "https://shahid.mbc.net/ar/player/episodes/كأس-إيطاليا-الموسم-2026-الحلقة-29/id-49924021060571",
      "duration_sec": 0,
      "air_date": "2026-12-16"
+    },
+    {
+     "number": 28,
+     "id": "49924021060547",
+     "title": "بولونيا وباليرمو",
+     "description": null,
+     "thumbnail": "https://shahid.mbc.net/mediaObject/b502f3ed-0fb6-439c-9059-e85aef7d08e0?height=360&width=640&croppingPoint=mc&version=1",
+     "url": "https://shahid.mbc.net/ar/player/episodes/كأس-إيطاليا-الموسم-2026-الحلقة-28/id-49924021060547",
+     "duration_sec": 6667,
+     "air_date": "2026-12-15"
     },
     {
      "number": 27,
@@ -744,5 +744,5 @@
  ],
  "crew": [],
  "source": "shahid-api",
- "fetched_at": "2026-12-15T06:08:50+00:00"
+ "fetched_at": "2026-12-16T15:06:36+00:00"
 }

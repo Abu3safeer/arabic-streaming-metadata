@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "81681292",
-  "url": "https://www.netflix.com/sa/title/81681292",
-  "type": "movie",
-  "title": {
-    "ar": "شقيقة الثلج",
-    "en": "The Snow Sister"
+ "platform": "NF",
+ "id": "81681292",
+ "url": "https://www.netflix.com/sa/title/81681292",
+ "type": "movie",
+ "title": {
+  "ar": "شقيقة الثلج",
+  "en": "The Snow Sister"
+ },
+ "description": {
+  "ar": "يوطّد فتى يافع، نست عائلته الثكلى أمر عيد الميلاد المجيد، علاقته مع فتاة مرحة تشعّ منها طاقة الأعياد، فتصبح له بلسمًا مداويًا.",
+  "en": "A young boy whose grieving family has forgotten about Christmas forms an unexpected, healing bond with a bubbly girl full of holiday spirit."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeh_gFcKmE1rhjadl5yTLuFC1GJQfyd7KM7jwAYAxBWsXI4R0X7r4z-ji0S9ulbbvUC5a8oVknDmAQJAYSVaFAYos_Mua4ofUV56PtZHMhn8NZi8VEZTLGath0qlBnMx6Qj3TQ.jpg?r=d66",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUcj9-a9Hw7OguQYK12UFQNSRtOrIJBoLj6Zv0P8_LRO8JRXXWCUOUUWPLthyahTMVU4JO3W0fQQLK6T6YczSEhC2LqdNHTLAEBu.jpg?r=ffa",
+ "year": 2024,
+ "genres": [
+  "فانتازيا"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "موديت غوبتا"
   },
-  "description": {
-    "ar": "يوطّد فتى يافع، نست عائلته الثكلى أمر عيد الميلاد المجيد، علاقته مع فتاة مرحة تشعّ منها طاقة الأعياد، فتصبح له بلسمًا مداويًا.",
-    "en": "A young boy whose grieving family has forgotten about Christmas forms an unexpected, healing bond with a bubbly girl full of holiday spirit."
+  {
+   "name": "سيلينا ماير هوفلان"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeh_gFcKmE1rhjadl5yTLuFC1GJQfyd7KM7jwAYAxBWsXI4R0X7r4z-ji0S9ulbbvUC5a8oVknDmAQJAYSVaFAYos_Mua4ofUV56PtZHMhn8NZi8VEZTLGath0qlBnMx6Qj3TQ.jpg?r=d66",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUcj9-a9Hw7OguQYK12UFQNSRtOrIJBoLj6Zv0P8_LRO8JRXXWCUOUUWPLthyahTMVU4JO3W0fQQLK6T6YczSEhC2LqdNHTLAEBu.jpg?r=ffa",
-  "year": 2024,
-  "genres": [
-    "فانتازيا"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "موديت غوبتا"
-    },
-    {
-      "name": "سيلينا ماير هوفلان"
-    },
-    {
-      "name": "أولي ستاينشر أيان"
-    },
-    {
-      "name": "أدفيكا بال"
-    },
-    {
-      "name": "سامسايا سامبدا شارما"
-    },
-    {
-      "name": "غونار أيريكسون"
-    },
-    {
-      "name": "يان ساليد"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:36:04+00:00"
+  {
+   "name": "أولي ستاينشر أيان"
+  },
+  {
+   "name": "أدفيكا بال"
+  },
+  {
+   "name": "سامسايا سامبدا شارما"
+  },
+  {
+   "name": "غونار أيريكسون"
+  },
+  {
+   "name": "يان ساليد"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سيسيليا موسلي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:49:32+00:00"
 }

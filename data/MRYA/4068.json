@@ -5,11 +5,11 @@
  "type": "movie",
  "title": {
   "ar": "مهرجان دبا الحصن الثقافي",
-  "en": null
+  "en": "Dibba Al Hisn Cultural Festival"
  },
  "description": {
   "ar": "مهرجان دبا الحصن الثقافي من تنظيـــم دائرة الثقافة في المنطقة الشرقية  يضم مجمــوعة من البرامج الثــقافية",
-  "en": null
+  "en": "Dibba Al Hisn Cultural Festival, organized by the Eastern Region’s Department of Culture, features a diverse range of cultural programs"
  },
  "poster": "https://maraya.faulio.com/storage/mediagallery/ba/61/e3b26e1f04622c9face48491b54786db8342f46d.jpg",
  "backdrop": "https://maraya.faulio.com/storage/mediagallery/e1/54/300d0baf582049c3f07d376569759d4c7ccc4b3f.jpg",
@@ -20,24 +20,6 @@
  "seasons_count": 2,
  "episodes_count": 2,
  "seasons": [
-  {
-   "number": 1,
-   "id": "4069",
-   "title": "2024",
-   "episodes_count": 1,
-   "episodes": [
-    {
-     "number": 1,
-     "id": "114171",
-     "title": "مهرجان دبا الحصن الثقافي - الدورة الرابعة",
-     "description": "الدكتورة وفـــاء الغول - مسؤول مكتب دائرة الثقافة في مدينة دبـــا الحـــصن",
-     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/2100000/Poster-4MwQQe7GFGhRb4v7ZYgzQg-3-155780603-1.jpg",
-     "url": "https://maraya.sba.net.ae/ar/episode/114171",
-     "duration_sec": 5732,
-     "air_date": null
-    }
-   ]
-  },
   {
    "number": 2,
    "id": "5261",
@@ -50,8 +32,26 @@
      "title": "مهرجان دبا الحصن الثقافي - الدورة الخامسة",
      "description": "عزيزة الظهوري - مسؤول إعلامي في مكتب دائرة الثقافة فرع دبا الحصن\nنرجس نورالدين - مشاركة بمهرجان دبا الحصن الثقافي",
      "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/2600000/Poster-z57BQ9D2Vw0glZIXk5Img-3-324184471-1.jpg",
-     "url": "https://maraya.sba.net.ae/ar/episode/141411",
+     "url": "https://maraya.sba.net.ae/ar/title/4068?audio=141411",
      "duration_sec": 4599,
+     "air_date": null
+    }
+   ]
+  },
+  {
+   "number": 1,
+   "id": "4069",
+   "title": "2024",
+   "episodes_count": 1,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "114171",
+     "title": "مهرجان دبا الحصن الثقافي - الدورة الرابعة",
+     "description": "الدكتورة وفـــاء الغول - مسؤول مكتب دائرة الثقافة في مدينة دبـــا الحـــصن",
+     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/2100000/Poster-4MwQQe7GFGhRb4v7ZYgzQg-3-155780603-1.jpg",
+     "url": "https://maraya.sba.net.ae/ar/title/4068?audio=114171",
+     "duration_sec": 5732,
      "air_date": null
     }
    ]
@@ -68,5 +68,5 @@
  "channels": [
   "قناة الشرقية من كلباء"
  ],
- "fetched_at": "2026-12-15T05:50:23+00:00"
+ "fetched_at": "2026-12-16T14:44:34+00:00"
 }

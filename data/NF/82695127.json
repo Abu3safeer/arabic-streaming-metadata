@@ -1,46 +1,55 @@
 {
-  "platform": "NF",
-  "id": "82695127",
-  "url": "https://www.netflix.com/sa/title/82695127",
-  "type": "movie",
-  "title": {
-    "ar": "أنا فرانكيلدا",
-    "en": "I Am Frankelda"
+ "platform": "NF",
+ "id": "82695127",
+ "url": "https://www.netflix.com/sa/title/82695127",
+ "type": "movie",
+ "title": {
+  "ar": "أنا فرانكيلدا",
+  "en": "I Am Frankelda"
+ },
+ "description": {
+  "ar": "تخوض كاتبة شابة موهوبة في \"المكسيك\" خلال القرن التاسع عشر رحلة إلى دهاليز عقلها الباطن، حيث تواجه شخصيات من قصصها المخيفة.",
+  "en": "A gifted young writer in 19th-century Mexico journeys into her subconscious and comes face to face with characters from her own spooky stories."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSJENBfpuY94oelZopKjPCwk5pig473PlMR_gqPaYJ2MtatXxdEDS7yocPraw5-VPCy_X5QhkNArbwDYm0fUr02ronryvJL5_37yde6d9NIGyHN0B8JXVDW1TwlPI1r7jfLm7w.jpg?r=54f",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABU9aFrX9YzSma--MiYI28xIrKgoabAfwruWhUoXNbnFOidj0xGoOBKMbGBpdMSeLxdpldmi0UO4PVVKBRe6SYFo9nncIA3R-R-Qu.jpg?r=ada",
+ "year": 2026,
+ "genres": [
+  "أفلام موسيقية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ميريا ميندوزا"
   },
-  "description": {
-    "ar": "تخوض كاتبة شابة موهوبة في \"المكسيك\" خلال القرن التاسع عشر رحلة إلى دهاليز عقلها الباطن، حيث تواجه شخصيات من قصصها المخيفة.",
-    "en": "A gifted young writer in 19th-century Mexico journeys into her subconscious and comes face to face with characters from her own spooky stories."
+  {
+   "name": "أرتورو ميركادو جونيور"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSJENBfpuY94oelZopKjPCwk5pig473PlMR_gqPaYJ2MtatXxdEDS7yocPraw5-VPCy_X5QhkNArbwDYm0fUr02ronryvJL5_37yde6d9NIGyHN0B8JXVDW1TwlPI1r7jfLm7w.jpg?r=54f",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABU9aFrX9YzSma--MiYI28xIrKgoabAfwruWhUoXNbnFOidj0xGoOBKMbGBpdMSeLxdpldmi0UO4PVVKBRe6SYFo9nncIA3R-R-Qu.jpg?r=ada",
-  "year": null,
-  "genres": [
-    "أفلام موسيقية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ميريا ميندوزا"
-    },
-    {
-      "name": "أرتورو ميركادو جونيور"
-    },
-    {
-      "name": "لويس ليوناردو سواريز"
-    },
-    {
-      "name": "فيلا دومينغيز"
-    },
-    {
-      "name": "غابريلا كارديناس"
-    },
-    {
-      "name": "بيتو كاستيو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:42:21+00:00"
+  {
+   "name": "لويس ليوناردو سواريز"
+  },
+  {
+   "name": "فيلا دومينغيز"
+  },
+  {
+   "name": "غابريلا كارديناس"
+  },
+  {
+   "name": "بيتو كاستيو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أرتورو أمبريز",
+   "job": "Director"
+  },
+  {
+   "name": "روي أمبريز",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:57:26+00:00"
 }

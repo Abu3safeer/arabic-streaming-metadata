@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81701716",
-  "url": "https://www.netflix.com/sa/title/81701716",
-  "type": "movie",
-  "title": {
-    "ar": "جوي: فرحة ولادة",
-    "en": "JOY - The Birth of IVF"
+ "platform": "NF",
+ "id": "81701716",
+ "url": "https://www.netflix.com/sa/title/81701716",
+ "type": "movie",
+ "title": {
+  "ar": "جوي: فرحة ولادة",
+  "en": "JOY - The Birth of IVF"
+ },
+ "description": {
+  "ar": "تتتبع هذه الدراما المستوحاة من قصة حقيقية، والتي تدور أحداثها في ستينيات وسبعينيات القرن الماضي، ثلاثة علماء بريطانيين رياديين وصراعهم من أجل تطوير التلقيح الاصطناعي رغم كل الظروف.",
+  "en": "Based on a true story, this drama follows three pioneering British scientists in the '60s and '70s and their struggle to develop IVF — against all odds."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABa-g140xaJ2XR7e0i60dGC2LMd3tq1k0r_WUEN1aVc_-5Qy3Udok8mV52nGwGY9EAR5zcqWLQpiKsfQBj9CG9EUvbxaekUNA24EFAEppHvsZf2v2E3RI7AA4YoxKsz2wNyHjfQ.jpg?r=dd6",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABefKbB7MfAf_tygfHHxXHLv5k0xGcc83VBvCRsaSYMYCq2BHiN_90I8-o9jQLHh3RlaXUeaOQPb7-PwsvRRaMHAmr4GGHDzlPZnW.jpg?r=9ce",
+ "year": 2024,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "توماسين ماكنزي"
   },
-  "description": {
-    "ar": "تتتبع هذه الدراما المستوحاة من قصة حقيقية، والتي تدور أحداثها في ستينيات وسبعينيات القرن الماضي، ثلاثة علماء بريطانيين رياديين وصراعهم من أجل تطوير التلقيح الاصطناعي رغم كل الظروف.",
-    "en": "Based on a true story, this drama follows three pioneering British scientists in the '60s and '70s and their struggle to develop IVF — against all odds."
+  {
+   "name": "جيمس نورتون"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABa-g140xaJ2XR7e0i60dGC2LMd3tq1k0r_WUEN1aVc_-5Qy3Udok8mV52nGwGY9EAR5zcqWLQpiKsfQBj9CG9EUvbxaekUNA24EFAEppHvsZf2v2E3RI7AA4YoxKsz2wNyHjfQ.jpg?r=dd6",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABefKbB7MfAf_tygfHHxXHLv5k0xGcc83VBvCRsaSYMYCq2BHiN_90I8-o9jQLHh3RlaXUeaOQPb7-PwsvRRaMHAmr4GGHDzlPZnW.jpg?r=9ce",
-  "year": 2024,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "توماسين ماكنزي"
-    },
-    {
-      "name": "جيمس نورتون"
-    },
-    {
-      "name": "بيل ناي"
-    },
-    {
-      "name": "جوانا سكانلان"
-    },
-    {
-      "name": "تانيا مودي"
-    },
-    {
-      "name": "ريش شاه"
-    },
-    {
-      "name": "تشارلي ميرفي"
-    },
-    {
-      "name": "إيلا بروكوليري"
-    },
-    {
-      "name": "لويزا هارلاند"
-    },
-    {
-      "name": "جيمايما روبر"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:40:09+00:00"
+  {
+   "name": "بيل ناي"
+  },
+  {
+   "name": "جوانا سكانلان"
+  },
+  {
+   "name": "تانيا مودي"
+  },
+  {
+   "name": "ريش شاه"
+  },
+  {
+   "name": "تشارلي ميرفي"
+  },
+  {
+   "name": "إيلا بروكوليري"
+  },
+  {
+   "name": "لويزا هارلاند"
+  },
+  {
+   "name": "جيمايما روبر"
+  }
+ ],
+ "crew": [
+  {
+   "name": "بن تايلور",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:23:49+00:00"
 }

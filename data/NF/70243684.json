@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70243684",
-  "url": "https://www.netflix.com/sa/title/70243684",
-  "type": "movie",
-  "title": {
-    "ar": "Ishaqzaade",
-    "en": "Ishaqzaade"
+ "platform": "NF",
+ "id": "70243684",
+ "url": "https://www.netflix.com/sa/title/70243684",
+ "type": "movie",
+ "title": {
+  "ar": "Ishaqzaade",
+  "en": "Ishaqzaade"
+ },
+ "description": {
+  "ar": "Caught in a feud between their political families, a young man and woman's fiery rivalry turns to passion during a crucial local election.",
+  "en": "Caught in a feud between their political families, a young man and woman's fiery rivalry turns to passion during a crucial local election."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXHRR82lh1qY1WCIC1zx6Tq7b3QEH1rw2HfX71Et5mq6DcnEI8nA05BjE0Ts1HiAiBMD1TrtSqGdE_pRqwi6-xbZQjC75iZp9MNW.jpg?r=a13",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABVDYw-XEgRNWMrkONbMG-yJ2wCvMaeN6XEFhRNa4B6jnPW_u7m8_ZslRF1LCgYLPHYMHZX80KnMZuTGJtESacv5pV476kbs4vKoN.jpg?r=892",
+ "year": 2012,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أرجون كابور"
   },
-  "description": {
-    "ar": "Caught in a feud between their political families, a young man and woman's fiery rivalry turns to passion during a crucial local election.",
-    "en": "Caught in a feud between their political families, a young man and woman's fiery rivalry turns to passion during a crucial local election."
+  {
+   "name": "بارنيتي شوبرا"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXHRR82lh1qY1WCIC1zx6Tq7b3QEH1rw2HfX71Et5mq6DcnEI8nA05BjE0Ts1HiAiBMD1TrtSqGdE_pRqwi6-xbZQjC75iZp9MNW.jpg?r=a13",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABVDYw-XEgRNWMrkONbMG-yJ2wCvMaeN6XEFhRNa4B6jnPW_u7m8_ZslRF1LCgYLPHYMHZX80KnMZuTGJtESacv5pV476kbs4vKoN.jpg?r=892",
-  "year": 2026,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أرجون كابور"
-    },
-    {
-      "name": "بارنيتي شوبرا"
-    },
-    {
-      "name": "غوهر خان"
-    },
-    {
-      "name": "أنيل راستوغي"
-    },
-    {
-      "name": "Ratan Singh"
-    },
-    {
-      "name": "ناتاشا راستوغي"
-    },
-    {
-      "name": "Charu Rastogi"
-    },
-    {
-      "name": "شاشانك كيتان"
-    },
-    {
-      "name": "Ankit Kakar"
-    },
-    {
-      "name": "Abdullah Osman"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:37:42+00:00"
+  {
+   "name": "غوهر خان"
+  },
+  {
+   "name": "أنيل راستوغي"
+  },
+  {
+   "name": "Ratan Singh"
+  },
+  {
+   "name": "ناتاشا راستوغي"
+  },
+  {
+   "name": "Charu Rastogi"
+  },
+  {
+   "name": "شاشانك كيتان"
+  },
+  {
+   "name": "Ankit Kakar"
+  },
+  {
+   "name": "Abdullah Osman"
+  }
+ ],
+ "crew": [
+  {
+   "name": "حبيب فيصل",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:51:00+00:00"
 }

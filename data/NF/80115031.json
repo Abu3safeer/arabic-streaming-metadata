@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "80115031",
-  "url": "https://www.netflix.com/sa/title/80115031",
-  "type": "movie",
-  "title": {
-    "ar": "Divines",
-    "en": "Divines"
+ "platform": "NF",
+ "id": "80115031",
+ "url": "https://www.netflix.com/sa/title/80115031",
+ "type": "movie",
+ "title": {
+  "ar": "Divines",
+  "en": "Divines"
+ },
+ "description": {
+  "ar": "تخطط مراهقة داهية وصديقتها الفطنة لتصبحا ثريتين أو أن تموتا في سبيل ذلك عن طريق السير على درب تاجرة مخدرات شهيرة.",
+  "en": "A shrewd teenager and her wisecracking best friend plan to get rich or die trying by following in the footsteps of a flashy female drug dealer."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABT7JtktMLJrLS-pfGxz1GHaosnt-EbmSoybvFSDpXCEft0F2ptemQea-C5OkyAKX3EU681TCqCl6wccl3155zua24NBvgTquR6s43L44B-cNisQViw4aimCwjZLjPfbQLqQEwg.jpg?r=fee",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABXPTKznyiJf1yp5oLBzviVN6COmGopb0cvc6iDD5dWpKUZts9ISVSVNgd-ObdjsbaiFLEwEanr1fYe2qCKHJARpj2TuG_g8qU4x5.jpg?r=779",
+ "year": 2016,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ديبورا لوكيموانا"
   },
-  "description": {
-    "ar": "تخطط مراهقة داهية وصديقتها الفطنة لتصبحا ثريتين أو أن تموتا في سبيل ذلك عن طريق السير على درب تاجرة مخدرات شهيرة.",
-    "en": "A shrewd teenager and her wisecracking best friend plan to get rich or die trying by following in the footsteps of a flashy female drug dealer."
+  {
+   "name": "جيسكا كالفاندا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABT7JtktMLJrLS-pfGxz1GHaosnt-EbmSoybvFSDpXCEft0F2ptemQea-C5OkyAKX3EU681TCqCl6wccl3155zua24NBvgTquR6s43L44B-cNisQViw4aimCwjZLjPfbQLqQEwg.jpg?r=fee",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ديبورا لوكيموانا"
-    },
-    {
-      "name": "جيسكا كالفاندا"
-    },
-    {
-      "name": "كيفن ميشيل"
-    },
-    {
-      "name": "مجدولين إدريسي"
-    },
-    {
-      "name": "عُليّا عمامرة"
-    },
-    {
-      "name": "ياسين حويشة"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:44:32+00:00"
+  {
+   "name": "كيفن ميشيل"
+  },
+  {
+   "name": "مجدولين إدريسي"
+  },
+  {
+   "name": "عُليّا عمامرة"
+  },
+  {
+   "name": "ياسين حويشة"
+  }
+ ],
+ "crew": [
+  {
+   "name": "هدى بن يمينه",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:00:04+00:00"
 }

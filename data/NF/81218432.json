@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81218432",
-  "url": "https://www.netflix.com/sa/title/81218432",
-  "type": "movie",
-  "title": {
-    "ar": "العرض الكوميدي لسنوب دوغ: نحن هنا",
-    "en": "Snoop Dogg's F*cn Around Comedy Special"
+ "platform": "NF",
+ "id": "81218432",
+ "url": "https://www.netflix.com/sa/title/81218432",
+ "type": "movie",
+ "title": {
+  "ar": "العرض الكوميدي لسنوب دوغ: نحن هنا",
+  "en": "Snoop Dogg's F*cn Around Comedy Special"
+ },
+ "description": {
+  "ar": "يقدّم \"سنوب دوغ\" أمسية للموسيقى والعرض الارتجالي بينما يرحّب بأصدقائه على المسرح… ومن بينهم الكوميديّان اللامعان \"كات ويليامز\" و\"مايك إيبس\".",
+  "en": "Snoop Dogg hosts a night of music and stand-up as he welcomes his friends — including legendary comedians Katt Williams and Mike Epps — to the stage."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRzKOFyrwXDw9w37HOcqVpZGWTPreOIWBc70YMTl42JGXmjrkiTnFNXi-y4byGjQV-ipa73mjaXNAmK3lKoSlcsDz3m37UTuzFOIGGgwT8WXWX6W0d8vsQbgz2lYSDd2bVSlrA.jpg?r=cb9",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcVxPINZ-pXr3ek7BZebsGJYnidDfykt6b49F2fndaj4qfMIwNuXBYMhU6yvoq-oPJu3QiJ1pNvLfONkh5AiS-sHwOrzM9j_xsml.jpg?r=52d",
+ "year": 2022,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "سنوب دوغ"
   },
-  "description": {
-    "ar": "يقدّم \"سنوب دوغ\" أمسية للموسيقى والعرض الارتجالي بينما يرحّب بأصدقائه على المسرح… ومن بينهم الكوميديّان اللامعان \"كات ويليامز\" و\"مايك إيبس\".",
-    "en": "Snoop Dogg hosts a night of music and stand-up as he welcomes his friends — including legendary comedians Katt Williams and Mike Epps — to the stage."
+  {
+   "name": "دي جي بو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRzKOFyrwXDw9w37HOcqVpZGWTPreOIWBc70YMTl42JGXmjrkiTnFNXi-y4byGjQV-ipa73mjaXNAmK3lKoSlcsDz3m37UTuzFOIGGgwT8WXWX6W0d8vsQbgz2lYSDd2bVSlrA.jpg?r=cb9",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcVxPINZ-pXr3ek7BZebsGJYnidDfykt6b49F2fndaj4qfMIwNuXBYMhU6yvoq-oPJu3QiJ1pNvLfONkh5AiS-sHwOrzM9j_xsml.jpg?r=52d",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "سنوب دوغ"
-    },
-    {
-      "name": "دي جي بو"
-    },
-    {
-      "name": "كات ويليامز"
-    },
-    {
-      "name": "ديراي ديفيس"
-    },
-    {
-      "name": "ميلاني كومارتشو"
-    },
-    {
-      "name": "غاي توري"
-    },
-    {
-      "name": "دونيل راولينغز"
-    },
-    {
-      "name": "مايك إيبس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:32:00+00:00"
+  {
+   "name": "كات ويليامز"
+  },
+  {
+   "name": "ديراي ديفيس"
+  },
+  {
+   "name": "ميلاني كومارتشو"
+  },
+  {
+   "name": "غاي توري"
+  },
+  {
+   "name": "دونيل راولينغز"
+  },
+  {
+   "name": "مايك إيبس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ريان بوليتو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:18:02+00:00"
 }

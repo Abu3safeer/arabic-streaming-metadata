@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "80032640",
-  "url": "https://www.netflix.com/sa/title/80032640",
-  "type": "movie",
-  "title": {
-    "ar": "الدكتاتورية المثالية",
-    "en": "The Perfect Dictatorship"
+ "platform": "NF",
+ "id": "80032640",
+ "url": "https://www.netflix.com/sa/title/80032640",
+ "type": "movie",
+ "title": {
+  "ar": "الدكتاتورية المثالية",
+  "en": "The Perfect Dictatorship"
+ },
+ "description": {
+  "ar": "بعد القبول برشوة ضخمة، يختلق تكتّل شبكات تلفزيونيّة قوي قصصًا إخباريّة مزيّفة لتحسين صورة سياسيّ معروف بفساده.",
+  "en": "After accepting a colossal bribe, a powerful TV conglomerate gins up fake news stories to enhance the image of a notoriously corrupt politician."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTQ8UDaU0r8yFTqsWykhMMOgmxe-WddeNNq93SICkIvihKCVyfuXTYD2eCK9hExda2EfYA39FOUZB681YBwd0jhnC0libQzBm8xU.jpg?r=3b7",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABS3dYEsFUa25dmyEZaTkDKIv0gh4Aq4yxJcGrMlUWWXFno2yZZ4sh9FFygOild-oUUTa5dl2Sb1E9K9h5oklIwUS_aAH8d3BgHEM.jpg?r=6f8",
+ "year": 2014,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "داميان ألكازار"
   },
-  "description": {
-    "ar": "بعد القبول برشوة ضخمة، يختلق تكتّل شبكات تلفزيونيّة قوي قصصًا إخباريّة مزيّفة لتحسين صورة سياسيّ معروف بفساده.",
-    "en": "After accepting a colossal bribe, a powerful TV conglomerate gins up fake news stories to enhance the image of a notoriously corrupt politician."
+  {
+   "name": "ألفونسو هيريرا"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTQ8UDaU0r8yFTqsWykhMMOgmxe-WddeNNq93SICkIvihKCVyfuXTYD2eCK9hExda2EfYA39FOUZB681YBwd0jhnC0libQzBm8xU.jpg?r=3b7",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABd0Uc6ZvSjszv-A_-O3ls-03L08KbzyHGTgqaKnmIOSMj1pmN2NNRrwO1-G20UYvzPEKrKaVBoXQamWSFIxA2On3DmsKSYPjFvmW.jpg?r=cec",
-  "year": 2023,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "داميان ألكازار"
-    },
-    {
-      "name": "ألفونسو هيريرا"
-    },
-    {
-      "name": "خواكين كوسيو"
-    },
-    {
-      "name": "اوزفالدو بينافيديس"
-    },
-    {
-      "name": "سيلفيا نافارو"
-    },
-    {
-      "name": "فلافيو ميدينا"
-    },
-    {
-      "name": "ساؤول ليساسو"
-    },
-    {
-      "name": "توني دالتون"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:34:54+00:00"
+  {
+   "name": "خواكين كوسيو"
+  },
+  {
+   "name": "اوزفالدو بينافيديس"
+  },
+  {
+   "name": "سيلفيا نافارو"
+  },
+  {
+   "name": "فلافيو ميدينا"
+  },
+  {
+   "name": "ساؤول ليساسو"
+  },
+  {
+   "name": "توني دالتون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "لويس إسترادا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:48:26+00:00"
 }

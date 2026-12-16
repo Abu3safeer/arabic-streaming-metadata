@@ -1,43 +1,52 @@
 {
-  "platform": "NF",
-  "id": "81440771",
-  "url": "https://www.netflix.com/sa/title/81440771",
-  "type": "movie",
-  "title": {
-    "ar": "أحنّ إليك: نسخة المُخرج",
-    "en": "I missed you: Director's Cut"
+ "platform": "NF",
+ "id": "81440771",
+ "url": "https://www.netflix.com/sa/title/81440771",
+ "type": "movie",
+ "title": {
+  "ar": "أحنّ إليك: نسخة المُخرج",
+  "en": "I missed you: Director's Cut"
+ },
+ "description": {
+  "ar": "تُعيد امرأة غارقة في العمل تواصلها مع رجلين قد حظرتهما على وسائل التواصل الاجتماعي قبل خمسة أعوام، وتبدأ بالتفكّر في قرارات حياتها السابقة.",
+  "en": "A workaholic reconnects with two men she blocked on social media five years ago and begins to reflect on her past life choices."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRwXPmyVb0BYVagZTn7QQTngolISTm2EbarrAmpmwaKjMBD-QLLzpNdj_n-NeXAlk5HTyRxpuuks5B_gR1nMzCKxCX5m7yGJlC5y.jpg?r=bb2",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZFW7QzhvAIShWA9_wXy31HRBjstXL5i6jVAQefrjsBt8hMO3EiUAr5ANSzi7IUujCAIJz5KEwiLbRRU4j4Fp1aiBj2ntSNOaUDf.jpg?r=361",
+ "year": 2021,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "وو كانغ رين"
   },
-  "description": {
-    "ar": "تُعيد امرأة غارقة في العمل تواصلها مع رجلين قد حظرتهما على وسائل التواصل الاجتماعي قبل خمسة أعوام، وتبدأ بالتفكّر في قرارات حياتها السابقة.",
-    "en": "A workaholic reconnects with two men she blocked on social media five years ago and begins to reflect on her past life choices."
+  {
+   "name": "إيف آي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRwXPmyVb0BYVagZTn7QQTngolISTm2EbarrAmpmwaKjMBD-QLLzpNdj_n-NeXAlk5HTyRxpuuks5B_gR1nMzCKxCX5m7yGJlC5y.jpg?r=bb2",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZFW7QzhvAIShWA9_wXy31HRBjstXL5i6jVAQefrjsBt8hMO3EiUAr5ANSzi7IUujCAIJz5KEwiLbRRU4j4Fp1aiBj2ntSNOaUDf.jpg?r=361",
-  "year": null,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "وو كانغ رين"
-    },
-    {
-      "name": "إيف آي"
-    },
-    {
-      "name": "فو مينغ بو"
-    },
-    {
-      "name": "لين مي شو"
-    },
-    {
-      "name": "ناين ميترز إيتي إيت"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:26:09+00:00"
+  {
+   "name": "فو مينغ بو"
+  },
+  {
+   "name": "لين مي شو"
+  },
+  {
+   "name": "ناين ميترز إيتي إيت"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ماغ سو",
+   "job": "Director"
+  },
+  {
+   "name": "سو شي-يان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:44:12+00:00"
 }

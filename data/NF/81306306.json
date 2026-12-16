@@ -1,58 +1,67 @@
 {
-  "platform": "NF",
-  "id": "81306306",
-  "url": "https://www.netflix.com/sa/title/81306306",
-  "type": "movie",
-  "title": {
-    "ar": "الخطايا السبع المُميتة: أحقاد إدنبرة - جزء 2",
-    "en": "The Seven Deadly Sins: Grudge of Edinburgh Part 2"
+ "platform": "NF",
+ "id": "81306306",
+ "url": "https://www.netflix.com/sa/title/81306306",
+ "type": "movie",
+ "title": {
+  "ar": "الخطايا السبع المُميتة: أحقاد إدنبرة - جزء 2",
+  "en": "The Seven Deadly Sins: Grudge of Edinburgh Part 2"
+ },
+ "description": {
+  "ar": "بعدما يلتئم شمله مع \"لانسلوت\" لأول مرة منذ حادثتهما المأساوية، يتعين على \"تريستان\" معرفة كيف يخمد هواجسه الداخلية من أجل إنقاذ حياة والدته.",
+  "en": "Reunited with Lancelot for the first time since their tragic accident, Tristan must learn to conquer his inner demons in order to save his mother's life."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRNLYxOECj4R4J__Xl6dJJavT92yOm4WRpkGKQPit8QSOW-gioIJijWw-DVedgFbUrRZZlq9aXiJMaj8Jwi2QLUblTtxr1uMIkTwSo4W5olJ6LD3aVXchQy57LlFq2zAINJy8Q.jpg?r=704",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABb2Ruy0L_SgaWmwyDyf0UQIz5EmAw75-Eyxzd5CVKhoz_x_DicTlL0BkcSSerFJlAUvT1nhbHhNwVdPGgD2psfVMtqbxwqNPlH9p.jpg?r=c75",
+ "year": 2023,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أيومو موريس"
   },
-  "description": {
-    "ar": "بعدما يلتئم شمله مع \"لانسلوت\" لأول مرة منذ حادثتهما المأساوية، يتعين على \"تريستان\" معرفة كيف يخمد هواجسه الداخلية من أجل إنقاذ حياة والدته.",
-    "en": "Reunited with Lancelot for the first time since their tragic accident, Tristan must learn to conquer his inner demons in order to save his mother's life."
+  {
+   "name": "كوكي يوشياما"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRNLYxOECj4R4J__Xl6dJJavT92yOm4WRpkGKQPit8QSOW-gioIJijWw-DVedgFbUrRZZlq9aXiJMaj8Jwi2QLUblTtxr1uMIkTwSo4W5olJ6LD3aVXchQy57LlFq2zAINJy8Q.jpg?r=704",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABb2Ruy0L_SgaWmwyDyf0UQIz5EmAw75-Eyxzd5CVKhoz_x_DicTlL0BkcSSerFJlAUvT1nhbHhNwVdPGgD2psfVMtqbxwqNPlH9p.jpg?r=c75",
-  "year": 2023,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أيومو موريس"
-    },
-    {
-      "name": "كوكي يوشياما"
-    },
-    {
-      "name": "يوكي كاجي"
-    },
-    {
-      "name": "سورا أماميا"
-    },
-    {
-      "name": "تاتسهيسا سوزوكي"
-    },
-    {
-      "name": "أوي يوكي"
-    },
-    {
-      "name": "جون فوكوياما"
-    },
-    {
-      "name": "يوهي تاكاغي"
-    },
-    {
-      "name": "يويا أوشيدا"
-    },
-    {
-      "name": "ساتشي كوكوريو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:33:56+00:00"
+  {
+   "name": "يوكي كاجي"
+  },
+  {
+   "name": "سورا أماميا"
+  },
+  {
+   "name": "تاتسهيسا سوزوكي"
+  },
+  {
+   "name": "أوي يوكي"
+  },
+  {
+   "name": "جون فوكوياما"
+  },
+  {
+   "name": "يوهي تاكاغي"
+  },
+  {
+   "name": "يويا أوشيدا"
+  },
+  {
+   "name": "ساتشي كوكوريو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "نوريوكي آبي",
+   "job": "Director"
+  },
+  {
+   "name": "بوب شيراهاتا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:47:42+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81623070",
-  "url": "https://www.netflix.com/sa/title/81623070",
-  "type": "movie",
-  "title": {
-    "ar": "⁧HELL DOGS⁧: جحيم في بيت الخيزران",
-    "en": "HELL DOGS - IN THE HOUSE OF BAMBOO -"
+ "platform": "NF",
+ "id": "81623070",
+ "url": "https://www.netflix.com/sa/title/81623070",
+ "type": "movie",
+ "title": {
+  "ar": "⁧HELL DOGS⁧: جحيم في بيت الخيزران",
+  "en": "HELL DOGS - IN THE HOUSE OF BAMBOO -"
+ },
+ "description": {
+  "ar": "يعقد ضابط شرطة سابق يعاني من صدمةٍ العزم على الأخذ بالثأر، فيتعيّن عليه اختراق منظّمة الياكوزا عن طريق مصادقة أحد أكثر أعضاء المجموعة اضطرابًا واختلالًا.",
+  "en": "Bent on revenge, a traumatized ex-police officer must infiltrate a yakuza organization by befriending one of the group's most unhinged members."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABafYbPxMtP1BmLj2rZ9Zsa3i-3ZSyO5jw8m7Di5Nncc9lwYokoWeuv0XhJ1Qg5ItlY40SQZhkRDco6FOu9iWRB89B3cVIm-8IRHAEISuDwMg3rRDL6K97bLWWUafX7U_Sb-j1A.jpg?r=fa0",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTXWWrnMY4IZYiryXgou1CFf-DEMFTjseat2_R4CGhhE29Hl3AUMRsoiFtmG_Drzbe3LIMNYg2WODuUKX_MCfnJT--cl6sL8r6IZ.jpg?r=37e",
+ "year": 2022,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جونيتشي أوكادا"
   },
-  "description": {
-    "ar": "يعقد ضابط شرطة سابق يعاني من صدمةٍ العزم على الأخذ بالثأر، فيتعيّن عليه اختراق منظّمة الياكوزا عن طريق مصادقة أحد أكثر أعضاء المجموعة اضطرابًا واختلالًا.",
-    "en": "Bent on revenge, a traumatized ex-police officer must infiltrate a yakuza organization by befriending one of the group's most unhinged members."
+  {
+   "name": "كينتارو ساكاغوتشي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABafYbPxMtP1BmLj2rZ9Zsa3i-3ZSyO5jw8m7Di5Nncc9lwYokoWeuv0XhJ1Qg5ItlY40SQZhkRDco6FOu9iWRB89B3cVIm-8IRHAEISuDwMg3rRDL6K97bLWWUafX7U_Sb-j1A.jpg?r=fa0",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جونيتشي أوكادا"
-    },
-    {
-      "name": "كينتارو ساكاغوتشي"
-    },
-    {
-      "name": "مايو ماتسوكا"
-    },
-    {
-      "name": "ميافي"
-    },
-    {
-      "name": "كازوكي كيتامورا"
-    },
-    {
-      "name": "شينوبو أوتاكي"
-    },
-    {
-      "name": "ساتوشي كانادا"
-    },
-    {
-      "name": "ماي كيريو"
-    },
-    {
-      "name": "أريسا ناكاجيما"
-    },
-    {
-      "name": "كيوكو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:52:41+00:00"
+  {
+   "name": "مايو ماتسوكا"
+  },
+  {
+   "name": "ميافي"
+  },
+  {
+   "name": "كازوكي كيتامورا"
+  },
+  {
+   "name": "شينوبو أوتاكي"
+  },
+  {
+   "name": "ساتوشي كانادا"
+  },
+  {
+   "name": "ماي كيريو"
+  },
+  {
+   "name": "أريسا ناكاجيما"
+  },
+  {
+   "name": "كيوكو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ماساتو هارادا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:09:39+00:00"
 }

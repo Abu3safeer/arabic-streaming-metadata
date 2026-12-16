@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "60029203",
-  "url": "https://www.netflix.com/sa/title/60029203",
-  "type": "movie",
-  "title": {
-    "ar": "أب تاون غيرلز",
-    "en": "Uptown Girls"
+ "platform": "NF",
+ "id": "60029203",
+ "url": "https://www.netflix.com/sa/title/60029203",
+ "type": "movie",
+ "title": {
+  "ar": "أب تاون غيرلز",
+  "en": "Uptown Girls"
+ },
+ "description": {
+  "ar": "بعد أن تفقد \"مولي غان\"، المنتمية إلى أوساط المجتمع الراقي، والدها وميراثها، تضطرّ إلى العمل مربيةً لطفلة في الثامنة من عمرها لا يوليها والداها الرعاية الكافية.",
+  "en": "When socialite Molly Gunn loses her father and her inheritance, she takes a job as a nanny for an 8-year-old whose parents woefully neglect her."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbMWbHcRAc5emnxdO6ujyIIrZhHrJK5LKosoBkSIEVV5Ri1OEg4gereX_I9uyan2qBDxNM5Nw7-KG9QIspZVa70VtPpvupjUyK5rl6SxhRf_iuo2CLrh39N4oPtWAWUj04Q02-HrLj0iyNSj8TUB4qFEgwFpraWhXm22f9zpYFW3layEPT-YSJp3pnNSFKS9wLGeaSDmPjwGXU7c4t35-QyIdCUxPGBpiw5bdawU90e0ZjBVxVQT.jpg?r=2c3",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABb5sEtHvnF6dvU4D-iF5IaifJFh1ITSDFNpywoHbv30Exs6j9kbnfVuYrm64_UF6bu45-xdzj2wFeMnOczFDljEMQO-9U0kH1W2n.jpg?r=442",
+ "year": 2003,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "بريتاني ميرفي"
   },
-  "description": {
-    "ar": "بعد أن تفقد \"مولي غان\"، المنتمية إلى أوساط المجتمع الراقي، والدها وميراثها، تضطرّ إلى العمل مربيةً لطفلة في الثامنة من عمرها لا يوليها والداها الرعاية الكافية.",
-    "en": "When socialite Molly Gunn loses her father and her inheritance, she takes a job as a nanny for an 8-year-old whose parents woefully neglect her."
+  {
+   "name": "داكوتا فانينغ"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbMWbHcRAc5emnxdO6ujyIIrZhHrJK5LKosoBkSIEVV5Ri1OEg4gereX_I9uyan2qBDxNM5Nw7-KG9QIspZVa70VtPpvupjUyK5rl6SxhRf_iuo2CLrh39N4oPtWAWUj04Q02-HrLj0iyNSj8TUB4qFEgwFpraWhXm22f9zpYFW3layEPT-YSJp3pnNSFKS9wLGeaSDmPjwGXU7c4t35-QyIdCUxPGBpiw5bdawU90e0ZjBVxVQT.jpg?r=2c3",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABTj1_UttMaptIOIQLXQ7vdH-SZaQaaZJVL5hX5bgf2BNmXAKl6gcKarCRs5LCQ6vHf9yMTnBRcCVQgJWHm9haEWoTe0n0OuYL_Ua.jpg?r=1aa",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "بريتاني ميرفي"
-    },
-    {
-      "name": "داكوتا فانينغ"
-    },
-    {
-      "name": "مارلي شيلتون"
-    },
-    {
-      "name": "دونالد فيزن"
-    },
-    {
-      "name": "جيسي سبنسر"
-    },
-    {
-      "name": "أوستن بندلتون"
-    },
-    {
-      "name": "هيذر لوكلير"
-    },
-    {
-      "name": "ويل تول"
-    },
-    {
-      "name": "مارسيلين هيوجت"
-    },
-    {
-      "name": "بيل جيمس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:49:01+00:00"
+  {
+   "name": "مارلي شيلتون"
+  },
+  {
+   "name": "دونالد فيزن"
+  },
+  {
+   "name": "جيسي سبنسر"
+  },
+  {
+   "name": "أوستن بندلتون"
+  },
+  {
+   "name": "هيذر لوكلير"
+  },
+  {
+   "name": "ويل تول"
+  },
+  {
+   "name": "مارسيلين هيوجت"
+  },
+  {
+   "name": "بيل جيمس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "باوز ياكن",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:05:31+00:00"
 }

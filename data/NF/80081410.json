@@ -1,52 +1,69 @@
 {
-  "platform": "NF",
-  "id": "80081410",
-  "url": "https://www.netflix.com/sa/title/80081410",
-  "type": "movie",
-  "title": {
-    "ar": "Trailer Park Boys: Drunk, High and Unemployed: Live in Austin",
-    "en": "Trailer Park Boys: Drunk, High and Unemployed: Live in Austin"
+ "platform": "NF",
+ "id": "80081410",
+ "url": "https://www.netflix.com/sa/title/80081410",
+ "type": "movie",
+ "title": {
+  "ar": "Trailer Park Boys: Drunk, High and Unemployed: Live in Austin",
+  "en": "Trailer Park Boys: Drunk, High and Unemployed: Live in Austin"
+ },
+ "description": {
+  "ar": "يجلب \"ريكي\" و\"جوليان\" و\"بابلز\" فكاهة مرآب المقطورات إلى المسرح وهم سكارى، مع جرعة كبيرة من المرح والفكاهة والتبجح.",
+  "en": "Ricky, Julian and Bubbles bring their trailer park humor out onto the stage for a night of bravado, schemes and an intoxicated acting demo."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbuA66tYKKETcvDQDAa2AbhXkTPnTTgllyUFnwJhXcyoJ8_bgQH668488W8Hi_SBl7jvtiZy1nu3y_ZGngZlV9ZrJrESjf_-Jh-cAOu0J1SUYq5gsuRsN5flnDzkSxkKUExLYA.jpg?r=5ee",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZMATz1K9mDuBB79myZPXWLQ7JM34dC3jg1JzTVx-GdwhN_vCKxPBBH_AQwleNsjQ3Bu0FHcy2txcidnvxtT2j6Jy47PaXxRkmgp.jpg?r=421",
+ "year": 2015,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "مايك سميث"
   },
-  "description": {
-    "ar": "يجلب \"ريكي\" و\"جوليان\" و\"بابلز\" فكاهة مرآب المقطورات إلى المسرح وهم سكارى، مع جرعة كبيرة من المرح والفكاهة والتبجح.",
-    "en": "Ricky, Julian and Bubbles bring their trailer park humor out onto the stage for a night of bravado, schemes and an intoxicated acting demo."
+  {
+   "name": "جون بول تريمبلاي"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbuA66tYKKETcvDQDAa2AbhXkTPnTTgllyUFnwJhXcyoJ8_bgQH668488W8Hi_SBl7jvtiZy1nu3y_ZGngZlV9ZrJrESjf_-Jh-cAOu0J1SUYq5gsuRsN5flnDzkSxkKUExLYA.jpg?r=5ee",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZMATz1K9mDuBB79myZPXWLQ7JM34dC3jg1JzTVx-GdwhN_vCKxPBBH_AQwleNsjQ3Bu0FHcy2txcidnvxtT2j6Jy47PaXxRkmgp.jpg?r=421",
-  "year": 2022,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "مايك سميث"
-    },
-    {
-      "name": "جون بول تريمبلاي"
-    },
-    {
-      "name": "روب ويلز"
-    },
-    {
-      "name": "جون دونسوورث"
-    },
-    {
-      "name": "بات روتش"
-    },
-    {
-      "name": "توم غرين"
-    },
-    {
-      "name": "فيرن تروير"
-    },
-    {
-      "name": "جوناثان تورنس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:40:25+00:00"
+  {
+   "name": "روب ويلز"
+  },
+  {
+   "name": "جون دونسوورث"
+  },
+  {
+   "name": "بات روتش"
+  },
+  {
+   "name": "توم غرين"
+  },
+  {
+   "name": "فيرن تروير"
+  },
+  {
+   "name": "جوناثان تورنس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "غاري هاوسام",
+   "job": "Director"
+  },
+  {
+   "name": "مايك سميث",
+   "job": "Director"
+  },
+  {
+   "name": "جون بول تريمبلاي",
+   "job": "Director"
+  },
+  {
+   "name": "روب ويلز",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:54:34+00:00"
 }

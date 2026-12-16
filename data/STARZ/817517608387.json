@@ -13,12 +13,12 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/BIGGBOSSTAMILY2026S10E002TA/BIGGBOSSTAMILY2026S10E002TA-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/BIGGBOSSTAMILY2026S10E002TA/BIGGBOSSTAMILY2026S10E002TA-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2026,
  "genres": [
   "تلفزيون الواقع"
  ],
  "seasons_count": 1,
- "episodes_count": 100,
+ "episodes_count": 101,
  "seasons": [
   {
    "number": 10,
@@ -1024,13 +1024,33 @@
      "url": null,
      "duration_sec": 4009,
      "air_date": null
+    },
+    {
+     "number": 101,
+     "id": "839543336048",
+     "title": "الحلقة 101",
+     "description": "A group of contestants live together under constant observation, taking on tasks, nominations and evictions while competing for the title.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/BIGGBOSSTAMILY2026S10E101TA/BIGGBOSSTAMILY2026S10E101TA-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 4146,
+     "air_date": null
     }
    ],
-   "episodes_count": 100
+   "episodes_count": 101
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "فيجاي سيثوباتي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "برافين غاندي",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:13:57+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:16:20+00:00"
 }

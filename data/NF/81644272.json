@@ -1,34 +1,39 @@
 {
-  "platform": "NF",
-  "id": "81644272",
-  "url": "https://www.netflix.com/sa/title/81644272",
-  "type": "movie",
-  "title": {
-    "ar": "ضيفي التالي مع ديفيد ليترمان وفلاديمير زيلينسكي",
-    "en": "My Next Guest with David Letterman and Volodymyr Zelenskyy"
+ "platform": "NF",
+ "id": "81644272",
+ "url": "https://www.netflix.com/sa/title/81644272",
+ "type": "movie",
+ "title": {
+  "ar": "ضيفي التالي مع ديفيد ليترمان وفلاديمير زيلينسكي",
+  "en": "My Next Guest with David Letterman and Volodymyr Zelenskyy"
+ },
+ "description": {
+  "ar": "يسافر \"ديفيد ليترمان\" إلى \"كييف\" في \"أوكرانيا\" لخوض محادثة شخصية عميقة ومثيرة مع الرئيس \"فلاديمير زيلينسكي\".",
+  "en": "David Letterman journeys to Kyiv, Ukraine, for a stirring, personal and in-depth conversation with President Volodymyr Zelenskyy."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfXSWAGkSr9aKd-oNvh4WrCB6u5Xrf6PoAaaRq56cm2f-TyGaAFXy1J6c_NvniuJEGod3HWULLnBgUk96YtMM8B2EhYNgNsKYtMUCo2-0DNQgmKoXsTvKCfdk5KkPwxOP7_7Cg.jpg?r=734",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYiw8jsswo9Yz-yrW3T2_2BCxmoHKyDlIaLFB-jNT0vhTQmbKRPXmskMsbMH14jh_5Ii7OdQ619nxiBq5xczJNSdx1MUbAeVJ9J5.jpg?r=f55",
+ "year": 2022,
+ "genres": [
+  "برامج حوارية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "فلاديمير زيلينسكي"
   },
-  "description": {
-    "ar": "يسافر \"ديفيد ليترمان\" إلى \"كييف\" في \"أوكرانيا\" لخوض محادثة شخصية عميقة ومثيرة مع الرئيس \"فلاديمير زيلينسكي\".",
-    "en": "David Letterman journeys to Kyiv, Ukraine, for a stirring, personal and in-depth conversation with President Volodymyr Zelenskyy."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfXSWAGkSr9aKd-oNvh4WrCB6u5Xrf6PoAaaRq56cm2f-TyGaAFXy1J6c_NvniuJEGod3HWULLnBgUk96YtMM8B2EhYNgNsKYtMUCo2-0DNQgmKoXsTvKCfdk5KkPwxOP7_7Cg.jpg?r=734",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYiw8jsswo9Yz-yrW3T2_2BCxmoHKyDlIaLFB-jNT0vhTQmbKRPXmskMsbMH14jh_5Ii7OdQ619nxiBq5xczJNSdx1MUbAeVJ9J5.jpg?r=f55",
-  "year": null,
-  "genres": [
-    "برامج حوارية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "فلاديمير زيلينسكي"
-    },
-    {
-      "name": "ديفيد ليترمان"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:35:43+00:00"
+  {
+   "name": "ديفيد ليترمان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مايكل ستيد",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:49:08+00:00"
 }

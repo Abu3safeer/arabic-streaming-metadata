@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81786479",
-  "url": "https://www.netflix.com/sa/title/81786479",
-  "type": "movie",
-  "title": {
-    "ar": "لعبة الأرملة",
-    "en": "A Widow's Game"
+ "platform": "NF",
+ "id": "81786479",
+ "url": "https://www.netflix.com/sa/title/81786479",
+ "type": "movie",
+ "title": {
+  "ar": "لعبة الأرملة",
+  "en": "A Widow's Game"
+ },
+ "description": {
+  "ar": "عندما يعثر أحدهم على رجل ميت، يحطم التحقيق الواجهة المثالية لأرملته ويكشف عن حياة مزدوجة سرّية في هذا الفيلم التشويقي المستوحى من أحداث حقيقية.",
+  "en": "When a man is found dead, the investigation shatters his widow's perfect facade and exposes a hidden double life in this thriller based on real events."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZ7OdKod9LnJZM8O_UoKlvxBlm2K26XJPyqGVQDJKxsKovh2Z5cImGuI7mGr0vh8AymybLJm9qb-rjFuGQjF6VUN8L7WWjBJB-L0JDZDRw89MHVz4jM4YxUrji4IMHQvZ9srCw.jpg?r=d28",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdaivV52WEfRB2GPZPUWAx9xmm_O_pIgW-ppDHU-FZk9qXfNb2V5j7bHL9xUbbxztoHvI-gKroC3tY94HICkbhRd1B_YdYm8sAw-.jpg?r=466",
+ "year": 2025,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كارمن ماتشي"
   },
-  "description": {
-    "ar": "عندما يعثر أحدهم على رجل ميت، يحطم التحقيق الواجهة المثالية لأرملته ويكشف عن حياة مزدوجة سرّية في هذا الفيلم التشويقي المستوحى من أحداث حقيقية.",
-    "en": "When a man is found dead, the investigation shatters his widow's perfect facade and exposes a hidden double life in this thriller based on real events."
+  {
+   "name": "ايفانا باكيرو"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZ7OdKod9LnJZM8O_UoKlvxBlm2K26XJPyqGVQDJKxsKovh2Z5cImGuI7mGr0vh8AymybLJm9qb-rjFuGQjF6VUN8L7WWjBJB-L0JDZDRw89MHVz4jM4YxUrji4IMHQvZ9srCw.jpg?r=d28",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdaivV52WEfRB2GPZPUWAx9xmm_O_pIgW-ppDHU-FZk9qXfNb2V5j7bHL9xUbbxztoHvI-gKroC3tY94HICkbhRd1B_YdYm8sAw-.jpg?r=466",
-  "year": 2025,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كارمن ماتشي"
-    },
-    {
-      "name": "ايفانا باكيرو"
-    },
-    {
-      "name": "تريستان أولوا"
-    },
-    {
-      "name": "بابلو مولينيرو"
-    },
-    {
-      "name": "بيبي أوخيو"
-    },
-    {
-      "name": "باو دورا"
-    },
-    {
-      "name": "بيدرو كاسابلانك"
-    },
-    {
-      "name": "أليكس غاديا"
-    },
-    {
-      "name": "رامون روديناس"
-    },
-    {
-      "name": "جويل سانتشيز"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:48:37+00:00"
+  {
+   "name": "تريستان أولوا"
+  },
+  {
+   "name": "بابلو مولينيرو"
+  },
+  {
+   "name": "بيبي أوخيو"
+  },
+  {
+   "name": "باو دورا"
+  },
+  {
+   "name": "بيدرو كاسابلانك"
+  },
+  {
+   "name": "أليكس غاديا"
+  },
+  {
+   "name": "رامون روديناس"
+  },
+  {
+   "name": "جويل سانتشيز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كارلوس سيديس",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:29:05+00:00"
 }

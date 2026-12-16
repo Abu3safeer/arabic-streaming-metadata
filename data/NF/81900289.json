@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81900289",
-  "url": "https://www.netflix.com/sa/title/81900289",
-  "type": "movie",
-  "title": {
-    "ar": "رانابالي",
-    "en": "Ranabaali"
+ "platform": "NF",
+ "id": "81900289",
+ "url": "https://www.netflix.com/sa/title/81900289",
+ "type": "movie",
+ "title": {
+  "ar": "رانابالي",
+  "en": "Ranabaali"
+ },
+ "description": {
+  "ar": "في خضمّ المجاعة الكبرى التي اجتاحت جنوب \"الهند\" إبان سبعينيات القرن التاسع عشر، يتحدّى محارب متمرد مفوّضًا بريطانيًا في سبيل حماية شعبه ومقاومة الحكم الاستعماري.",
+  "en": "Amid the great famine in 1870s South India, a rebellious warrior defies a British commissioner to protect his people and fight colonial rule."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaaeQfOxrbHL1uA5wJERmKpdvUqYBMJQrrAMisIl66NDdPBm-N_thdf6aRL3uBX0SZYyVZDsVgWgnIAOCbQXtfBklme-Nc7Gftaj.jpg?r=c45",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQTApfqY3L9H9Z2pWaWBCcfs5ELmaAIq-JvHfqajANBGxFb-FfsVLIkfrj_1mPjK-voLkjmoDfugC_4fyRlp1l3SS99A8zeFTxuH.jpg?r=fab",
+ "year": 2026,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "فيجاي ديفيراكوندا"
   },
-  "description": {
-    "ar": "في خضمّ المجاعة الكبرى التي اجتاحت جنوب \"الهند\" إبان سبعينيات القرن التاسع عشر، يتحدّى محارب متمرد مفوّضًا بريطانيًا في سبيل حماية شعبه ومقاومة الحكم الاستعماري.",
-    "en": "Amid the great famine in 1870s South India, a rebellious warrior defies a British commissioner to protect his people and fight colonial rule."
+  {
+   "name": "راشميكا ماندانا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaaeQfOxrbHL1uA5wJERmKpdvUqYBMJQrrAMisIl66NDdPBm-N_thdf6aRL3uBX0SZYyVZDsVgWgnIAOCbQXtfBklme-Nc7Gftaj.jpg?r=c45",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQTApfqY3L9H9Z2pWaWBCcfs5ELmaAIq-JvHfqajANBGxFb-FfsVLIkfrj_1mPjK-voLkjmoDfugC_4fyRlp1l3SS99A8zeFTxuH.jpg?r=fab",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "فيجاي ديفيراكوندا"
-    },
-    {
-      "name": "راشميكا ماندانا"
-    },
-    {
-      "name": "أرنولد فوسلو"
-    },
-    {
-      "name": "إيشواري راو"
-    },
-    {
-      "name": "لال"
-    },
-    {
-      "name": "فينود ساغار"
-    },
-    {
-      "name": "لوك ماكغيبني"
-    },
-    {
-      "name": "فلاديمير أنجيلوف"
-    },
-    {
-      "name": "بينيدكت غاريت"
-    },
-    {
-      "name": "جيسون شاه"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:50:07+00:00"
+  {
+   "name": "أرنولد فوسلو"
+  },
+  {
+   "name": "إيشواري راو"
+  },
+  {
+   "name": "لال"
+  },
+  {
+   "name": "فينود ساغار"
+  },
+  {
+   "name": "لوك ماكغيبني"
+  },
+  {
+   "name": "فلاديمير أنجيلوف"
+  },
+  {
+   "name": "بينيدكت غاريت"
+  },
+  {
+   "name": "جيسون شاه"
+  }
+ ],
+ "crew": [
+  {
+   "name": "راهول سانكريتيان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:06:47+00:00"
 }

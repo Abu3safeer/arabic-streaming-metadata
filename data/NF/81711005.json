@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81711005",
-  "url": "https://www.netflix.com/sa/title/81711005",
-  "type": "movie",
-  "title": {
-    "ar": "شهر زي العسل",
-    "en": "Honeymoonish"
+ "platform": "NF",
+ "id": "81711005",
+ "url": "https://www.netflix.com/sa/title/81711005",
+ "type": "movie",
+ "title": {
+  "ar": "شهر زي العسل",
+  "en": "Honeymoonish"
+ },
+ "description": {
+  "ar": "بعد انجرافهما في دوامة زواج عاصف، يكتشف زوجان خلال شهر عسلهما مدى اختلافهما في كل شيء... لكن، أتُرى الأضداد تتجاذب؟",
+  "en": "Two people swept into a whirlwind marriage discover — on their honeymoon — that they're different in every way. Can these opposites attract?"
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXzhlWtY4_ceRzU1NDHE0gwk33t_MJGN9Ngt-YgyfTufKRGdMp5l1Zt7__bDVExVGMM4Oq5200G2E6jaqzwZ9HcfNDbs1hdgBa4ZLbw4__07hXtDOrpbigcgc0ek0hDAUBWV8w.jpg?r=e1d",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSfmKm7cZsiRysWAq0v-_oCFVK2AxeuA3v9TWQ3Kvb0S2Xy9YO7mwODPnwOZhRjs6GlIfw-cKqbgE4aU1pLbE_UUSce3eNKqvC5i.jpg?r=8ba",
+ "year": 2024,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "نور الغندور"
   },
-  "description": {
-    "ar": "بعد انجرافهما في دوامة زواج عاصف، يكتشف زوجان خلال شهر عسلهما مدى اختلافهما في كل شيء... لكن، أتُرى الأضداد تتجاذب؟",
-    "en": "Two people swept into a whirlwind marriage discover — on their honeymoon — that they're different in every way. Can these opposites attract?"
+  {
+   "name": "محمود بوشهري"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXzhlWtY4_ceRzU1NDHE0gwk33t_MJGN9Ngt-YgyfTufKRGdMp5l1Zt7__bDVExVGMM4Oq5200G2E6jaqzwZ9HcfNDbs1hdgBa4ZLbw4__07hXtDOrpbigcgc0ek0hDAUBWV8w.jpg?r=e1d",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSfmKm7cZsiRysWAq0v-_oCFVK2AxeuA3v9TWQ3Kvb0S2Xy9YO7mwODPnwOZhRjs6GlIfw-cKqbgE4aU1pLbE_UUSce3eNKqvC5i.jpg?r=8ba",
-  "year": 2024,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "نور الغندور"
-    },
-    {
-      "name": "محمود بوشهري"
-    },
-    {
-      "name": "فيصل المزعل"
-    },
-    {
-      "name": "آسيا"
-    },
-    {
-      "name": "مهدي برويز"
-    },
-    {
-      "name": "أمل محمد"
-    },
-    {
-      "name": "غورور"
-    },
-    {
-      "name": "ريم النجم"
-    },
-    {
-      "name": "زمن عبد الله"
-    },
-    {
-      "name": "قحطان القحطاني"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:38:35+00:00"
+  {
+   "name": "فيصل المزعل"
+  },
+  {
+   "name": "آسيا"
+  },
+  {
+   "name": "مهدي برويز"
+  },
+  {
+   "name": "أمل محمد"
+  },
+  {
+   "name": "غورور"
+  },
+  {
+   "name": "ريم النجم"
+  },
+  {
+   "name": "زمن عبد الله"
+  },
+  {
+   "name": "قحطان القحطاني"
+  }
+ ],
+ "crew": [
+  {
+   "name": "إيلي السمعان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:22:47+00:00"
 }

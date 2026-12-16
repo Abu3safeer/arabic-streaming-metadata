@@ -1,40 +1,45 @@
 {
-  "platform": "NF",
-  "id": "82854665",
-  "url": "https://www.netflix.com/sa/title/82854665",
-  "type": "movie",
-  "title": {
-    "ar": "غندام: سحر الحورية سيرسي",
-    "en": "Mobile Suit Gundam Hathaway: The Sorcery of Nymph Circe"
+ "platform": "NF",
+ "id": "82854665",
+ "url": "https://www.netflix.com/sa/title/82854665",
+ "type": "movie",
+ "title": {
+  "ar": "غندام: سحر الحورية سيرسي",
+  "en": "Mobile Suit Gundam Hathaway: The Sorcery of Nymph Circe"
+ },
+ "description": {
+  "ar": "يقود \"هاثاواي نوا\" جماعة متمردة في ثورتها على حكومة \"اتحاد الأرض\" الفاسدة، لكن لقاءه بامرأة غامضة يضع قناعته على المحك.",
+  "en": "Hathaway Noa leads a rebel group in a fight against the corrupt Earth Federation government. But when he meets a mysterious woman, his resolve is tested."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABW6ipnAqO62Z21B8AsQpW0i0biDiz8nNcrq3gyDrXV1qOvWWODcen-spDGBTPJ6CaUwZrXvcfLR2xsLJWXdkUyMRu5-LQLu7Qnkg.jpg?r=7ad",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTOe_sjNdg8DCyj3swweBzUnn_efCM1Cdiz8yLY8L7Dil0jteBS9kxklhI2nnHKPbAQN0OCUKvWOKvdrR54lg4CD2bIg_x8XlqZO.jpg?r=bef",
+ "year": 2026,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كينشو أونو"
   },
-  "description": {
-    "ar": "يقود \"هاثاواي نوا\" جماعة متمردة في ثورتها على حكومة \"اتحاد الأرض\" الفاسدة، لكن لقاءه بامرأة غامضة يضع قناعته على المحك.",
-    "en": "Hathaway Noa leads a rebel group in a fight against the corrupt Earth Federation government. But when he meets a mysterious woman, his resolve is tested."
+  {
+   "name": "رينا أويدا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABW6ipnAqO62Z21B8AsQpW0i0biDiz8nNcrq3gyDrXV1qOvWWODcen-spDGBTPJ6CaUwZrXvcfLR2xsLJWXdkUyMRu5-LQLu7Qnkg.jpg?r=7ad",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTOe_sjNdg8DCyj3swweBzUnn_efCM1Cdiz8yLY8L7Dil0jteBS9kxklhI2nnHKPbAQN0OCUKvWOKvdrR54lg4CD2bIg_x8XlqZO.jpg?r=bef",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كينشو أونو"
-    },
-    {
-      "name": "رينا أويدا"
-    },
-    {
-      "name": "جونيتشي سوويب"
-    },
-    {
-      "name": "سوما سايتو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:55:09+00:00"
+  {
+   "name": "جونيتشي سوويب"
+  },
+  {
+   "name": "سوما سايتو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "شوكو موراسي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:12:39+00:00"
 }

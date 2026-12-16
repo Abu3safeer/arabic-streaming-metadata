@@ -5,19 +5,19 @@
  "type": "series",
  "title": {
   "ar": "البطل",
-  "en": null
+  "en": "Al Batal"
  },
  "description": {
   "ar": "بعد أن يضحي بنفسه لإنقاذ مراهق من براثن نيران مميتة، يصبح رجل في منتصف العمر بطلا يتغنى به أهل القرية، لكنه سرعان ما يجد نفسه وسط معركة نفوذ ضد بلطجي ماكر.",
-  "en": null
+  "en": "After risking his life to pull a teenager from the clutches of a fatal fire, a middle-aged man becomes a local hero – only to find himself amidst an inevitable power battle against a cunning thug."
  },
  "poster": "https://shahid.mbc.net/mediaObject/f495c19c-83f1-4c98-a197-3c6ab10fe5e8?height=900&width=600&croppingPoint=mc&version=1",
  "backdrop": "https://shahid.mbc.net/mediaObject/11554c05-bea7-48b4-a726-6b6de7b75683?height=1080&width=1920&croppingPoint=mc&version=1",
  "year": 2025,
  "genres": [
-  "دراما",
   "اجتماعي",
-  "سوري"
+  "سوري",
+  "دراما"
  ],
  "seasons_count": 1,
  "episodes_count": 30,
@@ -261,7 +261,7 @@
      "number": 24,
      "id": "49923020926876",
      "title": null,
-     "description": null,
+     "description": "يفرض فرج هيمنته ويوبخ عدنان على المتاعب التي تسبب فيها. ينهش الذنب مجد. تصاب مريم باليأس بعد فقدانها الاتصال بمروان.",
      "thumbnail": "https://shahid.mbc.net/mediaObject/90418b8b-aea5-48c8-92e4-c0330ca45aa7?height=360&width=640&croppingPoint=mc&version=1",
      "url": "https://shahid.mbc.net/ar/player/episodes/البطل-الموسم-1-الحلقة-24/id-49923020926876",
      "duration_sec": 2560,
@@ -281,7 +281,7 @@
      "number": 26,
      "id": "49923020926926",
      "title": null,
-     "description": null,
+     "description": "بينما تحاول مريم قصارى جهدها لتهرب خارج البلاد، تتشوه سمعة سلافة في القرية. تخرج غيرة راما عن السيطرة.",
      "thumbnail": "https://shahid.mbc.net/mediaObject/70bb8034-aee0-4456-b579-1ed01b73b9b3?height=360&width=640&croppingPoint=mc&version=1",
      "url": "https://shahid.mbc.net/ar/player/episodes/البطل-الموسم-1-الحلقة-26/id-49923020926926",
      "duration_sec": 2952,
@@ -291,7 +291,7 @@
      "number": 27,
      "id": "49923020926951",
      "title": null,
-     "description": null,
+     "description": "تبحث مريم وسلافة عن شخص آخر لكي يلبي طلبهما. أما فرج، فيقدم على خطوة جريئة أمام يوسف. يحاول مجد إثبات نفسه لكل من حوله.",
      "thumbnail": "https://shahid.mbc.net/mediaObject/5cc03f69-e59b-4c9a-abaa-c68585b88c45?height=360&width=640&croppingPoint=mc&version=1",
      "url": "https://shahid.mbc.net/ar/player/episodes/البطل-الموسم-1-الحلقة-27/id-49923020926951",
      "duration_sec": 2938,
@@ -301,7 +301,7 @@
      "number": 28,
      "id": "49923020926976",
      "title": null,
-     "description": null,
+     "description": "بعد وصولها إلى طريق مسدود، لا تجد مريم خيارا سوى أن تثق بوالدتها التي تسعى لإخراجها من المصيبة. تدافع والدة فرج عن راما.",
      "thumbnail": "https://shahid.mbc.net/mediaObject/791db404-be70-48dc-92de-51a722c590af?height=360&width=640&croppingPoint=mc&version=1",
      "url": "https://shahid.mbc.net/ar/player/episodes/البطل-الموسم-1-الحلقة-28/id-49923020926976",
      "duration_sec": 2867,
@@ -311,7 +311,7 @@
      "number": 29,
      "id": "49923020927001",
      "title": null,
-     "description": null,
+     "description": "يترك يوسف رسائل لرانية ومريم ومجد، يقول فيها كل ما لم يجرؤ على قوله لهم وجها لوجه. تصر راما على الابتعاد عن فرج، الذي يخطط لاحقا لمهمة ما.",
      "thumbnail": "https://shahid.mbc.net/mediaObject/0729215e-4067-405f-9334-ffb04baf4f1e?height=360&width=640&croppingPoint=mc&version=1",
      "url": "https://shahid.mbc.net/ar/player/episodes/البطل-الموسم-1-الحلقة-29/id-49923020927001",
      "duration_sec": 2871,
@@ -321,7 +321,7 @@
      "number": 30,
      "id": "49923020927026",
      "title": null,
-     "description": null,
+     "description": "الحلقة الأخيرة: يقدم فرج لأهالي القرية عرضا سيضعه فوق الجميع... ولكن تنقلب مخططاته عليه عندما تكتشف مريم حقيقة عمله وتواجهه بذلك.",
      "thumbnail": "https://shahid.mbc.net/mediaObject/afcbb236-1021-4da5-9a91-f6eb436d2f8b?height=360&width=640&croppingPoint=mc&version=1",
      "url": "https://shahid.mbc.net/ar/player/episodes/البطل-الموسم-1-الحلقة-30/id-49923020927026",
      "duration_sec": 3466,
@@ -355,10 +355,10 @@
  ],
  "crew": [
   {
-   "name": "الليث  حجو",
+   "name": "الليث حجو",
    "job": "Director"
   }
  ],
  "source": "shahid-api",
- "fetched_at": "2026-12-15T05:42:23+00:00"
+ "fetched_at": "2026-12-16T14:33:24+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81953587",
-  "url": "https://www.netflix.com/sa/title/81953587",
-  "type": "movie",
-  "title": {
-    "ar": "شجار",
-    "en": "Brawlers"
+ "platform": "NF",
+ "id": "81953587",
+ "url": "https://www.netflix.com/sa/title/81953587",
+ "type": "movie",
+ "title": {
+  "ar": "شجار",
+  "en": "Brawlers"
+ },
+ "description": {
+  "ar": "يحتاج \"نعيم\" إلى المال ليساعد كلبه، فيعمل لصالح وكالة خدمات سريّة في \"مرسيليا\" ويصبح مقاتلًا مأجورًا يسوي النزاعات بين الناس بقبضتيه.",
+  "en": "When Naïm needs money to help his dog, he becomes a hired fighter for an underground service in Marseille, settling people's disputes with his fists."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdVTVR-n7juBjz3TIdHqedYI-fb7Pp_9GcPGRivYr_RLdPQCRFjHjZRvtIHLBQStKBfuKT8dn9fnRAvE12OfBLZxFWfcIKecT-y3.jpg?r=877",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABV2fbB8SaJTSmRMzTMIht4hcQIrRktK_z1XlNYdlWorHqTtt9L2MQzXnv51ctpjhZH3oVr-eW7QHBakr2EA-2Bd-xj2_aBYNY5RQ.jpg?r=1ac",
+ "year": 2025,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ناسيم ليس"
   },
-  "description": {
-    "ar": "يحتاج \"نعيم\" إلى المال ليساعد كلبه، فيعمل لصالح وكالة خدمات سريّة في \"مرسيليا\" ويصبح مقاتلًا مأجورًا يسوي النزاعات بين الناس بقبضتيه.",
-    "en": "When Naïm needs money to help his dog, he becomes a hired fighter for an underground service in Marseille, settling people's disputes with his fists."
+  {
+   "name": "أنايد روزام"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdVTVR-n7juBjz3TIdHqedYI-fb7Pp_9GcPGRivYr_RLdPQCRFjHjZRvtIHLBQStKBfuKT8dn9fnRAvE12OfBLZxFWfcIKecT-y3.jpg?r=877",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABV2fbB8SaJTSmRMzTMIht4hcQIrRktK_z1XlNYdlWorHqTtt9L2MQzXnv51ctpjhZH3oVr-eW7QHBakr2EA-2Bd-xj2_aBYNY5RQ.jpg?r=1ac",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ناسيم ليس"
-    },
-    {
-      "name": "أنايد روزام"
-    },
-    {
-      "name": "رمزي بيديا"
-    },
-    {
-      "name": "إيدي بوشنافة"
-    },
-    {
-      "name": "ماتيو لونغات"
-    },
-    {
-      "name": "يوسف رامال"
-    },
-    {
-      "name": "راغنر لو بروتون"
-    },
-    {
-      "name": "إيفا نوبرون"
-    },
-    {
-      "name": "لامين با"
-    },
-    {
-      "name": "إيشيم بوغيرابا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:31:40+00:00"
+  {
+   "name": "رمزي بيديا"
+  },
+  {
+   "name": "إيدي بوشنافة"
+  },
+  {
+   "name": "ماتيو لونغات"
+  },
+  {
+   "name": "يوسف رامال"
+  },
+  {
+   "name": "راغنر لو بروتون"
+  },
+  {
+   "name": "إيفا نوبرون"
+  },
+  {
+   "name": "لامين با"
+  },
+  {
+   "name": "إيشيم بوغيرابا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جوليان رويال",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:17:44+00:00"
 }

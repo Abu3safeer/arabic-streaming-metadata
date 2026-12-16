@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "70241340",
-  "url": "https://www.netflix.com/sa/title/70241340",
-  "type": "movie",
-  "title": {
-    "ar": "جحيم",
-    "en": "El Infierno"
+ "platform": "NF",
+ "id": "70241340",
+ "url": "https://www.netflix.com/sa/title/70241340",
+ "type": "movie",
+ "title": {
+  "ar": "جحيم",
+  "en": "El Infierno"
+ },
+ "description": {
+  "ar": "بعد ترحيل رجل وعودته إلى \"المكسيك\" مجدّدًا، لا يجد أمامه خيارًا لينجو سوى الانضمام إلى عصابة تجارة المخدّرات الوحشية التي أفسدت مسقط رأسه.",
+  "en": "After being deported back to Mexico, a man has no choice but to join the vicious drug cartel that has corrupted his hometown in order to survive."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbokrgalt4xoBrgOzFaUkXDItinnGNvrtDWBr-mxqD5RjbhN32srY2idFI42yX6rx1OrtYLn_PE_BKPEz8lnPoOn0HL5HLB9Kc3P.jpg?r=c08",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABc5hiX2u99MFJzGKg9DfOM4nRQAnf_8-iK0blxDKBrBSI9muPra-6R47QjKCx20S08asjynmGq1zmaFD5d2ZU2pfNZB6HcytQzze.jpg?r=316",
+ "year": 2010,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "داميان ألكازار"
   },
-  "description": {
-    "ar": "بعد ترحيل رجل وعودته إلى \"المكسيك\" مجدّدًا، لا يجد أمامه خيارًا لينجو سوى الانضمام إلى عصابة تجارة المخدّرات الوحشية التي أفسدت مسقط رأسه.",
-    "en": "After being deported back to Mexico, a man has no choice but to join the vicious drug cartel that has corrupted his hometown in order to survive."
+  {
+   "name": "خواكين كوسيو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbokrgalt4xoBrgOzFaUkXDItinnGNvrtDWBr-mxqD5RjbhN32srY2idFI42yX6rx1OrtYLn_PE_BKPEz8lnPoOn0HL5HLB9Kc3P.jpg?r=c08",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "داميان ألكازار"
-    },
-    {
-      "name": "خواكين كوسيو"
-    },
-    {
-      "name": "ارنستو غوميز كروز"
-    },
-    {
-      "name": "ماريا روخو"
-    },
-    {
-      "name": "إليزابيث سيرفانتس"
-    },
-    {
-      "name": "دانييل غيمينيز كاتشو"
-    },
-    {
-      "name": "خورخي ساراتي"
-    },
-    {
-      "name": "سالفادور سانتشيس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:01:51+00:00"
+  {
+   "name": "ارنستو غوميز كروز"
+  },
+  {
+   "name": "ماريا روخو"
+  },
+  {
+   "name": "إليزابيث سيرفانتس"
+  },
+  {
+   "name": "دانييل غيمينيز كاتشو"
+  },
+  {
+   "name": "خورخي ساراتي"
+  },
+  {
+   "name": "سالفادور سانتشيس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "لويس إسترادا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:20:21+00:00"
 }

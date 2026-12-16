@@ -1,52 +1,57 @@
 {
- "platform": "NF",
- "id": "81284384",
- "url": "https://www.netflix.com/sa/title/81284384",
- "type": "movie",
- "title": {
-  "ar": "المتلاعبون",
-  "en": "The Players"
- },
- "description": {
-  "ar": "من الأكاذيب المبالغ فيها وحتى المفاجآت المثيرة، تصوّر قصص هذا الفيلم هفوات عدّة رجال يتخبّطون بين محاولة الحفاظ على العلاقات ومفهوم الإخلاص.",
-  "en": "From campy lies to sexy surprises, this collection of vignettes captures the follies of several men as they fumble with fidelity and relationships."
- },
- "poster": null,
- "backdrop": null,
- "year": null,
- "genres": [
-  "أعمال كوميدية"
- ],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
- "cast": [
-  {
-   "name": "فاليريو ماستاندريا"
+  "platform": "NF",
+  "id": "81284384",
+  "url": "https://www.netflix.com/sa/title/81284384",
+  "type": "movie",
+  "title": {
+    "ar": "المتلاعبون",
+    "en": "The Players"
   },
-  {
-   "name": "ريكاردو سكامارتشو"
+  "description": {
+    "ar": "من الأكاذيب المبالغ فيها وحتى المفاجآت المثيرة، تصوّر قصص هذا الفيلم هفوات عدّة رجال يتخبّطون بين محاولة الحفاظ على العلاقات ومفهوم الإخلاص.",
+    "en": "From campy lies to sexy surprises, this collection of vignettes captures the follies of several men as they fumble with fidelity and relationships."
   },
-  {
-   "name": "لاورا كياتي"
-  },
-  {
-   "name": "فالنتينا شيرفي"
-  },
-  {
-   "name": "مارينا فويس"
-  },
-  {
-   "name": "أورديتشي أكسين"
-  },
-  {
-   "name": "ماسيميليانو غالو"
-  },
-  {
-   "name": "أليسيا جولياني"
-  }
- ],
- "crew": [],
- "source": "netflix-web+graphql",
- "fetched_at": "2026-12-15T06:13:04+00:00"
+  "poster": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXOq55QUHjImskF_jvX_yvEMcc79hgT0BpkMRFja3esNQswg1Ayl7DqBBhQ2i7xdrNnM8TFv2yI3jeemSKdma4qH1GjrVAl21Dbia4OrYeVI9xIi0ROhp8Ir5BNzipPGETxcfA.jpg?r=d30",
+  "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABeVjNbdXy4082LvYh9uPUSfl4_lYeZYPeNoO7HCxjNWgbFaKOdEfgTDv8Ktek2JFPJyTvaXrFp7_foUkXXnZlPhW4NhIcSmC6I6i.jpg?r=76c",
+  "year": 2020,
+  "genres": [
+    "أعمال كوميدية"
+  ],
+  "seasons_count": null,
+  "episodes_count": null,
+  "seasons": [],
+  "cast": [
+    {
+      "name": "فاليريو ماستاندريا"
+    },
+    {
+      "name": "ريكاردو سكامارتشو"
+    },
+    {
+      "name": "لاورا كياتي"
+    },
+    {
+      "name": "فالنتينا شيرفي"
+    },
+    {
+      "name": "مارينا فويس"
+    },
+    {
+      "name": "أورديتشي أكسين"
+    },
+    {
+      "name": "ماسيميليانو غالو"
+    },
+    {
+      "name": "أليسيا جولياني"
+    }
+  ],
+  "crew": [
+    {
+      "name": "ستيفانو مورديني",
+      "job": "Director"
+    }
+  ],
+  "source": "netflix-web+graphql",
+  "fetched_at": "2026-12-16T14:45:00+00:00"
 }

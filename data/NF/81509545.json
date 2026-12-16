@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81509545",
-  "url": "https://www.netflix.com/sa/title/81509545",
-  "type": "movie",
-  "title": {
-    "ar": "Goodbye",
-    "en": "Goodbye"
+ "platform": "NF",
+ "id": "81509545",
+ "url": "https://www.netflix.com/sa/title/81509545",
+ "type": "movie",
+ "title": {
+  "ar": "Goodbye",
+  "en": "Goodbye"
+ },
+ "description": {
+  "ar": "بعد وفاة الأم المفاجئة، تتصادم الأجواء الفوضوية مع مشاعر الحزن حين يعود أربعة أشقاء بالغين إلى منزل والدهم التقليدي لحضور الجنازة.",
+  "en": "After a mother's sudden death, chaos and grief collide when four adult siblings return to their traditional father's home for the funeral."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaFsEmrcjn4GRBnlGhwgXt4rdYN3WJp2SOPZnpAm2e5Zc2gf0-vnwPI38CP_8a4zHxAMt2Ad-hpqpjMegxTQ70vLIBSClkTY6Zn5.jpg?r=e17",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZim23ZePAnm2kDjn94-i-et9wmIf7Kr5Iz7R8g767I1K_D4cRLNLPqnI7-PXgvJMC9mYX7JwU8EyWK7QYqDMYLjKziJUR0INfO6.jpg?r=eaf",
+ "year": 2022,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أميتاب باتشان"
   },
-  "description": {
-    "ar": "بعد وفاة الأم المفاجئة، تتصادم الأجواء الفوضوية مع مشاعر الحزن حين يعود أربعة أشقاء بالغين إلى منزل والدهم التقليدي لحضور الجنازة.",
-    "en": "After a mother's sudden death, chaos and grief collide when four adult siblings return to their traditional father's home for the funeral."
+  {
+   "name": "راشميكا ماندانا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaFsEmrcjn4GRBnlGhwgXt4rdYN3WJp2SOPZnpAm2e5Zc2gf0-vnwPI38CP_8a4zHxAMt2Ad-hpqpjMegxTQ70vLIBSClkTY6Zn5.jpg?r=e17",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABSX6VrvoUkXgVs5uqCRRgZ7kqw-6IlEhl43nwUpXJx55CKVfncAj3YegSJfaZ9JGzZa-pdScPq4BXwvgdaYFiRlG1I3uHXtZ_kVj.jpg?r=65e",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أميتاب باتشان"
-    },
-    {
-      "name": "راشميكا ماندانا"
-    },
-    {
-      "name": "نينا غوبتا"
-    },
-    {
-      "name": "بافيل غولاتي"
-    },
-    {
-      "name": "سونيل غروفر"
-    },
-    {
-      "name": "اشيش فيديارثي"
-    },
-    {
-      "name": "إيلي أفرام"
-    },
-    {
-      "name": "ساهيل ميهتا"
-    },
-    {
-      "name": "شيفين نارانغ"
-    },
-    {
-      "name": "أبيشيك خان"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:04:03+00:00"
+  {
+   "name": "نينا غوبتا"
+  },
+  {
+   "name": "بافيل غولاتي"
+  },
+  {
+   "name": "سونيل غروفر"
+  },
+  {
+   "name": "اشيش فيديارثي"
+  },
+  {
+   "name": "إيلي أفرام"
+  },
+  {
+   "name": "ساهيل ميهتا"
+  },
+  {
+   "name": "شيفين نارانغ"
+  },
+  {
+   "name": "أبيشيك خان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فيكاس باهل",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:39:01+00:00"
 }

@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81611682",
-  "url": "https://www.netflix.com/sa/title/81611682",
-  "type": "movie",
-  "title": {
-    "ar": "شريط العمر",
-    "en": "Flashback"
+ "platform": "NF",
+ "id": "81611682",
+ "url": "https://www.netflix.com/sa/title/81611682",
+ "type": "movie",
+ "title": {
+  "ar": "شريط العمر",
+  "en": "Flashback"
+ },
+ "description": {
+  "ar": "يمرّ شريط حياة مدربة يوغا أمام عينيها أثناء وقوع اقتحام مميت لمنزلها، الأمر الذي يجعلها تخوض سباقًا يائسًا عبر ماضيها لإنقاذ الرجل الذي تحبّه.",
+  "en": "A yoga teacher’s life flashes before her eyes during a deadly home invasion, sending her on a desperate race through her past to save the man she loves."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaXi2c3bwdQnVdiuhE-yvvZHcYJ-G_O3DB0dbkRIrZ09GzwBOlkJTXjixAvF0dNQtw7rnOaoje0hzBDOkLTmw9aoorZFEJyowmpj94V8RluLQhMdaafl4xtwn-UA1cwtGRR__w.jpg?r=095",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXOshBVgm0vJZj2Y_wNz9dSVOMUWwiP9hX2I_c6nTA3vzwAPkc1IbfZD6ckDRVo1SE_RIbh-ehs1f5rFTicmzkuF88lBWeAx5k8x.jpg?r=247",
+ "year": 2023,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جيما مور"
   },
-  "description": {
-    "ar": "يمرّ شريط حياة مدربة يوغا أمام عينيها أثناء وقوع اقتحام مميت لمنزلها، الأمر الذي يجعلها تخوض سباقًا يائسًا عبر ماضيها لإنقاذ الرجل الذي تحبّه.",
-    "en": "A yoga teacher’s life flashes before her eyes during a deadly home invasion, sending her on a desperate race through her past to save the man she loves."
+  {
+   "name": "عمار تشادا باتيل"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaXi2c3bwdQnVdiuhE-yvvZHcYJ-G_O3DB0dbkRIrZ09GzwBOlkJTXjixAvF0dNQtw7rnOaoje0hzBDOkLTmw9aoorZFEJyowmpj94V8RluLQhMdaafl4xtwn-UA1cwtGRR__w.jpg?r=095",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXOshBVgm0vJZj2Y_wNz9dSVOMUWwiP9hX2I_c6nTA3vzwAPkc1IbfZD6ckDRVo1SE_RIbh-ehs1f5rFTicmzkuF88lBWeAx5k8x.jpg?r=247",
-  "year": 2023,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جيما مور"
-    },
-    {
-      "name": "عمار تشادا باتيل"
-    },
-    {
-      "name": "هيلي بيشوب"
-    },
-    {
-      "name": "اسكروبياس بيب"
-    },
-    {
-      "name": "مايا غرام"
-    },
-    {
-      "name": "زكي جوغي"
-    },
-    {
-      "name": "إدوارد لاينارد"
-    },
-    {
-      "name": "ماليك إبيس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:41:27+00:00"
+  {
+   "name": "هيلي بيشوب"
+  },
+  {
+   "name": "اسكروبياس بيب"
+  },
+  {
+   "name": "مايا غرام"
+  },
+  {
+   "name": "زكي جوغي"
+  },
+  {
+   "name": "إدوارد لاينارد"
+  },
+  {
+   "name": "ماليك إبيس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جد شيبرد",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:56:04+00:00"
 }

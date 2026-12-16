@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81603578",
-  "url": "https://www.netflix.com/sa/title/81603578",
-  "type": "movie",
-  "title": {
-    "ar": "ريد III",
-    "en": "Creed III"
+ "platform": "NF",
+ "id": "81603578",
+ "url": "https://www.netflix.com/sa/title/81603578",
+ "type": "movie",
+ "title": {
+  "ar": "ريد III",
+  "en": "Creed III"
+ },
+ "description": {
+  "ar": "بعد مسيرة حافلة بالانتصارات بالضربات القاضية، يعود بطل ملاكمة معتزل إلى الحلبة لمواجهة خصم من الماضي، يصرّ على إثبات جدارته.",
+  "en": "After a knockout career, a retired boxing champion returns to the ring to take on a face from the past who's determined to prove his worth."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABechWCTLvivGlVhCEi3259FL5bZptMHuicC8DNgznHpdNgPFDvANy1rbC4CFd6aaI-ZsLBma-b1arSZGvo4r706i_lu6tOpoLpuk.jpg?r=3f9",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABeSKfgKu8qdP9Z_rZ88O7C7RwIh3jxtejH_Yy2uTHqvLFwbMIuRHgtiY_wgx4_Z2m_U5CPtbRXYjtyIl0x3a3pcTHL8sUmqsJuMB.jpg?r=4ef",
+ "year": 2023,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "مايكل بي جوردان"
   },
-  "description": {
-    "ar": "بعد مسيرة حافلة بالانتصارات بالضربات القاضية، يعود بطل ملاكمة معتزل إلى الحلبة لمواجهة خصم من الماضي، يصرّ على إثبات جدارته.",
-    "en": "After a knockout career, a retired boxing champion returns to the ring to take on a face from the past who's determined to prove his worth."
+  {
+   "name": "تيسا تومبسون"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABechWCTLvivGlVhCEi3259FL5bZptMHuicC8DNgznHpdNgPFDvANy1rbC4CFd6aaI-ZsLBma-b1arSZGvo4r706i_lu6tOpoLpuk.jpg?r=3f9",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABS4wzrBDTgQLBtrhE1cjFtiIN5AYYaZrwPqy_xpkrRIxCf5swDzPPIEHp0YCs9Oh_T1qg809LupVj4ZrU_tUWR1eaOWOZHu5Qauv.jpg?r=afc",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "مايكل بي جوردان"
-    },
-    {
-      "name": "تيسا تومبسون"
-    },
-    {
-      "name": "جوناثان ميجورز"
-    },
-    {
-      "name": "وود هاريس"
-    },
-    {
-      "name": "فيليشا رشاد"
-    },
-    {
-      "name": "ميلا ديفيس كينت"
-    },
-    {
-      "name": "هوزيه بينيفيديز"
-    },
-    {
-      "name": "سيلينس ليفا"
-    },
-    {
-      "name": "فلوريان مونتيانو"
-    },
-    {
-      "name": "تاديوس ميكسون"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:33:53+00:00"
+  {
+   "name": "جوناثان ميجورز"
+  },
+  {
+   "name": "وود هاريس"
+  },
+  {
+   "name": "فيليشا رشاد"
+  },
+  {
+   "name": "ميلا ديفيس كينت"
+  },
+  {
+   "name": "هوزيه بينيفيديز"
+  },
+  {
+   "name": "سيلينس ليفا"
+  },
+  {
+   "name": "فلوريان مونتيانو"
+  },
+  {
+   "name": "تاديوس ميكسون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مايكل بي جوردان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:19:43+00:00"
 }

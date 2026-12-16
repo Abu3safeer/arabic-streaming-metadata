@@ -1,34 +1,39 @@
 {
-  "platform": "NF",
-  "id": "81977145",
-  "url": "https://www.netflix.com/sa/title/81977145",
-  "type": "movie",
-  "title": {
-    "ar": "سفاري من اختياري: رانفير في البراري مع بير غريلز",
-    "en": "Ranveer vs. Wild with Bear Grylls"
+ "platform": "NF",
+ "id": "81977145",
+ "url": "https://www.netflix.com/sa/title/81977145",
+ "type": "movie",
+ "title": {
+  "ar": "سفاري من اختياري: رانفير في البراري مع بير غريلز",
+  "en": "Ranveer vs. Wild with Bear Grylls"
+ },
+ "description": {
+  "ar": "يواجه النجم اللامع \"رانفير سينغ\" برفقة المغامر المقدام \"بير غريلز\" تحديات وصعابًا خلال رحلة شاقة محفوفة بالمخاطر في البراري الصربية من أجل العثور على زهرة نادرة.",
+  "en": "Superstar Ranveer Singh and adventurer Bear Grylls face an arduous journey through the Serbian wilderness to find a rare flower."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWlHSD5B-W7KCIEsnZIdoV9fbor6TSUOonkD9VVUgJecFJptaiwQHTVfxiWFk8OVxBaBWJW7wQAF_f-qenD2hm-vyeJZFVoAPXnDUPYOcEjfOG70gR7XnJuztDNVrlpmIRSf7w.jpg?r=f20",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWceqXEDJIcqNvNQEVPs-F_VRQpcHU9eb4QS5GEBL8yk8rQ3EPxZcRzslzCR9dqSopMSlS5rrojmQi-07GrcUgKCqpHFvnx2pBkx.jpg?r=e22",
+ "year": 2022,
+ "genres": [
+  "مغامرات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "رانفير سينغ"
   },
-  "description": {
-    "ar": "يواجه النجم اللامع \"رانفير سينغ\" برفقة المغامر المقدام \"بير غريلز\" تحديات وصعابًا خلال رحلة شاقة محفوفة بالمخاطر في البراري الصربية من أجل العثور على زهرة نادرة.",
-    "en": "Superstar Ranveer Singh and adventurer Bear Grylls face an arduous journey through the Serbian wilderness to find a rare flower."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWlHSD5B-W7KCIEsnZIdoV9fbor6TSUOonkD9VVUgJecFJptaiwQHTVfxiWFk8OVxBaBWJW7wQAF_f-qenD2hm-vyeJZFVoAPXnDUPYOcEjfOG70gR7XnJuztDNVrlpmIRSf7w.jpg?r=f20",
-  "backdrop": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWlHSD5B-W7KCIEsnZIdoV9fbor6TSUOonkD9VVUgJecFJptaiwQHTVfxiWFk8OVxBaBWJW7wQAF_f-qenD2hm-vyeJZFVoAPXnDUPYOcEjfOG70gR7XnJuztDNVrlpmIRSf7w.jpg?r=f20",
-  "year": null,
-  "genres": [
-    "مغامرات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "رانفير سينغ"
-    },
-    {
-      "name": "بير غريلز"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:45:19+00:00"
+  {
+   "name": "بير غريلز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جيمس تيرنر",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:27:02+00:00"
 }

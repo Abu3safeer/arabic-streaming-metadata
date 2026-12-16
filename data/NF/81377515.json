@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81377515",
-  "url": "https://www.netflix.com/sa/title/81377515",
-  "type": "movie",
-  "title": {
-    "ar": "الرأس",
-    "en": "Kubi"
+ "platform": "NF",
+ "id": "81377515",
+ "url": "https://www.netflix.com/sa/title/81377515",
+ "type": "movie",
+ "title": {
+  "ar": "الرأس",
+  "en": "Kubi"
+ },
+ "description": {
+  "ar": "بعد فرار المتمرد \"موراشيغي\"، يعلن أمير الحرب \"أودا نوبوناغا\" أن خلافة عرشه ستكون من نصيب مَن يأتيه برأس الخائن، ما يشعل صراعًا ملحميًا على السلطة.",
+  "en": "After the rebel Murashige escapes, warlord Oda Nobunaga declares whoever retrieves the traitor's head will succeed him — igniting an epic power struggle."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRCfM1Q4VDsHzR62stDxgf6FqsALNxpj1J5nPb_ogT0tdKMpkTDZ09SzeOgSILoE9FqlN7pAGLtAZTEussh8yaeSCoPdB07BBVUd.jpg?r=c95",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUInamSzaMhWcBi6iw4YwY0d8duPnZF0IGoNbhrE4O7clmzrqdwD2SdyGiW-xRroUq_uCI35jYdAvhyibx0Vsj11VXRubRJ1AIaz.jpg?r=e08",
+ "year": 2023,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "تاكيشي كيتانو"
   },
-  "description": {
-    "ar": "بعد فرار المتمرد \"موراشيغي\"، يعلن أمير الحرب \"أودا نوبوناغا\" أن خلافة عرشه ستكون من نصيب مَن يأتيه برأس الخائن، ما يشعل صراعًا ملحميًا على السلطة.",
-    "en": "After the rebel Murashige escapes, warlord Oda Nobunaga declares whoever retrieves the traitor's head will succeed him — igniting an epic power struggle."
+  {
+   "name": "هايداتوتشي نيشيجيما"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRCfM1Q4VDsHzR62stDxgf6FqsALNxpj1J5nPb_ogT0tdKMpkTDZ09SzeOgSILoE9FqlN7pAGLtAZTEussh8yaeSCoPdB07BBVUd.jpg?r=c95",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUInamSzaMhWcBi6iw4YwY0d8duPnZF0IGoNbhrE4O7clmzrqdwD2SdyGiW-xRroUq_uCI35jYdAvhyibx0Vsj11VXRubRJ1AIaz.jpg?r=e08",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "تاكيشي كيتانو"
-    },
-    {
-      "name": "هايداتوتشي نيشيجيما"
-    },
-    {
-      "name": "ريو كاسي"
-    },
-    {
-      "name": "شيدو ناكامورا"
-    },
-    {
-      "name": "يويتشي كيمورا"
-    },
-    {
-      "name": "كينيشي إندو"
-    },
-    {
-      "name": "ماسانوبو كاتسومورا"
-    },
-    {
-      "name": "سوسومو تيراجيما"
-    },
-    {
-      "name": "كينتا كيريتاني"
-    },
-    {
-      "name": "تادانابو آسنو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:50:35+00:00"
+  {
+   "name": "ريو كاسي"
+  },
+  {
+   "name": "شيدو ناكامورا"
+  },
+  {
+   "name": "يويتشي كيمورا"
+  },
+  {
+   "name": "كينيشي إندو"
+  },
+  {
+   "name": "ماسانوبو كاتسومورا"
+  },
+  {
+   "name": "سوسومو تيراجيما"
+  },
+  {
+   "name": "كينتا كيريتاني"
+  },
+  {
+   "name": "تادانابو آسنو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "تاكيشي كيتانو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:30:08+00:00"
 }

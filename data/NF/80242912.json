@@ -1,43 +1,56 @@
 {
-  "platform": "NF",
-  "id": "80242912",
-  "url": "https://www.netflix.com/sa/title/80242912",
-  "type": "movie",
-  "title": {
-    "ar": "الخندق الأبدي",
-    "en": "The Endless Trench"
+ "platform": "NF",
+ "id": "80242912",
+ "url": "https://www.netflix.com/sa/title/80242912",
+ "type": "movie",
+ "title": {
+  "ar": "الخندق الأبدي",
+  "en": "The Endless Trench"
+ },
+ "description": {
+  "ar": "خوفًا من العقاب، يختبئ أحد الجمهوريين من حقبة \"الحرب الأهلية الإسبانية\" في منزله لأكثر من 30 عامًا بمساعدة زوجته... قصة من وحي أحداث حقيقية.",
+  "en": "Fearing retribution, a Republican from the Spanish Civil War hides in his home for more than 30 years with the help of his wife. Based on true events."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABS0uxliI8PxewDSbJaZBSiiENgeTy5801Nuv6JrCsMIs7bJqifW5-8EN-VyMviaNdr4LM6Bo3f4sxQy4D6He_BquGkESGYizDzkRWl7Sy1voqp7KOwh4jlTcoR3XQFXXeeO6Ug.jpg?r=6ec",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaMuKVLEcrSgti5HLxYf6jeDoowyisXPUOM6BJ2DJ1hMF1i5RTtpJM-2-o49nc-XnJ0lrGVTrv_WXrY7VtCFCUJNsA1hSppd1dcb.jpg?r=3c0",
+ "year": 2019,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أنطونيو دي لا توري"
   },
-  "description": {
-    "ar": "خوفًا من العقاب، يختبئ أحد الجمهوريين من حقبة \"الحرب الأهلية الإسبانية\" في منزله لأكثر من 30 عامًا بمساعدة زوجته... قصة من وحي أحداث حقيقية.",
-    "en": "Fearing retribution, a Republican from the Spanish Civil War hides in his home for more than 30 years with the help of his wife. Based on true events."
+  {
+   "name": "بيلين كويستا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABS0uxliI8PxewDSbJaZBSiiENgeTy5801Nuv6JrCsMIs7bJqifW5-8EN-VyMviaNdr4LM6Bo3f4sxQy4D6He_BquGkESGYizDzkRWl7Sy1voqp7KOwh4jlTcoR3XQFXXeeO6Ug.jpg?r=6ec",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أنطونيو دي لا توري"
-    },
-    {
-      "name": "بيلين كويستا"
-    },
-    {
-      "name": "فيسينتي فيرغارا"
-    },
-    {
-      "name": "خوسيه مانويل بوغا"
-    },
-    {
-      "name": "إميليو بالاسيوس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:53:28+00:00"
+  {
+   "name": "فيسينتي فيرغارا"
+  },
+  {
+   "name": "خوسيه مانويل بوغا"
+  },
+  {
+   "name": "إميليو بالاسيوس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "آيتور أريغي",
+   "job": "Director"
+  },
+  {
+   "name": "جون غرانيو",
+   "job": "Director"
+  },
+  {
+   "name": "خوسيه ماري غوناغا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:10:32+00:00"
 }

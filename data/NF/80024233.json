@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80024233",
-  "url": "https://www.netflix.com/sa/title/80024233",
-  "type": "movie",
-  "title": {
-    "ar": "هوت بيرسوت",
-    "en": "Hot Pursuit"
+ "platform": "NF",
+ "id": "80024233",
+ "url": "https://www.netflix.com/sa/title/80024233",
+ "type": "movie",
+ "title": {
+  "ar": "هوت بيرسوت",
+  "en": "Hot Pursuit"
+ },
+ "description": {
+  "ar": "تفرّ محققة صارمة عبر \"تكساس\" هربًا من أفراد شرطة فاسدين وقتلة يعملون لدى العصابات، بهدف حماية أرملة زعيم إجرامي... وهي شاهدة رئيسية يجب أن تبقى على قيد الحياة للإدلاء بشهادتها.",
+  "en": "A straitlaced detective flees cartel hitmen and corrupt cops across Texas to protect a crime boss's widow — a key witness who must stay alive to testify."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcQCdDZSjZdg7f7DCdk8x8z9ZPtivHoxi__3FxkVr1C6PMiuefsFmXbcSVUpbA2D82PSkkqKbP2L2VFXd8rKgf877eHW-WAT2O9HHXk55lpYalNsRi5-oOZC9zOUyHFKYFx-Wpmh7KyjqMzRoPpnejLZki9tly-GGfSRF-mmuUHT1-9s1y_jCgiBgqctbH7Iku8X_jl_ZFQhEFVNU2DtuqYc9svnUr3j2ze8HEu0pCF2noZelfZM5d0yATX6Xi5NHXPMLyglfR2OzD7b5qSDOlAjXJfBtDB04smNKXDWJbzuDDEb46vT-VMmkr02BKzzd4vEUKR7PNzoPC4.jpg?r=831",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSMze0CXZCAd29KU3RXKefRWZ-zZi8fdgntUSqnEueOY5NZjfb2k634Wf8yo9g49qL7HMA2c9NodMzsgIvXwUeL4pqIy2ZS-6fW7.jpg?r=f22",
+ "year": 2015,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ريس ويذرسبون"
   },
-  "description": {
-    "ar": "تفرّ محققة صارمة عبر \"تكساس\" هربًا من أفراد شرطة فاسدين وقتلة يعملون لدى العصابات، بهدف حماية أرملة زعيم إجرامي... وهي شاهدة رئيسية يجب أن تبقى على قيد الحياة للإدلاء بشهادتها.",
-    "en": "A straitlaced detective flees cartel hitmen and corrupt cops across Texas to protect a crime boss's widow — a key witness who must stay alive to testify."
+  {
+   "name": "صوفيا فيرغارا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcQCdDZSjZdg7f7DCdk8x8z9ZPtivHoxi__3FxkVr1C6PMiuefsFmXbcSVUpbA2D82PSkkqKbP2L2VFXd8rKgf877eHW-WAT2O9HHXk55lpYalNsRi5-oOZC9zOUyHFKYFx-Wpmh7KyjqMzRoPpnejLZki9tly-GGfSRF-mmuUHT1-9s1y_jCgiBgqctbH7Iku8X_jl_ZFQhEFVNU2DtuqYc9svnUr3j2ze8HEu0pCF2noZelfZM5d0yATX6Xi5NHXPMLyglfR2OzD7b5qSDOlAjXJfBtDB04smNKXDWJbzuDDEb46vT-VMmkr02BKzzd4vEUKR7PNzoPC4.jpg?r=831",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ريس ويذرسبون"
-    },
-    {
-      "name": "صوفيا فيرغارا"
-    },
-    {
-      "name": "جون كارول لينش"
-    },
-    {
-      "name": "روبرت كازينسكي"
-    },
-    {
-      "name": "ريتشارد تي جونز"
-    },
-    {
-      "name": "مايكل موسلي"
-    },
-    {
-      "name": "ماثيو ديل نيغرو"
-    },
-    {
-      "name": "بيني نيافيس"
-    },
-    {
-      "name": "مايكل راي إسكاميلا"
-    },
-    {
-      "name": "فينسنت لاريسكا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:06:49+00:00"
+  {
+   "name": "جون كارول لينش"
+  },
+  {
+   "name": "روبرت كازينسكي"
+  },
+  {
+   "name": "ريتشارد تي جونز"
+  },
+  {
+   "name": "مايكل موسلي"
+  },
+  {
+   "name": "ماثيو ديل نيغرو"
+  },
+  {
+   "name": "بيني نيافيس"
+  },
+  {
+   "name": "مايكل راي إسكاميلا"
+  },
+  {
+   "name": "فينسنت لاريسكا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "آن فليتشر",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:25:49+00:00"
 }

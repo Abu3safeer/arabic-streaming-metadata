@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81226469",
-  "url": "https://www.netflix.com/sa/title/81226469",
-  "type": "movie",
-  "title": {
-    "ar": "علاقات خطرة",
-    "en": "Dangerous Liaisons"
+ "platform": "NF",
+ "id": "81226469",
+ "url": "https://www.netflix.com/sa/title/81226469",
+ "type": "movie",
+ "title": {
+  "ar": "علاقات خطرة",
+  "en": "Dangerous Liaisons"
+ },
+ "description": {
+  "ar": "في مدرستها الثانوية الجديدة في \"بياريتز\"، تُغرَم المثقفة \"سيلين\" بالمشاكس \"تريستان\" جاهلةً أنّها جزء من رهان مع ملكة مواقع التواصل \"فانيسا\".",
+  "en": "Book smart Célène falls for bad boy Tristan at her new Biarritz high school, unaware she's part of a cruel bet he's made with social media queen Vanessa."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdwDXeWUuddEIGadEGRtdBHSO04XhZErfQvLtJ8yDueDQJIDPaPWlrwdMj_IkmcN8t5fxXRmw41ZCq6dqRTiDMldNMd59fuU-1Le_nEVfFFnIcXUXMIUyxs6eMfexkxFzQm8yA.jpg?r=113",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXV5sqzJM_k3otLZTCydDfgpULUmWZPImrOsCNZzzsLN405DR-VHtPb6zIWWcEweV02u6nD3zyRLs78RdUohP8uO6VENvr8U4M5t.jpg?r=29e",
+ "year": 2022,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "باولا لوكاتيلي"
   },
-  "description": {
-    "ar": "في مدرستها الثانوية الجديدة في \"بياريتز\"، تُغرَم المثقفة \"سيلين\" بالمشاكس \"تريستان\" جاهلةً أنّها جزء من رهان مع ملكة مواقع التواصل \"فانيسا\".",
-    "en": "Book smart Célène falls for bad boy Tristan at her new Biarritz high school, unaware she's part of a cruel bet he's made with social media queen Vanessa."
+  {
+   "name": "سيمون ريرول"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdwDXeWUuddEIGadEGRtdBHSO04XhZErfQvLtJ8yDueDQJIDPaPWlrwdMj_IkmcN8t5fxXRmw41ZCq6dqRTiDMldNMd59fuU-1Le_nEVfFFnIcXUXMIUyxs6eMfexkxFzQm8yA.jpg?r=113",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXV5sqzJM_k3otLZTCydDfgpULUmWZPImrOsCNZzzsLN405DR-VHtPb6zIWWcEweV02u6nD3zyRLs78RdUohP8uO6VENvr8U4M5t.jpg?r=29e",
-  "year": 2022,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "باولا لوكاتيلي"
-    },
-    {
-      "name": "سيمون ريرول"
-    },
-    {
-      "name": "إيلا بيليغريني"
-    },
-    {
-      "name": "إيلوييز جونجو"
-    },
-    {
-      "name": "جين شيان ماو"
-    },
-    {
-      "name": "أوسكار لوساج"
-    },
-    {
-      "name": "أليكسي ميشاليك"
-    },
-    {
-      "name": "نيكولا بيرنو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:47:02+00:00"
+  {
+   "name": "إيلا بيليغريني"
+  },
+  {
+   "name": "إيلوييز جونجو"
+  },
+  {
+   "name": "جين شيان ماو"
+  },
+  {
+   "name": "أوسكار لوساج"
+  },
+  {
+   "name": "أليكسي ميشاليك"
+  },
+  {
+   "name": "نيكولا بيرنو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "راشيل سويسا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:03:13+00:00"
 }

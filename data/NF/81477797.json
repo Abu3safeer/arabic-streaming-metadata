@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81477797",
-  "url": "https://www.netflix.com/sa/title/81477797",
-  "type": "movie",
-  "title": {
-    "ar": "أؤمن أن سانتا حقيقي",
-    "en": "I Believe in Santa"
+ "platform": "NF",
+ "id": "81477797",
+ "url": "https://www.netflix.com/sa/title/81477797",
+ "type": "movie",
+ "title": {
+  "ar": "أؤمن أن سانتا حقيقي",
+  "en": "I Believe in Santa"
+ },
+ "description": {
+  "ar": "بعد خمسة أشهر من السعادة قضتها في مواعدة \"توم\"، تصاب \"ليزا\" بالذعر حين تعلم أنّه مهووس بالعطلة غير المحبّبة إليها… فهل حان الوقت لإعطاء عيد الميلاد فرصة أخرى؟",
+  "en": "After five happy months dating Tom, Lisa's horrified to learn he's obsessed with her least favorite holiday. Is it time to give Christmas another chance?"
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTx0Qcwb-Lm68SVOWJX_VmIGNzho00NVYq-bn9R8d1aqrxX9w0TY_2Ew3dTKlftAjNIB5xh3vEGGmsO8KfiztSsUCHpokZl30toIQTWxkCnxv228PFF_Dc6OqWtGFDQq9bsK2w.jpg?r=aed",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZlkdE_cKSK6Ue2tWcM8DTqpRO0Ej552SfEk54SZy60WhGCQzDHRVKZ9afDFR68PZWhA-KFeXe3m8-bWlexKBluEtQQ8bEFb85mJ.jpg?r=f26",
+ "year": 2022,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كريستينا مور"
   },
-  "description": {
-    "ar": "بعد خمسة أشهر من السعادة قضتها في مواعدة \"توم\"، تصاب \"ليزا\" بالذعر حين تعلم أنّه مهووس بالعطلة غير المحبّبة إليها… فهل حان الوقت لإعطاء عيد الميلاد فرصة أخرى؟",
-    "en": "After five happy months dating Tom, Lisa's horrified to learn he's obsessed with her least favorite holiday. Is it time to give Christmas another chance?"
+  {
+   "name": "جون دوسي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTx0Qcwb-Lm68SVOWJX_VmIGNzho00NVYq-bn9R8d1aqrxX9w0TY_2Ew3dTKlftAjNIB5xh3vEGGmsO8KfiztSsUCHpokZl30toIQTWxkCnxv228PFF_Dc6OqWtGFDQq9bsK2w.jpg?r=aed",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كريستينا مور"
-    },
-    {
-      "name": "جون دوسي"
-    },
-    {
-      "name": "فيوليت ماكغرو"
-    },
-    {
-      "name": "لطيفة هولدر"
-    },
-    {
-      "name": "ساشين بهات"
-    },
-    {
-      "name": "ماثيو غليف"
-    },
-    {
-      "name": "باكستون بوث"
-    },
-    {
-      "name": "بروك ديلمان"
-    },
-    {
-      "name": "ميسي بايل"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:35:54+00:00"
+  {
+   "name": "فيوليت ماكغرو"
+  },
+  {
+   "name": "لطيفة هولدر"
+  },
+  {
+   "name": "ساشين بهات"
+  },
+  {
+   "name": "ماثيو غليف"
+  },
+  {
+   "name": "باكستون بوث"
+  },
+  {
+   "name": "بروك ديلمان"
+  },
+  {
+   "name": "ميسي بايل"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أليكس راناريفيلو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:49:19+00:00"
 }

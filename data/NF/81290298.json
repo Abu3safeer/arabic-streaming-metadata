@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "81290298",
-  "url": "https://www.netflix.com/sa/title/81290298",
-  "type": "movie",
-  "title": {
-    "ar": "وندرلاند",
-    "en": "Wonderland"
+ "platform": "NF",
+ "id": "81290298",
+ "url": "https://www.netflix.com/sa/title/81290298",
+ "type": "movie",
+ "title": {
+  "ar": "وندرلاند",
+  "en": "Wonderland"
+ },
+ "description": {
+  "ar": "عندما يتيح الذكاء الاصطناعي للحزانى فرصة التحدث إلى أحبائهم الراحلين، تعيش مضيفة طيران وأمّ حالة صراع داخلي لإدراك مفهوم الواقعية والإنسانية.",
+  "en": "When artificial intelligence enables the grieving to talk to the lost, a flight attendant and a mother grapple with the meaning of reality and humanity."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABf-tKmBPacHItu28DbG8i4iUlWFnyvkeER4D7Oz7VkMoVK_bsy-LdrJaEDaOphrJCE2lK6Qg1iw7zfH6HWZstT24HrEfKKrdVv_8y-aFdYNzTV3cLAMIk_z6uHpr13BFxNer5w.jpg?r=856",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYiBC_03PQo2otT1eQSGn3i4VjfYpCjCpyNa0oXwnEGMxp5eknkG81JT77Uojkor2kpdmkTb9vn0MtM9K_2Nb-4uGPgAuSPGPLnR.jpg?r=975",
+ "year": 2024,
+ "genres": [
+  "خيال علمي"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "تانغ وي"
   },
-  "description": {
-    "ar": "عندما يتيح الذكاء الاصطناعي للحزانى فرصة التحدث إلى أحبائهم الراحلين، تعيش مضيفة طيران وأمّ حالة صراع داخلي لإدراك مفهوم الواقعية والإنسانية.",
-    "en": "When artificial intelligence enables the grieving to talk to the lost, a flight attendant and a mother grapple with the meaning of reality and humanity."
+  {
+   "name": "سوتجي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABf-tKmBPacHItu28DbG8i4iUlWFnyvkeER4D7Oz7VkMoVK_bsy-LdrJaEDaOphrJCE2lK6Qg1iw7zfH6HWZstT24HrEfKKrdVv_8y-aFdYNzTV3cLAMIk_z6uHpr13BFxNer5w.jpg?r=856",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYiBC_03PQo2otT1eQSGn3i4VjfYpCjCpyNa0oXwnEGMxp5eknkG81JT77Uojkor2kpdmkTb9vn0MtM9K_2Nb-4uGPgAuSPGPLnR.jpg?r=975",
-  "year": null,
-  "genres": [
-    "خيال علمي"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "تانغ وي"
-    },
-    {
-      "name": "سوتجي"
-    },
-    {
-      "name": "بارك بو-غوم"
-    },
-    {
-      "name": "جونغ يو-مي"
-    },
-    {
-      "name": "تشوي وو شيك"
-    },
-    {
-      "name": "نينا بو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:02:16+00:00"
+  {
+   "name": "بارك بو-غوم"
+  },
+  {
+   "name": "جونغ يو-مي"
+  },
+  {
+   "name": "تشوي وو شيك"
+  },
+  {
+   "name": "نينا بو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كيم تاي يونغ",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:20:53+00:00"
 }

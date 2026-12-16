@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81093934",
-  "url": "https://www.netflix.com/sa/title/81093934",
-  "type": "movie",
-  "title": {
-    "ar": "أسطورتان...ولكن؟",
-    "en": "The (Almost) Legends"
+ "platform": "NF",
+ "id": "81093934",
+ "url": "https://www.netflix.com/sa/title/81093934",
+ "type": "movie",
+ "title": {
+  "ar": "أسطورتان...ولكن؟",
+  "en": "The (Almost) Legends"
+ },
+ "description": {
+  "ar": "يلتقي أخَوان مجددًا بعد فراق عقب وفاة والدهما في بلدتهما المكسيكية الشمالية للانطلاق في مغامرة سباق سيارات حافلة بالتشويق.",
+  "en": "After their father's passing, two estranged brothers meet again in their Northern Mexican hometown for a thrilling car rally adventure."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWsb_ZieiqPB5-JcC74QzcqYuohSy5NkDhnRTAkdoD9Fw_cdwT2JIdTZWLp6mY5AKx_ihTMlbYG4uoxKSHdJw4ab6oXajAPboC_CARlmW3PMNSkoJLGcvcK0b3OSLOAi1aTYOQ.jpg?r=078",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaTbqyY6Af3wN5qW0YUBZ1KQPMSXyKxRPbAOTmZUnq07QaiURQ32plL8C29bBAr_ezW0gUTWw3QgnwbWwTsBNYAA_xNjGJi6mDFn.jpg?r=6c8",
+ "year": 2023,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "بيني إيمانويل"
   },
-  "description": {
-    "ar": "يلتقي أخَوان مجددًا بعد فراق عقب وفاة والدهما في بلدتهما المكسيكية الشمالية للانطلاق في مغامرة سباق سيارات حافلة بالتشويق.",
-    "en": "After their father's passing, two estranged brothers meet again in their Northern Mexican hometown for a thrilling car rally adventure."
+  {
+   "name": "خارولد أزوارا"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWsb_ZieiqPB5-JcC74QzcqYuohSy5NkDhnRTAkdoD9Fw_cdwT2JIdTZWLp6mY5AKx_ihTMlbYG4uoxKSHdJw4ab6oXajAPboC_CARlmW3PMNSkoJLGcvcK0b3OSLOAi1aTYOQ.jpg?r=078",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaTbqyY6Af3wN5qW0YUBZ1KQPMSXyKxRPbAOTmZUnq07QaiURQ32plL8C29bBAr_ezW0gUTWw3QgnwbWwTsBNYAA_xNjGJi6mDFn.jpg?r=6c8",
-  "year": 2023,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "بيني إيمانويل"
-    },
-    {
-      "name": "خارولد أزوارا"
-    },
-    {
-      "name": "نورا فيلاسكيس"
-    },
-    {
-      "name": "غييرمو كينتانيلا"
-    },
-    {
-      "name": "داغوبيرتو غاما"
-    },
-    {
-      "name": "سيلفيريو بالاسيوس"
-    },
-    {
-      "name": "آنا سيليستي"
-    },
-    {
-      "name": "إزميرالدا سوتو"
-    },
-    {
-      "name": "دييغو ساندوفال"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:58:32+00:00"
+  {
+   "name": "نورا فيلاسكيس"
+  },
+  {
+   "name": "غييرمو كينتانيلا"
+  },
+  {
+   "name": "داغوبيرتو غاما"
+  },
+  {
+   "name": "سيلفيريو بالاسيوس"
+  },
+  {
+   "name": "آنا سيليستي"
+  },
+  {
+   "name": "إزميرالدا سوتو"
+  },
+  {
+   "name": "دييغو ساندوفال"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ريكاردو كاسترو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:35:31+00:00"
 }

@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81338302",
-  "url": "https://www.netflix.com/sa/title/81338302",
-  "type": "movie",
-  "title": {
-    "ar": "مغامرات آيفي وبين",
-    "en": "Ivy + Bean"
+ "platform": "NF",
+ "id": "81338302",
+ "url": "https://www.netflix.com/sa/title/81338302",
+ "type": "movie",
+ "title": {
+  "ar": "مغامرات آيفي وبين",
+  "en": "Ivy + Bean"
+ },
+ "description": {
+  "ar": "حين تعلم \"بين\" أنّ جارتها \"آيفي\" تتقن السحر، تتعاونان لإلقاء لعنة على شقيقتها الكبرى تجعلها ترقص... وإلى الأبد.",
+  "en": "When Bean learns that her neighbor Ivy has a knack for magic, they team up to cast a spell on Bean's older sister that will make her dance... forever!"
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSm5Rv6cnTgoipcof9pw7ZAAs4GaQ-lwWMuxQ1elvkRFQIuj-Ge7ebEUIXtsVBkvkXMjCN65g_nM9Z-geyx6m38lNB3lnTh809v439eotcxuP9Qvpkd2ldK2guT2DGZlGSjD6Q.jpg?r=394",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWvdzZMoiCq99XoXvmcKnZV1qxryti9Oi4JYYGtVWlwfNRfsh8ecNJ0ngFCi10Kr8C9ihA-lNZz4UrLTEComxpxnNwiXH3lVFaz2.jpg?r=458",
+ "year": 2022,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ماديسون سكاي فالديوم"
   },
-  "description": {
-    "ar": "حين تعلم \"بين\" أنّ جارتها \"آيفي\" تتقن السحر، تتعاونان لإلقاء لعنة على شقيقتها الكبرى تجعلها ترقص... وإلى الأبد.",
-    "en": "When Bean learns that her neighbor Ivy has a knack for magic, they team up to cast a spell on Bean's older sister that will make her dance... forever!"
+  {
+   "name": "كيسلي بلالوك"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSm5Rv6cnTgoipcof9pw7ZAAs4GaQ-lwWMuxQ1elvkRFQIuj-Ge7ebEUIXtsVBkvkXMjCN65g_nM9Z-geyx6m38lNB3lnTh809v439eotcxuP9Qvpkd2ldK2guT2DGZlGSjD6Q.jpg?r=394",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWvdzZMoiCq99XoXvmcKnZV1qxryti9Oi4JYYGtVWlwfNRfsh8ecNJ0ngFCi10Kr8C9ihA-lNZz4UrLTEComxpxnNwiXH3lVFaz2.jpg?r=458",
-  "year": 2022,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ماديسون سكاي فالديوم"
-    },
-    {
-      "name": "كيسلي بلالوك"
-    },
-    {
-      "name": "ليديا جويت"
-    },
-    {
-      "name": "نيا فاردالوس"
-    },
-    {
-      "name": "غارفيلد ويلسون"
-    },
-    {
-      "name": "ميرسي تي هاوس"
-    },
-    {
-      "name": "جايسي دوتين"
-    },
-    {
-      "name": "إينوسينت إيكاكيتي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:38:44+00:00"
+  {
+   "name": "ليديا جويت"
+  },
+  {
+   "name": "نيا فاردالوس"
+  },
+  {
+   "name": "غارفيلد ويلسون"
+  },
+  {
+   "name": "ميرسي تي هاوس"
+  },
+  {
+   "name": "جايسي دوتين"
+  },
+  {
+   "name": "إينوسينت إيكاكيتي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "إليسا داون",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:22:53+00:00"
 }

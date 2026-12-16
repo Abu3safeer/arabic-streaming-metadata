@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNNOTATWASLY2019S01E001AR/ADMNNOTATWASLY2019S01E001AR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNNOTATWASLY2019S01E001AR/ADMNNOTATWASLY2019S01E001AR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2019,
  "genres": [
   "موسيقي"
  ],
@@ -159,8 +159,18 @@
    "episodes_count": 13
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "ملك الحسيني"
+  }
+ ],
+ "crew": [
+  {
+   "name": "إيليا يوسف",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:27:43+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:30:08+00:00"
 }

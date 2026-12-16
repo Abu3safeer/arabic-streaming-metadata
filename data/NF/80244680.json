@@ -1,27 +1,32 @@
 {
-  "platform": "NF",
-  "id": "80244680",
-  "url": "https://www.netflix.com/sa/title/80244680",
-  "type": "movie",
-  "title": {
-    "ar": "وجهان لمطبخ واحد",
-    "en": "A Tale of Two Kitchens"
-  },
-  "description": {
-    "ar": "تفتتح \"غابرييلا كامارا\" صاحبة مطعم \"كونترامار\" في \"مكسيكو سيتي\" مطعمه الشقيق \"كالا\" في \"سان فرانسيسكو\" بقائمة طعام مماثلة وثقافة ترحيب مميزة.",
-    "en": "Mexico City restaurant star Gabriela Cámara opens sister eatery Cala in San Francisco, with a similar menu and unusually welcoming kitchen culture."
-  },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXImzZWHpxpGXbUdSOpjILQajFhqdLpJPKlaxHlEslb9UNnUhmFQ_4J2Y0saPrf03JLS3zgpMDo6gcwSbE7Tnv48f8ncunQbhS8FjquKnEk56Mu_dsnVFcvrK5HXGyQACafwng.jpg?r=71e",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABX-Yt8VXQZR5IrRN8lPjRhSacG9s0udsfGJF5tsi1707EzdLUiqYyV6RrI28aNvJ5lZl4ulCwkpvWMKq526QJFybCZhNxgycIf2X.jpg?r=d9d",
-  "year": 2019,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:14:00+00:00"
+ "platform": "NF",
+ "id": "80244680",
+ "url": "https://www.netflix.com/sa/title/80244680",
+ "type": "movie",
+ "title": {
+  "ar": "وجهان لمطبخ واحد",
+  "en": "A Tale of Two Kitchens"
+ },
+ "description": {
+  "ar": "تفتتح \"غابرييلا كامارا\" صاحبة مطعم \"كونترامار\" في \"مكسيكو سيتي\" مطعمه الشقيق \"كالا\" في \"سان فرانسيسكو\" بقائمة طعام مماثلة وثقافة ترحيب مميزة.",
+  "en": "Mexico City restaurant star Gabriela Cámara opens sister eatery Cala in San Francisco, with a similar menu and unusually welcoming kitchen culture."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXImzZWHpxpGXbUdSOpjILQajFhqdLpJPKlaxHlEslb9UNnUhmFQ_4J2Y0saPrf03JLS3zgpMDo6gcwSbE7Tnv48f8ncunQbhS8FjquKnEk56Mu_dsnVFcvrK5HXGyQACafwng.jpg?r=71e",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABX-Yt8VXQZR5IrRN8lPjRhSacG9s0udsfGJF5tsi1707EzdLUiqYyV6RrI28aNvJ5lZl4ulCwkpvWMKq526QJFybCZhNxgycIf2X.jpg?r=d9d",
+ "year": 2019,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [],
+ "crew": [
+  {
+   "name": "تريشا زيف",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:33:23+00:00"
 }

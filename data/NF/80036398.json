@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "80036398",
-  "url": "https://www.netflix.com/sa/title/80036398",
-  "type": "movie",
-  "title": {
-    "ar": "When Marnie Was There",
-    "en": "When Marnie Was There"
+ "platform": "NF",
+ "id": "80036398",
+ "url": "https://www.netflix.com/sa/title/80036398",
+ "type": "movie",
+ "title": {
+  "ar": "When Marnie Was There",
+  "en": "When Marnie Was There"
+ },
+ "description": {
+  "ar": "بعد أن أُرسِلَت \"آنا\" المريضة لقضاء الصيف في بلدة ساحلية هادئة، تصادق فتاة فضولية تعيش في فيلّا منعزلة، ولكن هل العلاقة التي تجمعهما حقيقية؟",
+  "en": "Sent to spend the summer in a sleepy seaside town, sickly Anna befriends a curious girl living in a deserted villa. But is their connection real?"
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVRk02em0wi3E9yiGg7ub1K0_URT_yxDo8-B0DH76OaN7bIGCe5eDkqS1AVcQdmSahrdNnUD95hZIlWdOGQl5sUjKTI_Rd7m1FRZ.jpg?r=727",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZ7FMztIM0fSCgMB-rZLHa6Ca30vRknbxycXJ-MNQuDmUJCYaDigE1yRnDdtMxsY_3Nx8WcJlTpUtK5e9BzmTeBA3EK-G-J8Pev1.jpg?r=678",
+ "year": 2014,
+ "genres": [
+  "أنيمي"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "سارا تاكاتسوكي"
   },
-  "description": {
-    "ar": "بعد أن أُرسِلَت \"آنا\" المريضة لقضاء الصيف في بلدة ساحلية هادئة، تصادق فتاة فضولية تعيش في فيلّا منعزلة، ولكن هل العلاقة التي تجمعهما حقيقية؟",
-    "en": "Sent to spend the summer in a sleepy seaside town, sickly Anna befriends a curious girl living in a deserted villa. But is their connection real?"
+  {
+   "name": "كاسومي أريمورا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVRk02em0wi3E9yiGg7ub1K0_URT_yxDo8-B0DH76OaN7bIGCe5eDkqS1AVcQdmSahrdNnUD95hZIlWdOGQl5sUjKTI_Rd7m1FRZ.jpg?r=727",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أنيمي"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "سارا تاكاتسوكي"
-    },
-    {
-      "name": "كاسومي أريمورا"
-    },
-    {
-      "name": "ناناكو ماتسوشيما"
-    },
-    {
-      "name": "سوسومو تيراجيما"
-    },
-    {
-      "name": "توشي نيغيشي"
-    },
-    {
-      "name": "ريوكو مورياما"
-    },
-    {
-      "name": "كازوكو يوشيوكي"
-    },
-    {
-      "name": "هيتومي كوروكي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:01:29+00:00"
+  {
+   "name": "ناناكو ماتسوشيما"
+  },
+  {
+   "name": "سوسومو تيراجيما"
+  },
+  {
+   "name": "توشي نيغيشي"
+  },
+  {
+   "name": "ريوكو مورياما"
+  },
+  {
+   "name": "كازوكو يوشيوكي"
+  },
+  {
+   "name": "هيتومي كوروكي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "هيروماسا يونيباياسي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:19:50+00:00"
 }

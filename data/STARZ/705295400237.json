@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/HILWAALEMARATY2018S01E001AR/HILWAALEMARATY2018S01E001AR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/HILWAALEMARATY2018S01E001AR/HILWAALEMARATY2018S01E001AR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2018,
  "genres": [
   "ثقافي"
  ],
@@ -317,8 +317,18 @@
    "episodes_count": 11
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "أمل محمد"
+  }
+ ],
+ "crew": [
+  {
+   "name": "يورغو النشار",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:28:27+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:30:52+00:00"
 }

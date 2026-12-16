@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81267043",
-  "url": "https://www.netflix.com/sa/title/81267043",
-  "type": "movie",
-  "title": {
-    "ar": "درس البيانو",
-    "en": "The Piano Lesson"
+ "platform": "NF",
+ "id": "81267043",
+ "url": "https://www.netflix.com/sa/title/81267043",
+ "type": "movie",
+ "title": {
+  "ar": "درس البيانو",
+  "en": "The Piano Lesson"
+ },
+ "description": {
+  "ar": "يُهدد صراع وشيك حول مصير تركة تتمثل في بيانو بتفريق أواصر إحدى العائلات في هذه الدراما المستوحاة من مسرحية \"أوغست ويلسون\" الحائزة على جائزة \"بوليتزر\".",
+  "en": "A brewing battle over the fate of an heirloom piano threatens to tear a family apart in this drama based on August Wilson's Pulitzer Prize-winning play."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUPhjqGTddG9IBJIZMMSxbcCQCumpOI7ORGzEgSwgFUmeH7ISr1iYcB6UGdO8m4dmuf4GQp3hSdDjla9zgAsrJ6BPDtbOAUdAasiMUo2TFVNPWxFytY8__s9rFQS02p-JbLqYQ.jpg?r=94b",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYxT8sJ8yt8RaXb0SzfAXZpgUFdOfPf0aPSilW_2WXYz-G2tsA41ViJpIgUyMp2C1Wln2j3o6IbwEzDike1Yso9x2-cpuSWgfGVY.jpg?r=783",
+ "year": 2024,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جون ديفيد واشنطون"
   },
-  "description": {
-    "ar": "يُهدد صراع وشيك حول مصير تركة تتمثل في بيانو بتفريق أواصر إحدى العائلات في هذه الدراما المستوحاة من مسرحية \"أوغست ويلسون\" الحائزة على جائزة \"بوليتزر\".",
-    "en": "A brewing battle over the fate of an heirloom piano threatens to tear a family apart in this drama based on August Wilson's Pulitzer Prize-winning play."
+  {
+   "name": "صامويل جاكسون"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUPhjqGTddG9IBJIZMMSxbcCQCumpOI7ORGzEgSwgFUmeH7ISr1iYcB6UGdO8m4dmuf4GQp3hSdDjla9zgAsrJ6BPDtbOAUdAasiMUo2TFVNPWxFytY8__s9rFQS02p-JbLqYQ.jpg?r=94b",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYxT8sJ8yt8RaXb0SzfAXZpgUFdOfPf0aPSilW_2WXYz-G2tsA41ViJpIgUyMp2C1Wln2j3o6IbwEzDike1Yso9x2-cpuSWgfGVY.jpg?r=783",
-  "year": 2024,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جون ديفيد واشنطون"
-    },
-    {
-      "name": "صامويل جاكسون"
-    },
-    {
-      "name": "دانييل ديدوايلر"
-    },
-    {
-      "name": "راي فيشر"
-    },
-    {
-      "name": "كوري هوكينز"
-    },
-    {
-      "name": "مايكل بوتس"
-    },
-    {
-      "name": "إيريكاه بادو"
-    },
-    {
-      "name": "سكايلر سميث"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:47:53+00:00"
+  {
+   "name": "دانييل ديدوايلر"
+  },
+  {
+   "name": "راي فيشر"
+  },
+  {
+   "name": "كوري هوكينز"
+  },
+  {
+   "name": "مايكل بوتس"
+  },
+  {
+   "name": "إيريكاه بادو"
+  },
+  {
+   "name": "سكايلر سميث"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مالكوم واشنطن",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:28:35+00:00"
 }

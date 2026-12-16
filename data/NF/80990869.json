@@ -1,31 +1,36 @@
 {
- "platform": "NF",
- "id": "80990869",
- "url": "https://www.netflix.com/sa/title/80990869",
- "type": "movie",
- "title": {
-  "ar": "مارتان مات: إيقاع الحياة",
-  "en": "Martin Matte: La vie, la mort...eh la la..!"
- },
- "description": {
-  "ar": "في هذا العرض الخاصّ العفوي، يستعرض نجم الكوميديا الكيبيكي \"مارتان مات\" ذكرياتٍ محرجةً وحلولًا لاستفزازات مواقع التواصل الاجتماعي وغيرها.",
-  "en": "Quebecois comedy star Martin Matte serves up embarrassing personal stories, a solution for social media trolls and more in this unpredictable special."
- },
- "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABVs_dtkXaayr4H50P3hTtIgHL2zSTAqW4LuONNVsrtfqx7A05alguaARmZylff9D7JBroLQgtHmsUgzZtf4-klrKTv8R2IF4O0sh.jpg?r=2bb",
- "backdrop": null,
- "year": null,
- "genres": [
-  "أعمال كوميدية"
- ],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
- "cast": [
-  {
-   "name": "مارتان مات"
-  }
- ],
- "crew": [],
- "source": "netflix-web+graphql",
- "fetched_at": "2026-12-15T05:33:38+00:00"
+  "platform": "NF",
+  "id": "80990869",
+  "url": "https://www.netflix.com/sa/title/80990869",
+  "type": "movie",
+  "title": {
+    "ar": "مارتان مات: إيقاع الحياة",
+    "en": "Martin Matte: La vie, la mort...eh la la..!"
+  },
+  "description": {
+    "ar": "في هذا العرض الخاصّ العفوي، يستعرض نجم الكوميديا الكيبيكي \"مارتان مات\" ذكرياتٍ محرجةً وحلولًا لاستفزازات مواقع التواصل الاجتماعي وغيرها.",
+    "en": "Quebecois comedy star Martin Matte serves up embarrassing personal stories, a solution for social media trolls and more in this unpredictable special."
+  },
+  "poster": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTLkE9J9zPMT1KxtGw1J4SMvdbRyTGwDMMi44v46LiJsZaJQLP3frH5vLDvh4XmLzPq3UbLK92GCC4d36gO9yJPNRWpM54b8jB2vSmKJp09rnLPOvHBUX2Jzt1uKv1oHb3VFxQ.jpg?r=716",
+  "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdBgyGCzq8-Sl8UInwIByBLvDdoML2b_ZHoFDfnbyC7HiZjaynmVzRVxlMpT4gdGHKJZiu55UIVpts-KdGysCedyIMsKbScC2wB7.jpg?r=913",
+  "year": 2019,
+  "genres": [
+    "أعمال كوميدية"
+  ],
+  "seasons_count": null,
+  "episodes_count": null,
+  "seasons": [],
+  "cast": [
+    {
+      "name": "مارتان مات"
+    }
+  ],
+  "crew": [
+    {
+      "name": "جون فرانسوا بلي",
+      "job": "Director"
+    }
+  ],
+  "source": "netflix-web+graphql",
+  "fetched_at": "2026-12-16T14:19:36+00:00"
 }

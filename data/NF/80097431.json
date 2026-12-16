@@ -1,34 +1,39 @@
 {
-  "platform": "NF",
-  "id": "80097431",
-  "url": "https://www.netflix.com/sa/title/80097431",
-  "type": "movie",
-  "title": {
-    "ar": "Jeff Foxworthy and Larry the Cable Guy: We’ve Been Thinking...‎",
-    "en": "Jeff Foxworthy and Larry the Cable Guy: We’ve Been Thinking..."
+ "platform": "NF",
+ "id": "80097431",
+ "url": "https://www.netflix.com/sa/title/80097431",
+ "type": "movie",
+ "title": {
+  "ar": "Jeff Foxworthy and Larry the Cable Guy: We’ve Been Thinking...‎",
+  "en": "Jeff Foxworthy and Larry the Cable Guy: We’ve Been Thinking..."
+ },
+ "description": {
+  "ar": "يقدم مُرشحا جائزة الغرامي \"جيف فوكسوورثي\" و \"لاري ذا كيبل جاي\" حسّهما الفكاهي الفريد أمام حشد كبير في مدينة \"مينيابولس\".",
+  "en": "Grammy-nominated comedians Jeff Foxworthy and Larry the Cable Guy bring their distinctive brand of humor to a packed crowd in Minneapolis."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfUn4S6qLTWhGL63J9Mp2U9ZhrTc40FGxcsSz75U8KTln-MZqO-1pJxWN4ig-uViWKgGyYgJt6csHv5UXMeniAhL0k6Qo_zL6DIsGP7Owv3kTVBJ_cUyl_ATakCRnfiB_9Vuaw.jpg?r=861",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABYeHZgwGl7no-Jj2UJLtO2YOseOO0HRQfkaojjA74sJHnFbem_k4guOwoet41rdol9xzKkxJu8Pyvfm5A8at0taJFpz3pClnid6s.jpg?r=8d2",
+ "year": 2016,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جيف فوكسوورثي"
   },
-  "description": {
-    "ar": "يقدم مُرشحا جائزة الغرامي \"جيف فوكسوورثي\" و \"لاري ذا كيبل جاي\" حسّهما الفكاهي الفريد أمام حشد كبير في مدينة \"مينيابولس\".",
-    "en": "Grammy-nominated comedians Jeff Foxworthy and Larry the Cable Guy bring their distinctive brand of humor to a packed crowd in Minneapolis."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfUn4S6qLTWhGL63J9Mp2U9ZhrTc40FGxcsSz75U8KTln-MZqO-1pJxWN4ig-uViWKgGyYgJt6csHv5UXMeniAhL0k6Qo_zL6DIsGP7Owv3kTVBJ_cUyl_ATakCRnfiB_9Vuaw.jpg?r=861",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جيف فوكسوورثي"
-    },
-    {
-      "name": "لاري ذا كيبل غاي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:55:51+00:00"
+  {
+   "name": "لاري ذا كيبل غاي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جاي كاراس",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:13:43+00:00"
 }

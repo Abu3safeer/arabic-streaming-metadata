@@ -1,27 +1,36 @@
 {
-  "platform": "NF",
-  "id": "82980714",
-  "url": "https://www.netflix.com/sa/title/82980714",
-  "type": "movie",
-  "title": {
-    "ar": "طلبية أخيرة",
-    "en": "One Last Order"
+ "platform": "NF",
+ "id": "82980714",
+ "url": "https://www.netflix.com/sa/title/82980714",
+ "type": "movie",
+ "title": {
+  "ar": "طلبية أخيرة",
+  "en": "One Last Order"
+ },
+ "description": {
+  "ar": "بعد أن نشرت البهجة عبر نافذة خدمة السيارات في مطعم للبرغر على مدار 37 عامًا وتحوّلت إلى أيقونة، تكتشف امرأة من مدينة \"غاينسفيل\" في \"فلوريدا\" مكانتها لدى مجتمعها في هذا الوثائقي.",
+  "en": "A Gainesville, Florida icon who built a 37-year legacy of joy from a burger drive-thru discovers how much she meant to her community in this documentary."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRt5NnE9C4ElTrtquwdfcLp6Ao7JJMjeqbqmpwwMDLv4fJSmKb7cNL4RGpdpvafmQuaGhdEwv4Ip0g1SpSPWHxMxgl9Nzcg1YlKYTwDszo3tmSCzzYyuXtzXv-q2DYicDHFSYA.jpg?r=549",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABU3TDcLU_jXyv8yJU0quWgAiGeBkvkHPl9VQz6oGeDdgB256taXeXXMjXd2oXdEMAT-sen-B3fCTC8HNucJGuK8YYUeEMDV97IJq.jpg?r=f28",
+ "year": 2026,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [],
+ "crew": [
+  {
+   "name": "لورين ديفيليبو",
+   "job": "Director"
   },
-  "description": {
-    "ar": "بعد أن نشرت البهجة عبر نافذة خدمة السيارات في مطعم للبرغر على مدار 37 عامًا وتحوّلت إلى أيقونة، تكتشف امرأة من مدينة \"غاينسفيل\" في \"فلوريدا\" مكانتها لدى مجتمعها في هذا الوثائقي.",
-    "en": "A Gainesville, Florida icon who built a 37-year legacy of joy from a burger drive-thru discovers how much she meant to her community in this documentary."
-  },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRt5NnE9C4ElTrtquwdfcLp6Ao7JJMjeqbqmpwwMDLv4fJSmKb7cNL4RGpdpvafmQuaGhdEwv4Ip0g1SpSPWHxMxgl9Nzcg1YlKYTwDszo3tmSCzzYyuXtzXv-q2DYicDHFSYA.jpg?r=549",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABU3TDcLU_jXyv8yJU0quWgAiGeBkvkHPl9VQz6oGeDdgB256taXeXXMjXd2oXdEMAT-sen-B3fCTC8HNucJGuK8YYUeEMDV97IJq.jpg?r=f28",
-  "year": 2026,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:51:49+00:00"
+  {
+   "name": "سام سوكو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:31:00+00:00"
 }

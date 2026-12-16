@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/QALBIITMAANY2025S08E001AR/QALBIITMAANY2025S08E001AR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/QALBIITMAANY2025S08E001AR/QALBIITMAANY2025S08E001AR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2025,
  "genres": [
   "اجتماعي"
  ],
@@ -607,8 +607,18 @@
    "episodes_count": 29
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "غيث"
+  }
+ ],
+ "crew": [
+  {
+   "name": "منتسبو مكتب المشاريع الوطنية",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:30:12+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:32:36+00:00"
 }

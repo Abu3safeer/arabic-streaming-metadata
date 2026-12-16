@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "82162575",
-  "url": "https://www.netflix.com/sa/title/82162575",
-  "type": "movie",
-  "title": {
-    "ar": "‫96 دقيقة",
-    "en": "96 Minutes"
+ "platform": "NF",
+ "id": "82162575",
+ "url": "https://www.netflix.com/sa/title/82162575",
+ "type": "movie",
+ "title": {
+  "ar": "‫96 دقيقة",
+  "en": "96 Minutes"
+ },
+ "description": {
+  "ar": "حين يستقل رجل قطارًا سريعًا مفخخًا بالمتفجرات، يتعين عليه أن يسابق الزمن لتعطيلها وإنقاذ أرواح الركاب الموجودين على متن القطار.",
+  "en": "When he boards a high-speed train rigged with explosives, a man must race against time to deactivate them and save the lives of those on board."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdSZ9dRhGYmanrZztlvww10i8il3itt4uTcY8MdMLSlLEY1zhYxSXsz8Wezylwr8CErA8Aq9Cos_VWyEcSn9XvydRjAsU4Ms4J2V.jpg?r=971",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABe2PnMJ58kzgwJTpzTSPnwBTU6xZIUoHUdh8sAhGFUW5PiKpGV4muAcRdcLyGem0Y4hbUM7ljtmR56D-qUj5F_tsR1_Zo81-Synd.jpg?r=6f0",
+ "year": 2025,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أوستن لين"
   },
-  "description": {
-    "ar": "حين يستقل رجل قطارًا سريعًا مفخخًا بالمتفجرات، يتعين عليه أن يسابق الزمن لتعطيلها وإنقاذ أرواح الركاب الموجودين على متن القطار.",
-    "en": "When he boards a high-speed train rigged with explosives, a man must race against time to deactivate them and save the lives of those on board."
+  {
+   "name": "Vivian Sung"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdSZ9dRhGYmanrZztlvww10i8il3itt4uTcY8MdMLSlLEY1zhYxSXsz8Wezylwr8CErA8Aq9Cos_VWyEcSn9XvydRjAsU4Ms4J2V.jpg?r=971",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABRhM-FBWzmQuSLWp11MTWAE4GKKARMp01qOM8jPNMix0j2VlB2nN77r2UXDLGDcAyRmOrZ_N7QSPuizia0AsD2kiw9Wqz9aTd9FW.jpg?r=b6e",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أوستن لين"
-    },
-    {
-      "name": "Vivian Sung"
-    },
-    {
-      "name": "وانغ بو-تشييه"
-    },
-    {
-      "name": "لي لي-زين"
-    },
-    {
-      "name": "إيليفين ياو"
-    },
-    {
-      "name": "كنت تساي"
-    },
-    {
-      "name": "فريدريك لي"
-    },
-    {
-      "name": "إنغ كي بين"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:11:59+00:00"
+  {
+   "name": "وانغ بو-تشييه"
+  },
+  {
+   "name": "لي لي-زين"
+  },
+  {
+   "name": "إيليفين ياو"
+  },
+  {
+   "name": "كنت تساي"
+  },
+  {
+   "name": "فريدريك لي"
+  },
+  {
+   "name": "إنغ كي بين"
+  }
+ ],
+ "crew": [
+  {
+   "name": "هونغ تزو سوان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:44:29+00:00"
 }

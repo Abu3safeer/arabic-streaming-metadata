@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "82034837",
-  "url": "https://www.netflix.com/sa/title/82034837",
-  "type": "movie",
-  "title": {
-    "ar": "فيشواناث وأولاده",
-    "en": "Vishwanath & Sons"
+ "platform": "NF",
+ "id": "82034837",
+ "url": "https://www.netflix.com/sa/title/82034837",
+ "type": "movie",
+ "title": {
+  "ar": "فيشواناث وأولاده",
+  "en": "Vishwanath & Sons"
+ },
+ "description": {
+  "ar": "يسافر بطل رماية أولمبي إلى \"أمريكا\" بحثًا عن متبرع لإنقاذ طفله المريض، لكن علاقة حب غير متوقعة تعقّد مساعيه.",
+  "en": "A celebrated Olympian shooter travels to America looking for a donor to help his sick child — but unexpected romance complicates his search."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZzf6isTNNcLrKaQ3C-ID1WnzV9kUrrb2_3MKI1b_jZaiWiVO0qjO5EbIJszdWc0IxMUStOss4SDKJfyh4h4seDUOfc2GOZ0iE77.jpg?r=e44",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRU4EphiSwtqZ92QF24xsbfqmjDHeJjEacNkaGnzzHRIF4FGjjybt4cpfACoYzJAX8-K-fD7n5ENgcYkLLzqUCot8XKmPceWewav.jpg?r=bf4",
+ "year": 2026,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "سوريا"
   },
-  "description": {
-    "ar": "يسافر بطل رماية أولمبي إلى \"أمريكا\" بحثًا عن متبرع لإنقاذ طفله المريض، لكن علاقة حب غير متوقعة تعقّد مساعيه.",
-    "en": "A celebrated Olympian shooter travels to America looking for a donor to help his sick child — but unexpected romance complicates his search."
+  {
+   "name": "ماميتا بايجو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZzf6isTNNcLrKaQ3C-ID1WnzV9kUrrb2_3MKI1b_jZaiWiVO0qjO5EbIJszdWc0IxMUStOss4SDKJfyh4h4seDUOfc2GOZ0iE77.jpg?r=e44",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRU4EphiSwtqZ92QF24xsbfqmjDHeJjEacNkaGnzzHRIF4FGjjybt4cpfACoYzJAX8-K-fD7n5ENgcYkLLzqUCot8XKmPceWewav.jpg?r=bf4",
-  "year": null,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "سوريا"
-    },
-    {
-      "name": "ماميتا بايجو"
-    },
-    {
-      "name": "راديكا سارات كومار"
-    },
-    {
-      "name": "رافينا تاندون"
-    },
-    {
-      "name": "نصار"
-    },
-    {
-      "name": "راجيف مينون"
-    },
-    {
-      "name": "سودها"
-    },
-    {
-      "name": "سونيل ريدي"
-    },
-    {
-      "name": "هارشا تشيمودو"
-    },
-    {
-      "name": "راغ بابو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:41:22+00:00"
+  {
+   "name": "راديكا سارات كومار"
+  },
+  {
+   "name": "رافينا تاندون"
+  },
+  {
+   "name": "نصار"
+  },
+  {
+   "name": "راجيف مينون"
+  },
+  {
+   "name": "سودها"
+  },
+  {
+   "name": "سونيل ريدي"
+  },
+  {
+   "name": "هارشا تشيمودو"
+  },
+  {
+   "name": "راغ بابو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فينكي أتلوري",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:55:54+00:00"
 }

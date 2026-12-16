@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-bilibili-avod/AVODDIARYOFHANHUAY2019S01E001ZH/AVODDIARYOFHANHUAY2019S01E001ZH-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-bilibili-avod/AVODDIARYOFHANHUAY2019S01E001ZH/AVODDIARYOFHANHUAY2019S01E001ZH-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2019,
  "genres": [
   "خيالي",
   "رسوم متحركة"
@@ -278,8 +278,31 @@
    "episodes_count": 12
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "تشياو فيفي"
+  },
+  {
+   "name": "متعدد"
+  },
+  {
+   "name": "جيفن"
+  },
+  {
+   "name": "وونج يوليوس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "تشو شيويه",
+   "job": "Director"
+  },
+  {
+   "name": "غير محدد",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:19:45+00:00"
+ "content_rating": "7",
+ "fetched_at": "2026-12-16T14:22:09+00:00"
 }

@@ -5,14 +5,14 @@
  "type": "series",
  "title": {
   "ar": "Platform 7",
-  "en": null
+  "en": "Platform 7"
  },
  "description": {
   "ar": "بعد رؤيتها لحادث مدمر على الرصيف رقم سبعة في محطة قطارات، تكتشف ليسا في شظايا ذاكرتها علاقة غريبة بين حياتها وما شهدته بعينيها.",
-  "en": null
+  "en": "A haunting thriller following Lisa, whose fragmented memory uncovers a connection between her own life and the cataclysmic event she just witnessed on platform seven of a railway station."
  },
  "poster": "https://shahid.mbc.net/mediaObject/2ca8c3d9-948e-44c7-8f8b-297a9e7cbc79?height=900&width=600&croppingPoint=mc&version=1",
- "backdrop": null,
+ "backdrop": "https://shahid.mbc.net/mediaObject/655aaecb-96b1-4e1d-ab34-9b54016d8f4a?height=1080&width=1920&croppingPoint=mc&version=1",
  "year": 2023,
  "genres": [
   "أجنبي",
@@ -26,7 +26,48 @@
    "number": 1,
    "id": "49923862591929",
    "title": "Platform 7",
-   "episodes": []
+   "episodes": [
+    {
+     "number": 1,
+     "id": "49923862836973",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://shahid.mbc.net/mediaObject/71100375-dd39-4a5a-97d2-9958f0bd4529?height=360&width=640&croppingPoint=mc&version=1",
+     "url": "https://shahid.mbc.net/ar/player/episodes/Platform-7-الموسم-1-الحلقة-1/id-49923862836973",
+     "duration_sec": 2694,
+     "air_date": "2026-09-17"
+    },
+    {
+     "number": 2,
+     "id": "49923862838419",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://shahid.mbc.net/mediaObject/254b1308-0c3f-4184-aada-92353cefc178?height=360&width=640&croppingPoint=mc&version=1",
+     "url": "https://shahid.mbc.net/ar/player/episodes/Platform-7-الموسم-1-الحلقة-2/id-49923862838419",
+     "duration_sec": 2775,
+     "air_date": "2026-09-17"
+    },
+    {
+     "number": 3,
+     "id": "49923862838445",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://shahid.mbc.net/mediaObject/4a0b7e03-0280-4158-ac61-0340bc4ef8bf?height=360&width=640&croppingPoint=mc&version=1",
+     "url": "https://shahid.mbc.net/ar/player/episodes/Platform-7-الموسم-1-الحلقة-3/id-49923862838445",
+     "duration_sec": 2955,
+     "air_date": "2026-09-17"
+    },
+    {
+     "number": 4,
+     "id": "49923862838471",
+     "title": "الأخيرة",
+     "description": null,
+     "thumbnail": "https://shahid.mbc.net/mediaObject/f14c23d8-ecaf-49c7-89db-d643175f1053?height=360&width=640&croppingPoint=mc&version=1",
+     "url": "https://shahid.mbc.net/ar/player/episodes/Platform-7-الموسم-1-الحلقة-4/id-49923862838471",
+     "duration_sec": 2867,
+     "air_date": "2026-09-17"
+    }
+   ]
   }
  ],
  "cast": [
@@ -47,5 +88,5 @@
   }
  ],
  "source": "shahid-api",
- "fetched_at": "2026-12-14T21:05:23+00:00"
+ "fetched_at": "2026-12-16T14:17:55+00:00"
 }

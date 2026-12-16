@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "70115621",
-  "url": "https://www.netflix.com/sa/title/70115621",
-  "type": "movie",
-  "title": {
-    "ar": "حلّاق المشاهير",
-    "en": "Billu"
+ "platform": "NF",
+ "id": "70115621",
+ "url": "https://www.netflix.com/sa/title/70115621",
+ "type": "movie",
+ "title": {
+  "ar": "حلّاق المشاهير",
+  "en": "Billu"
+ },
+ "description": {
+  "ar": "في قرية هنديّة، يأمل أحد مصفّفي الشعر الكادحين أن يبتسم له الحظّ حين يعلم السكّان بزيارة ممثّل مشهور، كان على معرفة به فيما مضى، إلى المدينة.",
+  "en": "In an Indian village, a struggling barber sees his luck begin to turn when residents learn that a famous actor he once knew is coming to town."
+ },
+ "poster": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABau3z17LAqe8xl1TphI-YpXyu0FxLva7K31JVeBbLVsMC093xhm9F__P0xPzQ2_9LcvT6tQ-taD0LiPzh9LQQsy1J80lyAqABGkr.jpg?r=888",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUVFkEHJkA-7KBwyDFo6EouC2QvF7LraiO-DNKWwyxmrKZoWFn9FZLLLIXm6NusHUh1C2AMK-dTch1s7uKfp9hPJ14yDfPHg-cEz.jpg?r=c0a",
+ "year": 2009,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "عرفان خان"
   },
-  "description": {
-    "ar": "في قرية هنديّة، يأمل أحد مصفّفي الشعر الكادحين أن يبتسم له الحظّ حين يعلم السكّان بزيارة ممثّل مشهور، كان على معرفة به فيما مضى، إلى المدينة.",
-    "en": "In an Indian village, a struggling barber sees his luck begin to turn when residents learn that a famous actor he once knew is coming to town."
+  {
+   "name": "شاه روخ خان"
   },
-  "poster": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABau3z17LAqe8xl1TphI-YpXyu0FxLva7K31JVeBbLVsMC093xhm9F__P0xPzQ2_9LcvT6tQ-taD0LiPzh9LQQsy1J80lyAqABGkr.jpg?r=888",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUVFkEHJkA-7KBwyDFo6EouC2QvF7LraiO-DNKWwyxmrKZoWFn9FZLLLIXm6NusHUh1C2AMK-dTch1s7uKfp9hPJ14yDfPHg-cEz.jpg?r=c0a",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "عرفان خان"
-    },
-    {
-      "name": "شاه روخ خان"
-    },
-    {
-      "name": "لارا دوتا"
-    },
-    {
-      "name": "راجبال ياداف"
-    },
-    {
-      "name": "أوم بوري"
-    },
-    {
-      "name": "أسراني"
-    },
-    {
-      "name": "مانوج جوشي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:39:24+00:00"
+  {
+   "name": "لارا دوتا"
+  },
+  {
+   "name": "راجبال ياداف"
+  },
+  {
+   "name": "أوم بوري"
+  },
+  {
+   "name": "أسراني"
+  },
+  {
+   "name": "مانوج جوشي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "بريادرشان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:23:20+00:00"
 }

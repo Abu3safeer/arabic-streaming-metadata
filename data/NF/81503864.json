@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81503864",
-  "url": "https://www.netflix.com/sa/title/81503864",
-  "type": "movie",
-  "title": {
-    "ar": "كواليس كود بمليار دولار",
-    "en": "Making The Billion Dollar Code"
+ "platform": "NF",
+ "id": "81503864",
+ "url": "https://www.netflix.com/sa/title/81503864",
+ "type": "movie",
+ "title": {
+  "ar": "كواليس كود بمليار دولار",
+  "en": "Making The Billion Dollar Code"
+ },
+ "description": {
+  "ar": "في هذا الفيلم القصير، ينضم أعضاء \"آرت بلاس كوم\" إلى طاقم التمثيل وفريق عمل المسلسل لمناقشة أسسه الحقيقية وتطورات القضية.",
+  "en": "In this featurette, ART + COM members join the cast and crew of the show to discuss its factual basis and the development of the court case."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeGd3IlU_TSISJRaADmt9gFlv3lCQB2jteDCy1JBhZxp72cSTUGyEihUq495ONp1olubJbWHdLhLZGmpAwhqs7mdZN7HYz0Y_8embfl3ZHG9CJs7UMb4hdvBvyL5HtU3Jmpy5w.jpg?r=660",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABS7A_W4aMwceZlEqwoS7MGYMOtCW8B3BDThOn-X2iP4O30bikBpbZj46ikphHmPx6S2rJHouiaEmGELuoBmKnxkgZ2UeCj61OLWx.jpg?r=b48",
+ "year": 2021,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أكسيل شميدت"
   },
-  "description": {
-    "ar": "في هذا الفيلم القصير، ينضم أعضاء \"آرت بلاس كوم\" إلى طاقم التمثيل وفريق عمل المسلسل لمناقشة أسسه الحقيقية وتطورات القضية.",
-    "en": "In this featurette, ART + COM members join the cast and crew of the show to discuss its factual basis and the development of the court case."
+  {
+   "name": "بافيل ماير"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeGd3IlU_TSISJRaADmt9gFlv3lCQB2jteDCy1JBhZxp72cSTUGyEihUq495ONp1olubJbWHdLhLZGmpAwhqs7mdZN7HYz0Y_8embfl3ZHG9CJs7UMb4hdvBvyL5HtU3Jmpy5w.jpg?r=660",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABS7A_W4aMwceZlEqwoS7MGYMOtCW8B3BDThOn-X2iP4O30bikBpbZj46ikphHmPx6S2rJHouiaEmGELuoBmKnxkgZ2UeCj61OLWx.jpg?r=b48",
-  "year": 2021,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أكسيل شميدت"
-    },
-    {
-      "name": "بافيل ماير"
-    },
-    {
-      "name": "غارد غرونياس"
-    },
-    {
-      "name": "سوزان ياشكو"
-    },
-    {
-      "name": "مارتن سيلبيرناغل"
-    },
-    {
-      "name": "يواخيم سوتيه"
-    },
-    {
-      "name": "روبرت تالهايم"
-    },
-    {
-      "name": "أوليفر زيغنبالغ"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:40:49+00:00"
+  {
+   "name": "غارد غرونياس"
+  },
+  {
+   "name": "سوزان ياشكو"
+  },
+  {
+   "name": "مارتن سيلبيرناغل"
+  },
+  {
+   "name": "يواخيم سوتيه"
+  },
+  {
+   "name": "روبرت تالهايم"
+  },
+  {
+   "name": "أوليفر زيغنبالغ"
+  }
+ ],
+ "crew": [
+  {
+   "name": "غونار ويبر",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:55:07+00:00"
 }

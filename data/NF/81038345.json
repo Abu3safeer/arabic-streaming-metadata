@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81038345",
-  "url": "https://www.netflix.com/sa/title/81038345",
-  "type": "movie",
-  "title": {
-    "ar": "The Intruder",
-    "en": "The Intruder"
+ "platform": "NF",
+ "id": "81038345",
+ "url": "https://www.netflix.com/sa/title/81038345",
+ "type": "movie",
+ "title": {
+  "ar": "The Intruder",
+  "en": "The Intruder"
+ },
+ "description": {
+  "ar": "بعد انتقالهما لمنزل أحلامهما في \"نابا فالي\"، يكتشف زوجان أن الرجل غريب الأطوار الذي باعهما المنزل لا يرغب أن يرحل بعيدًا ويتركهما وشأنهما.",
+  "en": "After moving into their Napa Valley dream house, a couple realizes that the strange seller isn’t quite as motivated to move on."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSNJoktNlVQREF8pOMXLHOoeSnA86EVO7yUICFvvUHyR8EGfaPdKZeyd8b8SClaVQXkls1m8She5JXPKTD7MP_83PrXkBtQWwnME.jpg?r=4f9",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYraixEBakfvaLOpOOrUzDO-52v_5B6c0a6eIGY95-aFgNdrMBtIB5RFOk29A4jQwSBhzQ6mc79m9Y_Q2yKeG6gFKqkGhtfe2zni.jpg?r=5d8",
+ "year": 2019,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "مايكل إيلي"
   },
-  "description": {
-    "ar": "بعد انتقالهما لمنزل أحلامهما في \"نابا فالي\"، يكتشف زوجان أن الرجل غريب الأطوار الذي باعهما المنزل لا يرغب أن يرحل بعيدًا ويتركهما وشأنهما.",
-    "en": "After moving into their Napa Valley dream house, a couple realizes that the strange seller isn’t quite as motivated to move on."
+  {
+   "name": "ميغان غود"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSNJoktNlVQREF8pOMXLHOoeSnA86EVO7yUICFvvUHyR8EGfaPdKZeyd8b8SClaVQXkls1m8She5JXPKTD7MP_83PrXkBtQWwnME.jpg?r=4f9",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYraixEBakfvaLOpOOrUzDO-52v_5B6c0a6eIGY95-aFgNdrMBtIB5RFOk29A4jQwSBhzQ6mc79m9Y_Q2yKeG6gFKqkGhtfe2zni.jpg?r=5d8",
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "مايكل إيلي"
-    },
-    {
-      "name": "ميغان غود"
-    },
-    {
-      "name": "دنيس كويد"
-    },
-    {
-      "name": "جوزيف سيكورا"
-    },
-    {
-      "name": "ألفينا أوغست"
-    },
-    {
-      "name": "لي شورتن"
-    },
-    {
-      "name": "إيريكا سيرا"
-    },
-    {
-      "name": "كيرت ايفانز"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:08:32+00:00"
+  {
+   "name": "دنيس كويد"
+  },
+  {
+   "name": "جوزيف سيكورا"
+  },
+  {
+   "name": "ألفينا أوغست"
+  },
+  {
+   "name": "لي شورتن"
+  },
+  {
+   "name": "إيريكا سيرا"
+  },
+  {
+   "name": "كيرت ايفانز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ديون تايلور",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:27:31+00:00"
 }

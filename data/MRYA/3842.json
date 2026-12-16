@@ -5,11 +5,11 @@
  "type": "series",
  "title": {
   "ar": "ذكريات العيد",
-  "en": null
+  "en": "Dhikriyat"
  },
  "description": {
   "ar": "برنامج يستعيد المشاهد من خلاله ذكريات العيد في بيوت من الشارقة في حقبة السبعينيات والثمانينيات والدخول في حديث شيق لتفاصيل يوم العيد في الذاكرة والحنين للماضي\nالبرنامج اعداد : علياء الشامسي – اخراج : حيدر تحسين",
-  "en": null
+  "en": "The program \"Dhikriyat\" (Memories) hosts a number of elderly individuals to talk about their memories of Eid celebrations and festivities that take place in their different regions, in addition to discussing the Hajj pilgrimage in the past."
  },
  "poster": "https://maraya.faulio.com/storage/mediagallery/9a/c8/7444590742ea3a76a75c16ca9a27591e4b9a5ab2.jpg",
  "backdrop": "https://maraya.faulio.com/storage/mediagallery/74/fd/14fd35554a741672533208fdf2a5656de2327fe9.jpg",
@@ -20,44 +20,6 @@
  "seasons_count": 2,
  "episodes_count": 6,
  "seasons": [
-  {
-   "number": 1,
-   "id": "3843",
-   "title": "2024",
-   "episodes_count": 3,
-   "episodes": [
-    {
-     "number": 3,
-     "id": "108481",
-     "title": "خلفان محمد النقبي",
-     "description": null,
-     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/2000000/Poster-ylGjU8QrVHGJz6q9SPE05Q-3-714859354-1.jpg",
-     "url": "https://maraya.sba.net.ae/ar/episode/108481",
-     "duration_sec": 1316,
-     "air_date": null
-    },
-    {
-     "number": 2,
-     "id": "108450",
-     "title": "سالم علي بن معدن الكتبي",
-     "description": null,
-     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/2000000/Poster-utTx28g6eAwqyZzeSi4Eg-3-669458020-1.jpg",
-     "url": "https://maraya.sba.net.ae/ar/episode/108450",
-     "duration_sec": 1354,
-     "air_date": null
-    },
-    {
-     "number": 1,
-     "id": "108388",
-     "title": "سالم سعيد بن معيل",
-     "description": null,
-     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/2000000/Poster-H4023e4rQah51q6Vs4QQA-3-393999463-3.jpg",
-     "url": "https://maraya.sba.net.ae/ar/episode/108388",
-     "duration_sec": 1250,
-     "air_date": null
-    }
-   ]
-  },
   {
    "number": 2,
    "id": "5214",
@@ -95,6 +57,44 @@
      "air_date": null
     }
    ]
+  },
+  {
+   "number": 1,
+   "id": "3843",
+   "title": "2024",
+   "episodes_count": 3,
+   "episodes": [
+    {
+     "number": 3,
+     "id": "108481",
+     "title": "خلفان محمد النقبي",
+     "description": null,
+     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/2000000/Poster-ylGjU8QrVHGJz6q9SPE05Q-3-714859354-1.jpg",
+     "url": "https://maraya.sba.net.ae/ar/title/3842?audio=108481",
+     "duration_sec": 1316,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "108450",
+     "title": "سالم علي بن معدن الكتبي",
+     "description": null,
+     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/2000000/Poster-utTx28g6eAwqyZzeSi4Eg-3-669458020-1.jpg",
+     "url": "https://maraya.sba.net.ae/ar/title/3842?audio=108450",
+     "duration_sec": 1354,
+     "air_date": null
+    },
+    {
+     "number": 1,
+     "id": "108388",
+     "title": "سالم سعيد بن معيل",
+     "description": null,
+     "thumbnail": "https://embed.kwikmotion.com/VideosThumbsImages/smc/2000000/Poster-H4023e4rQah51q6Vs4QQA-3-393999463-3.jpg",
+     "url": "https://maraya.sba.net.ae/ar/title/3842?audio=108388",
+     "duration_sec": 1250,
+     "air_date": null
+    }
+   ]
   }
  ],
  "cast": [],
@@ -103,5 +103,5 @@
  "channels": [
   "تلفزيون  الشارقة"
  ],
- "fetched_at": "2026-12-15T05:48:54+00:00"
+ "fetched_at": "2026-12-16T14:42:39+00:00"
 }

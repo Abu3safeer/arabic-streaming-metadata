@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "70241118",
-  "url": "https://www.netflix.com/sa/title/70241118",
-  "type": "movie",
-  "title": {
-    "ar": "الصامتون",
-    "en": "Silenced"
+ "platform": "NF",
+ "id": "70241118",
+ "url": "https://www.netflix.com/sa/title/70241118",
+ "type": "movie",
+ "title": {
+  "ar": "الصامتون",
+  "en": "Silenced"
+ },
+ "description": {
+  "ar": "في مواجهة محاولات متعدّدة للتستّر على الانتهاكات، يسعى معلّم رسم عُيّن حديثًا إلى فضح أعضاء هيئة التدريس علنًا، وكشف اعتداءاتهم على الطلاب الصمّ.",
+  "en": "Facing a multitude of cover-ups, a newly appointed art teacher attempts to publicly expose faculty members who are assaulting deaf students."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbR_4KtX2QLam9lfLszhfdbI2-PBJBeyfVzkJenNb3RAjKH84ufQ3Qmn0UmIZbX4y8l23dOwSh6owwcrbE0jyZldhXrl4KDJ6slN.jpg?r=620",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABacFnSJzbLk08Bak_je6PllW87FhqXUl2bqX4N3QQDoyWcWSvNGU7NGujYNYb4xLLLa415DbOwIziIbxKpxYyJb_jNE4p5i3NGZl.jpg?r=aa6",
+ "year": 2011,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "غونغ يو"
   },
-  "description": {
-    "ar": "في مواجهة محاولات متعدّدة للتستّر على الانتهاكات، يسعى معلّم رسم عُيّن حديثًا إلى فضح أعضاء هيئة التدريس علنًا، وكشف اعتداءاتهم على الطلاب الصمّ.",
-    "en": "Facing a multitude of cover-ups, a newly appointed art teacher attempts to publicly expose faculty members who are assaulting deaf students."
+  {
+   "name": "جونغ يو-مي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbR_4KtX2QLam9lfLszhfdbI2-PBJBeyfVzkJenNb3RAjKH84ufQ3Qmn0UmIZbX4y8l23dOwSh6owwcrbE0jyZldhXrl4KDJ6slN.jpg?r=620",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABacFnSJzbLk08Bak_je6PllW87FhqXUl2bqX4N3QQDoyWcWSvNGU7NGujYNYb4xLLLa415DbOwIziIbxKpxYyJb_jNE4p5i3NGZl.jpg?r=aa6",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "غونغ يو"
-    },
-    {
-      "name": "جونغ يو-مي"
-    },
-    {
-      "name": "كيم هيون سو"
-    },
-    {
-      "name": "جيونغ إن سيو"
-    },
-    {
-      "name": "بيك سيونغ هوان"
-    },
-    {
-      "name": "تشانغ كوانغ"
-    },
-    {
-      "name": "كيم مين-سانغ"
-    },
-    {
-      "name": "ايم هيون-سون"
-    },
-    {
-      "name": "كيم جو ريونغ"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:43:22+00:00"
+  {
+   "name": "كيم هيون سو"
+  },
+  {
+   "name": "جيونغ إن سيو"
+  },
+  {
+   "name": "بيك سيونغ هوان"
+  },
+  {
+   "name": "تشانغ كوانغ"
+  },
+  {
+   "name": "كيم مين-سانغ"
+  },
+  {
+   "name": "ايم هيون-سون"
+  },
+  {
+   "name": "كيم جو ريونغ"
+  }
+ ],
+ "crew": [
+  {
+   "name": "هوانغ دونغ هيوك",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:58:44+00:00"
 }

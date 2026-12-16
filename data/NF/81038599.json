@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81038599",
-  "url": "https://www.netflix.com/sa/title/81038599",
-  "type": "movie",
-  "title": {
-    "ar": "أصول مجهولة",
-    "en": "Unknown Origins"
+ "platform": "NF",
+ "id": "81038599",
+ "url": "https://www.netflix.com/sa/title/81038599",
+ "type": "movie",
+ "title": {
+  "ar": "أصول مجهولة",
+  "en": "Unknown Origins"
+ },
+ "description": {
+  "ar": "يتحتم على محقّق يجمع بين الجاذبية وملامح الحزن العثور على سفّاح يترك أدّلة وراءه لا يمكن لأحد فهمها سوى ابن معلّمه المهووس بالكتب المصوّرة.",
+  "en": "A very chiseled but somber detective must find a serial killer who leaves clues that only his mentor's nerdy comics-loving son can decipher."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdTTBcx9_VNqfE4xyLrD4mVbX02zNKVIpOCtMXlvHeVaSKibD8psm6ITir3AKz1GoLDHufAAChoY5c_pRxn74T-5sXdZzKFexhwizGepBxkiK2YQmoV5wES_OY0Uwbj9IoiNvA.jpg?r=ab4",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaMaTSINRvSDSAkWBZPYSKWmlyDap5NTGJitKkIdLcJ91skwmjeT5LweW6pfFlS19sG_A612kTRG07qC8XajsfdnzWmz-gGeLuTa.jpg?r=0c5",
+ "year": 2020,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "خافيير ري"
   },
-  "description": {
-    "ar": "يتحتم على محقّق يجمع بين الجاذبية وملامح الحزن العثور على سفّاح يترك أدّلة وراءه لا يمكن لأحد فهمها سوى ابن معلّمه المهووس بالكتب المصوّرة.",
-    "en": "A very chiseled but somber detective must find a serial killer who leaves clues that only his mentor's nerdy comics-loving son can decipher."
+  {
+   "name": "فيرونيكا إتشيغي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdTTBcx9_VNqfE4xyLrD4mVbX02zNKVIpOCtMXlvHeVaSKibD8psm6ITir3AKz1GoLDHufAAChoY5c_pRxn74T-5sXdZzKFexhwizGepBxkiK2YQmoV5wES_OY0Uwbj9IoiNvA.jpg?r=ab4",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaMaTSINRvSDSAkWBZPYSKWmlyDap5NTGJitKkIdLcJ91skwmjeT5LweW6pfFlS19sG_A612kTRG07qC8XajsfdnzWmz-gGeLuTa.jpg?r=0c5",
-  "year": 2020,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "خافيير ري"
-    },
-    {
-      "name": "فيرونيكا إتشيغي"
-    },
-    {
-      "name": "بريس إيف"
-    },
-    {
-      "name": "أنطونيو راسينيز"
-    },
-    {
-      "name": "أليكس غارسيا"
-    },
-    {
-      "name": "كارلوس ارسيس"
-    },
-    {
-      "name": "إرنستو ألتيريو"
-    },
-    {
-      "name": "ليوناردو سباراغليا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:20:23+00:00"
+  {
+   "name": "بريس إيف"
+  },
+  {
+   "name": "أنطونيو راسينيز"
+  },
+  {
+   "name": "أليكس غارسيا"
+  },
+  {
+   "name": "كارلوس ارسيس"
+  },
+  {
+   "name": "إرنستو ألتيريو"
+  },
+  {
+   "name": "ليوناردو سباراغليا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ديفيد غالان غاليندو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:41:00+00:00"
 }

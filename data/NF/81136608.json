@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "81136608",
-  "url": "https://www.netflix.com/sa/title/81136608",
-  "type": "movie",
-  "title": {
-    "ar": "جاسوستي",
-    "en": "My Spy"
+ "platform": "NF",
+ "id": "81136608",
+ "url": "https://www.netflix.com/sa/title/81136608",
+ "type": "movie",
+ "title": {
+  "ar": "جاسوستي",
+  "en": "My Spy"
+ },
+ "description": {
+  "ar": "لإنقاذ مسيرته المهنية، يتعين على عميل جهاز الاستخبارات المركزية الذي خُفّضت رتبته أن يلبِّي نزوات فتاة ذكية حين تكتشف مهمته في مراقبة عائلتها.",
+  "en": "To save his career, a demoted CIA operative must cater to the whims of a precocious girl when she uncovers his surveillance mission on her family."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABa4Ov-_tllzEmci-9TGery8nk71dwfU43aF8H1OZv2ZzaDMr6hCN_373-IeF_hrzMLUcruQKuFIbhtcskShwvRzey-osbEJgcMAH.jpg?r=c8c",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABdrfBrLvWQnASlbHyFp4qS6GlJvESyjEZ-9UglQUkEkEkKhNiFGdJjdQdAySxTJfbHmriTH5Sb_rIMH4QWBWhAphIDIk3wYblYtg.jpg?r=422",
+ "year": 2020,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ديف باتيستا"
   },
-  "description": {
-    "ar": "لإنقاذ مسيرته المهنية، يتعين على عميل جهاز الاستخبارات المركزية الذي خُفّضت رتبته أن يلبِّي نزوات فتاة ذكية حين تكتشف مهمته في مراقبة عائلتها.",
-    "en": "To save his career, a demoted CIA operative must cater to the whims of a precocious girl when she uncovers his surveillance mission on her family."
+  {
+   "name": "كلوي كولمان"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABa4Ov-_tllzEmci-9TGery8nk71dwfU43aF8H1OZv2ZzaDMr6hCN_373-IeF_hrzMLUcruQKuFIbhtcskShwvRzey-osbEJgcMAH.jpg?r=c8c",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ديف باتيستا"
-    },
-    {
-      "name": "كلوي كولمان"
-    },
-    {
-      "name": "كريستين شال"
-    },
-    {
-      "name": "باريسا فيتز-هينلي"
-    },
-    {
-      "name": "غريغ بريك"
-    },
-    {
-      "name": "كين جيونغ"
-    },
-    {
-      "name": "ديفير روجرز"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:10:58+00:00"
+  {
+   "name": "كريستين شال"
+  },
+  {
+   "name": "باريسا فيتز-هينلي"
+  },
+  {
+   "name": "غريغ بريك"
+  },
+  {
+   "name": "كين جيونغ"
+  },
+  {
+   "name": "ديفير روجرز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "بيتر سيجال",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:30:18+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70208103",
-  "url": "https://www.netflix.com/sa/title/70208103",
-  "type": "movie",
-  "title": {
-    "ar": "The Five-Year Engagement",
-    "en": "The Five-Year Engagement"
+ "platform": "NF",
+ "id": "70208103",
+ "url": "https://www.netflix.com/sa/title/70208103",
+ "type": "movie",
+ "title": {
+  "ar": "The Five-Year Engagement",
+  "en": "The Five-Year Engagement"
+ },
+ "description": {
+  "ar": "يكتشف شابّان مخطوبان أنّه كلما تعمّقت معرفتهما ببعضهما، ازدادت صعوبة التكهّن بالتزامهما بموعد لإتمام زواجهما.",
+  "en": "When a series of setbacks interfere with their wedding planning — and their lives — a couple starts to question their commitment to each other."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbwuZF6gSykG5CqqKmtvKot8ZYAbHLidtyIm-PRcBTuK2W3EhIesTfn6RJn5HjeXfMXABE3Mu4APlUtMUIil-eXv0O39KNLNZ9bX.jpg?r=909",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTdBi6Hq0i6BLbOTymrjdyfuqzWG6QzuScIRIvp2GlS9b5hUciPp4UsGA0lKn-ayJDnYB7YpudJlM39WkTx3MUiFMddc_HWTWXgD.jpg?r=b9b",
+ "year": 2012,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جيسون سيغيل"
   },
-  "description": {
-    "ar": "يكتشف شابّان مخطوبان أنّه كلما تعمّقت معرفتهما ببعضهما، ازدادت صعوبة التكهّن بالتزامهما بموعد لإتمام زواجهما.",
-    "en": "When a series of setbacks interfere with their wedding planning — and their lives — a couple starts to question their commitment to each other."
+  {
+   "name": "إيميلي بلنت"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbwuZF6gSykG5CqqKmtvKot8ZYAbHLidtyIm-PRcBTuK2W3EhIesTfn6RJn5HjeXfMXABE3Mu4APlUtMUIil-eXv0O39KNLNZ9bX.jpg?r=909",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTdBi6Hq0i6BLbOTymrjdyfuqzWG6QzuScIRIvp2GlS9b5hUciPp4UsGA0lKn-ayJDnYB7YpudJlM39WkTx3MUiFMddc_HWTWXgD.jpg?r=b9b",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جيسون سيغيل"
-    },
-    {
-      "name": "إيميلي بلنت"
-    },
-    {
-      "name": "كريس برات"
-    },
-    {
-      "name": "أليسون بري"
-    },
-    {
-      "name": "ريس إيفانز"
-    },
-    {
-      "name": "كيفن هارت"
-    },
-    {
-      "name": "ميندي كايلينغ"
-    },
-    {
-      "name": "راندل بارك"
-    },
-    {
-      "name": "براين بوسين"
-    },
-    {
-      "name": "كريس بارنيل"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:36:22+00:00"
+  {
+   "name": "كريس برات"
+  },
+  {
+   "name": "أليسون بري"
+  },
+  {
+   "name": "ريس إيفانز"
+  },
+  {
+   "name": "كيفن هارت"
+  },
+  {
+   "name": "ميندي كايلينغ"
+  },
+  {
+   "name": "راندل بارك"
+  },
+  {
+   "name": "براين بوسين"
+  },
+  {
+   "name": "كريس بارنيل"
+  }
+ ],
+ "crew": [
+  {
+   "name": "نيكولاس ستولر",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:49:40+00:00"
 }

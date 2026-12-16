@@ -13,12 +13,12 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/CHEMPANEERPOOVUY2026S01E830ML/CHEMPANEERPOOVUY2026S01E830ML-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/CHEMPANEERPOOVUY2026S01E830ML/CHEMPANEERPOOVUY2026S01E830ML-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2026,
  "genres": [
   "دراما"
  ],
  "seasons_count": 1,
- "episodes_count": 140,
+ "episodes_count": 141,
  "seasons": [
   {
    "number": 1,
@@ -1424,13 +1424,40 @@
      "url": null,
      "duration_sec": 1321,
      "air_date": null
+    },
+    {
+     "number": 970,
+     "id": "836690984345",
+     "title": "الحلقة 970",
+     "description": "تصطدم 'ريفاثي' المكافحة من أجل عائلتها بـ'ساتشي' المتعجرف الساعي للعدالة، فتفتح مواجهتهما بابا لتحولات غير متوقعة.",
+     "thumbnail": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/CHEMPANEERPOOVUY2026S01E970ML/CHEMPANEERPOOVUY2026S01E970ML-576x324-LSD.jpg",
+     "url": null,
+     "duration_sec": 1333,
+     "air_date": null
     }
    ],
-   "episodes_count": 140
+   "episodes_count": 141
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "أرون نائير"
+  },
+  {
+   "name": "ريبيكا سانتوش"
+  }
+ ],
+ "crew": [
+  {
+   "name": "روغو راثيش",
+   "job": "Director"
+  },
+  {
+   "name": "مانجو دارمان",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:14:22+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:16:46+00:00"
 }

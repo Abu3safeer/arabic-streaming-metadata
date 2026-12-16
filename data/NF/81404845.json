@@ -1,34 +1,39 @@
 {
-  "platform": "NF",
-  "id": "81404845",
-  "url": "https://www.netflix.com/sa/title/81404845",
-  "type": "movie",
-  "title": {
-    "ar": "ماذا عسى صوفيا لورين أن تفعل؟",
-    "en": "What Would Sophia Loren Do?"
+ "platform": "NF",
+ "id": "81404845",
+ "url": "https://www.netflix.com/sa/title/81404845",
+ "type": "movie",
+ "title": {
+  "ar": "ماذا عسى صوفيا لورين أن تفعل؟",
+  "en": "What Would Sophia Loren Do?"
+ },
+ "description": {
+  "ar": "في وثائقي قصير ممتع، نلتقي بجدّة أمريكية من أصول إيطالية عاشقة للأفلام تجد القوّة والسعادة في حياة محبوبتها النجمة السينمائية \"صوفيا لورين\".",
+  "en": "In this delightful short documentary, an Italian American grandmother and film buff finds strength and joy in the life of her screen idol, Sophia Loren."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUqJJSMZBtTozzAmN-VooIHt7Ow71JngLIfp-Y6UYPqKzT-nJ-vdEBWY7_VPJpoJAS4GJlm7hp0uw1yEEEX3sl1WK1tPmDsvp2Y8sv4gDe2j1bw1h0U8OKC-wcVjhMt0pT303w.jpg?r=259",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbmyvXrGnnWHeYJ6RMXFsQJ7zEo7H7lkeSLJVkGBuAaRX97Gg7pnNUcUeNZcn1d5hACyMzFChBVD83qr4A1IXeQXxqcLxSISFfE7.jpg?r=e19",
+ "year": 2021,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "نانسي \"فينشينسا كاريري\" كوليك"
   },
-  "description": {
-    "ar": "في وثائقي قصير ممتع، نلتقي بجدّة أمريكية من أصول إيطالية عاشقة للأفلام تجد القوّة والسعادة في حياة محبوبتها النجمة السينمائية \"صوفيا لورين\".",
-    "en": "In this delightful short documentary, an Italian American grandmother and film buff finds strength and joy in the life of her screen idol, Sophia Loren."
-  },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUqJJSMZBtTozzAmN-VooIHt7Ow71JngLIfp-Y6UYPqKzT-nJ-vdEBWY7_VPJpoJAS4GJlm7hp0uw1yEEEX3sl1WK1tPmDsvp2Y8sv4gDe2j1bw1h0U8OKC-wcVjhMt0pT303w.jpg?r=259",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbmyvXrGnnWHeYJ6RMXFsQJ7zEo7H7lkeSLJVkGBuAaRX97Gg7pnNUcUeNZcn1d5hACyMzFChBVD83qr4A1IXeQXxqcLxSISFfE7.jpg?r=e19",
-  "year": 2021,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "نانسي \"فينشينسا كاريري\" كوليك"
-    },
-    {
-      "name": "صوفيا لورين"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:15:26+00:00"
+  {
+   "name": "صوفيا لورين"
+  }
+ ],
+ "crew": [
+  {
+   "name": "روس كوفمان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:46:30+00:00"
 }

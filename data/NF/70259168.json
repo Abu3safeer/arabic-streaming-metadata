@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70259168",
-  "url": "https://www.netflix.com/sa/title/70259168",
-  "type": "movie",
-  "title": {
-    "ar": "The Heat",
-    "en": "The Heat"
+ "platform": "NF",
+ "id": "70259168",
+ "url": "https://www.netflix.com/sa/title/70259168",
+ "type": "movie",
+ "title": {
+  "ar": "The Heat",
+  "en": "The Heat"
+ },
+ "description": {
+  "ar": "تلتزم عميلة مكتب التحقيقات الفيدرالي \"ساره آشبورن\" بالقواعد حرفيًا، لكن شرطية متمردة من شوارع \"بوسطن\" تقحم نفسها في قضيتها... ما يجبرهما على شراكة متوترة لا تطيقها أي منهما.",
+  "en": "FBI agent Sarah Ashburn plays by the book, but a rule-breaking Boston street cop muscles in on a case — forcing an uneasy partnership neither one wants."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYTPbKTFxZ0U2o9XFPcwRpoaOLaA1HFjWa15l553LQ285PZFdZeupUDuBooP5Ug3LS-Z0ccjam4JpLk5heI2MVEvItVC_esACCDB.jpg?r=8f1",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABW3mPQSIxTmB0CbHph0h3IycSZkW-jyIAL-ssajtRarP6eGEtNtZXK4azwPA1FArY8CyfSFwpk3IApe8VN0IHk-mkY_STFqgvAvq.jpg?r=e3f",
+ "year": 2013,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ساندرا بولوك"
   },
-  "description": {
-    "ar": "تلتزم عميلة مكتب التحقيقات الفيدرالي \"ساره آشبورن\" بالقواعد حرفيًا، لكن شرطية متمردة من شوارع \"بوسطن\" تقحم نفسها في قضيتها... ما يجبرهما على شراكة متوترة لا تطيقها أي منهما.",
-    "en": "FBI agent Sarah Ashburn plays by the book, but a rule-breaking Boston street cop muscles in on a case — forcing an uneasy partnership neither one wants."
+  {
+   "name": "ماليسا ماكارثي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYTPbKTFxZ0U2o9XFPcwRpoaOLaA1HFjWa15l553LQ285PZFdZeupUDuBooP5Ug3LS-Z0ccjam4JpLk5heI2MVEvItVC_esACCDB.jpg?r=8f1",
-  "backdrop": "https://occ-0-989-1360.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABW3mPQSIxTmB0CbHph0h3IycSZkW-jyIAL-ssajtRarP6eGEtNtZXK4azwPA1FArY8CyfSFwpk3IApe8VN0IHk-mkY_STFqgvAvq.jpg?r=e3f",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ساندرا بولوك"
-    },
-    {
-      "name": "ماليسا ماكارثي"
-    },
-    {
-      "name": "ديميان بيشير"
-    },
-    {
-      "name": "مارلون وينس"
-    },
-    {
-      "name": "مايكل رابابورت"
-    },
-    {
-      "name": "جين كورتين"
-    },
-    {
-      "name": "سبوكن ريزونس"
-    },
-    {
-      "name": "دان باكيدال"
-    },
-    {
-      "name": "تاران كيلام"
-    },
-    {
-      "name": "مايكل ماكدونالد"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-14T18:53:39+00:00"
+  {
+   "name": "ديميان بيشير"
+  },
+  {
+   "name": "مارلون وينس"
+  },
+  {
+   "name": "مايكل رابابورت"
+  },
+  {
+   "name": "جين كورتين"
+  },
+  {
+   "name": "سبوكن ريزونس"
+  },
+  {
+   "name": "دان باكيدال"
+  },
+  {
+   "name": "تاران كيلام"
+  },
+  {
+   "name": "مايكل ماكدونالد"
+  }
+ ],
+ "crew": [
+  {
+   "name": "بول فيغ",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:15:53+00:00"
 }

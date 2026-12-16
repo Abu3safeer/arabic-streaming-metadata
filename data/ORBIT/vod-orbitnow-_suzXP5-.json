@@ -5,11 +5,11 @@
  "type": "series",
  "title": {
   "ar": "قصص ضحى",
-  "en": null
+  "en": "Duha Stories"
  },
  "description": {
   "ar": "تابعوا برنامج مشوّق يتناول قضايا تصدّرت العناوين، وأحداثٍ غريبة وألغازٍ حيّرت الكثيرين، كاشفاً الحقائق والتفاصيل الخفيّة والمنعطفات غير المتوقّعة التي غابت عن أنظار معظم الناس.",
-  "en": null
+  "en": "Delve into a captivating storytelling program that uncovers the truth behind headline-making cases, bizarre events, and intriguing mysteries, revealing the hidden details and unexpected twists that most people never knew existed."
  },
  "poster": "ar_poster.jpg",
  "backdrop": "ar_background.jpg",
@@ -19,7 +19,7 @@
   "قصص"
  ],
  "seasons_count": 1,
- "episodes_count": 2,
+ "episodes_count": 3,
  "seasons": [
   {
    "number": 1,
@@ -31,7 +31,7 @@
      "id": "vod-orbitnow-nd1oPKIg",
      "title": "أكلوها على العشاء",
      "description": "في منطقة سانت بطرسبرغ الروسيّة، قاد إعجاب مراهقة متفوّقة بمغنٍّ شاب إلى سلسلة أحداث مأساوية انتهت بجريمة صدمت المجتمع. فماذا جرى عقب لقائهما وكيف تحوّلت قصة إعجاب بريئة إلى قضية هزّت الرأي العام؟",
-     "thumbnail": "https://cache3.orbit-now.com/content/vod-orbitnow-nd1oPKIg/images/ar_thumbnail.jpg?v=21",
+     "thumbnail": "https://cache3.orbit-now.com/content/vod-orbitnow-nd1oPKIg/images/ar_thumbnail.jpg?v=23",
      "url": null,
      "duration_sec": 1606,
      "air_date": null
@@ -41,9 +41,19 @@
      "id": "vod-orbitnow-vPcQe_b6",
      "title": "مجزرة مطعم لين يويه الصيني",
      "description": "شهد مطعم صينيّ في بلدة ألمانيّة هادئة على جريمةٍ مروّعة تحوّلت لاحقاً إلى أكثر القضايا غموضاً في البلاد. فبعد العثور فيه على سبع ضحايا، ظهرت أدلّة وأسرار غير متوقّعة قلبت موازين التحقيقات رأساً على عقب.",
-     "thumbnail": "https://cache4.orbit-now.com/content/vod-orbitnow-vPcQe_b6/images/ar_thumbnail.jpg?v=4",
+     "thumbnail": "https://cache3.orbit-now.com/content/vod-orbitnow-vPcQe_b6/images/ar_thumbnail.jpg?v=4",
      "url": null,
      "duration_sec": 1715,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "vod-orbitnow-TsTvJser",
+     "title": "٥ وفيّات في ٢٠ يومًا… لعنة أم جريمة؟",
+     "description": "بعد سلسلة وفيات غامضة هزّت عائلة في الهند، عجز الأطباء عن تفسير الأعراض المتشابهة التي أصابت أفرادها. وبين شائعات اللعنة ومخاوف الأهالي، سلك التحقيق مساراً غير متوقع، كاشفاً أسراراً عائلية مظلمة وحقيقة صادمة فاقت كل التوقعات.",
+     "thumbnail": "https://cache3.orbit-now.com/content/vod-orbitnow-TsTvJser/images/ar_thumbnail.jpg?v=5",
+     "url": null,
+     "duration_sec": 1731,
      "air_date": null
     }
    ]
@@ -57,5 +67,5 @@
   }
  ],
  "source": "orbitnow-guest-api",
- "fetched_at": "2026-12-15T05:33:06+00:00"
+ "fetched_at": "2026-12-16T14:32:30+00:00"
 }

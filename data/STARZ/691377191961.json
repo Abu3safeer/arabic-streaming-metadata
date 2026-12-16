@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-abudhabimedia-avod/AVODHAYERTAYERY1999S01E001AR/AVODHAYERTAYERY1999S01E001AR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-abudhabimedia-avod/AVODHAYERTAYERY1999S01E001AR/AVODHAYERTAYERY1999S01E001AR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 1999,
  "genres": [
   "كوميدي",
   "اجتماعي"
@@ -1144,8 +1144,24 @@
    "episodes_count": 30
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "إبراهيم سالم"
+  },
+  {
+   "name": "أحمد الأنصاري"
+  },
+  {
+   "name": "جابر نغموش"
+  }
+ ],
+ "crew": [
+  {
+   "name": "عارف الطويل",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:31:44+00:00"
+ "content_rating": "1",
+ "fetched_at": "2026-12-16T14:34:09+00:00"
 }

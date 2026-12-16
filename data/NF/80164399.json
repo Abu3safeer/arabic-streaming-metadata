@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80164399",
-  "url": "https://www.netflix.com/sa/title/80164399",
-  "type": "movie",
-  "title": {
-    "ar": "Transformers: The Last Knight",
-    "en": "Transformers: The Last Knight"
+ "platform": "NF",
+ "id": "80164399",
+ "url": "https://www.netflix.com/sa/title/80164399",
+ "type": "movie",
+ "title": {
+  "ar": "Transformers: The Last Knight",
+  "en": "Transformers: The Last Knight"
+ },
+ "description": {
+  "ar": "بعد التحوّل الغامض لـ\"أوبتيموس برايم\"، يتّحد \"كيد ياغر\" مع مجموعة من الأوتوبوت لإيقاف مخطّط خبيث لتدمير كوكب الأرض.",
+  "en": "After Optimus Prime takes a dark turn, Cade Yeager joins forces with a group of Autobots to stop a villainous plot to destroy Earth."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRo3iGnIvMMRon2fJrAqlaGj8BXgLkrB7fmDaVUKNELQmRzVClyzY7dlSosHERsfPS9bjAC_1bfr8yqIEH9K0ozZkAJ4mQ4hxFRw.jpg?r=19d",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABY-mdjRPWFw1GXiMI-UmzPrqjXfMktj9KrN4rKIYTzbU9-9DSzOOuxFU7snHZLltHTO6HtOyYpdRsPjckN3OElWYqWRREG10mc_G.jpg?r=b82",
+ "year": 2017,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "مارك والبيرغ"
   },
-  "description": {
-    "ar": "بعد التحوّل الغامض لـ\"أوبتيموس برايم\"، يتّحد \"كيد ياغر\" مع مجموعة من الأوتوبوت لإيقاف مخطّط خبيث لتدمير كوكب الأرض.",
-    "en": "After Optimus Prime takes a dark turn, Cade Yeager joins forces with a group of Autobots to stop a villainous plot to destroy Earth."
+  {
+   "name": "أنثوني هوبكينز"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRo3iGnIvMMRon2fJrAqlaGj8BXgLkrB7fmDaVUKNELQmRzVClyzY7dlSosHERsfPS9bjAC_1bfr8yqIEH9K0ozZkAJ4mQ4hxFRw.jpg?r=19d",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABY-mdjRPWFw1GXiMI-UmzPrqjXfMktj9KrN4rKIYTzbU9-9DSzOOuxFU7snHZLltHTO6HtOyYpdRsPjckN3OElWYqWRREG10mc_G.jpg?r=b82",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "مارك والبيرغ"
-    },
-    {
-      "name": "أنثوني هوبكينز"
-    },
-    {
-      "name": "جوش دوهامل"
-    },
-    {
-      "name": "لورا هادوك"
-    },
-    {
-      "name": "ستانلي توتشي"
-    },
-    {
-      "name": "جون تورتورو"
-    },
-    {
-      "name": "إيزابيلا ميرسيد"
-    },
-    {
-      "name": "سانتياغو كابريرا"
-    },
-    {
-      "name": "توني هايل"
-    },
-    {
-      "name": "ليام غاريغان"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:16:32+00:00"
+  {
+   "name": "جوش دوهامل"
+  },
+  {
+   "name": "لورا هادوك"
+  },
+  {
+   "name": "ستانلي توتشي"
+  },
+  {
+   "name": "جون تورتورو"
+  },
+  {
+   "name": "إيزابيلا ميرسيد"
+  },
+  {
+   "name": "سانتياغو كابريرا"
+  },
+  {
+   "name": "توني هايل"
+  },
+  {
+   "name": "ليام غاريغان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مايكل باي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:46:59+00:00"
 }

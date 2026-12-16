@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81749329",
-  "url": "https://www.netflix.com/sa/title/81749329",
-  "type": "movie",
-  "title": {
-    "ar": "فيجاي 69",
-    "en": "Vijay 69"
+ "platform": "NF",
+ "id": "81749329",
+ "url": "https://www.netflix.com/sa/title/81749329",
+ "type": "movie",
+ "title": {
+  "ar": "فيجاي 69",
+  "en": "Vijay 69"
+ },
+ "description": {
+  "ar": "يحصد مدرب سباحة سابق وقح مجده بعد تحطيمه رقمًا قياسيًا أثناء مشاركته في سباق ثلاثي في سن التاسعة والستين.",
+  "en": "An adventurous, foul-mouthed former swimming coach reaches for record-breaking glory when he attempts a triathlon at 69 years old."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABd5rpSFn6B5W2-nBhr21MHk0bygnmQauF9N8GKiU5RIE84ZSIlnti6SO7eejIOWspxcnXShqtysvp3kxXtp25UJzOL0IHrUCBLCQZIM_RTWPitsvJ0jgS8es8rtARKudwQLYkw.jpg?r=d01",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABR54Y3vKi98FJk3a77CxdtlfSdFKom2eU3d8sl8DvXHSSfM1SfMbx_s59tbssnN96vlJV2Zx-6SARTZOM9PfJb-WYXthD3kLG1dL.jpg?r=b98",
+ "year": 2024,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أنوبام خير"
   },
-  "description": {
-    "ar": "يحصد مدرب سباحة سابق وقح مجده بعد تحطيمه رقمًا قياسيًا أثناء مشاركته في سباق ثلاثي في سن التاسعة والستين.",
-    "en": "An adventurous, foul-mouthed former swimming coach reaches for record-breaking glory when he attempts a triathlon at 69 years old."
+  {
+   "name": "تشانكي بانداي"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABd5rpSFn6B5W2-nBhr21MHk0bygnmQauF9N8GKiU5RIE84ZSIlnti6SO7eejIOWspxcnXShqtysvp3kxXtp25UJzOL0IHrUCBLCQZIM_RTWPitsvJ0jgS8es8rtARKudwQLYkw.jpg?r=d01",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABR54Y3vKi98FJk3a77CxdtlfSdFKom2eU3d8sl8DvXHSSfM1SfMbx_s59tbssnN96vlJV2Zx-6SARTZOM9PfJb-WYXthD3kLG1dL.jpg?r=b98",
-  "year": 2024,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أنوبام خير"
-    },
-    {
-      "name": "تشانكي بانداي"
-    },
-    {
-      "name": "ميهير أهوجا"
-    },
-    {
-      "name": "غودي ماروتي"
-    },
-    {
-      "name": "فراجيش هيرجي"
-    },
-    {
-      "name": "كونال فيجايكار"
-    },
-    {
-      "name": "سولاغنا بانيغراهي"
-    },
-    {
-      "name": "رافيش ديساي"
-    },
-    {
-      "name": "إيكافلي خانا"
-    },
-    {
-      "name": "دهارميندرا غوهيل"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:53:34+00:00"
+  {
+   "name": "ميهير أهوجا"
+  },
+  {
+   "name": "غودي ماروتي"
+  },
+  {
+   "name": "فراجيش هيرجي"
+  },
+  {
+   "name": "كونال فيجايكار"
+  },
+  {
+   "name": "سولاغنا بانيغراهي"
+  },
+  {
+   "name": "رافيش ديساي"
+  },
+  {
+   "name": "إيكافلي خانا"
+  },
+  {
+   "name": "دهارميندرا غوهيل"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أكشاي روي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:32:25+00:00"
 }

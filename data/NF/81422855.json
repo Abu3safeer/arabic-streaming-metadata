@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81422855",
-  "url": "https://www.netflix.com/sa/title/81422855",
-  "type": "movie",
-  "title": {
-    "ar": "‎‎‎‎‏‪‫‏‏Thomas & Friends: لغز جبل الإطلالة",
-    "en": "Thomas & Friends: The Mystery of Lookout Mountain"
+ "platform": "NF",
+ "id": "81422855",
+ "url": "https://www.netflix.com/sa/title/81422855",
+ "type": "movie",
+ "title": {
+  "ar": "‎‎‎‎‏‪‫‏‏Thomas & Friends: لغز جبل الإطلالة",
+  "en": "Thomas & Friends: The Mystery of Lookout Mountain"
+ },
+ "description": {
+  "ar": "عندما يصاب \"توماس\" و\"بيرسي\" بالذعر بسبب اهتزازات مريبة، تنطلق القطارات لاكتشاف الأسرار وراء المنجم القديم داخل جبل \"الإطلالة\".",
+  "en": "After Thomas and Percy get spooked by a suspicious rumbling, the engines set off to figure out the secrets of the old mine inside Lookout Mountain."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUlS9g6QY5fvhWN_5_5CHOmB7XVVGq_gq-HKi9d0iYOqWXHuVSIJXiA5_0L9505kSZyQ664Mece0CCuZISYhAwicoYMHA7fYNms5.jpg?r=585",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABScd4TyoU2vW613aZqYSbz_L7tvnlPrDDUvGwaj_li2mrGftJLlrYV2Q7ApmgSMKudtFidOUZp7b0U0ujFVAPDt5jKYwK_RAQgd1.jpg?r=0c5",
+ "year": 2022,
+ "genres": [
+  "أطفال"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ويل بانيجا"
   },
-  "description": {
-    "ar": "عندما يصاب \"توماس\" و\"بيرسي\" بالذعر بسبب اهتزازات مريبة، تنطلق القطارات لاكتشاف الأسرار وراء المنجم القديم داخل جبل \"الإطلالة\".",
-    "en": "After Thomas and Percy get spooked by a suspicious rumbling, the engines set off to figure out the secrets of the old mine inside Lookout Mountain."
+  {
+   "name": "ميشا كونتريراس"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUlS9g6QY5fvhWN_5_5CHOmB7XVVGq_gq-HKi9d0iYOqWXHuVSIJXiA5_0L9505kSZyQ664Mece0CCuZISYhAwicoYMHA7fYNms5.jpg?r=585",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABScd4TyoU2vW613aZqYSbz_L7tvnlPrDDUvGwaj_li2mrGftJLlrYV2Q7ApmgSMKudtFidOUZp7b0U0ujFVAPDt5jKYwK_RAQgd1.jpg?r=0c5",
-  "year": null,
-  "genres": [
-    "أطفال"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ويل بانيجا"
-    },
-    {
-      "name": "ميشا كونتريراس"
-    },
-    {
-      "name": "غلي دانغو"
-    },
-    {
-      "name": "بروس داو"
-    },
-    {
-      "name": "تاليا إيفانز"
-    },
-    {
-      "name": "كايلا لوريت"
-    },
-    {
-      "name": "جو بينغو"
-    },
-    {
-      "name": "دينا بوديكوم"
-    },
-    {
-      "name": "إيفا رو"
-    },
-    {
-      "name": "تشوك سميث"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:54:57+00:00"
+  {
+   "name": "غلي دانغو"
+  },
+  {
+   "name": "بروس داو"
+  },
+  {
+   "name": "تاليا إيفانز"
+  },
+  {
+   "name": "كايلا لوريت"
+  },
+  {
+   "name": "جو بينغو"
+  },
+  {
+   "name": "دينا بوديكوم"
+  },
+  {
+   "name": "إيفا رو"
+  },
+  {
+   "name": "تشوك سميث"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كامبل براير",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:12:28+00:00"
 }

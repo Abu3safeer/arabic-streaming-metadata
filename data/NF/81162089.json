@@ -1,58 +1,67 @@
 {
-  "platform": "NF",
-  "id": "81162089",
-  "url": "https://www.netflix.com/sa/title/81162089",
-  "type": "movie",
-  "title": {
-    "ar": "حفل العمر",
-    "en": "GO! The Unforgettable Party"
+ "platform": "NF",
+ "id": "81162089",
+ "url": "https://www.netflix.com/sa/title/81162089",
+ "type": "movie",
+ "title": {
+  "ar": "حفل العمر",
+  "en": "GO! The Unforgettable Party"
+ },
+ "description": {
+  "ar": "يتسبّب قدوم \"لوبي\" و\"مرسيدس\" و\"خوانما\" و\"ألفارو\" المفاجئ في إرباك عطلة \"ميا\" مع أبيها، لتنتقل الدراما المدرسية إلى ضفاف البحيرة.",
+  "en": "Mía's vacation with her dad is disrupted by the surprise arrival of Lupe, Mercedes, Juanma and Álvaro as their school drama moves lakeside."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZNGx8qNErx6Xe3oYEupKpyQkfUTCdEb87t5uSDQPN1TXv15pZyTggb2hy_30ZTH-oY8FZb01zPbxneLvKQtxPoqExAeogzyGNvTDqZdYxetJi8K9nQvwUCSNdCUoasqQlYQbg.jpg?r=13b",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSOmwUh1hXQ1BzBf87ZY8_HCDZkHjhFHJ6FlKYD37akOvk-aGtNv0gTuwL6PGcEYM_6lwLmeDc0wA3KGH_kGPaH_jN3y8PE5EFEc.jpg?r=090",
+ "year": 2019,
+ "genres": [
+  "أطفال"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "بيلار باسكويل"
   },
-  "description": {
-    "ar": "يتسبّب قدوم \"لوبي\" و\"مرسيدس\" و\"خوانما\" و\"ألفارو\" المفاجئ في إرباك عطلة \"ميا\" مع أبيها، لتنتقل الدراما المدرسية إلى ضفاف البحيرة.",
-    "en": "Mía's vacation with her dad is disrupted by the surprise arrival of Lupe, Mercedes, Juanma and Álvaro as their school drama moves lakeside."
+  {
+   "name": "خوسيه خيمينيز زابيولا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZNGx8qNErx6Xe3oYEupKpyQkfUTCdEb87t5uSDQPN1TXv15pZyTggb2hy_30ZTH-oY8FZb01zPbxneLvKQtxPoqExAeogzyGNvTDqZdYxetJi8K9nQvwUCSNdCUoasqQlYQbg.jpg?r=13b",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أطفال"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "بيلار باسكويل"
-    },
-    {
-      "name": "خوسيه خيمينيز زابيولا"
-    },
-    {
-      "name": "ريناتا توسكانو"
-    },
-    {
-      "name": "سانتياغو سايز"
-    },
-    {
-      "name": "كارميلا بارساميان"
-    },
-    {
-      "name": "باولو سانشيز ليما"
-    },
-    {
-      "name": "دانيال روسادو"
-    },
-    {
-      "name": "لورا أزكورا"
-    },
-    {
-      "name": "غاستون ريكاود"
-    },
-    {
-      "name": "فلورينسيا بينيتيز"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:16:51+00:00"
+  {
+   "name": "ريناتا توسكانو"
+  },
+  {
+   "name": "سانتياغو سايز"
+  },
+  {
+   "name": "كارميلا بارساميان"
+  },
+  {
+   "name": "باولو سانشيز ليما"
+  },
+  {
+   "name": "دانيال روسادو"
+  },
+  {
+   "name": "لورا أزكورا"
+  },
+  {
+   "name": "غاستون ريكاود"
+  },
+  {
+   "name": "فلورينسيا بينيتيز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ماورو سكاندولاري",
+   "job": "Director"
+  },
+  {
+   "name": "سيباستيان ميلينو",
+   "job": "Creator"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:47:08+00:00"
 }

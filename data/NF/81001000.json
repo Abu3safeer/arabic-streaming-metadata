@@ -1,40 +1,45 @@
 {
-  "platform": "NF",
-  "id": "81001000",
-  "url": "https://www.netflix.com/sa/title/81001000",
-  "type": "movie",
-  "title": {
-    "ar": "تحت التعذيب",
-    "en": "On My Skin"
+ "platform": "NF",
+ "id": "81001000",
+ "url": "https://www.netflix.com/sa/title/81001000",
+ "type": "movie",
+ "title": {
+  "ar": "تحت التعذيب",
+  "en": "On My Skin"
+ },
+ "description": {
+  "ar": "في روما، يُقبض على \"ستيفانو كوكي\" في قضيّة مخدّرات، ليمُضي أسبوعًا مروّعًا في الحبس يُغيّر حياة عائلته للأبد. فيلم مستوحًى من أحداث واقعية.",
+  "en": "Arrested in Rome for a drug-related offense, Stefano Cucchi endures a harrowing week in custody that changes his family forever. Based on true events."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaeVjPwBMXMSeDVdYrj2ioH3ZVDr9-Lr1n-r2zYUd0GLOxuaZnyTKpD7g3DVOKey_pkFXv4ccdplyY9jz0ygg7yaeASbicXnKAAKgRbVHentxTxzWSGc7X9AiczBxk7Az7cozA.jpg?r=e42",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXtipDXeiKx4__QB0RTnjEHSgw573I3Ip8dKQxaH7Y0mxA_q4Bz-rlFq-KNNNWbPAzh2LSF6YTLC1V9F7vS5OPEczl5R7-1tIEdV.jpg?r=582",
+ "year": 2018,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أليساندرو بورغي"
   },
-  "description": {
-    "ar": "في روما، يُقبض على \"ستيفانو كوكي\" في قضيّة مخدّرات، ليمُضي أسبوعًا مروّعًا في الحبس يُغيّر حياة عائلته للأبد. فيلم مستوحًى من أحداث واقعية.",
-    "en": "Arrested in Rome for a drug-related offense, Stefano Cucchi endures a harrowing week in custody that changes his family forever. Based on true events."
+  {
+   "name": "جاسمين ترينكا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaeVjPwBMXMSeDVdYrj2ioH3ZVDr9-Lr1n-r2zYUd0GLOxuaZnyTKpD7g3DVOKey_pkFXv4ccdplyY9jz0ygg7yaeASbicXnKAAKgRbVHentxTxzWSGc7X9AiczBxk7Az7cozA.jpg?r=e42",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABWDlIdq0-QbCObCnoGT8as-oh__uIGdADSwW6thS1LmnrQIgI_nPTKattro14G2q5jqmHwR15GpdQO7F6Z_IsRlp9XRmeu6DF054.jpg?r=d3e",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أليساندرو بورغي"
-    },
-    {
-      "name": "جاسمين ترينكا"
-    },
-    {
-      "name": "ميلفيا ماريغليانو"
-    },
-    {
-      "name": "ماسيميليانو تورتورا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:31:25+00:00"
+  {
+   "name": "ميلفيا ماريغليانو"
+  },
+  {
+   "name": "ماسيميليانو تورتورا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "اليسيو كريمونيني",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:17:37+00:00"
 }

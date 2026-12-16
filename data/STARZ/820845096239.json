@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/LOVESCHOOLY2018S03E001HI/LOVESCHOOLY2018S03E001HI-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ev-ingest-jiostar-avod/LOVESCHOOLY2018S03E001HI/LOVESCHOOLY2018S03E001HI-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2018,
  "genres": [
   "دراما",
   "تلفزيون الواقع"
@@ -488,8 +488,18 @@
    "episodes_count": 24
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "كاران كوندرا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كونال تشاندنا",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:50:15+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:52:40+00:00"
 }

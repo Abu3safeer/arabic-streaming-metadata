@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80221908",
-  "url": "https://www.netflix.com/sa/title/80221908",
-  "type": "movie",
-  "title": {
-    "ar": "ولادة نجمة",
-    "en": "A Star Is Born"
+ "platform": "NF",
+ "id": "80221908",
+ "url": "https://www.netflix.com/sa/title/80221908",
+ "type": "movie",
+ "title": {
+  "ar": "ولادة نجمة",
+  "en": "A Star Is Born"
+ },
+ "description": {
+  "ar": "حين تتطور مشاعر مغنية طموحة نحو موسيقي مخضرم، تنشأ بينهما علاقة عاطفية تحلّق بمسيرتها المهنية عاليًا، فيما يسقط الرجل في دوامة من التدهور بسبب رذائله.",
+  "en": "When an aspiring singer develops a passionate relationship with a seasoned musician, her career begins to soar as his vices trigger a downward spiral."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABc5j3QHQNMQ4VTemICeDTciuWQguu4wBdvu9yFM-Ft5dmDUpPWm7hvG5wHXQ6ultR5EJQeFe5yk9GHhA-xCjL7YIRsgZhXDGYoKK.jpg?r=38a",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZdXtN9Hc7tlnKgSTzFDnTH_PowNI1hCeePC_7JkUOBjPcE4wEMU1jTG0R7NHXDgKz_QlTKakpeLBCPQLIsOX5WgnFX0GVTc9aJw.jpg?r=049",
+ "year": 2018,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "برادلي كوبر"
   },
-  "description": {
-    "ar": "حين تتطور مشاعر مغنية طموحة نحو موسيقي مخضرم، تنشأ بينهما علاقة عاطفية تحلّق بمسيرتها المهنية عاليًا، فيما يسقط الرجل في دوامة من التدهور بسبب رذائله.",
-    "en": "When an aspiring singer develops a passionate relationship with a seasoned musician, her career begins to soar as his vices trigger a downward spiral."
+  {
+   "name": "ليدي غاغا"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABc5j3QHQNMQ4VTemICeDTciuWQguu4wBdvu9yFM-Ft5dmDUpPWm7hvG5wHXQ6ultR5EJQeFe5yk9GHhA-xCjL7YIRsgZhXDGYoKK.jpg?r=38a",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZdXtN9Hc7tlnKgSTzFDnTH_PowNI1hCeePC_7JkUOBjPcE4wEMU1jTG0R7NHXDgKz_QlTKakpeLBCPQLIsOX5WgnFX0GVTc9aJw.jpg?r=049",
-  "year": null,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "برادلي كوبر"
-    },
-    {
-      "name": "ليدي غاغا"
-    },
-    {
-      "name": "سام إليوت"
-    },
-    {
-      "name": "ديف تشابيل"
-    },
-    {
-      "name": "أندرو دايس كلاي"
-    },
-    {
-      "name": "إيدي غريفن"
-    },
-    {
-      "name": "بوني سومرفيل"
-    },
-    {
-      "name": "غريغ غرونبرغ"
-    },
-    {
-      "name": "مايكل هارني"
-    },
-    {
-      "name": "ويلام بيللي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:36:58+00:00"
+  {
+   "name": "سام إليوت"
+  },
+  {
+   "name": "ديف تشابيل"
+  },
+  {
+   "name": "أندرو دايس كلاي"
+  },
+  {
+   "name": "إيدي غريفن"
+  },
+  {
+   "name": "بوني سومرفيل"
+  },
+  {
+   "name": "غريغ غرونبرغ"
+  },
+  {
+   "name": "مايكل هارني"
+  },
+  {
+   "name": "ويلام بيللي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "برادلي كوبر",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:21:45+00:00"
 }

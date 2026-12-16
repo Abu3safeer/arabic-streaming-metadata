@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMN971Y2021S01E007AR/ADMN971Y2021S01E007AR-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMN971Y2021S01E007AR/ADMN971Y2021S01E007AR-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2021,
  "genres": [
   "الشباب"
  ],
@@ -160,7 +160,13 @@
   }
  ],
  "cast": [],
- "crew": [],
+ "crew": [
+  {
+   "name": "فراس هريمات",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:23:43+00:00"
+ "content_rating": "15",
+ "fetched_at": "2026-12-16T14:26:08+00:00"
 }

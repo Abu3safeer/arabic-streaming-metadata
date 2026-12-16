@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "80175694",
-  "url": "https://www.netflix.com/sa/title/80175694",
-  "type": "movie",
-  "title": {
-    "ar": "Mudbound",
-    "en": "Mudbound"
+ "platform": "NF",
+ "id": "80175694",
+ "url": "https://www.netflix.com/sa/title/80175694",
+ "type": "movie",
+ "title": {
+  "ar": "Mudbound",
+  "en": "Mudbound"
+ },
+ "description": {
+  "ar": "تواجه عائلتان في ولاية \"مسيسيبي\"، من عروق سوداء وأخرى بيضاء، الواقع القاسي للظلم والفِلاحة والصداقة والتفرقة إبّان الحرب العالمية الثانية.",
+  "en": "Two Mississippi families -- one Black, one white -- confront the brutal realities of prejudice, farming and friendship in a divided World War II era."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZaasKWsEspALrqrE-XB3RbylqM_K4r2uVZHTDj8TSEzF2_O5cowmyqoXmRJsjpzV8kCko4yOBWray5oGdJMMSI8P6h2o_Ws_x8qitho-K7tbg_xOIYts4E9DuAY4lAXpHcMTw.jpg?r=dce",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSeqbc960jNsUDmV5RW_s6a0lKWqa3LCGA7b_Saa3GhIjSPUW_ORmocy81GnWWCnZ7qYXktboApTce7Ne91dhiahXXK-BnGUe1da.jpg?r=45d",
+ "year": 2017,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كاري موليغان"
   },
-  "description": {
-    "ar": "تواجه عائلتان في ولاية \"مسيسيبي\"، من عروق سوداء وأخرى بيضاء، الواقع القاسي للظلم والفِلاحة والصداقة والتفرقة إبّان الحرب العالمية الثانية.",
-    "en": "Two Mississippi families -- one Black, one white -- confront the brutal realities of prejudice, farming and friendship in a divided World War II era."
+  {
+   "name": "جيسون كلارك"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZaasKWsEspALrqrE-XB3RbylqM_K4r2uVZHTDj8TSEzF2_O5cowmyqoXmRJsjpzV8kCko4yOBWray5oGdJMMSI8P6h2o_Ws_x8qitho-K7tbg_xOIYts4E9DuAY4lAXpHcMTw.jpg?r=dce",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABcfO7f-JHgFWza2AxNC3LA2rLIQsOodR1HDptFDBbtovl9eps8txzGJPaktgzwrGJQttgCwbfYQxD5apk7OBBYceRjvlnS9bUqMw.jpg?r=208",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كاري موليغان"
-    },
-    {
-      "name": "جيسون كلارك"
-    },
-    {
-      "name": "ماري جي. بليج"
-    },
-    {
-      "name": "غاريت هيدلاند"
-    },
-    {
-      "name": "جايسون ميتشل"
-    },
-    {
-      "name": "روب مورغان"
-    },
-    {
-      "name": "جوناثان بانكس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:26:53+00:00"
+  {
+   "name": "ماري جي. بليج"
+  },
+  {
+   "name": "غاريت هيدلاند"
+  },
+  {
+   "name": "جايسون ميتشل"
+  },
+  {
+   "name": "روب مورغان"
+  },
+  {
+   "name": "جوناثان بانكس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "دي ريس",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:45:01+00:00"
 }

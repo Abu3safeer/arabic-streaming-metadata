@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81165326",
-  "url": "https://www.netflix.com/sa/title/81165326",
-  "type": "movie",
-  "title": {
-    "ar": "على موجة حب",
-    "en": "Tune in for Love"
+ "platform": "NF",
+ "id": "81165326",
+ "url": "https://www.netflix.com/sa/title/81165326",
+ "type": "movie",
+ "title": {
+  "ar": "على موجة حب",
+  "en": "Tune in for Love"
+ },
+ "description": {
+  "ar": "تلتقي طالبة ومراهق متحفّظ لأوّل مرّة في مخبز في التسعينيات... وعلى مرّ السنين، يحاول كلاهما العثور على الآخر، لكنّ القدر يصرّ على تفريقهما.",
+  "en": "A student and a reticent teen first meet at a bakery in the 1990s and try to find each other through the years, as fate keeps pulling them apart."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeCBrQq0-5heLp4uyTfi--4RZYJlVgNfCNVwMXY6vJuCLOjIX3NVkzhe9jNt6aubXpLZYIY6W6M4rpjEk6-W7vNY3ozXQdSeKjVJ0VaLCvZSRzHbPvsWf8qzLUHBBDNWpee5YA.jpg?r=24a",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABes1dXH9tcBpED_J_Me6W7M270h1BIMt4pmOYXAEEiTrzfYv8IVlQQBNpgLBIIwlQD-oEaMQ7pcDvbK5CuWCkZUKThWa2n4kznKl.jpg?r=a11",
+ "year": 2019,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كيم غو يون"
   },
-  "description": {
-    "ar": "تلتقي طالبة ومراهق متحفّظ لأوّل مرّة في مخبز في التسعينيات... وعلى مرّ السنين، يحاول كلاهما العثور على الآخر، لكنّ القدر يصرّ على تفريقهما.",
-    "en": "A student and a reticent teen first meet at a bakery in the 1990s and try to find each other through the years, as fate keeps pulling them apart."
+  {
+   "name": "جونغ هاي إن"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeCBrQq0-5heLp4uyTfi--4RZYJlVgNfCNVwMXY6vJuCLOjIX3NVkzhe9jNt6aubXpLZYIY6W6M4rpjEk6-W7vNY3ozXQdSeKjVJ0VaLCvZSRzHbPvsWf8qzLUHBBDNWpee5YA.jpg?r=24a",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABaMdVOG_lHQsZk_6JS0fBiz_unYg5XxgnmPmdYkcloy63rtRVpCbNhaJ7sZ4bdZfo45I6KIKZOqvSfhPzhXGgPj2y9IV0-R5t227.jpg?r=e3f",
-  "year": null,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كيم غو يون"
-    },
-    {
-      "name": "جونغ هاي إن"
-    },
-    {
-      "name": "بارك هاي جون"
-    },
-    {
-      "name": "كيم كوك هي"
-    },
-    {
-      "name": "جونغ يوجين"
-    },
-    {
-      "name": "تشوي جون يونغ"
-    },
-    {
-      "name": "يو يول"
-    },
-    {
-      "name": "نام مون-تشول"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:37:47+00:00"
+  {
+   "name": "بارك هاي جون"
+  },
+  {
+   "name": "كيم كوك هي"
+  },
+  {
+   "name": "جونغ يوجين"
+  },
+  {
+   "name": "تشوي جون يونغ"
+  },
+  {
+   "name": "يو يول"
+  },
+  {
+   "name": "نام مون-تشول"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جونغ جي-وو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:51:15+00:00"
 }

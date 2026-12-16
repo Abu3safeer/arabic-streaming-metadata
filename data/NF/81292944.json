@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "81292944",
-  "url": "https://www.netflix.com/sa/title/81292944",
-  "type": "movie",
-  "title": {
-    "ar": "غونجان ساكسينا: فتاة الكارغيل",
-    "en": "Gunjan Saxena: The Kargil Girl"
+ "platform": "NF",
+ "id": "81292944",
+ "url": "https://www.netflix.com/sa/title/81292944",
+ "type": "movie",
+ "title": {
+  "ar": "غونجان ساكسينا: فتاة الكارغيل",
+  "en": "Gunjan Saxena: The Kargil Girl"
+ },
+ "description": {
+  "ar": "تدخل الملازمة في سلاح الطيران \"غونجان ساكسينا\" التاريخ من أوسع أبوابه، عبر مسيرتها من قائدة طائرة طامحة إلى أول فتاة هندية تقود مقاتلة في حرب \"كارغيل\"‏.",
+  "en": "Flight Lieutenant Gunjan Saxena makes history in her journey from aspiring aviator to India's first female combat pilot in the Kargil War."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYN-zqcY8vfE9OBMuG9HrUqlX38UodMsfWG-cDlZ_WRdzx7Bf8UYj5kJVHbN9eotCgF326YQSw1n1g5FfHh7rOK_B-NZsPcepq1vFUj4CgJlHDTCW3sYtsUCoKz0RQ6rsSo6-g.jpg?r=123",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABeWHvIMJvMdwv5UI9qDxGzGcxLzuWvR7RQN98Wm0nnEgJRciZzu8tqoyFGgqKHVIJXLLGYNFQ2Dp3aQVa0y7YCzYPKQ2qIoj_mr1.jpg?r=8eb",
+ "year": 2020,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جانفي كابور"
   },
-  "description": {
-    "ar": "تدخل الملازمة في سلاح الطيران \"غونجان ساكسينا\" التاريخ من أوسع أبوابه، عبر مسيرتها من قائدة طائرة طامحة إلى أول فتاة هندية تقود مقاتلة في حرب \"كارغيل\"‏.",
-    "en": "Flight Lieutenant Gunjan Saxena makes history in her journey from aspiring aviator to India's first female combat pilot in the Kargil War."
+  {
+   "name": "بانكاج تريباتي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYN-zqcY8vfE9OBMuG9HrUqlX38UodMsfWG-cDlZ_WRdzx7Bf8UYj5kJVHbN9eotCgF326YQSw1n1g5FfHh7rOK_B-NZsPcepq1vFUj4CgJlHDTCW3sYtsUCoKz0RQ6rsSo6-g.jpg?r=123",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جانفي كابور"
-    },
-    {
-      "name": "بانكاج تريباتي"
-    },
-    {
-      "name": "أنجاد بيدي"
-    },
-    {
-      "name": "فينيت كومار سينغ"
-    },
-    {
-      "name": "ماناف فيج"
-    },
-    {
-      "name": "عائشة رازا ميشرا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:05:27+00:00"
+  {
+   "name": "أنجاد بيدي"
+  },
+  {
+   "name": "فينيت كومار سينغ"
+  },
+  {
+   "name": "ماناف فيج"
+  },
+  {
+   "name": "عائشة رازا ميشرا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "شاران شارما",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:24:19+00:00"
 }

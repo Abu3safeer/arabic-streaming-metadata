@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "82027357",
-  "url": "https://www.netflix.com/sa/title/82027357",
-  "type": "movie",
-  "title": {
-    "ar": "Bank Chor",
-    "en": "Bank Chor"
+ "platform": "NF",
+ "id": "82027357",
+ "url": "https://www.netflix.com/sa/title/82027357",
+ "type": "movie",
+ "title": {
+  "ar": "Bank Chor",
+  "en": "Bank Chor"
+ },
+ "description": {
+  "ar": "A gang of incompetent thieves attempts to rob a bank. But their chaotic plan soon spirals into a hostage crisis as a ruthless cop pursues them.",
+  "en": "A gang of incompetent thieves attempts to rob a bank. But their chaotic plan soon spirals into a hostage crisis as a ruthless cop pursues them."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYyqqac6x9ElWnJ1oBbYZONJqfX4mJR6oVLjLuOYPFo_GMQ6Vol7EDqEAi8Gpzk9HlFMMkaWir5cvHqXaROTNCU3oTBkmJbK9UQy.jpg?r=a5d",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABSJGdIYyEFMdP00CKTiwcJuvm5SJVBvX6eez1TkVpf_YvWNt4_20MvXMMWG3cCUH1lA88b9A0o--e28tegWQEmtnSIFPCxvNq3e0.jpg?r=371",
+ "year": 2017,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ريتيش ديشموك"
   },
-  "description": {
-    "ar": "A gang of incompetent thieves attempts to rob a bank. But their chaotic plan soon spirals into a hostage crisis as a ruthless cop pursues them.",
-    "en": "A gang of incompetent thieves attempts to rob a bank. But their chaotic plan soon spirals into a hostage crisis as a ruthless cop pursues them."
+  {
+   "name": "فيفيك أوبيروي"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYyqqac6x9ElWnJ1oBbYZONJqfX4mJR6oVLjLuOYPFo_GMQ6Vol7EDqEAi8Gpzk9HlFMMkaWir5cvHqXaROTNCU3oTBkmJbK9UQy.jpg?r=a5d",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABSJGdIYyEFMdP00CKTiwcJuvm5SJVBvX6eez1TkVpf_YvWNt4_20MvXMMWG3cCUH1lA88b9A0o--e28tegWQEmtnSIFPCxvNq3e0.jpg?r=371",
-  "year": 2025,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ريتيش ديشموك"
-    },
-    {
-      "name": "فيفيك أوبيروي"
-    },
-    {
-      "name": "ريا تشاكرابورتي"
-    },
-    {
-      "name": "Sahil Vaid"
-    },
-    {
-      "name": "بوفان أرورا"
-    },
-    {
-      "name": "Vikram Thapa"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:34:55+00:00"
+  {
+   "name": "ريا تشاكرابورتي"
+  },
+  {
+   "name": "Sahil Vaid"
+  },
+  {
+   "name": "بوفان أرورا"
+  },
+  {
+   "name": "Vikram Thapa"
+  }
+ ],
+ "crew": [
+  {
+   "name": "بامبي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:48:31+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70259803",
-  "url": "https://www.netflix.com/sa/title/70259803",
-  "type": "movie",
-  "title": {
-    "ar": "ورقة رابحة",
-    "en": "Wild Card"
+ "platform": "NF",
+ "id": "70259803",
+ "url": "https://www.netflix.com/sa/title/70259803",
+ "type": "movie",
+ "title": {
+  "ar": "ورقة رابحة",
+  "en": "Wild Card"
+ },
+ "description": {
+  "ar": "ينتقم رجل قوي، يعمل لحسابه الخاص ويعاني من إدمان المقامرة، ممّن اعتدوا على صديقه، فيثير عن دون قصد غضب زعيم عصابة لا يرحم.",
+  "en": "After avenging his friend's assault, a freelance tough guy with a gambling habit unwittingly stirs the wrath of a pitiless mob boss."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcNoGVGEH6ySBDHeOVo-MayF5KPTjeFJtM6sSzgh0AELAXlbELknoEUlBu5VW_4uo37wjNFfMUQahEr6MKf2yulOMiwHoOED78RK.jpg?r=018",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbgKyEswVpTSRXyhVIKeONH6td-2vnIA4azlh8epbY7Ikj8VWYOhx96QthfwGtqwgJxiCwfPHFnhv3YajQmFblSnqhLR0fNIzmC9.jpg?r=f02",
+ "year": 2015,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جيسون ستاثام"
   },
-  "description": {
-    "ar": "ينتقم رجل قوي، يعمل لحسابه الخاص ويعاني من إدمان المقامرة، ممّن اعتدوا على صديقه، فيثير عن دون قصد غضب زعيم عصابة لا يرحم.",
-    "en": "After avenging his friend's assault, a freelance tough guy with a gambling habit unwittingly stirs the wrath of a pitiless mob boss."
+  {
+   "name": "صوفيا فيرغارا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcNoGVGEH6ySBDHeOVo-MayF5KPTjeFJtM6sSzgh0AELAXlbELknoEUlBu5VW_4uo37wjNFfMUQahEr6MKf2yulOMiwHoOED78RK.jpg?r=018",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABSuI8wrTDH9A6q19VHbOR5-pKqDPIvSlQdfAeCPU-3NJS-nNTpGp0JaIP0pUJf_b4KLfZS9LnITrZKNGnaKrJqEcJ7qF0m0EbvtZ.jpg?r=a29",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جيسون ستاثام"
-    },
-    {
-      "name": "صوفيا فيرغارا"
-    },
-    {
-      "name": "ماكس كاسيلا"
-    },
-    {
-      "name": "هوب ديفيس"
-    },
-    {
-      "name": "مايكل أنغارانو"
-    },
-    {
-      "name": "مايلو فينتميليا"
-    },
-    {
-      "name": "دومينيك غارسيا لوريدو"
-    },
-    {
-      "name": "كريس براوننغ"
-    },
-    {
-      "name": "ستانلي توتشي"
-    },
-    {
-      "name": "جيسون ألكسندر"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T06:34:12+00:00"
+  {
+   "name": "ماكس كاسيلا"
+  },
+  {
+   "name": "هوب ديفيس"
+  },
+  {
+   "name": "مايكل أنغارانو"
+  },
+  {
+   "name": "مايلو فينتميليا"
+  },
+  {
+   "name": "دومينيك غارسيا لوريدو"
+  },
+  {
+   "name": "كريس براوننغ"
+  },
+  {
+   "name": "ستانلي توتشي"
+  },
+  {
+   "name": "جيسون ألكسندر"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سيمون ويست",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:47:48+00:00"
 }

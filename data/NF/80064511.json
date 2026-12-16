@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80064511",
-  "url": "https://www.netflix.com/sa/title/80064511",
-  "type": "movie",
-  "title": {
-    "ar": "Concussion",
-    "en": "Concussion"
+ "platform": "NF",
+ "id": "80064511",
+ "url": "https://www.netflix.com/sa/title/80064511",
+ "type": "movie",
+ "title": {
+  "ar": "Concussion",
+  "en": "Concussion"
+ },
+ "description": {
+  "ar": "اقتُبس هذا العمل الدرامي من قصة حقيقية لطبيب شرعي قام باكتشاف رابط جدلي بين الارتجاجات التي تصيب لاعبي كرة القدم الأمريكية وأمراض المخ.",
+  "en": "A forensic pathologist fights to make his research known when he links football players' concussions to neurological disease. Based on a true story."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcKAcaJ271FtuU13E_b6BrfRHAiMtbWatVUH7_13f2KPIk3FqUxluGLJk6ucM98gbf9RuQBTMJTIuXtczBJmRHAdgD3LxUbx8_Mm.jpg?r=6fd",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTZHM_l1SgYFKBR5OWYVKrPMjrnCuIGO1HGyLJm-Jhz6V9BmSfYGV7Bl-aiP7a4nRoqjKPlxEkmMVJKjASbqBQEVHraPlN2ribcE.jpg?r=f23",
+ "year": 2015,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ويل سميث"
   },
-  "description": {
-    "ar": "اقتُبس هذا العمل الدرامي من قصة حقيقية لطبيب شرعي قام باكتشاف رابط جدلي بين الارتجاجات التي تصيب لاعبي كرة القدم الأمريكية وأمراض المخ.",
-    "en": "A forensic pathologist fights to make his research known when he links football players' concussions to neurological disease. Based on a true story."
+  {
+   "name": "أليك بالدوين"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcKAcaJ271FtuU13E_b6BrfRHAiMtbWatVUH7_13f2KPIk3FqUxluGLJk6ucM98gbf9RuQBTMJTIuXtczBJmRHAdgD3LxUbx8_Mm.jpg?r=6fd",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTZHM_l1SgYFKBR5OWYVKrPMjrnCuIGO1HGyLJm-Jhz6V9BmSfYGV7Bl-aiP7a4nRoqjKPlxEkmMVJKjASbqBQEVHraPlN2ribcE.jpg?r=f23",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ويل سميث"
-    },
-    {
-      "name": "أليك بالدوين"
-    },
-    {
-      "name": "ألبرت بروكس"
-    },
-    {
-      "name": "غوغو مباثا راو"
-    },
-    {
-      "name": "ديفيد مورس"
-    },
-    {
-      "name": "أرليس هوارد"
-    },
-    {
-      "name": "بول ريزر"
-    },
-    {
-      "name": "لوك ويلسون"
-    },
-    {
-      "name": "أدوالي أكانويي أكباجي"
-    },
-    {
-      "name": "مايك أومالي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T05:36:30+00:00"
+  {
+   "name": "ألبرت بروكس"
+  },
+  {
+   "name": "غوغو مباثا راو"
+  },
+  {
+   "name": "ديفيد مورس"
+  },
+  {
+   "name": "أرليس هوارد"
+  },
+  {
+   "name": "بول ريزر"
+  },
+  {
+   "name": "لوك ويلسون"
+  },
+  {
+   "name": "أدوالي أكانويي أكباجي"
+  },
+  {
+   "name": "مايك أومالي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "بيتر لاندسمان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T14:21:18+00:00"
 }

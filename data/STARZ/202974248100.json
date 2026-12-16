@@ -13,7 +13,7 @@
  },
  "poster": "https://mena-img-cdn-lb.aws.playco.com/ufc/UFC262OLIVEIRAVSCHANDLERY2021S01E001/UFC262OLIVEIRAVSCHANDLERY2021S01E001-portrait-poster-v2.jpg",
  "backdrop": "https://mena-img-cdn-lb.aws.playco.com/ufc/UFC262OLIVEIRAVSCHANDLERY2021S01E001/UFC262OLIVEIRAVSCHANDLERY2021S01E001-hero-main-v2-ar.jpg",
- "year": null,
+ "year": 2021,
  "genres": [],
  "seasons_count": 1,
  "episodes_count": 13,
@@ -157,8 +157,21 @@
    "episodes_count": 13
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "تشارلز أوليفيرا"
+  },
+  {
+   "name": "مايكل تشاندلر"
+  }
+ ],
+ "crew": [
+  {
+   "name": "دانا وايت",
+   "job": "Director"
+  }
+ ],
  "source": "page-jsonld/og",
- "fetched_at": "2026-12-15T13:38:02+00:00"
+ "content_rating": "18",
+ "fetched_at": "2026-12-16T14:40:27+00:00"
 }
