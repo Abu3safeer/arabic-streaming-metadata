@@ -19,6 +19,7 @@ def web_url(typ, num, guid):
 
 FEED = "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true"
 PAGE = 500
+PERSONS = "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-person?form=cjson"
 
 
 def feed_url(num):
@@ -41,6 +42,7 @@ def _loc(e, k):
 
 class Source:
     code, name = "STC", "STC TV"
+    SCHEMA = 2  # v2: cast/crew from the web app's own cast & crew feed (p-gm-all-person?byCredits=byProgramId=<id>)
 
     def __init__(self):
         self.http = Http(min_interval=0.3)
@@ -57,6 +59,32 @@ class Source:
                 start += PAGE
                 if not ents or start > (d.get("totalResults") or 0):
                     break
+
+    def cast_crew(self, num, prog_guid, t):
+        """Cast & crew the web app's details panel shows: the public person feed filtered by the program's credits.
+        Person names in Arabic (titleLocalized.ar), role = creditType of that person's credit on this program."""
+        start = 1
+        while True:
+            d = self.http.json("%s&byCredits=byProgramId%%3D%s&range=%d-%d" % (PERSONS, num, start, start + 99))
+            ents = d.get("entries") or []
+            for p in ents:
+                cr = [c for c in p.get("credits") or []
+                      if str(c.get("programId") or "").rsplit("/", 1)[-1] in (str(num), str(prog_guid))]
+                if not cr:
+                    continue
+                cr.sort(key=lambda c: c.get("order") if isinstance(c.get("order"), (int, float)) else 999)
+                name = (p.get("titleLocalized") or {}).get("ar") or p.get("title")
+                if not name:
+                    continue
+                role = cr[0].get("creditType") or ""
+                if role.lower() in ("actor", "cast", "voice"):
+                    if {"name": name} not in t["cast"]:
+                        t["cast"].append({"name": name})
+                elif {"name": name, "job": role or None} not in t["crew"]:
+                    t["crew"].append({"name": name, "job": role or None})
+            start += 100
+            if not ents or start > (d.get("totalResults") or len(ents)):
+                break
 
     def fetch_title(self, tid, url):
         typ, num = tid.split("-", 1)
@@ -83,6 +111,10 @@ class Source:
                 t["cast"].append({"name": n, "character": c.get("characterName")})
             else:
                 t["crew"].append({"name": n, "job": c.get("creditType")})
+        try:
+            self.cast_crew(num, e.get("guid"), t)
+        except Exception:  # noqa: BLE001  (cast is optional; never fail the title for it)
+            pass
         if typ == "movie":
             t["duration_sec"] = e.get("runtime")
             return finalize(t)
