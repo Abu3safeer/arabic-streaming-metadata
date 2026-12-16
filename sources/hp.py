@@ -10,6 +10,7 @@ H = {"platform": "web", "x-platform": "web", "x-lang": "ar", "x-app-version": "6
 
 class Source:
     code, name = "HP", "Hilal Play"
+    SCHEMA = 2  # v2: audit-fixes (see git log); bump makes the daily run re-fetch existing titles
 
     def __init__(self):
         self.http = Http(min_interval=0.35, headers=H)

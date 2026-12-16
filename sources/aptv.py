@@ -17,7 +17,7 @@ def img(i, w=600, h=900):
 
 class Source:
     code, name = "APTV", "Apple TV"
-    SCHEMA = 2  # v2: episode pagination (was capped at the first 100 episodes)
+    SCHEMA = 4  # v4: episode pagination (was capped at the first 100 episodes)
     INDEXES = ["https://tv.apple.com/sitemaps_tv_index_original-show_1.xml",
                "https://tv.apple.com/sitemaps_tv_index_original-movie_1.xml"]
     # Scope: Apple TV+ originals (shows + movies), all of them. The general licensed-show sitemap (~150k titles,

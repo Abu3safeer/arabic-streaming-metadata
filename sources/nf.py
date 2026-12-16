@@ -24,6 +24,7 @@ PLACEHOLDERS = ("37QsK15PXaizta7bPDhtTdm9IUKiyJvPI0TZ", "cPKQ_PL7t8lKv5ILdrygtmy
 
 class Source:
     code, name = "NF", "Netflix"
+    SCHEMA = 2  # v2: crew from JSON-LD directors/creators, movie year from latestYear, en episode fallback
 
     def __init__(self):
         self.http = Http(min_interval=0.3)

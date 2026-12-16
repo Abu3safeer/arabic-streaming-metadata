@@ -17,6 +17,7 @@ def _img(imgs, *kinds):
 
 
 class FaulioSource:
+    SCHEMA = 2  # v2: English texts (lang: en) + episode cap 300 -> 5000 per season
     code = name = API = SITE = SITEMAP = None
 
     def __init__(self):

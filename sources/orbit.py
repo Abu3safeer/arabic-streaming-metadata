@@ -83,6 +83,7 @@ def _one_cdn(t):
 
 class Source:
     code, name = "ORBIT", "Orbit Now"
+    SCHEMA = 2  # v2: audit-fixes (see git log); bump makes the daily run re-fetch existing titles
 
     def __init__(self, lang="ar"):
         self.lang = lang

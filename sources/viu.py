@@ -21,7 +21,7 @@ class Source:
     """Episode list: the web app's own gateway call (/vod/product-list by series_id) with the anonymous guest token
     every visitor gets from /auth/token (no account). Falls back to the sitemap episode URLs."""
     code, name = "VIU", "Viu"
-    SCHEMA = 2
+    SCHEMA = 3  # v3: genres from series_tag chips
 
     def __init__(self):
         self.http = Http(min_interval=0.5, headers={"Origin": "https://www.viu.com", "Referer": "https://www.viu.com/"})

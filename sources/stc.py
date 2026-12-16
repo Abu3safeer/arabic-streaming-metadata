@@ -42,7 +42,7 @@ def _loc(e, k):
 
 class Source:
     code, name = "STC", "STC TV"
-    SCHEMA = 2  # v2: cast/crew from the web app's own cast & crew feed (p-gm-all-person?byCredits=byProgramId=<id>)
+    SCHEMA = 3  # v2: cast/crew from the web app's own cast & crew feed (p-gm-all-person?byCredits=byProgramId=<id>)
 
     def __init__(self):
         self.http = Http(min_interval=0.3)

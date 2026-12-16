@@ -17,7 +17,7 @@ CONFIGS = {
     # code: sitemaps, regex (group 1 = id), url rewrite, notes
     "STARZ": {"sitemaps": ["https://starzplay.com/tv-shows-sitemap-ar.xml", "https://starzplay.com/movies-sitemap-ar.xml"],
               "re": r"starzplay\.com/ar/(?:[^/]+/)?(?:series|movies?)/[^/]+/(\d+)", "schema": 4},  # v4: series cast/crew/year from page asset + season-1 episodes
-    "YANGO": {"sitemaps": ["https://play.yango.com/sitemap.xml"], "re": r"/ar/movies/film/([0-9a-f]{32})", "schema": 4},
+    "YANGO": {"sitemaps": ["https://play.yango.com/sitemap.xml"], "re": r"/ar/movies/film/([0-9a-f]{32})", "schema": 5},  # v5: genres/cast/crew from page state
     "WCHT": {"sitemaps": ["https://www.watchit.com/watch-assets/sitemaps/series.xml",
                           "https://www.watchit.com/watch-assets/sitemaps/movie.xml",
                           "https://www.watchit.com/watch-assets/sitemaps/show.xml",
@@ -30,10 +30,10 @@ CONFIGS = {
                "https://noorplay.com/ar/%D9%85%D8%B3%D9%84%D8%B3%D9%84%D8%A7%D8%AA/371",
                "https://noorplay.com/ar/%D8%A3%D9%81%D9%84%D8%A7%D9%85/372",
                "https://noorplay.com/ar/%D8%B9%D8%B1%D9%88%D8%B6-%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86%D9%8A%D8%A9/373",
-               "https://noorplay.com/ar/%D8%A3%D8%B7%D9%81%D8%A7%D9%84/381"], "schema": 4},
+               "https://noorplay.com/ar/%D8%A3%D8%B7%D9%81%D8%A7%D9%84/381"], "schema": 5},  # v5: year/genres from hero labels
     "TOD": {"sitemaps": ["https://www.tod.tv/sitemap-ar-series.xml", "https://www.tod.tv/sitemap-ar-movies.xml",
                          "https://www.tod.tv/sitemap-ar-kids.xml"],
-            "re": r"tod\.tv/ar/(?:series|movies?)/[^?#]*?-(\d+)/?(?:[?#]|$)", "browser": True, "schema": 3,
+            "re": r"tod\.tv/ar/(?:series|movies?)/[^?#]*?-(\d+)/?(?:[?#]|$)", "browser": True, "schema": 4,  # v4: year, cast/crew, episode durations
             "skip": r"/subcategory/"},  # promo banners + category listing pages, not titles
 }
 
