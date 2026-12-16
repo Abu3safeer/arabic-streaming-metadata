@@ -5,6 +5,7 @@ import re
 from core import Http, new_title, episode, sitemap_urls, finalize
 
 UTS = "https://tv.apple.com/api/uts/v3/"
+EP_PAGE = 500  # max page size accepted by the episodes endpoint
 P = {"caller": "web", "sf": "143479", "v": "82", "pfm": "web", "locale": "ar-SA", "utscf": "OjAAAAAAAAA~",
      "utsk": "6e3013c6d6fae3c2::::::235656c069bb0efb"}
 
@@ -16,6 +17,7 @@ def img(i, w=600, h=900):
 
 class Source:
     code, name = "APTV", "Apple TV"
+    SCHEMA = 2  # v2: episode pagination (was capped at the first 100 episodes)
     INDEXES = ["https://tv.apple.com/sitemaps_tv_index_original-show_1.xml",
                "https://tv.apple.com/sitemaps_tv_index_original-movie_1.xml"]
     # Scope: Apple TV+ originals (shows + movies), all of them. The general licensed-show sitemap (~150k titles,
@@ -66,19 +68,30 @@ class Source:
         if not t["cast"]:
             t["cast"] = [{"name": n} for n in (c.get("rolesSummary") or {}).get("cast") or []]
         if kind == "show":
-            seasons, token = {}, "0:100"
-            for _ in range(30):
-                er = self.http.json(UTS + "shows/%s/episodes" % cid, params={**P, "nextToken": token})
+            seasons, offset, seen_eps = {}, 0, set()
+            # the episodes endpoint pages by offset: "nextToken=<offset>:<limit>" (limit capped at 500) and never
+            # returns a nextToken, so advance the offset ourselves until totalEpisodeCount is reached
+            for _ in range(60):
+                er = self.http.json(UTS + "shows/%s/episodes" % cid, params={**P, "nextToken": "%d:%d" % (offset, EP_PAGE)})
                 ed = er.get("data") or {}
-                for e in ed.get("episodes") or []:
+                batch = ed.get("episodes") or []
+                fresh = 0
+                for e in batch:
+                    if e.get("id") in seen_eps:
+                        continue
+                    seen_eps.add(e.get("id"))
+                    fresh += 1
                     sn = e.get("seasonNumber")
                     s = seasons.setdefault(sn, {"number": sn, "id": e.get("seasonId"), "title": None, "episodes": []})
                     s["episodes"].append(episode(number=e.get("episodeNumber"), id=e.get("id"), title=e.get("title"),
                                                  description=e.get("description"),
                                                  thumbnail=img((e.get("images") or {}).get("contentImage"), 640, 360),
                                                  url=e.get("url"), duration=e.get("duration")))
-                token = ed.get("nextToken")
-                if not token:
+                offset += len(batch)
+                total = ed.get("totalEpisodeCount")
+                if not batch or not fresh or (isinstance(total, int) and offset >= total):
+                    break
+                if not isinstance(total, int) and len(batch) < EP_PAGE:
                     break
             t["seasons"] = [seasons[k] for k in sorted(seasons, key=lambda x: (x is None, x))]
         return finalize(t)
