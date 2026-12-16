@@ -20,8 +20,10 @@ CONFIGS = {
     "YANGO": {"sitemaps": ["https://play.yango.com/sitemap.xml"], "re": r"/ar/movies/film/([0-9a-f]{32})", "schema": 4},
     "WCHT": {"sitemaps": ["https://www.watchit.com/watch-assets/sitemaps/series.xml",
                           "https://www.watchit.com/watch-assets/sitemaps/movie.xml",
-                          "https://www.watchit.com/watch-assets/sitemaps/show.xml"],
-             "re": r"watchit\.com/watch/ar/[^/]+/[^/]+/((?:series|movie|show)-\d+)", "schema": 4},
+                          "https://www.watchit.com/watch-assets/sitemaps/show.xml",
+                          "https://www.watchit.com/watch-assets/sitemaps/play.xml"],
+             # the sitemap ids are series-N, movies-N, shows-N, plays-N (the old movie-/show- pattern matched none)
+             "re": r"watchit\.com/watch/ar/[^/]+/[^/]+/((?:series|movies|shows|plays)-\d+)", "schema": 5, "list_version": 2},
     "NP": {"sitemaps": ["https://noorplay.com/sitemap.xml"], "re": r"noorplay\.com/(?:en|ar)/(?:show|movie)/(\d+)",
            "rewrite": ("/en/", "/ar/"), "harvest_pages": [
                "https://noorplay.com/ar", "https://noorplay.com/ar/kids",
@@ -184,9 +186,49 @@ def _starz_episodes(t, src):
         t["episodes_count"] = None
 
 
+WCHT_TYPES = {"series": "series", "shows": "series", "movies": "movie", "plays": "movie"}
+
+
 def _wcht_portrait(t, page, src=None):
-    t["type"] = {"series": "series", "show": "series", "movie": "movie"}.get(t["id"].split("-")[0], t["type"])
+    t["type"] = WCHT_TYPES.get(t["id"].split("-")[0], t["type"])
     _wcht_art(t, page)
+    _wcht_details(t, html.unescape(page))
+
+
+def _wcht_txt(s):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
+
+
+def _wcht_details(t, page):
+    """The server-rendered title page (no JSON-LD) has a details tab: full description, year, season count, genres,
+    cast and writer/director."""
+    d = re.search(r'<div class="details">(.*?)</div>\s*</div>\s*</div>\s*</section>', page, re.S)
+    if d:
+        ps = re.findall(r"<p>(.*?)</p>", d.group(1), re.S)
+        if ps and not ps[0].strip().startswith("<span"):
+            full = _wcht_txt(ps[0])
+            if len(full) > len(t["description"]["ar"] or "") or (t["description"]["ar"] or "").endswith("..."):
+                t["description"]["ar"] = full
+        for p in ps:
+            m = re.match(r'\s*<span class="detailhead">([^<]+)</span>(.*)', p, re.S)
+            if not m:
+                continue
+            head, names = m.group(1).strip().rstrip(":"), [n.strip() for n in _wcht_txt(m.group(2)).split(",") if n.strip()]
+            if head in ("ممثل", "تمثيل", "بطولة") and not t["cast"]:
+                t["cast"] = [{"name": n} for n in names]
+            elif head in ("مؤلف", "تأليف"):
+                t["crew"] += [{"name": n, "job": "Writer"} for n in names]
+            elif head in ("إخراج", "اخراج", "مخرج"):
+                t["crew"] += [{"name": n, "job": "Director"} for n in names]
+    y = re.search(r'<p class="year[^"]*">\s*(\d{4})\s*</p>', page)
+    if y and not t["year"]:
+        t["year"] = int(y.group(1))
+    s = re.search(r'<p class="season[^"]*">\s*(\d+)\s', page)
+    if s and t["type"] == "series":
+        t["seasons_count"] = int(s.group(1))
+    g = re.search(r'<div class="genre">(.*?)</div>', page, re.S)
+    if g and not t["genres"]:
+        t["genres"] = [_wcht_txt(x) for x in re.findall(r'<p class="genre">(.*?)</p>', g.group(1), re.S) if _wcht_txt(x)]
 
 
 def _wcht_art(t, page):
@@ -390,6 +432,8 @@ class GenericSource:
     def __init__(self, code):
         self.code, self.cfg = code, CONFIGS[code]
         self.SCHEMA = self.cfg.get("schema", GenericSource.SCHEMA)
+        if self.cfg.get("list_version"):
+            self.LIST_VERSION = self.cfg["list_version"]  # run.py relists when this changes
         self.http = Http(min_interval=self.cfg.get("interval", 0.5),
                          headers=BROWSER_HEADERS if self.cfg.get("browser") else None)
 

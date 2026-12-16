@@ -1,5 +1,6 @@
 """Shahid (SA): the same anonymous JSON API the shahid.mbc.net web app calls (api2.shahid.net/proxy/v2.1)."""
 import json
+import re
 
 from core import Http, new_title, episode, finalize
 
@@ -17,8 +18,9 @@ class Source:
         self.http = Http(min_interval=0.35, headers={"language": "ar", "Origin": "https://shahid.mbc.net",
                                                      "Referer": "https://shahid.mbc.net/"})
 
-    def _get(self, path, key, obj):
-        return self.http.json(API + path, params={key: json.dumps(obj), "country": "SA"})
+    def _get(self, path, key, obj, lang=None):
+        return self.http.json(API + path, params={key: json.dumps(obj), "country": "SA"},
+                              headers={"language": lang} if lang else None)
 
     def list_titles(self):
         for ptype, sub in (("SHOW", "SERIES"), ("SHOW", "PROGRAM"), ("MOVIE", None)):
@@ -49,7 +51,19 @@ class Source:
         im = pm.get("image") or {}
         t = new_title(self.code, tid, url or (pm.get("productUrl") or {}).get("url"), source="shahid-api",
                       type="movie" if ptype == "movie" else "series")
-        t["title"]["ar"], t["description"]["ar"] = pm.get("title"), pm.get("description")
+        t["title"]["ar"], t["description"]["ar"] = (pm.get("title") or "").strip() or None, pm.get("description")
+        if not t["title"]["ar"] or "/shows//" in (t["url"] or "") or "/movies//" in (t["url"] or ""):
+            # Shahid left the Arabic name empty (its own Arabic page then shows "undefined" and the link has an empty
+            # slug): take the English name the same API gives for language=en, and the slug of its English link
+            try:
+                en = self._get("product/id", "request", {"id": pid, "productType": ptype.upper()}, lang="en")["productModel"]
+            except RuntimeError:
+                en = {}
+            t["title"]["en"] = (en.get("title") or "").strip() or None
+            t["description"]["en"] = (en.get("description") or "").strip() or None
+            m = re.search(r"/(shows|movies)/([^/]+)/", ((en.get("productUrl") or {}).get("url") or ""))
+            if m and t["url"]:
+                t["url"] = re.sub(r"/(shows|movies)//", "/%s/%s/" % (m.group(1), m.group(2)), t["url"])
         t["poster"] = img(im.get("posterClean") or im.get("posterImage") or pm.get("thumbnailImage"))
         t["backdrop"] = img(im.get("heroSliderImage") or pm.get("mainImage"), 1920, 1080)
         t["genres"] = [g.get("title") for g in pm.get("genres") or [] if g.get("title")]

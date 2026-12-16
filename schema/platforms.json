@@ -470,7 +470,7 @@
    "scraped": true,
    "titles_saved": 680,
    "catalog": 680,
-   "id_pattern": "^series-\\d+$",
+   "id_pattern": "^(series|movies|shows|plays)-\\d+$",
    "id_example": "series-1184",
    "link_templates": [
     "https://www.watchit.com/watch/ar/series/<slug>/<id>"

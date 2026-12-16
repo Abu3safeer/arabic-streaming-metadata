@@ -166,6 +166,10 @@ class Source:
                                        or _asset(e, "expanded_thumbnail"), duration=e.get("duration")))
                 t["seasons"].append({"number": int(s.get("seasonNumber") or 0) or None, "id": s.get("id"),
                                      "title": _loc(s, "name"), "episodes": sorted(eps, key=lambda z: z["number"] or 0)})
+            if not t["title"]["ar"] and kids:
+                # a few series objects carry no name at all; their first season holds the name the app shows
+                s0 = sorted(kids, key=lambda k: int(k.get("seasonNumber") or 0))[0]
+                t["title"]["ar"], t["title"]["en"] = _loc(s0, "name"), t["title"]["en"] or _loc(s0, "name", "EN")
         else:
             t["duration_sec"] = x.get("duration")
         return finalize(t)
