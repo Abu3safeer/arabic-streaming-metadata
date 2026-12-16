@@ -16,7 +16,7 @@ from core import Http, new_title, from_page, sitemap_urls, finalize, episode, js
 CONFIGS = {
     # code: sitemaps, regex (group 1 = id), url rewrite, notes
     "STARZ": {"sitemaps": ["https://starzplay.com/tv-shows-sitemap-ar.xml", "https://starzplay.com/movies-sitemap-ar.xml"],
-              "re": r"starzplay\.com/ar/(?:[^/]+/)?(?:series|movies?)/[^/]+/(\d+)", "schema": 3},
+              "re": r"starzplay\.com/ar/(?:[^/]+/)?(?:series|movies?)/[^/]+/(\d+)", "schema": 4},  # v4: series cast/crew/year from page asset + season-1 episodes
     "YANGO": {"sitemaps": ["https://play.yango.com/sitemap.xml"], "re": r"/ar/movies/film/([0-9a-f]{32})", "schema": 4},
     "WCHT": {"sitemaps": ["https://www.watchit.com/watch-assets/sitemaps/series.xml",
                           "https://www.watchit.com/watch-assets/sitemaps/movie.xml",
@@ -224,8 +224,58 @@ def _starz_portrait(t, page, src=None):
     t["poster"] = u or None
     if "-hero-main-v2-" in u:
         t["backdrop"], t["poster"] = u, re.sub(r"-hero-main-v2-[a-z]+\.jpg$", "-portrait-poster-v2.jpg", u)
+    if src is not None:
+        _starz_details(t, page)
     if t["type"] == "series" and src is not None:
         _starz_episodes(t, src)
+        if not t["year"]:
+            # series pages carry the latest season's productionYear; the platform's asset guid
+            # (<NAME>Y<year>S...) and season-1 episode productionYear carry the first-release year
+            t["year"] = t.pop("_starz_year_hint", None) or _starz_guid_year(t.get("backdrop") or t.get("poster"))
+        t.pop("_starz_year_hint", None)
+
+
+def _starz_rsc(page):
+    out = []
+    for c in re.findall(r'self\.__next_f\.push\(\[1,("(?:[^"\\]|\\.)*")\]\)', page or ""):
+        try:
+            out.append(json.loads(c))
+        except ValueError:
+            pass
+    return "".join(out)
+
+
+def _starz_details(t, page):
+    """Series JSON-LD has no year/actors/directors, but the page's React payload embeds the catalog asset
+    (asset.cast, asset.directors, asset.productionYear). Fill only fields the JSON-LD left empty."""
+    full = _starz_rsc(page)
+    tid = str(t["id"])
+    asset = None
+    dec = json.JSONDecoder()
+    for m in re.finditer(r'"asset":\{', full):
+        try:
+            obj = dec.raw_decode(full[m.end() - 1:])[0]
+        except ValueError:
+            continue
+        if isinstance(obj, dict) and str(obj.get("id")) == tid:
+            asset = obj
+            break
+    if not asset:
+        return
+    if not t["cast"]:
+        t["cast"] = [{"name": n.strip()} for n in asset.get("cast") or [] if isinstance(n, str) and n.strip()]
+    if not t["crew"]:
+        t["crew"] = [{"name": n.strip(), "job": "Director"} for n in asset.get("directors") or []
+                     if isinstance(n, str) and n.strip()]
+    if t["type"] == "movie" and not t["year"] and str(asset.get("productionYear") or "").isdigit():
+        t["year"] = int(asset["productionYear"])
+    if not t.get("content_rating") and asset.get("pgRating") is not None:
+        t["content_rating"] = str(asset["pgRating"])
+
+
+def _starz_guid_year(u):
+    m = re.search(r"/([^/?]+?)Y((?:19|20)\d\d)[SM][^/]*/", u or "")
+    return int(m.group(2)) if m else None
 
 
 def _starz_episodes(t, src):
@@ -258,6 +308,11 @@ def _starz_episodes(t, src):
                                description=d if d != ti else None,
                                thumbnail=_https(im.get("thumbnailLandscape") or im.get("screenshot") or im.get("bg")),
                                duration=e.get("duration")))
+            if n == 1 and not t.get("_starz_year_hint"):
+                yrs = [e.get("productionYear") for e in eps if isinstance(e, dict)
+                       and isinstance(e.get("productionYear"), int) and 1900 < e["productionYear"] < 2100]
+                if yrs:
+                    t["_starz_year_hint"] = min(yrs)
         lst.sort(key=lambda x: x["number"] or 0)
         out.append({"number": n, "id": None, "title": None, "episodes": lst, "episodes_count": len(lst) or None})
     if any(s["episodes"] for s in out):
