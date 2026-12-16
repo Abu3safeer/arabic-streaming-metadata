@@ -23,7 +23,7 @@
     "crew": {"type": "array", "items": {"$ref": "#/$defs/crewMember"}},
     "source": {"type": "string", "description": "Which scraper path produced the record, e.g. shahid-api, page-jsonld/og."},
     "fetched_at": {"type": "string", "description": "UTC ISO 8601 time (e.g. 2026-12-15T10:03:06+00:00) when this file was last written, i.e. when its content last changed. An unchanged re-fetch does not update it."},
-    "content_rating": {"type": ["string", "null"], "description": "Optional. Age rating as the platform writes it (ARBY, DP, DSNP, SHA; OSN series)."},
+    "content_rating": {"type": ["string", "null"], "description": "Optional. Age rating as the platform writes it (ARBY, DP, DSNP, SHA, STC; OSN series)."},
     "tags": {"type": "array", "items": {"type": "string"}, "description": "Optional. ARBY tags; OSN movie video:tag values (include cast names)."},
     "duration_sec": {"type": "number", "description": "Optional. Movie runtime in seconds (ARBY, DP, HP, ORBIT, OSN movies; STC movies, where it may be a float)."},
     "channels": {"type": "array", "items": {"type": "string"}, "description": "Optional. MRYA and OULA channel names."},

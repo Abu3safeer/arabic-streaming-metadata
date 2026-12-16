@@ -103,6 +103,8 @@ class Source:
         t["genres"] = [x.get("titleLocalized", {}).get("ar") or x.get("title") for x in e.get("tags") or []
                        if x.get("scheme") == "Genre"]
         t["guid"] = e.get("guid")
+        # age rating the feed carries (scheme urn:www.citc.gov.sa, e.g. "family", "+15")
+        t["content_rating"] = next((r.get("rating") for r in e.get("ratings") or [] if r.get("rating")), None)
         for c in e.get("credits") or []:
             n = c.get("personName") or c.get("name")
             if not n:
