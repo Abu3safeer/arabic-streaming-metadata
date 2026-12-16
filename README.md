@@ -81,7 +81,7 @@ Every title file has the same 17 base keys, on every platform. Platform-specific
 |---|---|---|---|---|
 | `platform` | string | no | never | Platform code, equal to the folder name. |
 | `id` | string | no | never | Platform title id. Always a string, even if numeric. Unique within the platform. Stable key: (`platform`, `id`). |
-| `url` | string | no | never | Link to the title on the platform. Format differs per platform (section 8). For STC it is the public catalog feed entry (JSON): web.stctv.com has no title page that opens from a link. |
+| `url` | string | no | never | Link to the title on the platform. Format differs per platform (section 8). For STC it opens the title's details on web.stctv.com as a signed-out guest (section 8). |
 | `type` | string or null | yes | never | `movie`, `series`, `audio` (MRYA radio programs only), or `null` when the platform does not say (a few NF titles). |
 | `title` | object `{ar, en}` | — | never | Title. `ar` and `en` are string or null. `ar` is the text of the Arabic storefront and is sometimes still Latin script (most AMZN titles, many APTV/NF/SHAHID/TOD titles). `en` is filled only on ARBY (series), DP, DSNP, NF, SHA, STC. |
 | `description` | object `{ar, en}` | — | never | Synopsis, same language rules. `en` is filled only on NF, SHA, STC. |
@@ -713,7 +713,7 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - **Optional fields filled:** duration_sec 83% (present on 4237), guid 100% (present on 5089).
 - **Series with episode list:** 850 of 852 (100%); 1282 seasons, 16800 episodes.
 - **Episodes filled:** number 100%, id 100%, title 100%, description 100%, thumbnail 100%, url 0%, duration_sec 100%, air_date 0%.
-- url is the public catalog feed entry (JSON). There is no viewer page to link: inside the web app a title's details pop-up shows `https://web.stctv.com/?series=<base64 ProgramAvailability URI>&guid=<base64 guid>`, but loading that URL directly returns an empty binary/octet-stream file (any query string on / does), and /home?... or /index.html?... just redirect to the home page. Episode url is null (play links need a subscription).
+- url opens the title's details pop-up on the web app for a signed-out guest: `https://web.stctv.com/ar?<movie|series>=<base64 ProgramAvailability URI>&guid=<base64 guid>&guestExplore=1`. `guestExplore=1` is the web app's own guest-browse switch (what its Explore button sets); without it a fresh load goes to the login page, and `/` with a query string returns an empty file. The public JSON feed entry is `https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&byId=<numeric id>`. Episode url is null (play links need a subscription).
 - Optional fields: guid (always), duration_sec (movies, may be a float).
 - Season id and title are always null.
 - Arabic and English titles and descriptions.

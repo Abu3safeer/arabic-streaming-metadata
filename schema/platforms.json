@@ -401,7 +401,7 @@
    "id_pattern": "^(movie|series)-\\d+$",
    "id_example": "movie-106833448347",
    "link_templates": [
-    "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=<numeric id>"
+    "https://web.stctv.com/ar?<movie|series>=<base64 ProgramAvailability URI>&guid=<base64 guid>&guestExplore=1"
    ],
    "types": {
     "movie": 4237,
@@ -413,7 +413,7 @@
     "Optional fields: guid (always), duration_sec (movies, may be a float).",
     "Season id and title are always null.",
     "Arabic and English titles and descriptions.",
-    "url is the JSON feed entry; web.stctv.com has no directly openable title page (its in-app /?series=<b64>&guid=<b64> details link returns an empty file when loaded directly)."
+    "url opens the title's details on web.stctv.com for a signed-out guest: /ar?<movie|series>=<b64 ProgramAvailability URI>&guid=<b64 guid>&guestExplore=1 (guestExplore=1 is the web app's own guest-browse switch). The public JSON feed entry is https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&byId=<numeric id>."
    ]
   },
   {
