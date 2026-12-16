@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "81602972",
-  "url": "https://www.netflix.com/sa/title/81602972",
-  "type": "movie",
-  "title": {
-    "ar": "كابا",
-    "en": "Kaapa"
+ "platform": "NF",
+ "id": "81602972",
+ "url": "https://www.netflix.com/sa/title/81602972",
+ "type": "movie",
+ "title": {
+  "ar": "كابا",
+  "en": "Kaapa"
+ },
+ "description": {
+  "ar": "حين يظهر اسم امرأة شابّة في قائمة مراقبة للهاربين، يجد زوجها نفسه في موقف لا يُحسد عليه بين رجل عصابة قاسٍ وحرب لا ترحم.",
+  "en": "When a young woman’s name appears on a fugitive watchlist, her husband finds himself caught in the crosshairs of a hardened gangster and a merciless war."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTJdzffKeafHEdA7nDqrbfRdRNlKxxNjrLahuf5BvSDQnUtpYQlZsEW9mT9462dmrdjiJDciGxfU_KtfgGhxXTd0lJWaa4evQ8Jj.jpg?r=810",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYzzbquJmE8j7_-GvYHq8gPfFzmKMWoMoG44XlvFm1ytFlxnZzb3Y4zZF08jKwQ6NnKO8FSP7Us4S8TVqGely0NvdQQ8Tl08FAbt.jpg?r=d03",
+ "year": 2022,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "بريثفيراج سوكوماران"
   },
-  "description": {
-    "ar": "حين يظهر اسم امرأة شابّة في قائمة مراقبة للهاربين، يجد زوجها نفسه في موقف لا يُحسد عليه بين رجل عصابة قاسٍ وحرب لا ترحم.",
-    "en": "When a young woman’s name appears on a fugitive watchlist, her husband finds himself caught in the crosshairs of a hardened gangster and a merciless war."
+  {
+   "name": "آصف علي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTJdzffKeafHEdA7nDqrbfRdRNlKxxNjrLahuf5BvSDQnUtpYQlZsEW9mT9462dmrdjiJDciGxfU_KtfgGhxXTd0lJWaa4evQ8Jj.jpg?r=810",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABdHwbvqg8Gs7pmD1JJ9pU_VwEOLAxmCDw418WHSq51XTZz-xZNDmBAMwrNII3kfVSij0cL5Dllx92UzD7oh6sJ6P4IjS13dxwUjD.jpg?r=644",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "بريثفيراج سوكوماران"
-    },
-    {
-      "name": "آصف علي"
-    },
-    {
-      "name": "ديليش بوثان"
-    },
-    {
-      "name": "آنا بين"
-    },
-    {
-      "name": "أبارنا بالامورالي"
-    },
-    {
-      "name": "جاغاديش"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:55:55+00:00"
+  {
+   "name": "ديليش بوثان"
+  },
+  {
+   "name": "آنا بين"
+  },
+  {
+   "name": "أبارنا بالامورالي"
+  },
+  {
+   "name": "جاغاديش"
+  }
+ ],
+ "crew": [
+  {
+   "name": "شاجي كايلس",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:17:45+00:00"
 }

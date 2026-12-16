@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70217912",
-  "url": "https://www.netflix.com/sa/title/70217912",
-  "type": "movie",
-  "title": {
-    "ar": "Snow White & the Huntsman",
-    "en": "Snow White & the Huntsman"
+ "platform": "NF",
+ "id": "70217912",
+ "url": "https://www.netflix.com/sa/title/70217912",
+ "type": "movie",
+ "title": {
+  "ar": "Snow White & the Huntsman",
+  "en": "Snow White & the Huntsman"
+ },
+ "description": {
+  "ar": "يُكلف صياد بالقبض على \"سنو وايت\"، لكنه يتحول إلى مدربها عوضًا عن ذلك، ليساعدها على هزيمة الملكة الشريرة التي تريد انتزاع قلبها لتنعم هي بالخلود.",
+  "en": "A hunter sent to capture Snow White instead becomes her mentor, helping her defeat the evil queen who wants her heart for immortality."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQNiGjj0a0Hc3cnI7gwjpo5nHzbMJ6PhmI5rEdd54GWzmbnKubsWNTYrkraMGJAzob2x6lvqZLMQPwg0zxScFaAwJ9E-loy7W3FG.jpg?r=6ee",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABS0FmSCuzPJD4V5d1btCPpU6FXIdsPaQwjxMtjfk5rpMFUedDd8D2-xNK3eoACbAjHho1N30HNnBLsHptzwBtcwAoJquPg7oxdHR.jpg?r=04b",
+ "year": 2012,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كريستين ستيوارت"
   },
-  "description": {
-    "ar": "A hunter sent to capture Snow White instead becomes her mentor, helping her defeat the evil queen who wants her heart for immortality.",
-    "en": "A hunter sent to capture Snow White instead becomes her mentor, helping her defeat the evil queen who wants her heart for immortality."
+  {
+   "name": "كريس هيمسوورث"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQNiGjj0a0Hc3cnI7gwjpo5nHzbMJ6PhmI5rEdd54GWzmbnKubsWNTYrkraMGJAzob2x6lvqZLMQPwg0zxScFaAwJ9E-loy7W3FG.jpg?r=6ee",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUwCs51plIJsM85aR25o1AYQbXX0IMHIGHDVyu_tKnGEht6tYza6CqKzU8_QZmoKX_HP9H6znaD0WwFQPKw81C7BXgk0TlCaVxtQ.jpg?r=191",
-  "year": null,
-  "genres": [
-    "Action"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "Kristen Stewart"
-    },
-    {
-      "name": "Chris Hemsworth"
-    },
-    {
-      "name": "Charlize Theron"
-    },
-    {
-      "name": "Sam Claflin"
-    },
-    {
-      "name": "Sam Spruell"
-    },
-    {
-      "name": "Ian McShane"
-    },
-    {
-      "name": "Bob Hoskins"
-    },
-    {
-      "name": "Ray Winstone"
-    },
-    {
-      "name": "Nick Frost"
-    },
-    {
-      "name": "Eddie Marsan"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:12:03+00:00"
+  {
+   "name": "تشارليز ثيرون"
+  },
+  {
+   "name": "سام كلافلن"
+  },
+  {
+   "name": "سام سبرول"
+  },
+  {
+   "name": "إيان ماكشين"
+  },
+  {
+   "name": "بوب هوسكينز"
+  },
+  {
+   "name": "راي وينستون"
+  },
+  {
+   "name": "نيك فروست"
+  },
+  {
+   "name": "إدي مارسان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "روبرت ساندرز",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:31:20+00:00"
 }

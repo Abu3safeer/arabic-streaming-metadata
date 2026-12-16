@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81115400",
-  "url": "https://www.netflix.com/sa/title/81115400",
-  "type": "movie",
-  "title": {
-    "ar": "المدينة المارقة",
-    "en": "Rogue City"
+ "platform": "NF",
+ "id": "81115400",
+ "url": "https://www.netflix.com/sa/title/81115400",
+ "type": "movie",
+ "title": {
+  "ar": "المدينة المارقة",
+  "en": "Rogue City"
+ },
+ "description": {
+  "ar": "يَعلق شرطي مخلص في مستنقع فساد الشرطة وبين عصابتين متنازعتين في \"مارسيليا\"، فيتحتّم عليه حماية فرقته من خلال تولّي زمام الأمور بنفسه.",
+  "en": "Caught in the crosshairs of police corruption and Marseille's warring gangs, a loyal cop must protect his squad by taking matters into his own hands."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeK_IoWb-JZNB-nDQzz4HqwVGVxg7xAsO5XWxwjyvUtIT5MazXyj7ZV3Q49GZeHvzv1ecbb9hfecXYHBrZjJ4DsCYo46yyqbWelTBpQg4_mpNcU0MFgdOUzBLM9JPJyq1NyJPA.jpg?r=715",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZI2Zge0DTA5cRn8G7dxg2XqGa6tE95V0An02fQF8ktrYTJNsQHEbwmxGlRWuDNRnRUAGOD-sfMbDvqDUNlmyWF43pQgaWpbk4O6.jpg?r=966",
+ "year": 2020,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "لانيك غوتري"
   },
-  "description": {
-    "ar": "يَعلق شرطي مخلص في مستنقع فساد الشرطة وبين عصابتين متنازعتين في \"مارسيليا\"، فيتحتّم عليه حماية فرقته من خلال تولّي زمام الأمور بنفسه.",
-    "en": "Caught in the crosshairs of police corruption and Marseille's warring gangs, a loyal cop must protect his squad by taking matters into his own hands."
+  {
+   "name": "ستانيسلاس ميرا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeK_IoWb-JZNB-nDQzz4HqwVGVxg7xAsO5XWxwjyvUtIT5MazXyj7ZV3Q49GZeHvzv1ecbb9hfecXYHBrZjJ4DsCYo46yyqbWelTBpQg4_mpNcU0MFgdOUzBLM9JPJyq1NyJPA.jpg?r=715",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "لانيك غوتري"
-    },
-    {
-      "name": "ستانيسلاس ميرا"
-    },
-    {
-      "name": "كاريس"
-    },
-    {
-      "name": "ديفيد بيل"
-    },
-    {
-      "name": "جان رينو"
-    },
-    {
-      "name": "كلوديا كاردينالي"
-    },
-    {
-      "name": "جيرارد لانفان"
-    },
-    {
-      "name": "باتريك كاتاليفو"
-    },
-    {
-      "name": "موسى ماسكري"
-    },
-    {
-      "name": "كاترين مارشال"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:47:18+00:00"
+  {
+   "name": "كاريس"
+  },
+  {
+   "name": "ديفيد بيل"
+  },
+  {
+   "name": "جان رينو"
+  },
+  {
+   "name": "كلوديا كاردينالي"
+  },
+  {
+   "name": "جيرارد لانفان"
+  },
+  {
+   "name": "باتريك كاتاليفو"
+  },
+  {
+   "name": "موسى ماسكري"
+  },
+  {
+   "name": "كاترين مارشال"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أوليفييه مارشال",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:09:28+00:00"
 }

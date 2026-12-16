@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81320773",
-  "url": "https://www.netflix.com/sa/title/81320773",
-  "type": "movie",
-  "title": {
-    "ar": "وقت الرقص",
-    "en": "Time to Dance"
+ "platform": "NF",
+ "id": "81320773",
+ "url": "https://www.netflix.com/sa/title/81320773",
+ "type": "movie",
+ "title": {
+  "ar": "وقت الرقص",
+  "en": "Time to Dance"
+ },
+ "description": {
+  "ar": "حين تتعرّض فرصة مشاركة شابّة تمارس الرقص الثنائي في مسابقة مصيرية للفشل، يتعيّن على راقص شوارع أن يواجه ماضيه المؤلم ويصبح شريكها الجديد.",
+  "en": "When a ballroom dancer’s shot at a crucial tournament is jeopardized, a street dancer must face his own painful past and step up as her new partner."
+ },
+ "poster": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQOdBY0Vlzrq3PQNmXzJiae0wjmUNReIj7UdcsujfqjnQ0wwtkEGRLFjDrzF8bqVWtaZBQQJbk4zGw1tcE7j95A8jkOLLH-pFK_u.jpg?r=0e4",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABVqeR11f7amLJyDdUcOXz-KbxnqiX5yb0CnV05qJ2fLsqz3uHhcb69-IP9iEucA046oAegPkO8si8YpAFJwUYP86ceLW31I2Al4u.jpg?r=441",
+ "year": 2020,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "سوراج بانشولي"
   },
-  "description": {
-    "ar": "حين تتعرّض فرصة مشاركة شابّة تمارس الرقص الثنائي في مسابقة مصيرية للفشل، يتعيّن على راقص شوارع أن يواجه ماضيه المؤلم ويصبح شريكها الجديد.",
-    "en": "When a ballroom dancer’s shot at a crucial tournament is jeopardized, a street dancer must face his own painful past and step up as her new partner."
+  {
+   "name": "إيزابيل كيف"
   },
-  "poster": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQOdBY0Vlzrq3PQNmXzJiae0wjmUNReIj7UdcsujfqjnQ0wwtkEGRLFjDrzF8bqVWtaZBQQJbk4zGw1tcE7j95A8jkOLLH-pFK_u.jpg?r=0e4",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABVqeR11f7amLJyDdUcOXz-KbxnqiX5yb0CnV05qJ2fLsqz3uHhcb69-IP9iEucA046oAegPkO8si8YpAFJwUYP86ceLW31I2Al4u.jpg?r=441",
-  "year": null,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "سوراج بانشولي"
-    },
-    {
-      "name": "إيزابيل كيف"
-    },
-    {
-      "name": "راجبال ياداف"
-    },
-    {
-      "name": "فالوشا ديسوزا"
-    },
-    {
-      "name": "ناتاشا باول"
-    },
-    {
-      "name": "مارتن ريكروفت"
-    },
-    {
-      "name": "إيمي ماغيرا"
-    },
-    {
-      "name": "ساكيب سليم"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:37:56+00:00"
+  {
+   "name": "راجبال ياداف"
+  },
+  {
+   "name": "فالوشا ديسوزا"
+  },
+  {
+   "name": "ناتاشا باول"
+  },
+  {
+   "name": "مارتن ريكروفت"
+  },
+  {
+   "name": "إيمي ماغيرا"
+  },
+  {
+   "name": "ساكيب سليم"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ستانلي مينينو ديكوستا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:59:39+00:00"
 }

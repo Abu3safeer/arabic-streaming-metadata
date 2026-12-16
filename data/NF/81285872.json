@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81285872",
-  "url": "https://www.netflix.com/sa/title/81285872",
-  "type": "movie",
-  "title": {
-    "ar": "The Forever Purge",
-    "en": "The Forever Purge"
+ "platform": "NF",
+ "id": "81285872",
+ "url": "https://www.netflix.com/sa/title/81285872",
+ "type": "movie",
+ "title": {
+  "ar": "The Forever Purge",
+  "en": "The Forever Purge"
+ },
+ "description": {
+  "ar": "بعد أن تخرج ليلة الفوضى السنوية عن السيطرة، يتعين على عائلتين التصدي للقتلة القساة الذين يطمحون إلى الاستيلاء على البلد.",
+  "en": "After the annual night of anarchy spirals out of control, two families must stand against the ruthless killers striving to take over the country."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfe_GK4MK7kS2xNgzmI-Jbq7rFS-nEW5tI5roC9RjpesTL7CjOsn8c6BPKIBDt2AJJezKx9b6gCpbIzyreZB0dL6Tks5k0_T2PaY.jpg?r=ba2",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcvETpaVT8CzNPcfK3vK6Qtzmm8riydEiov0Ue9OOHK0f9jpHzuHg--vsjj6IJvkUEpvyXQy-5MI7MO71jrUHGoWHJF_2VStGUqC.jpg?r=5bd",
+ "year": 2021,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "آنا دي لا ريغيورا"
   },
-  "description": {
-    "ar": "بعد أن تخرج ليلة الفوضى السنوية عن السيطرة، يتعين على عائلتين التصدي للقتلة القساة الذين يطمحون إلى الاستيلاء على البلد.",
-    "en": "After the annual night of anarchy spirals out of control, two families must stand against the ruthless killers striving to take over the country."
+  {
+   "name": "تينوتش أويرتا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfe_GK4MK7kS2xNgzmI-Jbq7rFS-nEW5tI5roC9RjpesTL7CjOsn8c6BPKIBDt2AJJezKx9b6gCpbIzyreZB0dL6Tks5k0_T2PaY.jpg?r=ba2",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "آنا دي لا ريغيورا"
-    },
-    {
-      "name": "تينوتش أويرتا"
-    },
-    {
-      "name": "جوش لوكاس"
-    },
-    {
-      "name": "ليفن رامبين"
-    },
-    {
-      "name": "كاسيدي فريمان"
-    },
-    {
-      "name": "أليهاندرو إيدا"
-    },
-    {
-      "name": "ويل باتون"
-    },
-    {
-      "name": "ويل بريتين"
-    },
-    {
-      "name": "سامي روتيبي"
-    },
-    {
-      "name": "زان ماكلارنن"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:38:32+00:00"
+  {
+   "name": "جوش لوكاس"
+  },
+  {
+   "name": "ليفن رامبين"
+  },
+  {
+   "name": "كاسيدي فريمان"
+  },
+  {
+   "name": "أليهاندرو إيدا"
+  },
+  {
+   "name": "ويل باتون"
+  },
+  {
+   "name": "ويل بريتين"
+  },
+  {
+   "name": "سامي روتيبي"
+  },
+  {
+   "name": "زان ماكلارنن"
+  }
+ ],
+ "crew": [
+  {
+   "name": "إيفيراردو غوت",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:00:01+00:00"
 }

@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "81161042",
-  "url": "https://www.netflix.com/sa/title/81161042",
-  "type": "movie",
-  "title": {
-    "ar": "أبولو ½10: طفل في عصر الفضاء",
-    "en": "Apollo 10 1/2: A Space Age Childhood"
+ "platform": "NF",
+ "id": "81161042",
+ "url": "https://www.netflix.com/sa/title/81161042",
+ "type": "movie",
+ "title": {
+  "ar": "أبولو ½10: طفل في عصر الفضاء",
+  "en": "Apollo 10 1/2: A Space Age Childhood"
+ },
+ "description": {
+  "ar": "في \"هيوستن\"، \"تكساس\" عام 1969، تدبّ الإثارة في لحظة نجاح الهبوط الأوّل على سطح القمر من منظور فتًى تراوده أحلام عن فضاء ما بين المجرّات.",
+  "en": "Houston, Texas, 1969. The triumphant moment of the first moon landing comes to life through the eyes of a boy with intergalactic dreams of his own."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSoqgMgc9UhSjJ5Ahp50gfiHfRJN6jwf6zsuO2DqxfXxs68nVaW52hIOwaAvxX4ehWfvA7fSjGkpJB_4oBR6XLqT6YH-svvkJYAt8l_-fhcB3W_sGc103JxQEzwRUWfpZvkqmg.jpg?r=ea0",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbjvsb6oBneD2C1P8YAwuM_rQ062yS-tButy3D8RvTfErVNntA7iAn98Z4vAe7l-6fb-rSb-zKqrq7s0imU-pfDZ0yIrS-2ql6UK.jpg?r=3de",
+ "year": 2022,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جاك بلاك"
   },
-  "description": {
-    "ar": "في \"هيوستن\"، \"تكساس\" عام 1969، تدبّ الإثارة في لحظة نجاح الهبوط الأوّل على سطح القمر من منظور فتًى تراوده أحلام عن فضاء ما بين المجرّات.",
-    "en": "Houston, Texas, 1969. The triumphant moment of the first moon landing comes to life through the eyes of a boy with intergalactic dreams of his own."
+  {
+   "name": "بيل وايز"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSoqgMgc9UhSjJ5Ahp50gfiHfRJN6jwf6zsuO2DqxfXxs68nVaW52hIOwaAvxX4ehWfvA7fSjGkpJB_4oBR6XLqT6YH-svvkJYAt8l_-fhcB3W_sGc103JxQEzwRUWfpZvkqmg.jpg?r=ea0",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbjvsb6oBneD2C1P8YAwuM_rQ062yS-tButy3D8RvTfErVNntA7iAn98Z4vAe7l-6fb-rSb-zKqrq7s0imU-pfDZ0yIrS-2ql6UK.jpg?r=3de",
-  "year": 2022,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جاك بلاك"
-    },
-    {
-      "name": "بيل وايز"
-    },
-    {
-      "name": "لي إدي"
-    },
-    {
-      "name": "ناتالي لاموراو"
-    },
-    {
-      "name": "زاكري ليفاي"
-    },
-    {
-      "name": "غلين باول"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:27:35+00:00"
+  {
+   "name": "لي إدي"
+  },
+  {
+   "name": "ناتالي لاموراو"
+  },
+  {
+   "name": "زاكري ليفاي"
+  },
+  {
+   "name": "غلين باول"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ريتشارد لينكليتر",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:48:17+00:00"
 }

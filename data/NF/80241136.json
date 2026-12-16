@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "80241136",
-  "url": "https://www.netflix.com/sa/title/80241136",
-  "type": "movie",
-  "title": {
-    "ar": "سباق سيارات الكارت",
-    "en": "Go Karts"
+ "platform": "NF",
+ "id": "80241136",
+ "url": "https://www.netflix.com/sa/title/80241136",
+ "type": "movie",
+ "title": {
+  "ar": "سباق سيارات الكارت",
+  "en": "Go Karts"
+ },
+ "description": {
+  "ar": "يخوض مُراهق جسور غمار سباقات سيّارات الكارت عالية السرعة، مدفوعًا بدعم من صديقيه المخلصين وسائق مخضرم يصبح مدرّبًا له.",
+  "en": "A fearless teen leans into the rush of high-speed go-kart racing, backed by good friends — and a surly ex-driver who becomes his coach."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABalLEfRWYULvYn7FjrR65lAC3bXyhRpVlM6oYVPuZ4d8nwHbCFcOBT-B2BqDs2ntGax4wqXxDjsp1bNdbdW81ScKcKiIgdMvLat5ev_QwuLp-H76q-jXmY-LAxVZMrW-zobKng.jpg?r=eee",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABekgS_avQb0ohWgn13D-pyiXRgofaQnELtac9VCLLHGo4KSV0ovySTvwpEogtDD8CgGsMD35TOf7dxeo-V3qEvhbIMzLHuTqCwJ3.jpg?r=c0b",
+ "year": 2020,
+ "genres": [
+  "أطفال"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ويليام لودر"
   },
-  "description": {
-    "ar": "يخوض مُراهق جسور غمار سباقات سيّارات الكارت عالية السرعة، مدفوعًا بدعم من صديقيه المخلصين وسائق مخضرم يصبح مدرّبًا له.",
-    "en": "A fearless teen leans into the rush of high-speed go-kart racing, backed by good friends — and a surly ex-driver who becomes his coach."
+  {
+   "name": "أناستاسيا بامبوس"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABalLEfRWYULvYn7FjrR65lAC3bXyhRpVlM6oYVPuZ4d8nwHbCFcOBT-B2BqDs2ntGax4wqXxDjsp1bNdbdW81ScKcKiIgdMvLat5ev_QwuLp-H76q-jXmY-LAxVZMrW-zobKng.jpg?r=eee",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أطفال"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ويليام لودر"
-    },
-    {
-      "name": "أناستاسيا بامبوس"
-    },
-    {
-      "name": "داريوس أمارفيو جيفرسون"
-    },
-    {
-      "name": "ريتشارد روكسبيرغ"
-    },
-    {
-      "name": "فرانسيس أوكونور"
-    },
-    {
-      "name": "دان ويلي"
-    },
-    {
-      "name": "كوبر فان غروتل"
-    },
-    {
-      "name": "دميان دي مونتيماس"
-    },
-    {
-      "name": "آدم تي بيركينز"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:07:01+00:00"
+  {
+   "name": "داريوس أمارفيو جيفرسون"
+  },
+  {
+   "name": "ريتشارد روكسبيرغ"
+  },
+  {
+   "name": "فرانسيس أوكونور"
+  },
+  {
+   "name": "دان ويلي"
+  },
+  {
+   "name": "كوبر فان غروتل"
+  },
+  {
+   "name": "دميان دي مونتيماس"
+  },
+  {
+   "name": "آدم تي بيركينز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أوين تريفور",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:28:32+00:00"
 }

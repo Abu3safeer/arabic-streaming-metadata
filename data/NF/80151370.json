@@ -1,58 +1,67 @@
 {
-  "platform": "NF",
-  "id": "80151370",
-  "url": "https://www.netflix.com/sa/title/80151370",
-  "type": "movie",
-  "title": {
-    "ar": "Michael Bolton's Big, Sexy Valentine's Day Special",
-    "en": "Michael Bolton's Big, Sexy Valentine's Day Special"
+ "platform": "NF",
+ "id": "80151370",
+ "url": "https://www.netflix.com/sa/title/80151370",
+ "type": "movie",
+ "title": {
+  "ar": "Michael Bolton's Big, Sexy Valentine's Day Special",
+  "en": "Michael Bolton's Big, Sexy Valentine's Day Special"
+ },
+ "description": {
+  "ar": "بعدما أخبره \"بابا نويل\" بحاجته إلى 75 ألف رضيع جديد بحلول عيد الميلاد، يقيم \"مايكل بولتون\" برنامجًا تلفزيونيًا خيريًا ليُلهِم العالم.",
+  "en": "After Santa tells him he needs 75,000 new babies by Christmas to meet toy supply, Michael Bolton hosts a telethon to inspire the world to make love."
+ },
+ "poster": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABS3aMXTtO9qQWrdJcsyy45ayOEL-STQ2nZuiixNzksigq99gjQLbgEATfRw6Z3bMLdYuOTwwkDXQXQ_XC07Jd-ebZZKakNJYry89errM7p69ZFeT2tmmLdEePlHCR1o9CJ5w1Q.jpg?r=808",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABf8_JhzJKs-UcAwrmrHIAm8G1tz28fRF7VBYkwhJOrwubvf4WVBzfDM-1aItFbG8QF2Ddzgf1003Q0lfnkiXt_Jcn7CLrvlys0ep.jpg?r=fa5",
+ "year": 2017,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "مايكل بولتون"
   },
-  "description": {
-    "ar": "بعدما أخبره \"بابا نويل\" بحاجته إلى 75 ألف رضيع جديد بحلول عيد الميلاد، يقيم \"مايكل بولتون\" برنامجًا تلفزيونيًا خيريًا ليُلهِم العالم.",
-    "en": "After Santa tells him he needs 75,000 new babies by Christmas to meet toy supply, Michael Bolton hosts a telethon to inspire the world to make love."
+  {
+   "name": "آندي سامبيرغ"
   },
-  "poster": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABS3aMXTtO9qQWrdJcsyy45ayOEL-STQ2nZuiixNzksigq99gjQLbgEATfRw6Z3bMLdYuOTwwkDXQXQ_XC07Jd-ebZZKakNJYry89errM7p69ZFeT2tmmLdEePlHCR1o9CJ5w1Q.jpg?r=808",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "مايكل بولتون"
-    },
-    {
-      "name": "آندي سامبيرغ"
-    },
-    {
-      "name": "ويل فورت"
-    },
-    {
-      "name": "كيني جي"
-    },
-    {
-      "name": "مايا رودولف"
-    },
-    {
-      "name": "آدم سكوت"
-    },
-    {
-      "name": "جنين غاروفالو"
-    },
-    {
-      "name": "بروك شيلدز"
-    },
-    {
-      "name": "سندباد"
-    },
-    {
-      "name": "مايكل شين"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:35:17+00:00"
+  {
+   "name": "ويل فورت"
+  },
+  {
+   "name": "كيني جي"
+  },
+  {
+   "name": "مايا رودولف"
+  },
+  {
+   "name": "آدم سكوت"
+  },
+  {
+   "name": "جنين غاروفالو"
+  },
+  {
+   "name": "بروك شيلدز"
+  },
+  {
+   "name": "سندباد"
+  },
+  {
+   "name": "مايكل شين"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سكوت أوكرمان",
+   "job": "Director"
+  },
+  {
+   "name": "أكيفا شيفر",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:56:26+00:00"
 }

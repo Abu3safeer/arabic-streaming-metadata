@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "81648162",
-  "url": "https://www.netflix.com/sa/title/81648162",
-  "type": "movie",
-  "title": {
-    "ar": "لقاء على كوكب الزهرة",
-    "en": "See You on Venus"
+ "platform": "NF",
+ "id": "81648162",
+ "url": "https://www.netflix.com/sa/title/81648162",
+ "type": "movie",
+ "title": {
+  "ar": "لقاء على كوكب الزهرة",
+  "en": "See You on Venus"
+ },
+ "description": {
+  "ar": "أملًا في تخفيف الألم الذي يُثقل قلبيهما، يسافر المراهقان \"ميا\" و\"كايل\" إلى \"إسبانيا\" بحثًا عن والدة \"ميا\" الحقيقية… فتتكشف مشاعر الحب التي تجمع بينهما.",
+  "en": "Hoping to ease the pain in their hearts, teens Mia and Kyle travel to Spain in search of Mia's birth mother — and find themselves falling for each other."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaxTrjQ-CF3PjdE795kp0KBehsQrs2LC7cVvZB0wE5NtwCFOKB9Bic0PCIiPmeh3iXNEATC6rBmH4V8qsiD1KyHYGcxH3-93NVG7.jpg?r=4c0",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSk7Rl6xu2vAh8rmC4u7Mx9qQjHBw8lSYBPp-5Hb7y9zHEZaaRNkEXekT8xdRBIeqvDj_UcUl5fakX7TdJ2k8hAOgXaN-hWB_6p7.jpg?r=5b0",
+ "year": 2023,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "فرجينيا غاردنر"
   },
-  "description": {
-    "ar": "أملًا في تخفيف الألم الذي يُثقل قلبيهما، يسافر المراهقان \"ميا\" و\"كايل\" إلى \"إسبانيا\" بحثًا عن والدة \"ميا\" الحقيقية… فتتكشف مشاعر الحب التي تجمع بينهما.",
-    "en": "Hoping to ease the pain in their hearts, teens Mia and Kyle travel to Spain in search of Mia's birth mother — and find themselves falling for each other."
+  {
+   "name": "أليكس أيونو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaxTrjQ-CF3PjdE795kp0KBehsQrs2LC7cVvZB0wE5NtwCFOKB9Bic0PCIiPmeh3iXNEATC6rBmH4V8qsiD1KyHYGcxH3-93NVG7.jpg?r=4c0",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSk7Rl6xu2vAh8rmC4u7Mx9qQjHBw8lSYBPp-5Hb7y9zHEZaaRNkEXekT8xdRBIeqvDj_UcUl5fakX7TdJ2k8hAOgXaN-hWB_6p7.jpg?r=5b0",
-  "year": null,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "فرجينيا غاردنر"
-    },
-    {
-      "name": "أليكس أيونو"
-    },
-    {
-      "name": "روب إستس"
-    },
-    {
-      "name": "فيرونيكا ديل سيرو"
-    },
-    {
-      "name": "أليكس أستورت"
-    },
-    {
-      "name": "مارخوري إي غلانتز"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:59:35+00:00"
+  {
+   "name": "روب إستس"
+  },
+  {
+   "name": "فيرونيكا ديل سيرو"
+  },
+  {
+   "name": "أليكس أستورت"
+  },
+  {
+   "name": "مارخوري إي غلانتز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "خواكين ياماس",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:21:24+00:00"
 }

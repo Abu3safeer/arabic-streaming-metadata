@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81004274",
-  "url": "https://www.netflix.com/sa/title/81004274",
-  "type": "movie",
-  "title": {
-    "ar": "شارلوك هولمز والدكتور واطسون",
-    "en": "Holmes & Watson"
+ "platform": "NF",
+ "id": "81004274",
+ "url": "https://www.netflix.com/sa/title/81004274",
+ "type": "movie",
+ "title": {
+  "ar": "شارلوك هولمز والدكتور واطسون",
+  "en": "Holmes & Watson"
+ },
+ "description": {
+  "ar": "تتلقّى الملكة تهديدًا بالقتل من مجهول، فيلجأ \"شيرلوك هولمز\" ومساعده \"دكتور جون واطسون\" لأساليب سخيفة مضحكة لكشف غموض القضية.",
+  "en": "When the Queen receives a mysterious death threat, detective Sherlock Holmes and his sidekick, Dr. John Watson, use wacky antics to crack the case."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQGACKTgWVlMkWQ-kkd5HVfIRSN79T1rW5e-bhcRrmTGOD6RaM38Tlg3ZJ3RY9iMURgm9BaG7FBP1oN4kSHh5aGByBw-no8ckQJV.jpg?r=113",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSv1tg_hQHkhRUMRTw6aeWgKaThmvdTqT7PgPbgRoMCy6zb4oJntHh85aKAOrrDj0hCJonkMHph_ppS2Y3aEW_ebNhjjaRlw9TBu.jpg?r=187",
+ "year": 2018,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ويل فيرل"
   },
-  "description": {
-    "ar": "تتلقّى الملكة تهديدًا بالقتل من مجهول، فيلجأ \"شيرلوك هولمز\" ومساعده \"دكتور جون واطسون\" لأساليب سخيفة مضحكة لكشف غموض القضية.",
-    "en": "When the Queen receives a mysterious death threat, detective Sherlock Holmes and his sidekick, Dr. John Watson, use wacky antics to crack the case."
+  {
+   "name": "جون سي رايلي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQGACKTgWVlMkWQ-kkd5HVfIRSN79T1rW5e-bhcRrmTGOD6RaM38Tlg3ZJ3RY9iMURgm9BaG7FBP1oN4kSHh5aGByBw-no8ckQJV.jpg?r=113",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSv1tg_hQHkhRUMRTw6aeWgKaThmvdTqT7PgPbgRoMCy6zb4oJntHh85aKAOrrDj0hCJonkMHph_ppS2Y3aEW_ebNhjjaRlw9TBu.jpg?r=187",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ويل فيرل"
-    },
-    {
-      "name": "جون سي رايلي"
-    },
-    {
-      "name": "ريبيكا هول"
-    },
-    {
-      "name": "رالف فاينس"
-    },
-    {
-      "name": "روب بريدون"
-    },
-    {
-      "name": "كيلي ماكدونالد"
-    },
-    {
-      "name": "لورين لابكوس"
-    },
-    {
-      "name": "بام فيريس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:36:38+00:00"
+  {
+   "name": "ريبيكا هول"
+  },
+  {
+   "name": "رالف فاينس"
+  },
+  {
+   "name": "روب بريدون"
+  },
+  {
+   "name": "كيلي ماكدونالد"
+  },
+  {
+   "name": "لورين لابكوس"
+  },
+  {
+   "name": "بام فيريس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "إيتان كوهين",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:58:06+00:00"
 }

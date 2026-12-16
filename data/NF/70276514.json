@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "70276514",
-  "url": "https://www.netflix.com/sa/title/70276514",
-  "type": "movie",
-  "title": {
-    "ar": "غيبي",
-    "en": "Gippi"
+ "platform": "NF",
+ "id": "70276514",
+ "url": "https://www.netflix.com/sa/title/70276514",
+ "type": "movie",
+ "title": {
+  "ar": "غيبي",
+  "en": "Gippi"
+ },
+ "description": {
+  "ar": "في خضمّ مرحلة سنّ البلوغ المربكة، تقبل مراهقة ساذجة تتمتّع بروح حرّة تحدّيًا بالترشّح لانتخابات المدرسة ضدّ أكثر الطالبات شهرةً وغرورًا.",
+  "en": "In the throes of adolescence, a klutzy but free-spirited teen accepts a challenge to run for class office against the school’s snobbish queen bee."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRXcguZpNz_R_hNNMFJuuJpsOUc1gX-1OcB7XfM2Mom7FCpAZe-5hF4BCrETvOikz9avdzVWw8MnrXCEXx-XHolbHrq23x2x3c93.jpg?r=c04",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYBjOArjkX4AUIrD038YBRPpdzNcjEVMyF0y3jeUSIo6saJ-7m5cyAiiCXgAMDMNrIDf6ATxBiGtxktiwfcq6BDBpCxR69hs8Z4B.jpg?r=912",
+ "year": 2013,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ريا فيج"
   },
-  "description": {
-    "ar": "في خضمّ مرحلة سنّ البلوغ المربكة، تقبل مراهقة ساذجة تتمتّع بروح حرّة تحدّيًا بالترشّح لانتخابات المدرسة ضدّ أكثر الطالبات شهرةً وغرورًا.",
-    "en": "In the throes of adolescence, a klutzy but free-spirited teen accepts a challenge to run for class office against the school’s snobbish queen bee."
+  {
+   "name": "ديفيا دوتا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRXcguZpNz_R_hNNMFJuuJpsOUc1gX-1OcB7XfM2Mom7FCpAZe-5hF4BCrETvOikz9avdzVWw8MnrXCEXx-XHolbHrq23x2x3c93.jpg?r=c04",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYBjOArjkX4AUIrD038YBRPpdzNcjEVMyF0y3jeUSIo6saJ-7m5cyAiiCXgAMDMNrIDf6ATxBiGtxktiwfcq6BDBpCxR69hs8Z4B.jpg?r=912",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ريا فيج"
-    },
-    {
-      "name": "ديفيا دوتا"
-    },
-    {
-      "name": "طه شاه بادوشا"
-    },
-    {
-      "name": "دورفا تريباتي"
-    },
-    {
-      "name": "أرباز كدواني"
-    },
-    {
-      "name": "جياتي مودي"
-    },
-    {
-      "name": "مرينال تشاولا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:56:09+00:00"
+  {
+   "name": "طه شاه بادوشا"
+  },
+  {
+   "name": "دورفا تريباتي"
+  },
+  {
+   "name": "أرباز كدواني"
+  },
+  {
+   "name": "جياتي مودي"
+  },
+  {
+   "name": "مرينال تشاولا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سونام ناير",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:18:04+00:00"
 }

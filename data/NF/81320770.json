@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "81320770",
-  "url": "https://www.netflix.com/sa/title/81320770",
-  "type": "movie",
-  "title": {
-    "ar": "العاشقة الحسناء",
-    "en": "Haseen Dillruba"
+ "platform": "NF",
+ "id": "81320770",
+ "url": "https://www.netflix.com/sa/title/81320770",
+ "type": "movie",
+ "title": {
+  "ar": "العاشقة الحسناء",
+  "en": "Haseen Dillruba"
+ },
+ "description": {
+  "ar": "تخضع زوجة للتحقيق كمشتبه بها في مقتل زوجها، فتكشف عن تفاصيل زواجهما الشائك… ويبدو أنّها لا تُساهم سوى في ازدياد ضبابية الحقيقة.",
+  "en": "Under investigation as a suspect in her husband's murder, a wife reveals details of their thorny marriage that seem to only further blur the truth."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABROmFD44GIIUmNzrQZUOCNpiWv2k5nMlcm0vdhwGrG2-oOe08V5ZJgn_6Iaibl3Rs6Ou-xkF5__i74OXiB7mu2M4pxrZazjeJMfNsdaZ_1s2r2QVkKQlBBzVpf2Khc7EpiKtIg.jpg?r=0ed",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdvNP_oCC8DZNvPtErDqtoTlpEPmI2wOXReWBv85HlASMp65rWhes-CBR6FGUc-L2Vnv_FEmqlXJfqy3btBhC8Fe6wRGYe0PFMui.jpg?r=c23",
+ "year": 2021,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "تابسي بانو"
   },
-  "description": {
-    "ar": "تخضع زوجة للتحقيق كمشتبه بها في مقتل زوجها، فتكشف عن تفاصيل زواجهما الشائك… ويبدو أنّها لا تُساهم سوى في ازدياد ضبابية الحقيقة.",
-    "en": "Under investigation as a suspect in her husband's murder, a wife reveals details of their thorny marriage that seem to only further blur the truth."
+  {
+   "name": "فيكرانت ماسي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABROmFD44GIIUmNzrQZUOCNpiWv2k5nMlcm0vdhwGrG2-oOe08V5ZJgn_6Iaibl3Rs6Ou-xkF5__i74OXiB7mu2M4pxrZazjeJMfNsdaZ_1s2r2QVkKQlBBzVpf2Khc7EpiKtIg.jpg?r=0ed",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "تابسي بانو"
-    },
-    {
-      "name": "فيكرانت ماسي"
-    },
-    {
-      "name": "هارشفاردان راني"
-    },
-    {
-      "name": "أديتيا سريفاستافا"
-    },
-    {
-      "name": "اشيش فيرما"
-    },
-    {
-      "name": "ياميني داس"
-    },
-    {
-      "name": "دايا شانكار باندي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:37:56+00:00"
+  {
+   "name": "هارشفاردان راني"
+  },
+  {
+   "name": "أديتيا سريفاستافا"
+  },
+  {
+   "name": "اشيش فيرما"
+  },
+  {
+   "name": "ياميني داس"
+  },
+  {
+   "name": "دايا شانكار باندي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فينيل ماثيو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:59:34+00:00"
 }

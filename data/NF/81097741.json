@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81097741",
-  "url": "https://www.netflix.com/sa/title/81097741",
-  "type": "movie",
-  "title": {
-    "ar": "تشيكو وعيد التوت",
-    "en": "Chico Bon Bon and the Very Berry Holiday"
+ "platform": "NF",
+ "id": "81097741",
+ "url": "https://www.netflix.com/sa/title/81097741",
+ "type": "movie",
+ "title": {
+  "ar": "تشيكو وعيد التوت",
+  "en": "Chico Bon Bon and the Very Berry Holiday"
+ },
+ "description": {
+  "ar": "لتجنّب إفساد فرحة العيد، تضع \"قوة الإصلاح\" خطّة لتوصيل كعك التوت إلى جميع المنازل في أسرع وقت ممكن وقبل أن يستيقظ سكّان البلدة.",
+  "en": "The Fix-It Force makes a plan to hit every home as fast as they can, delivering Blunderberry Cakes before the town awakes to avoid a holiday disaster."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYA15h0rQ5MGSf4PkT1GfBZebI89fIqXHK5G3UHEjso53oeV3KEumvYfvRoaCuUUw3idJxM-l48XBSqpDDIFOXi2zFTV0uCzNNh28R_rmJtdeZ1SQy5tHdUqAMkliamh9JQSTg.jpg?r=102",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABeJrOSfpMJlAx4i3j35xOrEGMuapeYemwWMzHvRLKR4GVOUHELYbQVQ_3L06twujpSfp3NkTGcEWTwIEiiFr0kTJUINBZv0551MA.jpg?r=5b8",
+ "year": 2020,
+ "genres": [
+  "أطفال"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "روبي ديموند"
   },
-  "description": {
-    "ar": "لتجنّب إفساد فرحة العيد، تضع \"قوة الإصلاح\" خطّة لتوصيل كعك التوت إلى جميع المنازل في أسرع وقت ممكن وقبل أن يستيقظ سكّان البلدة.",
-    "en": "The Fix-It Force makes a plan to hit every home as fast as they can, delivering Blunderberry Cakes before the town awakes to avoid a holiday disaster."
+  {
+   "name": "دايسي بروكشاير"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYA15h0rQ5MGSf4PkT1GfBZebI89fIqXHK5G3UHEjso53oeV3KEumvYfvRoaCuUUw3idJxM-l48XBSqpDDIFOXi2zFTV0uCzNNh28R_rmJtdeZ1SQy5tHdUqAMkliamh9JQSTg.jpg?r=102",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أطفال"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "روبي ديموند"
-    },
-    {
-      "name": "دايسي بروكشاير"
-    },
-    {
-      "name": "آنثوني تيديسكو"
-    },
-    {
-      "name": "آندي أبوت"
-    },
-    {
-      "name": "إيما سلون جيكوبز"
-    },
-    {
-      "name": "جوانا لويس"
-    },
-    {
-      "name": "مات ميرسر"
-    },
-    {
-      "name": "إيان نيكوس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:06:49+00:00"
+  {
+   "name": "آنثوني تيديسكو"
+  },
+  {
+   "name": "آندي أبوت"
+  },
+  {
+   "name": "إيما سلون جيكوبز"
+  },
+  {
+   "name": "جوانا لويس"
+  },
+  {
+   "name": "مات ميرسر"
+  },
+  {
+   "name": "إيان نيكوس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "دارا أوكونيل",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:28:23+00:00"
 }

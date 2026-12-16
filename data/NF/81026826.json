@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81026826",
-  "url": "https://www.netflix.com/sa/title/81026826",
-  "type": "movie",
-  "title": {
-    "ar": "محتالات",
-    "en": "Hustlers"
+ "platform": "NF",
+ "id": "81026826",
+ "url": "https://www.netflix.com/sa/title/81026826",
+ "type": "movie",
+ "title": {
+  "ar": "محتالات",
+  "en": "Hustlers"
+ },
+ "description": {
+  "ar": "تتّحد راقصة تكافح لشقّ طريقها مع معلّمتها الحاذقة والمتمرّسة لقلب الطاولة على زبائنهما من \"وول ستريت\" خلال الأزمة المالية العالمية عام 2008.",
+  "en": "A struggling dancer and her savvy, experienced mentor team up to turn the tables on their Wall Street clientele during the 2008 global financial crisis."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbl1GHXlzLHHXEC2ARrrVAhiCEz9DzH3KYdChrwYomF6RZU2K5yZOjQexyX7Mvh9KEljWzLsHusMmA4FkkPaxTODk1xnrYJSiPdh.jpg?r=2a0",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABS7jqV671lLaP2j_pl8m9y_fzaOvPm8cEVKudpnphs_AduZ0bMlYhKTYi31di9S71EiD9XB-qJdItRbXB46qqzn189HSF6lh4NOt.jpg?r=7c3",
+ "year": 2019,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جينيفر لوبيز"
   },
-  "description": {
-    "ar": "تتّحد راقصة تكافح لشقّ طريقها مع معلّمتها الحاذقة والمتمرّسة لقلب الطاولة على زبائنهما من \"وول ستريت\" خلال الأزمة المالية العالمية عام 2008.",
-    "en": "A struggling dancer and her savvy, experienced mentor team up to turn the tables on their Wall Street clientele during the 2008 global financial crisis."
+  {
+   "name": "كونستانس وو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbl1GHXlzLHHXEC2ARrrVAhiCEz9DzH3KYdChrwYomF6RZU2K5yZOjQexyX7Mvh9KEljWzLsHusMmA4FkkPaxTODk1xnrYJSiPdh.jpg?r=2a0",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جينيفر لوبيز"
-    },
-    {
-      "name": "كونستانس وو"
-    },
-    {
-      "name": "جوليا ستايلس"
-    },
-    {
-      "name": "كيكي بالمر"
-    },
-    {
-      "name": "مرسيدس رول"
-    },
-    {
-      "name": "ليلي راينهارت"
-    },
-    {
-      "name": "كاردي بي"
-    },
-    {
-      "name": "ليزو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:02:10+00:00"
+  {
+   "name": "جوليا ستايلس"
+  },
+  {
+   "name": "كيكي بالمر"
+  },
+  {
+   "name": "مرسيدس رول"
+  },
+  {
+   "name": "ليلي راينهارت"
+  },
+  {
+   "name": "كاردي بي"
+  },
+  {
+   "name": "ليزو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "لوريني سكافاريا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:23:41+00:00"
 }

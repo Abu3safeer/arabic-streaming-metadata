@@ -1,40 +1,45 @@
 {
-  "platform": "NF",
-  "id": "81215996",
-  "url": "https://www.netflix.com/sa/title/81215996",
-  "type": "movie",
-  "title": {
-    "ar": "وودي نقار الخشب في المعسكر الصيفي",
-    "en": "Woody Woodpecker Goes to Camp"
+ "platform": "NF",
+ "id": "81215996",
+ "url": "https://www.netflix.com/sa/title/81215996",
+ "type": "movie",
+ "title": {
+  "ar": "وودي نقار الخشب في المعسكر الصيفي",
+  "en": "Woody Woodpecker Goes to Camp"
+ },
+ "description": {
+  "ar": "بعد طرد \"وودي\" من الغابة، يعتقد أنه قد وجد موطنه الأبدي في معسكر \"عا هو\"… إلى أن يهدد مفتش بإغلاق المعسكر.",
+  "en": "After getting kicked out of the forest, Woody thinks he's found a forever home at Camp Woo Hoo — until an inspector threatens to shut down the camp."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRGHmieXVtPGimrzo6VNVlMycMWdQLYZEJ33IFyp53XBq1akFqJyDWztgB_jVEvR4rG5a_ZHqEV3Aju1BXaV7O8tOnDJpt48wZpgYnqpnUnXbZ1JpCbJ7xCwR206Px4TTt7wvg.jpg?r=df1",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABYU7139iFky2exXOgxjsUpu0GIdmF4Z9fBhssWUXUb7OpoyTKk036MVAQX3kDCpTnAUmUUnlS-vz-h2Sxwxb0UM9LjrFKavOEQV8.jpg?r=953",
+ "year": 2024,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كلوي دي لوس سانتوس"
   },
-  "description": {
-    "ar": "بعد طرد \"وودي\" من الغابة، يعتقد أنه قد وجد موطنه الأبدي في معسكر \"عا هو\"… إلى أن يهدد مفتش بإغلاق المعسكر.",
-    "en": "After getting kicked out of the forest, Woody thinks he's found a forever home at Camp Woo Hoo — until an inspector threatens to shut down the camp."
+  {
+   "name": "جوش لوسون"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRGHmieXVtPGimrzo6VNVlMycMWdQLYZEJ33IFyp53XBq1akFqJyDWztgB_jVEvR4rG5a_ZHqEV3Aju1BXaV7O8tOnDJpt48wZpgYnqpnUnXbZ1JpCbJ7xCwR206Px4TTt7wvg.jpg?r=df1",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABYU7139iFky2exXOgxjsUpu0GIdmF4Z9fBhssWUXUb7OpoyTKk036MVAQX3kDCpTnAUmUUnlS-vz-h2Sxwxb0UM9LjrFKavOEQV8.jpg?r=953",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كلوي دي لوس سانتوس"
-    },
-    {
-      "name": "جوش لوسون"
-    },
-    {
-      "name": "إريك باوزا"
-    },
-    {
-      "name": "ماري-لويز باركر"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:52:46+00:00"
+  {
+   "name": "إريك باوزا"
+  },
+  {
+   "name": "ماري-لويز باركر"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جون روزنباوم",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:15:20+00:00"
 }

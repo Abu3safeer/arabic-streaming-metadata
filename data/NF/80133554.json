@@ -1,31 +1,36 @@
 {
-  "platform": "NF",
-  "id": "80133554",
-  "url": "https://www.netflix.com/sa/title/80133554",
-  "type": "movie",
-  "title": {
-    "ar": "Sarah Silverman A Speck of Dust",
-    "en": "Sarah Silverman A Speck of Dust"
-  },
-  "description": {
-    "ar": "في أول عروضها الكوميدية الخاصة بعد أزمتها الصحية الأخيرة، تحكي \"سارة سيلفرمان\" بعض الأحداث الممتعة والحقائق المحزنة ولحظات إنجازاتها.",
-    "en": "In her first comedy special post-health scare, Sarah Silverman shares a mix of fun facts, sad truths and yeah-she-just-went-there moments."
-  },
-  "poster": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfpLXTnMiV1fWknmP6LUeSTayMqCbb3jlr8MT87Qds23dQ_tFx9fBbI9N7s7qpv8lDi_w7ltBZUc_M-KSnWHdNS5SfgAWdPma8KLlD69N9jpvOTKt-El4WsskQodM0hiC4uUTA.jpg?r=22a",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "سارة سيلفرمان"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:04:30+00:00"
+ "platform": "NF",
+ "id": "80133554",
+ "url": "https://www.netflix.com/sa/title/80133554",
+ "type": "movie",
+ "title": {
+  "ar": "Sarah Silverman A Speck of Dust",
+  "en": "Sarah Silverman A Speck of Dust"
+ },
+ "description": {
+  "ar": "في أول عروضها الكوميدية الخاصة بعد أزمتها الصحية الأخيرة، تحكي \"سارة سيلفرمان\" بعض الأحداث الممتعة والحقائق المحزنة ولحظات إنجازاتها.",
+  "en": "In her first comedy special post-health scare, Sarah Silverman shares a mix of fun facts, sad truths and yeah-she-just-went-there moments."
+ },
+ "poster": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfpLXTnMiV1fWknmP6LUeSTayMqCbb3jlr8MT87Qds23dQ_tFx9fBbI9N7s7qpv8lDi_w7ltBZUc_M-KSnWHdNS5SfgAWdPma8KLlD69N9jpvOTKt-El4WsskQodM0hiC4uUTA.jpg?r=22a",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABW1PGButrOCXhirA_ryc2l6NyAY5S8fTWQrha6bkVar9sXT23ijJPCA1ZyRm0R77dCb252Dd1hVilxzuAGLBk8XOktlRGDDFT4if.jpg?r=358",
+ "year": 2017,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "سارة سيلفرمان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ليام لينتش",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:26:05+00:00"
 }

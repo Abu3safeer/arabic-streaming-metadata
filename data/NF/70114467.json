@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70114467",
-  "url": "https://www.netflix.com/sa/title/70114467",
-  "type": "movie",
-  "title": {
-    "ar": "Luck by Chance",
-    "en": "Luck by Chance"
+ "platform": "NF",
+ "id": "70114467",
+ "url": "https://www.netflix.com/sa/title/70114467",
+ "type": "movie",
+ "title": {
+  "ar": "Luck by Chance",
+  "en": "Luck by Chance"
+ },
+ "description": {
+  "ar": "لا يصدّق \"فيكرام\" أنه نال فرصة العمر بعد اختياره لأداء دور البطولة في أحد أفلام بوليوود... لكن هذا الأمر قد يدمّر علاقته بحبيبته.",
+  "en": "When Vikram gets tapped to play the lead in a Bollywood film, he can't believe his luck. But it may ruin his relationship with his girlfriend."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWNhbwFMTfLQrbQ21ZZT7HL-VoiRuIR-UZimmSPZKZ3md_dczz23ZRQsNWtAiDWZpaJ5--T4o7-F5gxxUedfxbUZaBVpx2XpQ_f1.jpg?r=129",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbUltf2hVYGiEhId-g9hrrfkVH9eqPqiO-xuhOg8erYiosynUdD0JXb902vcE6ipfFKxHDXycaZsS1q9ehSAdp14tYWyeFSVWRZW.jpg?r=673",
+ "year": 2009,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "فرهان أكتر"
   },
-  "description": {
-    "ar": "لا يصدّق \"فيكرام\" أنه نال فرصة العمر بعد اختياره لأداء دور البطولة في أحد أفلام بوليوود... لكن هذا الأمر قد يدمّر علاقته بحبيبته.",
-    "en": "When Vikram gets tapped to play the lead in a Bollywood film, he can't believe his luck. But it may ruin his relationship with his girlfriend."
+  {
+   "name": "كونكونا سين شارما"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWNhbwFMTfLQrbQ21ZZT7HL-VoiRuIR-UZimmSPZKZ3md_dczz23ZRQsNWtAiDWZpaJ5--T4o7-F5gxxUedfxbUZaBVpx2XpQ_f1.jpg?r=129",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbUltf2hVYGiEhId-g9hrrfkVH9eqPqiO-xuhOg8erYiosynUdD0JXb902vcE6ipfFKxHDXycaZsS1q9ehSAdp14tYWyeFSVWRZW.jpg?r=673",
-  "year": null,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "فرهان أكتر"
-    },
-    {
-      "name": "كونكونا سين شارما"
-    },
-    {
-      "name": "ريشي كابور"
-    },
-    {
-      "name": "ديمبل كاباديا"
-    },
-    {
-      "name": "إيشا شيرفاني"
-    },
-    {
-      "name": "سانجي كابور"
-    },
-    {
-      "name": "جوهي تشاولا"
-    },
-    {
-      "name": "هريثيك روشان"
-    },
-    {
-      "name": "علي خان"
-    },
-    {
-      "name": "شيبا تشادها"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:32:53+00:00"
+  {
+   "name": "ريشي كابور"
+  },
+  {
+   "name": "ديمبل كاباديا"
+  },
+  {
+   "name": "إيشا شيرفاني"
+  },
+  {
+   "name": "سانجي كابور"
+  },
+  {
+   "name": "جوهي تشاولا"
+  },
+  {
+   "name": "هريثيك روشان"
+  },
+  {
+   "name": "علي خان"
+  },
+  {
+   "name": "شيبا تشادها"
+  }
+ ],
+ "crew": [
+  {
+   "name": "زويا أكتر",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:53:56+00:00"
 }

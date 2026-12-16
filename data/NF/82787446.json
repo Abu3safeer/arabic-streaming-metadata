@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "82787446",
-  "url": "https://www.netflix.com/sa/title/82787446",
-  "type": "movie",
-  "title": {
-    "ar": "السيد الشجاع",
-    "en": "Rao Bahadur"
+ "platform": "NF",
+ "id": "82787446",
+ "url": "https://www.netflix.com/sa/title/82787446",
+ "type": "movie",
+ "title": {
+  "ar": "السيد الشجاع",
+  "en": "Rao Bahadur"
+ },
+ "description": {
+  "ar": "يجد أرستقراطيّ يُحتضر نفسه أسيرَ هوسه بحقيقة نسب ابنه الراحل إليه، لينزلق إلى واقع متصدّع مسكون برؤى الماضي.",
+  "en": "A dying aristocrat's obsession with his late son's uncertain parentage pulls him into a fractured reality haunted by visions of the past."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaPu8xqAjZBmtBBoJ7CxJBqutCJO_qEwiRBuKH54U-s-hEhhkuWVeNrE3o-nGFNyIfpS4IF5lWuTkQMKetEA1WfX6ljwrtfxQuwR.jpg?r=66d",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABS0GCJ775Bg7NiSQrl2wcYGV_GuiNEz6nrXdrc3Ua6EdhC3Vu-aQlHZWrpBkUnF_VHOC8emr-eMhyBJgKUVFk1t0oGe0D_rGsaOX.jpg?r=598",
+ "year": 2026,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ساتياديف"
   },
-  "description": {
-    "ar": "يجد أرستقراطيّ يُحتضر نفسه أسيرَ هوسه بحقيقة نسب ابنه الراحل إليه، لينزلق إلى واقع متصدّع مسكون برؤى الماضي.",
-    "en": "A dying aristocrat's obsession with his late son's uncertain parentage pulls him into a fractured reality haunted by visions of the past."
+  {
+   "name": "ديبا توماس"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaPu8xqAjZBmtBBoJ7CxJBqutCJO_qEwiRBuKH54U-s-hEhhkuWVeNrE3o-nGFNyIfpS4IF5lWuTkQMKetEA1WfX6ljwrtfxQuwR.jpg?r=66d",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABS0GCJ775Bg7NiSQrl2wcYGV_GuiNEz6nrXdrc3Ua6EdhC3Vu-aQlHZWrpBkUnF_VHOC8emr-eMhyBJgKUVFk1t0oGe0D_rGsaOX.jpg?r=598",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ساتياديف"
-    },
-    {
-      "name": "ديبا توماس"
-    },
-    {
-      "name": "فيكاس موبالا"
-    },
-    {
-      "name": "أناند بهاراتي"
-    },
-    {
-      "name": "فينكاتيش ماها"
-    },
-    {
-      "name": "ماستر كيران"
-    },
-    {
-      "name": "بالا باراسار"
-    },
-    {
-      "name": "براناي فاكا"
-    },
-    {
-      "name": "ياتيندرا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:34:31+00:00"
+  {
+   "name": "فيكاس موبالا"
+  },
+  {
+   "name": "أناند بهاراتي"
+  },
+  {
+   "name": "فينكاتيش ماها"
+  },
+  {
+   "name": "ماستر كيران"
+  },
+  {
+   "name": "بالا باراسار"
+  },
+  {
+   "name": "براناي فاكا"
+  },
+  {
+   "name": "ياتيندرا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فينكاتيش ماها",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:55:28+00:00"
 }

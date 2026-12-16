@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81010969",
-  "url": "https://www.netflix.com/sa/title/81010969",
-  "type": "movie",
-  "title": {
-    "ar": "طريق كلب إلى البيت",
-    "en": "A Dog's Way Home"
+ "platform": "NF",
+ "id": "81010969",
+ "url": "https://www.netflix.com/sa/title/81010969",
+ "type": "movie",
+ "title": {
+  "ar": "طريق كلب إلى البيت",
+  "en": "A Dog's Way Home"
+ },
+ "description": {
+  "ar": "تنطلق كلبة وفية يغمرها الحنين إلى المنزل في رحلة تموج بالمخاطر عبر أراضي الوسط الأمريكي، على أمل أن يلتئم شملها من جديد مع مالكها.",
+  "en": "A devoted, homesick dog goes on a treacherous journey across the American heartland to be reunited with her owner."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTRwDKgaDFbr4ogzwkD6RTBnhgu9sv7CA2XNL3ujfKwLf5WttkGUVg6kZGOV-6-_cqQSTdSaAhYInPJ4S_NXkSMjvH7HfCcMT6bL.jpg?r=fd9",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRKRT1VQd98bh5xAQtg-hz8T3cLayzymBQg59oWIqto8-JBV1eot_xz5EuYTDNA2B31gVRVkKZw--Kswuh7Rznko0p0sn7LwJHxk.jpg?r=898",
+ "year": 2019,
+ "genres": [
+  "مغامرات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "آشلي جود"
   },
-  "description": {
-    "ar": "تنطلق كلبة وفية يغمرها الحنين إلى المنزل في رحلة تموج بالمخاطر عبر أراضي الوسط الأمريكي، على أمل أن يلتئم شملها من جديد مع مالكها.",
-    "en": "A devoted, homesick dog goes on a treacherous journey across the American heartland to be reunited with her owner."
+  {
+   "name": "جونا هاور كينغ"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTRwDKgaDFbr4ogzwkD6RTBnhgu9sv7CA2XNL3ujfKwLf5WttkGUVg6kZGOV-6-_cqQSTdSaAhYInPJ4S_NXkSMjvH7HfCcMT6bL.jpg?r=fd9",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUeecexRymweoEG1ECEBm1h17AimKps8nx9_tjtH-FtPrBjZDnHbysr-RMF8CjD07IuGc3bMCXqqiWt_HHRX77Y97pE8rZK7yGQq.jpg?r=833",
-  "year": null,
-  "genres": [
-    "مغامرات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "آشلي جود"
-    },
-    {
-      "name": "جونا هاور كينغ"
-    },
-    {
-      "name": "إدوارد جيمس أولموس"
-    },
-    {
-      "name": "ألكسندرا شيب"
-    },
-    {
-      "name": "كريس باور"
-    },
-    {
-      "name": "بيري واتسون"
-    },
-    {
-      "name": "موتيل جي فوستر"
-    },
-    {
-      "name": "ويس ستودي"
-    },
-    {
-      "name": "برايس دالاس هاورد"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:52:25+00:00"
+  {
+   "name": "إدوارد جيمس أولموس"
+  },
+  {
+   "name": "ألكسندرا شيب"
+  },
+  {
+   "name": "كريس باور"
+  },
+  {
+   "name": "بيري واتسون"
+  },
+  {
+   "name": "موتيل جي فوستر"
+  },
+  {
+   "name": "ويس ستودي"
+  },
+  {
+   "name": "برايس دالاس هاورد"
+  }
+ ],
+ "crew": [
+  {
+   "name": "تشارلز مارتن سميث",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:14:58+00:00"
 }

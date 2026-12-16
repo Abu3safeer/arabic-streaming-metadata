@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81093113",
-  "url": "https://www.netflix.com/sa/title/81093113",
-  "type": "movie",
-  "title": {
-    "ar": "عالمي ني نو كوني",
-    "en": "NiNoKuni"
+ "platform": "NF",
+ "id": "81093113",
+ "url": "https://www.netflix.com/sa/title/81093113",
+ "type": "movie",
+ "title": {
+  "ar": "عالمي ني نو كوني",
+  "en": "NiNoKuni"
+ },
+ "description": {
+  "ar": "ينطلق مراهقان عاديّان في مهمّة سحريّة لإنقاذ حياة صديقتهما ونظيرتها في عالم آخر، لكنّ الحبّ يعقّد رحلتهما.",
+  "en": "Two average teens go on a magical quest to save the life of their friend and her counterpart from another world. But love complicates their journey."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQuqPgXRw7k5eNJksjJcLVohcqrxtU_QvMHRu54tS8J0K61o1uJAIWvumzL5DuFKeGSJyigDoyqoTFxxZDxqSkAfh1j8LlDdaYGC.jpg?r=f28",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXmOlH1Bfpagatr92D1Jihn77ot1DxuBOe7KCZDDoRQONyQ13uhQH9wMDVRygpaoPGlxnAgUo52WAujrFsgJNndPiaLyTdHagNJQ.jpg?r=44e",
+ "year": 2019,
+ "genres": [
+  "أنيمي"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كينتو يامازاكي"
   },
-  "description": {
-    "ar": "ينطلق مراهقان عاديّان في مهمّة سحريّة لإنقاذ حياة صديقتهما ونظيرتها في عالم آخر، لكنّ الحبّ يعقّد رحلتهما.",
-    "en": "Two average teens go on a magical quest to save the life of their friend and her counterpart from another world. But love complicates their journey."
+  {
+   "name": "ماكينيو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQuqPgXRw7k5eNJksjJcLVohcqrxtU_QvMHRu54tS8J0K61o1uJAIWvumzL5DuFKeGSJyigDoyqoTFxxZDxqSkAfh1j8LlDdaYGC.jpg?r=f28",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أنيمي"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كينتو يامازاكي"
-    },
-    {
-      "name": "ماكينيو"
-    },
-    {
-      "name": "مي ناغانو"
-    },
-    {
-      "name": "مامورو ميانو"
-    },
-    {
-      "name": "مايا ساكاموتو"
-    },
-    {
-      "name": "يوكي كاجي"
-    },
-    {
-      "name": "كنجيرو تسودا"
-    },
-    {
-      "name": "كويتشي ياماديرا"
-    },
-    {
-      "name": "ماساتو إيبو"
-    },
-    {
-      "name": "مورو تسويوشي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:39:57+00:00"
+  {
+   "name": "مي ناغانو"
+  },
+  {
+   "name": "مامورو ميانو"
+  },
+  {
+   "name": "مايا ساكاموتو"
+  },
+  {
+   "name": "يوكي كاجي"
+  },
+  {
+   "name": "كنجيرو تسودا"
+  },
+  {
+   "name": "كويتشي ياماديرا"
+  },
+  {
+   "name": "ماساتو إيبو"
+  },
+  {
+   "name": "مورو تسويوشي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "يوشيوكي موموس",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:01:32+00:00"
 }

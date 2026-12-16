@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "81398907",
-  "url": "https://www.netflix.com/sa/title/81398907",
-  "type": "movie",
-  "title": {
-    "ar": "أكاديمية الأبطال: نهوض الأبطال",
-    "en": "My Hero Academia: Heroes Rising"
+ "platform": "NF",
+ "id": "81398907",
+ "url": "https://www.netflix.com/sa/title/81398907",
+ "type": "movie",
+ "title": {
+  "ar": "أكاديمية الأبطال: نهوض الأبطال",
+  "en": "My Hero Academia: Heroes Rising"
+ },
+ "description": {
+  "ar": "بينما يوظّف طلاب صف \"1-إيه\" مهاراتهم البطولية لمساعدة سكان جزيرة \"نابو\" المسالمة، يباغتهم شرير قوي يُدعى \"ناين\" بهجوم مفاجئ.",
+  "en": "While putting their hero skills to use on the peaceful island of Nabu, the Class 1-A kids face a sudden attack from a formidable villain known as Nine."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWXzuOMXZq1-rGZztU16K1yrv2PCerUdpoQu15pVp_p6hvWYRLrH0V9b2SeRgDe48r0kdCYSW1d5iyj3p4-c7y3YPSsISKTob5zu.jpg?r=c42",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABY9IVPoQyR6xj1gi5WGDv-UBPQvE58YDkaxLVv1NUi72QsIrEmoOnSN6Yc482JoBR7406s3nLacuRNXqF7Sk8EXJCafmjhmLqtBr.jpg?r=39d",
+ "year": 2019,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "دايكي ياماشيتا"
   },
-  "description": {
-    "ar": "بينما يوظّف طلاب صف \"1-إيه\" مهاراتهم البطولية لمساعدة سكان جزيرة \"نابو\" المسالمة، يباغتهم شرير قوي يُدعى \"ناين\" بهجوم مفاجئ.",
-    "en": "While putting their hero skills to use on the peaceful island of Nabu, the Class 1-A kids face a sudden attack from a formidable villain known as Nine."
+  {
+   "name": "نوبوهيكو أوكاموتو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWXzuOMXZq1-rGZztU16K1yrv2PCerUdpoQu15pVp_p6hvWYRLrH0V9b2SeRgDe48r0kdCYSW1d5iyj3p4-c7y3YPSsISKTob5zu.jpg?r=c42",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABY79ZU3v3rBIz3YoWptL2D9r5s7uA_61FoURJgoy5pmzunr2RBFEnHQZAYJnLH_Dmc4p2vJOHCJdfmuw9oQEf6ORcUubgsvtRDSs.jpg?r=8d6",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "دايكي ياماشيتا"
-    },
-    {
-      "name": "نوبوهيكو أوكاموتو"
-    },
-    {
-      "name": "أياني ساكورا"
-    },
-    {
-      "name": "كايتو إيشيكاوا"
-    },
-    {
-      "name": "يوكي كاجي"
-    },
-    {
-      "name": "يوشيو إينو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:02:16+00:00"
+  {
+   "name": "أياني ساكورا"
+  },
+  {
+   "name": "كايتو إيشيكاوا"
+  },
+  {
+   "name": "يوكي كاجي"
+  },
+  {
+   "name": "يوشيو إينو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كينجي ناغاساكي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:23:44+00:00"
 }

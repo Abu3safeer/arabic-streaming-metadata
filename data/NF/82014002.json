@@ -1,34 +1,39 @@
 {
-  "platform": "NF",
-  "id": "82014002",
-  "url": "https://www.netflix.com/sa/title/82014002",
-  "type": "movie",
-  "title": {
-    "ar": "ضيفي التالي مع ديفيد ليترمان وآدم ساندلر",
-    "en": "My Next Guest with David Letterman and Adam Sandler"
+ "platform": "NF",
+ "id": "82014002",
+ "url": "https://www.netflix.com/sa/title/82014002",
+ "type": "movie",
+ "title": {
+  "ar": "ضيفي التالي مع ديفيد ليترمان وآدم ساندلر",
+  "en": "My Next Guest with David Letterman and Adam Sandler"
+ },
+ "description": {
+  "ar": "يدعو \"آدم ساندلر\" ضيفه \"ديف\" إلى الكواليس خلال جولته الكوميدية، ثم يجلسان في أروقة جامعة نيويورك للحديث عن عروضه الارتجالية وأدواره الشهيرة وغيتاره \"ستراتوكاستر\" المفضّل.",
+  "en": "Adam Sandler invites Dave backstage on his comedy tour, then they sit down at NYU to chat about stand-up, famous roles and his beloved Stratocaster."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRSlsirtW2p2g6dgPeek0tXwjoQItyCvAEVZ8vHIT0XwrCTJFk13AF8OENrsQenA5N_zYKYwqrepBvbKepOOkGzQNUfTUsmQ0sHlZqgz1iHjRz2QMiiz2HkyWMW3iNFlCOTXHA.jpg?r=5d3",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABW09HFAwPd-5hfNuy_Afaq3q_9QaW0olEBlHpNZUUBayCoeSzOJ5KdtIOs100fI3A-xOHD9O3T_KObPLhRuZ31CnB-fTN9Qjk97n.jpg?r=02c",
+ "year": 2025,
+ "genres": [
+  "برامج حوارية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "آدم ساندلر"
   },
-  "description": {
-    "ar": "يدعو \"آدم ساندلر\" ضيفه \"ديف\" إلى الكواليس خلال جولته الكوميدية، ثم يجلسان في أروقة جامعة نيويورك للحديث عن عروضه الارتجالية وأدواره الشهيرة وغيتاره \"ستراتوكاستر\" المفضّل.",
-    "en": "Adam Sandler invites Dave backstage on his comedy tour, then they sit down at NYU to chat about stand-up, famous roles and his beloved Stratocaster."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRSlsirtW2p2g6dgPeek0tXwjoQItyCvAEVZ8vHIT0XwrCTJFk13AF8OENrsQenA5N_zYKYwqrepBvbKepOOkGzQNUfTUsmQ0sHlZqgz1iHjRz2QMiiz2HkyWMW3iNFlCOTXHA.jpg?r=5d3",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUrpYZ4jvg3BMkK6RcE8lWMEPUDCwXY2I4hPk_5NDBVkXyi0JNWFBo0zO1j87GGxOENUy7hpghNeaTjgQKPpCTVAW9hKuV-gxdD_.jpg?r=c9b",
-  "year": null,
-  "genres": [
-    "برامج حوارية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "آدم ساندلر"
-    },
-    {
-      "name": "ديفيد ليترمان"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:37:41+00:00"
+  {
+   "name": "ديفيد ليترمان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مايكل ستيد",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:59:21+00:00"
 }

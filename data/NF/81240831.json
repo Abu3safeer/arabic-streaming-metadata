@@ -1,34 +1,39 @@
 {
-  "platform": "NF",
-  "id": "81240831",
-  "url": "https://www.netflix.com/sa/title/81240831",
-  "type": "movie",
-  "title": {
-    "ar": "#على_قيد_الحياة",
-    "en": "#Alive"
+ "platform": "NF",
+ "id": "81240831",
+ "url": "https://www.netflix.com/sa/title/81240831",
+ "type": "movie",
+ "title": {
+  "ar": "#على_قيد_الحياة",
+  "en": "#Alive"
+ },
+ "description": {
+  "ar": "مع انتشار فيروس شرس في المدينة، يظلّ رجل وحيد حبيس شقّته وقد انقطعت عنه جميع السبل الإلكترونية لطلب المساعدة... فكيف سيهرب وينجو بحياته؟",
+  "en": "As a grisly virus rampages a city, a lone man stays locked inside his apartment, digitally cut off from seeking help and desperate to find a way out."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVYcrW9SJbvc7yyQm9QTD2TUP1Idx9SVEDe14cq05UyUyR5jfyk7Jt6uC_ryC05812rxGvV47P6ASDCuli6n4m0kBhUWgOiHwaFnsdPINHIUZ3D9wF8GfFdvPRGPsHYzTk5FJQ.jpg?r=694",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYhxf7FB7jeMfpJGHXRnRgVA-0n4wzoccj_zDBlqpsVPlm1wZoEeR91X_2Zh0teozbwUJcThcWaZGt1h_kWuFiGvVn9hnyyfzNRy.jpg?r=0b6",
+ "year": 2020,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "يو آه إن"
   },
-  "description": {
-    "ar": "مع انتشار فيروس شرس في المدينة، يظلّ رجل وحيد حبيس شقّته وقد انقطعت عنه جميع السبل الإلكترونية لطلب المساعدة... فكيف سيهرب وينجو بحياته؟",
-    "en": "As a grisly virus rampages a city, a lone man stays locked inside his apartment, digitally cut off from seeking help and desperate to find a way out."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVYcrW9SJbvc7yyQm9QTD2TUP1Idx9SVEDe14cq05UyUyR5jfyk7Jt6uC_ryC05812rxGvV47P6ASDCuli6n4m0kBhUWgOiHwaFnsdPINHIUZ3D9wF8GfFdvPRGPsHYzTk5FJQ.jpg?r=694",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "يو آه إن"
-    },
-    {
-      "name": "بارك شين هاي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:50:21+00:00"
+  {
+   "name": "بارك شين هاي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "تشو إيل",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:13:02+00:00"
 }

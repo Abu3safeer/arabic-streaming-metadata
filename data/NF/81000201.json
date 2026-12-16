@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "81000201",
-  "url": "https://www.netflix.com/sa/title/81000201",
-  "type": "movie",
-  "title": {
-    "ar": "شبكة الدبابير",
-    "en": "Wasp Network"
+ "platform": "NF",
+ "id": "81000201",
+ "url": "https://www.netflix.com/sa/title/81000201",
+ "type": "movie",
+ "title": {
+  "ar": "شبكة الدبابير",
+  "en": "Wasp Network"
+ },
+ "description": {
+  "ar": "مستوحًى من قصّة حقيقية مشوّقة، إذ يخترق جواسيس كوبيون جماعات منفية إبّان التسعينيّات لإيقاف الإرهاب ضدّ الجزيرة، ولكن مقابل ثمن شخصي باهظ.",
+  "en": "Based on a true and gripping story: Cuban spies infiltrate exile groups in the 1990s to stop terrorism against the island, but at a high personal cost."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZ_AniEQAvmKelJgJ6xecdtkvvY2mTK5zl5KMe9CAOIyC51IJ0QMATtKRhZoAx3k537H1UjC16wdaBA-04rxNwbG-S3gq660ub_v.jpg?r=2bf",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQoQ3JTFcrP41CrfdFIx1b2izlQaq-eZLnrMuA33kgozVeLxUw7gJN30CZAnBOI2jV1evXBjeumFPgGYpldI95J-NtDjL8D3HVrm.jpg?r=8af",
+ "year": 2020,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "بينيلوب كروز"
   },
-  "description": {
-    "ar": "مستوحًى من قصّة حقيقية مشوّقة، إذ يخترق جواسيس كوبيون جماعات منفية إبّان التسعينيّات لإيقاف الإرهاب ضدّ الجزيرة، ولكن مقابل ثمن شخصي باهظ.",
-    "en": "Based on a true and gripping story: Cuban spies infiltrate exile groups in the 1990s to stop terrorism against the island, but at a high personal cost."
+  {
+   "name": "إدغار راميرز"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZ_AniEQAvmKelJgJ6xecdtkvvY2mTK5zl5KMe9CAOIyC51IJ0QMATtKRhZoAx3k537H1UjC16wdaBA-04rxNwbG-S3gq660ub_v.jpg?r=2bf",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "بينيلوب كروز"
-    },
-    {
-      "name": "إدغار راميرز"
-    },
-    {
-      "name": "فاغنر مورا"
-    },
-    {
-      "name": "غايال غارسيا برنال"
-    },
-    {
-      "name": "آنا دي أرماس"
-    },
-    {
-      "name": "ليوناردو سباراغليا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:00:11+00:00"
+  {
+   "name": "فاغنر مورا"
+  },
+  {
+   "name": "غايال غارسيا برنال"
+  },
+  {
+   "name": "آنا دي أرماس"
+  },
+  {
+   "name": "ليوناردو سباراغليا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أوليفييه أساياس",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:22:05+00:00"
 }

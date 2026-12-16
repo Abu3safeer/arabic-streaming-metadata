@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81349243",
-  "url": "https://www.netflix.com/sa/title/81349243",
-  "type": "movie",
-  "title": {
-    "ar": "مايتي إكسبرس: مشاكل على السكّة",
-    "en": "Mighty Express: Train Trouble"
+ "platform": "NF",
+ "id": "81349243",
+ "url": "https://www.netflix.com/sa/title/81349243",
+ "type": "movie",
+ "title": {
+  "ar": "مايتي إكسبرس: مشاكل على السكّة",
+  "en": "Mighty Express: Train Trouble"
+ },
+ "description": {
+  "ar": "يحتال ثنائي مخادع على القطارات ويستولي على \"المحطة الرئيسية\"… فهل يستطيع \"فليكر\" استغلال مهاراته على القضبان لإنقاذ أصدقائه وإصلاح الموقف؟",
+  "en": "A sneaky duo has tricked the trains and taken over Mission Station! Can Flicker flex his skills on the tracks to rescue his friends and save the day?"
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQ0ufkXKW8ViTyvCat7XSEJkf5MuvCaDSmafBlKm0gBuUg_bmrqGgwEHqxgQmYQTyd-bF_rVPjlvOpXJnw6KJ9NrrcY-z8cRauCQsmvL3tNoYUVrkBmyBM8mPr42Yawq5L4nkA.jpg?r=a54",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSaTamgVd2wPdkDpLFk4o4kC0XEVZmd08hwLXlHHEKsUYv6b-rlvaYx0uA0W0Ph_zUYJQOUVw_VDJrJXSivLjyfoB2JFaVmz-sVl.jpg?r=06f",
+ "year": 2022,
+ "genres": [
+  "أطفال"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جاي هاتون"
   },
-  "description": {
-    "ar": "يحتال ثنائي مخادع على القطارات ويستولي على \"المحطة الرئيسية\"… فهل يستطيع \"فليكر\" استغلال مهاراته على القضبان لإنقاذ أصدقائه وإصلاح الموقف؟",
-    "en": "A sneaky duo has tricked the trains and taken over Mission Station! Can Flicker flex his skills on the tracks to rescue his friends and save the day?"
+  {
+   "name": "زوي هاتس"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQ0ufkXKW8ViTyvCat7XSEJkf5MuvCaDSmafBlKm0gBuUg_bmrqGgwEHqxgQmYQTyd-bF_rVPjlvOpXJnw6KJ9NrrcY-z8cRauCQsmvL3tNoYUVrkBmyBM8mPr42Yawq5L4nkA.jpg?r=a54",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أطفال"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جاي هاتون"
-    },
-    {
-      "name": "زوي هاتس"
-    },
-    {
-      "name": "ميشا كونتريراس"
-    },
-    {
-      "name": "ديلان شومبينغ"
-    },
-    {
-      "name": "تايلور نيثان"
-    },
-    {
-      "name": "ليو أورجل"
-    },
-    {
-      "name": "ميكيلا لوشي"
-    },
-    {
-      "name": "إيان هو"
-    },
-    {
-      "name": "أفين لافيفر"
-    },
-    {
-      "name": "أنيك أوبونسوين"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:03:23+00:00"
+  {
+   "name": "ميشا كونتريراس"
+  },
+  {
+   "name": "ديلان شومبينغ"
+  },
+  {
+   "name": "تايلور نيثان"
+  },
+  {
+   "name": "ليو أورجل"
+  },
+  {
+   "name": "ميكيلا لوشي"
+  },
+  {
+   "name": "إيان هو"
+  },
+  {
+   "name": "أفين لافيفر"
+  },
+  {
+   "name": "أنيك أوبونسوين"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كلينت بتلر",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:24:50+00:00"
 }

@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "80226233",
-  "url": "https://www.netflix.com/sa/title/80226233",
-  "type": "movie",
-  "title": {
-    "ar": "الشقيقان",
-    "en": "The Bros"
+ "platform": "NF",
+ "id": "80226233",
+ "url": "https://www.netflix.com/sa/title/80226233",
+ "type": "movie",
+ "title": {
+  "ar": "الشقيقان",
+  "en": "The Bros"
+ },
+ "description": {
+  "ar": "بعد جمع شملهما في مسقط رأسهما لحضور جنازة والدهما، يقابل شقيقان أنانيان امرأة غريبة الأطوار تشاركهما سرًا ضخمًا حيال عائلتهما.",
+  "en": "Reunited in their hometown for their father's funeral, two self-interested brothers meet a peculiar woman who shares a huge secret about their family."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaNeDPsZFyJxgM1271_AaCR9tY7-tckqK3ksrOcFanukyb-rmo_KFVgxqQX1VPEkAttyNXxmn04GmmRzyaAK2Q5FeKZxIMdWxiVv.jpg?r=c33",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZR5-pNQpINfnDFEcDjZHdeoQxG5tY3TxsR_e_UAXE5TiDKo1xfSZUOovcu4i6FGl43jj42eSz05ls4VxqMLa0loj1912S8vg9Lt.jpg?r=be1",
+ "year": 2017,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "لي دونغ-هوي"
   },
-  "description": {
-    "ar": "بعد جمع شملهما في مسقط رأسهما لحضور جنازة والدهما، يقابل شقيقان أنانيان امرأة غريبة الأطوار تشاركهما سرًا ضخمًا حيال عائلتهما.",
-    "en": "Reunited in their hometown for their father's funeral, two self-interested brothers meet a peculiar woman who shares a huge secret about their family."
+  {
+   "name": "دون لي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaNeDPsZFyJxgM1271_AaCR9tY7-tckqK3ksrOcFanukyb-rmo_KFVgxqQX1VPEkAttyNXxmn04GmmRzyaAK2Q5FeKZxIMdWxiVv.jpg?r=c33",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "لي دونغ-هوي"
-    },
-    {
-      "name": "دون لي"
-    },
-    {
-      "name": "لي هاني"
-    },
-    {
-      "name": "جو وو-جين"
-    },
-    {
-      "name": "سيو ياي جي"
-    },
-    {
-      "name": "سونغ يونغ-تشانغ"
-    },
-    {
-      "name": "جي تشانغ-ووك"
-    },
-    {
-      "name": "أوه مان-سوك"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:54:03+00:00"
+  {
+   "name": "لي هاني"
+  },
+  {
+   "name": "جو وو-جين"
+  },
+  {
+   "name": "سيو ياي جي"
+  },
+  {
+   "name": "سونغ يونغ-تشانغ"
+  },
+  {
+   "name": "جي تشانغ-ووك"
+  },
+  {
+   "name": "أوه مان-سوك"
+  }
+ ],
+ "crew": [
+  {
+   "name": "تشانغ يو-جيونغ",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:16:26+00:00"
 }

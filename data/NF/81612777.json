@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81612777",
-  "url": "https://www.netflix.com/sa/title/81612777",
-  "type": "movie",
-  "title": {
-    "ar": "انتكاسة",
-    "en": "Blowback"
+ "platform": "NF",
+ "id": "81612777",
+ "url": "https://www.netflix.com/sa/title/81612777",
+ "type": "movie",
+ "title": {
+  "ar": "انتكاسة",
+  "en": "Blowback"
+ },
+ "description": {
+  "ar": "عقب نجاته من هجوم مميت أثناء عملية سطو، يسعى لص مخضرم إلى الانتقام من فريقه وحبيبته لغدرهم به وتركه يصارع الموت.",
+  "en": "After surviving a deadly attack during a heist, a veteran thief seeks revenge on the crew and girlfriend who double-crossed him and left him to die."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABc2jBrcGVC-crX9Wu0K8xJDyaQeQGvjNkNKwQ0CzXksMXffXs8JiXjvRZVhP_jRVbY2I_IMcqjnhRaxg1JV0GjoijFpYNsf7LGUI.jpg?r=f28",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYgGVBXyLg8wesrgiDd2C8-5HyfJRuRRYjklxumrzCOZjmUf_56NtA8_IoQH3hzkWT_NGij2saTgFhmzosdc30dUP85k3shsPeb3.jpg?r=0fb",
+ "year": 2022,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "راندي كوتور"
   },
-  "description": {
-    "ar": "عقب نجاته من هجوم مميت أثناء عملية سطو، يسعى لص مخضرم إلى الانتقام من فريقه وحبيبته لغدرهم به وتركه يصارع الموت.",
-    "en": "After surviving a deadly attack during a heist, a veteran thief seeks revenge on the crew and girlfriend who double-crossed him and left him to die."
+  {
+   "name": "كام جيجنديت"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABc2jBrcGVC-crX9Wu0K8xJDyaQeQGvjNkNKwQ0CzXksMXffXs8JiXjvRZVhP_jRVbY2I_IMcqjnhRaxg1JV0GjoijFpYNsf7LGUI.jpg?r=f28",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "راندي كوتور"
-    },
-    {
-      "name": "كام جيجنديت"
-    },
-    {
-      "name": "لويس مانديلور"
-    },
-    {
-      "name": "كريس مار"
-    },
-    {
-      "name": "بينجامين أبيولا"
-    },
-    {
-      "name": "ميشيل بلايا"
-    },
-    {
-      "name": "تكساس باتل"
-    },
-    {
-      "name": "ريان إم شو"
-    },
-    {
-      "name": "رافاييل كابريرا"
-    },
-    {
-      "name": "إيغو ميكيتاس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:47:33+00:00"
+  {
+   "name": "لويس مانديلور"
+  },
+  {
+   "name": "كريس مار"
+  },
+  {
+   "name": "بينجامين أبيولا"
+  },
+  {
+   "name": "ميشيل بلايا"
+  },
+  {
+   "name": "تكساس باتل"
+  },
+  {
+   "name": "ريان إم شو"
+  },
+  {
+   "name": "رافاييل كابريرا"
+  },
+  {
+   "name": "إيغو ميكيتاس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "تيبور توكاتش",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:09:42+00:00"
 }

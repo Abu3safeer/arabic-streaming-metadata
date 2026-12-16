@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "81766345",
-  "url": "https://www.netflix.com/sa/title/81766345",
-  "type": "movie",
-  "title": {
-    "ar": "اقتحام آخر",
-    "en": "Breaking and Re-entering"
+ "platform": "NF",
+ "id": "81766345",
+ "url": "https://www.netflix.com/sa/title/81766345",
+ "type": "movie",
+ "title": {
+  "ar": "اقتحام آخر",
+  "en": "Breaking and Re-entering"
+ },
+ "description": {
+  "ar": "يتعرض فريق من اللصوص المحترفين للخيانة والخداع بعد تنفيذ عملية سطو على أحد البنوك، فيحاولون القيام بمهمة أكثر تحديًا… وهي إعادة الأموال التي سرقوها.",
+  "en": "Double-crossed after a bank heist, a team of professional thieves attempts an even more challenging mission: returning the money they stole."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABc3ERd3trMSN7hgzhGjvLPsQYd0oHITrfM1tLWd2_X4DOOCdwoYeXi6DfWDiLLyqEmlMk-5dUDuIWuGNiZfxvVvNOuvyfjPZUK03.jpg?r=130",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABSEAjkQwKAe2DW-IED1BBSThsMI_d2FMTxGttkW4mr_dodKyIJxJt8FnedxbmjdLZBKkx2PII8fqV8wowo9GYMCnvFjVUeyZsTWK.jpg?r=fff",
+ "year": 2024,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "تشين بو لين"
   },
-  "description": {
-    "ar": "يتعرض فريق من اللصوص المحترفين للخيانة والخداع بعد تنفيذ عملية سطو على أحد البنوك، فيحاولون القيام بمهمة أكثر تحديًا… وهي إعادة الأموال التي سرقوها.",
-    "en": "Double-crossed after a bank heist, a team of professional thieves attempts an even more challenging mission: returning the money they stole."
+  {
+   "name": "سيسيليا تشوي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABc3ERd3trMSN7hgzhGjvLPsQYd0oHITrfM1tLWd2_X4DOOCdwoYeXi6DfWDiLLyqEmlMk-5dUDuIWuGNiZfxvVvNOuvyfjPZUK03.jpg?r=130",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABSEAjkQwKAe2DW-IED1BBSThsMI_d2FMTxGttkW4mr_dodKyIJxJt8FnedxbmjdLZBKkx2PII8fqV8wowo9GYMCnvFjVUeyZsTWK.jpg?r=fff",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "تشين بو لين"
-    },
-    {
-      "name": "سيسيليا تشوي"
-    },
-    {
-      "name": "فريدريك لي"
-    },
-    {
-      "name": "كنت تساي"
-    },
-    {
-      "name": "جاي سي لين"
-    },
-    {
-      "name": "وو كانغ رين"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:41:27+00:00"
+  {
+   "name": "فريدريك لي"
+  },
+  {
+   "name": "كنت تساي"
+  },
+  {
+   "name": "جاي سي لين"
+  },
+  {
+   "name": "وو كانغ رين"
+  }
+ ],
+ "crew": [
+  {
+   "name": "دينغ لين وانغ",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:03:17+00:00"
 }

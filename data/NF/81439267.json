@@ -1,58 +1,79 @@
 {
-  "platform": "NF",
-  "id": "81439267",
-  "url": "https://www.netflix.com/sa/title/81439267",
-  "type": "movie",
-  "title": {
-    "ar": "النوم غير مسموح",
-    "en": "Deep"
+ "platform": "NF",
+ "id": "81439267",
+ "url": "https://www.netflix.com/sa/title/81439267",
+ "type": "movie",
+ "title": {
+  "ar": "النوم غير مسموح",
+  "en": "Deep"
+ },
+ "description": {
+  "ar": "يُستدرَج أربعة طلّاب في كليّة الطبّ يعانون من الأرق إلى تجربة في علم الأعصاب تخرج عن السيطرة… وعليهم إيجاد سبيل للنجاة قبل فوات الأوان.",
+  "en": "Four insomniac med school students are lured into a neuroscience experiment that spirals out of control — and must find a way out before it’s too late."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSDnwn6HICp3oyPe1QRwmuUW9kqCCcQIN9-NIGMY7dzI_WuhDf6rAq1u7vQ-9IxuvyLRBEfYYR_A64x1M5zPEkgWRYx_qkEkJS9xPmbvfl4n04oLi7mwQRQkgHkD6ODq_lzcFg.jpg?r=51e",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABdnxB2JYOnjr0Q5SQCyOaJEWWU6Wkihg3FMpg73E9zhDVZYzlKkoLLeKKaldNwpSeaI7caDuSaJfMafcnB95nm9LfvQcoMG9oy5F.jpg?r=6e7",
+ "year": 2021,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "بانيسارا ريكولسوراكان"
   },
-  "description": {
-    "ar": "يُستدرَج أربعة طلّاب في كليّة الطبّ يعانون من الأرق إلى تجربة في علم الأعصاب تخرج عن السيطرة… وعليهم إيجاد سبيل للنجاة قبل فوات الأوان.",
-    "en": "Four insomniac med school students are lured into a neuroscience experiment that spirals out of control — and must find a way out before it’s too late."
+  {
+   "name": "كاي ليرتسيتيكاي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSDnwn6HICp3oyPe1QRwmuUW9kqCCcQIN9-NIGMY7dzI_WuhDf6rAq1u7vQ-9IxuvyLRBEfYYR_A64x1M5zPEkgWRYx_qkEkJS9xPmbvfl4n04oLi7mwQRQkgHkD6ODq_lzcFg.jpg?r=51e",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "بانيسارا ريكولسوراكان"
-    },
-    {
-      "name": "كاي ليرتسيتيكاي"
-    },
-    {
-      "name": "سوباناري سوتافيجيتفونغ"
-    },
-    {
-      "name": "كريت جيراباتانانونغ"
-    },
-    {
-      "name": "واريسارا جيتبريداساكول"
-    },
-    {
-      "name": "دوجداو فادهاناباكورن"
-    },
-    {
-      "name": "كيم وادوب"
-    },
-    {
-      "name": "فيلاوان كامبيرات"
-    },
-    {
-      "name": "ونغساكورن راساميتات"
-    },
-    {
-      "name": "إلم تافورنسيري"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:34:59+00:00"
+  {
+   "name": "سوباناري سوتافيجيتفونغ"
+  },
+  {
+   "name": "كريت جيراباتانانونغ"
+  },
+  {
+   "name": "واريسارا جيتبريداساكول"
+  },
+  {
+   "name": "دوجداو فادهاناباكورن"
+  },
+  {
+   "name": "كيم وادوب"
+  },
+  {
+   "name": "فيلاوان كامبيرات"
+  },
+  {
+   "name": "ونغساكورن راساميتات"
+  },
+  {
+   "name": "إلم تافورنسيري"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سيتا ليكيتفانيكول",
+   "job": "Director"
+  },
+  {
+   "name": "جيتارين ريتاناسيريكيات",
+   "job": "Director"
+  },
+  {
+   "name": "إبيراك سامودكيتبيسون",
+   "job": "Director"
+  },
+  {
+   "name": "ثانابودي واويثيا",
+   "job": "Director"
+  },
+  {
+   "name": "أديريك واتاليلا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:56:03+00:00"
 }

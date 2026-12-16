@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "60003770",
-  "url": "https://www.netflix.com/sa/title/60003770",
-  "type": "movie",
-  "title": {
-    "ar": "البحث عن فورستر",
-    "en": "Finding Forrester"
+ "platform": "NF",
+ "id": "60003770",
+ "url": "https://www.netflix.com/sa/title/60003770",
+ "type": "movie",
+ "title": {
+  "ar": "البحث عن فورستر",
+  "en": "Finding Forrester"
+ },
+ "description": {
+  "ar": "عندما يلمس \"ويليام فورستر\" موهبة أدبية فذّة لدى نجم كرة سلة في المرحلة الثانوية، يقرر هذا الكاتب الحائز على جوائز ضمّ الشابّ تحت جناحيه.",
+  "en": "After recognizing a high school basketball star's exceptional writing talent, award-winning author William Forrester decides to mentor the youngster."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYo6pI2uxBJN6vkx3W0qOIBpiQi2XHzfjy2326V2lJ4ZuBscFw5XNexkVBwXrz2n7ak0Ry8-TvgaEJmwzqQhlCmIBKG8fDE3rwPmoL4GsWAIRi3nfPdzxDmqvE9c_U5o3vk-j_vy11KVUKiJ3uthBfbUi2dwCY2SJlMCGQhVP4MAFCr5FVxLvQEUY2nuXaiVcFCsTupeVcxc1nTYL8vFkxKfw7oBefNX1bVt4mTsCbRiS1LCr2EZ6eIrxtXUQhS44wMM50x64kHA-PvmH9vuDJ1m6MZF25HANCiZkOm7t8qTe1bDt4MhdKN8Xxs1vZ5Dt-26TVhBd8OljWA.jpg?r=663",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRTH-mY9F9dwMcnGa7xAn5kJY1lb6GXueJyJsIaDHvOPsTjBQz1UbWK7KoZ2TEg_51pJ7JY6Hy7J6s3cR7y-kvyfm-896nGF-YNL.jpg?r=3c9",
+ "year": 2000,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "شون كونري"
   },
-  "description": {
-    "ar": "عندما يلمس \"ويليام فورستر\" موهبة أدبية فذّة لدى نجم كرة سلة في المرحلة الثانوية، يقرر هذا الكاتب الحائز على جوائز ضمّ الشابّ تحت جناحيه.",
-    "en": "After recognizing a high school basketball star's exceptional writing talent, award-winning author William Forrester decides to mentor the youngster."
+  {
+   "name": "روب براون"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYo6pI2uxBJN6vkx3W0qOIBpiQi2XHzfjy2326V2lJ4ZuBscFw5XNexkVBwXrz2n7ak0Ry8-TvgaEJmwzqQhlCmIBKG8fDE3rwPmoL4GsWAIRi3nfPdzxDmqvE9c_U5o3vk-j_vy11KVUKiJ3uthBfbUi2dwCY2SJlMCGQhVP4MAFCr5FVxLvQEUY2nuXaiVcFCsTupeVcxc1nTYL8vFkxKfw7oBefNX1bVt4mTsCbRiS1LCr2EZ6eIrxtXUQhS44wMM50x64kHA-PvmH9vuDJ1m6MZF25HANCiZkOm7t8qTe1bDt4MhdKN8Xxs1vZ5Dt-26TVhBd8OljWA.jpg?r=663",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRTH-mY9F9dwMcnGa7xAn5kJY1lb6GXueJyJsIaDHvOPsTjBQz1UbWK7KoZ2TEg_51pJ7JY6Hy7J6s3cR7y-kvyfm-896nGF-YNL.jpg?r=3c9",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "شون كونري"
-    },
-    {
-      "name": "روب براون"
-    },
-    {
-      "name": "إف. موراي أبراهام"
-    },
-    {
-      "name": "آنا باكوين"
-    },
-    {
-      "name": "بوستا رايمز"
-    },
-    {
-      "name": "إبريل غريس"
-    },
-    {
-      "name": "مايكل بيت"
-    },
-    {
-      "name": "مايكل نوري"
-    },
-    {
-      "name": "ريتشارد إستون"
-    },
-    {
-      "name": "غلين فيتزجيرلد"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:34:17+00:00"
+  {
+   "name": "إف. موراي أبراهام"
+  },
+  {
+   "name": "آنا باكوين"
+  },
+  {
+   "name": "بوستا رايمز"
+  },
+  {
+   "name": "إبريل غريس"
+  },
+  {
+   "name": "مايكل بيت"
+  },
+  {
+   "name": "مايكل نوري"
+  },
+  {
+   "name": "ريتشارد إستون"
+  },
+  {
+   "name": "غلين فيتزجيرلد"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جاس فان سانت",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:55:12+00:00"
 }

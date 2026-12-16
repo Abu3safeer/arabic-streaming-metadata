@@ -1,37 +1,42 @@
 {
-  "platform": "NF",
-  "id": "81602430",
-  "url": "https://www.netflix.com/sa/title/81602430",
-  "type": "movie",
-  "title": {
-    "ar": "غودسي",
-    "en": "Godse"
+ "platform": "NF",
+ "id": "81602430",
+ "url": "https://www.netflix.com/sa/title/81602430",
+ "type": "movie",
+ "title": {
+  "ar": "غودسي",
+  "en": "Godse"
+ },
+ "description": {
+  "ar": "عندما يتم احتجاز عددٍ من المسؤولين الكبار كرهائن من قبل رجل يدعو نفسه \"غودسي\"، تتم الاستعانة بمحققة من الشرطة لتقود عملية التفاوض.",
+  "en": "When several high-profile officials are held hostage by a man who calls himself Godse, a police investigator is pulled in to lead a negotiation."
+ },
+ "poster": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeeF0kHRMwcQWNBFqgp_LBPEv0bUSr5T7AsjS5Z0JqO-e9SZ2xCXzwX1YyWxike4VgZ8ueZWOpTJCxTiuWELlzTlLIdPTauepk4d.jpg?r=8a7",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRHVwkrTuxZKKQ0mGFJrUkpNlNWq5-h7gfcMhdmhDpZZ88LjcsxlbZUQl5IzgzvmbuBwV6yegYqfJ-TR7URLFr3I_CGa3VZiTBQA.jpg?r=ad2",
+ "year": 2022,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ساتياديف"
   },
-  "description": {
-    "ar": "عندما يتم احتجاز عددٍ من المسؤولين الكبار كرهائن من قبل رجل يدعو نفسه \"غودسي\"، تتم الاستعانة بمحققة من الشرطة لتقود عملية التفاوض.",
-    "en": "When several high-profile officials are held hostage by a man who calls himself Godse, a police investigator is pulled in to lead a negotiation."
+  {
+   "name": "أيشواريا لاكشمي"
   },
-  "poster": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeeF0kHRMwcQWNBFqgp_LBPEv0bUSr5T7AsjS5Z0JqO-e9SZ2xCXzwX1YyWxike4VgZ8ueZWOpTJCxTiuWELlzTlLIdPTauepk4d.jpg?r=8a7",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABVPPv01tcHQbR1ANXxrJ-G6KQv6cEvc_Cd1v45aw5VVAl3OIQ3NGA5xzF5c8-Daaq2kWVnBB5v0gLGgegpaX5XgqvNfi3NfQd2Kt.jpg?r=cff",
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ساتياديف"
-    },
-    {
-      "name": "أيشواريا لاكشمي"
-    },
-    {
-      "name": "اديثيا مينون"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:09:00+00:00"
+  {
+   "name": "اديثيا مينون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "غوبي غانيش",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:30:37+00:00"
 }

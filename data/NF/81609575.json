@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81609575",
-  "url": "https://www.netflix.com/sa/title/81609575",
-  "type": "movie",
-  "title": {
-    "ar": "Jana 2022 (Tamil)‎",
-    "en": "Jana 2022 (Tamil)"
+ "platform": "NF",
+ "id": "81609575",
+ "url": "https://www.netflix.com/sa/title/81609575",
+ "type": "movie",
+ "title": {
+  "ar": "Jana 2022 (Tamil)‎",
+  "en": "Jana 2022 (Tamil)"
+ },
+ "description": {
+  "ar": "As a college professor's brutal murder sparks student unrest, a cop launches an investigation while a lawyer seeks justice in the courtroom.",
+  "en": "As a college professor's brutal murder sparks student unrest, a cop launches an investigation while a lawyer seeks justice in the courtroom."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbsnviBWPKIGe-jyXJNcztbe-p6R7dsUVFaoYPGCyvWNH1TTRyN0f-v4r_c2oBohf0xmt9Lgo2MKLAonvNwfzz3lOokrjAtDe3ff.jpg?r=d1f",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABdv6iuJKachs7977c4LAjdEfPCq2-URBbvsGKzqylYeUF0cjZIZXsppYb3sgmDxLNLNgnXs_f1juS-qK9vjqOlREB6ZGOmGRgNfw.jpg?r=74e",
+ "year": 2022,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "بريثفيراج سوكوماران"
   },
-  "description": {
-    "ar": "As a college professor's brutal murder sparks student unrest, a cop launches an investigation while a lawyer seeks justice in the courtroom.",
-    "en": "As a college professor's brutal murder sparks student unrest, a cop launches an investigation while a lawyer seeks justice in the courtroom."
+  {
+   "name": "سوراج فينجارامودو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbsnviBWPKIGe-jyXJNcztbe-p6R7dsUVFaoYPGCyvWNH1TTRyN0f-v4r_c2oBohf0xmt9Lgo2MKLAonvNwfzz3lOokrjAtDe3ff.jpg?r=d1f",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABdv6iuJKachs7977c4LAjdEfPCq2-URBbvsGKzqylYeUF0cjZIZXsppYb3sgmDxLNLNgnXs_f1juS-qK9vjqOlREB6ZGOmGRgNfw.jpg?r=74e",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "بريثفيراج سوكوماران"
-    },
-    {
-      "name": "سوراج فينجارامودو"
-    },
-    {
-      "name": "باسوباتي راج"
-    },
-    {
-      "name": "جي إم سوندار"
-    },
-    {
-      "name": "مامتا موهانداس"
-    },
-    {
-      "name": "شري ديفيا"
-    },
-    {
-      "name": "شاري"
-    },
-    {
-      "name": "بريانكا ناير"
-    },
-    {
-      "name": "فيشنافي فينوغوبال"
-    },
-    {
-      "name": "فينسي ألوشياس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:40:00+00:00"
+  {
+   "name": "باسوباتي راج"
+  },
+  {
+   "name": "جي إم سوندار"
+  },
+  {
+   "name": "مامتا موهانداس"
+  },
+  {
+   "name": "شري ديفيا"
+  },
+  {
+   "name": "شاري"
+  },
+  {
+   "name": "بريانكا ناير"
+  },
+  {
+   "name": "فيشنافي فينوغوبال"
+  },
+  {
+   "name": "فينسي ألوشياس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ديجو جوزيه أنطوني",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:01:32+00:00"
 }

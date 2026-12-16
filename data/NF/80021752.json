@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "80021752",
-  "url": "https://www.netflix.com/sa/title/80021752",
-  "type": "movie",
-  "title": {
-    "ar": "ليلة دامية",
-    "en": "Run All Night"
+ "platform": "NF",
+ "id": "80021752",
+ "url": "https://www.netflix.com/sa/title/80021752",
+ "type": "movie",
+ "title": {
+  "ar": "ليلة دامية",
+  "en": "Run All Night"
+ },
+ "description": {
+  "ar": "يضطر قاتل محترف متقاعد إلى الهروب مع ابنه الذي باعدت بينهما السنين، حين يطاردهما زعيم عصابة غاضب يسعى إلى الثأر لفرد عزيز من عائلته.",
+  "en": "A retired hitman and his estranged son must go on the run to survive when a vengeful mob boss blames them for the death of a beloved family member."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYvRjuHc25h8F73bkWLH_FP3ZEz7aLvjhwkK6bJd_xfV7VuWH_mGbgD2uaSFGSIutSshbWbhIY7QZPkXChuN9OoYzuv8UIytFVLC.jpg?r=d56",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQZ-PvlPP6L7iHtXbmp9GYkAOn2Tofh0pL9mAdaGl2DQbN8iGkW7D251AiT6OzRcMUPu1c5x71zqzckKbJubV1gyftgCP2HdEmzV.jpg?r=22a",
+ "year": 2015,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ليام نيسون"
   },
-  "description": {
-    "ar": "يضطر قاتل محترف متقاعد إلى الهروب مع ابنه الذي باعدت بينهما السنين، حين يطاردهما زعيم عصابة غاضب يسعى إلى الثأر لفرد عزيز من عائلته.",
-    "en": "A retired hitman and his estranged son must go on the run to survive when a vengeful mob boss blames them for the death of a beloved family member."
+  {
+   "name": "إد هاريس"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYvRjuHc25h8F73bkWLH_FP3ZEz7aLvjhwkK6bJd_xfV7VuWH_mGbgD2uaSFGSIutSshbWbhIY7QZPkXChuN9OoYzuv8UIytFVLC.jpg?r=d56",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQZ-PvlPP6L7iHtXbmp9GYkAOn2Tofh0pL9mAdaGl2DQbN8iGkW7D251AiT6OzRcMUPu1c5x71zqzckKbJubV1gyftgCP2HdEmzV.jpg?r=22a",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ليام نيسون"
-    },
-    {
-      "name": "إد هاريس"
-    },
-    {
-      "name": "جويل كينمان"
-    },
-    {
-      "name": "بويد هولبروك"
-    },
-    {
-      "name": "بروس ماكجيل"
-    },
-    {
-      "name": "جينيسيس رودريغيز"
-    },
-    {
-      "name": "فينسنت دونوفريو"
-    },
-    {
-      "name": "لويس سميث"
-    },
-    {
-      "name": "كومون"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:41:42+00:00"
+  {
+   "name": "جويل كينمان"
+  },
+  {
+   "name": "بويد هولبروك"
+  },
+  {
+   "name": "بروس ماكجيل"
+  },
+  {
+   "name": "جينيسيس رودريغيز"
+  },
+  {
+   "name": "فينسنت دونوفريو"
+  },
+  {
+   "name": "لويس سميث"
+  },
+  {
+   "name": "كومون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جاومي كوليت سيرا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:03:28+00:00"
 }

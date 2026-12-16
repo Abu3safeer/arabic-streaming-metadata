@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "60033314",
-  "url": "https://www.netflix.com/sa/title/60033314",
-  "type": "movie",
-  "title": {
-    "ar": "صائد الأحياء",
-    "en": "Taking Lives"
+ "platform": "NF",
+ "id": "60033314",
+ "url": "https://www.netflix.com/sa/title/60033314",
+ "type": "movie",
+ "title": {
+  "ar": "صائد الأحياء",
+  "en": "Taking Lives"
+ },
+ "description": {
+  "ar": "تُكلّف \"ايليانا سكوت\"، وهي محلّلة في مكتب التحقيقات الفيدرالي، بمساعدة الشرطة في بحثها المستميت عن قاتل متسلسل ينتحل هويّات ضحاياه.",
+  "en": "FBI profiler Illeana Scott is recruited to assist the police in their desperate search for a serial killer who assumes the identities of his victims."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRTmwhh8AWDjFrm9Uwv2wdOTwMTAtrQkVVRCjbS8ha_Yk0NyI6uWUwdl5U9zYrRZ8OOk3bq7YV5l1NFfyw_8xawihrBzfzcJJvI6.jpg?r=5f5",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUinj_4-OVmyY1A8Sc02skxjV5h4ORp7EPDk17k0jHwZdqOtw-Eg6vx2NFiynCALg7h2NgfzDbOQoS8FRL5clK7Qq65WSC6qd3Ac.jpg?r=c64",
+ "year": 2004,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أنجلينا جولي"
   },
-  "description": {
-    "ar": "تُكلّف \"ايليانا سكوت\"، وهي محلّلة في مكتب التحقيقات الفيدرالي، بمساعدة الشرطة في بحثها المستميت عن قاتل متسلسل ينتحل هويّات ضحاياه.",
-    "en": "FBI profiler Illeana Scott is recruited to assist the police in their desperate search for a serial killer who assumes the identities of his victims."
+  {
+   "name": "إيثان هوك"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRTmwhh8AWDjFrm9Uwv2wdOTwMTAtrQkVVRCjbS8ha_Yk0NyI6uWUwdl5U9zYrRZ8OOk3bq7YV5l1NFfyw_8xawihrBzfzcJJvI6.jpg?r=5f5",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUinj_4-OVmyY1A8Sc02skxjV5h4ORp7EPDk17k0jHwZdqOtw-Eg6vx2NFiynCALg7h2NgfzDbOQoS8FRL5clK7Qq65WSC6qd3Ac.jpg?r=c64",
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أنجلينا جولي"
-    },
-    {
-      "name": "إيثان هوك"
-    },
-    {
-      "name": "كيفر ساذرلاند"
-    },
-    {
-      "name": "جينا رولاندز"
-    },
-    {
-      "name": "أوليفييه مارتينيز"
-    },
-    {
-      "name": "شيكي كاريو"
-    },
-    {
-      "name": "جان-هيوز أنغليد"
-    },
-    {
-      "name": "بول دانو"
-    },
-    {
-      "name": "جستن تشاتوين"
-    },
-    {
-      "name": "أندريه لاكوست"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:08:31+00:00"
+  {
+   "name": "كيفر ساذرلاند"
+  },
+  {
+   "name": "جينا رولاندز"
+  },
+  {
+   "name": "أوليفييه مارتينيز"
+  },
+  {
+   "name": "شيكي كاريو"
+  },
+  {
+   "name": "جان-هيوز أنغليد"
+  },
+  {
+   "name": "بول دانو"
+  },
+  {
+   "name": "جستن تشاتوين"
+  },
+  {
+   "name": "أندريه لاكوست"
+  }
+ ],
+ "crew": [
+  {
+   "name": "دي جيه كاروسو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:30:12+00:00"
 }

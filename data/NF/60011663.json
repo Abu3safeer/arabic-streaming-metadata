@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "60011663",
-  "url": "https://www.netflix.com/sa/title/60011663",
-  "type": "movie",
-  "title": {
-    "ar": "The Godfather: Part II",
-    "en": "The Godfather: Part II"
+ "platform": "NF",
+ "id": "60011663",
+ "url": "https://www.netflix.com/sa/title/60011663",
+ "type": "movie",
+ "title": {
+  "ar": "The Godfather: Part II",
+  "en": "The Godfather: Part II"
+ },
+ "description": {
+  "ar": "يوسّع \"مايكل كورليوني\" إمبراطورية العائلة الإجرامية بلا هوادة وسط ذكريات من الماضي حول رحلة صعود والده \"فيتو\"، من كونه يتيمًا من \"صقلية\" إلى أن يصبح الأب الروحي لمدينة \"نيويورك\".",
+  "en": "Michael Corleone ruthlessly expands the family's criminal empire amid flashbacks of his father Vito's rise from Sicilian orphan to New York godfather."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVUCe0MvHUk65KiWv2z0Mdd743gybJAdbkZYF8ae092KhKp7CE6ozgaQjXB7tNZ-of1N_APRm4ODfks5H8GaBiJ-ElpatU0QB7zC.jpg?r=02b",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABeyegvIQREr-XZa3jKGjeRU3FIpYnG3p_yuZ51OkUMn5ZQACPfd7G8bvRLZTKTJoxKHmfP1UcR0JqzpHJ1OGb37TdMt7lzWUTCWw.jpg?r=7e4",
+ "year": 1974,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "آل باتشينو"
   },
-  "description": {
-    "ar": "يوسّع \"مايكل كورليوني\" إمبراطورية العائلة الإجرامية بلا هوادة وسط ذكريات من الماضي حول رحلة صعود والده \"فيتو\"، من كونه يتيمًا من \"صقلية\" إلى أن يصبح الأب الروحي لمدينة \"نيويورك\".",
-    "en": "Michael Corleone ruthlessly expands the family's criminal empire amid flashbacks of his father Vito's rise from Sicilian orphan to New York godfather."
+  {
+   "name": "روبرت دوفال"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVUCe0MvHUk65KiWv2z0Mdd743gybJAdbkZYF8ae092KhKp7CE6ozgaQjXB7tNZ-of1N_APRm4ODfks5H8GaBiJ-ElpatU0QB7zC.jpg?r=02b",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABeyegvIQREr-XZa3jKGjeRU3FIpYnG3p_yuZ51OkUMn5ZQACPfd7G8bvRLZTKTJoxKHmfP1UcR0JqzpHJ1OGb37TdMt7lzWUTCWw.jpg?r=7e4",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "آل باتشينو"
-    },
-    {
-      "name": "روبرت دوفال"
-    },
-    {
-      "name": "ديان كيتون"
-    },
-    {
-      "name": "روبرت دي نيرو"
-    },
-    {
-      "name": "جون كازالي"
-    },
-    {
-      "name": "تاليا شير"
-    },
-    {
-      "name": "لي ستراسبرغ"
-    },
-    {
-      "name": "مايكل في. جازو"
-    },
-    {
-      "name": "جي دي سبرادلين"
-    },
-    {
-      "name": "ريتشارد برايت"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:55:43+00:00"
+  {
+   "name": "ديان كيتون"
+  },
+  {
+   "name": "روبرت دي نيرو"
+  },
+  {
+   "name": "جون كازالي"
+  },
+  {
+   "name": "تاليا شير"
+  },
+  {
+   "name": "لي ستراسبرغ"
+  },
+  {
+   "name": "مايكل في. جازو"
+  },
+  {
+   "name": "جي دي سبرادلين"
+  },
+  {
+   "name": "ريتشارد برايت"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فرانسيس فورد كوبولا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:17:35+00:00"
 }

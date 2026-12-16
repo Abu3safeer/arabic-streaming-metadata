@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81046147",
-  "url": "https://www.netflix.com/sa/title/81046147",
-  "type": "movie",
-  "title": {
-    "ar": "تمويل بالصدفة",
-    "en": "Bankrolled"
+ "platform": "NF",
+ "id": "81046147",
+ "url": "https://www.netflix.com/sa/title/81046147",
+ "type": "movie",
+ "title": {
+  "ar": "تمويل بالصدفة",
+  "en": "Bankrolled"
+ },
+ "description": {
+  "ar": "ينتشي صديقان مقرّبان من جيل الألفية يعيشان بلا هدف، ويروّجان لتطبيق عدالة اجتماعية جديد وجريء يحصد الملايين… فيتعيّن عليهما ابتكاره فعليًّا.",
+  "en": "Two directionless millennial bros get high and pitch a bold new social justice app that raises millions. Then they have to come up with the app."
+ },
+ "poster": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeiA-3As4FFnxo-ZUj3o-l0-t5TZ2moUiEYSHrGCJyAV5MWNb0Jlj_GTKvIezqIPMyP6cUAogoGDgJE4d5nCGr9ywgisrqebUIYQkmEh3isuhQT1sYozI2-mhUCvuQmWU4MlHA.jpg?r=5ad",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZETBnAw8GkKAZ1erRjBZdT4ZLFz7gI_xeooL6uUYTmNrlKNxk2DYI2rOV4q2CAmUmmDHV-SP2FAE2DrGIq6x0-4AI4W1ip44Wwd.jpg?r=d31",
+ "year": 2021,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ألدو إيسكالانتي"
   },
-  "description": {
-    "ar": "ينتشي صديقان مقرّبان من جيل الألفية يعيشان بلا هدف، ويروّجان لتطبيق عدالة اجتماعية جديد وجريء يحصد الملايين… فيتعيّن عليهما ابتكاره فعليًّا.",
-    "en": "Two directionless millennial bros get high and pitch a bold new social justice app that raises millions. Then they have to come up with the app."
+  {
+   "name": "ريكاردو بولانكو"
   },
-  "poster": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeiA-3As4FFnxo-ZUj3o-l0-t5TZ2moUiEYSHrGCJyAV5MWNb0Jlj_GTKvIezqIPMyP6cUAogoGDgJE4d5nCGr9ywgisrqebUIYQkmEh3isuhQT1sYozI2-mhUCvuQmWU4MlHA.jpg?r=5ad",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZETBnAw8GkKAZ1erRjBZdT4ZLFz7gI_xeooL6uUYTmNrlKNxk2DYI2rOV4q2CAmUmmDHV-SP2FAE2DrGIq6x0-4AI4W1ip44Wwd.jpg?r=d31",
-  "year": 2021,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ألدو إيسكالانتي"
-    },
-    {
-      "name": "ريكاردو بولانكو"
-    },
-    {
-      "name": "ناتاليا تيليس"
-    },
-    {
-      "name": "فابريتسيو سانتيني"
-    },
-    {
-      "name": "سيوجو بارك"
-    },
-    {
-      "name": "ماريا تشاكون"
-    },
-    {
-      "name": "أيوسيبي غامبا"
-    },
-    {
-      "name": "سيباستيان سوريتا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:06:27+00:00"
+  {
+   "name": "ناتاليا تيليس"
+  },
+  {
+   "name": "فابريتسيو سانتيني"
+  },
+  {
+   "name": "سيوجو بارك"
+  },
+  {
+   "name": "ماريا تشاكون"
+  },
+  {
+   "name": "أيوسيبي غامبا"
+  },
+  {
+   "name": "سيباستيان سوريتا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ماركوس بوكاي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:27:56+00:00"
 }

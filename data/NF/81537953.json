@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81537953",
-  "url": "https://www.netflix.com/sa/title/81537953",
-  "type": "movie",
-  "title": {
-    "ar": "Darlings",
-    "en": "Darlings"
+ "platform": "NF",
+ "id": "81537953",
+ "url": "https://www.netflix.com/sa/title/81537953",
+ "type": "movie",
+ "title": {
+  "ar": "Darlings",
+  "en": "Darlings"
+ },
+ "description": {
+  "ar": "تأمل \"بادرو\" أن ينصلح زوجها المتقلّب بتوقّفه عن الشراب. ولكن حين يتمادى في غضبه، تسعى هي ووالدتها بجرأة للانتقام… وإن كان ذلك بطريقة خرقاء.",
+  "en": "Badru hopes her volatile husband will reform if he stops drinking. But when his rage goes too far, she and her mom boldly, albeit clumsily, seek revenge."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRttMm0ZLNlvgLTM1xbq2e6LeEw6W6KSLBWvc0fD-PSXapgIw5Mm_Lf-fv4PRoUF_S5_P0Oap8J0WZBFbRxQqplBtknnDc3DQ9EUni3neAarxbRBIIGNSjG2tiVBpz0rCVthNA.jpg?r=98c",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQ73Hu2TgtriuGPjn4qywhuSBlqYi3NlvBk0GgIgJL4_PZSLEk_ZUfkrXWfBLHVpzGQU0j2a0lgXiMi5VPajHN6o_mVeNXTVIeuX.jpg?r=db7",
+ "year": 2022,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "عليا بهات"
   },
-  "description": {
-    "ar": "تأمل \"بادرو\" أن ينصلح زوجها المتقلّب بتوقّفه عن الشراب. ولكن حين يتمادى في غضبه، تسعى هي ووالدتها بجرأة للانتقام… وإن كان ذلك بطريقة خرقاء.",
-    "en": "Badru hopes her volatile husband will reform if he stops drinking. But when his rage goes too far, she and her mom boldly, albeit clumsily, seek revenge."
+  {
+   "name": "شيفالي شاه"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRttMm0ZLNlvgLTM1xbq2e6LeEw6W6KSLBWvc0fD-PSXapgIw5Mm_Lf-fv4PRoUF_S5_P0Oap8J0WZBFbRxQqplBtknnDc3DQ9EUni3neAarxbRBIIGNSjG2tiVBpz0rCVthNA.jpg?r=98c",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQ73Hu2TgtriuGPjn4qywhuSBlqYi3NlvBk0GgIgJL4_PZSLEk_ZUfkrXWfBLHVpzGQU0j2a0lgXiMi5VPajHN6o_mVeNXTVIeuX.jpg?r=db7",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "عليا بهات"
-    },
-    {
-      "name": "شيفالي شاه"
-    },
-    {
-      "name": "فيجاي فارما"
-    },
-    {
-      "name": "روشان ماثيو"
-    },
-    {
-      "name": "راجيش شارما"
-    },
-    {
-      "name": "فيجاي موريا"
-    },
-    {
-      "name": "كيران كارماركار"
-    },
-    {
-      "name": "بوجا سواروب"
-    },
-    {
-      "name": "سانتوش جوفيكار"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:36:53+00:00"
+  {
+   "name": "فيجاي فارما"
+  },
+  {
+   "name": "روشان ماثيو"
+  },
+  {
+   "name": "راجيش شارما"
+  },
+  {
+   "name": "فيجاي موريا"
+  },
+  {
+   "name": "كيران كارماركار"
+  },
+  {
+   "name": "بوجا سواروب"
+  },
+  {
+   "name": "سانتوش جوفيكار"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جاسميت رين",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:58:21+00:00"
 }

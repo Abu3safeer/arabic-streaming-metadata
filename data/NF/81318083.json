@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81318083",
-  "url": "https://www.netflix.com/sa/title/81318083",
-  "type": "movie",
-  "title": {
-    "ar": "حكاية لال سين تشادا",
-    "en": "Laal Singh Chaddha"
+ "platform": "NF",
+ "id": "81318083",
+ "url": "https://www.netflix.com/sa/title/81318083",
+ "type": "movie",
+ "title": {
+  "ar": "حكاية لال سين تشادا",
+  "en": "Laal Singh Chaddha"
+ },
+ "description": {
+  "ar": "يسرد رجل متفائل للغاية قصة رحلته عبر محطات الحياة والحب ونقاط التحوّل الفارقة في التاريخ الهندي… مستوحًى من فيلم Forrest Gump لعام 1994.",
+  "en": "An earnestly optimistic man recounts his journey through life, love and momentous milestones in Indian history. Adapted from 1994's \"Forrest Gump.\""
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdhgYX4wWyE0aI2dbYowmtmU_yqQfPa64p1PaR5gnzfp3zbTtXjjlNHyQRHLXxtT3akT3SzDKSXZaBvbpOa7rWePxCj_eZZodfYI.jpg?r=19e",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABT1tJd2IZ14o1F5FUpFTfesET4-6hT4GWIrOcMPfJDAev598HLxpJmypy3qy1t18fblCvomVHNnYcVNtZ2mmFdGV8W3gvAV_QKde.jpg?r=cf2",
+ "year": 2022,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "عامر خان"
   },
-  "description": {
-    "ar": "يسرد رجل متفائل للغاية قصة رحلته عبر محطات الحياة والحب ونقاط التحوّل الفارقة في التاريخ الهندي… مستوحًى من فيلم Forrest Gump لعام 1994.",
-    "en": "An earnestly optimistic man recounts his journey through life, love and momentous milestones in Indian history. Adapted from 1994's \"Forrest Gump.\""
+  {
+   "name": "كارينا كابور"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdhgYX4wWyE0aI2dbYowmtmU_yqQfPa64p1PaR5gnzfp3zbTtXjjlNHyQRHLXxtT3akT3SzDKSXZaBvbpOa7rWePxCj_eZZodfYI.jpg?r=19e",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABT1tJd2IZ14o1F5FUpFTfesET4-6hT4GWIrOcMPfJDAev598HLxpJmypy3qy1t18fblCvomVHNnYcVNtZ2mmFdGV8W3gvAV_QKde.jpg?r=cf2",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "عامر خان"
-    },
-    {
-      "name": "كارينا كابور"
-    },
-    {
-      "name": "ناغا تشايتانيا أكينيني"
-    },
-    {
-      "name": "منى سينغ"
-    },
-    {
-      "name": "ماناف فيج"
-    },
-    {
-      "name": "كاميني كوشال"
-    },
-    {
-      "name": "أحمد بن عمر"
-    },
-    {
-      "name": "حفصة أشرف"
-    },
-    {
-      "name": "روهان سينغ"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:45:30+00:00"
+  {
+   "name": "ناغا تشايتانيا أكينيني"
+  },
+  {
+   "name": "منى سينغ"
+  },
+  {
+   "name": "ماناف فيج"
+  },
+  {
+   "name": "كاميني كوشال"
+  },
+  {
+   "name": "أحمد بن عمر"
+  },
+  {
+   "name": "حفصة أشرف"
+  },
+  {
+   "name": "روهان سينغ"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أدفيت تشاندان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:07:52+00:00"
 }

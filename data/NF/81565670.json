@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81565670",
-  "url": "https://www.netflix.com/sa/title/81565670",
-  "type": "movie",
-  "title": {
-    "ar": "زفاف مسلح",
-    "en": "Shotgun Wedding"
+ "platform": "NF",
+ "id": "81565670",
+ "url": "https://www.netflix.com/sa/title/81565670",
+ "type": "movie",
+ "title": {
+  "ar": "زفاف مسلح",
+  "en": "Shotgun Wedding"
+ },
+ "description": {
+  "ar": "يتعين على عروس وعريس، لا يكفّان عن الشجار على أتفه التفاصيل، أن يطويا خلافاتهما جانبًا ويتحدا حين يقتحم قراصنة حفل زفافهما المقام في إحدى الوجهات الفاخرة ويحتجزون الضيوف كرهائن.",
+  "en": "A bickering bride and groom need to set their problems aside and join together when pirates take the guests at their lavish destination wedding hostage."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABU8TuZKSzVcZZPs49gsfbc-_US6Ao5TdyG4wT2TaYDQn6Q13H-LhYriagKkbMWCq8AipM8O81U6Zj_AoeOvHXtPS_P91j29Gka6C.jpg?r=5f8",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUtn0zTvgEBD5X7yr32iuZKwSu7AuWNwaFTcTngTVbqXR1ZoGNOc2sAUky8ZZr1PtVUX9oeFFaaeTJ63_NaiuWG6lMLW6W7aohu4.jpg?r=544",
+ "year": 2022,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جينيفر لوبيز"
   },
-  "description": {
-    "ar": "يتعين على عروس وعريس، لا يكفّان عن الشجار على أتفه التفاصيل، أن يطويا خلافاتهما جانبًا ويتحدا حين يقتحم قراصنة حفل زفافهما المقام في إحدى الوجهات الفاخرة ويحتجزون الضيوف كرهائن.",
-    "en": "A bickering bride and groom need to set their problems aside and join together when pirates take the guests at their lavish destination wedding hostage."
+  {
+   "name": "جوش دوهامل"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABU8TuZKSzVcZZPs49gsfbc-_US6Ao5TdyG4wT2TaYDQn6Q13H-LhYriagKkbMWCq8AipM8O81U6Zj_AoeOvHXtPS_P91j29Gka6C.jpg?r=5f8",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جينيفر لوبيز"
-    },
-    {
-      "name": "جوش دوهامل"
-    },
-    {
-      "name": "ليني كرافيتز"
-    },
-    {
-      "name": "جينيفر كوليدج"
-    },
-    {
-      "name": "سونيا براغا"
-    },
-    {
-      "name": "شيش مارين"
-    },
-    {
-      "name": "ستيف كولتر"
-    },
-    {
-      "name": "دارسي كاردين"
-    },
-    {
-      "name": "كالي هيرنانديز"
-    },
-    {
-      "name": "ديسمين بورخس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:58:49+00:00"
+  {
+   "name": "ليني كرافيتز"
+  },
+  {
+   "name": "جينيفر كوليدج"
+  },
+  {
+   "name": "سونيا براغا"
+  },
+  {
+   "name": "شيش مارين"
+  },
+  {
+   "name": "ستيف كولتر"
+  },
+  {
+   "name": "دارسي كاردين"
+  },
+  {
+   "name": "كالي هيرنانديز"
+  },
+  {
+   "name": "ديسمين بورخس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جيسون مور",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:20:39+00:00"
 }

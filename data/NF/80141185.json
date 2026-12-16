@@ -1,40 +1,45 @@
 {
-  "platform": "NF",
-  "id": "80141185",
-  "url": "https://www.netflix.com/sa/title/80141185",
-  "type": "movie",
-  "title": {
-    "ar": "عشاقنا",
-    "en": "Our Lovers"
+ "platform": "NF",
+ "id": "80141185",
+ "url": "https://www.netflix.com/sa/title/80141185",
+ "type": "movie",
+ "title": {
+  "ar": "عشاقنا",
+  "en": "Our Lovers"
+ },
+ "description": {
+  "ar": "يبدأ رجل تعيس مواعدة امرأة يقابلها في متجر لبيع الكتب، لكن لا تتعدى علاقتهما حدود المتجر... ودون أن يعرفا أي شيء عن بعضهما البعض.",
+  "en": "A love-challenged man and a woman he meets at a bookshop bar begin dating, but only at the shop -- and without knowing anything about each other."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaom3S_i-0wa8gXhO0ntrNnFmnyYYINO-rlj3xN0sq4HGjDtQsq86XOjH7qEBleC568aOEj6qNwtUsihOgtyQUUXpWKY6HFosjoU.jpg?r=cde",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABWqnE_Mt30kdFQFatw34mtu8O4P-E9bNyZksLycpO2qzQ1eL2KQ_dBIhmFt70ERHaaLMN4WZefmoPbOQgevw212g2xzR_QSiaNR9.jpg?r=fc4",
+ "year": 2016,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "إدواردو نورييغا"
   },
-  "description": {
-    "ar": "يبدأ رجل تعيس مواعدة امرأة يقابلها في متجر لبيع الكتب، لكن لا تتعدى علاقتهما حدود المتجر... ودون أن يعرفا أي شيء عن بعضهما البعض.",
-    "en": "A love-challenged man and a woman he meets at a bookshop bar begin dating, but only at the shop -- and without knowing anything about each other."
+  {
+   "name": "ميشيل جينير"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaom3S_i-0wa8gXhO0ntrNnFmnyYYINO-rlj3xN0sq4HGjDtQsq86XOjH7qEBleC568aOEj6qNwtUsihOgtyQUUXpWKY6HFosjoU.jpg?r=cde",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABWqnE_Mt30kdFQFatw34mtu8O4P-E9bNyZksLycpO2qzQ1eL2KQ_dBIhmFt70ERHaaLMN4WZefmoPbOQgevw212g2xzR_QSiaNR9.jpg?r=fc4",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "إدواردو نورييغا"
-    },
-    {
-      "name": "ميشيل جينير"
-    },
-    {
-      "name": "فيليه مارتينيز"
-    },
-    {
-      "name": "أمايا سالامانكا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:48:58+00:00"
+  {
+   "name": "فيليه مارتينيز"
+  },
+  {
+   "name": "أمايا سالامانكا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ميغيل أنجيل لاماتا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:11:33+00:00"
 }

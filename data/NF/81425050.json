@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81425050",
-  "url": "https://www.netflix.com/sa/title/81425050",
-  "type": "movie",
-  "title": {
-    "ar": "Devotion",
-    "en": "Devotion"
+ "platform": "NF",
+ "id": "81425050",
+ "url": "https://www.netflix.com/sa/title/81425050",
+ "type": "movie",
+ "title": {
+  "ar": "Devotion",
+  "en": "Devotion"
+ },
+ "description": {
+  "ar": "ينسج الطيار البحري الرائد صاحب البشرة السوداء \"جيسي إل براون\" مع مساعده \"توم هادنر\" رابطًا مصيريًّا وهما يحلّقان معًا في قلب الخطر خلال الحرب الكورية.",
+  "en": "Trailblazing Black Naval aviator Jesse L. Brown forges a life-and-death bond with wingman Tom Hudner as they fly into danger during the Korean War."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWDren9UW0qQ8Akh-3edUulY9gCLFy8uSxIZWYnHGfvku2CWLFJ03h_v6XLTJac0qTmqtrK1boghWN-Oc15qelwxXiGH9XCHTz_m.jpg?r=0bd",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWqhCs3vIfPXpjgYIFua3-bRzG1jG5CzYwWn78V4eAfoSQIPfrer5PegxWGU7u2P1o19O5Ezo9FTrpHxIWJG2LgYxERRuJWUZK2C.jpg?r=129",
+ "year": 2022,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جوناثان ميجورز"
   },
-  "description": {
-    "ar": "ينسج الطيار البحري الرائد صاحب البشرة السوداء \"جيسي إل براون\" مع مساعده \"توم هادنر\" رابطًا مصيريًّا وهما يحلّقان معًا في قلب الخطر خلال الحرب الكورية.",
-    "en": "Trailblazing Black Naval aviator Jesse L. Brown forges a life-and-death bond with wingman Tom Hudner as they fly into danger during the Korean War."
+  {
+   "name": "غلين باول"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWDren9UW0qQ8Akh-3edUulY9gCLFy8uSxIZWYnHGfvku2CWLFJ03h_v6XLTJac0qTmqtrK1boghWN-Oc15qelwxXiGH9XCHTz_m.jpg?r=0bd",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABXh7IN0MHyzONvOsCVVGQ2IRTiEo3js5fzd1JPiJRIRRxhvXnkBFn24PZDcOKQLS65SCOvWbAygZ7W9DgkT0eoh5ZGJD22lkCxzm.jpg?r=6e7",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جوناثان ميجورز"
-    },
-    {
-      "name": "غلين باول"
-    },
-    {
-      "name": "كريستينا جاكسون"
-    },
-    {
-      "name": "دارين كاغاسوف"
-    },
-    {
-      "name": "جو جوناس"
-    },
-    {
-      "name": "سبينسر نيفل"
-    },
-    {
-      "name": "نيك هارغروف"
-    },
-    {
-      "name": "بون بلات"
-    },
-    {
-      "name": "تاد لاكينبيل"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:28:21+00:00"
+  {
+   "name": "كريستينا جاكسون"
+  },
+  {
+   "name": "دارين كاغاسوف"
+  },
+  {
+   "name": "جو جوناس"
+  },
+  {
+   "name": "سبينسر نيفل"
+  },
+  {
+   "name": "نيك هارغروف"
+  },
+  {
+   "name": "بون بلات"
+  },
+  {
+   "name": "تاد لاكينبيل"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جيه دي ديلارد",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:48:58+00:00"
 }

@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81626533",
-  "url": "https://www.netflix.com/sa/title/81626533",
-  "type": "movie",
-  "title": {
-    "ar": "القلب القاسي 2",
-    "en": "Jigarthanda DoubleX"
+ "platform": "NF",
+ "id": "81626533",
+ "url": "https://www.netflix.com/sa/title/81626533",
+ "type": "movie",
+ "title": {
+  "ar": "القلب القاسي 2",
+  "en": "Jigarthanda DoubleX"
+ },
+ "description": {
+  "ar": "إبان سبعينيات القرن الماضي، يتعاون مخرج أفلام غير متوقع مع رجل عصابات مشهور شغوف بأفلام الغرب الأمريكي، ويحلم بأن يصبح نجمًا.",
+  "en": "In the 1970s, an unlikely filmmaker teams up with a notorious gangster with a passion for Hollywood Westerns and dreams of being a star."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTTvs4DVM91WNgDn6mGj9IW5rMWT0MUjAHPTWuypBbndZ0MPukLkZyZHnI7xT-c1k2S3s9cuKDicoHNNWQGQf1eASfm5flCaQt6P.jpg?r=539",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABe_NNhYMw1Z29OFP976LVXrd2htTCZcmahg67wyu83RKY7sG02BhUB-cEak2WNA1izfIcsGjbJEwHKmZiPXkRivYgTwUmzO8dCxM.jpg?r=17b",
+ "year": 2023,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "راغهافا لورانس"
   },
-  "description": {
-    "ar": "إبان سبعينيات القرن الماضي، يتعاون مخرج أفلام غير متوقع مع رجل عصابات مشهور شغوف بأفلام الغرب الأمريكي، ويحلم بأن يصبح نجمًا.",
-    "en": "In the 1970s, an unlikely filmmaker teams up with a notorious gangster with a passion for Hollywood Westerns and dreams of being a star."
+  {
+   "name": "إس جاي سوريا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTTvs4DVM91WNgDn6mGj9IW5rMWT0MUjAHPTWuypBbndZ0MPukLkZyZHnI7xT-c1k2S3s9cuKDicoHNNWQGQf1eASfm5flCaQt6P.jpg?r=539",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABe_NNhYMw1Z29OFP976LVXrd2htTCZcmahg67wyu83RKY7sG02BhUB-cEak2WNA1izfIcsGjbJEwHKmZiPXkRivYgTwUmzO8dCxM.jpg?r=17b",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "راغهافا لورانس"
-    },
-    {
-      "name": "إس جاي سوريا"
-    },
-    {
-      "name": "نيميشا ساجايان"
-    },
-    {
-      "name": "إيلفارسو"
-    },
-    {
-      "name": "نافين تشاندرا"
-    },
-    {
-      "name": "ساثيان"
-    },
-    {
-      "name": "سانتشانا ناتراجن"
-    },
-    {
-      "name": "شاين توم تشاكو"
-    },
-    {
-      "name": "أرافيند أكاش"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:03:18+00:00"
+  {
+   "name": "نيميشا ساجايان"
+  },
+  {
+   "name": "إيلفارسو"
+  },
+  {
+   "name": "نافين تشاندرا"
+  },
+  {
+   "name": "ساثيان"
+  },
+  {
+   "name": "سانتشانا ناتراجن"
+  },
+  {
+   "name": "شاين توم تشاكو"
+  },
+  {
+   "name": "أرافيند أكاش"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كارتيك سوباراج",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:24:38+00:00"
 }

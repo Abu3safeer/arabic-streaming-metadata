@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "70052215",
-  "url": "https://www.netflix.com/sa/title/70052215",
-  "type": "movie",
-  "title": {
-    "ar": "فيلق الصلب",
-    "en": "The Hard Corps"
+ "platform": "NF",
+ "id": "70052215",
+ "url": "https://www.netflix.com/sa/title/70052215",
+ "type": "movie",
+ "title": {
+  "ar": "فيلق الصلب",
+  "en": "The Hard Corps"
+ },
+ "description": {
+  "ar": "تتعاقد \"تمارا\" مع جندي سابق في القوات الخاصة لحماية شقيقها، الملاكم الذي أصبح رجل أعمال، من قطب موسيقي ناقم يسعى لانتقام عنيف.",
+  "en": "Tamara hires a Special Forces veteran to protect her boxer-turned-businessman brother from a vengeful music mogul who's seeking violent revenge."
+ },
+ "poster": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcf7EqPNxxp_gvdAdTdtnXhx4xjoZvarV3DEYIhAML4C_Kn59C2ECQmWkbaouDlbR7ee13C5PouwIfihUvjHCER7MBat5IroNYpA.jpg?r=148",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfrb_WFTx4SeVLjufMxQdJ8Jwx4xtNqxPcjvMrPyl_fAPhxkpAc1lT4lcqXUz1pzFsi9_Djvw_MaDeyDt9RVOmC1vl7yqM6e8FrU.jpg?r=dc0",
+ "year": 2006,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جون كلود فان دام"
   },
-  "description": {
-    "ar": "تتعاقد \"تمارا\" مع جندي سابق في القوات الخاصة لحماية شقيقها، الملاكم الذي أصبح رجل أعمال، من قطب موسيقي ناقم يسعى لانتقام عنيف.",
-    "en": "Tamara hires a Special Forces veteran to protect her boxer-turned-businessman brother from a vengeful music mogul who's seeking violent revenge."
+  {
+   "name": "فيفيكا أ. فوكس"
   },
-  "poster": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcf7EqPNxxp_gvdAdTdtnXhx4xjoZvarV3DEYIhAML4C_Kn59C2ECQmWkbaouDlbR7ee13C5PouwIfihUvjHCER7MBat5IroNYpA.jpg?r=148",
-  "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfrb_WFTx4SeVLjufMxQdJ8Jwx4xtNqxPcjvMrPyl_fAPhxkpAc1lT4lcqXUz1pzFsi9_Djvw_MaDeyDt9RVOmC1vl7yqM6e8FrU.jpg?r=dc0",
-  "year": 2026,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جون كلود فان دام"
-    },
-    {
-      "name": "فيفيكا أ. فوكس"
-    },
-    {
-      "name": "رزاق أدوتي"
-    },
-    {
-      "name": "بيتر براينت"
-    },
-    {
-      "name": "دورون بيل"
-    },
-    {
-      "name": "فيف ليكوك"
-    },
-    {
-      "name": "جوليان كريستوفر"
-    },
-    {
-      "name": "رون سيلمور"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T13:16:23+00:00"
+  {
+   "name": "رزاق أدوتي"
+  },
+  {
+   "name": "بيتر براينت"
+  },
+  {
+   "name": "دورون بيل"
+  },
+  {
+   "name": "فيف ليكوك"
+  },
+  {
+   "name": "جوليان كريستوفر"
+  },
+  {
+   "name": "رون سيلمور"
+  }
+ ],
+ "crew": [
+  {
+   "name": "شيلدون ليتيتش",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:38:23+00:00"
 }

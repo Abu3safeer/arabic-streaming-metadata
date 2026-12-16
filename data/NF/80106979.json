@@ -1,31 +1,36 @@
 {
- "platform": "NF",
- "id": "80106979",
- "url": "https://www.netflix.com/sa/title/80106979",
- "type": "movie",
- "title": {
-  "ar": "Jim Jefferies: Freedumb",
-  "en": "Jim Jefferies: Freedumb"
- },
- "description": {
-  "ar": "في هذه الكوميديا الساخرة من Netflix؛ حيث يطلق \"جيم جيفريز\" فكاهاته الساخرة أمام جمهور غصت بهم القاعة في \"ناشفيل\" بولاية تينيسي.",
-  "en": "Returning for a second Netflix comedy special, Jim Jefferies unleashes his famously ferocious black humor to a packed house in Nashville, Tennessee."
- },
- "poster": null,
- "backdrop": null,
- "year": null,
- "genres": [
-  "أعمال كوميدية"
- ],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
- "cast": [
-  {
-   "name": "جيم جيفريز"
-  }
- ],
- "crew": [],
- "source": "netflix-web+graphql",
- "fetched_at": "2026-12-15T07:46:16+00:00"
+  "platform": "NF",
+  "id": "80106979",
+  "url": "https://www.netflix.com/sa/title/80106979",
+  "type": "movie",
+  "title": {
+    "ar": "Jim Jefferies: Freedumb",
+    "en": "Jim Jefferies: Freedumb"
+  },
+  "description": {
+    "ar": "في هذه الكوميديا الساخرة من Netflix؛ حيث يطلق \"جيم جيفريز\" فكاهاته الساخرة أمام جمهور غصت بهم القاعة في \"ناشفيل\" بولاية تينيسي.",
+    "en": "Returning for a second Netflix comedy special, Jim Jefferies unleashes his famously ferocious black humor to a packed house in Nashville, Tennessee."
+  },
+  "poster": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABW4HFzP3KkHaZoY2FIzhwgTUSR1_hzWWprD8v6c4VR5y5iqBSr5Gg6y54dFBk__WdNNxfyYMg2q3UysvDDse2g5m7Aah0HGxu_wTXzepWuT76GRNx9ETd0p72zCX5mkUHh7eTA.jpg?r=0b9",
+  "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABfqatHr4C5ze0h30V13ZSFwLNvsKiKdO1UGJBDGjHkWMw63zlySZSkRqujbFec1krHD5R0bkPYq0fOzrnAk4y95x56U-jgfxqxki.jpg?r=581",
+  "year": 2016,
+  "genres": [
+    "أعمال كوميدية"
+  ],
+  "seasons_count": null,
+  "episodes_count": null,
+  "seasons": [],
+  "cast": [
+    {
+      "name": "جيم جيفريز"
+    }
+  ],
+  "crew": [
+    {
+      "name": "ريان بوليتو",
+      "job": "Director"
+    }
+  ],
+  "source": "netflix-web+graphql",
+  "fetched_at": "2026-12-16T16:08:47+00:00"
 }

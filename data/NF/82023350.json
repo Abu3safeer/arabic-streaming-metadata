@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "82023350",
-  "url": "https://www.netflix.com/sa/title/82023350",
-  "type": "movie",
-  "title": {
-    "ar": "ألفا",
-    "en": "Alpha"
+ "platform": "NF",
+ "id": "82023350",
+ "url": "https://www.netflix.com/sa/title/82023350",
+ "type": "movie",
+ "title": {
+  "ar": "ألفا",
+  "en": "Alpha"
+ },
+ "description": {
+  "ar": "بعد طفولة شكّلتها التجارب العسكرية، تنطلق قاتلة مأجورة من النخبة لتعقّب من يقفون وراءها، إلا أنها تجد نفسها في مواجهة ماضٍ لم تعرفه يومًا.",
+  "en": "After enduring military experiments as a child, an elite assassin hunts those responsible, only to confront a past she never knew."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSkRxhKZAFvb1NFOxj19abVlGAoESuO_x5iG74gSlk3L3yIqoO13oZswFBNknfn9l27CddbeIoDycxY-p0GrBL3qo8LDWfuex88n.jpg?r=6f5",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSflRAndTyTIou2SJq3u2oaBARdn4yQRVSMbsJEJnmb-mmP3N9pOKAK9FpOi9RKNmuzhd-_wct6ZRU2CpCQLTEsGVXKcQLLnt1gi.jpg?r=b35",
+ "year": 2026,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "عليا بهات"
   },
-  "description": {
-    "ar": "بعد طفولة شكّلتها التجارب العسكرية، تنطلق قاتلة مأجورة من النخبة لتعقّب من يقفون وراءها، إلا أنها تجد نفسها في مواجهة ماضٍ لم تعرفه يومًا.",
-    "en": "After enduring military experiments as a child, an elite assassin hunts those responsible, only to confront a past she never knew."
+  {
+   "name": "شارفاري واغ"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSkRxhKZAFvb1NFOxj19abVlGAoESuO_x5iG74gSlk3L3yIqoO13oZswFBNknfn9l27CddbeIoDycxY-p0GrBL3qo8LDWfuex88n.jpg?r=6f5",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSflRAndTyTIou2SJq3u2oaBARdn4yQRVSMbsJEJnmb-mmP3N9pOKAK9FpOi9RKNmuzhd-_wct6ZRU2CpCQLTEsGVXKcQLLnt1gi.jpg?r=b35",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "عليا بهات"
-    },
-    {
-      "name": "شارفاري واغ"
-    },
-    {
-      "name": "أنيل كابور"
-    },
-    {
-      "name": "بوبي ديول"
-    },
-    {
-      "name": "ديبياندو باتاشاريا"
-    },
-    {
-      "name": "ديا ميرزا"
-    },
-    {
-      "name": "فيشال كاتبال"
-    },
-    {
-      "name": "بافلين غوجرال"
-    },
-    {
-      "name": "ديغفيجاي ساوانت"
-    },
-    {
-      "name": "سانغاي تشيلتريم"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:02:01+00:00"
+  {
+   "name": "أنيل كابور"
+  },
+  {
+   "name": "بوبي ديول"
+  },
+  {
+   "name": "ديبياندو باتاشاريا"
+  },
+  {
+   "name": "ديا ميرزا"
+  },
+  {
+   "name": "فيشال كاتبال"
+  },
+  {
+   "name": "بافلين غوجرال"
+  },
+  {
+   "name": "ديغفيجاي ساوانت"
+  },
+  {
+   "name": "سانغاي تشيلتريم"
+  }
+ ],
+ "crew": [
+  {
+   "name": "شيف راويل",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:23:27+00:00"
 }

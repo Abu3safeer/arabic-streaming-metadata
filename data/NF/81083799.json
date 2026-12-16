@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81083799",
-  "url": "https://www.netflix.com/sa/title/81083799",
-  "type": "movie",
-  "title": {
-    "ar": "الأم",
-    "en": "Ma"
+ "platform": "NF",
+ "id": "81083799",
+ "url": "https://www.netflix.com/sa/title/81083799",
+ "type": "movie",
+ "title": {
+  "ar": "الأم",
+  "en": "Ma"
+ },
+ "description": {
+  "ar": "توافق امرأة على شراء الكحول لمجموعة من المراهقين وتعرض عليهم الاحتفال في قبو منزلها… ولكن سرعان ما يتحوّل ترحيبها إلى هوس جنوني وفزع مروّع.",
+  "en": "A woman agrees to buy alcohol for a group of teens and offers them her basement to party in. But her hospitality soon turns into obsession — and terror."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSlB1IiWSYl17voiMPvMaeOktHUklLgQOYFHy3JrcGFqyX6aHLX5qyvZbbHPaVoZ90j8oH69Tk7IF_AzxkzAy0WKrbfFYtOgRioM.jpg?r=6a7",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRl_SL8EFEDAa-jSZcEJTOwDE_xfxm85IygzuwSj1h5t_N6fuWIPW7NQtynQ73N2ZeLsHi-CfHFx7ruyMECabgMOLujbPAj-cFR5.jpg?r=e97",
+ "year": 2019,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "اوكتافيا سبنسر"
   },
-  "description": {
-    "ar": "توافق امرأة على شراء الكحول لمجموعة من المراهقين وتعرض عليهم الاحتفال في قبو منزلها… ولكن سرعان ما يتحوّل ترحيبها إلى هوس جنوني وفزع مروّع.",
-    "en": "A woman agrees to buy alcohol for a group of teens and offers them her basement to party in. But her hospitality soon turns into obsession — and terror."
+  {
+   "name": "ديانا سيلفرز"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSlB1IiWSYl17voiMPvMaeOktHUklLgQOYFHy3JrcGFqyX6aHLX5qyvZbbHPaVoZ90j8oH69Tk7IF_AzxkzAy0WKrbfFYtOgRioM.jpg?r=6a7",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRl_SL8EFEDAa-jSZcEJTOwDE_xfxm85IygzuwSj1h5t_N6fuWIPW7NQtynQ73N2ZeLsHi-CfHFx7ruyMECabgMOLujbPAj-cFR5.jpg?r=e97",
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "اوكتافيا سبنسر"
-    },
-    {
-      "name": "ديانا سيلفرز"
-    },
-    {
-      "name": "جوليت لويس"
-    },
-    {
-      "name": "مكالي ميلر"
-    },
-    {
-      "name": "كوري فوغيلمانيس"
-    },
-    {
-      "name": "جياني باولو"
-    },
-    {
-      "name": "دانتي براون"
-    },
-    {
-      "name": "تانييل ويفيرز"
-    },
-    {
-      "name": "دومينيك بورجيس"
-    },
-    {
-      "name": "هيذر ماري بيت"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:39:57+00:00"
+  {
+   "name": "جوليت لويس"
+  },
+  {
+   "name": "مكالي ميلر"
+  },
+  {
+   "name": "كوري فوغيلمانيس"
+  },
+  {
+   "name": "جياني باولو"
+  },
+  {
+   "name": "دانتي براون"
+  },
+  {
+   "name": "تانييل ويفيرز"
+  },
+  {
+   "name": "دومينيك بورجيس"
+  },
+  {
+   "name": "هيذر ماري بيت"
+  }
+ ],
+ "crew": [
+  {
+   "name": "تيت تايلور",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:01:30+00:00"
 }

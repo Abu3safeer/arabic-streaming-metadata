@@ -1,31 +1,44 @@
 {
-  "platform": "NF",
-  "id": "81758402",
-  "url": "https://www.netflix.com/sa/title/81758402",
-  "type": "movie",
-  "title": {
-    "ar": "بودولسكي",
-    "en": "Poldi"
+ "platform": "NF",
+ "id": "81758402",
+ "url": "https://www.netflix.com/sa/title/81758402",
+ "type": "movie",
+ "title": {
+  "ar": "بودولسكي",
+  "en": "Poldi"
+ },
+ "description": {
+  "ar": "لاعب كرة قدم ورائد أعمال وبطل مجتمعي أصيل... إنه محبوب الجماهير \"لزكاس بودولسكي\"، الذي يطل عبر هذا الوثائقي المتعمق ليتأمل في ملامح رحلته وما يخبئه له المستقبل.",
+  "en": "Footballer, entrepreneur, fan favorite and true community hero — Lukas Podolski reflects on his journey and what comes next in this intimate documentary."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUCABmAFCTd3ll7FAarWJdQJ5VCD11NEoHQ4LQMj2uFdaiTcqRecPXRsAEliZ0GhDE9kRVPVe7Cpju66qM9-Ic05X9HSLPcllTOUGKGLWaxp3MGMlrirc6RtSeRzd62IC9EkvQ.jpg?r=15a",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSsa53EUuWGRNSLQbOjagpa40mljmDUWMazXe4D8vXRY09e0oHLvwYkzIM_3a6UGySN70_oa_fPzDvsc28Euwf2gXesuyx5KaPus.jpg?r=bca",
+ "year": 2026,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "لوكاس بودولسكي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "نيكولاس بيرزي جيل",
+   "job": "Director"
   },
-  "description": {
-    "ar": "لاعب كرة قدم ورائد أعمال وبطل مجتمعي أصيل... إنه محبوب الجماهير \"لزكاس بودولسكي\"، الذي يطل عبر هذا الوثائقي المتعمق ليتأمل في ملامح رحلته وما يخبئه له المستقبل.",
-    "en": "Footballer, entrepreneur, fan favorite and true community hero — Lukas Podolski reflects on his journey and what comes next in this intimate documentary."
+  {
+   "name": "سيموني شيلينغر",
+   "job": "Director"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUCABmAFCTd3ll7FAarWJdQJ5VCD11NEoHQ4LQMj2uFdaiTcqRecPXRsAEliZ0GhDE9kRVPVe7Cpju66qM9-Ic05X9HSLPcllTOUGKGLWaxp3MGMlrirc6RtSeRzd62IC9EkvQ.jpg?r=15a",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSsa53EUuWGRNSLQbOjagpa40mljmDUWMazXe4D8vXRY09e0oHLvwYkzIM_3a6UGySN70_oa_fPzDvsc28Euwf2gXesuyx5KaPus.jpg?r=bca",
-  "year": 2026,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "لوكاس بودولسكي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:04:17+00:00"
+  {
+   "name": "كاي سير",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:25:53+00:00"
 }

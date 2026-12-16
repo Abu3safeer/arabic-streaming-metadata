@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81215184",
-  "url": "https://www.netflix.com/sa/title/81215184",
-  "type": "movie",
-  "title": {
-    "ar": "مرآتي، مرآتي",
-    "en": "Mirror, Mirror"
+ "platform": "NF",
+ "id": "81215184",
+ "url": "https://www.netflix.com/sa/title/81215184",
+ "type": "movie",
+ "title": {
+  "ar": "مرآتي، مرآتي",
+  "en": "Mirror, Mirror"
+ },
+ "description": {
+  "ar": "يصارع موظفون في شركة مستحضرات تجميل رغباتهم الشخصية من خلال الجدال مع انعكاس صورهم في المرآة، وذلك قبيل حفل الذكرى السنوية لشركتهم.",
+  "en": "Employees at a cosmetics firm grapple with their respective desires by arguing with themselves in the mirror, ahead of their company's anniversary party."
+ },
+ "poster": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABc3M7bcrED0rDnWBAFlPM9aEwvYvloa2szTovEGI5IS9eOu5TwmUPY1fwouZVc34-cRC6ZDnJtB3GgIOIT5lYwWWZD9HdkODRMctlXDC3LUEeV5HIU1sQ4TUTe7wgBFfEGk3EQ.jpg?r=ee1",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABeN2b4AGCsgUE07BxExH760_AuSH6UdZYGZ2OVJBsGZcmdrFVVWbhosBY2jukW-sTBLR3RAqKc6aJCikGloK54Yg4Bp-_WkS-1Vm.jpg?r=a04",
+ "year": 2022,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "مالينا ألتيريو"
   },
-  "description": {
-    "ar": "يصارع موظفون في شركة مستحضرات تجميل رغباتهم الشخصية من خلال الجدال مع انعكاس صورهم في المرآة، وذلك قبيل حفل الذكرى السنوية لشركتهم.",
-    "en": "Employees at a cosmetics firm grapple with their respective desires by arguing with themselves in the mirror, ahead of their company's anniversary party."
+  {
+   "name": "سانتي ميان"
   },
-  "poster": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABc3M7bcrED0rDnWBAFlPM9aEwvYvloa2szTovEGI5IS9eOu5TwmUPY1fwouZVc34-cRC6ZDnJtB3GgIOIT5lYwWWZD9HdkODRMctlXDC3LUEeV5HIU1sQ4TUTe7wgBFfEGk3EQ.jpg?r=ee1",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "مالينا ألتيريو"
-    },
-    {
-      "name": "سانتي ميان"
-    },
-    {
-      "name": "ناتاليا دي مولينا"
-    },
-    {
-      "name": "كارلوس ارسيس"
-    },
-    {
-      "name": "كارلوس بارديم"
-    },
-    {
-      "name": "بيتسي تورنيز"
-    },
-    {
-      "name": "توني أكوستا"
-    },
-    {
-      "name": "ماريا أدانيز"
-    },
-    {
-      "name": "فيرونيكا فورك"
-    },
-    {
-      "name": "لوليس ليون"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:08:19+00:00"
+  {
+   "name": "ناتاليا دي مولينا"
+  },
+  {
+   "name": "كارلوس ارسيس"
+  },
+  {
+   "name": "كارلوس بارديم"
+  },
+  {
+   "name": "بيتسي تورنيز"
+  },
+  {
+   "name": "توني أكوستا"
+  },
+  {
+   "name": "ماريا أدانيز"
+  },
+  {
+   "name": "فيرونيكا فورك"
+  },
+  {
+   "name": "لوليس ليون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مارك كرويت",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:29:57+00:00"
 }

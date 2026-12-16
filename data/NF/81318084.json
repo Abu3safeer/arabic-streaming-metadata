@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81318084",
-  "url": "https://www.netflix.com/sa/title/81318084",
-  "type": "movie",
-  "title": {
-    "ar": "أحسنتِ يا حبيبتي",
-    "en": "Shabaash Mithu (Hindi)"
+ "platform": "NF",
+ "id": "81318084",
+ "url": "https://www.netflix.com/sa/title/81318084",
+ "type": "movie",
+ "title": {
+  "ar": "أحسنتِ يا حبيبتي",
+  "en": "Shabaash Mithu (Hindi)"
+ },
+ "description": {
+  "ar": "من طفلة معجزة إلى كابتن ريادية، تخوض أيقونة الرياضة \"ميتالي راج\" غمار عالم الكريكيت الاحترافي بحلوه ومرّه في هذه الدراما عن بلوغ سنّ الرشد.",
+  "en": "From child prodigy to trailblazing captain, sports icon Mithali Raj navigates the highs and lows of professional cricket in this coming-of-age drama."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcTwW9sDsh3nJDCNT8g6azuaXCH4YUSQq3hoaf1pOTVKC3TcHbQnxIu0lvxJXERoe_c_UorDdDgGK2zzajtj0H2i0Z66cYI9-NHH.jpg?r=5d3",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABeYoOVrR7sOBc0gRGB4yIHaRRDiSLXZbCzj_V9EOVLllS1uzQ3_vUcOjRem_OF9RzsGPHk5quDeKKO4ZtOUBbl8WIDNsovsNlG7l.jpg?r=cad",
+ "year": 2022,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "تابسي بانو"
   },
-  "description": {
-    "ar": "من طفلة معجزة إلى كابتن ريادية، تخوض أيقونة الرياضة \"ميتالي راج\" غمار عالم الكريكيت الاحترافي بحلوه ومرّه في هذه الدراما عن بلوغ سنّ الرشد.",
-    "en": "From child prodigy to trailblazing captain, sports icon Mithali Raj navigates the highs and lows of professional cricket in this coming-of-age drama."
+  {
+   "name": "فيجاي راز"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcTwW9sDsh3nJDCNT8g6azuaXCH4YUSQq3hoaf1pOTVKC3TcHbQnxIu0lvxJXERoe_c_UorDdDgGK2zzajtj0H2i0Z66cYI9-NHH.jpg?r=5d3",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABeYoOVrR7sOBc0gRGB4yIHaRRDiSLXZbCzj_V9EOVLllS1uzQ3_vUcOjRem_OF9RzsGPHk5quDeKKO4ZtOUBbl8WIDNsovsNlG7l.jpg?r=cad",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "تابسي بانو"
-    },
-    {
-      "name": "فيجاي راز"
-    },
-    {
-      "name": "غيتا أغراويل شارما"
-    },
-    {
-      "name": "إينايات فيرما"
-    },
-    {
-      "name": "كاستوري جاغنام"
-    },
-    {
-      "name": "ممتاز سوركار"
-    },
-    {
-      "name": "شيلبي مارواها"
-    },
-    {
-      "name": "شامبا ماندال"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:45:30+00:00"
+  {
+   "name": "غيتا أغراويل شارما"
+  },
+  {
+   "name": "إينايات فيرما"
+  },
+  {
+   "name": "كاستوري جاغنام"
+  },
+  {
+   "name": "ممتاز سوركار"
+  },
+  {
+   "name": "شيلبي مارواها"
+  },
+  {
+   "name": "شامبا ماندال"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سيرجيت موكارجي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:07:54+00:00"
 }

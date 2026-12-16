@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81730408",
-  "url": "https://www.netflix.com/sa/title/81730408",
-  "type": "movie",
-  "title": {
-    "ar": "منطقة البنجاب المتوحشة",
-    "en": "Wild Wild Punjab"
+ "platform": "NF",
+ "id": "81730408",
+ "url": "https://www.netflix.com/sa/title/81730408",
+ "type": "movie",
+ "title": {
+  "ar": "منطقة البنجاب المتوحشة",
+  "en": "Wild Wild Punjab"
+ },
+ "description": {
+  "ar": "يخوض أربعة أصدقاء رحلة برّية عبر \"البنجاب\" لمساعدة أحدهم على نسيان حبيبته السابقة… لكنهم سرعان ما يجرّون أذيال الخيبة.",
+  "en": "Four friends road-trip across Punjab to help one of them get over an ex-girlfriend, but are quickly caught in a fiasco like no other."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXV9GDEXpbAVcAfzt960Cnz2Tpr0rIzL3g7J6mJ2BypztJAcZp31a1GgQ0E-5-Ek9TV8ZIJE_n331y2hnL_bH6GcxuSlir7Wq6m_p8KJN6Xvq4_wP5JMuXaUYDfjfu4TA7WrXg.jpg?r=319",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbGDkeAENaU8-3eZivgYmNK4rIzUCfHfE298w84MJSMMxEnU3oKK8C9SKKdZ88eZ8bTZComtdMDr9HCsM3dc-Az6KmskEOV-nDPs.jpg?r=6cd",
+ "year": 2024,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "فارون شارما"
   },
-  "description": {
-    "ar": "يخوض أربعة أصدقاء رحلة برّية عبر \"البنجاب\" لمساعدة أحدهم على نسيان حبيبته السابقة… لكنهم سرعان ما يجرّون أذيال الخيبة.",
-    "en": "Four friends road-trip across Punjab to help one of them get over an ex-girlfriend, but are quickly caught in a fiasco like no other."
+  {
+   "name": "سوني سينغ"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXV9GDEXpbAVcAfzt960Cnz2Tpr0rIzL3g7J6mJ2BypztJAcZp31a1GgQ0E-5-Ek9TV8ZIJE_n331y2hnL_bH6GcxuSlir7Wq6m_p8KJN6Xvq4_wP5JMuXaUYDfjfu4TA7WrXg.jpg?r=319",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbGDkeAENaU8-3eZivgYmNK4rIzUCfHfE298w84MJSMMxEnU3oKK8C9SKKdZ88eZ8bTZComtdMDr9HCsM3dc-Az6KmskEOV-nDPs.jpg?r=6cd",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "فارون شارما"
-    },
-    {
-      "name": "سوني سينغ"
-    },
-    {
-      "name": "مانجوت سينغ"
-    },
-    {
-      "name": "جاسي غيل"
-    },
-    {
-      "name": "باتراليكا"
-    },
-    {
-      "name": "إيشيتا راج"
-    },
-    {
-      "name": "راجيش شارما"
-    },
-    {
-      "name": "غوبال دات"
-    },
-    {
-      "name": "ساميول جون"
-    },
-    {
-      "name": "أنجوم باترا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:42:26+00:00"
+  {
+   "name": "مانجوت سينغ"
+  },
+  {
+   "name": "جاسي غيل"
+  },
+  {
+   "name": "باتراليكا"
+  },
+  {
+   "name": "إيشيتا راج"
+  },
+  {
+   "name": "راجيش شارما"
+  },
+  {
+   "name": "غوبال دات"
+  },
+  {
+   "name": "ساميول جون"
+  },
+  {
+   "name": "أنجوم باترا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سيماربريت سينغ",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:04:28+00:00"
 }

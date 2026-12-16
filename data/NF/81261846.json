@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81261846",
-  "url": "https://www.netflix.com/sa/title/81261846",
-  "type": "movie",
-  "title": {
-    "ar": "ثماني عشرة هديّة",
-    "en": "18 Presents"
+ "platform": "NF",
+ "id": "81261846",
+ "url": "https://www.netflix.com/sa/title/81261846",
+ "type": "movie",
+ "title": {
+  "ar": "ثماني عشرة هديّة",
+  "en": "18 Presents"
+ },
+ "description": {
+  "ar": "تترك أمّ حُبلى مصابة بسرطان قاتل ثماني عشرة هدية تمسّ الوجدان لابنتها التي لم تولد بعد، فتتلقّى واحدة مع كل عيد ميلاد حتى تصبح أنثى ناضجة.",
+  "en": "A pregnant mother with terminal cancer leaves behind 18 sentimental gifts for her unborn daughter to receive every birthday until she reaches womanhood."
+ },
+ "poster": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABV4XbQpWsySajCJHyjRaa9VJy6cdp5M90AHWzYf1HlzCFTzIQXPXbDoCk4gKhGceCVv-YA9Wvr-STBKXV0amziKn0bIj2EFr9aP0Nqfl3dBI9taxYeJ4mxFrMZql1TQeqVn1vg.jpg?r=d1c",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfpLZ_upChWfcD8B9NeUpGhpPGvqvkRjd1iY82VwrJ1EYRQ6txvM7pFf4doAwomXBLZJIkcsTNtR098nF0QuwBqXUfRyNd07nMBO.jpg?r=160",
+ "year": 2020,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "فيتوريا بوتشيني"
   },
-  "description": {
-    "ar": "تترك أمّ حُبلى مصابة بسرطان قاتل ثماني عشرة هدية تمسّ الوجدان لابنتها التي لم تولد بعد، فتتلقّى واحدة مع كل عيد ميلاد حتى تصبح أنثى ناضجة.",
-    "en": "A pregnant mother with terminal cancer leaves behind 18 sentimental gifts for her unborn daughter to receive every birthday until she reaches womanhood."
+  {
+   "name": "بينيديتا بوركارولي"
   },
-  "poster": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABV4XbQpWsySajCJHyjRaa9VJy6cdp5M90AHWzYf1HlzCFTzIQXPXbDoCk4gKhGceCVv-YA9Wvr-STBKXV0amziKn0bIj2EFr9aP0Nqfl3dBI9taxYeJ4mxFrMZql1TQeqVn1vg.jpg?r=d1c",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "فيتوريا بوتشيني"
-    },
-    {
-      "name": "بينيديتا بوركارولي"
-    },
-    {
-      "name": "إدواردو ليو"
-    },
-    {
-      "name": "سارا لاتزارو"
-    },
-    {
-      "name": "ماركو ميسيري"
-    },
-    {
-      "name": "بيتي بيدراتسي"
-    },
-    {
-      "name": "أليساندرو جالوكوستا"
-    },
-    {
-      "name": "فيليبو جيلي"
-    },
-    {
-      "name": "جاكومو روسيللي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:37:04+00:00"
+  {
+   "name": "إدواردو ليو"
+  },
+  {
+   "name": "سارا لاتزارو"
+  },
+  {
+   "name": "ماركو ميسيري"
+  },
+  {
+   "name": "بيتي بيدراتسي"
+  },
+  {
+   "name": "أليساندرو جالوكوستا"
+  },
+  {
+   "name": "فيليبو جيلي"
+  },
+  {
+   "name": "جاكومو روسيللي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فرانشيسكو أماتو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:58:33+00:00"
 }

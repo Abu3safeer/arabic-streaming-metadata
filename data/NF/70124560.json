@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70124560",
-  "url": "https://www.netflix.com/sa/title/70124560",
-  "type": "movie",
-  "title": {
-    "ar": "بوكي لارسون: ولد ليكون نجمًا",
-    "en": "Bucky Larson: Born to be a Star"
+ "platform": "NF",
+ "id": "70124560",
+ "url": "https://www.netflix.com/sa/title/70124560",
+ "type": "movie",
+ "title": {
+  "ar": "بوكي لارسون: ولد ليكون نجمًا",
+  "en": "Bucky Larson: Born to be a Star"
+ },
+ "description": {
+  "ar": "يغادر رجل بسيط مسقط رأسه في ولاية \"آيوا\" متجهًا إلى \"لوس أنجلوس\" بحثًا عن قدره، وطامحًا إلى أن يصبح أشهر نجم لأفلام البالغين في العالم.",
+  "en": "An unassuming man leaves his Iowa hometown to seek out his destiny in Los Angeles, where he aims to become the world's most popular adult-film star."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRwNIb099gryOdTmTFp1TQpPbDbJip_utq503CrWauyMS9Oe6ppcpgDVGykIVexWmOJxZxhfM8eZbr2BJLEUGf1Dzt4JC_ZNgbDs.jpg?r=18f",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXCrg8UlphbBl_m3ox9zT6L9mh_ZPuJ2aLovqp7netmNrRpNU6qDw6OwU5g9794QSe3TjBkcJ5Vdv7YQuWhMWEXRDwDa_C0t2o_1.jpg?r=d96",
+ "year": 2011,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "نيك سواردسون"
   },
-  "description": {
-    "ar": "يغادر رجل بسيط مسقط رأسه في ولاية \"آيوا\" متجهًا إلى \"لوس أنجلوس\" بحثًا عن قدره، وطامحًا إلى أن يصبح أشهر نجم لأفلام البالغين في العالم.",
-    "en": "An unassuming man leaves his Iowa hometown to seek out his destiny in Los Angeles, where he aims to become the world's most popular adult-film star."
+  {
+   "name": "كريستينا ريتشي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRwNIb099gryOdTmTFp1TQpPbDbJip_utq503CrWauyMS9Oe6ppcpgDVGykIVexWmOJxZxhfM8eZbr2BJLEUGf1Dzt4JC_ZNgbDs.jpg?r=18f",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "نيك سواردسون"
-    },
-    {
-      "name": "كريستينا ريتشي"
-    },
-    {
-      "name": "دون جونسون"
-    },
-    {
-      "name": "ستيفن دورف"
-    },
-    {
-      "name": "إيدو موسيري"
-    },
-    {
-      "name": "كيفن نيلون"
-    },
-    {
-      "name": "إدوارد هيرمان"
-    },
-    {
-      "name": "ميريام فلين"
-    },
-    {
-      "name": "ماريو جوينر"
-    },
-    {
-      "name": "تايلر سبينديل"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:31:17+00:00"
+  {
+   "name": "دون جونسون"
+  },
+  {
+   "name": "ستيفن دورف"
+  },
+  {
+   "name": "إيدو موسيري"
+  },
+  {
+   "name": "كيفن نيلون"
+  },
+  {
+   "name": "إدوارد هيرمان"
+  },
+  {
+   "name": "ميريام فلين"
+  },
+  {
+   "name": "ماريو جوينر"
+  },
+  {
+   "name": "تايلر سبينديل"
+  }
+ ],
+ "crew": [
+  {
+   "name": "توم بريدي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:51:54+00:00"
 }

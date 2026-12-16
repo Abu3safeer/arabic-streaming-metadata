@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "70134537",
-  "url": "https://www.netflix.com/sa/title/70134537",
-  "type": "movie",
-  "title": {
-    "ar": "Karthik Calling Karthik",
-    "en": "Karthik Calling Karthik"
+ "platform": "NF",
+ "id": "70134537",
+ "url": "https://www.netflix.com/sa/title/70134537",
+ "type": "movie",
+ "title": {
+  "ar": "Karthik Calling Karthik",
+  "en": "Karthik Calling Karthik"
+ },
+ "description": {
+  "ar": "هو موظف تعيس في حياته العاطفية، وعُرضة للتنمر في مقرّ عمله، ومستسلم لحياته اليائسة... لكن الحال سيتبدّل عندما يتلقّى مكالمات غامضة من نفسه.",
+  "en": "Unlucky in love and bullied at work, an office drone is resigned to his dead-end life until it's transformed by mysterious calls from himself."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYccVJ6zYV3QqOU45PIt4DoQnFUJReZr47fsjZRCAszxFfoChRezssUsK-vWe41FikW6QNkupwRJEy6MK8TP6SqD7eUAZmyeyR-j.jpg?r=22e",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXZocaKqssn7UFrgnVZVh6KyJ34yRnfmfkGRsbfStFYmQa9QPcJy1Pu71HYy3leMatjkIz7TtSxAbPHOQ_SsACzdc2QwJnrYLtuQ.jpg?r=4f9",
+ "year": 2010,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "فرهان أكتر"
   },
-  "description": {
-    "ar": "هو موظف تعيس في حياته العاطفية، وعُرضة للتنمر في مقرّ عمله، ومستسلم لحياته اليائسة... لكن الحال سيتبدّل عندما يتلقّى مكالمات غامضة من نفسه.",
-    "en": "Unlucky in love and bullied at work, an office drone is resigned to his dead-end life until it's transformed by mysterious calls from himself."
+  {
+   "name": "ديبيكا بادوكون"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYccVJ6zYV3QqOU45PIt4DoQnFUJReZr47fsjZRCAszxFfoChRezssUsK-vWe41FikW6QNkupwRJEy6MK8TP6SqD7eUAZmyeyR-j.jpg?r=22e",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXZocaKqssn7UFrgnVZVh6KyJ34yRnfmfkGRsbfStFYmQa9QPcJy1Pu71HYy3leMatjkIz7TtSxAbPHOQ_SsACzdc2QwJnrYLtuQ.jpg?r=4f9",
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "فرهان أكتر"
-    },
-    {
-      "name": "ديبيكا بادوكون"
-    },
-    {
-      "name": "رام كابور"
-    },
-    {
-      "name": "فيفان باتينا"
-    },
-    {
-      "name": "فيبين شارما"
-    },
-    {
-      "name": "ياتين كاريكار"
-    },
-    {
-      "name": "شيفالي شاه"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:42:40+00:00"
+  {
+   "name": "رام كابور"
+  },
+  {
+   "name": "فيفان باتينا"
+  },
+  {
+   "name": "فيبين شارما"
+  },
+  {
+   "name": "ياتين كاريكار"
+  },
+  {
+   "name": "شيفالي شاه"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فيجاي لالواني",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:04:47+00:00"
 }

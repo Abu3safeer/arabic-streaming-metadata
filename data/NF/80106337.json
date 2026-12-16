@@ -1,49 +1,58 @@
 {
-  "platform": "NF",
-  "id": "80106337",
-  "url": "https://www.netflix.com/sa/title/80106337",
-  "type": "movie",
-  "title": {
-    "ar": "The 101-Year-Old Man Who Skipped Out on the Bill and Disappeared",
-    "en": "The 101-Year-Old Man Who Skipped Out on the Bill and Disappeared"
+ "platform": "NF",
+ "id": "80106337",
+ "url": "https://www.netflix.com/sa/title/80106337",
+ "type": "movie",
+ "title": {
+  "ar": "The 101-Year-Old Man Who Skipped Out on the Bill and Disappeared",
+  "en": "The 101-Year-Old Man Who Skipped Out on the Bill and Disappeared"
+ },
+ "description": {
+  "ar": "سعيًا لجني المال، ينطلق جاسوس سابق غريب الأطوار وشريكه الأصغر سنًا في مهمة حول العالم للحصول على وصفة مشروب غازي من الحقبة السوفيتية.",
+  "en": "In need of money, an eccentric ex-spy and his younger octogenarian partner embark on an international quest for a valuable Soviet soda formula."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABX7wlN-OsxYq4rdYIBxVWSYjqNaEAehvlvyE9BdQbbYm97QefDqscsmBOuuj6kCw-ucUUrcqsKPz9nCUaUVhqiMcNv57Q8JGtPZf0qiUytk29wfK51XEOjr-4Wwpa0kkvGKz3Q.jpg?r=ee5",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABdA3QwGWDCpz9BnYGbs7Xz_MZ8p4XcsRHmyYFX_5GRxTdIkRgtri_JLUAvMA93BvdqP_hCdRzaa5hb4gvWNCcl07yjSGKpHWQkLs.jpg?r=030",
+ "year": 2016,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "روبرت غوستافسون"
   },
-  "description": {
-    "ar": "سعيًا لجني المال، ينطلق جاسوس سابق غريب الأطوار وشريكه الأصغر سنًا في مهمة حول العالم للحصول على وصفة مشروب غازي من الحقبة السوفيتية.",
-    "en": "In need of money, an eccentric ex-spy and his younger octogenarian partner embark on an international quest for a valuable Soviet soda formula."
+  {
+   "name": "جينس هولتن"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABX7wlN-OsxYq4rdYIBxVWSYjqNaEAehvlvyE9BdQbbYm97QefDqscsmBOuuj6kCw-ucUUrcqsKPz9nCUaUVhqiMcNv57Q8JGtPZf0qiUytk29wfK51XEOjr-4Wwpa0kkvGKz3Q.jpg?r=ee5",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "روبرت غوستافسون"
-    },
-    {
-      "name": "جينس هولتن"
-    },
-    {
-      "name": "كارولاين بولتون"
-    },
-    {
-      "name": "كولين مكفارلنس"
-    },
-    {
-      "name": "كوري بيترسون"
-    },
-    {
-      "name": "جاي سيمبسون"
-    },
-    {
-      "name": "ديفيد شال"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:58:08+00:00"
+  {
+   "name": "كارولاين بولتون"
+  },
+  {
+   "name": "كولين مكفارلنس"
+  },
+  {
+   "name": "كوري بيترسون"
+  },
+  {
+   "name": "جاي سيمبسون"
+  },
+  {
+   "name": "ديفيد شال"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فيلكس هيرنغرن",
+   "job": "Director"
+  },
+  {
+   "name": "مانس هيرنغرن",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:19:58+00:00"
 }

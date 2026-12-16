@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81704688",
-  "url": "https://www.netflix.com/sa/title/81704688",
-  "type": "movie",
-  "title": {
-    "ar": "المملكة 3: لهيب القَدَر",
-    "en": "Kingdom 3: The Flame of Destiny"
+ "platform": "NF",
+ "id": "81704688",
+ "url": "https://www.netflix.com/sa/title/81704688",
+ "type": "movie",
+ "title": {
+  "ar": "المملكة 3: لهيب القَدَر",
+  "en": "Kingdom 3: The Flame of Destiny"
+ },
+ "description": {
+  "ar": "للدفاع عن مملكتهما في وجه غزو مفاجئ، يعود قائد عظيم إلى ساحة المعركة، وينضم إليه طفل يتّمته الحرب، بعد أن اشتد عوده وصار بالغًا يحلم بالمجد.",
+  "en": "To defend their kingdom against a sudden invasion, a mighty general returns to the battlefield alongside a war orphan, now grown up, who dreams of glory."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABekOls5MKnBQEUM_0sghdZmcCp7smpozFdtGRXvmM81FFOXr-LUAn1yAKi-Nmx6a5ZyHkv8DY9RISVYCBcfZxTnIFj_dNXGuf0Ad.jpg?r=7d8",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUZz6HlqX7hmH1i9OiUfw4-f4E47l9QsyCQrAU1RIo8rVyUwKh1jM1juqnEM18YpmHUld8k0w-JXWXuk6ebnSzg-UbPZzBMgB8JO.jpg?r=6cb",
+ "year": 2023,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كينتو يامازاكي"
   },
-  "description": {
-    "ar": "للدفاع عن مملكتهما في وجه غزو مفاجئ، يعود قائد عظيم إلى ساحة المعركة، وينضم إليه طفل يتّمته الحرب، بعد أن اشتد عوده وصار بالغًا يحلم بالمجد.",
-    "en": "To defend their kingdom against a sudden invasion, a mighty general returns to the battlefield alongside a war orphan, now grown up, who dreams of glory."
+  {
+   "name": "ريو يوشيزاوا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABekOls5MKnBQEUM_0sghdZmcCp7smpozFdtGRXvmM81FFOXr-LUAn1yAKi-Nmx6a5ZyHkv8DY9RISVYCBcfZxTnIFj_dNXGuf0Ad.jpg?r=7d8",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABWErkgr2ybqYoIJ26zAtRmFN0KxaaCmf6gLBPa8_UX-7hc-DyuxCeiFrwZqdhnZEYQs8KDnI_LWovH-H8A_SBjwRwt-dbaBYpr0t.jpg?r=232",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كينتو يامازاكي"
-    },
-    {
-      "name": "ريو يوشيزاوا"
-    },
-    {
-      "name": "كانا هاشيموتو"
-    },
-    {
-      "name": "نانا سينو"
-    },
-    {
-      "name": "شينوسوكي ميتسوشيما"
-    },
-    {
-      "name": "أماني أوكاياما"
-    },
-    {
-      "name": "تاكاهيرو ميورا"
-    },
-    {
-      "name": "آن واتانابي"
-    },
-    {
-      "name": "يوكي يامادا"
-    },
-    {
-      "name": "ماساهيرو تاكاشيما"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:35:12+00:00"
+  {
+   "name": "كانا هاشيموتو"
+  },
+  {
+   "name": "نانا سينو"
+  },
+  {
+   "name": "شينوسوكي ميتسوشيما"
+  },
+  {
+   "name": "أماني أوكاياما"
+  },
+  {
+   "name": "تاكاهيرو ميورا"
+  },
+  {
+   "name": "آن واتانابي"
+  },
+  {
+   "name": "يوكي يامادا"
+  },
+  {
+   "name": "ماساهيرو تاكاشيما"
+  }
+ ],
+ "crew": [
+  {
+   "name": "شينسوكي ساتو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:56:21+00:00"
 }

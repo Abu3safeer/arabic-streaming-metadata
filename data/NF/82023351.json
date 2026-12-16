@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "82023351",
-  "url": "https://www.netflix.com/sa/title/82023351",
-  "type": "movie",
-  "title": {
-    "ar": "الشُجاعة 3",
-    "en": "Mardaani 3"
+ "platform": "NF",
+ "id": "82023351",
+ "url": "https://www.netflix.com/sa/title/82023351",
+ "type": "movie",
+ "title": {
+  "ar": "الشُجاعة 3",
+  "en": "Mardaani 3"
+ },
+ "description": {
+  "ar": "تعود الشرطية الجسورة \"شيفاني شيفاجي روي\" لتتعقب شبكة إجرامية وحشية، تقف وراء اختطاف أكثر من 90 فتاة عبر أنحاء البلاد.",
+  "en": "Fearless cop Shivani Shivaji Roy returns to hunt down a ruthless criminal network responsible for kidnapping more than 90 girls across the country."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUc1tUvUoLvT8jaYiph8TZ86Mox4hoK6vrgZp2-48OQaMNlBkhmZGvy6O1CHGeY_fS3S1WiWn3_aaj76f9gETjGv9yQoMiwyHhmB.jpg?r=6b2",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTA4fNVasp3JjBrvocZTxCWaAeOjIUM_jf_0S7Hau-1DBZmqD2FHiILHUb338YoAjYhFjNYatxVEbqTQ8wvnCRbpAVwIWCQTNE2o.jpg?r=d1b",
+ "year": 2026,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "راني موكيرجي"
   },
-  "description": {
-    "ar": "تعود الشرطية الجسورة \"شيفاني شيفاجي روي\" لتتعقب شبكة إجرامية وحشية، تقف وراء اختطاف أكثر من 90 فتاة عبر أنحاء البلاد.",
-    "en": "Fearless cop Shivani Shivaji Roy returns to hunt down a ruthless criminal network responsible for kidnapping more than 90 girls across the country."
+  {
+   "name": "جانكي بوديوالا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUc1tUvUoLvT8jaYiph8TZ86Mox4hoK6vrgZp2-48OQaMNlBkhmZGvy6O1CHGeY_fS3S1WiWn3_aaj76f9gETjGv9yQoMiwyHhmB.jpg?r=6b2",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABcP5M2LTWiFNOKJVBEsQIpMZvhqqxJPAiIjVL8lKNszvTHDwOZKiOgSi-wobwpY9t0YRV4t-VBaSGULzOwlWOlLW4uUq7ejgcIFW.jpg?r=473",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "راني موكيرجي"
-    },
-    {
-      "name": "جانكي بوديوالا"
-    },
-    {
-      "name": "مليكة براساد سينها"
-    },
-    {
-      "name": "براجيش كاشياب"
-    },
-    {
-      "name": "جيشو سينغوبتا"
-    },
-    {
-      "name": "إندرانيل باتاتشاريا"
-    },
-    {
-      "name": "ميخائيل ياوالكر"
-    },
-    {
-      "name": "ديغفيجاي روهيداس"
-    },
-    {
-      "name": "جيمبا سانغبو بوتيا"
-    },
-    {
-      "name": "ديور فارغيس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:01:59+00:00"
+  {
+   "name": "مليكة براساد سينها"
+  },
+  {
+   "name": "براجيش كاشياب"
+  },
+  {
+   "name": "جيشو سينغوبتا"
+  },
+  {
+   "name": "إندرانيل باتاتشاريا"
+  },
+  {
+   "name": "ميخائيل ياوالكر"
+  },
+  {
+   "name": "ديغفيجاي روهيداس"
+  },
+  {
+   "name": "جيمبا سانغبو بوتيا"
+  },
+  {
+   "name": "ديور فارغيس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أبهيراج ميناوالا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:23:25+00:00"
 }

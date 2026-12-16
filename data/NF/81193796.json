@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81193796",
-  "url": "https://www.netflix.com/sa/title/81193796",
-  "type": "movie",
-  "title": {
-    "ar": "الشابة إندو",
-    "en": "Indoo Ki Jawani"
+ "platform": "NF",
+ "id": "81193796",
+ "url": "https://www.netflix.com/sa/title/81193796",
+ "type": "movie",
+ "title": {
+  "ar": "الشابة إندو",
+  "en": "Indoo Ki Jawani"
+ },
+ "description": {
+  "ar": "تبحث شابّة بسيطة مفعمة بالحيوية عن علاقة عاطفية عابرة… لكن الأمور تتعقّد سريعًا بعد معرفتها بالهويّة الحقيقية للشخص الذي تواعده.",
+  "en": "A spirited but naive young woman seeks a one-night stand, but after discovering her date’s real identity, things quickly go from casual to complicated."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaiJ8R9okMPikN9Qz6GL6sm4Kia_-1NJlRS9UPtPggNb2vgFoImkO0IvcIUsi_opAXXJ6CO_xiwHN2Ahk87evwZmVhT2-5P2LG-h.jpg?r=92f",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABaigRDWMtv3f76rtvUtPSS_zDh-dBENNz5Uduf_tWrsON2ADyAoxyAVry8_5HY04QB7EW2auCRiM4dwqx9qtuQvp358e00bkDEEX.jpg?r=b42",
+ "year": 2020,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كيارا أدفاني"
   },
-  "description": {
-    "ar": "تبحث شابّة بسيطة مفعمة بالحيوية عن علاقة عاطفية عابرة… لكن الأمور تتعقّد سريعًا بعد معرفتها بالهويّة الحقيقية للشخص الذي تواعده.",
-    "en": "A spirited but naive young woman seeks a one-night stand, but after discovering her date’s real identity, things quickly go from casual to complicated."
+  {
+   "name": "أديتيا سيل"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaiJ8R9okMPikN9Qz6GL6sm4Kia_-1NJlRS9UPtPggNb2vgFoImkO0IvcIUsi_opAXXJ6CO_xiwHN2Ahk87evwZmVhT2-5P2LG-h.jpg?r=92f",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABaigRDWMtv3f76rtvUtPSS_zDh-dBENNz5Uduf_tWrsON2ADyAoxyAVry8_5HY04QB7EW2auCRiM4dwqx9qtuQvp358e00bkDEEX.jpg?r=b42",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كيارا أدفاني"
-    },
-    {
-      "name": "أديتيا سيل"
-    },
-    {
-      "name": "ماليكا دوا"
-    },
-    {
-      "name": "راكيش بيدي"
-    },
-    {
-      "name": "راجندرا سيتي"
-    },
-    {
-      "name": "تشيتارانجان تريباتي"
-    },
-    {
-      "name": "راجيش جايس"
-    },
-    {
-      "name": "ألكا بادولا كوشال"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:01:44+00:00"
+  {
+   "name": "ماليكا دوا"
+  },
+  {
+   "name": "راكيش بيدي"
+  },
+  {
+   "name": "راجندرا سيتي"
+  },
+  {
+   "name": "تشيتارانجان تريباتي"
+  },
+  {
+   "name": "راجيش جايس"
+  },
+  {
+   "name": "ألكا بادولا كوشال"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أبير سينغوبتا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:23:06+00:00"
 }

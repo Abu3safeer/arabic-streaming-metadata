@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "81258623",
-  "url": "https://www.netflix.com/sa/title/81258623",
-  "type": "movie",
-  "title": {
-    "ar": "موسم جرائم القتل",
-    "en": "Kolaiyuthir Kaalam"
+ "platform": "NF",
+ "id": "81258623",
+ "url": "https://www.netflix.com/sa/title/81258623",
+ "type": "movie",
+ "title": {
+  "ar": "موسم جرائم القتل",
+  "en": "Kolaiyuthir Kaalam"
+ },
+ "description": {
+  "ar": "يتعيّن على وريثة قصر فخم تعاني من إعاقة في السمع والنطق أن تتّبع حدسها حين يقتحمه رجل مُقنّع عازم على قتلها... فهل تنجو بحياتها؟",
+  "en": "The speech-and-hearing-impaired heiress of a palatial mansion must rely on basic instincts when a masked invader is determined to kill her."
+ },
+ "poster": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXtuUKnkDgH14nJV9twzChhGC2axSZKlj-pyiUesCDMLrjJj7r2Y65iMmgtHUW775PQheiRAB-ONwlFZI8JPpzOBB-vNVUr6-u58.jpg?r=215",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABd4CwbGTrs8e6Y123ZGI6HDIsrnYqGnGbR_yEVhLj7NURcnx7AYf4GrsV9599KHv3evbtXlpCOi3PtqYu8QpVYB19wLtVf4boL8K.jpg?r=b49",
+ "year": 2019,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ناينتارا"
   },
-  "description": {
-    "ar": "يتعيّن على وريثة قصر فخم تعاني من إعاقة في السمع والنطق أن تتّبع حدسها حين يقتحمه رجل مُقنّع عازم على قتلها... فهل تنجو بحياتها؟",
-    "en": "The speech-and-hearing-impaired heiress of a palatial mansion must rely on basic instincts when a masked invader is determined to kill her."
+  {
+   "name": "بوميكا تشاولا"
   },
-  "poster": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXtuUKnkDgH14nJV9twzChhGC2axSZKlj-pyiUesCDMLrjJj7r2Y65iMmgtHUW775PQheiRAB-ONwlFZI8JPpzOBB-vNVUr6-u58.jpg?r=215",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABd4CwbGTrs8e6Y123ZGI6HDIsrnYqGnGbR_yEVhLj7NURcnx7AYf4GrsV9599KHv3evbtXlpCOi3PtqYu8QpVYB19wLtVf4boL8K.jpg?r=b49",
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ناينتارا"
-    },
-    {
-      "name": "بوميكا تشاولا"
-    },
-    {
-      "name": "بريم كاتير"
-    },
-    {
-      "name": "روهيني هاتانغادي"
-    },
-    {
-      "name": "براتاب بوتن"
-    },
-    {
-      "name": "جوليان فرويند"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:30:16+00:00"
+  {
+   "name": "بريم كاتير"
+  },
+  {
+   "name": "روهيني هاتانغادي"
+  },
+  {
+   "name": "براتاب بوتن"
+  },
+  {
+   "name": "جوليان فرويند"
+  }
+ ],
+ "crew": [
+  {
+   "name": "شاكري توليتي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:50:43+00:00"
 }

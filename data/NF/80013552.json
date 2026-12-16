@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80013552",
-  "url": "https://www.netflix.com/sa/title/80013552",
-  "type": "movie",
-  "title": {
-    "ar": "The Tale of The Princess Kaguya",
-    "en": "The Tale of The Princess Kaguya"
+ "platform": "NF",
+ "id": "80013552",
+ "url": "https://www.netflix.com/sa/title/80013552",
+ "type": "movie",
+ "title": {
+  "ar": "حكاية اﻷميرة كاجويا",
+  "en": "The Tale of The Princess Kaguya"
+ },
+ "description": {
+  "ar": "سرعان ما تنمو حورية سحرية انتُزعت من ساق خيزران لتصبح شابّة جميلة يطاردها مجموعة من الخطّاب المتيّمين... فإلى أين سيقودها جمالها؟",
+  "en": "A magical nymph plucked from a bamboo stalk rapidly grows up into a beautiful woman who is pursued by a stable of smitten suitors."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXrJ8SRaWSSUUZE4ny4BDQQzIXUKLcYKQe7OCbl58dCwLLYlPyk_ddYfqb4T6jl1k--3Dg6b88OOx8TkLUmX1DZ3YB9I2H3f_hKm.jpg?r=874",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRKsl7bjxHJMvwc5eD2o-EyKvn6Zja57zE11s8tPjkExjAODNzWnp14eWN2TzJ2Yb6x9FZVhWTOKmYYMSjpDiDR2DLYS1o8BS0sv.jpg?r=b79",
+ "year": 2013,
+ "genres": [
+  "أنيمي"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "آكي أساكورا"
   },
-  "description": {
-    "ar": "A magical nymph plucked from a bamboo stalk rapidly grows up into a beautiful woman who is pursued by a stable of smitten suitors.",
-    "en": "A magical nymph plucked from a bamboo stalk rapidly grows up into a beautiful woman who is pursued by a stable of smitten suitors."
+  {
+   "name": "كينغو كورا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXrJ8SRaWSSUUZE4ny4BDQQzIXUKLcYKQe7OCbl58dCwLLYlPyk_ddYfqb4T6jl1k--3Dg6b88OOx8TkLUmX1DZ3YB9I2H3f_hKm.jpg?r=874",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfwSeOlal7SXnsAev4QyLRvi87DLi8JAYo6ywZQCLHLiq_g_Ci5S6II__z0p1X7SzHtj7OWKY9ALD6RlvsoFU1SCrhYMUZ85Sd9Y.jpg?r=796",
-  "year": 2024,
-  "genres": [
-    "Anime"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "Aki Asakura"
-    },
-    {
-      "name": "Kengo Kora"
-    },
-    {
-      "name": "Takeo Chii"
-    },
-    {
-      "name": "Nobuko Miyamoto"
-    },
-    {
-      "name": "Atsuko Takahata"
-    },
-    {
-      "name": "Tomoko Tabata"
-    },
-    {
-      "name": "Shinosuke Tatekawa"
-    },
-    {
-      "name": "Takaya Kamikawa"
-    },
-    {
-      "name": "Hikaru Ijuin"
-    },
-    {
-      "name": "Ryudo Uzaki"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:12:00+00:00"
+  {
+   "name": "تاكيو تشي"
+  },
+  {
+   "name": "نوبوكو مياموتو"
+  },
+  {
+   "name": "أتسوكو تاكاهاتا"
+  },
+  {
+   "name": "توموكو تاباتا"
+  },
+  {
+   "name": "شينوسكي تاتيكاوا"
+  },
+  {
+   "name": "تاكايا كاميكاوا"
+  },
+  {
+   "name": "هيكارو إيجوين"
+  },
+  {
+   "name": "ريودو أوزاكي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "إيساو تاكاهاتا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:31:19+00:00"
 }

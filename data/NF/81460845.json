@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81460845",
-  "url": "https://www.netflix.com/sa/title/81460845",
-  "type": "movie",
-  "title": {
-    "ar": "بيت عائلة غوتشي",
-    "en": "House of Gucci"
+ "platform": "NF",
+ "id": "81460845",
+ "url": "https://www.netflix.com/sa/title/81460845",
+ "type": "movie",
+ "title": {
+  "ar": "بيت عائلة غوتشي",
+  "en": "House of Gucci"
+ },
+ "description": {
+  "ar": "في عام 1978، تلتقي امرأة شابة طموحة بوريث لإمبراطورية في الموضة، لتبدأ بينهما علاقة تتطور إلى خداع وصراعات على السلطة وجريمة قتل.",
+  "en": "In 1978, an ambitious young woman meets the heir to a fashion empire, starting a relationship that spirals into deception, power plays and murder."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRHBmwNNeQDVs--602j6G9kLxnHMr3oTZCJClKcavXKhyNtcpDA4xlXr-YJOAmPmU4Ft6G05vohxjAKkzGM1cfOzzGrECcAIsEA0.jpg?r=a45",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWjQqrj7oFxk6S_N5R4SFox1lWTdsTejbOOfZmsUAh9XYWevQFFeQf8NZnSt_Mjst-9biWGI6QRldoexMOPr1g2mKMmEyj8JjCMj.jpg?r=73d",
+ "year": 2021,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ليدي غاغا"
   },
-  "description": {
-    "ar": "في عام 1978، تلتقي امرأة شابة طموحة بوريث لإمبراطورية في الموضة، لتبدأ بينهما علاقة تتطور إلى خداع وصراعات على السلطة وجريمة قتل.",
-    "en": "In 1978, an ambitious young woman meets the heir to a fashion empire, starting a relationship that spirals into deception, power plays and murder."
+  {
+   "name": "آدم درايفر"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRHBmwNNeQDVs--602j6G9kLxnHMr3oTZCJClKcavXKhyNtcpDA4xlXr-YJOAmPmU4Ft6G05vohxjAKkzGM1cfOzzGrECcAIsEA0.jpg?r=a45",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABYvSozJEGE21Rixp1x5_WNvNmkLP8yyZjI9uQo_DiejCpe5wxxBVpbcKtPgKl8OtSZuCLKZcBUHjAptrnZKGKabmLDiQOT9lJRMX.jpg?r=d2b",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ليدي غاغا"
-    },
-    {
-      "name": "آدم درايفر"
-    },
-    {
-      "name": "آل باتشينو"
-    },
-    {
-      "name": "جيرمي أيرونز"
-    },
-    {
-      "name": "جاريد ليتو"
-    },
-    {
-      "name": "جاك هيوستن"
-    },
-    {
-      "name": "سلمى حايك"
-    },
-    {
-      "name": "أليكسيا موراي"
-    },
-    {
-      "name": "فنسنت ريوتا"
-    },
-    {
-      "name": "غايتانو برونو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:08:36+00:00"
+  {
+   "name": "آل باتشينو"
+  },
+  {
+   "name": "جيرمي أيرونز"
+  },
+  {
+   "name": "جاريد ليتو"
+  },
+  {
+   "name": "جاك هيوستن"
+  },
+  {
+   "name": "سلمى حايك"
+  },
+  {
+   "name": "أليكسيا موراي"
+  },
+  {
+   "name": "فنسنت ريوتا"
+  },
+  {
+   "name": "غايتانو برونو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ريدلي سكوت",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:30:16+00:00"
 }

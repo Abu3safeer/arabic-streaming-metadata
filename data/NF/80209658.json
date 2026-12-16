@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "80209658",
-  "url": "https://www.netflix.com/sa/title/80209658",
-  "type": "movie",
-  "title": {
-    "ar": "دون لجام",
-    "en": "Unbridled"
+ "platform": "NF",
+ "id": "80209658",
+ "url": "https://www.netflix.com/sa/title/80209658",
+ "type": "movie",
+ "title": {
+  "ar": "دون لجام",
+  "en": "Unbridled"
+ },
+ "description": {
+  "ar": "تثابر زوجة سياسي متفانٍ للحفاظ على سرّ زوجها وتبذل قصارى جهدها لتفادي التهديدات التي يمكن أن تُفسد حياتهما الجديدة الواعدة. فهل ينكشف السرّ؟",
+  "en": "Desperate to keep her husband’s secret, a devoted politician’s wife struggles to stave off threats that could ruin their promising new life."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVwcrlLQvSMdg2M1iqnm0c9dECVVJpBwbryH3ANY73qYsVPBtUTJbwccCPfQ9Kbt8liF756vEw489WbAlp4YAxna9iZDz3fJkM8N.jpg?r=edc",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZ1W_p-LSOyYS6Z8uFpNg3BwIJbURSRJ3MvC1dj8jetCXGfhKjrWyXBzUIpAKEwjCXI1dduxL5eojpm5YAFtNMxbBvnOoXM8VPaV.jpg?r=f47",
+ "year": 2018,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ناتاليا دي مولينا"
   },
-  "description": {
-    "ar": "تثابر زوجة سياسي متفانٍ للحفاظ على سرّ زوجها وتبذل قصارى جهدها لتفادي التهديدات التي يمكن أن تُفسد حياتهما الجديدة الواعدة. فهل ينكشف السرّ؟",
-    "en": "Desperate to keep her husband’s secret, a devoted politician’s wife struggles to stave off threats that could ruin their promising new life."
+  {
+   "name": "دانيال غراو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVwcrlLQvSMdg2M1iqnm0c9dECVVJpBwbryH3ANY73qYsVPBtUTJbwccCPfQ9Kbt8liF756vEw489WbAlp4YAxna9iZDz3fJkM8N.jpg?r=edc",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZ1W_p-LSOyYS6Z8uFpNg3BwIJbURSRJ3MvC1dj8jetCXGfhKjrWyXBzUIpAKEwjCXI1dduxL5eojpm5YAFtNMxbBvnOoXM8VPaV.jpg?r=f47",
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ناتاليا دي مولينا"
-    },
-    {
-      "name": "دانيال غراو"
-    },
-    {
-      "name": "ناتاليا ماتيو"
-    },
-    {
-      "name": "إغناسيو ماتيوس"
-    },
-    {
-      "name": "بورخا لونا"
-    },
-    {
-      "name": "ماريو تاردون"
-    },
-    {
-      "name": "ماريانا كورديرو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:26:57+00:00"
+  {
+   "name": "ناتاليا ماتيو"
+  },
+  {
+   "name": "إغناسيو ماتيوس"
+  },
+  {
+   "name": "بورخا لونا"
+  },
+  {
+   "name": "ماريو تاردون"
+  },
+  {
+   "name": "ماريانا كورديرو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "خوتا ليناريس",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:47:31+00:00"
 }

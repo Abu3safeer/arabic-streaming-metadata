@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80990327",
-  "url": "https://www.netflix.com/sa/title/80990327",
-  "type": "movie",
-  "title": {
-    "ar": "The Legacy of the Bones",
-    "en": "The Legacy of the Bones"
+ "platform": "NF",
+ "id": "80990327",
+ "url": "https://www.netflix.com/sa/title/80990327",
+ "type": "movie",
+ "title": {
+  "ar": "The Legacy of the Bones",
+  "en": "The Legacy of the Bones"
+ },
+ "description": {
+  "ar": "بعد عام على حلّ سلسلة من جرائم القتل، تواجه \"أمايا\" لغزًا له صلة بما قبله وينتهي بإلحاق الأذى بعائلتها... الجزء الثاني من \"ثلاثية بازتان\".",
+  "en": "A year after solving a series of murders, Amaia is faced with a related mystery that ends up hitting very close to home. Part 2 in the Baztan Trilogy."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSE9FJ0g56OpsIk-wUDsGxH-IFNGPi-KiyBztuuSapAh-LOnI39nj7Du3eeZ6KRTbrISgiAGxPHzuHHWKnYR_wcdW6DWbMacW6O8lSC4NtVhv4B_t1eamSLsY2C0UP2m2LVrVg.jpg?r=c3c",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRPwXz8PspjXExo7Dx0kXEowQs6ZmdVeHVXWKSYdcizOMtg4cKw2E1AYelu4YT-yftlHX-3h_s-cIyYcmKyEnMYabYyIyB4wynxq.jpg?r=784",
+ "year": 2019,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "مارتا إتورا"
   },
-  "description": {
-    "ar": "بعد عام على حلّ سلسلة من جرائم القتل، تواجه \"أمايا\" لغزًا له صلة بما قبله وينتهي بإلحاق الأذى بعائلتها... الجزء الثاني من \"ثلاثية بازتان\".",
-    "en": "A year after solving a series of murders, Amaia is faced with a related mystery that ends up hitting very close to home. Part 2 in the Baztan Trilogy."
+  {
+   "name": "كارلوس ليبرادو \"نيني\""
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSE9FJ0g56OpsIk-wUDsGxH-IFNGPi-KiyBztuuSapAh-LOnI39nj7Du3eeZ6KRTbrISgiAGxPHzuHHWKnYR_wcdW6DWbMacW6O8lSC4NtVhv4B_t1eamSLsY2C0UP2m2LVrVg.jpg?r=c3c",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "مارتا إتورا"
-    },
-    {
-      "name": "كارلوس ليبرادو \"نيني\""
-    },
-    {
-      "name": "ليوناردو سباراغليا"
-    },
-    {
-      "name": "فرانسيسك أوريّا"
-    },
-    {
-      "name": "إمانول أرياس"
-    },
-    {
-      "name": "بن نورثوفر"
-    },
-    {
-      "name": "إتزيار ايزبورو"
-    },
-    {
-      "name": "باتريشيا لوبيز آرنيز"
-    },
-    {
-      "name": "أليسيا سانشيز"
-    },
-    {
-      "name": "إدواردو روسا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:03:47+00:00"
+  {
+   "name": "ليوناردو سباراغليا"
+  },
+  {
+   "name": "فرانسيسك أوريّا"
+  },
+  {
+   "name": "إمانول أرياس"
+  },
+  {
+   "name": "بن نورثوفر"
+  },
+  {
+   "name": "إتزيار ايزبورو"
+  },
+  {
+   "name": "باتريشيا لوبيز آرنيز"
+  },
+  {
+   "name": "أليسيا سانشيز"
+  },
+  {
+   "name": "إدواردو روسا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فرناندو غونزاليس مولينا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:25:16+00:00"
 }

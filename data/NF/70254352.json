@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70254352",
-  "url": "https://www.netflix.com/sa/title/70254352",
-  "type": "movie",
-  "title": {
-    "ar": "Honeymoon Travels Pvt. Ltd.‎",
-    "en": "Honeymoon Travels Pvt. Ltd."
+ "platform": "NF",
+ "id": "70254352",
+ "url": "https://www.netflix.com/sa/title/70254352",
+ "type": "movie",
+ "title": {
+  "ar": "Honeymoon Travels Pvt. Ltd.‎",
+  "en": "Honeymoon Travels Pvt. Ltd."
+ },
+ "description": {
+  "ar": "دراما كوميدية غريبة تتبع ستة أزواج غريبي الأطوار وحديثي العهد بالزواج، وهم في طريقهم لقضاء شهر العسل في حافلة تنقلهم من \"مومباي\" إلى \"غوا\".",
+  "en": "This offbeat comedy-drama follows six quirky newlywed couples as they set off on a bus from Mumbai to Goa on their honeymoons."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABf1pTBAAoX5OjZlQl_XXnDLv5LWU8gw5Oxit_zc4OodQo3MDtrVkXN2OC2owdsbpOxfNx1Wux50vl1Y7IJYbBeQybbqTSiJ5w5fG.jpg?r=c98",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSolIx7o-z403mhcRv_fxZlCo2DumNYkgY0Z_5FlWH2s9tY03KY2MwWWy2IBiaAiIccv2_QLNm9wwupsKDzLd6l5l5X35uzn7TOu.jpg?r=225",
+ "year": 2007,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "شبانة عزمي"
   },
-  "description": {
-    "ar": "دراما كوميدية غريبة تتبع ستة أزواج غريبي الأطوار وحديثي العهد بالزواج، وهم في طريقهم لقضاء شهر العسل في حافلة تنقلهم من \"مومباي\" إلى \"غوا\".",
-    "en": "This offbeat comedy-drama follows six quirky newlywed couples as they set off on a bus from Mumbai to Goa on their honeymoons."
+  {
+   "name": "بومان إيراني"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABf1pTBAAoX5OjZlQl_XXnDLv5LWU8gw5Oxit_zc4OodQo3MDtrVkXN2OC2owdsbpOxfNx1Wux50vl1Y7IJYbBeQybbqTSiJ5w5fG.jpg?r=c98",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSolIx7o-z403mhcRv_fxZlCo2DumNYkgY0Z_5FlWH2s9tY03KY2MwWWy2IBiaAiIccv2_QLNm9wwupsKDzLd6l5l5X35uzn7TOu.jpg?r=225",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "شبانة عزمي"
-    },
-    {
-      "name": "بومان إيراني"
-    },
-    {
-      "name": "أبهاي ديول"
-    },
-    {
-      "name": "مينشا لامبا"
-    },
-    {
-      "name": "كاي كاي مينون"
-    },
-    {
-      "name": "رايما سين"
-    },
-    {
-      "name": "ساندهاي مريدول"
-    },
-    {
-      "name": "فيكرام تشاتوال"
-    },
-    {
-      "name": "اميشا باتيل"
-    },
-    {
-      "name": "كاران كانا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:41:06+00:00"
+  {
+   "name": "أبهاي ديول"
+  },
+  {
+   "name": "مينشا لامبا"
+  },
+  {
+   "name": "كاي كاي مينون"
+  },
+  {
+   "name": "رايما سين"
+  },
+  {
+   "name": "ساندهاي مريدول"
+  },
+  {
+   "name": "فيكرام تشاتوال"
+  },
+  {
+   "name": "اميشا باتيل"
+  },
+  {
+   "name": "كاران كانا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ريما كاغتي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:02:52+00:00"
 }

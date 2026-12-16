@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81382262",
-  "url": "https://www.netflix.com/sa/title/81382262",
-  "type": "movie",
-  "title": {
-    "ar": "عودة الشرير",
-    "en": "Ek Villain Returns"
+ "platform": "NF",
+ "id": "81382262",
+ "url": "https://www.netflix.com/sa/title/81382262",
+ "type": "movie",
+ "title": {
+  "ar": "عودة الشرير",
+  "en": "Ek Villain Returns"
+ },
+ "description": {
+  "ar": "حين تختفي مغنية في خضم موجة جرائم قتل متسلسلة، يتلاقى سبيلا سائق أجرة وابن رجل أعمال في حكاية معقدة يتلاشى فيها الخطّ الفاصل بين الخير والشرّ.",
+  "en": "When a singer goes missing amid a serial killing spree, a cabbie and a businessman’s son cross paths in a twisted tale where good and evil is blurred."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUJl8xdlbQrG0GwsoIANCQZ6x85UFfdUov497DuNZ-ZYRNOcnqBuuPmnVQ2GTzl1rH93l-_QAbYlR2G0ggrETONg6A4c-RSrGbBF.jpg?r=604",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABay_RmGFXBb5ONEFEPL7m92fsfcEAOi4jOQPZXFPFDupbx0yD_dmGxOyVH-pfk_s29hNNpZdslbUV6kzOndMoE6CiswuaOr4eXKn.jpg?r=0fc",
+ "year": 2022,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جون أبراهام"
   },
-  "description": {
-    "ar": "حين تختفي مغنية في خضم موجة جرائم قتل متسلسلة، يتلاقى سبيلا سائق أجرة وابن رجل أعمال في حكاية معقدة يتلاشى فيها الخطّ الفاصل بين الخير والشرّ.",
-    "en": "When a singer goes missing amid a serial killing spree, a cabbie and a businessman’s son cross paths in a twisted tale where good and evil is blurred."
+  {
+   "name": "أرجون كابور"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUJl8xdlbQrG0GwsoIANCQZ6x85UFfdUov497DuNZ-ZYRNOcnqBuuPmnVQ2GTzl1rH93l-_QAbYlR2G0ggrETONg6A4c-RSrGbBF.jpg?r=604",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABay_RmGFXBb5ONEFEPL7m92fsfcEAOi4jOQPZXFPFDupbx0yD_dmGxOyVH-pfk_s29hNNpZdslbUV6kzOndMoE6CiswuaOr4eXKn.jpg?r=0fc",
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جون أبراهام"
-    },
-    {
-      "name": "أرجون كابور"
-    },
-    {
-      "name": "ديشا باتني"
-    },
-    {
-      "name": "تارا سوتاريا"
-    },
-    {
-      "name": "جي دي تشاكرفارثي"
-    },
-    {
-      "name": "شاد رانداوا"
-    },
-    {
-      "name": "بارات دابهولكار"
-    },
-    {
-      "name": "إيفان رودريغيز"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:40:55+00:00"
+  {
+   "name": "ديشا باتني"
+  },
+  {
+   "name": "تارا سوتاريا"
+  },
+  {
+   "name": "جي دي تشاكرفارثي"
+  },
+  {
+   "name": "شاد رانداوا"
+  },
+  {
+   "name": "بارات دابهولكار"
+  },
+  {
+   "name": "إيفان رودريغيز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "موهيت سوري",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:02:40+00:00"
 }

@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "81313229",
-  "url": "https://www.netflix.com/sa/title/81313229",
-  "type": "movie",
-  "title": {
-    "ar": "الرحالة كينشين: البداية",
-    "en": "Rurouni Kenshin: The Beginning"
+ "platform": "NF",
+ "id": "81313229",
+ "url": "https://www.netflix.com/sa/title/81313229",
+ "type": "movie",
+ "title": {
+  "ar": "الرحالة كينشين: البداية",
+  "en": "Rurouni Kenshin: The Beginning"
+ },
+ "description": {
+  "ar": "كان \"كينشين\" قاتلًا مرعبًا معروفًا باسم \"باتوساي\" قبل أن يصبح حارسًا… وحين يلتقي بالشابّة اللطيفة \"توموي يوكيشيرو\"، تنعطف حياته نحو درب آخر.",
+  "en": "Before he was a protector, Kenshin was a fearsome assassin known as Battosai. But when he meets the gentle Tomoe Yukishiro, his story begins to change."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZhiduDd088HkjV5HW5LOQzpoJXYMwDEID2jzeVtFBBWduYT039CClaGJ7QEemMSViWtuSIOAGS1CeiekVt7jfpSmyufsiHLS5-G7w2464GI2KJHdFn-nFYOfA5RYv_HGrcnbA.jpg?r=6c2",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABegdSh-QA7aGtSUAS92YYUASV2aI1FdSkpEJ_3TgvS1vdwgxl4gC3RTEMFWy40-y0sRektgQylnsxl24BLdnnFxyy0bmth6N6_KS.jpg?r=104",
+ "year": 2021,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "تاكيرو ساتوه"
   },
-  "description": {
-    "ar": "كان \"كينشين\" قاتلًا مرعبًا معروفًا باسم \"باتوساي\" قبل أن يصبح حارسًا… وحين يلتقي بالشابّة اللطيفة \"توموي يوكيشيرو\"، تنعطف حياته نحو درب آخر.",
-    "en": "Before he was a protector, Kenshin was a fearsome assassin known as Battosai. But when he meets the gentle Tomoe Yukishiro, his story begins to change."
+  {
+   "name": "كاسومي أريمورا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZhiduDd088HkjV5HW5LOQzpoJXYMwDEID2jzeVtFBBWduYT039CClaGJ7QEemMSViWtuSIOAGS1CeiekVt7jfpSmyufsiHLS5-G7w2464GI2KJHdFn-nFYOfA5RYv_HGrcnbA.jpg?r=6c2",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "تاكيرو ساتوه"
-    },
-    {
-      "name": "كاسومي أريمورا"
-    },
-    {
-      "name": "إيسي تاكاهاشي"
-    },
-    {
-      "name": "نيجيرو موراكامي"
-    },
-    {
-      "name": "ماسانوبو أندو"
-    },
-    {
-      "name": "كازوكي كيتامورا"
-    },
-    {
-      "name": "يوسوكي إغوتشي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:03:51+00:00"
+  {
+   "name": "إيسي تاكاهاشي"
+  },
+  {
+   "name": "نيجيرو موراكامي"
+  },
+  {
+   "name": "ماسانوبو أندو"
+  },
+  {
+   "name": "كازوكي كيتامورا"
+  },
+  {
+   "name": "يوسوكي إغوتشي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كيشي أوتومو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:25:24+00:00"
 }

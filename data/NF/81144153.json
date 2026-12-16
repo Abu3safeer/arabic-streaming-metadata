@@ -1,43 +1,48 @@
 {
-  "platform": "NF",
-  "id": "81144153",
-  "url": "https://www.netflix.com/sa/title/81144153",
-  "type": "movie",
-  "title": {
-    "ar": "فتاة القطار",
-    "en": "The Girl on the Train"
+ "platform": "NF",
+ "id": "81144153",
+ "url": "https://www.netflix.com/sa/title/81144153",
+ "type": "movie",
+ "title": {
+  "ar": "فتاة القطار",
+  "en": "The Girl on the Train"
+ },
+ "description": {
+  "ar": "تراقب مطلّقة مضطربة باهتمام زوجين تبدو حياتهما مثالية من بعيد… إلى أن تلاحظ أمرًا مروّعًا، فتسقط متخبّطة في شباك قضيّة جريمة قتل معقّدة.",
+  "en": "A troubled divorcée fixates on a seemingly ideal couple from afar until a shocking observation sends her spiraling straight into a knotty murder case."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXJgN9fy5mKUu9gITWBP1m6fdZCKny-Re1Pxf2CY4TRRfbbmRSM4kTiV6RfY6BHh-pZHHSzQYWxlc6Juu9iTd1Um7mH7HR2elDbWp6jMklHEml2B3umsN6by0ZKy1oXBjHIB2w.jpg?r=4cc",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZMheoAcrgHut_rucK4L7wrRXEtKCXa0wMhRiihp5kXss2m0iR2Q0RUVSIPUFO3nAuWKB19e2NZMfy1pRDLi1OrTe6A5j2AH1Mur.jpg?r=285",
+ "year": 2021,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "بارنيتي شوبرا"
   },
-  "description": {
-    "ar": "تراقب مطلّقة مضطربة باهتمام زوجين تبدو حياتهما مثالية من بعيد… إلى أن تلاحظ أمرًا مروّعًا، فتسقط متخبّطة في شباك قضيّة جريمة قتل معقّدة.",
-    "en": "A troubled divorcée fixates on a seemingly ideal couple from afar until a shocking observation sends her spiraling straight into a knotty murder case."
+  {
+   "name": "أديتي راو حيدري"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXJgN9fy5mKUu9gITWBP1m6fdZCKny-Re1Pxf2CY4TRRfbbmRSM4kTiV6RfY6BHh-pZHHSzQYWxlc6Juu9iTd1Um7mH7HR2elDbWp6jMklHEml2B3umsN6by0ZKy1oXBjHIB2w.jpg?r=4cc",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "بارنيتي شوبرا"
-    },
-    {
-      "name": "أديتي راو حيدري"
-    },
-    {
-      "name": "كيرتي كولهاري"
-    },
-    {
-      "name": "أفيناش تيواري"
-    },
-    {
-      "name": "توتا روي تشاودوري"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:58:52+00:00"
+  {
+   "name": "كيرتي كولهاري"
+  },
+  {
+   "name": "أفيناش تيواري"
+  },
+  {
+   "name": "توتا روي تشاودوري"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ريبهو داسوغوبتا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:20:42+00:00"
 }

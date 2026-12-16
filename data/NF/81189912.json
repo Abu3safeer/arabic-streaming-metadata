@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81189912",
-  "url": "https://www.netflix.com/sa/title/81189912",
-  "type": "movie",
-  "title": {
-    "ar": "ركوب المخاطر",
-    "en": "Drive"
+ "platform": "NF",
+ "id": "81189912",
+ "url": "https://www.netflix.com/sa/title/81189912",
+ "type": "movie",
+ "title": {
+  "ar": "ركوب المخاطر",
+  "en": "Drive"
+ },
+ "description": {
+  "ar": "يتحالف لصٌ سيئ السمعة مع متسابقة شوارع لتنفيذ عملية سرقة كبرى تتضمن لعبة خداع متقنة للتحايل على السلطات التي تخفي بدورها أسرارًا قذرة.",
+  "en": "A notorious thief allies with a street racer for a grand heist involving an elaborate game of deceit with authorities, who have their own dirty secrets."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVhTjr4v1PcXjO_ruh6G6X1uUI7FXlF1pV0EeaxkYIGawysqUdX6N8aQNuLRjDrSWx2uU_PXED9CSGujtCEsXhLgy4VxxUeCoxCLPwkQRpi0gezvXNsXWDKRZAtaLy_tBgGlqw.jpg?r=942",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABeEIiZlQ0hNZ4CJZ4g65IaYe-AO7qQQj_rXzEq9z5i__38hQc47ANhtV2HdceEWNTGAmxHxeoHA3ACpeAbP0WUaYmwto4tQAfwy5.jpg?r=9e5",
+ "year": 2019,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جاكلين فرنانديز"
   },
-  "description": {
-    "ar": "يتحالف لصٌ سيئ السمعة مع متسابقة شوارع لتنفيذ عملية سرقة كبرى تتضمن لعبة خداع متقنة للتحايل على السلطات التي تخفي بدورها أسرارًا قذرة.",
-    "en": "A notorious thief allies with a street racer for a grand heist involving an elaborate game of deceit with authorities, who have their own dirty secrets."
+  {
+   "name": "سوشانت سينغ راجبوت"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVhTjr4v1PcXjO_ruh6G6X1uUI7FXlF1pV0EeaxkYIGawysqUdX6N8aQNuLRjDrSWx2uU_PXED9CSGujtCEsXhLgy4VxxUeCoxCLPwkQRpi0gezvXNsXWDKRZAtaLy_tBgGlqw.jpg?r=942",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جاكلين فرنانديز"
-    },
-    {
-      "name": "سوشانت سينغ راجبوت"
-    },
-    {
-      "name": "بومان إيراني"
-    },
-    {
-      "name": "بانكاج تريباتي"
-    },
-    {
-      "name": "فيكرامجيت فيرك"
-    },
-    {
-      "name": "سابنا بابي"
-    },
-    {
-      "name": "فيبا تشيبر"
-    },
-    {
-      "name": "كوستوب كومار"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:35:47+00:00"
+  {
+   "name": "بومان إيراني"
+  },
+  {
+   "name": "بانكاج تريباتي"
+  },
+  {
+   "name": "فيكرامجيت فيرك"
+  },
+  {
+   "name": "سابنا بابي"
+  },
+  {
+   "name": "فيبا تشيبر"
+  },
+  {
+   "name": "كوستوب كومار"
+  }
+ ],
+ "crew": [
+  {
+   "name": "تارون مانسوكاني",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:57:01+00:00"
 }

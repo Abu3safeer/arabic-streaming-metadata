@@ -1,43 +1,48 @@
 {
-  "platform": "NF",
-  "id": "81246529",
-  "url": "https://www.netflix.com/sa/title/81246529",
-  "type": "movie",
-  "title": {
-    "ar": "Barbie Big City Big Dreams",
-    "en": "Barbie Big City Big Dreams"
+ "platform": "NF",
+ "id": "81246529",
+ "url": "https://www.netflix.com/sa/title/81246529",
+ "type": "movie",
+ "title": {
+  "ar": "Barbie Big City Big Dreams",
+  "en": "Barbie Big City Big Dreams"
+ },
+ "description": {
+  "ar": "تلتقي \"باربي\" من \"ماليبو\"، في برنامج صيفي لإتقان الفنون التمثيلية في \"نيويورك\"، بـ\"باربي\" من \"بروكلين\"، وسرعان ما تنشأ صداقة بينهما.",
+  "en": "At a summer performing arts program in New York City, Barbie from Malibu meets Barbie from Brooklyn, and the two become fast friends."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQhRkUSvf_y-YdeFQuES_deo8sLJ9_efGoBA3heoSp30Wl4gN7J2WKp97k6Q4KJ76-B_nO1gLEtQawLT6aQQ6Y0cqzoWhlfyof0d.jpg?r=e42",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABeZJ9sO5v6JuZZAURUYExAmSxAlABKT5RHq4TxrdLmWZCxFoARjJVChV1mkQwo4tN0gkSejDpIUwEVbgWi85hCpErSY3rjCsgFOA.jpg?r=c5e",
+ "year": 2021,
+ "genres": [
+  "أطفال"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أمريكا يونغ"
   },
-  "description": {
-    "ar": "تلتقي \"باربي\" من \"ماليبو\"، في برنامج صيفي لإتقان الفنون التمثيلية في \"نيويورك\"، بـ\"باربي\" من \"بروكلين\"، وسرعان ما تنشأ صداقة بينهما.",
-    "en": "At a summer performing arts program in New York City, Barbie from Malibu meets Barbie from Brooklyn, and the two become fast friends."
+  {
+   "name": "أمبر ماي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQhRkUSvf_y-YdeFQuES_deo8sLJ9_efGoBA3heoSp30Wl4gN7J2WKp97k6Q4KJ76-B_nO1gLEtQawLT6aQQ6Y0cqzoWhlfyof0d.jpg?r=e42",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABeZJ9sO5v6JuZZAURUYExAmSxAlABKT5RHq4TxrdLmWZCxFoARjJVChV1mkQwo4tN0gkSejDpIUwEVbgWi85hCpErSY3rjCsgFOA.jpg?r=c5e",
-  "year": null,
-  "genres": [
-    "أطفال"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أمريكا يونغ"
-    },
-    {
-      "name": "أمبر ماي"
-    },
-    {
-      "name": "جيزيل فيرنانديز"
-    },
-    {
-      "name": "أليخاندرو ساب"
-    },
-    {
-      "name": "دينورا والكوت"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:28:36+00:00"
+  {
+   "name": "جيزيل فيرنانديز"
+  },
+  {
+   "name": "أليخاندرو ساب"
+  },
+  {
+   "name": "دينورا والكوت"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سكوت بلايديل بيرس",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:49:13+00:00"
 }

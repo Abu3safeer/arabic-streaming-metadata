@@ -11,15 +11,43 @@
   "ar": "اكتشف النودلز المنعشة والشهيّة التي تُعدّ طعام \"كوريا\" الرئيسي الأروع صيفًا… لنبدأ رحلةً عبر تاريخها، من طريقة طهوها إلى مدى عشق الجميع لها.",
   "en": "Refreshing and flavorful, naengmyeon is Korea's coolest summertime staple. A journey through its history begins, from how it's cooked to how it's loved."
  },
- "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUPhsJ8HewoQrL00QO_rxxDOaboGkyFJFsv6aiqz2U3bDp_5jCAe-0c9YdfiFNCAAGlTmcpA618CHkgINMUM__mJUGq5KgCeNeyz.jpg?r=080",
- "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUPhsJ8HewoQrL00QO_rxxDOaboGkyFJFsv6aiqz2U3bDp_5jCAe-0c9YdfiFNCAAGlTmcpA618CHkgINMUM__mJUGq5KgCeNeyz.jpg?r=080",
+ "poster": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUPhsJ8HewoQrL00QO_rxxDOaboGkyFJFsv6aiqz2U3bDp_5jCAe-0c9YdfiFNCAAGlTmcpA618CHkgINMUM__mJUGq5KgCeNeyz.jpg?r=080",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUPhsJ8HewoQrL00QO_rxxDOaboGkyFJFsv6aiqz2U3bDp_5jCAe-0c9YdfiFNCAAGlTmcpA618CHkgINMUM__mJUGq5KgCeNeyz.jpg?r=080",
  "year": 2021,
  "genres": [
   "وثائقيات"
  ],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 2,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81473620",
+   "title": "Korean Cold Noodle Rhapsody",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81473621",
+     "title": "حلقة 1",
+     "description": "نودلز كورية على طريقة مدينة \"بيونغ يانغ\"… سهلة ومثالية وتجسّد \"الجمال في البساطة\"، فالسعادة هي تناول حساء بارد منعش مع نودلز لذيذة بسيطة.",
+     "thumbnail": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABW5tdZY1McnWPU2lexEnYb8uu_XBFI1o1-SLEjznXChOoT9KTL0p1_F1s3dOcoYB_Xlo-tE9Nw6e_zo8SYzeztuk-EFUcIZUV2EqZlnkW26KsS9nr_4d6Z48.jpg?r=373",
+     "url": "https://www.netflix.com/watch/81473621",
+     "duration_sec": 2892,
+     "air_date": "2021-08-20"
+    },
+    {
+     "number": 2,
+     "id": "81473622",
+     "title": "حلقة 2",
+     "description": "في توجّه جديد، يبتكر الطهاة الشباب أطعمة جديدة من أطباق تقليدية… ولن ننسى نودلز \"بول\" الحارّة، فيما يحاول \"بيك جونغ وون\" إعداد \"جيجو\".",
+     "thumbnail": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdSw4vTpx4V1si2rmxZNmzlDqwK5hf0VzDjAKgeEBH2KSMSqHnNbWbRbhhCFfsnYjwgRe_APK1BK7n6g6kO8FT5Z1_-Qk3xauW1eHB4r6vaqvjujYaJxL1sd.jpg?r=000",
+     "url": "https://www.netflix.com/watch/81473622",
+     "duration_sec": 2925,
+     "air_date": "2021-08-20"
+    }
+   ]
+  }
+ ],
  "cast": [
   {
    "name": "بيك جونغ وون"
@@ -27,5 +55,5 @@
  ],
  "crew": [],
  "source": "netflix-web+graphql",
- "fetched_at": "2026-12-15T13:12:22+00:00"
+ "fetched_at": "2026-12-16T16:31:28+00:00"
 }

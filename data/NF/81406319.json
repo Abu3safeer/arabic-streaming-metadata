@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81406319",
-  "url": "https://www.netflix.com/sa/title/81406319",
-  "type": "movie",
-  "title": {
-    "ar": "رائع على الورق",
-    "en": "Good on Paper"
+ "platform": "NF",
+ "id": "81406319",
+ "url": "https://www.netflix.com/sa/title/81406319",
+ "type": "movie",
+ "title": {
+  "ar": "رائع على الورق",
+  "en": "Good on Paper"
+ },
+ "description": {
+  "ar": "بعد سنوات من وضع مسيرتها المهنية أولويّة في حياتها، تلتقي فنّانة كوميديا ارتجالية برجل ذكي ولطيف وناجح… ومثاليته تبدو فائقة للخيال!",
+  "en": "After years of putting her career first, a stand-up comic meets a guy who seems perfect: smart, nice, successful ... and possibly too good to be true."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSYvLPYOzs_Lta4ZmGuPFaNHrYo2sMKXaZV8Ddl8iyFhrpTZL-0zzJcUt4zkAp_XjmgLKccMa_KhjqnS0TG-YtrszoazwHzfZvRa7NclzRSmnTXjPei7TOkWlytytJGguaESWA.jpg?r=4b6",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABegApM03QGaCb_CePEbNzQowaPwmKD1XKNu-3P5noTRnmnuEvcSGMwv0mPGWKSs8ufFWhcJg9u-gxCuySgdQJDp-bqiSrrgv6rbi.jpg?r=7f3",
+ "year": 2021,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "إلايزا شليسنغر"
   },
-  "description": {
-    "ar": "بعد سنوات من وضع مسيرتها المهنية أولويّة في حياتها، تلتقي فنّانة كوميديا ارتجالية برجل ذكي ولطيف وناجح… ومثاليته تبدو فائقة للخيال!",
-    "en": "After years of putting her career first, a stand-up comic meets a guy who seems perfect: smart, nice, successful ... and possibly too good to be true."
+  {
+   "name": "رايان هانسن"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSYvLPYOzs_Lta4ZmGuPFaNHrYo2sMKXaZV8Ddl8iyFhrpTZL-0zzJcUt4zkAp_XjmgLKccMa_KhjqnS0TG-YtrszoazwHzfZvRa7NclzRSmnTXjPei7TOkWlytytJGguaESWA.jpg?r=4b6",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "إلايزا شليسنغر"
-    },
-    {
-      "name": "رايان هانسن"
-    },
-    {
-      "name": "مارغريت تشو"
-    },
-    {
-      "name": "ريبيكا ريتنهاوس"
-    },
-    {
-      "name": "مات ماك غوري"
-    },
-    {
-      "name": "تيلور كاميرون"
-    },
-    {
-      "name": "تيلور هيل"
-    },
-    {
-      "name": "كيميا بيهبورنيا"
-    },
-    {
-      "name": "ريبيكا ديلغادو سميث"
-    },
-    {
-      "name": "بيث دوفر"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:50:27+00:00"
+  {
+   "name": "مارغريت تشو"
+  },
+  {
+   "name": "ريبيكا ريتنهاوس"
+  },
+  {
+   "name": "مات ماك غوري"
+  },
+  {
+   "name": "تيلور كاميرون"
+  },
+  {
+   "name": "تيلور هيل"
+  },
+  {
+   "name": "كيميا بيهبورنيا"
+  },
+  {
+   "name": "ريبيكا ديلغادو سميث"
+  },
+  {
+   "name": "بيث دوفر"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كيمي غيتوود",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:13:07+00:00"
 }

@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "499612",
-  "url": "https://www.netflix.com/sa/title/499612",
-  "type": "movie",
-  "title": {
-    "ar": "حقل الأحلام",
-    "en": "Field of Dreams"
+ "platform": "NF",
+ "id": "499612",
+ "url": "https://www.netflix.com/sa/title/499612",
+ "type": "movie",
+ "title": {
+  "ar": "حقل الأحلام",
+  "en": "Field of Dreams"
+ },
+ "description": {
+  "ar": "يتألق \"كيفن كوستنر\" في دور مزارع من ولاية \"أيوا\" حيث يسمع صوتًا غامضًا يحرّضه على تحويل حقل الذرة لديه إلى ملعب للبيسبول.",
+  "en": "A mysterious voice encourages an Iowa farmer to build a baseball diamond in his cornfield, where a ghostly team of legends comes out to play."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdfGHAtrKvKoCk_0dHErm4G5SmnmCrwl-rQZhSEAuYEXK8W4HaOudhvXeXZ9L_OqfFv7SleBN3QVlEmFP0sQDRoi4xG5jTyQvWKYX3IWY2B4KSfaXHknxdAxTCXHebghisogn_3s5sAhT292MBnczVSRlEnPIhzX2lmc4qCJCiggNzcT5U7Ba9fB2WX2QYdprvB1DnsdAdytqigFEgKJRkbCvV5G-iYdONA6retw7ubXVzpziC-86F__A84mg6Vd0DSx_Lb_nAhdZazzyEyhEb0TzCozPWwdRO3cWMrJt7nq1r0PNI2Bsyjy203Tq6yazw6Xpx5HPm7wp-E.jpg?r=8ad",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABX8IE6Hoe1CsUjg19h-D85R7e4Ug_o7JuGoRT9mggBfT4MCieMcaVBJYT3AhtOotta-uHbWqHXDZkZGPJHbwg2iCk0HL9xsWBK-r.jpg?r=242",
+ "year": 1989,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كيفن كوستنر"
   },
-  "description": {
-    "ar": "يتألق \"كيفن كوستنر\" في دور مزارع من ولاية \"أيوا\" حيث يسمع صوتًا غامضًا يحرّضه على تحويل حقل الذرة لديه إلى ملعب للبيسبول.",
-    "en": "A mysterious voice encourages an Iowa farmer to build a baseball diamond in his cornfield, where a ghostly team of legends comes out to play."
+  {
+   "name": "إيمي ماديغان"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdfGHAtrKvKoCk_0dHErm4G5SmnmCrwl-rQZhSEAuYEXK8W4HaOudhvXeXZ9L_OqfFv7SleBN3QVlEmFP0sQDRoi4xG5jTyQvWKYX3IWY2B4KSfaXHknxdAxTCXHebghisogn_3s5sAhT292MBnczVSRlEnPIhzX2lmc4qCJCiggNzcT5U7Ba9fB2WX2QYdprvB1DnsdAdytqigFEgKJRkbCvV5G-iYdONA6retw7ubXVzpziC-86F__A84mg6Vd0DSx_Lb_nAhdZazzyEyhEb0TzCozPWwdRO3cWMrJt7nq1r0PNI2Bsyjy203Tq6yazw6Xpx5HPm7wp-E.jpg?r=8ad",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABX8IE6Hoe1CsUjg19h-D85R7e4Ug_o7JuGoRT9mggBfT4MCieMcaVBJYT3AhtOotta-uHbWqHXDZkZGPJHbwg2iCk0HL9xsWBK-r.jpg?r=242",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كيفن كوستنر"
-    },
-    {
-      "name": "إيمي ماديغان"
-    },
-    {
-      "name": "غابي هوفمان"
-    },
-    {
-      "name": "راي ليوتا"
-    },
-    {
-      "name": "تيموثي بوسفيلد"
-    },
-    {
-      "name": "جيمس إيرل جونز"
-    },
-    {
-      "name": "بيرت لانكاستر"
-    },
-    {
-      "name": "فرانك ويلي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:31:22+00:00"
+  {
+   "name": "غابي هوفمان"
+  },
+  {
+   "name": "راي ليوتا"
+  },
+  {
+   "name": "تيموثي بوسفيلد"
+  },
+  {
+   "name": "جيمس إيرل جونز"
+  },
+  {
+   "name": "بيرت لانكاستر"
+  },
+  {
+   "name": "فرانك ويلي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فيل ألدين روبنسون",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:51:59+00:00"
 }

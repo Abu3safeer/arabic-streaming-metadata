@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "82741941",
-  "url": "https://www.netflix.com/sa/title/82741941",
-  "type": "movie",
-  "title": {
-    "ar": "حفل زفاف جدتي",
-    "en": "Daadi Ki Shaadi"
+ "platform": "NF",
+ "id": "82741941",
+ "url": "https://www.netflix.com/sa/title/82741941",
+ "type": "movie",
+ "title": {
+  "ar": "حفل زفاف جدتي",
+  "en": "Daadi Ki Shaadi"
+ },
+ "description": {
+  "ar": "تتأثر خطط زفاف حفيدة إثر الفوضى التي يُخلّفها قرار جدّتها بالزواج مرة أخرى، وهو ما يُجبر العائلة على مواجهة الانقسامات العميقة لإصلاح الأمور.",
+  "en": "A grandmother's decision to remarry throws her granddaughter's wedding plans into chaos, forcing the family to confront deep rifts to set things right."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSLOjhBza_zyn46I4XpB1zA1H0jC6GIVE-icWKMUfrXNeGMeQSSB-Aec5Y_Bn6TOx_ymYpLLgmM_1nHvoX6Y5ABQQLgErfapsDz3.jpg?r=774",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWfLiL_QsRYjOp3jS-W3_JeBjoDXVb57ERfcuFto4kHwyl5o9X4IR7z7QnzNobGUa1NCvDDj_qkGfepyRCARIEkbgYRXYZfHEt1G.jpg?r=49e",
+ "year": 2026,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "نيتو سينغ"
   },
-  "description": {
-    "ar": "تتأثر خطط زفاف حفيدة إثر الفوضى التي يُخلّفها قرار جدّتها بالزواج مرة أخرى، وهو ما يُجبر العائلة على مواجهة الانقسامات العميقة لإصلاح الأمور.",
-    "en": "A grandmother's decision to remarry throws her granddaughter's wedding plans into chaos, forcing the family to confront deep rifts to set things right."
+  {
+   "name": "كابيل شارما"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSLOjhBza_zyn46I4XpB1zA1H0jC6GIVE-icWKMUfrXNeGMeQSSB-Aec5Y_Bn6TOx_ymYpLLgmM_1nHvoX6Y5ABQQLgErfapsDz3.jpg?r=774",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWfLiL_QsRYjOp3jS-W3_JeBjoDXVb57ERfcuFto4kHwyl5o9X4IR7z7QnzNobGUa1NCvDDj_qkGfepyRCARIEkbgYRXYZfHEt1G.jpg?r=49e",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "نيتو سينغ"
-    },
-    {
-      "name": "كابيل شارما"
-    },
-    {
-      "name": "آر ساراتكومار"
-    },
-    {
-      "name": "ساديا خطيب"
-    },
-    {
-      "name": "ريديما كابور ساني"
-    },
-    {
-      "name": "يوغراج سينغ"
-    },
-    {
-      "name": "ديباك دوتا"
-    },
-    {
-      "name": "تيجاسويني كولهابوري"
-    },
-    {
-      "name": "جيتيندرا هودا"
-    },
-    {
-      "name": "أديتي ميتال"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:36:20+00:00"
+  {
+   "name": "آر ساراتكومار"
+  },
+  {
+   "name": "ساديا خطيب"
+  },
+  {
+   "name": "ريديما كابور ساني"
+  },
+  {
+   "name": "يوغراج سينغ"
+  },
+  {
+   "name": "ديباك دوتا"
+  },
+  {
+   "name": "تيجاسويني كولهابوري"
+  },
+  {
+   "name": "جيتيندرا هودا"
+  },
+  {
+   "name": "أديتي ميتال"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أشيش آر موهان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:57:44+00:00"
 }

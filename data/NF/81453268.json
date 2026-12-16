@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81453268",
-  "url": "https://www.netflix.com/sa/title/81453268",
-  "type": "movie",
-  "title": {
-    "ar": "ليلة الكوميديا في باريس",
-    "en": "One Night in Paris"
+ "platform": "NF",
+ "id": "81453268",
+ "url": "https://www.netflix.com/sa/title/81453268",
+ "type": "movie",
+ "title": {
+  "ar": "ليلة الكوميديا في باريس",
+  "en": "One Night in Paris"
+ },
+ "description": {
+  "ar": "عرض خاصّ يمزج مشاهد ساخرة قصيرة بعروض لاذعة، ويجمع ألمع النجوم على ساحة الكوميديا الارتجالية في \"فرنسا\" وهم يستكشفون الحياة خلال الجائحة.",
+  "en": "Mixing sketches with rapid-fire sets, this special brings together top comedians from France's stand-up scene as they explore life during the pandemic."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABad14lh3L3uwRqiracHXwEDLCX8ay3aQzRa9wWohEYt-d4HebkpD_oFjjvv5Jan5K09K-Ho9lsDu4rJ5KC-o5j7YZ6Dn8ujtzkLBmvABofdALlwVI0byIzqn503XYYQfqKoCMg.jpg?r=2a7",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTndHXElbXOeqJb4XuG9DgIZQRurCiI-ak32N-ArUyPUGug2HUZeeygNOqE0Ce4kSX0V9F5h8cE_KnnUVal2R7KOzb0_KTR3SlYw.jpg?r=15b",
+ "year": 2021,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "رومون فريسينيه"
   },
-  "description": {
-    "ar": "عرض خاصّ يمزج مشاهد ساخرة قصيرة بعروض لاذعة، ويجمع ألمع النجوم على ساحة الكوميديا الارتجالية في \"فرنسا\" وهم يستكشفون الحياة خلال الجائحة.",
-    "en": "Mixing sketches with rapid-fire sets, this special brings together top comedians from France's stand-up scene as they explore life during the pandemic."
+  {
+   "name": "كيان كوجوندي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABad14lh3L3uwRqiracHXwEDLCX8ay3aQzRa9wWohEYt-d4HebkpD_oFjjvv5Jan5K09K-Ho9lsDu4rJ5KC-o5j7YZ6Dn8ujtzkLBmvABofdALlwVI0byIzqn503XYYQfqKoCMg.jpg?r=2a7",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "رومون فريسينيه"
-    },
-    {
-      "name": "كيان كوجوندي"
-    },
-    {
-      "name": "جيمو"
-    },
-    {
-      "name": "كيف آدامز"
-    },
-    {
-      "name": "بون آي مين"
-    },
-    {
-      "name": "فيرينو"
-    },
-    {
-      "name": "حكيم جميلي"
-    },
-    {
-      "name": "بيير إيمانويل باري"
-    },
-    {
-      "name": "فضيلي كمارا"
-    },
-    {
-      "name": "شارليه سونيو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:40:54+00:00"
+  {
+   "name": "جيمو"
+  },
+  {
+   "name": "كيف آدامز"
+  },
+  {
+   "name": "بون آي مين"
+  },
+  {
+   "name": "فيرينو"
+  },
+  {
+   "name": "حكيم جميلي"
+  },
+  {
+   "name": "بيير إيمانويل باري"
+  },
+  {
+   "name": "فضيلي كمارا"
+  },
+  {
+   "name": "شارليه سونيو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مهدي إيدير",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:02:36+00:00"
 }

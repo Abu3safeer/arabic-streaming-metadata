@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81350434",
-  "url": "https://www.netflix.com/sa/title/81350434",
-  "type": "movie",
-  "title": {
-    "ar": "Penguin Bloom",
-    "en": "Penguin Bloom"
+ "platform": "NF",
+ "id": "81350434",
+ "url": "https://www.netflix.com/sa/title/81350434",
+ "type": "movie",
+ "title": {
+  "ar": "Penguin Bloom",
+  "en": "Penguin Bloom"
+ },
+ "description": {
+  "ar": "بينما تحاول أمّ التعايش مع ما خلّفته حادثة مروّعة، تجد الإلهام في أنثى طائر عقعق جريحة شملتها الأسرة بالرعاية والمأوى… من وحي قصّة حقيقية.",
+  "en": "As a mom copes with the aftermath of a harrowing accident, she finds inspiration from an injured magpie taken in by her family. Based on a true story."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWrF7ve-jWx_vf2LrbBwnOs9XVLrhj54wqT8zkDoa-NoYeY7WnCXGOc34vf4IPRq5mL1bC_BTahMGCeKltcwuffYIHaE4VlwV8lt23vNBy4QaGGR_P5raoe59vnyoLY8ZEFxSA.jpg?r=a29",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWQp7kTN3FWUxcwgjTPu4niPfJIkZrlCIMi2QvRSnZBz9b4NB6P2nOLODKlyebDlS0aWtMUd-QREUNvKmXbMDkoGmrR4OxoO01Oe.jpg?r=28d",
+ "year": 2021,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "نعومي واتس"
   },
-  "description": {
-    "ar": "بينما تحاول أمّ التعايش مع ما خلّفته حادثة مروّعة، تجد الإلهام في أنثى طائر عقعق جريحة شملتها الأسرة بالرعاية والمأوى… من وحي قصّة حقيقية.",
-    "en": "As a mom copes with the aftermath of a harrowing accident, she finds inspiration from an injured magpie taken in by her family. Based on a true story."
+  {
+   "name": "أندرو لينكولن"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWrF7ve-jWx_vf2LrbBwnOs9XVLrhj54wqT8zkDoa-NoYeY7WnCXGOc34vf4IPRq5mL1bC_BTahMGCeKltcwuffYIHaE4VlwV8lt23vNBy4QaGGR_P5raoe59vnyoLY8ZEFxSA.jpg?r=a29",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZNUBuYwiJNO4dHHWfj7qwNA0W_IW8fj3WpmYOdtmPNvmvKtpwTX4bg9x8XKOGD0k1-XH3cVa7uaFu9Grw4j5n6H__RevcRuCuBf.jpg?r=213",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "نعومي واتس"
-    },
-    {
-      "name": "أندرو لينكولن"
-    },
-    {
-      "name": "جاكي ويفر"
-    },
-    {
-      "name": "غريفن موري جونستون"
-    },
-    {
-      "name": "راشيل هاوس"
-    },
-    {
-      "name": "ليانا وولزمان"
-    },
-    {
-      "name": "ليسا هينزلي"
-    },
-    {
-      "name": "فيليكس كاميرون"
-    },
-    {
-      "name": "آيب كليفورد بار"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:07:08+00:00"
+  {
+   "name": "جاكي ويفر"
+  },
+  {
+   "name": "غريفن موري جونستون"
+  },
+  {
+   "name": "راشيل هاوس"
+  },
+  {
+   "name": "ليانا وولزمان"
+  },
+  {
+   "name": "ليسا هينزلي"
+  },
+  {
+   "name": "فيليكس كاميرون"
+  },
+  {
+   "name": "آيب كليفورد بار"
+  }
+ ],
+ "crew": [
+  {
+   "name": "غليندين آيفن",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:28:42+00:00"
 }

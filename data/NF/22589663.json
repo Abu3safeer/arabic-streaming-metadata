@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "22589663",
-  "url": "https://www.netflix.com/sa/title/22589663",
-  "type": "movie",
-  "title": {
-    "ar": "قضية توماس كراون",
-    "en": "The Thomas Crown Affair"
+ "platform": "NF",
+ "id": "22589663",
+ "url": "https://www.netflix.com/sa/title/22589663",
+ "type": "movie",
+ "title": {
+  "ar": "قضية توماس كراون",
+  "en": "The Thomas Crown Affair"
+ },
+ "description": {
+  "ar": "يسرق الملياردير \"توماس كراون\" أعمالًا فنية لمجرد الشعور بالإثارة… إلى أن يلتقي بنظيرته في الذكاء والدهاء، المحققة الباهرة التي أوفدتها شركة التأمين.",
+  "en": "Billionaire Thomas Crown steals works of art for the thrill of the game — until he meets his match in an astute and dazzling insurance investigator."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSwtlWhTwggSIPDbzN3wCw1CP8MDJhUYzSr5CbVsDeQJzYaBKi-IU9x73B_PhDWTI4bn9z8rxCgUm_B1AFKzX8aIidrrCHzyjsiL.jpg?r=878",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTPBTfPgHsd-SF-gWj_JMda5rcAwjTko_HS2FkwyGCU2Y0XwlRNoRxAw_wPiZ-3PCTT9A5c_nZioZZGcAAbQ01q2aAirarUyNb7y.jpg?r=f69",
+ "year": 1999,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "بيرس بروسنان"
   },
-  "description": {
-    "ar": "يسرق الملياردير \"توماس كراون\" أعمالًا فنية لمجرد الشعور بالإثارة… إلى أن يلتقي بنظيرته في الذكاء والدهاء، المحققة الباهرة التي أوفدتها شركة التأمين.",
-    "en": "Billionaire Thomas Crown steals works of art for the thrill of the game — until he meets his match in an astute and dazzling insurance investigator."
+  {
+   "name": "رينيه روسو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSwtlWhTwggSIPDbzN3wCw1CP8MDJhUYzSr5CbVsDeQJzYaBKi-IU9x73B_PhDWTI4bn9z8rxCgUm_B1AFKzX8aIidrrCHzyjsiL.jpg?r=878",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABf1S03pdgstyUdaKhoN-QtQqcvnDisOpwnI0YCB72VwwTEXbAbYFSvWZD2Y-sJswNddeH1-OpRz5W0qqoqxVIEww_OYpapUqreNe.jpg?r=aef",
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "بيرس بروسنان"
-    },
-    {
-      "name": "رينيه روسو"
-    },
-    {
-      "name": "دينيس ليري"
-    },
-    {
-      "name": "فاي دوناوي"
-    },
-    {
-      "name": "بن جازارا"
-    },
-    {
-      "name": "فرانكي فيزن"
-    },
-    {
-      "name": "فريتز ويفر"
-    },
-    {
-      "name": "تشارلز كياتينغ"
-    },
-    {
-      "name": "مارك مارغوليس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:03:01+00:00"
+  {
+   "name": "دينيس ليري"
+  },
+  {
+   "name": "فاي دوناوي"
+  },
+  {
+   "name": "بن جازارا"
+  },
+  {
+   "name": "فرانكي فيزن"
+  },
+  {
+   "name": "فريتز ويفر"
+  },
+  {
+   "name": "تشارلز كياتينغ"
+  },
+  {
+   "name": "مارك مارغوليس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جون ماكتيرنان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:24:18+00:00"
 }

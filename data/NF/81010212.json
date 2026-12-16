@@ -1,27 +1,36 @@
 {
-  "platform": "NF",
-  "id": "81010212",
-  "url": "https://www.netflix.com/sa/title/81010212",
-  "type": "movie",
-  "title": {
-    "ar": "Out of Many, One",
-    "en": "Out of Many, One"
+ "platform": "NF",
+ "id": "81010212",
+ "url": "https://www.netflix.com/sa/title/81010212",
+ "type": "movie",
+ "title": {
+  "ar": "Out of Many, One",
+  "en": "Out of Many, One"
+ },
+ "description": {
+  "ar": "في هذا الفيلم الوثائقي القصير، تناقش مجموعة من الرجال والنساء تجاربهم الشخصية فيما يستعدّون لامتحان الجنسية الأميركية.",
+  "en": "In this documentary short, a diverse group of men and women discuss their personal journeys as they prepare for the U.S. citizenship test."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTZxIC5QqUNPRDhDn4Hjntgz50eLIGeV3Mf-mUZKAop07cjRg8XqjQtIenc3CbneJdaASNxyenG7KjwU49lXw18Qn7CQCZs3yGSC8MlvfaHknsN1PuHoiMo68JUmC-veZY-PHA.jpg?r=d7b",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABU089GlmBSWuF7FkSFplzcCkoAKdonwn9t0WvWJuZEL9eizDqpLhOlbowaFWqP7HQ_zSxXsZQ9vgTWELgZs9Lo-tww5XWJ04TCz6.jpg?r=25a",
+ "year": 2018,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [],
+ "crew": [
+  {
+   "name": "جون هوفمان",
+   "job": "Director"
   },
-  "description": {
-    "ar": "في هذا الفيلم الوثائقي القصير، تناقش مجموعة من الرجال والنساء تجاربهم الشخصية فيما يستعدّون لامتحان الجنسية الأميركية.",
-    "en": "In this documentary short, a diverse group of men and women discuss their personal journeys as they prepare for the U.S. citizenship test."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTZxIC5QqUNPRDhDn4Hjntgz50eLIGeV3Mf-mUZKAop07cjRg8XqjQtIenc3CbneJdaASNxyenG7KjwU49lXw18Qn7CQCZs3yGSC8MlvfaHknsN1PuHoiMo68JUmC-veZY-PHA.jpg?r=d7b",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABU089GlmBSWuF7FkSFplzcCkoAKdonwn9t0WvWJuZEL9eizDqpLhOlbowaFWqP7HQ_zSxXsZQ9vgTWELgZs9Lo-tww5XWJ04TCz6.jpg?r=25a",
-  "year": 2018,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:05:49+00:00"
+  {
+   "name": "نانفو وانغ",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:27:23+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80204923",
-  "url": "https://www.netflix.com/sa/title/80204923",
-  "type": "movie",
-  "title": {
-    "ar": "Benji",
-    "en": "Benji"
+ "platform": "NF",
+ "id": "80204923",
+ "url": "https://www.netflix.com/sa/title/80204923",
+ "type": "movie",
+ "title": {
+  "ar": "Benji",
+  "en": "Benji"
+ },
+ "description": {
+  "ar": "يهرع كلب يتمتع بالعزيمة لنجدة عائلة محطمة والمساعدة في مداواة جراحها، وذلك عندما يقع صبي صغير وشقيقته في خطر جسيم.",
+  "en": "A determined dog comes to the rescue and helps heal a broken family when a young boy and his sister stumble into some serious danger."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdOFCQqqwZnjaFF8oAVHL-TpRjV_Omr_fLEEMdgcBvxhSjGXOOqxsBH9B8EmDAPH7XP2a4C2gC-OodsqkTEDBzevRLuw5Bax1HQbtoYHbPsJtircHVJbhi8PthHX3Me6KlDo7A.jpg?r=dcb",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRX6v2f3LJB40Rg_KqG8XH0A5Ij6Ai6YMVh3rZIlGn0JkNUmzACq-GzIwg9h_YeDTgItEyhc772O3WgxStOdyIs2EqGB1qqaWsIy.jpg?r=17a",
+ "year": 2018,
+ "genres": [
+  "أطفال"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "غابرييل باتمان"
   },
-  "description": {
-    "ar": "يهرع كلب يتمتع بالعزيمة لنجدة عائلة محطمة والمساعدة في مداواة جراحها، وذلك عندما يقع صبي صغير وشقيقته في خطر جسيم.",
-    "en": "A determined dog comes to the rescue and helps heal a broken family when a young boy and his sister stumble into some serious danger."
+  {
+   "name": "داربي كامب"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdOFCQqqwZnjaFF8oAVHL-TpRjV_Omr_fLEEMdgcBvxhSjGXOOqxsBH9B8EmDAPH7XP2a4C2gC-OodsqkTEDBzevRLuw5Bax1HQbtoYHbPsJtircHVJbhi8PthHX3Me6KlDo7A.jpg?r=dcb",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABdbpf9x1-8onJ6uCSMKuQTq5SVN-USmjTii2-QfWoC-0urnrkXCoTcCUQA0l4T7QHIyn8GbzbrFvrFP7b6ZXMFY6Bjci0FbVc4BW.jpg?r=9cf",
-  "year": null,
-  "genres": [
-    "أطفال"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "غابرييل باتمان"
-    },
-    {
-      "name": "داربي كامب"
-    },
-    {
-      "name": "كيلي سانشيز"
-    },
-    {
-      "name": "جيرود هاينز"
-    },
-    {
-      "name": "غريلان براينت بانكس"
-    },
-    {
-      "name": "آنغس سامبسون"
-    },
-    {
-      "name": "ويل روثهار"
-    },
-    {
-      "name": "جيم غليسون"
-    },
-    {
-      "name": "برادي بيرمنتر"
-    },
-    {
-      "name": "بينجي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:55:12+00:00"
+  {
+   "name": "كيلي سانشيز"
+  },
+  {
+   "name": "جيرود هاينز"
+  },
+  {
+   "name": "غريلان براينت بانكس"
+  },
+  {
+   "name": "آنغس سامبسون"
+  },
+  {
+   "name": "ويل روثهار"
+  },
+  {
+   "name": "جيم غليسون"
+  },
+  {
+   "name": "برادي بيرمنتر"
+  },
+  {
+   "name": "بينجي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "براندون كامب",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:17:08+00:00"
 }

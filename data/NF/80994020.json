@@ -1,43 +1,48 @@
 {
-  "platform": "NF",
-  "id": "80994020",
-  "url": "https://www.netflix.com/sa/title/80994020",
-  "type": "movie",
-  "title": {
-    "ar": "ولادة مضطربة",
-    "en": "The Son"
+ "platform": "NF",
+ "id": "80994020",
+ "url": "https://www.netflix.com/sa/title/80994020",
+ "type": "movie",
+ "title": {
+  "ar": "ولادة مضطربة",
+  "en": "The Son"
+ },
+ "description": {
+  "ar": "في فيلم الدراما النفسية المثير هذا، تخرج حياة الرسام \"لورينزو\" عن السيطرة مع تنامي مخاوفه من محاولة زوجته إبعاده عن رضيعهما... فما ردّ فعله؟",
+  "en": "In this psychological thriller, painter Lorenzo's life spirals out of control as he fears his wife is trying to isolate him from their infant son."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABccscCRcBYSQfGZoSLtUfqIxH2xzU8EB4uy7dGExb3ZsM7ZnmMZiKx47PudCaSz2Zg1zkNGLsbwjI0YT5wrHg8ycL37wC9NzXCaDU_HpvM8S3S0dhx10AnVC3lIGKRWd4byKoQ.jpg?r=777",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfNuj3jZlmbVJRM0jm8S9zKMJCDOGP4vdwhnJMAT-6voL2UAgCLTqLzz0kFtFx4SL8OTgN3AoCS1HN2dhcgHXm97qUEhCDqtcpia.jpg?r=4f0",
+ "year": 2019,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "خواكين فوريال"
   },
-  "description": {
-    "ar": "في فيلم الدراما النفسية المثير هذا، تخرج حياة الرسام \"لورينزو\" عن السيطرة مع تنامي مخاوفه من محاولة زوجته إبعاده عن رضيعهما... فما ردّ فعله؟",
-    "en": "In this psychological thriller, painter Lorenzo's life spirals out of control as he fears his wife is trying to isolate him from their infant son."
+  {
+   "name": "مارتينا غوسمان"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABccscCRcBYSQfGZoSLtUfqIxH2xzU8EB4uy7dGExb3ZsM7ZnmMZiKx47PudCaSz2Zg1zkNGLsbwjI0YT5wrHg8ycL37wC9NzXCaDU_HpvM8S3S0dhx10AnVC3lIGKRWd4byKoQ.jpg?r=777",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "خواكين فوريال"
-    },
-    {
-      "name": "مارتينا غوسمان"
-    },
-    {
-      "name": "لوتشيانو كاسيريس"
-    },
-    {
-      "name": "هايدي تويني"
-    },
-    {
-      "name": "ريجينا لام"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:43:41+00:00"
+  {
+   "name": "لوتشيانو كاسيريس"
+  },
+  {
+   "name": "هايدي تويني"
+  },
+  {
+   "name": "ريجينا لام"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سيباستيان شيندل",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:05:56+00:00"
 }

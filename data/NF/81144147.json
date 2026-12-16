@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81144147",
-  "url": "https://www.netflix.com/sa/title/81144147",
-  "type": "movie",
-  "title": {
-    "ar": "أسطورة 83",
-    "en": "'83"
+ "platform": "NF",
+ "id": "81144147",
+ "url": "https://www.netflix.com/sa/title/81144147",
+ "type": "movie",
+ "title": {
+  "ar": "أسطورة 83",
+  "en": "'83"
+ },
+ "description": {
+  "ar": "وسط الشكّ والسخرية، يقود الكابتن \"كابيل ديف\" المنيع فريق \"الهند\" المتعثّر للكريكت ليصنع التاريخ في كأس العالم 1983… من وحي أحداث حقيقية.",
+  "en": "Amid doubt and derision, indomitable captain Kapil Dev leads India's struggling cricket team to make history at the 1983 World Cup. Based on true events."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaKImo_JFnaY-y5T_G7bh1Llwr3EakaoE5bp81CiSMC--QIr-zp9x12zCBSpRwAM-Zxoawy1KFUARur_a6s0ZNE0tXbyhAK8EmC4.jpg?r=8d7",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABdCbB_zFNLX1fIk4DGz1suR83lY0LqDADC9g1xE8h4er8ZlfBvzuVhsPmeC_osY0gzZ46wLDoTdHFCO2Aw5T4RpQaaD9NWa7Y8o4.jpg?r=f2f",
+ "year": 2021,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "رانفير سينغ"
   },
-  "description": {
-    "ar": "وسط الشكّ والسخرية، يقود الكابتن \"كابيل ديف\" المنيع فريق \"الهند\" المتعثّر للكريكت ليصنع التاريخ في كأس العالم 1983… من وحي أحداث حقيقية.",
-    "en": "Amid doubt and derision, indomitable captain Kapil Dev leads India's struggling cricket team to make history at the 1983 World Cup. Based on true events."
+  {
+   "name": "ديبيكا بادوكون"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaKImo_JFnaY-y5T_G7bh1Llwr3EakaoE5bp81CiSMC--QIr-zp9x12zCBSpRwAM-Zxoawy1KFUARur_a6s0ZNE0tXbyhAK8EmC4.jpg?r=8d7",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "رانفير سينغ"
-    },
-    {
-      "name": "ديبيكا بادوكون"
-    },
-    {
-      "name": "بانكاج تريباتي"
-    },
-    {
-      "name": "ساكيب سليم"
-    },
-    {
-      "name": "جييفا"
-    },
-    {
-      "name": "آمي فيرك"
-    },
-    {
-      "name": "هاردي ساندو"
-    },
-    {
-      "name": "نيشانت دهيا"
-    },
-    {
-      "name": "جاتين سارنا"
-    },
-    {
-      "name": "شيراغ باتيل"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:58:58+00:00"
+  {
+   "name": "بانكاج تريباتي"
+  },
+  {
+   "name": "ساكيب سليم"
+  },
+  {
+   "name": "جييفا"
+  },
+  {
+   "name": "آمي فيرك"
+  },
+  {
+   "name": "هاردي ساندو"
+  },
+  {
+   "name": "نيشانت دهيا"
+  },
+  {
+   "name": "جاتين سارنا"
+  },
+  {
+   "name": "شيراغ باتيل"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كبير خان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:20:50+00:00"
 }

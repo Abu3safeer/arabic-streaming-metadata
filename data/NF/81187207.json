@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81187207",
-  "url": "https://www.netflix.com/sa/title/81187207",
-  "type": "movie",
-  "title": {
-    "ar": "ريبيل كوميدي: أهلًا بكم في حديقة الحيوان",
-    "en": "RebellComedy: Straight Outta the Zoo"
+ "platform": "NF",
+ "id": "81187207",
+ "url": "https://www.netflix.com/sa/title/81187207",
+ "type": "movie",
+ "title": {
+  "ar": "ريبيل كوميدي: أهلًا بكم في حديقة الحيوان",
+  "en": "RebellComedy: Straight Outta the Zoo"
+ },
+ "description": {
+  "ar": "يتناول فنّانو \"ريبيل كوميدي\" من على خشبة المسرح مواضيع تتعلّق بالهويّات الخاطئة والمؤثرين المسنّين وتصوّراتنا الخاطئة عن الحيوانات، والمزيد.",
+  "en": "The comics of RebellComedy take the stage and tackle mistaken identities, geriatric influencers, our flawed perceptions of animals and more."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRhnsnHpaDcIiUq8ae3cBZe-lBbUJcIhdmnQvU9AOzYvxfM6lupHIfbNUFt9OmQtIdYM53oS9rtnizs66oQSJNNizARe8bTBlQsyi0V6Fp-VAFs-UBlQm7hmpDZSYV6OWuN2ig.jpg?r=86c",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRs5ECBcMOpYXI8VDtI8kOSt3KrLlsRIXQ-QJNVs4yoKsyltFsmQQ-FcbGtlaWBhIHiGAkFRWacMtvcDWd1EwFFNbqB9SagMVZ9b.jpg?r=386",
+ "year": 2021,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "خالد بونوار"
   },
-  "description": {
-    "ar": "يتناول فنّانو \"ريبيل كوميدي\" من على خشبة المسرح مواضيع تتعلّق بالهويّات الخاطئة والمؤثرين المسنّين وتصوّراتنا الخاطئة عن الحيوانات، والمزيد.",
-    "en": "The comics of RebellComedy take the stage and tackle mistaken identities, geriatric influencers, our flawed perceptions of animals and more."
+  {
+   "name": "ألان فراي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRhnsnHpaDcIiUq8ae3cBZe-lBbUJcIhdmnQvU9AOzYvxfM6lupHIfbNUFt9OmQtIdYM53oS9rtnizs66oQSJNNizARe8bTBlQsyi0V6Fp-VAFs-UBlQm7hmpDZSYV6OWuN2ig.jpg?r=86c",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "خالد بونوار"
-    },
-    {
-      "name": "ألان فراي"
-    },
-    {
-      "name": "باباك غاسيم"
-    },
-    {
-      "name": "بن عيسى لامروباي"
-    },
-    {
-      "name": "سالم ساماتو"
-    },
-    {
-      "name": "هاني زيام"
-    },
-    {
-      "name": "أوزوزمانغو"
-    },
-    {
-      "name": "دي جاي واتي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:34:40+00:00"
+  {
+   "name": "باباك غاسيم"
+  },
+  {
+   "name": "بن عيسى لامروباي"
+  },
+  {
+   "name": "سالم ساماتو"
+  },
+  {
+   "name": "هاني زيام"
+  },
+  {
+   "name": "أوزوزمانغو"
+  },
+  {
+   "name": "دي جاي واتي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "لاديسلاوس كيرالي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:55:42+00:00"
 }

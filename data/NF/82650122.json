@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "82650122",
-  "url": "https://www.netflix.com/sa/title/82650122",
-  "type": "movie",
-  "title": {
-    "ar": "اجتياح أسماك القرش",
-    "en": "Thrash"
+ "platform": "NF",
+ "id": "82650122",
+ "url": "https://www.netflix.com/sa/title/82650122",
+ "type": "movie",
+ "title": {
+  "ar": "اجتياح أسماك القرش",
+  "en": "Thrash"
+ },
+ "description": {
+  "ar": "عندما يضرب إعصار مدمر بلدة ساحلية، يجد السكان أنفسهم في صراع للنجاة من أمواج المياه المتصاعدة، التي تعجّ بأسماك القرش الجائعة.",
+  "en": "When a catastrophic hurricane slams a coastal town, stranded residents must survive rapidly rising waters swarming with ravenous sharks."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXNA2zbKyReDrhFRqBqdQFJ9iNe7Bq5y49LewIPxqiecOl5IqPHHNpTbYe9DpKb8qniYEQPKneKWCEJGqWrtlVYt2kUUuOlcHHmqvmu1CHInfQVkP1y9OuCX1n8A3qCF4LSQaA.jpg?r=25b",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABafJ0OOEcawSeO7EtimNwre2cAOpxLQaPghF6rHwqsis9hG-6PALCYRmEcqVSRpNLG35iTIYpljCPM_5c--Gn4mI_W68mOGoRan5.jpg?r=480",
+ "year": 2026,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "فيبي داينفر"
   },
-  "description": {
-    "ar": "عندما يضرب إعصار مدمر بلدة ساحلية، يجد السكان أنفسهم في صراع للنجاة من أمواج المياه المتصاعدة، التي تعجّ بأسماك القرش الجائعة.",
-    "en": "When a catastrophic hurricane slams a coastal town, stranded residents must survive rapidly rising waters swarming with ravenous sharks."
+  {
+   "name": "Whitney Peak"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXNA2zbKyReDrhFRqBqdQFJ9iNe7Bq5y49LewIPxqiecOl5IqPHHNpTbYe9DpKb8qniYEQPKneKWCEJGqWrtlVYt2kUUuOlcHHmqvmu1CHInfQVkP1y9OuCX1n8A3qCF4LSQaA.jpg?r=25b",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABafJ0OOEcawSeO7EtimNwre2cAOpxLQaPghF6rHwqsis9hG-6PALCYRmEcqVSRpNLG35iTIYpljCPM_5c--Gn4mI_W68mOGoRan5.jpg?r=480",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "فيبي داينفر"
-    },
-    {
-      "name": "Whitney Peak"
-    },
-    {
-      "name": "جايمون هونسو"
-    },
-    {
-      "name": "مات نابل"
-    },
-    {
-      "name": "أندرو لي"
-    },
-    {
-      "name": "Alyla Browne"
-    },
-    {
-      "name": "ستايسي كلوزين"
-    },
-    {
-      "name": "دانتي أوبالدي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:02:12+00:00"
+  {
+   "name": "جايمون هونسو"
+  },
+  {
+   "name": "مات نابل"
+  },
+  {
+   "name": "أندرو لي"
+  },
+  {
+   "name": "Alyla Browne"
+  },
+  {
+   "name": "ستايسي كلوزين"
+  },
+  {
+   "name": "دانتي أوبالدي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "تومي ويركولا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:23:41+00:00"
 }

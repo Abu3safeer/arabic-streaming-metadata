@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70138790",
-  "url": "https://www.netflix.com/sa/title/70138790",
-  "type": "movie",
-  "title": {
-    "ar": "How Do You Know",
-    "en": "How Do You Know"
+ "platform": "NF",
+ "id": "70138790",
+ "url": "https://www.netflix.com/sa/title/70138790",
+ "type": "movie",
+ "title": {
+  "ar": "How Do You Know",
+  "en": "How Do You Know"
+ },
+ "description": {
+  "ar": "تشعر \"ليزا\" لاعبة الكرة اللينة والتي انتهت علاقتها العاطفية، بالازدراء بعد خروجها من الفريق الوطني، فتجد نفسها وسط مثلث حب ساخن.",
+  "en": "Life throws Lisa a curveball when she's cut from a softball team and winds up in a love triangle with a pro baseball player and a man headed to prison."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfDOabmZJdLKjCFZ0eoTU3d87ndhuT-VUzNmANVpqdCH_fwp0tuQ4ckMfBygzHvJ6ZPHGRWAJ1eaeolkiswMoKfdAL05PIVVk_jWRTKgIcbxg-7TLPgd7PXITvh4WFDtpMV9dWVUlhxrOyMeIf-chI_pGX-jl8wO8W31g4ND5u9VFbTfBfiLR735NMosFZlzVGu6YIidcGchy9bc4ThwdD1oebAM_5ZAzmUoYcgnTioIa_NP4L8RitLc35MpYzl3GeSdloCu5mXJTutZHvY8A6eXq-Aye6LLwvUOcDShEaPstFuAfWM_W-zrUOSucJp88piQbXh5miwYB04.jpg?r=ac3",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaGed3qHCEgESG3Qh5v3Da93rmZ5EEE8RP4mIYMgmwwDP_TU6qxCK-fkQX5x1rQRS-1oul9-fEXk7Dye_fVuD9zTbCiVUOcD4NA0.jpg?r=7f4",
+ "year": 2010,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ريس ويذرسبون"
   },
-  "description": {
-    "ar": "تشعر \"ليزا\" لاعبة الكرة اللينة والتي انتهت علاقتها العاطفية، بالازدراء بعد خروجها من الفريق الوطني، فتجد نفسها وسط مثلث حب ساخن.",
-    "en": "Life throws Lisa a curveball when she's cut from a softball team and winds up in a love triangle with a pro baseball player and a man headed to prison."
+  {
+   "name": "بول رود"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfDOabmZJdLKjCFZ0eoTU3d87ndhuT-VUzNmANVpqdCH_fwp0tuQ4ckMfBygzHvJ6ZPHGRWAJ1eaeolkiswMoKfdAL05PIVVk_jWRTKgIcbxg-7TLPgd7PXITvh4WFDtpMV9dWVUlhxrOyMeIf-chI_pGX-jl8wO8W31g4ND5u9VFbTfBfiLR735NMosFZlzVGu6YIidcGchy9bc4ThwdD1oebAM_5ZAzmUoYcgnTioIa_NP4L8RitLc35MpYzl3GeSdloCu5mXJTutZHvY8A6eXq-Aye6LLwvUOcDShEaPstFuAfWM_W-zrUOSucJp88piQbXh5miwYB04.jpg?r=ac3",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABWRa0RR55towepUeaC48yyFCfTO_jhpHeDYAYK8qHI8ynvnYKPUfo80z9kOaLa7lpZzQq5pRnvFWJRMMS9xAg-i8LdIUP-SQz7K6.jpg?r=05d",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ريس ويذرسبون"
-    },
-    {
-      "name": "بول رود"
-    },
-    {
-      "name": "أوين ويلسون"
-    },
-    {
-      "name": "جاك نيكلسون"
-    },
-    {
-      "name": "كاثرين هان"
-    },
-    {
-      "name": "مارك لين بيكر"
-    },
-    {
-      "name": "ليني فينيتو"
-    },
-    {
-      "name": "مولي برايس"
-    },
-    {
-      "name": "شيلي كون"
-    },
-    {
-      "name": "توني شلهوب"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:37:39+00:00"
+  {
+   "name": "أوين ويلسون"
+  },
+  {
+   "name": "جاك نيكلسون"
+  },
+  {
+   "name": "كاثرين هان"
+  },
+  {
+   "name": "مارك لين بيكر"
+  },
+  {
+   "name": "ليني فينيتو"
+  },
+  {
+   "name": "مولي برايس"
+  },
+  {
+   "name": "شيلي كون"
+  },
+  {
+   "name": "توني شلهوب"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جيمس أل. بروكس",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:59:17+00:00"
 }

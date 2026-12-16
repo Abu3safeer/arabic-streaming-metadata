@@ -1,43 +1,48 @@
 {
-  "platform": "NF",
-  "id": "81041391",
-  "url": "https://www.netflix.com/sa/title/81041391",
-  "type": "movie",
-  "title": {
-    "ar": "لغز تحت الرمال",
-    "en": "A Land Imagined"
+ "platform": "NF",
+ "id": "81041391",
+ "url": "https://www.netflix.com/sa/title/81041391",
+ "type": "movie",
+ "title": {
+  "ar": "لغز تحت الرمال",
+  "en": "A Land Imagined"
+ },
+ "description": {
+  "ar": "يحقق شرطيّ في سنغافورة بشأن اختفاء عامل بناء صينيّ مُهاجر قضى ليالٍ طويلةً بلا نوم وهو يلعب لعبة فيديو يشوبها الغموض.",
+  "en": "A cop in Singapore investigates the disappearance of a Chinese migrant construction worker who spent sleepless nights playing a mysterious video game."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQdJlQI3uP56vIAYhPutXn_z-nIx6_4JI2MTp6rxSkNmskJVJOAVKOMKzIHZ7daI01yRX9pZFDDzkgrEWYHoJI_jTojFj8Xe8E_bNYVG-G84i1hbnVHFktUltTkN2STIkW9urA.jpg?r=de9",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABS2ummsOrlldFIoTFX7aCIQ-gctVQdQ1wBGq6DGK1LhqhknKJXFPUmIrBJctR0LMGJmZi78fxkwDATE4tJ-BtszMgsaugMbMR3TX.jpg?r=57c",
+ "year": 2019,
+ "genres": [
+  "أعمال غموض"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "بيتر يو"
   },
-  "description": {
-    "ar": "يحقق شرطيّ في سنغافورة بشأن اختفاء عامل بناء صينيّ مُهاجر قضى ليالٍ طويلةً بلا نوم وهو يلعب لعبة فيديو يشوبها الغموض.",
-    "en": "A cop in Singapore investigates the disappearance of a Chinese migrant construction worker who spent sleepless nights playing a mysterious video game."
+  {
+   "name": "ليو شياوي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQdJlQI3uP56vIAYhPutXn_z-nIx6_4JI2MTp6rxSkNmskJVJOAVKOMKzIHZ7daI01yRX9pZFDDzkgrEWYHoJI_jTojFj8Xe8E_bNYVG-G84i1hbnVHFktUltTkN2STIkW9urA.jpg?r=de9",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABXmwtof2lVVOrMqorzf1POmaIdZaARGb2jWJyH5kqUT2wS1kEKaFLA4fq23fZdmiOZC8nGIb04kquSl4Hz2hvHRYVw6lke3kE_UV.jpg?r=64a",
-  "year": null,
-  "genres": [
-    "أعمال غموض"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "بيتر يو"
-    },
-    {
-      "name": "ليو شياوي"
-    },
-    {
-      "name": "غوو يو"
-    },
-    {
-      "name": "إشتياق زيكو"
-    },
-    {
-      "name": "جاك تان"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:35:26+00:00"
+  {
+   "name": "غوو يو"
+  },
+  {
+   "name": "إشتياق زيكو"
+  },
+  {
+   "name": "جاك تان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "يو سيو هوا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:56:38+00:00"
 }

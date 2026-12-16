@@ -1,37 +1,42 @@
 {
-  "platform": "NF",
-  "id": "81439253",
-  "url": "https://www.netflix.com/sa/title/81439253",
-  "type": "movie",
-  "title": {
-    "ar": "غاندام هاثاواي فلاش",
-    "en": "Mobile Suit Gundam Hathaway"
+ "platform": "NF",
+ "id": "81439253",
+ "url": "https://www.netflix.com/sa/title/81439253",
+ "type": "movie",
+ "title": {
+  "ar": "غاندام هاثاواي فلاش",
+  "en": "Mobile Suit Gundam Hathaway"
+ },
+ "description": {
+  "ar": "عقب انتفاضة \"تشار\"، يقود \"هاثاواي ناوا\" تمرّدًا ضدّ \"اتحاد الأرض\"… لكنّ لقاءه بضابط شرطة عدوّ له وامرأة غامضة سيغيّر من مصيره.",
+  "en": "After Char’s rebellion, Hathaway Noa leads an insurgency against Earth Federation, but meeting an enemy officer and a mysterious woman alters his fate."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcVQLRJ9ySt_DsVtlxlEpoZq4-ZrOAF3lu1BzbEPDqMrfEB_1VKYY_d6Bo6A6FmfSuBjYZjTd7rZXXlLAN4sAPdqGhFLH7D5xQQHv_eXc6BwMeQJABHW2AvnXQZQ6rvcxM64tw.jpg?r=7d2",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWicSpZFNy1Q_FUHnj9XRa08Uqp0IRvGU_KIp506fYg0HjVMi-aIhHKyyHM4_h5gi0tTIHfUffw-ERcxi5VSdc6FHgXaprfdP9E9.jpg?r=4ca",
+ "year": 2021,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كينشو أونو"
   },
-  "description": {
-    "ar": "عقب انتفاضة \"تشار\"، يقود \"هاثاواي ناوا\" تمرّدًا ضدّ \"اتحاد الأرض\"… لكنّ لقاءه بضابط شرطة عدوّ له وامرأة غامضة سيغيّر من مصيره.",
-    "en": "After Char’s rebellion, Hathaway Noa leads an insurgency against Earth Federation, but meeting an enemy officer and a mysterious woman alters his fate."
+  {
+   "name": "رينا أويدا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcVQLRJ9ySt_DsVtlxlEpoZq4-ZrOAF3lu1BzbEPDqMrfEB_1VKYY_d6Bo6A6FmfSuBjYZjTd7rZXXlLAN4sAPdqGhFLH7D5xQQHv_eXc6BwMeQJABHW2AvnXQZQ6rvcxM64tw.jpg?r=7d2",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كينشو أونو"
-    },
-    {
-      "name": "رينا أويدا"
-    },
-    {
-      "name": "جونيتشي سوويب"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:35:06+00:00"
+  {
+   "name": "جونيتشي سوويب"
+  }
+ ],
+ "crew": [
+  {
+   "name": "شوكو موراسي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:56:14+00:00"
 }

@@ -1,31 +1,40 @@
 {
-  "platform": "NF",
-  "id": "81685895",
-  "url": "https://www.netflix.com/sa/title/81685895",
-  "type": "movie",
-  "title": {
-    "ar": "Tri Am the Movie",
-    "en": "Tri Am the Movie"
+ "platform": "NF",
+ "id": "81685895",
+ "url": "https://www.netflix.com/sa/title/81685895",
+ "type": "movie",
+ "title": {
+  "ar": "Tri Am the Movie",
+  "en": "Tri Am the Movie"
+ },
+ "description": {
+  "ar": "Vietnamese pop queen Mỹ Tâm presents a behind-the-scenes look at her landmark Tri Âm concert in this emotionally charged documentary.",
+  "en": "Vietnamese pop queen Mỹ Tâm presents a behind-the-scenes look at her landmark Tri Âm concert in this emotionally charged documentary."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbu6_VKNnXWFBxcSM42gJmFjVTHfLkl33b_RoQHDY2p3puXxD1cC9-ydkdK2Y_KxPCfpgHE_NQRXme3Ku0aa_vopNkGr5b01iqd9.jpg?r=e3f",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABWIc4TeKxsB2MioRnfrXnLf1lu1I_KCvibTlSfMUjdJLCBLgpCmputXN2WsrqmMLrhGlcb2UMcYrt4vbVPIBJs73fVRdSeJq-THA.jpg?r=950",
+ "year": 2023,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "My Tam"
+  }
+ ],
+ "crew": [
+  {
+   "name": "My Tam",
+   "job": "Director"
   },
-  "description": {
-    "ar": "Vietnamese pop queen Mỹ Tâm presents a behind-the-scenes look at her landmark Tri Âm concert in this emotionally charged documentary.",
-    "en": "Vietnamese pop queen Mỹ Tâm presents a behind-the-scenes look at her landmark Tri Âm concert in this emotionally charged documentary."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbu6_VKNnXWFBxcSM42gJmFjVTHfLkl33b_RoQHDY2p3puXxD1cC9-ydkdK2Y_KxPCfpgHE_NQRXme3Ku0aa_vopNkGr5b01iqd9.jpg?r=e3f",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABWIc4TeKxsB2MioRnfrXnLf1lu1I_KCvibTlSfMUjdJLCBLgpCmputXN2WsrqmMLrhGlcb2UMcYrt4vbVPIBJs73fVRdSeJq-THA.jpg?r=950",
-  "year": 2023,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "My Tam"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:50:16+00:00"
+  {
+   "name": "Ta Nguyen Hiep",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:12:51+00:00"
 }

@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "70254350",
-  "url": "https://www.netflix.com/sa/title/70254350",
-  "type": "movie",
-  "title": {
-    "ar": "تشيناي إكسبرس",
-    "en": "Chennai Express"
+ "platform": "NF",
+ "id": "70254350",
+ "url": "https://www.netflix.com/sa/title/70254350",
+ "type": "movie",
+ "title": {
+  "ar": "تشيناي إكسبرس",
+  "en": "Chennai Express"
+ },
+ "description": {
+  "ar": "تتحول رحلة \"راهول\" التعيسة إلى سعادة غامرة عندما يقع في حب امرأة وهو في طريقه لنثر رفات جده في الماء.",
+  "en": "What could have been a sad journey becomes an adventure for Rahul when he falls in love with a woman en route to submerging his grandfather's ashes."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXwwr6SQtrXPZYlW3EvWWANdd-j6AtNwVwlq15k2VOcaCdNQkEgpjsv-S1LAndjlpSnO_rPxN_0VPpgZkK2LQtn-E_bjsO7ofaYP.jpg?r=78f",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABe_xFqCV3T0Litmlw_vWgakSiU1p9x2miDoNa0aRyI_CLV97bCl2AQ7l7KLQDRgBfxE28JZBWi1xNqNlGDBbHUOFjQSaTcngRewz.jpg?r=583",
+ "year": 2013,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "شاه روخ خان"
   },
-  "description": {
-    "ar": "تتحول رحلة \"راهول\" التعيسة إلى سعادة غامرة عندما يقع في حب امرأة وهو في طريقه لنثر رفات جده في الماء.",
-    "en": "What could have been a sad journey becomes an adventure for Rahul when he falls in love with a woman en route to submerging his grandfather's ashes."
+  {
+   "name": "ديبيكا بادوكون"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXwwr6SQtrXPZYlW3EvWWANdd-j6AtNwVwlq15k2VOcaCdNQkEgpjsv-S1LAndjlpSnO_rPxN_0VPpgZkK2LQtn-E_bjsO7ofaYP.jpg?r=78f",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABVVKt8L8kcyx60XUg_i65yfh_IhEehiXWtzVOQDz1qvHKO5OZhhARkkpc-B8XrPhrMTPJdnaFsJ5xRC7yowsO3PYSRqkbqTfWaoq.jpg?r=16c",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "شاه روخ خان"
-    },
-    {
-      "name": "ديبيكا بادوكون"
-    },
-    {
-      "name": "نيكيتين دير"
-    },
-    {
-      "name": "ساثياراج"
-    },
-    {
-      "name": "كاميني كوشال"
-    },
-    {
-      "name": "ليخ تاندون"
-    },
-    {
-      "name": "موكيش تيواري"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:41:04+00:00"
+  {
+   "name": "نيكيتين دير"
+  },
+  {
+   "name": "ساثياراج"
+  },
+  {
+   "name": "كاميني كوشال"
+  },
+  {
+   "name": "ليخ تاندون"
+  },
+  {
+   "name": "موكيش تيواري"
+  }
+ ],
+ "crew": [
+  {
+   "name": "روهيت شيتي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:02:51+00:00"
 }

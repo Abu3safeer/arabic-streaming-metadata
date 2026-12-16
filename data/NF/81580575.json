@@ -1,58 +1,67 @@
 {
-  "platform": "NF",
-  "id": "81580575",
-  "url": "https://www.netflix.com/sa/title/81580575",
-  "type": "movie",
-  "title": {
-    "ar": "فيلم مونونوكي: فصل 2 - رماد الغضب",
-    "en": "Mononoke The Movie: Chapter II - The Ashes of Rage"
+ "platform": "NF",
+ "id": "81580575",
+ "url": "https://www.netflix.com/sa/title/81580575",
+ "type": "movie",
+ "title": {
+  "ar": "فيلم مونونوكي: فصل 2 - رماد الغضب",
+  "en": "Mononoke The Movie: Chapter II - The Ashes of Rage"
+ },
+ "description": {
+  "ar": "يواجه حرملك \"إيدو\" أزمة جديدة، في ظل الخلافات العائلية والاضطرابات الداخلية والأحقاد العنيفة التي تتزامن مع عودة بائع الأدوية، مما يتسبب في ولادة روح مستعرة.",
+  "en": "The Medicine Seller returns as the Edo harem faces a new crisis, with family feuds, inner turmoil and fiery envy igniting the birth of a raging spirit."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABacCMBWv-ndaJq1tnJB8vW6wPtYe6uB-CeUha-8bOwP4rXtJMuxF1F8LVBXUnboe1VQdyc0yUO7vKkIAFELooS0dberMEafiEmHrPy5HcSDrZC3TMyLqI8HpjNJKRO9zUXmVew.jpg?r=df7",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABX0JBWUFC4I7PyK1yC3CQtWB82yhiPUPYay_uWMrgev9aYPPgt1RbzGoqYmhxu-Cm2w_aEQFPUlEupxCtHD4FX3xE5iG-lwDM28c.jpg?r=c87",
+ "year": 2025,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "هيروشي كامييا"
   },
-  "description": {
-    "ar": "يواجه حرملك \"إيدو\" أزمة جديدة، في ظل الخلافات العائلية والاضطرابات الداخلية والأحقاد العنيفة التي تتزامن مع عودة بائع الأدوية، مما يتسبب في ولادة روح مستعرة.",
-    "en": "The Medicine Seller returns as the Edo harem faces a new crisis, with family feuds, inner turmoil and fiery envy igniting the birth of a raging spirit."
+  {
+   "name": "يوكو هيكاسا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABacCMBWv-ndaJq1tnJB8vW6wPtYe6uB-CeUha-8bOwP4rXtJMuxF1F8LVBXUnboe1VQdyc0yUO7vKkIAFELooS0dberMEafiEmHrPy5HcSDrZC3TMyLqI8HpjNJKRO9zUXmVew.jpg?r=df7",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABX0JBWUFC4I7PyK1yC3CQtWB82yhiPUPYay_uWMrgev9aYPPgt1RbzGoqYmhxu-Cm2w_aEQFPUlEupxCtHD4FX3xE5iG-lwDM28c.jpg?r=c87",
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "هيروشي كامييا"
-    },
-    {
-      "name": "يوكو هيكاسا"
-    },
-    {
-      "name": "هاروكا توماتسو"
-    },
-    {
-      "name": "يوكي كاجي"
-    },
-    {
-      "name": "دايسوكي هوسومي"
-    },
-    {
-      "name": "تومويو كوروساوا"
-    },
-    {
-      "name": "يوكانا"
-    },
-    {
-      "name": "روريكو آوكي"
-    },
-    {
-      "name": "يو سيريزاوا"
-    },
-    {
-      "name": "هيميكا أكانيا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:03:20+00:00"
+  {
+   "name": "هاروكا توماتسو"
+  },
+  {
+   "name": "يوكي كاجي"
+  },
+  {
+   "name": "دايسوكي هوسومي"
+  },
+  {
+   "name": "تومويو كوروساوا"
+  },
+  {
+   "name": "يوكانا"
+  },
+  {
+   "name": "روريكو آوكي"
+  },
+  {
+   "name": "يو سيريزاوا"
+  },
+  {
+   "name": "هيميكا أكانيا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كينجي ناكامورا",
+   "job": "Director"
+  },
+  {
+   "name": "كيوتاكا سوزوكي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:24:40+00:00"
 }

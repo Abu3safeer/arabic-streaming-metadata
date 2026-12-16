@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "60027106",
-  "url": "https://www.netflix.com/sa/title/60027106",
-  "type": "movie",
-  "title": {
-    "ar": "كيكي لخدمة التوصيل",
-    "en": "Kiki’s Delivery Service"
+ "platform": "NF",
+ "id": "60027106",
+ "url": "https://www.netflix.com/sa/title/60027106",
+ "type": "movie",
+ "title": {
+  "ar": "كيكي لخدمة التوصيل",
+  "en": "Kiki’s Delivery Service"
+ },
+ "description": {
+  "ar": "تروي مغامرة الرسوم المتحركة هذه قصة ساحرة يافعة تنتقل بعيدًا عن عائلتها لتمارس سحرها، لكنها تجد صعوبة في إنشاء صداقات جديدة.",
+  "en": "In this animated adventure, a young witch moves away from her family to practice her craft, but she finds that making new friends is difficult."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSz20aciNSBrnbpdDmOT8uSsRogN5_l2sPrunJhKC-omvV4mSZoNCGeSCvG_D3evIrGiQ_mSDGJQcOGmnjZYEptRZkQi27B8_W_g.jpg?r=009",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABed0by3jiCBIAjVED1s6Qlz7XcYJLkm92xYVh7haN1BnPo8f1d52LraztEaf5DhP1SpRDB0JWk5Ei5yDuHMoGiCT8k16jmchmhox.jpg?r=878",
+ "year": 1989,
+ "genres": [
+  "أنيمي"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "مينامي تاكاياما"
   },
-  "description": {
-    "ar": "تروي مغامرة الرسوم المتحركة هذه قصة ساحرة يافعة تنتقل بعيدًا عن عائلتها لتمارس سحرها، لكنها تجد صعوبة في إنشاء صداقات جديدة.",
-    "en": "In this animated adventure, a young witch moves away from her family to practice her craft, but she finds that making new friends is difficult."
+  {
+   "name": "ريي ساكوما"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSz20aciNSBrnbpdDmOT8uSsRogN5_l2sPrunJhKC-omvV4mSZoNCGeSCvG_D3evIrGiQ_mSDGJQcOGmnjZYEptRZkQi27B8_W_g.jpg?r=009",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أنيمي"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "مينامي تاكاياما"
-    },
-    {
-      "name": "ريي ساكوما"
-    },
-    {
-      "name": "كيكو تودا"
-    },
-    {
-      "name": "كابيه ياماغوتشي"
-    },
-    {
-      "name": "مييكو نوبوساوا"
-    },
-    {
-      "name": "هاروكو كاتو"
-    },
-    {
-      "name": "هيروكو سيكي"
-    },
-    {
-      "name": "كويتشي ميورا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:32:23+00:00"
+  {
+   "name": "كيكو تودا"
+  },
+  {
+   "name": "كابيه ياماغوتشي"
+  },
+  {
+   "name": "مييكو نوبوساوا"
+  },
+  {
+   "name": "هاروكو كاتو"
+  },
+  {
+   "name": "هيروكو سيكي"
+  },
+  {
+   "name": "كويتشي ميورا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "هاياو ميازاكي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:53:12+00:00"
 }

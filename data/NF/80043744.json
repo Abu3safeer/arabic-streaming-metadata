@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80043744",
-  "url": "https://www.netflix.com/sa/title/80043744",
-  "type": "movie",
-  "title": {
-    "ar": "أنا قبلك",
-    "en": "Me Before You"
+ "platform": "NF",
+ "id": "80043744",
+ "url": "https://www.netflix.com/sa/title/80043744",
+ "type": "movie",
+ "title": {
+  "ar": "أنا قبلك",
+  "en": "Me Before You"
+ },
+ "description": {
+  "ar": "تواجه \"لو\" المتواضعة والنابضة بالحياة قرارات عاطفيّة صعبة حين تقبل العمل على رعاية عازب ثريّ متشائم، أقعده الشلل إثر تعرّضه لحادثة مؤلمة.",
+  "en": "Vivacious, unassuming Lou faces pointed questions of the heart when she takes a job caring for a wealthy, cynical bachelor paralyzed in an accident."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABePO4_cZAY79d7EZkyfkiicpC1X5HZz0mEdWSQLe4zeiLU2t07xbpLkR21OqKlIVmwqLVUtubMaH9i8IQTiCpFv3vmQmPvpHrzDy.jpg?r=0ce",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWX1RCu-zltMDjv-WSJm9KzVwizANdWQkQcc67CgKOghM-nqLpArWebVxlj84W-PfrfdwAKmx3eMszCdhkc6eExNk8ggmZ6EtIan.jpg?r=b48",
+ "year": 2016,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "إميليا كلارك"
   },
-  "description": {
-    "ar": "تواجه \"لو\" المتواضعة والنابضة بالحياة قرارات عاطفيّة صعبة حين تقبل العمل على رعاية عازب ثريّ متشائم، أقعده الشلل إثر تعرّضه لحادثة مؤلمة.",
-    "en": "Vivacious, unassuming Lou faces pointed questions of the heart when she takes a job caring for a wealthy, cynical bachelor paralyzed in an accident."
+  {
+   "name": "سام كلافلن"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABePO4_cZAY79d7EZkyfkiicpC1X5HZz0mEdWSQLe4zeiLU2t07xbpLkR21OqKlIVmwqLVUtubMaH9i8IQTiCpFv3vmQmPvpHrzDy.jpg?r=0ce",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "إميليا كلارك"
-    },
-    {
-      "name": "سام كلافلن"
-    },
-    {
-      "name": "جانيت مكتير"
-    },
-    {
-      "name": "تشارلز دانس"
-    },
-    {
-      "name": "بريندان كويل"
-    },
-    {
-      "name": "ستيفن بيكوك"
-    },
-    {
-      "name": "ماثيو لويس"
-    },
-    {
-      "name": "جينا كولمان"
-    },
-    {
-      "name": "سامانثا سبيرو"
-    },
-    {
-      "name": "فانيسا كيربي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:31:16+00:00"
+  {
+   "name": "جانيت مكتير"
+  },
+  {
+   "name": "تشارلز دانس"
+  },
+  {
+   "name": "بريندان كويل"
+  },
+  {
+   "name": "ستيفن بيكوك"
+  },
+  {
+   "name": "ماثيو لويس"
+  },
+  {
+   "name": "جينا كولمان"
+  },
+  {
+   "name": "سامانثا سبيرو"
+  },
+  {
+   "name": "فانيسا كيربي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ثيا شاروك",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:51:52+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81638585",
-  "url": "https://www.netflix.com/sa/title/81638585",
-  "type": "movie",
-  "title": {
-    "ar": "سماء الخلود",
-    "en": "Nitham Oru Vaanam"
+ "platform": "NF",
+ "id": "81638585",
+ "url": "https://www.netflix.com/sa/title/81638585",
+ "type": "movie",
+ "title": {
+  "ar": "سماء الخلود",
+  "en": "Nitham Oru Vaanam"
+ },
+ "description": {
+  "ar": "تُسيطر مشاعر الأمل والرومانسية والبدايات الجديدة على أحداث قصّتين تسلّطان الضوء على نجم السينما التاميلية \"أشوك سلفان\" وهو يجسّد ثلاثة أدوار مختلفة.",
+  "en": "Hope, romance and new beginnings suffuse stories spotlighting Tamil cinema star Ashok Selvan in three different roles."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABa5-UGcDtqRn6kJg2BsSpAFgXXZKa6kt2NOroi0_MHJJf1cSaTnpVWoW2ncrGG3CvIFwH5VE4O-aAMMvPSsOLW1w8lhb4gFk5KzW.jpg?r=f61",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABehX0RQL6jvGWystZhuaFKtkAp1qDZxIZ4QsmyAuA1DFo-a0QjmiggUMxCfBquk-Oq3O5jkpdPPJPGYiE7W6ltsumkqmrCLR0hzq.jpg?r=b3e",
+ "year": 2022,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أشوك سلفان"
   },
-  "description": {
-    "ar": "تُسيطر مشاعر الأمل والرومانسية والبدايات الجديدة على أحداث قصّتين تسلّطان الضوء على نجم السينما التاميلية \"أشوك سلفان\" وهو يجسّد ثلاثة أدوار مختلفة.",
-    "en": "Hope, romance and new beginnings suffuse stories spotlighting Tamil cinema star Ashok Selvan in three different roles."
+  {
+   "name": "ريتو فارما"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABa5-UGcDtqRn6kJg2BsSpAFgXXZKa6kt2NOroi0_MHJJf1cSaTnpVWoW2ncrGG3CvIFwH5VE4O-aAMMvPSsOLW1w8lhb4gFk5KzW.jpg?r=f61",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABYX2YCQoJNWIiCIwnOKYlQB2--OrusYQKzLb0KYSDPi662uEzMmQKLRTSb-LeH6G-5c1B3e-XEdNI5PzwWKgYCRPk3BtWqUNSJfT.jpg?r=875",
-  "year": null,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أشوك سلفان"
-    },
-    {
-      "name": "ريتو فارما"
-    },
-    {
-      "name": "سيفادا"
-    },
-    {
-      "name": "أبارنا بالامورالي"
-    },
-    {
-      "name": "شيفاتميكا راجاشيكار"
-    },
-    {
-      "name": "فينسو ريتشيل"
-    },
-    {
-      "name": "كالي فينكات"
-    },
-    {
-      "name": "آساغم بيرومل"
-    },
-    {
-      "name": "جييفا"
-    },
-    {
-      "name": "أيشا ربا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:03:49+00:00"
+  {
+   "name": "سيفادا"
+  },
+  {
+   "name": "أبارنا بالامورالي"
+  },
+  {
+   "name": "شيفاتميكا راجاشيكار"
+  },
+  {
+   "name": "فينسو ريتشيل"
+  },
+  {
+   "name": "كالي فينكات"
+  },
+  {
+   "name": "آساغم بيرومل"
+  },
+  {
+   "name": "جييفا"
+  },
+  {
+   "name": "أيشا ربا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "را كارتيك",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:25:18+00:00"
 }

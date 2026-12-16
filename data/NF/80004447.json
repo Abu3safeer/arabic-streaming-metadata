@@ -1,40 +1,45 @@
 {
-  "platform": "NF",
-  "id": "80004447",
-  "url": "https://www.netflix.com/sa/title/80004447",
-  "type": "movie",
-  "title": {
-    "ar": "Horsin' Around",
-    "en": "Horsin' Around"
+ "platform": "NF",
+ "id": "80004447",
+ "url": "https://www.netflix.com/sa/title/80004447",
+ "type": "movie",
+ "title": {
+  "ar": "Horsin' Around",
+  "en": "Horsin' Around"
+ },
+ "description": {
+  "ar": "ثلاثة أيتام صغار بدون مسكن يؤيهم أو عائلة تحتضنهم، يدعوهم فرس بأذرع مفتوحة قائلاً لهم \"عيشوا معي\"، والآن بات لديهم عائلة جديدة!",
+  "en": "Three little orphans - one, two, three. Without a home or a family tree. Until this horse said, \"Live with me,\" and now they've got a new family!"
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABffFqvrHESDQk6l3SUTfsKxjOGHn4LI0fuL460D4zGbPNhp3ZAKbv7PMxydjXMDWuIAqYANctP8wR20y9xi_UCgbn9zyzo2xEeKm.jpg?r=69a",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABVCIXW0fS6lxuT0FjYCZ_5kgPnzF55Yb3XJCT5LUAlsRBXjk9DED2UgZDh2rPlojfEYkS7w3-5-R-ZBS9azhSgXYo57MHTlE54Z6.jpg?r=0ad",
+ "year": 1987,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "بوجاك هورسمان"
   },
-  "description": {
-    "ar": "ثلاثة أيتام صغار بدون مسكن يؤيهم أو عائلة تحتضنهم، يدعوهم فرس بأذرع مفتوحة قائلاً لهم \"عيشوا معي\"، والآن بات لديهم عائلة جديدة!",
-    "en": "Three little orphans - one, two, three. Without a home or a family tree. Until this horse said, \"Live with me,\" and now they've got a new family!"
+  {
+   "name": "جويل كلارك"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABffFqvrHESDQk6l3SUTfsKxjOGHn4LI0fuL460D4zGbPNhp3ZAKbv7PMxydjXMDWuIAqYANctP8wR20y9xi_UCgbn9zyzo2xEeKm.jpg?r=69a",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABVCIXW0fS6lxuT0FjYCZ_5kgPnzF55Yb3XJCT5LUAlsRBXjk9DED2UgZDh2rPlojfEYkS7w3-5-R-ZBS9azhSgXYo57MHTlE54Z6.jpg?r=0ad",
-  "year": 2016,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "بوجاك هورسمان"
-    },
-    {
-      "name": "جويل كلارك"
-    },
-    {
-      "name": "برادلي هتلر ـ سميث"
-    },
-    {
-      "name": "سارة لين"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:28:27+00:00"
+  {
+   "name": "برادلي هتلر ـ سميث"
+  },
+  {
+   "name": "سارة لين"
+  }
+ ],
+ "crew": [
+  {
+   "name": "رافائيل بوب-واكسبرغ",
+   "job": "Creator"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:49:01+00:00"
 }

@@ -1,52 +1,61 @@
 {
-  "platform": "NF",
-  "id": "81128859",
-  "url": "https://www.netflix.com/sa/title/81128859",
-  "type": "movie",
-  "title": {
-    "ar": "إيمان لا يتزعزع",
-    "en": "I Still Believe"
+ "platform": "NF",
+ "id": "81128859",
+ "url": "https://www.netflix.com/sa/title/81128859",
+ "type": "movie",
+ "title": {
+  "ar": "إيمان لا يتزعزع",
+  "en": "I Still Believe"
+ },
+ "description": {
+  "ar": "يعيش المغني وكاتب الأغاني المسيحي \"جيرمي كامب\" أحداثًا تختبر إيمانه بعد تشخيص حالة خطيبته بسرطان المبيض في فيلم السيرة الذاتية المؤثر هذا.",
+  "en": "Christian singer-songwriter Jeremy Camp finds his faith tested following his fiancee's ovarian cancer diagnosis in this tender biopic."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABegbh2-EYP3uY-v6j0WhDcyJoqt0hDxFT470ELKECzrHJ5qxZHWtXJKbmGIqQ9iaG0ysaB9m36fFXOmpkTsOfzS2-W5fRO5qg6Wt.jpg?r=b91",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUwFTvecb1yunzHluYXA6Gp6SAkoWfRx55ng0SNb_eQTHSA13bPKpw8gvjFL_3BLfyU8U_Vm3UT-c-Mr2EjIjOK8faDZnMbpEoY4.jpg?r=1e5",
+ "year": 2020,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كاي. جاي. أبا"
   },
-  "description": {
-    "ar": "يعيش المغني وكاتب الأغاني المسيحي \"جيرمي كامب\" أحداثًا تختبر إيمانه بعد تشخيص حالة خطيبته بسرطان المبيض في فيلم السيرة الذاتية المؤثر هذا.",
-    "en": "Christian singer-songwriter Jeremy Camp finds his faith tested following his fiancee's ovarian cancer diagnosis in this tender biopic."
+  {
+   "name": "بريت روبرتسون"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABegbh2-EYP3uY-v6j0WhDcyJoqt0hDxFT470ELKECzrHJ5qxZHWtXJKbmGIqQ9iaG0ysaB9m36fFXOmpkTsOfzS2-W5fRO5qg6Wt.jpg?r=b91",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABRV3KWGY2BBiwvGyDuL6yjCAjM0-QnvLFpZCVDwt_QNj9mRAkiug_mLmSQk1DxDTjr9rl_dpWrTkazIC3qwjp-YPxwaRP57bQ1mo.jpg?r=3da",
-  "year": null,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كاي. جاي. أبا"
-    },
-    {
-      "name": "بريت روبرتسون"
-    },
-    {
-      "name": "ناثان بارسونس"
-    },
-    {
-      "name": "غاري سينيز"
-    },
-    {
-      "name": "شنايا توين"
-    },
-    {
-      "name": "روبين دود"
-    },
-    {
-      "name": "نيكولاس بيكتل"
-    },
-    {
-      "name": "ميليسا روكسبرغ"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:30:53+00:00"
+  {
+   "name": "ناثان بارسونس"
+  },
+  {
+   "name": "غاري سينيز"
+  },
+  {
+   "name": "شنايا توين"
+  },
+  {
+   "name": "روبين دود"
+  },
+  {
+   "name": "نيكولاس بيكتل"
+  },
+  {
+   "name": "ميليسا روكسبرغ"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جون إيروين",
+   "job": "Director"
+  },
+  {
+   "name": "آندرو إيروين",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:51:25+00:00"
 }

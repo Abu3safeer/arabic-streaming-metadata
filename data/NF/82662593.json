@@ -1,27 +1,36 @@
 {
-  "platform": "NF",
-  "id": "82662593",
-  "url": "https://www.netflix.com/sa/title/82662593",
-  "type": "movie",
-  "title": {
-    "ar": "ديف شابيل: أداء لا يُقهر…‏",
-    "en": "Dave Chappelle: The Unstoppable..."
-  },
-  "description": {
-    "ar": null,
-    "en": null
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdXF42p61MzJtKLw5xzSbEMI4KbFdvHmo_z6JecEUtfef1J1nOg9qR-YAQXC0v5fz_AQwJ-Teunlt9YZBcY-E9kQC0TUC4tSDKPb0H-Z8Gf9qzyldTR1SXAmf2VwnCLvRKQNxQ.jpg?r=642",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:09:34+00:00"
+ "platform": "NF",
+ "id": "82662593",
+ "url": "https://www.netflix.com/sa/title/82662593",
+ "type": "movie",
+ "title": {
+  "ar": "ديف شابيل: أداء لا يُقهر…‏",
+  "en": "Dave Chappelle: The Unstoppable..."
+ },
+ "description": {
+  "ar": "في مواجهة عالم اختلّ توازنه، يقدّم أسطورة الكوميديا \"ديف شابيل\" بجرأة غير مسبوقة حقائق صادمة ونكات قوية في هذا العرض الارتجالي الخاص الذي لا يعرف حدودًا.",
+  "en": "Facing a world gone sideways, comedy icon Dave Chappelle delivers bold truths and potent punchlines in this no-holds-barred special."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdXF42p61MzJtKLw5xzSbEMI4KbFdvHmo_z6JecEUtfef1J1nOg9qR-YAQXC0v5fz_AQwJ-Teunlt9YZBcY-E9kQC0TUC4tSDKPb0H-Z8Gf9qzyldTR1SXAmf2VwnCLvRKQNxQ.jpg?r=642",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUJOo2QZK5BcqP_Xgyl5RzVjKOTFxlj5Yp2FC-IVuuJQkeuyU9u4fRtaVA_IB-DS-Ks_EFePJzlYtmGulQfuldZ_iC7kL7U8wvgR.jpg?r=35b",
+ "year": 2025,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ديف تشابيل"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ريكي هيوز",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:31:11+00:00"
 }

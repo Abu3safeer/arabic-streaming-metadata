@@ -1,31 +1,36 @@
 {
- "platform": "NF",
- "id": "81256080",
- "url": "https://www.netflix.com/sa/title/81256080",
- "type": "movie",
- "title": {
-  "ar": "فيليكس لوبغيست: موجة النجاح",
-  "en": "Felix Lobrecht: Hype"
- },
- "description": {
-  "ar": "يلقي \"فيليكس لوبغيست\" النكات اللاذعة عن ثقافة الأدب المفرط والضحكات العجيبة وغرابة الأطفال ممّن يستطيعون المشي والمزيد في عرض ارتجالي خاصّ.",
-  "en": "Felix Lobrecht aims his dark humor at overly polite culture, weird laughter, the sheer awkwardness of a walking baby and more in this stand-up special."
- },
- "poster": null,
- "backdrop": null,
- "year": null,
- "genres": [
-  "أعمال كوميدية"
- ],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
- "cast": [
-  {
-   "name": "فيليكس لوبغيست"
-  }
- ],
- "crew": [],
- "source": "netflix-web+graphql",
- "fetched_at": "2026-12-15T07:31:14+00:00"
+  "platform": "NF",
+  "id": "81256080",
+  "url": "https://www.netflix.com/sa/title/81256080",
+  "type": "movie",
+  "title": {
+    "ar": "فيليكس لوبغيست: موجة النجاح",
+    "en": "Felix Lobrecht: Hype"
+  },
+  "description": {
+    "ar": "يلقي \"فيليكس لوبغيست\" النكات اللاذعة عن ثقافة الأدب المفرط والضحكات العجيبة وغرابة الأطفال ممّن يستطيعون المشي والمزيد في عرض ارتجالي خاصّ.",
+    "en": "Felix Lobrecht aims his dark humor at overly polite culture, weird laughter, the sheer awkwardness of a walking baby and more in this stand-up special."
+  },
+  "poster": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABd9bTR-p9RMLqK1D6KboF2AEuhfWX99x52z5W7dRXPk_J8_uqEAHp4nTcsW1HiVQums_CfCwxNzKEHAuNg8mMR1DdMZ8VmjoUoFCZGvejbKdm4vNA7Z2SkFlXt43KydSsvdQ8Q.jpg?r=2d6",
+  "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfoOqDLd-d4nasQKPGp2leq2GJJ8npP_EPIaDyPEsS4kPK0XI26F0r1iHCGNhhxkDOEkHwIodawupmSyyiEhB7HsE39B8b6ajWHP.jpg?r=66c",
+  "year": 2020,
+  "genres": [
+    "أعمال كوميدية"
+  ],
+  "seasons_count": null,
+  "episodes_count": null,
+  "seasons": [],
+  "cast": [
+    {
+      "name": "فيليكس لوبغيست"
+    }
+  ],
+  "crew": [
+    {
+      "name": "يان بيتر هورنز",
+      "job": "Director"
+    }
+  ],
+  "source": "netflix-web+graphql",
+  "fetched_at": "2026-12-16T15:51:46+00:00"
 }

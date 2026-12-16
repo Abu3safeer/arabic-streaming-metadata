@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81227047",
-  "url": "https://www.netflix.com/sa/title/81227047",
-  "type": "movie",
-  "title": {
-    "ar": "Panipat - The Great Betrayal",
-    "en": "Panipat - The Great Betrayal"
+ "platform": "NF",
+ "id": "81227047",
+ "url": "https://www.netflix.com/sa/title/81227047",
+ "type": "movie",
+ "title": {
+  "ar": "Panipat - The Great Betrayal",
+  "en": "Panipat - The Great Betrayal"
+ },
+ "description": {
+  "ar": "إبان القرن الثامن عشر في \"الهند\"، يقود أحد قادة \"ماراثا\" جيشه استعدادًا لمعركة شرسة ضدّ غزاة أفغان في هذا الفيلم المستوحى من أحداث حقيقية.",
+  "en": "In 18th-century India, a Maratha commander leads his army in preparation for a fierce battle against Afghan invaders in this film based on real events."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABb1OiluUSj0OMm4Vh_usI6Mny5PSXu2rz4xEnKp3SVT1uMEudW7IjEhNH01JrQVyjIfs1pb9Ds0vVhsxMmQoq2zmS8Ulq6wFgfZM.jpg?r=064",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUJXty4tPSRS-idijxXO3DphuLUsVuLFl7jv19nVwat4_OCD0WPAsamKedOisQmJFVpJ8__XnN_6csCBNpObuyCb0z1Lz3Nd2Khk.jpg?r=241",
+ "year": 2019,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أرجون كابور"
   },
-  "description": {
-    "ar": "إبان القرن الثامن عشر في \"الهند\"، يقود أحد قادة \"ماراثا\" جيشه استعدادًا لمعركة شرسة ضدّ غزاة أفغان في هذا الفيلم المستوحى من أحداث حقيقية.",
-    "en": "In 18th-century India, a Maratha commander leads his army in preparation for a fierce battle against Afghan invaders in this film based on real events."
+  {
+   "name": "سانجاي دوت"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABb1OiluUSj0OMm4Vh_usI6Mny5PSXu2rz4xEnKp3SVT1uMEudW7IjEhNH01JrQVyjIfs1pb9Ds0vVhsxMmQoq2zmS8Ulq6wFgfZM.jpg?r=064",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABXCkngf-fW4CCronh8ZNxSCITghgCy44Flu_3OixbHun6NMdf-4RzNHIstqReIAtZrLMwB0B1o-bT2VkgYCr7j24qKc2VSZDdOzp.jpg?r=e7f",
-  "year": null,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أرجون كابور"
-    },
-    {
-      "name": "سانجاي دوت"
-    },
-    {
-      "name": "كريتي سانون"
-    },
-    {
-      "name": "زينات أمان"
-    },
-    {
-      "name": "مونيش باهل"
-    },
-    {
-      "name": "بادميني كولهابوري"
-    },
-    {
-      "name": "كونال كابور"
-    },
-    {
-      "name": "سوهاسيني مولاي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:06:37+00:00"
+  {
+   "name": "كريتي سانون"
+  },
+  {
+   "name": "زينات أمان"
+  },
+  {
+   "name": "مونيش باهل"
+  },
+  {
+   "name": "بادميني كولهابوري"
+  },
+  {
+   "name": "كونال كابور"
+  },
+  {
+   "name": "سوهاسيني مولاي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أشتوش غواريكر",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:28:10+00:00"
 }

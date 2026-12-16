@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "81612627",
-  "url": "https://www.netflix.com/sa/title/81612627",
-  "type": "movie",
-  "title": {
-    "ar": "فاشي (النسخة الماليالامية)",
-    "en": "Vaashi (Malayalam)"
+ "platform": "NF",
+ "id": "81612627",
+ "url": "https://www.netflix.com/sa/title/81612627",
+ "type": "movie",
+ "title": {
+  "ar": "فاشي (النسخة الماليالامية)",
+  "en": "Vaashi (Malayalam)"
+ },
+ "description": {
+  "ar": "يُجبَر محاميان طامحان على مواجهة مشاكلهما خارج قاعة المحكمة عندما ينتهي بهما المطاف على طرفي نقيض أمام قضية مصيرية.",
+  "en": "Two ambitious lawyers must grapple with their own dilemmas outside the courtroom when they end up on opposite sides of a momentous case."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABROVcDPhSVYeY4RuNO4VtI9iymoWKSD2NPNfr0Gkm9qmzGjG0Zwjx8Moh-y_BsVHv4mDhjyIaOCmo0BNQw3z_hVK-19seVO8hN9W.jpg?r=257",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZytqC4uSUDZ9nK2-DYGeh4rscmLnm7d_32dnzEmphk3ZltDYqlt3G606ccEeVucFMzrElnDYvWA6-6oWaYNS69m1hln5ry9u0M6.jpg?r=bd0",
+ "year": 2022,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "توفينو توماس"
   },
-  "description": {
-    "ar": "يُجبَر محاميان طامحان على مواجهة مشاكلهما خارج قاعة المحكمة عندما ينتهي بهما المطاف على طرفي نقيض أمام قضية مصيرية.",
-    "en": "Two ambitious lawyers must grapple with their own dilemmas outside the courtroom when they end up on opposite sides of a momentous case."
+  {
+   "name": "كيرتي سوريش"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABROVcDPhSVYeY4RuNO4VtI9iymoWKSD2NPNfr0Gkm9qmzGjG0Zwjx8Moh-y_BsVHv4mDhjyIaOCmo0BNQw3z_hVK-19seVO8hN9W.jpg?r=257",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZytqC4uSUDZ9nK2-DYGeh4rscmLnm7d_32dnzEmphk3ZltDYqlt3G606ccEeVucFMzrElnDYvWA6-6oWaYNS69m1hln5ry9u0M6.jpg?r=bd0",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "توفينو توماس"
-    },
-    {
-      "name": "كيرتي سوريش"
-    },
-    {
-      "name": "أنو موهان"
-    },
-    {
-      "name": "أناغا نارايانن"
-    },
-    {
-      "name": "بايجو"
-    },
-    {
-      "name": "روني ديفيد راج"
-    },
-    {
-      "name": "كوتايم راميش"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:53:44+00:00"
+  {
+   "name": "أنو موهان"
+  },
+  {
+   "name": "أناغا نارايانن"
+  },
+  {
+   "name": "بايجو"
+  },
+  {
+   "name": "روني ديفيد راج"
+  },
+  {
+   "name": "كوتايم راميش"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فيشنو جي راغاف",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:16:06+00:00"
 }

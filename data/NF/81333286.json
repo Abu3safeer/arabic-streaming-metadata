@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81333286",
-  "url": "https://www.netflix.com/sa/title/81333286",
-  "type": "movie",
-  "title": {
-    "ar": "ضريبة النجومية",
-    "en": "The Unbearable Weight of Massive Talent"
+ "platform": "NF",
+ "id": "81333286",
+ "url": "https://www.netflix.com/sa/title/81333286",
+ "type": "movie",
+ "title": {
+  "ar": "ضريبة النجومية",
+  "en": "The Unbearable Weight of Massive Talent"
+ },
+ "description": {
+  "ar": "بعد أن وافق النجم الذي يكافح من أجل لقمة العيش على حضور حفلة عيد ميلاد لمعجب ثريّ، يجد نفسه متورّطًا في مخطّط اختطاف دولي.",
+  "en": "After agreeing to attend a wealthy superfan's birthday party, a struggling movie star finds himself embroiled in an international kidnapping plot."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWqjGWmuXlRrc0UU1xXhEep7jiKlqdbzYqNp5f52Tb4nAhumRgBF1_VAUkGe6ODuCwwfJNXRk-yGsJqyzy8BJwRpwpsB0Xx-mpDC.jpg?r=5c9",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRXv5-zwsDFXEoj5V2LoxF_pwYbNKTuq_aphgSNIeny3VksNzKnOgp7-VE9Bq1lUkJ4jIP-HzdaQZjMgYbb3WbSu0OezoegiY4Tq.jpg?r=06f",
+ "year": 2022,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "نيكولاس كيج"
   },
-  "description": {
-    "ar": "بعد أن وافق النجم الذي يكافح من أجل لقمة العيش على حضور حفلة عيد ميلاد لمعجب ثريّ، يجد نفسه متورّطًا في مخطّط اختطاف دولي.",
-    "en": "After agreeing to attend a wealthy superfan's birthday party, a struggling movie star finds himself embroiled in an international kidnapping plot."
+  {
+   "name": "بيدرو باسكال"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWqjGWmuXlRrc0UU1xXhEep7jiKlqdbzYqNp5f52Tb4nAhumRgBF1_VAUkGe6ODuCwwfJNXRk-yGsJqyzy8BJwRpwpsB0Xx-mpDC.jpg?r=5c9",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABR7mUrl6ugG2u_6JPqpWTbRaAQ6Z92QgkAjyU60U5EPPlCTKuuQ2UcG0lOMC4Ops84qemqR_QEEQqDVd1-pL77GjcEwePffzhx0K.jpg?r=eac",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "نيكولاس كيج"
-    },
-    {
-      "name": "بيدرو باسكال"
-    },
-    {
-      "name": "تيفاني هاديش"
-    },
-    {
-      "name": "شارون هورغان"
-    },
-    {
-      "name": "آيك بارينهولتز"
-    },
-    {
-      "name": "أليساندرا ماستروناردي"
-    },
-    {
-      "name": "جيكوب سيبيو"
-    },
-    {
-      "name": "ليلي شين"
-    },
-    {
-      "name": "نيل باتريك هاريس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:41:21+00:00"
+  {
+   "name": "تيفاني هاديش"
+  },
+  {
+   "name": "شارون هورغان"
+  },
+  {
+   "name": "آيك بارينهولتز"
+  },
+  {
+   "name": "أليساندرا ماستروناردي"
+  },
+  {
+   "name": "جيكوب سيبيو"
+  },
+  {
+   "name": "ليلي شين"
+  },
+  {
+   "name": "نيل باتريك هاريس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "توم غورميكان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:03:12+00:00"
 }

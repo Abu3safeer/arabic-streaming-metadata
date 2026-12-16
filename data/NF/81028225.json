@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81028225",
-  "url": "https://www.netflix.com/sa/title/81028225",
-  "type": "movie",
-  "title": {
-    "ar": "سكروج: ترنيمة عيد الميلاد",
-    "en": "Scrooge: A Christmas Carol"
+ "platform": "NF",
+ "id": "81028225",
+ "url": "https://www.netflix.com/sa/title/81028225",
+ "type": "movie",
+ "title": {
+  "ar": "سكروج: ترنيمة عيد الميلاد",
+  "en": "Scrooge: A Christmas Carol"
+ },
+ "description": {
+  "ar": "في عشية عيد ميلاد تعمّها الأجواء الباردة، ليس أمام البخيل البائس \"إيبينيزر سكروج\" سوى ليلة واحدة فحسب لمواجهة ماضيه وتغيير مستقبله… وقبل فوات الأوان.",
+  "en": "On a cold Christmas Eve, selfish miser Ebenezer Scrooge has one night left to face his past — and change the future — before time runs out."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUsAI69YgkqjtpI3-qbqowBbEtrZyeYHbvgV7AgfwUFukbCKoO8Hib-OZJz4lInANdOUSMZI09AyYwm1kwGwNOv405Uqzqygg9OqVGIgtjUyohH1gKJgZhXUjgPSJQP_0r2CcA.jpg?r=03b",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVz4BjVSX0flqUdit4kgIwCBZt0o6ayVQMsvV4H1V356qkDQdMZKULNtXgNvH2rmZ-cHVvx4-HBE1ku5KnumbVuHTRfzSQcypCOW.jpg?r=bab",
+ "year": 2022,
+ "genres": [
+  "أطفال"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "لوك إيفانز"
   },
-  "description": {
-    "ar": "في عشية عيد ميلاد تعمّها الأجواء الباردة، ليس أمام البخيل البائس \"إيبينيزر سكروج\" سوى ليلة واحدة فحسب لمواجهة ماضيه وتغيير مستقبله… وقبل فوات الأوان.",
-    "en": "On a cold Christmas Eve, selfish miser Ebenezer Scrooge has one night left to face his past — and change the future — before time runs out."
+  {
+   "name": "أوليفيا كولمان"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUsAI69YgkqjtpI3-qbqowBbEtrZyeYHbvgV7AgfwUFukbCKoO8Hib-OZJz4lInANdOUSMZI09AyYwm1kwGwNOv405Uqzqygg9OqVGIgtjUyohH1gKJgZhXUjgPSJQP_0r2CcA.jpg?r=03b",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أطفال"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "لوك إيفانز"
-    },
-    {
-      "name": "أوليفيا كولمان"
-    },
-    {
-      "name": "جيسي باكلي"
-    },
-    {
-      "name": "جوناثان برايس"
-    },
-    {
-      "name": "جوني فلين"
-    },
-    {
-      "name": "فرا فاي"
-    },
-    {
-      "name": "جايلز تيريرا"
-    },
-    {
-      "name": "تريفور ديون نيكولاس"
-    },
-    {
-      "name": "جيمس كوزمو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:38:32+00:00"
+  {
+   "name": "جيسي باكلي"
+  },
+  {
+   "name": "جوناثان برايس"
+  },
+  {
+   "name": "جوني فلين"
+  },
+  {
+   "name": "فرا فاي"
+  },
+  {
+   "name": "جايلز تيريرا"
+  },
+  {
+   "name": "تريفور ديون نيكولاس"
+  },
+  {
+   "name": "جيمس كوزمو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ستيفن دونيلي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:00:01+00:00"
 }

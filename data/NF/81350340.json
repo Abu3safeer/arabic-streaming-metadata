@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "81350340",
-  "url": "https://www.netflix.com/sa/title/81350340",
-  "type": "movie",
-  "title": {
-    "ar": "القميص الرياضي (النسخة الهندية)",
-    "en": "Jersey"
+ "platform": "NF",
+ "id": "81350340",
+ "url": "https://www.netflix.com/sa/title/81350340",
+ "type": "movie",
+ "title": {
+  "ar": "القميص الرياضي (النسخة الهندية)",
+  "en": "Jersey"
+ },
+ "description": {
+  "ar": "بعد عشر سنوات على اعتزاله الكريكيت، يواصل ضارب الكرة السابق الموهوب والبائس العمل في الفريق القومي لأجل تلبية رغبة ابنه باقتناء قميص رياضي.",
+  "en": "Ten years after quitting cricket, a gifted but dejected ex-batsman pursues a spot on the national team, hoping to fulfill his son's wish for a jersey."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQByhZE10vtBo7Epm3WuT16AmL1noDQ-zGEwwDmJSk6SUKZsh1Tl_m_z4IyuAmNaOFN8oDv1gte0a555PJ3Cty-t97fJ3iBTXaek.jpg?r=558",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABW6c7JaanrfibJBPY7LmJfEj3o__pvPcKz1vwgCqRGuEYatZCiWfGO_qczdTqOXT2vVVD9At5Qr3XG19q2WIUFx9kItyiQKPyHrJ.jpg?r=92c",
+ "year": 2022,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "شهيد كابور"
   },
-  "description": {
-    "ar": "بعد عشر سنوات على اعتزاله الكريكيت، يواصل ضارب الكرة السابق الموهوب والبائس العمل في الفريق القومي لأجل تلبية رغبة ابنه باقتناء قميص رياضي.",
-    "en": "Ten years after quitting cricket, a gifted but dejected ex-batsman pursues a spot on the national team, hoping to fulfill his son's wish for a jersey."
+  {
+   "name": "مرونال تاكور"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQByhZE10vtBo7Epm3WuT16AmL1noDQ-zGEwwDmJSk6SUKZsh1Tl_m_z4IyuAmNaOFN8oDv1gte0a555PJ3Cty-t97fJ3iBTXaek.jpg?r=558",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABW6c7JaanrfibJBPY7LmJfEj3o__pvPcKz1vwgCqRGuEYatZCiWfGO_qczdTqOXT2vVVD9At5Qr3XG19q2WIUFx9kItyiQKPyHrJ.jpg?r=92c",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "شهيد كابور"
-    },
-    {
-      "name": "مرونال تاكور"
-    },
-    {
-      "name": "بانكاج كابور"
-    },
-    {
-      "name": "رونيت كامرا"
-    },
-    {
-      "name": "أنجوم باترا"
-    },
-    {
-      "name": "غيتيكا ماهيندرو"
-    },
-    {
-      "name": "أبيشيك مادريتشا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:05:08+00:00"
+  {
+   "name": "بانكاج كابور"
+  },
+  {
+   "name": "رونيت كامرا"
+  },
+  {
+   "name": "أنجوم باترا"
+  },
+  {
+   "name": "غيتيكا ماهيندرو"
+  },
+  {
+   "name": "أبيشيك مادريتشا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "غوتام تينانوري",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:26:35+00:00"
 }

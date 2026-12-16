@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80206847",
-  "url": "https://www.netflix.com/sa/title/80206847",
-  "type": "movie",
-  "title": {
-    "ar": "هاري وسيجال",
-    "en": "Jab Harry Met Sejal"
+ "platform": "NF",
+ "id": "80206847",
+ "url": "https://www.netflix.com/sa/title/80206847",
+ "type": "movie",
+ "title": {
+  "ar": "هاري وسيجال",
+  "en": "Jab Harry Met Sejal"
+ },
+ "description": {
+  "ar": "يبدأ مرشد سياحي مغازل في إيواء سيل من المشاعر نحو إحدى زبائنه أثناء مساعدتها في البحث عن خاتم خطوبتها الضائع.",
+  "en": "A philandering tour guide in Europe begins to develop feelings for one of his clients while helping her search for her lost engagement ring."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQ1g0n7sAj04S-9KIhgiHIAZCQjAt_jEFW-DjqirJraDRtm2FkclC25fHnhREu9u-qBnOAYdl_B1dlH5y0kcLuK8m7f6es90JQWH.jpg?r=0f2",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABazj6u7mw6dCq-3EQ_GRP0xlM_rFNdaWJmUeaLsBUluWy-Ddrte79nKU7qazIZchZI7bgy8YOsXCzfzF92cT1ja4LWIvga_JoI-q.jpg?r=87b",
+ "year": 2017,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "شاه روخ خان"
   },
-  "description": {
-    "ar": "يبدأ مرشد سياحي مغازل في إيواء سيل من المشاعر نحو إحدى زبائنه أثناء مساعدتها في البحث عن خاتم خطوبتها الضائع.",
-    "en": "A philandering tour guide in Europe begins to develop feelings for one of his clients while helping her search for her lost engagement ring."
+  {
+   "name": "أنوشكا شارما"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQ1g0n7sAj04S-9KIhgiHIAZCQjAt_jEFW-DjqirJraDRtm2FkclC25fHnhREu9u-qBnOAYdl_B1dlH5y0kcLuK8m7f6es90JQWH.jpg?r=0f2",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABdYbropCf1br6i_yCdRNW0q8TetARSUZuHzQP3D0cskbtGFiYCAT4CMjDSWRxS9U6MTIQ10Y_jjo1n47Wy6VrpttyS6yZEOvErEa.jpg?r=f4d",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "شاه روخ خان"
-    },
-    {
-      "name": "أنوشكا شارما"
-    },
-    {
-      "name": "أرو كريشانش فيرما"
-    },
-    {
-      "name": "تشاندان روي سانيال"
-    },
-    {
-      "name": "إيفلين شارما"
-    },
-    {
-      "name": "كافي شاستري"
-    },
-    {
-      "name": "باربورا مودروتشوفا"
-    },
-    {
-      "name": "بولا دونر"
-    },
-    {
-      "name": "دينيس دوروكوف"
-    },
-    {
-      "name": "مارتافيوس غايلز"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:04:35+00:00"
+  {
+   "name": "أرو كريشانش فيرما"
+  },
+  {
+   "name": "تشاندان روي سانيال"
+  },
+  {
+   "name": "إيفلين شارما"
+  },
+  {
+   "name": "كافي شاستري"
+  },
+  {
+   "name": "باربورا مودروتشوفا"
+  },
+  {
+   "name": "بولا دونر"
+  },
+  {
+   "name": "دينيس دوروكوف"
+  },
+  {
+   "name": "مارتافيوس غايلز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "امتياز علي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:26:06+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70136075",
-  "url": "https://www.netflix.com/sa/title/70136075",
-  "type": "movie",
-  "title": {
-    "ar": "The Mechanic",
-    "en": "The Mechanic"
+ "platform": "NF",
+ "id": "70136075",
+ "url": "https://www.netflix.com/sa/title/70136075",
+ "type": "movie",
+ "title": {
+  "ar": "The Mechanic",
+  "en": "The Mechanic"
+ },
+ "description": {
+  "ar": "عندما يُقتل معلّمه، يقوم القاتل المنعزل \"آرثر بيشوب\" بتدريب ابن المعلّم - \"ستيف ماكينا\" - ويعرّفه على طرق القتل الاحترافية.",
+  "en": "When his mentor is murdered, lone hit man Arthur Bishop trains the man's son, Steve McKenna, in the ways of the professional kill."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVpNErIuJC5LFQsKp7LGKs-eB7z6HemifxD1RmUUupVOZlFa02uM1cml9WM-7Yt_1K88ThuFx3exWU8Yacbqn7FT-lRLkOhJgKwY.jpg?r=4ab",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTrCe-disEt80gzneB44iTiPTStW7fyrvbnzRkXCHdwzb9R1QM6kFlC5ayCDE3Kd0JLur3fBAnKtfABEazyqMoVeIw-aDw8kY9Ci.jpg?r=5b8",
+ "year": 2011,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جيسون ستاثام"
   },
-  "description": {
-    "ar": "عندما يُقتل معلّمه، يقوم القاتل المنعزل \"آرثر بيشوب\" بتدريب ابن المعلّم - \"ستيف ماكينا\" - ويعرّفه على طرق القتل الاحترافية.",
-    "en": "When his mentor is murdered, lone hit man Arthur Bishop trains the man's son, Steve McKenna, in the ways of the professional kill."
+  {
+   "name": "بن فوستر"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVpNErIuJC5LFQsKp7LGKs-eB7z6HemifxD1RmUUupVOZlFa02uM1cml9WM-7Yt_1K88ThuFx3exWU8Yacbqn7FT-lRLkOhJgKwY.jpg?r=4ab",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABbAB9DoqUVA0Q1Oxk0i6AkgtoLWcZv7bBxy9z0duRMo5khhRl5SpTBbshtkp5Wueq1JQVOtDL8HSUbAeS1aLACKHqRrpPXDzVkDC.jpg?r=2d0",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جيسون ستاثام"
-    },
-    {
-      "name": "بن فوستر"
-    },
-    {
-      "name": "توني جولدوين"
-    },
-    {
-      "name": "دونالد ساذرلاند"
-    },
-    {
-      "name": "جيف تشيز"
-    },
-    {
-      "name": "جون ماكونيل"
-    },
-    {
-      "name": "ميني أندن"
-    },
-    {
-      "name": "كريستا كامبل"
-    },
-    {
-      "name": "جيمس لوغان"
-    },
-    {
-      "name": "إدي فرنانديز"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:39:17+00:00"
+  {
+   "name": "توني جولدوين"
+  },
+  {
+   "name": "دونالد ساذرلاند"
+  },
+  {
+   "name": "جيف تشيز"
+  },
+  {
+   "name": "جون ماكونيل"
+  },
+  {
+   "name": "ميني أندن"
+  },
+  {
+   "name": "كريستا كامبل"
+  },
+  {
+   "name": "جيمس لوغان"
+  },
+  {
+   "name": "إدي فرنانديز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سيمون ويست",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:00:46+00:00"
 }

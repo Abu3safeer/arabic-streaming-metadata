@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "82072530",
-  "url": "https://www.netflix.com/sa/title/82072530",
-  "type": "movie",
-  "title": {
-    "ar": "غاتا كوشتي 2",
-    "en": "Gatta Kusthi 2"
+ "platform": "NF",
+ "id": "82072530",
+ "url": "https://www.netflix.com/sa/title/82072530",
+ "type": "movie",
+ "title": {
+  "ar": "غاتا كوشتي 2",
+  "en": "Gatta Kusthi 2"
+ },
+ "description": {
+  "ar": "بينما يدعم رجل زوجته لتحقيق حلمها في عالم المصارعة، يتولى هو دور الأب المتفرغ لرعاية المنزل، لكنه يواجه انتقادات لاذعة وتحديات مرهقة في تربية الأطفال وعقبات جديدة تختبر قوة زواجه.",
+  "en": "After backing his wife's wrestling career, a stay-at-home father must overcome troublesome critics, parenting woes and new hurdles in his marriage."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXm1Wa6i11x6FWBx0aZDyqMvrAjmn9hf3NK-mNCQOgsUhS9D1NiKvGlSY7flAZfh7VjzU-vtoAVRswytr6nKBJhJEs0Ousg0BDm6.jpg?r=c0f",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABeTTkTwqn0AmaHJLbjX6L6afmKf3huJaGh0TM8H-XhqTUdyakdUkMl03nfOY4owXGZgC6q-oF8CJl-_ndpYOG7maSBq20Jf1Qk-l.jpg?r=204",
+ "year": 2026,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "فيشنو فيشال"
   },
-  "description": {
-    "ar": "بينما يدعم رجل زوجته لتحقيق حلمها في عالم المصارعة، يتولى هو دور الأب المتفرغ لرعاية المنزل، لكنه يواجه انتقادات لاذعة وتحديات مرهقة في تربية الأطفال وعقبات جديدة تختبر قوة زواجه.",
-    "en": "After backing his wife's wrestling career, a stay-at-home father must overcome troublesome critics, parenting woes and new hurdles in his marriage."
+  {
+   "name": "أيشواريا لاكشمي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXm1Wa6i11x6FWBx0aZDyqMvrAjmn9hf3NK-mNCQOgsUhS9D1NiKvGlSY7flAZfh7VjzU-vtoAVRswytr6nKBJhJEs0Ousg0BDm6.jpg?r=c0f",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABeTTkTwqn0AmaHJLbjX6L6afmKf3huJaGh0TM8H-XhqTUdyakdUkMl03nfOY4owXGZgC6q-oF8CJl-_ndpYOG7maSBq20Jf1Qk-l.jpg?r=204",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "فيشنو فيشال"
-    },
-    {
-      "name": "أيشواريا لاكشمي"
-    },
-    {
-      "name": "كاروناس"
-    },
-    {
-      "name": "زارا زيانا"
-    },
-    {
-      "name": "موكشا"
-    },
-    {
-      "name": "كالي فينكات"
-    },
-    {
-      "name": "مونيشكانت"
-    },
-    {
-      "name": "كاروناكاران"
-    },
-    {
-      "name": "طارق بونابا"
-    },
-    {
-      "name": "راميا كريشنان"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:05:27+00:00"
+  {
+   "name": "كاروناس"
+  },
+  {
+   "name": "زارا زيانا"
+  },
+  {
+   "name": "موكشا"
+  },
+  {
+   "name": "كالي فينكات"
+  },
+  {
+   "name": "مونيشكانت"
+  },
+  {
+   "name": "كاروناكاران"
+  },
+  {
+   "name": "طارق بونابا"
+  },
+  {
+   "name": "راميا كريشنان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "تشيلا أيافو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:27:01+00:00"
 }

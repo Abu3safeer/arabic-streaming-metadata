@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80187362",
-  "url": "https://www.netflix.com/sa/title/80187362",
-  "type": "movie",
-  "title": {
-    "ar": "Justice League",
-    "en": "Justice League"
+ "platform": "NF",
+ "id": "80187362",
+ "url": "https://www.netflix.com/sa/title/80187362",
+ "type": "movie",
+ "title": {
+  "ar": "Justice League",
+  "en": "Justice League"
+ },
+ "description": {
+  "ar": "يشكّل \"باتمان\" و\"وندر وومان\" فريقًا جديدًا من الأبطال الخارقين، ومعًا يحاولون إعادة \"سوبرمان\" إلى الحياة أملًا في هزيمة عدو لا يشبه أيًّا ممّن واجهوهم من قبل.",
+  "en": "Batman and Wonder Woman gather a new team of superheroes — and try to resurrect Superman — in hopes of defeating a foe unlike any they've faced before."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdy9A2Zdk2C4ocdYd9HQ3z_MjqBTMlTgQ5TNAp09cZh9NMHd5YD1dwWCKrhK-oxy5bDRL3ZQhTQzm3vsUB9Eei2gbqhTAhjV5Fh_.jpg?r=87b",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABf7bjth6amfkjnW326EmdotU8AN4hgKaRgH7Qyghjj8sxZyEtaoLv_XLU68hh3NSFvjb35rdcCU4okQfd6yiHxEUaovTTD8Cxzyt.jpg?r=a59",
+ "year": 2017,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "بن أفليك"
   },
-  "description": {
-    "ar": "يشكّل \"باتمان\" و\"وندر وومان\" فريقًا جديدًا من الأبطال الخارقين، ومعًا يحاولون إعادة \"سوبرمان\" إلى الحياة أملًا في هزيمة عدو لا يشبه أيًّا ممّن واجهوهم من قبل.",
-    "en": "Batman and Wonder Woman gather a new team of superheroes — and try to resurrect Superman — in hopes of defeating a foe unlike any they've faced before."
+  {
+   "name": "هنري كافيل"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdy9A2Zdk2C4ocdYd9HQ3z_MjqBTMlTgQ5TNAp09cZh9NMHd5YD1dwWCKrhK-oxy5bDRL3ZQhTQzm3vsUB9Eei2gbqhTAhjV5Fh_.jpg?r=87b",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABf7bjth6amfkjnW326EmdotU8AN4hgKaRgH7Qyghjj8sxZyEtaoLv_XLU68hh3NSFvjb35rdcCU4okQfd6yiHxEUaovTTD8Cxzyt.jpg?r=a59",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "بن أفليك"
-    },
-    {
-      "name": "هنري كافيل"
-    },
-    {
-      "name": "إيمي آدمز"
-    },
-    {
-      "name": "غال غادوت"
-    },
-    {
-      "name": "إزرا ميلر"
-    },
-    {
-      "name": "جيسون موموا"
-    },
-    {
-      "name": "راي فيشر"
-    },
-    {
-      "name": "جيرمي أيرونز"
-    },
-    {
-      "name": "ديان لين"
-    },
-    {
-      "name": "كوني نيلسن"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:34:40+00:00"
+  {
+   "name": "إيمي آدمز"
+  },
+  {
+   "name": "غال غادوت"
+  },
+  {
+   "name": "إزرا ميلر"
+  },
+  {
+   "name": "جيسون موموا"
+  },
+  {
+   "name": "راي فيشر"
+  },
+  {
+   "name": "جيرمي أيرونز"
+  },
+  {
+   "name": "ديان لين"
+  },
+  {
+   "name": "كوني نيلسن"
+  }
+ ],
+ "crew": [
+  {
+   "name": "زاك سنايدر",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:55:39+00:00"
 }

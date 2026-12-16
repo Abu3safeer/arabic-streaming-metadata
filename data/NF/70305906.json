@@ -1,58 +1,67 @@
 {
-  "platform": "NF",
-  "id": "70305906",
-  "url": "https://www.netflix.com/sa/title/70305906",
-  "type": "movie",
-  "title": {
-    "ar": "الغبي والأغبى منه 2",
-    "en": "Dumb and Dumber To"
+ "platform": "NF",
+ "id": "70305906",
+ "url": "https://www.netflix.com/sa/title/70305906",
+ "type": "movie",
+ "title": {
+  "ar": "الغبي والأغبى منه 2",
+  "en": "Dumb and Dumber To"
+ },
+ "description": {
+  "ar": "يجتمع الصديقان الغبيان \"هاري\" و\"لويد\" بعد عشرين عامًا، فينطلقان في رحلة برّية مجنونة بحثًا عن طفلة \"هاري\" المفقودة ومتبرع بكلية لأجله أيضًا.",
+  "en": "After 20 years apart, the rambunctious Harry and Lloyd resume their shenanigans, this time seeking out Harry's long-lost child to be his kidney donor."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfqqtzo-5K8vNclbPyWh38fjGpDHifn7cFFZxgoH6jge0qG7RSUQw7L7G-MOVYOYxLwV2DYW_tVMqkRTJSwzs7TGkPNn6Y9vzvXe.jpg?r=0c1",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbKJUYAcfH1W6FsSV35xAmfVE2_EZ-vjU_mPefXIeYu-lUAOoTcMOh3zOHadg0tCWtCgnn9n7RiOjeO_fDbyd9ZzpFLQH-v_D3Ol.jpg?r=ba7",
+ "year": 2014,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جيم كاري"
   },
-  "description": {
-    "ar": "يجتمع الصديقان الغبيان \"هاري\" و\"لويد\" بعد عشرين عامًا، فينطلقان في رحلة برّية مجنونة بحثًا عن طفلة \"هاري\" المفقودة ومتبرع بكلية لأجله أيضًا.",
-    "en": "After 20 years apart, the rambunctious Harry and Lloyd resume their shenanigans, this time seeking out Harry's long-lost child to be his kidney donor."
+  {
+   "name": "جيف دانييلز"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfqqtzo-5K8vNclbPyWh38fjGpDHifn7cFFZxgoH6jge0qG7RSUQw7L7G-MOVYOYxLwV2DYW_tVMqkRTJSwzs7TGkPNn6Y9vzvXe.jpg?r=0c1",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABRM5F29dd81pF7gZMu904aTU-ogA1wRe2BuRUoxWRsnfUjsQuSqXKAWXoKS7KKu4EE9_M4pANuvHTLo-GiZPTLnDf0YuIbkwah-N.jpg?r=d4d",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جيم كاري"
-    },
-    {
-      "name": "جيف دانييلز"
-    },
-    {
-      "name": "روب ريجل"
-    },
-    {
-      "name": "لوري هولدين"
-    },
-    {
-      "name": "ريتشل ميلفين"
-    },
-    {
-      "name": "ستيف توم"
-    },
-    {
-      "name": "دون لايك"
-    },
-    {
-      "name": "باتريشيا فرينش"
-    },
-    {
-      "name": "إليزابيث كوبر"
-    },
-    {
-      "name": "كاثلين ترنر"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:50:01+00:00"
+  {
+   "name": "روب ريجل"
+  },
+  {
+   "name": "لوري هولدين"
+  },
+  {
+   "name": "ريتشل ميلفين"
+  },
+  {
+   "name": "ستيف توم"
+  },
+  {
+   "name": "دون لايك"
+  },
+  {
+   "name": "باتريشيا فرينش"
+  },
+  {
+   "name": "إليزابيث كوبر"
+  },
+  {
+   "name": "كاثلين ترنر"
+  }
+ ],
+ "crew": [
+  {
+   "name": "بوبي فارلي",
+   "job": "Director"
+  },
+  {
+   "name": "بيتر فارلي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:12:28+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81266975",
-  "url": "https://www.netflix.com/sa/title/81266975",
-  "type": "movie",
-  "title": {
-    "ar": "الكيميائي الأسطوري المعدني: انتقام سكار",
-    "en": "Fullmetal Alchemist The Revenge of Scar"
+ "platform": "NF",
+ "id": "81266975",
+ "url": "https://www.netflix.com/sa/title/81266975",
+ "type": "movie",
+ "title": {
+  "ar": "الكيميائي الأسطوري المعدني: انتقام سكار",
+  "en": "Fullmetal Alchemist The Revenge of Scar"
+ },
+ "description": {
+  "ar": "في هذا الجزء المتمّم للفيلم الروائي الأوّل، يواجه الأخوان \"إلريك\" أشدّ خصم لهما حتّى الآن... وهو قاتل متسلسل وحيد لديه ندبة كبيرة على جبهته.",
+  "en": "In this sequel to the first feature film, the Elric brothers meet their toughest opponent yet — a lone serial killer with a large scar on his forehead."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUAj-FlXVRzLsArYr-3t3i9U3ARE-h7uaJ_klEd9YFJQDhRqmBt87OCLXlUGv9JypgI85N71widEKV39wBe895NWVVhwHkwOpG6FopfnDGxLsBOoL03ohM1W3ZJGpLnZ2_jKiA.jpg?r=b01",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABc7c2wKdZp4NdYlTJEPsUN1lel4598IPQAFEm4RO0FH3Xb0T0Q5dRA4RLQ5IUhYr3ky6frfuvKVWgAlXmwpArYSk23pjjuBDNYmD.jpg?r=912",
+ "year": 2022,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ريوسوك يامادا"
   },
-  "description": {
-    "ar": "في هذا الجزء المتمّم للفيلم الروائي الأوّل، يواجه الأخوان \"إلريك\" أشدّ خصم لهما حتّى الآن... وهو قاتل متسلسل وحيد لديه ندبة كبيرة على جبهته.",
-    "en": "In this sequel to the first feature film, the Elric brothers meet their toughest opponent yet — a lone serial killer with a large scar on his forehead."
+  {
+   "name": "تسوباسا هوندا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUAj-FlXVRzLsArYr-3t3i9U3ARE-h7uaJ_klEd9YFJQDhRqmBt87OCLXlUGv9JypgI85N71widEKV39wBe895NWVVhwHkwOpG6FopfnDGxLsBOoL03ohM1W3ZJGpLnZ2_jKiA.jpg?r=b01",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABc7c2wKdZp4NdYlTJEPsUN1lel4598IPQAFEm4RO0FH3Xb0T0Q5dRA4RLQ5IUhYr3ky6frfuvKVWgAlXmwpArYSk23pjjuBDNYmD.jpg?r=912",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ريوسوك يامادا"
-    },
-    {
-      "name": "تسوباسا هوندا"
-    },
-    {
-      "name": "دين فوجيوكا"
-    },
-    {
-      "name": "ميساكو رينبوتسو"
-    },
-    {
-      "name": "كاناتا هونغو"
-    },
-    {
-      "name": "يينا كيروشيما"
-    },
-    {
-      "name": "كيسكي واتانابي"
-    },
-    {
-      "name": "كوكورو تيرادا"
-    },
-    {
-      "name": "شينجي أوشياما"
-    },
-    {
-      "name": "يوسوكي أنوكي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:57:11+00:00"
+  {
+   "name": "دين فوجيوكا"
+  },
+  {
+   "name": "ميساكو رينبوتسو"
+  },
+  {
+   "name": "كاناتا هونغو"
+  },
+  {
+   "name": "يينا كيروشيما"
+  },
+  {
+   "name": "كيسكي واتانابي"
+  },
+  {
+   "name": "كوكورو تيرادا"
+  },
+  {
+   "name": "شينجي أوشياما"
+  },
+  {
+   "name": "يوسوكي أنوكي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فوميهيكو سوري",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:19:03+00:00"
 }

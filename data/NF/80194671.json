@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "80194671",
-  "url": "https://www.netflix.com/sa/title/80194671",
-  "type": "movie",
-  "title": {
-    "ar": "صعود",
-    "en": "The Climb"
+ "platform": "NF",
+ "id": "80194671",
+ "url": "https://www.netflix.com/sa/title/80194671",
+ "type": "movie",
+ "title": {
+  "ar": "صعود",
+  "en": "The Climb"
+ },
+ "description": {
+  "ar": "ينطلق شاب فرنسي من أصول سنغالية متواضعة لتسلّق جبل \"إفرست\" كي يُبهر المرأة التي يحبها... فيستحوذ على اهتمام وسائل الإعلام شيئًا فشيئًا.",
+  "en": "A young Senegalese-French man from humble roots sets out to climb Mount Everest to impress the woman he loves – and slowly becomes a media sensation."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABd7YR_CR05XikOw5ZX3-alYdOx6etvl5XSCS8S9dtsuqIK9k59NBGe9msjM_h6p-vL0wK0N5b65I4l4qHlDZXwR1CRLRTK2RHTUm5IbeMWNAQ3VcnWhz7jRzOYfOKRzMX_ozHw.jpg?r=199",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcTA5A_GtqsAB02GOaRtZble3r6pkRWlvDD2z1ahloNooohclncyWDTvwYU5GV3wQ-3I6ctJom2Y1VeTUO9C5Nymn91ubt9Nv9HT.jpg?r=b2c",
+ "year": 2017,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أحمد سيلا"
   },
-  "description": {
-    "ar": "ينطلق شاب فرنسي من أصول سنغالية متواضعة لتسلّق جبل \"إفرست\" كي يُبهر المرأة التي يحبها... فيستحوذ على اهتمام وسائل الإعلام شيئًا فشيئًا.",
-    "en": "A young Senegalese-French man from humble roots sets out to climb Mount Everest to impress the woman he loves – and slowly becomes a media sensation."
+  {
+   "name": "أليس بلايدي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABd7YR_CR05XikOw5ZX3-alYdOx6etvl5XSCS8S9dtsuqIK9k59NBGe9msjM_h6p-vL0wK0N5b65I4l4qHlDZXwR1CRLRTK2RHTUm5IbeMWNAQ3VcnWhz7jRzOYfOKRzMX_ozHw.jpg?r=199",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أحمد سيلا"
-    },
-    {
-      "name": "أليس بلايدي"
-    },
-    {
-      "name": "كيفن رازي"
-    },
-    {
-      "name": "نيكولاس فانجسكي"
-    },
-    {
-      "name": "والي ضياء"
-    },
-    {
-      "name": "أوميش تامانغ"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:58:34+00:00"
+  {
+   "name": "كيفن رازي"
+  },
+  {
+   "name": "نيكولاس فانجسكي"
+  },
+  {
+   "name": "والي ضياء"
+  },
+  {
+   "name": "أوميش تامانغ"
+  }
+ ],
+ "crew": [
+  {
+   "name": "لودوفيتش برنارد",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:20:25+00:00"
 }

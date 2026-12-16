@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "70083535",
-  "url": "https://www.netflix.com/sa/title/70083535",
-  "type": "movie",
-  "title": {
-    "ar": "أوم وشانتي",
-    "en": "Om Shanti Om"
+ "platform": "NF",
+ "id": "70083535",
+ "url": "https://www.netflix.com/sa/title/70083535",
+ "type": "movie",
+ "title": {
+  "ar": "أوم وشانتي",
+  "en": "Om Shanti Om"
+ },
+ "description": {
+  "ar": "بعد عودته إلى الحياة بعد 30 عامًا من مقتله في حريق مثير للشبهات داخل موقع التصوير، يقرّر ممثل مغمور معاقبة الشخص الذي أشعل النيران.",
+  "en": "Reincarnated 30 years after being killed in a suspicious on-set fire, a small-time actor is determined to punish the person who ignited the blaze."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXz50KyMZXsPQtJCgBLwPiSF_wvbHb0288AdW4b5EjGFpruhf20j_a7RQAEz5u5uaVc4T-94rbIm0b5783mhzB6EJi5did1FQv7Q.jpg?r=df1",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTutAvIA6AHItN3yDIEOnyaU0FtBW7BuFv_84iZgAAg_o3sRZ8VL9bAlDJC_gDTslhzk6x-Xx30vE5aEkTbaqwHiwGH6_m4Xmo8t.jpg?r=7af",
+ "year": 2007,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "شاه روخ خان"
   },
-  "description": {
-    "ar": "بعد عودته إلى الحياة بعد 30 عامًا من مقتله في حريق مثير للشبهات داخل موقع التصوير، يقرّر ممثل مغمور معاقبة الشخص الذي أشعل النيران.",
-    "en": "Reincarnated 30 years after being killed in a suspicious on-set fire, a small-time actor is determined to punish the person who ignited the blaze."
+  {
+   "name": "ديبيكا بادوكون"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXz50KyMZXsPQtJCgBLwPiSF_wvbHb0288AdW4b5EjGFpruhf20j_a7RQAEz5u5uaVc4T-94rbIm0b5783mhzB6EJi5did1FQv7Q.jpg?r=df1",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABSCx4Vxx0eDKJJKVFqnJi-KBKK8qI8gxfcxhlgxmNqOEDDMregi8YcfjsZCwlHEwzHH3xLFYfJ8oSlEgmaPzqPQWlhZmwZwO81R8.jpg?r=69d",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "شاه روخ خان"
-    },
-    {
-      "name": "ديبيكا بادوكون"
-    },
-    {
-      "name": "شرياس تالباد"
-    },
-    {
-      "name": "أرجون رامبال"
-    },
-    {
-      "name": "كيرون خير"
-    },
-    {
-      "name": "جاويد شيخ"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:02:09+00:00"
+  {
+   "name": "شرياس تالباد"
+  },
+  {
+   "name": "أرجون رامبال"
+  },
+  {
+   "name": "كيرون خير"
+  },
+  {
+   "name": "جاويد شيخ"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فرح خان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:23:39+00:00"
 }

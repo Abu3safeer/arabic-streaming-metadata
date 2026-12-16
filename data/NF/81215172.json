@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81215172",
-  "url": "https://www.netflix.com/sa/title/81215172",
-  "type": "movie",
-  "title": {
-    "ar": "عائلة مثالية",
-    "en": "The Perfect Family"
+ "platform": "NF",
+ "id": "81215172",
+ "url": "https://www.netflix.com/sa/title/81215172",
+ "type": "movie",
+ "title": {
+  "ar": "عائلة مثالية",
+  "en": "The Perfect Family"
+ },
+ "description": {
+  "ar": "تُصدَم \"لوسيا\" في البداية من عائلة حبيبة ابنها المختلفة عنها تمامًا… لكنّها لم تتوقّع ما سيتركه أفرادها من أثر على حياتها المترفة والمميّزة.",
+  "en": "At first, Lucía is taken aback by her son's girlfriend's eclectic family, but little does she know the impact they'll have on her prim and proper life."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABb0x3pneLo8NnNjO7Ff479xctG6i2lOPL5_WkMZOI8vtWmbjvbHszOfLm6TYRsVwjrB1s6sMn88YrMa-ztORHuAok-mNT0NFKLWp71hI8_YsK995pgH1uorCzSOx6SKFTdXCVA.jpg?r=2f1",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaaUqj1KKn06-j3fsGwn-yA_wcq14j7NjBaQyi8dd5GoL0MSxuiplYS2iEmzgIFlRsO8DC5U7KuKq5CF4okPOQdbeVlFL2zql4WY.jpg?r=279",
+ "year": 2022,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "بيلين رودا"
   },
-  "description": {
-    "ar": "تُصدَم \"لوسيا\" في البداية من عائلة حبيبة ابنها المختلفة عنها تمامًا… لكنّها لم تتوقّع ما سيتركه أفرادها من أثر على حياتها المترفة والمميّزة.",
-    "en": "At first, Lucía is taken aback by her son's girlfriend's eclectic family, but little does she know the impact they'll have on her prim and proper life."
+  {
+   "name": "خوسيه كورونادو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABb0x3pneLo8NnNjO7Ff479xctG6i2lOPL5_WkMZOI8vtWmbjvbHszOfLm6TYRsVwjrB1s6sMn88YrMa-ztORHuAok-mNT0NFKLWp71hI8_YsK995pgH1uorCzSOx6SKFTdXCVA.jpg?r=2f1",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "بيلين رودا"
-    },
-    {
-      "name": "خوسيه كورونادو"
-    },
-    {
-      "name": "غونزالو دي كاسترو"
-    },
-    {
-      "name": "بيبا أنيورتي"
-    },
-    {
-      "name": "كارولينا يوستي"
-    },
-    {
-      "name": "غونزالو راموس"
-    },
-    {
-      "name": "خيسوس فيدال"
-    },
-    {
-      "name": "لالو تينوريو"
-    },
-    {
-      "name": "ماريا إيرفاس"
-    },
-    {
-      "name": "هويتشي تشيو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:07:50+00:00"
+  {
+   "name": "غونزالو دي كاسترو"
+  },
+  {
+   "name": "بيبا أنيورتي"
+  },
+  {
+   "name": "كارولينا يوستي"
+  },
+  {
+   "name": "غونزالو راموس"
+  },
+  {
+   "name": "خيسوس فيدال"
+  },
+  {
+   "name": "لالو تينوريو"
+  },
+  {
+   "name": "ماريا إيرفاس"
+  },
+  {
+   "name": "هويتشي تشيو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أرناتا إتشيفاريا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:29:26+00:00"
 }

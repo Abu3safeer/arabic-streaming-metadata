@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81761732",
-  "url": "https://www.netflix.com/sa/title/81761732",
-  "type": "movie",
-  "title": {
-    "ar": "رسوب بالصف 12",
-    "en": "12th Fail"
+ "platform": "NF",
+ "id": "81761732",
+ "url": "https://www.netflix.com/sa/title/81761732",
+ "type": "movie",
+ "title": {
+  "ar": "رسوب بالصف 12",
+  "en": "12th Fail"
+ },
+ "description": {
+  "ar": "يتوجه رجل مجتهد من بلدة صغيرة إلى \"دلهي\" أملًا في أن يصبح ضابط شرطة، لكنه يواجه بسبب ظروفه العثرات عند كل منعطف قبل اختبارات الخدمة المدنية التنافسية.",
+  "en": "An earnest small-town man heads to Delhi to become a police officer, facing systemic adversity at every turn ahead of the notorious civil service exams."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXBJ75_1d0rQgl7XCHOCQAOBmX9evDj2bHZ8EV_1d6NerNJWam17PmwZNsp49j3QyVEkGdwmOPsCai__2b2fj6hqBX-rsqF1NYD_.jpg?r=d15",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZogKWjMnnjB01fCwtRbs9Q3keSUV6v-cD6ml_mFF1aqhc0cR63rmSnlyq2UQffzY3juHjTf_bpHUIpoijTBsGwEbONcvnxiuvnC.jpg?r=34f",
+ "year": 2023,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "فيكرانت ماسي"
   },
-  "description": {
-    "ar": "يتوجه رجل مجتهد من بلدة صغيرة إلى \"دلهي\" أملًا في أن يصبح ضابط شرطة، لكنه يواجه بسبب ظروفه العثرات عند كل منعطف قبل اختبارات الخدمة المدنية التنافسية.",
-    "en": "An earnest small-town man heads to Delhi to become a police officer, facing systemic adversity at every turn ahead of the notorious civil service exams."
+  {
+   "name": "ميدها شانكار"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXBJ75_1d0rQgl7XCHOCQAOBmX9evDj2bHZ8EV_1d6NerNJWam17PmwZNsp49j3QyVEkGdwmOPsCai__2b2fj6hqBX-rsqF1NYD_.jpg?r=d15",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZogKWjMnnjB01fCwtRbs9Q3keSUV6v-cD6ml_mFF1aqhc0cR63rmSnlyq2UQffzY3juHjTf_bpHUIpoijTBsGwEbONcvnxiuvnC.jpg?r=34f",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "فيكرانت ماسي"
-    },
-    {
-      "name": "ميدها شانكار"
-    },
-    {
-      "name": "أنانت جوشي"
-    },
-    {
-      "name": "أنشومان بوشكار"
-    },
-    {
-      "name": "برييانشو تشاترجي"
-    },
-    {
-      "name": "غيتا أغراويل شارما"
-    },
-    {
-      "name": "هاريش خانا"
-    },
-    {
-      "name": "ساريتا جوشي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:06:28+00:00"
+  {
+   "name": "أنانت جوشي"
+  },
+  {
+   "name": "أنشومان بوشكار"
+  },
+  {
+   "name": "برييانشو تشاترجي"
+  },
+  {
+   "name": "غيتا أغراويل شارما"
+  },
+  {
+   "name": "هاريش خانا"
+  },
+  {
+   "name": "ساريتا جوشي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فيدو فينود تشوبرا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:27:58+00:00"
 }

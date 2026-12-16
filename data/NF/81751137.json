@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81751137",
-  "url": "https://www.netflix.com/sa/title/81751137",
-  "type": "movie",
-  "title": {
-    "ar": "نادي الخميس نادي جرائم القتل",
-    "en": "The Thursday Murder Club"
+ "platform": "NF",
+ "id": "81751137",
+ "url": "https://www.netflix.com/sa/title/81751137",
+ "type": "movie",
+ "title": {
+  "ar": "نادي الخميس نادي جرائم القتل",
+  "en": "The Thursday Murder Club"
+ },
+ "description": {
+  "ar": "تنجرف مجموعة من المحققين المتقدمين في العمر، الشغوفين بحلّ القضايا العالقة، وراء لغز جريمة قتل حقيقية في هذا الفيلم الفكاهي عن الجريمة المقتبس من الرواية.",
+  "en": "A group of senior sleuths passionate about solving cold cases get plunged into a real-life murder mystery in this comic crime caper based on the novel."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABck6CzRviNwgq4X3xHqQBQE-NmgLUyx2iZNm9zsO8y-UrqQIGsywFqO3UP3B3ENjlm3QBo7mVllt9zlugERTxvwgeErceckI9uxH3fJHJLaK6oTfZkiPrgNuIYE0rnDn_DR3vQ.jpg?r=aef",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZb41pRhZidxn5LsWvNZybUJ3hYb89ErF-hk7r98U0U9BLQsR_yPYGQVXk2MUCEJLd15o_wTM8ifxiVCkhZeGObhEEwFpDlb7uqd.jpg?r=a86",
+ "year": 2025,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "هيلين ميرين"
   },
-  "description": {
-    "ar": "تنجرف مجموعة من المحققين المتقدمين في العمر، الشغوفين بحلّ القضايا العالقة، وراء لغز جريمة قتل حقيقية في هذا الفيلم الفكاهي عن الجريمة المقتبس من الرواية.",
-    "en": "A group of senior sleuths passionate about solving cold cases get plunged into a real-life murder mystery in this comic crime caper based on the novel."
+  {
+   "name": "بيرس بروسنان"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABck6CzRviNwgq4X3xHqQBQE-NmgLUyx2iZNm9zsO8y-UrqQIGsywFqO3UP3B3ENjlm3QBo7mVllt9zlugERTxvwgeErceckI9uxH3fJHJLaK6oTfZkiPrgNuIYE0rnDn_DR3vQ.jpg?r=aef",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZb41pRhZidxn5LsWvNZybUJ3hYb89ErF-hk7r98U0U9BLQsR_yPYGQVXk2MUCEJLd15o_wTM8ifxiVCkhZeGObhEEwFpDlb7uqd.jpg?r=a86",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "هيلين ميرين"
-    },
-    {
-      "name": "بيرس بروسنان"
-    },
-    {
-      "name": "بن كينغسلي"
-    },
-    {
-      "name": "سيليا إيمري"
-    },
-    {
-      "name": "نيومي آكي"
-    },
-    {
-      "name": "دانيال ميس"
-    },
-    {
-      "name": "هنري لويد هيوز"
-    },
-    {
-      "name": "توم إليس"
-    },
-    {
-      "name": "جوناثان برايس"
-    },
-    {
-      "name": "بول فريمان"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:31:47+00:00"
+  {
+   "name": "بن كينغسلي"
+  },
+  {
+   "name": "سيليا إيمري"
+  },
+  {
+   "name": "نيومي آكي"
+  },
+  {
+   "name": "دانيال ميس"
+  },
+  {
+   "name": "هنري لويد هيوز"
+  },
+  {
+   "name": "توم إليس"
+  },
+  {
+   "name": "جوناثان برايس"
+  },
+  {
+   "name": "بول فريمان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كريس كولومبوس",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:52:19+00:00"
 }

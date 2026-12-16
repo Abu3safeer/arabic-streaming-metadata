@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81285891",
-  "url": "https://www.netflix.com/sa/title/81285891",
-  "type": "movie",
-  "title": {
-    "ar": "مجنون بليلى",
-    "en": "Layla Majnun"
+ "platform": "NF",
+ "id": "81285891",
+ "url": "https://www.netflix.com/sa/title/81285891",
+ "type": "movie",
+ "title": {
+  "ar": "مجنون بليلى",
+  "en": "Layla Majnun"
+ },
+ "description": {
+  "ar": "تقع الباحثة الإندونيسية \"ليلى\" في غرام \"سمير\"، أحد المعجبين بأعمالها، أثناء وجودها في \"أذربيجان\"… لكنّ زواجها المدبّر يقف عقبة في طريقهما.",
+  "en": "While in Azerbaijan, Layla, an Indonesian scholar, falls for Samir, an admirer of her work — but her arranged marriage stands in the way."
+ },
+ "poster": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSHI-cwZweBPSaUvroCl5DA7z1gqhPkUuPBFQ6Pl0j-qix_geo-83im69CH0yFzdh66vqA7JNGH2Utw4GrarQU1AyL8iDWuFHOg7rI8EKMKTrm4kukiFKpLGREtS4tqVi5UVEA.jpg?r=8b0",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABV29ZhnIGNU6fwUsGT7PN5ipR-kQFBF3YEz67mLvNaCmFcC6vbfLrORXnBXvnttnwymZQwm4mpLGp-MDStVYyRZnK0ZaU2LtWjel.jpg?r=bd9",
+ "year": 2020,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ريزا راهاديان"
   },
-  "description": {
-    "ar": "تقع الباحثة الإندونيسية \"ليلى\" في غرام \"سمير\"، أحد المعجبين بأعمالها، أثناء وجودها في \"أذربيجان\"… لكنّ زواجها المدبّر يقف عقبة في طريقهما.",
-    "en": "While in Azerbaijan, Layla, an Indonesian scholar, falls for Samir, an admirer of her work — but her arranged marriage stands in the way."
+  {
+   "name": "آتشا سيبترياسا"
   },
-  "poster": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSHI-cwZweBPSaUvroCl5DA7z1gqhPkUuPBFQ6Pl0j-qix_geo-83im69CH0yFzdh66vqA7JNGH2Utw4GrarQU1AyL8iDWuFHOg7rI8EKMKTrm4kukiFKpLGREtS4tqVi5UVEA.jpg?r=8b0",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ريزا راهاديان"
-    },
-    {
-      "name": "آتشا سيبترياسا"
-    },
-    {
-      "name": "بايم وونغ"
-    },
-    {
-      "name": "بيبي سابينا"
-    },
-    {
-      "name": "ديان نيتامي"
-    },
-    {
-      "name": "أولي هيردينانسيا"
-    },
-    {
-      "name": "ناتاشا رزقي"
-    },
-    {
-      "name": "إيريسكا رين"
-    },
-    {
-      "name": "لاندونغ سيماتوبنغ"
-    },
-    {
-      "name": "أغوس ميلاس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:38:24+00:00"
+  {
+   "name": "بايم وونغ"
+  },
+  {
+   "name": "بيبي سابينا"
+  },
+  {
+   "name": "ديان نيتامي"
+  },
+  {
+   "name": "أولي هيردينانسيا"
+  },
+  {
+   "name": "ناتاشا رزقي"
+  },
+  {
+   "name": "إيريسكا رين"
+  },
+  {
+   "name": "لاندونغ سيماتوبنغ"
+  },
+  {
+   "name": "أغوس ميلاس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مونتي تيوا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:59:55+00:00"
 }

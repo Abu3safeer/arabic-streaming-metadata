@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "82145967",
-  "url": "https://www.netflix.com/sa/title/82145967",
-  "type": "movie",
-  "title": {
-    "ar": "سلمى العزباء",
-    "en": "Single Salma"
+ "platform": "NF",
+ "id": "82145967",
+ "url": "https://www.netflix.com/sa/title/82145967",
+ "type": "movie",
+ "title": {
+  "ar": "سلمى العزباء",
+  "en": "Single Salma"
+ },
+ "description": {
+  "ar": "تحاول \"سلمى\" الموازنة بين عملها وعائلتها والضغوط التي تواجهها بضرورة الارتباط. وعقب قبولها برجل تقدم لخطبتها، تسافر إلى London حيث تواجه خيارات صعبة لم تكن في الحسبان.",
+  "en": "Salma balances work, family and marriage pressure. But after finally accepting a suitor, a trip to London brings an unexpected connection."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABU-SQLCZTYdCbvvwEz9PK9VpOckIRcIdkepwumGQIEo6H_c3FP-CefzvuVBAGdL90_jMB2UX18Bmnjk6URtPZYFjaMy9ILMhk5Gx.jpg?r=017",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABX4NoypkwxQY2KYyKfkYuGDM8IL4XRoifTNXZDDDESxDnCa_P_7ULZ5Pfxb7fBOZdp5GHNFr1olkxIm93JU43wPg0fo3bGHqUppe.jpg?r=883",
+ "year": 2025,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "هوما كوريشي"
   },
-  "description": {
-    "ar": "تحاول \"سلمى\" الموازنة بين عملها وعائلتها والضغوط التي تواجهها بضرورة الارتباط. وعقب قبولها برجل تقدم لخطبتها، تسافر إلى London حيث تواجه خيارات صعبة لم تكن في الحسبان.",
-    "en": "Salma balances work, family and marriage pressure. But after finally accepting a suitor, a trip to London brings an unexpected connection."
+  {
+   "name": "سوني سينغ"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABU-SQLCZTYdCbvvwEz9PK9VpOckIRcIdkepwumGQIEo6H_c3FP-CefzvuVBAGdL90_jMB2UX18Bmnjk6URtPZYFjaMy9ILMhk5Gx.jpg?r=017",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUmrPxq_T356woWbSl3zQIfxvtVbwwazUUjtAQD2z5Ai6tU6S6A6SW6ulYPaCAhi7ALgsbyZg-hU2DZ0ECyXwqrcH4lqbGla33iy.jpg?r=36c",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "هوما كوريشي"
-    },
-    {
-      "name": "سوني سينغ"
-    },
-    {
-      "name": "شرياس تالباد"
-    },
-    {
-      "name": "كافالجيت سينغ"
-    },
-    {
-      "name": "نافني باريهار"
-    },
-    {
-      "name": "لورين غوتليب"
-    },
-    {
-      "name": "نيدهي ساين"
-    },
-    {
-      "name": "آصف خان"
-    },
-    {
-      "name": "أبهيشيك سينغ"
-    },
-    {
-      "name": "ديغفيجاي براتاب سينغ"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:02:30+00:00"
+  {
+   "name": "شرياس تالباد"
+  },
+  {
+   "name": "كافالجيت سينغ"
+  },
+  {
+   "name": "نافني باريهار"
+  },
+  {
+   "name": "لورين غوتليب"
+  },
+  {
+   "name": "نيدهي ساين"
+  },
+  {
+   "name": "آصف خان"
+  },
+  {
+   "name": "أبهيشيك سينغ"
+  },
+  {
+   "name": "ديغفيجاي براتاب سينغ"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ناتشيكيت سامانت",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:23:56+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80986885",
-  "url": "https://www.netflix.com/sa/title/80986885",
-  "type": "movie",
-  "title": {
-    "ar": "Operation Finale",
-    "en": "Operation Finale"
+ "platform": "NF",
+ "id": "80986885",
+ "url": "https://www.netflix.com/sa/title/80986885",
+ "type": "movie",
+ "title": {
+  "ar": "Operation Finale",
+  "en": "Operation Finale"
+ },
+ "description": {
+  "ar": "في 1960، ينفّذ جواسيس إسرائيليون مهمّة خطِرة للقبض على مجرم الحرب النازي سيئ السمعة \"أدولف آيخمان\" وتقديمه للعدالة. مستوحى من أحداث حقيقية.",
+  "en": "In 1960, Israeli spies undertake a daring mission to capture notorious Nazi war criminal Adolf Eichmann and bring him to justice. Based on real events."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSyFBip6kkHxaSjeYdvduq6LfNkFJCl9iJljfoFo193_Pbjbas3gEMY2AJlXqdXp3LNEoy8z0meMH_uk-vZ1hjPpTJlLWOljDU_Swpj7UUy0DU8RdhQqTWQESw2-9AvBoQqfvA.jpg?r=22d",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVXTm-_tayQbh0vCqleWoiWjQoLS_DHfszfTGfKwgEDhrBGQuztmocYtwVG50xSPy_sjo6-x_9bAeFW0jABlWZ8bgsyxL3GAey7U.jpg?r=363",
+ "year": 2018,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أوسكار آيزك"
   },
-  "description": {
-    "ar": "في 1960، ينفّذ جواسيس إسرائيليون مهمّة خطِرة للقبض على مجرم الحرب النازي سيئ السمعة \"أدولف آيخمان\" وتقديمه للعدالة. مستوحى من أحداث حقيقية.",
-    "en": "In 1960, Israeli spies undertake a daring mission to capture notorious Nazi war criminal Adolf Eichmann and bring him to justice. Based on real events."
+  {
+   "name": "بن كينغسلي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSyFBip6kkHxaSjeYdvduq6LfNkFJCl9iJljfoFo193_Pbjbas3gEMY2AJlXqdXp3LNEoy8z0meMH_uk-vZ1hjPpTJlLWOljDU_Swpj7UUy0DU8RdhQqTWQESw2-9AvBoQqfvA.jpg?r=22d",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أوسكار آيزك"
-    },
-    {
-      "name": "بن كينغسلي"
-    },
-    {
-      "name": "ليئور راز"
-    },
-    {
-      "name": "ميلاني لورون"
-    },
-    {
-      "name": "نيك كرول"
-    },
-    {
-      "name": "جو ألوين"
-    },
-    {
-      "name": "هايلي لو ريتشاردسون"
-    },
-    {
-      "name": "مايكل أرونوف"
-    },
-    {
-      "name": "بيتر ستروس"
-    },
-    {
-      "name": "أوهاد نولر"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:36:07+00:00"
+  {
+   "name": "ليئور راز"
+  },
+  {
+   "name": "ميلاني لورون"
+  },
+  {
+   "name": "نيك كرول"
+  },
+  {
+   "name": "جو ألوين"
+  },
+  {
+   "name": "هايلي لو ريتشاردسون"
+  },
+  {
+   "name": "مايكل أرونوف"
+  },
+  {
+   "name": "بيتر ستروس"
+  },
+  {
+   "name": "أوهاد نولر"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كريس ويتز",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:57:29+00:00"
 }

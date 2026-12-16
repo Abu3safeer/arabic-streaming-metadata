@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "691124",
-  "url": "https://www.netflix.com/sa/title/691124",
-  "type": "movie",
-  "title": {
-    "ar": "A League of Their Own",
-    "en": "A League of Their Own"
+ "platform": "NF",
+ "id": "691124",
+ "url": "https://www.netflix.com/sa/title/691124",
+ "type": "movie",
+ "title": {
+  "ar": "A League of Their Own",
+  "en": "A League of Their Own"
+ },
+ "description": {
+  "ar": "في اندلاع الحرب العالمية الثانية، تنضم الشقيقتان \"دوتي\" و\"كيت\" إلى أول دوري احترافي للبيسبول للسيدات، لكن المنافسة بينهما تهدد مستقبل الدوري وأحلامهما.",
+  "en": "As World War II unfolds, sisters Dottie and Kit join the first pro baseball league for women, but sibling rivalry threatens the league and their dreams."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQ5zGrhVWZnYLtKxSup6pZ8m94JG1t1JSUh4Ter0t3POtdNp5OgZAtJZbD8L6UBuHB_44KTA3A_8jac5VWn2fj-SspTIcIIXQpx6.jpg?r=59c",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUQqnOZi1NwzzfcDiTpDoYfNj2uAsIkKIZDOfkb_-kD1g8IAWsgDaqokrzgql7FgCzlqhCOJzD30TmfoxOSK1LU7KhkAEKtLw5AD.jpg?r=5bc",
+ "year": 1992,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "توم هانكس"
   },
-  "description": {
-    "ar": "في اندلاع الحرب العالمية الثانية، تنضم الشقيقتان \"دوتي\" و\"كيت\" إلى أول دوري احترافي للبيسبول للسيدات، لكن المنافسة بينهما تهدد مستقبل الدوري وأحلامهما.",
-    "en": "As World War II unfolds, sisters Dottie and Kit join the first pro baseball league for women, but sibling rivalry threatens the league and their dreams."
+  {
+   "name": "جينا ديفيس"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQ5zGrhVWZnYLtKxSup6pZ8m94JG1t1JSUh4Ter0t3POtdNp5OgZAtJZbD8L6UBuHB_44KTA3A_8jac5VWn2fj-SspTIcIIXQpx6.jpg?r=59c",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUQqnOZi1NwzzfcDiTpDoYfNj2uAsIkKIZDOfkb_-kD1g8IAWsgDaqokrzgql7FgCzlqhCOJzD30TmfoxOSK1LU7KhkAEKtLw5AD.jpg?r=5bc",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "توم هانكس"
-    },
-    {
-      "name": "جينا ديفيس"
-    },
-    {
-      "name": "مادونا"
-    },
-    {
-      "name": "لوري بيتي"
-    },
-    {
-      "name": "روزي أودونيل"
-    },
-    {
-      "name": "جون لوفيتز"
-    },
-    {
-      "name": "غاري مارشال"
-    },
-    {
-      "name": "ديفيد ستراثيرن"
-    },
-    {
-      "name": "بيل بولمان"
-    },
-    {
-      "name": "ميغان كافاناه"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:31:55+00:00"
+  {
+   "name": "مادونا"
+  },
+  {
+   "name": "لوري بيتي"
+  },
+  {
+   "name": "روزي أودونيل"
+  },
+  {
+   "name": "جون لوفيتز"
+  },
+  {
+   "name": "غاري مارشال"
+  },
+  {
+   "name": "ديفيد ستراثيرن"
+  },
+  {
+   "name": "بيل بولمان"
+  },
+  {
+   "name": "ميغان كافاناه"
+  }
+ ],
+ "crew": [
+  {
+   "name": "بيني مارشال",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:52:32+00:00"
 }

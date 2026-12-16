@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81012822",
-  "url": "https://www.netflix.com/sa/title/81012822",
-  "type": "movie",
-  "title": {
-    "ar": "أوكتونتس والحيد المرجاني العظيم",
-    "en": "Octonauts & the Great Barrier Reef"
+ "platform": "NF",
+ "id": "81012822",
+ "url": "https://www.netflix.com/sa/title/81012822",
+ "type": "movie",
+ "title": {
+  "ar": "أوكتونتس والحيد المرجاني العظيم",
+  "en": "Octonauts & the Great Barrier Reef"
+ },
+ "description": {
+  "ar": "في هذا العرض الموسيقي الخاص، على الـ\"أوكتونتس\" إيجاد طريقة لردع حشود جائعة من نجوم البحر آكلة المرجان، وإنقاذ بيت واهن في الحيد لصديق جديد.",
+  "en": "In this musical special, the Octonauts must find a way to hold back hungry swarms of coral-eating starfish to save a new friend’s fragile reef home."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZF-LV4RUdh_EQrp2lwZu_QriX0Qvuy31r01jTeM1G-Fx9N2phV9PiZjp4b9_Vrra-Uy3_ptf3G2cgKN3VV_E4aDhG_uI6TvbkUsojgg8G4EdNTA7D-l0CY017zXfdDMOrWBjw.jpg?r=1a0",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcAcoSYson8ZewR1jcCxHl9hC-2RpGnwUj6bAbGWjDViASe0YWXV6DOyeajO4rA4EFjeWxOoEKRx3uzfxrcLVvd_VfslsS-N3cq_.jpg?r=d83",
+ "year": 2020,
+ "genres": [
+  "أطفال"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "سيمون غرينول"
   },
-  "description": {
-    "ar": "في هذا العرض الموسيقي الخاص، على الـ\"أوكتونتس\" إيجاد طريقة لردع حشود جائعة من نجوم البحر آكلة المرجان، وإنقاذ بيت واهن في الحيد لصديق جديد.",
-    "en": "In this musical special, the Octonauts must find a way to hold back hungry swarms of coral-eating starfish to save a new friend’s fragile reef home."
+  {
+   "name": "روب راكستراو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZF-LV4RUdh_EQrp2lwZu_QriX0Qvuy31r01jTeM1G-Fx9N2phV9PiZjp4b9_Vrra-Uy3_ptf3G2cgKN3VV_E4aDhG_uI6TvbkUsojgg8G4EdNTA7D-l0CY017zXfdDMOrWBjw.jpg?r=1a0",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أطفال"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "سيمون غرينول"
-    },
-    {
-      "name": "روب راكستراو"
-    },
-    {
-      "name": "بول بانتينغ"
-    },
-    {
-      "name": "كيث ويكهام"
-    },
-    {
-      "name": "تيريزا غالاغر"
-    },
-    {
-      "name": "جو وايت"
-    },
-    {
-      "name": "مايكل ميرفي"
-    },
-    {
-      "name": "ريتشارد غريف"
-    },
-    {
-      "name": "بول باكلي"
-    },
-    {
-      "name": "سايمون فوستر"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:05:32+00:00"
+  {
+   "name": "بول بانتينغ"
+  },
+  {
+   "name": "كيث ويكهام"
+  },
+  {
+   "name": "تيريزا غالاغر"
+  },
+  {
+   "name": "جو وايت"
+  },
+  {
+   "name": "مايكل ميرفي"
+  },
+  {
+   "name": "ريتشارد غريف"
+  },
+  {
+   "name": "بول باكلي"
+  },
+  {
+   "name": "سايمون فوستر"
+  }
+ ],
+ "crew": [
+  {
+   "name": "بلير سيمونز",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:27:01+00:00"
 }

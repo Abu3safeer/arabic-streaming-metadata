@@ -1,31 +1,40 @@
 {
-  "platform": "NF",
-  "id": "80133550",
-  "url": "https://www.netflix.com/sa/title/80133550",
-  "type": "movie",
-  "title": {
-    "ar": "Mike Birbiglia: Thank God for Jokes",
-    "en": "Mike Birbiglia: Thank God for Jokes"
+ "platform": "NF",
+ "id": "80133550",
+ "url": "https://www.netflix.com/sa/title/80133550",
+ "type": "movie",
+ "title": {
+  "ar": "Mike Birbiglia: Thank God for Jokes",
+  "en": "Mike Birbiglia: Thank God for Jokes"
+ },
+ "description": {
+  "ar": "يصعد الفنان الكوميدي \"مايك بيربغليا\" على خشبة المسرح ويعرض الحقائق الصادمة عن الدمى والأشخاص المتأخرين ومخاطر أن تكون مرحًا خفيف الظل.",
+  "en": "Comedian Mike Birbiglia takes the stage in Brooklyn and hits on hard truths about puppets, late people and the very real dangers of being funny."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABX1VidJ9O33o_4enOSR88TomFkbNhrshDGf7M0nSUDFU1YI4Qw4tTXQz-Vd1fso3sof-p7paJOqdE3EMEVkI1kdHOlo0kYus88j5uvDJ3bCWfy4hsPL6B8OcfS7f4qm2cT-U3Q.jpg?r=936",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABRbdbmjth7RBo0xaaUKtXAC1Af64pzPLu0naSOPNiE_nKAUHvWhVnG8WVHY3iNMmMQZ4EGgmAe1MdOn5s_fIISpFp-S6q2BGzvbJ.jpg?r=40d",
+ "year": 2017,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "مايك بيربغليا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سيث باريش",
+   "job": "Director"
   },
-  "description": {
-    "ar": "يصعد الفنان الكوميدي \"مايك بيربغليا\" على خشبة المسرح ويعرض الحقائق الصادمة عن الدمى والأشخاص المتأخرين ومخاطر أن تكون مرحًا خفيف الظل.",
-    "en": "Comedian Mike Birbiglia takes the stage in Brooklyn and hits on hard truths about puppets, late people and the very real dangers of being funny."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABX1VidJ9O33o_4enOSR88TomFkbNhrshDGf7M0nSUDFU1YI4Qw4tTXQz-Vd1fso3sof-p7paJOqdE3EMEVkI1kdHOlo0kYus88j5uvDJ3bCWfy4hsPL6B8OcfS7f4qm2cT-U3Q.jpg?r=936",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "مايك بيربغليا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:04:29+00:00"
+  {
+   "name": "مايك بيربغليا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:26:02+00:00"
 }

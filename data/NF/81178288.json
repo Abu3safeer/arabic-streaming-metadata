@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81178288",
-  "url": "https://www.netflix.com/sa/title/81178288",
-  "type": "movie",
-  "title": {
-    "ar": "إيما",
-    "en": "Emma."
+ "platform": "NF",
+ "id": "81178288",
+ "url": "https://www.netflix.com/sa/title/81178288",
+ "type": "movie",
+ "title": {
+  "ar": "إيما",
+  "en": "Emma."
+ },
+ "description": {
+  "ar": "يتناول هذا الفيلم قصّة امرأة شابّة مغرورة وثرية، تتدخّل في حياة الآخرين من حولها، لتكتشف أنّها لا تتمتّع بالحكمة وحسن النيّة كما كانت تعتقد.",
+  "en": "A proud, privileged young woman meddles in the lives of those around her, only to realize she's not quite as wise or well-meaning as she'd thought."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABedDo_F-d5KSOaFShqagrRCN1VKd_owyeev4sZn-HBPfAfS348XunZjWQGQo00BM63pA7bn5uUnnW1n9ytaMAblyPG24J5HCdxfbs2i74hJHMGi187KZgx2Nd9xHr_XRSPMSpsFUJxVawUqdFx1VNvowF6aKoE9GQ4QzpmvzTrUaIrMtZ1mkiddCaTiU-Q7iMbwEvMGGD6Nk-_2NiSQQ1p_XG796S3sEYwTA9yByNVQJuSYMdkVKzCBn044XSi-aCIVmH1bHZANBUG2S-o9aACQIhjc9dEFo54Re6_TD05-nenBHvzoPfRsrc24TdHJN-07-6rABqXp8-lA.jpg?r=ebc",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcgS4jBzvgJkv_ts-CcbPg0AdbGxthPDI26y-U3_xHNinFsRzoVI6i7wIMjBA8GefvFddJ55sI_AKIC-ZJDK2VB4nFj1eERGNaiK.jpg?r=112",
+ "year": 2020,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "آنيا تايلور- جوي"
   },
-  "description": {
-    "ar": "يتناول هذا الفيلم قصّة امرأة شابّة مغرورة وثرية، تتدخّل في حياة الآخرين من حولها، لتكتشف أنّها لا تتمتّع بالحكمة وحسن النيّة كما كانت تعتقد.",
-    "en": "A proud, privileged young woman meddles in the lives of those around her, only to realize she's not quite as wise or well-meaning as she'd thought."
+  {
+   "name": "جوني فلين"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABedDo_F-d5KSOaFShqagrRCN1VKd_owyeev4sZn-HBPfAfS348XunZjWQGQo00BM63pA7bn5uUnnW1n9ytaMAblyPG24J5HCdxfbs2i74hJHMGi187KZgx2Nd9xHr_XRSPMSpsFUJxVawUqdFx1VNvowF6aKoE9GQ4QzpmvzTrUaIrMtZ1mkiddCaTiU-Q7iMbwEvMGGD6Nk-_2NiSQQ1p_XG796S3sEYwTA9yByNVQJuSYMdkVKzCBn044XSi-aCIVmH1bHZANBUG2S-o9aACQIhjc9dEFo54Re6_TD05-nenBHvzoPfRsrc24TdHJN-07-6rABqXp8-lA.jpg?r=ebc",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "آنيا تايلور- جوي"
-    },
-    {
-      "name": "جوني فلين"
-    },
-    {
-      "name": "جوش أوكونور"
-    },
-    {
-      "name": "كالوم تيرنر"
-    },
-    {
-      "name": "ميا غوث"
-    },
-    {
-      "name": "ميراندا هارت"
-    },
-    {
-      "name": "بيل ناي"
-    },
-    {
-      "name": "روبرت غريفز"
-    },
-    {
-      "name": "جيما ويلان"
-    },
-    {
-      "name": "آمبر أندرسون"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:48:14+00:00"
+  {
+   "name": "جوش أوكونور"
+  },
+  {
+   "name": "كالوم تيرنر"
+  },
+  {
+   "name": "ميا غوث"
+  },
+  {
+   "name": "ميراندا هارت"
+  },
+  {
+   "name": "بيل ناي"
+  },
+  {
+   "name": "روبرت غريفز"
+  },
+  {
+   "name": "جيما ويلان"
+  },
+  {
+   "name": "آمبر أندرسون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أوتم دو وايلد",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:10:40+00:00"
 }

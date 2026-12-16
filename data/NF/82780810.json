@@ -11,17 +11,48 @@
   "ar": "Return to the iconic movie set in Dyersville, Iowa where two MLB clubs face off at the Field of Dreams.",
   "en": "Return to the iconic movie set in Dyersville, Iowa where two MLB clubs face off at the Field of Dreams."
  },
- "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABasEUAo7IbJFO9U2mALU18opB-fIc54gi1qTQDoXP8uOXgTpU0yHVPeCMA6KmBEJdPfXBrRLFP22Bx8dud4ZKlbrQNufXQWyafYC.jpg?r=579",
- "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABasEUAo7IbJFO9U2mALU18opB-fIc54gi1qTQDoXP8uOXgTpU0yHVPeCMA6KmBEJdPfXBrRLFP22Bx8dud4ZKlbrQNufXQWyafYC.jpg?r=579",
+ "poster": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABasEUAo7IbJFO9U2mALU18opB-fIc54gi1qTQDoXP8uOXgTpU0yHVPeCMA6KmBEJdPfXBrRLFP22Bx8dud4ZKlbrQNufXQWyafYC.jpg?r=579",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABasEUAo7IbJFO9U2mALU18opB-fIc54gi1qTQDoXP8uOXgTpU0yHVPeCMA6KmBEJdPfXBrRLFP22Bx8dud4ZKlbrQNufXQWyafYC.jpg?r=579",
  "year": 2026,
  "genres": [
   "رياضة"
  ],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 2,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "82780811",
+   "title": "Field of Dreams",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "82780812",
+     "title": "MLB at Field of Dreams: Yankees vs. White Sox",
+     "description": "The Yankees and White Sox go head-to-head in the inaugural Field of Dreams Game at the historic location of the classic 1989 film.",
+     "thumbnail": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABRmia-ewexl3Aqn2bsDpdgvg8c_9x0KUgjvbHxlp1M-EWbfYnGk5cYI2uGhF-6GcLjUIipjGM1J5kPwNFfKiDWKe33l6NbVHhK8TdYIDCU9sCkGSS09bKQFy.jpg?r=673",
+     "url": "https://www.netflix.com/watch/82780812",
+     "duration_sec": 10396,
+     "air_date": "2026-06-30",
+     "lang": "en"
+    },
+    {
+     "number": 2,
+     "id": "82780813",
+     "title": "MLB at Field of Dreams: Cubs vs. Reds",
+     "description": "Return to Dyersville, Iowa, for the second annual MLB Field of Dreams game between the Cincinnati Reds and Chicago Cubs.",
+     "thumbnail": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABYusWx8Xo87YaJo8LzTQaeJGzetrB9UvtS7T8arzXbYR2wY74wZ2e71jqWuKRt_dDchYhOpgP1mTvLivnI6Kmql9lEWPZvjGnAC80oZBgWj_pKIg4jyHz3z5.jpg?r=956",
+     "url": "https://www.netflix.com/watch/82780813",
+     "duration_sec": 10036,
+     "air_date": "2026-06-30",
+     "lang": "en"
+    }
+   ],
+   "lang": "en"
+  }
+ ],
  "cast": [],
  "crew": [],
  "source": "netflix-web+graphql",
- "fetched_at": "2026-12-15T13:33:20+00:00"
+ "fetched_at": "2026-12-16T17:05:26+00:00"
 }

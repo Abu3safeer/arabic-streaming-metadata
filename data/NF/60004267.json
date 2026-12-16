@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "60004267",
-  "url": "https://www.netflix.com/sa/title/60004267",
-  "type": "movie",
-  "title": {
-    "ar": "كل الخيول الجميلة",
-    "en": "All the Pretty Horses"
+ "platform": "NF",
+ "id": "60004267",
+ "url": "https://www.netflix.com/sa/title/60004267",
+ "type": "movie",
+ "title": {
+  "ar": "كل الخيول الجميلة",
+  "en": "All the Pretty Horses"
+ },
+ "description": {
+  "ar": "يعثر راعيا البقر المتجولان \"جون\" و\"لايسي\" أخيرًا على مزرعة كبيرة تبحث عن عمّال… لكن المتاعب تبدأ عندما يقع أحدهما في حب ابنة صاحب المزرعة.",
+  "en": "Traveling ranch hands John and Lacey finally find a hacienda that's hiring. But trouble follows when one of them falls in love with the owner's daughter."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABccHxn5FBMBdOUjcHtyw1CTV_apzWXj8eAEYqMd92sC9L8RB93qPSnMnXoiFVlmMNjPGdhS17N6c0Q5Nlm93ltJsRO1TqVRLhc8M.jpg?r=857",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaHqXd6sroHUq5hOvOSggjHEVvow_KPabSxT3io_vK2RmLpL2vM6WT4V4j6yWkGrFoQnQh9T9oNSCZqxmo3Ohu7WqUbP36xlkesD.jpg?r=4db",
+ "year": 2000,
+ "genres": [
+  "أعمال الغرب الأمريكي"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "مات ديمون"
   },
-  "description": {
-    "ar": "يعثر راعيا البقر المتجولان \"جون\" و\"لايسي\" أخيرًا على مزرعة كبيرة تبحث عن عمّال… لكن المتاعب تبدأ عندما يقع أحدهما في حب ابنة صاحب المزرعة.",
-    "en": "Traveling ranch hands John and Lacey finally find a hacienda that's hiring. But trouble follows when one of them falls in love with the owner's daughter."
+  {
+   "name": "هنري توماس"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABccHxn5FBMBdOUjcHtyw1CTV_apzWXj8eAEYqMd92sC9L8RB93qPSnMnXoiFVlmMNjPGdhS17N6c0Q5Nlm93ltJsRO1TqVRLhc8M.jpg?r=857",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال الغرب الأمريكي"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "مات ديمون"
-    },
-    {
-      "name": "هنري توماس"
-    },
-    {
-      "name": "بينيلوب كروز"
-    },
-    {
-      "name": "أنجلينا توريس"
-    },
-    {
-      "name": "جاي دي يانغ"
-    },
-    {
-      "name": "لورا بو"
-    },
-    {
-      "name": "سام شيبارد"
-    },
-    {
-      "name": "روبرت باتريك"
-    },
-    {
-      "name": "لوكاس بلاك"
-    },
-    {
-      "name": "إيفيت دياز"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:51:09+00:00"
+  {
+   "name": "بينيلوب كروز"
+  },
+  {
+   "name": "أنجلينا توريس"
+  },
+  {
+   "name": "جاي دي يانغ"
+  },
+  {
+   "name": "لورا بو"
+  },
+  {
+   "name": "سام شيبارد"
+  },
+  {
+   "name": "روبرت باتريك"
+  },
+  {
+   "name": "لوكاس بلاك"
+  },
+  {
+   "name": "إيفيت دياز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "بيلي بوب ثورنتون",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:13:50+00:00"
 }

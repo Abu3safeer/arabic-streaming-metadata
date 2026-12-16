@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70276515",
-  "url": "https://www.netflix.com/sa/title/70276515",
-  "type": "movie",
-  "title": {
-    "ar": "هذا الشاب مجنون",
-    "en": "Yeh Jawaani Hai Deewani"
+ "platform": "NF",
+ "id": "70276515",
+ "url": "https://www.netflix.com/sa/title/70276515",
+ "type": "movie",
+ "title": {
+  "ar": "هذا الشاب مجنون",
+  "en": "Yeh Jawaani Hai Deewani"
+ },
+ "description": {
+  "ar": "أثناء رحلة على الأقدام، تُغرم شابة انطوائية بزميلها الجذاب من أيام الدراسة لكن شغفه بالمغامرة يفرق بينهما. وبعد سنوات، يلتقي درباهما مجددًا.",
+  "en": "On a trekking trip, an introvert falls for a charming ex-classmate, whose thirst for adventure drives them apart. Years later, their paths cross again."
+ },
+ "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYZUBfkK_z2N33yGNrEvc0wqHznySxWcj_9XwnAa-DWXJR4H98wPwhCUyTyc74Nw309oODGfkADCggJS1EKAZ5GKe6kUr4oeH3PJ.jpg?r=bbf",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfVLTuBGjYPYGWydc-CXEiKGJ5lFTQ4mgoJManWvO0ATvVsByHgRGnEasRpbiLP8_quSSnEDmXvoNhf90j6FOr5kird6CBUQDgrK.jpg?r=c36",
+ "year": 2013,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "رانبير كابور"
   },
-  "description": {
-    "ar": "أثناء رحلة على الأقدام، تُغرم شابة انطوائية بزميلها الجذاب من أيام الدراسة لكن شغفه بالمغامرة يفرق بينهما. وبعد سنوات، يلتقي درباهما مجددًا.",
-    "en": "On a trekking trip, an introvert falls for a charming ex-classmate, whose thirst for adventure drives them apart. Years later, their paths cross again."
+  {
+   "name": "ديبيكا بادوكون"
   },
-  "poster": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYZUBfkK_z2N33yGNrEvc0wqHznySxWcj_9XwnAa-DWXJR4H98wPwhCUyTyc74Nw309oODGfkADCggJS1EKAZ5GKe6kUr4oeH3PJ.jpg?r=bbf",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQWTvK9Yl2GGEdPnhM6McL2Xwvw1WRTDmmoXI_fqfW2nDhYaOBV_6cR7Awimeey2KwmwoqG55P1k-nZ1V1Z0VPcuAm3KojIpzVii.jpg?r=257",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "رانبير كابور"
-    },
-    {
-      "name": "ديبيكا بادوكون"
-    },
-    {
-      "name": "أديتيا روي كابور"
-    },
-    {
-      "name": "كالكي كويتشلن"
-    },
-    {
-      "name": "كونال روي كابور"
-    },
-    {
-      "name": "فاروق الشيخ"
-    },
-    {
-      "name": "بوورنا جاغاناثان"
-    },
-    {
-      "name": "نافين كوشيك"
-    },
-    {
-      "name": "إيفلين شارما"
-    },
-    {
-      "name": "مادهوري ديكسيت"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:56:10+00:00"
+  {
+   "name": "أديتيا روي كابور"
+  },
+  {
+   "name": "كالكي كويتشلن"
+  },
+  {
+   "name": "كونال روي كابور"
+  },
+  {
+   "name": "فاروق الشيخ"
+  },
+  {
+   "name": "بوورنا جاغاناثان"
+  },
+  {
+   "name": "نافين كوشيك"
+  },
+  {
+   "name": "إيفلين شارما"
+  },
+  {
+   "name": "مادهوري ديكسيت"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أيان موكيرجي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:18:08+00:00"
 }

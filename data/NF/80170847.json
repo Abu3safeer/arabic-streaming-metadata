@@ -1,31 +1,36 @@
 {
-  "platform": "NF",
-  "id": "80170847",
-  "url": "https://www.netflix.com/sa/title/80170847",
-  "type": "movie",
-  "title": {
-    "ar": "جيري ساينفيلد: 23 ساعة للقتل",
-    "en": "Jerry Seinfeld: 23 Hours To Kill"
-  },
-  "description": {
-    "ar": "يعتلي \"جيري ساينفيلد\" المسرح في \"نيويورك\" مقارنًا بين المحادثة والرسالة النصية، والبوفيه السيّئ وما يسمّى بمطعم رائع، وسحر شطيرة \"بوب تارت\".",
-    "en": "Jerry Seinfeld takes the stage in New York and tackles talking vs. texting, bad buffets vs. so-called \"great\" restaurants and the magic of Pop Tarts."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRF0GCzUpfDkycmYUXTKo8GDvXSrlY2eGECW-gTVqtHYOjgA-xtT2q1_wFJqJ7hhLoBrzi3-QAR0w2A--JMHMiZLRnmUnzFQq43VfitSZvNPNAZ39CqOIZrGwC7-0yhEaCU4Kg.jpg?r=a77",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جيري ساينفيلد"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:56:00+00:00"
+ "platform": "NF",
+ "id": "80170847",
+ "url": "https://www.netflix.com/sa/title/80170847",
+ "type": "movie",
+ "title": {
+  "ar": "جيري ساينفيلد: 23 ساعة للقتل",
+  "en": "Jerry Seinfeld: 23 Hours To Kill"
+ },
+ "description": {
+  "ar": "يعتلي \"جيري ساينفيلد\" المسرح في \"نيويورك\" مقارنًا بين المحادثة والرسالة النصية، والبوفيه السيّئ وما يسمّى بمطعم رائع، وسحر شطيرة \"بوب تارت\".",
+  "en": "Jerry Seinfeld takes the stage in New York and tackles talking vs. texting, bad buffets vs. so-called \"great\" restaurants and the magic of Pop Tarts."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRF0GCzUpfDkycmYUXTKo8GDvXSrlY2eGECW-gTVqtHYOjgA-xtT2q1_wFJqJ7hhLoBrzi3-QAR0w2A--JMHMiZLRnmUnzFQq43VfitSZvNPNAZ39CqOIZrGwC7-0yhEaCU4Kg.jpg?r=a77",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQMVe9xDbao2Nf1USIH-KZmPdQkoFstJ_kJdu9YbK_Fg-Xzu2vPP6lnJixmqSks1gesuNgpWw_jgYo2G2sqwSCrdfJv6jMwRuFhF.jpg?r=498",
+ "year": 2020,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جيري ساينفيلد"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جو ديمايو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:17:51+00:00"
 }

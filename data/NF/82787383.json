@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "82787383",
-  "url": "https://www.netflix.com/sa/title/82787383",
-  "type": "movie",
-  "title": {
-    "ar": "مدرب سباق القوارب",
-    "en": "Mandaadi"
+ "platform": "NF",
+ "id": "82787383",
+ "url": "https://www.netflix.com/sa/title/82787383",
+ "type": "movie",
+ "title": {
+  "ar": "مدرب سباق القوارب",
+  "en": "Mandaadi"
+ },
+ "description": {
+  "ar": "يستغلّ قبطان صيد خبرته البحرية لخوض سباق قوارب تقليدي، ويقود فريقًا من ستة أفراد في مواجهة مع مجموعة من الطواقم المنافسة الشرسة.",
+  "en": "A fishing captain puts his maritime knowledge to work for a traditional boat race, guiding a six-person team against a collection of fierce rival crews."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABePHrpj0WAshjKHV3AJgJ-zNYe0PsNhP48Hh9bS7i2_gkrEi4pbMRfbj0Vw9pSbM3-xWInZhZ5VPewA4KjTrgENQz3T0ebQweMvh.jpg?r=4f8",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcV607nNrLamF5V2p5EwEKuVyzziy-qQyjdk2r5k2KTS8eFZcfWv4CPp8LBQAQuDlaIVewmcuC2s8-F9_-fZArxVpVamA15CJinC.jpg?r=cb0",
+ "year": 2026,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "سوري"
   },
-  "description": {
-    "ar": "يستغلّ قبطان صيد خبرته البحرية لخوض سباق قوارب تقليدي، ويقود فريقًا من ستة أفراد في مواجهة مع مجموعة من الطواقم المنافسة الشرسة.",
-    "en": "A fishing captain puts his maritime knowledge to work for a traditional boat race, guiding a six-person team against a collection of fierce rival crews."
+  {
+   "name": "سوهاس"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABePHrpj0WAshjKHV3AJgJ-zNYe0PsNhP48Hh9bS7i2_gkrEi4pbMRfbj0Vw9pSbM3-xWInZhZ5VPewA4KjTrgENQz3T0ebQweMvh.jpg?r=4f8",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcV607nNrLamF5V2p5EwEKuVyzziy-qQyjdk2r5k2KTS8eFZcfWv4CPp8LBQAQuDlaIVewmcuC2s8-F9_-fZArxVpVamA15CJinC.jpg?r=cb0",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "سوري"
-    },
-    {
-      "name": "سوهاس"
-    },
-    {
-      "name": "ماهيما نامبيار"
-    },
-    {
-      "name": "رافيندرا فيجاي"
-    },
-    {
-      "name": "ميتون جاي شانكار"
-    },
-    {
-      "name": "بالا سارافانان"
-    },
-    {
-      "name": "ستان شيفا"
-    },
-    {
-      "name": "رامتشاندران دوراراج"
-    },
-    {
-      "name": "فاتمين"
-    },
-    {
-      "name": "ميوروغادوس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:35:44+00:00"
+  {
+   "name": "ماهيما نامبيار"
+  },
+  {
+   "name": "رافيندرا فيجاي"
+  },
+  {
+   "name": "ميتون جاي شانكار"
+  },
+  {
+   "name": "بالا سارافانان"
+  },
+  {
+   "name": "ستان شيفا"
+  },
+  {
+   "name": "رامتشاندران دوراراج"
+  },
+  {
+   "name": "فاتمين"
+  },
+  {
+   "name": "ميوروغادوس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ماتيماران بوغازيندي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:57:00+00:00"
 }

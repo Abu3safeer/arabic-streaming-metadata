@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81514143",
-  "url": "https://www.netflix.com/sa/title/81514143",
-  "type": "movie",
-  "title": {
-    "ar": "سوكي",
-    "en": "Sukhee"
+ "platform": "NF",
+ "id": "81514143",
+ "url": "https://www.netflix.com/sa/title/81514143",
+ "type": "movie",
+ "title": {
+  "ar": "سوكي",
+  "en": "Sukhee"
+ },
+ "description": {
+  "ar": "تشعر امرأة بالملل من حياتها الهادئة في بلدتها الصغيرة، فتسافر إلى \"نيودلهي\" للقاء أصدقائها الصاخبين من المرحلة الثانوية.",
+  "en": "Bored with her domestic, small-town existence, a woman travels to New Delhi to reunite with her rowdy group of high school friends."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZX4RwzwoY95cP1eGtYA7bsHr08GwV9FoxuQMTHZWKR5KGRryptcVSC9mqrlLba9DlBR97FgmLf1mxJb_u_IY69l6mRQ4y1qHAHG.jpg?r=21c",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABeMEqryD36K4VF54VlanYFfv9bWkVqlZD2xGUSp53viJEZN5QCCsO8vGM5y8OvpZxhIL1lCVYPFCYy1n1ZPpN1VtcqXMBV-MhYVN.jpg?r=c98",
+ "year": 2023,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "شيلبا شيتي"
   },
-  "description": {
-    "ar": "تشعر امرأة بالملل من حياتها الهادئة في بلدتها الصغيرة، فتسافر إلى \"نيودلهي\" للقاء أصدقائها الصاخبين من المرحلة الثانوية.",
-    "en": "Bored with her domestic, small-town existence, a woman travels to New Delhi to reunite with her rowdy group of high school friends."
+  {
+   "name": "أميت ساده"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZX4RwzwoY95cP1eGtYA7bsHr08GwV9FoxuQMTHZWKR5KGRryptcVSC9mqrlLba9DlBR97FgmLf1mxJb_u_IY69l6mRQ4y1qHAHG.jpg?r=21c",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABeMEqryD36K4VF54VlanYFfv9bWkVqlZD2xGUSp53viJEZN5QCCsO8vGM5y8OvpZxhIL1lCVYPFCYy1n1ZPpN1VtcqXMBV-MhYVN.jpg?r=c98",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "شيلبا شيتي"
-    },
-    {
-      "name": "أميت ساده"
-    },
-    {
-      "name": "تشايتانيا تشودري"
-    },
-    {
-      "name": "فيندو ناغبال"
-    },
-    {
-      "name": "ماهي راج جين"
-    },
-    {
-      "name": "كوشا كابيلا"
-    },
-    {
-      "name": "جيوتي كابور"
-    },
-    {
-      "name": "بافلين غوجرال"
-    },
-    {
-      "name": "ديلناز إيراني"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:48:54+00:00"
+  {
+   "name": "تشايتانيا تشودري"
+  },
+  {
+   "name": "فيندو ناغبال"
+  },
+  {
+   "name": "ماهي راج جين"
+  },
+  {
+   "name": "كوشا كابيلا"
+  },
+  {
+   "name": "جيوتي كابور"
+  },
+  {
+   "name": "بافلين غوجرال"
+  },
+  {
+   "name": "ديلناز إيراني"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سونال جوشي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:11:26+00:00"
 }

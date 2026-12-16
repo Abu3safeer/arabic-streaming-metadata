@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "60027584",
-  "url": "https://www.netflix.com/sa/title/60027584",
-  "type": "movie",
-  "title": {
-    "ar": "Down with Love",
-    "en": "Down with Love"
+ "platform": "NF",
+ "id": "60027584",
+ "url": "https://www.netflix.com/sa/title/60027584",
+ "type": "movie",
+ "title": {
+  "ar": "Down with Love",
+  "en": "Down with Love"
+ },
+ "description": {
+  "ar": "في مدينة \"نيويورك\" خلال ستينيات القرن الماضي، يتعهّد صحفي بارز بتشويه سمعة الكاتبة \"باربرة نوفاك\"، بعدما يتحدى كتابها الجديد المفاهيم السائدة عن الحب والرومانسية.",
+  "en": "In 1960s New York, a prominent journalist vows to discredit author Barbara Novak when her new book challenges the traditional notion of love and romance."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVBFue4p9EWXlZ87efQ8H50-krqL7S-sHyg6JkgzpPjigaw4KvUaSY7s1Jf8awUXaF8FckBz08nRpBdTICOPVFTPLhQOcXnz6RkC.jpg?r=461",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRKDfzSO6ELg2cIoJJ0HQtkrRPoDZPLS9Mxxb7-BpIPtU-mvkUFyUX_pwdOGGHHJsL7LOfw_9_dCy63vIXvAdyyxO7uFS3e2wtFx.jpg?r=aad",
+ "year": 2003,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "رينيه زيلويغر"
   },
-  "description": {
-    "ar": "في مدينة \"نيويورك\" خلال ستينيات القرن الماضي، يتعهّد صحفي بارز بتشويه سمعة الكاتبة \"باربرة نوفاك\"، بعدما يتحدى كتابها الجديد المفاهيم السائدة عن الحب والرومانسية.",
-    "en": "In 1960s New York, a prominent journalist vows to discredit author Barbara Novak when her new book challenges the traditional notion of love and romance."
+  {
+   "name": "إيوان مكغريغور"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVBFue4p9EWXlZ87efQ8H50-krqL7S-sHyg6JkgzpPjigaw4KvUaSY7s1Jf8awUXaF8FckBz08nRpBdTICOPVFTPLhQOcXnz6RkC.jpg?r=461",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "رينيه زيلويغر"
-    },
-    {
-      "name": "إيوان مكغريغور"
-    },
-    {
-      "name": "سارة بولسون"
-    },
-    {
-      "name": "ديفيد هايد بيرس"
-    },
-    {
-      "name": "ريتشل دراتش"
-    },
-    {
-      "name": "جاك بلوتنيك"
-    },
-    {
-      "name": "توني راندال"
-    },
-    {
-      "name": "جون أيلورد"
-    },
-    {
-      "name": "وارن مونسون"
-    },
-    {
-      "name": "مات روس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:39:39+00:00"
+  {
+   "name": "سارة بولسون"
+  },
+  {
+   "name": "ديفيد هايد بيرس"
+  },
+  {
+   "name": "ريتشل دراتش"
+  },
+  {
+   "name": "جاك بلوتنيك"
+  },
+  {
+   "name": "توني راندال"
+  },
+  {
+   "name": "جون أيلورد"
+  },
+  {
+   "name": "وارن مونسون"
+  },
+  {
+   "name": "مات روس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "بيتن ريد",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:01:10+00:00"
 }

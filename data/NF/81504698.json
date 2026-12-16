@@ -1,37 +1,42 @@
 {
-  "platform": "NF",
-  "id": "81504698",
-  "url": "https://www.netflix.com/sa/title/81504698",
-  "type": "movie",
-  "title": {
-    "ar": "الأفعى الخضراء",
-    "en": "Green Snake"
+ "platform": "NF",
+ "id": "81504698",
+ "url": "https://www.netflix.com/sa/title/81504698",
+ "type": "movie",
+ "title": {
+  "ar": "الأفعى الخضراء",
+  "en": "Green Snake"
+ },
+ "description": {
+  "ar": "بينما تحاول \"شياو تشينغ\" تحرير شقيقتها من قبضة \"فاهاي\"، ينتهي بها المطاف في مدينة بائسة وتلتقي برجل غامض لا يستطيع تذكّر حياته الماضية.",
+  "en": "While trying to free her sister from Fahai's clutches, Xiao Qing winds up in a dystopian city and meets a mysterious man who can't recall his past life."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSl3z8Gk9HNIJH8b38c-5WlfHvpZV8ws2kl4-_35K9gr6pqSK5lBj6l5GTEGM7lP2VnptG_quT7GH3QVUQRZdUDJ9W-Ds-rs_KwTAFLiLIlv21xpbm1fcyYqJG0IwzSUYLfOMg.jpg?r=410",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcZCKu06E19L3PDGbsxtGliSkRoEMGypRW2TWqVj51p9lRppZfUjQsKu0W5-WkJLkjiNZBJ6sfFjmzYZtTzAVtqRWnOLK3ISXu1W.jpg?r=c5f",
+ "year": 2021,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "تانغ شياوشي"
   },
-  "description": {
-    "ar": "بينما تحاول \"شياو تشينغ\" تحرير شقيقتها من قبضة \"فاهاي\"، ينتهي بها المطاف في مدينة بائسة وتلتقي برجل غامض لا يستطيع تذكّر حياته الماضية.",
-    "en": "While trying to free her sister from Fahai's clutches, Xiao Qing winds up in a dystopian city and meets a mysterious man who can't recall his past life."
+  {
+   "name": "تشانغ فيوتشينغ"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSl3z8Gk9HNIJH8b38c-5WlfHvpZV8ws2kl4-_35K9gr6pqSK5lBj6l5GTEGM7lP2VnptG_quT7GH3QVUQRZdUDJ9W-Ds-rs_KwTAFLiLIlv21xpbm1fcyYqJG0IwzSUYLfOMg.jpg?r=410",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "تانغ شياوشي"
-    },
-    {
-      "name": "تشانغ فيوتشينغ"
-    },
-    {
-      "name": "وي تشاو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:58:42+00:00"
+  {
+   "name": "وي تشاو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أمب وونغ",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:20:34+00:00"
 }

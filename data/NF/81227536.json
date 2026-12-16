@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81227536",
-  "url": "https://www.netflix.com/sa/title/81227536",
-  "type": "movie",
-  "title": {
-    "ar": "ييب مان 4: الخاتمة",
-    "en": "Ip Man 4: The Finale"
+ "platform": "NF",
+ "id": "81227536",
+ "url": "https://www.netflix.com/sa/title/81227536",
+ "type": "movie",
+ "title": {
+  "ar": "ييب مان 4: الخاتمة",
+  "en": "Ip Man 4: The Finale"
+ },
+ "description": {
+  "ar": "يسافر \"ييب مان\" إلى \"سان فرانسيسكو\" مع ابنه، حيث يجد نفسه وسط صراعات محتدمة بين معلّمي الفنون القتالية وتلميذه اللامع \"بروس لي\".",
+  "en": "Ip Man travels to San Francisco with his son and wrestles with tensions between martial arts masters and his star student, Bruce Lee."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZU9alxHer2YxRup2iu1tlU_A1vqyWgphfv63Wc5-_wqZSi0g1opVicjYzxM4Sw3uGHUwx-e7bwCOmkkRXRb0_TCn5v4_qYInd97.jpg?r=a93",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABdLB7NnFSC1YvEkiZhyXLN__Pg7S7TDoubHE3_-COx87jNDG4k5tyjY39gu4mLK3VShwfb0yrSFjodSK7YnGW9c2abPO-cV-9IQh.jpg?r=471",
+ "year": 2019,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "دوني ين"
   },
-  "description": {
-    "ar": "يسافر \"ييب مان\" إلى \"سان فرانسيسكو\" مع ابنه، حيث يجد نفسه وسط صراعات محتدمة بين معلّمي الفنون القتالية وتلميذه اللامع \"بروس لي\".",
-    "en": "Ip Man travels to San Francisco with his son and wrestles with tensions between martial arts masters and his star student, Bruce Lee."
+  {
+   "name": "وو يو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZU9alxHer2YxRup2iu1tlU_A1vqyWgphfv63Wc5-_wqZSi0g1opVicjYzxM4Sw3uGHUwx-e7bwCOmkkRXRb0_TCn5v4_qYInd97.jpg?r=a93",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABdLB7NnFSC1YvEkiZhyXLN__Pg7S7TDoubHE3_-COx87jNDG4k5tyjY39gu4mLK3VShwfb0yrSFjodSK7YnGW9c2abPO-cV-9IQh.jpg?r=471",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "دوني ين"
-    },
-    {
-      "name": "وو يو"
-    },
-    {
-      "name": "فانيس وو"
-    },
-    {
-      "name": "سكوت آدكنز"
-    },
-    {
-      "name": "كينت تشينغ"
-    },
-    {
-      "name": "داني تشان كووك كوان"
-    },
-    {
-      "name": "كانين نغو"
-    },
-    {
-      "name": "كريس كولينز"
-    },
-    {
-      "name": "فاندا مارغراف"
-    },
-    {
-      "name": "مينغ لو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:00:49+00:00"
+  {
+   "name": "فانيس وو"
+  },
+  {
+   "name": "سكوت آدكنز"
+  },
+  {
+   "name": "كينت تشينغ"
+  },
+  {
+   "name": "داني تشان كووك كوان"
+  },
+  {
+   "name": "كانين نغو"
+  },
+  {
+   "name": "كريس كولينز"
+  },
+  {
+   "name": "فاندا مارغراف"
+  },
+  {
+   "name": "مينغ لو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ويلسوب يب",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:22:32+00:00"
 }

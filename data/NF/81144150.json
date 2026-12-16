@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81144150",
-  "url": "https://www.netflix.com/sa/title/81144150",
-  "type": "movie",
-  "title": {
-    "ar": "نسور الهند",
-    "en": "Sooryavanshi"
+ "platform": "NF",
+ "id": "81144150",
+ "url": "https://www.netflix.com/sa/title/81144150",
+ "type": "movie",
+ "title": {
+  "ar": "نسور الهند",
+  "en": "Sooryavanshi"
+ },
+ "description": {
+  "ar": "يبذل شرطي \"مومباي\" الشجاع والمخلص، والمتشتّت في بعض الأحيان، قصارى جهده، ويخاطر من أجل إحباط مؤامرة كبير للهجوم على مدينته.",
+  "en": "A fearless, faithful (and only slightly forgetful) Mumbai cop pulls out all the stops — and stunts — to thwart a major conspiracy to attack his city."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYpMehibAIbND-5-Ng4CGCef2WoED7acewXOvFN80vgttdvY1sJ92Sl1z-YloO6KOizpx14nWCLOSzaT2kIKJlfidlBIkYVWof4Q.jpg?r=095",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABf9n0RFkTGzw-wQdVzI9OJ52G7DqeW4z-ivWbaEIWNwGCuH0ej10qfEPlx7ZKu14SfijobQOouliPc26PRTfy6sQcmkxMG_o7xxh.jpg?r=c4e",
+ "year": 2021,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أكشاي كومار"
   },
-  "description": {
-    "ar": "يبذل شرطي \"مومباي\" الشجاع والمخلص، والمتشتّت في بعض الأحيان، قصارى جهده، ويخاطر من أجل إحباط مؤامرة كبير للهجوم على مدينته.",
-    "en": "A fearless, faithful (and only slightly forgetful) Mumbai cop pulls out all the stops — and stunts — to thwart a major conspiracy to attack his city."
+  {
+   "name": "كاترينا كيف"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYpMehibAIbND-5-Ng4CGCef2WoED7acewXOvFN80vgttdvY1sJ92Sl1z-YloO6KOizpx14nWCLOSzaT2kIKJlfidlBIkYVWof4Q.jpg?r=095",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABf9n0RFkTGzw-wQdVzI9OJ52G7DqeW4z-ivWbaEIWNwGCuH0ej10qfEPlx7ZKu14SfijobQOouliPc26PRTfy6sQcmkxMG_o7xxh.jpg?r=c4e",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أكشاي كومار"
-    },
-    {
-      "name": "كاترينا كيف"
-    },
-    {
-      "name": "أبهيمانيو سينغ"
-    },
-    {
-      "name": "غولشان غروفر"
-    },
-    {
-      "name": "كومود ميشرا"
-    },
-    {
-      "name": "جاكي شروف"
-    },
-    {
-      "name": "جافيد جافري"
-    },
-    {
-      "name": "مرونال جين"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:58:52+00:00"
+  {
+   "name": "أبهيمانيو سينغ"
+  },
+  {
+   "name": "غولشان غروفر"
+  },
+  {
+   "name": "كومود ميشرا"
+  },
+  {
+   "name": "جاكي شروف"
+  },
+  {
+   "name": "جافيد جافري"
+  },
+  {
+   "name": "مرونال جين"
+  }
+ ],
+ "crew": [
+  {
+   "name": "روهيت شيتي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:20:41+00:00"
 }

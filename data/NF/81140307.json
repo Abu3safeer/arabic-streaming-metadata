@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81140307",
-  "url": "https://www.netflix.com/sa/title/81140307",
-  "type": "movie",
-  "title": {
-    "ar": "المتملّك",
-    "en": "Posesif"
+ "platform": "NF",
+ "id": "81140307",
+ "url": "https://www.netflix.com/sa/title/81140307",
+ "type": "movie",
+ "title": {
+  "ar": "المتملّك",
+  "en": "Posesif"
+ },
+ "description": {
+  "ar": "تجازف طالبة تمارس الغطس بمستقبلها الدراسي وعلاقتها بوالدها حين تواعد طالبًا جديدًا متقلّب المزاج تستنزفه علاقتهما الرومانسية.",
+  "en": "A student diver risks her scholastic future and relationship with her father when she dates a moody transfer student consumed by their romance."
+ },
+ "poster": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWEvyN78Kioziwu5neR8z6Nk7kgZ4H2qmZc_dDIrpdqwSvO6_eJGoP1tqHE6FsVJG--JuS0o07TW6_lVxsslVuXf349YX-migqk7.jpg?r=1da",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABV63ZuqoxvIIrEMWY5wXm8Z2fMmspCJpeaYImWd-Zi7ui9yWVhXf7VE9jYBGMq5-zzLcKg3q4EC782WimAiEav3S_vcsPW9-DO_T.jpg?r=b6c",
+ "year": 2017,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "بوتري مارينو"
   },
-  "description": {
-    "ar": "تجازف طالبة تمارس الغطس بمستقبلها الدراسي وعلاقتها بوالدها حين تواعد طالبًا جديدًا متقلّب المزاج تستنزفه علاقتهما الرومانسية.",
-    "en": "A student diver risks her scholastic future and relationship with her father when she dates a moody transfer student consumed by their romance."
+  {
+   "name": "أديباتي دولكن"
   },
-  "poster": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWEvyN78Kioziwu5neR8z6Nk7kgZ4H2qmZc_dDIrpdqwSvO6_eJGoP1tqHE6FsVJG--JuS0o07TW6_lVxsslVuXf349YX-migqk7.jpg?r=1da",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABb-9LeukdCh6Ms5yp4FJksTPdA8CJBp_N70Iw7rqAgy_TWMJWwQl7uVJpOjv_x2mWxzvtFl3nIVrH7n814fyfUvwd5NPe-ZliHwG.jpg?r=f95",
-  "year": null,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "بوتري مارينو"
-    },
-    {
-      "name": "أديباتي دولكن"
-    },
-    {
-      "name": "غريتي أغاثا"
-    },
-    {
-      "name": "تشيكو كورنياوان"
-    },
-    {
-      "name": "يايو أونرو"
-    },
-    {
-      "name": "كات ميني ثيو"
-    },
-    {
-      "name": "إسماعيل باشبيث"
-    },
-    {
-      "name": "موليدينا كاي بوتري"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:48:43+00:00"
+  {
+   "name": "غريتي أغاثا"
+  },
+  {
+   "name": "تشيكو كورنياوان"
+  },
+  {
+   "name": "يايو أونرو"
+  },
+  {
+   "name": "كات ميني ثيو"
+  },
+  {
+   "name": "إسماعيل باشبيث"
+  },
+  {
+   "name": "موليدينا كاي بوتري"
+  }
+ ],
+ "crew": [
+  {
+   "name": "إدوين",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:11:12+00:00"
 }

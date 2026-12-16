@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81551313",
-  "url": "https://www.netflix.com/sa/title/81551313",
-  "type": "movie",
-  "title": {
-    "ar": "Meter",
-    "en": "Meter"
+ "platform": "NF",
+ "id": "81551313",
+ "url": "https://www.netflix.com/sa/title/81551313",
+ "type": "movie",
+ "title": {
+  "ar": "Meter",
+  "en": "Meter"
+ },
+ "description": {
+  "ar": "بعد حصوله على ترقية، يحاول شرطي متردد تخريب نجاحه… إلى أن يجبره صِدام مفاجئ مع سياسي فاسد على تغيير رأيه.",
+  "en": "After a reluctant cop is promoted, he attempts to sabotage his own rise — until an unexpected clash with a corrupt politician forces a change of heart."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABetvMshmPF10m3WwVGeKO6pfOk1NOHX2rxamnibWgppYRMSvy2vazVv3hUgthbT_5SzHi0RZq0h63aRySjGm6nXlS_8wQ31trB9O.jpg?r=5fa",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUwzgPjjF3cCTuOq9nk8LsNgs2qbRai1mDuJxzqWCyDsfRL7afSxElG2HU1QX3xm8USvskaVBscblHvxaK8WRvyS5bZhtFn73Tid.jpg?r=c7e",
+ "year": 2023,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كيران أبافارام"
   },
-  "description": {
-    "ar": "بعد حصوله على ترقية، يحاول شرطي متردد تخريب نجاحه… إلى أن يجبره صِدام مفاجئ مع سياسي فاسد على تغيير رأيه.",
-    "en": "After a reluctant cop is promoted, he attempts to sabotage his own rise — until an unexpected clash with a corrupt politician forces a change of heart."
+  {
+   "name": "دهانوش باوان"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABetvMshmPF10m3WwVGeKO6pfOk1NOHX2rxamnibWgppYRMSvy2vazVv3hUgthbT_5SzHi0RZq0h63aRySjGm6nXlS_8wQ31trB9O.jpg?r=5fa",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABcc6J3wnuELyoA7hELRnUqY05ia4LiUVn4M69LZUksc5KOE_zyW7LyInTUQ-fcLg4HZYS691RKPe3mTZ-KImHUnGF6qm3711emnL.jpg?r=32a",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كيران أبافارام"
-    },
-    {
-      "name": "دهانوش باوان"
-    },
-    {
-      "name": "أتوليا رافي"
-    },
-    {
-      "name": "سباثاغيري"
-    },
-    {
-      "name": "بوساني كريشنا مورالي"
-    },
-    {
-      "name": "فيناي فارما"
-    },
-    {
-      "name": "كيشاف ديباك"
-    },
-    {
-      "name": "راميش ريدي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:53:33+00:00"
+  {
+   "name": "أتوليا رافي"
+  },
+  {
+   "name": "سباثاغيري"
+  },
+  {
+   "name": "بوساني كريشنا مورالي"
+  },
+  {
+   "name": "فيناي فارما"
+  },
+  {
+   "name": "كيشاف ديباك"
+  },
+  {
+   "name": "راميش ريدي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "راميش كادوري",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:15:52+00:00"
 }

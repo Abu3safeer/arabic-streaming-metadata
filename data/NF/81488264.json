@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "81488264",
-  "url": "https://www.netflix.com/sa/title/81488264",
-  "type": "movie",
-  "title": {
-    "ar": "Kadaseela Biriyani",
-    "en": "Kadaseela Biriyani"
+ "platform": "NF",
+ "id": "81488264",
+ "url": "https://www.netflix.com/sa/title/81488264",
+ "type": "movie",
+ "title": {
+  "ar": "Kadaseela Biriyani",
+  "en": "Kadaseela Biriyani"
+ },
+ "description": {
+  "ar": "يُخدَع شابّ مجتهد يبحث عن الحياة البسيطة بكلام أخويه الأكبر سنًّا والميّالين إلى العنف بهدف إشراكه في خطّتهما المهيبة للانتقام لمقتل والدهم.",
+  "en": "A studious teen who wants a simple life is conned by his violent older brothers into joining their grandiose plan to avenge their murdered father."
+ },
+ "poster": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWT8a09mN_mBnn2XaBf1U5gID1M2rwd7xI4Udq8kD8869BBOsXTgtVhitCuvfP_IJovmYElR3YVsv9z1Qn9cZDBEl_i1T5xYbBv8.jpg?r=285",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABa0mOcxTWfbBtgRNDELQE1UhEDYya3vvo7u1Z52xUCjylHIcAQYK2aLiWUc5sBeRXd5vRiW3sZaMzQNEwFh8RzxvuQ_nGxFE6vFT.jpg?r=ad3",
+ "year": 2020,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "فيجاي سيتيوباثي"
   },
-  "description": {
-    "ar": "يُخدَع شابّ مجتهد يبحث عن الحياة البسيطة بكلام أخويه الأكبر سنًّا والميّالين إلى العنف بهدف إشراكه في خطّتهما المهيبة للانتقام لمقتل والدهم.",
-    "en": "A studious teen who wants a simple life is conned by his violent older brothers into joining their grandiose plan to avenge their murdered father."
+  {
+   "name": "فاسانت سيلفام"
   },
-  "poster": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWT8a09mN_mBnn2XaBf1U5gID1M2rwd7xI4Udq8kD8869BBOsXTgtVhitCuvfP_IJovmYElR3YVsv9z1Qn9cZDBEl_i1T5xYbBv8.jpg?r=285",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABa0mOcxTWfbBtgRNDELQE1UhEDYya3vvo7u1Z52xUCjylHIcAQYK2aLiWUc5sBeRXd5vRiW3sZaMzQNEwFh8RzxvuQ_nGxFE6vFT.jpg?r=ad3",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "فيجاي سيتيوباثي"
-    },
-    {
-      "name": "فاسانت سيلفام"
-    },
-    {
-      "name": "فيجاي رام"
-    },
-    {
-      "name": "حاكيم شاه"
-    },
-    {
-      "name": "دينيش ماني"
-    },
-    {
-      "name": "أوغستين آر كيفن"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:35:24+00:00"
+  {
+   "name": "فيجاي رام"
+  },
+  {
+   "name": "حاكيم شاه"
+  },
+  {
+   "name": "دينيش ماني"
+  },
+  {
+   "name": "أوغستين آر كيفن"
+  }
+ ],
+ "crew": [
+  {
+   "name": "نيشانت كاليديندي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:56:38+00:00"
 }

@@ -1,27 +1,36 @@
 {
-  "platform": "NF",
-  "id": "81440982",
-  "url": "https://www.netflix.com/sa/title/81440982",
-  "type": "movie",
-  "title": {
-    "ar": "سباق كليشيهات هوليوود",
-    "en": "Attack of the Hollywood Clichés!"
-  },
-  "description": {
-    "ar": "من المحارب البارع واللقاءات اللطيفة إلى النزهات بعد الانفجارات الهائلة… يستكشف نجوم وخبراء صناعة الأفلام قصص السينما المبتذلة ويسخرون منها.",
-    "en": "One-man armies, meet-cutes, casual strolls away from huge explosions — stars and industry insiders toast and roast these cinematic chestnuts and more."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABY7SVtocKS5WoeYxthw4OeqxMBB_SKZ2u1XuCScJHK-1MfIlUqFEGWYsLiK7xSVlqSEjCz8YtXJt4A4xEJyme8HlBAS0_hwh3i_45DuCLX5Ypdkboqcm2b1qjgpQrloBIEewog.jpg?r=fc4",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:29:07+00:00"
+ "platform": "NF",
+ "id": "81440982",
+ "url": "https://www.netflix.com/sa/title/81440982",
+ "type": "movie",
+ "title": {
+  "ar": "سباق كليشيهات هوليوود",
+  "en": "Attack of the Hollywood Clichés!"
+ },
+ "description": {
+  "ar": "من المحارب البارع واللقاءات اللطيفة إلى النزهات بعد الانفجارات الهائلة… يستكشف نجوم وخبراء صناعة الأفلام قصص السينما المبتذلة ويسخرون منها.",
+  "en": "One-man armies, meet-cutes, casual strolls away from huge explosions — stars and industry insiders toast and roast these cinematic chestnuts and more."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABY7SVtocKS5WoeYxthw4OeqxMBB_SKZ2u1XuCScJHK-1MfIlUqFEGWYsLiK7xSVlqSEjCz8YtXJt4A4xEJyme8HlBAS0_hwh3i_45DuCLX5Ypdkboqcm2b1qjgpQrloBIEewog.jpg?r=fc4",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABc4YpwQYrp_O0DsaeygJikjeqH53Abeb46tdCcNRMOLFiH1hk3ZthoHzbC64hPO6XFYf6WyBeO16r6zjm1BsLfanNm35q7FHlQEc.jpg?r=3b9",
+ "year": 2021,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "روب لو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "شون دورتي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:49:47+00:00"
 }

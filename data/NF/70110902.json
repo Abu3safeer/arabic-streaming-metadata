@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70110902",
-  "url": "https://www.netflix.com/sa/title/70110902",
-  "type": "movie",
-  "title": {
-    "ar": "المسرح الرئيسي: التحليق بالإيقاع",
-    "en": "Center Stage: Turn It Up"
+ "platform": "NF",
+ "id": "70110902",
+ "url": "https://www.netflix.com/sa/title/70110902",
+ "type": "movie",
+ "title": {
+  "ar": "المسرح الرئيسي: التحليق بالإيقاع",
+  "en": "Center Stage: Turn It Up"
+ },
+ "description": {
+  "ar": "بعدما ترفض أكاديمية باليه مرموقة انضمامها، تبدأ الشكوك تساور فتاة بارعة في الرقص علّمت نفسها بنفسها، فتتساءل عمّا إذا كانت حقًّا تملك المقومات اللازمة للنجاح أم لا.",
+  "en": "After being rejected by a prestigious ballet academy, a self-taught dancer begins to question whether she has what it takes to make it."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUMt5c6yWrUp_vreh79DCHz5Dpt7xv9QftqOTD6rrLzRu7qigJn3njCU9i7Uu_Tdr0E3PTOTQxFc-3Fbvgicsf34fi61ARfTPasp.jpg?r=734",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXX9t6tvFRAjrPbjrBtejjIz486TwUezOOLgFEx0N_6dnCdgWYF3jqQObd8W8xD8tlVw_SPaH6J7ZoNdcUK4_E1-Hyr2xgmB7WLD.jpg?r=b71",
+ "year": 2008,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كيني ورمالد"
   },
-  "description": {
-    "ar": "بعدما ترفض أكاديمية باليه مرموقة انضمامها، تبدأ الشكوك تساور فتاة بارعة في الرقص علّمت نفسها بنفسها، فتتساءل عمّا إذا كانت حقًّا تملك المقومات اللازمة للنجاح أم لا.",
-    "en": "After being rejected by a prestigious ballet academy, a self-taught dancer begins to question whether she has what it takes to make it."
+  {
+   "name": "راشيل بروك سميث"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUMt5c6yWrUp_vreh79DCHz5Dpt7xv9QftqOTD6rrLzRu7qigJn3njCU9i7Uu_Tdr0E3PTOTQxFc-3Fbvgicsf34fi61ARfTPasp.jpg?r=734",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كيني ورمالد"
-    },
-    {
-      "name": "راشيل بروك سميث"
-    },
-    {
-      "name": "Sarah Jayne Jensen"
-    },
-    {
-      "name": "نيكول مونيوز"
-    },
-    {
-      "name": "كريستوفر راسل"
-    },
-    {
-      "name": "بيتر غالاغر"
-    },
-    {
-      "name": "إيثان ستيفل"
-    },
-    {
-      "name": "Christian Vincent"
-    },
-    {
-      "name": "Daniela Dib"
-    },
-    {
-      "name": "كريستال لوي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:05:37+00:00"
+  {
+   "name": "Sarah Jayne Jensen"
+  },
+  {
+   "name": "نيكول مونيوز"
+  },
+  {
+   "name": "كريستوفر راسل"
+  },
+  {
+   "name": "بيتر غالاغر"
+  },
+  {
+   "name": "إيثان ستيفل"
+  },
+  {
+   "name": "Christian Vincent"
+  },
+  {
+   "name": "Daniela Dib"
+  },
+  {
+   "name": "كريستال لوي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "Steven Jacobson",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:27:13+00:00"
 }

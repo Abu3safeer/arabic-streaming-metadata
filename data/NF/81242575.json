@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "81242575",
-  "url": "https://www.netflix.com/sa/title/81242575",
-  "type": "movie",
-  "title": {
-    "ar": "الرائد (النسخة التيلوغوية)",
-    "en": "Major (Telugu)"
+ "platform": "NF",
+ "id": "81242575",
+ "url": "https://www.netflix.com/sa/title/81242575",
+ "type": "movie",
+ "title": {
+  "ar": "الرائد (النسخة التيلوغوية)",
+  "en": "Major (Telugu)"
+ },
+ "description": {
+  "ar": "فيلم سيرة ذاتية يتتبّع حياة ضابط الجيش الهندي الرائد \"سانديب أونيكريشنان\"، بدءًا من طفولته حتى أعماله البطولية خلال هجمات \"مومباي\" عام 2008.",
+  "en": "This biopic follows the life of Indian Army officer Major Sandeep Unnikrishnan, from his childhood to his heroic actions during the 2008 Mumbai attacks."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUBULwL7YDmFb3Bw3GpyyZEMkTbg2Ai8W7C4mssDYrLEuu2XcEsa_65fC6y4wzLThQiw4rwxY0ESiWZfRq7dWOBOB2xMx2SBsagR.jpg?r=f01",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZgppAzzOqNw3-5BquzlYdpxd3HCEuxGAGkKgUv7gXyGuKbALj_YfiM0jBQ6HPb4dYw5E-WKzECebMC5S8SpK6qrHV3pGz55jZWI.jpg?r=af1",
+ "year": 2022,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أديفي سيش"
   },
-  "description": {
-    "ar": "فيلم سيرة ذاتية يتتبّع حياة ضابط الجيش الهندي الرائد \"سانديب أونيكريشنان\"، بدءًا من طفولته حتى أعماله البطولية خلال هجمات \"مومباي\" عام 2008.",
-    "en": "This biopic follows the life of Indian Army officer Major Sandeep Unnikrishnan, from his childhood to his heroic actions during the 2008 Mumbai attacks."
+  {
+   "name": "براكاش راج"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUBULwL7YDmFb3Bw3GpyyZEMkTbg2Ai8W7C4mssDYrLEuu2XcEsa_65fC6y4wzLThQiw4rwxY0ESiWZfRq7dWOBOB2xMx2SBsagR.jpg?r=f01",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZgppAzzOqNw3-5BquzlYdpxd3HCEuxGAGkKgUv7gXyGuKbALj_YfiM0jBQ6HPb4dYw5E-WKzECebMC5S8SpK6qrHV3pGz55jZWI.jpg?r=af1",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أديفي سيش"
-    },
-    {
-      "name": "براكاش راج"
-    },
-    {
-      "name": "شوبيتا دوليبالا"
-    },
-    {
-      "name": "ساي مانجريكار"
-    },
-    {
-      "name": "ريفيتي"
-    },
-    {
-      "name": "مورلي شارما"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:04:24+00:00"
+  {
+   "name": "شوبيتا دوليبالا"
+  },
+  {
+   "name": "ساي مانجريكار"
+  },
+  {
+   "name": "ريفيتي"
+  },
+  {
+   "name": "مورلي شارما"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ساشي كيران تيكا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:26:01+00:00"
 }

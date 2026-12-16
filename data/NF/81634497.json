@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "81634497",
-  "url": "https://www.netflix.com/sa/title/81634497",
-  "type": "movie",
-  "title": {
-    "ar": "في العمق",
-    "en": "Into the Deep"
+ "platform": "NF",
+ "id": "81634497",
+ "url": "https://www.netflix.com/sa/title/81634497",
+ "type": "movie",
+ "title": {
+  "ar": "في العمق",
+  "en": "Into the Deep"
+ },
+ "description": {
+  "ar": "حين يصطحبها سائح جذاب إلى عرض البحر بعد سهرة صاخبة، سرعان ما تكتشف شابة أن علاقتهما الرومانسية التي تطورت سريعًا ليست كما تظن.",
+  "en": "When a charming tourist whisks a young woman out to sea after a night of partying, she soon discovers that their whirlwind romance isn't what it seems."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdrswlM3_9ED6uHTYTvKlPK_OQR_KcLW1Ugof41JReOMyfXgioqBYLd12ZZiwkGnipxDchDpNZ8t_8ElWa6YAXqP813_Regtbj31.jpg?r=960",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSBqd4YMXFRtpOI5PSsGhnguwDcMi1e8o28ZPJtf_JObyzswVb4QPnLs7wVg07A0JKL5Kdfqa5PLILD9HQxT3AU7YYrom2FKoM2A.jpg?r=efa",
+ "year": 2022,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "إيلا راي سميث"
   },
-  "description": {
-    "ar": "حين يصطحبها سائح جذاب إلى عرض البحر بعد سهرة صاخبة، سرعان ما تكتشف شابة أن علاقتهما الرومانسية التي تطورت سريعًا ليست كما تظن.",
-    "en": "When a charming tourist whisks a young woman out to sea after a night of partying, she soon discovers that their whirlwind romance isn't what it seems."
+  {
+   "name": "جيسيكا أليكساندر"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdrswlM3_9ED6uHTYTvKlPK_OQR_KcLW1Ugof41JReOMyfXgioqBYLd12ZZiwkGnipxDchDpNZ8t_8ElWa6YAXqP813_Regtbj31.jpg?r=960",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "إيلا راي سميث"
-    },
-    {
-      "name": "جيسيكا أليكساندر"
-    },
-    {
-      "name": "ماثيو داداريو"
-    },
-    {
-      "name": "نيكيتا تشادا"
-    },
-    {
-      "name": "أندرو ستيل"
-    },
-    {
-      "name": "جاك موريس"
-    },
-    {
-      "name": "مايكل وركاي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:46:06+00:00"
+  {
+   "name": "ماثيو داداريو"
+  },
+  {
+   "name": "نيكيتا تشادا"
+  },
+  {
+   "name": "أندرو ستيل"
+  },
+  {
+   "name": "جاك موريس"
+  },
+  {
+   "name": "مايكل وركاي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كيت كوكس",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:08:35+00:00"
 }

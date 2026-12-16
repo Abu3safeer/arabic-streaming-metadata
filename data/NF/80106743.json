@@ -1,43 +1,48 @@
 {
-  "platform": "NF",
-  "id": "80106743",
-  "url": "https://www.netflix.com/sa/title/80106743",
-  "type": "movie",
-  "title": {
-    "ar": "Kevin Hart: What Now?‎",
-    "en": "Kevin Hart: What Now?"
+ "platform": "NF",
+ "id": "80106743",
+ "url": "https://www.netflix.com/sa/title/80106743",
+ "type": "movie",
+ "title": {
+  "ar": "Kevin Hart: What Now?‎",
+  "en": "Kevin Hart: What Now?"
+ },
+ "description": {
+  "ar": "يصل الفنان الكوميدي المتّقد بالحماس \"كيفن هارت\" إلى فيلادلفيا، ويتحدث عن حياة الضواحي الصاخبة وسراويل الجينز وردّ الصاع لطفل في السابعة.",
+  "en": "Frenetic comic Kevin Hart hits Philadelphia and dishes on suburban wildlife, jean shorts and the fine art of getting even with a 7-year-old."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYOZ7GRGzh9Z8CBB1YAGt-R9FP-fmOGdpbmmmH_5pV2Xh4k2Lyy8OkbbyW6fI13oBiEQaXhcIw5WNjnTMMcTC_GlFRBcXn3wFJhEyAxn308_bd-zCoUew2CnjkH6_1XvkHC3wQ.jpg?r=17c",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABR_CCOgjpFGKTl2N0ZSyJJMdi8PsQkdiiui6-5RHyeNn1zHsF_iaLMSLXTaUKfOVu5HDADEFnIMQsftsylNgnbiLPLCw1ZmX9V-k.jpg?r=e5e",
+ "year": 2016,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كيفن هارت"
   },
-  "description": {
-    "ar": "يصل الفنان الكوميدي المتّقد بالحماس \"كيفن هارت\" إلى فيلادلفيا، ويتحدث عن حياة الضواحي الصاخبة وسراويل الجينز وردّ الصاع لطفل في السابعة.",
-    "en": "Frenetic comic Kevin Hart hits Philadelphia and dishes on suburban wildlife, jean shorts and the fine art of getting even with a 7-year-old."
+  {
+   "name": "دون شيدل"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYOZ7GRGzh9Z8CBB1YAGt-R9FP-fmOGdpbmmmH_5pV2Xh4k2Lyy8OkbbyW6fI13oBiEQaXhcIw5WNjnTMMcTC_GlFRBcXn3wFJhEyAxn308_bd-zCoUew2CnjkH6_1XvkHC3wQ.jpg?r=17c",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كيفن هارت"
-    },
-    {
-      "name": "دون شيدل"
-    },
-    {
-      "name": "هالي بيري"
-    },
-    {
-      "name": "إد هيلمز"
-    },
-    {
-      "name": "دايفيد مونييه"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:50:19+00:00"
+  {
+   "name": "هالي بيري"
+  },
+  {
+   "name": "إد هيلمز"
+  },
+  {
+   "name": "دايفيد مونييه"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ليزلي سمول",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:12:56+00:00"
 }

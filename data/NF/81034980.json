@@ -1,27 +1,36 @@
 {
-  "platform": "NF",
-  "id": "81034980",
-  "url": "https://www.netflix.com/sa/title/81034980",
-  "type": "movie",
-  "title": {
-    "ar": "ملائكة أضنتها الحياة",
-    "en": "Life Overtakes Me"
+ "platform": "NF",
+ "id": "81034980",
+ "url": "https://www.netflix.com/sa/title/81034980",
+ "type": "movie",
+ "title": {
+  "ar": "ملائكة أضنتها الحياة",
+  "en": "Life Overtakes Me"
+ },
+ "description": {
+  "ar": "إثر تعرضهم لصدمة، ينسحب مئات الأطفال اللاجئين في \"السويد\" من الواقع المخيف ويدخلون في حالة تشبه الغيبوبة تُعرف بمتلازمة \"الاضطراب التفارقي\".",
+  "en": "In the grip of trauma, hundreds of refugee children in Sweden withdraw from life's uncertainties into a coma-like illness called Resignation Syndrome."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTQX3u9VfGY9cRJV8dAyISuSUZqY1V3fCR7PR8n1KOYck4iyp-HzOrsdhbIn_KJjSqUWK3BSD0DkgBDbz1cZB2SRve46JETfVBGdYfazmr8iAf7ZYUEnDhv6qZiuddagQPjFhg.jpg?r=70d",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABU2Y8nFmc-kDfiMChUGiPM84J23E-mYsrJKhooa4FUpi-z8iH8QSl2XlKaZ0JLDNoMUwZiHxz7fmqJDPP9e6gh70Fu_lxTvgAhJj.jpg?r=1be",
+ "year": 2019,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [],
+ "crew": [
+  {
+   "name": "جون هابتز",
+   "job": "Director"
   },
-  "description": {
-    "ar": "إثر تعرضهم لصدمة، ينسحب مئات الأطفال اللاجئين في \"السويد\" من الواقع المخيف ويدخلون في حالة تشبه الغيبوبة تُعرف بمتلازمة \"الاضطراب التفارقي\".",
-    "en": "In the grip of trauma, hundreds of refugee children in Sweden withdraw from life's uncertainties into a coma-like illness called Resignation Syndrome."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTQX3u9VfGY9cRJV8dAyISuSUZqY1V3fCR7PR8n1KOYck4iyp-HzOrsdhbIn_KJjSqUWK3BSD0DkgBDbz1cZB2SRve46JETfVBGdYfazmr8iAf7ZYUEnDhv6qZiuddagQPjFhg.jpg?r=70d",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABSaaTGJYKXosxYN7DmdZKKqyZ9K074IFdt9KYiUhCp2Y5q8f2UAvr7U99C82SJOoFf6pUmNwxSwpyiKfvbxr7AcSsNTYiMgW6TWX.jpg?r=608",
-  "year": null,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:52:49+00:00"
+  {
+   "name": "كريستين ساميلسون",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:15:23+00:00"
 }

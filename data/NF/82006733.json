@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "82006733",
-  "url": "https://www.netflix.com/sa/title/82006733",
-  "type": "movie",
-  "title": {
-    "ar": "قطعة بقطعة",
-    "en": "Piece by Piece"
+ "platform": "NF",
+ "id": "82006733",
+ "url": "https://www.netflix.com/sa/title/82006733",
+ "type": "movie",
+ "title": {
+  "ar": "قطعة بقطعة",
+  "en": "Piece by Piece"
+ },
+ "description": {
+  "ar": "بأسلوب رسوم ليغو المتحركة المبتكر، يستعرض هذا الفيلم الوثائقي الملهم حياة \"فاريل ويليامز\" ورحلته من طالب يكافح لتحقيق أحلامه إلى أحد أبرز أيقونات عالم الموسيقى.",
+  "en": "Creatively animated in Lego form, this inspirational documentary explores the life of Pharrell Williams from struggling student to music industry icon."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZwO-5MVZOnXAqm3DxRv06Tk6SZv-GG6tBr6mNpcyQrxLM0rGQ9QkAvIvUzDQ6dcDfB0LodyN4kx3v26SHwOLKQFehYhWDZEOagn.jpg?r=a9f",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXKsDwlSsjwaU8Jrr52IJgh8rMrcFtUnLNpN43-dPKfwypCixuE-Mg10JdrwaAtWQI-mXUPlk2N7n_iD-VLGwOKn_Bn289KCpCsq.jpg?r=b41",
+ "year": 2024,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "فاريل وليامز"
   },
-  "description": {
-    "ar": "بأسلوب رسوم ليغو المتحركة المبتكر، يستعرض هذا الفيلم الوثائقي الملهم حياة \"فاريل ويليامز\" ورحلته من طالب يكافح لتحقيق أحلامه إلى أحد أبرز أيقونات عالم الموسيقى.",
-    "en": "Creatively animated in Lego form, this inspirational documentary explores the life of Pharrell Williams from struggling student to music industry icon."
+  {
+   "name": "مورغان نيفيل"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZwO-5MVZOnXAqm3DxRv06Tk6SZv-GG6tBr6mNpcyQrxLM0rGQ9QkAvIvUzDQ6dcDfB0LodyN4kx3v26SHwOLKQFehYhWDZEOagn.jpg?r=a9f",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXKsDwlSsjwaU8Jrr52IJgh8rMrcFtUnLNpN43-dPKfwypCixuE-Mg10JdrwaAtWQI-mXUPlk2N7n_iD-VLGwOKn_Bn289KCpCsq.jpg?r=b41",
-  "year": null,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "فاريل وليامز"
-    },
-    {
-      "name": "مورغان نيفيل"
-    },
-    {
-      "name": "غوين ستيفاني"
-    },
-    {
-      "name": "كيندريك لامار"
-    },
-    {
-      "name": "تمبالاند"
-    },
-    {
-      "name": "جستين تيمبرليك"
-    },
-    {
-      "name": "بوستا رايمز"
-    },
-    {
-      "name": "جي-زي"
-    },
-    {
-      "name": "سنوب دوغ"
-    },
-    {
-      "name": "ميسي إيليون"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:29:07+00:00"
+  {
+   "name": "غوين ستيفاني"
+  },
+  {
+   "name": "كيندريك لامار"
+  },
+  {
+   "name": "تمبالاند"
+  },
+  {
+   "name": "جستين تيمبرليك"
+  },
+  {
+   "name": "بوستا رايمز"
+  },
+  {
+   "name": "جي-زي"
+  },
+  {
+   "name": "سنوب دوغ"
+  },
+  {
+   "name": "ميسي إيليون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مورغان نيفيل",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:49:47+00:00"
 }

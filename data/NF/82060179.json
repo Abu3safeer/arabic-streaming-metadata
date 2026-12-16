@@ -1,34 +1,39 @@
 {
-  "platform": "NF",
-  "id": "82060179",
-  "url": "https://www.netflix.com/sa/title/82060179",
-  "type": "movie",
-  "title": {
-    "ar": "Stamptown",
-    "en": "Stamptown"
+ "platform": "NF",
+ "id": "82060179",
+ "url": "https://www.netflix.com/sa/title/82060179",
+ "type": "movie",
+ "title": {
+  "ar": "Stamptown",
+  "en": "Stamptown"
+ },
+ "description": {
+  "ar": "Blending the wild worlds of circus and comedy, anarchic acts collide for this raunchy and explicit variety show — clothing not guaranteed.",
+  "en": "Blending the wild worlds of circus and comedy, anarchic acts collide for this raunchy and explicit variety show — clothing not guaranteed."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXxPW64pbUTlKFxucAFkPsIr10FatX6n6MF33h88ow_0HyExrzYlpTQx_DF2UwfSE_aN_TBkR37UV6KBxo2G40RoUN3BVJ1va4ZGfrBsBm9MpTELlhw7ftFhJQsLmvw0RWJu9Q.jpg?r=d66",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRkO2KcDxsa3fHObotSmCh2TPAAnvelxCPiMrH1QvqE3snaGQdhyOljudeaWrSGnt_1xvu4CDyCHMkj7GTgm6E50lbsYLfK39gmV.jpg?r=9e8",
+ "year": 2026,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "Zach Zucker"
   },
-  "description": {
-    "ar": "Blending the wild worlds of circus and comedy, anarchic acts collide for this raunchy and explicit variety show — clothing not guaranteed.",
-    "en": "Blending the wild worlds of circus and comedy, anarchic acts collide for this raunchy and explicit variety show — clothing not guaranteed."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXxPW64pbUTlKFxucAFkPsIr10FatX6n6MF33h88ow_0HyExrzYlpTQx_DF2UwfSE_aN_TBkR37UV6KBxo2G40RoUN3BVJ1va4ZGfrBsBm9MpTELlhw7ftFhJQsLmvw0RWJu9Q.jpg?r=d66",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABVcfLla7BUDmQHRkcLZmSWIbw226v-ulhjDqgqsAoRmEzsAY56mPCTTa7fLJpoA0oaEYtb7lunDBI1umlRzZByAct2Mb4Nob6bWX.jpg?r=093",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "Zach Zucker"
-    },
-    {
-      "name": "نيل باتريك هاريس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:56:51+00:00"
+  {
+   "name": "نيل باتريك هاريس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "راشيل غولدنبيرغ",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:18:42+00:00"
 }

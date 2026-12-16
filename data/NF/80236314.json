@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80236314",
-  "url": "https://www.netflix.com/sa/title/80236314",
-  "type": "movie",
-  "title": {
-    "ar": "مهمة مستحيلة: السقوط",
-    "en": "Mission: Impossible - Fallout"
+ "platform": "NF",
+ "id": "80236314",
+ "url": "https://www.netflix.com/sa/title/80236314",
+ "type": "movie",
+ "title": {
+  "ar": "مهمة مستحيلة: السقوط",
+  "en": "Mission: Impossible - Fallout"
+ },
+ "description": {
+  "ar": "تجبر مهمة فاشلة \"إيثان هانت\" وفريقه على العمل مع وكالة الاستخبارات المركزية، ووجهين مألوفين، في سباق لإنقاذ العالم من دمار نووي.",
+  "en": "A mission gone wrong forces Ethan Hunt and his team to work with the CIA — and familiar faces — in a race to save the world from nuclear devastation."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbbFhHE6qW-FgOJgUQn-S1bYb5IWXQ34-7iknl1ek29OkYTs-vOm6CNiIxvGj7hpXTVA6mwI2olefcoNkj9QijM3egTkG9fzvk7P.jpg?r=f2f",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdbvz510_nYmHEScEUQT038THEk2kgHo4LZDBAQlT3UAHTBhT9K7H-KMzEfjakd3lNP0NjXlxGn4rnhpvYO0-VFq3m5lliufL2qV.jpg?r=133",
+ "year": 2018,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "توم كروز"
   },
-  "description": {
-    "ar": "تجبر مهمة فاشلة \"إيثان هانت\" وفريقه على العمل مع وكالة الاستخبارات المركزية، ووجهين مألوفين، في سباق لإنقاذ العالم من دمار نووي.",
-    "en": "A mission gone wrong forces Ethan Hunt and his team to work with the CIA — and familiar faces — in a race to save the world from nuclear devastation."
+  {
+   "name": "هنري كافيل"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbbFhHE6qW-FgOJgUQn-S1bYb5IWXQ34-7iknl1ek29OkYTs-vOm6CNiIxvGj7hpXTVA6mwI2olefcoNkj9QijM3egTkG9fzvk7P.jpg?r=f2f",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "توم كروز"
-    },
-    {
-      "name": "هنري كافيل"
-    },
-    {
-      "name": "فينج راميز"
-    },
-    {
-      "name": "سايمون بيج"
-    },
-    {
-      "name": "ريبيكا فيرغسون"
-    },
-    {
-      "name": "شون هاريس"
-    },
-    {
-      "name": "أنجيلا باسيت"
-    },
-    {
-      "name": "فانيسا كيربي"
-    },
-    {
-      "name": "ميشيل موناغان"
-    },
-    {
-      "name": "أليك بالدوين"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:40:06+00:00"
+  {
+   "name": "فينج راميز"
+  },
+  {
+   "name": "سايمون بيج"
+  },
+  {
+   "name": "ريبيكا فيرغسون"
+  },
+  {
+   "name": "شون هاريس"
+  },
+  {
+   "name": "أنجيلا باسيت"
+  },
+  {
+   "name": "فانيسا كيربي"
+  },
+  {
+   "name": "ميشيل موناغان"
+  },
+  {
+   "name": "أليك بالدوين"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كريستوفر ماك كويري",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:01:46+00:00"
 }

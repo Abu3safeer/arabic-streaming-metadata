@@ -1,43 +1,48 @@
 {
-  "platform": "NF",
-  "id": "81266614",
-  "url": "https://www.netflix.com/sa/title/81266614",
-  "type": "movie",
-  "title": {
-    "ar": "Live is Life",
-    "en": "Live is Life"
+ "platform": "NF",
+ "id": "81266614",
+ "url": "https://www.netflix.com/sa/title/81266614",
+ "type": "movie",
+ "title": {
+  "ar": "Live is Life",
+  "en": "Live is Life"
+ },
+ "description": {
+  "ar": "يواجه خمسة أصدقاء حقائق مرحلة النضوج التي يقفون على أعتابها، فيجتمعون معًا للانطلاق في مغامرة أخيرة يبحثون فيها عن زهرة سحرية تحقّق الأماني.",
+  "en": "Facing the impending realities of adulthood, five friends unite for a final adventure: hunting down a magical flower that makes wishes come true."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfeSVP9O0aLSebYZNv6KJkfa2ra9KjvM04YUid4sTlrR-4j__YOYnzY_bA6xf1MZ4x5-K0uVQgG-rCOon17LpZ7omBEOMe4sJ6lyv2vtjv3R_5hQ8uB5xrNpiVXWNRcvkOZDiQ.jpg?r=bf3",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbA0Ycg2wnD6pteDi7o5-eT-zgwAQWp_ghYBeg-GgeZG_FB51_CqoZP0iGsPHm2E7aN0Xig76iFc7f4_nqZfB7MKTeyNrhn1_Cq-.jpg?r=429",
+ "year": 2022,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أدريان باينا"
   },
-  "description": {
-    "ar": "يواجه خمسة أصدقاء حقائق مرحلة النضوج التي يقفون على أعتابها، فيجتمعون معًا للانطلاق في مغامرة أخيرة يبحثون فيها عن زهرة سحرية تحقّق الأماني.",
-    "en": "Facing the impending realities of adulthood, five friends unite for a final adventure: hunting down a magical flower that makes wishes come true."
+  {
+   "name": "خوان ديل بوسو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfeSVP9O0aLSebYZNv6KJkfa2ra9KjvM04YUid4sTlrR-4j__YOYnzY_bA6xf1MZ4x5-K0uVQgG-rCOon17LpZ7omBEOMe4sJ6lyv2vtjv3R_5hQ8uB5xrNpiVXWNRcvkOZDiQ.jpg?r=bf3",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أدريان باينا"
-    },
-    {
-      "name": "خوان ديل بوسو"
-    },
-    {
-      "name": "راؤول ديل بوسو"
-    },
-    {
-      "name": "ديفيد رودريغيز"
-    },
-    {
-      "name": "خافي كاسيلاس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:06:34+00:00"
+  {
+   "name": "راؤول ديل بوسو"
+  },
+  {
+   "name": "ديفيد رودريغيز"
+  },
+  {
+   "name": "خافي كاسيلاس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "داني دي لا توري",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:28:09+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80108595",
-  "url": "https://www.netflix.com/sa/title/80108595",
-  "type": "movie",
-  "title": {
-    "ar": "Almost Christmas",
-    "en": "Almost Christmas"
+ "platform": "NF",
+ "id": "80108595",
+ "url": "https://www.netflix.com/sa/title/80108595",
+ "type": "movie",
+ "title": {
+  "ar": "Almost Christmas",
+  "en": "Almost Christmas"
+ },
+ "description": {
+  "ar": "يعود الأبناء الأربعة البالغون لأرمل إلى بيت العائلة لقضاء أوّل عيد ميلاد لهم منذ وفاة أمّهم، جالبين معهم أكوامًا من الدراما والتفكّك الأسري.",
+  "en": "A widower's four adult children return to the family home for the first Christmas since their mother's death, bringing heaps of drama and dysfunction."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaLFXBEp3n65lsLebLew8V4zc9Pjeq85wU3sD00Es7nbysuaNysiRnpsQdh8Ybkmcn0kDDAW6RKa1MJVTAR5BOqDz7J6vUD8sxpA.jpg?r=a6a",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYXWxnpj_wb_NOm6k9nPsA1_cdQdoXsti3hs6aIl8vmPewzQKcpHjcn7u_5MEIi49Mk2aQ9t52X-RejCxJrS2hAg4yfSOXuHmfAK.jpg?r=aaa",
+ "year": 2016,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كيمبرلي إليز"
   },
-  "description": {
-    "ar": "يعود الأبناء الأربعة البالغون لأرمل إلى بيت العائلة لقضاء أوّل عيد ميلاد لهم منذ وفاة أمّهم، جالبين معهم أكوامًا من الدراما والتفكّك الأسري.",
-    "en": "A widower's four adult children return to the family home for the first Christmas since their mother's death, bringing heaps of drama and dysfunction."
+  {
+   "name": "عمر إبس"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaLFXBEp3n65lsLebLew8V4zc9Pjeq85wU3sD00Es7nbysuaNysiRnpsQdh8Ybkmcn0kDDAW6RKa1MJVTAR5BOqDz7J6vUD8sxpA.jpg?r=a6a",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABYXWxnpj_wb_NOm6k9nPsA1_cdQdoXsti3hs6aIl8vmPewzQKcpHjcn7u_5MEIi49Mk2aQ9t52X-RejCxJrS2hAg4yfSOXuHmfAK.jpg?r=aaa",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كيمبرلي إليز"
-    },
-    {
-      "name": "عمر إبس"
-    },
-    {
-      "name": "داني غلوفر"
-    },
-    {
-      "name": "جون مايكل هيغينز"
-    },
-    {
-      "name": "روماني مالكو"
-    },
-    {
-      "name": "مونيك"
-    },
-    {
-      "name": "نيكول آري باركر"
-    },
-    {
-      "name": "جاي بي سموف"
-    },
-    {
-      "name": "غابرييل يونيون"
-    },
-    {
-      "name": "جيسي تي أوشر"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:04:36+00:00"
+  {
+   "name": "داني غلوفر"
+  },
+  {
+   "name": "جون مايكل هيغينز"
+  },
+  {
+   "name": "روماني مالكو"
+  },
+  {
+   "name": "مونيك"
+  },
+  {
+   "name": "نيكول آري باركر"
+  },
+  {
+   "name": "جاي بي سموف"
+  },
+  {
+   "name": "غابرييل يونيون"
+  },
+  {
+   "name": "جيسي تي أوشر"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ديفيد إي. تالبيرت",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:26:09+00:00"
 }

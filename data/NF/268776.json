@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "268776",
-  "url": "https://www.netflix.com/sa/title/268776",
-  "type": "movie",
-  "title": {
-    "ar": "بيب",
-    "en": "Babe"
+ "platform": "NF",
+ "id": "268776",
+ "url": "https://www.netflix.com/sa/title/268776",
+ "type": "movie",
+ "title": {
+  "ar": "بيب",
+  "en": "Babe"
+ },
+ "description": {
+  "ar": "هذه القصة للمخرج \"كريس نونان\" عن كفاح الخنزير الصغير الناشئ \"بيب\" لينسجم ويصبح راعي أغنام بطلاً قد استحوذت على قلوب الجمهور والنقاد.",
+  "en": "Director Chris Noonan's tale of a precocious piglet struggling to fit in and become a champion sheepherder won the hearts of audiences and critics."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYaAKXea7UVMc5TEFsdp-6Mm4rtGbG_4Ikw63DO1aQUnN1sjegLhTW9jTlB0KloYcEMhOn-s6QWDc5DY5iG_lblLvesaea_Nda-t.jpg?r=18e",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABc-XNJZ7Zn5438n-VHL5ZEyrdLL6M56qp2sotj10bmaA_imTx5hVMvAG5Xu7ronY_OM6ObnbgzYK_Ih2PS2E4qQGz62bZyT0g-TN.jpg?r=73c",
+ "year": 1995,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جيمس كرومويل"
   },
-  "description": {
-    "ar": "هذه القصة للمخرج \"كريس نونان\" عن كفاح الخنزير الصغير الناشئ \"بيب\" لينسجم ويصبح راعي أغنام بطلاً قد استحوذت على قلوب الجمهور والنقاد.",
-    "en": "Director Chris Noonan's tale of a precocious piglet struggling to fit in and become a champion sheepherder won the hearts of audiences and critics."
+  {
+   "name": "ماغدة شوبانسكي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYaAKXea7UVMc5TEFsdp-6Mm4rtGbG_4Ikw63DO1aQUnN1sjegLhTW9jTlB0KloYcEMhOn-s6QWDc5DY5iG_lblLvesaea_Nda-t.jpg?r=18e",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABc-XNJZ7Zn5438n-VHL5ZEyrdLL6M56qp2sotj10bmaA_imTx5hVMvAG5Xu7ronY_OM6ObnbgzYK_Ih2PS2E4qQGz62bZyT0g-TN.jpg?r=73c",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جيمس كرومويل"
-    },
-    {
-      "name": "ماغدة شوبانسكي"
-    },
-    {
-      "name": "كريستين كافانو"
-    },
-    {
-      "name": "ميريام مارغوليس"
-    },
-    {
-      "name": "داني مان"
-    },
-    {
-      "name": "هوغو ويفنغ"
-    },
-    {
-      "name": "ميريام فلين"
-    },
-    {
-      "name": "روسي تايلور"
-    },
-    {
-      "name": "إيفلين كريب"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:50:03+00:00"
+  {
+   "name": "كريستين كافانو"
+  },
+  {
+   "name": "ميريام مارغوليس"
+  },
+  {
+   "name": "داني مان"
+  },
+  {
+   "name": "هوغو ويفنغ"
+  },
+  {
+   "name": "ميريام فلين"
+  },
+  {
+   "name": "روسي تايلور"
+  },
+  {
+   "name": "إيفلين كريب"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كريس نونان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:12:35+00:00"
 }

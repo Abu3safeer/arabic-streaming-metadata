@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70273613",
-  "url": "https://www.netflix.com/sa/title/70273613",
-  "type": "movie",
-  "title": {
-    "ar": "رهان خطير",
-    "en": "Runner Runner"
+ "platform": "NF",
+ "id": "70273613",
+ "url": "https://www.netflix.com/sa/title/70273613",
+ "type": "movie",
+ "title": {
+  "ar": "رهان خطير",
+  "en": "Runner Runner"
+ },
+ "description": {
+  "ar": "يأخذ مدير تنفيذي مشبوه لموقع مراهنات إلكتروني يعمل من خارج البلاد شابًا واعدًا تحت جناحه، لكن علاقتهما تتدهور حين يبدأ عميل في مكتب التحقيقات الفيدرالي بالتحري عن نشاطهما.",
+  "en": "The shady CEO of an offshore online gambling site takes on a protégé -- but their relationship goes south when an FBI agent starts poking around."
+ },
+ "poster": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaQIs0B2-efty3yeYnspT6IC6c9_8Av-TwA4blxUxBvszrcOcmIupGqkbqWhV4GrX3WPAUOzpZJ2oF_HGAsqRJXRJM23mvGtnzO5.jpg?r=d8d",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbd-Mpb9f2uCUxbw9lQhCDJwOUOdpdeSiyfP53zKP5Mx5i2maXpc1aHi_zbihjU0Y17ChSqFnQWZWA9yaE6AF3EvclEFpkxihvpp.jpg?r=fc9",
+ "year": 2013,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جستين تيمبرليك"
   },
-  "description": {
-    "ar": "يأخذ مدير تنفيذي مشبوه لموقع مراهنات إلكتروني يعمل من خارج البلاد شابًا واعدًا تحت جناحه، لكن علاقتهما تتدهور حين يبدأ عميل في مكتب التحقيقات الفيدرالي بالتحري عن نشاطهما.",
-    "en": "The shady CEO of an offshore online gambling site takes on a protégé -- but their relationship goes south when an FBI agent starts poking around."
+  {
+   "name": "بن أفليك"
   },
-  "poster": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaQIs0B2-efty3yeYnspT6IC6c9_8Av-TwA4blxUxBvszrcOcmIupGqkbqWhV4GrX3WPAUOzpZJ2oF_HGAsqRJXRJM23mvGtnzO5.jpg?r=d8d",
-  "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbd-Mpb9f2uCUxbw9lQhCDJwOUOdpdeSiyfP53zKP5Mx5i2maXpc1aHi_zbihjU0Y17ChSqFnQWZWA9yaE6AF3EvclEFpkxihvpp.jpg?r=fc9",
-  "year": 2026,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جستين تيمبرليك"
-    },
-    {
-      "name": "بن أفليك"
-    },
-    {
-      "name": "جيما آرتيرتون"
-    },
-    {
-      "name": "انتوني ماكي"
-    },
-    {
-      "name": "مايكل إسبر"
-    },
-    {
-      "name": "جون هيرد"
-    },
-    {
-      "name": "بين شوارتز"
-    },
-    {
-      "name": "يول فاسكويز"
-    },
-    {
-      "name": "أوليفر كوبر"
-    },
-    {
-      "name": "كريستيان جورج"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T13:25:57+00:00"
+  {
+   "name": "جيما آرتيرتون"
+  },
+  {
+   "name": "انتوني ماكي"
+  },
+  {
+   "name": "مايكل إسبر"
+  },
+  {
+   "name": "جون هيرد"
+  },
+  {
+   "name": "بين شوارتز"
+  },
+  {
+   "name": "يول فاسكويز"
+  },
+  {
+   "name": "أوليفر كوبر"
+  },
+  {
+   "name": "كريستيان جورج"
+  }
+ ],
+ "crew": [
+  {
+   "name": "براد فيرمان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:53:29+00:00"
 }

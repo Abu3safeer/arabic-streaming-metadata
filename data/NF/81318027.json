@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81318027",
-  "url": "https://www.netflix.com/sa/title/81318027",
-  "type": "movie",
-  "title": {
-    "ar": "أشوكان العازب",
-    "en": "Maniyarayile Ashokan"
+ "platform": "NF",
+ "id": "81318027",
+ "url": "https://www.netflix.com/sa/title/81318027",
+ "type": "movie",
+ "title": {
+  "ar": "أشوكان العازب",
+  "en": "Maniyarayile Ashokan"
+ },
+ "description": {
+  "ar": "حين لا يبشّر طالعه سيّئ الحظّ بالخير حول زوجته المستقبلية، يشرع عازب يبحث عن علاقة جادّة في ما لا يخطر على بال لينال الأسرة التي يتمنّاها.",
+  "en": "When his unlucky horoscope doesn’t bode well for his future wife, an earnest bachelor goes to surprising lengths to get the family he’s always wanted."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbKnwk5sbZTKF9DXsOtam-qIyv72eoLSGs12jsGI8UhlfaN6wHlQxKXAfEvG3B0CjgH5U8eBrgajHOePMCHmYggXpXG3CHl_Odld.jpg?r=d0e",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABSXhsun1C2QnTB2a9GdMc-oX9R64Q8yTNLCXlr9UMphqasyoGvHGXoaiIFfEzEV6ZM0fG7cpeO4dmazUXIUvcmCt0dqdCuaodDCf.jpg?r=f94",
+ "year": 2020,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جاكوب غريغوري"
   },
-  "description": {
-    "ar": "حين لا يبشّر طالعه سيّئ الحظّ بالخير حول زوجته المستقبلية، يشرع عازب يبحث عن علاقة جادّة في ما لا يخطر على بال لينال الأسرة التي يتمنّاها.",
-    "en": "When his unlucky horoscope doesn’t bode well for his future wife, an earnest bachelor goes to surprising lengths to get the family he’s always wanted."
+  {
+   "name": "كريشنا شانكار"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbKnwk5sbZTKF9DXsOtam-qIyv72eoLSGs12jsGI8UhlfaN6wHlQxKXAfEvG3B0CjgH5U8eBrgajHOePMCHmYggXpXG3CHl_Odld.jpg?r=d0e",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABSXhsun1C2QnTB2a9GdMc-oX9R64Q8yTNLCXlr9UMphqasyoGvHGXoaiIFfEzEV6ZM0fG7cpeO4dmazUXIUvcmCt0dqdCuaodDCf.jpg?r=f94",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جاكوب غريغوري"
-    },
-    {
-      "name": "كريشنا شانكار"
-    },
-    {
-      "name": "شاين توم تشاكو"
-    },
-    {
-      "name": "فيجايراهافن"
-    },
-    {
-      "name": "سري لاكشمي"
-    },
-    {
-      "name": "أنوباما بارامزواران"
-    },
-    {
-      "name": "دولكار سلمان"
-    },
-    {
-      "name": "ناظرية فهد"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:46:00+00:00"
+  {
+   "name": "شاين توم تشاكو"
+  },
+  {
+   "name": "فيجايراهافن"
+  },
+  {
+   "name": "سري لاكشمي"
+  },
+  {
+   "name": "أنوباما بارامزواران"
+  },
+  {
+   "name": "دولكار سلمان"
+  },
+  {
+   "name": "ناظرية فهد"
+  }
+ ],
+ "crew": [
+  {
+   "name": "شامزو زيبا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:08:29+00:00"
 }

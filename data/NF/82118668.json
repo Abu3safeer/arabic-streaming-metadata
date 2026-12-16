@@ -1,49 +1,58 @@
 {
-  "platform": "NF",
-  "id": "82118668",
-  "url": "https://www.netflix.com/sa/title/82118668",
-  "type": "movie",
-  "title": {
-    "ar": "أصدقاء إلى الأبد: إلمو يحصل على جرو",
-    "en": "Furry Friends Forever: Elmo Gets a Puppy"
+ "platform": "NF",
+ "id": "82118668",
+ "url": "https://www.netflix.com/sa/title/82118668",
+ "type": "movie",
+ "title": {
+  "ar": "أصدقاء إلى الأبد: إلمو يحصل على جرو",
+  "en": "Furry Friends Forever: Elmo Gets a Puppy"
+ },
+ "description": {
+  "ar": "يلتقي \"إلمو\" و\"غروفر\" بالجروة المرحة \"تانغو\" لأول مرة، وينطلقان في رحلة للعثور على بيت لها… فهل يمكن أن يكون \"شارع سمسم\" المكان المثالي لصديقتهما الجديدة؟",
+  "en": "Elmo and Grover meet playful pup Tango for the first time and set out to find her a home. Could Sesame Street be the perfect place for their new pal?"
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfzwTR4uKwnuUV7scyQW1dzVkjJ1f26VMUOWv2RM9J86XBS60PJhHMu_qyzss5GsJAfefa6HUfyp7o1b6tRnlf7OwFy8WKEBknuo.jpg?r=083",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABX5lOMZwPHNxSjYnxJVo-Omw50-Y8uuTYad55H6fzxrYCzrOwZZhVPBj5j_Pncuudx9O1IF4wj4kiMRCXtX1_5_OAhmPKsN2CsoL.jpg?r=c62",
+ "year": 2021,
+ "genres": [
+  "أطفال"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ريان ديلون"
   },
-  "description": {
-    "ar": "يلتقي \"إلمو\" و\"غروفر\" بالجروة المرحة \"تانغو\" لأول مرة، وينطلقان في رحلة للعثور على بيت لها… فهل يمكن أن يكون \"شارع سمسم\" المكان المثالي لصديقتهما الجديدة؟",
-    "en": "Elmo and Grover meet playful pup Tango for the first time and set out to find her a home. Could Sesame Street be the perfect place for their new pal?"
+  {
+   "name": "اريك جاكوبسون"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABfzwTR4uKwnuUV7scyQW1dzVkjJ1f26VMUOWv2RM9J86XBS60PJhHMu_qyzss5GsJAfefa6HUfyp7o1b6tRnlf7OwFy8WKEBknuo.jpg?r=083",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZx3EPLTwff2sWyB90sULA7aCfW5iUN5Inqu8ZGP6_evh2ch5a9e-RquN1k0uK73kY103LKrmJHoyGWKpsOD7H69KWifShanqFzo.jpg?r=5b7",
-  "year": null,
-  "genres": [
-    "أطفال"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ريان ديلون"
-    },
-    {
-      "name": "اريك جاكوبسون"
-    },
-    {
-      "name": "ليزلي كارارا"
-    },
-    {
-      "name": "ديفيد رودمان"
-    },
-    {
-      "name": "مات فوغل"
-    },
-    {
-      "name": "تايلر بانش"
-    },
-    {
-      "name": "ستيفاني دابروتزو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:07:31+00:00"
+  {
+   "name": "ليزلي كارارا"
+  },
+  {
+   "name": "ديفيد رودمان"
+  },
+  {
+   "name": "مات فوغل"
+  },
+  {
+   "name": "تايلر بانش"
+  },
+  {
+   "name": "ستيفاني دابروتزو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جوانا هيبورث",
+   "job": "Director"
+  },
+  {
+   "name": "مارك تيلور",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:29:05+00:00"
 }

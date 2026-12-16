@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "81120982",
-  "url": "https://www.netflix.com/sa/title/81120982",
-  "type": "movie",
-  "title": {
-    "ar": "روحي وراحة يدي",
-    "en": "I Lost My Body"
+ "platform": "NF",
+ "id": "81120982",
+ "url": "https://www.netflix.com/sa/title/81120982",
+ "type": "movie",
+ "title": {
+  "ar": "روحي وراحة يدي",
+  "en": "I Lost My Body"
+ },
+ "description": {
+  "ar": "فيلم رسوم متحركة ساحر تتشابك فيه الرومانسية مع الغموض والمغامرة، إذ يقع شابّ في الحبّ وتجوب يد مقطوعة \"باريس\" بحثًا عن صاحبها.",
+  "en": "Romance, mystery and adventure intertwine as a young man falls in love and a severed hand scours Paris for its owner in this mesmerizing animated film."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRSYKpzin3Ti6f8hS_R7ukgA41H69JTyjKmSvpnUDzvHR5fBOtHLs0GV8R8HdePrjBajgLCUaNHKGbl8TVd3GQKrymv9VeWwKpjpFj7-3MNAlfWdg6WdaEm-H8V-gO8AoVwHKg.jpg?r=0b9",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZRnt-6zz3Lr8dAW0iscZtUW9qB-JXAa7wBakGXWOezqOSC4JiEQXlIzIidatrmxb_ti8q_2z53wwfpocffRQ2NcseORr2fQdj8C.jpg?r=d26",
+ "year": 2019,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "حكيم فارس"
   },
-  "description": {
-    "ar": "فيلم رسوم متحركة ساحر تتشابك فيه الرومانسية مع الغموض والمغامرة، إذ يقع شابّ في الحبّ وتجوب يد مقطوعة \"باريس\" بحثًا عن صاحبها.",
-    "en": "Romance, mystery and adventure intertwine as a young man falls in love and a severed hand scours Paris for its owner in this mesmerizing animated film."
+  {
+   "name": "فيكتور دو بوا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRSYKpzin3Ti6f8hS_R7ukgA41H69JTyjKmSvpnUDzvHR5fBOtHLs0GV8R8HdePrjBajgLCUaNHKGbl8TVd3GQKrymv9VeWwKpjpFj7-3MNAlfWdg6WdaEm-H8V-gO8AoVwHKg.jpg?r=0b9",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABTN25rmN9ZC-yxIJ_FLXmrhASBmz1nRk6ULL4RTZHkEJZcvbrz1RVvCKchsHVbN0_vIbMPL3sKWVVWkxpqac2W0dceY36v9FDQQQ.jpg?r=394",
-  "year": null,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "حكيم فارس"
-    },
-    {
-      "name": "فيكتور دو بوا"
-    },
-    {
-      "name": "باتريك داسونسو"
-    },
-    {
-      "name": "ديف باتل"
-    },
-    {
-      "name": "عالية شوكت"
-    },
-    {
-      "name": "جورج ويندت"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:44:50+00:00"
+  {
+   "name": "باتريك داسونسو"
+  },
+  {
+   "name": "ديف باتل"
+  },
+  {
+   "name": "عالية شوكت"
+  },
+  {
+   "name": "جورج ويندت"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جيريمي كلابين",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:07:19+00:00"
 }

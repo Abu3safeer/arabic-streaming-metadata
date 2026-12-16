@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "82723855",
-  "url": "https://www.netflix.com/sa/title/82723855",
-  "type": "movie",
-  "title": {
-    "ar": "عمر الشباب",
-    "en": "Youth"
+ "platform": "NF",
+ "id": "82723855",
+ "url": "https://www.netflix.com/sa/title/82723855",
+ "type": "movie",
+ "title": {
+  "ar": "عمر الشباب",
+  "en": "Youth"
+ },
+ "description": {
+  "ar": "يتخبّط مراهق مرهف الإحساس بين مشاعر الإعجاب بزميلاته في المدرسة ومرارة خيبات القلب، ويواجه سحر الحب الأول وآلام النضج، في مغامرات عاطفية يخوضها واحدة تلو الأخرى.",
+  "en": "A lovestruck teenage boy stumbles through school crushes and heartbreak, facing first love and the growing pains of adolescence — one romance at a time."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZ1VA0VkSlE6qeCs4X16CDZZPjkTEfo9y_esRa_1J_WrFOGc1zpbgwd0sjesg1GD_umRqCMrtEJlr-6nO9Ipm46-bfBSayh9t4vE.jpg?r=dc0",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWLjr_urxUbxR0oApK7ftViF7rtdqVxtxns6mOQcgUuCnpAXUGw3QxocSuqtIYpIO-KqX6ULrwmJ-YblDs9iKCMuMyL84ENawJFD.jpg?r=47e",
+ "year": 2026,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كين كاروناس"
   },
-  "description": {
-    "ar": "يتخبّط مراهق مرهف الإحساس بين مشاعر الإعجاب بزميلاته في المدرسة ومرارة خيبات القلب، ويواجه سحر الحب الأول وآلام النضج، في مغامرات عاطفية يخوضها واحدة تلو الأخرى.",
-    "en": "A lovestruck teenage boy stumbles through school crushes and heartbreak, facing first love and the growing pains of adolescence — one romance at a time."
+  {
+   "name": "سوراج فينجارامودو"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZ1VA0VkSlE6qeCs4X16CDZZPjkTEfo9y_esRa_1J_WrFOGc1zpbgwd0sjesg1GD_umRqCMrtEJlr-6nO9Ipm46-bfBSayh9t4vE.jpg?r=dc0",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWLjr_urxUbxR0oApK7ftViF7rtdqVxtxns6mOQcgUuCnpAXUGw3QxocSuqtIYpIO-KqX6ULrwmJ-YblDs9iKCMuMyL84ENawJFD.jpg?r=47e",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كين كاروناس"
-    },
-    {
-      "name": "سوراج فينجارامودو"
-    },
-    {
-      "name": "ديفادارشيني شتان"
-    },
-    {
-      "name": "أنيشما أنيل كومار"
-    },
-    {
-      "name": "ميناكشي دينيش"
-    },
-    {
-      "name": "بريانشي ياداف"
-    },
-    {
-      "name": "ناليني"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:56:20+00:00"
+  {
+   "name": "ديفادارشيني شتان"
+  },
+  {
+   "name": "أنيشما أنيل كومار"
+  },
+  {
+   "name": "ميناكشي دينيش"
+  },
+  {
+   "name": "بريانشي ياداف"
+  },
+  {
+   "name": "ناليني"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كين كاروناس",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:18:13+00:00"
 }

@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "81427442",
-  "url": "https://www.netflix.com/sa/title/81427442",
-  "type": "movie",
-  "title": {
-    "ar": "رجل الماء",
-    "en": "The Water Man"
+ "platform": "NF",
+ "id": "81427442",
+ "url": "https://www.netflix.com/sa/title/81427442",
+ "type": "movie",
+ "title": {
+  "ar": "رجل الماء",
+  "en": "The Water Man"
+ },
+ "description": {
+  "ar": "يستميت \"غانر\" البالغ أحد عشر عامًا لينقذ أمّه المريضة، فيهرب من المنزل وينطلق للعثور على شخصية أسطورية يشاع عن امتلاكها قوة الهروب من الموت.",
+  "en": "Desperate to save his ailing mother, 11-year-old Gunner runs away from home on a quest to find a mythic figure rumored to have the power to cheat death."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZlDdIgkO5A32KJmvGXS9oHHcituszGxnz9nLIMHeo1YDai0a8k2aQI9VwRNYZs530tOS98dcDrB-C6zS824yyyad6i3Exs7_ZLH6RHqa4W5OJYFYHJqlKWxSM6dWFPmmQjYLQ.jpg?r=618",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfwY6cpE2Dp686oj_Te4E26S3SVr1SbDXJ1WqJPN3Nf-YH77SMtjknMoVEWrl3di-wc1LePW4F3T9BoCO_jamUuJGVe3ALc1g5QB.jpg?r=886",
+ "year": 2021,
+ "genres": [
+  "أطفال"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ديفيد أويلو"
   },
-  "description": {
-    "ar": "يستميت \"غانر\" البالغ أحد عشر عامًا لينقذ أمّه المريضة، فيهرب من المنزل وينطلق للعثور على شخصية أسطورية يشاع عن امتلاكها قوة الهروب من الموت.",
-    "en": "Desperate to save his ailing mother, 11-year-old Gunner runs away from home on a quest to find a mythic figure rumored to have the power to cheat death."
+  {
+   "name": "روزاريو داوسن"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZlDdIgkO5A32KJmvGXS9oHHcituszGxnz9nLIMHeo1YDai0a8k2aQI9VwRNYZs530tOS98dcDrB-C6zS824yyyad6i3Exs7_ZLH6RHqa4W5OJYFYHJqlKWxSM6dWFPmmQjYLQ.jpg?r=618",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أطفال"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ديفيد أويلو"
-    },
-    {
-      "name": "روزاريو داوسن"
-    },
-    {
-      "name": "لوني تشافيس"
-    },
-    {
-      "name": "أمايا ميلر"
-    },
-    {
-      "name": "ألفريد مولينا"
-    },
-    {
-      "name": "ماريا بيلو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:38:04+00:00"
+  {
+   "name": "لوني تشافيس"
+  },
+  {
+   "name": "أمايا ميلر"
+  },
+  {
+   "name": "ألفريد مولينا"
+  },
+  {
+   "name": "ماريا بيلو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ديفيد أويلو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:59:45+00:00"
 }

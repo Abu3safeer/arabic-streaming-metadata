@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81504695",
-  "url": "https://www.netflix.com/sa/title/81504695",
-  "type": "movie",
-  "title": {
-    "ar": "مُساعد غير متوقع",
-    "en": "The Assistant"
+ "platform": "NF",
+ "id": "81504695",
+ "url": "https://www.netflix.com/sa/title/81504695",
+ "type": "movie",
+ "title": {
+  "ar": "مُساعد غير متوقع",
+  "en": "The Assistant"
+ },
+ "description": {
+  "ar": "يبحث مدانٌ سابق تمت إدانته ظلمًا، عن الانتقام مستعينًا بمساعد خطير، بعد أن فقد عائلته خلال فترة سجنه.",
+  "en": "After losing his family during his incarceration, an innocent ex-convict seeks revenge with the help of an unhinged assistant."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcDivOJI2xPiCBshZhoA1AoxMNn2IH6oIAmmDl_y1pyNDENujSd96uLxrdbRFVDWJfdkcj4g_uop78od4if0m17cSk96ZjbJ5Ryo.jpg?r=dc6",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQWPaY7p-UR9bfTkFLuldJJnA944PF5uq790WBopalq2yWIpyTxlH9dx7IoTNN_70bi97JNjngMcrArTSvsQM8I5cKNoSynDIzP4.jpg?r=d65",
+ "year": 2022,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "إيديل زوهري علاء الدين"
   },
-  "description": {
-    "ar": "يبحث مدانٌ سابق تمت إدانته ظلمًا، عن الانتقام مستعينًا بمساعد خطير، بعد أن فقد عائلته خلال فترة سجنه.",
-    "en": "After losing his family during his incarceration, an innocent ex-convict seeks revenge with the help of an unhinged assistant."
+  {
+   "name": "هيرول أزرين"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABcDivOJI2xPiCBshZhoA1AoxMNn2IH6oIAmmDl_y1pyNDENujSd96uLxrdbRFVDWJfdkcj4g_uop78od4if0m17cSk96ZjbJ5Ryo.jpg?r=dc6",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQWPaY7p-UR9bfTkFLuldJJnA944PF5uq790WBopalq2yWIpyTxlH9dx7IoTNN_70bi97JNjngMcrArTSvsQM8I5cKNoSynDIzP4.jpg?r=d65",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "إيديل زوهري علاء الدين"
-    },
-    {
-      "name": "هيرول أزرين"
-    },
-    {
-      "name": "هينلي هاي"
-    },
-    {
-      "name": "فارالي هان"
-    },
-    {
-      "name": "تشيو كين واه"
-    },
-    {
-      "name": "كوبي تشونغ"
-    },
-    {
-      "name": "غافن ياب"
-    },
-    {
-      "name": "توني يوسف"
-    },
-    {
-      "name": "هانا هاشم"
-    },
-    {
-      "name": "تشاكو فاداكيث"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:58:42+00:00"
+  {
+   "name": "هينلي هاي"
+  },
+  {
+   "name": "فارالي هان"
+  },
+  {
+   "name": "تشيو كين واه"
+  },
+  {
+   "name": "كوبي تشونغ"
+  },
+  {
+   "name": "غافن ياب"
+  },
+  {
+   "name": "توني يوسف"
+  },
+  {
+   "name": "هانا هاشم"
+  },
+  {
+   "name": "تشاكو فاداكيث"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أدريان تيه",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:20:33+00:00"
 }

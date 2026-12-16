@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81244075",
-  "url": "https://www.netflix.com/sa/title/81244075",
-  "type": "movie",
-  "title": {
-    "ar": "جنّي الأقدام (باللغة الهندية)",
-    "en": "Foot Fairy (Hindi)"
+ "platform": "NF",
+ "id": "81244075",
+ "url": "https://www.netflix.com/sa/title/81244075",
+ "type": "movie",
+ "title": {
+  "ar": "جنّي الأقدام (باللغة الهندية)",
+  "en": "Foot Fairy (Hindi)"
+ },
+ "description": {
+  "ar": "حين يبدأ سفّاح مهووس بأقدام ضحاياه باستهداف النساء، يصمّم محقّق على بذل أقصى جهده للقبض عليه… فمن هو \"جنّي الأقدام\" هذا؟",
+  "en": "When a serial killer with a peculiar foot fetish begins to target women, a determined investigation officer will stop at nothing to find the culprit."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABW3gxoIyIOcF5xFRWD-AgMXCW2ZnRbbjDRNBY6P6AgDq9a4Rizlrm5PJh5BhFSEH2jvAxTafLrJIz1zy9rQgKmUz4o5zuAEMMbTI.jpg?r=7d4",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdhaC9ANGmIQf8ocgwSX0egLQIXBnTY-N6lp-gVUoXaRsq5egvLCVcUzuj0LbCByWxkMX7dRbPbwfvTFE1E6r_Et39GIowOTyv-p.jpg?r=1be",
+ "year": 2021,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "غولشان ديفايا"
   },
-  "description": {
-    "ar": "حين يبدأ سفّاح مهووس بأقدام ضحاياه باستهداف النساء، يصمّم محقّق على بذل أقصى جهده للقبض عليه… فمن هو \"جنّي الأقدام\" هذا؟",
-    "en": "When a serial killer with a peculiar foot fetish begins to target women, a determined investigation officer will stop at nothing to find the culprit."
+  {
+   "name": "كونال روي كابور"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABW3gxoIyIOcF5xFRWD-AgMXCW2ZnRbbjDRNBY6P6AgDq9a4Rizlrm5PJh5BhFSEH2jvAxTafLrJIz1zy9rQgKmUz4o5zuAEMMbTI.jpg?r=7d4",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdhaC9ANGmIQf8ocgwSX0egLQIXBnTY-N6lp-gVUoXaRsq5egvLCVcUzuj0LbCByWxkMX7dRbPbwfvTFE1E6r_Et39GIowOTyv-p.jpg?r=1be",
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "غولشان ديفايا"
-    },
-    {
-      "name": "كونال روي كابور"
-    },
-    {
-      "name": "ساغريكا غاتغي"
-    },
-    {
-      "name": "أشيش باثود"
-    },
-    {
-      "name": "يوغيش سومان"
-    },
-    {
-      "name": "كاران أرفيند بيندر"
-    },
-    {
-      "name": "شامال روكيد"
-    },
-    {
-      "name": "موسكان بامني"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:29:54+00:00"
+  {
+   "name": "ساغريكا غاتغي"
+  },
+  {
+   "name": "أشيش باثود"
+  },
+  {
+   "name": "يوغيش سومان"
+  },
+  {
+   "name": "كاران أرفيند بيندر"
+  },
+  {
+   "name": "شامال روكيد"
+  },
+  {
+   "name": "موسكان بامني"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كانيشك فارما",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:50:23+00:00"
 }

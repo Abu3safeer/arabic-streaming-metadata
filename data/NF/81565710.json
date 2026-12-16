@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81565710",
-  "url": "https://www.netflix.com/sa/title/81565710",
-  "type": "movie",
-  "title": {
-    "ar": "الخيالي",
-    "en": "The Imaginary"
+ "platform": "NF",
+ "id": "81565710",
+ "url": "https://www.netflix.com/sa/title/81565710",
+ "type": "movie",
+ "title": {
+  "ar": "الخيالي",
+  "en": "The Imaginary"
+ },
+ "description": {
+  "ar": "تنطلق \"أماندا\" وصديقها الخيالي \"رودجر\" في مغامرات خيالية مثيرة… لكن عندما يجد \"رودجر\" نفسه وحيدًا، يصبح في مواجهة تهديد غامض.",
+  "en": "Amanda and her imaginary friend Rudger go on thrilling make-believe adventures. But when Rudger finds himself alone, he faces a mysterious threat."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbuMueSnuQTf01ukKgTcqOOESG24M4C7DeXfGnFiFDGbcGrRoUuY9hbxPfybdgLRTR_adanfJwahrSIVkJR0CV04l7x2BLUUOX9zkowc9Ywmn-BxvzKn4WjGrW-hwdkwPSJqeg.jpg?r=c32",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWKB51uKVYnM_oRAYNYCiOsY-dRCmUK5hhecIuAi6KPjbvl7FHRUHtqfNnvjt25wNAWFTbPAoxD5VsOkf6WHFXSHUa6ytm4OFw2L.jpg?r=cc3",
+ "year": 2024,
+ "genres": [
+  "أنيمي"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كوكورو تيرادا"
   },
-  "description": {
-    "ar": "تنطلق \"أماندا\" وصديقها الخيالي \"رودجر\" في مغامرات خيالية مثيرة… لكن عندما يجد \"رودجر\" نفسه وحيدًا، يصبح في مواجهة تهديد غامض.",
-    "en": "Amanda and her imaginary friend Rudger go on thrilling make-believe adventures. But when Rudger finds himself alone, he faces a mysterious threat."
+  {
+   "name": "ريو سوزوكي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbuMueSnuQTf01ukKgTcqOOESG24M4C7DeXfGnFiFDGbcGrRoUuY9hbxPfybdgLRTR_adanfJwahrSIVkJR0CV04l7x2BLUUOX9zkowc9Ywmn-BxvzKn4WjGrW-hwdkwPSJqeg.jpg?r=c32",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWKB51uKVYnM_oRAYNYCiOsY-dRCmUK5hhecIuAi6KPjbvl7FHRUHtqfNnvjt25wNAWFTbPAoxD5VsOkf6WHFXSHUa6ytm4OFw2L.jpg?r=cc3",
-  "year": null,
-  "genres": [
-    "أنيمي"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كوكورو تيرادا"
-    },
-    {
-      "name": "ريو سوزوكي"
-    },
-    {
-      "name": "ساكورا أندو"
-    },
-    {
-      "name": "ريسا ناكا"
-    },
-    {
-      "name": "هانا سوغيساكي"
-    },
-    {
-      "name": "تاكايوكي يامادا"
-    },
-    {
-      "name": "أتسوكو تاكاهاتا"
-    },
-    {
-      "name": "أكيرا تيراو"
-    },
-    {
-      "name": "إيسي أوغاتا"
-    },
-    {
-      "name": "لوي رادج بيوكانن"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:48:59+00:00"
+  {
+   "name": "ساكورا أندو"
+  },
+  {
+   "name": "ريسا ناكا"
+  },
+  {
+   "name": "هانا سوغيساكي"
+  },
+  {
+   "name": "تاكايوكي يامادا"
+  },
+  {
+   "name": "أتسوكو تاكاهاتا"
+  },
+  {
+   "name": "أكيرا تيراو"
+  },
+  {
+   "name": "إيسي أوغاتا"
+  },
+  {
+   "name": "لوي رادج بيوكانن"
+  }
+ ],
+ "crew": [
+  {
+   "name": "يوشيوكي موموس",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:11:33+00:00"
 }

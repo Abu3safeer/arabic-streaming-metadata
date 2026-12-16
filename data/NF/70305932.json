@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70305932",
-  "url": "https://www.netflix.com/sa/title/70305932",
-  "type": "movie",
-  "title": {
-    "ar": "Night at the Museum: Secret of the Tomb",
-    "en": "Night at the Museum: Secret of the Tomb"
+ "platform": "NF",
+ "id": "70305932",
+ "url": "https://www.netflix.com/sa/title/70305932",
+ "type": "movie",
+ "title": {
+  "ar": "Night at the Museum: Secret of the Tomb",
+  "en": "Night at the Museum: Secret of the Tomb"
+ },
+ "description": {
+  "ar": "عندما يبدأ اللوح السحري بفقدان قدراته، ينتقل \"لاري\" إلى \"متحف التاريخ الطبيعي\" في \"لندن\" لاستعادة طاقة هذه القطعة الأثرية وإنقاذ أصدقائه.",
+  "en": "When the magic tablet starts to lose its powers, Larry travels to the Natural History Museum in London to restore the artifact and save his friends."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSJd0dKHc-OFHyPjFtoRBUkFb6I7U7rtrLILIbzZko4WekByr_0a7w75Xbp2Loc-JJ2Dxw_F06lBANTk61PlDalQV-_Lv3HNU63DdphuiOH423pa9Q7k3ls8RQgruyahcYhuXUdYXn6GTFwxflLaHuML_GJMdvGAszHFc4bFlRUDJ6-FynUsAv-HnRMuT3_kU7OSeth332YiZ3qQcN_n1qCx-xYDB_gDPrFwSa7t0T9cVKE0uzRVUvzfy1LMTrilO4i9c9InQ2Sl3COmJwep39IH4EBCJCiDG5uNDdNxDY0FmC8AVLksz4BHCi5JfEyrMWtuR1z7qyUPD3s.jpg?r=2f5",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRfG_F-o2oqazwr2dHY4B3ubLc0-OTaxTlmt8n1yGnYWDZIpRlm1wMnYvH_VEyvTIjq6BdZzmRjZvYTBIP8URZn9SYA1DfOIjh_R.jpg?r=c88",
+ "year": 2014,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "بن ستيلر"
   },
-  "description": {
-    "ar": "عندما يبدأ اللوح السحري بفقدان قدراته، ينتقل \"لاري\" إلى \"متحف التاريخ الطبيعي\" في \"لندن\" لاستعادة طاقة هذه القطعة الأثرية وإنقاذ أصدقائه.",
-    "en": "When the magic tablet starts to lose its powers, Larry travels to the Natural History Museum in London to restore the artifact and save his friends."
+  {
+   "name": "روبن ويليامز"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSJd0dKHc-OFHyPjFtoRBUkFb6I7U7rtrLILIbzZko4WekByr_0a7w75Xbp2Loc-JJ2Dxw_F06lBANTk61PlDalQV-_Lv3HNU63DdphuiOH423pa9Q7k3ls8RQgruyahcYhuXUdYXn6GTFwxflLaHuML_GJMdvGAszHFc4bFlRUDJ6-FynUsAv-HnRMuT3_kU7OSeth332YiZ3qQcN_n1qCx-xYDB_gDPrFwSa7t0T9cVKE0uzRVUvzfy1LMTrilO4i9c9InQ2Sl3COmJwep39IH4EBCJCiDG5uNDdNxDY0FmC8AVLksz4BHCi5JfEyrMWtuR1z7qyUPD3s.jpg?r=2f5",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRfG_F-o2oqazwr2dHY4B3ubLc0-OTaxTlmt8n1yGnYWDZIpRlm1wMnYvH_VEyvTIjq6BdZzmRjZvYTBIP8URZn9SYA1DfOIjh_R.jpg?r=c88",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "بن ستيلر"
-    },
-    {
-      "name": "روبن ويليامز"
-    },
-    {
-      "name": "أوين ويلسون"
-    },
-    {
-      "name": "ستيف كوجان"
-    },
-    {
-      "name": "ريكي جيرفيه"
-    },
-    {
-      "name": "دان ستيفنز"
-    },
-    {
-      "name": "ريبل ويلسون"
-    },
-    {
-      "name": "سكايلر جيسوندو"
-    },
-    {
-      "name": "رامي مالك"
-    },
-    {
-      "name": "باتريك غالاغر"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:49:49+00:00"
+  {
+   "name": "أوين ويلسون"
+  },
+  {
+   "name": "ستيف كوجان"
+  },
+  {
+   "name": "ريكي جيرفيه"
+  },
+  {
+   "name": "دان ستيفنز"
+  },
+  {
+   "name": "ريبل ويلسون"
+  },
+  {
+   "name": "سكايلر جيسوندو"
+  },
+  {
+   "name": "رامي مالك"
+  },
+  {
+   "name": "باتريك غالاغر"
+  }
+ ],
+ "crew": [
+  {
+   "name": "شون ليفي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:12:18+00:00"
 }

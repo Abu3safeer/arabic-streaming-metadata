@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81337210",
-  "url": "https://www.netflix.com/sa/title/81337210",
-  "type": "movie",
-  "title": {
-    "ar": "الطبيب (النسخة التاميلية)",
-    "en": "Doctor (Tamil)"
+ "platform": "NF",
+ "id": "81337210",
+ "url": "https://www.netflix.com/sa/title/81337210",
+ "type": "movie",
+ "title": {
+  "ar": "الطبيب (النسخة التاميلية)",
+  "en": "Doctor (Tamil)"
+ },
+ "description": {
+  "ar": "حين تُختطَف ابنة شقيق خطيبته، ينطلق طبيب عسكري هادئ الطباع وفريقه المتنافر في مهمّة إنقاذ يحتاجون فيها إلى الذكاء والدعابة على حدٍّ سواء.",
+  "en": "When his fiancée’s niece is kidnapped, a stoic army doctor and his motley team launch a rescue operation in which they need both wit and their wits."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVF7pgmSpkyTCYVbZisNhXxyFs7xiKwOr7K-PjwJ836C1Kn06dhfPbwzA4DIQqAvuUy3_LQKepJqwrsALosd5TOsMaj6cABUlmtW.jpg?r=bd5",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZX-YUrTx6gS3Rzyrw8nfbH-Et2_33YVIn1uVTK2e8DJGcY13ejUgEdtUzH8_yyQmYqjRtO_BrM393U1D249P2KcZs5To-A13gMJ.jpg?r=d45",
+ "year": 2021,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "سيفاكارتيكيه"
   },
-  "description": {
-    "ar": "حين تُختطَف ابنة شقيق خطيبته، ينطلق طبيب عسكري هادئ الطباع وفريقه المتنافر في مهمّة إنقاذ يحتاجون فيها إلى الذكاء والدعابة على حدٍّ سواء.",
-    "en": "When his fiancée’s niece is kidnapped, a stoic army doctor and his motley team launch a rescue operation in which they need both wit and their wits."
+  {
+   "name": "فيناي راي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVF7pgmSpkyTCYVbZisNhXxyFs7xiKwOr7K-PjwJ836C1Kn06dhfPbwzA4DIQqAvuUy3_LQKepJqwrsALosd5TOsMaj6cABUlmtW.jpg?r=bd5",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABfVa0a9KxZ9pQxZelvMQbRqqTpnClrBPDSShB_Q2Xt_9-GDwUuZs_Qqdazw7IoJ4VgYknUtNOeXwwIGQmRA85hfKdoCZjezch8Vt.jpg?r=d37",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "سيفاكارتيكيه"
-    },
-    {
-      "name": "فيناي راي"
-    },
-    {
-      "name": "بريانكا أرول موهان"
-    },
-    {
-      "name": "يوغي بابو"
-    },
-    {
-      "name": "ميليند سومان"
-    },
-    {
-      "name": "إيلفارسو"
-    },
-    {
-      "name": "راغو رام"
-    },
-    {
-      "name": "راجيف لاكشمان"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:03:57+00:00"
+  {
+   "name": "بريانكا أرول موهان"
+  },
+  {
+   "name": "يوغي بابو"
+  },
+  {
+   "name": "ميليند سومان"
+  },
+  {
+   "name": "إيلفارسو"
+  },
+  {
+   "name": "راغو رام"
+  },
+  {
+   "name": "راجيف لاكشمان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "نيلسون ديليبكومار",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:25:31+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70305903",
-  "url": "https://www.netflix.com/sa/title/70305903",
-  "type": "movie",
-  "title": {
-    "ar": "بين النجوم",
-    "en": "Interstellar"
+ "platform": "NF",
+ "id": "70305903",
+ "url": "https://www.netflix.com/sa/title/70305903",
+ "type": "movie",
+ "title": {
+  "ar": "بين النجوم",
+  "en": "Interstellar"
+ },
+ "description": {
+  "ar": "في الوقت الذي تتأرجح فيه البشرية على شفا الانقراض، تنتقل مجموعة من روّاد الفضاء عبر ثقبٍ متعرّج بحثًا عن كوكبٍ آخر صالح للعيش.",
+  "en": "With humanity teetering on the brink of extinction, a group of astronauts travels through a wormhole in search of another inhabitable planet."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUFWNdnT55SiDJ4ul2-8dYsUskBeJEBUBl7lBZjuXNHCjPQ-fx7HHh1mW-AeuPi0MpKn4YksTpvs9ws3VN3VPunjLIiqO6I-j1Ke.jpg?r=336",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfZJFVcuGMc7T06dALDmSLWhUj8WV33XWHJyvrqNOfp3MYyy2oekyQxYE-UMnSUDN-FF_20I_53zk5Abemn40Ig89V9RPNDk1TYH.jpg?r=b23",
+ "year": 2014,
+ "genres": [
+  "خيال علمي"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ماثيو ماكونهي"
   },
-  "description": {
-    "ar": "في الوقت الذي تتأرجح فيه البشرية على شفا الانقراض، تنتقل مجموعة من روّاد الفضاء عبر ثقبٍ متعرّج بحثًا عن كوكبٍ آخر صالح للعيش.",
-    "en": "With humanity teetering on the brink of extinction, a group of astronauts travels through a wormhole in search of another inhabitable planet."
+  {
+   "name": "آن هاثاواي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUFWNdnT55SiDJ4ul2-8dYsUskBeJEBUBl7lBZjuXNHCjPQ-fx7HHh1mW-AeuPi0MpKn4YksTpvs9ws3VN3VPunjLIiqO6I-j1Ke.jpg?r=336",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABa656OP3IITCTbB8ERrjyDi56Sd98fAIpXvWg8p2kIIu9Jy64ic2tgkcZLCaL1U4Xkt0If1QB3ShPM8aPW3XRVvELhwLjOBIs7wL.jpg?r=a79",
-  "year": null,
-  "genres": [
-    "خيال علمي"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ماثيو ماكونهي"
-    },
-    {
-      "name": "آن هاثاواي"
-    },
-    {
-      "name": "جيسيكا شاستين"
-    },
-    {
-      "name": "مايكل كاين"
-    },
-    {
-      "name": "إلين بورستين"
-    },
-    {
-      "name": "جون ليثغو"
-    },
-    {
-      "name": "كايسي أفليك"
-    },
-    {
-      "name": "ويس بنتلي"
-    },
-    {
-      "name": "بيل  ايروين"
-    },
-    {
-      "name": "ماكنزي فوي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:49:55+00:00"
+  {
+   "name": "جيسيكا شاستين"
+  },
+  {
+   "name": "مايكل كاين"
+  },
+  {
+   "name": "إلين بورستين"
+  },
+  {
+   "name": "جون ليثغو"
+  },
+  {
+   "name": "كايسي أفليك"
+  },
+  {
+   "name": "ويس بنتلي"
+  },
+  {
+   "name": "بيل  ايروين"
+  },
+  {
+   "name": "ماكنزي فوي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كريستوفر نولان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:12:24+00:00"
 }

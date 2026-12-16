@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81313227",
-  "url": "https://www.netflix.com/sa/title/81313227",
-  "type": "movie",
-  "title": {
-    "ar": "الرحالة كينشين: الخاتمة",
-    "en": "Rurouni Kenshin: The Final"
+ "platform": "NF",
+ "id": "81313227",
+ "url": "https://www.netflix.com/sa/title/81313227",
+ "type": "movie",
+ "title": {
+  "ar": "الرحالة كينشين: الخاتمة",
+  "en": "Rurouni Kenshin: The Final"
+ },
+ "description": {
+  "ar": "في عام 1879، يواجه \"كينشين\" وحلفاؤه عدوّهم اللدود والأقوى على الإطلاق... إنّه صهره السابق \"إنيشي يوكيشيرو\" وأتباعه الذين تعهّدوا بالانتقام.",
+  "en": "In 1879, Kenshin and his allies face their strongest enemy yet: his former brother-in-law Enishi Yukishiro and his minions, who've vowed their revenge."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeh_ythf6VoBu9ossxCqlwbCjFHDnPqafJeFHtIwwkEVrvo9ZLi1siXVlTIud36pm1AYOWzOEvy18jkWtzsviKSzEigpv_XwtPAKSvomSCBIro4WhspHUO75VZzf9o1vxXWyxw.jpg?r=8c0",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSxkgZbMZbP6uhaLLFQOT08bxb6w6JB0J5jaNLgIJZywjOsvmCq-rS7BMwHkR0VwNveF8inSMz5bTkAbqUI50fZXdIeJLdtAyYS0.jpg?r=240",
+ "year": 2021,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "تاكيرو ساتوه"
   },
-  "description": {
-    "ar": "في عام 1879، يواجه \"كينشين\" وحلفاؤه عدوّهم اللدود والأقوى على الإطلاق... إنّه صهره السابق \"إنيشي يوكيشيرو\" وأتباعه الذين تعهّدوا بالانتقام.",
-    "en": "In 1879, Kenshin and his allies face their strongest enemy yet: his former brother-in-law Enishi Yukishiro and his minions, who've vowed their revenge."
+  {
+   "name": "إيمي تاكي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeh_ythf6VoBu9ossxCqlwbCjFHDnPqafJeFHtIwwkEVrvo9ZLi1siXVlTIud36pm1AYOWzOEvy18jkWtzsviKSzEigpv_XwtPAKSvomSCBIro4WhspHUO75VZzf9o1vxXWyxw.jpg?r=8c0",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "تاكيرو ساتوه"
-    },
-    {
-      "name": "إيمي تاكي"
-    },
-    {
-      "name": "ماكينيو"
-    },
-    {
-      "name": "مونتاكا أوكي"
-    },
-    {
-      "name": "يو أوي"
-    },
-    {
-      "name": "يوسكي أيسيا"
-    },
-    {
-      "name": "تاو تسوتشيا"
-    },
-    {
-      "name": "كازوكي كيتامورا"
-    },
-    {
-      "name": "كاسومي أريمورا"
-    },
-    {
-      "name": "يوسوكي إغوتشي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:03:51+00:00"
+  {
+   "name": "ماكينيو"
+  },
+  {
+   "name": "مونتاكا أوكي"
+  },
+  {
+   "name": "يو أوي"
+  },
+  {
+   "name": "يوسكي أيسيا"
+  },
+  {
+   "name": "تاو تسوتشيا"
+  },
+  {
+   "name": "كازوكي كيتامورا"
+  },
+  {
+   "name": "كاسومي أريمورا"
+  },
+  {
+   "name": "يوسوكي إغوتشي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كيشي أوتومو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:25:24+00:00"
 }

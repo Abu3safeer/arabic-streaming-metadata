@@ -1,49 +1,58 @@
 {
-  "platform": "NF",
-  "id": "81223075",
-  "url": "https://www.netflix.com/sa/title/81223075",
-  "type": "movie",
-  "title": {
-    "ar": "بوكيمون: ميوتو يضرب مجددًا- التطور",
-    "en": "Pokémon: Mewtwo Strikes Back - Evolution"
+ "platform": "NF",
+ "id": "81223075",
+ "url": "https://www.netflix.com/sa/title/81223075",
+ "type": "movie",
+ "title": {
+  "ar": "بوكيمون: ميوتو يضرب مجددًا- التطور",
+  "en": "Pokémon: Mewtwo Strikes Back - Evolution"
+ },
+ "description": {
+  "ar": "بعد قبول دعوة من مدرّب غامض، يلتقي \"آش\" و\"ميستي\" و\"بروك\" بـ\"ميوتو\"، البوكيمون الاصطناعي الذي يخطّط لشنّ هجوم على صانعيه.",
+  "en": "After accepting an invitation from a mysterious trainer, Ash, Misty and Brock meet Mewtwo, an artificially created Pokémon who wants to do battle."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWWgxrWdlQbhw2tNxN50M-cyNLQN8W6pr6EnGLmVVx7hs8BnRh3dUSC74tnElXQ_cwOnpjBxvDCfaVwT7U5PcXhsGX3Dd5KeBYz9zcziurZ3xftVHQMx8zKf5UDb_Ux8ZY9lXw.jpg?r=319",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABV_wejunBpJjlIxa7dlDwYwwErvBE6EnLtEWdD0CdvwAnHC6-_ex9lHtxjMg6hANEqn5ABp7APVGZDpNF5SFIEoqbNjkY8NFjTIC.jpg?r=31f",
+ "year": 2019,
+ "genres": [
+  "أنيمي"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "سارة ناتوتشني"
   },
-  "description": {
-    "ar": "بعد قبول دعوة من مدرّب غامض، يلتقي \"آش\" و\"ميستي\" و\"بروك\" بـ\"ميوتو\"، البوكيمون الاصطناعي الذي يخطّط لشنّ هجوم على صانعيه.",
-    "en": "After accepting an invitation from a mysterious trainer, Ash, Misty and Brock meet Mewtwo, an artificially created Pokémon who wants to do battle."
+  {
+   "name": "إيكوي أوتاني"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABWWgxrWdlQbhw2tNxN50M-cyNLQN8W6pr6EnGLmVVx7hs8BnRh3dUSC74tnElXQ_cwOnpjBxvDCfaVwT7U5PcXhsGX3Dd5KeBYz9zcziurZ3xftVHQMx8zKf5UDb_Ux8ZY9lXw.jpg?r=319",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أنيمي"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "سارة ناتوتشني"
-    },
-    {
-      "name": "إيكوي أوتاني"
-    },
-    {
-      "name": "دان جرين"
-    },
-    {
-      "name": "بيل روجرز"
-    },
-    {
-      "name": "ميشيل نوتز"
-    },
-    {
-      "name": "أليسون لي روزنفيلد"
-    },
-    {
-      "name": "رودجر بارسونز"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:43:34+00:00"
+  {
+   "name": "دان جرين"
+  },
+  {
+   "name": "بيل روجرز"
+  },
+  {
+   "name": "ميشيل نوتز"
+  },
+  {
+   "name": "أليسون لي روزنفيلد"
+  },
+  {
+   "name": "رودجر بارسونز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كونيهيكو يوياما",
+   "job": "Director"
+  },
+  {
+   "name": "موتونوري ساكاكيبارا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:05:50+00:00"
 }

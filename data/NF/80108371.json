@@ -1,31 +1,36 @@
 {
-  "platform": "NF",
-  "id": "80108371",
-  "url": "https://www.netflix.com/sa/title/80108371",
-  "type": "movie",
-  "title": {
-    "ar": "Cedric the Entertainer: Live from the Ville",
-    "en": "Cedric the Entertainer: Live from the Ville"
-  },
-  "description": {
-    "ar": "يقدم الكوميدي الهزلي المتأنق بالبدلة والقبعة جولة فريدة عن التقدم في العمر والانتخابات الرئاسية وعن أغنية \"Honky Tonk Badonkadonk\".",
-    "en": "Donning his signature suit and fedora, the dapper comic offers a unique spin on getting old, the presidential election and \"Honky Tonk Badonkadonk.\""
-  },
-  "poster": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdZM6e7nqH4KouFb3buOCH_ih9JnzZFiLe8NiN5vK4nN3exTiPaRe65ZVKCr2BhEszxoZF4LcuZGcMPxttIKNbM7Or2KQe7QsQdB11edMtCLdcmnkcmf5F04a2T0SJXqvT-bhQ.jpg?r=cb0",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "سيدريك ذا انترتينر"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:08:00+00:00"
+ "platform": "NF",
+ "id": "80108371",
+ "url": "https://www.netflix.com/sa/title/80108371",
+ "type": "movie",
+ "title": {
+  "ar": "Cedric the Entertainer: Live from the Ville",
+  "en": "Cedric the Entertainer: Live from the Ville"
+ },
+ "description": {
+  "ar": "يقدم الكوميدي الهزلي المتأنق بالبدلة والقبعة جولة فريدة عن التقدم في العمر والانتخابات الرئاسية وعن أغنية \"Honky Tonk Badonkadonk\".",
+  "en": "Donning his signature suit and fedora, the dapper comic offers a unique spin on getting old, the presidential election and \"Honky Tonk Badonkadonk.\""
+ },
+ "poster": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdZM6e7nqH4KouFb3buOCH_ih9JnzZFiLe8NiN5vK4nN3exTiPaRe65ZVKCr2BhEszxoZF4LcuZGcMPxttIKNbM7Or2KQe7QsQdB11edMtCLdcmnkcmf5F04a2T0SJXqvT-bhQ.jpg?r=cb0",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQYCJKK8c56ATzsdYTtmsB2oE_npzxpiXio6MP4FBeofJsW5TBZ6AMNCtmRE1ix54uL4OsgXy0s8fVwgG0tS9keRZEGtSLe6-qed.jpg?r=b02",
+ "year": 2016,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "سيدريك ذا انترتينر"
+  }
+ ],
+ "crew": [
+  {
+   "name": "تروي ميلر",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:29:40+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70293105",
-  "url": "https://www.netflix.com/sa/title/70293105",
-  "type": "movie",
-  "title": {
-    "ar": "الرحالة كينشين: أصل الحكاية",
-    "en": "Rurouni Kenshin: Origins"
+ "platform": "NF",
+ "id": "70293105",
+ "url": "https://www.netflix.com/sa/title/70293105",
+ "type": "movie",
+ "title": {
+  "ar": "الرحالة كينشين: أصل الحكاية",
+  "en": "Rurouni Kenshin: Origins"
+ },
+ "description": {
+  "ar": "بعد انتهاء حرب \"باكامتسو\" عام 1868، يجوب القاتل السابق \"كينشين هيمورا\" بقاع \"اليابان\" بسيف نصله مقلوب ليدافع عن المساكين دون إراقة الدماء.",
+  "en": "In 1868, after the Bakumatsu war ends, the ex-assassin Kenshin Himura traverses Japan with an inverted sword, to defend the needy without killing."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdkWUxY7HsgRtvmJW8zO9jLvI-t9MKA1AOPMmqXC0Gmk3KLhJC3z1-s9D21uN3cOocYaQgbkl1dezUmHDd5BNdfzP1dGqktbB8V7.jpg?r=84f",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABeb3qgJr4bdDytSR2yXLd6CtJry-uR3m-Ng2D4Z9jXcn6E3ew251e8zhHslQkIAMrixs04Ss6CufYT3f3vbJd5q3B3mRGsZvQImO.jpg?r=11b",
+ "year": 2012,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "تاكيرو ساتوه"
   },
-  "description": {
-    "ar": "بعد انتهاء حرب \"باكامتسو\" عام 1868، يجوب القاتل السابق \"كينشين هيمورا\" بقاع \"اليابان\" بسيف نصله مقلوب ليدافع عن المساكين دون إراقة الدماء.",
-    "en": "In 1868, after the Bakumatsu war ends, the ex-assassin Kenshin Himura traverses Japan with an inverted sword, to defend the needy without killing."
+  {
+   "name": "إيمي تاكي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdkWUxY7HsgRtvmJW8zO9jLvI-t9MKA1AOPMmqXC0Gmk3KLhJC3z1-s9D21uN3cOocYaQgbkl1dezUmHDd5BNdfzP1dGqktbB8V7.jpg?r=84f",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABTYUKVk7fkBXrN0_hO5JCO_KMsO0C7oJ1mPHBzlXi4f-5haqZT--Gp7_-C7IwpcTC4g-GWTMfvqDtYy98ln2iKSAVGg_lYr7ZbEC.jpg?r=d0e",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "تاكيرو ساتوه"
-    },
-    {
-      "name": "إيمي تاكي"
-    },
-    {
-      "name": "كوجي كيكاوا"
-    },
-    {
-      "name": "يو أوي"
-    },
-    {
-      "name": "مونتاكا أوكي"
-    },
-    {
-      "name": "غو أيانو"
-    },
-    {
-      "name": "غينكي سودو"
-    },
-    {
-      "name": "تاكيتو تاناكا"
-    },
-    {
-      "name": "إيجي أوكودا"
-    },
-    {
-      "name": "يوسوكي إغوتشي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:26:58+00:00"
+  {
+   "name": "كوجي كيكاوا"
+  },
+  {
+   "name": "يو أوي"
+  },
+  {
+   "name": "مونتاكا أوكي"
+  },
+  {
+   "name": "غو أيانو"
+  },
+  {
+   "name": "غينكي سودو"
+  },
+  {
+   "name": "تاكيتو تاناكا"
+  },
+  {
+   "name": "إيجي أوكودا"
+  },
+  {
+   "name": "يوسوكي إغوتشي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كيشي أوتومو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:47:31+00:00"
 }

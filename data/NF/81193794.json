@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81193794",
-  "url": "https://www.netflix.com/sa/title/81193794",
-  "type": "movie",
-  "title": {
-    "ar": "مع الخارجين عن القانون",
-    "en": "Outlaws"
+ "platform": "NF",
+ "id": "81193794",
+ "url": "https://www.netflix.com/sa/title/81193794",
+ "type": "movie",
+ "title": {
+  "ar": "مع الخارجين عن القانون",
+  "en": "Outlaws"
+ },
+ "description": {
+  "ar": "في \"جيرونا\" عام 1978، تقود مشاعر الغرام مراهقًا تعرّض للتنمّر إلى مجموعة أصدقاء جدد ليعيش معهم صيفًا مليئًا بالسطو والسرقة والحبّ وغير ذلك.",
+  "en": "What started as a crush leads a bullied teenager to a new group of friends and a summer of burglaries, heists, love and more in 1978 Girona."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaX7qZ4affXScR63OALIZymS1W7qaGPCXTOmvuRG9SpaJMFckd1fR1jti_hR7AgkkryKeC-9daHhTHx584H1pMwzAgqcQLDaILfJBuC1nePC-nQ9in17FAXKrKNoskbn3YQa3Q.jpg?r=369",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABdZhI8e9HaYKGoyXwA0S7mEq7z8ARk_4X2djCKebrzSMh9Jpsaf-ydLmIVgnjTcw9ljCHQ9qBlzL-VzIdhwkmQ_YmfFcr3j4-LQu.jpg?r=5f0",
+ "year": 2021,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ماركوس رويز"
   },
-  "description": {
-    "ar": "في \"جيرونا\" عام 1978، تقود مشاعر الغرام مراهقًا تعرّض للتنمّر إلى مجموعة أصدقاء جدد ليعيش معهم صيفًا مليئًا بالسطو والسرقة والحبّ وغير ذلك.",
-    "en": "What started as a crush leads a bullied teenager to a new group of friends and a summer of burglaries, heists, love and more in 1978 Girona."
+  {
+   "name": "بيغونيا فارغاس"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaX7qZ4affXScR63OALIZymS1W7qaGPCXTOmvuRG9SpaJMFckd1fR1jti_hR7AgkkryKeC-9daHhTHx584H1pMwzAgqcQLDaILfJBuC1nePC-nQ9in17FAXKrKNoskbn3YQa3Q.jpg?r=369",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ماركوس رويز"
-    },
-    {
-      "name": "بيغونيا فارغاس"
-    },
-    {
-      "name": "تشيتشو سالغادو"
-    },
-    {
-      "name": "سانتياغو موليرو"
-    },
-    {
-      "name": "كارلوس سيرانو"
-    },
-    {
-      "name": "خورخي أباريسيو"
-    },
-    {
-      "name": "تشافي سايز"
-    },
-    {
-      "name": "كارلوس أوفييدو"
-    },
-    {
-      "name": "إكزافيير مارتين"
-    },
-    {
-      "name": "دانييل إبانياز"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:01:44+00:00"
+  {
+   "name": "تشيتشو سالغادو"
+  },
+  {
+   "name": "سانتياغو موليرو"
+  },
+  {
+   "name": "كارلوس سيرانو"
+  },
+  {
+   "name": "خورخي أباريسيو"
+  },
+  {
+   "name": "تشافي سايز"
+  },
+  {
+   "name": "كارلوس أوفييدو"
+  },
+  {
+   "name": "إكزافيير مارتين"
+  },
+  {
+   "name": "دانييل إبانياز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "دانييل مونزون",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:23:08+00:00"
 }

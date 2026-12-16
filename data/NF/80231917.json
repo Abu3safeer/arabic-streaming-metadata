@@ -1,34 +1,39 @@
 {
-  "platform": "NF",
-  "id": "80231917",
-  "url": "https://www.netflix.com/sa/title/80231917",
-  "type": "movie",
-  "title": {
-    "ar": "رحلة ممتعة: مغامرات الهلوسة",
-    "en": "Have a Good Trip: Adventures in Psychedelics"
+ "platform": "NF",
+ "id": "80231917",
+ "url": "https://www.netflix.com/sa/title/80231917",
+ "type": "movie",
+ "title": {
+  "ar": "رحلة ممتعة: مغامرات الهلوسة",
+  "en": "Have a Good Trip: Adventures in Psychedelics"
+ },
+ "description": {
+  "ar": "استكشف لحظات حلوة ومُرّة للهلوسة في هذا الوثائقي، حيث يروي المشاهير حكايات مضحكة ومذهلة من خلال رسوم متحركة وإعادة تمثيل الأحداث، وغيرهما.",
+  "en": "Explore hallucinogenic highs and lows as celebrities share funny, mind-blowing tales via animations, reenactments and more in this documentary."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeeoJBn7Y49W4ZtSkIWx_Mvz1bVhuLYo_JgqHYXdFQlDWMaGdMQnu2Vyae54a5hBnKlpCycRVnhSoDao6EHAqu4fLf-vGu0vkLlibD85P5_5U8Cc2s-YThSSI7da-L9HAt9VLA.jpg?r=b85",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRVdNYmo0xsZ19ql_RE_zfLq9R7GL6dcXbxDmJyHwjUSMyRR7tTNkQarnPsozM8Aniygy59kfFRRZvL5KnbHkBgB-gi5hvaPwrtN.jpg?r=198",
+ "year": 2020,
+ "genres": [
+  "وثائقيات"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "نيك أوفرمان"
   },
-  "description": {
-    "ar": "استكشف لحظات حلوة ومُرّة للهلوسة في هذا الوثائقي، حيث يروي المشاهير حكايات مضحكة ومذهلة من خلال رسوم متحركة وإعادة تمثيل الأحداث، وغيرهما.",
-    "en": "Explore hallucinogenic highs and lows as celebrities share funny, mind-blowing tales via animations, reenactments and more in this documentary."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABeeoJBn7Y49W4ZtSkIWx_Mvz1bVhuLYo_JgqHYXdFQlDWMaGdMQnu2Vyae54a5hBnKlpCycRVnhSoDao6EHAqu4fLf-vGu0vkLlibD85P5_5U8Cc2s-YThSSI7da-L9HAt9VLA.jpg?r=b85",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "وثائقيات"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "نيك أوفرمان"
-    },
-    {
-      "name": "آدم سكوت"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:03:04+00:00"
+  {
+   "name": "آدم سكوت"
+  }
+ ],
+ "crew": [
+  {
+   "name": "دونيك كيري",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:24:21+00:00"
 }

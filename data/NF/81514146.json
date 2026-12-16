@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81514146",
-  "url": "https://www.netflix.com/sa/title/81514146",
-  "type": "movie",
-  "title": {
-    "ar": "شغب",
-    "en": "Dange"
+ "platform": "NF",
+ "id": "81514146",
+ "url": "https://www.netflix.com/sa/title/81514146",
+ "type": "movie",
+ "title": {
+  "ar": "شغب",
+  "en": "Dange"
+ },
+ "description": {
+  "ar": "يلتقي الصديقان السابقان \"زافيير\" و\"يوفا\" من جديد في الجامعة كخصمين عندما تتشاجر مجموعتا رفاقهما أثناء المهرجان الثقافي السنوي.",
+  "en": "Former friends Xavier and Yuva meet again in college as adversaries when their respective cohorts come to blows during their annual cultural festival."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSai6sC4iuPChbt3wfu1F7WgezbukGGZSItEpTQItUiOfnllJyW_I4HWnziIU2MJ7SkiyvXlIAaEsg7sw27kX6lWyx_ViB2iB08l.jpg?r=33d",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQWCBeRVXqhFY0SXk5PxPaVRX9NZSTjFNiC4VaqiD-scY6AkH9x30o5SI70o-tdqGC-Faig7tpoa9MWyF7_NIFMaS9wdu3kBKPYz.jpg?r=373",
+ "year": 2024,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "هارشفاردان راني"
   },
-  "description": {
-    "ar": "يلتقي الصديقان السابقان \"زافيير\" و\"يوفا\" من جديد في الجامعة كخصمين عندما تتشاجر مجموعتا رفاقهما أثناء المهرجان الثقافي السنوي.",
-    "en": "Former friends Xavier and Yuva meet again in college as adversaries when their respective cohorts come to blows during their annual cultural festival."
+  {
+   "name": "إيهان بهات"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSai6sC4iuPChbt3wfu1F7WgezbukGGZSItEpTQItUiOfnllJyW_I4HWnziIU2MJ7SkiyvXlIAaEsg7sw27kX6lWyx_ViB2iB08l.jpg?r=33d",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQWCBeRVXqhFY0SXk5PxPaVRX9NZSTjFNiC4VaqiD-scY6AkH9x30o5SI70o-tdqGC-Faig7tpoa9MWyF7_NIFMaS9wdu3kBKPYz.jpg?r=373",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "هارشفاردان راني"
-    },
-    {
-      "name": "إيهان بهات"
-    },
-    {
-      "name": "تي جاي بهانو"
-    },
-    {
-      "name": "نيكيتا داتا"
-    },
-    {
-      "name": "تانيا كالرا"
-    },
-    {
-      "name": "زوا موراني"
-    },
-    {
-      "name": "ناكول روشان ساهديف"
-    },
-    {
-      "name": "كاي. سي. شانكار"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:48:52+00:00"
+  {
+   "name": "تي جاي بهانو"
+  },
+  {
+   "name": "نيكيتا داتا"
+  },
+  {
+   "name": "تانيا كالرا"
+  },
+  {
+   "name": "زوا موراني"
+  },
+  {
+   "name": "ناكول روشان ساهديف"
+  },
+  {
+   "name": "كاي. سي. شانكار"
+  }
+ ],
+ "crew": [
+  {
+   "name": "بيجوي نامبيار",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:11:21+00:00"
 }

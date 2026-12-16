@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "81020106",
-  "url": "https://www.netflix.com/sa/title/81020106",
-  "type": "movie",
-  "title": {
-    "ar": "15 عامًا من العزلة",
-    "en": "Nobody Knows I'm Here"
+ "platform": "NF",
+ "id": "81020106",
+ "url": "https://www.netflix.com/sa/title/81020106",
+ "type": "movie",
+ "title": {
+  "ar": "15 عامًا من العزلة",
+  "en": "Nobody Knows I'm Here"
+ },
+ "description": {
+  "ar": "بعد صدمات عنيفة، يعزل طفل موهوب في الغناء نفسه بعيدًا عن العالم مُداواةً لجراحه، حتى تدخل امرأة حياته بعد سنوات فيُلامس صوته حنايا قلبها.",
+  "en": "A former child singer, traumatized by his experiences, becomes a recluse, nurturing his hurt until a woman comes into his life and really hears him."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXN08iMrHJLrGF1puy85hgZB8kqUPdBv42ee18fhTTwbxRekj5_z-7fBtkQKE-6vGbTFXgXx-piyiWHwPpQ3JNuAZ7nKpxTmJOXwGXFzbPTJ8oJiq2yqUvA-CMZNSf9Vhuls8A.jpg?r=1cd",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUtt_pOvcFD_cVWTKxMlp2qikm6q_7gudTvhqzAIuNuYH1cIYqTd8jyGbM7Rf0L7VpVgQnjr3vUQ3crIqlNQsm9gv7Q_TppBnrhg.jpg?r=a82",
+ "year": 2020,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "خورخي غارسيا"
   },
-  "description": {
-    "ar": "بعد صدمات عنيفة، يعزل طفل موهوب في الغناء نفسه بعيدًا عن العالم مُداواةً لجراحه، حتى تدخل امرأة حياته بعد سنوات فيُلامس صوته حنايا قلبها.",
-    "en": "A former child singer, traumatized by his experiences, becomes a recluse, nurturing his hurt until a woman comes into his life and really hears him."
+  {
+   "name": "ميلاراي لوبوس"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXN08iMrHJLrGF1puy85hgZB8kqUPdBv42ee18fhTTwbxRekj5_z-7fBtkQKE-6vGbTFXgXx-piyiWHwPpQ3JNuAZ7nKpxTmJOXwGXFzbPTJ8oJiq2yqUvA-CMZNSf9Vhuls8A.jpg?r=1cd",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "خورخي غارسيا"
-    },
-    {
-      "name": "ميلاراي لوبوس"
-    },
-    {
-      "name": "لويس غنيكو"
-    },
-    {
-      "name": "أليخاندرو غويك"
-    },
-    {
-      "name": "غاستون باولز"
-    },
-    {
-      "name": "إدواردو باتشيكو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:41:14+00:00"
+  {
+   "name": "لويس غنيكو"
+  },
+  {
+   "name": "أليخاندرو غويك"
+  },
+  {
+   "name": "غاستون باولز"
+  },
+  {
+   "name": "إدواردو باتشيكو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "غاسبار أنتيو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:03:01+00:00"
 }

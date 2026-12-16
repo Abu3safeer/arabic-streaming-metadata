@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80232040",
-  "url": "https://www.netflix.com/sa/title/80232040",
-  "type": "movie",
-  "title": {
-    "ar": "الجاسوس الذي ورطني",
-    "en": "The Spy Who Dumped Me"
+ "platform": "NF",
+ "id": "80232040",
+ "url": "https://www.netflix.com/sa/title/80232040",
+ "type": "movie",
+ "title": {
+  "ar": "الجاسوس الذي ورطني",
+  "en": "The Spy Who Dumped Me"
+ },
+ "description": {
+  "ar": "تتعرّض \"أودري\" للهجر والخيانة من حبيبها السابق، وتكتشف بعد ذلك أنه جاسوس. ولكنها تحظى لحسن حظها بدعم صديقتها المقرّبة \"مورغان\"، فيما تنطلقان معًا في مهمة لإنقاذ العالم.",
+  "en": "Dumped and deceived, Audrey discovers her ex is a spy. Fortunately, best friend Morgan has her back, as they set off on a mission to save the world."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQCPRAoiUHEMAAa75ekZtoM_ieBHkKsOgg4T_lYgWP39Fk_N29x9OIkj2xSk5SYjs2uZBhX7cwIADEXC7ik4tq8TUb5Ndy25lWsf.jpg?r=a9f",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABTaCH8pi8YcyAX4U_LAl8NseLCb2ZHjTE5F9B_-J_L-6mvRPB9pyh0_lOWUHutbJ3MqZLVN8wAmIsVC9zOU7t6QXvevgUfIhRNLq.jpg?r=9f9",
+ "year": 2018,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ميلا كونيس"
   },
-  "description": {
-    "ar": "تتعرّض \"أودري\" للهجر والخيانة من حبيبها السابق، وتكتشف بعد ذلك أنه جاسوس. ولكنها تحظى لحسن حظها بدعم صديقتها المقرّبة \"مورغان\"، فيما تنطلقان معًا في مهمة لإنقاذ العالم.",
-    "en": "Dumped and deceived, Audrey discovers her ex is a spy. Fortunately, best friend Morgan has her back, as they set off on a mission to save the world."
+  {
+   "name": "كيت ماكينون"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQCPRAoiUHEMAAa75ekZtoM_ieBHkKsOgg4T_lYgWP39Fk_N29x9OIkj2xSk5SYjs2uZBhX7cwIADEXC7ik4tq8TUb5Ndy25lWsf.jpg?r=a9f",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ميلا كونيس"
-    },
-    {
-      "name": "كيت ماكينون"
-    },
-    {
-      "name": "سام هيوين"
-    },
-    {
-      "name": "جستن ثيرو"
-    },
-    {
-      "name": "جيليان أندرسون"
-    },
-    {
-      "name": "حسن منهاج"
-    },
-    {
-      "name": "إيفانا ساكنو"
-    },
-    {
-      "name": "فريد ميلاميد"
-    },
-    {
-      "name": "جين كورتين"
-    },
-    {
-      "name": "كيف آدامز"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:27:08+00:00"
+  {
+   "name": "سام هيوين"
+  },
+  {
+   "name": "جستن ثيرو"
+  },
+  {
+   "name": "جيليان أندرسون"
+  },
+  {
+   "name": "حسن منهاج"
+  },
+  {
+   "name": "إيفانا ساكنو"
+  },
+  {
+   "name": "فريد ميلاميد"
+  },
+  {
+   "name": "جين كورتين"
+  },
+  {
+   "name": "كيف آدامز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سوزانا فوغل",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:47:44+00:00"
 }

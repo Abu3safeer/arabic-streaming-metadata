@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81504461",
-  "url": "https://www.netflix.com/sa/title/81504461",
-  "type": "movie",
-  "title": {
-    "ar": "Virupaksha",
-    "en": "Virupaksha"
+ "platform": "NF",
+ "id": "81504461",
+ "url": "https://www.netflix.com/sa/title/81504461",
+ "type": "movie",
+ "title": {
+  "ar": "Virupaksha",
+  "en": "Virupaksha"
+ },
+ "description": {
+  "ar": "حين يزور رجل قرية أجداده حيث يخيّم الذعر والفزع بعد وقوع سلسلة من حالات الوفاة غير المبررة، يتعين عليه كشف الأسرار الغامضة والخارقة للطبيعة قبل فوات الأوان.",
+  "en": "When a man visits his ancestral village, where terror reigns after a chain of unexplained deaths, he must unravel mystical secrets before it’s too late."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABU0L5L6A_rf6dH5YPUhgT1xbuG4ztyC2PhzuG-kuNXSqb7orvEvo99zDzqLEFQA92roBX9dphrkwdU05oJX5GJ5Dws6qDhU-zuZQ.jpg?r=26e",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABerbEP34_5HcwfFJf16WCp3stT13o5sh-7ZELySFpwsKS060NfAs-4p5nRDfi4ZYd4FkR8H6eGU5YQdQMGfDPubCtIl9kVYVjBXk.jpg?r=a80",
+ "year": 2023,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ساي دهارام تيج"
   },
-  "description": {
-    "ar": "حين يزور رجل قرية أجداده حيث يخيّم الذعر والفزع بعد وقوع سلسلة من حالات الوفاة غير المبررة، يتعين عليه كشف الأسرار الغامضة والخارقة للطبيعة قبل فوات الأوان.",
-    "en": "When a man visits his ancestral village, where terror reigns after a chain of unexplained deaths, he must unravel mystical secrets before it’s too late."
+  {
+   "name": "ساميوكثا مينون"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABU0L5L6A_rf6dH5YPUhgT1xbuG4ztyC2PhzuG-kuNXSqb7orvEvo99zDzqLEFQA92roBX9dphrkwdU05oJX5GJ5Dws6qDhU-zuZQ.jpg?r=26e",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ساي دهارام تيج"
-    },
-    {
-      "name": "ساميوكثا مينون"
-    },
-    {
-      "name": "سونيل"
-    },
-    {
-      "name": "راجيف كاناكالا"
-    },
-    {
-      "name": "براهماجي"
-    },
-    {
-      "name": "رافي كريشنا"
-    },
-    {
-      "name": "أبيناف غوماتم"
-    },
-    {
-      "name": "كمال كامراجو"
-    },
-    {
-      "name": "ساي تشاند"
-    },
-    {
-      "name": "أجاي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:55:19+00:00"
+  {
+   "name": "سونيل"
+  },
+  {
+   "name": "راجيف كاناكالا"
+  },
+  {
+   "name": "براهماجي"
+  },
+  {
+   "name": "رافي كريشنا"
+  },
+  {
+   "name": "أبيناف غوماتم"
+  },
+  {
+   "name": "كمال كامراجو"
+  },
+  {
+   "name": "ساي تشاند"
+  },
+  {
+   "name": "أجاي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كارتيك فارما داندو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:17:17+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "215318",
-  "url": "https://www.netflix.com/sa/title/215318",
-  "type": "movie",
-  "title": {
-    "ar": "Ace Ventura: When Nature Calls",
-    "en": "Ace Ventura: When Nature Calls"
+ "platform": "NF",
+ "id": "215318",
+ "url": "https://www.netflix.com/sa/title/215318",
+ "type": "movie",
+ "title": {
+  "ar": "Ace Ventura: When Nature Calls",
+  "en": "Ace Ventura: When Nature Calls"
+ },
+ "description": {
+  "ar": "في منفاه الذي فرضه على نفسه بعد حادثة الراكون المأساوية، يعود \"إيس\" إلى عمله كمخبر حيوانات أليفة ليبحث عن حيوان مفقود وينزع فتيل حرب وشيكة.",
+  "en": "In self-imposed exile after a tragic raccoon-related accident, Ace returns to pet detecting to search for a missing animal and to help prevent a war."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVRZYyi5lHy9sGt3CYaMrG7xCgBjiAWTWD5DaTXeCa_DWAlfFqp8gFL2uA_OrDrg6Lj5IXuc-ee_7eWazXkT2S3_dm21_dW586jo.jpg?r=c19",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSoESrVEyDvuzlik04p5R9isVem92Kn-1-Hxaf6HzRJ8s_sLPId9LqiCgAKTdrJvJVBtvOc0ar73j6Aqt4a2Sj91AwumTCp_z-0q.jpg?r=c00",
+ "year": 1995,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جيم كاري"
   },
-  "description": {
-    "ar": "في منفاه الذي فرضه على نفسه بعد حادثة الراكون المأساوية، يعود \"إيس\" إلى عمله كمخبر حيوانات أليفة ليبحث عن حيوان مفقود وينزع فتيل حرب وشيكة.",
-    "en": "In self-imposed exile after a tragic raccoon-related accident, Ace returns to pet detecting to search for a missing animal and to help prevent a war."
+  {
+   "name": "إيان مكنيس"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVRZYyi5lHy9sGt3CYaMrG7xCgBjiAWTWD5DaTXeCa_DWAlfFqp8gFL2uA_OrDrg6Lj5IXuc-ee_7eWazXkT2S3_dm21_dW586jo.jpg?r=c19",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSoESrVEyDvuzlik04p5R9isVem92Kn-1-Hxaf6HzRJ8s_sLPId9LqiCgAKTdrJvJVBtvOc0ar73j6Aqt4a2Sj91AwumTCp_z-0q.jpg?r=c00",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جيم كاري"
-    },
-    {
-      "name": "إيان مكنيس"
-    },
-    {
-      "name": "سايمون كالو"
-    },
-    {
-      "name": "ماينارد إزياشي"
-    },
-    {
-      "name": "بوب غنتون"
-    },
-    {
-      "name": "صوفي أوكونيدو"
-    },
-    {
-      "name": "تومي دافيدسون"
-    },
-    {
-      "name": "أدوالي أكانويي أكباجي"
-    },
-    {
-      "name": "داني دانيلز"
-    },
-    {
-      "name": "سام فيليبس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:04:13+00:00"
+  {
+   "name": "سايمون كالو"
+  },
+  {
+   "name": "ماينارد إزياشي"
+  },
+  {
+   "name": "بوب غنتون"
+  },
+  {
+   "name": "صوفي أوكونيدو"
+  },
+  {
+   "name": "تومي دافيدسون"
+  },
+  {
+   "name": "أدوالي أكانويي أكباجي"
+  },
+  {
+   "name": "داني دانيلز"
+  },
+  {
+   "name": "سام فيليبس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ستيف أوديكيرك",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:25:49+00:00"
 }

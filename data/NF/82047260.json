@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "82047260",
-  "url": "https://www.netflix.com/sa/title/82047260",
-  "type": "movie",
-  "title": {
-    "ar": "مذبحة 2",
-    "en": "Vadh 2"
+ "platform": "NF",
+ "id": "82047260",
+ "url": "https://www.netflix.com/sa/title/82047260",
+ "type": "movie",
+ "title": {
+  "ar": "مذبحة 2",
+  "en": "Vadh 2"
+ },
+ "description": {
+  "ar": "تتكشف رابطة غير متوقعة بين حارس وسجينة مع وقوع جريمة في قلب السجن… حيث تتلاشى الحدود بين العدالة والأخلاق والخلاص.",
+  "en": "An unlikely bond between a guard and an inmate unravels amid a prison crime, blurring the lines between justice, morality and redemption."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABT_3dS2Mq5YvJo_VE6tJ7hxy_uSneNLAarrjf4HSCnKdNx3IY6ZICORQ6iOTgCJ6pBNw1D7n7pl4c862mzeNh9-TWU6K0l-JOaff.jpg?r=c36",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRg2KFvdhreUnQDx1RDNgE137s8NpIEi0XizulGT1NZRql8pUQ8e4Q-GxyqvNJ9iv-yUnVR1b-PczxDYg2ffzEUYozTfZMQO4qB2.jpg?r=429",
+ "year": 2026,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "سانجاي ميشرا"
   },
-  "description": {
-    "ar": "تتكشف رابطة غير متوقعة بين حارس وسجينة مع وقوع جريمة في قلب السجن… حيث تتلاشى الحدود بين العدالة والأخلاق والخلاص.",
-    "en": "An unlikely bond between a guard and an inmate unravels amid a prison crime, blurring the lines between justice, morality and redemption."
+  {
+   "name": "نينا غوبتا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABT_3dS2Mq5YvJo_VE6tJ7hxy_uSneNLAarrjf4HSCnKdNx3IY6ZICORQ6iOTgCJ6pBNw1D7n7pl4c862mzeNh9-TWU6K0l-JOaff.jpg?r=c36",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABT70tkEr5KJC23rVYFAnh2L2QBXsMDTDp52ICDCt72glSNdOvemi2ud_kDazlLGlGA4RZlXQe3qM_Jk4WJ0blb3vrE2BUpZHINW2.jpg?r=b5a",
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "سانجاي ميشرا"
-    },
-    {
-      "name": "نينا غوبتا"
-    },
-    {
-      "name": "كومود ميشرا"
-    },
-    {
-      "name": "أميت كيه سينغ"
-    },
-    {
-      "name": "شيلبا شوكلا"
-    },
-    {
-      "name": "أكشاي دوغرا"
-    },
-    {
-      "name": "يوغيتا بيهاني"
-    },
-    {
-      "name": "نديم خان"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:58:51+00:00"
+  {
+   "name": "كومود ميشرا"
+  },
+  {
+   "name": "أميت كيه سينغ"
+  },
+  {
+   "name": "شيلبا شوكلا"
+  },
+  {
+   "name": "أكشاي دوغرا"
+  },
+  {
+   "name": "يوغيتا بيهاني"
+  },
+  {
+   "name": "نديم خان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جاسبال سينغ ساندو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:20:41+00:00"
 }

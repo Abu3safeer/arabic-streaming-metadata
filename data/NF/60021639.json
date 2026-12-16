@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "60021639",
-  "url": "https://www.netflix.com/sa/title/60021639",
-  "type": "movie",
-  "title": {
-    "ar": "The Last Castle",
-    "en": "The Last Castle"
+ "platform": "NF",
+ "id": "60021639",
+ "url": "https://www.netflix.com/sa/title/60021639",
+ "type": "movie",
+ "title": {
+  "ar": "The Last Castle",
+  "en": "The Last Castle"
+ },
+ "description": {
+  "ar": "بعد إرساله إلى سجن عسكري بتهمة العصيان، يخوض بطل برتبة لواء صراع إرادات مع مأمور السجن العنيد.",
+  "en": "Sent to military prison for insubordination, a heroic lieutenant general engages in a battle of wills with the facility's hard-nosed warden."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVa26K6DMT82RNLQEJ6X4CK8U6vAHJavYuqeX4Zxp1JxjrKFS83vyojlhMTkMtljDW7WEWuuLoEMIGf8MtMaNUIUyh49_LGLtyE6.jpg?r=02e",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfqQkB4kQDreOCD4wBe6EqL_rDmLil97VgU8KkRjf3a1J2eJmhPug84iJCrrUaA97MA0OSpnngkxuMx2KPbVbfRpyiUcAd802HLw.jpg?r=1d7",
+ "year": 2001,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "روبرت ريدفورد"
   },
-  "description": {
-    "ar": "بعد إرساله إلى سجن عسكري بتهمة العصيان، يخوض بطل برتبة لواء صراع إرادات مع مأمور السجن العنيد.",
-    "en": "Sent to military prison for insubordination, a heroic lieutenant general engages in a battle of wills with the facility's hard-nosed warden."
+  {
+   "name": "جيمس غاندولفيني"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABVa26K6DMT82RNLQEJ6X4CK8U6vAHJavYuqeX4Zxp1JxjrKFS83vyojlhMTkMtljDW7WEWuuLoEMIGf8MtMaNUIUyh49_LGLtyE6.jpg?r=02e",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABfqQkB4kQDreOCD4wBe6EqL_rDmLil97VgU8KkRjf3a1J2eJmhPug84iJCrrUaA97MA0OSpnngkxuMx2KPbVbfRpyiUcAd802HLw.jpg?r=1d7",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "روبرت ريدفورد"
-    },
-    {
-      "name": "جيمس غاندولفيني"
-    },
-    {
-      "name": "مارك رافالو"
-    },
-    {
-      "name": "ديلروي ليندو"
-    },
-    {
-      "name": "كليفتون كولينز جونيور"
-    },
-    {
-      "name": "ستيف بيرتون"
-    },
-    {
-      "name": "برايان غودمان"
-    },
-    {
-      "name": "بول كالديرون"
-    },
-    {
-      "name": "فرانك ميليتاري"
-    },
-    {
-      "name": "مايكل إيربي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:05:37+00:00"
+  {
+   "name": "مارك رافالو"
+  },
+  {
+   "name": "ديلروي ليندو"
+  },
+  {
+   "name": "كليفتون كولينز جونيور"
+  },
+  {
+   "name": "ستيف بيرتون"
+  },
+  {
+   "name": "برايان غودمان"
+  },
+  {
+   "name": "بول كالديرون"
+  },
+  {
+   "name": "فرانك ميليتاري"
+  },
+  {
+   "name": "مايكل إيربي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "رود لوري",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:27:13+00:00"
 }

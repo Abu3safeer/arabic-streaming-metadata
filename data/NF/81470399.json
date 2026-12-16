@@ -1,31 +1,40 @@
 {
-  "platform": "NF",
-  "id": "81470399",
-  "url": "https://www.netflix.com/sa/title/81470399",
-  "type": "movie",
-  "title": {
-    "ar": "بانايوتيس باسكو: تقريبًا",
-    "en": "Panayotis Pascot: Almost"
+ "platform": "NF",
+ "id": "81470399",
+ "url": "https://www.netflix.com/sa/title/81470399",
+ "type": "movie",
+ "title": {
+  "ar": "بانايوتيس باسكو: تقريبًا",
+  "en": "Panayotis Pascot: Almost"
+ },
+ "description": {
+  "ar": "يتحدّث النجم التلفزيوني الفرنسي المحبوب \"بانايوتيس باسكو\" بصراحة عن حياته العاطفية ونشأته في هذا العرض الكوميدي الخاصّ المؤثّر والمثير للضحك.",
+  "en": "French television darling Panayotis Pascot opens up about his love life and upbringing in this hilarious and touching comedy special."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdanMwefqXaRUjsuBNdnOQj_ZgPixJG4E9dkY8-8fDQdAhFyKAg_3TIK-OUNZ3sYa8-EkxZgAdAtpBRF_LOEBPegq3MJ9aCEAf9-BZAQNR_U1VUyVX2yuDJhxhCkbsgfdwtcYw.jpg?r=139",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWZ61KeBgrbFguR4WN7ksSkDTqV7jBJAupMZ1y1DMbkhUUQ9ZulUofbYWo-tJxr3CT9NJLbOFfFFVgQpQdozE5Egkda5a9LEkrO_.jpg?r=41b",
+ "year": 2022,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "بانايوتيس باسكو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "بانايوتيس باسكو",
+   "job": "Director"
   },
-  "description": {
-    "ar": "يتحدّث النجم التلفزيوني الفرنسي المحبوب \"بانايوتيس باسكو\" بصراحة عن حياته العاطفية ونشأته في هذا العرض الكوميدي الخاصّ المؤثّر والمثير للضحك.",
-    "en": "French television darling Panayotis Pascot opens up about his love life and upbringing in this hilarious and touching comedy special."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdanMwefqXaRUjsuBNdnOQj_ZgPixJG4E9dkY8-8fDQdAhFyKAg_3TIK-OUNZ3sYa8-EkxZgAdAtpBRF_LOEBPegq3MJ9aCEAf9-BZAQNR_U1VUyVX2yuDJhxhCkbsgfdwtcYw.jpg?r=139",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWZ61KeBgrbFguR4WN7ksSkDTqV7jBJAupMZ1y1DMbkhUUQ9ZulUofbYWo-tJxr3CT9NJLbOFfFFVgQpQdozE5Egkda5a9LEkrO_.jpg?r=41b",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "بانايوتيس باسكو"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:06:31+00:00"
+  {
+   "name": "أديب الخالدي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:28:02+00:00"
 }

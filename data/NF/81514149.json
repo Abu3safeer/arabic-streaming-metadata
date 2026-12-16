@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81514149",
-  "url": "https://www.netflix.com/sa/title/81514149",
-  "type": "movie",
-  "title": {
-    "ar": "بطل أفلام الحركة",
-    "en": "An Action Hero"
+ "platform": "NF",
+ "id": "81514149",
+ "url": "https://www.netflix.com/sa/title/81514149",
+ "type": "movie",
+ "title": {
+  "ar": "بطل أفلام الحركة",
+  "en": "An Action Hero"
+ },
+ "description": {
+  "ar": "يُتّهم نجم سينمائي بارتكاب جريمة قتل، فتتحوّل حياته إلى إثارة حافلة بالحركة وغير عادية حين يهرب من البلاد ويطارده باستماتة سياسي متعطّش للانتقام.",
+  "en": "A murder accusation turns a movie star's own life into an eccentric action thriller as he flees the country, with a vengeful politician hot on his heels."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTIg7KyRP53sZtcFQYX-lu5Xy5W5Qt_gv-PQPFtfFBpcI9NdAduVY8z9-XGZECdqIfmillOAnxKgvZdKHl4OJBMhJoIoeqeqInkX.jpg?r=c79",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABS6ChI94XLd5A-KiHn6mPkkHwEvo4peqoIfJ0EGSe3YQngdl3dg9kabl1Tm7qPICuxNO7L8OvFTE2nM2ZyUexDPJjKOukY5bGZpF.jpg?r=043",
+ "year": 2022,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أيوشمان كورانا"
   },
-  "description": {
-    "ar": "يُتّهم نجم سينمائي بارتكاب جريمة قتل، فتتحوّل حياته إلى إثارة حافلة بالحركة وغير عادية حين يهرب من البلاد ويطارده باستماتة سياسي متعطّش للانتقام.",
-    "en": "A murder accusation turns a movie star's own life into an eccentric action thriller as he flees the country, with a vengeful politician hot on his heels."
+  {
+   "name": "جايديب أهلاوات"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTIg7KyRP53sZtcFQYX-lu5Xy5W5Qt_gv-PQPFtfFBpcI9NdAduVY8z9-XGZECdqIfmillOAnxKgvZdKHl4OJBMhJoIoeqeqInkX.jpg?r=c79",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABYAIQdYgiUCLNKXJvX7L_A7upnLQk5WEWX7g_xBLWh_XUEUAxWW5JlBELeIdEk4_K9w5U243UTxQWfR6AgHSB-D2-98B4oN-qGwK.jpg?r=7cf",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أيوشمان كورانا"
-    },
-    {
-      "name": "جايديب أهلاوات"
-    },
-    {
-      "name": "نيراج مادهاف"
-    },
-    {
-      "name": "هارش تشايا"
-    },
-    {
-      "name": "غوتام جوغليكار"
-    },
-    {
-      "name": "فاكار شيخ"
-    },
-    {
-      "name": "سوميت سينغ"
-    },
-    {
-      "name": "جيتيندرا هودا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:48:51+00:00"
+  {
+   "name": "نيراج مادهاف"
+  },
+  {
+   "name": "هارش تشايا"
+  },
+  {
+   "name": "غوتام جوغليكار"
+  },
+  {
+   "name": "فاكار شيخ"
+  },
+  {
+   "name": "سوميت سينغ"
+  },
+  {
+   "name": "جيتيندرا هودا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أنيرود آير",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:11:20+00:00"
 }

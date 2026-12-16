@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70117305",
-  "url": "https://www.netflix.com/sa/title/70117305",
-  "type": "movie",
-  "title": {
-    "ar": "Legion",
-    "en": "Legion"
+ "platform": "NF",
+ "id": "70117305",
+ "url": "https://www.netflix.com/sa/title/70117305",
+ "type": "movie",
+ "title": {
+  "ar": "Legion",
+  "en": "Legion"
+ },
+ "description": {
+  "ar": "في موقف شاحنات مروع، تتجلى معركة بين الخير والشر عندما يتعين على ملاك يهبط إلى عالم البشر حماية امرأة حُبلى وإنقاذها من بني جنسه.",
+  "en": "The battle between good and evil unfolds at an apocalyptic truck stop where a fallen angel must protect an expectant mother from his own kind."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSzteW_-yP9AYqZS1TF4mqO5JU1bbr6RxExniPkYLE6HmKrNpTMU0k4LtDQeiawaUeSM5ePIfkp8B-5m0T_HFQLE_mRHe0AadGeWxA7161N1EE5BxE_W_DRW-Y0CDuSREfkqfYgbQMoGFszApHEOqbzLvyYs5vNh2VvulAGjIobULN_TR_5QEfJ9ZpSimJ6682vmWmxD1Ud3eWbI-aQXc-PIyIwaONgNwhRhLE-4VKNxe2GpaE56D2rypKHWpToiZ26JYWpRfF57M66Jjiiw1BcLarKAWagAXoDo5XnWV4JfHRikqM1HgWIc1pWH81VqG8s8yiledo2Vq5c.jpg?r=0ce",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQ-1m3mOs7K1ngT1kv9XLiziI5KpLvScvfya4h2EkwSPgW8ll6bEHBZnjpBrNjkPGW5RUMyXN5XBrA-dJsXP7mNCUvXYuPO_KawH.jpg?r=db7",
+ "year": 2010,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "بول بيتاني"
   },
-  "description": {
-    "ar": "في موقف شاحنات مروع، تتجلى معركة بين الخير والشر عندما يتعين على ملاك يهبط إلى عالم البشر حماية امرأة حُبلى وإنقاذها من بني جنسه.",
-    "en": "The battle between good and evil unfolds at an apocalyptic truck stop where a fallen angel must protect an expectant mother from his own kind."
+  {
+   "name": "لوكاس بلاك"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSzteW_-yP9AYqZS1TF4mqO5JU1bbr6RxExniPkYLE6HmKrNpTMU0k4LtDQeiawaUeSM5ePIfkp8B-5m0T_HFQLE_mRHe0AadGeWxA7161N1EE5BxE_W_DRW-Y0CDuSREfkqfYgbQMoGFszApHEOqbzLvyYs5vNh2VvulAGjIobULN_TR_5QEfJ9ZpSimJ6682vmWmxD1Ud3eWbI-aQXc-PIyIwaONgNwhRhLE-4VKNxe2GpaE56D2rypKHWpToiZ26JYWpRfF57M66Jjiiw1BcLarKAWagAXoDo5XnWV4JfHRikqM1HgWIc1pWH81VqG8s8yiledo2Vq5c.jpg?r=0ce",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQ-1m3mOs7K1ngT1kv9XLiziI5KpLvScvfya4h2EkwSPgW8ll6bEHBZnjpBrNjkPGW5RUMyXN5XBrA-dJsXP7mNCUvXYuPO_KawH.jpg?r=db7",
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "بول بيتاني"
-    },
-    {
-      "name": "لوكاس بلاك"
-    },
-    {
-      "name": "تيريس جيبسون"
-    },
-    {
-      "name": "أدرياني باليكي"
-    },
-    {
-      "name": "تشارلز س. دوتون"
-    },
-    {
-      "name": "جون تيني"
-    },
-    {
-      "name": "كيفن دوراند"
-    },
-    {
-      "name": "ويلا هولاند"
-    },
-    {
-      "name": "كايت والش"
-    },
-    {
-      "name": "دنيس كويد"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:01:49+00:00"
+  {
+   "name": "تيريس جيبسون"
+  },
+  {
+   "name": "أدرياني باليكي"
+  },
+  {
+   "name": "تشارلز س. دوتون"
+  },
+  {
+   "name": "جون تيني"
+  },
+  {
+   "name": "كيفن دوراند"
+  },
+  {
+   "name": "ويلا هولاند"
+  },
+  {
+   "name": "كايت والش"
+  },
+  {
+   "name": "دنيس كويد"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سكوت ستيوارت",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:23:10+00:00"
 }

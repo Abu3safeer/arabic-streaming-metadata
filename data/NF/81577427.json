@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81577427",
-  "url": "https://www.netflix.com/sa/title/81577427",
-  "type": "movie",
-  "title": {
-    "ar": "مات كيلاو",
-    "en": "Mat Kilau"
+ "platform": "NF",
+ "id": "81577427",
+ "url": "https://www.netflix.com/sa/title/81577427",
+ "type": "movie",
+ "title": {
+  "ar": "مات كيلاو",
+  "en": "Mat Kilau"
+ },
+ "description": {
+  "ar": "بعد أن تغزو الجيوش البريطانية \"باهانغ\"، يقود محارب أسطوري شعبه في حرب عصابات لحماية وطنهم من تهديد الاستعمار.",
+  "en": "After British armies invade Pahang, a legendary warrior leads his people into guerilla warfare to protect their home from the threat of colonization."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABY-UzmIw1dRQv8vZeVr8KULrjk5CzZn1303PeHoZhRWfVgI9fjhA7RDOqTrJy751XpX-GiMzyKWQ_75Wv_Jy3cCjDHX6G7d22RLS.jpg?r=ec3",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABUAg_i_95HEy5909PVvOEXlah2zzgVv88WpJJjoVZHtfzm8LoR8oFldT1urrk9ye_Frozww7e7ndV9nPc1T9SyM3x5VGYqCVx4r3.jpg?r=b4e",
+ "year": 2022,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "آدي بوترا"
   },
-  "description": {
-    "ar": "بعد أن تغزو الجيوش البريطانية \"باهانغ\"، يقود محارب أسطوري شعبه في حرب عصابات لحماية وطنهم من تهديد الاستعمار.",
-    "en": "After British armies invade Pahang, a legendary warrior leads his people into guerilla warfare to protect their home from the threat of colonization."
+  {
+   "name": "بيتو كوشايري"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABY-UzmIw1dRQv8vZeVr8KULrjk5CzZn1303PeHoZhRWfVgI9fjhA7RDOqTrJy751XpX-GiMzyKWQ_75Wv_Jy3cCjDHX6G7d22RLS.jpg?r=ec3",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUOe4_Jo3tQDS4CUYmcShgPnKy1bVPOULhuq9Pt9e9E1Xy8zvov5xWpKt4SvtoPNwnvZclHSxTVTAw3ZFFauvYFaOkSD8Y9zmX9E.jpg?r=fd1",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "آدي بوترا"
-    },
-    {
-      "name": "بيتو كوشايري"
-    },
-    {
-      "name": "فتاح أمين"
-    },
-    {
-      "name": "جوهان أشاري"
-    },
-    {
-      "name": "علي كريمي"
-    },
-    {
-      "name": "يايان روهيان"
-    },
-    {
-      "name": "جوف أندريه فيارتس"
-    },
-    {
-      "name": "وان حنفي سو"
-    },
-    {
-      "name": "خير رحمن"
-    },
-    {
-      "name": "فريد أميرول"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:55:54+00:00"
+  {
+   "name": "فتاح أمين"
+  },
+  {
+   "name": "جوهان أشاري"
+  },
+  {
+   "name": "علي كريمي"
+  },
+  {
+   "name": "يايان روهيان"
+  },
+  {
+   "name": "جوف أندريه فيارتس"
+  },
+  {
+   "name": "وان حنفي سو"
+  },
+  {
+   "name": "خير رحمن"
+  },
+  {
+   "name": "فريد أميرول"
+  }
+ ],
+ "crew": [
+  {
+   "name": "شمسول يوسف",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:17:45+00:00"
 }

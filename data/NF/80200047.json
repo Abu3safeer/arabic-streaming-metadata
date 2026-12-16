@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "80200047",
-  "url": "https://www.netflix.com/sa/title/80200047",
-  "type": "movie",
-  "title": {
-    "ar": "The Boy Who Harnessed the Wind",
-    "en": "The Boy Who Harnessed the Wind"
+ "platform": "NF",
+ "id": "80200047",
+ "url": "https://www.netflix.com/sa/title/80200047",
+ "type": "movie",
+ "title": {
+  "ar": "The Boy Who Harnessed the Wind",
+  "en": "The Boy Who Harnessed the Wind"
+ },
+ "description": {
+  "ar": "يستلهم \"ويليام كامكوامبا\" البالغ 13 سنة فكرته من كتاب للعلوم، ويبني طاحونة رياح لينقذ قريته المالاوية من مجاعة في فيلم مستوحى من قصة حقيقية.",
+  "en": "Inspired by a science book, 13-year-old William Kamkwamba builds a wind turbine to save his Malawian village from famine. Based on a true story."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYsXQxlgqMyINQYT6L82gcfRahzzYaEz2EB8LwnyVdGkqW3wUZwRzcN0HOY8M8u8S1nzdvNbhl5AGgUhSYrcOzU44Lw7s81s_4OSB7JyV7hRxLT9M5Hk1st1aletPqjoTjh8cQ.jpg?r=738",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTDMCG-k0-Xk0g2EfGx2hi6rwT2tCRFIjb6FwcgDzyx8yMdsjKIvIRflwcTwaDiLDaHIrgNpHMdOSWnYbqPDjkdYrsD7YvLQgVss.jpg?r=551",
+ "year": 2019,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ماكسويل سيمبا"
   },
-  "description": {
-    "ar": "يستلهم \"ويليام كامكوامبا\" البالغ 13 سنة فكرته من كتاب للعلوم، ويبني طاحونة رياح لينقذ قريته المالاوية من مجاعة في فيلم مستوحى من قصة حقيقية.",
-    "en": "Inspired by a science book, 13-year-old William Kamkwamba builds a wind turbine to save his Malawian village from famine. Based on a true story."
+  {
+   "name": "شويتل أجيفور"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYsXQxlgqMyINQYT6L82gcfRahzzYaEz2EB8LwnyVdGkqW3wUZwRzcN0HOY8M8u8S1nzdvNbhl5AGgUhSYrcOzU44Lw7s81s_4OSB7JyV7hRxLT9M5Hk1st1aletPqjoTjh8cQ.jpg?r=738",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ماكسويل سيمبا"
-    },
-    {
-      "name": "شويتل أجيفور"
-    },
-    {
-      "name": "آيسا مايغا"
-    },
-    {
-      "name": "ليلي باندا"
-    },
-    {
-      "name": "ليموغانغ تسيبا"
-    },
-    {
-      "name": "فيلبرت فالازيكا"
-    },
-    {
-      "name": "جوزيف مارسيل"
-    },
-    {
-      "name": "نوما دوميزويني"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:45:31+00:00"
+  {
+   "name": "آيسا مايغا"
+  },
+  {
+   "name": "ليلي باندا"
+  },
+  {
+   "name": "ليموغانغ تسيبا"
+  },
+  {
+   "name": "فيلبرت فالازيكا"
+  },
+  {
+   "name": "جوزيف مارسيل"
+  },
+  {
+   "name": "نوما دوميزويني"
+  }
+ ],
+ "crew": [
+  {
+   "name": "شويتل أجيفور",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:07:54+00:00"
 }

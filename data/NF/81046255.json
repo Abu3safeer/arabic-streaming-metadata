@@ -1,37 +1,42 @@
 {
-  "platform": "NF",
-  "id": "81046255",
-  "url": "https://www.netflix.com/sa/title/81046255",
-  "type": "movie",
-  "title": {
-    "ar": "امرأة من نوع آخر",
-    "en": "Joy"
+ "platform": "NF",
+ "id": "81046255",
+ "url": "https://www.netflix.com/sa/title/81046255",
+ "type": "movie",
+ "title": {
+  "ar": "امرأة من نوع آخر",
+  "en": "Joy"
+ },
+ "description": {
+  "ar": "حين توشك بائعة هوًى نيجيريّة في \"النمسا\" على سداد ديونها، تقوم بتدريب مبتدئة متردّدة الخُطى، وتقييم مخاطر اتخاذ طريقة أسرع نحو نيل حرّيتها.",
+  "en": "Close to paying off her debts, a Nigerian sex worker in Austria coaches a reluctant novice, and assesses the risks of taking a faster path to freedom."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABf4SpDWFHGM9e_6ebMeg_g8J_7rai-OFh6rDeklXcAtZfHbTJpp6XSQ5HfLBibNEb_HoFT78YW2k9ekOrKvtGc4pipePATXiRrTgi49pe9ccqtIONYowNbjqkTNAm3OAvPphPQ.jpg?r=b29",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaHKN9jLxKyxmUSlapZiWdIjXiasGGIf823olQ3FWulImAIPGRIn5ivZxmQEp2inTdw_m6RzcAXI69vt5vgdvXBPkixlVSVzNwHi.jpg?r=58b",
+ "year": 2019,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أنووليكا ألفونسوس"
   },
-  "description": {
-    "ar": "حين توشك بائعة هوًى نيجيريّة في \"النمسا\" على سداد ديونها، تقوم بتدريب مبتدئة متردّدة الخُطى، وتقييم مخاطر اتخاذ طريقة أسرع نحو نيل حرّيتها.",
-    "en": "Close to paying off her debts, a Nigerian sex worker in Austria coaches a reluctant novice, and assesses the risks of taking a faster path to freedom."
+  {
+   "name": "مريم بريشيوس سانوسي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABf4SpDWFHGM9e_6ebMeg_g8J_7rai-OFh6rDeklXcAtZfHbTJpp6XSQ5HfLBibNEb_HoFT78YW2k9ekOrKvtGc4pipePATXiRrTgi49pe9ccqtIONYowNbjqkTNAm3OAvPphPQ.jpg?r=b29",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أنووليكا ألفونسوس"
-    },
-    {
-      "name": "مريم بريشيوس سانوسي"
-    },
-    {
-      "name": "أنجيلا إكليمي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:04:36+00:00"
+  {
+   "name": "أنجيلا إكليمي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سودابه مورتيزاي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:26:09+00:00"
 }

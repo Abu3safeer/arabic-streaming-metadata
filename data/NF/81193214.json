@@ -1,34 +1,39 @@
 {
-  "platform": "NF",
-  "id": "81193214",
-  "url": "https://www.netflix.com/sa/title/81193214",
-  "type": "movie",
-  "title": {
-    "ar": "فيلم فيوليت",
-    "en": "Violet Evergarden the Movie"
+ "platform": "NF",
+ "id": "81193214",
+ "url": "https://www.netflix.com/sa/title/81193214",
+ "type": "movie",
+ "title": {
+  "ar": "فيلم فيوليت",
+  "en": "Violet Evergarden the Movie"
+ },
+ "description": {
+  "ar": "فيما يتجاوز العالم حقبة الحرب وتُحدث تطوّرات التكنولوجيا تغييرات في حياتها، لا تزال \"فيوليت\" تأمل في اللقاء مجدّدًا بقائدها العسكري المفقود.",
+  "en": "As the world moves on from the war and technological advances bring changes to her life, Violet still hopes to see her lost commanding officer again."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUZkDOwxMyXbvjauG0EFDDvoVlIjT0wTmADjav5OdHJ9TcFk_5izPV3mlDrt27D32fBW9MnD-B6OPA67S2puICDpIagNMIXMCNPD.jpg?r=6bb",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZCw0B-GZ0LI4Xyl_s8BcBc-KcEz5h0vu-nn1b6NVmlb5lddKRuj-Pis_gM_Y9bpz7acObMrmwz0jb24me8KzkvDswKN76D-u1wB.jpg?r=ff5",
+ "year": 2020,
+ "genres": [
+  "أنيمي"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "يوي إيشيكاوا"
   },
-  "description": {
-    "ar": "فيما يتجاوز العالم حقبة الحرب وتُحدث تطوّرات التكنولوجيا تغييرات في حياتها، لا تزال \"فيوليت\" تأمل في اللقاء مجدّدًا بقائدها العسكري المفقود.",
-    "en": "As the world moves on from the war and technological advances bring changes to her life, Violet still hopes to see her lost commanding officer again."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUZkDOwxMyXbvjauG0EFDDvoVlIjT0wTmADjav5OdHJ9TcFk_5izPV3mlDrt27D32fBW9MnD-B6OPA67S2puICDpIagNMIXMCNPD.jpg?r=6bb",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZCw0B-GZ0LI4Xyl_s8BcBc-KcEz5h0vu-nn1b6NVmlb5lddKRuj-Pis_gM_Y9bpz7acObMrmwz0jb24me8KzkvDswKN76D-u1wB.jpg?r=ff5",
-  "year": null,
-  "genres": [
-    "أنيمي"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "يوي إيشيكاوا"
-    },
-    {
-      "name": "دايسكي ناميكاوا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:07:22+00:00"
+  {
+   "name": "دايسكي ناميكاوا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "تايتسي إيشيداتي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:28:57+00:00"
 }

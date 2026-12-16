@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "81046378",
-  "url": "https://www.netflix.com/sa/title/81046378",
-  "type": "movie",
-  "title": {
-    "ar": "القادم من حياتنا",
-    "en": "The Life Ahead"
+ "platform": "NF",
+ "id": "81046378",
+ "url": "https://www.netflix.com/sa/title/81046378",
+ "type": "movie",
+ "title": {
+  "ar": "القادم من حياتنا",
+  "en": "The Life Ahead"
+ },
+ "description": {
+  "ar": "تُدير سيّدة ناجية من المحرقة دارًا للرعاية، وتكوّن صداقة غير مُتوقّعة مع فتًى مشرّد ممّن قست عليهم الحياة حين تأويه بعد سرقته لها.",
+  "en": "A Holocaust survivor running a daycare business forms an unlikely friendship with a bitter street kid when she takes him in after he robs her."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABX0L0YCZEGUr2nKIpAqSOOG1k86lnvOIa_NXa7n9cIrvrug8YGwdhGMhvmAeL4hfIxoGLDMZ3ggW7OcWY-PXzCHcBfgzlVIBWg1MoG3N8IhHUFGJYmteW-9yUJSqHqv1wPDXmg.jpg?r=0ec",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWHvwMeQ3Z2Otx_oTHNjxK-An93kmzWz7SeNNmDLpYgGZ3KvanUbyob0WLG7u-H1MyqCStQHH2OFp9FQD243hVegyuU3YE854JY2.jpg?r=16a",
+ "year": 2020,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "صوفيا لورين"
   },
-  "description": {
-    "ar": "تُدير سيّدة ناجية من المحرقة دارًا للرعاية، وتكوّن صداقة غير مُتوقّعة مع فتًى مشرّد ممّن قست عليهم الحياة حين تأويه بعد سرقته لها.",
-    "en": "A Holocaust survivor running a daycare business forms an unlikely friendship with a bitter street kid when she takes him in after he robs her."
+  {
+   "name": "إبراهيما غاي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABX0L0YCZEGUr2nKIpAqSOOG1k86lnvOIa_NXa7n9cIrvrug8YGwdhGMhvmAeL4hfIxoGLDMZ3ggW7OcWY-PXzCHcBfgzlVIBWg1MoG3N8IhHUFGJYmteW-9yUJSqHqv1wPDXmg.jpg?r=0ec",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "صوفيا لورين"
-    },
-    {
-      "name": "إبراهيما غاي"
-    },
-    {
-      "name": "ريناتو كاربينتيري"
-    },
-    {
-      "name": "دييغو إيوسيف بيرفو"
-    },
-    {
-      "name": "روسي ماسيميليانو"
-    },
-    {
-      "name": "أبريل زامورا"
-    },
-    {
-      "name": "بابك كريمي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:02:39+00:00"
+  {
+   "name": "ريناتو كاربينتيري"
+  },
+  {
+   "name": "دييغو إيوسيف بيرفو"
+  },
+  {
+   "name": "روسي ماسيميليانو"
+  },
+  {
+   "name": "أبريل زامورا"
+  },
+  {
+   "name": "بابك كريمي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "إدواردو بونتي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:24:01+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70117294",
-  "url": "https://www.netflix.com/sa/title/70117294",
-  "type": "movie",
-  "title": {
-    "ar": "Takers",
-    "en": "Takers"
+ "platform": "NF",
+ "id": "70117294",
+ "url": "https://www.netflix.com/sa/title/70117294",
+ "type": "movie",
+ "title": {
+  "ar": "Takers",
+  "en": "Takers"
+ },
+ "description": {
+  "ar": "يحضّر فريق من نخبة سارقي المصارف لعملية سطو جريئة بعد أن يقنعهم شريك سابق باستهداف سيّارة مصفّحة قد تحوي على أكبر غنيمة لهم على الإطلاق.",
+  "en": "An elite crew of bank robbers sets up a daring heist after a former associate persuades them to target an armored car that could be their biggest score."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABX_dtwjx_6AIrTmGH9jvk_BRHrp87k0WyNT390XfHI1m1FXJWOKWHMCg4Ytiz41CGuziTdjkJfnSkkbySq9NuvrgVfDP7iNEhhDw.jpg?r=905",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABW4ntxd016YJIsREU_h1I3jdQc8NSPfQPeKStBWfy_0u5M-GSdJbCeMf7neWJtuWPU98RngGk_kLvGbZM_YX8jsQClEzvD32LDQp.jpg?r=9f7",
+ "year": 2010,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "مات ديلون"
   },
-  "description": {
-    "ar": "يحضّر فريق من نخبة سارقي المصارف لعملية سطو جريئة بعد أن يقنعهم شريك سابق باستهداف سيّارة مصفّحة قد تحوي على أكبر غنيمة لهم على الإطلاق.",
-    "en": "An elite crew of bank robbers sets up a daring heist after a former associate persuades them to target an armored car that could be their biggest score."
+  {
+   "name": "بول ووكر"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABX_dtwjx_6AIrTmGH9jvk_BRHrp87k0WyNT390XfHI1m1FXJWOKWHMCg4Ytiz41CGuziTdjkJfnSkkbySq9NuvrgVfDP7iNEhhDw.jpg?r=905",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABWBcOQKBbK1-yE7-JkgEoSEs10Vo6_A10ryL5Hygcy2aTsmHTyC8Kk5JvYjHgVoSjHKKiOMShQEiGp3ERsepW8fpPbW9d2ThHUqB.jpg?r=55f",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "مات ديلون"
-    },
-    {
-      "name": "بول ووكر"
-    },
-    {
-      "name": "كريس براون"
-    },
-    {
-      "name": "إدريس إلبا"
-    },
-    {
-      "name": "جي هيرنانديز"
-    },
-    {
-      "name": "هايدن كرستنسين"
-    },
-    {
-      "name": "مايكل إيلي"
-    },
-    {
-      "name": "تي آي"
-    },
-    {
-      "name": "ماريان جان بابتيست"
-    },
-    {
-      "name": "زوي سالدانا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:59:49+00:00"
+  {
+   "name": "كريس براون"
+  },
+  {
+   "name": "إدريس إلبا"
+  },
+  {
+   "name": "جي هيرنانديز"
+  },
+  {
+   "name": "هايدن كرستنسين"
+  },
+  {
+   "name": "مايكل إيلي"
+  },
+  {
+   "name": "تي آي"
+  },
+  {
+   "name": "ماريان جان بابتيست"
+  },
+  {
+   "name": "زوي سالدانا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جون لوسنهاب",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:21:40+00:00"
 }

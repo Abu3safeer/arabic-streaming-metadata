@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "60021525",
-  "url": "https://www.netflix.com/sa/title/60021525",
-  "type": "movie",
-  "title": {
-    "ar": "رغبات القلب",
-    "en": "Dil Chahta Hai"
+ "platform": "NF",
+ "id": "60021525",
+ "url": "https://www.netflix.com/sa/title/60021525",
+ "type": "movie",
+ "title": {
+  "ar": "رغبات القلب",
+  "en": "Dil Chahta Hai"
+ },
+ "description": {
+  "ar": "يُنهي أصدقاء الطفولة المقرّبون \"أكاش\" و\"سمير\" و\"سيدارث\" المرحلة الجامعية وهم على ثقة تامة بأن لا شيء سيفرّق بينهم... حتى وقوعهم في الحب.",
+  "en": "Inseparable childhood friends Akash, Sameer and Siddharth are just out of college. Nothing comes between them — until they each fall in love."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTAShueeJxBSj5kP55o3gt4Vigj3mPJ_49XSrIwM_VITuYuY3S64VlQYKUzeFHgjZ4FloWV-JwavCF2YY4flxMa4vvsEawhGD569.jpg?r=dc7",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABb9-Sxjz83mP7rai7JQ0DBqt38eF8oyyt6bgNX0PEKe8PW8d_6bhJuaJdj0Za2abArWa8NVEU4ZRee-CXziQ9-7GkmzPZq6xsPx6.jpg?r=05d",
+ "year": 2001,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "عامر خان"
   },
-  "description": {
-    "ar": "يُنهي أصدقاء الطفولة المقرّبون \"أكاش\" و\"سمير\" و\"سيدارث\" المرحلة الجامعية وهم على ثقة تامة بأن لا شيء سيفرّق بينهم... حتى وقوعهم في الحب.",
-    "en": "Inseparable childhood friends Akash, Sameer and Siddharth are just out of college. Nothing comes between them — until they each fall in love."
+  {
+   "name": "سيف علي خان"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTAShueeJxBSj5kP55o3gt4Vigj3mPJ_49XSrIwM_VITuYuY3S64VlQYKUzeFHgjZ4FloWV-JwavCF2YY4flxMa4vvsEawhGD569.jpg?r=dc7",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABb9-Sxjz83mP7rai7JQ0DBqt38eF8oyyt6bgNX0PEKe8PW8d_6bhJuaJdj0Za2abArWa8NVEU4ZRee-CXziQ9-7GkmzPZq6xsPx6.jpg?r=05d",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "عامر خان"
-    },
-    {
-      "name": "سيف علي خان"
-    },
-    {
-      "name": "أكشاي خانا"
-    },
-    {
-      "name": "بريتي زينتا"
-    },
-    {
-      "name": "سونالي كولكارني"
-    },
-    {
-      "name": "ديمبل كاباديا"
-    },
-    {
-      "name": "أيوب خان"
-    },
-    {
-      "name": "راجات كابور"
-    },
-    {
-      "name": "سوهاسيني مولاي"
-    },
-    {
-      "name": "أحمد خان"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:03:37+00:00"
+  {
+   "name": "أكشاي خانا"
+  },
+  {
+   "name": "بريتي زينتا"
+  },
+  {
+   "name": "سونالي كولكارني"
+  },
+  {
+   "name": "ديمبل كاباديا"
+  },
+  {
+   "name": "أيوب خان"
+  },
+  {
+   "name": "راجات كابور"
+  },
+  {
+   "name": "سوهاسيني مولاي"
+  },
+  {
+   "name": "أحمد خان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فرهان أكتر",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:25:03+00:00"
 }

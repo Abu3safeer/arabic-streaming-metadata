@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81386963",
-  "url": "https://www.netflix.com/sa/title/81386963",
-  "type": "movie",
-  "title": {
-    "ar": "سيّد اليين واليانغ: حلم الخلود",
-    "en": "The Yin-Yang Master: Dream Of Eternity"
+ "platform": "NF",
+ "id": "81386963",
+ "url": "https://www.netflix.com/sa/title/81386963",
+ "type": "movie",
+ "title": {
+  "ar": "سيّد اليين واليانغ: حلم الخلود",
+  "en": "The Yin-Yang Master: Dream Of Eternity"
+ },
+ "description": {
+  "ar": "حين يعود ثعبان شيطاني إلى الحياة، يتحتّم على أسياد \"اليين واليانغ\" حلّ لغز جريمة قتل وحماية عالمهم من مؤامرة دنيئة داخل البلاط الملكي.",
+  "en": "When a demonic serpent reawakens, the Yin-Yang Masters must solve a murder mystery and protect their realms from a dark conspiracy at the royal court."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSwyFdrMLm1P_2tj4D5tl08FIFBl1Lt8jkf7ANmNxPq9uI-qEBhhfDwr2ZdZNz84UUq4NkzONfXyTN2j9boRmnSS2lyFwMRzxa5EpIRO3iTE5Aus1zwDOtmoXz1dr77Pez18XQ.jpg?r=5c5",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTOmXK4CF5CSOdB3-9coNqTd6Vqk7q9JINgOSS7f0AT-wTgAI_yhAeEFd9KImUPCsb8gY1tfP4o9cSFg9g31A-vhN3wj0QCeHKmy.jpg?r=f9e",
+ "year": 2021,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "مارك تشاو"
   },
-  "description": {
-    "ar": "حين يعود ثعبان شيطاني إلى الحياة، يتحتّم على أسياد \"اليين واليانغ\" حلّ لغز جريمة قتل وحماية عالمهم من مؤامرة دنيئة داخل البلاط الملكي.",
-    "en": "When a demonic serpent reawakens, the Yin-Yang Masters must solve a murder mystery and protect their realms from a dark conspiracy at the royal court."
+  {
+   "name": "دينغ لون"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSwyFdrMLm1P_2tj4D5tl08FIFBl1Lt8jkf7ANmNxPq9uI-qEBhhfDwr2ZdZNz84UUq4NkzONfXyTN2j9boRmnSS2lyFwMRzxa5EpIRO3iTE5Aus1zwDOtmoXz1dr77Pez18XQ.jpg?r=5c5",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABY1S9zxQSev8nHM6AB9xPdUzPhANnwNMPbFh05LTCQebvsdbOhEkXwPmVdxqf7aUhpXtz2gka6Q6P5UH8g_mratJdUMdGx6z7Web.jpg?r=cc1",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "مارك تشاو"
-    },
-    {
-      "name": "دينغ لون"
-    },
-    {
-      "name": "وانغ زيوين"
-    },
-    {
-      "name": "جيسي لي"
-    },
-    {
-      "name": "وانغ ديو"
-    },
-    {
-      "name": "سون تشينجون"
-    },
-    {
-      "name": "شو كايتشينغ"
-    },
-    {
-      "name": "جاسبر"
-    },
-    {
-      "name": "جو شياووين"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:01:56+00:00"
+  {
+   "name": "وانغ زيوين"
+  },
+  {
+   "name": "جيسي لي"
+  },
+  {
+   "name": "وانغ ديو"
+  },
+  {
+   "name": "سون تشينجون"
+  },
+  {
+   "name": "شو كايتشينغ"
+  },
+  {
+   "name": "جاسبر"
+  },
+  {
+   "name": "جو شياووين"
+  }
+ ],
+ "crew": [
+  {
+   "name": "غوو جينغمينغ",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:23:25+00:00"
 }

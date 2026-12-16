@@ -11,15 +11,46 @@
   "ar": "It’s time to get moving and grooving with Bebefinn as he explores the wide world around him through music and easy-to-follow dances!",
   "en": "It’s time to get moving and grooving with Bebefinn as he explores the wide world around him through music and easy-to-follow dances!"
  },
- "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABYQBlR2aVJIDwL3GHASPpwNe7stpA_fNLaKP3-6GhNeEO96dVtjVcy2597nhQu90hqfX2AWeSUoFDNSTSk0qrHbp8kJdnTrb1JPQ.jpg?r=5e5",
- "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABYQBlR2aVJIDwL3GHASPpwNe7stpA_fNLaKP3-6GhNeEO96dVtjVcy2597nhQu90hqfX2AWeSUoFDNSTSk0qrHbp8kJdnTrb1JPQ.jpg?r=5e5",
+ "poster": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABYQBlR2aVJIDwL3GHASPpwNe7stpA_fNLaKP3-6GhNeEO96dVtjVcy2597nhQu90hqfX2AWeSUoFDNSTSk0qrHbp8kJdnTrb1JPQ.jpg?r=5e5",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABYQBlR2aVJIDwL3GHASPpwNe7stpA_fNLaKP3-6GhNeEO96dVtjVcy2597nhQu90hqfX2AWeSUoFDNSTSk0qrHbp8kJdnTrb1JPQ.jpg?r=5e5",
  "year": 2024,
  "genres": [
   "أطفال"
  ],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 2,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "81944182",
+   "title": "Bebefinn Dance Time",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "81944183",
+     "title": "Bebefinn Song / Baby Shark / Baby Dino / Walking Walking",
+     "description": "Let's all dance along to \"Bebefinn Song,\" \"Baby Shark,\" \"Baby Dino\" and \"Walking Walking\"!",
+     "thumbnail": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABdeh3zTMBXI6WGwt6AH-yNNcd4jljPxAy9eaZjYpgNu-_s7ZUatMDIvSD0hMxs2CHfJGyogEzX53OWFZhZl8_b4-3JbkmNMWw1Vzd7k5Sr2QprIT_ydVgKMP.jpg?r=81d",
+     "url": "https://www.netflix.com/watch/81944183",
+     "duration_sec": 637,
+     "air_date": "2024-11-03",
+     "lang": "en"
+    },
+    {
+     "number": 2,
+     "id": "81944184",
+     "title": "Good Morning Song / Bebefinn Yes Papa / Rainbow Unicorn / Pirate Brody",
+     "description": "Let's all dance along to \"Good Morning Song,\" \"Bebefinn Yes Papa,\" \"Rainbow Unicorn\" and \"Pirate Brody\"!",
+     "thumbnail": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABe5hyrec2z10YudRiOpO15DA2cP_nf6BGQpB8ytOv3ffV-wops1ubuJt45lHKYPJjEB8vt0qTF4w9KZnsLtZC8aQ7tNCTHlZ4Rw4bKPG79hGqiAZe4o20Hpx.jpg?r=051",
+     "url": "https://www.netflix.com/watch/81944184",
+     "duration_sec": 620,
+     "air_date": "2024-11-03",
+     "lang": "en"
+    }
+   ],
+   "lang": "en"
+  }
+ ],
  "cast": [
   {
    "name": "Selina Weismann"
@@ -54,5 +85,5 @@
  ],
  "crew": [],
  "source": "netflix-web+graphql",
- "fetched_at": "2026-12-15T13:29:29+00:00"
+ "fetched_at": "2026-12-16T17:00:19+00:00"
 }

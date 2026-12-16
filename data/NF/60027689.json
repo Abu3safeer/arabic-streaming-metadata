@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "60027689",
-  "url": "https://www.netflix.com/sa/title/60027689",
-  "type": "movie",
-  "title": {
-    "ar": "Daddy Day Care",
-    "en": "Daddy Day Care"
+ "platform": "NF",
+ "id": "60027689",
+ "url": "https://www.netflix.com/sa/title/60027689",
+ "type": "movie",
+ "title": {
+  "ar": "Daddy Day Care",
+  "en": "Daddy Day Care"
+ },
+ "description": {
+  "ar": "بعدما يخسر أب وظيفته ويلازم المنزل، ينتهز الفرصة ويشرع في تأسيس حضانة ويدعو إليها وجوهًا جديدة من الصغار… وجميع أنواع الحيل.",
+  "en": "After losing his job, a stay-at-home dad jumps at the chance to start a day care center, inviting new kids and all kinds of shenanigans into his home."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTMNiBEr1Ukwa4JUpOmt55p-UvTPPCCBHPFbrWrEh_weB3WkBHKh9pNZTqrfQlR_qBVUl8gUgf0Ix-yWulrFT8fJqeJok-iiEvUy.jpg?r=b78",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRMTAmMAsX2-bA2dyrmdJBMyKFQd3M9nvo_SuSy4zlrEClI66cKWyR-cwxqpI-zjgUMlDB0LDtmGwqs2BAvSOMm66esU3_64nI6v.jpg?r=76a",
+ "year": 2003,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "إيدي ميرفي"
   },
-  "description": {
-    "ar": "بعدما يخسر أب وظيفته ويلازم المنزل، ينتهز الفرصة ويشرع في تأسيس حضانة ويدعو إليها وجوهًا جديدة من الصغار… وجميع أنواع الحيل.",
-    "en": "After losing his job, a stay-at-home dad jumps at the chance to start a day care center, inviting new kids and all kinds of shenanigans into his home."
+  {
+   "name": "جيف غارلين"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTMNiBEr1Ukwa4JUpOmt55p-UvTPPCCBHPFbrWrEh_weB3WkBHKh9pNZTqrfQlR_qBVUl8gUgf0Ix-yWulrFT8fJqeJok-iiEvUy.jpg?r=b78",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRMTAmMAsX2-bA2dyrmdJBMyKFQd3M9nvo_SuSy4zlrEClI66cKWyR-cwxqpI-zjgUMlDB0LDtmGwqs2BAvSOMm66esU3_64nI6v.jpg?r=76a",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "إيدي ميرفي"
-    },
-    {
-      "name": "جيف غارلين"
-    },
-    {
-      "name": "ستيف زان"
-    },
-    {
-      "name": "ريجينا كينغ"
-    },
-    {
-      "name": "أنجيليكا هيوستن"
-    },
-    {
-      "name": "كيفن نيلون"
-    },
-    {
-      "name": "جوناثان كاتز"
-    },
-    {
-      "name": "سيوبهان فالون هوان"
-    },
-    {
-      "name": "ليسا إدلستين"
-    },
-    {
-      "name": "لاسي تشابيرت"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:33:43+00:00"
+  {
+   "name": "ستيف زان"
+  },
+  {
+   "name": "ريجينا كينغ"
+  },
+  {
+   "name": "أنجيليكا هيوستن"
+  },
+  {
+   "name": "كيفن نيلون"
+  },
+  {
+   "name": "جوناثان كاتز"
+  },
+  {
+   "name": "سيوبهان فالون هوان"
+  },
+  {
+   "name": "ليسا إدلستين"
+  },
+  {
+   "name": "لاسي تشابيرت"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ستيف كار",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:54:49+00:00"
 }

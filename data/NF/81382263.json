@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81382263",
-  "url": "https://www.netflix.com/sa/title/81382263",
-  "type": "movie",
-  "title": {
-    "ar": "كل ثلاثاء وجمعة",
-    "en": "Tuesdays & Fridays"
+ "platform": "NF",
+ "id": "81382263",
+ "url": "https://www.netflix.com/sa/title/81382263",
+ "type": "movie",
+ "title": {
+  "ar": "كل ثلاثاء وجمعة",
+  "en": "Tuesdays & Fridays"
+ },
+ "description": {
+  "ar": "لتجنّب عبء الالتزام بعلاقة جادّة، تتّفق محامية شابّة وكاتب على أن يكونا حبيبين لمدّة يومين في الأسبوع فقط... فهل تتعقّد الأمور بينهما؟",
+  "en": "To avoid the burden of commitment, a young lawyer and a writer agree to be romantic partners only two days a week. That won’t get complicated — right?"
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABX26qE2IQEcibQeXeMvbmp3uCxVmAqAqW3uDCpifW-3bIo9TWPQYvjXnf5aXa3MdYnpVOiDgcejGjp_dS9Rk0ka6cU0K3kaV4E0c.jpg?r=561",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABcQZXXvEJwn3buUFPt8WPRXKWn4kL1-syX5YHkk_DkWi__bPirqObGw31_EMPzV6zl8k-kwbaHJ9h9MqsTT3d0svhRFtlIE-_MEk.jpg?r=7cc",
+ "year": 2021,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أنمول تاكيريا ديلون"
   },
-  "description": {
-    "ar": "لتجنّب عبء الالتزام بعلاقة جادّة، تتّفق محامية شابّة وكاتب على أن يكونا حبيبين لمدّة يومين في الأسبوع فقط... فهل تتعقّد الأمور بينهما؟",
-    "en": "To avoid the burden of commitment, a young lawyer and a writer agree to be romantic partners only two days a week. That won’t get complicated — right?"
+  {
+   "name": "جاتاليكا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABX26qE2IQEcibQeXeMvbmp3uCxVmAqAqW3uDCpifW-3bIo9TWPQYvjXnf5aXa3MdYnpVOiDgcejGjp_dS9Rk0ka6cU0K3kaV4E0c.jpg?r=561",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABcQZXXvEJwn3buUFPt8WPRXKWn4kL1-syX5YHkk_DkWi__bPirqObGw31_EMPzV6zl8k-kwbaHJ9h9MqsTT3d0svhRFtlIE-_MEk.jpg?r=7cc",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أنمول تاكيريا ديلون"
-    },
-    {
-      "name": "جاتاليكا"
-    },
-    {
-      "name": "نيكي واليا"
-    },
-    {
-      "name": "كاميني خانا"
-    },
-    {
-      "name": "زوا موراني"
-    },
-    {
-      "name": "نيان شوكلا"
-    },
-    {
-      "name": "إيكلافي كاشياب"
-    },
-    {
-      "name": "ريم شيخ"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:40:55+00:00"
+  {
+   "name": "نيكي واليا"
+  },
+  {
+   "name": "كاميني خانا"
+  },
+  {
+   "name": "زوا موراني"
+  },
+  {
+   "name": "نيان شوكلا"
+  },
+  {
+   "name": "إيكلافي كاشياب"
+  },
+  {
+   "name": "ريم شيخ"
+  }
+ ],
+ "crew": [
+  {
+   "name": "تارانفير سينغ",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:02:41+00:00"
 }

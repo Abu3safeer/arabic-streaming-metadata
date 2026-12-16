@@ -1,52 +1,57 @@
 {
-  "platform": "NF",
-  "id": "81602987",
-  "url": "https://www.netflix.com/sa/title/81602987",
-  "type": "movie",
-  "title": {
-    "ar": "كبار السن الخارقون",
-    "en": "Super Senior Heroes"
+ "platform": "NF",
+ "id": "81602987",
+ "url": "https://www.netflix.com/sa/title/81602987",
+ "type": "movie",
+ "title": {
+  "ar": "كبار السن الخارقون",
+  "en": "Super Senior Heroes"
+ },
+ "description": {
+  "ar": "لإثارة إعجاب حفيده، يشكّل أرمل كبير في السنّ رابطة أبطال خارقين مزيفة مع أصدقائه… ولكن بشكل غير متوقّع، يتعيّن عليهم التصرّف حين تقع المشاكل.",
+  "en": "To impress his grandson, a widower forms a pretend superhero league with his friends, but they must unexpectedly take real action when trouble arises."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTF-5VoyhEY7-Aw4vVAgH_B4QuLB9LE9GbArw6aFLIQoBBwBK_dbGVGiTgLDRafIWjjIjn94xxlbrXBM5MbWC4Tw2piHYesCyMUw.jpg?r=ca9",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZKDTLXYv3DYL-n8iqxqCNgqr_5Jlr9zk3ZH6eoVFtcu3c5qkLllUkfypQScVBYzdpkehEpRcvZ1l9Mi1cbK8vfvFngizKFicLLj.jpg?r=339",
+ "year": 2020,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "بهاغيراج"
   },
-  "description": {
-    "ar": "لإثارة إعجاب حفيده، يشكّل أرمل كبير في السنّ رابطة أبطال خارقين مزيفة مع أصدقائه… ولكن بشكل غير متوقّع، يتعيّن عليهم التصرّف حين تقع المشاكل.",
-    "en": "To impress his grandson, a widower forms a pretend superhero league with his friends, but they must unexpectedly take real action when trouble arises."
+  {
+   "name": "امبيكا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTF-5VoyhEY7-Aw4vVAgH_B4QuLB9LE9GbArw6aFLIQoBBwBK_dbGVGiTgLDRafIWjjIjn94xxlbrXBM5MbWC4Tw2piHYesCyMUw.jpg?r=ca9",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZKDTLXYv3DYL-n8iqxqCNgqr_5Jlr9zk3ZH6eoVFtcu3c5qkLllUkfypQScVBYzdpkehEpRcvZ1l9Mi1cbK8vfvFngizKFicLLj.jpg?r=339",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "بهاغيراج"
-    },
-    {
-      "name": "امبيكا"
-    },
-    {
-      "name": "مانوبالا"
-    },
-    {
-      "name": "آر بانديراجان"
-    },
-    {
-      "name": "تشيني جايانث"
-    },
-    {
-      "name": "لاليت أديتيا"
-    },
-    {
-      "name": "أنيشا"
-    },
-    {
-      "name": "أمروتا شرينيفاسان"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:55:52+00:00"
+  {
+   "name": "مانوبالا"
+  },
+  {
+   "name": "آر بانديراجان"
+  },
+  {
+   "name": "تشيني جايانث"
+  },
+  {
+   "name": "لاليت أديتيا"
+  },
+  {
+   "name": "أنيشا"
+  },
+  {
+   "name": "أمروتا شرينيفاسان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كارتيك كومار",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:17:40+00:00"
 }

@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81248748",
-  "url": "https://www.netflix.com/sa/title/81248748",
-  "type": "movie",
-  "title": {
-    "ar": "طيور الحب",
-    "en": "The Lovebirds"
+ "platform": "NF",
+ "id": "81248748",
+ "url": "https://www.netflix.com/sa/title/81248748",
+ "type": "movie",
+ "title": {
+  "ar": "طيور الحب",
+  "en": "The Lovebirds"
+ },
+ "description": {
+  "ar": "حين يتورّط حبيبان على وشك الانفصال في جريمة قتل، يجدان نفسيهما في سباق محموم للعثور على الجاني وإثبات براءتهما.",
+  "en": "When a couple in the fast lane to splitsville accidentally careens into a murder, they take off on a wild race to find the killer and clear their names."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQlng-mXlnfNQjx1zjLTR9Izyd4RCbnZ7Eo8nzz1yX7IH2_qJV_b59sKPKkHeWeYheZEGSQJAWinAUp9lRrJOMe2qcbugabN4-WUV-H2U25FY0YQRoXM9qXEyhKcS5a5v8Jy1A.jpg?r=2f4",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZUvPTtzeViWyPrz8eGADZhV9-9vNBUJcDTICUhgIWVK2Hk8IT5VWeRJEYCgFp9DcPujHcrEQohLayCZhZ3DvfbriCdNLe7ck8jZ.jpg?r=371",
+ "year": 2020,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "إيسا راي"
   },
-  "description": {
-    "ar": "حين يتورّط حبيبان على وشك الانفصال في جريمة قتل، يجدان نفسيهما في سباق محموم للعثور على الجاني وإثبات براءتهما.",
-    "en": "When a couple in the fast lane to splitsville accidentally careens into a murder, they take off on a wild race to find the killer and clear their names."
+  {
+   "name": "كوميل نانجياني"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQlng-mXlnfNQjx1zjLTR9Izyd4RCbnZ7Eo8nzz1yX7IH2_qJV_b59sKPKkHeWeYheZEGSQJAWinAUp9lRrJOMe2qcbugabN4-WUV-H2U25FY0YQRoXM9qXEyhKcS5a5v8Jy1A.jpg?r=2f4",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "إيسا راي"
-    },
-    {
-      "name": "كوميل نانجياني"
-    },
-    {
-      "name": "بول سباركس"
-    },
-    {
-      "name": "آنا كامب"
-    },
-    {
-      "name": "كايل بورنهايمر"
-    },
-    {
-      "name": "نيكولاس إكس بارسونس"
-    },
-    {
-      "name": "أندرين وارد هاموند"
-    },
-    {
-      "name": "كاثرين كوهين"
-    },
-    {
-      "name": "باري روثبارت"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:35:17+00:00"
+  {
+   "name": "بول سباركس"
+  },
+  {
+   "name": "آنا كامب"
+  },
+  {
+   "name": "كايل بورنهايمر"
+  },
+  {
+   "name": "نيكولاس إكس بارسونس"
+  },
+  {
+   "name": "أندرين وارد هاموند"
+  },
+  {
+   "name": "كاثرين كوهين"
+  },
+  {
+   "name": "باري روثبارت"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مايكل شوالتر",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:56:26+00:00"
 }

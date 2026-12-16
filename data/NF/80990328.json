@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80990328",
-  "url": "https://www.netflix.com/sa/title/80990328",
-  "type": "movie",
-  "title": {
-    "ar": "قربان العاصفة",
-    "en": "Offering to the Storm"
+ "platform": "NF",
+ "id": "80990328",
+ "url": "https://www.netflix.com/sa/title/80990328",
+ "type": "movie",
+ "title": {
+  "ar": "قربان العاصفة",
+  "en": "Offering to the Storm"
+ },
+ "description": {
+  "ar": "تحقّق \"أمايا\" في حالات وفاة مثيرة للشكوك لأطفال رضّع وطقوس مروّعة، فيما يتعرّض جميع من حولها لخطر مُحدِق في الجزء الثالث من \"ثلاثية بازتان\".",
+  "en": "Amaia investigates several suspicious infant deaths and horrific rituals. Meanwhile, people around her risk grave danger. Part 3 in the Baztan Trilogy."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaQm5A5bngsuJSB1Fj5GA4p1J8tmfeDokXVVMQKUnY-N-XJerTJ4iTjtAwrtYTV-_1D3-QzV5nh_L2-HzcjGmVNWc3mor4Hvu9SRBvvW7MhcIYxOiuyq42AEE9bCAs_HLh1dpg.jpg?r=ba7",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbF635s7UH9uJ_ivn8O5Q8HfC4soYpNGYm5y68brFmq8AZZ8xbW5CSuWDFuRNdv6dHPmFjWZb1GMr-5CZkAs8Yn2RA7b5mw4rKIK.jpg?r=720",
+ "year": 2020,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "مارتا إتورا"
   },
-  "description": {
-    "ar": "تحقّق \"أمايا\" في حالات وفاة مثيرة للشكوك لأطفال رضّع وطقوس مروّعة، فيما يتعرّض جميع من حولها لخطر مُحدِق في الجزء الثالث من \"ثلاثية بازتان\".",
-    "en": "Amaia investigates several suspicious infant deaths and horrific rituals. Meanwhile, people around her risk grave danger. Part 3 in the Baztan Trilogy."
+  {
+   "name": "ليوناردو سباراغليا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaQm5A5bngsuJSB1Fj5GA4p1J8tmfeDokXVVMQKUnY-N-XJerTJ4iTjtAwrtYTV-_1D3-QzV5nh_L2-HzcjGmVNWc3mor4Hvu9SRBvvW7MhcIYxOiuyq42AEE9bCAs_HLh1dpg.jpg?r=ba7",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "مارتا إتورا"
-    },
-    {
-      "name": "ليوناردو سباراغليا"
-    },
-    {
-      "name": "كارلوس ليبرادو \"نيني\""
-    },
-    {
-      "name": "فرانسيسك أوريّا"
-    },
-    {
-      "name": "إمانول أرياس"
-    },
-    {
-      "name": "ألفارو سيرفانتيس"
-    },
-    {
-      "name": "إتزيار ايزبورو"
-    },
-    {
-      "name": "بن نورثوفر"
-    },
-    {
-      "name": "مارتا لارالي"
-    },
-    {
-      "name": "أليسيا سانشيز"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:03:49+00:00"
+  {
+   "name": "كارلوس ليبرادو \"نيني\""
+  },
+  {
+   "name": "فرانسيسك أوريّا"
+  },
+  {
+   "name": "إمانول أرياس"
+  },
+  {
+   "name": "ألفارو سيرفانتيس"
+  },
+  {
+   "name": "إتزيار ايزبورو"
+  },
+  {
+   "name": "بن نورثوفر"
+  },
+  {
+   "name": "مارتا لارالي"
+  },
+  {
+   "name": "أليسيا سانشيز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فرناندو غونزاليس مولينا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:25:18+00:00"
 }

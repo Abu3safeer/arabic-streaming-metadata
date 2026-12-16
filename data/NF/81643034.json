@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81643034",
-  "url": "https://www.netflix.com/sa/title/81643034",
-  "type": "movie",
-  "title": {
-    "ar": "مسدس ريتا",
-    "en": "Revolver Rita"
+ "platform": "NF",
+ "id": "81643034",
+ "url": "https://www.netflix.com/sa/title/81643034",
+ "type": "movie",
+ "title": {
+  "ar": "مسدس ريتا",
+  "en": "Revolver Rita"
+ },
+ "description": {
+  "ar": "عندما يلقى زعيم عصابة محلي سيئ السمعة حتفه داخل منزلها، تجد هذه السيّدة نفسها مضطرة لحماية عائلتها من ابنه العنيف، وعناصر شرطة فاسدين، ومنافسين خطرين يسعون للانتقام.",
+  "en": "When a notorious local gangster dies in her home, a woman must protect her family from his vicious son, corrupt cops and dangerous rivals."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTtalL1uj4MsagbzsR92G41qMOj2iPEOsqJwGavhn66a3ttb4hCDZiiBjaeVXxgX9HZdXqAwsxNzfSOqijhpzEkKq2mJalUfsmGE.jpg?r=8a3",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZC_C6VoNjdeS6m4MzJtVQWJUTzeJO5w3emCsMxqg-9S0bHYOOI1TEqHFZIp1S4u5ktacSicD2dOq8M7pBDk39PFVs_GWUsJQc37.jpg?r=527",
+ "year": 2025,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كيرتي سوريش"
   },
-  "description": {
-    "ar": "عندما يلقى زعيم عصابة محلي سيئ السمعة حتفه داخل منزلها، تجد هذه السيّدة نفسها مضطرة لحماية عائلتها من ابنه العنيف، وعناصر شرطة فاسدين، ومنافسين خطرين يسعون للانتقام.",
-    "en": "When a notorious local gangster dies in her home, a woman must protect her family from his vicious son, corrupt cops and dangerous rivals."
+  {
+   "name": "راديكا سارات كومار"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTtalL1uj4MsagbzsR92G41qMOj2iPEOsqJwGavhn66a3ttb4hCDZiiBjaeVXxgX9HZdXqAwsxNzfSOqijhpzEkKq2mJalUfsmGE.jpg?r=8a3",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQakm9lcJtR0ddlxCFSTgXtqj6JeiOIs7CCO_dkXkTzUFo3bZJF310o36JWE6zqlwhEBahszNXhTKAc0jfhfcAc_b8zbISvF3l7h.jpg?r=24e",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كيرتي سوريش"
-    },
-    {
-      "name": "راديكا سارات كومار"
-    },
-    {
-      "name": "سوبر سوباريان"
-    },
-    {
-      "name": "سونيل"
-    },
-    {
-      "name": "أجاي غوش"
-    },
-    {
-      "name": "ريدن كينغسلي"
-    },
-    {
-      "name": "جون فيجاي"
-    },
-    {
-      "name": "كاليان ماستر"
-    },
-    {
-      "name": "سوريش تشاكرافارتي"
-    },
-    {
-      "name": "كاتيرفان"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:32:41+00:00"
+  {
+   "name": "سوبر سوباريان"
+  },
+  {
+   "name": "سونيل"
+  },
+  {
+   "name": "أجاي غوش"
+  },
+  {
+   "name": "ريدن كينغسلي"
+  },
+  {
+   "name": "جون فيجاي"
+  },
+  {
+   "name": "كاليان ماستر"
+  },
+  {
+   "name": "سوريش تشاكرافارتي"
+  },
+  {
+   "name": "كاتيرفان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جاي كيه تشاندرو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:53:36+00:00"
 }

@@ -1,55 +1,60 @@
 {
-  "platform": "NF",
-  "id": "81476453",
-  "url": "https://www.netflix.com/sa/title/81476453",
-  "type": "movie",
-  "title": {
-    "ar": "صعود ودوي وثورة",
-    "en": "RRR (Hindi)"
+ "platform": "NF",
+ "id": "81476453",
+ "url": "https://www.netflix.com/sa/title/81476453",
+ "type": "movie",
+ "title": {
+  "ar": "صعود ودوي وثورة",
+  "en": "RRR (Hindi)"
+ },
+ "description": {
+  "ar": "خلال ملحمة بطولية تدور أحداثها في \"الهند\" قبل الاستقلال، يواجه محارب شجاع في مهمّة خطرة شرطيًّا لا يعرف الرحمة يعمل مع القوّات البريطانية.",
+  "en": "A fearless warrior on a perilous mission comes face to face with a steely cop serving British forces in this epic saga set in pre-independent India."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTyQq9kQyGp6LDx7gwe1E4ESctnpYIq-Z4VwZOWuRGrOI94MenXULu96jcBSYUWUAPZmf6mSPHVMhTmcMwgYe87PXbyS5O2ieiz4.jpg?r=5df",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZqSp-gbeyhIwDzEMP_PqHZbI52W_snlDbMnUegrLzNgJ0XorYngyo294xKedACxQ6_-QrHHacsubjOz6xCWnu3eXnbaCH6uRHIB.jpg?r=b35",
+ "year": 2022,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "إن تي آر"
   },
-  "description": {
-    "ar": "خلال ملحمة بطولية تدور أحداثها في \"الهند\" قبل الاستقلال، يواجه محارب شجاع في مهمّة خطرة شرطيًّا لا يعرف الرحمة يعمل مع القوّات البريطانية.",
-    "en": "A fearless warrior on a perilous mission comes face to face with a steely cop serving British forces in this epic saga set in pre-independent India."
+  {
+   "name": "رام شاران"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABTyQq9kQyGp6LDx7gwe1E4ESctnpYIq-Z4VwZOWuRGrOI94MenXULu96jcBSYUWUAPZmf6mSPHVMhTmcMwgYe87PXbyS5O2ieiz4.jpg?r=5df",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZ67bD7Z80COy2lxgoBOrSFzf1rlkCGzgkZSSxspD-B5qHew29hyZpirdS0M5cE9486IZ6QGMmi-0g8wa6mZNDjOZ1xi1olCnhFZ.jpg?r=5f1",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "إن تي آر"
-    },
-    {
-      "name": "رام شاران"
-    },
-    {
-      "name": "أجاي ديفغان"
-    },
-    {
-      "name": "عليا بهات"
-    },
-    {
-      "name": "شريا ساران"
-    },
-    {
-      "name": "ساموثيراكاني"
-    },
-    {
-      "name": "راي ستيفنسون"
-    },
-    {
-      "name": "أليسن دودي"
-    },
-    {
-      "name": "أوليفيا موريس"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:38:42+00:00"
+  {
+   "name": "أجاي ديفغان"
+  },
+  {
+   "name": "عليا بهات"
+  },
+  {
+   "name": "شريا ساران"
+  },
+  {
+   "name": "ساموثيراكاني"
+  },
+  {
+   "name": "راي ستيفنسون"
+  },
+  {
+   "name": "أليسن دودي"
+  },
+  {
+   "name": "أوليفيا موريس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "إس إس راجامولي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:00:11+00:00"
 }

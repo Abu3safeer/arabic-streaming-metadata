@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "81551307",
-  "url": "https://www.netflix.com/sa/title/81551307",
-  "type": "movie",
-  "title": {
-    "ar": "Waltair Veerayya",
-    "en": "Waltair Veerayya"
+ "platform": "NF",
+ "id": "81551307",
+ "url": "https://www.netflix.com/sa/title/81551307",
+ "type": "movie",
+ "title": {
+  "ar": "Waltair Veerayya",
+  "en": "Waltair Veerayya"
+ },
+ "description": {
+  "ar": "يلجأ ضابط شرطة إلى \"والتر فيرايا\"، الصياد صعب المراس صاحب سلسلة انتصارات سيئة السمعة، للمساعدة في محاولة يائسة للقبض على مجرم مطلوب هارب.",
+  "en": "Desperate to nab a wanted criminal on the run, a cop turns to the formidable Waltair Veerayya, a fisherman with a notorious streak, for help."
+ },
+ "poster": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZLkADOyHACcczc_EDyY-FfI6nryIG1-H6Wkc5y3hdZKxJjoqEtLjSHIiJJtjtClxvrOTM4L7YA9VG1cq7BzNV2QLbyMEPxd-z66.jpg?r=636",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcK9xdlDziMW4De5l95cuFpcSXe8sRsUnd4BUxDe2LmgV8LTkdusr-IrkvZj5Lr8oTpNprGI2qS4s3F7nZZL_a7OewBmdChh9wg9.jpg?r=7b5",
+ "year": 2023,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "شيرانجيفي"
   },
-  "description": {
-    "ar": "يلجأ ضابط شرطة إلى \"والتر فيرايا\"، الصياد صعب المراس صاحب سلسلة انتصارات سيئة السمعة، للمساعدة في محاولة يائسة للقبض على مجرم مطلوب هارب.",
-    "en": "Desperate to nab a wanted criminal on the run, a cop turns to the formidable Waltair Veerayya, a fisherman with a notorious streak, for help."
+  {
+   "name": "رافي تيجا"
   },
-  "poster": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZLkADOyHACcczc_EDyY-FfI6nryIG1-H6Wkc5y3hdZKxJjoqEtLjSHIiJJtjtClxvrOTM4L7YA9VG1cq7BzNV2QLbyMEPxd-z66.jpg?r=636",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABTafDYeJA30mMkfTSENUMFV_BeszEW3GIOmhXMa8_likH6LsLBuNuwff6KizeQFNOtzRINOGRx4-pZ0xJ_mAHENWaSobGF455SyH.jpg?r=4e1",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "شيرانجيفي"
-    },
-    {
-      "name": "رافي تيجا"
-    },
-    {
-      "name": "براكاش راج"
-    },
-    {
-      "name": "شروتي هاسان"
-    },
-    {
-      "name": "بوبي سيمها"
-    },
-    {
-      "name": "راجيندرا براساد"
-    },
-    {
-      "name": "فينيلا كيشور"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:53:32+00:00"
+  {
+   "name": "براكاش راج"
+  },
+  {
+   "name": "شروتي هاسان"
+  },
+  {
+   "name": "بوبي سيمها"
+  },
+  {
+   "name": "راجيندرا براساد"
+  },
+  {
+   "name": "فينيلا كيشور"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كيه إس رافيندرا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:15:51+00:00"
 }

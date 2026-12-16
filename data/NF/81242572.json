@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "81242572",
-  "url": "https://www.netflix.com/sa/title/81242572",
-  "type": "movie",
-  "title": {
-    "ar": "Nikamma",
-    "en": "Nikamma"
+ "platform": "NF",
+ "id": "81242572",
+ "url": "https://www.netflix.com/sa/title/81242572",
+ "type": "movie",
+ "title": {
+  "ar": "Nikamma",
+  "en": "Nikamma"
+ },
+ "description": {
+  "ar": "يصارع رجل متكاسل ومستهتر للانسجام مع زوجة أخيه المثابرة… إلى أن يتعيّن عليهما اتّخاذ موقف واحد والقتال ضدّ عدوّ مشترك.",
+  "en": "A lazy slacker struggles to get along with his diligent sister-in-law — until they must step up and fight together against a common enemy."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABf_4EBoBcmiAFal4nntauKRscwHzNsuhGf8vLEYc96gV9eD_wLcLAuXXeoKGSUzBdDrT5OC8i3X74NPaQAC-KlctgHpCWHHqGuDu.jpg?r=e9b",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRM9o-s-bXjHUSXVSvP_19hZEbw0WE9SAi36_pJY5xbzNQ6DCCmMo4kS9oyIjyVqbgCxTZ0nTUOhNFvWPVmnhYHKjBjvbUQToskQ.jpg?r=7bb",
+ "year": 2022,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أبهيمانيو داساني"
   },
-  "description": {
-    "ar": "يصارع رجل متكاسل ومستهتر للانسجام مع زوجة أخيه المثابرة… إلى أن يتعيّن عليهما اتّخاذ موقف واحد والقتال ضدّ عدوّ مشترك.",
-    "en": "A lazy slacker struggles to get along with his diligent sister-in-law — until they must step up and fight together against a common enemy."
+  {
+   "name": "شيلبا شيتي"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABf_4EBoBcmiAFal4nntauKRscwHzNsuhGf8vLEYc96gV9eD_wLcLAuXXeoKGSUzBdDrT5OC8i3X74NPaQAC-KlctgHpCWHHqGuDu.jpg?r=e9b",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABbenYL-SP5bJFaB4R8_kyaCUnYpfrCkObdDVjjkfiXHTd7Gb1WUsVbma8mu4MuV5QuZdL687euiS2k-KfmFbjYcPK1Lq77M0BzxI.jpg?r=6c0",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أبهيمانيو داساني"
-    },
-    {
-      "name": "شيلبا شيتي"
-    },
-    {
-      "name": "شيرلي سيتيا"
-    },
-    {
-      "name": "أبهيمانيو سينغ"
-    },
-    {
-      "name": "سمير سوني"
-    },
-    {
-      "name": "ساشين خيديكار"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:04:23+00:00"
+  {
+   "name": "شيرلي سيتيا"
+  },
+  {
+   "name": "أبهيمانيو سينغ"
+  },
+  {
+   "name": "سمير سوني"
+  },
+  {
+   "name": "ساشين خيديكار"
+  }
+ ],
+ "crew": [
+  {
+   "name": "صابر خان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:25:56+00:00"
 }

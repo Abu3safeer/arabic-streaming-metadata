@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81758878",
-  "url": "https://www.netflix.com/sa/title/81758878",
-  "type": "movie",
-  "title": {
-    "ar": "كيفن هارت: جائزة مارك توين للفكاهة الأمريكية من مركز كينيدي",
-    "en": "Kevin Hart: The Kennedy Center Mark Twain Prize for American Humor"
+ "platform": "NF",
+ "id": "81758878",
+ "url": "https://www.netflix.com/sa/title/81758878",
+ "type": "movie",
+ "title": {
+  "ar": "كيفن هارت: جائزة مارك توين للفكاهة الأمريكية من مركز كينيدي",
+  "en": "Kevin Hart: The Kennedy Center Mark Twain Prize for American Humor"
+ },
+ "description": {
+  "ar": "يجتمع ألمع نجوم الكوميديا لتكريم \"كيفن هارت\" والتهكم عليه أثناء تسلّمه جائزة \"مارك توين للفكاهة الأمريكية\" في حفل مؤثر ومضحك.",
+  "en": "Comedy's biggest stars gather to honor — and roast — Kevin Hart as he accepts the Mark Twain Prize for American Humor in a heartfelt, hilarious ceremony."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQnJlNEQZejBCdjBPgGTr8SRhkEUxGverUtVz10ysPfNeHoLusWubLOjd2bwdMrb5ZzkMBHPehS3Hldf_0ULGRA7DdFAcM1rWJDP1mnXAaUMTRyAt1DeOOwuW-bN0_6j8KYJCA.jpg?r=4c0",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaPnWYu4EQnBZQgbfBqqKv92r5uhiLFqDi3BuB-QJkMheju1qLmcXPZeF28lNcF14tDhIRXJrCqn-4yOHmMuNTzzppXXI4yIQNU8.jpg?r=6af",
+ "year": 2024,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كيفن هارت"
   },
-  "description": {
-    "ar": "يجتمع ألمع نجوم الكوميديا لتكريم \"كيفن هارت\" والتهكم عليه أثناء تسلّمه جائزة \"مارك توين للفكاهة الأمريكية\" في حفل مؤثر ومضحك.",
-    "en": "Comedy's biggest stars gather to honor — and roast — Kevin Hart as he accepts the Mark Twain Prize for American Humor in a heartfelt, hilarious ceremony."
+  {
+   "name": "جيري ساينفيلد"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQnJlNEQZejBCdjBPgGTr8SRhkEUxGverUtVz10ysPfNeHoLusWubLOjd2bwdMrb5ZzkMBHPehS3Hldf_0ULGRA7DdFAcM1rWJDP1mnXAaUMTRyAt1DeOOwuW-bN0_6j8KYJCA.jpg?r=4c0",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABaPnWYu4EQnBZQgbfBqqKv92r5uhiLFqDi3BuB-QJkMheju1qLmcXPZeF28lNcF14tDhIRXJrCqn-4yOHmMuNTzzppXXI4yIQNU8.jpg?r=6af",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كيفن هارت"
-    },
-    {
-      "name": "جيري ساينفيلد"
-    },
-    {
-      "name": "ديف تشابيل"
-    },
-    {
-      "name": "كريس روك"
-    },
-    {
-      "name": "تيفاني هاديش"
-    },
-    {
-      "name": "جاي بي سموف"
-    },
-    {
-      "name": "نيك كانون"
-    },
-    {
-      "name": "تشيلسي هاندلر"
-    },
-    {
-      "name": "جيمي فالون"
-    },
-    {
-      "name": "ريجينا هول"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:58:10+00:00"
+  {
+   "name": "ديف تشابيل"
+  },
+  {
+   "name": "كريس روك"
+  },
+  {
+   "name": "تيفاني هاديش"
+  },
+  {
+   "name": "جاي بي سموف"
+  },
+  {
+   "name": "نيك كانون"
+  },
+  {
+   "name": "تشيلسي هاندلر"
+  },
+  {
+   "name": "جيمي فالون"
+  },
+  {
+   "name": "ريجينا هول"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ماركوس رابوي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:20:03+00:00"
 }

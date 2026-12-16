@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "81610329",
-  "url": "https://www.netflix.com/sa/title/81610329",
-  "type": "movie",
-  "title": {
-    "ar": "إلى كل مكان",
-    "en": "All the Places"
+ "platform": "NF",
+ "id": "81610329",
+ "url": "https://www.netflix.com/sa/title/81610329",
+ "type": "movie",
+ "title": {
+  "ar": "إلى كل مكان",
+  "en": "All the Places"
+ },
+ "description": {
+  "ar": "شقيق وشقيقته لم يرَ أحدهما الآخر منذ خمسة عشر عامًا… ولكن حين يجمعهما حلم الطفولة في رحلة برّية بالدراجة النارية عبر أنحاء \"المكسيك\"، تتوطّد علاقتهما.",
+  "en": "Two siblings who haven't seen each other in 15 years mend their relationship while fulfilling a childhood dream: a motorcycle road trip through Mexico."
+ },
+ "poster": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQKE0z0R9-5dqHreZeXZqeqSv_5Zcpgw-6mcaPGJRd25L56v39Ogz_79Dj2_c3rntaBxcYzL2JSRRvLXcnV3qV8mTmoFzYwEgvQrRYwwKFfosH2UXTRrhQzhGyAIU8O7aVjd_A.jpg?r=19a",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbhG9g54jGsKqysyMLcGKFOAoD3gDgjWANS4UkczXsyrkSOc4No5oLoyGVWjPknmUl7to-6WbeMd9radXJrQbnQyM7rf9RPDeJjP.jpg?r=df8",
+ "year": 2023,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ماوريسيو أوكمان"
   },
-  "description": {
-    "ar": "شقيق وشقيقته لم يرَ أحدهما الآخر منذ خمسة عشر عامًا… ولكن حين يجمعهما حلم الطفولة في رحلة برّية بالدراجة النارية عبر أنحاء \"المكسيك\"، تتوطّد علاقتهما.",
-    "en": "Two siblings who haven't seen each other in 15 years mend their relationship while fulfilling a childhood dream: a motorcycle road trip through Mexico."
+  {
+   "name": "آنا سيراديا"
   },
-  "poster": "https://occ-0-2186-2164.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQKE0z0R9-5dqHreZeXZqeqSv_5Zcpgw-6mcaPGJRd25L56v39Ogz_79Dj2_c3rntaBxcYzL2JSRRvLXcnV3qV8mTmoFzYwEgvQrRYwwKFfosH2UXTRrhQzhGyAIU8O7aVjd_A.jpg?r=19a",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbhG9g54jGsKqysyMLcGKFOAoD3gDgjWANS4UkczXsyrkSOc4No5oLoyGVWjPknmUl7to-6WbeMd9radXJrQbnQyM7rf9RPDeJjP.jpg?r=df8",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ماوريسيو أوكمان"
-    },
-    {
-      "name": "آنا سيراديا"
-    },
-    {
-      "name": "ديفيد تشوكارو"
-    },
-    {
-      "name": "ديانا بوفيو"
-    },
-    {
-      "name": "إيران كاستيو"
-    },
-    {
-      "name": "آنا كلوديا تالانكون"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:43:27+00:00"
+  {
+   "name": "ديفيد تشوكارو"
+  },
+  {
+   "name": "ديانا بوفيو"
+  },
+  {
+   "name": "إيران كاستيو"
+  },
+  {
+   "name": "آنا كلوديا تالانكون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "بيتيبول يبارا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:05:40+00:00"
 }

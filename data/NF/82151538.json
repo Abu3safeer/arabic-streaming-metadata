@@ -11,15 +11,57 @@
   "ar": "Baby Shark and Daddy Shark are superheroes! They use their skills, tools and teamwork to protect the town from the evil villain, Thief Baby Shark.",
   "en": "Baby Shark and Daddy Shark are superheroes! They use their skills, tools and teamwork to protect the town from the evil villain, Thief Baby Shark."
  },
- "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUB4TAk-b1fmWa8XTNtMKuhmxw8PfAbliN3ogDR8qEFbY71TEwXBqXj6iy6k5eT_l5Px3cUJ7ollkpQSGCZQ883f8Nc36ggGrjzV.jpg?r=158",
- "backdrop": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUB4TAk-b1fmWa8XTNtMKuhmxw8PfAbliN3ogDR8qEFbY71TEwXBqXj6iy6k5eT_l5Px3cUJ7ollkpQSGCZQ883f8Nc36ggGrjzV.jpg?r=158",
+ "poster": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUB4TAk-b1fmWa8XTNtMKuhmxw8PfAbliN3ogDR8qEFbY71TEwXBqXj6iy6k5eT_l5Px3cUJ7ollkpQSGCZQ883f8Nc36ggGrjzV.jpg?r=158",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUB4TAk-b1fmWa8XTNtMKuhmxw8PfAbliN3ogDR8qEFbY71TEwXBqXj6iy6k5eT_l5Px3cUJ7ollkpQSGCZQ883f8Nc36ggGrjzV.jpg?r=158",
  "year": 2025,
  "genres": [
   "أطفال"
  ],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 3,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "82151549",
+   "title": "Superhero Baby Shark",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "82151553",
+     "title": "Ah! It’s a Giant Monster!",
+     "description": "Thief Baby Shark drinks a growth potion and starts stomping through town, but Superhero Shark uses his firefighter powers to save the day!",
+     "thumbnail": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABeVn-47zHtksUuz-zbryeI6kRc9yWSaRK6uXE5MXDXAd4VVwJc3fCwQm2AMs6KFFeC3wjm5zhiXnsTYzuDM8AUYA2Nqk1CL-5b1otsXvGzP4EWsVF_Bn0QB-.jpg?r=832",
+     "url": "https://www.netflix.com/watch/82151553",
+     "duration_sec": 565,
+     "air_date": "2025-10-19",
+     "lang": "en"
+    },
+    {
+     "number": 2,
+     "id": "82151554",
+     "title": "Fight the Nasty Germ Monster!",
+     "description": "The Hero Family transforms into brilliant scientists to stop a germ army that's invading the village, rescue their friends and clean up the ocean!",
+     "thumbnail": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABcM6NbLE0I8DjYi1_x5rJrldo2ObtGlBWpokNlddTRt1EZjFoVGJTK2X7NVhFX71AF39SS7c2bx8nwUpq9S4N-rvteYXivlYyqxT6tFhuP30_yx_8CuV9gXW.jpg?r=81c",
+     "url": "https://www.netflix.com/watch/82151554",
+     "duration_sec": 597,
+     "air_date": "2025-10-19",
+     "lang": "en"
+    },
+    {
+     "number": 3,
+     "id": "82151555",
+     "title": "Who Took Grandma Shark Away?",
+     "description": "When Thief Baby Shark kidnaps Grandma Shark, Baby Shark and Daddy Shark turn into policemen to rescue her and bring the villain to justice.",
+     "thumbnail": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABQcABSi1k4RU2f_4KklHVslY6DYLHnXzXEzmLZEKbvpNYjbu-XZX4qqrD6Y8etZ6tyBCpmmtAVGov1mM72o_mLzHwMnVmZ-r96PJZL-9zztHn2SwD1QS6cF0.jpg?r=79d",
+     "url": "https://www.netflix.com/watch/82151555",
+     "duration_sec": 588,
+     "air_date": "2025-10-19",
+     "lang": "en"
+    }
+   ],
+   "lang": "en"
+  }
+ ],
  "cast": [
   {
    "name": "Kang Eun-ae"
@@ -33,5 +75,5 @@
  ],
  "crew": [],
  "source": "netflix-web+graphql",
- "fetched_at": "2026-12-15T13:29:27+00:00"
+ "fetched_at": "2026-12-16T17:00:09+00:00"
 }

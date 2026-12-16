@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81242571",
-  "url": "https://www.netflix.com/sa/title/81242571",
-  "type": "movie",
-  "title": {
-    "ar": "فتاة المدينة",
-    "en": "Pagglait"
+ "platform": "NF",
+ "id": "81242571",
+ "url": "https://www.netflix.com/sa/title/81242571",
+ "type": "movie",
+ "title": {
+  "ar": "فتاة المدينة",
+  "en": "Pagglait"
+ },
+ "description": {
+  "ar": "تتخبّط شابّة أصبحت أرملة بعد زواجها بفترة قصيرة وسط عدم قدرتها على الشعور بالحزن، وأقاربها غريبي الأطوار، واكتشاف مروّع عن زوجها المتوفّى.",
+  "en": "Widowed soon after marriage, a young woman grapples with an inability to grieve, quirky relatives and a startling discovery about her late husband."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdW12Ub4OQoYSCFfTf1aAeKxk2OI1Km6GnGUMiEZJMLmU1CU_lFjtw5FhXBI1VJXogiHNzN9hupyaJIHPWKNPDbtdYzYkXp8t1DLoJQv0K8LzMS_pAsGEWB6w4xEZ-9YLWwTxw.jpg?r=70d",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABR_8-f1u1wIQUkrrZ3OYb1SI3R6MyDZnGsNu9lVnZAzwXbQuMNYlqsCC9-H_jV4qR7zlZGSYqp8RtmYmvOkPIza1mJbpglkQSeTy.jpg?r=e8e",
+ "year": 2021,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "سانيا مالهوترا"
   },
-  "description": {
-    "ar": "تتخبّط شابّة أصبحت أرملة بعد زواجها بفترة قصيرة وسط عدم قدرتها على الشعور بالحزن، وأقاربها غريبي الأطوار، واكتشاف مروّع عن زوجها المتوفّى.",
-    "en": "Widowed soon after marriage, a young woman grapples with an inability to grieve, quirky relatives and a startling discovery about her late husband."
+  {
+   "name": "ساياني غوبتا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABdW12Ub4OQoYSCFfTf1aAeKxk2OI1Km6GnGUMiEZJMLmU1CU_lFjtw5FhXBI1VJXogiHNzN9hupyaJIHPWKNPDbtdYzYkXp8t1DLoJQv0K8LzMS_pAsGEWB6w4xEZ-9YLWwTxw.jpg?r=70d",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "سانيا مالهوترا"
-    },
-    {
-      "name": "ساياني غوبتا"
-    },
-    {
-      "name": "أشوتوش رانا"
-    },
-    {
-      "name": "راغوبير ياداف"
-    },
-    {
-      "name": "شوتي شارما"
-    },
-    {
-      "name": "شيبا تشادها"
-    },
-    {
-      "name": "ناتاشا راستوغي"
-    },
-    {
-      "name": "راجيش تايلانغ"
-    },
-    {
-      "name": "ميغنا مالك"
-    },
-    {
-      "name": "جميل خان"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:04:24+00:00"
+  {
+   "name": "أشوتوش رانا"
+  },
+  {
+   "name": "راغوبير ياداف"
+  },
+  {
+   "name": "شوتي شارما"
+  },
+  {
+   "name": "شيبا تشادها"
+  },
+  {
+   "name": "ناتاشا راستوغي"
+  },
+  {
+   "name": "راجيش تايلانغ"
+  },
+  {
+   "name": "ميغنا مالك"
+  },
+  {
+   "name": "جميل خان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أوميش بيست",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:26:00+00:00"
 }

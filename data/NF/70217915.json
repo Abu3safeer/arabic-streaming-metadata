@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70217915",
-  "url": "https://www.netflix.com/sa/title/70217915",
-  "type": "movie",
-  "title": {
-    "ar": "Here Comes the Boom",
-    "en": "Here Comes the Boom"
+ "platform": "NF",
+ "id": "70217915",
+ "url": "https://www.netflix.com/sa/title/70217915",
+ "type": "movie",
+ "title": {
+  "ar": "Here Comes the Boom",
+  "en": "Here Comes the Boom"
+ },
+ "description": {
+  "ar": "يجد مدرّس علم أحياء أن تخفيض الميزانية يهدد البرنامج الموسيقي لمدرسته، فيقرر أن يعمل كلاعب فنون قتالية مختلطة بجانب عمله ليجمع المال اللازم.",
+  "en": "When budget cutbacks threaten his high school's music program, a biology teacher decides to moonlight as a mixed martial arts fighter to raise money."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABROQRy4X3zkf303SiRe7hnUTs1R4vTT40vmS0D-pm0_slPYlMZ5y1qOPO54eQMjNBDd7OvN2KHePjHxO5u6QjnucPkEWJe1DAMnX.jpg?r=cef",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTSLiqBQ29-kFldwW2zpB9k-j5UWb2tcM6Khs_PP36FyEIoa87D4lKRS3IEpqvBcrXuJNI-nJJ_ptkGX_7jQ1BfoRIc-ra2tbsz3.jpg?r=f2d",
+ "year": 2012,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كيفن جيمس"
   },
-  "description": {
-    "ar": "When budget cutbacks threaten his high school's music program, a biology teacher decides to moonlight as a mixed martial arts fighter to raise money.",
-    "en": "When budget cutbacks threaten his high school's music program, a biology teacher decides to moonlight as a mixed martial arts fighter to raise money."
+  {
+   "name": "سلمى حايك"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABROQRy4X3zkf303SiRe7hnUTs1R4vTT40vmS0D-pm0_slPYlMZ5y1qOPO54eQMjNBDd7OvN2KHePjHxO5u6QjnucPkEWJe1DAMnX.jpg?r=cef",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbZ2v5Db-gXyIMFIA05NLLi4cqy4V8nJ05XeVJ5jMMAvGVKMz4ox9RsvD86pcKVjgYf98J-SrzOc413AvsFRtyaKYGl6kCe1J4Od.jpg?r=451",
-  "year": 2026,
-  "genres": [
-    "Comedies"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "Kevin James"
-    },
-    {
-      "name": "Salma Hayek"
-    },
-    {
-      "name": "Henry Winkler"
-    },
-    {
-      "name": "Greg Germann"
-    },
-    {
-      "name": "Joe Rogan"
-    },
-    {
-      "name": "Gary Valentine"
-    },
-    {
-      "name": "Jake Zyrus"
-    },
-    {
-      "name": "Bas Rutten"
-    },
-    {
-      "name": "Reggie Lee"
-    },
-    {
-      "name": "Mark DellaGrotte"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:12:04+00:00"
+  {
+   "name": "هنري وينكلر"
+  },
+  {
+   "name": "غريغ غيرمان"
+  },
+  {
+   "name": "جو روغان"
+  },
+  {
+   "name": "غاري فالنتين"
+  },
+  {
+   "name": "شاريس"
+  },
+  {
+   "name": "باس رتن"
+  },
+  {
+   "name": "ريجي لي"
+  },
+  {
+   "name": "مارك ديلاغروت"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فرانك كوراكي",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:31:23+00:00"
 }

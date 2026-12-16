@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "82853382",
-  "url": "https://www.netflix.com/sa/title/82853382",
-  "type": "movie",
-  "title": {
-    "ar": "جي دي نايدو",
-    "en": "GDN"
+ "platform": "NF",
+ "id": "82853382",
+ "url": "https://www.netflix.com/sa/title/82853382",
+ "type": "movie",
+ "title": {
+  "ar": "جي دي نايدو",
+  "en": "GDN"
+ },
+ "description": {
+  "ar": "يتتبع هذا الفيلم، الذي يتناول سيرة ذاتية، رحلة المخترع \"جي دي نايدو\" وهو يتغلب على التحديات ويتصدى لبطش نظام استعماري قمعي ليصبح أحد أعظم المبتكرين في \"الهند\".",
+  "en": "This biopic follows inventor G. D. Naidu as he overcomes challenges and defies a repressive colonial regime to become one of India's greatest innovators."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABb33DTdo0fggdHB3bMefQVd70u39ICNLedINPynRadj2JcjEHgZDyFeuc3a5bwBNyUVcXbTniSGk5nGecbC_JzkAETNaZanESXEn.jpg?r=0c7",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABR-PFkB7udrooZq9lhgaS0YxjZHVlyh1KNssQlX_GC6YHBXxY7eLI_FDSg7uAcBp1LOG0KEimhpa7PY--P-z-MxYGOMUzSHqf669.jpg?r=245",
+ "year": 2026,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "آر مادهافان"
   },
-  "description": {
-    "ar": "يتتبع هذا الفيلم، الذي يتناول سيرة ذاتية، رحلة المخترع \"جي دي نايدو\" وهو يتغلب على التحديات ويتصدى لبطش نظام استعماري قمعي ليصبح أحد أعظم المبتكرين في \"الهند\".",
-    "en": "This biopic follows inventor G. D. Naidu as he overcomes challenges and defies a repressive colonial regime to become one of India's greatest innovators."
+  {
+   "name": "ساثياراج"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABb33DTdo0fggdHB3bMefQVd70u39ICNLedINPynRadj2JcjEHgZDyFeuc3a5bwBNyUVcXbTniSGk5nGecbC_JzkAETNaZanESXEn.jpg?r=0c7",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABR-PFkB7udrooZq9lhgaS0YxjZHVlyh1KNssQlX_GC6YHBXxY7eLI_FDSg7uAcBp1LOG0KEimhpa7PY--P-z-MxYGOMUzSHqf669.jpg?r=245",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "آر مادهافان"
-    },
-    {
-      "name": "ساثياراج"
-    },
-    {
-      "name": "جايارام"
-    },
-    {
-      "name": "برياماني"
-    },
-    {
-      "name": "دوشارا فيجايان"
-    },
-    {
-      "name": "فيناي راي"
-    },
-    {
-      "name": "تامبي رامي"
-    },
-    {
-      "name": "كاروناكاران"
-    },
-    {
-      "name": "موراليداران"
-    },
-    {
-      "name": "تيجاي أروناسلام"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:59:00+00:00"
+  {
+   "name": "جايارام"
+  },
+  {
+   "name": "برياماني"
+  },
+  {
+   "name": "دوشارا فيجايان"
+  },
+  {
+   "name": "فيناي راي"
+  },
+  {
+   "name": "تامبي رامي"
+  },
+  {
+   "name": "كاروناكاران"
+  },
+  {
+   "name": "موراليداران"
+  },
+  {
+   "name": "تيجاي أروناسلام"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كريشناكومار راماكومار",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:20:52+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "20559714",
-  "url": "https://www.netflix.com/sa/title/20559714",
-  "type": "movie",
-  "title": {
-    "ar": "المومياء",
-    "en": "The Mummy"
+ "platform": "NF",
+ "id": "20559714",
+ "url": "https://www.netflix.com/sa/title/20559714",
+ "type": "movie",
+ "title": {
+  "ar": "المومياء",
+  "en": "The Mummy"
+ },
+ "description": {
+  "ar": "عندما يُعيد فريق من علماء الآثار الأمريكيين إحياء مومياء ملعونة عن غير قصد، يقع على كاهل مغامر وعالم آثار مصرية أخرق مهمة ردع الروح الشريرة.",
+  "en": "When an American archaeology team unwittingly resurrects a cursed mummy, it's up to an adventurer and a clumsy Egyptologist to stop the evil spirit."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQ7a4PeO2ZFm5fYdVpK5UoN_PhqgfBW4ZTRsftYeJE_mriZWjwg1bf9bwxxJwdsBYOFudWKBZmphWO57Z8OXxUeUVCvz8FCVwtQZ.jpg?r=1b3",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABeUuShY_S5MCCu3D-jZ47ZzuOrg_2y2zsEBp3JwJcazfQCPne3H8RNKml9P-QUUNlcIkgZlZU8DkZbvpCQhMwhDeGuB1Ak6ujJWo.jpg?r=974",
+ "year": 1999,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "برندان فريزر"
   },
-  "description": {
-    "ar": "عندما يُعيد فريق من علماء الآثار الأمريكيين إحياء مومياء ملعونة عن غير قصد، يقع على كاهل مغامر وعالم آثار مصرية أخرق مهمة ردع الروح الشريرة.",
-    "en": "When an American archaeology team unwittingly resurrects a cursed mummy, it's up to an adventurer and a clumsy Egyptologist to stop the evil spirit."
+  {
+   "name": "ريتشل وايز"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABQ7a4PeO2ZFm5fYdVpK5UoN_PhqgfBW4ZTRsftYeJE_mriZWjwg1bf9bwxxJwdsBYOFudWKBZmphWO57Z8OXxUeUVCvz8FCVwtQZ.jpg?r=1b3",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "برندان فريزر"
-    },
-    {
-      "name": "ريتشل وايز"
-    },
-    {
-      "name": "جون هانا"
-    },
-    {
-      "name": "أوديد فير"
-    },
-    {
-      "name": "أرنولد فوسلو"
-    },
-    {
-      "name": "كيفن جي. أوكونور"
-    },
-    {
-      "name": "جوناثان هايد"
-    },
-    {
-      "name": "ستيفين دونهام"
-    },
-    {
-      "name": "بيرنارد فوكس"
-    },
-    {
-      "name": "أوميد جليلي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:42:32+00:00"
+  {
+   "name": "جون هانا"
+  },
+  {
+   "name": "أوديد فير"
+  },
+  {
+   "name": "أرنولد فوسلو"
+  },
+  {
+   "name": "كيفن جي. أوكونور"
+  },
+  {
+   "name": "جوناثان هايد"
+  },
+  {
+   "name": "ستيفين دونهام"
+  },
+  {
+   "name": "بيرنارد فوكس"
+  },
+  {
+   "name": "أوميد جليلي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ستيفن سومرز",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:04:34+00:00"
 }

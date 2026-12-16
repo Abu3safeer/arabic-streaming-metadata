@@ -1,49 +1,54 @@
 {
-  "platform": "NF",
-  "id": "81512222",
-  "url": "https://www.netflix.com/sa/title/81512222",
-  "type": "movie",
-  "title": {
-    "ar": "‎18 Pages",
-    "en": "18 Pages"
+ "platform": "NF",
+ "id": "81512222",
+ "url": "https://www.netflix.com/sa/title/81512222",
+ "type": "movie",
+ "title": {
+  "ar": "‎18 Pages",
+  "en": "18 Pages"
+ },
+ "description": {
+  "ar": "عندما يعثر \"سيدو\" كسير القلب على مذكرات كُتبت منذ عامين، يجد نفسه منجذبًا إلى العالم الغامض لامرأة شابة تدعى \"نانديني\".",
+  "en": "When a heartbroken Siddhu stumbles upon a two-year-old diary, he finds himself drawn into the enigmatic world of a young woman named Nandini."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZHA6d2EkxWoAczM0nTbeB73gir0eJIxM4aDc_I2oAD4N_xdLEUvEYvDHq3qgiwubJLGnx0j8Nq2jTVt02bguOVYFIa7c8HBEiTt.jpg?r=a34",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQ7-YxZJywj8GeUJAM6CvSvXelm9RXx0sRpBmk_MwGIt3A_qvVS3MY9Z_GrLP8yYe9l7POqW4U0oLpaNydP_VMlqMPm7ClwAorTx.jpg?r=de6",
+ "year": 2022,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "نيكيل سيدهارت"
   },
-  "description": {
-    "ar": "عندما يعثر \"سيدو\" كسير القلب على مذكرات كُتبت منذ عامين، يجد نفسه منجذبًا إلى العالم الغامض لامرأة شابة تدعى \"نانديني\".",
-    "en": "When a heartbroken Siddhu stumbles upon a two-year-old diary, he finds himself drawn into the enigmatic world of a young woman named Nandini."
+  {
+   "name": "أنوباما بارامزواران"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZHA6d2EkxWoAczM0nTbeB73gir0eJIxM4aDc_I2oAD4N_xdLEUvEYvDHq3qgiwubJLGnx0j8Nq2jTVt02bguOVYFIa7c8HBEiTt.jpg?r=a34",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQlaOyVtkec0F55AoIkZ0EZBp99-NBPfa805D3G4G8H_KapKAcvjAASZ35NkVSvp6o_HLvS3T0Q1cRPDv9bFLkEbYM6wiJcL4-T-.jpg?r=853",
-  "year": null,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "نيكيل سيدهارت"
-    },
-    {
-      "name": "أنوباما بارامزواران"
-    },
-    {
-      "name": "أجاي"
-    },
-    {
-      "name": "سرايو روي"
-    },
-    {
-      "name": "دينيش تيج"
-    },
-    {
-      "name": "براهماجي"
-    },
-    {
-      "name": "بوساني كريشنا مورالي"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:45:07+00:00"
+  {
+   "name": "أجاي"
+  },
+  {
+   "name": "سرايو روي"
+  },
+  {
+   "name": "دينيش تيج"
+  },
+  {
+   "name": "براهماجي"
+  },
+  {
+   "name": "بوساني كريشنا مورالي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "بالناتي سوريا براتاب",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:07:33+00:00"
 }

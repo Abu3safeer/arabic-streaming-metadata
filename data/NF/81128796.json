@@ -1,31 +1,36 @@
 {
-  "platform": "NF",
-  "id": "81128796",
-  "url": "https://www.netflix.com/sa/title/81128796",
-  "type": "movie",
-  "title": {
-    "ar": "Bert Kreischer: Hey Big Boy",
-    "en": "Bert Kreischer: Hey Big Boy"
-  },
-  "description": {
-    "ar": "يتناول الكوميدي \"بيرت كريشر\" بأسلوبه الساخر المعتاد الأبوّة والحياة الأسريّة، وطرائف عن مسدّسه وحيوانه الأليف، وما اكتشفه والده، وغير ذلك.",
-    "en": "Ever the stand-up party animal, comic Bert Kreischer riffs on parenting and family life, being a gun and pet owner, his dad discovering pot, and more."
-  },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABa0CTwvbjDWIWGyxsauSpqAg2bu1W2c4EU12bzLDQ-o526jjVMXaGls8RBe3S157RM4zBHQGLAwdAaVfdToErS6QNkD2md0ghorcfEmaHHMj1Pj9rF9mcVGr62sxTZjtHcvBQw.jpg?r=669",
-  "backdrop": null,
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "بيرت كريشر"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:32:24+00:00"
+ "platform": "NF",
+ "id": "81128796",
+ "url": "https://www.netflix.com/sa/title/81128796",
+ "type": "movie",
+ "title": {
+  "ar": "Bert Kreischer: Hey Big Boy",
+  "en": "Bert Kreischer: Hey Big Boy"
+ },
+ "description": {
+  "ar": "يتناول الكوميدي \"بيرت كريشر\" بأسلوبه الساخر المعتاد الأبوّة والحياة الأسريّة، وطرائف عن مسدّسه وحيوانه الأليف، وما اكتشفه والده، وغير ذلك.",
+  "en": "Ever the stand-up party animal, comic Bert Kreischer riffs on parenting and family life, being a gun and pet owner, his dad discovering pot, and more."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABa0CTwvbjDWIWGyxsauSpqAg2bu1W2c4EU12bzLDQ-o526jjVMXaGls8RBe3S157RM4zBHQGLAwdAaVfdToErS6QNkD2md0ghorcfEmaHHMj1Pj9rF9mcVGr62sxTZjtHcvBQw.jpg?r=669",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABcYnMMWpyLjbPwjFevuRObnHYu5Bv-A6GBHNfWmFYicqIJq6VYebJzy7aJC9IgG9kZb2jYGbiuYz-e07fUgIW56kZ1Lw8qgb9gK_.jpg?r=ead",
+ "year": 2020,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "بيرت كريشر"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جيف تومسيك",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:53:15+00:00"
 }

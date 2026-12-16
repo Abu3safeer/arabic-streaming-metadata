@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "80159955",
-  "url": "https://www.netflix.com/sa/title/80159955",
-  "type": "movie",
-  "title": {
-    "ar": "Force 2‎",
-    "en": "Force 2"
+ "platform": "NF",
+ "id": "80159955",
+ "url": "https://www.netflix.com/sa/title/80159955",
+ "type": "movie",
+ "title": {
+  "ar": "Force 2‎",
+  "en": "Force 2"
+ },
+ "description": {
+  "ar": "يحقق شرطي سابق في مقتل أعز أصدقائه وجاسوسين آخرين، حيث تقود عمليات القتل إلى جاسوس يعمل في سفارة الهند في \"بودابست\".",
+  "en": "An ex-cop investigates the death of his best friend and two other spies, killings that lead to a mole operating from India's embassy in Budapest."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbJ2gIoXFp0AgSks1brDcU9zvqvO0PDkgagtwWqQAvQbK3tX40U5WzAr1vyFImN8e-M-YnOaNuQMdt4eTaK_Un_40_vM-AyqpQlE.jpg?r=f87",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABWhYZBDhNjjtLqEDIBY1zkoUYt1pJFr7yFky3L5Y39wncHIlmpcXz462DpUpyUFRAlLYxa3BhbhrKSy54OqgAVIn7G19nxNFao48.jpg?r=908",
+ "year": 2016,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جون أبراهام"
   },
-  "description": {
-    "ar": "يحقق شرطي سابق في مقتل أعز أصدقائه وجاسوسين آخرين، حيث تقود عمليات القتل إلى جاسوس يعمل في سفارة الهند في \"بودابست\".",
-    "en": "An ex-cop investigates the death of his best friend and two other spies, killings that lead to a mole operating from India's embassy in Budapest."
+  {
+   "name": "سوناكشي سينها"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABbJ2gIoXFp0AgSks1brDcU9zvqvO0PDkgagtwWqQAvQbK3tX40U5WzAr1vyFImN8e-M-YnOaNuQMdt4eTaK_Un_40_vM-AyqpQlE.jpg?r=f87",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABRjZFYj7w8aFs_m_tqpbXaGG5JnI_uUXchMruWEMNm1uM6FPvtKKKliS64HtsJyIcE2Jh8rKce9W6Q0ypp80Q5r6ggFTjrddkXYA.jpg?r=c53",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جون أبراهام"
-    },
-    {
-      "name": "سوناكشي سينها"
-    },
-    {
-      "name": "طاهر راج باسين"
-    },
-    {
-      "name": "ناريندرا جا"
-    },
-    {
-      "name": "عادل حسين"
-    },
-    {
-      "name": "فيكرام كاباديا"
-    },
-    {
-      "name": "باتريشا هتلر"
-    },
-    {
-      "name": "جينيليا داسوزا"
-    },
-    {
-      "name": "راج بابار"
-    },
-    {
-      "name": "فريدي داروالا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:08:49+00:00"
+  {
+   "name": "طاهر راج باسين"
+  },
+  {
+   "name": "ناريندرا جا"
+  },
+  {
+   "name": "عادل حسين"
+  },
+  {
+   "name": "فيكرام كاباديا"
+  },
+  {
+   "name": "باتريشا هتلر"
+  },
+  {
+   "name": "جينيليا داسوزا"
+  },
+  {
+   "name": "راج بابار"
+  },
+  {
+   "name": "فريدي داروالا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أبيناي ديو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:30:28+00:00"
 }

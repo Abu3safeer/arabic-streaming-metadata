@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "939827",
-  "url": "https://www.netflix.com/sa/title/939827",
-  "type": "movie",
-  "title": {
-    "ar": "Scream",
-    "en": "Scream"
+ "platform": "NF",
+ "id": "939827",
+ "url": "https://www.netflix.com/sa/title/939827",
+ "type": "movie",
+ "title": {
+  "ar": "Scream",
+  "en": "Scream"
+ },
+ "description": {
+  "ar": "بعد مرور عام على جريمة مقتل والدتها الوحشية، يلاحق قاتل متسلسل مهووس بأفلام الرعب فتاة في المرحلة الثانوية وصديقاتها.",
+  "en": "As a masked killer with a penchant for horror trivia terrorizes a teen and her friends, a dogged reporter tries to find out who's behind the murders."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUvfiRDaYtFAoW82nQiV7BDBoCKQ-YWIKqlGUbp--_dTwkjztXbZ6ywqgbuREtlDN3hatb80MeOfvUiqtHtvgWLD8qVVu7Cw4f6d.jpg?r=b63",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSJ98KUBsNH8aUpAdBHEvvPgVPmzMzPU84dVJ6Tdh3kNrHdohEFlkdnktg3Vx28fsze27BEap_biR80SAnZqVhGYwhTuKfM-euqQ.jpg?r=44a",
+ "year": 1996,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "نيف كامبل"
   },
-  "description": {
-    "ar": "بعد مرور عام على جريمة مقتل والدتها الوحشية، يلاحق قاتل متسلسل مهووس بأفلام الرعب فتاة في المرحلة الثانوية وصديقاتها.",
-    "en": "As a masked killer with a penchant for horror trivia terrorizes a teen and her friends, a dogged reporter tries to find out who's behind the murders."
+  {
+   "name": "ديفيد أركيت"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUvfiRDaYtFAoW82nQiV7BDBoCKQ-YWIKqlGUbp--_dTwkjztXbZ6ywqgbuREtlDN3hatb80MeOfvUiqtHtvgWLD8qVVu7Cw4f6d.jpg?r=b63",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABSJ98KUBsNH8aUpAdBHEvvPgVPmzMzPU84dVJ6Tdh3kNrHdohEFlkdnktg3Vx28fsze27BEap_biR80SAnZqVhGYwhTuKfM-euqQ.jpg?r=44a",
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "نيف كامبل"
-    },
-    {
-      "name": "ديفيد أركيت"
-    },
-    {
-      "name": "كورتني كوكس"
-    },
-    {
-      "name": "ماثيو ليلارد"
-    },
-    {
-      "name": "سكيت أولريش"
-    },
-    {
-      "name": "روز ماكغوان"
-    },
-    {
-      "name": "درو باريمور"
-    },
-    {
-      "name": "جيمي كينيدي"
-    },
-    {
-      "name": "ليف شرايبر"
-    },
-    {
-      "name": "كيفن باتريك وولز"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:46:48+00:00"
+  {
+   "name": "كورتني كوكس"
+  },
+  {
+   "name": "ماثيو ليلارد"
+  },
+  {
+   "name": "سكيت أولريش"
+  },
+  {
+   "name": "روز ماكغوان"
+  },
+  {
+   "name": "درو باريمور"
+  },
+  {
+   "name": "جيمي كينيدي"
+  },
+  {
+   "name": "ليف شرايبر"
+  },
+  {
+   "name": "كيفن باتريك وولز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ويس كرافن",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:09:03+00:00"
 }

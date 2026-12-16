@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81685896",
-  "url": "https://www.netflix.com/sa/title/81685896",
-  "type": "movie",
-  "title": {
-    "ar": "حياة سوهانا",
-    "en": "Ulajh"
+ "platform": "NF",
+ "id": "81685896",
+ "url": "https://www.netflix.com/sa/title/81685896",
+ "type": "movie",
+ "title": {
+  "ar": "حياة سوهانا",
+  "en": "Ulajh"
+ },
+ "description": {
+  "ar": "ترتقي دبلوماسية شابة تنحدر من عائلة مرموقة إلى منصب رفيع المستوى في \"لندن\"، لكن علاقة متهورة تزج بها في مؤامرة عالمية.",
+  "en": "A young diplomat from a powerful family is elevated to a prestigious position in London. But a reckless affair gets her entangled in a global conspiracy."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABS-2jvZ8mzmSY5V-dhlsWpA179kJ_GxL9BV4u6O8Eiha1po1AZHEdLUQg5SdBYf9VL4cXvMnhyOzgs2D51lX70wCkzpIcm4s8ZlR.jpg?r=3d0",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUfXqA4TuXJuopyZg9tkqLwK0xTkyC25M5JdeuZ4ntc0nP1Lf93QcC9Q737tenPU0yvkHlAzQ2sa6E_plfvTd_lZ8cIonJfF2k-p.jpg?r=726",
+ "year": 2024,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "جانفي كابور"
   },
-  "description": {
-    "ar": "ترتقي دبلوماسية شابة تنحدر من عائلة مرموقة إلى منصب رفيع المستوى في \"لندن\"، لكن علاقة متهورة تزج بها في مؤامرة عالمية.",
-    "en": "A young diplomat from a powerful family is elevated to a prestigious position in London. But a reckless affair gets her entangled in a global conspiracy."
+  {
+   "name": "غولشان ديفايا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABS-2jvZ8mzmSY5V-dhlsWpA179kJ_GxL9BV4u6O8Eiha1po1AZHEdLUQg5SdBYf9VL4cXvMnhyOzgs2D51lX70wCkzpIcm4s8ZlR.jpg?r=3d0",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUfXqA4TuXJuopyZg9tkqLwK0xTkyC25M5JdeuZ4ntc0nP1Lf93QcC9Q737tenPU0yvkHlAzQ2sa6E_plfvTd_lZ8cIonJfF2k-p.jpg?r=726",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "جانفي كابور"
-    },
-    {
-      "name": "غولشان ديفايا"
-    },
-    {
-      "name": "روشان ماثيو"
-    },
-    {
-      "name": "ميانغ تشانغ"
-    },
-    {
-      "name": "عادل حسين"
-    },
-    {
-      "name": "راجيش تايلانغ"
-    },
-    {
-      "name": "جيتيندرا جوشي"
-    },
-    {
-      "name": "جايميني باثاك"
-    },
-    {
-      "name": "راجيندرا جوبتا"
-    },
-    {
-      "name": "علي خان"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:50:16+00:00"
+  {
+   "name": "روشان ماثيو"
+  },
+  {
+   "name": "ميانغ تشانغ"
+  },
+  {
+   "name": "عادل حسين"
+  },
+  {
+   "name": "راجيش تايلانغ"
+  },
+  {
+   "name": "جيتيندرا جوشي"
+  },
+  {
+   "name": "جايميني باثاك"
+  },
+  {
+   "name": "راجيندرا جوبتا"
+  },
+  {
+   "name": "علي خان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سودهانشو ساريا",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:12:55+00:00"
 }

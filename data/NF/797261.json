@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "797261",
-  "url": "https://www.netflix.com/sa/title/797261",
-  "type": "movie",
-  "title": {
-    "ar": "The Net",
-    "en": "The Net"
+ "platform": "NF",
+ "id": "797261",
+ "url": "https://www.netflix.com/sa/title/797261",
+ "type": "movie",
+ "title": {
+  "ar": "The Net",
+  "en": "The Net"
+ },
+ "description": {
+  "ar": "تستهدف منظمة غامضة محلّلة لنظم الحواسيب بعد اكتشافها لمؤامرة تتعلق ببرنامج برمجة.",
+  "en": "A computer analyst becomes the target of a shadowy organization after she stumbles upon a conspiracy involving a software program."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaDiSD4DdY15cPWDAGVYacN_T4YRxhJHd61AUIY1qXM14HAdy5EYJVfiHZgR7HSQufOMDZ9yCCW6qy0cLQN3N8iVLUeUO48m2EMH.jpg?r=445",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABavpihhZ2dyI2C_-rUvko-TUmffnL5CHP1c2q2SORaAtrsE90GyxWhAGC4cfPrvlJUfRHLPJxUIz17Np3nN5AxQUwchmXg4xNrdV.jpg?r=ee1",
+ "year": 1995,
+ "genres": [
+  "إثارة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ساندرا بولوك"
   },
-  "description": {
-    "ar": "تستهدف منظمة غامضة محلّلة لنظم الحواسيب بعد اكتشافها لمؤامرة تتعلق ببرنامج برمجة.",
-    "en": "A computer analyst becomes the target of a shadowy organization after she stumbles upon a conspiracy involving a software program."
+  {
+   "name": "جيريمي نورثام"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaDiSD4DdY15cPWDAGVYacN_T4YRxhJHd61AUIY1qXM14HAdy5EYJVfiHZgR7HSQufOMDZ9yCCW6qy0cLQN3N8iVLUeUO48m2EMH.jpg?r=445",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABb03MVQ4e4aRUoUljdEy0GWrqKd5C4avAj8FtsgtcavcfxpzSclMyB-h7lg55yanIlWok1IrL5cnNlc3gMbuX80UMufQoOGEN5Fz.jpg?r=f5b",
-  "year": null,
-  "genres": [
-    "إثارة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ساندرا بولوك"
-    },
-    {
-      "name": "جيريمي نورثام"
-    },
-    {
-      "name": "دينيس ميلر"
-    },
-    {
-      "name": "ديان بيكر"
-    },
-    {
-      "name": "ويندي غازيل"
-    },
-    {
-      "name": "كين هوارد"
-    },
-    {
-      "name": "راي ماكينون"
-    },
-    {
-      "name": "دانييل شور"
-    },
-    {
-      "name": "إل. سكوت كالدويل"
-    },
-    {
-      "name": "روبرت غوسيت"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:59:04+00:00"
+  {
+   "name": "دينيس ميلر"
+  },
+  {
+   "name": "ديان بيكر"
+  },
+  {
+   "name": "ويندي غازيل"
+  },
+  {
+   "name": "كين هوارد"
+  },
+  {
+   "name": "راي ماكينون"
+  },
+  {
+   "name": "دانييل شور"
+  },
+  {
+   "name": "إل. سكوت كالدويل"
+  },
+  {
+   "name": "روبرت غوسيت"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ايروين وينكلر",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:20:54+00:00"
 }

@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81153955",
-  "url": "https://www.netflix.com/sa/title/81153955",
-  "type": "movie",
-  "title": {
-    "ar": "المملكة",
-    "en": "Kingdom"
+ "platform": "NF",
+ "id": "81153955",
+ "url": "https://www.netflix.com/sa/title/81153955",
+ "type": "movie",
+ "title": {
+  "ar": "المملكة",
+  "en": "Kingdom"
+ },
+ "description": {
+  "ar": "بعدما تفنى حياة صديقه في خدمة الملك، يستلّ شابّ يتّمته الحرب سيفه ويتعهد بالسعي لتحقيق العدالة من خلال إعادة الملك المخلوع إلى العرش.",
+  "en": "After his friend dies in service to the king, a war orphan takes up his sword and vows to seek justice by restoring the deposed king to the throne."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSfVshKyLJ2vrFdaJxJgvvsCoTNiBaxFEHg85vcYf-Wfj7vKWndCuqsFEMPsCzIThUMMnOSF5B0x5vfmEcGaGyUJ-sAkXfvDct63.jpg?r=611",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQVhbD-9JZOaHKON5tsjGtgi-3Z_GCnW71h5yaVNgXn5JwricGdLfmkEHSH1kc_VX3a7wHthV23qAd-Xa2uWr8zzgE_GOs8DIZV2.jpg?r=7f7",
+ "year": 2019,
+ "genres": [
+  "حركة"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "كينتو يامازاكي"
   },
-  "description": {
-    "ar": "بعدما تفنى حياة صديقه في خدمة الملك، يستلّ شابّ يتّمته الحرب سيفه ويتعهد بالسعي لتحقيق العدالة من خلال إعادة الملك المخلوع إلى العرش.",
-    "en": "After his friend dies in service to the king, a war orphan takes up his sword and vows to seek justice by restoring the deposed king to the throne."
+  {
+   "name": "ريو يوشيزاوا"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABSfVshKyLJ2vrFdaJxJgvvsCoTNiBaxFEHg85vcYf-Wfj7vKWndCuqsFEMPsCzIThUMMnOSF5B0x5vfmEcGaGyUJ-sAkXfvDct63.jpg?r=611",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQVhbD-9JZOaHKON5tsjGtgi-3Z_GCnW71h5yaVNgXn5JwricGdLfmkEHSH1kc_VX3a7wHthV23qAd-Xa2uWr8zzgE_GOs8DIZV2.jpg?r=7f7",
-  "year": null,
-  "genres": [
-    "حركة"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "كينتو يامازاكي"
-    },
-    {
-      "name": "ريو يوشيزاوا"
-    },
-    {
-      "name": "ماسامي ناغاساوا"
-    },
-    {
-      "name": "كانا هاشيموتو"
-    },
-    {
-      "name": "كاناتا هونغو"
-    },
-    {
-      "name": "شينوسوكي ميتسوشيما"
-    },
-    {
-      "name": "ماساهيرو تاكاشيما"
-    },
-    {
-      "name": "شينوسوكي آبي"
-    },
-    {
-      "name": "واتارو إيشينوزي"
-    },
-    {
-      "name": "ناوماسا موساكا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:28:55+00:00"
+  {
+   "name": "ماسامي ناغاساوا"
+  },
+  {
+   "name": "كانا هاشيموتو"
+  },
+  {
+   "name": "كاناتا هونغو"
+  },
+  {
+   "name": "شينوسوكي ميتسوشيما"
+  },
+  {
+   "name": "ماساهيرو تاكاشيما"
+  },
+  {
+   "name": "شينوسوكي آبي"
+  },
+  {
+   "name": "واتارو إيشينوزي"
+  },
+  {
+   "name": "ناوماسا موساكا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "شينسوكي ساتو",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:49:35+00:00"
 }

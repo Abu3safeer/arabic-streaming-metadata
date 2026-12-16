@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "82018999",
-  "url": "https://www.netflix.com/sa/title/82018999",
-  "type": "movie",
-  "title": {
-    "ar": "عيون القلوب",
-    "en": "Heart Eyes"
+ "platform": "NF",
+ "id": "82018999",
+ "url": "https://www.netflix.com/sa/title/82018999",
+ "type": "movie",
+ "title": {
+  "ar": "عيون القلوب",
+  "en": "Heart Eyes"
+ },
+ "description": {
+  "ar": "يجد زميلا العمل \"آلي\" و\"جاي\" نفسيهما في مواجهة خطر مميت، حين يظن قاتل متسلسل يستهدف الأزواج في يوم الحب من كل عام أنهما حبيبان، فيجعلهما هدفه التالي.",
+  "en": "Coworkers Ally and Jay have a deadly date with destiny when a serial killer targeting couples every Valentine's Day mistakes them for romantic partners."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZOws0xsaaPhmSb3kEhwJRZ4fzQXAwoTDtPBAVm3OsBvEXzud5wo6V8OQ4fW7s5yDBpikT98SUfRCJX__WorjFzyxuONR7zeZ_tu.jpg?r=c7a",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABazuG_knQyMl6-mWBOg51N1ydnSfz-psiw3ai5uVsmFhVplFuIoH9deQySVLBMlRNBTBI5ivPYA-ueKSSmAPlcmyUQ3P5HzcnKrT.jpg?r=e63",
+ "year": 2025,
+ "genres": [
+  "رعب"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "أوليفيا هولت"
   },
-  "description": {
-    "ar": "يجد زميلا العمل \"آلي\" و\"جاي\" نفسيهما في مواجهة خطر مميت، حين يظن قاتل متسلسل يستهدف الأزواج في يوم الحب من كل عام أنهما حبيبان، فيجعلهما هدفه التالي.",
-    "en": "Coworkers Ally and Jay have a deadly date with destiny when a serial killer targeting couples every Valentine's Day mistakes them for romantic partners."
+  {
+   "name": "ميسون غودينغ"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABZOws0xsaaPhmSb3kEhwJRZ4fzQXAwoTDtPBAVm3OsBvEXzud5wo6V8OQ4fW7s5yDBpikT98SUfRCJX__WorjFzyxuONR7zeZ_tu.jpg?r=c7a",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABesM7bcXL5Kq-ykkDdbVkkVWb22plJsiVgzdnGckqM9mj2kcHFqEpbVgROoNarQmdmJT3IgA5JyFQ4zzhYn8KEwhvetmqwfWyjKX.jpg?r=80d",
-  "year": null,
-  "genres": [
-    "رعب"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "أوليفيا هولت"
-    },
-    {
-      "name": "ميسون غودينغ"
-    },
-    {
-      "name": "جيجي زومبادو"
-    },
-    {
-      "name": "جوردانا بروستر"
-    },
-    {
-      "name": "ديفون ساوا"
-    },
-    {
-      "name": "ميكايلا واتكينز"
-    },
-    {
-      "name": "يوسون آن"
-    },
-    {
-      "name": "برونوين برادلي"
-    },
-    {
-      "name": "جيمس غايلين"
-    },
-    {
-      "name": "لورين أوهارا"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:32:26+00:00"
+  {
+   "name": "جيجي زومبادو"
+  },
+  {
+   "name": "جوردانا بروستر"
+  },
+  {
+   "name": "ديفون ساوا"
+  },
+  {
+   "name": "ميكايلا واتكينز"
+  },
+  {
+   "name": "يوسون آن"
+  },
+  {
+   "name": "برونوين برادلي"
+  },
+  {
+   "name": "جيمس غايلين"
+  },
+  {
+   "name": "لورين أوهارا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جوش روبين",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:53:16+00:00"
 }

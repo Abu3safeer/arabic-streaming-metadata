@@ -1,46 +1,51 @@
 {
-  "platform": "NF",
-  "id": "81476441",
-  "url": "https://www.netflix.com/sa/title/81476441",
-  "type": "movie",
-  "title": {
-    "ar": "عشيق الليدي تشاترلي",
-    "en": "Lady Chatterley's Lover"
+ "platform": "NF",
+ "id": "81476441",
+ "url": "https://www.netflix.com/sa/title/81476441",
+ "type": "movie",
+ "title": {
+  "ar": "عشيق الليدي تشاترلي",
+  "en": "Lady Chatterley's Lover"
+ },
+ "description": {
+  "ar": "تدخل \"ليدي تشاترلي\" - الأرستقراطية التعيسة في زواجها - علاقة عاطفية متّقدة وتقع في غرام مُربّي الطيور في قصر زوجها الريفي.",
+  "en": "Unhappily married aristocrat Lady Chatterley begins a torrid affair — and falls deeply in love — with the gamekeeper on her husband's country estate."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaEKjb_OIVomglaygFhOTuNlFYETwbmvzhUyKyj1y2QjEKbXy7hk_obXlOKgSCPfHsM0gBzitZWtBUHZBh0tRuklKSYiJPdhmYjNEEL7KPRj6-xf5eWJeN-GRN3aPHZRYgezsA.jpg?r=972",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQz1nsD1COowo51PtzegjlnowJt8gi9daxs2MFRkRfARKbEzzwCro-xparBFf9miA3xa_LM4mfRJIMyRe1aUtSOICQRSajIz6P5-.jpg?r=77c",
+ "year": 2022,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "إيما كورين"
   },
-  "description": {
-    "ar": "تدخل \"ليدي تشاترلي\" - الأرستقراطية التعيسة في زواجها - علاقة عاطفية متّقدة وتقع في غرام مُربّي الطيور في قصر زوجها الريفي.",
-    "en": "Unhappily married aristocrat Lady Chatterley begins a torrid affair — and falls deeply in love — with the gamekeeper on her husband's country estate."
+  {
+   "name": "جاك أوكونيل"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaEKjb_OIVomglaygFhOTuNlFYETwbmvzhUyKyj1y2QjEKbXy7hk_obXlOKgSCPfHsM0gBzitZWtBUHZBh0tRuklKSYiJPdhmYjNEEL7KPRj6-xf5eWJeN-GRN3aPHZRYgezsA.jpg?r=972",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABRcA26ATf6CoHqzs_-xQRVIn8LpIJhc_gtGCcKYU99Pn_zVB3LL6WJ4_IYUJfQYnYlxkV1eAVO64iyGmE6BVQLKJ3j7fsW3UGg4f.jpg?r=611",
-  "year": null,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "إيما كورين"
-    },
-    {
-      "name": "جاك أوكونيل"
-    },
-    {
-      "name": "ماثيو داكت"
-    },
-    {
-      "name": "فاي مارساي"
-    },
-    {
-      "name": "ايلا هانت"
-    },
-    {
-      "name": "جولي ريتشاردسون"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:39:36+00:00"
+  {
+   "name": "ماثيو داكت"
+  },
+  {
+   "name": "فاي مارساي"
+  },
+  {
+   "name": "ايلا هانت"
+  },
+  {
+   "name": "جولي ريتشاردسون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "لور دو كليرمون تونير",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:01:09+00:00"
 }

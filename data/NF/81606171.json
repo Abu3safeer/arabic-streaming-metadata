@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "81606171",
-  "url": "https://www.netflix.com/sa/title/81606171",
-  "type": "movie",
-  "title": {
-    "ar": "القتل الرحيم",
-    "en": "Thalaikoothal"
+ "platform": "NF",
+ "id": "81606171",
+ "url": "https://www.netflix.com/sa/title/81606171",
+ "type": "movie",
+ "title": {
+  "ar": "القتل الرحيم",
+  "en": "Thalaikoothal"
+ },
+ "description": {
+  "ar": "تأتي هذه الدراما العائلية متعدّدة الأجيال على خلفية طقوس القتل الرحيم التقليدية، وتدور أحداثها في قرية ريفية من بطولة \"ساموثيراكاني\" و\"كاتير\".",
+  "en": "A traditional euthanasia ritual sets the backdrop for this generational family drama set in a rural village starring Samuthirakani and Kathir."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABamuXk16sbHrBTukCO6Gk3qcvN7oWGORdAAlICqTC3rt2lHbD47xRXF816eT85P1Fjfgvjmz-s2z_9WB_SSv8iTodeIIql_LqEEz.jpg?r=d9f",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABa4gAVgLlQ7LctCMpPPQHmswpKEppplsVRay6_-4WwfcfPHEpaE2XdNI5X3B_ka6G7O71LeovfUHC8G1kWmOR2WrlEzTc_MYAvGf.jpg?r=ea0",
+ "year": 2023,
+ "genres": [
+  "دراما"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ساموثيراكاني"
   },
-  "description": {
-    "ar": "تأتي هذه الدراما العائلية متعدّدة الأجيال على خلفية طقوس القتل الرحيم التقليدية، وتدور أحداثها في قرية ريفية من بطولة \"ساموثيراكاني\" و\"كاتير\".",
-    "en": "A traditional euthanasia ritual sets the backdrop for this generational family drama set in a rural village starring Samuthirakani and Kathir."
+  {
+   "name": "كاتير"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABamuXk16sbHrBTukCO6Gk3qcvN7oWGORdAAlICqTC3rt2lHbD47xRXF816eT85P1Fjfgvjmz-s2z_9WB_SSv8iTodeIIql_LqEEz.jpg?r=d9f",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABa4gAVgLlQ7LctCMpPPQHmswpKEppplsVRay6_-4WwfcfPHEpaE2XdNI5X3B_ka6G7O71LeovfUHC8G1kWmOR2WrlEzTc_MYAvGf.jpg?r=ea0",
-  "year": null,
-  "genres": [
-    "دراما"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ساموثيراكاني"
-    },
-    {
-      "name": "كاتير"
-    },
-    {
-      "name": "فاسوندرا"
-    },
-    {
-      "name": "كاتا ناندي"
-    },
-    {
-      "name": "كالايتشيفلان"
-    },
-    {
-      "name": "فيابوري"
-    },
-    {
-      "name": "ميوروغادوس"
-    },
-    {
-      "name": "فيشروتا"
-    },
-    {
-      "name": "سوهاسيني سانجيف"
-    },
-    {
-      "name": "رافي كاتيريسن"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:34:37+00:00"
+  {
+   "name": "فاسوندرا"
+  },
+  {
+   "name": "كاتا ناندي"
+  },
+  {
+   "name": "كالايتشيفلان"
+  },
+  {
+   "name": "فيابوري"
+  },
+  {
+   "name": "ميوروغادوس"
+  },
+  {
+   "name": "فيشروتا"
+  },
+  {
+   "name": "سوهاسيني سانجيف"
+  },
+  {
+   "name": "رافي كاتيريسن"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جايابراكاش راداكريشنان",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T15:55:38+00:00"
 }

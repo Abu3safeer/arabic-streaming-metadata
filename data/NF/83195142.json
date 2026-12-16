@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "83195142",
-  "url": "https://www.netflix.com/sa/title/83195142",
-  "type": "movie",
-  "title": {
-    "ar": "بيبي دو داي دو",
-    "en": "Baby Do Die Do"
+ "platform": "NF",
+ "id": "83195142",
+ "url": "https://www.netflix.com/sa/title/83195142",
+ "type": "movie",
+ "title": {
+  "ar": "بيبي دو داي دو",
+  "en": "Baby Do Die Do"
+ },
+ "description": {
+  "ar": "تعيش امرأة صمّاء وفاقدة للنطق حياة مزدوجة كقاتلة مأجورة فيما تبحث عن قاتل شقيقتها... لكن عملية اغتيال فاشلة تضع مهمتها على المحك.",
+  "en": "A deaf, nonverbal woman leads a double life as a contract killer while searching for her sister's murderer — but a botched hit threatens her mission."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaIZtqK8c19VOsw6QFqwddhAwPAsm3BgA0cS-RCNU7Df-27205pYDXhZeobqJOKjIJZToASRRPZbo5_JMJPIbEEbokZxH8n-A_sf.jpg?r=946",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQfIXeWkt3Hbir0eWqSEaUUhCMRAJvkVJloHJB6ermp09tfdXOhUeeOn0qqR_eI8y8ChOkMbFNfIUdS_ZqLE5GTIlH6W88c42xLN.jpg?r=6cf",
+ "year": 2026,
+ "genres": [
+  "أعمال كوميدية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "هوما كوريشي"
   },
-  "description": {
-    "ar": "تعيش امرأة صمّاء وفاقدة للنطق حياة مزدوجة كقاتلة مأجورة فيما تبحث عن قاتل شقيقتها... لكن عملية اغتيال فاشلة تضع مهمتها على المحك.",
-    "en": "A deaf, nonverbal woman leads a double life as a contract killer while searching for her sister's murderer — but a botched hit threatens her mission."
+  {
+   "name": "اسكندر خير"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaIZtqK8c19VOsw6QFqwddhAwPAsm3BgA0cS-RCNU7Df-27205pYDXhZeobqJOKjIJZToASRRPZbo5_JMJPIbEEbokZxH8n-A_sf.jpg?r=946",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQfIXeWkt3Hbir0eWqSEaUUhCMRAJvkVJloHJB6ermp09tfdXOhUeeOn0qqR_eI8y8ChOkMbFNfIUdS_ZqLE5GTIlH6W88c42xLN.jpg?r=6cf",
-  "year": null,
-  "genres": [
-    "أعمال كوميدية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "هوما كوريشي"
-    },
-    {
-      "name": "اسكندر خير"
-    },
-    {
-      "name": "تشانكي بانداي"
-    },
-    {
-      "name": "سيما باهوا"
-    },
-    {
-      "name": "راتشيت سينغ"
-    },
-    {
-      "name": "مارودهار شيكاوات"
-    },
-    {
-      "name": "هيمانشو مالك"
-    },
-    {
-      "name": "فيديا مالفاد"
-    },
-    {
-      "name": "آرون كوشواها"
-    },
-    {
-      "name": "روبيش باني"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T07:39:10+00:00"
+  {
+   "name": "تشانكي بانداي"
+  },
+  {
+   "name": "سيما باهوا"
+  },
+  {
+   "name": "راتشيت سينغ"
+  },
+  {
+   "name": "مارودهار شيكاوات"
+  },
+  {
+   "name": "هيمانشو مالك"
+  },
+  {
+   "name": "فيديا مالفاد"
+  },
+  {
+   "name": "آرون كوشواها"
+  },
+  {
+   "name": "روبيش باني"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ناتشيكيت سامانت",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:00:42+00:00"
 }

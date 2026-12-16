@@ -1,58 +1,63 @@
 {
-  "platform": "NF",
-  "id": "70083114",
-  "url": "https://www.netflix.com/sa/title/70083114",
-  "type": "movie",
-  "title": {
-    "ar": "مثل أعلى",
-    "en": "The Other Boleyn Girl"
+ "platform": "NF",
+ "id": "70083114",
+ "url": "https://www.netflix.com/sa/title/70083114",
+ "type": "movie",
+ "title": {
+  "ar": "مثل أعلى",
+  "en": "The Other Boleyn Girl"
+ },
+ "description": {
+  "ar": "تتنافس أختا \"بولين\" الطموحتان \"آن\" و\"ماري\" على قلب \"هنري الثامن\"، الملك القوي صاحب المزاج المتقلّب.",
+  "en": "Ambitious Boleyn sisters Anne and Mary compete for the heart of powerful but intemperate King Henry VIII."
+ },
+ "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXTwmSM_OGGaPatBnsVyuJJ4aALMT34qLi3IVnWCVC-m4YmRp6JrQLMCrl0b0dFwuc8vB0_9mDgSd10_dMax6EXp0LEvm9JlWs73.jpg?r=037",
+ "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZghvvo1rgfhUI9qjafLZaf_KwgieqJ64KieJvYzDQ5HhXh1b0gERMHSmyVF6ymzIzNd0nX-TDcKplmB3edaWN8qWPaTMzNqdNcd.jpg?r=392",
+ "year": 2008,
+ "genres": [
+  "رومانسية"
+ ],
+ "seasons_count": null,
+ "episodes_count": null,
+ "seasons": [],
+ "cast": [
+  {
+   "name": "ناتالي بورتمان"
   },
-  "description": {
-    "ar": "تتنافس أختا \"بولين\" الطموحتان \"آن\" و\"ماري\" على قلب \"هنري الثامن\"، الملك القوي صاحب المزاج المتقلّب.",
-    "en": "Ambitious Boleyn sisters Anne and Mary compete for the heart of powerful but intemperate King Henry VIII."
+  {
+   "name": "سكارليت جوهانسون"
   },
-  "poster": "https://occ-0-2164-2186.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABXTwmSM_OGGaPatBnsVyuJJ4aALMT34qLi3IVnWCVC-m4YmRp6JrQLMCrl0b0dFwuc8vB0_9mDgSd10_dMax6EXp0LEvm9JlWs73.jpg?r=037",
-  "backdrop": "https://occ-0-3012-2433.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQGAfJe8ReXXz8iDNlUYa2oLMbf387mDLLzRO3eW1n5wCz112Qz_ZTWri5JI99KeyDo6TWcmoYPU4_Xb63hhwZUle-wSLvbH7amg.jpg?r=fe7",
-  "year": null,
-  "genres": [
-    "رومانسية"
-  ],
-  "seasons_count": null,
-  "episodes_count": null,
-  "seasons": [],
-  "cast": [
-    {
-      "name": "ناتالي بورتمان"
-    },
-    {
-      "name": "سكارليت جوهانسون"
-    },
-    {
-      "name": "إريك بانا"
-    },
-    {
-      "name": "جيم ستارغس"
-    },
-    {
-      "name": "مارك رايلانس"
-    },
-    {
-      "name": "كريستين سكوت توماس"
-    },
-    {
-      "name": "ديفيد موريسي"
-    },
-    {
-      "name": "بيندكت كامبرباتش"
-    },
-    {
-      "name": "أوليفر كولمان"
-    },
-    {
-      "name": "آنا تورنت"
-    }
-  ],
-  "crew": [],
-  "source": "netflix-web+graphql",
-  "fetched_at": "2026-12-15T08:09:07+00:00"
+  {
+   "name": "إريك بانا"
+  },
+  {
+   "name": "جيم ستارغس"
+  },
+  {
+   "name": "مارك رايلانس"
+  },
+  {
+   "name": "كريستين سكوت توماس"
+  },
+  {
+   "name": "ديفيد موريسي"
+  },
+  {
+   "name": "بيندكت كامبرباتش"
+  },
+  {
+   "name": "أوليفر كولمان"
+  },
+  {
+   "name": "آنا تورنت"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جوستين تشادويك",
+   "job": "Director"
+  }
+ ],
+ "source": "netflix-web+graphql",
+ "fetched_at": "2026-12-16T16:30:45+00:00"
 }
