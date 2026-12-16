@@ -35,6 +35,15 @@ class Source:
         t = new_title(self.code, tid, url, source="hilalplay-public-api", type="movie" if is_movie else "series")
         t["title"]["ar"] = x.get("title")
         t["description"]["ar"] = x.get("storyline") or x.get("info")
+        # English name/storyline: the same public API with x-lang: en (the site's English UI)
+        try:
+            re_ = self.http.get(B + "series/findById?code=" + tid, headers={"x-lang": "en"})
+            xe = (re_.json().get("data") or {}) if re_.status_code == 200 else {}
+        except (RuntimeError, ValueError):
+            xe = {}
+        te, de = (xe.get("title") or "").strip() or None, (xe.get("storyline") or xe.get("info") or "").strip() or None
+        t["title"]["en"] = te if te and te != (x.get("title") or "").strip() else None
+        t["description"]["en"] = de if de and de != (t["description"]["ar"] or "").strip() else None
         t["poster"] = x.get("verticalPoster") or x.get("mobileVerticalThumbnailUrl") or x.get("webThumbnailUrl")
         t["backdrop"] = x.get("horizontalPoster") or x.get("hdImage")
         y = str(x.get("productionDate") or "")[:4]
