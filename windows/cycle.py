@@ -13,6 +13,8 @@
 Pipeline = the old workflow: scrape (per platform) -> drop output that only looks geo-blocked -> dedupe_amzn.py ->
 apply_boxshots.py -> postfix.py -> build_readme.py -> build_site.py -> commit "data: update ..." -> push (retry, merge on
 top of a newer main). Scraping runs inside the same working tree, so merge_run.py (artifact merge) is not needed.
+Only generated files (DATA_PATHS) are ever committed, and only from the main branch: code edits left in this folder are
+reported in the log/status page but never committed or pushed by the cycle.
 All paths are relative to the repository root; works on Windows and Linux. Only one cycle runs at a time (lock file).
 """
 import argparse
@@ -39,6 +41,8 @@ MARKER = os.path.join(ROOT, "windows", "last-run.json")  # tiny tracked file: pr
 STALE_LOCK_S = 20 * 60  # heartbeat is touched every 30 s; a lock older than this belongs to a dead run
 KEEP_LOG_DIRS = 20
 BRANCH = "main"
+# the only files a cycle writes and commits (git pathspecs; hand-written files next to them are left out on purpose)
+DATA_PATHS = ["data", "state/*.json", "status/*.json", "site/feed.json", "site/history.json", "windows/last-run.json"]
 
 # slow / big catalogs first so they start immediately
 PLATFORMS = ["AMZN", "NF", "APTV", "OSN", "TOD", "VIU", "STARZ", "WCHT", "NP", "YANGO", "SHAHID", "DSNP", "STC",
@@ -196,12 +200,37 @@ def configure_git():
         git("config", k, v)
 
 
-def commit_all(msg):
-    git("add", "-A")
-    if git("diff", "--cached", "--quiet").returncode == 0:
+def require_main():
+    """The cycle commits and pushes: never do that while another branch (or a detached commit) is checked out."""
+    b = git("symbolic-ref", "--short", "-q", "HEAD").stdout.strip()
+    if b != BRANCH:
+        raise RuntimeError("the repository is on %s, not on %s: nothing was committed or pushed. Run: git switch %s" % (
+            "branch '%s'" % b if b else "a detached commit", BRANCH, BRANCH))
+
+
+def data_pathspecs():
+    """DATA_PATHS that match something (git add / commit fail on a pathspec that matches no file)."""
+    return [p for p in DATA_PATHS
+            if glob.glob(os.path.join(ROOT, p)) or git("ls-files", "--", p).stdout.strip()]
+
+
+def commit_data(msg):
+    """Commit generated files only. 'commit -- paths' also leaves out anything the user has staged by hand."""
+    require_main()
+    paths = data_pathspecs()
+    if not paths:
         return False
-    r = git("commit", "-q", "-m", msg)
-    return r.returncode == 0
+    git("add", "-A", "--", *paths, check=True)
+    if git("diff", "--cached", "--quiet", "--", *paths).returncode == 0:
+        return False
+    git("commit", "-q", "-m", msg, "--", *paths, check=True)
+    return True
+
+
+def local_edits():
+    """Tracked files with uncommitted changes that are not generated data (e.g. a half-finished code edit)."""
+    out = git("status", "--porcelain", "--untracked-files=no", "--", ".", *[":(exclude)" + p for p in DATA_PATHS]).stdout
+    return [line[3:] for line in out.splitlines() if line.strip()]
 
 
 def head():
@@ -224,16 +253,23 @@ def merge_remote():
     return True
 
 
-def sync(a):
+def sync(a, summary):
     """git pull (+ pip install when requirements changed). Returns True if scripts in windows/ changed."""
+    require_main()
     configure_git()
-    if commit_all("data: resume (unfinished earlier cycle)"):
+    edits = local_edits()
+    if edits:
+        warn(summary, "uncommitted edits in %d file(s), used by this run but not committed: %s" % (
+            len(edits), ", ".join(edits[:5])))
+    if commit_data("data: resume (unfinished earlier cycle)"):
         log("committed leftovers of an earlier unfinished cycle")
     before = head()
     if a.no_pull:
         log("pull skipped (--no-pull)")
     elif merge_remote():
         log("pulled: %s -> %s" % (before[:8], head()[:8]))
+    else:
+        warn(summary, "could not update from GitHub (see cycle.log)")
     after = head()
     changed = git("diff", "--name-only", before, after).stdout.split() if before != after else []
     req = os.path.join(ROOT, "requirements.txt")
@@ -301,6 +337,34 @@ def scrape_one(p, a, rnd, logdir):
     return p, res
 
 
+def warn(summary, msg):
+    log("WARNING: " + msg)
+    summary.setdefault("warnings", []).append(msg)
+
+
+def broken_indexes():
+    """Platforms whose data/<P>/index.json is unreadable or does not list exactly the saved files."""
+    bad = []
+    for p in PLATFORMS:
+        d = os.path.join(ROOT, "data", p)
+        if not os.path.isdir(d):
+            continue
+        idx = load(os.path.join(d, "index.json"))
+        files = {f for f in os.listdir(d) if f.endswith(".json") and f != "index.json"}
+        if not isinstance(idx, dict) or {t.get("file") for t in idx.get("titles") or []} != files:
+            bad.append(p)
+    return bad
+
+
+def unsafe_to_publish(failed_steps):
+    """A failed cosmetic step must not hold back 20 platforms, but a broken Amazon dedupe (it deletes files) or an index
+    that does not match the files would publish wrong data. Returns the reason, or None."""
+    if "dedupe_amzn.py" in failed_steps:
+        return "dedupe_amzn.py failed"
+    bad = broken_indexes()
+    return "index does not match the files: " + ", ".join(bad) if bad else None
+
+
 def post_process(logdir):
     failed = []
     for sc in POST_STEPS:
@@ -314,9 +378,7 @@ def post_process(logdir):
 def commit_and_push(a, logdir, summary):
     save(MARKER, {"host": socket.gethostname(), "last_cycle": now_local(), "runner": "windows-home-pc"})
     msg = "data: update %s UTC" % dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M")
-    git("add", "-A", "--", "data", "state", "status", "README.md", "site", "windows/last-run.json")
-    if git("diff", "--cached", "--quiet").returncode != 0:
-        git("commit", "-q", "-m", msg, check=True)
+    if commit_data(msg):
         log("committed: %s" % msg)
     else:
         log("nothing new to commit")
@@ -328,17 +390,19 @@ def commit_and_push(a, logdir, summary):
         if git("rev-list", "--count", "origin/%s..HEAD" % BRANCH).stdout.strip() == "0":
             log("nothing to push")
             return True
-        r = git("push", "origin", "HEAD:" + BRANCH, timeout=1800)
+        r = git("push", "origin", "refs/heads/%s:refs/heads/%s" % (BRANCH, BRANCH), timeout=1800)
         if r.returncode == 0:
             log("pushed %s" % head()[:8])
             summary["pushed"] = True
             return True
         log("push failed (try %d): %s" % (i, (r.stderr or r.stdout).strip()[-300:]))
         if merge_remote():  # main moved: merge it, rebuild generated files on top, try again
-            post_process(logdir)
-            git("add", "-A", "--", "data", "state", "status", "README.md", "site")
-            if git("diff", "--cached", "--quiet").returncode != 0:
-                git("commit", "-q", "-m", msg)
+            reason = unsafe_to_publish(post_process(logdir))
+            if reason:
+                summary["held"] = reason
+                log("push held back: %s" % reason)
+                return False
+            commit_data(msg)
         time.sleep(min(i * 20, 90))
     return False
 
@@ -386,7 +450,7 @@ def main():
     os.makedirs(logdir, exist_ok=True)
     LOGF = open(os.path.join(logdir, "cycle.log"), "a", encoding="utf-8")
     summary = {"started": now_local(), "finished": None, "result": "running", "host": socket.gethostname(),
-               "log_dir": logdir, "platforms": {}, "pushed": False, "commit": None, "rounds": 0, "error": None}
+               "log_dir": logdir, "platforms": {}, "pushed": False, "commit": None, "rounds": 0, "error": None, "warnings": []}
     save(LAST, summary)
     deadline = time.time() + a.max_hours * 3600
     try:
@@ -394,7 +458,7 @@ def main():
         log("cycle start, python %s, git %s, repo %s" % (sys.version.split()[0], GIT, ROOT))
         if not a.no_pull and not a.no_push and not wait_network():
             raise RuntimeError("no internet connection (github.com unreachable for 10 minutes)")
-        if sync(a) and not a.no_reexec:
+        if sync(a, summary) and not a.no_reexec:
             log("scripts in windows/ were updated by the pull: restarting the cycle with the new code")
             lock.release()
             LOGF.close()
@@ -412,7 +476,7 @@ def main():
             log("=== round %d: %s" % (rnd, ", ".join(todo)))
             os.environ["INTERVAL_SCALE"] = "0.5" if rnd > 1 else "1"
             if rnd > 1:
-                commit_all("data: resume")
+                commit_data("data: resume")
             with ThreadPoolExecutor(max(1, a.parallel)) as ex:
                 results = list(ex.map(lambda p: scrape_one(p, a, rnd, logdir), todo))
             for p, res in results:
@@ -420,17 +484,20 @@ def main():
             failed_steps = post_process(logdir)
             if failed_steps:
                 summary["error"] = "post-process failed: " + ", ".join(failed_steps)
+            reason = unsafe_to_publish(failed_steps)
+            if reason:  # keep it on this PC: the next cycle repairs it (post-processing runs again) before pushing
+                summary["error"] = "not published, " + reason
+                log("nothing committed or pushed: %s" % reason)
+                break
             ok_push = commit_and_push(a, logdir, summary)
             save(LAST, summary)
             if not ok_push:
-                summary["error"] = "push failed"
+                summary["error"] = "not published, " + summary["held"] if summary.get("held") else "push failed"
                 break
             todo = [p for p, r in results if (r.get("remaining") or 0) > 0 and (r.get("fetched") or 0) > 0
                     and not r.get("blocked")]
         bad = [p for p, r in summary["platforms"].items() if r.get("blocked") or not r.get("ok")]
-        summary["result"] = "failed" if summary["error"] == "push failed" else ("partial" if bad or summary["error"] else "ok")
-        if a.no_push and summary["result"] == "ok":
-            summary["result"] = "ok"
+        summary["result"] = "failed" if summary["error"] else ("partial" if bad or summary["warnings"] else "ok")
     except Exception as e:  # noqa: BLE001
         summary["result"], summary["error"] = "failed", "%s: %s" % (type(e).__name__, e)
         log("CYCLE FAILED: %s" % summary["error"])

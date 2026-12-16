@@ -62,7 +62,8 @@ th{background:#eaeef2}</style></head><body><h1>حالة سحب المنصات</h
 <p style="color:#6e7781">ملفات السجلات: %s</p></body></html>""" % (
         fmt(last.get("started")), color, res, fmt(last.get("finished")), last.get("rounds", "—"),
         "نعم" if last.get("pushed") else "لا", html.escape(arg("--next") or "—"),
-        ("<div style='color:#cf222e'>ملاحظة: %s</div>" % html.escape(last["error"])) if last.get("error") else "",
+        (("<div style='color:#cf222e'>ملاحظة: %s</div>" % html.escape(last["error"])) if last.get("error") else "")
+        + "".join("<div style='color:#b08800'>تنبيه: %s</div>" % html.escape(w) for w in last.get("warnings") or []),
         "\n".join(rows), html.escape(LOGS))
     os.makedirs(LOGS, exist_ok=True)
     out = os.path.join(LOGS, "status.html")
