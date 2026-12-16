@@ -4,7 +4,7 @@
 
 - STARZ: portrait poster (<asset>-portrait-poster-v2.jpg) instead of the landscape hero, https only; drop
   generic placeholder pages (site default share image + generic page title, e.g. "news-01" clips, "coming soon").
-- STC: url = the public catalog feed entry (the web app has no directly openable title page). STC / YANGO: https posters ("http://" -> "https://", protocol-relative "//" -> "https://").
+- STC: url = the web.stctv.com guest details link (/ar?...&guestExplore=1). STC / YANGO: https posters ("http://" -> "https://", protocol-relative "//" -> "https://").
 - WCHT: type from the id prefix (series-/movie-/show-).
 - SHAHID: an episode description that only repeats the episode title is emptied.
 - TOD: drop /subcategory/ promo + listing pages and "page not found" pages.
@@ -53,9 +53,10 @@ def starz(t):
 def stc(t):
     for k in ("poster", "backdrop"):
         t[k] = https(t.get(k))
-    from sources.stc import feed_url
+    from sources.stc import feed_url, web_url
     typ, num = t["id"].split("-", 1)
-    t["url"] = feed_url(num)
+    # guest details link on web.stctv.com (/ar?...&guestExplore=1); the feed entry only if the record has no guid
+    t["url"] = web_url(typ, num, t["guid"]) if t.get("guid") else feed_url(num)
 
 
 def yango(t):
