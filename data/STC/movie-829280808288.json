@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-829280808288",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84MjkyODA4MDgyODg%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0NDc5Mw%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=829280808288",
  "type": "movie",
  "title": {
   "ar": "22 تشايسر",
@@ -21,10 +21,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "آرون آشمور"
+  },
+  {
+   "name": "جون كابيلوس"
+  },
+  {
+   "name": "شون بنسون"
+  },
+  {
+   "name": "جاك فولتن"
+  },
+  {
+   "name": "برايان ج. سميث"
+  },
+  {
+   "name": "راؤول ماكس تروهيو"
+  },
+  {
+   "name": "كانيتيو هورن"
+  }
+ ],
+ "crew": [
+  {
+   "name": "رافال سوكلووسكي",
+   "job": "Director"
+  },
+  {
+   "name": "جيريمي بوكسين",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0044793",
  "duration_sec": 4941.0,
- "fetched_at": "2026-12-15T05:39:04+00:00"
+ "fetched_at": "2026-12-16T04:02:19+00:00"
 }

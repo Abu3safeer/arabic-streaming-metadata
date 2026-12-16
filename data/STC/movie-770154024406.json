@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-770154024406",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83NzAxNTQwMjQ0MDY%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0MDgzMw%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=770154024406",
  "type": "movie",
  "title": {
   "ar": "انعكاس مظلم",
@@ -20,10 +20,37 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "مارينا سيرتيس"
+  },
+  {
+   "name": "تومي ماي"
+  },
+  {
+   "name": "سينغيز ديرڤيس"
+  },
+  {
+   "name": "جورجينا ساتكليف"
+  },
+  {
+   "name": "ريتا رامناني"
+  },
+  {
+   "name": "روبرت هوليداي-إيڤانز"
+  },
+  {
+   "name": "مارك دايموند"
+  }
+ ],
+ "crew": [
+  {
+   "name": "تريستان لورين",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0040833",
  "duration_sec": 5869.0,
- "fetched_at": "2026-12-15T05:43:27+00:00"
+ "fetched_at": "2026-12-16T04:11:05+00:00"
 }

@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-773990952388",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83NzM5OTA5NTIzODg%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0MDg0NA%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=773990952388",
  "type": "movie",
  "title": {
   "ar": "سائق الحافلة",
@@ -20,10 +20,37 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "مايكل بيلي سمث"
+  },
+  {
+   "name": "روبرت فورستر"
+  },
+  {
+   "name": "أوليفيا ألكسندر"
+  },
+  {
+   "name": "ميتش هوليمان"
+  },
+  {
+   "name": "ستيف دارون"
+  },
+  {
+   "name": "ستيفن تشيس"
+  },
+  {
+   "name": "هولي إليسا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "براين هيرزلينغر",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0040844",
  "duration_sec": 4244.0,
- "fetched_at": "2026-12-15T05:43:05+00:00"
+ "fetched_at": "2026-12-16T04:10:22+00:00"
 }

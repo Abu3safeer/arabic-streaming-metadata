@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "series-671832104174",
- "url": "https://web.stctv.com/ar?series=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS82NzE4MzIxMDQxNzQ%3D&guid=MDc4X0lOVC1JTlRJR1JBTC1TRVJJRVMtUzAwMTA3Njc%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=671832104174",
  "type": "series",
  "title": {
   "ar": "خط أحمر",
@@ -329,9 +329,40 @@
    ]
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "روان العلي"
+  },
+  {
+   "name": "هبة الدري"
+  },
+  {
+   "name": "يعقوب عبد الله"
+  },
+  {
+   "name": "جاسم النبهان"
+  },
+  {
+   "name": "علي السبع"
+  },
+  {
+   "name": "سعود بوشهري"
+  },
+  {
+   "name": "سناء بكر يونس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "عبد الله التركماني",
+   "job": "Director"
+  },
+  {
+   "name": "عيسى الحساوي",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "078_INT-INTIGRAL-SERIES-S0010767",
- "fetched_at": "2026-12-15T05:32:11+00:00"
+ "fetched_at": "2026-12-16T03:51:33+00:00"
 }

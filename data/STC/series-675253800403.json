@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "series-675253800403",
- "url": "https://web.stctv.com/ar?series=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS82NzUyNTM4MDA0MDM%3D&guid=MTEyX0lOVC1JTlRJR1JBTC1TRVJJRVMtUzAwMTA4MTM%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=675253800403",
  "type": "series",
  "title": {
   "ar": "حرب نفسية",
@@ -180,9 +180,37 @@
    ]
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "هالة فاخر"
+  },
+  {
+   "name": "مصطفى درويش"
+  },
+  {
+   "name": "جيهان خليل"
+  },
+  {
+   "name": "أيمن عزب"
+  },
+  {
+   "name": "أشرف زكي"
+  },
+  {
+   "name": "أروى جودة"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أحمد شفيق",
+   "job": "Director"
+  },
+  {
+   "name": "أيمن الشايب",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "112_INT-INTIGRAL-SERIES-S0010813",
- "fetched_at": "2026-12-15T05:32:07+00:00"
+ "fetched_at": "2026-12-16T03:51:27+00:00"
 }

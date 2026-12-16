@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-739831336260",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83Mzk4MzEzMzYyNjA%3D&guid=MDIzX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDAzODkwNg%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=739831336260",
  "type": "movie",
  "title": {
   "ar": "عائلة روز",
@@ -20,10 +20,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "بينديكت كامبرباتش"
+  },
+  {
+   "name": "جيمي ديميتريو"
+  },
+  {
+   "name": "زوي تشاو"
+  },
+  {
+   "name": "سونيتا ماني"
+  },
+  {
+   "name": "كيت ميكينِن"
+  },
+  {
+   "name": "آندي سامبرغ"
+  },
+  {
+   "name": "أوليڤيا كولمان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جيه روتش",
+   "job": "Director"
+  },
+  {
+   "name": "وارن أدلر",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "023_INT-INTIGRAL-MOVIE-M0038906",
  "duration_sec": 5879.0,
- "fetched_at": "2026-12-15T05:47:43+00:00"
+ "fetched_at": "2026-12-16T04:19:37+00:00"
 }

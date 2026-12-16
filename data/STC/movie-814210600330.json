@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-814210600330",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84MTQyMTA2MDAzMzA%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0Mzc5OA%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=814210600330",
  "type": "movie",
  "title": {
   "ar": "الزوج المثالي",
@@ -20,10 +20,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "روبيرت إيڤيريت"
+  },
+  {
+   "name": "كيت بلانشيت"
+  },
+  {
+   "name": "ميني درايڤر"
+  },
+  {
+   "name": "لينزي دانكن"
+  },
+  {
+   "name": "جوليان مور"
+  },
+  {
+   "name": "بن بولن"
+  },
+  {
+   "name": "جيريمي نورثام"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أوليفر باركر",
+   "job": "Director"
+  },
+  {
+   "name": "أوسكار وايلد",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0043798",
  "duration_sec": 5520.0,
- "fetched_at": "2026-12-15T05:40:14+00:00"
+ "fetched_at": "2026-12-16T04:04:40+00:00"
 }

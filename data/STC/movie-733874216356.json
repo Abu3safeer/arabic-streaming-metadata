@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-733874216356",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83MzM4NzQyMTYzNTY%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDAxMjk0Ng%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=733874216356",
  "type": "movie",
  "title": {
   "ar": "آن أكسبتبل لوس",
@@ -22,10 +22,37 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "آليسيا راينر"
+  },
+  {
+   "name": "جيمي لي كورتيس"
+  },
+  {
+   "name": "آليكس وايزمان"
+  },
+  {
+   "name": "دينا داناغان"
+  },
+  {
+   "name": "جيف هيفنر"
+  },
+  {
+   "name": "بن تافاسولي"
+  },
+  {
+   "name": "تيكا سامبتر"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جو شبيل",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0012946",
  "duration_sec": 5809.0,
- "fetched_at": "2026-12-15T05:48:21+00:00"
+ "fetched_at": "2026-12-16T04:20:53+00:00"
 }

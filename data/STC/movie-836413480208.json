@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-836413480208",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84MzY0MTM0ODAyMDg%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0NTEzMQ%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=836413480208",
  "type": "movie",
  "title": {
   "ar": "ويلز أوف فورتشن",
@@ -20,10 +20,32 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
+ "cast": [
+  {
+   "name": "كريستينا مور"
+  },
+  {
+   "name": "جون دوسي"
+  },
+  {
+   "name": "شون بول بيتشينينو"
+  },
+  {
+   "name": "كونور سوليفان"
+  },
+  {
+   "name": "غابرييل تايغرمان"
+  },
+  {
+   "name": "مات جونز"
+  },
+  {
+   "name": "جيف فاهي"
+  }
+ ],
  "crew": [],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0045131",
  "duration_sec": 6085.0,
- "fetched_at": "2026-12-15T05:38:29+00:00"
+ "fetched_at": "2026-12-16T04:01:09+00:00"
 }

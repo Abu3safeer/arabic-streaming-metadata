@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-815197736309",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84MTUxOTc3MzYzMDk%3D&guid=MDIzX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0Mzg0NA%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=815197736309",
  "type": "movie",
  "title": {
   "ar": "ذا ماندالوريان أند غروغو",
@@ -21,10 +21,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "مارتن سكورسيزي"
+  },
+  {
+   "name": "سيغورني ويڤر"
+  },
+  {
+   "name": "ماثيو ويليغ"
+  },
+  {
+   "name": "جيرمي ألن وايت"
+  },
+  {
+   "name": "لطيف كراودر"
+  },
+  {
+   "name": "بيدرو باسكال"
+  },
+  {
+   "name": "ستيڤ بلوم"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جورج لوكاس",
+   "job": "Writer"
+  },
+  {
+   "name": "جون فاڤرو",
+   "job": "Director"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "023_INT-INTIGRAL-MOVIE-M0043844",
  "duration_sec": 7601.0,
- "fetched_at": "2026-12-15T05:40:10+00:00"
+ "fetched_at": "2026-12-16T04:04:31+00:00"
 }

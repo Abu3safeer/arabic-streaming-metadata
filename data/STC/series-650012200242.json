@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "series-650012200242",
- "url": "https://web.stctv.com/ar?series=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS82NTAwMTIyMDAyNDI%3D&guid=MDg0X0lOVC1JTlRJR1JBTC1TRVJJRVMtUzAwMTEwNTc%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=650012200242",
  "type": "series",
  "title": {
   "ar": "قطع وريد",
@@ -330,9 +330,40 @@
    ]
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "عبير شمس الدين"
+  },
+  {
+   "name": "صفاء سلطان"
+  },
+  {
+   "name": "سلوم حداد"
+  },
+  {
+   "name": "باسم ياخور"
+  },
+  {
+   "name": "شكران مرتجى"
+  },
+  {
+   "name": "أنس طيارة"
+  },
+  {
+   "name": "طارق مرعشلي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "تامر إسحاق",
+   "job": "Director"
+  },
+  {
+   "name": "محمود إدريس",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "084_INT-INTIGRAL-SERIES-S0011057",
- "fetched_at": "2026-12-15T05:32:26+00:00"
+ "fetched_at": "2026-12-16T03:51:59+00:00"
 }

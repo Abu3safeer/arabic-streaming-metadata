@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-750443048153",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83NTA0NDMwNDgxNTM%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDAyODA5OQ%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=750443048153",
  "type": "movie",
  "title": {
   "ar": "مجرم",
@@ -20,10 +20,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "كيفن كوستنر"
+  },
+  {
+   "name": "رايان رينولدس"
+  },
+  {
+   "name": "آموري نولاسكو"
+  },
+  {
+   "name": "غال غادوت"
+  },
+  {
+   "name": "غاري أولدمان"
+  },
+  {
+   "name": "كولن سالمون"
+  },
+  {
+   "name": "آنتجه تراو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أرييل ڤرومن",
+   "job": "Director"
+  },
+  {
+   "name": "دوغلاس كوك",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0028099",
  "duration_sec": 6515.0,
- "fetched_at": "2026-12-15T05:46:59+00:00"
+ "fetched_at": "2026-12-16T04:18:10+00:00"
 }

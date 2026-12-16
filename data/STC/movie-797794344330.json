@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-797794344330",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83OTc3OTQzNDQzMzA%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0MjIxOQ%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=797794344330",
  "type": "movie",
  "title": {
   "ar": "أكريموني",
@@ -21,10 +21,37 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "تُراجي بي هينسِن"
+  },
+  {
+   "name": "بريشا ويب"
+  },
+  {
+   "name": "نيلسون إستيفيز"
+  },
+  {
+   "name": "ليريك بينت"
+  },
+  {
+   "name": "أنطونيو ماديسون"
+  },
+  {
+   "name": "إيجيانا آليكسيس"
+  },
+  {
+   "name": "دانيلا نيكوليت"
+  }
+ ],
+ "crew": [
+  {
+   "name": "تايلر بيري",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0042219",
  "duration_sec": 6868.0,
- "fetched_at": "2026-12-15T05:41:30+00:00"
+ "fetched_at": "2026-12-16T04:07:11+00:00"
 }

@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-829285416434",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84MjkyODU0MTY0MzQ%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0NDc5Mg%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=829285416434",
  "type": "movie",
  "title": {
   "ar": "هو غيتس ذا دوغ؟",
@@ -21,10 +21,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "ماتي رايان"
+  },
+  {
+   "name": "لورينا دياز"
+  },
+  {
+   "name": "ديفين بيثيا"
+  },
+  {
+   "name": "ريتشل سيردا"
+  },
+  {
+   "name": "راندال باتينكوف"
+  },
+  {
+   "name": "أليشا سيلڤرستون"
+  },
+  {
+   "name": "رايان كوانتن"
+  }
+ ],
+ "crew": [
+  {
+   "name": "هاك بوتكو",
+   "job": "Director"
+  },
+  {
+   "name": "مات ويلر",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0044792",
  "duration_sec": 5490.0,
- "fetched_at": "2026-12-15T05:39:05+00:00"
+ "fetched_at": "2026-12-16T04:02:22+00:00"
 }

@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-766425128338",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83NjY0MjUxMjgzMzg%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDAzMDYyMg%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=766425128338",
  "type": "movie",
  "title": {
   "ar": "مومينتوم",
@@ -20,10 +20,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "مورغان فريمان"
+  },
+  {
+   "name": "أولغا كريلينكو"
+  },
+  {
+   "name": "جيمز بيورفوي"
+  },
+  {
+   "name": "لي-آن سامرز"
+  },
+  {
+   "name": "هلوملا داندالا"
+  },
+  {
+   "name": "كولن موس"
+  },
+  {
+   "name": "غريغ كريك"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ستيفن إس. كامبانيلي",
+   "job": "Director"
+  },
+  {
+   "name": "آدم ماركوس",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0030622",
  "duration_sec": 5499.0,
- "fetched_at": "2026-12-15T05:44:09+00:00"
+ "fetched_at": "2026-12-16T04:12:31+00:00"
 }

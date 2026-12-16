@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-819904552194",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84MTk5MDQ1NTIxOTQ%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0NDE0Ng%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=819904552194",
  "type": "movie",
  "title": {
   "ar": "غوست سكواد",
@@ -22,10 +22,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "ماديسون آيزمان"
+  },
+  {
+   "name": "نك فينك"
+  },
+  {
+   "name": "جينيفر غرانت"
+  },
+  {
+   "name": "كيد سوتون"
+  },
+  {
+   "name": "فيليب وامبلر"
+  },
+  {
+   "name": "ويل سبينسر"
+  },
+  {
+   "name": "كيڤن نيلن"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مايكل برلين",
+   "job": "Writer"
+  },
+  {
+   "name": "جويل سوزا",
+   "job": "Director"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0044146",
  "duration_sec": 4956.0,
- "fetched_at": "2026-12-15T05:39:50+00:00"
+ "fetched_at": "2026-12-16T04:03:52+00:00"
 }

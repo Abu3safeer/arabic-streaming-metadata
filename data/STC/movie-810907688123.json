@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-810907688123",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84MTA5MDc2ODgxMjM%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0MjU0Mg%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=810907688123",
  "type": "movie",
  "title": {
   "ar": "أونلي",
@@ -20,10 +20,37 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "فريدا بينتو"
+  },
+  {
+   "name": "جيسون وارنر سميث"
+  },
+  {
+   "name": "تيا هندريكس"
+  },
+  {
+   "name": "مارك أشوورث"
+  },
+  {
+   "name": "جوش مايكل"
+  },
+  {
+   "name": "تشاندلر ريغز"
+  },
+  {
+   "name": "ليزلي أودوم جونيور"
+  }
+ ],
+ "crew": [
+  {
+   "name": "تاكاشي دوشر",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0042542",
  "duration_sec": 5545.0,
- "fetched_at": "2026-12-15T05:40:27+00:00"
+ "fetched_at": "2026-12-16T04:05:05+00:00"
 }

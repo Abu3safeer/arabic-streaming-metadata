@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "series-587668520443",
- "url": "https://web.stctv.com/ar?series=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS81ODc2Njg1MjA0NDM%3D&guid=MDI4X0lOVC1JTlRJR1JBTC1TRVJJRVMtUzAwMTA5MzM%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=587668520443",
  "type": "series",
  "title": {
   "ar": "فريق إنقاذ الطرق الجليدية",
@@ -20,7 +20,7 @@
   "Reality"
  ],
  "seasons_count": 1,
- "episodes_count": 6,
+ "episodes_count": 7,
  "seasons": [
   {
    "number": 11,
@@ -86,13 +86,36 @@
      "url": null,
      "duration_sec": 2639.0,
      "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "839462952206",
+     "title": "موجة برد مفاجئة",
+     "description": "تتحطم معدات السحب لدى فريق جو روجر تحت وطأة البرد القارس، بينما ينقذ بيورن سيارة سائحين ضلا طريقهما إلى مسار تزلج. أما ثورد، فيفقد أعصابه مع سائق شاحنة يتجاهل تعليماته.",
+     "thumbnail": "https://mpx-assets.intigral-ott.net/content.lite/Landscape/S0010933011007.jpg",
+     "url": null,
+     "duration_sec": 2639.0,
+     "air_date": null
     }
    ]
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "ثورد بولسن"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مارك ميرّي",
+   "job": "Writer"
+  },
+  {
+   "name": "مادس إيڤرسين",
+   "job": "Director"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "028_INT-INTIGRAL-SERIES-S0010933",
- "fetched_at": "2026-12-15T05:32:44+00:00"
+ "fetched_at": "2026-12-16T03:52:22+00:00"
 }

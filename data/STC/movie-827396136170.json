@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-827396136170",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84MjczOTYxMzYxNzA%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0NDE2NA%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=827396136170",
  "type": "movie",
  "title": {
   "ar": "جيغسو",
@@ -21,10 +21,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "توبِن بيل"
+  },
+  {
+   "name": "لورا ڤاندرڤورت"
+  },
+  {
+   "name": "هانا إميلي آندرسن"
+  },
+  {
+   "name": "بول برانستين"
+  },
+  {
+   "name": "كلي بينيت"
+  },
+  {
+   "name": "كالوم كيث ريني"
+  },
+  {
+   "name": "مات باسمور"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مايكل سبيريغ",
+   "job": "Director"
+  },
+  {
+   "name": "جوش ستولبرغ",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0044164",
  "duration_sec": 5280.0,
- "fetched_at": "2026-12-15T05:39:14+00:00"
+ "fetched_at": "2026-12-16T04:02:40+00:00"
 }

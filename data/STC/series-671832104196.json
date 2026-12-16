@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "series-671832104196",
- "url": "https://web.stctv.com/ar?series=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS82NzE4MzIxMDQxOTY%3D&guid=MTIwX0lOVC1JTlRJR1JBTC1TRVJJRVMtUzAwMTA5Mzk%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=671832104196",
  "type": "series",
  "title": {
   "ar": "عندما يعشق الرجال",
@@ -130,9 +130,36 @@
    ]
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "محمد القس"
+  },
+  {
+   "name": "نجلاء العبدالله"
+  },
+  {
+   "name": "شيماء سبت"
+  },
+  {
+   "name": "تركي اليوسف"
+  },
+  {
+   "name": "فاطمة الشريف"
+  },
+  {
+   "name": "عمران العمران"
+  },
+  {
+   "name": "عبد الله القحطاني"
+  }
+ ],
+ "crew": [
+  {
+   "name": "محمد القفاص",
+   "job": "Director"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "120_INT-INTIGRAL-SERIES-S0010939",
- "fetched_at": "2026-12-15T05:32:10+00:00"
+ "fetched_at": "2026-12-16T03:51:32+00:00"
 }

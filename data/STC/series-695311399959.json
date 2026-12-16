@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "series-695311399959",
- "url": "https://web.stctv.com/ar?series=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS82OTUzMTEzOTk5NTk%3D&guid=MDc4X0lOVC1JTlRJR1JBTC1TRVJJRVMtUzAwMTExNTI%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=695311399959",
  "type": "series",
  "title": {
   "ar": "يس عبد الملك",
@@ -330,9 +330,40 @@
    ]
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "حسين المهدي"
+  },
+  {
+   "name": "فتات سلطان"
+  },
+  {
+   "name": "أحمد النجار"
+  },
+  {
+   "name": "ياسة"
+  },
+  {
+   "name": "ليالي دهراب"
+  },
+  {
+   "name": "عبد الرحمن العقل"
+  },
+  {
+   "name": "سعد الفرج"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مناف عبدال",
+   "job": "Director"
+  },
+  {
+   "name": "محمد خالد النشمي",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "078_INT-INTIGRAL-SERIES-S0011152",
- "fetched_at": "2026-12-15T05:31:50+00:00"
+ "fetched_at": "2026-12-16T03:51:05+00:00"
 }

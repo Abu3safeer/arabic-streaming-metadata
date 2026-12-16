@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-827400231965",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84Mjc0MDAyMzE5NjU%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0NDE1OA%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=827400231965",
  "type": "movie",
  "title": {
   "ar": "موست وانتد",
@@ -21,10 +21,37 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "جوش هارتنيت"
+  },
+  {
+   "name": "جيم غفيغان"
+  },
+  {
+   "name": "أماندا كرو"
+  },
+  {
+   "name": "مارك كاماتشو"
+  },
+  {
+   "name": "دون ماكيلَر"
+  },
+  {
+   "name": "ستيفن ماكاتي"
+  },
+  {
+   "name": "أنطوان أوليڤييه بيلون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "دانيال روبي",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0044158",
  "duration_sec": 7151.0,
- "fetched_at": "2026-12-15T05:39:13+00:00"
+ "fetched_at": "2026-12-16T04:02:37+00:00"
 }

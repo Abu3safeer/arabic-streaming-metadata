@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-809136680081",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84MDkxMzY2ODAwODE%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0MjU1OQ%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=809136680081",
  "type": "movie",
  "title": {
   "ar": "وايلد أوتس",
@@ -21,10 +21,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "شيرلي ماكلين"
+  },
+  {
+   "name": "كولن ووكر"
+  },
+  {
+   "name": "مايلز موسيندن"
+  },
+  {
+   "name": "جيرالدين سينغر"
+  },
+  {
+   "name": "جيسيكا لانغ"
+  },
+  {
+   "name": "تولومي سلوكوم"
+  },
+  {
+   "name": "ديمي مور"
+  }
+ ],
+ "crew": [
+  {
+   "name": "آندي تينانت",
+   "job": "Director"
+  },
+  {
+   "name": "كلوديا مايرز",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0042559",
  "duration_sec": 5184.0,
- "fetched_at": "2026-12-15T05:40:36+00:00"
+ "fetched_at": "2026-12-16T04:05:23+00:00"
 }

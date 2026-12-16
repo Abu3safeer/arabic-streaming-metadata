@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "series-836463655971",
- "url": "https://web.stctv.com/ar?series=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84MzY0NjM2NTU5NzE%3D&guid=MTI2X0lOVC1JTlRJR1JBTC1TRVJJRVMtUzAwMTE1ODc%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=836463655971",
  "type": "series",
  "title": {
   "ar": "ما وراء الصناعة",
@@ -18,7 +18,7 @@
   "Documentary"
  ],
  "seasons_count": 1,
- "episodes_count": 4,
+ "episodes_count": 5,
  "seasons": [
   {
    "number": 1,
@@ -64,6 +64,16 @@
      "url": null,
      "duration_sec": 1288.0,
      "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "839462952204",
+     "title": "صناعة التعدين",
+     "description": "يوثق الفيلم بدايات التعدين في المملكة، من اكتشاف الذهب بالطرق التقليدية إلى التقنيات المبتكرة التي تكشف عن أندر المعادن، مبرزًا الدور المستقبلي لهذا القطاع كقائد لتنويع الاقتصاد ضمن رؤية 2030.",
+     "thumbnail": "https://mpx-assets.intigral-ott.net/content.lite/Landscape/S0011587001005.jpg",
+     "url": null,
+     "duration_sec": 1327.0,
+     "air_date": null
     }
    ]
   }
@@ -72,5 +82,5 @@
  "crew": [],
  "source": "stctv-mpx-feed",
  "guid": "126_INT-INTIGRAL-SERIES-S0011587",
- "fetched_at": "2026-12-14T20:46:33+00:00"
+ "fetched_at": "2026-12-16T03:47:48+00:00"
 }

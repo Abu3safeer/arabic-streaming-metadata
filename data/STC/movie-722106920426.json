@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-722106920426",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83MjIxMDY5MjA0MjY%3D&guid=MTM1X0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDAyODk4Mg%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=722106920426",
  "type": "movie",
  "title": {
   "ar": "اختفاء سالم",
@@ -22,10 +22,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "إيمان الغربي"
+  },
+  {
+   "name": "سلطان المقبالي"
+  },
+  {
+   "name": "أحمد الرشيد"
+  },
+  {
+   "name": "حنين تركستاني"
+  },
+  {
+   "name": "عبد الله الحسن"
+  },
+  {
+   "name": "عبير عبد الله"
+  },
+  {
+   "name": "رياض الصالحاني"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سمير عارف",
+   "job": "Director"
+  },
+  {
+   "name": "سمير الناصر",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "135_INT-INTIGRAL-MOVIE-M0028982",
  "duration_sec": 6565.0,
- "fetched_at": "2026-12-15T05:49:22+00:00"
+ "fetched_at": "2026-12-16T04:22:55+00:00"
 }

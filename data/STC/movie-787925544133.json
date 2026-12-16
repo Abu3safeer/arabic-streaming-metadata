@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-787925544133",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83ODc5MjU1NDQxMzM%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0MTY0OQ%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=787925544133",
  "type": "movie",
  "title": {
   "ar": "نيرس بيتي",
@@ -20,10 +20,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "مورغان فريمان"
+  },
+  {
+   "name": "غريغ كينيير"
+  },
+  {
+   "name": "رينيه زيلويغر"
+  },
+  {
+   "name": "آرون إيكهارت"
+  },
+  {
+   "name": "كريس روك"
+  },
+  {
+   "name": "غريسبن غلوڤر"
+  },
+  {
+   "name": "تيا تاكسادا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "نيل لابيو",
+   "job": "Director"
+  },
+  {
+   "name": "جون سي ريتشاردز",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0041649",
  "duration_sec": 6236.0,
- "fetched_at": "2026-12-15T05:42:01+00:00"
+ "fetched_at": "2026-12-16T04:08:15+00:00"
 }

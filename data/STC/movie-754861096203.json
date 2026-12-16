@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-754861096203",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83NTQ4NjEwOTYyMDM%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDAyMDU2Mw%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=754861096203",
  "type": "movie",
  "title": {
   "ar": "لاسو",
@@ -20,10 +20,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "شان باتريك فلانيري"
+  },
+  {
+   "name": "لينزي موغان"
+  },
+  {
+   "name": "هيذَر مينيون"
+  },
+  {
+   "name": "ترافيس آندريه روسّ"
+  },
+  {
+   "name": "توماس كوكنايَس"
+  },
+  {
+   "name": "كارن غراسل"
+  },
+  {
+   "name": "آندرو جيكوبس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "إيفن سيسيل",
+   "job": "Director"
+  },
+  {
+   "name": "روبرتو ماريناس",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0020563",
  "duration_sec": 5596.0,
- "fetched_at": "2026-12-15T05:46:36+00:00"
+ "fetched_at": "2026-12-16T04:17:23+00:00"
 }

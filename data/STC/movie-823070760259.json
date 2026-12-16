@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-823070760259",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84MjMwNzA3NjAyNTk%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDAyMDU4MQ%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=823070760259",
  "type": "movie",
  "title": {
   "ar": "زيروفيل",
@@ -21,10 +21,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "ميغان فوكس"
+  },
+  {
+   "name": "سيث روغن"
+  },
+  {
+   "name": "جوي كينغ"
+  },
+  {
+   "name": "جاكي ويڤير"
+  },
+  {
+   "name": "فينس جوليفيت"
+  },
+  {
+   "name": "ديڤ فرانكو"
+  },
+  {
+   "name": "كريغ روبنسون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جيمز فرانكو",
+   "job": "Director"
+  },
+  {
+   "name": "ستيڤ إريكسون",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0020581",
  "duration_sec": 5352.0,
- "fetched_at": "2026-12-15T05:39:41+00:00"
+ "fetched_at": "2026-12-16T04:03:34+00:00"
 }

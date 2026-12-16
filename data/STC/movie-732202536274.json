@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-732202536274",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83MzIyMDI1MzYyNzQ%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDAwMTc4Mg%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=732202536274",
  "type": "movie",
  "title": {
   "ar": "ك‑19: ذا ويدومايكر",
@@ -20,10 +20,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "هاريسون فورد"
+  },
+  {
+   "name": "ليام نيسن"
+  },
+  {
+   "name": "كريستيان كامارغو"
+  },
+  {
+   "name": "ليكس شرابنل"
+  },
+  {
+   "name": "راڤيل إزيانوڤ"
+  },
+  {
+   "name": "بيتر ستيبنغز"
+  },
+  {
+   "name": "سام سبرول"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كاثرين بيغيلو",
+   "job": "Director"
+  },
+  {
+   "name": "لويس نورا",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0001782",
  "duration_sec": 7915.0,
- "fetched_at": "2026-12-15T05:48:29+00:00"
+ "fetched_at": "2026-12-16T04:21:08+00:00"
 }

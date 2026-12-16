@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "series-810034728394",
- "url": "https://web.stctv.com/ar?series=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84MTAwMzQ3MjgzOTQ%3D&guid=MTE1X0lOVC1JTlRJR1JBTC1TRVJJRVMtUzAwMTE1NDI%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=810034728394",
  "type": "series",
  "title": {
   "ar": "الأصلي",
@@ -328,9 +328,40 @@
    ]
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "ولاء الشريف"
+  },
+  {
+   "name": "أحمد الشامي"
+  },
+  {
+   "name": "حمزة العيلي"
+  },
+  {
+   "name": "إيهاب فهمي"
+  },
+  {
+   "name": "ريهام عبد الغفور"
+  },
+  {
+   "name": "إسلام جمال"
+  },
+  {
+   "name": "منال سلامة"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أحمد حسن",
+   "job": "Director"
+  },
+  {
+   "name": "أمين جمال",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "115_INT-INTIGRAL-SERIES-S0011542",
- "fetched_at": "2026-12-14T21:04:55+00:00"
+ "fetched_at": "2026-12-16T03:48:32+00:00"
 }

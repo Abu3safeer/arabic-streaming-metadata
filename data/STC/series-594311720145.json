@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "series-594311720145",
- "url": "https://web.stctv.com/ar?series=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS81OTQzMTE3MjAxNDU%3D&guid=MDg0X0lOVC1JTlRJR1JBTC1TRVJJRVMtUzAwMTA5NTg%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=594311720145",
  "type": "series",
  "title": {
   "ar": "ست شباب",
@@ -149,9 +149,37 @@
    ]
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "عمر الملا"
+  },
+  {
+   "name": "طارق الحربي"
+  },
+  {
+   "name": "خالد علي"
+  },
+  {
+   "name": "محمد الكليبي"
+  },
+  {
+   "name": "عبد الرحمن صابر"
+  },
+  {
+   "name": "أحمد المظفر"
+  }
+ ],
+ "crew": [
+  {
+   "name": "نعمان حسين",
+   "job": "Director"
+  },
+  {
+   "name": "محمد الكندري",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "084_INT-INTIGRAL-SERIES-S0010958",
- "fetched_at": "2026-12-15T05:32:43+00:00"
+ "fetched_at": "2026-12-16T03:52:21+00:00"
 }

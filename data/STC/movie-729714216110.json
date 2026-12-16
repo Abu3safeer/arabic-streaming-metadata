@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-729714216110",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83Mjk3MTQyMTYxMTA%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDAwNDc4Nw%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=729714216110",
  "type": "movie",
  "title": {
   "ar": "القيادة بغضب",
@@ -20,10 +20,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "وليام فيتنر"
+  },
+  {
+   "name": "نيكولاس كيدج"
+  },
+  {
+   "name": "ديڤيد مورس"
+  },
+  {
+   "name": "بيلي بيرك"
+  },
+  {
+   "name": "كريستا كامبل"
+  },
+  {
+   "name": "أمبر هيرد"
+  },
+  {
+   "name": "توم أتكينز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "تود فارمر",
+   "job": "Writer"
+  },
+  {
+   "name": "باتريك لوسيير",
+   "job": "Director"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0004787",
  "duration_sec": 5803.0,
- "fetched_at": "2026-12-15T05:48:41+00:00"
+ "fetched_at": "2026-12-16T04:21:33+00:00"
 }

@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-772102696441",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83NzIxMDI2OTY0NDE%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0MDg3Mg%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=772102696441",
  "type": "movie",
  "title": {
   "ar": "200 درجة",
@@ -21,10 +21,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "إيريك بلفور"
+  },
+  {
+   "name": "لادون دراموند"
+  },
+  {
+   "name": "كيريجان ماهان"
+  },
+  {
+   "name": "جو غريزافي"
+  },
+  {
+   "name": "لاري ويد كاريل"
+  },
+  {
+   "name": "كريستين كوشل"
+  },
+  {
+   "name": "باربرا غودسن"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جورجيو سيرافيني",
+   "job": "Director"
+  },
+  {
+   "name": "غاري تشارلز",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0040872",
  "duration_sec": 5205.0,
- "fetched_at": "2026-12-15T05:43:19+00:00"
+ "fetched_at": "2026-12-16T04:10:50+00:00"
 }

@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-790254632104",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83OTAyNTQ2MzIxMDQ%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDAzOTMxMQ%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=790254632104",
  "type": "movie",
  "title": {
   "ar": "نقود",
@@ -20,10 +20,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "كيلن لاتز"
+  },
+  {
+   "name": "غينزالو بوزا"
+  },
+  {
+   "name": "جو لانزا"
+  },
+  {
+   "name": "فريدريك لين"
+  },
+  {
+   "name": "جيس ويكسلر"
+  },
+  {
+   "name": "جيمي بامبر"
+  },
+  {
+   "name": "جيسي وليامز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جوسيب سيوتات روفيرا",
+   "job": "Writer"
+  },
+  {
+   "name": "مارتين روسيت",
+   "job": "Director"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0039311",
  "duration_sec": 4871.0,
- "fetched_at": "2026-12-15T05:41:54+00:00"
+ "fetched_at": "2026-12-16T04:07:58+00:00"
 }

@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-836153896221",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84MzYxNTM4OTYyMjE%3D&guid=MDI2X0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0NTA4MQ%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=836153896221",
  "type": "movie",
  "title": {
   "ar": "سوفرِن",
@@ -21,10 +21,37 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "دينيس كويد"
+  },
+  {
+   "name": "ميغان مولالي"
+  },
+  {
+   "name": "جيكوب تريمبلاي"
+  },
+  {
+   "name": "نِك أوفرمان"
+  },
+  {
+   "name": "بادي كامبل"
+  },
+  {
+   "name": "روبي وولف"
+  },
+  {
+   "name": "تيري جيه. نيلسون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كريستيان سويغال",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "026_INT-INTIGRAL-MOVIE-M0045081",
  "duration_sec": 6025.0,
- "fetched_at": "2026-12-15T05:38:30+00:00"
+ "fetched_at": "2026-12-16T04:01:11+00:00"
 }

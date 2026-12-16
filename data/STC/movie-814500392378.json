@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-814500392378",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84MTQ1MDAzOTIzNzg%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0Mzc5Nw%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=814500392378",
  "type": "movie",
  "title": {
   "ar": "أيه تايغرز تيل",
@@ -21,10 +21,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "دانيال ديماجيو"
+  },
+  {
+   "name": "غريغ غرانبيرغ"
+  },
+  {
+   "name": "ميريت لايتون"
+  },
+  {
+   "name": "دارلين فوغل"
+  },
+  {
+   "name": "فيرونيكا بونيل"
+  },
+  {
+   "name": "كريستوفر دجادج"
+  },
+  {
+   "name": "لوغان غولد"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مايكل جاي سارنا",
+   "job": "Director"
+  },
+  {
+   "name": "شاكد بيرنسون",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0043797",
  "duration_sec": 4667.0,
- "fetched_at": "2026-12-15T05:40:11+00:00"
+ "fetched_at": "2026-12-16T04:04:33+00:00"
 }

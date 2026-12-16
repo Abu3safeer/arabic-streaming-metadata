@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-748407336236",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83NDg0MDczMzYyMzY%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDAyNzU1Mg%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=748407336236",
  "type": "movie",
  "title": {
   "ar": "ذا آوتبوست",
@@ -20,10 +20,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "أورلاندو بلووم"
+  },
+  {
+   "name": "سكوت إيستوود"
+  },
+  {
+   "name": "جيكوب سيبيو"
+  },
+  {
+   "name": "جاك كيسي"
+  },
+  {
+   "name": "كوري هاردريكت"
+  },
+  {
+   "name": "مايلو غيبسون"
+  },
+  {
+   "name": "كيليب لاندري جونز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "بول تاماسي",
+   "job": "Writer"
+  },
+  {
+   "name": "رود لوري",
+   "job": "Director"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0027552",
  "duration_sec": 7085.0,
- "fetched_at": "2026-12-15T05:47:05+00:00"
+ "fetched_at": "2026-12-16T04:18:21+00:00"
 }

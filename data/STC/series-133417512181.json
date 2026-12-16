@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "series-133417512181",
- "url": "https://web.stctv.com/ar?series=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS8xMzM0MTc1MTIxODE%3D&guid=MDg3X0lOVC1JTlRJR1JBTC1TRVJJRVMtUzAwMDkwNDU%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=133417512181",
  "type": "series",
  "title": {
   "ar": "إجازة",
@@ -130,9 +130,34 @@
    ]
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "عبد العزيز الفريحي"
+  },
+  {
+   "name": "تركي اليوسف"
+  },
+  {
+   "name": "أحمد شعيب"
+  },
+  {
+   "name": "أسيل عمران"
+  },
+  {
+   "name": "مروة محمد"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سلام كسيري",
+   "job": "Writer"
+  },
+  {
+   "name": "محمد لطفي",
+   "job": "Director"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "087_INT-INTIGRAL-SERIES-S0009045",
- "fetched_at": "2026-12-15T05:38:08+00:00"
+ "fetched_at": "2026-12-16T04:00:28+00:00"
 }

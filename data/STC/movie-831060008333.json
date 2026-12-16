@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-831060008333",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84MzEwNjAwMDgzMzM%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0NDc0NA%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=831060008333",
  "type": "movie",
  "title": {
   "ar": "آت فيرست لايت",
@@ -21,10 +21,37 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "كيت بيرتن"
+  },
+  {
+   "name": "جايمس وذرسبون"
+  },
+  {
+   "name": "سعيد التغماوي"
+  },
+  {
+   "name": "ثيودور بيليرين"
+  },
+  {
+   "name": "جوش كرادس"
+  },
+  {
+   "name": "ستيفاني سكاتّ"
+  },
+  {
+   "name": "بيرسي هاينز وايت"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جيسن ستون",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0044744",
  "duration_sec": 5212.0,
- "fetched_at": "2026-12-15T05:38:55+00:00"
+ "fetched_at": "2026-12-16T04:02:03+00:00"
 }

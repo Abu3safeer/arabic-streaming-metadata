@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "series-804980776313",
- "url": "https://web.stctv.com/ar?series=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84MDQ5ODA3NzYzMTM%3D&guid=MDg0X0lOVC1JTlRJR1JBTC1TRVJJRVMtUzAwMTE1NDM%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=804980776313",
  "type": "series",
  "title": {
   "ar": "جناية حب",
@@ -98,9 +98,40 @@
    ]
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "هيا عبد السلام"
+  },
+  {
+   "name": "بشار الشطي"
+  },
+  {
+   "name": "حسين المهدي"
+  },
+  {
+   "name": "أحمد النجار"
+  },
+  {
+   "name": "صمود المؤمن"
+  },
+  {
+   "name": "روان مهدي"
+  },
+  {
+   "name": "يعقوب عبد الله"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سعيد الماروق",
+   "job": "Director"
+  },
+  {
+   "name": "بلال فضل",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "084_INT-INTIGRAL-SERIES-S0011543",
- "fetched_at": "2026-12-15T05:30:18+00:00"
+ "fetched_at": "2026-12-16T03:48:44+00:00"
 }

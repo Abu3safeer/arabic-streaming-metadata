@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-772113447966",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83NzIxMTM0NDc5NjY%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0MDgzNw%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=772113447966",
  "type": "movie",
  "title": {
   "ar": "أطلس شرَغْد 2: ذا سترايك",
@@ -21,10 +21,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "ديدرك بادر"
+  },
+  {
+   "name": "إساي موراليس"
+  },
+  {
+   "name": "سامانثا ماثيس"
+  },
+  {
+   "name": "جيسون بيغ"
+  },
+  {
+   "name": "باتريك فيبيان"
+  },
+  {
+   "name": "مايكل غروسّ"
+  },
+  {
+   "name": "بَغ هول"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جون بوتش",
+   "job": "Director"
+  },
+  {
+   "name": "دوك سانديفر",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0040837",
  "duration_sec": 6413.0,
- "fetched_at": "2026-12-15T05:43:19+00:00"
+ "fetched_at": "2026-12-16T04:10:50+00:00"
 }

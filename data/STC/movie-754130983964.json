@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-754130983964",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83NTQxMzA5ODM5NjQ%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDAwNDc4Mw%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=754130983964",
  "type": "movie",
  "title": {
   "ar": "ذا كود",
@@ -20,10 +20,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "مورغان فريمان"
+  },
+  {
+   "name": "توم هاردي"
+  },
+  {
+   "name": "أنتونيو بانديراس"
+  },
+  {
+   "name": "ريد سيربادزيا"
+  },
+  {
+   "name": "رادا ميتشل"
+  },
+  {
+   "name": "روبرت فورستر"
+  },
+  {
+   "name": "كوري جونسن"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ميمي ليدر",
+   "job": "Director"
+  },
+  {
+   "name": "تيد همفري",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0004783",
  "duration_sec": 5825.0,
- "fetched_at": "2026-12-15T05:46:42+00:00"
+ "fetched_at": "2026-12-16T04:17:35+00:00"
 }

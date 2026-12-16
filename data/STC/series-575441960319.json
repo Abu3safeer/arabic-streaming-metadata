@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "series-575441960319",
- "url": "https://web.stctv.com/ar?series=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS81NzU0NDE5NjAzMTk%3D&guid=MDk2X0lOVC1JTlRJR1JBTC1TRVJJRVMtUzAwMTA5MjE%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=575441960319",
  "type": "series",
  "title": {
   "ar": "نادي الرعب",
@@ -130,9 +130,33 @@
    ]
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "ماركوس هارڤي"
+  },
+  {
+   "name": "مايك ريكسيكَر"
+  },
+  {
+   "name": "سام بالتروسيس"
+  },
+  {
+   "name": "ّدالين سبرات"
+  },
+  {
+   "name": "جاك أوزبورن"
+  },
+  {
+   "name": "جوان ماس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "روب سافي",
+   "job": "Director"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "096_INT-INTIGRAL-SERIES-S0010921",
- "fetched_at": "2026-12-15T05:32:48+00:00"
+ "fetched_at": "2026-12-16T03:52:28+00:00"
 }

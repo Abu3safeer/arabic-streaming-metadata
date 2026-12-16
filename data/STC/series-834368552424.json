@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "series-834368552424",
- "url": "https://web.stctv.com/ar?series=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84MzQzNjg1NTI0MjQ%3D&guid=MDk2X0lOVC1JTlRJR1JBTC1TRVJJRVMtUzAwMTE2MDY%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=834368552424",
  "type": "series",
  "title": {
   "ar": "مفاجآت منزلية",
@@ -18,7 +18,7 @@
   "Reality"
  ],
  "seasons_count": 1,
- "episodes_count": 3,
+ "episodes_count": 4,
  "seasons": [
   {
    "number": 1,
@@ -54,6 +54,16 @@
      "url": null,
      "duration_sec": 2641.0,
      "air_date": null
+    },
+    {
+     "number": 4,
+     "id": "838245416243",
+     "title": "مفاجأة الوالدين",
+     "description": "يساعد أرييل وستيف مجموعة من الأشقاء على تحضير مفاجأة مميزة لوالديهم، تعبيرًا عن امتنانهم وتقديرهم، من خلال تجديد منزلي يحمل لمسة شخصية.",
+     "thumbnail": "https://mpx-assets.intigral-ott.net/content.lite/Landscape/S0011606001004_DiscoveryPlus.jpg",
+     "url": null,
+     "duration_sec": 2646.0,
+     "air_date": null
     }
    ]
   }
@@ -62,5 +72,5 @@
  "crew": [],
  "source": "stctv-mpx-feed",
  "guid": "096_INT-INTIGRAL-SERIES-S0011606",
- "fetched_at": "2026-12-14T21:04:28+00:00"
+ "fetched_at": "2026-12-16T03:47:50+00:00"
 }

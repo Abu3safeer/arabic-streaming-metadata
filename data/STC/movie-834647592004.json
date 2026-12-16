@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-834647592004",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84MzQ2NDc1OTIwMDQ%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0NDc5MQ%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=834647592004",
  "type": "movie",
  "title": {
   "ar": "وي ستل ستيل ذا أولد واي",
@@ -21,10 +21,37 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "باتريك بيرغن"
+  },
+  {
+   "name": "ڤاس بلاكوود"
+  },
+  {
+   "name": "مايكل جينّ"
+  },
+  {
+   "name": "ليزيت آنتوني"
+  },
+  {
+   "name": "كريستوفر إليسون"
+  },
+  {
+   "name": "آين أوغيلڤي"
+  },
+  {
+   "name": "بيلي موري"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ساشا بينيت",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0044791",
  "duration_sec": 5649.0,
- "fetched_at": "2026-12-15T05:38:39+00:00"
+ "fetched_at": "2026-12-16T04:01:29+00:00"
 }

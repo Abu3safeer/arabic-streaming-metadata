@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-832872488007",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84MzI4NzI0ODgwMDc%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0NDc1NQ%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=832872488007",
  "type": "movie",
  "title": {
   "ar": "ذا ديفلز إن ذا ديتيلز",
@@ -21,10 +21,37 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "راي ليوتا"
+  },
+  {
+   "name": "رايمود جي باري"
+  },
+  {
+   "name": "شي ني نلسون"
+  },
+  {
+   "name": "لين غاريسون"
+  },
+  {
+   "name": "نويل غوغليامي"
+  },
+  {
+   "name": "نيكاي ديلوتش"
+  },
+  {
+   "name": "Emilio Rivera"
+  }
+ ],
+ "crew": [
+  {
+   "name": "وايمون بون",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0044755",
  "duration_sec": 5768.0,
- "fetched_at": "2026-12-15T05:38:49+00:00"
+ "fetched_at": "2026-12-16T04:01:50+00:00"
 }

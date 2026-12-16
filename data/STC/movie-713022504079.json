@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-713022504079",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83MTMwMjI1MDQwNzk%3D&guid=MDQ3X0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDAyNDA5NQ%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=713022504079",
  "type": "movie",
  "title": {
   "ar": "قصيدة لمياء",
@@ -22,10 +22,34 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "مينا مسعود"
+  },
+  {
+   "name": "آيا برينّ زاكارايا"
+  },
+  {
+   "name": "راؤول بانيها"
+  },
+  {
+   "name": "نيسّي آيزين"
+  },
+  {
+   "name": "ميلي ديفيس"
+  },
+  {
+   "name": "فيران تيهير"
+  }
+ ],
+ "crew": [
+  {
+   "name": "آليكزاندر كرونمَر",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "047_INT-INTIGRAL-MOVIE-M0024095",
  "duration_sec": 5311.0,
- "fetched_at": "2026-12-15T05:51:10+00:00"
+ "fetched_at": "2026-12-16T04:26:32+00:00"
 }

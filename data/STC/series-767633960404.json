@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "series-767633960404",
- "url": "https://web.stctv.com/ar?series=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83Njc2MzM5NjA0MDQ%3D&guid=MTE1X0lOVC1JTlRJR1JBTC1TRVJJRVMtUzAwMTE0MzM%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=767633960404",
  "type": "series",
  "title": {
   "ar": "حق عرب",
@@ -328,9 +328,40 @@
    ]
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "وليد فواز"
+  },
+  {
+   "name": "كارولين عزمي"
+  },
+  {
+   "name": "أحمد العوضي"
+  },
+  {
+   "name": "دنيا المصري"
+  },
+  {
+   "name": "رياض الخولي"
+  },
+  {
+   "name": "وفاء عامر"
+  },
+  {
+   "name": "دينا فؤاد"
+  }
+ ],
+ "crew": [
+  {
+   "name": "محمود حمدان",
+   "job": "Writer"
+  },
+  {
+   "name": "اسماعيل فاروق",
+   "job": "Director"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "115_INT-INTIGRAL-SERIES-S0011433",
- "fetched_at": "2026-12-15T05:31:03+00:00"
+ "fetched_at": "2026-12-16T03:49:54+00:00"
 }

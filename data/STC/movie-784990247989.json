@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-784990247989",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83ODQ5OTAyNDc5ODk%3D&guid=MTMyX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0MTI0NA%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=784990247989",
  "type": "movie",
  "title": {
   "ar": "إسعاف",
@@ -20,10 +20,37 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "نيرمين محسن"
+  },
+  {
+   "name": "فيصل الدوخي"
+  },
+  {
+   "name": "ابراهيم الحجاج"
+  },
+  {
+   "name": "فهد البتيري"
+  },
+  {
+   "name": "محمد القحطاني"
+  },
+  {
+   "name": "بسمة داوود"
+  },
+  {
+   "name": "حسن عسيري"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كولين تيغ",
+   "job": "Director"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "132_INT-INTIGRAL-MOVIE-M0041244",
  "duration_sec": 7179.0,
- "fetched_at": "2026-12-15T05:42:02+00:00"
+ "fetched_at": "2026-12-16T04:08:16+00:00"
 }

@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "series-587641896022",
- "url": "https://web.stctv.com/ar?series=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS81ODc2NDE4OTYwMjI%3D&guid=MDI4X0lOVC1JTlRJR1JBTC1TRVJJRVMtUzAwMTA5MzQ%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=587641896022",
  "type": "series",
  "title": {
   "ar": "إعادة تمثيل حوادث تحطم الطائرات",
@@ -20,7 +20,7 @@
   "Reality"
  ],
  "seasons_count": 1,
- "episodes_count": 7,
+ "episodes_count": 8,
  "seasons": [
   {
    "number": 2,
@@ -96,13 +96,27 @@
      "url": null,
      "duration_sec": 2607.0,
      "air_date": null
+    },
+    {
+     "number": 8,
+     "id": "839462952207",
+     "title": "فيرجن أتلانتيك 43 / لندن",
+     "description": "عام 2014، تتعرض رحلة فيرجن أتلانتيك 43 لعطل هيدروليكي غامض بعد إقلاعها من مطار غاتويك. ومع تعطل جزء من معدات الهبوط، يواجه الطاقم اختبارًا عصيبًا للعودة بالطائرة والهبوط بسلام وسط مخاوف الركاب.",
+     "thumbnail": "https://mpx-assets.intigral-ott.net/content.lite/Landscape/S0010934002008.jpg",
+     "url": null,
+     "duration_sec": 2606.0,
+     "air_date": null
     }
    ]
   }
  ],
- "cast": [],
+ "cast": [
+  {
+   "name": "تشارلي سبيد"
+  }
+ ],
  "crew": [],
  "source": "stctv-mpx-feed",
  "guid": "028_INT-INTIGRAL-SERIES-S0010934",
- "fetched_at": "2026-12-15T05:32:44+00:00"
+ "fetched_at": "2026-12-16T03:52:26+00:00"
 }

@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "series-370604584262",
- "url": "https://web.stctv.com/ar?series=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS8zNzA2MDQ1ODQyNjI%3D&guid=MDg3X0lOVC1JTlRJR1JBTC1TRVJJRVMtUzAwMDkzMzk%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=370604584262",
  "type": "series",
  "title": {
   "ar": "كحل أبيض",
@@ -180,9 +180,40 @@
    ]
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "شيماء سبت"
+  },
+  {
+   "name": "تركي اليوسف"
+  },
+  {
+   "name": "العنود سعود"
+  },
+  {
+   "name": "أحمد الرشيد"
+  },
+  {
+   "name": "عزيز غرباوي"
+  },
+  {
+   "name": "جبران الجبران"
+  },
+  {
+   "name": "جوليا شواشي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "نور وليد الحجة",
+   "job": "Writer"
+  },
+  {
+   "name": "محمد حشكي",
+   "job": "Director"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "087_INT-INTIGRAL-SERIES-S0009339",
- "fetched_at": "2026-12-15T05:34:41+00:00"
+ "fetched_at": "2026-12-16T03:55:21+00:00"
 }

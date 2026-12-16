@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "series-835904552324",
- "url": "https://web.stctv.com/ar?series=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84MzU5MDQ1NTIzMjQ%3D&guid=MTQwX0lOVC1JTlRJR1JBTC1TRVJJRVMtUzAwMTE2MTg%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=835904552324",
  "type": "series",
  "title": {
   "ar": "حرب الجزر",
@@ -18,7 +18,7 @@
   "Entertainment"
  ],
  "seasons_count": 1,
- "episodes_count": 4,
+ "episodes_count": 5,
  "seasons": [
   {
    "number": 1,
@@ -64,13 +64,45 @@
      "url": null,
      "duration_sec": 2384.0,
      "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "839540776432",
+     "title": "الحلقة 5",
+     "description": "في «حرب الجزر»، يخوض تسعة من صنّاع محتوى باور سباقًا شرسًا عبر ثلاث جزر. ينطلق كل فريق من جزيرته الخاصة، وعليه أن يبني طوفًا ويبحر به نحو نقطة الإنقاذ. أول فريق يصل يفوز بنصف مليون ريال.",
+     "thumbnail": "https://mpx-assets.intigral-ott.net/content.lite/Landscape/S0011618001005_Exclusive.jpg",
+     "url": null,
+     "duration_sec": 2200.0,
+     "air_date": null
     }
    ]
   }
  ],
- "cast": [],
+ "cast": [
+  {
+   "name": "عبدالله الشمري - أبو عابد"
+  },
+  {
+   "name": "عبدالله الحربي - موسكو"
+  },
+  {
+   "name": "أحمد القحطاني - شونق"
+  },
+  {
+   "name": "سعد الدوسري - أبو سويحل"
+  },
+  {
+   "name": "خالد الشمري - خلوودي"
+  },
+  {
+   "name": "فارس الرميح - فارس"
+  },
+  {
+   "name": "ريان الأحمري - مجرم قيمز"
+  }
+ ],
  "crew": [],
  "source": "stctv-mpx-feed",
  "guid": "140_INT-INTIGRAL-SERIES-S0011618",
- "fetched_at": "2026-12-14T21:04:27+00:00"
+ "fetched_at": "2026-12-16T03:47:49+00:00"
 }

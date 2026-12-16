@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-783413288012",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83ODM0MTMyODgwMTI%3D&guid=MDI4X0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDAwNDcwMg%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=783413288012",
  "type": "movie",
  "title": {
   "ar": "داياري أوف ايه ويمبي كيد: رودريك رولز",
@@ -20,10 +20,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "ستيڤ زان"
+  },
+  {
+   "name": "ريتشل هيريس"
+  },
+  {
+   "name": "غرايسون راسل"
+  },
+  {
+   "name": "ديڤون بوستيك"
+  },
+  {
+   "name": "زاكري غوردون"
+  },
+  {
+   "name": "روبرت كابرون"
+  },
+  {
+   "name": "بيتن ليست"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جيف كيني",
+   "job": "Writer"
+  },
+  {
+   "name": "ديڤيد باورز",
+   "job": "Director"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "028_INT-INTIGRAL-MOVIE-M0004702",
  "duration_sec": 5726.0,
- "fetched_at": "2026-12-15T05:42:10+00:00"
+ "fetched_at": "2026-12-16T04:08:30+00:00"
 }

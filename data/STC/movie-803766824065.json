@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-803766824065",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84MDM3NjY4MjQwNjU%3D&guid=MDI2X0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0MTY1MQ%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=803766824065",
  "type": "movie",
  "title": {
   "ar": "فاست تشارلي",
@@ -21,10 +21,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "مورينا باكرِن"
+  },
+  {
+   "name": "سوزان غالاغير"
+  },
+  {
+   "name": "جيمز كان"
+  },
+  {
+   "name": "بيرس بروسنان"
+  },
+  {
+   "name": "توبي هاس"
+  },
+  {
+   "name": "برينان كييل كوك"
+  },
+  {
+   "name": "بينغا كينابي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فيليب نويس",
+   "job": "Director"
+  },
+  {
+   "name": "ريتشارد وينك",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "026_INT-INTIGRAL-MOVIE-M0041651",
  "duration_sec": 5179.0,
- "fetched_at": "2026-12-15T05:40:58+00:00"
+ "fetched_at": "2026-12-16T04:06:06+00:00"
 }

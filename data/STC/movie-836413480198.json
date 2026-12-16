@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-836413480198",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84MzY0MTM0ODAxOTg%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0NTExNg%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=836413480198",
  "type": "movie",
  "title": {
   "ar": "رن ذا تايد",
@@ -20,10 +20,37 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "يوهانا برادي"
+  },
+  {
+   "name": "راجيف شاه"
+  },
+  {
+   "name": "نيشيل هاينز"
+  },
+  {
+   "name": "ديفيد باريرا"
+  },
+  {
+   "name": "تيلور لاوتنر"
+  },
+  {
+   "name": "كيني جونسن"
+  },
+  {
+   "name": "كونستانس زيمَر"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سوهام ميهتا",
+   "job": "Director"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0045116",
  "duration_sec": 5491.0,
- "fetched_at": "2026-12-15T05:38:29+00:00"
+ "fetched_at": "2026-12-16T04:01:09+00:00"
 }

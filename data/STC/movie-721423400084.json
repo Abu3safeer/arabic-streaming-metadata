@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-721423400084",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83MjE0MjM0MDAwODQ%3D&guid=MDUwX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDAzNjg3MA%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=721423400084",
  "type": "movie",
  "title": {
   "ar": "مستر إكس",
@@ -20,10 +20,37 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "هنا الزاهد"
+  },
+  {
+   "name": "محمود حافظ"
+  },
+  {
+   "name": "بيومي فؤاد"
+  },
+  {
+   "name": "أوس أوس"
+  },
+  {
+   "name": "أحمد فهمي"
+  },
+  {
+   "name": "ريم مصطفى"
+  },
+  {
+   "name": "محمد أنور"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أحمد عبد الوهاب",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "050_INT-INTIGRAL-MOVIE-M0036870",
  "duration_sec": 6016.0,
- "fetched_at": "2026-12-15T05:49:23+00:00"
+ "fetched_at": "2026-12-16T04:22:55+00:00"
 }

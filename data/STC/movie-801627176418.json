@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-801627176418",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84MDE2MjcxNzY0MTg%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDAzOTMwNQ%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=801627176418",
  "type": "movie",
  "title": {
   "ar": "بيبي بلو",
@@ -20,10 +20,37 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "ليا ماكيو"
+  },
+  {
+   "name": "أنتوني توربيل"
+  },
+  {
+   "name": "ديلان سبرايبيرري"
+  },
+  {
+   "name": "سيراس أرنولد"
+  },
+  {
+   "name": "ألي إيوانيدس"
+  },
+  {
+   "name": "إراميس نايت"
+  },
+  {
+   "name": "أوليفر كوبر"
+  }
+ ],
+ "crew": [
+  {
+   "name": "آدم مايسون",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0039305",
  "duration_sec": 5126.0,
- "fetched_at": "2026-12-15T05:41:06+00:00"
+ "fetched_at": "2026-12-16T04:06:23+00:00"
 }

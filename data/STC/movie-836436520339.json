@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-836436520339",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84MzY0MzY1MjAzMzk%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0NTEyMQ%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=836436520339",
  "type": "movie",
  "title": {
   "ar": "ذا دوغ لوفر",
@@ -20,10 +20,37 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "جيمز ريمَر"
+  },
+  {
+   "name": "كريستينا مور"
+  },
+  {
+   "name": "ماثيو غليڤ"
+  },
+  {
+   "name": "كاثلين ويلويت"
+  },
+  {
+   "name": "شيري سترينغفيلد"
+  },
+  {
+   "name": "لي ثومبسن"
+  },
+  {
+   "name": "أليسون بايج"
+  }
+ ],
+ "crew": [
+  {
+   "name": "آليكس راناريفيلو",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0045121",
  "duration_sec": 5847.0,
- "fetched_at": "2026-12-15T05:38:28+00:00"
+ "fetched_at": "2026-12-16T04:01:06+00:00"
 }

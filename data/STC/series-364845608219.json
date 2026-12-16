@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "series-364845608219",
- "url": "https://web.stctv.com/ar?series=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS8zNjQ4NDU2MDgyMTk%3D&guid=MDk2X0lOVC1JTlRJR1JBTC1TRVJJRVMtUzAwMTAyMjM%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=364845608219",
  "type": "series",
  "title": {
   "ar": "من قلبي",
@@ -90,9 +90,21 @@
    ]
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "يوسف إسماعيل"
+  },
+  {
+   "name": "يسرا الجندي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "محمود عبد الله",
+   "job": "Director"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "096_INT-INTIGRAL-SERIES-S0010223",
- "fetched_at": "2026-12-15T05:34:44+00:00"
+ "fetched_at": "2026-12-16T03:55:22+00:00"
 }

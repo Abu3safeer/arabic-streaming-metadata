@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-812728360448",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84MTI3MjgzNjA0NDg%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0MzgwOQ%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=812728360448",
  "type": "movie",
  "title": {
   "ar": "إيفري بادي وانتس سام!!",
@@ -20,10 +20,37 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "وايت راسيل"
+  },
+  {
+   "name": "ويل بريتين"
+  },
+  {
+   "name": "غلين باول"
+  },
+  {
+   "name": "جاستن ستريت"
+  },
+  {
+   "name": "راين غوزمان"
+  },
+  {
+   "name": "تايلر هوكلِن"
+  },
+  {
+   "name": "بليك جينر"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ريتشارد لينكليتر",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0043809",
  "duration_sec": 6439.0,
- "fetched_at": "2026-12-15T05:40:19+00:00"
+ "fetched_at": "2026-12-16T04:04:49+00:00"
 }

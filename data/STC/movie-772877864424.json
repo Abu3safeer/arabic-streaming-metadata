@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-772877864424",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83NzI4Nzc4NjQ0MjQ%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0MDg1MA%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=772877864424",
  "type": "movie",
  "title": {
   "ar": "داون باترول",
@@ -21,10 +21,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "شون أوبرايان"
+  },
+  {
+   "name": "ريتا ويلسون"
+  },
+  {
+   "name": "سكوت إيستوود"
+  },
+  {
+   "name": "كريس بروكو"
+  },
+  {
+   "name": "جيف فاهي"
+  },
+  {
+   "name": "جيمس سي. بيرنز"
+  },
+  {
+   "name": "ديندري تايلر"
+  }
+ ],
+ "crew": [
+  {
+   "name": "دانييل بيتري جونيور",
+   "job": "Director"
+  },
+  {
+   "name": "رايتشل لونغ",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0040850",
  "duration_sec": 4751.0,
- "fetched_at": "2026-12-15T05:43:16+00:00"
+ "fetched_at": "2026-12-16T04:10:44+00:00"
 }

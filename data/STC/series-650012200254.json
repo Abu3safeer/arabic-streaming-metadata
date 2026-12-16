@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "series-650012200254",
- "url": "https://web.stctv.com/ar?series=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS82NTAwMTIyMDAyNTQ%3D&guid=MDc4X0lOVC1JTlRJR1JBTC1TRVJJRVMtUzAwMTEwNTM%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=650012200254",
  "type": "series",
  "title": {
   "ar": "المسار",
@@ -330,9 +330,41 @@
    ]
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "حسين المنصور"
+  },
+  {
+   "name": "فيصل العميري"
+  },
+  {
+   "name": "خالد البريكي"
+  },
+  {
+   "name": "سماح الكويتية"
+  },
+  {
+   "name": "محمد المنصور"
+  },
+  {
+   "name": "سوزان نجم الدين"
+  }
+ ],
+ "crew": [
+  {
+   "name": "باسم شعبو",
+   "job": "Director"
+  },
+  {
+   "name": "محمد العنزي",
+   "job": "Writer"
+  },
+  {
+   "name": "بدر الجزاف",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "078_INT-INTIGRAL-SERIES-S0011053",
- "fetched_at": "2026-12-15T05:32:26+00:00"
+ "fetched_at": "2026-12-16T03:51:59+00:00"
 }

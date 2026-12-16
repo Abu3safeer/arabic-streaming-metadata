@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "series-800584232282",
- "url": "https://web.stctv.com/ar?series=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84MDA1ODQyMzIyODI%3D&guid=MTE1X0lOVC1JTlRJR1JBTC1TRVJJRVMtUzAwMTE1MTE%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=800584232282",
  "type": "series",
  "title": {
   "ar": "بيت أهلي",
@@ -328,9 +328,40 @@
    ]
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "إيمان عبدالعزيز"
+  },
+  {
+   "name": "صباح بركات"
+  },
+  {
+   "name": "عبير شمس الدين"
+  },
+  {
+   "name": "أيمن زيدان"
+  },
+  {
+   "name": "يزن السيد"
+  },
+  {
+   "name": "صفاء سلطان"
+  },
+  {
+   "name": "سلوم حداد"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فؤاد شربجي",
+   "job": "Writer"
+  },
+  {
+   "name": "تامر إسحاق",
+   "job": "Director"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "115_INT-INTIGRAL-SERIES-S0011511",
- "fetched_at": "2026-12-15T05:30:22+00:00"
+ "fetched_at": "2026-12-16T03:48:50+00:00"
 }

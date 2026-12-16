@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-776224296014",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83NzYyMjQyOTYwMTQ%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0MTI3Nw%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=776224296014",
  "type": "movie",
  "title": {
   "ar": "يوروبا ريبورت",
@@ -21,10 +21,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "مايكل نيكڤيست"
+  },
+  {
+   "name": "آيزيا ويتلاك جونيور"
+  },
+  {
+   "name": "شارلتو كوبلي"
+  },
+  {
+   "name": "دان فوغلر"
+  },
+  {
+   "name": "إمبيث ديفيدس"
+  },
+  {
+   "name": "كريستيان كامارغو"
+  },
+  {
+   "name": "نيل دي غراس تايسون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فيليب جيلات",
+   "job": "Writer"
+  },
+  {
+   "name": "سيباستيان كورديرو",
+   "job": "Director"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0041277",
  "duration_sec": 5213.0,
- "fetched_at": "2026-12-15T05:42:43+00:00"
+ "fetched_at": "2026-12-16T04:09:38+00:00"
 }

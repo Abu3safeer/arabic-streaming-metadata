@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "series-732522024365",
- "url": "https://web.stctv.com/ar?series=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83MzI1MjIwMjQzNjU%3D&guid=MDk2X0lOVC1JTlRJR1JBTC1TRVJJRVMtUzAwMTEyNzY%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=732522024365",
  "type": "series",
  "title": {
   "ar": "جثة في القبو",
@@ -18,7 +18,7 @@
   "Documentary"
  ],
  "seasons_count": 2,
- "episodes_count": 10,
+ "episodes_count": 11,
  "seasons": [
   {
    "number": 2,
@@ -131,13 +131,45 @@
      "url": null,
      "duration_sec": 2660.0,
      "air_date": null
+    },
+    {
+     "number": 5,
+     "id": "839448616383",
+     "title": "عبء سرّي",
+     "description": "يدخل رجل إلى مركز الشرطة مدعيًا أن صديقه ارتكب جريمة قتل، لتبدأ تحقيقات تكشف حقيقة هذا الاتهام المثير للقلق.",
+     "thumbnail": "https://mpx-assets.intigral-ott.net/content.lite/Landscape/S0011276003005_DiscoveryPlus.jpg",
+     "url": null,
+     "duration_sec": 2659.0,
+     "air_date": null
     }
    ]
   }
  ],
- "cast": [],
+ "cast": [
+  {
+   "name": "كريستين سامويلسون"
+  },
+  {
+   "name": "ألين إنلو"
+  },
+  {
+   "name": "جون إي. دوغلاس"
+  },
+  {
+   "name": "داربي باكيت"
+  },
+  {
+   "name": "تيم غريفين ألان"
+  },
+  {
+   "name": "موستو بلينكوفيتشي"
+  },
+  {
+   "name": "هنا جافني"
+  }
+ ],
  "crew": [],
  "source": "stctv-mpx-feed",
  "guid": "096_INT-INTIGRAL-SERIES-S0011276",
- "fetched_at": "2026-12-15T05:31:27+00:00"
+ "fetched_at": "2026-12-16T03:50:27+00:00"
 }

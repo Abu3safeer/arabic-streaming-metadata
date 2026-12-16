@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-777712680272",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83Nzc3MTI2ODAyNzI%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0MTI4Mw%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=777712680272",
  "type": "movie",
  "title": {
   "ar": "كيلي وكال",
@@ -21,10 +21,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "آليسيا راينر"
+  },
+  {
+   "name": "مارغريت كولن"
+  },
+  {
+   "name": "جوش هوبكنز"
+  },
+  {
+   "name": "سايبل شيبرد"
+  },
+  {
+   "name": "جوني ويستن"
+  },
+  {
+   "name": "لوسيا ستراس"
+  },
+  {
+   "name": "جولييت ليويس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جين ماكغوان",
+   "job": "Director"
+  },
+  {
+   "name": "إيمي لو ستاربن",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0041283",
  "duration_sec": 6136.0,
- "fetched_at": "2026-12-15T05:42:27+00:00"
+ "fetched_at": "2026-12-16T04:09:06+00:00"
 }

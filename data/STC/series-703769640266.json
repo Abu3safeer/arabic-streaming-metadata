@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "series-703769640266",
- "url": "https://web.stctv.com/ar?series=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83MDM3Njk2NDAyNjY%3D&guid=MTM3X0lOVC1JTlRJR1JBTC1TRVJJRVMtUzAwMTExODE%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=703769640266",
  "type": "series",
  "title": {
   "ar": "مملكة الحرير",
@@ -130,9 +130,36 @@
    ]
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "سارة التونسي"
+  },
+  {
+   "name": "أحمد غزي"
+  },
+  {
+   "name": "عمرو عبد الجليل"
+  },
+  {
+   "name": "أسماء أبو اليزيد"
+  },
+  {
+   "name": "وليد فواز"
+  },
+  {
+   "name": "محمود البزاوي"
+  },
+  {
+   "name": "كريم محمود عبد العزيز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "بيتر ميمي",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "137_INT-INTIGRAL-SERIES-S0011181",
- "fetched_at": "2026-12-15T05:31:45+00:00"
+ "fetched_at": "2026-12-16T03:50:55+00:00"
 }

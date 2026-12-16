@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-713775144210",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83MTM3NzUxNDQyMTA%3D&guid=MDU2X0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDAxNjg5OA%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=713775144210",
  "type": "movie",
  "title": {
   "ar": "هَني بوي",
@@ -22,10 +22,37 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "نوا جوب"
+  },
+  {
+   "name": "شيا لابيوف"
+  },
+  {
+   "name": "مايكل مونرو"
+  },
+  {
+   "name": "ناتاشا ليون"
+  },
+  {
+   "name": "لوكاس هيدجيز"
+  },
+  {
+   "name": "بايرن بوَرز"
+  },
+  {
+   "name": "لورا سان جاكومو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ألما هارئيل",
+   "job": "Director"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "056_INT-INTIGRAL-MOVIE-M0016898",
  "duration_sec": 5420.0,
- "fetched_at": "2026-12-15T05:51:03+00:00"
+ "fetched_at": "2026-12-16T04:26:18+00:00"
 }

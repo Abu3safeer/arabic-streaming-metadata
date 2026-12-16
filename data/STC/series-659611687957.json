@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "series-659611687957",
- "url": "https://web.stctv.com/ar?series=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS82NTk2MTE2ODc5NTc%3D&guid=MDc4X0lOVC1JTlRJR1JBTC1TRVJJRVMtUzAwMTEwOTI%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=659611687957",
  "type": "series",
  "title": {
   "ar": "السيرك",
@@ -328,9 +328,40 @@
    ]
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "خالد الفراج"
+  },
+  {
+   "name": "نوف السلطان"
+  },
+  {
+   "name": "عبد العزيز النصار"
+  },
+  {
+   "name": "داوود حسين"
+  },
+  {
+   "name": "سعاد علي"
+  },
+  {
+   "name": "محمد الرمضان"
+  },
+  {
+   "name": "حسن البلام"
+  }
+ ],
+ "crew": [
+  {
+   "name": "محمد الرباح",
+   "job": "Writer"
+  },
+  {
+   "name": "عيسى ذياب",
+   "job": "Director"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "078_INT-INTIGRAL-SERIES-S0011092",
- "fetched_at": "2026-12-15T05:32:19+00:00"
+ "fetched_at": "2026-12-16T03:51:48+00:00"
 }

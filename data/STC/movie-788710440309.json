@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-788710440309",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83ODg3MTA0NDAzMDk%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0MTc4MQ%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=788710440309",
  "type": "movie",
  "title": {
   "ar": "سبارك: حكاية فضائية",
@@ -22,10 +22,37 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "باتريك ستيوارت"
+  },
+  {
+   "name": "سوزان ساراندون"
+  },
+  {
+   "name": "هيلاري سوانك"
+  },
+  {
+   "name": "جيسيكا بيل"
+  },
+  {
+   "name": "جوردان بيتل"
+  },
+  {
+   "name": "أثينا كاركانيس"
+  },
+  {
+   "name": "جيس نورمان"
+  }
+ ],
+ "crew": [
+  {
+   "name": "آرون وودلي",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0041781",
  "duration_sec": 5265.0,
- "fetched_at": "2026-12-15T05:41:59+00:00"
+ "fetched_at": "2026-12-16T04:08:09+00:00"
 }

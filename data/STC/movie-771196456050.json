@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-771196456050",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83NzExOTY0NTYwNTA%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDAxMjQ0OA%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=771196456050",
  "type": "movie",
  "title": {
   "ar": "تيرمينال",
@@ -22,10 +22,37 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "سايمون بيغ"
+  },
+  {
+   "name": "مايك مايرز"
+  },
+  {
+   "name": "مارغوت روبي"
+  },
+  {
+   "name": "ديكستر فليتشر"
+  },
+  {
+   "name": "ماثيوس ليويس"
+  },
+  {
+   "name": "كاترينا كاس"
+  },
+  {
+   "name": "ماكس آيرونز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ڤون ستاين",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0012448",
  "duration_sec": 5379.0,
- "fetched_at": "2026-12-15T05:43:24+00:00"
+ "fetched_at": "2026-12-16T04:11:01+00:00"
 }

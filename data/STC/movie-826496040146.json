@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-826496040146",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84MjY0OTYwNDAxNDY%3D&guid=MDQ2X0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0NDE5MA%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=826496040146",
  "type": "movie",
  "title": {
   "ar": "باو باترول: ذا داينو موفي",
@@ -21,10 +21,37 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "تيري كروز"
+  },
+  {
+   "name": "سنوب دوغ"
+  },
+  {
+   "name": "جينيفر هادسون"
+  },
+  {
+   "name": "مكينا غريس"
+  },
+  {
+   "name": "داريوس ويليس"
+  },
+  {
+   "name": "رون باردو"
+  },
+  {
+   "name": "باريس هيلتون"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كال برنكر",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "046_INT-INTIGRAL-MOVIE-M0044190",
  "duration_sec": 5093.0,
- "fetched_at": "2026-12-15T05:39:32+00:00"
+ "fetched_at": "2026-12-16T04:03:16+00:00"
 }

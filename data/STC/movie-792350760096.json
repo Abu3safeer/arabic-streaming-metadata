@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-792350760096",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83OTIzNTA3NjAwOTY%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0MTc5Mg%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=792350760096",
  "type": "movie",
  "title": {
   "ar": "ثري هيدد شارك أتاك",
@@ -21,10 +21,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "داني تريهو"
+  },
+  {
+   "name": "روب ڤاندام"
+  },
+  {
+   "name": "دون هاميل"
+  },
+  {
+   "name": "ريكو بول"
+  },
+  {
+   "name": "جينا سيمس"
+  },
+  {
+   "name": "جيسون سيمونز"
+  },
+  {
+   "name": "كاروتشي تران"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كريستوفر راي",
+   "job": "Director"
+  },
+  {
+   "name": "جيكوب كوني",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0041792",
  "duration_sec": 5062.0,
- "fetched_at": "2026-12-15T05:41:42+00:00"
+ "fetched_at": "2026-12-16T04:07:36+00:00"
 }

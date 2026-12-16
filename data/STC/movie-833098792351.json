@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-833098792351",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84MzMwOTg3OTIzNTE%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0NDc1OQ%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=833098792351",
  "type": "movie",
  "title": {
   "ar": "فايندنغ لوف إن سان أنطونيو",
@@ -20,10 +20,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "جيوفاني كريستوف"
+  },
+  {
+   "name": "ريكي مونتيز"
+  },
+  {
+   "name": "كارلوس كومبيان"
+  },
+  {
+   "name": "جورج أكرم"
+  },
+  {
+   "name": "إيزابيلا ريفيرا-غاندولا"
+  },
+  {
+   "name": "فالنتينا إزارا"
+  },
+  {
+   "name": "فاليريا مينينديز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ساندرا إل مارتن",
+   "job": "Director"
+  },
+  {
+   "name": "دي إف دبليو باكنغهام",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0044759",
  "duration_sec": 4949.0,
- "fetched_at": "2026-12-15T05:38:46+00:00"
+ "fetched_at": "2026-12-16T04:01:43+00:00"
 }

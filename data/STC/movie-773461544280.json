@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-773461544280",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83NzM0NjE1NDQyODA%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0MDg0NQ%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=773461544280",
  "type": "movie",
  "title": {
   "ar": "كامينو",
@@ -21,10 +21,37 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "تينوك ويرتا"
+  },
+  {
+   "name": "كيڤن بولاك"
+  },
+  {
+   "name": "دومينيك رينز"
+  },
+  {
+   "name": "بروس ثوماس"
+  },
+  {
+   "name": "شيلا ڤاند"
+  },
+  {
+   "name": "زوي بيل"
+  },
+  {
+   "name": "ناتشو ڤيغالوندو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جوش سي وولر",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0040845",
  "duration_sec": 5964.0,
- "fetched_at": "2026-12-15T05:43:09+00:00"
+ "fetched_at": "2026-12-16T04:10:29+00:00"
 }

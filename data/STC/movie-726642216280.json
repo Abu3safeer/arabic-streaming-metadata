@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-726642216280",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83MjY2NDIyMTYyODA%3D&guid=MDU2X0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDAxMDA3OQ%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=726642216280",
  "type": "movie",
  "title": {
   "ar": "بْليد رانَر 2049",
@@ -22,10 +22,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "رايان غوسلينغ"
+  },
+  {
+   "name": "هاريسون فورد"
+  },
+  {
+   "name": "ديڤ  باوتيستا"
+  },
+  {
+   "name": "جاريد ليتو"
+  },
+  {
+   "name": "روبن رايت"
+  },
+  {
+   "name": "ماكينزي ديڤيس"
+  },
+  {
+   "name": "آنا دي آراماز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "هامبتون فانشر",
+   "job": "Writer"
+  },
+  {
+   "name": "دينيس ڤيلنوڤ",
+   "job": "Director"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "056_INT-INTIGRAL-MOVIE-M0010079",
  "duration_sec": 9226.0,
- "fetched_at": "2026-12-15T05:48:57+00:00"
+ "fetched_at": "2026-12-16T04:22:05+00:00"
 }

@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-807325736329",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84MDczMjU3MzYzMjk%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDAxODg0Mw%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=807325736329",
  "type": "movie",
  "title": {
   "ar": "مالكوم إكس",
@@ -20,10 +20,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "أنجيلا باسيت"
+  },
+  {
+   "name": "دينزل واشنطن"
+  },
+  {
+   "name": "كيت ڤيرنون"
+  },
+  {
+   "name": "ديلروي ليندو"
+  },
+  {
+   "name": "تيريسا راندل"
+  },
+  {
+   "name": "آلبرت هول"
+  },
+  {
+   "name": "آل فريمان جونيَر"
+  }
+ ],
+ "crew": [
+  {
+   "name": "سبايك لي",
+   "job": "Director"
+  },
+  {
+   "name": "أليكس هالي",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0018843",
  "duration_sec": 11519.0,
- "fetched_at": "2026-12-15T05:40:44+00:00"
+ "fetched_at": "2026-12-16T04:05:40+00:00"
 }

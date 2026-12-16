@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "series-145505320218",
- "url": "https://web.stctv.com/ar?series=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS8xNDU1MDUzMjAyMTg%3D&guid=MDg3X0lOVC1JTlRJR1JBTC1TRVJJRVMtUzAwMDkxOTc%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=145505320218",
  "type": "series",
  "title": {
   "ar": "حنين",
@@ -130,9 +130,36 @@
    ]
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "نيرمين محسن"
+  },
+  {
+   "name": "شيماء سبت"
+  },
+  {
+   "name": "مريم الغامدي"
+  },
+  {
+   "name": "ميلا الزهراني"
+  },
+  {
+   "name": "أحمد شعيب"
+  },
+  {
+   "name": "جعفر الغريب"
+  },
+  {
+   "name": "نورا الصايغ"
+  }
+ ],
+ "crew": [
+  {
+   "name": "باسم شعبو",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "087_INT-INTIGRAL-SERIES-S0009197",
- "fetched_at": "2026-12-15T05:38:05+00:00"
+ "fetched_at": "2026-12-16T04:00:22+00:00"
 }

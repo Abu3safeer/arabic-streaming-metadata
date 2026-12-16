@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "series-775951400039",
- "url": "https://web.stctv.com/ar?series=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83NzU5NTE0MDAwMzk%3D&guid=MTQwX0lOVC1JTlRJR1JBTC1TRVJJRVMtUzAwMTE0NjI%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=775951400039",
  "type": "series",
  "title": {
   "ar": "الدولة العميقة",
@@ -108,9 +108,40 @@
    ]
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "بشار الشطي"
+  },
+  {
+   "name": "فيصل العميري"
+  },
+  {
+   "name": "جاسم النبهان"
+  },
+  {
+   "name": "يعقوب عبدالله"
+  },
+  {
+   "name": "روان بن حسين"
+  },
+  {
+   "name": "خالد المظفر"
+  },
+  {
+   "name": "خالد البريكي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فيصل البلوشي",
+   "job": "Writer"
+  },
+  {
+   "name": "سعيد الماروق",
+   "job": "Director"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "140_INT-INTIGRAL-SERIES-S0011462",
- "fetched_at": "2026-12-15T05:30:48+00:00"
+ "fetched_at": "2026-12-16T03:49:28+00:00"
 }

@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-736078375975",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83MzYwNzgzNzU5NzU%3D&guid=MDAyX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDAxMDYyNg%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=736078375975",
  "type": "movie",
  "title": {
   "ar": "سارعي نحو المعالي",
@@ -21,9 +21,18 @@
  "episodes_count": null,
  "seasons": [],
  "cast": [],
- "crew": [],
+ "crew": [
+  {
+   "name": "راشد الماجد",
+   "job": "Singer"
+  },
+  {
+   "name": "رابح صقر",
+   "job": "Singer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "002_INT-INTIGRAL-MOVIE-M0010626",
  "duration_sec": 310.0,
- "fetched_at": "2026-12-15T05:48:06+00:00"
+ "fetched_at": "2026-12-16T04:20:24+00:00"
 }

@@ -1,14 +1,14 @@
 {
  "platform": "STC",
  "id": "movie-806529064300",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84MDY1MjkwNjQzMDA%3D&guid=MDIzX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0MjU2MQ%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=806529064300",
  "type": "movie",
  "title": {
   "ar": "ذا ديفل ويرز برادا 2",
   "en": "The Devil Wears Prada 2"
  },
  "description": {
-  "ar": "عد عشرين عامًا على مواجهتهما التي لا تُنسى، تعود آندي ساكس إلى عالم ميراندا بريستلي، فيما يشعل انهيار صحافة الأزياء التقليدية صراعًا شرسًا على النفوذ، والإرث، والبقاء.",
+  "ar": "بعد عشرين عامًا على مواجهتهما التي لا تُنسى، تعود آندي ساكس إلى عالم ميراندا بريستلي، فيما يشعل انهيار صحافة الأزياء التقليدية صراعًا شرسًا على النفوذ، والإرث، والبقاء.",
   "en": "Twenty years after their unforgettable clash, Andy Sachs returns to Miranda Priestly's orbit as the collapse of traditional fashion publishing ignites a fierce struggle for legacy, power, and survival."
  },
  "poster": "https://mpx-assets.intigral-ott.net/content.lite/Portrait/M0042561.jpg",
@@ -21,10 +21,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "كينيث برانا"
+  },
+  {
+   "name": "آن هاثاواي"
+  },
+  {
+   "name": "ميريل ستريب"
+  },
+  {
+   "name": "إيميلي بلانت"
+  },
+  {
+   "name": "ستانلي توتشي"
+  },
+  {
+   "name": "جاستن ثورو"
+  },
+  {
+   "name": "تريسي ثومز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ديڤيد فرانكل",
+   "job": "Director"
+  },
+  {
+   "name": "لورين وايزبرغر",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "023_INT-INTIGRAL-MOVIE-M0042561",
  "duration_sec": 6845.0,
- "fetched_at": "2026-12-15T05:40:49+00:00"
+ "fetched_at": "2026-12-16T04:05:51+00:00"
 }

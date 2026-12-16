@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-773988904309",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83NzM5ODg5MDQzMDk%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0MDg1Mw%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=773988904309",
  "type": "movie",
  "title": {
   "ar": "أب الإختراع",
@@ -20,10 +20,37 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "هيذر غراهام"
+  },
+  {
+   "name": "كيڤن سبيسي"
+  },
+  {
+   "name": "جوني نوكسڤيل"
+  },
+  {
+   "name": "ريد ويست"
+  },
+  {
+   "name": "جون ستاموس"
+  },
+  {
+   "name": "آنا أنيسيموفا"
+  },
+  {
+   "name": "كاميلا بيل"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ترينت كوبر",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0040853",
  "duration_sec": 5304.0,
- "fetched_at": "2026-12-15T05:43:07+00:00"
+ "fetched_at": "2026-12-16T04:10:25+00:00"
 }

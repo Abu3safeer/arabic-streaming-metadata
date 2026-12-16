@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-742706216244",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83NDI3MDYyMTYyNDQ%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDAxMjI5OQ%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=742706216244",
  "type": "movie",
  "title": {
   "ar": "بريفن",
@@ -20,10 +20,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "ستيفن لانغ"
+  },
+  {
+   "name": "جيسون موموا"
+  },
+  {
+   "name": "سالا بيكر"
+  },
+  {
+   "name": "بريندن فليتشر"
+  },
+  {
+   "name": "جيمز هارڤي وورد"
+  },
+  {
+   "name": "غاريت ديلاهنت"
+  },
+  {
+   "name": "جيل فاغنر"
+  }
+ ],
+ "crew": [
+  {
+   "name": "توماس با سيبيت",
+   "job": "Writer"
+  },
+  {
+   "name": "لين أودين",
+   "job": "Director"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0012299",
  "duration_sec": 5387.0,
- "fetched_at": "2026-12-15T05:47:25+00:00"
+ "fetched_at": "2026-12-16T04:19:01+00:00"
 }

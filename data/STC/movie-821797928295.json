@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-821797928295",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84MjE3OTc5MjgyOTU%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0NDE0Nw%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=821797928295",
  "type": "movie",
  "title": {
   "ar": "غودباي وورلد",
@@ -21,10 +21,37 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "مارك ويبر"
+  },
+  {
+   "name": "مكينا غريس"
+  },
+  {
+   "name": "كيري بيشيه"
+  },
+  {
+   "name": "بين ماكينزي"
+  },
+  {
+   "name": "كارولين دافيرناس"
+  },
+  {
+   "name": "كيد كودي"
+  },
+  {
+   "name": "أدريان غرينيَر"
+  }
+ ],
+ "crew": [
+  {
+   "name": "دينيس هنري هينيلي",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0044147",
  "duration_sec": 5773.0,
- "fetched_at": "2026-12-15T05:39:45+00:00"
+ "fetched_at": "2026-12-16T04:03:42+00:00"
 }

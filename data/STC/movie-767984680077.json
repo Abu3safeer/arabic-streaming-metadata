@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-767984680077",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83Njc5ODQ2ODAwNzc%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0MDg2OQ%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=767984680077",
  "type": "movie",
  "title": {
   "ar": "أنديسبيوتِد 2: لاست مان ستاندينغ",
@@ -20,10 +20,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "إيلي دانكر"
+  },
+  {
+   "name": "مايكل جاي وايت"
+  },
+  {
+   "name": "سكوتّ آدكينز"
+  },
+  {
+   "name": "ڤالنتين غانيڤ"
+  },
+  {
+   "name": "كين ليرنر"
+  },
+  {
+   "name": "بِن كروسّ"
+  },
+  {
+   "name": "مارك إيفانير"
+  }
+ ],
+ "crew": [
+  {
+   "name": "آيزاك فلورنتين",
+   "job": "Director"
+  },
+  {
+   "name": "بواز ديفيدسون",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0040869",
  "duration_sec": 5595.0,
- "fetched_at": "2026-12-15T05:43:38+00:00"
+ "fetched_at": "2026-12-16T04:11:27+00:00"
 }

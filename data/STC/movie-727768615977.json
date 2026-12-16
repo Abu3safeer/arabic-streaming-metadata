@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-727768615977",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83Mjc3Njg2MTU5Nzc%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDAwNDgxNw%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=727768615977",
  "type": "movie",
  "title": {
   "ar": "الزفاف الكبير",
@@ -20,10 +20,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "روبرت دي نيرو"
+  },
+  {
+   "name": "روبن وليامز"
+  },
+  {
+   "name": "سوزان ساراندون"
+  },
+  {
+   "name": "ديان كيتون"
+  },
+  {
+   "name": "توفر غريس"
+  },
+  {
+   "name": "أماندا سايفريد"
+  },
+  {
+   "name": "كاثرين هايغل"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كارين سودان",
+   "job": "Writer"
+  },
+  {
+   "name": "جوستين زاكام",
+   "job": "Director"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0004817",
  "duration_sec": 4979.0,
- "fetched_at": "2026-12-15T05:48:55+00:00"
+ "fetched_at": "2026-12-16T04:22:01+00:00"
 }

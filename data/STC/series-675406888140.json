@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "series-675406888140",
- "url": "https://web.stctv.com/ar?series=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS82NzU0MDY4ODgxNDA%3D&guid=MDc4X0lOVC1JTlRJR1JBTC1TRVJJRVMtUzAwMTExMTA%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=675406888140",
  "type": "series",
  "title": {
   "ar": "عبر الأثير",
@@ -129,9 +129,40 @@
    ]
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "منصور البلوشي"
+  },
+  {
+   "name": "محمد هاشم"
+  },
+  {
+   "name": "أبرار أبو سيف"
+  },
+  {
+   "name": "زينب يوسف شعبان"
+  },
+  {
+   "name": "ميلا الزهراني"
+  },
+  {
+   "name": "إبراهيم الحربي"
+  },
+  {
+   "name": "مرام البلوشي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مناف عبدال",
+   "job": "Director"
+  },
+  {
+   "name": "علي الشمري",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "078_INT-INTIGRAL-SERIES-S0011110",
- "fetched_at": "2026-12-15T05:32:04+00:00"
+ "fetched_at": "2026-12-16T03:51:27+00:00"
 }

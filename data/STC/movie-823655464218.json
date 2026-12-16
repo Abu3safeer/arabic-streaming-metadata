@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-823655464218",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84MjM2NTU0NjQyMTg%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0NDE3NQ%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=823655464218",
  "type": "movie",
  "title": {
   "ar": "ذا ويدينغ يير",
@@ -20,10 +20,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "واندا سايكس"
+  },
+  {
+   "name": "مات شيفلي"
+  },
+  {
+   "name": "آنا كامب"
+  },
+  {
+   "name": "جينا دوين"
+  },
+  {
+   "name": "نورين ديوولف"
+  },
+  {
+   "name": "سارة هايلاند"
+  },
+  {
+   "name": "تايلر جيمز ويليامز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "دونالد دييغو",
+   "job": "Writer"
+  },
+  {
+   "name": "روبرت لوكيتيك",
+   "job": "Director"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0044175",
  "duration_sec": 4661.0,
- "fetched_at": "2026-12-15T05:39:38+00:00"
+ "fetched_at": "2026-12-16T04:03:27+00:00"
 }

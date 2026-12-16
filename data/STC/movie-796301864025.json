@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-796301864025",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83OTYzMDE4NjQwMjU%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDAzOTI5Mw%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=796301864025",
  "type": "movie",
  "title": {
   "ar": "فيرال",
@@ -21,10 +21,37 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "جورج فين"
+  },
+  {
+   "name": "رينيه أولستيد"
+  },
+  {
+   "name": "لاندري أولبرايت"
+  },
+  {
+   "name": "أوليفيا لوكاردي"
+  },
+  {
+   "name": "لو تيمبل"
+  },
+  {
+   "name": "سكاوت تيلور-كومتون"
+  },
+  {
+   "name": "بروك كيلي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مارك يونغ",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0039293",
  "duration_sec": 5086.0,
- "fetched_at": "2026-12-15T05:41:33+00:00"
+ "fetched_at": "2026-12-16T04:07:18+00:00"
 }

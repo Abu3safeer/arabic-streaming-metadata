@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-792350760086",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83OTIzNTA3NjAwODY%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0MTc2OQ%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=792350760086",
  "type": "movie",
  "title": {
   "ar": "ليتل لوبرز",
@@ -21,10 +21,37 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "زين إموري"
+  },
+  {
+   "name": "باتريك سينت آسبري"
+  },
+  {
+   "name": "بويد كيستنر"
+  },
+  {
+   "name": "كارلي بيترز"
+  },
+  {
+   "name": "ناتالي إمبروليا"
+  },
+  {
+   "name": "جيه آر فيرغسون"
+  },
+  {
+   "name": "روب مورو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جيم فالديز",
+   "job": "Director"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0041769",
  "duration_sec": 5400.0,
- "fetched_at": "2026-12-15T05:41:43+00:00"
+ "fetched_at": "2026-12-16T04:07:36+00:00"
 }

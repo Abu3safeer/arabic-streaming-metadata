@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-784315944019",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83ODQzMTU5NDQwMTk%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0MTI4OQ%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=784315944019",
  "type": "movie",
  "title": {
   "ar": "أحلام لئيمة",
@@ -20,10 +20,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "بيل باكستون"
+  },
+  {
+   "name": "كولم فيوَر"
+  },
+  {
+   "name": "فيكي بابافس"
+  },
+  {
+   "name": "ريان بليكلي"
+  },
+  {
+   "name": "جو كوبدن"
+  },
+  {
+   "name": "جوش ويغينز"
+  },
+  {
+   "name": "سوفي نيليس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "كي سي كوفلين",
+   "job": "Writer"
+  },
+  {
+   "name": "ناثان مورلاندو",
+   "job": "Director"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0041289",
  "duration_sec": 6022.0,
- "fetched_at": "2026-12-15T05:42:08+00:00"
+ "fetched_at": "2026-12-16T04:08:27+00:00"
 }

@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "series-743449640290",
- "url": "https://web.stctv.com/ar?series=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83NDM0NDk2NDAyOTA%3D&guid=MTE1X0lOVC1JTlRJR1JBTC1TRVJJRVMtUzAwMTEzMTk%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=743449640290",
  "type": "series",
  "title": {
   "ar": "ليالي روكسي",
@@ -368,9 +368,36 @@
    ]
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "أيمن زيدان"
+  },
+  {
+   "name": "دريد لحام"
+  },
+  {
+   "name": "ليلى سمور"
+  },
+  {
+   "name": "جوان الخضر"
+  },
+  {
+   "name": "سلاف فواخرجي"
+  },
+  {
+   "name": "منى واصف"
+  },
+  {
+   "name": "محمد خير الجراح"
+  }
+ ],
+ "crew": [
+  {
+   "name": "محمد عبد العزيز",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "115_INT-INTIGRAL-SERIES-S0011319",
- "fetched_at": "2026-12-15T05:31:17+00:00"
+ "fetched_at": "2026-12-16T03:50:16+00:00"
 }

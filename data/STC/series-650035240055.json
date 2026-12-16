@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "series-650035240055",
- "url": "https://web.stctv.com/ar?series=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS82NTAwMzUyNDAwNTU%3D&guid=MDc4X0lOVC1JTlRJR1JBTC1TRVJJRVMtUzAwMTEwNTU%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=650035240055",
  "type": "series",
  "title": {
   "ar": "فضة",
@@ -328,9 +328,40 @@
    ]
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "ليلى السلمان"
+  },
+  {
+   "name": "ميلا الزهراني"
+  },
+  {
+   "name": "جاسم النبهان"
+  },
+  {
+   "name": "عبير أحمد"
+  },
+  {
+   "name": "حسين الحداد"
+  },
+  {
+   "name": "سمير الناصر"
+  },
+  {
+   "name": "روان الطويرقي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "طلال مارديني",
+   "job": "Writer"
+  },
+  {
+   "name": "عمر إبراهيم",
+   "job": "Director"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "078_INT-INTIGRAL-SERIES-S0011055",
- "fetched_at": "2026-12-15T05:32:25+00:00"
+ "fetched_at": "2026-12-16T03:51:55+00:00"
 }

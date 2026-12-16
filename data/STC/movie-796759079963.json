@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-796759079963",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83OTY3NTkwNzk5NjM%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0MjI0NA%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=796759079963",
  "type": "movie",
  "title": {
   "ar": "جو",
@@ -21,10 +21,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "نيكولاس كيدج"
+  },
+  {
+   "name": "تاي شيريدَن"
+  },
+  {
+   "name": "روني جين بليڤينز"
+  },
+  {
+   "name": "هيذر كافكا"
+  },
+  {
+   "name": "ليكو رييس"
+  },
+  {
+   "name": "بريندا آيزاكس بوث"
+  },
+  {
+   "name": "أدريان ميشلر"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ديڤيد غوردن غرين",
+   "job": "Director"
+  },
+  {
+   "name": "غاري هوكينز",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0042244",
  "duration_sec": 6668.0,
- "fetched_at": "2026-12-15T05:41:33+00:00"
+ "fetched_at": "2026-12-16T04:07:18+00:00"
 }

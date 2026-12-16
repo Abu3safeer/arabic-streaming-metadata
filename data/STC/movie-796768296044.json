@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-796768296044",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83OTY3NjgyOTYwNDQ%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0MTc3Ng%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=796768296044",
  "type": "movie",
  "title": {
   "ar": "أولد 37",
@@ -21,10 +21,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "كين هودر"
+  },
+  {
+   "name": "جيك روبنسون"
+  },
+  {
+   "name": "كايتلين هاريس"
+  },
+  {
+   "name": "براندي سايرس"
+  },
+  {
+   "name": "ساشا كنوبف"
+  },
+  {
+   "name": "أوليفيا ألكسندر"
+  },
+  {
+   "name": "بيل موزلي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "آلان سميثي",
+   "job": "Director"
+  },
+  {
+   "name": "بول ترافيرز",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0041776",
  "duration_sec": 4464.0,
- "fetched_at": "2026-12-15T05:41:32+00:00"
+ "fetched_at": "2026-12-16T04:07:17+00:00"
 }

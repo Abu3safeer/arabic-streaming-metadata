@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "series-829017640347",
- "url": "https://web.stctv.com/ar?series=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84MjkwMTc2NDAzNDc%3D&guid=MDUwX0lOVC1JTlRJR1JBTC1TRVJJRVMtUzAwMTE2MDM%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=829017640347",
  "type": "series",
  "title": {
   "ar": "ليل خرمس",
@@ -88,9 +88,40 @@
    ]
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "عبد المحسن النمر"
+  },
+  {
+   "name": "طارق النفيسي"
+  },
+  {
+   "name": "زارا البلوشي"
+  },
+  {
+   "name": "محمد شامان"
+  },
+  {
+   "name": "محمد الهاشم"
+  },
+  {
+   "name": "هدى حسين"
+  },
+  {
+   "name": "أمل عرفة"
+  }
+ ],
+ "crew": [
+  {
+   "name": "معتز حسام",
+   "job": "Director"
+  },
+  {
+   "name": "محمد شمس",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "050_INT-INTIGRAL-SERIES-S0011603",
- "fetched_at": "2026-12-14T21:04:34+00:00"
+ "fetched_at": "2026-12-16T03:48:00+00:00"
 }

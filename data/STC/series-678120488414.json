@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "series-678120488414",
- "url": "https://web.stctv.com/ar?series=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS82NzgxMjA0ODg0MTQ%3D&guid=MDc4X0lOVC1JTlRJR1JBTC1TRVJJRVMtUzAwMTA0OTI%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=678120488414",
  "type": "series",
  "title": {
   "ar": "حدث بالفعل: كاملة",
@@ -60,9 +60,34 @@
    ]
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "بسنت حاتم"
+  },
+  {
+   "name": "أحمد فهيم"
+  },
+  {
+   "name": "شاهين"
+  },
+  {
+   "name": "تامر فرج"
+  },
+  {
+   "name": "آية سماحة"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فادي النجار",
+   "job": "Writer"
+  },
+  {
+   "name": "وائل فرج",
+   "job": "Director"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "078_INT-INTIGRAL-SERIES-S0010492",
- "fetched_at": "2026-12-15T05:32:04+00:00"
+ "fetched_at": "2026-12-16T03:51:26+00:00"
 }

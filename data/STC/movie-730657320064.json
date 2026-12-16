@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-730657320064",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83MzA2NTczMjAwNjQ%3D&guid=MDIzX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDAzODUyMg%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=730657320064",
  "type": "movie",
  "title": {
   "ar": "ذا فانتاستيك فور: فيرست ستيبس",
@@ -20,10 +20,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "بيدرو باسكال"
+  },
+  {
+   "name": "ناتاشا ليون"
+  },
+  {
+   "name": "جوليا غارنر"
+  },
+  {
+   "name": "جوزيف كوين"
+  },
+  {
+   "name": "إيبون موس- باكراك"
+  },
+  {
+   "name": "رالف إنسون"
+  },
+  {
+   "name": "ڤينيسا كِربي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جوش فريدمان",
+   "job": "Writer"
+  },
+  {
+   "name": "مات شاكمان",
+   "job": "Director"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "023_INT-INTIGRAL-MOVIE-M0038522",
  "duration_sec": 6547.0,
- "fetched_at": "2026-12-15T05:48:35+00:00"
+ "fetched_at": "2026-12-16T04:21:19+00:00"
 }

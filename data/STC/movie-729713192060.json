@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-729713192060",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83Mjk3MTMxOTIwNjA%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDAwNDc5MA%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=729713192060",
  "type": "movie",
  "title": {
   "ar": "كينغ أوف كاليفورنيا",
@@ -20,10 +20,37 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "مايكل دوغلاس"
+  },
+  {
+   "name": "إيڤان ريشل وود"
+  },
+  {
+   "name": "آشلي غرين"
+  },
+  {
+   "name": "ويل روثهار"
+  },
+  {
+   "name": "بول ليبر"
+  },
+  {
+   "name": "ويليس بوركس 2"
+  },
+  {
+   "name": "لورا كاتشيرغوس"
+  }
+ ],
+ "crew": [
+  {
+   "name": "مايك غايل",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0004790",
  "duration_sec": 5317.0,
- "fetched_at": "2026-12-15T05:48:40+00:00"
+ "fetched_at": "2026-12-16T04:21:30+00:00"
 }

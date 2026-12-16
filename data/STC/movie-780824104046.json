@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-780824104046",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83ODA4MjQxMDQwNDY%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0MTU2Ng%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=780824104046",
  "type": "movie",
  "title": {
   "ar": "مانغلهورن",
@@ -20,10 +20,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "هولي هانتر"
+  },
+  {
+   "name": "آل باتشينو"
+  },
+  {
+   "name": "كريس ميسينا"
+  },
+  {
+   "name": "كارولين ويكواير"
+  },
+  {
+   "name": "ساندي أفيلا"
+  },
+  {
+   "name": "ماريزا فاريلا"
+  },
+  {
+   "name": "هارموني كورين"
+  }
+ ],
+ "crew": [
+  {
+   "name": "ديڤيد غوردن غرين",
+   "job": "Director"
+  },
+  {
+   "name": "بول براد لوغان",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0041566",
  "duration_sec": 5587.0,
- "fetched_at": "2026-12-15T05:42:21+00:00"
+ "fetched_at": "2026-12-16T04:08:54+00:00"
 }

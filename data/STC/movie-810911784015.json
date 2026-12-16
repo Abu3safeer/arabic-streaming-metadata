@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-810911784015",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84MTA5MTE3ODQwMTU%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0MjU0MA%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=810911784015",
  "type": "movie",
  "title": {
   "ar": "مستر جونز",
@@ -22,10 +22,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "بيتر سارغارد"
+  },
+  {
+   "name": "جوزيف مالي"
+  },
+  {
+   "name": "ڤينيسا كِربي"
+  },
+  {
+   "name": "جيمز نورتن"
+  },
+  {
+   "name": "كينيث كرانهام"
+  },
+  {
+   "name": "كريستوف بييتشينسكي"
+  },
+  {
+   "name": "سيلين جونز"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أندريا تشالوبا",
+   "job": "Writer"
+  },
+  {
+   "name": "آغنيزكا هولاند",
+   "job": "Director"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0042540",
  "duration_sec": 6445.0,
- "fetched_at": "2026-12-15T05:40:26+00:00"
+ "fetched_at": "2026-12-16T04:05:04+00:00"
 }

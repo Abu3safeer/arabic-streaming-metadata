@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-738761768276",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83Mzg3NjE3NjgyNzY%3D&guid=MDI4X0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDAxNjU5OA%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=738761768276",
  "type": "movie",
  "title": {
   "ar": "فورد ضد فيراري",
@@ -20,10 +20,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "كريستيان بيل"
+  },
+  {
+   "name": "جوش لوكاس"
+  },
+  {
+   "name": "نوا جوب"
+  },
+  {
+   "name": "تريسي ليتس"
+  },
+  {
+   "name": "مات ديمون"
+  },
+  {
+   "name": "كيتريونا بيلف"
+  },
+  {
+   "name": "جون بيرينتل"
+  }
+ ],
+ "crew": [
+  {
+   "name": "جيسون كيلر",
+   "job": "Writer"
+  },
+  {
+   "name": "جيمز مانغولد",
+   "job": "Director"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "028_INT-INTIGRAL-MOVIE-M0016598",
  "duration_sec": 8772.0,
- "fetched_at": "2026-12-15T05:47:45+00:00"
+ "fetched_at": "2026-12-16T04:19:41+00:00"
 }

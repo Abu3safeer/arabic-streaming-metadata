@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-744310312249",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83NDQzMTAzMTIyNDk%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDAzOTA1OA%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=744310312249",
  "type": "movie",
  "title": {
   "ar": "ديرايلد",
@@ -20,10 +20,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "ديتون كالي"
+  },
+  {
+   "name": "كريس ڤان دام"
+  },
+  {
+   "name": "جان- كلود ڤان دام"
+  },
+  {
+   "name": "لورا هيرينغ"
+  },
+  {
+   "name": "سوزان غيبني"
+  },
+  {
+   "name": "جون بيشاب"
+  },
+  {
+   "name": "توماس آرانا"
+  }
+ ],
+ "crew": [
+  {
+   "name": "بواز ديفيدسون",
+   "job": "Writer"
+  },
+  {
+   "name": "بوب ميسيوروفسكي",
+   "job": "Director"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0039058",
  "duration_sec": 5107.0,
- "fetched_at": "2026-12-15T05:47:17+00:00"
+ "fetched_at": "2026-12-16T04:18:46+00:00"
 }

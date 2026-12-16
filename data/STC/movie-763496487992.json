@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-763496487992",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83NjM0OTY0ODc5OTI%3D&guid=MDUwX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0MDYyMQ%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=763496487992",
  "type": "movie",
  "title": {
   "ar": "الإسكندراني",
@@ -21,10 +21,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "محمود حافظ"
+  },
+  {
+   "name": "بيومي فؤاد"
+  },
+  {
+   "name": "زينة"
+  },
+  {
+   "name": "أحمد العوضي"
+  },
+  {
+   "name": "عصام السقا"
+  },
+  {
+   "name": "صلاح عبد الله"
+  },
+  {
+   "name": "حسين فهمي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "أسامة أنور عكاشة",
+   "job": "Writer"
+  },
+  {
+   "name": "خالد يوسف",
+   "job": "Director"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "050_INT-INTIGRAL-MOVIE-M0040621",
  "duration_sec": 7325.0,
- "fetched_at": "2026-12-15T05:44:12+00:00"
+ "fetched_at": "2026-12-16T04:12:36+00:00"
 }

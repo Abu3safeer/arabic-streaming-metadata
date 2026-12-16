@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-798550568268",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83OTg1NTA1NjgyNjg%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0MjIzMQ%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=798550568268",
  "type": "movie",
  "title": {
   "ar": "داي أوف ذا ديد: بلودلاين",
@@ -21,10 +21,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "مارك رينو سميث"
+  },
+  {
+   "name": "صوفي سكيلتون"
+  },
+  {
+   "name": "كريستينا سيرافاني"
+  },
+  {
+   "name": "جوناثون تشاه"
+  },
+  {
+   "name": "يودورا دوفنيكوفا"
+  },
+  {
+   "name": "جيف غام"
+  },
+  {
+   "name": "نِك لوب"
+  }
+ ],
+ "crew": [
+  {
+   "name": "هيكتور هيرنانديز فيسينس",
+   "job": "Director"
+  },
+  {
+   "name": "مارك توندريه",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0042231",
  "duration_sec": 5092.0,
- "fetched_at": "2026-12-15T05:41:27+00:00"
+ "fetched_at": "2026-12-16T04:07:07+00:00"
 }

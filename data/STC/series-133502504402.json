@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "series-133502504402",
- "url": "https://web.stctv.com/ar?series=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS8xMzM1MDI1MDQ0MDI%3D&guid=MDkxX0lOVC1JTlRJR1JBTC1TRVJJRVMtUzAwMDkwNzc%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=133502504402",
  "type": "series",
  "title": {
   "ar": "يمام",
@@ -330,9 +330,38 @@
    ]
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "خميس"
+  },
+  {
+   "name": "مشرشر"
+  },
+  {
+   "name": "سلسبيلة"
+  },
+  {
+   "name": "يمام"
+  },
+  {
+   "name": "أملود"
+  }
+ ],
+ "crew": [
+  {
+   "name": "عبد العزيز عثمان",
+   "job": "Director"
+  },
+  {
+   "name": "فراس كراوي",
+   "job": "Director"
+  },
+  {
+   "name": "شهلاء أفتاب",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "091_INT-INTIGRAL-SERIES-S0009077",
- "fetched_at": "2026-12-15T05:38:07+00:00"
+ "fetched_at": "2026-12-16T04:00:28+00:00"
 }

@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-825363496432",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84MjUzNjM0OTY0MzI%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0NDE3MQ%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=825363496432",
  "type": "movie",
  "title": {
   "ar": "ذا فورجر",
@@ -21,10 +21,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "كريستوفر بلامر"
+  },
+  {
+   "name": "جون تراڤولتا"
+  },
+  {
+   "name": "أبيغيل سبنسر"
+  },
+  {
+   "name": "آنسون ماونت"
+  },
+  {
+   "name": "تاي شيريدَن"
+  },
+  {
+   "name": "ماركوس توماس"
+  },
+  {
+   "name": "جينيفر إيلي"
+  }
+ ],
+ "crew": [
+  {
+   "name": "فيليب مارتن",
+   "job": "Director"
+  },
+  {
+   "name": "ريتشارد دوفيديو",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0044171",
  "duration_sec": 5488.0,
- "fetched_at": "2026-12-15T05:39:34+00:00"
+ "fetched_at": "2026-12-16T04:03:20+00:00"
 }

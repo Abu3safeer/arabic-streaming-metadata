@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-807020584003",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84MDcwMjA1ODQwMDM%3D&guid=MDQ2X0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0MjI1Mg%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=807020584003",
  "type": "movie",
  "title": {
   "ar": "باسنجر",
@@ -21,10 +21,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "ديفييل جونسون"
+  },
+  {
+   "name": "مايلز فاولر"
+  },
+  {
+   "name": "ألان ترونغ"
+  },
+  {
+   "name": "جوزيف لوبيز"
+  },
+  {
+   "name": "لو لوبيل"
+  },
+  {
+   "name": "جيكوب سيبيو"
+  },
+  {
+   "name": "ميليسا ليو"
+  }
+ ],
+ "crew": [
+  {
+   "name": "آندريه أوفردال",
+   "job": "Director"
+  },
+  {
+   "name": "زاكاري دونوهيو",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "046_INT-INTIGRAL-MOVIE-M0042252",
  "duration_sec": 5413.0,
- "fetched_at": "2026-12-15T05:40:47+00:00"
+ "fetched_at": "2026-12-16T04:05:45+00:00"
 }

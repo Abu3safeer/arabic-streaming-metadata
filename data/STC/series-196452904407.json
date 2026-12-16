@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "series-196452904407",
- "url": "https://web.stctv.com/ar?series=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS8xOTY0NTI5MDQ0MDc%3D&guid=MDk2X0lOVC1JTlRJR1JBTC1TRVJJRVMtUzAwMDkzMjE%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=196452904407",
  "type": "series",
  "title": {
   "ar": "حمى الذهب",
@@ -20,7 +20,7 @@
   "Reality"
  ],
  "seasons_count": 17,
- "episodes_count": 339,
+ "episodes_count": 340,
  "seasons": [
   {
    "number": 1,
@@ -3528,13 +3528,27 @@
      "url": null,
      "duration_sec": 2659.0,
      "air_date": null
+    },
+    {
+     "number": 6,
+     "id": "839454760120",
+     "title": "أنهار من الذهب",
+     "description": "ينطلق ريك لاستكشاف مواقع جديدة واعدة بالذهب في دنكان كريك، بحثًا عن فرصة تعيد عمليات التعدين إلى مسارها، بينما يحقق توني مكاسب كبيرة.",
+     "thumbnail": "https://mpx-assets.intigral-ott.net/content.lite/Landscape/S0009321017006_DiscoveryPlus.jpg",
+     "url": null,
+     "duration_sec": 2646.0,
+     "air_date": null
     }
    ]
   }
  ],
- "cast": [],
+ "cast": [
+  {
+   "name": "باركر شنيبل"
+  }
+ ],
  "crew": [],
  "source": "stctv-mpx-feed",
  "guid": "096_INT-INTIGRAL-SERIES-S0009321",
- "fetched_at": "2026-12-15T05:37:47+00:00"
+ "fetched_at": "2026-12-16T03:59:58+00:00"
 }

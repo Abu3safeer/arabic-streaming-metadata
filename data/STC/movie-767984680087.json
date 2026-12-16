@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-767984680087",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83Njc5ODQ2ODAwODc%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0MDg2OA%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=767984680087",
  "type": "movie",
  "title": {
   "ar": "أندسبيوتد: بويكا",
@@ -20,10 +20,41 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "آلون أبوتوبل"
+  },
+  {
+   "name": "سكوتّ آدكينز"
+  },
+  {
+   "name": "إبراهيم شاب"
+  },
+  {
+   "name": "ڤالنتين غانيڤ"
+  },
+  {
+   "name": "بول شهيدي"
+  },
+  {
+   "name": "يودورا دوفنيكوفا"
+  },
+  {
+   "name": "يوليان فيرجوف"
+  }
+ ],
+ "crew": [
+  {
+   "name": "بواز ديفيدسون",
+   "job": "Writer"
+  },
+  {
+   "name": "تودور شابكانوف",
+   "job": "Director"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0040868",
  "duration_sec": 5163.0,
- "fetched_at": "2026-12-15T05:43:37+00:00"
+ "fetched_at": "2026-12-16T04:11:27+00:00"
 }

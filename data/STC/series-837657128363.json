@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "series-837657128363",
- "url": "https://web.stctv.com/ar?series=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84Mzc2NTcxMjgzNjM%3D&guid=MDI4X0lOVC1JTlRJR1JBTC1TRVJJRVMtUzAwMTE2MjU%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=837657128363",
  "type": "series",
  "title": {
   "ar": "نايت سليبر",
@@ -20,7 +20,7 @@
   "Crime"
  ],
  "seasons_count": 1,
- "episodes_count": 1,
+ "episodes_count": 2,
  "seasons": [
   {
    "number": 1,
@@ -36,13 +36,54 @@
      "url": null,
      "duration_sec": 3481.0,
      "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "839451176089",
+     "title": "الحلقة 2",
+     "description": "بينما يفكر جو في محاولة يائسة للهروب، تواجه آبي ضغوطاً متزايدة وعقبات غير متوقعة في طريقها.",
+     "thumbnail": "https://mpx-assets.intigral-ott.net/content.lite/Landscape/S0011625001002.jpg",
+     "url": null,
+     "duration_sec": 3518.0,
+     "air_date": null
     }
    ]
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "آليكزندرا روش"
+  },
+  {
+   "name": "بارث ثاكرار"
+  },
+  {
+   "name": "ميكاه بلفور"
+  },
+  {
+   "name": "أليكس فيرنز"
+  },
+  {
+   "name": "جو كول"
+  },
+  {
+   "name": "لويس شيميمبا"
+  },
+  {
+   "name": "سكوت ريد"
+  }
+ ],
+ "crew": [
+  {
+   "name": "Nick Leather",
+   "job": "Writer"
+  },
+  {
+   "name": "John Hayes",
+   "job": "Director"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "028_INT-INTIGRAL-SERIES-S0011625",
- "fetched_at": "2026-12-14T20:46:32+00:00"
+ "fetched_at": "2026-12-16T03:47:44+00:00"
 }

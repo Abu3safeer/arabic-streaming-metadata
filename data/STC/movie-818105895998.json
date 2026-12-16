@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "movie-818105895998",
- "url": "https://web.stctv.com/ar?movie=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84MTgxMDU4OTU5OTg%3D&guid=MDgxX0lOVC1JTlRJR1JBTC1NT1ZJRS1NMDA0MzgyMw%3D%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=818105895998",
  "type": "movie",
  "title": {
   "ar": "أوفيسر داون",
@@ -21,10 +21,38 @@
  "seasons_count": null,
  "episodes_count": null,
  "seasons": [],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "جيمز وودز"
+  },
+  {
+   "name": "ستيفن لانغ"
+  },
+  {
+   "name": "دومينيك بورسل"
+  },
+  {
+   "name": "ديڤيد بوريناز"
+  },
+  {
+   "name": "آنالين ماكورد"
+  },
+  {
+   "name": "ستيفن دورف"
+  }
+ ],
+ "crew": [
+  {
+   "name": "برايان ايه. ميللر",
+   "job": "Director"
+  },
+  {
+   "name": "جون تشايس",
+   "job": "Writer"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "081_INT-INTIGRAL-MOVIE-M0043823",
  "duration_sec": 5697.0,
- "fetched_at": "2026-12-15T05:40:00+00:00"
+ "fetched_at": "2026-12-16T04:04:13+00:00"
 }

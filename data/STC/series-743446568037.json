@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "series-743446568037",
- "url": "https://web.stctv.com/ar?series=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS83NDM0NDY1NjgwMzc%3D&guid=MTE1X0lOVC1JTlRJR1JBTC1TRVJJRVMtUzAwMTEzMjE%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=743446568037",
  "type": "series",
  "title": {
   "ar": "روز",
@@ -108,9 +108,36 @@
    ]
   }
  ],
- "cast": [],
- "crew": [],
+ "cast": [
+  {
+   "name": "رشا بلال"
+  },
+  {
+   "name": "يزن خليل"
+  },
+  {
+   "name": "محمد قنوع"
+  },
+  {
+   "name": "يارا قاسم"
+  },
+  {
+   "name": "طلال مارديني"
+  },
+  {
+   "name": "ندين تحسين بيك"
+  },
+  {
+   "name": "باسم ياخور"
+  }
+ ],
+ "crew": [
+  {
+   "name": "عباس شرف",
+   "job": "Director"
+  }
+ ],
  "source": "stctv-mpx-feed",
  "guid": "115_INT-INTIGRAL-SERIES-S0011321",
- "fetched_at": "2026-12-15T05:31:19+00:00"
+ "fetched_at": "2026-12-16T03:50:16+00:00"
 }

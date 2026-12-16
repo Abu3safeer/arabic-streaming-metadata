@@ -1,7 +1,7 @@
 {
  "platform": "STC",
  "id": "series-828723752084",
- "url": "https://web.stctv.com/ar?series=aHR0cDovL2RhdGEuZW50ZXJ0YWlubWVudC50di50aGVwbGF0Zm9ybS5ldS9lbnRlcnRhaW5tZW50L2RhdGEvUHJvZ3JhbUF2YWlsYWJpbGl0eS84Mjg3MjM3NTIwODQ%3D&guid=MDk2X0lOVC1JTlRJR1JBTC1TRVJJRVMtUzAwMTE2MTA%3D&guestExplore=1",
+ "url": "https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&count=true&byId=828723752084",
  "type": "series",
  "title": {
   "ar": "مطبخ بوبي فلاي",
@@ -19,7 +19,7 @@
   "Cooking"
  ],
  "seasons_count": 1,
- "episodes_count": 5,
+ "episodes_count": 6,
  "seasons": [
   {
    "number": 1,
@@ -75,6 +75,16 @@
      "url": null,
      "duration_sec": 2642.0,
      "air_date": null
+    },
+    {
+     "number": 7,
+     "id": "839451688281",
+     "title": "بايرون غوميز: بروتو",
+     "description": "يضع بايرون غوميز فريق بوبي أمام تحدٍ مستوحى من المطبخ الكوستاريكي، في مواجهة تبرز النكهات الأصيلة والمهارات الإبداعية.",
+     "thumbnail": "https://mpx-assets.intigral-ott.net/content.lite/Landscape/S0011610001007_DiscoveryPlus.jpg",
+     "url": null,
+     "duration_sec": 2606.0,
+     "air_date": null
     }
    ]
   }
@@ -83,5 +93,5 @@
  "crew": [],
  "source": "stctv-mpx-feed",
  "guid": "096_INT-INTIGRAL-SERIES-S0011610",
- "fetched_at": "2026-12-14T21:04:35+00:00"
+ "fetched_at": "2026-12-16T03:48:00+00:00"
 }
