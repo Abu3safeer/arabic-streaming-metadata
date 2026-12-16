@@ -468,12 +468,15 @@
    "code": "WCHT",
    "name": "Watch It",
    "scraped": true,
-   "titles_saved": 680,
-   "catalog": 680,
+   "titles_saved": 1893,
+   "catalog": 1893,
    "id_pattern": "^(series|movies|shows|plays)-\\d+$",
    "id_example": "series-1184",
    "link_templates": [
-    "https://www.watchit.com/watch/ar/series/<slug>/<id>"
+    "https://www.watchit.com/watch/ar/series/<slug>/<id>",
+     "https://www.watchit.com/watch/ar/movies/<slug>/<id>",
+     "https://www.watchit.com/watch/ar/shows/<slug>/<id>",
+     "https://www.watchit.com/watch/ar/plays/<slug>/<id>"
    ],
    "types": {
     "series": 680

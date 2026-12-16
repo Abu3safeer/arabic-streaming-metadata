@@ -117,3 +117,8 @@ Findings:
 - refetch.py added (fetch a few ids now with run.py save/state logic).
 Current step: run on home PC: refetch NF x2, ORBIT x1, SHAHID x1; windows/cycle.py --platforms WCHT (relist v2 + schema 5). PC went offline at ~06:40 Riyadh before this ran.
 
+Results (home PC, 2026-12-16):
+- Refetched on PC with refetch.py, committed by the cycle as e4454c7b: NF 81351074 / 81351075 named; ORBIT vod-WalBPHJQeucJl5lSU_CCX = "تلت التلاتة"; SHAHID show-1037929 title.en "Pure Japan Season 1", link https://shahid.mbc.net/ar/shows/pure-japan-season-1/show-1037929. Blank-title records 4 -> 0 (Shahid one has an English name only, the Arabic one is empty at the source).
+- WCHT cycle on PC fc49e837: 680 -> 1893 titles (series 680, movies 969, shows 197, plays 47), 0 failed; year+genres on all 1893, cast 1683, crew 1762, seasons_count 877. All validate against the schema. platforms.json updated.
+- STC browser check: /ar?series=..&guid=.. and /ar?movie=.. show the Log In page to a guest -> url stays the public feed entry.
+- Current step: DONE. Next: none (WCHT episodes, STC title pages, TOD Arabic names remain source-side limits; evidence above).
