@@ -7,7 +7,7 @@ import threading
 
 ARABIC_RX = re.compile(r"[\u0600-\u06FF]")
 
-from core import Http, new_title, episode, from_page, sitemap_urls, finalize, _people
+from core import Http, need_ok, new_title, episode, from_page, sitemap_urls, finalize, _people
 from sources._netflix_client import NetflixClient, season_list, season_number
 
 
@@ -33,7 +33,7 @@ class Source:
         self.nf = NetflixClient(country="sa")
         self.lock, self.dirty = threading.Lock(), 0
         try:
-            self.boxes = json.load(open(BOX))
+            self.boxes = json.load(open(BOX, encoding="utf-8"))
         except (OSError, ValueError):
             self.boxes = {}
         atexit.register(self._save)
@@ -42,7 +42,7 @@ class Source:
         with self.lock:
             if self.dirty:
                 os.makedirs(os.path.dirname(BOX), exist_ok=True)
-                json.dump(self.boxes, open(BOX, "w"), sort_keys=True)
+                json.dump(self.boxes, open(BOX, "w", encoding="utf-8"), sort_keys=True)
                 self.dirty = 0
 
     def _harvest(self, page):
@@ -65,8 +65,8 @@ class Source:
     def fetch_title(self, tid, url):
         t = new_title(self.code, tid, url, source="netflix-web+graphql")
         r = self.http.get(url)
-        if r.status_code != 200:
-            return None  # not available in SA
+        if not need_ok(r):
+            return None  # not available in SA (a block such as 403 raises instead)
         ld = from_page(t, r.text, "ar")
         self._harvest(r.text)
         # Netflix JSON-LD uses the plural keys "directors"/"creators" (core.from_page only reads "director"/"creator")
@@ -92,7 +92,7 @@ class Source:
             t["poster"] = land
         r_en = self.http.get("https://www.netflix.com/sa-en/title/%s" % tid,
                              headers={"Accept-Language": "en-US,en;q=0.9"})
-        if r_en.status_code == 200:
+        if need_ok(r_en, "English page"):
             en = new_title(self.code, tid, url)
             from_page(en, r_en.text, "en")
             t["title"]["en"], t["description"]["en"] = en["title"]["en"], en["description"]["en"]
@@ -180,6 +180,6 @@ class Source:
     @staticmethod
     def _old(tid):
         try:
-            return json.load(open(os.path.join(os.path.dirname(BOX), "..", "data", "NF", "%s.json" % tid)))
+            return json.load(open(os.path.join(os.path.dirname(BOX), "..", "data", "NF", "%s.json" % tid), encoding="utf-8"))
         except (OSError, ValueError):
             return None

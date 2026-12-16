@@ -2,7 +2,7 @@
 (x-lang: ar): title, storyline, posters, genres, cast, director; seasons and episodes with thumbnails."""
 import re
 
-from core import Http, new_title, episode, sitemap_urls, finalize
+from core import Http, need_ok, new_title, episode, sitemap_urls, finalize
 
 B = "https://content.hilalplay.com/"
 H = {"platform": "web", "x-platform": "web", "x-lang": "ar", "x-app-version": "6.6.25", "Accept": "application/json"}
@@ -39,8 +39,8 @@ class Source:
         # English name/storyline: the same public API with x-lang: en (the site's English UI)
         try:
             re_ = self.http.get(B + "series/findById?code=" + tid, headers={"x-lang": "en"})
-            xe = (re_.json().get("data") or {}) if re_.status_code == 200 else {}
-        except (RuntimeError, ValueError):
+            xe = (re_.json().get("data") or {}) if need_ok(re_, "English details") else {}
+        except ValueError:
             xe = {}
         te, de = (xe.get("title") or "").strip() or None, (xe.get("storyline") or xe.get("info") or "").strip() or None
         t["title"]["en"] = te if te and te != (x.get("title") or "").strip() else None

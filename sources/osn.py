@@ -12,7 +12,7 @@ import os
 import re
 import threading
 
-from core import Http, new_title, episode, finalize
+from core import Http, need_ok, new_title, episode, finalize
 
 SM = "https://osnplus.com/sitemaps/sitemap_ar_sa_movies.xml"
 SM_SERIES = "https://osnplus.com/sitemaps/sitemap_ar_sa_series.xml"
@@ -40,7 +40,7 @@ class Source:
         self.series = None
         self.cache, self.lock, self.dirty = None, threading.Lock(), 0
         try:
-            self.portraits = json.load(open(PORTRAITS))
+            self.portraits = json.load(open(PORTRAITS, encoding="utf-8"))
         except (OSError, ValueError):
             self.portraits = {}
         atexit.register(self._save)
@@ -49,7 +49,7 @@ class Source:
         with self.lock:
             if self.dirty:
                 os.makedirs(os.path.dirname(PORTRAITS), exist_ok=True)
-                json.dump(self.portraits, open(PORTRAITS, "w"), sort_keys=True)
+                json.dump(self.portraits, open(PORTRAITS, "w", encoding="utf-8"), sort_keys=True)
                 self.dirty = 0
 
     def _harvest(self, tid, url):
@@ -129,12 +129,10 @@ class Source:
     def _movie_page(self, t, url):
         """The public movie page carries schema.org Movie data (production year, genres, cast, directors,
         content rating) that the video sitemap does not: the sitemap's publication_date is the date the title
-        was published on OSN+, and its tags mix cast names with genres."""
-        try:
-            r = self.web.get(url)
-        except Exception:  # noqa: BLE001
-            return
-        if r.status_code != 200:
+        was published on OSN+, and its tags mix cast names with genres.
+        A blocked page (403) raises: the sitemap data alone would replace a complete record."""
+        r = self.web.get(url)
+        if not need_ok(r):
             return
         ld = _ld(_rsc(r.text), "Movie")
         if not ld:
@@ -326,7 +324,7 @@ def _split_ep(label):
 
 def _old_episodes(tid):
     try:
-        old = json.load(open(os.path.join(ROOT, "data", "OSN", tid + ".json")))
+        old = json.load(open(os.path.join(ROOT, "data", "OSN", tid + ".json"), encoding="utf-8"))
     except (OSError, ValueError):
         return {}
     return {e.get("id"): e for s in old.get("seasons") or [] for e in s.get("episodes") or [] if e.get("id")}
@@ -428,11 +426,8 @@ def _fetch_series(self, tid, url):
 
 
 def _episode_page(self, e):
-    try:
-        r = self.epweb.get(e["url"])
-    except Exception:  # noqa: BLE001
-        return
-    if r.status_code != 200:
+    r = self.epweb.get(e["url"])
+    if not need_ok(r, "episode page"):
         return
     ld = _ld(_rsc(r.text), "Episode")
     if not ld:  # fall back to the page's OpenGraph tags ("شاهد <title> - <description>")

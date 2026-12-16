@@ -8,7 +8,7 @@ import uuid
 
 import requests
 
-from core import UA, new_title, episode, finalize
+from core import UA, TransientError, new_title, episode, finalize
 
 B = "https://watch.orbit-now.com/vcs/v1"
 WEB = "https://watch.orbit-now.com"
@@ -49,7 +49,8 @@ def _asset(x, typ, lang="AR"):
 
 def _image_ok(sess, u):
     try:
-        return sess.head(u, timeout=20, allow_redirects=True).status_code == 200
+        # only a "no such file" answer drops the artwork, not a busy server
+        return sess.head(u, timeout=20, allow_redirects=True).status_code not in (403, 404, 410)
     except requests.RequestException:
         return True  # network hiccup: keep the URL rather than drop it
 
@@ -135,7 +136,7 @@ class Source:
             if r.status_code != 200:
                 raise RuntimeError("%s HTTP %s %s" % (path, r.status_code, r.text[:150]))
             return r.json().get("data") or {}
-        raise RuntimeError("%s failed" % path)
+        raise TransientError("%s failed" % path)
 
     def _load(self):
         items, off = {}, 0
@@ -149,22 +150,20 @@ class Source:
                 break
         # The catalog only carries the profile language's texts (AR). The same guest catalog read with an English
         # profile (what the app's language switch does) gives the EN name/description: merge them in.
+        # A failure here fails the listing: going on would save the whole catalog without its English texts.
         if self.lang == "ar":
-            try:
-                en, off = Source(lang="en"), 0
-                while True:
-                    d = en._post("/videoOnDemand", {"offset": off, "count": 50})
-                    page = d.get("list") or []
-                    for y in page:
-                        x = items.get(y.get("id"))
-                        if x is not None:
-                            x["localization"] = (x.get("localization") or []) + [
-                                l for l in y.get("localization") or [] if l.get("language") == "EN"]
-                    off += len(page)
-                    if not page or off >= (d.get("total") or 0):
-                        break
-            except Exception:  # noqa: BLE001  (English texts are optional)
-                pass
+            en, off = Source(lang="en"), 0
+            while True:
+                d = en._post("/videoOnDemand", {"offset": off, "count": 50})
+                page = d.get("list") or []
+                for y in page:
+                    x = items.get(y.get("id"))
+                    if x is not None:
+                        x["localization"] = (x.get("localization") or []) + [
+                            l for l in y.get("localization") or [] if l.get("language") == "EN"]
+                off += len(page)
+                if not page or off >= (d.get("total") or 0):
+                    break
         self.items = items
 
     def list_titles(self):

@@ -2,7 +2,7 @@
 tv.apple.com web app itself calls (static public web caller key embedded in the page)."""
 import re
 
-from core import Http, new_title, episode, sitemap_urls, finalize
+from core import Http, need_ok, new_title, episode, sitemap_urls, finalize
 
 UTS = "https://tv.apple.com/api/uts/v3/"
 EP_PAGE = 500  # max page size accepted by the episodes endpoint
@@ -39,8 +39,8 @@ class Source:
         kind, cid = tid.split("-", 1)
         url = url or "https://tv.apple.com/sa/%s/%s" % (kind, cid)
         r = self.http.get(UTS + ("shows/" if kind == "show" else "movies/") + cid, params=P)
-        if r.status_code != 200:
-            return None
+        if not need_ok(r):
+            return None  # not on the Saudi storefront
         d = r.json().get("data") or {}
         c = d.get("content") or {}
         if not c:

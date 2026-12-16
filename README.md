@@ -331,6 +331,9 @@ Example — `data/DSNP/index.json` (one entry shown):
 | `fetched` | integer | Titles fetched successfully in this run. |
 | `changed` | integer | Title files written (new or changed content) in this run. |
 | `unavailable` | integer | Titles this run found unavailable (see 7.2). |
+| `held` | integer | Titles whose new result had lost a field or over 20% of its episodes; the saved file was kept. Accepted on the third such fetch in a row. Samples in `held_sample`. |
+| `stopped` | boolean | Optional. The platform was stopped after 25 blocked answers (HTTP 403/451) in a row. |
+| `blocked`, `blocked_since`, `last_attempt` | boolean, string, string | Optional. The last run got nothing (blocked, crashed or timed out), so its output was dropped: `ok` is false, the saved data stays, and the counts are those of the last good run. |
 | `failed` | integer | Titles whose fetch failed with an error in this run. |
 | `errors_sample` | array of strings | Up to 5 error messages. |
 | `remaining` | integer | New titles, or titles fetched by an older parser version, still queued. `0` means the backfill of that platform is complete. |

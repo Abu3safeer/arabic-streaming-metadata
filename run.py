@@ -5,6 +5,12 @@
 
 state/<CODE>.json keeps the cached catalog and per-title fetch info; only new titles, titles whose
 sitemap lastmod changed, and titles older than --refresh-days are fetched, at most --max per run.
+
+Saved data is never replaced by the result of a half-failed run:
+- a failed listing only adds titles to the cached catalog, and the platform is listed again next run;
+- a failed fetch keeps the saved file (error); so does a result that lost a field or many episodes compared with the saved
+  file ("held"), until HOLD_LIMIT fetches on different days in a row agree that something is gone;
+- 25 blocked answers (HTTP 403/451) in a row stop the platform for this run.
 """
 import argparse
 import datetime as dt
@@ -23,6 +29,8 @@ sys.path.insert(0, ROOT)
 from sources import PLATFORMS, get_source  # noqa: E402
 
 log = logging.getLogger("meta")
+HOLD_LIMIT = 3  # a poorer result is accepted on this attempt in a row
+BLOCKED = re.compile(r"HTTP (403|451)\b")
 
 
 def now():
@@ -48,6 +56,21 @@ def save(p, obj, indent=None):
 
 def safe(tid):
     return re.sub(r"[^0-9A-Za-z._-]+", "_", tid)[:120]
+
+
+def losses(old, new):
+    """What `new` lost compared with the saved title: names of emptied fields, and 'episodes' when over 20% are gone.
+    Small drops (a few expired episodes) are normal and not reported."""
+    out = []
+    for k in ("title", "description"):
+        for lang in ("ar", "en"):
+            if (old.get(k) or {}).get(lang) and not (new.get(k) or {}).get(lang):
+                out.append("%s.%s" % (k, lang))
+    out += [k for k in ("poster", "year", "genres", "cast", "crew") if old.get(k) and not new.get(k)]
+    a, b = (sum(len(s.get("episodes") or []) for s in t.get("seasons") or []) for t in (old, new))
+    if a - b > max(1, a * 0.2) or (a and not b):
+        out.append("episodes %d->%d" % (a, b))
+    return out
 
 
 def build_index(code):
@@ -85,7 +108,8 @@ def main():
     status = {"platform": code, "name": PLATFORMS.get(code), "started_at": now(),
               "runner": "github-actions" if os.environ.get("GITHUB_ACTIONS") else "local",
               "ok": False, "error": None, "catalog": len(state["catalog"]), "fetched": 0, "changed": 0,
-              "unavailable": 0, "failed": 0, "errors_sample": []}
+              "unavailable": 0, "failed": 0, "held": 0, "errors_sample": [], "held_sample": []}
+    problems = []  # reasons why this run is not ok although titles may have been fetched
     try:
         src = get_source(code)
         listed_at = state.get("listed_at")
@@ -94,14 +118,30 @@ def main():
         if lv and state.get("list_version") != lv:
             stale = True
         if stale or not state["catalog"]:
-            cat, truncated = [], False
-            for i, item in enumerate(src.list_titles()):
-                cat.append(list(item))
-                if time.time() - t0 > a.budget_min * 60 * 0.4:
-                    log.warning("listing stopped by time budget at %d titles", len(cat))
-                    truncated = True
-                    break
-            if cat:
+            cat, truncated, list_error = [], False, None
+            try:
+                for item in src.list_titles():
+                    cat.append(list(item))
+                    if time.time() - t0 > a.budget_min * 60 * 0.4:
+                        log.warning("listing stopped by time budget at %d titles", len(cat))
+                        truncated = True
+                        break
+            except Exception as e:  # noqa: BLE001
+                if not cat and not state["catalog"]:
+                    raise
+                list_error = "%s: %s" % (type(e).__name__, str(e)[:200])
+            if not cat and not list_error and state["catalog"]:
+                list_error = "0 titles returned"
+            if list_error:
+                # incomplete list: take what is new in it, drop nothing, and leave listed_at so the next run lists again
+                log.warning("%s listing failed after %d titles, cached catalog kept: %s", code, len(cat), list_error)
+                problems.append("listing failed: " + list_error)
+                merged = {c[0]: c for c in state["catalog"]}
+                merged.update((c[0], c) for c in cat)
+                state["catalog"] = list(merged.values())
+            elif cat:
+                if not truncated and len(cat) < len(state["catalog"]) * 0.5:
+                    log.warning("%s catalog shrank from %d to %d titles", code, len(state["catalog"]), len(cat))
                 if truncated:  # keep previously listed titles the partial listing did not reach
                     have = {c[0] for c in cat}
                     cat += [c for c in state["catalog"] if c[0] not in have]
@@ -143,7 +183,7 @@ def main():
             except Exception as e:  # noqa: BLE001
                 return tid, lastmod, "error", "%s: %s" % (type(e).__name__, str(e)[:200])
 
-        consecutive_err = 0
+        consecutive_err = blocked_run = 0
 
         def results():
             nonlocal todo
@@ -175,21 +215,39 @@ def main():
                     if len(status["errors_sample"]) < 5:
                         status["errors_sample"].append("%s: %s" % (tid, res))
                     log.warning("%s %s failed: %s", code, tid, res)
+                    # retried after a day (lastmod is stored too, or a changed title would be retried in every round)
                     titles[tid] = {**titles.get(tid, {}), "ts": time.time() - a.refresh_days * 86400 + 86400,
-                                   "status": "error"}
+                                   "lastmod": lastmod, "status": "error"}
                     if consecutive_err >= 25 and status["fetched"] == 0:
                         raise RuntimeError("25 consecutive failures, first: %s" % status["errors_sample"][0])
+                    blocked_run = blocked_run + 1 if BLOCKED.search(res) else 0
+                    if blocked_run >= 25:
+                        status["stopped"] = True
+                        problems.append("stopped after %d blocked answers in a row, last: %s" % (blocked_run, res))
+                        log.warning("%s %s", code, problems[-1])
+                        break
                     continue
-                consecutive_err = 0
+                consecutive_err = blocked_run = 0
                 if res is None:
                     status["unavailable"] += 1
                     titles[tid] = {"ts": time.time(), "lastmod": lastmod, "status": "unavailable"}
                     continue
+                fp = os.path.join(ROOT, "data", code, safe(tid) + ".json")
+                prev = titles.get(tid, {})
+                old = load(fp, None) if prev.get("v", 1) == schema else None  # a new parser may drop things on purpose
+                lost = losses(old, res) if old else []
+                if lost and prev.get("held", 0) + 1 < HOLD_LIMIT:
+                    status["held"] += 1
+                    if len(status["held_sample"]) < 5:
+                        status["held_sample"].append("%s: lost %s" % (tid, ", ".join(lost)))
+                    log.warning("%s %s held, saved file kept: lost %s", code, tid, ", ".join(lost))
+                    titles[tid] = {**prev, "ts": time.time() - a.refresh_days * 86400 + 86400, "lastmod": lastmod,
+                                   "status": "ok", "v": schema, "held": prev.get("held", 0) + 1}
+                    continue
                 status["fetched"] += 1
                 body = json.dumps({k: v for k, v in res.items() if k != "fetched_at"}, ensure_ascii=False, sort_keys=True)
                 h = hashlib.sha1(body.encode()).hexdigest()[:16]
-                fp = os.path.join(ROOT, "data", code, safe(tid) + ".json")
-                if titles.get(tid, {}).get("hash") != h or not os.path.exists(fp):
+                if prev.get("hash") != h or not os.path.exists(fp):
                     res["fetched_at"] = now()
                     save(fp, res, indent=1)
                     status["changed"] += 1
@@ -198,6 +256,8 @@ def main():
         status["ok"] = status["fetched"] > 0 or status["failed"] == 0
         if status["fetched"] == 0 and status["failed"]:
             status["error"] = "all fetches failed"
+        if problems:
+            status["ok"], status["error"] = False, "; ".join(problems)
     except Exception as e:  # noqa: BLE001
         status["error"] = "%s: %s" % (type(e).__name__, str(e)[:300])
         log.error("%s failed: %s\n%s", code, e, traceback.format_exc())

@@ -32,7 +32,7 @@ def unesc(u):
 def harvest(max_pages=800, budget_s=3600, http=None, log=print):
     http = http or Http(min_interval=0.4)
     try:
-        boxes = json.load(open(BOX))
+        boxes = json.load(open(BOX, encoding="utf-8"))
     except (OSError, ValueError):
         boxes = {}
     before, t0 = len(boxes), time.time()
@@ -55,8 +55,8 @@ def harvest(max_pages=800, budget_s=3600, http=None, log=print):
                 queue.append(ng)
         if pages % 50 == 0:
             log("genre pages %d, queue %d, boxshots %d (+%d)" % (pages, len(queue), len(boxes), len(boxes) - before))
-            json.dump(boxes, open(BOX, "w"), sort_keys=True)
-    json.dump(boxes, open(BOX, "w"), sort_keys=True)
+            json.dump(boxes, open(BOX, "w", encoding="utf-8"), sort_keys=True)
+    json.dump(boxes, open(BOX, "w", encoding="utf-8"), sort_keys=True)
     log("done: %d genre pages, %d boxshots (+%d)" % (pages, len(boxes), len(boxes) - before))
     return len(boxes) - before
 

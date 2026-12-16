@@ -2,7 +2,7 @@
 public JSON API the website itself calls as a guest (program details, seasons, episodes, cast, genres)."""
 import re
 
-from core import Http, new_title, episode, finalize
+from core import Http, TransientError, need_ok, new_title, episode, finalize
 
 MAX_PAGES = 50  # per season, 100 episodes per page (was 3 = 300 per season, which cut 23.5k MRYA + 0.8k OULA episodes)
 
@@ -28,10 +28,7 @@ class FaulioSource:
         idx = self.http.text(self.SITEMAP)
         maps = [m for m in re.findall(r"<loc>([^<]+)</loc>", idx) if "vod" in m] or [self.SITEMAP]
         for sm in maps:
-            try:
-                body = self.http.text(sm)
-            except Exception:  # noqa: BLE001
-                continue
+            body = self.http.text(sm)
             for tid in re.findall(r"<loc>[^<]*?/title/(\d+)</loc>", body):
                 if tid not in seen:
                     seen.add(tid)
@@ -56,9 +53,9 @@ class FaulioSource:
         # English name/synopsis: the same public endpoint with the site's "lang: en" header (its English UI)
         try:
             re_ = self.http.get("%s/project/%s" % (self.API, tid), headers={"lang": "en"})
-            be = {b.get("block_type"): b for b in ((re_.json() or {}).get("blocks") or [])} if re_.status_code == 200 else {}
+            be = {b.get("block_type"): b for b in ((re_.json() or {}).get("blocks") or [])} if need_ok(re_, "English page") else {}
             pe = (be.get("block_project") or {}).get("project") or {}
-        except (RuntimeError, ValueError):
+        except ValueError:
             pe = {}
         te = (pe.get("title") or "").strip() or None
         de = (pe.get("description") or "").strip() or None
@@ -89,6 +86,8 @@ class FaulioSource:
                     t["crew"].append({"name": n, "job": a.get("role").title()})
             t["genres"] = [(g.get("titles") or {}).get("ar") or (g.get("titles") or {}).get("en")
                            for g in rd.get("genres") or [] if g.get("titles")]
+        except TransientError:
+            raise
         except Exception:  # noqa: BLE001
             pass
         seasons = po.get("seasons") or [{"id": po.get("id"), "title": None}]

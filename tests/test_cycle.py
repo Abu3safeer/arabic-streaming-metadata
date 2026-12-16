@@ -177,6 +177,34 @@ class PostProcessing(CycleCase):
         self.assertEqual(sh(self.remote, "rev-parse", "main"), remote)
 
 
+class Blocked(CycleCase):
+    def scrape(self, status):
+        """scrape_one with a run.py that writes `status` and damages the data."""
+        def run_py(script, *args, **kw):
+            put(self.root, "data/NF/1.json", "{}\n\n")
+            if status is not None:
+                put(self.root, "status/NF.json", json.dumps(dict(status, started_at="2999-01-01T00:00:00+00:00")))
+            return 0
+        a = argparse.Namespace(workers=1, budget_min=1, max=0)
+        with mock.patch.object(self.c, "run_py", run_py):
+            return self.c.scrape_one("NF", a, 1, self.c.LOGS)[1]
+
+    def test_block_is_recorded_and_data_kept(self):
+        for status, text in (({"fetched": 0, "failed": 25, "error": "first: HTTP 403", "errors_sample": ["1: HTTP 403"]}, "403"),
+                             (None, "without a result")):
+            res = self.scrape(status)
+            st = json.loads(get(self.root, "status/NF.json"))
+            self.assertEqual((res["blocked"], res["ok"], st["ok"], st["blocked"]), (True, False, False, True))
+            self.assertIn(text, st["error"])
+            self.assertEqual(get(self.root, "data/NF/1.json"), "{}\n")
+
+    def test_blocked_since_survives_the_next_blocked_day(self):
+        put(self.root, "status/NF.json", '{"ok": false, "blocked": true, "blocked_since": "2026-01-01"}\n')
+        self.c.commit_data("day 1")
+        self.scrape(None)
+        self.assertEqual(json.loads(get(self.root, "status/NF.json"))["blocked_since"], "2026-01-01")
+
+
 class Merge(CycleCase):
     def test_remote_moved(self):
         other = os.path.join(self.tmp, "other")

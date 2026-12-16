@@ -3,7 +3,7 @@ descriptions, posters, year, genres, credits; episodes per series (season/episod
 import base64
 from urllib.parse import quote
 
-from core import Http, new_title, episode, finalize
+from core import Http, TransientError, new_title, episode, finalize
 
 PA = "http://data.entertainment.tv.theplatform.eu/entertainment/data/ProgramAvailability/"
 
@@ -115,7 +115,9 @@ class Source:
                 t["crew"].append({"name": n, "job": c.get("creditType")})
         try:
             self.cast_crew(num, e.get("guid"), t)
-        except Exception:  # noqa: BLE001  (cast is optional; never fail the title for it)
+        except TransientError:
+            raise
+        except Exception:  # noqa: BLE001  (cast is optional: an odd answer never fails the title)
             pass
         if typ == "movie":
             t["duration_sec"] = e.get("runtime")

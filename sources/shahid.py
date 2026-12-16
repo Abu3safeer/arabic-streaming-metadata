@@ -2,7 +2,7 @@
 import json
 import re
 
-from core import Http, new_title, episode, finalize
+from core import Http, HttpError, TransientError, new_title, episode, finalize
 
 API = "https://api2.shahid.net/proxy/v2.1/"
 
@@ -30,10 +30,7 @@ class Source:
                 f = {"pageNumber": page, "pageSize": 100, "productType": ptype}
                 if sub:
                     f["productSubType"] = sub
-                try:
-                    pl = self._get("product/filter", "filter", f)["productList"]
-                except Exception:  # noqa: BLE001
-                    break
+                pl = self._get("product/filter", "filter", f)["productList"]
                 for p in pl.get("products") or []:
                     u = ((p.get("productUrl") or {}).get("url"))
                     yield "%s-%s" % (ptype.lower(), p["id"]), u, (p.get("modifiedDate") or "")[:19] or None
@@ -45,8 +42,8 @@ class Source:
         ptype, pid = tid.split("-", 1)
         try:
             pm = self._get("product/id", "request", {"id": pid, "productType": ptype.upper()})["productModel"]
-        except RuntimeError as e:
-            if "HTTP 400" in str(e):  # sitemap entry the API no longer serves for SA ("content could not be shown")
+        except HttpError as e:
+            if e.status == 400:  # sitemap entry the API no longer serves for SA ("content could not be shown")
                 return None
             raise
         im = pm.get("image") or {}
@@ -57,7 +54,7 @@ class Source:
         # Arabic name empty, where its Arabic page shows "undefined" and the link has an empty slug)
         try:
             en = self._get("product/id", "request", {"id": pid, "productType": ptype.upper()}, lang="en")["productModel"]
-        except RuntimeError:
+        except HttpError:
             en = {}
         t["title"]["en"] = (en.get("title") or "").strip() or None
         t["description"]["en"] = (en.get("description") or "").strip() or None
@@ -82,7 +79,7 @@ class Source:
         for s in pm.get("seasons") or []:
             try:
                 sm = self._get("product/id", "request", {"id": str(s["id"]), "productType": "SEASON"})["productModel"]
-            except RuntimeError:
+            except HttpError:
                 sm = {}
             pls = [p for p in sm.get("playlists") or [] if p.get("type") == "EPISODE" and not p.get("playlistType")]
             # a season often lists two "episodes" playlists, one of them empty (count 0): use the fullest one
@@ -95,7 +92,9 @@ class Source:
                         pl = self._get("product/playlist", "request", {
                         "pageNumber": page, "pageSize": 50, "playListId": pls[0]["id"],
                         "sorts": [{"order": "ASC", "type": "SORTDATE"}], "isDynamicPlaylist": False})["productList"]
-                    except RuntimeError:
+                    except HttpError as e:
+                        if page:  # the first pages worked: an incomplete list, not an unavailable one
+                            raise TransientError("playlist page %d: %s" % (page, e))
                         break  # playlist not available in this country
                     for e in pl.get("products") or []:
                         # the playlist gives the episode synopsis as longDescription ("description" is empty)

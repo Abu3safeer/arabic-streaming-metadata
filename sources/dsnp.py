@@ -5,7 +5,7 @@ import logging
 import re
 import time
 
-from core import Http, new_title, episode, finalize
+from core import Http, TransientError, new_title, episode, finalize
 
 SM = "https://www.disneyplus.com/sitemap.xml"
 RX = re.compile(r"/browse/entity-([0-9a-f-]{36})")
@@ -66,6 +66,8 @@ class Source:
                 seen.add(i)
                 yield i, "https://www.disneyplus.com/ar-sa/browse/entity-" + i, None
         log.info("DSNP listing: %d child sitemaps, %d failed, %d ar-sa entities", len(maps), failed, len(seen))
+        if failed:
+            raise TransientError("%d of %d child sitemaps failed" % (failed, len(maps)))
 
     def _english_title(self, url, ar_title):
         """Arabic storefront titles are often translated (Medalist -> البطلة); the en-sa page of the same entity carries
@@ -81,6 +83,8 @@ class Source:
             for c in doc.get("mainContent") or []:
                 if c.get("_type") == "MediaDetails" and c.get("title"):
                     return c["title"]
+        except TransientError:
+            raise
         except Exception:  # noqa: BLE001
             return None
         return None

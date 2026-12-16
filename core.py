@@ -14,6 +14,31 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like
       "Chrome/131.0.0.0 Safari/537.36")
 
 
+class HttpError(RuntimeError):
+    """The server answered with a definitive, unexpected HTTP status."""
+
+    def __init__(self, msg, status=None):
+        super().__init__(msg)
+        self.status = status
+
+
+class TransientError(RuntimeError):
+    """Network trouble or a busy/failing server after all retries: says nothing about the title, so a source must let
+    it through (the saved file is kept and the title retried later) instead of saving the title without that part."""
+
+
+GONE = (400, 404, 410)  # "this item does not exist / is not offered"; anything else but 200 is a failure
+
+
+def need_ok(r, what="", gone=GONE):
+    """True = usable answer, False = the item does not exist; raises for everything else (403 block, 406, ...)."""
+    if r.status_code == 200:
+        return True
+    if r.status_code in gone:
+        return False
+    raise HttpError("%s HTTP %s" % (what, r.status_code) if what else "HTTP %s" % r.status_code, r.status_code)
+
+
 class Http:
     """requests.Session with a minimum interval between calls, retries and exponential backoff."""
 
@@ -52,18 +77,18 @@ class Http:
             except requests.RequestException as e:
                 last = repr(e)
                 time.sleep(2 ** (a + 1))
-        raise RuntimeError("GET %s failed: %s" % (url, last))
+        raise TransientError("GET %s failed: %s" % (url, last))
 
     def text(self, url, **kw):
         r = self.get(url, **kw)
         if r.status_code != 200:
-            raise RuntimeError("GET %s -> HTTP %s" % (url, r.status_code))
+            raise HttpError("GET %s -> HTTP %s" % (url, r.status_code), r.status_code)
         return r.text
 
     def json(self, url, **kw):
         r = self.get(url, **kw)
         if r.status_code != 200:
-            raise RuntimeError("GET %s -> HTTP %s %s" % (url, r.status_code, r.text[:150]))
+            raise HttpError("GET %s -> HTTP %s %s" % (url, r.status_code, r.text[:150]), r.status_code)
         return r.json()
 
 
@@ -230,7 +255,7 @@ def sitemap_urls(http, url, depth=0, max_maps=200, _seen=None, shuffle=False):
     _seen.add(url)
     r = http.get(url)
     if r.status_code != 200:
-        raise RuntimeError("sitemap %s -> HTTP %s" % (url, r.status_code))
+        raise HttpError("sitemap %s -> HTTP %s" % (url, r.status_code), r.status_code)
     raw = r.content
     if raw[:2] == b"\x1f\x8b":
         import gzip
@@ -240,10 +265,15 @@ def sitemap_urls(http, url, depth=0, max_maps=200, _seen=None, shuffle=False):
     if "<sitemapindex" in body[:2000] and depth < 3:
         if shuffle:
             random.shuffle(locs)
+        failed = []
         for l in locs:
             try:
                 yield from sitemap_urls(http, l, depth + 1, max_maps, _seen, shuffle)
             except Exception as e:  # noqa: BLE001
                 log.warning("sitemap %s failed: %s", l, e)
+                if getattr(e, "status", None) not in (404, 410):  # a removed child map is not a failure
+                    failed.append("%s: %s" % (l, e))
+        if failed:  # after the readable maps were listed: tell the caller that the list is incomplete
+            raise TransientError("%d child sitemap(s) failed, first: %s" % (len(failed), failed[0]))
         return
     yield from locs

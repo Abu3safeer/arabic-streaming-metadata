@@ -310,6 +310,17 @@ def revert_platform(p):
             os.remove(os.path.join(ROOT, f))
 
 
+def mark_blocked(p, reason):
+    """The platform's files were put back to the last commit, status included: record that this run failed, so the
+    status page, the site and the repository do not show the old success. The next good run overwrites the file."""
+    path = os.path.join(ROOT, "status", p + ".json")
+    s = load(path, {}) or {}
+    now = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
+    s.update(platform=p, ok=False, blocked=True, blocked_since=s.get("blocked_since") or now, last_attempt=now,
+             error=(reason or "the run ended without a result (crash or time limit)") + " - previous data kept")
+    save(path, s)
+
+
 def scrape_one(p, a, rnd, logdir):
     t0, started = time.time(), dt.datetime.now(dt.timezone.utc)
     lf = os.path.join(logdir, "%s.log" % p)
@@ -325,10 +336,13 @@ def scrape_one(p, a, rnd, logdir):
     if looks_blocked(s):
         res["blocked"] = True
         log("[%s] output looks blocked/crashed (rc=%s, error=%s): previous data kept" % (p, rc, s.get("error")))
+        reason = s.get("error")
         revert_platform(p)
+        mark_blocked(p, reason)
         s = load(os.path.join(ROOT, "status", p + ".json"), {}) or {}
         res["kept_old"] = True
-    for k in ("ok", "error", "catalog", "fetched", "changed", "unavailable", "failed", "remaining", "titles_total"):
+    for k in ("ok", "error", "catalog", "fetched", "changed", "unavailable", "failed", "held", "stopped", "remaining",
+              "titles_total"):
         res[k] = s.get(k)
     res["seconds"] = int(time.time() - t0)
     log("[%s] done: fetched=%s changed=%s failed=%s remaining=%s total=%s %s" % (
@@ -495,7 +509,7 @@ def main():
                 summary["error"] = "not published, " + summary["held"] if summary.get("held") else "push failed"
                 break
             todo = [p for p, r in results if (r.get("remaining") or 0) > 0 and (r.get("fetched") or 0) > 0
-                    and not r.get("blocked")]
+                    and not r.get("blocked") and not r.get("stopped")]
         bad = [p for p, r in summary["platforms"].items() if r.get("blocked") or not r.get("ok")]
         summary["result"] = "failed" if summary["error"] else ("partial" if bad or summary["warnings"] else "ok")
     except Exception as e:  # noqa: BLE001

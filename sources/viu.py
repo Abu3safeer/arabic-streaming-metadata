@@ -6,7 +6,7 @@ import threading
 import urllib.parse
 import uuid
 
-from core import Http, new_title, episode, sitemap_urls, finalize
+from core import Http, HttpError, need_ok, new_title, episode, sitemap_urls, finalize
 
 SM = "https://www.viu.com/ott/sa/v1/sitemap/sa-ar-vod-01.xml"
 RX = re.compile(r"viu\.com/ott/sa/ar/vod/(\d+)/([^/?#]+)")
@@ -38,20 +38,19 @@ class Source:
             return self._tok
 
     def _products(self, series_id):
+        """[] only when the gateway itself says so. A failing gateway raises: the sitemap fallback has no episode titles."""
+        r = None
         for renew in (False, True):
             tok = self._token(renew)
             if not tok:
-                return []
+                continue
             r = self.http.get(GW + "mobile", params=dict(GW_PARAMS, r="/vod/product-list", series_id=series_id, size="1000"),
                               headers={"Authorization": "Bearer " + tok})
-            if r.status_code == 200:
-                try:
-                    return (r.json().get("data") or {}).get("product_list") or []
-                except ValueError:
-                    return []
-            if r.status_code not in (401, 403):
-                return []
-        return []
+            if r.status_code in (401, 403):
+                continue  # expired guest token: once more with a new one
+            return (r.json().get("data") or {}).get("product_list") or [] if need_ok(r, "episode list") else []
+        raise HttpError("episode list HTTP %s" % r.status_code if r is not None else "no guest token",
+                        r.status_code if r is not None else None)
 
     def _load(self):
         g = {}

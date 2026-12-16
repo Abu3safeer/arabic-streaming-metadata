@@ -18,7 +18,7 @@ import threading
 
 import requests
 
-from core import Http, new_title, episode, finalize
+from core import Http, TransientError, new_title, episode, finalize
 
 BASE = "https://www.primevideo.com"
 PREFIX = "/-/ar/region/eu"
@@ -118,7 +118,9 @@ class Source:
     def territory(self):
         if self._terr is None:
             m = TERR.search(self.http.text(BASE + PREFIX + "/storefront"))
-            self._terr = m.group(1) if m else "?"
+            if not m:  # never guess: "unknown" would switch to the remote mode and drop titles
+                raise TransientError("Prime Video storefront did not say its territory")
+            self._terr = m.group(1)
         return self._terr
 
     @property
@@ -141,13 +143,13 @@ class Source:
         with self.lock:
             if not hasattr(self, "owners"):
                 try:
-                    self.owners = json.load(open(SHOWS))
+                    self.owners = json.load(open(SHOWS, encoding="utf-8"))
                 except (OSError, ValueError):
                     self.owners = {}
             if self.owners.setdefault(key, tid) != tid:
                 return False
             os.makedirs(os.path.dirname(SHOWS), exist_ok=True)
-            json.dump(self.owners, open(SHOWS, "w"), sort_keys=True)
+            json.dump(self.owners, open(SHOWS, "w", encoding="utf-8"), sort_keys=True)
             return True
 
     def pop_new(self):
@@ -160,7 +162,7 @@ class Source:
             # Saudi availability from JustWatch (SA); plus every record an SA run already saved, kept as-is
             st = {}
             try:
-                st = json.load(open(os.path.join(ROOT, "state", self.code + ".json"))).get("titles", {})
+                st = json.load(open(os.path.join(ROOT, "state", self.code + ".json"), encoding="utf-8")).get("titles", {})
             except (OSError, ValueError):
                 pass
             ids = sorted(self.jw()) + sorted(i for i, v in st.items() if v.get("status") == "ok")
@@ -169,13 +171,15 @@ class Source:
             return
         ids = []
         try:
-            ids = json.load(open(SEEN))
+            ids = json.load(open(SEEN, encoding="utf-8"))
         except (OSError, ValueError):
             pass
+        failed = None
         for f in FRONTS:
             try:
                 page = self.http.text(BASE + PREFIX + f)
-            except Exception:  # noqa: BLE001
+            except Exception as e:  # noqa: BLE001
+                failed = e
                 continue
             m = TERR.search(page)
             if m and m.group(1) != self.territory:
@@ -186,6 +190,8 @@ class Source:
             if i not in seen:
                 seen.add(i)
                 yield i, BASE + PREFIX + "/detail/" + i, None
+        if failed:
+            raise TransientError("storefront page failed: %s" % failed)
 
     def _remember(self, page, covered=()):
         """Breadth-first discovery: /detail/ links on an SA-available title page are titles to fetch too.
@@ -198,11 +204,11 @@ class Source:
             self.known |= new
             self.queue += [(i, BASE + PREFIX + "/detail/" + i, None) for i in sorted(new)]
             try:
-                old = set(json.load(open(SEEN)))
+                old = set(json.load(open(SEEN, encoding="utf-8")))
             except (OSError, ValueError):
                 old = set()
             os.makedirs(os.path.dirname(SEEN), exist_ok=True)
-            with open(SEEN, "w") as f:
+            with open(SEEN, "w", encoding="utf-8") as f:
                 json.dump(sorted(old | new), f)
 
     def _page(self, url):
@@ -232,7 +238,7 @@ class Source:
         if not sa:
             fp = os.path.join(ROOT, "data", self.code, tid + ".json")
             try:
-                old = json.load(open(fp))
+                old = json.load(open(fp, encoding="utf-8"))
             except (OSError, ValueError):
                 old = None
             if old and str(old.get("source", "")).startswith("primevideo-page") and "justwatch" not in old.get("source", ""):
@@ -272,7 +278,9 @@ class Source:
             seasons = sorted((atf.get("seasons") or {}).get(gti) or [], key=lambda s: s.get("sequenceNumber") or 0)
             t["seasons_count"] = len(seasons) or None
             for s in seasons or [{"seasonId": gti, "isSelected": True, "sequenceNumber": hd.get("seasonNumber")}]:
-                sb = b if s.get("isSelected") else self._page(BASE + s["seasonLink"].split("?")[0])[1]
+                spage, sb = (page, b) if s.get("isSelected") else self._page(BASE + s["seasonLink"].split("?")[0])
+                if spage and not sb:
+                    raise TransientError("season page without its data")  # cut off or a robot check, not a missing season
                 if not sb:
                     continue
                 sbtf = sb.get("btf", {}).get("state", {})

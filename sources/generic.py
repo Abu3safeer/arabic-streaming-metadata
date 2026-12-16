@@ -10,8 +10,10 @@ import json
 import os
 import re
 import threading
+import time
 
-from core import Http, new_title, from_page, sitemap_urls, finalize, episode, json_ld, _int
+from core import (GONE, Http, HttpError, TransientError, need_ok, new_title, from_page, sitemap_urls, finalize, episode, 
+                  json_ld, _int)
 
 CONFIGS = {
     # code: sitemaps, regex (group 1 = id), url rewrite, notes
@@ -129,11 +131,23 @@ YANGO_Q_EPISODES = "query SeasonWithEpisodes($contentId: String!, $limit: Int!, 
 
 
 def _yango_gql(src, name, query, variables):
-    r = src.http.s.post(YANGO_GQL + "?operationName=" + name, timeout=30,
-                        json={"operationName": name, "variables": variables, "query": query},
-                        headers={"service-id": "100025", "content-type": "application/json", "x-preferred-language": "ar",
-                                 "accept-language": "ar", "Origin": "https://play.yango.com", "Referer": "https://play.yango.com/"})
-    return (r.json() or {}).get("data") or {} if r.status_code == 200 else {}
+    last = None
+    for k in range(4):
+        try:
+            r = src.http.s.post(YANGO_GQL + "?operationName=" + name, timeout=30,
+                                json={"operationName": name, "variables": variables, "query": query},
+                                headers={"service-id": "100025", "content-type": "application/json",
+                                         "x-preferred-language": "ar", "accept-language": "ar",
+                                         "Origin": "https://play.yango.com", "Referer": "https://play.yango.com/"})
+            if r.status_code not in (429, 500, 502, 503, 504):
+                return (r.json() or {}).get("data") or {} if need_ok(r, name) else {}
+            last = "HTTP %s" % r.status_code
+        except HttpError:
+            raise
+        except (OSError, ValueError) as e:  # requests' exceptions are OSErrors; ValueError = body cut off
+            last = repr(e)
+        time.sleep(2 ** (k + 1))
+    raise TransientError("%s failed: %s" % (name, last))
 
 
 def _yango_episodes(t, src):
@@ -161,7 +175,9 @@ def _yango_episodes(t, src):
                             "episodes_count": len(eps) or None})
         if any(x["episodes"] for x in seasons):
             t["seasons"], t["seasons_count"] = seasons, len(seasons)
-    except Exception:  # noqa: BLE001  (episode list is optional)
+    except (HttpError, TransientError):
+        raise
+    except Exception:  # noqa: BLE001  (an odd answer: the episode list is optional)
         pass
 
 
@@ -282,8 +298,10 @@ def _starz_episodes(t, src):
     sid = t["id"]
     try:
         seasons = src.http.json(STARZ_API + "v1.0/mediaCatalog/titles/series/%s/seasons?lang=ar" % sid).get("titles") or []
-    except Exception:  # noqa: BLE001
-        return
+    except HttpError as e:
+        if e.status in GONE:
+            return  # no season list for this series
+        raise
     out = []
     for s in seasons:
         n = s.get("tvSeasonNumber")
@@ -291,12 +309,9 @@ def _starz_episodes(t, src):
             continue
         r = src.http.get(STARZ_API + "v1.1/mediaCatalog/titles/series/%s/seasons/%s/episodes?lang=ar" % (sid, n),
                          headers={"client-type": "website"})
-        if r.status_code != 200:
+        if not need_ok(r, "season %s" % n):
             continue
-        try:
-            eps = r.json()
-        except ValueError:
-            continue
+        eps = r.json()
         lst = []
         for e in eps if isinstance(eps, list) else []:
             pi, im, sy = e.get("programInfo") or {}, e.get("images") or {}, e.get("synopsis") or {}
@@ -384,7 +399,7 @@ _np = {"map": None, "lock": threading.Lock(), "dirty": False}
 def _np_load():
     if _np["map"] is None:
         try:
-            _np["map"] = json.load(open(NP_STATE))
+            _np["map"] = json.load(open(NP_STATE, encoding="utf-8"))
         except (OSError, ValueError):
             _np["map"] = {}
         atexit.register(_np_save)
@@ -394,7 +409,7 @@ def _np_load():
 def _np_save():
     with _np["lock"]:
         if _np["dirty"]:
-            json.dump(_np["map"], open(NP_STATE, "w"), sort_keys=True, indent=0)
+            json.dump(_np["map"], open(NP_STATE, "w", encoding="utf-8"), sort_keys=True, indent=0)
             _np["dirty"] = False
 
 
@@ -495,12 +510,9 @@ def _np_season(src, base, sid):
     for pg in range(1, 60):
         r = src.http.get("%s/%s" % (base, sid), params={"page": pg, "season_id": sid, "promo": ""},
                          headers={"X-Requested-With": "XMLHttpRequest", "Accept": "application/json"})
-        if r.status_code != 200:
+        if not need_ok(r, "season page"):
             break
-        try:
-            d = r.json()
-        except ValueError:
-            break
+        d = r.json()
         got = _np_items(d.get("html") or "")
         eps += got
         if not d.get("has_more") or not got:
@@ -601,13 +613,18 @@ class GenericSource:
         self.SCHEMA = self.cfg.get("schema", GenericSource.SCHEMA)
         if self.cfg.get("list_version"):
             self.LIST_VERSION = self.cfg["list_version"]  # run.py relists when this changes
-        self.http = Http(min_interval=self.cfg.get("interval", 0.5),
-                         headers=BROWSER_HEADERS if self.cfg.get("browser") else None)
+        self.http = self._new_http()
+
+    def _new_http(self):
+        return Http(min_interval=self.cfg.get("interval", 0.5),
+                    headers=BROWSER_HEADERS if self.cfg.get("browser") else None)
 
     def list_titles(self):
+        # Own session: Noor Play's /ar/kids page leaves a cookie that makes the site answer 404 for every non-kids title.
+        harvest = self._new_http()
         for u in self.cfg.get("harvest_pages", []):
             try:
-                r = self.http.get(u)
+                r = harvest.get(u)
                 if r.status_code == 200:
                     np_harvest(r.text)
             except Exception:  # noqa: BLE001
