@@ -83,7 +83,13 @@ class Source:
         t["title"]["ar"], t["description"]["ar"] = s.get("name"), s.get("description")
         t["poster"] = s.get("cover_portrait_image_url") or s.get("cover_image_url")
         t["backdrop"] = s.get("cover_landscape_image_url")
-        t["genres"] = [x for x in (s.get("genre") or "").split(",") if x]
+        t["genres"] = [x.strip() for x in (s.get("genre") or "").split(",") if x.strip()]
+        if not t["genres"]:
+            # "genre" is blank on many series; the page shows the genre chips from series_tag entries of type "tag"
+            for tag in s.get("series_tag") or []:
+                if tag.get("type") == "tag":
+                    t["genres"] += [x.get("name").strip() for x in tag.get("tags") or []
+                                    if (x.get("name") or "").strip() and x.get("name").strip() not in t["genres"]]
         t["series_id"] = s.get("series_id")
         try:
             import datetime
