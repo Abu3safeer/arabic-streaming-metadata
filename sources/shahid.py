@@ -84,10 +84,12 @@ class Source:
             except RuntimeError:
                 sm = {}
             pls = [p for p in sm.get("playlists") or [] if p.get("type") == "EPISODE" and not p.get("playlistType")]
+            # a season often lists two "episodes" playlists, one of them empty (count 0): use the fullest one
+            pls.sort(key=lambda p: -(p.get("count") or 0))
             eps = []
             if pls:
                 page = 0
-                while page < 20:
+                while page < 200:  # the API returns 30 per page whatever pageSize says (old cap of 20 pages = 600)
                     try:
                         pl = self._get("product/playlist", "request", {
                         "pageNumber": page, "pageSize": 50, "playListId": pls[0]["id"],
