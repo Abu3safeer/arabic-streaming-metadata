@@ -52,20 +52,24 @@ class Source:
         t = new_title(self.code, tid, url or (pm.get("productUrl") or {}).get("url"), source="shahid-api",
                       type="movie" if ptype == "movie" else "series")
         t["title"]["ar"], t["description"]["ar"] = (pm.get("title") or "").strip() or None, pm.get("description")
+        # English name/synopsis: the same API with language=en (always fetched; also used when Shahid left the
+        # Arabic name empty, where its Arabic page shows "undefined" and the link has an empty slug)
+        try:
+            en = self._get("product/id", "request", {"id": pid, "productType": ptype.upper()}, lang="en")["productModel"]
+        except RuntimeError:
+            en = {}
+        t["title"]["en"] = (en.get("title") or "").strip() or None
+        t["description"]["en"] = (en.get("description") or "").strip() or None
+        if t["description"]["en"] and t["description"]["en"] == (t["description"]["ar"] or "").strip():
+            t["description"]["en"] = None  # untranslated: same text as the Arabic one
         if not t["title"]["ar"] or "/shows//" in (t["url"] or "") or "/movies//" in (t["url"] or ""):
-            # Shahid left the Arabic name empty (its own Arabic page then shows "undefined" and the link has an empty
-            # slug): take the English name the same API gives for language=en, and the slug of its English link
-            try:
-                en = self._get("product/id", "request", {"id": pid, "productType": ptype.upper()}, lang="en")["productModel"]
-            except RuntimeError:
-                en = {}
-            t["title"]["en"] = (en.get("title") or "").strip() or None
-            t["description"]["en"] = (en.get("description") or "").strip() or None
             m = re.search(r"/(shows|movies)/([^/]+)/", ((en.get("productUrl") or {}).get("url") or ""))
             if m and t["url"]:
                 t["url"] = re.sub(r"/(shows|movies)//", "/%s/%s/" % (m.group(1), m.group(2)), t["url"])
         t["poster"] = img(im.get("posterClean") or im.get("posterImage") or pm.get("thumbnailImage"))
-        t["backdrop"] = img(im.get("heroSliderImage") or pm.get("mainImage"), 1920, 1080)
+        # landscape art: hero slider, else main image, else the clean landscape / 16:9 thumbnail the app shows on rows
+        t["backdrop"] = img(im.get("heroSliderImage") or pm.get("mainImage") or im.get("landscapeClean")
+                            or im.get("thumbnailImage") or pm.get("thumbnailImage"), 1920, 1080)
         t["genres"] = [g.get("title") for g in pm.get("genres") or [] if g.get("title")]
         yr = str(pm.get("productionDate") or "")[:4]
         t["year"] = int(yr) if yr.isdigit() else None
@@ -91,9 +95,10 @@ class Source:
                     except RuntimeError:
                         break  # playlist not available in this country
                     for e in pl.get("products") or []:
+                        # the playlist gives the episode synopsis as longDescription ("description" is empty)
+                        ed = (e.get("description") or e.get("longDescription") or e.get("shortDescription") or "").strip()
                         eps.append(episode(number=e.get("number"), id=e.get("id"), title=e.get("title") or None,
-                                           description=(e.get("description") or None)
-                                           if (e.get("description") or "").strip() != (e.get("title") or "").strip() else None,
+                                           description=(ed or None) if ed != (e.get("title") or "").strip() else None,
                                            thumbnail=img(e.get("thumbnailImage"), 640, 360),
                                            url=(e.get("productUrl") or {}).get("url"), duration=e.get("duration"),
                                            air_date=(e.get("createdDate") or "")[:10] or None))
