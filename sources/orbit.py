@@ -46,6 +46,26 @@ def _asset(x, typ, lang="AR"):
     return best
 
 
+def _image_ok(sess, u):
+    try:
+        return sess.head(u, timeout=20, allow_redirects=True).status_code == 200
+    except requests.RequestException:
+        return True  # network hiccup: keep the URL rather than drop it
+
+
+def _art(sess, x, typ):
+    """First artwork of this type that actually exists. The API lists ar_<typ>.jpg for every title, but for some
+    titles only the English file was uploaded (ar_poster.jpg -> 404 on the CDN while en_poster.jpg -> 200)."""
+    cands = []
+    for u in ((x.get("images") or {}).get(typ), _asset(x, typ, "AR"), _asset(x, typ, "EN"), _asset(x, typ, None)):
+        if u and u not in cands:
+            cands.append(u)
+    for u in cands:
+        if _image_ok(sess, u):
+            return u
+    return None
+
+
 class Source:
     code, name = "ORBIT", "Orbit Now"
 
@@ -133,8 +153,8 @@ class Source:
         t = new_title(self.code, tid, url, source="orbitnow-guest-api", type="series" if is_series else "movie")
         t["title"]["ar"], t["title"]["en"] = _loc(x, "name"), _loc(x, "name", "EN")
         t["description"]["ar"], t["description"]["en"] = _loc(x, "description"), _loc(x, "description", "EN")
-        t["poster"] = (x.get("images") or {}).get("poster") or _asset(x, "poster")
-        t["backdrop"] = _asset(x, "background")
+        t["poster"] = _art(self.s, x, "poster")
+        t["backdrop"] = _art(self.s, x, "background")
         y = str(x.get("produceDate") or "")[:4]
         t["year"] = int(y) if y.isdigit() else None
         t["genres"] = [_loc(g, "name") or g.get("name") for g in x.get("genres") or [] if isinstance(g, dict)]
@@ -154,7 +174,7 @@ class Source:
             for s in sorted(kids, key=lambda k: int(k.get("seasonNumber") or 0)):
                 people(s)
                 if not t["poster"]:
-                    t["poster"] = (s.get("images") or {}).get("poster")
+                    t["poster"] = _art(self.s, s, "poster")
                 if not t["year"]:
                     y = str(s.get("produceDate") or "")[:4]
                     t["year"] = int(y) if y.isdigit() else None
