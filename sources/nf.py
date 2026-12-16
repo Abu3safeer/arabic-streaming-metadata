@@ -24,7 +24,7 @@ PLACEHOLDERS = ("37QsK15PXaizta7bPDhtTdm9IUKiyJvPI0TZ", "cPKQ_PL7t8lKv5ILdrygtmy
 
 class Source:
     code, name = "NF", "Netflix"
-    SCHEMA = 2  # v2: crew from JSON-LD directors/creators, movie year from latestYear, en episode fallback
+    SCHEMA = 3  # v3: crew from JSON-LD directors/creators, movie year from latestYear, en episode fallback (marked lang "en")
 
     def __init__(self):
         self.http = Http(min_interval=0.3)
@@ -95,37 +95,21 @@ class Source:
             from_page(en, r_en.text, "en")
             t["title"]["en"], t["description"]["en"] = en["title"]["en"], en["description"]["en"]
         if t["type"] != "movie":
-            v = self.nf.seasons(tid, "ar-SA")
-            for i, sn in enumerate(season_list(v), 1):
-                eps = []
-                for e in self.nf.season_episodes(sn["videoId"], "ar-SA"):
-                    art = e.get("artwork") or {}
-                    syn = e.get("contextualSynopsis") or {}
-                    eps.append(episode(number=e.get("number"), id=e.get("videoId"), title=e.get("title"),
-                                       description=syn.get("text") if isinstance(syn, dict) else None,
-                                       thumbnail=art.get("url") if isinstance(art, dict) else None,
-                                       duration=e.get("runtimeSec"),
-                                       air_date=(e.get("availabilityStartTime") or "")[:10] or None,
-                                       url="https://www.netflix.com/watch/%s" % e.get("videoId")))
-                t["seasons"].append({"number": season_number(sn, i), "id": str(sn["videoId"]),
-                                     "title": sn.get("title"), "episodes": eps})
-            if not t["seasons"] and r_en.status_code == 200 and '"__typename":"Episode"' in r_en.text:
-                # Some shows have no seasons in the ar-SA GraphQL/page (Arabic episode metadata missing) while the
-                # English page and the en locale GraphQL list them: take that list (English titles/synopses).
-                v = self.nf.seasons(tid, "en-US")
-                for i, sn in enumerate(season_list(v), 1):
-                    eps = []
-                    for e in self.nf.season_episodes(sn["videoId"], "en-US"):
-                        art = e.get("artwork") or {}
-                        syn = e.get("contextualSynopsis") or {}
-                        eps.append(episode(number=e.get("number"), id=e.get("videoId"), title=e.get("title"),
-                                           description=syn.get("text") if isinstance(syn, dict) else None,
-                                           thumbnail=art.get("url") if isinstance(art, dict) else None,
-                                           duration=e.get("runtimeSec"),
-                                           air_date=(e.get("availabilityStartTime") or "")[:10] or None,
-                                           url="https://www.netflix.com/watch/%s" % e.get("videoId")))
-                    t["seasons"].append({"number": season_number(sn, i), "id": str(sn["videoId"]),
-                                         "title": sn.get("title"), "episodes": eps})
+            t["seasons"] = self._seasons(tid, "ar-SA")
+            if not any(sn["episodes"] for sn in t["seasons"]):
+                # Approved by Abdulaziz (2026-12-16): shows with no Arabic seasons/episodes take the English list
+                # (en locale GraphQL; English episode titles/synopses). Arabic stays the priority: English is used
+                # only when the ar-SA list has no episodes. English-sourced seasons/episodes are marked lang "en".
+                old = self._old(tid)
+                old_eps = [e for sn in (old or {}).get("seasons") or [] for e in sn.get("episodes") or []]
+                if old_eps and not all(e.get("lang") == "en" for e in old_eps):
+                    # Arabic episodes saved earlier (e.g. ar-SA list empty only temporarily / from a non-SA runner):
+                    # keep them rather than replacing Arabic with English.
+                    t["seasons"] = old["seasons"]
+                else:
+                    en_seasons = self._seasons(tid, "en-US", lang="en")
+                    if any(sn["episodes"] for sn in en_seasons):
+                        t["seasons"] = en_seasons
             if t["seasons"]:
                 t["type"] = "series"
             else:
@@ -135,6 +119,29 @@ class Source:
                 if old and old.get("seasons"):
                     t["seasons"], t["type"] = old["seasons"], old.get("type") or "series"
         return finalize(t)
+
+    def _seasons(self, tid, locale, lang=None):
+        out = []
+        for i, sn in enumerate(season_list(self.nf.seasons(tid, locale)), 1):
+            eps = []
+            for e in self.nf.season_episodes(sn["videoId"], locale):
+                art = e.get("artwork") or {}
+                syn = e.get("contextualSynopsis") or {}
+                ep = episode(number=e.get("number"), id=e.get("videoId"), title=e.get("title"),
+                             description=syn.get("text") if isinstance(syn, dict) else None,
+                             thumbnail=art.get("url") if isinstance(art, dict) else None,
+                             duration=e.get("runtimeSec"),
+                             air_date=(e.get("availabilityStartTime") or "")[:10] or None,
+                             url="https://www.netflix.com/watch/%s" % e.get("videoId"))
+                if lang:
+                    ep["lang"] = lang
+                eps.append(ep)
+            season = {"number": season_number(sn, i), "id": str(sn["videoId"]),
+                      "title": sn.get("title"), "episodes": eps}
+            if lang:
+                season["lang"] = lang
+            out.append(season)
+        return out
 
     @staticmethod
     def _old(tid):
