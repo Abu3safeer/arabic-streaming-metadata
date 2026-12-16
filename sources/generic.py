@@ -11,7 +11,7 @@ import os
 import re
 import threading
 
-from core import Http, new_title, from_page, sitemap_urls, finalize, episode
+from core import Http, new_title, from_page, sitemap_urls, finalize, episode, json_ld, _int
 
 CONFIGS = {
     # code: sitemaps, regex (group 1 = id), url rewrite, notes
@@ -51,6 +51,67 @@ def _tod_portrait(t, page, src=None):
     if TOD_NOT_FOUND.search(t["title"]["ar"] or ""):
         return "drop"  # the sitemap still lists a removed title
     _tod_art(t, page)
+    _tod_details(t, page)
+    _tod_durations(t, page)
+
+
+def _tod_details(t, page):
+    """TOD's page embeds its own content object (Next.js flight data): "id":"<id>","title":...,"urlSlug":...,
+    "releaseDate":<year>,...,"directors":[...],"actors":[...]. Movies' actors are not in the JSON-LD."""
+    u = page.replace('\\"', '"')
+    m = None
+    for mm in re.finditer(r'"id":"%s","title":"' % re.escape(t["id"]), u):
+        seg = u[mm.end():mm.end() + 6000]
+        k = seg.find('"urlSlug":"')
+        if k < 0 or '"summary":"' not in seg[:k]:
+            continue  # not the title's own content object (e.g. the seasons rail header)
+        y = re.match(r'"urlSlug":"[^"]*","releaseDate":(\d{4})', seg[k:])
+        if y:
+            m = y
+            end = mm.end() + k + y.end()
+            break
+    if not m:
+        return
+    if not t["year"]:
+        t["year"] = int(m.group(1))
+    tail = u[end:end + 1500]
+    if not t["cast"]:
+        a = re.search(r'"actors":\[(.*?)\]', tail)
+        if a:
+            t["cast"] = [{"name": html.unescape(n).strip()} for n in re.findall(r'"((?:[^"\\]|\\.)*)"', a.group(1))
+                         if n.strip()]
+    if not t["crew"]:
+        d = re.search(r'"directors":\[(.*?)\]', tail)
+        if d:
+            t["crew"] = [{"name": html.unescape(n).strip(), "job": "Director"}
+                         for n in re.findall(r'"((?:[^"\\]|\\.)*)"', d.group(1)) if n.strip()]
+
+
+def _iso_secs(v):
+    m = re.fullmatch(r"PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", v or "")
+    if not m:
+        return None
+    h, mi, se = (int(x) if x else 0 for x in m.groups())
+    return h * 3600 + mi * 60 + se or None
+
+
+def _tod_durations(t, page):
+    """Episode durations are in the page JSON-LD (containsSeason[].episode[].duration, ISO 8601); core.ld_seasons
+    does not copy them. Episode thumbnails are not in the server-rendered page."""
+    durs = {}
+    for ld in json_ld(page):
+        seasons = ld.get("containsSeason") or []
+        for se in (seasons if isinstance(seasons, list) else [seasons]):
+            if not isinstance(se, dict):
+                continue
+            eps = se.get("episode") or []
+            for e in (eps if isinstance(eps, list) else [eps]):
+                if isinstance(e, dict) and e.get("duration"):
+                    durs[(_int(se.get("seasonNumber")) or 1, _int(e.get("episodeNumber")))] = _iso_secs(e.get("duration"))
+    for se in t["seasons"]:
+        for e in se.get("episodes") or []:
+            if not e.get("duration_sec"):
+                e["duration_sec"] = durs.get((se.get("number") or 1, e.get("number")))
 
 
 def _tod_art(t, page):
@@ -104,12 +165,31 @@ def _yango_episodes(t, src):
         pass
 
 
+def _yango_details(t, page):
+    """Yango's server-rendered page state (Apollo cache) carries genres and the cast/crew lists of the title."""
+    if not t["genres"]:
+        m = re.search(r'"genres":\[(.*?)\]', page)
+        if m:
+            t["genres"] = list(dict.fromkeys(html.unescape(x) for x in re.findall(r'"name":"([^"]+)"', m.group(1))))
+    for key, dst, job in (("actors", "cast", None), ("directors", "crew", "Director")):
+        if t[dst]:
+            continue
+        m = re.search(r'"%s":\{"items":\[(.*?)\]\}' % key, page)
+        if not m:
+            continue
+        for n in re.findall(r'"name":(?:"([^"]+)"|null),"originalName":(?:"([^"]+)"|null)', m.group(1)):
+            name = html.unescape(n[0] or n[1]).strip()
+            if name:
+                t[dst].append({"name": name} if job is None else {"name": name, "job": job})
+
+
 def _yango_portrait(t, page, src=None):
     """Yango publishes the vertical poster as an avatars base URL; the landscape one stays as backdrop."""
     m = re.search(r'"posters":\{"vertical":\{"avatarsUrl":"(?:https?:)?(//[^"]+)"', page)
     if m:
         t["backdrop"], t["poster"] = t["poster"], "https:" + m.group(1) + "/600x900"
     t["poster"], t["backdrop"] = _https(t["poster"]), _https(t["backdrop"])
+    _yango_details(t, page)
     # all titles live under /movies/film/<id>; the page's Apollo state says what it is
     m = re.search(r'"__typename":"(Film|TvSeries|MiniSeries|TvShow)"', page)
     if m:
@@ -413,7 +493,39 @@ def _np_episodes(t, page, src=None):
         t["type"] = "movie"
 
 
+NP_SECTIONS = {"مسلسلات", "أفلام", "أطفال", "عروض تلفزيونية"}
+NP_ORIGINS = {"عربي", "تركي", "اردو", "انجليزي", "روسي", "كازاخي", "كوري", "هندي", "الماني", "صيني", "أجنبي",
+              "فرنسي", "إسباني", "ياباني", "امريكي", "أمريكي", "إيراني", "إيطالي"}
+
+
+def _np_details(t, page):
+    """The show page hero has a row of labels (<div class="movie_category"><span>..): section, genre(s), origin
+    (عربي / تركي ...), year, season count. Noor Play publishes no cast/crew on its public pages."""
+    m = re.search(r'<div class="movie_category">(.*?)</div>', page, re.S)
+    if not m:
+        return
+    spans = [html.unescape(re.sub(r"<[^>]+>", "", x)).strip() for x in re.findall(r"<span>(.*?)</span>", m.group(1), re.S)]
+    spans = [x for x in spans if x]
+    genres = []
+    for i, x in enumerate(spans):
+        if re.fullmatch(r"(19|20)\d{2}", x):
+            if not t["year"]:
+                t["year"] = int(x)
+        elif i == 0 or x in NP_ORIGINS or re.fullmatch(r"\d+\s*(مواسم|موسم|حلقة|حلقات)", x):
+            continue
+        elif x in NP_SECTIONS and x in genres:
+            continue
+        else:
+            genres.append(x)
+    if not genres and len(spans) > 1 and spans[0] == "أطفال" and spans[1] == "أطفال":
+        genres = ["أطفال"]  # kids titles list only the kids section, repeated as their genre
+    genres = [g for g in genres if not (g in NP_SECTIONS and len(genres) > 1)]
+    if genres and not t["genres"]:
+        t["genres"] = list(dict.fromkeys(genres))
+
+
 def _np_portrait(t, page, src=None):
+    _np_details(t, page)
     _np_episodes(t, page, src)
     np_harvest(page)
     with _np["lock"]:

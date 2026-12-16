@@ -5,7 +5,7 @@ import os
 import re
 import threading
 
-from core import Http, new_title, episode, from_page, sitemap_urls, finalize
+from core import Http, new_title, episode, from_page, sitemap_urls, finalize, _people
 from sources._netflix_client import NetflixClient, season_list, season_number
 
 
@@ -64,8 +64,18 @@ class Source:
         r = self.http.get(url)
         if r.status_code != 200:
             return None  # not available in SA
-        from_page(t, r.text, "ar")
+        ld = from_page(t, r.text, "ar")
         self._harvest(r.text)
+        # Netflix JSON-LD uses the plural keys "directors"/"creators" (core.from_page only reads "director"/"creator")
+        if not t["crew"]:
+            t["crew"] = [{"name": n, "job": "Director"} for n in _people(ld.get("directors"))] + \
+                       [{"name": n, "job": "Creator"} for n in _people(ld.get("creators"))]
+        # Movies: latestYear is the release year, while JSON-LD dateCreated is when the movie was added to Netflix.
+        # Series keep the existing value (JSON-LD dateCreated/startDate): there latestYear follows startDate, which
+        # moves with the newest season, so it is not the first release year.
+        m = re.search(r'"latestYear":(\d{4})', r.text)
+        if m and (ld.get("@type") == "Movie" or not t["year"]):
+            t["year"] = int(m.group(1))
         if not (t["title"]["ar"] or "").strip() and not (t["description"]["ar"] or "").strip():
             if '"name": " "' in r.text or '"name":" "' in r.text or "numberOfSeasons" in r.text or '"@type"' in r.text:
                 return None  # Netflix SA publishes this id as a blank shell (name " ", placeholder art): nothing to save
@@ -98,6 +108,23 @@ class Source:
                                        url="https://www.netflix.com/watch/%s" % e.get("videoId")))
                 t["seasons"].append({"number": season_number(sn, i), "id": str(sn["videoId"]),
                                      "title": sn.get("title"), "episodes": eps})
+            if not t["seasons"] and r_en.status_code == 200 and '"__typename":"Episode"' in r_en.text:
+                # Some shows have no seasons in the ar-SA GraphQL/page (Arabic episode metadata missing) while the
+                # English page and the en locale GraphQL list them: take that list (English titles/synopses).
+                v = self.nf.seasons(tid, "en-US")
+                for i, sn in enumerate(season_list(v), 1):
+                    eps = []
+                    for e in self.nf.season_episodes(sn["videoId"], "en-US"):
+                        art = e.get("artwork") or {}
+                        syn = e.get("contextualSynopsis") or {}
+                        eps.append(episode(number=e.get("number"), id=e.get("videoId"), title=e.get("title"),
+                                           description=syn.get("text") if isinstance(syn, dict) else None,
+                                           thumbnail=art.get("url") if isinstance(art, dict) else None,
+                                           duration=e.get("runtimeSec"),
+                                           air_date=(e.get("availabilityStartTime") or "")[:10] or None,
+                                           url="https://www.netflix.com/watch/%s" % e.get("videoId")))
+                    t["seasons"].append({"number": season_number(sn, i), "id": str(sn["videoId"]),
+                                         "title": sn.get("title"), "episodes": eps})
             if t["seasons"]:
                 t["type"] = "series"
             else:
