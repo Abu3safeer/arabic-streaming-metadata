@@ -1,5 +1,6 @@
 """Orbit Now (OSN-owned, Arabic): the web app's public API with the anonymous guest session every visitor gets
 (no account). Full VOD catalog with Arabic names/descriptions, posters, cast; seasons and episodes via /children."""
+import re
 import threading
 import time
 import urllib.parse
@@ -66,12 +67,28 @@ def _art(sess, x, typ):
     return None
 
 
+_CDN = re.compile(r"//cache\d+\.orbit-now\.com/")
+
+
+def _one_cdn(t):
+    """The API hands out the same file on cache3/cache4 at random, which rewrote ~half the files on every run with no
+    real change. All cacheN hosts serve the same paths, so keep one host."""
+    fix = lambda u: _CDN.sub("//cache3.orbit-now.com/", u) if isinstance(u, str) else u
+    t["poster"], t["backdrop"] = fix(t["poster"]), fix(t["backdrop"])
+    for se in t["seasons"]:
+        for e in se.get("episodes") or []:
+            e["thumbnail"] = fix(e.get("thumbnail"))
+    return t
+
+
 class Source:
     code, name = "ORBIT", "Orbit Now"
 
-    def __init__(self):
+    def __init__(self, lang="ar"):
+        self.lang = lang
         self.s = requests.Session()
-        self.s.headers.update({"User-Agent": UA, "x-version": "3.8.0", "x-app-version": "2", "Accept-Language": "ar-SA",
+        self.s.headers.update({"User-Agent": UA, "x-version": "3.8.0", "x-app-version": "2",
+                               "Accept-Language": "ar-SA" if lang == "ar" else "en-US",
                                "Content-Type": "application/json", "Origin": WEB, "Referer": WEB + "/"})
         self.lock, self.ts, self.items = threading.Lock(), 0, None
         self.list_lock = threading.Lock()
@@ -92,7 +109,7 @@ class Source:
             self.s.headers["Authorization"] = d["accessToken"]
             prof = (d.get("profiles") or [{}])[0]
             r = self.s.post(B + "/profiles/switch/direct", timeout=30,
-                            json={"id": prof.get("id"), "platform": "web", "language": "ar"})
+                            json={"id": prof.get("id"), "platform": "web", "language": self.lang})
             tok = ((r.json() or {}).get("data") or {}).get("accessToken") if r.status_code == 200 else None
             if tok:
                 self.s.headers["Authorization"] = tok
@@ -129,6 +146,24 @@ class Source:
             off += len(page)
             if not page or off >= (d.get("total") or 0):
                 break
+        # The catalog only carries the profile language's texts (AR). The same guest catalog read with an English
+        # profile (what the app's language switch does) gives the EN name/description: merge them in.
+        if self.lang == "ar":
+            try:
+                en, off = Source(lang="en"), 0
+                while True:
+                    d = en._post("/videoOnDemand", {"offset": off, "count": 50})
+                    page = d.get("list") or []
+                    for y in page:
+                        x = items.get(y.get("id"))
+                        if x is not None:
+                            x["localization"] = (x.get("localization") or []) + [
+                                l for l in y.get("localization") or [] if l.get("language") == "EN"]
+                    off += len(page)
+                    if not page or off >= (d.get("total") or 0):
+                        break
+            except Exception:  # noqa: BLE001  (English texts are optional)
+                pass
         self.items = items
 
     def list_titles(self):
@@ -192,4 +227,4 @@ class Source:
                 t["title"]["ar"], t["title"]["en"] = _loc(s0, "name"), t["title"]["en"] or _loc(s0, "name", "EN")
         else:
             t["duration_sec"] = x.get("duration")
-        return finalize(t)
+        return finalize(_one_cdn(t))
