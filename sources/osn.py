@@ -31,7 +31,7 @@ def _tag(block, name):
 
 class Source:
     code, name = "OSN", "OSN+"
-    SCHEMA = 3
+    SCHEMA = 4  # v4: movie page schema.org (year/genres/cast/crew); episode cards with resolved flight refs
 
     def __init__(self):
         self.http = Http(min_interval=0.5)
@@ -123,7 +123,33 @@ class Source:
         pub = _tag(b, "publication_date")
         t["release_date"] = pub
         t["tags"] = [html.unescape(x).strip() for x in re.findall(r"<video:tag>(.*?)</video:tag>", b)]
+        self._movie_page(t, url)
         return finalize(t)
+
+    def _movie_page(self, t, url):
+        """The public movie page carries schema.org Movie data (production year, genres, cast, directors,
+        content rating) that the video sitemap does not: the sitemap's publication_date is the date the title
+        was published on OSN+, and its tags mix cast names with genres."""
+        try:
+            r = self.web.get(url)
+        except Exception:  # noqa: BLE001
+            return
+        if r.status_code != 200:
+            return
+        ld = _ld(_rsc(r.text), "Movie")
+        if not ld:
+            return
+        y = str(ld.get("dateCreated") or ld.get("datePublished") or "")[:4]
+        if y.isdigit():
+            t["year"] = int(y)
+        g = ld.get("genre")
+        genres = g if isinstance(g, list) else (g or "").split(",")
+        t["genres"] = [x.strip() for x in genres if isinstance(x, str) and x.strip()] or t["genres"]
+        t["cast"] = [{"name": a["name"]} for a in ld.get("actor") or [] if isinstance(a, dict) and a.get("name")]
+        t["crew"] = ([{"name": a["name"], "job": "Director"} for a in ld.get("director") or [] if isinstance(a, dict) and a.get("name")] +
+                     [{"name": a["name"], "job": "Creator"} for a in ld.get("creator") or [] if isinstance(a, dict) and a.get("name")])
+        if ld.get("contentRating"):
+            t["content_rating"] = ld["contentRating"]
 
 
 # ----------------------------------------------------------------------------------------------- series
@@ -163,6 +189,115 @@ def _jstr(raw):
         return json.loads('"' + raw + '"')
     except ValueError:
         return raw
+
+
+_REF = re.compile(r"^\$L?([0-9a-f]+)$")
+
+
+def _flight_rows(full):
+    """React flight rows {id: parsed JSON}. Rows are newline separated, except text rows 'id:T<hex bytes>,'
+    whose payload has a byte length and may contain newlines."""
+    b = full.encode("utf-8")
+    rows, i, n = {}, 0, len(b)
+    while i < n:
+        j = b.find(b":", i)
+        if j < 0:
+            break
+        rid = b[i:j].decode("latin1").strip()
+        k = j + 1
+        if b[k:k + 1] == b"T":
+            c = b.find(b",", k)
+            try:
+                ln = int(b[k + 1:c], 16)
+            except ValueError:
+                ln = None
+            if ln is not None:
+                i = c + 1 + ln
+                if b[i:i + 1] == b"\n":
+                    i += 1
+                continue
+        e = b.find(b"\n", k)
+        e = n if e < 0 else e
+        if re.fullmatch(r"[0-9a-f]+", rid):
+            try:
+                rows[rid] = json.loads(b[k:e].decode("utf-8"))
+            except ValueError:
+                pass
+        i = e + 1
+    return rows
+
+
+def _resolve(o, rows, depth=0):
+    """Inline flight references ('$L84' / '$84') that React uses to de-duplicate repeated elements."""
+    if depth > 80:
+        return o
+    if isinstance(o, str):
+        m = _REF.match(o)
+        if m and m.group(1) in rows:
+            return _resolve(rows[m.group(1)], rows, depth + 1)
+        return o
+    if isinstance(o, list):
+        return [_resolve(x, rows, depth + 1) for x in o]
+    if isinstance(o, dict):
+        return {k: _resolve(v, rows, depth + 1) for k, v in o.items()}
+    return o
+
+
+def _walk(o):
+    yield o
+    if isinstance(o, list):
+        for x in o:
+            yield from _walk(x)
+    elif isinstance(o, dict):
+        for x in o.values():
+            yield from _walk(x)
+
+
+def _text(v):
+    if isinstance(v, str):
+        return v
+    if isinstance(v, list):
+        return "".join(_text(x) for x in v if isinstance(x, (str, list)))
+    return ""
+
+
+def _cards_resolved(full):
+    """Episode cards of the season opened on the series page, keyed by episode id, with the card's own
+    'حلقة N • title' heading, description, duration and year. React de-duplicates identical description /
+    duration elements into '$Lxx' references, which the plain regexes miss (episode number lost, description
+    and duration dropped); resolving the references recovers them."""
+    rows = _flight_rows(full)
+    out = {}
+    for row in rows.values():
+        r = _resolve(row, rows)
+        for node in _walk(r):
+            if not (isinstance(node, list) and len(node) >= 4 and isinstance(node[3], dict)):
+                continue
+            p = node[3]
+            if p.get("className") != "all-unset" or not str(p.get("href", "")).startswith("/ar-sa/episode/"):
+                continue
+            eid = str(node[2])
+            if eid in out:
+                continue
+            info = {"href": p["href"], "label": None, "description": None, "duration": None, "year": None, "thumb": None}
+            for sub in _walk(p):
+                if not (isinstance(sub, list) and len(sub) >= 4 and isinstance(sub[3], dict)):
+                    if isinstance(sub, dict) and sub.get("source") == "episode-thumbnail" and sub.get("src"):
+                        info["thumb"] = info["thumb"] or sub["src"]
+                    continue
+                cn = str(sub[3].get("className", ""))
+                if "_episode_title" in cn:
+                    info["label"] = _text(sub[3].get("children")).strip() or None
+                elif "_episode_description" in cn:
+                    info["description"] = _text(sub[3].get("children")).strip() or None
+                elif "_episode_duration_and_date" in cn:
+                    parts = sub[3].get("children")
+                    parts = parts if isinstance(parts, list) else [parts]
+                    strs = [x for x in parts if isinstance(x, str)]
+                    info["duration"] = _dur(strs[0]) if strs else None
+                    info["year"] = strs[-1] if len(strs) > 1 and strs[-1].isdigit() else None
+            out[eid] = info
+    return out
 
 
 def _dur(txt):
@@ -243,12 +378,17 @@ def _fetch_series(self, tid, url):
     thumbs = {h: src for h, src in EP_THUMB.findall(full)}
     by_title = {k[1]: (k[0], v) for k, v in info.items()}
     cards, seen_c = [], set()
+    resolved = _cards_resolved(full)
     for eid, ttl, href in EP_CARD.findall(full):
         if eid not in seen_c:
             seen_c.add(eid)
             ttl = _jstr(ttl)
             n = by_title.get(ttl, (None,))[0]
-            cards.append((eid, href, "حلقة %s • %s" % (n, ttl) if n is not None else ttl))
+            lab = (resolved.get(eid) or {}).get("label")
+            if lab and _split_ep(lab)[0] is not None:
+                cards.append((eid, href, lab))  # the card's own heading carries the episode number
+            else:
+                cards.append((eid, href, "حلقة %s • %s" % (n, ttl) if n is not None else ttl))
     old = _old_episodes(tid)
     if not seasons and groups:
         seasons = [{"contentId": k, "title": {"ar": None}} for k in groups]
@@ -258,8 +398,10 @@ def _fetch_series(self, tid, url):
         sn = re.search(r"(\d+)", name or "")
         eps = []
         links = groups.get(sid)
+        links_are_cards = False
         if links is None and cards:  # the season opened on the page is rendered as full cards instead of links
             links, cards = cards, []
+            links_are_cards = True
         for eid, href, lab in links or []:
             n, ttl = _split_ep(lab)
             eu = "https://osnplus.com" + href
@@ -267,9 +409,15 @@ def _fetch_series(self, tid, url):
             if (n, ttl) in info:
                 e["description"], e["duration_sec"], yr = info[(n, ttl)]
                 e["air_date"] = yr if yr and yr.isdigit() else None
-            if not e["description"] or not e["thumbnail"]:
+            rc = resolved.get(eid) if links_are_cards else None
+            if rc:  # opened-season card: fill what the regexes missed (deduplicated '$Lxx' elements)
+                e["description"] = e["description"] or rc["description"]
+                e["duration_sec"] = e["duration_sec"] or rc["duration"]
+                e["air_date"] = e["air_date"] or rc["year"]
+                e["thumbnail"] = e["thumbnail"] or rc["thumb"]
+            if not e["description"] or not e["thumbnail"] or not e["duration_sec"]:
                 o = old.get(eid)
-                if o and (o.get("description") or o.get("thumbnail")):
+                if o and o.get("description") and o.get("thumbnail") and o.get("duration_sec"):
                     for k in ("description", "thumbnail", "air_date", "duration_sec"):
                         e[k] = e[k] or o.get(k)
                 else:
@@ -295,8 +443,19 @@ def _episode_page(self, e):
         return
     e["description"] = e["description"] or (ld.get("description") or "").strip() or None
     e["thumbnail"] = e["thumbnail"] or ld.get("image")
+    if not e["duration_sec"]:  # the episode page lists the season's cards with 'duration • year'
+        e["duration_sec"] = _episode_duration(_rsc(r.text), e.get("id"))
     e["air_date"] = e["air_date"] or ld.get("datePublished")
     e["title"] = e["title"] or ld.get("name")
+
+
+def _episode_duration(full, eid):
+    """Duration of episode `eid` from the episode cards rendered on an episode page."""
+    try:
+        rc = _cards_resolved(full).get(str(eid))
+    except Exception:  # noqa: BLE001
+        return None
+    return rc["duration"] if rc else None
 
 
 Source._fetch_series = _fetch_series
