@@ -4,7 +4,7 @@
  "started_at": "2026-12-16T21:44:28+00:00",
  "runner": "local",
  "ok": false,
- "error": "paused until 2026-12-24 00:44: HTTP 403 from https://osnplus.com/robots.txt",
+ "error": "paused until 2026-12-24 00:44: HTTP 403 from https://osnplus.com/robots.txt - previous data kept",
  "catalog": 2234,
  "fetched": 0,
  "changed": 0,
@@ -17,5 +17,8 @@
  "remaining": 2234,
  "titles_total": 2234,
  "finished_at": "2026-12-16T21:44:28+00:00",
- "duration_s": 0
+ "duration_s": 0,
+ "blocked": true,
+ "blocked_since": "2026-12-17T01:05:13+00:00",
+ "last_attempt": "2026-12-17T01:05:13+00:00"
 }

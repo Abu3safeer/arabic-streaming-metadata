@@ -1,7 +1,7 @@
 {
  "platform": "AMZN",
  "name": "Amazon Prime Video",
- "started_at": "2026-12-16T04:43:16+00:00",
+ "started_at": "2026-12-17T01:03:17+00:00",
  "runner": "local",
  "ok": true,
  "error": null,
@@ -10,9 +10,11 @@
  "changed": 0,
  "unavailable": 0,
  "failed": 0,
+ "held": 0,
  "errors_sample": [],
+ "held_sample": [],
  "remaining": 0,
  "titles_total": 8067,
- "finished_at": "2026-12-16T04:43:26+00:00",
- "duration_s": 10
+ "finished_at": "2026-12-17T01:08:17+00:00",
+ "duration_s": 300
 }
