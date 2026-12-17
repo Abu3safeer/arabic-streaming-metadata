@@ -199,7 +199,8 @@ def main():
                                 state["catalog"].append(list(it))
                                 todo.append(tuple(it))
                                 known.add(it[0])
-                    chunk = todo[i:i + a.workers * 4]
+                    # لا نتجاوز سقف --max: حجم الدفعة لا يتعدى المتبقي من العناوين المطلوبة
+                    chunk = todo[i:i + max(1, min(a.workers * 4, a.max - status["fetched"]))]
                     if not chunk:
                         return
                     i += len(chunk)

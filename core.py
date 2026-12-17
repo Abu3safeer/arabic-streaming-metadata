@@ -40,11 +40,26 @@ def need_ok(r, what="", gone=GONE):
 
 
 class Http:
-    """requests.Session with a minimum interval between calls, retries and exponential backoff."""
+    """requests.Session with a minimum interval between calls, retries and exponential backoff.
+    impersonate='chrome' (etc.) uses curl_cffi's browser TLS/HTTP2 fingerprint when that package is installed:
+    some edges answer plain requests with HTTP 403 regardless of headers and only serve a real browser handshake."""
 
-    def __init__(self, min_interval=0.4, lang="ar-SA,ar;q=0.9,en;q=0.6", timeout=30, headers=None):
-        self.s = requests.Session()
-        self.s.headers.update({"User-Agent": UA, "Accept-Language": lang,
+    def __init__(self, min_interval=0.4, lang="ar-SA,ar;q=0.9,en;q=0.6", timeout=30, headers=None, impersonate=None):
+        curl_requests = None
+        if impersonate:
+            try:
+                from curl_cffi import requests as curl_requests
+            except ImportError:
+                curl_requests = None
+        if curl_requests is not None:
+            self.s = curl_requests.Session(impersonate=impersonate)
+            self._net_errors = (curl_requests.RequestsError, OSError)
+        else:
+            self.s = requests.Session()
+            self._net_errors = (requests.RequestException, OSError)
+        if not curl_requests:
+            self.s.headers.update({"User-Agent": UA})
+        self.s.headers.update({"Accept-Language": lang,
                                "Accept": "text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.8"})
         if headers:
             self.s.headers.update(headers)
@@ -74,7 +89,7 @@ class Http:
                 if r.encoding is None or r.encoding.lower() == "iso-8859-1":
                     r.encoding = "utf-8"
                 return r
-            except requests.RequestException as e:
+            except self._net_errors as e:
                 last = repr(e)
                 time.sleep(2 ** (a + 1))
         raise TransientError("GET %s failed: %s" % (url, last))

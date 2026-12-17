@@ -152,6 +152,70 @@ class Blocked(Quiet):
             s._episode_page({"url": "https://x/"})
 
 
+class Osn(Quiet):
+    @staticmethod
+    def page(full):
+        return "<script>self.__next_f.push([1,%s])</script>" % json.dumps(full, ensure_ascii=False)
+
+    @staticmethod
+    def compact(obj):
+        return json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
+
+    def test_season_links_deduplicated_into_flight_rows_are_kept(self):
+        ld = {"@context": "https://schema.org", "@type": "TVSeries", "name": "Show", "description": "D",
+              "genre": ["دراما", "أكشن"], "actor": {"name": "A"}, "director": "D", "creator": [{"name": "C"}],
+              "image": ["https://img/b.jpg"], "numberOfSeasons": "2", "startDate": "2020-05-01",
+              "contentRating": "PG"}
+        seasons = [{"contentId": "s1", "title": {"ar": "موسم 1"}}, {"contentId": "s2", "title": {"ar": "موسم 2"}}]
+        card = {"title": "Third", "className": "all-unset", "href": "/ar-sa/episode/third-3", "children": [
+            ["$", "p", None, {"className": "x_episode_title", "children": "حلقة 3 • Third"}],
+            ["$", "p", None, {"className": "small-3 y_episode_description", "children": "Desc three"}],
+            ["$", "span", None, {"className": "super-small-3 z_episode_duration_and_date",
+                                 "children": ["12د", " • ", "2024"]}],
+            ["$", "img", None, {"source": "episode-thumbnail", "src": "https://img/e3.jpg"}]]}
+        rows = [
+            '0:{"seasons":%s,"ld":%s}' % (self.compact(seasons), self.compact(ld)),
+            '1:"$Sreact.fragment"',
+            'b7:["$","a","e2",{"className":"small-3","href":"/ar-sa/episode/second-2","children":"حلقة 2 • Second"}]',
+            'b8:["$","a","e4",{"className":"small-3","href":"/ar-sa/episode/fourth-4","children":"حلقة 4 • Fourth"}]',
+            '5:["$","$1","s1",{"children":[["$","a","e1",{"className":"small-3","href":"/ar-sa/episode/first-1",'
+            '"children":"حلقة 1 • First"}],"$Lb7","$Lb8"]}]',
+            '6:["$","$1","s2",{"children":[["$","$L20","e3",%s]]}]' % self.compact(card),
+        ]
+        s = osn.Source()
+        s.web = http([("", Resp(200, self.page("\n".join(rows) + "\n")))])
+        s.epweb = http([("", Resp(404))])
+        t = s.fetch_title("series-1", "https://osnplus.com/ar-sa/series/show-1")
+        self.assertEqual(t["title"]["ar"], "Show")
+        self.assertEqual(t["genres"], ["دراما", "أكشن"])
+        self.assertEqual(t["cast"], [{"name": "A"}])
+        self.assertEqual(t["crew"], [{"name": "D", "job": "Director"}, {"name": "C", "job": "Creator"}])
+        self.assertEqual((t["year"], t["seasons_count"], t["content_rating"]), (2020, 2, "PG"))
+        self.assertEqual(t["poster"], "https://img/b.jpg")
+        self.assertEqual([(x["number"], x["title"]) for x in t["seasons"][0]["episodes"]],
+                         [(1, "First"), (2, "Second"), (4, "Fourth")])
+        e3 = t["seasons"][1]["episodes"][0]
+        self.assertEqual((e3["number"], e3["title"], e3["description"], e3["duration_sec"], e3["thumbnail"]),
+                         (3, "Third", "Desc three", 720, "https://img/e3.jpg"))
+        self.assertEqual(t["episodes_count"], 4)
+
+    def test_movie_page_is_fetched_once_and_jsonld_shapes_are_safe(self):
+        ld = {"@context": "https://schema.org", "@type": "Movie", "name": "M", "dateCreated": "2020-01-02",
+              "genre": ["Drama", "Action"], "actor": {"name": "A"}, "director": [{"name": "D"}, "Plain"],
+              "creator": "C", "image": ["https://img/m.jpg"], "contentRating": {"name": "PG"}}
+        s = osn.Source()
+        s.cache = {"5": ("https://osnplus.com/ar-sa/movie/x-5",
+                         "<video:title>فيلم</video:title><video:thumbnail_loc>https://img/m.jpg</video:thumbnail_loc>")}
+        s.web = http([("", Resp(200, self.page(self.compact(ld) + "\n")))])
+        t = s.fetch_title("5", None)
+        self.assertEqual(len(s.web.s.get.mock_calls), 1)
+        self.assertEqual((t["title"]["ar"], t["year"], t["genres"]), ("فيلم", 2020, ["Drama", "Action"]))
+        self.assertEqual(t["cast"], [{"name": "A"}])
+        self.assertEqual(t["crew"], [{"name": "D", "job": "Director"}, {"name": "Plain", "job": "Director"},
+                                     {"name": "C", "job": "Creator"}])
+        self.assertNotIn("content_rating", t)
+
+
 class Parts(Quiet):
     def test_viu_gateway(self):
         s = viu.Source()

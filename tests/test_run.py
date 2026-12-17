@@ -143,6 +143,12 @@ class Held(RunCase):
         self.assertEqual((st["held"], st["changed"]), (0, 1))
 
 
+class Limit(RunCase):
+    def test_max_caps_fetched_titles(self):
+        st = self.go(Fake([str(i) for i in range(20)], title), "--max", "3")
+        self.assertEqual((st["fetched"], st["changed"]), (3, 3))
+
+
 class Errors(RunCase):
     def test_error_keeps_the_file_and_waits_a_day(self):
         self.go(Fake([("1", None, "a"), ("2", None, "a")], title))

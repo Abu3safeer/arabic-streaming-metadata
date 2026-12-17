@@ -640,6 +640,8 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - poster is portrait artwork when harvested; otherwise poster holds the landscape image (poster == backdrop).
 - Optional fields: content_rating (series); duration_sec, release_date, tags (movies).
 - Episode air_date is YYYY-MM-DD or a year only (YYYY).
+- OSN's edge answers plain `requests` calls with HTTP 403 regardless of headers; the scraper uses `curl_cffi` with a browser TLS/HTTP2 fingerprint (see `requirements.txt`).
+- Every season's episode links are read from the resolved React flight rows, including links de-duplicated into `$Lxx` rows; the season opened on the series page is read from its full episode cards.
 - Geo-blocked from GitHub Actions: data is seeded from a machine with a Saudi IP and can lag behind the platform.
 
 ### OULA — Aloula
