@@ -1,20 +1,26 @@
 {
  "platform": "SHAHID",
  "name": "Shahid",
- "started_at": "2026-12-17T01:06:14+00:00",
+ "started_at": "2026-12-17T21:45:39+00:00",
  "runner": "local",
  "ok": true,
  "error": null,
- "catalog": 4109,
- "fetched": 0,
- "changed": 0,
+ "catalog": 4104,
+ "fetched": 420,
+ "changed": 37,
  "unavailable": 0,
- "failed": 0,
+ "failed": 19,
  "held": 0,
- "errors_sample": [],
+ "errors_sample": [
+  "show-49923571019057: TransientError: GET https://api2.shahid.net/proxy/v2.1/product/id failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'api2.shahid.net\\', port=443): Max retries exceeded with url: /proxy/v2.1/product/id?",
+  "show-49923575501502: TransientError: GET https://api2.shahid.net/proxy/v2.1/product/playlist failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'api2.shahid.net\\', port=443): Max retries exceeded with url: /proxy/v2.1/produ",
+  "show-49923496206778: TransientError: GET https://api2.shahid.net/proxy/v2.1/product/playlist failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'api2.shahid.net\\', port=443): Max retries exceeded with url: /proxy/v2.1/produ",
+  "show-49922764894215: TransientError: GET https://api2.shahid.net/proxy/v2.1/product/id failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'api2.shahid.net\\', port=443): Max retries exceeded with url: /proxy/v2.1/product/id?",
+  "show-49923560958717: TransientError: GET https://api2.shahid.net/proxy/v2.1/product/id failed: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'api2.shahid.net\\', port=443): Max retries exceeded with url: /proxy/v2.1/product/id?"
+ ],
  "held_sample": [],
- "remaining": 0,
- "titles_total": 4094,
- "finished_at": "2026-12-17T01:09:07+00:00",
- "duration_s": 172
+ "remaining": 688,
+ "titles_total": 4106,
+ "finished_at": "2026-12-17T22:25:56+00:00",
+ "duration_s": 2416
 }

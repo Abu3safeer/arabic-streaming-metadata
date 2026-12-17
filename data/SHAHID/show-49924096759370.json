@@ -16,17 +16,57 @@
  "year": 2024,
  "genres": [
   "سيرة ذاتية",
-  "قريباً",
   "وثائقي"
  ],
  "seasons_count": 1,
- "episodes_count": 0,
+ "episodes_count": 4,
  "seasons": [
   {
    "number": 1,
    "id": "49924093665095",
    "title": "Selling Superman",
-   "episodes": []
+   "episodes": [
+    {
+     "number": 1,
+     "id": "49924093665742",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://shahid.mbc.net/mediaObject/eab6f3a2-8e3c-48f9-9da0-131c564d4f0d?height=360&width=640&croppingPoint=mc&version=1",
+     "url": "https://shahid.mbc.net/ar/player/episodes/Selling-Superman-الموسم-1-الحلقة-1/id-49924093665742",
+     "duration_sec": 2372,
+     "air_date": "2026-12-16"
+    },
+    {
+     "number": 2,
+     "id": "49924093665768",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://shahid.mbc.net/mediaObject/1ff06200-2726-45c4-a08b-190bac68166e?height=360&width=640&croppingPoint=mc&version=1",
+     "url": "https://shahid.mbc.net/ar/player/episodes/Selling-Superman-الموسم-1-الحلقة-2/id-49924093665768",
+     "duration_sec": 2429,
+     "air_date": "2026-12-16"
+    },
+    {
+     "number": 3,
+     "id": "49924093665794",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://shahid.mbc.net/mediaObject/fbf564cc-2f72-4d83-ae24-86609cb12af3?height=360&width=640&croppingPoint=mc&version=1",
+     "url": "https://shahid.mbc.net/ar/player/episodes/Selling-Superman-الموسم-1-الحلقة-3/id-49924093665794",
+     "duration_sec": 2869,
+     "air_date": "2026-12-16"
+    },
+    {
+     "number": 4,
+     "id": "49924093665820",
+     "title": "الأخيرة",
+     "description": null,
+     "thumbnail": "https://shahid.mbc.net/mediaObject/efbbe4f8-de1f-4ea1-b20e-2dd2e89f8517?height=360&width=640&croppingPoint=mc&version=1",
+     "url": "https://shahid.mbc.net/ar/player/episodes/Selling-Superman-الموسم-1-الحلقة-4/id-49924093665820",
+     "duration_sec": 4113,
+     "air_date": "2026-12-16"
+    }
+   ]
   }
  ],
  "cast": [],
@@ -37,5 +77,5 @@
   }
  ],
  "source": "shahid-api",
- "fetched_at": "2026-12-16T14:15:13+00:00"
+ "fetched_at": "2026-12-17T21:52:12+00:00"
 }
