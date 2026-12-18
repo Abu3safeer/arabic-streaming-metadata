@@ -471,7 +471,7 @@ Each section lists the id format, the link format, quirks and how completely fie
 - A series or movie can be reached through many Prime ids (season pages, episode pages, ASIN/GTI forms). Each show is stored once, under the first id that resolved to it: series are keyed by the id of their first season, movies by (title.ar, poster). Other ids are recorded as unavailable in state/AMZN.json and have no file.
 - title.ar and description.ar hold the Arabic-storefront text, which is often in English (title.ar is Latin-script for most titles). title.en and description.en are always null.
 - Series title is the parent show title with a trailing ' - الموسم N' removed.
-- poster is the portrait packshot for movies; series packshots are 4:3 key art. backdrop is the landscape heroshot.
+- poster is the portrait packshot for movies; series packshots are 4:3 key art, cropped to a 2:3 portrait (600x900) with Amazon's own image CDN suffix `._UR600,900_`. backdrop is the landscape heroshot.
 - Episode air_date is Arabic date text, e.g. '4 سبتمبر 1997', not ISO.
 - Saudi availability: a `primevideo-page` record was checked on the Prime page from a Saudi IP (titles marked 'هذا الفيديو غير متاح حاليًا' are unavailable, no file). On GitHub Actions Prime Video answers with US availability, so there the source runs in remote mode: Saudi availability comes from JustWatch's public API for country SA (package `prv`, flatrate + free, about 1,770 titles) and the Arabic text from the same public Prime page (`/-/ar/` sets the language). Those records have source `primevideo-page+justwatch-sa`.
 - Remote mode never changes or removes `primevideo-page` records and does no discovery from US pages; a `primevideo-page+justwatch-sa` record becomes unavailable when JustWatch SA drops it. Rent/buy-only titles and titles JustWatch does not list are found only by a run from a Saudi IP. Episode lists of justwatch-sa series are the ones the US page shows.
@@ -491,7 +491,7 @@ Each section lists the id format, the link format, quirks and how completely fie
 - id = 'show-' or 'movie-' + the Apple umc.cmc id; the URL ends with the umc.cmc id.
 - Covers the Apple catalog; IT (iTunes) is not scraped separately.
 - Most of the listed catalog is marked unavailable (titles not offered on the Saudi storefront), so saved titles are far fewer than catalog entries.
-- poster 600x900 (portrait), backdrop 1920x1080.
+- poster 600x900 (portrait) via Apple's `sr` crop suffix (or the `contentImageTall` art when present); backdrop 1920x1080.
 - Catalog is still being backfilled.
 
 ### ARBY — Alarabyplus
@@ -599,13 +599,13 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - **Link format:** `https://noorplay.com/ar/show/<id>/<slug>`.
 - **Source value:** `page-jsonld/og`. **Last run:** 2026-12-15T13:18:57+00:00, runner `local`, queue left 0.
 - **State statuses:** ok 200.
-- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 82%, year 0%, genres 0%, cast 0%, crew 0%. `poster == backdrop`: 0%. No image at all: 0.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 82%, backdrop 100%, year 0%, genres 0%, cast 0%, crew 0%. `poster == backdrop`: 0%. No image at all: 0.
 - **Series with episode list:** 167 of 167 (100%); 204 seasons, 4666 episodes.
 - **Episodes filled:** number 100%, id 100%, title 100%, description 57%, thumbnail 100%, url 100%, duration_sec 100%, air_date 0%.
 - type: `series` when the page lists episodes, otherwise `movie`.
 - title.ar is the show name from the page heading (`<h1>`, without the suffix ' - جميع المواسم').
 - Seasons come from the page's season list (promo/trailer seasons skipped); all episodes of each season are read through the page's own "load more" endpoint. Season `id` is Noor Play's season id and `title` its label (e.g. 'الموسم 1'). Episodes have id, title ('حلقة N'), synopsis when given, thumbnail, url (`https://noorplay.com/ar/video/<id>/<slug>`) and duration.
-- poster is the portrait show card found on harvested listing pages; backdrop is the landscape image (null when none).
+- poster is the portrait show card found on harvested listing pages; otherwise null (never the landscape image). backdrop is the landscape image.
 - year, genres, cast and crew are never filled.
 
 ### ORBIT — Orbit Now

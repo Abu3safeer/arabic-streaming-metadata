@@ -10,9 +10,16 @@ P = {"caller": "web", "sf": "143479", "v": "82", "pfm": "web", "locale": "ar-SA"
      "utsk": "6e3013c6d6fae3c2::::::235656c069bb0efb"}
 
 
-def img(i, w=600, h=900):
+def img(i, w=600, h=900, portrait=False):
     u = (i or {}).get("url")
-    return u.replace("{w}", str(w)).replace("{h}", str(h)).replace("{c}", "").replace("{f}", "jpg") if u else None
+    if not u:
+        return None
+    u = u.replace("{w}", str(w)).replace("{h}", str(h)).replace("{c}", "").replace("{f}", "jpg")
+    if portrait:
+        # Apple's CDN suffix "sr" scales/crops the image to the requested portrait size; without it a 16:9
+        # source template stays landscape (600x338) even when the URL path says 600x900.
+        u = re.sub(r"(/\d+x\d+)[a-z]*\.(jpg|png|webp)$", r"\1sr.\2", u)
+    return u
 
 
 class Source:
@@ -49,7 +56,8 @@ class Source:
                       type="series" if kind == "show" else "movie")
         t["title"]["ar"], t["description"]["ar"] = c.get("title"), c.get("description")
         im = c.get("images") or {}
-        t["poster"] = img(im.get("coverArt") or im.get("coverArt16X9") or im.get("contentImage"))
+        t["poster"] = img(im.get("coverArt") or im.get("contentImageTall") or im.get("contentImage")
+                          or im.get("coverArt16X9"), 600, 900, portrait=True)
         t["backdrop"] = img(im.get("contentImage") or im.get("previewFrame"), 1920, 1080)
         t["genres"] = [g.get("name") for g in c.get("genres") or [] if g.get("name")]
         try:

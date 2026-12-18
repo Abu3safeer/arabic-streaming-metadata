@@ -266,7 +266,12 @@ class Source:
         t["title"]["ar"] = re.sub(r"\s*[-–]\s*الموسم\s*\S+$", "", name) if is_series else name
         t["description"]["ar"] = hd.get("synopsis")
         im = hd.get("images") or {}
-        t["poster"] = im.get("packshot") or im.get("covershot")  # packshot = portrait key art
+        po = im.get("packshot") or im.get("covershot")
+        if po and is_series and "." in po.rsplit("/", 1)[-1]:
+            # Prime Video's series packshot is 4:3 landscape; Amazon's image CDN crops it to a 2:3 portrait
+            base, ext = po.rsplit(".", 1)
+            po = base + "._UR600,900_." + ext
+        t["poster"] = po
         t["backdrop"] = im.get("heroshot") or im.get("covershot")
         t["year"] = hd.get("releaseYear")
         t["genres"] = [g.get("text") if isinstance(g, dict) else g for g in hd.get("genres") or []]

@@ -602,6 +602,9 @@ def _np_portrait(t, page, src=None):
         p = _np_load().get(t["id"])
     if p:
         t["backdrop"], t["poster"] = t["poster"] or t["backdrop"], p
+    else:
+        # no portrait card found: keep the page image as backdrop only, never as a landscape poster
+        t["backdrop"], t["poster"] = t["backdrop"] or t["poster"], None
 
 
 POST = {"TOD": _tod_portrait, "YANGO": _yango_portrait, "STARZ": _starz_portrait, "WCHT": _wcht_portrait,

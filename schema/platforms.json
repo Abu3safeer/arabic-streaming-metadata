@@ -23,7 +23,7 @@
    "notes": [
     "A series or movie can be reached through many Prime ids (season pages, episode pages, ASIN/GTI forms). Each show is stored once, under the first id that resolved to it: series are keyed by the id of their first season, movies by (title.ar, poster). Other ids are recorded as unavailable in state/AMZN.json and have no file.",
     "Series title is the parent show title with a trailing ' - الموسم N' removed.",
-    "poster is the portrait packshot for movies; series packshots are 4:3 key art. backdrop is the landscape heroshot.",
+    "poster is the portrait packshot for movies; series packshots are 4:3 key art cropped to 600x900 portrait with Amazon's image CDN suffix ._UR600,900_. backdrop is the landscape heroshot.",
     "Episode air_date is Arabic date text, e.g. '4 سبتمبر 1997', not ISO.",
     "Saudi catalog only, checked two ways. source 'primevideo-page': fetched from a Saudi IP (page territory SA); titles Prime Video marks 'هذا الفيديو غير متاح حاليًا' in Saudi Arabia are recorded unavailable and have no file. source 'primevideo-page+justwatch-sa': fetched by GitHub Actions (US runner); the Arabic text comes from the same public Prime page (the /-/ar/ path sets the language), but Saudi availability comes from JustWatch's public catalog API for country SA (package prv: Prime Video flatrate + free, about 1,770 titles), because Prime Video gives a US runner US availability.",
     "title.ar and description.ar are what Prime Video Saudi serves. Arabic text exists only where Amazon localized the title; many SA titles are still English (Amazon publishes no Arabic text for them; ?language=ar_AE, Accept-Language and cookies do not change it). title.en and description.en are always null.",
@@ -59,7 +59,7 @@
     "id = 'show-' or 'movie-' + the Apple umc.cmc id; the URL ends with the umc.cmc id.",
     "Covers the Apple catalog; IT (iTunes) is not scraped separately.",
     "Most of the listed catalog is marked unavailable (titles not offered on the Saudi storefront), so saved titles are far fewer than catalog entries.",
-    "poster 600x900 (portrait), backdrop 1920x1080.",
+    "poster 600x900 (portrait) using Apple's sr crop suffix (or contentImageTall when present), backdrop 1920x1080.",
     "Catalog is still being backfilled."
    ]
   },
@@ -240,7 +240,7 @@
     "type series when the page lists episodes, else movie.",
     "title.ar is the page <h1> show name.",
     "Seasons from the page's season list (promo seasons skipped); all episodes via the page's own load-more endpoint; episode url https://noorplay.com/ar/video/<id>/<slug>.",
-    "poster is the portrait show card found on harvested listing pages; backdrop is the landscape image (null when none)."
+    "poster is the portrait show card found on harvested listing pages; otherwise null (never the landscape image). backdrop is the landscape image."
    ]
   },
   {

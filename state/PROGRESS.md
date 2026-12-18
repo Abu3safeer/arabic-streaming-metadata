@@ -176,3 +176,15 @@ STC follow-up (user t172u/t173u: find another route, stc tv's own sources only):
 - `sources/nf.py`: added `_boxshot(tid)` (uses the existing `NetflixClient.graphql`); when a title id is not in `state/NF.boxshots.json`, the poster comes from `Boxshot600`; titles with no boxshot in Netflix's catalogue are cached as `""` (empty marker) so they are not queried again. `_harvest` and `harvest_nf_boxshots.py` can replace empty markers if a real boxshot is found later.
 - Backfill of all 5,381 NF titles with `poster: null`: 2,556 new portrait boxshots recovered; 2,825 titles confirmed to have no boxshot in Netflix's catalogue (`""` marker). NF data now: 9,646 portrait posters (was 7,090), 2,825 `null` (was 5,381), no-image 1,360 (was 1,377).
 - Rebuilt NF index, site feed, and updated README/schema/platforms.json notes.
+
+## Landscape poster audit + fixes (2026-12-18)
+- Sampled 12+ posters per platform by actual image dimensions (Range download + PIL) after the user noticed landscape posters on the live site:
+  - AMZN: 2,496 of 2,527 series posters were 4:3 landscape packshots (2560x1920 / 1600x1200); 12 were portrait; 19 timed out.
+  - APTV: 2,820 titles had `600x900.jpg` URLs without Apple's `sr` crop suffix and actually returned 600x338 landscape; 3,171 had `600x900sr.jpg` portrait.
+  - NP: 35 posters were 1920x1080 landscape (fallback to the page's og:image when state/NP.portraits.json had no portrait); 165 portrait.
+  - Other sampled platforms (AMZN movies, ARBY, DP, DSNP, HP, MRYA, NF, ORBIT, OSN, OULA, SHA, SHAHID, STARZ, STC, TOD, VIU, WCHT, YANGO) were portrait.
+- Fixes:
+  - `sources/amzn.py`: series packshots get Amazon CDN suffix `._UR600,900_` (600x900 portrait crop). Applied to all 2,527 series posters (jpg + png).
+  - `sources/aptv.py`: poster uses `coverArt` or `contentImageTall` or `contentImage`/`coverArt16X9` with Apple's `sr` crop suffix (600x900 portrait). Applied to 2,822 titles; 904 used contentImageTall, 1,918 used sr crop of contentImage.
+  - `sources/generic.py` (`_np_portrait`): when no portrait card is in state, set poster null and keep the page image as backdrop. Applied to 35 NP titles (now 165 portrait, 35 null, 100% backdrop).
+- Rebuilt indexes for AMZN, APTV, NP; updated README/platforms.json notes.
