@@ -89,6 +89,46 @@ class Source:
             return None
         return None
 
+    def _enus_portrait(self, url, title):
+        """Some titles have no portrait id on the ar-sa page (twitter:image .../undefined). Disney+ may still publish
+        portrait card artwork for the same entity on its en-us page (e.g. the 2:3 'top ranked' row). Return that image
+        id only when a portrait Image node (height > width) carries the same title; otherwise None."""
+        if not title:
+            return None
+        try:
+            r = self.http.get(url.replace("/ar-sa/", "/en-us/"), tries=2)
+            m = re.search(r'id="__NEXT_DATA__"[^>]*>(.*?)<\/script>', r.text, re.S) if r.status_code == 200 else None
+            if not m:
+                return None
+            doc = json.loads(m.group(1)).get("props", {}).get("pageProps", {}).get("stitchDocument") or {}
+        except TransientError:
+            raise
+        except Exception:  # noqa: BLE001
+            return None
+        want = re.sub(r"\s+", " ", str(title)).strip().casefold()
+        found = None
+
+        def walk(o):
+            nonlocal found
+            if found or not isinstance(o, (dict, list)):
+                return
+            if isinstance(o, dict):
+                if o.get("_type") == "Image" and o.get("_id"):
+                    alt = re.sub(r"\s+", " ", str(o.get("alt") or "")).strip().casefold()
+                    im = o.get("defaultImage") or {}
+                    w, h = im.get("width") or 0, im.get("height") or 0
+                    if alt == want and h > w * 1.1 and re.fullmatch(r"[0-9a-f-]{36}", str(o.get("_id"))):
+                        found = o["_id"]
+                        return
+                for v in o.values():
+                    walk(v)
+            else:
+                for v in o:
+                    walk(v)
+
+        walk(doc)
+        return found
+
     def fetch_title(self, tid, url):
         r = self.http.get(url)
         if r.status_code in (404, 410):
@@ -121,10 +161,10 @@ class Source:
         if pid:
             t["poster"] = IMG_P % pid.group(1)
         else:
-            # Disney+ publishes no poster id for these titles; use its own ripcut 2:3 crop of the hero artwork
-            bgid = bg.get("imageId") or bg.get("ripcutId")
-            t["poster"] = ("https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/%s/compose"
-                           "?aspectRatio=0.67&format=jpeg&width=600" % bgid) if bgid else None
+            # no portrait id on the ar-sa page: use a genuine portrait card from the en-us page when Disney+ has one,
+            # otherwise null (never a crop of the landscape background artwork; backdrop keeps the landscape image)
+            ppid = self._enus_portrait(url, t["title"]["en"] or t["title"]["ar"])
+            t["poster"] = IMG_P % ppid if ppid else None
         t["genres"] = md.get("genres") or ld.get("genre") or []
         yr = re.search(r"(19|20)\d\d", md.get("release") or str(ld.get("datePublished") or ""))
         t["year"] = int(yr.group(0)) if yr else None

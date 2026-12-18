@@ -195,3 +195,16 @@ STC follow-up (user t172u/t173u: find another route, stc tv's own sources only):
 - NP (35 titles without a harvested portrait card): poster is now a 600x900 crop of the page image via Mangomolo CDN (`?width=600&height=900`). NP now 200 portrait, 0 null.
 - YANGO (10 titles with `posters.vertical: null`): poster is now a 400x600 avatars-CDN portrait crop of the landscape image. YANGO now 2,068 portrait, 0 null.
 - Remaining null posters: OSN 59, OULA 49, MRYA 45, VIU 9, NF 2,825 (Netflix confirms no boxshot in its catalogue).
+
+## Per-platform poster verification (10 dedicated agents, 2026-12-18)
+- AMZN: all 2,527 series had 4:3 packshots cropped with `._UR600,900_` (bad center crops). Source now uses Prime Video's own `poster2x3` art from storefront rows (19 titles), portrait packshots only when original is portrait (12), otherwise null (2,496). Movies unchanged. SCHEMA 5.
+- APTV: UTS v102 exposes Apple's real 2:3 `posterArt` (`CA.TVA23C01`); 5,732 titles now use it, 120 use tall `nr`, 96 use square `sr`, 45 have no genuine portrait -> null (98 null incl. 53 no images). Removed 16:9 `sr` crops.
+- DSNP: the 33 background-crop posters were invalid; only The Polar Express has a real portrait on en-us; 32 set to null. Source adds en-us portrait lookup; no background crops. 3,025 portrait, 32 null.
+- NP: /ar/blocks harvest added to source; 9 official portrait cards recovered; 26 crop-fallback posters set to null (no genuine portrait on Noor Play). 174 portrait, 26 null.
+- YANGO: 2,058 vertical posters valid; 10 titles had a crop of the shared Yango Play default image -> poster null, backdrop replaced with the title's own horizontal cover (816x459). Source `_yango_portrait` updated.
+- OSN: 54 more true portraits recovered (hash names, jpeg/png, season/artwork code matching); 2,229 portrait, 5 null.
+- NF: 21 GRAY_BOX placeholder posters removed (poster null); 22 placeholder entries and 2,825 negative markers removed from boxshots; `_real_boxshot` rejects placeholders/wrong videoId and no negative caching. 9,625 portrait, 2,846 null.
+- OULA: 381 season-cover portrait added; 404 portrait, 48 null. `_faulio.py` now checks v1.1 season covers for missing posters.
+- MRYA: fixed platform wrong-work data: 1507 poster null, 4905 backdrop null, 4214 refreshed URLs, 557 real landscape backdrop; 1,488 portrait, 46 null. `_faulio.py` backdrop fix + `postfix.py` MRYA guard.
+- VIU: 305 posters verified valid, 9 null; no changes.
+- Remaining null total: 5,617 titles across all 20 platforms (NF 2,846, AMZN 2,497, APTV 98, OULA 48, MRYA 46, DSNP 32, NP 26, YANGO 10, VIU 9, OSN 5).

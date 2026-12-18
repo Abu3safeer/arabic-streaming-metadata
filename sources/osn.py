@@ -20,19 +20,28 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PORTRAITS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "state", "OSN.portraits.json")
 # the site rejects default library/browser-impersonating clients with 406 but serves clients that identify themselves
 BOT_UA = "ArabicStreamingMetadataBot/1.0 (+https://github.com/Abu3safeer/arabic-streaming-metadata)"
-PORTRAIT_RX = re.compile(r"https://osn-artwork\.anghcdn\.co/(portrait_[a-z]+_[A-Z0-9-]+/([A-Za-z0-9-]+)_[A-Za-z0-9]+\.(?:jpg|png))")
+# code-named portrait files (9160_PP.jpg, MV014698_PTTOL.jpg) and hash-named ones
+# (portrait_ttob_SR9883/<hex>, optional extension), whose key is their folder token
+PORTRAIT_RX = re.compile(r"https://osn-artwork\.anghcdn\.co/(portrait_[a-z]+_([A-Z0-9-]+)/(?:([A-Za-z0-9-]+)_[A-Za-z0-9]+\.(?:jpe?g|png)|[0-9a-f]{20,}(?:\.(?:jpe?g|png))?))", re.I)
 CODE_RX = re.compile(r"/([A-Za-z0-9-]+)_[^/_]*$")
+FOLDER_RX = re.compile(r"/landscape_[a-z]+_([A-Z0-9-]+)/", re.I)
+
+
+def _portrait_folder(img):
+    """Artwork folder of a landscape URL (PR703146-PRW-MV018219 -> PR703146)."""
+    m = FOLDER_RX.search(img or "")
+    return m.group(1).split("-")[0] if m else None
 
 
 def _portrait_candidates(backdrop):
     """Portrait artwork URLs derived from the landscape artwork URL's CDN naming scheme."""
-    m = re.search(r"/landscape_[a-z]+_([A-Z0-9]+)/([^/?#]+)$", backdrop or "")
+    m = re.search(r"/landscape_[a-z]+_([A-Z0-9-]+)/([^/?#]+)$", backdrop or "")
     if not m:
         return []
-    pr, fn = m.group(1), m.group(2)
+    pr, fn = m.group(1).split("-")[0], m.group(2)
     stem, ext = os.path.splitext(fn)
     ext = ext.lstrip(".") or "jpg"
-    exts = list(dict.fromkeys([ext, "jpeg", "jpg", "png"]))
+    exts = list(dict.fromkeys([ext, "jpeg", "JPEG", "jpg", "png"]))
     out = []
     mm = re.match(r"^(.*?)_(LC|lc)(\d*)$", stem)
     if mm:
@@ -42,7 +51,7 @@ def _portrait_candidates(backdrop):
             bases.append(base[3:])
         for b in bases:
             for pref in ("portrait_tt", "portrait_ttol"):
-                for tag in ("PTT", "PP", "P", "pp", "ptt"):
+                for tag in ("PTT", "PTTOL", "PP", "PPOL", "P", "pp", "ptt", "pttol", "ppol"):
                     for d in ([digits, ""] if digits else [""]):
                         for e in exts:
                             out.append("https://osn-artwork.anghcdn.co/%s_%s/%s_%s%s.%s" % (pref, pr, b, tag, d, e))
@@ -51,7 +60,7 @@ def _portrait_candidates(backdrop):
     if mm:
         base, digits = mm.group(1), mm.group(2)
         for pref in ("portrait_ttol", "portrait_tt"):
-            for tag in ("PPOL", "PP", "PTT"):
+            for tag in ("PPOL", "PTTOL", "PP", "PTT", "P", "POL", "pp", "ptt", "ppol", "pttol"):
                 for d in ([digits, ""] if digits else [""]):
                     for e in exts:
                         out.append("https://osn-artwork.anghcdn.co/%s_%s/%s_%s%s.%s" % (pref, pr, base, tag, d, e))
@@ -148,9 +157,11 @@ class Source:
                 self.dirty = 0
 
     def _harvest_text(self, text):
-        found = {c: "https://osn-artwork.anghcdn.co/" + p for p, c in PORTRAIT_RX.findall(text)}
+        found = {}
+        for p, folder, code in PORTRAIT_RX.findall(text):
+            found.setdefault(code or folder, "https://osn-artwork.anghcdn.co/" + p)
         with self.lock:
-            new = {k: v for k, v in found.items() if not self.portraits.get(k)}
+            new = {k: v for k, v in found.items() if k and not self.portraits.get(k)}
             self.portraits.update(new)
             self.dirty += len(new)
         if self.dirty > 200:
@@ -160,6 +171,30 @@ class Source:
         """Portrait artwork for this title: known state entry, else a candidate URL verified on the CDN."""
         code = CODE_RX.search(img or "")
         key = code.group(1) if code else None
+        folder = _portrait_folder(img)
+        keys = []
+        if key:
+            keys.append(key)
+            if key.startswith("BX-"):
+                keys.append(key[3:])
+        if folder:
+            keys.append(folder)
+            if key and folder[:2] in ("SR", "SN"):
+                keys.extend([p + key for p in ("SR", "SN")])
+        for k in dict.fromkeys(keys):
+            v = self.portraits.get(k)
+            if v:
+                return v
+        if folder:  # hashed landscape filename or portrait stored under another artwork code: same folder
+            pat = re.compile(r"/portrait_[a-z]+_%s/" % re.escape(folder))
+            with self.lock:
+                known = next((v for v in self.portraits.values() if v and pat.search(v)), None)
+            if known:
+                if key and not self.portraits.get(key):
+                    with self.lock:
+                        self.portraits[key] = known
+                        self.dirty += 1
+                return known
         if key and key in self.portraits:
             return self.portraits.get(key) or None
         for u in _portrait_candidates(img):
@@ -175,9 +210,10 @@ class Source:
             except Exception:  # noqa: BLE001
                 continue
             if ok:
-                if key:
+                store = key or folder
+                if store:
                     with self.lock:
-                        self.portraits[key] = u
+                        self.portraits[store] = u
                         self.dirty += 1
                 return u
         if key:

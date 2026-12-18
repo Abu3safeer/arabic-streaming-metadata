@@ -18,7 +18,7 @@ import threading
 
 import requests
 
-from core import Http, TransientError, new_title, episode, finalize
+from core import Http, TransientError, UA, new_title, episode, finalize
 
 BASE = "https://www.primevideo.com"
 PREFIX = "/-/ar/region/eu"
@@ -105,14 +105,53 @@ def _hydration(page):
     return d.get("init", {}).get("preparations", {}).get("body") or d
 
 
+def _img_dims(data):
+    """(width, height) from a JPEG/PNG header, or None when the bytes are not an image we can read."""
+    try:
+        if data[:8] == b"\x89PNG\r\n\x1a\n":
+            return int.from_bytes(data[16:20], "big"), int.from_bytes(data[20:24], "big")
+        if data[:2] == b"\xff\xd8":
+            i = 2
+            while i + 9 < len(data):
+                if data[i] != 0xFF:
+                    i += 1
+                    continue
+                m = data[i + 1]
+                if m in (0xC0, 0xC1, 0xC2, 0xC3, 0xC5, 0xC6, 0xC7, 0xC9, 0xCA, 0xCB, 0xCD, 0xCE, 0xCF):
+                    return int.from_bytes(data[i + 7:i + 9], "big"), int.from_bytes(data[i + 5:i + 7], "big")
+                if m in (0xD8, 0xD9) or 0xD0 <= m <= 0xD7:
+                    i += 2
+                    continue
+                ln = int.from_bytes(data[i + 2:i + 4], "big")
+                if ln < 2:
+                    break
+                i += 2 + ln
+    except (IndexError, ValueError):
+        pass
+    return None
+
+
+def _image_base(url):
+    """The Amazon CDN image URL without any size/crop modifier (e.g. '...jpg' or '..._UR600,900_.jpg' -> '...')."""
+    base, ext = url.rsplit(".", 1)
+    return re.sub(r"\._[^.]*$", "", base), ext
+
+
+def _scaled(url, width=600):
+    """Amazon CDN resize that keeps the artwork's aspect ratio (no crop): _SX600_ on a 2:3 poster gives 600x900."""
+    base, ext = _image_base(url)
+    return "%s._SX%d_.%s" % (base, width, ext)
+
+
 class Source:
     code, name = "AMZN", "Amazon Prime Video"
-    SCHEMA = 4  # 4: SA availability check, region-free links, discovery only from SA-available titles
+    SCHEMA = 5  # 5: genuine portrait artwork only (Prime poster2x3 / portrait packshot), otherwise poster null
+    P2X3_PAGES = ("/storefront/tv", "/storefront/movie", "/storefront", "/storefront/kids")
 
     def __init__(self):
         self.http = Http(min_interval=0.8)
         self.known, self.queue, self.lock = set(), [], threading.Lock()
-        self._terr, self._jw = None, None
+        self._terr, self._jw, self._p2x3, self._p2x3_lock = None, None, None, threading.Lock()
 
     @property
     def territory(self):
@@ -136,6 +175,39 @@ class Source:
             if self._jw is None:
                 self._jw = jw_sa_ids()
             return self._jw
+
+    def poster2x3(self):
+        """Prime Video's own portrait posters (images.poster2x3, 2:3 artwork uploaded to Amazon's CDN), keyed by the
+        title/season GTI. Only the storefront's portrait rows (e.g. 'Amazon Originals & Exclusives') publish them; the
+        detail page has only the 4:3 packshot and 16:9 covershot/heroshot. Empty dict when none of those rows is served."""
+        with self._p2x3_lock:
+            if self._p2x3 is None:
+                out = {}
+                for p in self.P2X3_PAGES:
+                    try:
+                        b = _hydration(self.http.text(BASE + PREFIX + p))
+                    except Exception:  # noqa: BLE001
+                        continue
+                    for c in (b or {}).get("containers") or []:
+                        for e in c.get("entities") or []:
+                            u = ((e.get("images") or {}).get("poster2x3") or {}).get("url")
+                            if u and e.get("titleID"):
+                                out[e["titleID"]] = u
+                self._p2x3 = out
+            return self._p2x3
+
+    def _portrait(self, url):
+        """True when the original packshot is portrait artwork (3:4 etc.). Prime's _SX modifier keeps the aspect ratio,
+        so a tiny rendition is enough to read its dimensions without downloading the full image."""
+        if not url or "." not in url.rsplit("/", 1)[-1]:
+            return False
+        base, ext = _image_base(url)
+        try:
+            r = requests.get("%s._SX48_.%s" % (base, ext), timeout=20, headers={"User-Agent": UA})
+            dim = _img_dims(r.content) if r.status_code == 200 else None
+        except requests.RequestException:
+            dim = None
+        return bool(dim and dim[0] < dim[1])
 
     def _claim(self, key, tid):
         """Prime reaches one show/movie through many ids (season pages, episode pages, ASIN and GTI forms).
@@ -267,11 +339,6 @@ class Source:
         t["description"]["ar"] = hd.get("synopsis")
         im = hd.get("images") or {}
         po = im.get("packshot") or im.get("covershot")
-        if po and is_series and "." in po.rsplit("/", 1)[-1]:
-            # Prime Video's series packshot is 4:3 landscape; Amazon's image CDN crops it to a 2:3 portrait
-            base, ext = po.rsplit(".", 1)
-            po = base + "._UR600,900_." + ext
-        t["poster"] = po
         t["backdrop"] = im.get("heroshot") or im.get("covershot")
         t["year"] = hd.get("releaseYear")
         t["genres"] = [g.get("text") if isinstance(g, dict) else g for g in hd.get("genres") or []]
@@ -302,6 +369,21 @@ class Source:
                                        air_date=e.get("releaseDate")))
                 t["seasons"].append({"number": s.get("sequenceNumber"), "id": s.get("seasonId"),
                                      "title": s.get("displayName"), "episodes": eps})
+        if is_series:
+            # Series detail pages only publish a 4:3 packshot (cropping it to 2:3 cuts off titles/faces, and it is not a
+            # real portrait poster). Use Prime's own 2:3 artwork (images.poster2x3 from the storefront portrait rows,
+            # matched through the show's/season's GTI) or a packshot that is itself portrait; otherwise poster is null.
+            poster = None
+            p2 = self.poster2x3()
+            for g in [gti] + [s.get("id") for s in t["seasons"]]:
+                if g and g in p2:
+                    poster = _scaled(p2[g])
+                    break
+            if not poster and self._portrait(po):
+                poster = _scaled(po)
+            t["poster"] = poster
+        else:
+            t["poster"] = po  # Prime's movie packshot is already portrait artwork (3:4)
         first = t["seasons"][0]["id"] if t["seasons"] else None
         key = ("s|%s" % first) if first else ("m|%s|%s" % (t["title"]["ar"], t["poster"]))
         if not self._claim(key, tid):

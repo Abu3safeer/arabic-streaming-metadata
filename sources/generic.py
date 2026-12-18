@@ -200,15 +200,19 @@ def _yango_details(t, page):
 
 
 def _yango_portrait(t, page, src=None):
-    """Yango publishes the vertical poster as an avatars base URL; the landscape one stays as backdrop."""
+    """Yango publishes the vertical poster as an avatars base URL; the landscape one stays as backdrop.
+    Without a vertical poster poster stays null; the page state's horizontal cover is the title's own
+    landscape artwork (og:image is the generic Yango Play share image in that case)."""
     m = re.search(r'"posters":\{"vertical":\{"avatarsUrl":"(?:https?:)?(//[^"]+)"', page)
     if m:
         t["backdrop"], t["poster"] = t["poster"], "https:" + m.group(1) + "/600x900"
     else:
-        # no vertical poster on the page: use the avatars CDN's 400x600 portrait crop of the landscape image
-        land = _https(t["backdrop"] or t["poster"])
-        t["backdrop"] = land
-        t["poster"] = (re.sub(r"/\d+x\d+$", "", land) + "/400x600") if land else None
+        t["poster"] = None
+        h = re.search(r'"covers":\{"horizontal":\{"avatarsUrl":"(?:https?:)?(//[^"]+)"', page)
+        if h:
+            t["backdrop"] = "https:" + h.group(1) + "/816x459"
+        else:
+            t["backdrop"] = _https(t["backdrop"] or t["poster"])
     t["poster"], t["backdrop"] = _https(t["poster"]), _https(t["backdrop"])
     _yango_details(t, page)
     # all titles live under /movies/film/<id>; the page's Apollo state says what it is
@@ -565,6 +569,30 @@ def _np_episodes(t, page, src=None):
         t["type"] = "movie"
 
 
+NP_BLOCKS_URL = "https://noorplay.com/ar/blocks"
+NP_BLOCKS_GENRES = (0, 371, 372, 373, 381)
+
+
+def _np_harvest_blocks(http):
+    """The home/genre pages load their remaining rows (some carry shows' portrait cards) from /ar/blocks."""
+    for gid in NP_BLOCKS_GENRES:
+        for pg in range(1, 30):
+            try:
+                r = http.get(NP_BLOCKS_URL, params={"genre_id": gid, "block_page": pg, "kids_mode": ""},
+                             headers={"X-Requested-With": "XMLHttpRequest", "Accept": "application/json"})
+                if r.status_code != 200:
+                    break
+                d = r.json()
+            except Exception:  # noqa: BLE001
+                break
+            h = d.get("html") or ""
+            if not h:
+                break
+            np_harvest(h)
+            if not d.get("load_more"):
+                break
+
+
 NP_SECTIONS = {"مسلسلات", "أفلام", "أطفال", "عروض تلفزيونية"}
 NP_ORIGINS = {"عربي", "تركي", "اردو", "انجليزي", "روسي", "كازاخي", "كوري", "هندي", "الماني", "صيني", "أجنبي",
               "فرنسي", "إسباني", "ياباني", "امريكي", "أمريكي", "إيراني", "إيطالي"}
@@ -605,10 +633,8 @@ def _np_portrait(t, page, src=None):
     if p:
         t["backdrop"], t["poster"] = t["poster"] or t["backdrop"], p
     else:
-        # no portrait card found: keep the page image as backdrop and ask the image CDN for a 600x900 crop
-        land = t["backdrop"] or t["poster"]
-        t["backdrop"] = land
-        t["poster"] = (land + ("&" if "?" in land else "?") + "width=600&height=900") if land else None
+        # no genuine portrait card on Noor Play: keep the page image as backdrop only, never as poster
+        t["backdrop"], t["poster"] = t["backdrop"] or t["poster"], None
 
 
 POST = {"TOD": _tod_portrait, "YANGO": _yango_portrait, "STARZ": _starz_portrait, "WCHT": _wcht_portrait,
@@ -639,6 +665,8 @@ class GenericSource:
                     np_harvest(r.text)
             except Exception:  # noqa: BLE001
                 pass
+        if self.code == "NP":
+            _np_harvest_blocks(harvest)
         seen, rx = set(), re.compile(self.cfg["re"])
         for sm in self.cfg["sitemaps"]:
             for u in sitemap_urls(self.http, sm):

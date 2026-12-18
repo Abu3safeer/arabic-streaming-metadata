@@ -146,9 +146,30 @@ class FaulioSource:
         de = (pe.get("description") or "").strip() or None
         t["title"]["en"] = te if te and te != (po.get("title") or "").strip() else None
         t["description"]["en"] = de if de and de != (t["description"]["ar"] or "").strip() else None
+        api11 = self.API.replace("/api/v1", "/api/v1.1")
         t["poster"], t["backdrop"], ambiguous = _covers(po)
         if ambiguous and self._is_portrait(ambiguous):
             t["poster"] = ambiguous
+            if t["backdrop"] == ambiguous:
+                # Maraya sometimes stores the portrait artwork in the `ilandscape` slot (e.g. id 557):
+                # use the dedicated `landscape` slot for the backdrop instead.
+                covers, allimgs = po.get("covers_own") or {}, po.get("allimages") or {}
+                t["backdrop"] = (_img(covers, "landscape", "tvlandscape")
+                                 or _img(allimgs, "landscape", "tvlandscape"))
+        if not t["poster"]:
+            # Some titles (e.g. OULA 381) publish the portrait poster on a season cover in v1.1
+            # (block_seasons[].covers_own.portrait), not at project level.
+            try:
+                r11 = self.http.get("%s/project/%s" % (api11, tid))
+                b11 = {b.get("block_type"): b for b in ((r11.json() or {}).get("blocks") or [])} \
+                    if r11.status_code == 200 else {}
+                for s in (b11.get("block_seasons") or {}).get("seasons") or []:
+                    sp, _, samb = _covers(s)
+                    if sp or (samb and self._is_portrait(samb)):
+                        t["poster"] = sp or samb
+                        break
+            except (TransientError, ValueError):
+                pass
         try:
             import datetime
             t["year"] = datetime.datetime.utcfromtimestamp(int(po["release_date"])).year
@@ -176,7 +197,6 @@ class FaulioSource:
         except Exception:  # noqa: BLE001
             pass
         seasons = po.get("seasons") or [{"id": po.get("id"), "title": None}]
-        api11 = self.API.replace("/api/v1", "/api/v1.1")
         for i, s in enumerate(seasons):
             eps, page = [], 1
             while page <= MAX_PAGES:

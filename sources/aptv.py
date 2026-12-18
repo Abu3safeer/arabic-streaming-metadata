@@ -6,20 +6,41 @@ from core import Http, need_ok, new_title, episode, sitemap_urls, finalize
 
 UTS = "https://tv.apple.com/api/uts/v3/"
 EP_PAGE = 500  # max page size accepted by the episodes endpoint
-P = {"caller": "web", "sf": "143479", "v": "82", "pfm": "web", "locale": "ar-SA", "utscf": "OjAAAAAAAAA~",
+# v102 is the version the current tv.apple.com web app uses: its images.posterArt carries Apple's genuine 2:3
+# cover art (CA.TVA23C01 template) and images.contentImageTall carries the portrait crop suffix ("nr").
+P = {"caller": "web", "sf": "143479", "v": "102", "pfm": "web", "locale": "ar-SA", "utscf": "OjAAAAAAAAA~",
      "utsk": "6e3013c6d6fae3c2::::::235656c069bb0efb"}
 
 
-def img(i, w=600, h=900, portrait=False):
+def img(i, w=600, h=900, crop=None):
     u = (i or {}).get("url")
     if not u:
         return None
     u = u.replace("{w}", str(w)).replace("{h}", str(h)).replace("{c}", "").replace("{f}", "jpg")
-    if portrait:
-        # Apple's CDN suffix "sr" scales/crops the image to the requested portrait size; without it a 16:9
-        # source template stays landscape (600x338) even when the URL path says 600x900.
-        u = re.sub(r"(/\d+x\d+)[a-z]*\.(jpg|png|webp)$", r"\1sr.\2", u)
+    if crop:
+        # Apple's CDN crop suffixes: "sr" scales/crops the source to exactly w x h, "nr" is the portrait
+        # (2:3) crop Apple uses for tall artwork. Only add one when the template does not already carry one.
+        u = re.sub(r"(/\d+x\d+)(\.[a-z0-9]+)$", r"\1%s\2" % crop, u)
     return u
+
+
+def poster_url(im):
+    """Genuine portrait poster only: Apple's 2:3 cover art (posterArt with the CA.TVA23C01 template) when
+    published, else the portrait "tall" artwork (contentImageTall) when it is square/portrait. Never a 2:3
+    crop of the 16:9/4:3 landscape still (contentImage / posterArt with CA.TVA23CF1 is a padded landscape)."""
+    pa = im.get("posterArt") or {}
+    pu, pw, ph = pa.get("url") or "", pa.get("width"), pa.get("height")
+    if "CA.TVA23C01" in pu and isinstance(pw, int) and isinstance(ph, int) and ph > pw:
+        return img(pa, 600, 900)
+    tall = im.get("contentImageTall") or {}
+    tu, tw, th = tall.get("url") or "", tall.get("width"), tall.get("height")
+    if tu and isinstance(tw, int) and isinstance(th, int) and th >= tw and th > 0 and tw <= th * 1.05:
+        # 9:16 tall art already has Apple's portrait crop suffix (e.g. "{w}x{h}nr.{f}"); square cover art
+        # (1400x1400, 2000x2000, ...) needs the CDN "sr" crop to reach 2:3.
+        if re.search(r"/\{w\}x\{h\}[A-Za-z0-9]+\.\{f\}", tu):
+            return img(tall, 600, 900)
+        return img(tall, 600, 900, crop="sr")
+    return None
 
 
 class Source:
@@ -56,8 +77,7 @@ class Source:
                       type="series" if kind == "show" else "movie")
         t["title"]["ar"], t["description"]["ar"] = c.get("title"), c.get("description")
         im = c.get("images") or {}
-        t["poster"] = img(im.get("coverArt") or im.get("contentImageTall") or im.get("contentImage")
-                          or im.get("coverArt16X9"), 600, 900, portrait=True)
+        t["poster"] = poster_url(im)
         t["backdrop"] = img(im.get("contentImage") or im.get("previewFrame"), 1920, 1080)
         t["genres"] = [g.get("name") for g in c.get("genres") or [] if g.get("name")]
         try:

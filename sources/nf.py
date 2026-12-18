@@ -21,10 +21,21 @@ def _unescape(s):
     return re.sub(r"\\x([0-9A-Fa-f]{2})", lambda m: chr(int(m.group(1), 16)), s)
 
 
-PLACEHOLDERS = ("37QsK15PXaizta7bPDhtTdm9IUKiyJvPI0TZ", "cPKQ_PL7t8lKv5ILdrygtmygLL")
+PLACEHOLDERS = ("37QsK15PXaizta7bPDhtTdm9IUKiyJvPI0TZ", "cPKQ_PL7t8lKv5ILdrygtmygLL",
+                "U6_eu_lw5TPOkLCYXBHQsUANDp0")  # last one = Netflix's grey "unavailable" boxshot (status GRAY_BOX)
 # Netflix web app's own title-page persisted query: customThumbnail[0].Boxshot600 is the title's portrait boxshot
 LODP_QID = "eb2fd9da-b94d-40d2-b470-a04c7b93fca7"
 LODP_VERSION = 102
+
+
+def _real_boxshot(b):
+    """True when a GraphQL image object is a genuine resolved boxshot (not the grey placeholder Netflix serves
+    for titles without artwork: status GRAY_BOX / available false / key unavailable)."""
+    if not isinstance(b, dict) or not b.get("url"):
+        return False
+    if b.get("available") is False or b.get("status") not in (None, "RESOLVED") or b.get("key") == "unavailable":
+        return False
+    return not any(p in b["url"] for p in PLACEHOLDERS)
 
 
 class Source:
@@ -49,7 +60,8 @@ class Source:
                 self.dirty = 0
 
     def _harvest(self, page):
-        found = {vid: _unescape(u) for vid, u in BOX_RX.findall(page)}
+        found = {vid: _unescape(u) for vid, u in BOX_RX.findall(page)
+                 if not any(p in _unescape(u) for p in PLACEHOLDERS)}
         with self.lock:
             new = {k: v for k, v in found.items() if not self.boxes.get(k)}
             self.boxes.update(new)
@@ -74,11 +86,20 @@ class Source:
         ct = ((d.get("data") or {}).get("customThumbnail") or [])
         url = None
         if ct and ct[0]:
+            # Never accept a thumbnail that Netflix returned for another videoId (mapping guard).
+            vid = ct[0].get("videoId")
+            if vid is not None and str(vid) != str(tid):
+                return None
             b = ct[0].get("Boxshot600") or {}
-            if b.get("url"):
+            if _real_boxshot(b):
                 url = _unescape(b["url"])
+        if not url:
+            # GraphQL answers for the caller's IP country (videos[0] missing / blank-shell title " " / grey GRAY_BOX
+            # for titles outside that country's catalogue). Never cache a negative marker from such an answer:
+            # return unknown so a fetch from the SA catalogue retries and can still find the real boxshot.
+            return None
         with self.lock:
-            self.boxes[tid] = url or ""  # "" = title has no boxshot in Netflix's catalogue
+            self.boxes[tid] = url  # only genuine RESOLVED boxshots are cached; no "" negative markers
             self.dirty += 1
         if self.dirty > 300:
             self._save()

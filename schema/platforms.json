@@ -23,7 +23,7 @@
    "notes": [
     "A series or movie can be reached through many Prime ids (season pages, episode pages, ASIN/GTI forms). Each show is stored once, under the first id that resolved to it: series are keyed by the id of their first season, movies by (title.ar, poster). Other ids are recorded as unavailable in state/AMZN.json and have no file.",
     "Series title is the parent show title with a trailing ' - الموسم N' removed.",
-    "poster is the portrait packshot for movies; series packshots are 4:3 key art cropped to 600x900 portrait with Amazon's image CDN suffix ._UR600,900_. backdrop is the landscape heroshot.",
+    "poster is the portrait packshot for movies; for series it is Prime Video's own 2:3 poster2x3 art when published, or a portrait packshot when the original is portrait; otherwise null (never a 4:3/landscape crop). backdrop is the landscape heroshot.",
     "Episode air_date is Arabic date text, e.g. '4 سبتمبر 1997', not ISO.",
     "Saudi catalog only, checked two ways. source 'primevideo-page': fetched from a Saudi IP (page territory SA); titles Prime Video marks 'هذا الفيديو غير متاح حاليًا' in Saudi Arabia are recorded unavailable and have no file. source 'primevideo-page+justwatch-sa': fetched by GitHub Actions (US runner); the Arabic text comes from the same public Prime page (the /-/ar/ path sets the language), but Saudi availability comes from JustWatch's public catalog API for country SA (package prv: Prime Video flatrate + free, about 1,770 titles), because Prime Video gives a US runner US availability.",
     "title.ar and description.ar are what Prime Video Saudi serves. Arabic text exists only where Amazon localized the title; many SA titles are still English (Amazon publishes no Arabic text for them; ?language=ar_AE, Accept-Language and cookies do not change it). title.en and description.en are always null.",
@@ -59,7 +59,7 @@
     "id = 'show-' or 'movie-' + the Apple umc.cmc id; the URL ends with the umc.cmc id.",
     "Covers the Apple catalog; IT (iTunes) is not scraped separately.",
     "Most of the listed catalog is marked unavailable (titles not offered on the Saudi storefront), so saved titles are far fewer than catalog entries.",
-    "poster 600x900 (portrait) using Apple's sr crop suffix (or contentImageTall when present), backdrop 1920x1080.",
+    "poster is Apple's own 2:3 posterArt (CA.TVA23C01, 600x900) from UTS v102, or contentImageTall tall art (nr), or a square portrait (sr); null when Apple publishes no genuine portrait art. backdrop 1920x1080.",
     "Catalog is still being backfilled."
    ]
   },
@@ -130,7 +130,7 @@
     "title.ar is the ar-sa page title; title.en is the en-sa page title (often identical to title.ar when Disney keeps the Latin title).",
     "Optional field: content_rating (always filled).",
     "Episodes have no url, duration or air_date.",
-    "poster is the portrait artwork (ripcut image id from twitter:image); when the page publishes no poster id, poster is a 2:3 ripcut crop of the background artwork. backdrop is the landscape image."
+    "poster is the portrait artwork (ripcut image id from twitter:image); when the page publishes no poster id it checks the en-us page for a genuine portrait image and otherwise keeps poster null. backdrop is the landscape image."
    ]
   },
   {
@@ -188,7 +188,7 @@
     "Optional field: channels.",
     "Seasons carry episodes_count.",
     "Long daily shows are capped at 300 episodes per season by the scraper.",
-    "poster is the portrait artwork when the API publishes one distinct from the landscape image; otherwise null (never the landscape image). backdrop is the landscape image.",
+    "poster is the portrait artwork when the API publishes one distinct from the landscape image (or on a season cover in v1.1); otherwise null (never the landscape image). backdrop is the landscape image. Platform data errors on MRYA ids 1507/4905 are nulled in postfix.",
     "Marked geo-blocked in the workflow (needs SA_PROXY on Actions).",
     "Ids are numeric strings of 1-4 digits; MRYA and OULA ids are independent namespaces."
    ]
@@ -213,7 +213,7 @@
    "notes": [
     "Episode url is https://www.netflix.com/watch/<episode id>; air_date is YYYY-MM-DD.",
     "About half of the catalog is marked unavailable (not offered in Saudi Arabia).",
-    "poster is the portrait boxshot when known (state/NF.boxshots.json, harvested from public genre pages, 'similar titles' rows and the title-page GraphQL Boxshot600 query); otherwise null (never the landscape image). backdrop is the landscape image. Titles whose only Netflix image is the grey placeholder have poster and backdrop null.",
+    "poster is a genuine portrait boxshot when known (state/NF.boxshots.json, harvested from genre/similar rows and the title-page GraphQL Boxshot600 query; GRAY_BOX placeholders and wrong-videoId answers are rejected); otherwise null (never the landscape image). backdrop is the landscape image. Titles whose only Netflix image is the grey placeholder have poster and backdrop null.",
     "Series without seasons: Netflix Saudi's own title page reports numberOfSeasons 0 and its public episode API returns no seasons for them; nothing more is published.",
     "Episode lists depend on the caller's country (the no-login API answers for the IP country). Episode lists are fetched from a Saudi IP; a run from GitHub's US runners keeps the stored Saudi episode lists instead of overwriting them.",
     "Blank Netflix shells (name ' ', placeholder art) are recorded unavailable and have no file."
@@ -240,7 +240,7 @@
     "type series when the page lists episodes, else movie.",
     "title.ar is the page <h1> show name.",
     "Seasons from the page's season list (promo seasons skipped); all episodes via the page's own load-more endpoint; episode url https://noorplay.com/ar/video/<id>/<slug>.",
-    "poster is the portrait show card found on harvested listing pages; otherwise a 600x900 crop of the page image via the image CDN. backdrop is the landscape image."
+    "poster is the portrait show card found on harvested listing pages and /ar/blocks rows; otherwise null when Noor Play publishes no genuine portrait card. backdrop is the landscape image."
    ]
   },
   {
@@ -319,7 +319,7 @@
     "Same platform software as MRYA.",
     "Optional field: channels.",
     "Seasons carry episodes_count.",
-    "poster is the portrait artwork when the API publishes one distinct from the landscape image; otherwise null (never the landscape image). backdrop is the landscape image.",
+    "poster is the portrait artwork when the API publishes one distinct from the landscape image (or on a season cover in v1.1); otherwise null (never the landscape image). backdrop is the landscape image. Platform data errors on MRYA ids 1507/4905 are nulled in postfix.",
     "Long daily shows are capped at 300 episodes per season.",
     "Marked geo-blocked in the workflow."
    ]
@@ -524,7 +524,7 @@
    "notes": [
     "All URLs use /movies/film/<id>; type from page data (__typename Film -> movie, TvSeries/MiniSeries -> series).",
     "Series seasons/episodes from Yango's own anonymous GraphQL queries (SeasonsMetadata, SeasonWithEpisodes); about 60% of series have episodes, episode title/synopsis often null.",
-    "poster is the vertical poster (600x900) when published; otherwise a 400x600 avatars-CDN portrait crop of the landscape image. backdrop is the landscape image (1200x630). Posters are https (protocol-relative URLs prefixed)."
+    "poster is the vertical poster (600x900) when published; otherwise null when Yango publishes no vertical poster. backdrop is the title's own horizontal cover (816x459) or landscape image. Posters are https (protocol-relative URLs prefixed)."
    ]
   }
  ]

@@ -82,7 +82,16 @@ def tod(t):
         return "drop"
 
 
-FIX = {"STARZ": starz, "STC": stc, "YANGO": yango, "WCHT": wcht, "SHAHID": shahid, "TOD": tod}
+def mrya(t):
+    # Verified platform data errors (2026-12-18): id 1507's portrait slot is another work's poster,
+    # and id 4905's backdrop is another work's backdrop. Never re-introduce them on refetch.
+    if t.get("id") == "1507" and "0b76cbe31a53" in (t.get("poster") or ""):
+        t["poster"] = None
+    if t.get("id") == "4905" and "5dbd57ae7e78" in (t.get("backdrop") or ""):
+        t["backdrop"] = None
+
+
+FIX = {"STARZ": starz, "STC": stc, "YANGO": yango, "WCHT": wcht, "SHAHID": shahid, "TOD": tod, "MRYA": mrya}
 
 
 def main():
