@@ -170,3 +170,9 @@ STC follow-up (user t172u/t173u: find another route, stc tv's own sources only):
 - Rebuilt `data/<CODE>/index.json` for DSNP, VIU, YANGO, OSN, MRYA, OULA, NF (poster field included).
 - Docs updated: `README.md` (5.1, 5.4 and affected platform notes), `build_readme.py` template, `schema/title.schema.json`, `schema/platforms.json`.
 - No landscape `poster` remains in any platform's data. Titles without any published portrait keep `poster: null`; `backdrop` still holds the landscape image where published.
+
+## NF missing posters recovered via Netflix title-page GraphQL (2026-12-18)
+- Found the missing source: Netflix's own persisted query `LodpTitleAndPlansPageQuery` (version 102) returns the title's own portrait boxshot as `customThumbnail[0].Boxshot600.url` (600x972) when called with `videoId = thumbnailVideoId = id`.
+- `sources/nf.py`: added `_boxshot(tid)` (uses the existing `NetflixClient.graphql`); when a title id is not in `state/NF.boxshots.json`, the poster comes from `Boxshot600`; titles with no boxshot in Netflix's catalogue are cached as `""` (empty marker) so they are not queried again. `_harvest` and `harvest_nf_boxshots.py` can replace empty markers if a real boxshot is found later.
+- Backfill of all 5,381 NF titles with `poster: null`: 2,556 new portrait boxshots recovered; 2,825 titles confirmed to have no boxshot in Netflix's catalogue (`""` marker). NF data now: 9,646 portrait posters (was 7,090), 2,825 `null` (was 5,381), no-image 1,360 (was 1,377).
+- Rebuilt NF index, site feed, and updated README/schema/platforms.json notes.

@@ -22,6 +22,9 @@ def _unescape(s):
 
 
 PLACEHOLDERS = ("37QsK15PXaizta7bPDhtTdm9IUKiyJvPI0TZ", "cPKQ_PL7t8lKv5ILdrygtmygLL")
+# Netflix web app's own title-page persisted query: customThumbnail[0].Boxshot600 is the title's portrait boxshot
+LODP_QID = "eb2fd9da-b94d-40d2-b470-a04c7b93fca7"
+LODP_VERSION = 102
 
 
 class Source:
@@ -48,11 +51,38 @@ class Source:
     def _harvest(self, page):
         found = {vid: _unescape(u) for vid, u in BOX_RX.findall(page)}
         with self.lock:
-            new = {k: v for k, v in found.items() if k not in self.boxes}
+            new = {k: v for k, v in found.items() if not self.boxes.get(k)}
             self.boxes.update(new)
             self.dirty += len(new)
         if self.dirty > 300:
             self._save()
+
+    def _boxshot(self, tid):
+        """Own portrait boxshot from Netflix's title-page GraphQL (Boxshot600); empty marker when none exists."""
+        try:
+            payload = {"operationName": "LodpTitleAndPlansPageQuery",
+                       "variables": {"videoId": int(tid), "titleId": str(tid), "opaqueImageFormat": "JPG",
+                                     "transparentImageFormat": "PNG", "thumbnailVideoId": int(tid),
+                                     "hasValidThumbnailVideoId": True, "useBakedInPlayThumbnail": False,
+                                     "useFromWatchSupplements": False, "isModernizedSignup": False},
+                       "extensions": {"persistedQuery": {"id": LODP_QID, "version": LODP_VERSION}}}
+            d = self.nf.graphql(payload, "ar-SA")
+        except Exception:  # noqa: BLE001 - transient failure: leave unknown so the next refresh retries
+            return None
+        if d.get("errors"):
+            return None
+        ct = ((d.get("data") or {}).get("customThumbnail") or [])
+        url = None
+        if ct and ct[0]:
+            b = ct[0].get("Boxshot600") or {}
+            if b.get("url"):
+                url = _unescape(b["url"])
+        with self.lock:
+            self.boxes[tid] = url or ""  # "" = title has no boxshot in Netflix's catalogue
+            self.dirty += 1
+        if self.dirty > 300:
+            self._save()
+        return url
 
     def list_titles(self):
         seen = set()
@@ -86,7 +116,10 @@ class Source:
             raise RuntimeError("title page without title/description")
         if t["poster"] and any(p in t["poster"] for p in PLACEHOLDERS):
             t["poster"] = None
-        land, t["poster"] = t["poster"], self.boxes.get(tid)  # portrait boxshot when known; never a landscape poster
+        land = t["poster"]
+        if tid not in self.boxes:
+            self._boxshot(tid)
+        t["poster"] = self.boxes.get(tid) or None  # portrait boxshot when known; never a landscape poster
         t["backdrop"] = land
         r_en = self.http.get("https://www.netflix.com/sa-en/title/%s" % tid,
                              headers={"Accept-Language": "en-US,en;q=0.9"})

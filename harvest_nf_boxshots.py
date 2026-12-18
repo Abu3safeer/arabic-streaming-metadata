@@ -48,7 +48,8 @@ def harvest(max_pages=800, budget_s=3600, http=None, log=print):
         if r.status_code != 200:
             continue
         for vid, url in RX.findall(r.text):
-            boxes.setdefault(vid, unesc(url))
+            if not boxes.get(vid):
+                boxes[vid] = unesc(url)
         for ng in GENRE.findall(r.text):
             if ng not in seen:
                 seen.add(ng)
