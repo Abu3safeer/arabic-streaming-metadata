@@ -156,7 +156,7 @@
     "id is a slug.",
     "Season id is an integer (other platforms use strings).",
     "Optional field: duration_sec (movies).",
-    "19 titles whose art is only a still/collage/title-card keep poster null."
+    "poster is the platform verticalPoster/mobileVerticalThumbnailUrl (565x810 portrait artwork) for every title."
    ]
   },
   {

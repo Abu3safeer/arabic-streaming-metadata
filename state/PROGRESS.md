@@ -212,7 +212,7 @@ STC follow-up (user t172u/t173u: find another route, stc tv's own sources only):
 ## Second poster verification batch (10 remaining platforms, 2026-12-18)
 - ARBY: 246 checked with API/TMDB/Bing; 1 wrong-work poster (id `shows-6ac1f6bf09e80a49b62e4e2c` خريف عمر uses ضحى art) -> poster null; 2 refreshed; `arby.py` now checks actual image dimensions and rejects non-portrait art.
 - DP: 499 checked with TMDB/IMDb/Bing; 16 posters null (12 repeated AWAN logo, 1 landscape, 3 logo/background only); 75 upgraded to larger artwork; 9 backdrops fixed; `dp.py` chooses portrait assets only.
-- HP: 165 checked; 19 posters are only stills/collages/title cards -> poster null; `hp.py` `NO_GENUINE_POSTER` list; SCHEMA 3.
+- HP: 165 checked; 19 verticalPoster images were briefly set null, then restored at user request (platform portrait artwork 565x810 is kept); `hp.py` SCHEMA 4.
 - ORBIT: 773 checked; 3 relative art URLs fixed to CDN, 2 missing posters recovered from CDN, 4 backdrops restored; `orbit.py` CDN fallback.
 - SHA: 208 checked; no wrong posters; `sha.py` uses portrait fields only (SCHEMA 2).
 - SHAHID: 4,106 checked; 4 landscape posters fixed, 31 background/title-pattern fields replaced by `posterImage`, 12 refreshed; `shahid.py` verifies actual portrait dimensions.

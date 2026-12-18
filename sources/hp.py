@@ -8,21 +8,13 @@ B = "https://content.hilalplay.com/"
 H = {"platform": "web", "x-platform": "web", "x-lang": "ar", "x-app-version": "6.6.25", "Accept": "application/json"}
 
 
-# Verified platform poster errors (2026-12-18): for these titles verticalPoster/mobileVerticalThumbnailUrl is only a
-# portrait crop of the landscape still/backdrop with a title overlay (or a collage of stills), not a genuine portrait
-# poster; no other image field of the API publishes one either. Keep the backdrop, set poster to null.
-NO_GENUINE_POSTER = {
-    "all-felicities-are-possible", "black-box-of-the-earth-antarctica", "children-of-heaven",
-    "eshna-w-shifna", "exporter", "hide-and-seek", "his-name-is-yunus", "mysteries-of-history",
-    "new-life", "of-beliefs-and-lives", "parole", "rikki-in-turkiye", "seddulbahir-32-hours",
-    "sustain-the-tradition", "the-journey-of-turkish-archery", "the-last-celebration",
-    "the-lost-silhouettes-of-the-east", "the-new-addition-to-the-family", "water-walk",
-}
+# Hilal Play's verticalPoster/mobileVerticalThumbnailUrl is the platform's own portrait artwork for the title
+# (565x810, related to the work); keep it as the poster rather than dropping it to null.
 
 
 class Source:
     code, name = "HP", "Hilal Play"
-    SCHEMA = 3  # v3: drop verified non-poster portrait crops (NO_GENUINE_POSTER); bump makes the daily run re-fetch existing titles
+    SCHEMA = 4  # v4: keep Hilal Play verticalPoster portrait artwork; bump makes the daily run re-fetch existing titles
 
     def __init__(self):
         self.http = Http(min_interval=0.35, headers=H)
@@ -57,8 +49,7 @@ class Source:
         te, de = (xe.get("title") or "").strip() or None, (xe.get("storyline") or xe.get("info") or "").strip() or None
         t["title"]["en"] = te if te and te != (x.get("title") or "").strip() else None
         t["description"]["en"] = de if de and de != (t["description"]["ar"] or "").strip() else None
-        t["poster"] = None if tid in NO_GENUINE_POSTER else \
-            (x.get("verticalPoster") or x.get("mobileVerticalThumbnailUrl") or x.get("webThumbnailUrl"))
+        t["poster"] = x.get("verticalPoster") or x.get("mobileVerticalThumbnailUrl") or x.get("webThumbnailUrl")
         t["backdrop"] = x.get("horizontalPoster") or x.get("hdImage")
         y = str(x.get("productionDate") or "")[:4]
         t["year"] = int(y) if y.isdigit() else None

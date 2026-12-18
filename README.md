@@ -547,8 +547,8 @@ Each section lists the id format, the link format, quirks and how completely fie
 - **Link format:** `https://hilalplay.com/ar/detail/<id>`.
 - **Source value:** `hilalplay-public-api`. **Last run:** 2026-12-15T05:33:24+00:00, runner `github-actions`, queue left 0.
 - **State statuses:** ok 165.
-- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 88%, backdrop 100%, year 100%, genres 100%, cast 69%, crew 88%. `poster == backdrop`: 0%. No image at all: 0.
-- 19 titles whose art is only a still/collage/title-card keep poster null.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 100%, genres 100%, cast 69%, crew 88%. `poster == backdrop`: 0%. No image at all: 0.
+- poster is the platform verticalPoster/mobileVerticalThumbnailUrl (565x810 portrait artwork) for every title.
 - **Optional fields filled:** duration_sec 21% (present on 35).
 - **Series with episode list:** 128 of 130 (98%); 209 seasons, 7436 episodes.
 - **Episodes filled:** number 100%, id 100%, title 100%, description 100%, thumbnail 100%, url 100%, duration_sec 100%, air_date 0%.
