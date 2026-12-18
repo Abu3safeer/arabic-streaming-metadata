@@ -118,7 +118,13 @@ class Source:
         pid = re.search(r"/disney/([0-9a-f-]{36})", tw or "")
         bg = (hero.get("backgroundImage") or {}).get("defaultImage") or {}
         t["backdrop"] = bg.get("source") or ld.get("image")
-        t["poster"] = (IMG_P % pid.group(1)) if pid else None  # no portrait artwork: never fall back to the landscape image
+        if pid:
+            t["poster"] = IMG_P % pid.group(1)
+        else:
+            # Disney+ publishes no poster id for these titles; use its own ripcut 2:3 crop of the hero artwork
+            bgid = bg.get("imageId") or bg.get("ripcutId")
+            t["poster"] = ("https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/%s/compose"
+                           "?aspectRatio=0.67&format=jpeg&width=600" % bgid) if bgid else None
         t["genres"] = md.get("genres") or ld.get("genre") or []
         yr = re.search(r"(19|20)\d\d", md.get("release") or str(ld.get("datePublished") or ""))
         t["year"] = int(yr.group(0)) if yr else None

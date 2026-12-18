@@ -32,6 +32,7 @@ def _portrait_candidates(backdrop):
     pr, fn = m.group(1), m.group(2)
     stem, ext = os.path.splitext(fn)
     ext = ext.lstrip(".") or "jpg"
+    exts = list(dict.fromkeys([ext, "jpeg", "jpg", "png"]))
     out = []
     mm = re.match(r"^(.*?)_(LC|lc)(\d*)$", stem)
     if mm:
@@ -43,7 +44,8 @@ def _portrait_candidates(backdrop):
             for pref in ("portrait_tt", "portrait_ttol"):
                 for tag in ("PTT", "PP", "P", "pp", "ptt"):
                     for d in ([digits, ""] if digits else [""]):
-                        out.append("https://osn-artwork.anghcdn.co/%s_%s/%s_%s%s.%s" % (pref, pr, b, tag, d, ext))
+                        for e in exts:
+                            out.append("https://osn-artwork.anghcdn.co/%s_%s/%s_%s%s.%s" % (pref, pr, b, tag, d, e))
         return list(dict.fromkeys(out))
     mm = re.match(r"^(.*?)_(?:LTT|LT|L|TT|tt|lt)(\d*)$", stem)
     if mm:
@@ -51,10 +53,12 @@ def _portrait_candidates(backdrop):
         for pref in ("portrait_ttol", "portrait_tt"):
             for tag in ("PPOL", "PP", "PTT"):
                 for d in ([digits, ""] if digits else [""]):
-                    out.append("https://osn-artwork.anghcdn.co/%s_%s/%s_%s%s.%s" % (pref, pr, base, tag, d, ext))
+                    for e in exts:
+                        out.append("https://osn-artwork.anghcdn.co/%s_%s/%s_%s%s.%s" % (pref, pr, base, tag, d, e))
         return list(dict.fromkeys(out))
     for pref in ("portrait_tt", "portrait_ttol", "portrait_cl"):
-        out.append("https://osn-artwork.anghcdn.co/%s_%s/%s.%s" % (pref, pr, stem, ext))
+        for e in exts:
+            out.append("https://osn-artwork.anghcdn.co/%s_%s/%s.%s" % (pref, pr, stem, e))
     return list(dict.fromkeys(out))
 
 

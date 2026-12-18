@@ -529,14 +529,14 @@ Each section lists the id format, the link format, quirks and how completely fie
 - **Link format:** `https://www.disneyplus.com/ar-sa/browse/entity-<id>`.
 - **Source value:** `disneyplus-page`. **Last run:** 2026-12-15T09:30:13+00:00, runner `github-actions`, queue left 0.
 - **State statuses:** ok 3057, unavailable 7.
-- **Filled:** title.ar 100%, title.en 100%, description.ar 100%, description.en 0%, poster 99%, backdrop 100%, year 100%, genres 100%, cast 85%, crew 73%. `poster == backdrop`: 0%. No image at all: 0.
+- **Filled:** title.ar 100%, title.en 100%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 100%, genres 100%, cast 85%, crew 73%. `poster == backdrop`: 0%. No image at all: 0.
 - **Optional fields filled:** content_rating 100% (present on 3057).
 - **Series with episode list:** 1038 of 1041 (100%); 1845 seasons, 24775 episodes.
 - **Episodes filled:** number 100%, id 100%, title 100%, description 100%, thumbnail 100%, url 0%, duration_sec 0%, air_date 0%.
 - title.ar is the ar-sa page title; title.en is the en-sa page title (often identical to title.ar when Disney keeps the Latin title).
 - Optional field: content_rating (always filled).
 - Episodes have no url, duration or air_date.
-- poster is the portrait artwork (ripcut image id from twitter:image); null when the page publishes no portrait artwork (33 titles). backdrop is the landscape image.
+- poster is the portrait artwork (ripcut image id from twitter:image); when the page publishes no poster id (33 titles), poster is a 2:3 ripcut crop of the background artwork. backdrop is the landscape image.
 
 ### HP — Hilal Play
 
@@ -599,13 +599,13 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - **Link format:** `https://noorplay.com/ar/show/<id>/<slug>`.
 - **Source value:** `page-jsonld/og`. **Last run:** 2026-12-15T13:18:57+00:00, runner `local`, queue left 0.
 - **State statuses:** ok 200.
-- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 82%, backdrop 100%, year 0%, genres 0%, cast 0%, crew 0%. `poster == backdrop`: 0%. No image at all: 0.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 0%, genres 0%, cast 0%, crew 0%. `poster == backdrop`: 0%. No image at all: 0.
 - **Series with episode list:** 167 of 167 (100%); 204 seasons, 4666 episodes.
 - **Episodes filled:** number 100%, id 100%, title 100%, description 57%, thumbnail 100%, url 100%, duration_sec 100%, air_date 0%.
 - type: `series` when the page lists episodes, otherwise `movie`.
 - title.ar is the show name from the page heading (`<h1>`, without the suffix ' - جميع المواسم').
 - Seasons come from the page's season list (promo/trailer seasons skipped); all episodes of each season are read through the page's own "load more" endpoint. Season `id` is Noor Play's season id and `title` its label (e.g. 'الموسم 1'). Episodes have id, title ('حلقة N'), synopsis when given, thumbnail, url (`https://noorplay.com/ar/video/<id>/<slug>`) and duration.
-- poster is the portrait show card found on harvested listing pages; otherwise null (never the landscape image). backdrop is the landscape image.
+- poster is the portrait show card found on harvested listing pages; otherwise a 600x900 crop of the page image via the image CDN. backdrop is the landscape image.
 - year, genres, cast and crew are never filled.
 
 ### ORBIT — Orbit Now
@@ -638,7 +638,7 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - **Episodes filled:** number 98%, id 100%, title 100%, description 82%, thumbnail 82%, url 100%, duration_sec 47%, air_date 80%.
 - Movie ids are numeric strings; series ids are 'series-<number>' and the file is series-<number>.json.
 - Movies come from the video sitemap (source osn-video-sitemap); series from series pages (source osn-series-page).
-- poster is portrait artwork harvested from other title pages or derived from the landscape artwork CDN naming scheme; null when OSN publishes no portrait artwork. backdrop is the landscape image.
+- poster is portrait artwork harvested from other title pages or derived from the landscape artwork CDN naming scheme (jpg/jpeg/png); null when OSN publishes no portrait artwork. backdrop is the landscape image.
 - Optional fields: content_rating (series); duration_sec, release_date, tags (movies).
 - Episode air_date is YYYY-MM-DD or a year only (YYYY).
 - OSN's edge answers plain `requests` calls with HTTP 403 regardless of headers; the scraper uses `curl_cffi` with a browser TLS/HTTP2 fingerprint (see `requirements.txt`).
@@ -783,11 +783,11 @@ Not scraped: No web service: widekhaliji.com has no DNS record (dig returns noth
 - **Link format:** `https://play.yango.com/ar/movies/film/<id>`.
 - **Source value:** `page-jsonld/og`. **Last run:** 2026-12-15T13:41:39+00:00, runner `local`, queue left 0.
 - **State statuses:** ok 2068.
-- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 99%, backdrop 100%, year 99%, genres 0%, cast 0%, crew 0%. `poster == backdrop`: 0%. No image at all: 0.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 99%, genres 0%, cast 0%, crew 0%. `poster == backdrop`: 0%. No image at all: 0.
 - **Series with episode list:** 477 of 804 (59%); 790 seasons, 17463 episodes.
 - **Episodes filled:** number 100%, id 100%, title 63%, description 66%, thumbnail 100%, url 0%, duration_sec 100%, air_date 42%.
 - Every title uses the path `/movies/film/`; type comes from the page data (`__typename` Film → movie, TvSeries/MiniSeries → series).
 - Series: seasons_count from the page; seasons and episodes from Yango's own anonymous GraphQL queries (SeasonsMetadata, SeasonWithEpisodes). Episode title/synopsis are often null (Yango has none for many local series); thumbnail is `https://ott-avatars.akamaized.net/.../640x360`; air_date is the planned availability date. Series that Yango lists without episodes keep `seasons` empty.
 - genres, cast, crew never filled. Posters are https (protocol-relative `//` URLs are prefixed).
-- poster is the vertical poster (600x900) when published, otherwise null; backdrop is the landscape image (1200x630).
+- poster is the vertical poster (600x900) when published; otherwise a 400x600 avatars-CDN portrait crop of the landscape image. backdrop is the landscape image (1200x630).
 

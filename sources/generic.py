@@ -205,8 +205,10 @@ def _yango_portrait(t, page, src=None):
     if m:
         t["backdrop"], t["poster"] = t["poster"], "https:" + m.group(1) + "/600x900"
     else:
-        # no vertical poster on the page: keep the landscape image as backdrop only
-        t["backdrop"], t["poster"] = t["backdrop"] or t["poster"], None
+        # no vertical poster on the page: use the avatars CDN's 400x600 portrait crop of the landscape image
+        land = _https(t["backdrop"] or t["poster"])
+        t["backdrop"] = land
+        t["poster"] = (re.sub(r"/\d+x\d+$", "", land) + "/400x600") if land else None
     t["poster"], t["backdrop"] = _https(t["poster"]), _https(t["backdrop"])
     _yango_details(t, page)
     # all titles live under /movies/film/<id>; the page's Apollo state says what it is
@@ -603,8 +605,10 @@ def _np_portrait(t, page, src=None):
     if p:
         t["backdrop"], t["poster"] = t["poster"] or t["backdrop"], p
     else:
-        # no portrait card found: keep the page image as backdrop only, never as a landscape poster
-        t["backdrop"], t["poster"] = t["backdrop"] or t["poster"], None
+        # no portrait card found: keep the page image as backdrop and ask the image CDN for a 600x900 crop
+        land = t["backdrop"] or t["poster"]
+        t["backdrop"] = land
+        t["poster"] = (land + ("&" if "?" in land else "?") + "width=600&height=900") if land else None
 
 
 POST = {"TOD": _tod_portrait, "YANGO": _yango_portrait, "STARZ": _starz_portrait, "WCHT": _wcht_portrait,

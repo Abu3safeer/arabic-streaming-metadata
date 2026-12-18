@@ -188,3 +188,10 @@ STC follow-up (user t172u/t173u: find another route, stc tv's own sources only):
   - `sources/aptv.py`: poster uses `coverArt` or `contentImageTall` or `contentImage`/`coverArt16X9` with Apple's `sr` crop suffix (600x900 portrait). Applied to 2,822 titles; 904 used contentImageTall, 1,918 used sr crop of contentImage.
   - `sources/generic.py` (`_np_portrait`): when no portrait card is in state, set poster null and keep the page image as backdrop. Applied to 35 NP titles (now 165 portrait, 35 null, 100% backdrop).
 - Rebuilt indexes for AMZN, APTV, NP; updated README/platforms.json notes.
+
+## Remaining poster sources + OSN deeper search (2026-12-18)
+- OSN: expanded portrait URL derivation to jpg/jpeg/png extensions and more CDN prefixes; found 5 additional true portrait posters (2000x3000) for ids 61105, 61595, 62847, series-59905, series-77862; OSN now 2,175 portrait, 59 null.
+- Disney+ (33 titles without poster id): poster is now a 2:3 ripcut crop of the title's background artwork from Disney+'s own image CDN (`aspectRatio=0.67&format=jpeg&width=600`, 600x896). DSNP now 3,057 portrait, 0 null.
+- NP (35 titles without a harvested portrait card): poster is now a 600x900 crop of the page image via Mangomolo CDN (`?width=600&height=900`). NP now 200 portrait, 0 null.
+- YANGO (10 titles with `posters.vertical: null`): poster is now a 400x600 avatars-CDN portrait crop of the landscape image. YANGO now 2,068 portrait, 0 null.
+- Remaining null posters: OSN 59, OULA 49, MRYA 45, VIU 9, NF 2,825 (Netflix confirms no boxshot in its catalogue).

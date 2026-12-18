@@ -130,7 +130,7 @@
     "title.ar is the ar-sa page title; title.en is the en-sa page title (often identical to title.ar when Disney keeps the Latin title).",
     "Optional field: content_rating (always filled).",
     "Episodes have no url, duration or air_date.",
-    "poster is the portrait artwork (ripcut image id from twitter:image); null when the page publishes no portrait artwork. backdrop is the landscape image."
+    "poster is the portrait artwork (ripcut image id from twitter:image); when the page publishes no poster id, poster is a 2:3 ripcut crop of the background artwork. backdrop is the landscape image."
    ]
   },
   {
@@ -240,7 +240,7 @@
     "type series when the page lists episodes, else movie.",
     "title.ar is the page <h1> show name.",
     "Seasons from the page's season list (promo seasons skipped); all episodes via the page's own load-more endpoint; episode url https://noorplay.com/ar/video/<id>/<slug>.",
-    "poster is the portrait show card found on harvested listing pages; otherwise null (never the landscape image). backdrop is the landscape image."
+    "poster is the portrait show card found on harvested listing pages; otherwise a 600x900 crop of the page image via the image CDN. backdrop is the landscape image."
    ]
   },
   {
@@ -290,7 +290,7 @@
    "notes": [
     "Movie ids are numeric strings; series ids are 'series-<number>' and the file is series-<number>.json.",
     "Movies come from the video sitemap (source osn-video-sitemap); series from series pages (source osn-series-page).",
-    "poster is portrait artwork harvested from other title pages or derived from the landscape artwork CDN naming scheme; null when OSN publishes no portrait artwork. backdrop is the landscape image.",
+    "poster is portrait artwork harvested from other title pages or derived from the landscape artwork CDN naming scheme (jpg/jpeg/png); null when OSN publishes no portrait artwork. backdrop is the landscape image.",
     "Optional fields: content_rating (series); duration_sec, release_date, tags (movies).",
     "Episode air_date is YYYY-MM-DD or a year only (YYYY).",
     "OSN's edge answers plain requests with HTTP 403 regardless of headers; the scraper uses curl_cffi (browser TLS/HTTP2 fingerprint; listed in requirements.txt).",
@@ -524,7 +524,7 @@
    "notes": [
     "All URLs use /movies/film/<id>; type from page data (__typename Film -> movie, TvSeries/MiniSeries -> series).",
     "Series seasons/episodes from Yango's own anonymous GraphQL queries (SeasonsMetadata, SeasonWithEpisodes); about 60% of series have episodes, episode title/synopsis often null.",
-    "poster is the vertical poster (600x900) when published, otherwise null; backdrop is the landscape image (1200x630). Posters are https (protocol-relative URLs prefixed)."
+    "poster is the vertical poster (600x900) when published; otherwise a 400x600 avatars-CDN portrait crop of the landscape image. backdrop is the landscape image (1200x630). Posters are https (protocol-relative URLs prefixed)."
    ]
   }
  ]
