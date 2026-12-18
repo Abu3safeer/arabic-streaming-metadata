@@ -85,7 +85,7 @@ Every title file has the same 17 base keys, on every platform. Platform-specific
 | `type` | string or null | yes | never | `movie`, `series`, `audio` (MRYA radio programs only), or `null` when the platform does not say (a few NF titles). |
 | `title` | object `{ar, en}` | — | never | Title. `ar` and `en` are string or null. `ar` is the text of the Arabic storefront and is sometimes still Latin script (most AMZN titles, many APTV/NF/SHAHID/TOD titles). `en` is filled only on ARBY (series), DP, DSNP, NF, SHA, STC. |
 | `description` | object `{ar, en}` | — | never | Synopsis, same language rules. `en` is filled only on NF, SHA, STC. |
-| `poster` | string or null | yes | never | Portrait artwork URL. If the platform publishes no portrait for the title, it holds the landscape image (see 5.4). |
+| `poster` | string or null | yes | never | Portrait artwork URL. Null when the platform publishes no portrait artwork for the title (see 5.4). |
 | `backdrop` | string or null | yes | never | Landscape artwork URL. |
 | `year` | integer or null | yes | never | Release year. Never filled on NP, TOD, WCHT. |
 | `genres` | array of strings | no (can be `[]`) | never | Genre names, usually Arabic. |
@@ -145,9 +145,9 @@ Series without episode lists: WCHT series never have `seasons` (Watch It's episo
 ### 5.4 Posters: `poster` vs `backdrop`
 
 - `poster` = portrait image, `backdrop` = landscape image.
-- If no portrait is available for a title, the landscape image is stored in `poster`. Then `poster == backdrop` (NF, OSN, and some MRYA, OULA, DP, VIU titles), or `backdrop` is null (NP titles without a found portrait).
-- Rule for consumers: treat `poster` as portrait unless `poster == backdrop` or `backdrop` is null. Portraits are used on every platform where one is published: STARZ (`-portrait-poster-v2.jpg`), WCHT (1284x1716 phone rendition), NP (portrait show cards, most titles), OSN (harvested portraits), TOD, YANGO, NF (boxshots) and the API platforms. Use `backdrop` when you need a landscape image; if `backdrop` is null, fall back to `poster`.
-- Either field can be null; a few titles have no image at all (mostly NF).
+- If no portrait is available for a title, `poster` is null. The landscape image, when published, stays in `backdrop`.
+- Portraits are used on every platform where one is published: STARZ (`-portrait-poster-v2.jpg`), WCHT (1284x1716 phone rendition), NP (portrait show cards), OSN (harvested portraits plus portraits derived from the artwork CDN naming scheme), TOD, YANGO, NF (boxshots), DSNP, VIU, MRYA/OULA and the API platforms. Use `backdrop` when you need a landscape image; if `backdrop` is null, fall back to `poster`.
+- Either field can be null; a few titles have no image at all (mostly NF). `poster == backdrop` can still happen when a platform publishes only one image and that image is portrait (e.g. one MRYA title and a few DP titles).
 
 ### 5.5 Examples
 
@@ -529,13 +529,14 @@ Each section lists the id format, the link format, quirks and how completely fie
 - **Link format:** `https://www.disneyplus.com/ar-sa/browse/entity-<id>`.
 - **Source value:** `disneyplus-page`. **Last run:** 2026-12-15T09:30:13+00:00, runner `github-actions`, queue left 0.
 - **State statuses:** ok 3057, unavailable 7.
-- **Filled:** title.ar 100%, title.en 100%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 100%, genres 100%, cast 85%, crew 73%. `poster == backdrop`: 0%. No image at all: 0.
+- **Filled:** title.ar 100%, title.en 100%, description.ar 100%, description.en 0%, poster 99%, backdrop 100%, year 100%, genres 100%, cast 85%, crew 73%. `poster == backdrop`: 0%. No image at all: 0.
 - **Optional fields filled:** content_rating 100% (present on 3057).
 - **Series with episode list:** 1038 of 1041 (100%); 1845 seasons, 24775 episodes.
 - **Episodes filled:** number 100%, id 100%, title 100%, description 100%, thumbnail 100%, url 0%, duration_sec 0%, air_date 0%.
 - title.ar is the ar-sa page title; title.en is the en-sa page title (often identical to title.ar when Disney keeps the Latin title).
 - Optional field: content_rating (always filled).
 - Episodes have no url, duration or air_date.
+- poster is the portrait artwork (ripcut image id from twitter:image); null when the page publishes no portrait artwork (33 titles). backdrop is the landscape image.
 
 ### HP — Hilal Play
 
@@ -563,7 +564,7 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - **Link format:** `https://maraya.sba.net.ae/ar/title/<id>`.
 - **Source value:** `faulio-public-api`. **Last run:** 2026-12-15T06:00:23+00:00, runner `github-actions`, queue left 0.
 - **State statuses:** ok 1534, unavailable 3.
-- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 100%, genres 99%, cast 13%, crew 46%. `poster == backdrop`: 3%. No image at all: 0.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 97%, backdrop 100%, year 100%, genres 99%, cast 13%, crew 46%. `poster == backdrop`: 0%. No image at all: 0.
 - **Optional fields filled:** channels 85% (present on 1534).
 - **Series with episode list:** 1232 of 1232 (100%); 2244 seasons, 53450 episodes.
 - **Episodes filled:** number 100%, id 100%, title 100%, description 39%, thumbnail 100%, url 100%, duration_sec 100%, air_date 0%.
@@ -571,21 +572,21 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - Optional field: channels.
 - Seasons carry episodes_count.
 - Long daily shows are capped at 300 episodes per season by the scraper.
-- poster equals backdrop for some titles (no separate portrait).
+- poster is the portrait artwork when the API publishes one distinct from the landscape image; otherwise null (never the landscape image). backdrop is the landscape image. `poster == backdrop` can occur for the rare title whose only artwork is portrait (e.g. id 557).
 - Marked geo-blocked in the workflow (needs SA_PROXY on Actions).
 - Ids are numeric strings of 1-4 digits; MRYA and OULA ids are independent namespaces.
 
 ### NF — Netflix
 
-- **Saved titles:** 12446 (catalog ids: 26614). **Types:** movie 8801, series 3645.
+- **Saved titles:** 12471 (catalog ids: 26676). **Types:** movie 8820, series 3651.
 - **Id format:** `^\d+$` (example `81676358`).
 - **Link format:** `https://www.netflix.com/sa/title/<id>`.
 - **Source value:** `netflix-web+graphql`. **Last run:** 2026-12-15T13:39:20+00:00, runner `local`, queue left 0.
 - **State statuses:** error 1, ok 12445, unavailable 14168.
-- **Filled:** title.ar 100%, title.en 100%, description.ar 99%, description.en 99%, poster 87%, backdrop 78%, year 48%, genres 100%, cast 91%, crew 0%. `poster == backdrop`: 26%. No image at all: 1641.
+- **Filled:** title.ar 100%, title.en 100%, description.ar 99%, description.en 99%, poster 57%, backdrop 89%, year 48%, genres 100%, cast 91%, crew 0%. `poster == backdrop`: 0%. No image at all: 1377.
 - **Series with episode list:** 3196 of 3645 (88%); 5501 seasons, 54840 episodes.
 - **Episodes filled:** number 100%, id 100%, title 100%, description 93%, thumbnail 100%, url 100%, duration_sec 100%, air_date 100%.
-- poster is the portrait boxshot when known; otherwise poster holds the landscape image and poster == backdrop. Many titles have no image at all (poster and backdrop null).
+- poster is the portrait boxshot when known (state/NF.boxshots.json, harvested from public genre pages and 'similar titles' rows); otherwise null (never the landscape image). backdrop is the landscape image. Many titles have no image at all (poster and backdrop null).
 - Only part of the series have a season/episode list.
 - Episode url is https://www.netflix.com/watch/<episode id>; air_date is YYYY-MM-DD.
 - About half of the catalog is marked unavailable (not offered in Saudi Arabia).
@@ -604,7 +605,7 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - type: `series` when the page lists episodes, otherwise `movie`.
 - title.ar is the show name from the page heading (`<h1>`, without the suffix ' - جميع المواسم').
 - Seasons come from the page's season list (promo/trailer seasons skipped); all episodes of each season are read through the page's own "load more" endpoint. Season `id` is Noor Play's season id and `title` its label (e.g. 'الموسم 1'). Episodes have id, title ('حلقة N'), synopsis when given, thumbnail, url (`https://noorplay.com/ar/video/<id>/<slug>`) and duration.
-- poster is the portrait card image when one was found on other Noor Play pages; otherwise poster is the landscape image and backdrop is null or landscape.
+- poster is the portrait show card found on harvested listing pages; backdrop is the landscape image (null when none).
 - year, genres, cast and crew are never filled.
 
 ### ORBIT — Orbit Now
@@ -631,13 +632,13 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - **Link format:** `movies: https://osnplus.com/ar-sa/movie/<slug>-<id>`; `series: https://osnplus.com/ar-sa/series/<slug>-<numeric series id>`.
 - **Source value:** `osn-series-page`, `osn-video-sitemap`. **Last run:** 2026-12-15T08:48:41+00:00, runner `local`, queue left 0.
 - **State statuses:** ok 2234.
-- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 51%, genres 51%, cast 46%, crew 32%. `poster == backdrop`: 8%. No image at all: 4.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 97%, backdrop 100%, year 51%, genres 51%, cast 46%, crew 32%. `poster == backdrop`: 0%. No image at all: 4.
 - **Optional fields filled:** content_rating 51% (present on 1136), duration_sec 49% (present on 1098), release_date 49% (present on 1098), tags 49% (present on 1098).
 - **Series with episode list:** 1136 of 1136 (100%); 2338 seasons, 26644 episodes.
 - **Episodes filled:** number 98%, id 100%, title 100%, description 82%, thumbnail 82%, url 100%, duration_sec 47%, air_date 80%.
 - Movie ids are numeric strings; series ids are 'series-<number>' and the file is series-<number>.json.
 - Movies come from the video sitemap (source osn-video-sitemap); series from series pages (source osn-series-page).
-- poster is portrait artwork when harvested; otherwise poster holds the landscape image (poster == backdrop).
+- poster is portrait artwork harvested from other title pages or derived from the landscape artwork CDN naming scheme; null when OSN publishes no portrait artwork. backdrop is the landscape image.
 - Optional fields: content_rating (series); duration_sec, release_date, tags (movies).
 - Episode air_date is YYYY-MM-DD or a year only (YYYY).
 - OSN's edge answers plain `requests` calls with HTTP 403 regardless of headers; the scraper uses `curl_cffi` with a browser TLS/HTTP2 fingerprint (see `requirements.txt`).
@@ -651,14 +652,14 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - **Link format:** `https://aloula.sba.sa/ar/title/<id>`.
 - **Source value:** `faulio-public-api`. **Last run:** 2026-12-15T05:39:08+00:00, runner `github-actions`, queue left 0.
 - **State statuses:** ok 452.
-- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 100%, genres 99%, cast 1%, crew 0%. `poster == backdrop`: 23%. No image at all: 0.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 89%, backdrop 100%, year 100%, genres 99%, cast 1%, crew 0%. `poster == backdrop`: 0%. No image at all: 0.
 - **Optional fields filled:** channels 100% (present on 452).
 - **Series with episode list:** 402 of 402 (100%); 687 seasons, 22048 episodes.
 - **Episodes filled:** number 100%, id 100%, title 100%, description 50%, thumbnail 100%, url 100%, duration_sec 100%, air_date 0%.
 - Same platform software as MRYA.
 - Optional field: channels.
 - Seasons carry episodes_count.
-- poster equals backdrop for some titles.
+- poster is the portrait artwork when the API publishes one distinct from the landscape image; otherwise null (never the landscape image). backdrop is the landscape image.
 - Long daily shows are capped at 300 episodes per season.
 - Marked geo-blocked in the workflow.
 
@@ -742,18 +743,19 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 
 ### VIU — Viu
 
-- **Saved titles:** 306 (catalog ids: 306). **Types:** series 249, movie 57.
+- **Saved titles:** 314 (catalog ids: 306). **Types:** series 257, movie 57.
 - **Id format:** `^\d+$` (example `1116589`).
 - **Link format:** `https://www.viu.com/ott/sa/ar/vod/<id>/<slug>`.
 - **Source value:** `viu-page`. **Last run:** 2026-12-15T13:24:16+00:00, runner `local`, queue left 0.
 - **State statuses:** ok 306.
-- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 100%, genres 54%, cast 99%, crew 74%. `poster == backdrop`: 3%. No image at all: 0.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 97%, backdrop 100%, year 100%, genres 54%, cast 99%, crew 74%. `poster == backdrop`: 0%. No image at all: 0.
 - **Optional fields filled:** series_id 100% (present on 306).
 - **Series with episode list:** 249 of 249 (100%); 306 seasons, 6305 episodes.
 - **Episodes filled:** number 100%, id 100%, title 100%, description 33%, thumbnail 89%, url 100%, duration_sec 100%, air_date 0%.
 - Episodes of a series are grouped by slug; the record id is the lowest episode product id in the group, so the id of a series can change if an episode with a lower id appears.
 - series_id holds Viu's series id.
 - Every title (movies too) has one season (number 1). The full episode list comes from Viu's own web gateway (`/vod/product-list` by series_id, anonymous guest token, no account): number, id, title (Viu's episode title, usually '<show> - الحلقة N'), description (only when it differs from the show synopsis), thumbnail, duration_sec and url. Trailers are skipped. If the list cannot be loaded, the old fallback applies: episodes from the sitemap, only the last one with details (extra key 'duration').
+- poster is cover_portrait_image_url; null when Viu publishes no portrait cover (9 titles). backdrop is the landscape image.
 - Geo-blocked from GitHub Actions: seeded from a machine with a Saudi IP; can lag.
 
 ### WCHT — Watch It
@@ -781,11 +783,11 @@ Not scraped: No web service: widekhaliji.com has no DNS record (dig returns noth
 - **Link format:** `https://play.yango.com/ar/movies/film/<id>`.
 - **Source value:** `page-jsonld/og`. **Last run:** 2026-12-15T13:41:39+00:00, runner `local`, queue left 0.
 - **State statuses:** ok 2068.
-- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 99%, genres 0%, cast 0%, crew 0%. `poster == backdrop`: 0%. No image at all: 0.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 99%, backdrop 100%, year 99%, genres 0%, cast 0%, crew 0%. `poster == backdrop`: 0%. No image at all: 0.
 - **Series with episode list:** 477 of 804 (59%); 790 seasons, 17463 episodes.
 - **Episodes filled:** number 100%, id 100%, title 63%, description 66%, thumbnail 100%, url 0%, duration_sec 100%, air_date 42%.
 - Every title uses the path `/movies/film/`; type comes from the page data (`__typename` Film → movie, TvSeries/MiniSeries → series).
 - Series: seasons_count from the page; seasons and episodes from Yango's own anonymous GraphQL queries (SeasonsMetadata, SeasonWithEpisodes). Episode title/synopsis are often null (Yango has none for many local series); thumbnail is `https://ott-avatars.akamaized.net/.../640x360`; air_date is the planned availability date. Series that Yango lists without episodes keep `seasons` empty.
 - genres, cast, crew never filled. Posters are https (protocol-relative `//` URLs are prefixed).
-- poster is the vertical poster (600x900) when published, backdrop the landscape one (816x459).
+- poster is the vertical poster (600x900) when published, otherwise null; backdrop is the landscape image (1200x630).
 

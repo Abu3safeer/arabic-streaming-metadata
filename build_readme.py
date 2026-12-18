@@ -54,8 +54,8 @@ episode descriptions and cast/crew where the platform publishes them. Images are
 * Run status per platform: `status/<PLATFORM>.json` · incremental state: `state/<PLATFORM>.json`
 * Every run fetches new titles first, then titles whose parser version is old, then titles not refreshed for 14 days.
   No per-run title cap, only a ~47 min time budget; while a queue is left the workflow starts the next run itself (full backfill).
-* `poster` is the portrait image and `backdrop` the landscape one. Platforms that publish no portrait artwork keep the
-  landscape image as `poster` (see "Posters" below).
+* `poster` is the portrait image and `backdrop` the landscape one. When a platform publishes no portrait artwork for a
+  title, `poster` is null (never the landscape image; see "Posters" below).
 
 Total titles: **%d** · last README build: %s UTC
 
@@ -64,11 +64,9 @@ Total titles: **%d** · last README build: %s UTC
 %s
 
 ## Posters
-Portrait `poster` + landscape `backdrop`: ARBY, DSNP, TOD, YANGO, NF (portrait where Netflix shows the title's boxshot in
-another title's page; others fall back to landscape), AMZN (movies; series only have a 4:3 key art), and the platforms whose
-own API/page publishes a vertical image (SHAHID, STC, ORBIT, SHA, DP, HP, MRYA, OULA, STARZ, VIU, APTV).
-No public portrait artwork: WCHT (its API is signed/encrypted, not used), OSN (title pages answer 406, only the sitemap thumbnail
-exists), NP.
+Portrait `poster` + landscape `backdrop` on every platform where a portrait image is published (all 20 platforms publish
+portraits for at least some titles). `poster` is null when the platform publishes no portrait artwork for that title; the
+landscape image, when available, is kept in `backdrop`.
 
 ## Schema (`data/<PLATFORM>/<id>.json`)
 ```json

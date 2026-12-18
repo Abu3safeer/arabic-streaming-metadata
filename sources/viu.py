@@ -80,7 +80,7 @@ class Source:
             return None
         t = new_title(self.code, tid, url, source="viu-page", type="movie" if str(cur.get("is_movie")) == "1" else "series")
         t["title"]["ar"], t["description"]["ar"] = s.get("name"), s.get("description")
-        t["poster"] = s.get("cover_portrait_image_url") or s.get("cover_image_url")
+        t["poster"] = s.get("cover_portrait_image_url") or None  # never fall back to the landscape cover
         t["backdrop"] = s.get("cover_landscape_image_url")
         t["genres"] = [x.strip() for x in (s.get("genre") or "").split(",") if x.strip()]
         if not t["genres"]:

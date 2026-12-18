@@ -24,6 +24,40 @@ PORTRAIT_RX = re.compile(r"https://osn-artwork\.anghcdn\.co/(portrait_[a-z]+_[A-
 CODE_RX = re.compile(r"/([A-Za-z0-9-]+)_[^/_]*$")
 
 
+def _portrait_candidates(backdrop):
+    """Portrait artwork URLs derived from the landscape artwork URL's CDN naming scheme."""
+    m = re.search(r"/landscape_[a-z]+_([A-Z0-9]+)/([^/?#]+)$", backdrop or "")
+    if not m:
+        return []
+    pr, fn = m.group(1), m.group(2)
+    stem, ext = os.path.splitext(fn)
+    ext = ext.lstrip(".") or "jpg"
+    out = []
+    mm = re.match(r"^(.*?)_(LC|lc)(\d*)$", stem)
+    if mm:
+        base, digits = mm.group(1), mm.group(3)
+        bases = [base]
+        if base.startswith("BX-"):
+            bases.append(base[3:])
+        for b in bases:
+            for pref in ("portrait_tt", "portrait_ttol"):
+                for tag in ("PTT", "PP", "P", "pp", "ptt"):
+                    for d in ([digits, ""] if digits else [""]):
+                        out.append("https://osn-artwork.anghcdn.co/%s_%s/%s_%s%s.%s" % (pref, pr, b, tag, d, ext))
+        return list(dict.fromkeys(out))
+    mm = re.match(r"^(.*?)_(?:LTT|LT|L|TT|tt|lt)(\d*)$", stem)
+    if mm:
+        base, digits = mm.group(1), mm.group(2)
+        for pref in ("portrait_ttol", "portrait_tt"):
+            for tag in ("PPOL", "PP", "PTT"):
+                for d in ([digits, ""] if digits else [""]):
+                    out.append("https://osn-artwork.anghcdn.co/%s_%s/%s_%s%s.%s" % (pref, pr, base, tag, d, ext))
+        return list(dict.fromkeys(out))
+    for pref in ("portrait_tt", "portrait_ttol", "portrait_cl"):
+        out.append("https://osn-artwork.anghcdn.co/%s_%s/%s.%s" % (pref, pr, stem, ext))
+    return list(dict.fromkeys(out))
+
+
 def _tag(block, name):
     m = re.search(r"<video:%s>(.*?)</video:%s>" % (name, name), block, re.S)
     return html.unescape(m.group(1)).strip() if m else None
@@ -112,11 +146,41 @@ class Source:
     def _harvest_text(self, text):
         found = {c: "https://osn-artwork.anghcdn.co/" + p for p, c in PORTRAIT_RX.findall(text)}
         with self.lock:
-            new = {k: v for k, v in found.items() if k not in self.portraits}
+            new = {k: v for k, v in found.items() if not self.portraits.get(k)}
             self.portraits.update(new)
             self.dirty += len(new)
         if self.dirty > 200:
             self._save()
+
+    def _portrait(self, img):
+        """Portrait artwork for this title: known state entry, else a candidate URL verified on the CDN."""
+        code = CODE_RX.search(img or "")
+        key = code.group(1) if code else None
+        if key and key in self.portraits:
+            return self.portraits.get(key) or None
+        for u in _portrait_candidates(img):
+            try:
+                r = self.web.get(u, headers={"Range": "bytes=0-0"}, tries=1, stream=True)
+                try:
+                    ok = r.status_code in (200, 206) and "image" in (r.headers.get("Content-Type") or "")
+                finally:
+                    try:
+                        r.close()
+                    except Exception:  # noqa: BLE001
+                        pass
+            except Exception:  # noqa: BLE001
+                continue
+            if ok:
+                if key:
+                    with self.lock:
+                        self.portraits[key] = u
+                        self.dirty += 1
+                return u
+        if key:
+            with self.lock:
+                self.portraits[key] = ""  # remember that no portrait artwork was found
+                self.dirty += 1
+        return None
 
     def _load(self):
         body = self.http.text(SM)
@@ -161,9 +225,7 @@ class Source:
         t["title"]["ar"], t["description"]["ar"] = _tag(b, "title"), _tag(b, "description")
         img = _tag(b, "thumbnail_loc")
         t["backdrop"] = img
-        code = CODE_RX.search(img or "")
-        t["poster"] = self.portraits.get(code.group(1)) if code else None
-        t["poster"] = t["poster"] or img  # no portrait published for this title yet: landscape fallback
+        t["poster"] = self._portrait(img) if img else None  # never fall back to the landscape image
         d = _tag(b, "duration")
         t["duration_sec"] = int(d) if d and d.isdigit() else None
         pub = _tag(b, "publication_date")
@@ -433,8 +495,7 @@ def _fetch_series(self, tid, url):
     t["title"]["ar"], t["description"]["ar"] = name, _str(ld.get("description"))
     img = _img(ld.get("image"))
     t["backdrop"] = img
-    code = CODE_RX.search(img or "")
-    t["poster"] = (self.portraits.get(code.group(1)) if code else None) or img
+    t["poster"] = self._portrait(img) if img else None  # never fall back to the landscape image
     t["genres"] = _genres(ld.get("genre"))
     t["content_rating"] = _str(ld.get("contentRating"))
     t["year"] = _year(ld.get("startDate"), ld.get("datePublished"), ld.get("dateCreated"))

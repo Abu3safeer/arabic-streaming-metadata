@@ -12,7 +12,7 @@
     "type": {"type": ["string", "null"], "enum": ["movie", "series", "audio", null], "description": "movie, series, audio (MRYA radio programs) or null when the platform page does not say (all NP, WCHT, YANGO titles; a few NF, STARZ, TOD titles)."},
     "title": {"$ref": "#/$defs/localized", "description": "Title text. 'ar' is the Arabic-storefront text, which for some platforms is often still in Latin script."},
     "description": {"$ref": "#/$defs/localized", "description": "Synopsis."},
-    "poster": {"type": ["string", "null"], "description": "Portrait artwork URL. When the platform publishes no portrait, this holds the landscape image (then usually poster == backdrop)."},
+    "poster": {"type": ["string", "null"], "description": "Portrait artwork URL. Null when the platform publishes no portrait artwork for the title; the landscape image, when available, is in backdrop."},
     "backdrop": {"type": ["string", "null"], "description": "Landscape artwork URL."},
     "year": {"type": ["integer", "null"], "description": "Release year."},
     "genres": {"type": "array", "items": {"type": "string"}, "description": "Genre names, usually Arabic. Empty array when unknown."},

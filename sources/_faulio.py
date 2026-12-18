@@ -16,12 +16,97 @@ def _img(imgs, *kinds):
     return None
 
 
+def _dims_from_head(data):
+    """Width/height from the first bytes of a JPEG/PNG/WebP/GIF image (no Pillow needed)."""
+    if not data:
+        return None
+    if data[:8] == b"\x89PNG\r\n\x1a\n" and len(data) >= 24:
+        return int.from_bytes(data[16:20], "big"), int.from_bytes(data[20:24], "big")
+    if data[:6] in (b"GIF87a", b"GIF89a") and len(data) >= 10:
+        return int.from_bytes(data[6:8], "little"), int.from_bytes(data[8:10], "little")
+    if data[:2] == b"\xff\xd8":
+        i, n = 2, len(data)
+        while i + 3 < n:
+            if data[i] != 0xFF:
+                i += 1
+                continue
+            while i < n and data[i] == 0xFF:
+                i += 1
+            if i >= n:
+                break
+            m = data[i]
+            i += 1
+            if m in (0xD8, 0xD9) or 0xD0 <= m <= 0xD7:
+                continue
+            if i + 2 > n:
+                break
+            seglen = int.from_bytes(data[i:i + 2], "big")
+            if m in (0xC0, 0xC1, 0xC2, 0xC3, 0xC5, 0xC6, 0xC7, 0xC9, 0xCA, 0xCB, 0xCD, 0xCE, 0xCF):
+                if i + 7 <= n:
+                    return int.from_bytes(data[i + 5:i + 7], "big"), int.from_bytes(data[i + 3:i + 5], "big")
+                break
+            if seglen < 2:
+                break
+            i += seglen
+        return None
+    if data[:4] == b"RIFF" and data[8:12] == b"WEBP":
+        chunk = data[12:16]
+        if chunk == b"VP8X" and len(data) >= 30:
+            return 1 + int.from_bytes(data[24:27], "little"), 1 + int.from_bytes(data[27:30], "little")
+        if chunk == b"VP8 " and len(data) >= 30:
+            return (int.from_bytes(data[26:28], "little") & 0x3FFF), (int.from_bytes(data[28:30], "little") & 0x3FFF)
+        if chunk == b"VP8L" and len(data) >= 25:
+            b = int.from_bytes(data[21:25], "little")
+            return (b & 0x3FFF) + 1, ((b >> 14) & 0x3FFF) + 1
+    return None
+
+
+def _covers(po):
+    """(poster, backdrop, ambiguous): poster is a portrait slot not reused as landscape; ambiguous is a portrait
+    slot that is also a landscape slot (some titles only publish one image; its orientation must be checked)."""
+    covers, allimgs = po.get("covers_own") or {}, po.get("allimages") or {}
+    imgs = covers or allimgs
+    backdrop = _img(imgs, "ilandscape", "landscape", "tvlandscape") \
+        or _img(allimgs, "ilandscape", "landscape", "tvlandscape")
+    landscape = set()
+    for src in (covers, allimgs):
+        for k in ("ilandscape", "landscape", "tvlandscape", "tvlandscapebig"):
+            u = _img(src, k)
+            if u:
+                landscape.add(u)
+    ambiguous = None
+    for src in (covers, allimgs):
+        for k in ("portrait", "poster23", "tvportrait"):
+            u = _img(src, k)
+            if not u:
+                continue
+            if u not in landscape:
+                return u, backdrop, None
+            if ambiguous is None:
+                ambiguous = u
+    return None, backdrop, ambiguous
+
+
 class FaulioSource:
     SCHEMA = 2  # v2: English texts (lang: en) + episode cap 300 -> 5000 per season
     code = name = API = SITE = SITEMAP = None
 
     def __init__(self):
         self.http = Http(min_interval=0.35, headers={"Accept": "application/json"})
+
+    def _is_portrait(self, u):
+        r = self.http.get(u, headers={"Range": "bytes=0-131071"}, tries=2, stream=True)
+        try:
+            if r.status_code not in (200, 206):
+                return False
+            data = r.raw.read(131072, decode_content=True)
+        finally:
+            try:
+                r.close()
+            except Exception:  # noqa: BLE001
+                pass
+        d = _dims_from_head(data)
+        return bool(d and d[1] > d[0])
 
     def list_titles(self):
         seen = set()
@@ -61,9 +146,9 @@ class FaulioSource:
         de = (pe.get("description") or "").strip() or None
         t["title"]["en"] = te if te and te != (po.get("title") or "").strip() else None
         t["description"]["en"] = de if de and de != (t["description"]["ar"] or "").strip() else None
-        imgs = po.get("covers_own") or po.get("allimages") or {}
-        t["poster"] = _img(imgs, "portrait", "poster23", "tvportrait", "ilandscape") or po.get("image")
-        t["backdrop"] = _img(imgs, "ilandscape", "landscape", "tvlandscape")
+        t["poster"], t["backdrop"], ambiguous = _covers(po)
+        if ambiguous and self._is_portrait(ambiguous):
+            t["poster"] = ambiguous
         try:
             import datetime
             t["year"] = datetime.datetime.utcfromtimestamp(int(po["release_date"])).year

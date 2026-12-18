@@ -118,7 +118,7 @@ class Source:
         pid = re.search(r"/disney/([0-9a-f-]{36})", tw or "")
         bg = (hero.get("backgroundImage") or {}).get("defaultImage") or {}
         t["backdrop"] = bg.get("source") or ld.get("image")
-        t["poster"] = (IMG_P % pid.group(1)) if pid else ld.get("image")
+        t["poster"] = (IMG_P % pid.group(1)) if pid else None  # no portrait artwork: never fall back to the landscape image
         t["genres"] = md.get("genres") or ld.get("genre") or []
         yr = re.search(r"(19|20)\d\d", md.get("release") or str(ld.get("datePublished") or ""))
         t["year"] = int(yr.group(0)) if yr else None

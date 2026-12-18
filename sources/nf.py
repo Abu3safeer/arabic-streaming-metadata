@@ -86,10 +86,8 @@ class Source:
             raise RuntimeError("title page without title/description")
         if t["poster"] and any(p in t["poster"] for p in PLACEHOLDERS):
             t["poster"] = None
-        land, t["poster"] = t["poster"], self.boxes.get(tid)  # portrait boxshot when known, else landscape fallback
+        land, t["poster"] = t["poster"], self.boxes.get(tid)  # portrait boxshot when known; never a landscape poster
         t["backdrop"] = land
-        if not t["poster"]:
-            t["poster"] = land
         r_en = self.http.get("https://www.netflix.com/sa-en/title/%s" % tid,
                              headers={"Accept-Language": "en-US,en;q=0.9"})
         if need_ok(r_en, "English page"):

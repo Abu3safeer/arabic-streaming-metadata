@@ -129,7 +129,8 @@
    "notes": [
     "title.ar is the ar-sa page title; title.en is the en-sa page title (often identical to title.ar when Disney keeps the Latin title).",
     "Optional field: content_rating (always filled).",
-    "Episodes have no url, duration or air_date."
+    "Episodes have no url, duration or air_date.",
+    "poster is the portrait artwork (ripcut image id from twitter:image); null when the page publishes no portrait artwork. backdrop is the landscape image."
    ]
   },
   {
@@ -187,7 +188,7 @@
     "Optional field: channels.",
     "Seasons carry episodes_count.",
     "Long daily shows are capped at 300 episodes per season by the scraper.",
-    "poster equals backdrop for some titles (no separate portrait).",
+    "poster is the portrait artwork when the API publishes one distinct from the landscape image; otherwise null (never the landscape image). backdrop is the landscape image.",
     "Marked geo-blocked in the workflow (needs SA_PROXY on Actions).",
     "Ids are numeric strings of 1-4 digits; MRYA and OULA ids are independent namespaces."
    ]
@@ -212,7 +213,7 @@
    "notes": [
     "Episode url is https://www.netflix.com/watch/<episode id>; air_date is YYYY-MM-DD.",
     "About half of the catalog is marked unavailable (not offered in Saudi Arabia).",
-    "poster is the portrait boxshot when known (state/NF.boxshots.json, harvested from public genre pages and 'similar titles' rows); otherwise poster is the landscape image and poster == backdrop. Titles whose only Netflix image is the grey placeholder have poster and backdrop null.",
+    "poster is the portrait boxshot when known (state/NF.boxshots.json, harvested from public genre pages and 'similar titles' rows); otherwise null (never the landscape image). backdrop is the landscape image. Titles whose only Netflix image is the grey placeholder have poster and backdrop null.",
     "Series without seasons: Netflix Saudi's own title page reports numberOfSeasons 0 and its public episode API returns no seasons for them; nothing more is published.",
     "Episode lists depend on the caller's country (the no-login API answers for the IP country). Episode lists are fetched from a Saudi IP; a run from GitHub's US runners keeps the stored Saudi episode lists instead of overwriting them.",
     "Blank Netflix shells (name ' ', placeholder art) are recorded unavailable and have no file."
@@ -239,7 +240,7 @@
     "type series when the page lists episodes, else movie.",
     "title.ar is the page <h1> show name.",
     "Seasons from the page's season list (promo seasons skipped); all episodes via the page's own load-more endpoint; episode url https://noorplay.com/ar/video/<id>/<slug>.",
-    "poster is the portrait show card when found on other pages; otherwise the landscape image."
+    "poster is the portrait show card found on harvested listing pages; backdrop is the landscape image (null when none)."
    ]
   },
   {
@@ -289,7 +290,7 @@
    "notes": [
     "Movie ids are numeric strings; series ids are 'series-<number>' and the file is series-<number>.json.",
     "Movies come from the video sitemap (source osn-video-sitemap); series from series pages (source osn-series-page).",
-    "poster is portrait artwork when harvested; otherwise poster holds the landscape image (poster == backdrop).",
+    "poster is portrait artwork harvested from other title pages or derived from the landscape artwork CDN naming scheme; null when OSN publishes no portrait artwork. backdrop is the landscape image.",
     "Optional fields: content_rating (series); duration_sec, release_date, tags (movies).",
     "Episode air_date is YYYY-MM-DD or a year only (YYYY).",
     "OSN's edge answers plain requests with HTTP 403 regardless of headers; the scraper uses curl_cffi (browser TLS/HTTP2 fingerprint; listed in requirements.txt).",
@@ -318,7 +319,7 @@
     "Same platform software as MRYA.",
     "Optional field: channels.",
     "Seasons carry episodes_count.",
-    "poster equals backdrop for some titles.",
+    "poster is the portrait artwork when the API publishes one distinct from the landscape image; otherwise null (never the landscape image). backdrop is the landscape image.",
     "Long daily shows are capped at 300 episodes per season.",
     "Marked geo-blocked in the workflow."
    ]
@@ -463,7 +464,8 @@
    "notes": [
     "Every title has one season. Full episode list from Viu's web gateway /vod/product-list (anonymous guest token); trailers skipped; description only when it differs from the show synopsis.",
     "series_id holds Viu's series id.",
-    "Geo-blocked from GitHub Actions: seeded from a machine with a Saudi IP."
+    "Geo-blocked from GitHub Actions: seeded from a machine with a Saudi IP.",
+    "poster is cover_portrait_image_url; null when Viu publishes no portrait cover. backdrop is the landscape image."
    ]
   },
   {
@@ -522,7 +524,7 @@
    "notes": [
     "All URLs use /movies/film/<id>; type from page data (__typename Film -> movie, TvSeries/MiniSeries -> series).",
     "Series seasons/episodes from Yango's own anonymous GraphQL queries (SeasonsMetadata, SeasonWithEpisodes); about 60% of series have episodes, episode title/synopsis often null.",
-    "Posters are https (protocol-relative URLs prefixed)."
+    "poster is the vertical poster (600x900) when published, otherwise null; backdrop is the landscape image (1200x630). Posters are https (protocol-relative URLs prefixed)."
    ]
   }
  ]

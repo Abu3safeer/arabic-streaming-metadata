@@ -149,3 +149,24 @@ STC follow-up (user t172u/t173u: find another route, stc tv's own sources only):
 - sources/nf.py: when the ar-SA show list has no episodes, take the English season/episode list, then query each season id with ar-SA and use the Arabic title/description per episode id where the text is Arabic. Episodes without Arabic text stay English with lang "en"; seasons keep lang "en" only if all their episodes are English. NF SCHEMA 3 -> 4.
 - Re-run over all 448: 63 series now have Arabic episode text (57 all episodes, 6 partly), 235 English only, 150 none. 7,533 episodes: 1,299 with Arabic text, 6,234 English. All 448 schema-valid. No episodes lost vs the English fallback. Controls with Arabic episodes unchanged.
 - Evidence: /workspace/audit/nf-ar/. No data/ files changed; main untouched.
+
+## Poster audit + portrait-only fix (home PC, 2026-12-18 ~03:30 Riyadh)
+- Reviewed every platform's poster source and verified actual image dimensions on samples; all platforms publish portrait artwork for at least some titles.
+- Code fixes (never keep the landscape image as `poster`; use `null` when no portrait is published):
+  - `sources/nf.py`: `poster` = portrait boxshot from `state/NF.boxshots.json` only, no landscape fallback; `apply_boxshots.py` clears landscape posters and keeps the landscape image in `backdrop` when missing.
+  - `sources/osn.py`: portrait from `state/OSN.portraits.json`, else portrait URLs derived from the landscape artwork CDN naming scheme (verified with a range request and cached in state); no landscape fallback. `state/OSN.portraits.json`: +113 derived portrait URLs, +46 empty markers for titles with no portrait artwork.
+  - `sources/dsnp.py`: `poster` = portrait ripcut id from `twitter:image`; `null` when the page publishes none (33 titles had `twitter:image` with id `undefined`).
+  - `sources/viu.py`: `poster` = `cover_portrait_image_url`; `null` when empty (9 titles).
+  - `sources/generic.py` (`_yango_portrait`): vertical `600x900` poster only; when `posters.vertical` is null keep the landscape image in `backdrop` and set `poster` to `null` (10 titles).
+  - `sources/_faulio.py` (MRYA/OULA): pick a portrait slot that is not also a landscape slot; for ambiguous titles check the image's real dimensions (pure-Python JPEG/PNG/WebP/GIF header parser, no Pillow dependency); `null` when no portrait exists. `backdrop` falls back to `allimages` when `covers_own` lacks a landscape slot.
+- Data updated (via `refetch.py`, `apply_boxshots.py` and a one-off project-script maintenance pass using the fixed `_covers`):
+  - NF: 7,090 portrait boxshots, 5,381 `poster: null` (was 7,430 portrait incl. 340 landscape posters with null backdrop, 3,664 landscape `poster == backdrop`); 2 remaining non-HNFR posters checked 300x420 portrait.
+  - OSN: 2,170 portrait, 64 `null` (173 landscape posters fixed: 113 portrait, 60 null; 4 already null).
+  - DSNP: 3,024 portrait, 33 `null` (was 33 landscape 1200x674).
+  - MRYA: 1,488 portrait + 1 portrait same as backdrop (id 557), 45 `null` (was 45 landscape).
+  - OULA: 403 portrait (57 fixed with a portrait alternative), 49 `null` (was 106 landscape).
+  - VIU: 305 portrait, 9 `null` (was 9 landscape).
+  - YANGO: 2,058 portrait (`/600x900`), 10 `null` (was 10 landscape `/1200x630`).
+- Rebuilt `data/<CODE>/index.json` for DSNP, VIU, YANGO, OSN, MRYA, OULA, NF (poster field included).
+- Docs updated: `README.md` (5.1, 5.4 and affected platform notes), `build_readme.py` template, `schema/title.schema.json`, `schema/platforms.json`.
+- No landscape `poster` remains in any platform's data. Titles without any published portrait keep `poster: null`; `backdrop` still holds the landscape image where published.

@@ -204,6 +204,9 @@ def _yango_portrait(t, page, src=None):
     m = re.search(r'"posters":\{"vertical":\{"avatarsUrl":"(?:https?:)?(//[^"]+)"', page)
     if m:
         t["backdrop"], t["poster"] = t["poster"], "https:" + m.group(1) + "/600x900"
+    else:
+        # no vertical poster on the page: keep the landscape image as backdrop only
+        t["backdrop"], t["poster"] = t["backdrop"] or t["poster"], None
     t["poster"], t["backdrop"] = _https(t["poster"]), _https(t["backdrop"])
     _yango_details(t, page)
     # all titles live under /movies/film/<id>; the page's Apollo state says what it is
