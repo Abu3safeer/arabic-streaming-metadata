@@ -36,6 +36,24 @@ def _thumb(e, *kinds):
     return None
 
 
+def _poster(e):
+    """Portrait key art only: the feed sometimes files a landscape 16:9 graphic under the portrait thumbnail
+    (e.g. ESCL0030400_STARZ.jpg, 1920x1080); the thumbnail's own width/height expose that, so skip it and
+    let the title keep its landscape backdrop with poster=null instead of showing a landscape as a poster."""
+    th = e.get("thumbnails") or {}
+    for k in ("portrait", "poster"):
+        for kk in (k + "-highestResolution", k):
+            x = th.get(kk) or {}
+            u = x.get("url")
+            if not u:
+                continue
+            w, h = x.get("width") or 0, x.get("height") or 0
+            if w and h and w >= h:
+                continue
+            return u
+    return None
+
+
 def _loc(e, k):
     return (e.get(k + "Localized") or {}).get("ar")
 
@@ -97,7 +115,7 @@ class Source:
         t["title"]["ar"], t["title"]["en"] = _loc(e, "title") or _loc(e, "sortTitle"), e.get("title")
         t["description"]["ar"] = _loc(e, "longDescription") or _loc(e, "description")
         t["description"]["en"] = e.get("longDescription") or e.get("description")
-        t["poster"] = _thumb(e, "portrait", "poster")
+        t["poster"] = _poster(e)
         t["backdrop"] = _thumb(e, "landscape")
         t["year"] = e.get("year")
         t["genres"] = [x.get("titleLocalized", {}).get("ar") or x.get("title") for x in e.get("tags") or []

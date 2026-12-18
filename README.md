@@ -502,6 +502,7 @@ Each section lists the id format, the link format, quirks and how completely fie
 - **Source value:** `alarabyplus-api`. **Last run:** 2026-12-15T05:30:35+00:00, runner `github-actions`, queue left 0.
 - **State statuses:** ok 246, unavailable 25.
 - **Filled:** title.ar 100%, title.en 70%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 100%, genres 100%, cast 37%, crew 57%. `poster == backdrop`: 0%. No image at all: 0.
+- poster is verified to be a genuine portrait artwork; 1 title whose platform art belongs to another work keeps poster null.
 - **Optional fields filled:** content_rating 80% (present on 246), duration_sec 30% (present on 73), tags 70% (present on 246).
 - **Series with episode list:** 173 of 173 (100%); 230 seasons, 5256 episodes.
 - **Episodes filled:** number 100%, id 100%, title 100%, description 92%, thumbnail 100%, url 100%, duration_sec 100%, air_date 0%.
@@ -515,7 +516,8 @@ Each section lists the id format, the link format, quirks and how completely fie
 - **Link format:** `https://www.dubaiplus.net/web/ar-AE/s/series/<numeric id>_<slug>`; `https://www.dubaiplus.net/web/ar-AE/m/movie/<numeric id>_<slug>`.
 - **Source value:** `dubaiplus-public-api`. **Last run:** 2026-12-15T05:38:18+00:00, runner `github-actions`, queue left 0.
 - **State statuses:** ok 498, unavailable 218.
-- **Filled:** title.ar 100%, title.en 100%, description.ar 95%, description.en 0%, poster 100%, backdrop 100%, year 90%, genres 95%, cast 53%, crew 0%. `poster == backdrop`: 2%. No image at all: 0.
+- **Filled:** title.ar 100%, title.en 100%, description.ar 95%, description.en 0%, poster 97%, backdrop 100%, year 90%, genres 95%, cast 53%, crew 0%. `poster == backdrop`: 0%. No image at all: 0.
+- poster is a genuine portrait artwork only; 16 titles with generic/logo/landscape assets keep poster null.
 - **Optional fields filled:** content_rating 95% (present on 498), duration_sec 1% (present on 5).
 - **Series with episode list:** 492 of 493 (100%); 615 seasons, 15370 episodes.
 - **Episodes filled:** number 100%, id 100%, title 100%, description 30%, thumbnail 100%, url 0%, duration_sec 99%, air_date 0%.
@@ -545,7 +547,8 @@ Each section lists the id format, the link format, quirks and how completely fie
 - **Link format:** `https://hilalplay.com/ar/detail/<id>`.
 - **Source value:** `hilalplay-public-api`. **Last run:** 2026-12-15T05:33:24+00:00, runner `github-actions`, queue left 0.
 - **State statuses:** ok 165.
-- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 100%, genres 100%, cast 69%, crew 88%. `poster == backdrop`: 0%. No image at all: 0.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 88%, backdrop 100%, year 100%, genres 100%, cast 69%, crew 88%. `poster == backdrop`: 0%. No image at all: 0.
+- 19 titles whose art is only a still/collage/title-card keep poster null.
 - **Optional fields filled:** duration_sec 21% (present on 35).
 - **Series with episode list:** 128 of 130 (98%); 209 seasons, 7436 episodes.
 - **Episodes filled:** number 100%, id 100%, title 100%, description 100%, thumbnail 100%, url 100%, duration_sec 100%, air_date 0%.
@@ -615,7 +618,7 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - **Link format:** `movies: https://watch.orbit-now.com/watch/<contentId>/VOD`; `series: https://watch.orbit-now.com/home?contentId=<series contentId>&contentType=VOD`.
 - **Source value:** `orbitnow-guest-api`. **Last run:** 2026-12-15T05:33:54+00:00, runner `github-actions`, queue left 0.
 - **State statuses:** ok 773.
-- **Filled:** title.ar 100%, title.en 0%, description.ar 99%, description.en 0%, poster 100%, backdrop 100%, year 100%, genres 100%, cast 18%, crew 42%. `poster == backdrop`: 0%. No image at all: 1.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 99%, description.en 0%, poster 100%, backdrop 100%, year 100%, genres 100%, cast 18%, crew 42%. `poster == backdrop`: 0%. No image at all: 0.
 - **Optional fields filled:** duration_sec 49% (present on 375).
 - **Series with episode list:** 398 of 398 (100%); 506 seasons, 10352 episodes.
 - **Episodes filled:** number 100%, id 100%, title 100%, description 100%, thumbnail 100%, url 0%, duration_sec 100%, air_date 0%.
@@ -671,6 +674,7 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - **Source value:** `shasha-api`. **Last run:** 2026-12-15T05:30:55+00:00, runner `github-actions`, queue left 0.
 - **State statuses:** ok 174.
 - **Filled:** title.ar 100%, title.en 100%, description.ar 52%, description.en 52%, poster 100%, backdrop 100%, year 100%, genres 100%, cast 27%, crew 36%. `poster == backdrop`: 0%. No image at all: 0.
+- poster comes only from the portrait fields; landscape fields are never used as poster.
 - **Optional fields filled:** content_rating 59% (present on 174).
 - **Series with episode list:** 173 of 174 (99%); 174 seasons, 3226 episodes.
 - **Episodes filled:** number 100%, id 100%, title 100%, description 17%, thumbnail 100%, url 0%, duration_sec 100%, air_date 0%.
@@ -686,6 +690,7 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - **Source value:** `shahid-api`. **Last run:** 2026-12-15T06:48:14+00:00, runner `github-actions`, queue left 0.
 - **State statuses:** ok 4094, unavailable 15.
 - **Filled:** title.ar 100%, title.en 0%, description.ar 97%, description.en 0%, poster 100%, backdrop 43%, year 92%, genres 100%, cast 58%, crew 73%. `poster == backdrop`: 0%. No image at all: 0.
+- poster is checked to be a genuine portrait image (actual dimensions); 4 landscape candidates replaced and 31 background/title-pattern fields replaced by the real `posterImage`; 1 title keeps poster null.
 - **Series with episode list:** 2734 of 2734 (100%); 3719 seasons, 111829 episodes.
 - **Episodes filled:** number 100%, id 100%, title 26%, description 0%, thumbnail 100%, url 100%, duration_sec 100%, air_date 100%.
 - Episode title and description are often null or blank. An episode description that only repeated the episode title is stored as null.
@@ -700,11 +705,11 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - **Link format:** `https://starzplay.com/ar/series/<slug>/<id>`; `https://starzplay.com/ar/movies/<slug>/<id>`; some URLs add a channel segment, e.g. `https://starzplay.com/ar/admn/movies/<slug>/<id>` or `https://starzplay.com/ar/jiohotstar/series/<slug>/<id>`.
 - **Source value:** `page-jsonld/og`. **Last run:** 2026-12-15T13:50:15+00:00, runner `local`, queue left 0.
 - **State statuses:** excluded 27, ok 2069, unavailable 1.
-- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 52%, genres 97%, cast 44%, crew 44%. `poster == backdrop`: 0%. No image at all: 1.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 92%, backdrop 100%, year 52%, genres 97%, cast 44%, crew 44%. `poster == backdrop`: 0%. No image at all: 2.
 - **Series with episode list:** 987 of 987 (100%); 1395 seasons, 34582 episodes.
 - **Episodes filled:** number 100%, id 100%, title 96%, description 100%, thumbnail 100%, url 0%, duration_sec 100%, air_date 0%.
 - Seasons and episodes come from STARZPLAY's public catalog API (the one its website calls, `static-api.aws.playco.com`). Episode title is null when the catalog only repeats the show name; description is the episode synopsis; thumbnail is the landscape still; duration in seconds. Season `id` is null.
-- poster is the portrait artwork `<asset>-portrait-poster-v2.jpg` (https); backdrop is the landscape hero image `<asset>-hero-main-v2-<lang>.jpg`.
+- poster is the portrait artwork `<asset>-portrait-poster-v2.jpg` (https); backdrop is the landscape hero image `<asset>-hero-main-v2-<lang>.jpg`. News clips, channel logos, placeholder cards and test assets keep poster null (172 ids; `STARZ_BAD_POSTER_IDS` in `sources/generic.py`).
 - Generic pages listed in the sitemap (site default share image plus a generic title such as 'شاهد افضل واحدث الأفلام اونلاين | STARZPLAY', ADMN 'news-NN' clips, 'coming soon' placeholders) are not saved; they are `excluded` in state.
 - Geo-blocked from GitHub Actions: seeded from a machine with a Saudi IP; can lag.
 
@@ -716,6 +721,7 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - **Source value:** `stctv-mpx-feed`. **Last run:** 2026-12-15T05:59:26+00:00, runner `github-actions`, queue left 0.
 - **State statuses:** ok 5089, unavailable 2.
 - **Filled:** title.ar 100%, title.en 100%, description.ar 100%, description.en 100%, poster 100%, backdrop 100%, year 100%, genres 100%, cast 0%, crew 0%. `poster == backdrop`: 0%. No image at all: 0.
+- poster rejects non-portrait thumbnails; 13 duplicate/wrong-episode/landscape posters keep poster null.
 - **Optional fields filled:** duration_sec 83% (present on 4237), guid 100% (present on 5089).
 - **Series with episode list:** 850 of 852 (100%); 1282 seasons, 16800 episodes.
 - **Episodes filled:** number 100%, id 100%, title 100%, description 100%, thumbnail 100%, url 0%, duration_sec 100%, air_date 0%.
@@ -731,12 +737,12 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - **Link format:** `https://www.tod.tv/ar/series/<category>/<slug>-<id>`; `https://www.tod.tv/ar/movies/<category>/<slug>-<id>`.
 - **Source value:** `page-jsonld/og`. **Last run:** 2026-12-15T13:23:11+00:00, runner `local`, queue left 0.
 - **State statuses:** excluded 54, ok 1199, unavailable 5.
-- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 0%, genres 100%, cast 12%, crew 58%. `poster == backdrop`: 0%. No image at all: 0.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 98%, backdrop 100%, year 0%, genres 100%, cast 12%, crew 58%. `poster == backdrop`: 0%. No image at all: 0.
 - **Series with episode list:** 459 of 460 (100%); 459 seasons, 4138 episodes.
 - **Episodes filled:** number 100%, id 0%, title 100%, description 100%, thumbnail 0%, url 100%, duration_sec 0%, air_date 0%.
 - year is never filled.
 - Seasons carry episodes_count; season id/title and episode id/thumbnail/duration are null.
-- poster is the portrait rendition (400x600), backdrop the landscape one.
+- poster is the portrait rendition (400x600) from the page's embedded content object; backdrop is the real 16:9 wallpaper/landscape rendition. 21 sports logo/graphic cards keep poster null.
 - Geo-blocked from GitHub Actions: seeded from a machine with a Saudi IP; can lag.
 - `/subcategory/` pages (promo banners and category listings) and removed titles whose page says 'تعذَّر إيجاد الصفحة' are not saved (`excluded` / unavailable in state).
 - title.ar is often a Latin name: TOD's Arabic page itself (title, og:title, page data) gives only the Latin title for many titles (e.g. 'Alimny Hubak'), so there is no Arabic name to take.
@@ -765,12 +771,12 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - **Link format:** `https://www.watchit.com/watch/ar/series/<slug>/<id>`.
 - **Source value:** `page-jsonld/og`. **Last run:** 2026-12-15T13:18:32+00:00, runner `local`, queue left 0.
 - **State statuses:** ok 680.
-- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 0%, genres 0%, cast 0%, crew 0%. `poster == backdrop`: 0%. No image at all: 0.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 91%, backdrop 100%, year 0%, genres 0%, cast 0%, crew 0%. `poster == backdrop`: 0%. No image at all: 0.
 - type comes from the id prefix (`series-` → series, `movie-` → movie, `show-` → series); the sitemaps currently list only series.
 - seasons are always empty: Watch It's episode API (`api.watchit.com`) answers 401 without app-signed headers and returns AES-encrypted bodies, so episodes are not read. year, genres, cast, crew are never filled.
 - Geo-blocked from GitHub Actions: seeded from a machine with a Saudi IP; can lag.
 - The same show can appear as two ids: the original and a subtitled version whose title ends with 'مترجم' (e.g. series-1184 'زوجين شابين' and series-1185 'زوجين شابين - مترجم'). They are separate records.
-- poster is the portrait rendition served to phones; backdrop is the landscape image.
+- poster is the 3:4 mobile rendition only when it is a genuine poster; ids whose mobile rendition is only a crop of the landscape art/logo/still are listed in `state/WCHT.bad_posters.json` and keep poster null (162 ids). backdrop is the landscape image.
 
 ### WK — Wide Khaliji
 

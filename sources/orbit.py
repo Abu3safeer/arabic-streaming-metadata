@@ -47,7 +47,30 @@ def _asset(x, typ, lang="AR"):
     return best
 
 
+def _cdn_url(cid, name):
+    return "https://cache3.orbit-now.com/content/%s/images/%s" % (cid, name)
+
+
+def _abs_url(x, u):
+    """The API sometimes lists an artwork asset as a bare file name (e.g. 'ar_poster.jpg', on the asset entry that
+    carries a typeId) instead of its full CDN URL. Resolve it against the title's own images folder; never return a
+    relative URL (the site would reject it as not a valid poster)."""
+    if not isinstance(u, str) or not u.strip():
+        return None
+    u = u.strip()
+    if u.startswith("//"):
+        return "https:" + u
+    if u.startswith("http://") or u.startswith("https://"):
+        return u
+    cid = x.get("contentId") or x.get("id")
+    if not cid:
+        return None
+    return _cdn_url(cid, u.lstrip("/"))
+
+
 def _image_ok(sess, u):
+    if not isinstance(u, str) or not u.startswith(("http://", "https://")):
+        return False
     try:
         # only a "no such file" answer drops the artwork, not a busy server
         return sess.head(u, timeout=20, allow_redirects=True).status_code not in (403, 404, 410)
@@ -57,11 +80,22 @@ def _image_ok(sess, u):
 
 def _art(sess, x, typ):
     """First artwork of this type that actually exists. The API lists ar_<typ>.jpg for every title, but for some
-    titles only the English file was uploaded (ar_poster.jpg -> 404 on the CDN while en_poster.jpg -> 200)."""
+    titles only the English file was uploaded (ar_poster.jpg -> 404 on the CDN while en_poster.jpg -> 200), and for a
+    few newer titles the API carries no artwork entry at all although the CDN already has the file (probe the
+    canonical <lang>_<typ> paths as a last resort). Relative asset paths are resolved to the CDN first."""
     cands = []
-    for u in ((x.get("images") or {}).get(typ), _asset(x, typ, "AR"), _asset(x, typ, "EN"), _asset(x, typ, None)):
+
+    def add(u):
+        u = _abs_url(x, u)
         if u and u not in cands:
             cands.append(u)
+
+    for u in ((x.get("images") or {}).get(typ), _asset(x, typ, "AR"), _asset(x, typ, "EN"), _asset(x, typ, None)):
+        add(u)
+    cid = x.get("contentId") or x.get("id")
+    if cid:
+        for name in ("ar_%s.jpg" % typ, "en_%s.jpg" % typ, "ar_%s.png" % typ, "en_%s.png" % typ):
+            add(_cdn_url(cid, name))
     for u in cands:
         if _image_ok(sess, u):
             return u

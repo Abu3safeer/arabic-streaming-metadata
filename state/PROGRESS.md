@@ -208,3 +208,16 @@ STC follow-up (user t172u/t173u: find another route, stc tv's own sources only):
 - MRYA: fixed platform wrong-work data: 1507 poster null, 4905 backdrop null, 4214 refreshed URLs, 557 real landscape backdrop; 1,488 portrait, 46 null. `_faulio.py` backdrop fix + `postfix.py` MRYA guard.
 - VIU: 305 posters verified valid, 9 null; no changes.
 - Remaining null total: 5,617 titles across all 20 platforms (NF 2,846, AMZN 2,497, APTV 98, OULA 48, MRYA 46, DSNP 32, NP 26, YANGO 10, VIU 9, OSN 5).
+
+## Second poster verification batch (10 remaining platforms, 2026-12-18)
+- ARBY: 246 checked with API/TMDB/Bing; 1 wrong-work poster (id `shows-6ac1f6bf09e80a49b62e4e2c` خريف عمر uses ضحى art) -> poster null; 2 refreshed; `arby.py` now checks actual image dimensions and rejects non-portrait art.
+- DP: 499 checked with TMDB/IMDb/Bing; 16 posters null (12 repeated AWAN logo, 1 landscape, 3 logo/background only); 75 upgraded to larger artwork; 9 backdrops fixed; `dp.py` chooses portrait assets only.
+- HP: 165 checked; 19 posters are only stills/collages/title cards -> poster null; `hp.py` `NO_GENUINE_POSTER` list; SCHEMA 3.
+- ORBIT: 773 checked; 3 relative art URLs fixed to CDN, 2 missing posters recovered from CDN, 4 backdrops restored; `orbit.py` CDN fallback.
+- SHA: 208 checked; no wrong posters; `sha.py` uses portrait fields only (SCHEMA 2).
+- SHAHID: 4,106 checked; 4 landscape posters fixed, 31 background/title-pattern fields replaced by `posterImage`, 12 refreshed; `shahid.py` verifies actual portrait dimensions.
+- STARZ: 2,092 checked; 172 non-poster assets (7 placeholder cards, 1 test asset, 38 news clips, 100 channel logos, 28 logo cards) -> poster null; `generic.py` `STARZ_BAD_POSTER_IDS`.
+- STC: 5,191 checked; 13 landscape/duplicate/wrong-episode posters -> poster null; `stc.py` rejects non-portrait thumbnails.
+- TOD: 1,204 checked; no wrong-work posters; 21 sports logo cards -> poster null; `_tod_art` now uses embedded content object poster + real 16:9 wallpaper for backdrop.
+- WCHT: 1,893 checked; 162 posters that are only landscape crops/logos/stills -> poster null; `state/WCHT.bad_posters.json` + `generic.py` `_wcht_art` guard.
+- All 20 platforms now reviewed by dedicated agents; remaining null total after second batch: 6,020 titles (previous 5,617 + ARBY 1, DP 16, HP 19, STARZ 172, STC 13, TOD 21, WCHT 162 - ORBIT 2 + SHAHID 1).

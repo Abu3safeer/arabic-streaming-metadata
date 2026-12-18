@@ -116,12 +116,73 @@ def _tod_durations(t, page):
                 e["duration_sec"] = durs.get((se.get("number") or 1, e.get("number")))
 
 
+def _tod_image_obj(tid, page):
+    """TOD's server-rendered content object carries the title's own renditions
+    (poster / wallpaper / thumbnail / tile); JSON-LD only exposes one image URL."""
+    u = page.replace('\\"', '"')
+    for mm in re.finditer(r'"id":"%s","title":"' % re.escape(str(tid)), u):
+        seg = u[mm.start():mm.start() + 8000]
+        mi = re.search(r'"image":\{', seg)
+        if not mi:
+            continue
+        start = mm.start() + mi.end() - 1
+        depth = 0
+        in_str = False
+        esc = False
+        for i in range(start, min(len(u), start + 20000)):
+            c = u[i]
+            if in_str:
+                if esc:
+                    esc = False
+                elif c == "\\":
+                    esc = True
+                elif c == '"':
+                    in_str = False
+            else:
+                if c == '"':
+                    in_str = True
+                elif c == "{":
+                    depth += 1
+                elif c == "}":
+                    depth -= 1
+                    if depth == 0:
+                        try:
+                            img = json.loads(u[start:i + 1])
+                        except ValueError:
+                            img = None
+                        if isinstance(img, dict) and ("poster" in img or "wallpaper" in img):
+                            return img
+                        break
+    return {}
+
+
+def _tod_render(img, w, h):
+    """Build a TOD resizer URL for one image rendition at the requested size."""
+    if not isinstance(img, dict) or not img.get("id") or not img.get("fullName"):
+        return None
+    base = img["fullName"].rsplit(".", 1)[0]
+    return "https://img.tod.tv/resources/images/link/%s/%s/%s/%s:%s:%s:%s/%sx%s/%s.webp" % (
+        img["id"], img.get("mediaSettingsId"), img.get("timeStamp"),
+        img.get("x1", 0), img.get("y1", 0), img.get("x2"), img.get("y2"), w, h, base)
+
+
 def _tod_art(t, page):
-    """TOD's ld image is a landscape rendition of a portrait crop; the resizer path segment sets the output size."""
+    """TOD's ld image is a portrait crop rendered at a landscape size; the resizer path
+    segment sets the output size. The embedded content object also has the real 16:9
+    wallpaper; use it for the backdrop instead of a centre crop of the portrait poster."""
     u = t["poster"] or ""
     n = re.sub(r"/\d+(?:\.\d+)?x\d+(?:\.\d+)?/([^/]+)$", r"/400x600/\1", u)
     if n != u:
         t["backdrop"], t["poster"] = u, n
+    imgs = _tod_image_obj(t["id"], page)
+    poster = _tod_render(imgs.get("poster"), 400, 600)
+    if poster:
+        t["poster"] = poster
+    for k in ("wallpaper", "thumbnail", "tile"):
+        wall = _tod_render(imgs.get(k), 1280, 720)
+        if wall:
+            t["backdrop"] = wall
+            break
 
 
 YANGO_GQL = "https://kp-graphql-api.movies.yango.com/graphql/"
@@ -228,6 +289,7 @@ def _yango_portrait(t, page, src=None):
 
 STARZ_API = "https://static-api.aws.playco.com/api/"
 STARZ_GENERIC = re.compile(r"\| *(STARZPLAY|ADMN on)|أونلاين على STARZPLAY|^شاهد افضل|^مشاهدة مسلسلات أجنبية", re.I)
+STARZ_BAD_POSTER_IDS = frozenset("""836705320179 836705320232 836705320238 836707368052 837654056248 838478888407 838489128235 762454056415 837594152134 837594664194 837594664195 837594664236 837865512361 837866024017 837866536125 837868072098 837868072099 837868072100 837868072134 837868584119 837868584161 837868584162 837868584163 837869096048 837869096049 837869096063 837869608368 837869608390 838524456254 838524456255 838526504138 838527016176 838527527991 838527527992 838530088084 838530088085 839140904430 839141928217 839143464179 839143464180 839791656436 839792168106 839792168107 839793704422 839793704423 839795752299 236276264229 360196136048 422146600308 422149160267 460049959967 460050472021 460050472022 460869672233 460869672258 460871719977 460871719981 460872744016 462076456406 491982376315 497912359959 524255784372 524611624145 534335528385 546513448261 546516520035 551191592244 558369320039 559865896371 666427944412 705949224430 705949224431 711149096447 711151656135 720095784150 720247848352 720333864333 720334376237 720334376238 720334376239 720334376240 720334376241 720335400125 720335400126 720335400127 720335400128 720335400130 720335400131 720335400132 720335400133 720335400238 720335400239 743718440268 743721512232 744863272432 744863784271 744863784272 744867368010 744867368011 744867368012 752644648261 752644648263 755362856441 755370536327 758277672165 769623592381 769623592382 769623592383 769623592384 769627175953 769627175955 769872424315 769877032339 770557480315 770557992240 770559016378 770559016379 770738728162 775252520426 775260200087 779016232322 779016232323 779018792381 779019304384 780808744214 780811816096 780814888237 788725288003 789990440241 789990440242 811097640257 811097640258 811097640260 811099176169 811099176170 811099176171 811100199996 812961831972 812965416238 812966440256 818304040261 818306088440 818309672031 820863528316 823913000413 839544872343 705291816424 705295400249 725144616176 725149224356 725189160138 733441064148 734460968283 801411112143 801412135972 801670696402 801676840042 801678376009 808277544212 808277544217 812013095990 815795240037 817304616285 817786920031 820796456014 822374440128 824640552255 830533160292 832349736258 833840168136 837641256193 839203880434""".split())
 
 
 def _https(u):
@@ -249,6 +311,8 @@ def _starz_portrait(t, page, src=None):
     t["poster"] = u or None
     if "-hero-main-v2-" in u:
         t["backdrop"], t["poster"] = u, re.sub(r"-hero-main-v2-[a-z]+\.jpg$", "-portrait-poster-v2.jpg", u)
+    if t["id"] in STARZ_BAD_POSTER_IDS:
+        t["poster"] = None  # news clips / channel logos / placeholder cards, not genuine posters
     if src is not None:
         _starz_details(t, page)
     if t["type"] == "series" and src is not None:
@@ -390,11 +454,27 @@ def _wcht_details(t, page):
         t["genres"] = [_wcht_txt(x) for x in re.findall(r'<p class="genre">(.*?)</p>', g.group(1), re.S) if _wcht_txt(x)]
 
 
+WCHT_BAD_STATE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "state", "WCHT.bad_posters.json")
+_wcht_bad = {"ids": None}
+
+
+def _wcht_bad_ids():
+    if _wcht_bad["ids"] is None:
+        try:
+            _wcht_bad["ids"] = set(json.load(open(WCHT_BAD_STATE, encoding="utf-8")))
+        except (OSError, ValueError):
+            _wcht_bad["ids"] = set()
+    return _wcht_bad["ids"]
+
+
 def _wcht_art(t, page):
-    """Watch It's title page serves a portrait rendition (1284x1716) of the key art to phones via <picture><source>."""
+    """Watch It's title page serves a 3:4 mobile rendition (1284x1716, crop position=top) via <picture><source>.
+    For many titles this is only a crop of the landscape key art, a logo/title card, or a still, not a genuine
+    portrait poster; those ids live in state/WCHT.bad_posters.json and keep poster=None (landscape stays in backdrop)."""
     m = re.search(r'<source media="\(max-width: 550px\)"[^>]*?(?:lazyload|srcset)="(https://[^"]+)"', html.unescape(page))
     if m:
-        t["backdrop"], t["poster"] = t["poster"] or t["backdrop"], m.group(1)
+        t["backdrop"] = t["backdrop"] or t["poster"]
+        t["poster"] = None if t["id"] in _wcht_bad_ids() else m.group(1)
 
 
 # Noor Play: a title's own page only shows its landscape art, but the show cards of other pages ("related shows",

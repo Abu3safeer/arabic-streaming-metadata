@@ -1,10 +1,12 @@
 """Alaraby Plus (Arabic): public sitemap of show/movie ids + the website's own data API with the anonymous guest
 session every visitor gets (portrait + landscape artwork, genres, rating, seasons with every episode)."""
+import io
 import re
 import threading
 import time
 
 import requests
+from PIL import Image
 
 from core import UA, Http, new_title, episode, sitemap_urls, finalize
 
@@ -14,10 +16,23 @@ API = "https://api.alarabyplus.com/"
 KEYS = {"API_KEY": "6ba7b811-9dad-11d1-80b4-00c04fd430c8", "x-api-key": "iams-primary", "x-tenant": "araby",
         "platform": "web", "Accept-Language": "ar"}
 RX = re.compile(r"alarabyplus\.com/en/((?:shows|movies)/[0-9a-z]+)")
+# Titles whose own platform record carries artwork of a different work (verified against the title page, cast and
+# external sources). No genuine portrait is published for them, so the poster is kept empty (backdrop is kept).
+BAD_ARTWORK = {
+    "shows-6ac1f6bf09e80a49b62e4e2c",  # خريف عمر: poster/backdrop/logo are the artwork of the series "ضحى"
+}
 
 
 def _u(x):
     return (x or {}).get("url") if isinstance(x, dict) else None
+
+
+def _is_portrait(dims):
+    """True only for a real portrait image (height > width, between 1:2 and ~4:5)."""
+    if not dims:
+        return False
+    w, h = dims
+    return bool(w and h and h > w and 0.5 <= w / h <= 0.85)
 
 
 class Source:
@@ -29,6 +44,32 @@ class Source:
         self.s = requests.Session()
         self.s.headers.update({"User-Agent": UA, "Origin": WEB, "Referer": WEB + "/"})
         self.lock, self.session_id, self.ts = threading.Lock(), None, 0
+        self._dims = {}
+
+    def _image_dims(self, url):
+        """Reads only the first bytes of an image (Range request) to learn its real dimensions; None if unknown."""
+        if url in self._dims:
+            return self._dims[url]
+        dims = None
+        for a in range(3):
+            try:
+                r = self.s.get(url, headers={"Range": "bytes=0-131071", "Accept": "image/*,*/*;q=0.8"}, timeout=25)
+                if r.status_code in (200, 206) and r.content:
+                    im = Image.open(io.BytesIO(r.content))
+                    dims = (im.width, im.height)
+                    break
+            except Exception:
+                time.sleep(1 + a)
+        self._dims[url] = dims
+        return dims
+
+    def _poster(self, d, fields):
+        """First candidate field whose image is verified portrait; never returns a landscape/square image."""
+        for k in fields:
+            u = _u(d.get(k))
+            if u and _is_portrait(self._image_dims(u)):
+                return u
+        return None
 
     def list_titles(self):
         seen = set()
@@ -76,12 +117,15 @@ class Source:
         titles = d.get("titles") or {}
         t["title"]["ar"], t["title"]["en"] = d.get("title") or titles.get("ar"), titles.get("en")
         t["description"]["ar"] = d.get("description")
+        if tid in BAD_ARTWORK:
+            t["poster"] = None
+        elif is_show:
+            t["poster"] = self._poster(d, ("cardPortraitThumbnail", "mobileCardPortraitThumbnail", "mobileThumbnail"))
+        else:
+            t["poster"] = self._poster(d, ("imagePortrait", "mobileImagePortrait", "mobileThumbnail"))
         if is_show:
-            t["poster"] = _u(d.get("cardPortraitThumbnail")) or _u(d.get("mobileCardPortraitThumbnail")) \
-                or _u(d.get("mobileThumbnail"))
             t["backdrop"] = _u(d.get("thumbnail")) or _u(d.get("featuredThumbnail"))
         else:
-            t["poster"] = _u(d.get("imagePortrait")) or _u(d.get("mobileImagePortrait")) or _u(d.get("mobileThumbnail"))
             t["backdrop"] = _u(d.get("thumbnail")) or _u(d.get("featuredThumbnail"))
             t["duration_sec"] = d.get("duration")
         y = str(d.get("releaseDate") or "")[:4]

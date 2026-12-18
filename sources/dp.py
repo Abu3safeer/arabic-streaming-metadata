@@ -10,14 +10,52 @@ Q = "region=SA&maxParentalRatings=18&language=ar-AE&platform=web"
 RX = re.compile(r"/web/ar-AE/(s/series|m/movie)/(\d+)")
 
 
+# Verified platform data errors (2026-12-18): these portrait assets are not genuine posters.
+# - 12 titles share the byte-identical generic AWAN placeholder (podcasts, Fashion Diaries, Hala Weekend).
+# - Al Mozea (226950), Walfa (226944) and TeleMed are logo/background-only title cards, not poster art.
+# Refetching must never put them back; the affected titles keep their backdrop and get poster = null.
+BAD_POSTER_ASSETS = {
+    "224851-PODCASTS-IMAGEMOBILE-ar", "225252-PODCASTS-IMAGEMOBILE-ar",
+    "225260-PODCASTS-IMAGEMOBILE-ar", "226866-PODCASTS-IMAGEMOBILE-ar",
+    "235542-PODCASTS-IMAGEMOBILE-ar", "226510-PODCASTS-IMAGEMOBILE-ar",
+    "226680-PODCASTS-IMAGEMOBILE-ar", "226891-PODCASTS-IMAGEMOBILE-ar",
+    "226842-PODCASTS-IMAGEMOBILE-ar", "226865-PODCASTS-IMAGEMOBILE-ar",
+    "205208-PROGRAMS-IMAGEMOBILE-ar", "209302-PROGRAMS-IMAGEMOBILE-ar",
+    "226950-PROGRAMS-IMAGEMOBILE-ar", "226944-PROGRAMS-IMAGEMOBILE-ar",
+    "telemed-mob-ar",
+}
+
+
+def _base(url):
+    """URL without the resize suffix/extension, so resized variants of one artwork group together."""
+    u = re.sub(r"_\d+x\d+_\d+\.(?:jpe?g|png)$", "", url or "", flags=re.I)
+    return re.sub(r"\.(?:jpe?g|png)$", "", u, flags=re.I)
+
+
+def _stem(url):
+    return _base(url).rsplit("/", 1)[-1]
+
+
 def _img(images, portrait=True):
-    best = None
+    """Pick a real image of the requested orientation. Never fall back to the other orientation.
+    For portraits, keep the first artwork published by the API and take its largest resized variant;
+    for landscapes/backdrops, take the largest available (preferring a real backdrop over a small logo)."""
+    cand = []
     for i in images or []:
         w, h = i.get("width") or 0, i.get("height") or 0
-        if (h > w) == portrait:
-            return i.get("url")
-        best = best or i.get("url")
-    return best
+        if portrait:
+            if not h > w or _stem(i.get("url")) in BAD_POSTER_ASSETS:
+                continue
+        elif not w > h:
+            continue
+        cand.append(i)
+    if not cand:
+        return None
+    if not portrait:
+        return max(cand, key=lambda i: (i.get("width") or 0) * (i.get("height") or 0)).get("url")
+    first = _base(cand[0].get("url"))
+    same = [i for i in cand if _base(i.get("url")) == first]
+    return max(same, key=lambda i: (i.get("width") or 0) * (i.get("height") or 0)).get("url")
 
 
 def _people(lst):
@@ -59,7 +97,7 @@ class Source:
         t["title"]["ar"], t["title"]["en"] = x.get("title"), x.get("originalTitle")
         t["description"]["ar"] = x.get("description")
         t["poster"] = _img(x.get("images")) or _img(x.get("seriesImages"))
-        t["backdrop"] = _img(x.get("images"), portrait=False)
+        t["backdrop"] = _img(x.get("images"), portrait=False) or _img(x.get("logos"), portrait=False)
         t["year"], t["genres"] = x.get("releaseYear"), x.get("genre") or []
         t["content_rating"] = ((x.get("parentalControl") or [{}])[0]).get("rating")
         t["cast"] = [{"name": n} for n in _people(x.get("actor"))]

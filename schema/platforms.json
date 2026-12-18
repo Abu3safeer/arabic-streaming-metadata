@@ -83,7 +83,8 @@
    "last_run_runner": "github-actions",
    "notes": [
     "The URL uses a slug, not the id; always use the stored url.",
-    "Optional fields: content_rating, tags, and duration_sec (movies)."
+    "Optional fields: content_rating, tags, and duration_sec (movies).",
+    "poster is verified to be a genuine portrait artwork; 1 title whose platform art belongs to another work keeps poster null."
    ]
   },
   {
@@ -106,7 +107,8 @@
    "last_run_runner": "github-actions",
    "notes": [
     "Seasons carry description and episodes_count.",
-    "Optional fields: content_rating, duration_sec (movies)."
+    "Optional fields: content_rating, duration_sec (movies).",
+    "poster is a genuine portrait artwork only; 16 titles with generic/logo/landscape assets keep poster null."
    ]
   },
   {
@@ -153,7 +155,8 @@
    "notes": [
     "id is a slug.",
     "Season id is an integer (other platforms use strings).",
-    "Optional field: duration_sec (movies)."
+    "Optional field: duration_sec (movies).",
+    "19 titles whose art is only a still/collage/title-card keep poster null."
    ]
   },
   {
@@ -266,7 +269,8 @@
     "Series links use the series' own contentId from the API details and open the series details.",
     "id == contentId.",
     "Optional field: duration_sec (movies).",
-    "Marked geo-blocked in the workflow."
+    "Marked geo-blocked in the workflow.",
+    "relative/missing artwork paths fall back to the CDN poster/background files."
    ]
   },
   {
@@ -343,7 +347,8 @@
    "notes": [
     "Only series. The 's' prefix in the link is not part of the id.",
     "Arabic and English titles and descriptions.",
-    "Optional field: content_rating."
+    "Optional field: content_rating.",
+    "poster comes only from the portrait fields; landscape fields are never used as poster."
    ]
   },
   {
@@ -366,7 +371,8 @@
    "last_run_runner": "github-actions",
    "notes": [
     "Episode title/description often null; a description that only repeats the title is stored as null.",
-    "Ids answered with HTTP 400 ('content could not be shown' for SA) are unavailable in state."
+    "Ids answered with HTTP 400 ('content could not be shown' for SA) are unavailable in state.",
+    "poster is checked to be a genuine portrait image (actual dimensions); 4 landscape candidates replaced, 31 background/title-pattern fields replaced by posterImage, 1 title keeps poster null."
    ]
   },
   {
@@ -390,7 +396,7 @@
    "notes": [
     "Some URLs have an extra channel segment before series/movies, e.g. https://starzplay.com/ar/admn/movies/<slug>/<id>.",
     "Series have seasons and episodes from STARZPLAY's public catalog API (static-api.aws.playco.com); episode title null when the catalog only repeats the show name; season id null.",
-    "poster is the portrait <asset>-portrait-poster-v2.jpg (https); backdrop the landscape hero image.",
+    "poster is the portrait <asset>-portrait-poster-v2.jpg (https); backdrop the landscape hero image. News clips, channel logos, placeholder cards and test assets keep poster null.",
     "Generic sitemap pages (default share image + generic title, ADMN news-NN clips, coming-soon placeholders) are not saved (excluded in state).",
     "Geo-blocked from GitHub Actions: seeded from a machine with a Saudi IP."
    ]
@@ -416,7 +422,8 @@
     "Optional fields: guid (always), duration_sec (movies, may be a float).",
     "Season id and title are always null.",
     "Arabic and English titles and descriptions.",
-    "url opens the title's details on web.stctv.com for a signed-out guest: /ar?<movie|series>=<b64 ProgramAvailability URI>&guid=<b64 guid>&guestExplore=1 (guestExplore=1 is the web app's own guest-browse switch). The public JSON feed entry is https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&byId=<numeric id>."
+    "url opens the title's details on web.stctv.com for a signed-out guest: /ar?<movie|series>=<b64 ProgramAvailability URI>&guid=<b64 guid>&guestExplore=1 (guestExplore=1 is the web app's own guest-browse switch). The public JSON feed entry is https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&byId=<numeric id>.",
+    "poster rejects non-portrait thumbnails; 13 duplicate/wrong-episode/landscape posters keep poster null."
    ]
   },
   {
@@ -441,7 +448,8 @@
     "/subcategory/ promo/listing pages and 'page not found' pages are not saved.",
     "title.ar is often Latin: TOD's Arabic page only carries the Latin title for many titles.",
     "Seasons carry episodes_count; season id/title and episode id/thumbnail/duration are null.",
-    "Geo-blocked from GitHub Actions: seeded from a machine with a Saudi IP."
+    "Geo-blocked from GitHub Actions: seeded from a machine with a Saudi IP.",
+    "poster is the 400x600 rendition from the page content object; backdrop uses the real 16:9 wallpaper; 21 sports logo cards keep poster null."
    ]
   },
   {
@@ -478,9 +486,9 @@
    "id_example": "series-1184",
    "link_templates": [
     "https://www.watchit.com/watch/ar/series/<slug>/<id>",
-     "https://www.watchit.com/watch/ar/movies/<slug>/<id>",
-     "https://www.watchit.com/watch/ar/shows/<slug>/<id>",
-     "https://www.watchit.com/watch/ar/plays/<slug>/<id>"
+    "https://www.watchit.com/watch/ar/movies/<slug>/<id>",
+    "https://www.watchit.com/watch/ar/shows/<slug>/<id>",
+    "https://www.watchit.com/watch/ar/plays/<slug>/<id>"
    ],
    "types": {
     "series": 877,
@@ -491,7 +499,7 @@
    "notes": [
     "type from the id prefix (series-/show- -> series, movie- -> movie).",
     "No seasons/episodes: api.watchit.com needs app-signed headers (401 otherwise) and returns AES-encrypted bodies.",
-    "poster is the 1284x1716 portrait phone rendition; backdrop the landscape image.",
+    "poster is the 1284x1716 portrait phone rendition only when it is a genuine poster; ids whose mobile rendition is only a crop of the landscape art/logo/still are listed in state/WCHT.bad_posters.json and keep poster null. backdrop is the landscape image.",
     "Geo-blocked from GitHub Actions: seeded from a machine with a Saudi IP."
    ]
   },

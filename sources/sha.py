@@ -8,6 +8,7 @@ H = {"Origin": "https://shasha.com", "Referer": "https://shasha.com/", "platform
 
 class Source:
     code, name = "SHA", "Shasha"
+    SCHEMA = 2  # v2: portrait-only posters (never fall back to landscape large/image artwork)
 
     def __init__(self):
         self.http = Http(min_interval=0.4, headers=H)
@@ -43,8 +44,11 @@ class Source:
         names, descs = x.get("names") or {}, x.get("descriptions") or {}
         t["title"]["ar"], t["title"]["en"] = names.get("ar") or x.get("name"), names.get("en")
         t["description"]["ar"], t["description"]["en"] = descs.get("ar") or x.get("description"), descs.get("en")
-        t["poster"] = x.get("portraitImage") or x.get("large") or x.get("image")
-        t["backdrop"] = x.get("featuredImageLandscape") or x.get("image")
+        # only the portrait artwork fields are posters; large/image are landscape artwork (never use them as poster)
+        landscape = {x.get("featuredImageLandscape"), x.get("image"), x.get("large")}
+        poster = x.get("portraitImage") or x.get("portraitMedium") or x.get("portraitThumbnail")
+        t["poster"] = poster if poster and poster not in landscape else None
+        t["backdrop"] = x.get("featuredImageLandscape") or x.get("image") or None
         t["genres"] = [g.get("name") for g in x.get("genres") or [] if g.get("name")]
         t["content_rating"] = x.get("rating") or None
         y = str(x.get("date") or "")[:4]
