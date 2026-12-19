@@ -271,3 +271,8 @@ STC follow-up (user t172u/t173u: find another route, stc tv's own sources only):
 ## WCHT raw platform posters restored (2026-12-19)
 - Restored the 162 previously-null WCHT titles with their raw platform 3:4 mobile poster URLs (no logo composited), including series-1193.
 - Emptied state/WCHT.bad_posters.json and removed the exclusion from _wcht_art (WCHT schema 6). WCHT now 1,893/1,893 posters.
+
+## AMZN TMDB poster batch (2026-12-19)
+- Matched the 2,496 AMZN null (4:3 key-art) titles against TMDB with strict title/type/year/cast/overview rules.
+- Accepted 1,195 posters (1,184 strong cast/overview + 11 unique high-vote); all images verified portrait.
+- AMZN now 6,766/8,067 posters; remaining null 1,301.

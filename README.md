@@ -465,7 +465,7 @@ Each section lists the id format, the link format, quirks and how completely fie
 - **Link format:** `https://www.primevideo.com/-/ar/detail/<id>`.
 - **Source values:** `primevideo-page` (fetched from a Saudi IP) or `primevideo-page+justwatch-sa` (fetched by GitHub Actions, Saudi availability from JustWatch SA). **Last run:** 2026-12-15T13:52:37+00:00, runner `local`, queue left 10904.
 - **State statuses:** ok 6959, unavailable 2362.
-- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 69%, backdrop 100%, year 100%, genres 100%, cast 96%, crew 97%. `poster == backdrop`: 0%. No image at all: 3. One title uses a verified official TMDB poster (`state/external_posters.json`).
+- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 84%, backdrop 100%, year 100%, genres 100%, cast 96%, crew 97%. `poster == backdrop`: 0%. No image at all: 3. 1,196 titles use verified official TMDB posters (`state/external_posters.json`).
 - **Series with episode list:** 2121 of 2121 (100%); 5995 seasons, 83037 episodes.
 - **Episodes filled:** number 100%, id 100%, title 100%, description 100%, thumbnail 100%, url 0%, duration_sec 100%, air_date 100%.
 - A series or movie can be reached through many Prime ids (season pages, episode pages, ASIN/GTI forms). Each show is stored once, under the first id that resolved to it: series are keyed by the id of their first season, movies by (title.ar, poster). Other ids are recorded as unavailable in state/AMZN.json and have no file.
