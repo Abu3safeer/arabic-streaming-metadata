@@ -255,3 +255,7 @@ STC follow-up (user t172u/t173u: find another route, stc tv's own sources only):
 - WCHT: merged platform logo onto all 1,892 posters (480x642 WebP, site/derived/WCHT), mapped in state/external_posters.json; series-1234 remains null (black placeholder).
 - NF: applied 113 JustWatch posters matched by exact netflix.com/title/<id> offer URL (state/external_posters.json); NF now 10,872 posters / 1,599 nulls.
 - Started TMDB strict matching for 1,364 remaining NF landscape-only titles.
+
+## NF landscape TMDB batch (2026-12-19)
+- Strict-matched 1,364 landscape-only NF titles against TMDB; accepted 896 (824 strong cast/overview, 45 unique, 27 dominant), all poster images verified portrait.
+- NF now has 11,768/12,471 posters (703 null: 468 landscape-only unmatched + 231 never matched + 4 placeholder).
