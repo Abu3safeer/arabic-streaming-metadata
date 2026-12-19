@@ -232,3 +232,7 @@ STC follow-up (user t172u/t173u: find another route, stc tv's own sources only):
 - Recovered 108 additional NF titles previously left unmatched/ambiguous, including Papillon (id 80235276 -> TMDB 433498, Arabic overview exact match), Mouse Hunt, Eragon, We Bought a Zoo, Seven Psychopaths, Booksmart, Promising Young Woman, The Post, Detroit, Stillwater, Decision to Leave, Men, Demon Slayer Mugen Train, etc.
 - Rules: exact normalized title tokens (compact/roman-normalized), Arabic overview exact match, or unique/dominant TMDB candidate with >=100 votes and clear vote dominance; all poster images verified portrait.
 - NF now has 1,134 verified TMDB posters; total external posters 1,163; remaining null total 4,842 titles.
+
+## STC poster restore (2026-12-19)
+- Restored 4 genuine portrait posters that had been nulled by the duplicate/wrong-episode cleanup: movie-701157416137 (حقيقة كسل الشعب السوداني), movie-719365672040, movie-719365672078, movie-793678887968.
+- Remaining STC nulls: 10 (1 landscape, 8 wrong/duplicate-episode, 1 originally missing).
