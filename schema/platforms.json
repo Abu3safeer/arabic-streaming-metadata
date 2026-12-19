@@ -505,8 +505,8 @@
    "notes": [
     "type from the id prefix (series-/show- -> series, movie- -> movie).",
     "No seasons/episodes: api.watchit.com needs app-signed headers (401 otherwise) and returns AES-encrypted bodies.",
-    "poster is the 1284x1716 portrait phone rendition only when it is a genuine poster; ids whose mobile rendition is only a crop of the landscape art/logo/still are listed in state/WCHT.bad_posters.json and keep poster null. backdrop is the landscape image.",
-    "Geo-blocked from GitHub Actions: seeded from a machine with a Saudi IP."
+    "Geo-blocked from GitHub Actions: seeded from a machine with a Saudi IP.",
+    "poster is the 3:4 mobile rendition; for 162 titles whose rendition needed a title/logo, the platform logo is composited onto the poster (local derived WebP under site/derived/WCHT, mapped in state/external_posters.json). Only series-1234 (completely black placeholder) keeps poster null. backdrop is the landscape image."
    ]
   },
   {

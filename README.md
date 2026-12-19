@@ -771,12 +771,12 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - **Link format:** `https://www.watchit.com/watch/ar/series/<slug>/<id>`.
 - **Source value:** `page-jsonld/og`. **Last run:** 2026-12-15T13:18:32+00:00, runner `local`, queue left 0.
 - **State statuses:** ok 680.
-- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 91%, backdrop 100%, year 0%, genres 0%, cast 0%, crew 0%. `poster == backdrop`: 0%. No image at all: 0.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 0%, genres 0%, cast 0%, crew 0%. `poster == backdrop`: 0%. No image at all: 0.
 - type comes from the id prefix (`series-` → series, `movie-` → movie, `show-` → series); the sitemaps currently list only series.
 - seasons are always empty: Watch It's episode API (`api.watchit.com`) answers 401 without app-signed headers and returns AES-encrypted bodies, so episodes are not read. year, genres, cast, crew are never filled.
 - Geo-blocked from GitHub Actions: seeded from a machine with a Saudi IP; can lag.
 - The same show can appear as two ids: the original and a subtitled version whose title ends with 'مترجم' (e.g. series-1184 'زوجين شابين' and series-1185 'زوجين شابين - مترجم'). They are separate records.
-- poster is the 3:4 mobile rendition only when it is a genuine poster; ids whose mobile rendition is only a crop of the landscape art/logo/still are listed in `state/WCHT.bad_posters.json` and keep poster null (162 ids). backdrop is the landscape image.
+- poster is the 3:4 mobile rendition; for 162 titles whose rendition needed a title/logo, the platform logo is composited onto the poster (local derived WebP under site/derived/WCHT, mapped in state/external_posters.json). Only series-1234 (completely black placeholder) keeps poster null. backdrop is the landscape image.
 
 ### WK — Wide Khaliji
 

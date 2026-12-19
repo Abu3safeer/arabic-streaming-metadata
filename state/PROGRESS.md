@@ -240,3 +240,9 @@ STC follow-up (user t172u/t173u: find another route, stc tv's own sources only):
 ## TOD sports posters approved (2026-12-19)
 - Restored all 21 TOD sports poster images (400x600) at user request: ATP Masters Review, Premier Padel Highlights, PL Stories, PL Rewind, Ligue 1 Show, The Big Interview, Ligue 1 Preview, T100 Highlights, Ligue 1 Highlights, Netbusters, Review, Match Officials Mic'd Up, UEFA Europa & Conference League Magazine, UEFA Women's Champions League Highlights, NBA Action, FIFA World Cup 2026 highlights, FIFA World Cup Unseen, Doha 2030 - Asian Games, Doha 2030 Host City, UEFA Nations League Highlights, PL Moments.
 - TOD now has 1,204/1,204 posters (0 null).
+
+## WCHT poster + logo merge (2026-12-19)
+- Watch It separates the portrait poster art from the title logo. Extracted both URLs from 163 title pages (162 previously-null titles + series-48).
+- Merged logo onto poster (placement for series-48 chosen by a low-cost subagent: top-center, warm ivory recolored logo + soft shadow; others: quiet top/bottom band with contrast-aware recoloring/shadow) into site/derived/WCHT/<id>.webp.
+- Applied 162 merged posters to data/WCHT + index via state/external_posters.json (postfix reapplies). Excluded series-1234 because the platform poster is a completely black placeholder.
+- WCHT now has 1,892/1,893 posters; remaining null: 1 (series-1234).
