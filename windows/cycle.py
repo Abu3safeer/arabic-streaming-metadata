@@ -389,8 +389,36 @@ def post_process(logdir):
     return failed
 
 
+RUNNER = os.environ.get("CYCLE_RUNNER", "windows-home-pc")  # agent/agent.py sets "github-actions"
+PC_PENDING = os.path.join(ROOT, "state", "pc_pending.json")
+POWER_QUEUE = os.path.join(ROOT, "state", "power_queue.json")
+
+
+def clear_pc_pending(done):
+    """The home PC scraped these platforms: drop what the GitHub agent left for it (state/pc_pending.json), and let the
+    agent re-check the POWER titles that were waiting for the PC."""
+    if RUNNER != "windows-home-pc" or not done:
+        return
+    d = load(PC_PENDING)
+    if isinstance(d, dict) and d.get("items"):
+        keep = [it for it in d["items"] if it.get("platform") not in done]
+        if len(keep) != len(d["items"]):
+            log("pc_pending: %d item(s) done by this PC" % (len(d["items"]) - len(keep)))
+            d["items"] = keep
+            save(PC_PENDING, d)
+    q = load(POWER_QUEUE)
+    if isinstance(q, dict) and q.get("items"):
+        n = 0
+        for it in q["items"].values():
+            if it.get("state") == "pc_pending" and it.get("platform") in done:
+                it["state"], n = "recheck", n + 1
+        if n:
+            save(POWER_QUEUE, q)
+
+
 def commit_and_push(a, logdir, summary):
-    save(MARKER, {"host": socket.gethostname(), "last_cycle": now_local(), "runner": "windows-home-pc"})
+    if RUNNER == "windows-home-pc":  # the marker says when the home PC last ran; the GitHub agent must not touch it
+        save(MARKER, {"host": socket.gethostname(), "last_cycle": now_local(), "runner": RUNNER})
     msg = "data: update %s UTC" % dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M")
     if commit_data(msg):
         log("committed: %s" % msg)
@@ -495,6 +523,7 @@ def main():
                 results = list(ex.map(lambda p: scrape_one(p, a, rnd, logdir), todo))
             for p, res in results:
                 summary["platforms"][p] = res
+            clear_pc_pending({p for p, r in results if r.get("ok") and not r.get("blocked")})
             failed_steps = post_process(logdir)
             if failed_steps:
                 summary["error"] = "post-process failed: " + ", ".join(failed_steps)
