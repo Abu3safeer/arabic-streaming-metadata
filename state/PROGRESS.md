@@ -227,3 +227,8 @@ STC follow-up (user t172u/t173u: find another route, stc tv's own sources only):
 - Strict matching: exact normalized title tokens (roman numerals normalized; no sequel-number mismatch), type match, year ±1 when known, and confirmation by cast overlap and/or plot similarity; manual verification for OSN/STARZ; every poster image downloaded and checked portrait.
 - 1,055 posters applied: NF 1,026, APTV 23, OSN 4, AMZN 1, STARZ 1. Mapping and provenance in `state/external_posters.json`; `postfix.py` reapplies them after every merge/refetch.
 - Remaining null total: 4,950 titles (4,172 with genuine landscape artwork only + 399 rejected/wrong artwork + 379 never-had-poster still unmatched/ambiguous after external search).
+
+## External poster recovery pass 2 (2026-12-19)
+- Recovered 108 additional NF titles previously left unmatched/ambiguous, including Papillon (id 80235276 -> TMDB 433498, Arabic overview exact match), Mouse Hunt, Eragon, We Bought a Zoo, Seven Psychopaths, Booksmart, Promising Young Woman, The Post, Detroit, Stillwater, Decision to Leave, Men, Demon Slayer Mugen Train, etc.
+- Rules: exact normalized title tokens (compact/roman-normalized), Arabic overview exact match, or unique/dominant TMDB candidate with >=100 votes and clear vote dominance; all poster images verified portrait.
+- NF now has 1,134 verified TMDB posters; total external posters 1,163; remaining null total 4,842 titles.
