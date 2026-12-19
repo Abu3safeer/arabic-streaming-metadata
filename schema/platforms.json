@@ -222,8 +222,7 @@
     "Series without seasons: Netflix Saudi's own title page reports numberOfSeasons 0 and its public episode API returns no seasons for them; nothing more is published.",
     "Episode lists depend on the caller's country (the no-login API answers for the IP country). Episode lists are fetched from a Saudi IP; a run from GitHub's US runners keeps the stored Saudi episode lists instead of overwriting them.",
     "Blank Netflix shells (name ' ', placeholder art) are recorded unavailable and have no file.",
-    "113 titles use JustWatch posters matched by exact netflix.com/title/<id> offer URL.",
-    "2,030 titles use verified official TMDB posters (1,134 never-had + 896 landscape-only)."
+    "2,032 titles use verified official TMDB posters; 140 use JustWatch posters matched by exact netflix.com/title/<id> offer URL."
    ]
   },
   {

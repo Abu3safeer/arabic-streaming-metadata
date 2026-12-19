@@ -259,3 +259,8 @@ STC follow-up (user t172u/t173u: find another route, stc tv's own sources only):
 ## NF landscape TMDB batch (2026-12-19)
 - Strict-matched 1,364 landscape-only NF titles against TMDB; accepted 896 (824 strong cast/overview, 45 unique, 27 dominant), all poster images verified portrait.
 - NF now has 11,768/12,471 posters (703 null: 468 landscape-only unmatched + 231 never matched + 4 placeholder).
+
+## NF recovery pass 3 (2026-12-19)
+- Fixed C4 Cinta (82028366) from JustWatch exact Netflix URL match.
+- Improved TMDB query variants (compact titles like C 4 -> C4) for remaining 702 NF nulls; recovered 26 JustWatch exact-link posters + 2 strict TMDB posters (Naruto 2, Naruto 3, Dear John, Carrie, Security, The Foreigner, UnBroken, Alone, Animal Crackers, etc.).
+- NF now 11,797/12,471 posters; remaining null 674.

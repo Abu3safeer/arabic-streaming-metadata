@@ -586,10 +586,10 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - **Link format:** `https://www.netflix.com/sa/title/<id>`.
 - **Source value:** `netflix-web+graphql`. **Last run:** 2026-12-15T13:39:20+00:00, runner `local`, queue left 0.
 - **State statuses:** error 1, ok 12445, unavailable 14168.
-- **Filled:** title.ar 100%, title.en 100%, description.ar 99%, description.en 99%, poster 94%, backdrop 89%, year 48%, genres 100%, cast 91%, crew 0%. `poster == backdrop`: 0%. No image at all: 1376. 2,030 titles use verified official TMDB posters (1,134 never-had + 896 landscape-only); 113 titles use JustWatch posters matched by exact Netflix title URL.
+- **Filled:** title.ar 100%, title.en 100%, description.ar 99%, description.en 99%, poster 95%, backdrop 89%, year 48%, genres 100%, cast 91%, crew 0%. `poster == backdrop`: 0%. No image at all: 1376. 2,032 titles use verified official TMDB posters; 140 titles use JustWatch posters matched by exact Netflix title URL.
 - **Series with episode list:** 3196 of 3645 (88%); 5501 seasons, 54840 episodes.
 - **Episodes filled:** number 100%, id 100%, title 100%, description 93%, thumbnail 100%, url 100%, duration_sec 100%, air_date 100%.
-- poster is a genuine portrait boxshot when known (state/NF.boxshots.json, harvested from genre/similar rows and the title-page GraphQL `Boxshot600` query; GRAY_BOX placeholders and wrong-videoId answers are rejected); otherwise null (never the landscape image); 2,030 titles use verified official TMDB posters (including 896 landscape-only titles), and 113 use JustWatch posters matched by exact netflix.com/title/<id> offer URL from `state/external_posters.json`. backdrop is the landscape image. Many titles have no image at all (poster and backdrop null).
+- poster is a genuine portrait boxshot when known (state/NF.boxshots.json, harvested from genre/similar rows and the title-page GraphQL `Boxshot600` query; GRAY_BOX placeholders and wrong-videoId answers are rejected); otherwise null (never the landscape image); 2,032 titles use verified official TMDB posters, and 140 use JustWatch posters matched by exact netflix.com/title/<id> offer URL from `state/external_posters.json`. backdrop is the landscape image. Many titles have no image at all (poster and backdrop null).
 - Only part of the series have a season/episode list.
 - Episode url is https://www.netflix.com/watch/<episode id>; air_date is YYYY-MM-DD.
 - About half of the catalog is marked unavailable (not offered in Saudi Arabia).
