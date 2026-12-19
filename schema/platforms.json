@@ -538,7 +538,7 @@
    "notes": [
     "All URLs use /movies/film/<id>; type from page data (__typename Film -> movie, TvSeries/MiniSeries -> series).",
     "Series seasons/episodes from Yango's own anonymous GraphQL queries (SeasonsMetadata, SeasonWithEpisodes); about 60% of series have episodes, episode title/synopsis often null.",
-    "poster is the vertical poster (600x900) when published; otherwise null when Yango publishes no vertical poster. backdrop is the title's own horizontal cover (816x459) or landscape image. Posters are https (protocol-relative URLs prefixed)."
+    "poster is the vertical poster (600x900) when published; for 10 titles Yango publishes no separate vertical poster but its 2016x1134 canvas has the 4:5 portrait poster at x=105..973, cropped into site/derived/YANGO/<id>.webp. backdrop is the title's own horizontal cover (816x459) or landscape image."
    ]
   }
  ]

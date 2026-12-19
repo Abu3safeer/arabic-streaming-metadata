@@ -246,3 +246,7 @@ STC follow-up (user t172u/t173u: find another route, stc tv's own sources only):
 - Merged logo onto poster (placement for series-48 chosen by a low-cost subagent: top-center, warm ivory recolored logo + soft shadow; others: quiet top/bottom band with contrast-aware recoloring/shadow) into site/derived/WCHT/<id>.webp.
 - Applied 162 merged posters to data/WCHT + index via state/external_posters.json (postfix reapplies). Excluded series-1234 because the platform poster is a completely black placeholder.
 - WCHT now has 1,892/1,893 posters; remaining null: 1 (series-1234).
+
+## YANGO cropped posters (2026-12-19)
+- Yango's 2016x1134 canvas for 10 titles has the 4:5 portrait poster in x=105..973 with dark padding on the right. Cropped into site/derived/YANGO/<id>.webp and applied via state/external_posters.json.
+- YANGO now has 2,068/2,068 posters (0 null).

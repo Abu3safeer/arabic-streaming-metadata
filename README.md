@@ -789,11 +789,11 @@ Not scraped: No web service: widekhaliji.com has no DNS record (dig returns noth
 - **Link format:** `https://play.yango.com/ar/movies/film/<id>`.
 - **Source value:** `page-jsonld/og`. **Last run:** 2026-12-15T13:41:39+00:00, runner `local`, queue left 0.
 - **State statuses:** ok 2068.
-- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 99%, backdrop 100%, year 99%, genres 0%, cast 0%, crew 0%. `poster == backdrop`: 0%. No image at all: 0.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 99%, genres 0%, cast 0%, crew 0%. `poster == backdrop`: 0%. No image at all: 0.
 - **Series with episode list:** 477 of 804 (59%); 790 seasons, 17463 episodes.
 - **Episodes filled:** number 100%, id 100%, title 63%, description 66%, thumbnail 100%, url 0%, duration_sec 100%, air_date 42%.
 - Every title uses the path `/movies/film/`; type comes from the page data (`__typename` Film → movie, TvSeries/MiniSeries → series).
 - Series: seasons_count from the page; seasons and episodes from Yango's own anonymous GraphQL queries (SeasonsMetadata, SeasonWithEpisodes). Episode title/synopsis are often null (Yango has none for many local series); thumbnail is `https://ott-avatars.akamaized.net/.../640x360`; air_date is the planned availability date. Series that Yango lists without episodes keep `seasons` empty.
 - genres, cast, crew never filled. Posters are https (protocol-relative `//` URLs are prefixed).
-- poster is the vertical poster (600x900) when published; otherwise null (10 titles where Yango publishes no vertical poster). backdrop is the title's own horizontal cover (816x459) or landscape image.
+- poster is the vertical poster (600x900) when published; for 10 titles Yango publishes no separate vertical poster but its 2016x1134 canvas has the 4:5 portrait poster at x=105..973, cropped into site/derived/YANGO/<id>.webp. backdrop is the title's own horizontal cover (816x459) or landscape image.
 
