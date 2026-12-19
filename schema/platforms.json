@@ -31,7 +31,7 @@
     "Discovery is breadth-first over /detail/ links on SA-available title pages (recommendation rows), skipping the title's own season/episode ids; the catalog grows until the Saudi catalog is covered.",
     "GitHub Actions (remote) mode, used whenever the page territory is not SA: the catalog is the JustWatch SA Prime titles plus records already saved by an SA run. SA-run records are never changed or removed there (a US page can't re-check Saudi availability); a justwatch-sa record is marked unavailable when JustWatch SA stops listing it. No breadth-first discovery from US pages. Rent/buy-only titles and titles JustWatch doesn't list are found only by an SA run. Episode lists of justwatch-sa series are the ones the US page shows.",
     "JustWatch links titles by GTI (amzn1.dv.gti.<uuid>); the record id is base36(1<<128 | uuid) zero-padded to 26 chars, the same id form Prime Video uses in /detail/ links.",
-    "1,196 titles use verified official TMDB posters from state/external_posters.json."
+    "1,411 titles use verified official TMDB posters from state/external_posters.json (including cast-based matches for localized titles)."
    ],
    "source_values": [
     "primevideo-page",

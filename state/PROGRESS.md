@@ -279,3 +279,7 @@ STC follow-up (user t172u/t173u: find another route, stc tv's own sources only):
 
 ## STC remaining portrait posters restored (2026-12-19)
 - Restored 8 more platform portrait posters (movie-711137320184 and 7 others) per user request; STC now 5,189/5,191 posters; remaining null: movie-648640040054 (no poster published) and movie-762409512329 (landscape 1920x1080).
+
+## AMZN cast-based TMDB matching (2026-12-19)
+- Added cast-based TMDB matching for localized titles (e.g. Breaking News -> Última Hora, tv/152327).
+- Matched 215 additional AMZN titles via cast credits (all posters verified portrait); AMZN now 6,981/8,067 posters, remaining null 1,086.
