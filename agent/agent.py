@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+﻿#!/usr/bin/env python3
 """DeepSeek agent that keeps the data up to date from GitHub Actions when the maintainer's machines are off.
 
   python agent/agent.py --event schedule            twice a day (cron): fallback scrape when the home PC is not running
@@ -16,6 +16,7 @@ as the PC cycle (post-processing, index must match the files). The API key comes
 is never written to the log or the repository.
 """
 import argparse
+import base64
 import datetime as dt
 import json
 import os
@@ -24,6 +25,7 @@ import subprocess
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -105,20 +107,51 @@ def norm_platform(name):
 def find_title(platform, source_id):
     """Is POWER's SOURCE ID one of the published titles? Ids are compared as written, as a path segment, and against
     the title's url (POWER often writes 'series/<slug>/<id>' where the repository keeps '<id>')."""
-    idx = load(os.path.join(ROOT, "data", platform, "index.json"), {}) or {}
     sid = (source_id or "").strip().strip("/")
     if not sid:
         return None
-    segs = set(re.split(r"[/?&=]", sid))
-    tail = re.search(r"(\d{4,})\D*$", sid)
-    for t in idx.get("titles") or []:
-        tid, url = str(t.get("id") or ""), t.get("url") or ""
-        if not tid:
-            continue
-        if tid == sid or tid in segs or sid in url or (tail and tid.endswith(tail.group(1)) and len(tail.group(1)) >= 6):
-            return {"id": tid, "file": "data/%s/%s" % (platform, t.get("file")), "title_ar": t.get("title_ar"),
-                    "title_en": t.get("title_en")}
+    by_id, by_num, urls = _index_maps(platform)
+    cands = {sid, sid.replace("/", "-")} | set(re.split(r"[/?&=]", sid))
+    for part in re.split(r"[/?&=]", sid):  # stc tv writes base64 urls: ".../ProgramAvailability/<number>"
+        if len(part) > 20 and re.fullmatch(r"[A-Za-z0-9+_-]+", part):
+            try:
+                cands |= set(re.findall(r"\d{6,}", base64.b64decode(part.rstrip("D") + "==", altchars=b"-_").decode("latin-1")))
+            except ValueError:
+                pass
+    nums = {n for c in cands for n in re.findall(r"\d{5,}", c)}
+    for c in cands:
+        if c in by_id:
+            return by_id[c]
+    for n in nums:
+        if n in by_num:
+            return by_num[n]
+    low = urllib.parse.unquote(sid).lower()
+    for url, rec in urls:  # e.g. disney+ 'entity-<uuid>', apple 'slug/umc.cmc...', alaraby 'shows/<slug>'
+        if low in url:
+            return rec
     return None
+
+
+_MAPS = {}
+
+
+def _index_maps(platform):
+    """id -> title and digits-of-id -> title for data/<P>/index.json (cached per run)."""
+    if platform not in _MAPS:
+        idx = load(os.path.join(ROOT, "data", platform, "index.json"), {}) or {}
+        by_id, by_num, urls = {}, {}, []
+        for t in idx.get("titles") or []:
+            tid = str(t.get("id") or "")
+            if not tid:
+                continue
+            rec = {"id": tid, "file": "data/%s/%s" % (platform, t.get("file")), "title_ar": t.get("title_ar"),
+                   "title_en": t.get("title_en")}
+            by_id[tid] = rec
+            for n in re.findall(r"\d{5,}", tid):
+                by_num.setdefault(n, rec)
+            urls.append((urllib.parse.unquote(t.get("url") or "").lower(), rec))
+        _MAPS[platform] = (by_id, by_num, urls)
+    return _MAPS[platform]
 
 
 # ---------------------------------------------------------------- ledgers
@@ -215,6 +248,7 @@ class Run:
         cmd = [sys.executable, os.path.join(ROOT, "windows", "cycle.py"), "--platforms", p, "--rounds", "1",
                "--budget-min", str(int(b)), "--no-pull", "--no-push", "--no-reexec", "--parallel", "1"]
         rc = subprocess.call(cmd, cwd=ROOT, timeout=int(b * 60 + 40 * 60))
+        _MAPS.pop(p, None)  # the index changed
         last = load(cycle.LAST, {}) or {}
         res = dict((last.get("platforms") or {}).get(p) or {}, cycle_rc=rc, cycle_error=last.get("error"))
         if res.get("blocked"):
@@ -402,7 +436,7 @@ def main():
     usage, error = {"prompt": 0, "completion": 0}, None
     try:
         if a.event == "power" and not power_open():
-            run.report = "كل إصدارات POWER الجديدة موجودة في البيانات، ما احتاج سحب."
+            run.report = "ÙƒÙ„ Ø¥ØµØ¯Ø§Ø±Ø§Øª POWER Ø§Ù„Ø¬Ø¯ÙŠØ¯Ø© Ù…ÙˆØ¬ÙˆØ¯Ø© ÙÙŠ Ø§Ù„Ø¨ÙŠØ§Ù†Ø§ØªØŒ Ù…Ø§ Ø§Ø­ØªØ§Ø¬ Ø³Ø­Ø¨."
         else:
             usage = agent_loop(run)
     except Exception as e:  # noqa: BLE001
