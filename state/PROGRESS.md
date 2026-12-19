@@ -236,3 +236,7 @@ STC follow-up (user t172u/t173u: find another route, stc tv's own sources only):
 ## STC poster restore (2026-12-19)
 - Restored 4 genuine portrait posters that had been nulled by the duplicate/wrong-episode cleanup: movie-701157416137 (حقيقة كسل الشعب السوداني), movie-719365672040, movie-719365672078, movie-793678887968.
 - Remaining STC nulls: 10 (1 landscape, 8 wrong/duplicate-episode, 1 originally missing).
+
+## TOD sports posters approved (2026-12-19)
+- Restored all 21 TOD sports poster images (400x600) at user request: ATP Masters Review, Premier Padel Highlights, PL Stories, PL Rewind, Ligue 1 Show, The Big Interview, Ligue 1 Preview, T100 Highlights, Ligue 1 Highlights, Netbusters, Review, Match Officials Mic'd Up, UEFA Europa & Conference League Magazine, UEFA Women's Champions League Highlights, NBA Action, FIFA World Cup 2026 highlights, FIFA World Cup Unseen, Doha 2030 - Asian Games, Doha 2030 Host City, UEFA Nations League Highlights, PL Moments.
+- TOD now has 1,204/1,204 posters (0 null).

@@ -737,12 +737,12 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - **Link format:** `https://www.tod.tv/ar/series/<category>/<slug>-<id>`; `https://www.tod.tv/ar/movies/<category>/<slug>-<id>`.
 - **Source value:** `page-jsonld/og`. **Last run:** 2026-12-15T13:23:11+00:00, runner `local`, queue left 0.
 - **State statuses:** excluded 54, ok 1199, unavailable 5.
-- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 98%, backdrop 100%, year 0%, genres 100%, cast 12%, crew 58%. `poster == backdrop`: 0%. No image at all: 0.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 0%, genres 100%, cast 12%, crew 58%. `poster == backdrop`: 0%. No image at all: 0.
 - **Series with episode list:** 459 of 460 (100%); 459 seasons, 4138 episodes.
 - **Episodes filled:** number 100%, id 0%, title 100%, description 100%, thumbnail 0%, url 100%, duration_sec 0%, air_date 0%.
 - year is never filled.
 - Seasons carry episodes_count; season id/title and episode id/thumbnail/duration are null.
-- poster is the portrait rendition (400x600) from the page's embedded content object; backdrop is the real 16:9 wallpaper/landscape rendition. 21 sports logo/graphic cards keep poster null.
+- poster is the portrait rendition (400x600) from the page's embedded content object; backdrop is the real 16:9 wallpaper/landscape rendition. Sports posters are kept (all 1,204 titles have a poster).
 - Geo-blocked from GitHub Actions: seeded from a machine with a Saudi IP; can lag.
 - `/subcategory/` pages (promo banners and category listings) and removed titles whose page says 'تعذَّر إيجاد الصفحة' are not saved (`excluded` / unavailable in state).
 - title.ar is often a Latin name: TOD's Arabic page itself (title, og:title, page data) gives only the Latin title for many titles (e.g. 'Alimny Hubak'), so there is no Arabic name to take.
