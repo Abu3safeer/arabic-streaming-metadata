@@ -221,3 +221,9 @@ STC follow-up (user t172u/t173u: find another route, stc tv's own sources only):
 - TOD: 1,204 checked; no wrong-work posters; 21 sports logo cards -> poster null; `_tod_art` now uses embedded content object poster + real 16:9 wallpaper for backdrop.
 - WCHT: 1,893 checked; 162 posters that are only landscape crops/logos/stills -> poster null; `state/WCHT.bad_posters.json` + `generic.py` `_wcht_art` guard.
 - All 20 platforms now reviewed by dedicated agents; remaining null total after second batch: 6,020 titles (previous 5,617 + ARBY 1, DP 16, HP 19, STARZ 172, STC 13, TOD 21, WCHT 162 - ORBIT 2 + SHAHID 1).
+
+## External official posters (TMDB) for titles that never had a poster (2026-12-19)
+- Searched TMDB for the 1,434 titles that were already poster-null before the poster fixes: NF 1,374, APTV 53, OSN 4, AMZN 1, STARZ 1, STC 1.
+- Strict matching: exact normalized title tokens (roman numerals normalized; no sequel-number mismatch), type match, year ±1 when known, and confirmation by cast overlap and/or plot similarity; manual verification for OSN/STARZ; every poster image downloaded and checked portrait.
+- 1,055 posters applied: NF 1,026, APTV 23, OSN 4, AMZN 1, STARZ 1. Mapping and provenance in `state/external_posters.json`; `postfix.py` reapplies them after every merge/refetch.
+- Remaining null total: 4,950 titles (4,172 with genuine landscape artwork only + 399 rejected/wrong artwork + 379 never-had-poster still unmatched/ambiguous after external search).

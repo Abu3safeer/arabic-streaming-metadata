@@ -465,7 +465,7 @@ Each section lists the id format, the link format, quirks and how completely fie
 - **Link format:** `https://www.primevideo.com/-/ar/detail/<id>`.
 - **Source values:** `primevideo-page` (fetched from a Saudi IP) or `primevideo-page+justwatch-sa` (fetched by GitHub Actions, Saudi availability from JustWatch SA). **Last run:** 2026-12-15T13:52:37+00:00, runner `local`, queue left 10904.
 - **State statuses:** ok 6959, unavailable 2362.
-- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 69%, backdrop 100%, year 100%, genres 100%, cast 96%, crew 97%. `poster == backdrop`: 0%. No image at all: 3.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 69%, backdrop 100%, year 100%, genres 100%, cast 96%, crew 97%. `poster == backdrop`: 0%. No image at all: 3. One title uses a verified official TMDB poster (`state/external_posters.json`).
 - **Series with episode list:** 2121 of 2121 (100%); 5995 seasons, 83037 episodes.
 - **Episodes filled:** number 100%, id 100%, title 100%, description 100%, thumbnail 100%, url 0%, duration_sec 100%, air_date 100%.
 - A series or movie can be reached through many Prime ids (season pages, episode pages, ASIN/GTI forms). Each show is stored once, under the first id that resolved to it: series are keyed by the id of their first season, movies by (title.ar, poster). Other ids are recorded as unavailable in state/AMZN.json and have no file.
@@ -485,13 +485,13 @@ Each section lists the id format, the link format, quirks and how completely fie
 - **Link format:** `https://tv.apple.com/sa/show/<slug>/<umc id>`; `https://tv.apple.com/sa/movie/<slug>/<umc id>`.
 - **Source value:** `apple-uts`. **Last run:** 2026-12-15T13:07:57+00:00, runner `github-actions`, queue left 129.
 - **State statuses:** ok 6043, unavailable 147272.
-- **Filled:** title.ar 100%, title.en 0%, description.ar 98%, description.en 0%, poster 98%, backdrop 99%, year 71%, genres 96%, cast 57%, crew 61%. `poster == backdrop`: 0%. No image at all: 53.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 98%, description.en 0%, poster 99%, backdrop 99%, year 71%, genres 96%, cast 57%, crew 61%. `poster == backdrop`: 0%. No image at all: 53. 23 titles use verified official TMDB posters.
 - **Series with episode list:** 5925 of 5930 (100%); 9581 seasons, 147209 episodes.
 - **Episodes filled:** number 100%, id 100%, title 100%, description 100%, thumbnail 100%, url 100%, duration_sec 100%, air_date 0%.
 - id = 'show-' or 'movie-' + the Apple umc.cmc id; the URL ends with the umc.cmc id.
 - Covers the Apple catalog; IT (iTunes) is not scraped separately.
 - Most of the listed catalog is marked unavailable (titles not offered on the Saudi storefront), so saved titles are far fewer than catalog entries.
-- poster is Apple's own 2:3 poster art `posterArt` (`CA.TVA23C01`, 600x900) from UTS v102, or `contentImageTall` tall art (`nr`), or a square portrait (`sr`); null when Apple publishes no genuine portrait art (98 titles). backdrop 1920x1080.
+- poster is Apple's own 2:3 poster art `posterArt` (`CA.TVA23C01`, 600x900) from UTS v102, or `contentImageTall` tall art (`nr`), or a square portrait (`sr`); null when Apple publishes no genuine portrait art (75 titles; 23 of them filled with verified official TMDB posters). backdrop 1920x1080.
 - Catalog is still being backfilled.
 
 ### ARBY — Alarabyplus
@@ -586,10 +586,10 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - **Link format:** `https://www.netflix.com/sa/title/<id>`.
 - **Source value:** `netflix-web+graphql`. **Last run:** 2026-12-15T13:39:20+00:00, runner `local`, queue left 0.
 - **State statuses:** error 1, ok 12445, unavailable 14168.
-- **Filled:** title.ar 100%, title.en 100%, description.ar 99%, description.en 99%, poster 77%, backdrop 89%, year 48%, genres 100%, cast 91%, crew 0%. `poster == backdrop`: 0%. No image at all: 1376.
+- **Filled:** title.ar 100%, title.en 100%, description.ar 99%, description.en 99%, poster 85%, backdrop 89%, year 48%, genres 100%, cast 91%, crew 0%. `poster == backdrop`: 0%. No image at all: 1376. 1,026 titles use verified official TMDB posters.
 - **Series with episode list:** 3196 of 3645 (88%); 5501 seasons, 54840 episodes.
 - **Episodes filled:** number 100%, id 100%, title 100%, description 93%, thumbnail 100%, url 100%, duration_sec 100%, air_date 100%.
-- poster is a genuine portrait boxshot when known (state/NF.boxshots.json, harvested from genre/similar rows and the title-page GraphQL `Boxshot600` query; GRAY_BOX placeholders and wrong-videoId answers are rejected); otherwise null (never the landscape image). backdrop is the landscape image. Many titles have no image at all (poster and backdrop null).
+- poster is a genuine portrait boxshot when known (state/NF.boxshots.json, harvested from genre/similar rows and the title-page GraphQL `Boxshot600` query; GRAY_BOX placeholders and wrong-videoId answers are rejected); otherwise null (never the landscape image); 1,026 titles without a Netflix boxshot use verified official TMDB posters from `state/external_posters.json`. backdrop is the landscape image. Many titles have no image at all (poster and backdrop null).
 - Only part of the series have a season/episode list.
 - Episode url is https://www.netflix.com/watch/<episode id>; air_date is YYYY-MM-DD.
 - About half of the catalog is marked unavailable (not offered in Saudi Arabia).
@@ -641,7 +641,7 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - **Episodes filled:** number 98%, id 100%, title 100%, description 82%, thumbnail 82%, url 100%, duration_sec 47%, air_date 80%.
 - Movie ids are numeric strings; series ids are 'series-<number>' and the file is series-<number>.json.
 - Movies come from the video sitemap (source osn-video-sitemap); series from series pages (source osn-series-page).
-- poster is portrait artwork harvested from other title pages or derived from the landscape artwork CDN naming scheme (jpg/jpeg/png, hash-named and SR/SN artwork codes); null when OSN publishes no portrait artwork (5 titles). backdrop is the landscape image.
+- poster is portrait artwork harvested from other title pages or derived from the landscape artwork CDN naming scheme (jpg/jpeg/png, hash-named and SR/SN artwork codes); null when OSN publishes no portrait artwork (1 title; the other 4 use verified official TMDB posters). backdrop is the landscape image.
 - Optional fields: content_rating (series); duration_sec, release_date, tags (movies).
 - Episode air_date is YYYY-MM-DD or a year only (YYYY).
 - OSN's edge answers plain `requests` calls with HTTP 403 regardless of headers; the scraper uses `curl_cffi` with a browser TLS/HTTP2 fingerprint (see `requirements.txt`).
@@ -709,7 +709,7 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - **Series with episode list:** 987 of 987 (100%); 1395 seasons, 34582 episodes.
 - **Episodes filled:** number 100%, id 100%, title 96%, description 100%, thumbnail 100%, url 0%, duration_sec 100%, air_date 0%.
 - Seasons and episodes come from STARZPLAY's public catalog API (the one its website calls, `static-api.aws.playco.com`). Episode title is null when the catalog only repeats the show name; description is the episode synopsis; thumbnail is the landscape still; duration in seconds. Season `id` is null.
-- poster is the portrait artwork `<asset>-portrait-poster-v2.jpg` (https); backdrop is the landscape hero image `<asset>-hero-main-v2-<lang>.jpg`. News clips, channel logos, placeholder cards and test assets keep poster null (172 ids; `STARZ_BAD_POSTER_IDS` in `sources/generic.py`).
+- poster is the portrait artwork `<asset>-portrait-poster-v2.jpg` (https); backdrop is the landscape hero image `<asset>-hero-main-v2-<lang>.jpg`. News clips, channel logos, placeholder cards and test assets keep poster null (172 ids; `STARZ_BAD_POSTER_IDS` in `sources/generic.py`). One title uses a verified official TMDB poster.
 - Generic pages listed in the sitemap (site default share image plus a generic title such as 'شاهد افضل واحدث الأفلام اونلاين | STARZPLAY', ADMN 'news-NN' clips, 'coming soon' placeholders) are not saved; they are `excluded` in state.
 - Geo-blocked from GitHub Actions: seeded from a machine with a Saudi IP; can lag.
 

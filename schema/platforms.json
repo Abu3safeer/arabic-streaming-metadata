@@ -30,7 +30,8 @@
     "Link: https://www.primevideo.com/-/ar/detail/<id> (Arabic UI; Prime Video redirects to the viewer's region, region eu for Saudi Arabia).",
     "Discovery is breadth-first over /detail/ links on SA-available title pages (recommendation rows), skipping the title's own season/episode ids; the catalog grows until the Saudi catalog is covered.",
     "GitHub Actions (remote) mode, used whenever the page territory is not SA: the catalog is the JustWatch SA Prime titles plus records already saved by an SA run. SA-run records are never changed or removed there (a US page can't re-check Saudi availability); a justwatch-sa record is marked unavailable when JustWatch SA stops listing it. No breadth-first discovery from US pages. Rent/buy-only titles and titles JustWatch doesn't list are found only by an SA run. Episode lists of justwatch-sa series are the ones the US page shows.",
-    "JustWatch links titles by GTI (amzn1.dv.gti.<uuid>); the record id is base36(1<<128 | uuid) zero-padded to 26 chars, the same id form Prime Video uses in /detail/ links."
+    "JustWatch links titles by GTI (amzn1.dv.gti.<uuid>); the record id is base36(1<<128 | uuid) zero-padded to 26 chars, the same id form Prime Video uses in /detail/ links.",
+    "1 title uses a verified official TMDB poster from state/external_posters.json."
    ],
    "source_values": [
     "primevideo-page",
@@ -60,7 +61,8 @@
     "Covers the Apple catalog; IT (iTunes) is not scraped separately.",
     "Most of the listed catalog is marked unavailable (titles not offered on the Saudi storefront), so saved titles are far fewer than catalog entries.",
     "poster is Apple's own 2:3 posterArt (CA.TVA23C01, 600x900) from UTS v102, or contentImageTall tall art (nr), or a square portrait (sr); null when Apple publishes no genuine portrait art. backdrop 1920x1080.",
-    "Catalog is still being backfilled."
+    "Catalog is still being backfilled.",
+    "23 titles without portrait art use verified official TMDB posters from state/external_posters.json."
    ]
   },
   {
@@ -219,7 +221,8 @@
     "poster is a genuine portrait boxshot when known (state/NF.boxshots.json, harvested from genre/similar rows and the title-page GraphQL Boxshot600 query; GRAY_BOX placeholders and wrong-videoId answers are rejected); otherwise null (never the landscape image). backdrop is the landscape image. Titles whose only Netflix image is the grey placeholder have poster and backdrop null.",
     "Series without seasons: Netflix Saudi's own title page reports numberOfSeasons 0 and its public episode API returns no seasons for them; nothing more is published.",
     "Episode lists depend on the caller's country (the no-login API answers for the IP country). Episode lists are fetched from a Saudi IP; a run from GitHub's US runners keeps the stored Saudi episode lists instead of overwriting them.",
-    "Blank Netflix shells (name ' ', placeholder art) are recorded unavailable and have no file."
+    "Blank Netflix shells (name ' ', placeholder art) are recorded unavailable and have no file.",
+    "1,026 titles without a Netflix boxshot use verified official TMDB posters from state/external_posters.json."
    ]
   },
   {
@@ -299,7 +302,8 @@
     "Episode air_date is YYYY-MM-DD or a year only (YYYY).",
     "OSN's edge answers plain requests with HTTP 403 regardless of headers; the scraper uses curl_cffi (browser TLS/HTTP2 fingerprint; listed in requirements.txt).",
     "Every season's episode links are read from the resolved React flight rows, including links de-duplicated into '$Lxx' rows; the season opened on the series page is read from its full episode cards.",
-    "Geo-blocked from GitHub Actions: data is seeded from a machine with a Saudi IP and can lag behind the platform."
+    "Geo-blocked from GitHub Actions: data is seeded from a machine with a Saudi IP and can lag behind the platform.",
+    "4 titles without portrait artwork use verified official TMDB posters from state/external_posters.json."
    ]
   },
   {
@@ -398,7 +402,8 @@
     "Series have seasons and episodes from STARZPLAY's public catalog API (static-api.aws.playco.com); episode title null when the catalog only repeats the show name; season id null.",
     "poster is the portrait <asset>-portrait-poster-v2.jpg (https); backdrop the landscape hero image. News clips, channel logos, placeholder cards and test assets keep poster null.",
     "Generic sitemap pages (default share image + generic title, ADMN news-NN clips, coming-soon placeholders) are not saved (excluded in state).",
-    "Geo-blocked from GitHub Actions: seeded from a machine with a Saudi IP."
+    "Geo-blocked from GitHub Actions: seeded from a machine with a Saudi IP.",
+    "1 title uses a verified official TMDB poster from state/external_posters.json."
    ]
   },
   {

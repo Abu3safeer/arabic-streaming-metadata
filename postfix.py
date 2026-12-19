@@ -92,6 +92,34 @@ def mrya(t):
 
 
 FIX = {"STARZ": starz, "STC": stc, "YANGO": yango, "WCHT": wcht, "SHAHID": shahid, "TOD": tod, "MRYA": mrya}
+EXTERNAL = os.path.join(ROOT, "state", "external_posters.json")
+
+
+def apply_external():
+    """Apply verified official posters from external sources (TMDB) stored in state/external_posters.json.
+    These fill titles whose platform publishes no portrait poster; kept after every merge/refetch."""
+    if not os.path.exists(EXTERNAL):
+        return
+    from run import build_index, safe
+    data = json.load(open(EXTERNAL, encoding="utf-8"))
+    posters = data.get("posters") or {}
+    for code, items in posters.items():
+        d = os.path.join(ROOT, "data", code)
+        changed = 0
+        for tid, rec in items.items():
+            fp = os.path.join(d, safe(tid) + ".json")
+            if not os.path.exists(fp):
+                continue
+            t = json.loads(open(fp, encoding="utf-8").read())
+            url = rec.get("poster") if isinstance(rec, dict) else rec
+            if not url or t.get("poster") == url:
+                continue
+            t["poster"] = url
+            open(fp, "w", encoding="utf-8", newline="").write(json.dumps(t, ensure_ascii=False, indent=1) + "\n")
+            changed += 1
+        if changed:
+            build_index(code)
+        print("%s: %d external posters applied" % (code, changed))
 
 
 def main():
@@ -121,6 +149,7 @@ def main():
         if changed or dropped:
             build_index(code)
         print("%s: %d fixed, %d dropped (of %d)" % (code, changed, dropped, len(files)))
+    apply_external()
 
 
 if __name__ == "__main__":
