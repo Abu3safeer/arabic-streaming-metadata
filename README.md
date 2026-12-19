@@ -586,10 +586,10 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - **Link format:** `https://www.netflix.com/sa/title/<id>`.
 - **Source value:** `netflix-web+graphql`. **Last run:** 2026-12-15T13:39:20+00:00, runner `local`, queue left 0.
 - **State statuses:** error 1, ok 12445, unavailable 14168.
-- **Filled:** title.ar 100%, title.en 100%, description.ar 99%, description.en 99%, poster 86%, backdrop 89%, year 48%, genres 100%, cast 91%, crew 0%. `poster == backdrop`: 0%. No image at all: 1376. 1,134 titles use verified official TMDB posters.
+- **Filled:** title.ar 100%, title.en 100%, description.ar 99%, description.en 99%, poster 87%, backdrop 89%, year 48%, genres 100%, cast 91%, crew 0%. `poster == backdrop`: 0%. No image at all: 1376. 1,134 titles use verified official TMDB posters; 113 titles use JustWatch posters matched by exact Netflix title URL.
 - **Series with episode list:** 3196 of 3645 (88%); 5501 seasons, 54840 episodes.
 - **Episodes filled:** number 100%, id 100%, title 100%, description 93%, thumbnail 100%, url 100%, duration_sec 100%, air_date 100%.
-- poster is a genuine portrait boxshot when known (state/NF.boxshots.json, harvested from genre/similar rows and the title-page GraphQL `Boxshot600` query; GRAY_BOX placeholders and wrong-videoId answers are rejected); otherwise null (never the landscape image); 1,134 titles without a Netflix boxshot use verified official TMDB posters from `state/external_posters.json`. backdrop is the landscape image. Many titles have no image at all (poster and backdrop null).
+- poster is a genuine portrait boxshot when known (state/NF.boxshots.json, harvested from genre/similar rows and the title-page GraphQL `Boxshot600` query; GRAY_BOX placeholders and wrong-videoId answers are rejected); otherwise null (never the landscape image); 1,134 titles without a Netflix boxshot use verified official TMDB posters, and 113 use JustWatch posters matched by exact netflix.com/title/<id> offer URL from `state/external_posters.json`. backdrop is the landscape image. Many titles have no image at all (poster and backdrop null).
 - Only part of the series have a season/episode list.
 - Episode url is https://www.netflix.com/watch/<episode id>; air_date is YYYY-MM-DD.
 - About half of the catalog is marked unavailable (not offered in Saudi Arabia).
@@ -776,7 +776,7 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - seasons are always empty: Watch It's episode API (`api.watchit.com`) answers 401 without app-signed headers and returns AES-encrypted bodies, so episodes are not read. year, genres, cast, crew are never filled.
 - Geo-blocked from GitHub Actions: seeded from a machine with a Saudi IP; can lag.
 - The same show can appear as two ids: the original and a subtitled version whose title ends with 'مترجم' (e.g. series-1184 'زوجين شابين' and series-1185 'زوجين شابين - مترجم'). They are separate records.
-- poster is the 3:4 mobile rendition; for 162 titles whose rendition needed a title/logo, the platform logo is composited onto the poster (local derived WebP under site/derived/WCHT, mapped in state/external_posters.json). Only series-1234 (completely black placeholder) keeps poster null. backdrop is the landscape image.
+- poster is the 3:4 mobile rendition with the platform logo composited onto it for all 1,892 titles (local derived WebP under site/derived/WCHT, mapped in state/external_posters.json). Only series-1234 (completely black placeholder) keeps poster null. backdrop is the landscape image.
 
 ### WK — Wide Khaliji
 

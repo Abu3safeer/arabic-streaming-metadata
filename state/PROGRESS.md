@@ -250,3 +250,8 @@ STC follow-up (user t172u/t173u: find another route, stc tv's own sources only):
 ## YANGO cropped posters (2026-12-19)
 - Yango's 2016x1134 canvas for 10 titles has the 4:5 portrait poster in x=105..973 with dark padding on the right. Cropped into site/derived/YANGO/<id>.webp and applied via state/external_posters.json.
 - YANGO now has 2,068/2,068 posters (0 null).
+
+## WCHT full logo merge + NF JustWatch batch (2026-12-19)
+- WCHT: merged platform logo onto all 1,892 posters (480x642 WebP, site/derived/WCHT), mapped in state/external_posters.json; series-1234 remains null (black placeholder).
+- NF: applied 113 JustWatch posters matched by exact netflix.com/title/<id> offer URL (state/external_posters.json); NF now 10,872 posters / 1,599 nulls.
+- Started TMDB strict matching for 1,364 remaining NF landscape-only titles.

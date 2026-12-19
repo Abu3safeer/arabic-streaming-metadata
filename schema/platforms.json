@@ -222,7 +222,8 @@
     "Series without seasons: Netflix Saudi's own title page reports numberOfSeasons 0 and its public episode API returns no seasons for them; nothing more is published.",
     "Episode lists depend on the caller's country (the no-login API answers for the IP country). Episode lists are fetched from a Saudi IP; a run from GitHub's US runners keeps the stored Saudi episode lists instead of overwriting them.",
     "Blank Netflix shells (name ' ', placeholder art) are recorded unavailable and have no file.",
-    "1,134 titles without a Netflix boxshot use verified official TMDB posters from state/external_posters.json."
+    "1,134 titles without a Netflix boxshot use verified official TMDB posters from state/external_posters.json.",
+    "113 titles use JustWatch posters matched by exact netflix.com/title/<id> offer URL."
    ]
   },
   {
@@ -506,7 +507,7 @@
     "type from the id prefix (series-/show- -> series, movie- -> movie).",
     "No seasons/episodes: api.watchit.com needs app-signed headers (401 otherwise) and returns AES-encrypted bodies.",
     "Geo-blocked from GitHub Actions: seeded from a machine with a Saudi IP.",
-    "poster is the 3:4 mobile rendition; for 162 titles whose rendition needed a title/logo, the platform logo is composited onto the poster (local derived WebP under site/derived/WCHT, mapped in state/external_posters.json). Only series-1234 (completely black placeholder) keeps poster null. backdrop is the landscape image."
+    "poster is the 3:4 mobile rendition with the platform logo composited onto it for all 1,892 titles (local derived WebP under site/derived/WCHT, mapped in state/external_posters.json). Only series-1234 (completely black placeholder) keeps poster null. backdrop is the landscape image."
    ]
   },
   {
