@@ -1,24 +1,20 @@
 {
  "platform": "SHAHID",
  "name": "Shahid",
- "started_at": "2026-12-17T22:30:06+00:00",
+ "started_at": "2026-12-19T19:17:25+00:00",
  "runner": "local",
  "ok": true,
  "error": null,
- "catalog": 4104,
- "fetched": 685,
- "changed": 46,
+ "catalog": 4106,
+ "fetched": 2,
+ "changed": 2,
  "unavailable": 0,
  "failed": 0,
- "held": 3,
+ "held": 0,
  "errors_sample": [],
- "held_sample": [
-  "show-49924274101606: lost cast, crew",
-  "show-49923588918030: lost episodes 4->2",
-  "show-899028: lost crew"
- ],
+ "held_sample": [],
  "remaining": 0,
- "titles_total": 4106,
- "finished_at": "2026-12-17T22:46:46+00:00",
- "duration_s": 1000
+ "titles_total": 4108,
+ "finished_at": "2026-12-19T19:17:38+00:00",
+ "duration_s": 13
 }
