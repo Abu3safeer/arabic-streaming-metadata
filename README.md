@@ -502,7 +502,7 @@ Each section lists the id format, the link format, quirks and how completely fie
 - **Source value:** `alarabyplus-api`. **Last run:** 2026-12-15T05:30:35+00:00, runner `github-actions`, queue left 0.
 - **State statuses:** ok 246, unavailable 25.
 - **Filled:** title.ar 100%, title.en 70%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 100%, genres 100%, cast 37%, crew 57%. `poster == backdrop`: 0%. No image at all: 0.
-- poster is verified to be a genuine portrait artwork; 1 title whose platform art belongs to another work keeps poster null.
+- poster is verified to be a genuine portrait artwork; every title has a poster (خريف عمر poster restored).
 - **Optional fields filled:** content_rating 80% (present on 246), duration_sec 30% (present on 73), tags 70% (present on 246).
 - **Series with episode list:** 173 of 173 (100%); 230 seasons, 5256 episodes.
 - **Episodes filled:** number 100%, id 100%, title 100%, description 92%, thumbnail 100%, url 100%, duration_sec 100%, air_date 0%.

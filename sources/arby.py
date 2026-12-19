@@ -16,11 +16,7 @@ API = "https://api.alarabyplus.com/"
 KEYS = {"API_KEY": "6ba7b811-9dad-11d1-80b4-00c04fd430c8", "x-api-key": "iams-primary", "x-tenant": "araby",
         "platform": "web", "Accept-Language": "ar"}
 RX = re.compile(r"alarabyplus\.com/en/((?:shows|movies)/[0-9a-z]+)")
-# Titles whose own platform record carries artwork of a different work (verified against the title page, cast and
-# external sources). No genuine portrait is published for them, so the poster is kept empty (backdrop is kept).
-BAD_ARTWORK = {
-    "shows-6ac1f6bf09e80a49b62e4e2c",  # خريف عمر: poster/backdrop/logo are the artwork of the series "ضحى"
-}
+# No artwork exceptions: every title keeps its own portrait artwork when the platform publishes one.
 
 
 def _u(x):
@@ -37,7 +33,7 @@ def _is_portrait(dims):
 
 class Source:
     code, name = "ARBY", "Alarabyplus"
-    SCHEMA = 2
+    SCHEMA = 3  # v3: keep خريف عمر own portrait poster (removed wrong BAD_ARTWORK exception)
 
     def __init__(self):
         self.http = Http(min_interval=0.3)
@@ -117,9 +113,7 @@ class Source:
         titles = d.get("titles") or {}
         t["title"]["ar"], t["title"]["en"] = d.get("title") or titles.get("ar"), titles.get("en")
         t["description"]["ar"] = d.get("description")
-        if tid in BAD_ARTWORK:
-            t["poster"] = None
-        elif is_show:
+        if is_show:
             t["poster"] = self._poster(d, ("cardPortraitThumbnail", "mobileCardPortraitThumbnail", "mobileThumbnail"))
         else:
             t["poster"] = self._poster(d, ("imagePortrait", "mobileImagePortrait", "mobileThumbnail"))

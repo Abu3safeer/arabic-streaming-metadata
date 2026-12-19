@@ -210,7 +210,7 @@ STC follow-up (user t172u/t173u: find another route, stc tv's own sources only):
 - Remaining null total: 5,617 titles across all 20 platforms (NF 2,846, AMZN 2,497, APTV 98, OULA 48, MRYA 46, DSNP 32, NP 26, YANGO 10, VIU 9, OSN 5).
 
 ## Second poster verification batch (10 remaining platforms, 2026-12-18)
-- ARBY: 246 checked with API/TMDB/Bing; 1 wrong-work poster (id `shows-6ac1f6bf09e80a49b62e4e2c` خريف عمر uses ضحى art) -> poster null; 2 refreshed; `arby.py` now checks actual image dimensions and rejects non-portrait art.
+- ARBY: 246 checked; the earlier خريف عمر (shows-6ac1f6bf09e80a49b62e4e2c) poster was verified correct at user request and restored (portrait 1066x1592); rby.py SCHEMA 3.
 - DP: 499 checked with TMDB/IMDb/Bing; 16 posters null (12 repeated AWAN logo, 1 landscape, 3 logo/background only); 75 upgraded to larger artwork; 9 backdrops fixed; `dp.py` chooses portrait assets only.
 - HP: 165 checked; 19 verticalPoster images were briefly set null, then restored at user request (platform portrait artwork 565x810 is kept); `hp.py` SCHEMA 4.
 - ORBIT: 773 checked; 3 relative art URLs fixed to CDN, 2 missing posters recovered from CDN, 4 backdrops restored; `orbit.py` CDN fallback.
