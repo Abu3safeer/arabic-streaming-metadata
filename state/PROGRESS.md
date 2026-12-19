@@ -283,3 +283,7 @@ STC follow-up (user t172u/t173u: find another route, stc tv's own sources only):
 ## AMZN cast-based TMDB matching (2026-12-19)
 - Added cast-based TMDB matching for localized titles (e.g. Breaking News -> Última Hora, tv/152327).
 - Matched 215 additional AMZN titles via cast credits (all posters verified portrait); AMZN now 6,981/8,067 posters, remaining null 1,086.
+
+## AMZN original-title + year TMDB matching (2026-12-19)
+- For remaining 1,086 AMZN nulls: find work on JustWatch by localized title + year + type to read originalTitle, then search TMDB by originalTitle + year only.
+- Matched 336 additional posters (all verified portrait); AMZN now 7,317/8,067 posters, remaining null 750.
