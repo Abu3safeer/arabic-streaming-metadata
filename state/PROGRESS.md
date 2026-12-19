@@ -267,3 +267,7 @@ STC follow-up (user t172u/t173u: find another route, stc tv's own sources only):
 
 ## WCHT logo merge reverted (2026-12-19)
 - At user request, removed merged-logo derived WCHT posters and restored WCHT data/index to the pre-merge state (1,731 raw platform posters, 162 null per state/WCHT.bad_posters.json). Removed site/derived/WCHT and the WCHT mapping from state/external_posters.json.
+
+## WCHT raw platform posters restored (2026-12-19)
+- Restored the 162 previously-null WCHT titles with their raw platform 3:4 mobile poster URLs (no logo composited), including series-1193.
+- Emptied state/WCHT.bad_posters.json and removed the exclusion from _wcht_art (WCHT schema 6). WCHT now 1,893/1,893 posters.

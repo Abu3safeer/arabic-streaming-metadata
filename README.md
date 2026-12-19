@@ -737,7 +737,7 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - **Link format:** `https://www.tod.tv/ar/series/<category>/<slug>-<id>`; `https://www.tod.tv/ar/movies/<category>/<slug>-<id>`.
 - **Source value:** `page-jsonld/og`. **Last run:** 2026-12-15T13:23:11+00:00, runner `local`, queue left 0.
 - **State statuses:** excluded 54, ok 1199, unavailable 5.
-- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 91%, backdrop 100%, year 0%, genres 100%, cast 12%, crew 58%. `poster == backdrop`: 0%. No image at all: 0.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 0%, genres 100%, cast 12%, crew 58%. `poster == backdrop`: 0%. No image at all: 0.
 - **Series with episode list:** 459 of 460 (100%); 459 seasons, 4138 episodes.
 - **Episodes filled:** number 100%, id 0%, title 100%, description 100%, thumbnail 0%, url 100%, duration_sec 0%, air_date 0%.
 - year is never filled.
@@ -771,12 +771,12 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - **Link format:** `https://www.watchit.com/watch/ar/series/<slug>/<id>`.
 - **Source value:** `page-jsonld/og`. **Last run:** 2026-12-15T13:18:32+00:00, runner `local`, queue left 0.
 - **State statuses:** ok 680.
-- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 91%, backdrop 100%, year 0%, genres 0%, cast 0%, crew 0%. `poster == backdrop`: 0%. No image at all: 0.
+- **Filled:** title.ar 100%, title.en 0%, description.ar 100%, description.en 0%, poster 100%, backdrop 100%, year 0%, genres 0%, cast 0%, crew 0%. `poster == backdrop`: 0%. No image at all: 0.
 - type comes from the id prefix (`series-` → series, `movie-` → movie, `show-` → series); the sitemaps currently list only series.
 - seasons are always empty: Watch It's episode API (`api.watchit.com`) answers 401 without app-signed headers and returns AES-encrypted bodies, so episodes are not read. year, genres, cast, crew are never filled.
 - Geo-blocked from GitHub Actions: seeded from a machine with a Saudi IP; can lag.
 - The same show can appear as two ids: the original and a subtitled version whose title ends with 'مترجم' (e.g. series-1184 'زوجين شابين' and series-1185 'زوجين شابين - مترجم'). They are separate records.
-- poster is the 3:4 mobile rendition only when it is a genuine poster; ids whose mobile rendition is only a crop of the landscape art/logo/still are listed in state/WCHT.bad_posters.json and keep poster null (162 ids). backdrop is the landscape image.
+- poster is the platform 3:4 mobile rendition (raw, no logo composited) for all 1,893 titles; state/WCHT.bad_posters.json is empty and _wcht_art keeps the platform poster for every title. backdrop is the landscape image.
 
 ### WK — Wide Khaliji
 

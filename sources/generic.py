@@ -25,7 +25,7 @@ CONFIGS = {
                           "https://www.watchit.com/watch-assets/sitemaps/show.xml",
                           "https://www.watchit.com/watch-assets/sitemaps/play.xml"],
              # the sitemap ids are series-N, movies-N, shows-N, plays-N (the old movie-/show- pattern matched none)
-             "re": r"watchit\.com/watch/ar/[^/]+/[^/]+/((?:series|movies|shows|plays)-\d+)", "schema": 5, "list_version": 2},
+             "re": r"watchit\.com/watch/ar/[^/]+/[^/]+/((?:series|movies|shows|plays)-\d+)", "schema": 6, "list_version": 2},  # v6: keep platform 3:4 mobile poster for all titles (no bad-poster exclusion)
     "NP": {"sitemaps": ["https://noorplay.com/sitemap.xml"], "re": r"noorplay\.com/(?:en|ar)/(?:show|movie)/(\d+)",
            "rewrite": ("/en/", "/ar/"), "harvest_pages": [
                "https://noorplay.com/ar", "https://noorplay.com/ar/kids",
@@ -454,27 +454,13 @@ def _wcht_details(t, page):
         t["genres"] = [_wcht_txt(x) for x in re.findall(r'<p class="genre">(.*?)</p>', g.group(1), re.S) if _wcht_txt(x)]
 
 
-WCHT_BAD_STATE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "state", "WCHT.bad_posters.json")
-_wcht_bad = {"ids": None}
-
-
-def _wcht_bad_ids():
-    if _wcht_bad["ids"] is None:
-        try:
-            _wcht_bad["ids"] = set(json.load(open(WCHT_BAD_STATE, encoding="utf-8")))
-        except (OSError, ValueError):
-            _wcht_bad["ids"] = set()
-    return _wcht_bad["ids"]
-
-
 def _wcht_art(t, page):
-    """Watch It's title page serves a 3:4 mobile rendition (1284x1716, crop position=top) via <picture><source>.
-    For many titles this is only a crop of the landscape key art, a logo/title card, or a still, not a genuine
-    portrait poster; those ids live in state/WCHT.bad_posters.json and keep poster=None (landscape stays in backdrop)."""
+    """Watch It's title page serves a 3:4 mobile rendition (1284x1716, crop position=top) via <picture><source>;
+    keep it as the poster for every title (the platform's own portrait artwork)."""
     m = re.search(r'<source media="\(max-width: 550px\)"[^>]*?(?:lazyload|srcset)="(https://[^"]+)"', html.unescape(page))
     if m:
         t["backdrop"] = t["backdrop"] or t["poster"]
-        t["poster"] = None if t["id"] in _wcht_bad_ids() else m.group(1)
+        t["poster"] = m.group(1)
 
 
 # Noor Play: a title's own page only shows its landscape art, but the show cards of other pages ("related shows",
