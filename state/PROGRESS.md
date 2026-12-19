@@ -276,3 +276,6 @@ STC follow-up (user t172u/t173u: find another route, stc tv's own sources only):
 - Matched the 2,496 AMZN null (4:3 key-art) titles against TMDB with strict title/type/year/cast/overview rules.
 - Accepted 1,195 posters (1,184 strong cast/overview + 11 unique high-vote); all images verified portrait.
 - AMZN now 6,766/8,067 posters; remaining null 1,301.
+
+## STC remaining portrait posters restored (2026-12-19)
+- Restored 8 more platform portrait posters (movie-711137320184 and 7 others) per user request; STC now 5,189/5,191 posters; remaining null: movie-648640040054 (no poster published) and movie-762409512329 (landscape 1920x1080).

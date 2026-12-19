@@ -428,7 +428,7 @@
     "Season id and title are always null.",
     "Arabic and English titles and descriptions.",
     "url opens the title's details on web.stctv.com for a signed-out guest: /ar?<movie|series>=<b64 ProgramAvailability URI>&guid=<b64 guid>&guestExplore=1 (guestExplore=1 is the web app's own guest-browse switch). The public JSON feed entry is https://feed.entertainment.tv.theplatform.eu/f/BgsWgC/p-gm-all-vods?form=cjson&byId=<numeric id>.",
-    "poster rejects non-portrait thumbnails; 10 titles keep poster null (1 landscape, 8 wrong/duplicate-episode, 1 had no poster). Four previously-nulled genuine portrait posters (incl. حقيقة كسل الشعب السوداني) restored."
+    "poster rejects non-portrait thumbnails; 2 titles keep poster null (1 landscape, 1 had no poster). All platform portrait posters are kept (including the previously-restored 12 portrait titles)."
    ]
   },
   {

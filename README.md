@@ -721,7 +721,7 @@ Not scraped: iTunes Search API returns no TV seasons for the Saudi store (countr
 - **Source value:** `stctv-mpx-feed`. **Last run:** 2026-12-15T05:59:26+00:00, runner `github-actions`, queue left 0.
 - **State statuses:** ok 5089, unavailable 2.
 - **Filled:** title.ar 100%, title.en 100%, description.ar 100%, description.en 100%, poster 100%, backdrop 100%, year 100%, genres 100%, cast 0%, crew 0%. `poster == backdrop`: 0%. No image at all: 0.
-- poster rejects non-portrait thumbnails; 10 titles keep poster null (1 landscape, 8 wrong/duplicate-episode, 1 had no poster). Four previously-nulled genuine portrait posters (incl. حقيقة كسل الشعب السوداني) restored.
+- poster rejects non-portrait thumbnails; 2 titles keep poster null (1 landscape, 1 had no poster). All platform portrait posters are kept (including the previously-restored 12 portrait titles).
 - **Optional fields filled:** duration_sec 83% (present on 4237), guid 100% (present on 5089).
 - **Series with episode list:** 850 of 852 (100%); 1282 seasons, 16800 episodes.
 - **Episodes filled:** number 100%, id 100%, title 100%, description 100%, thumbnail 100%, url 0%, duration_sec 100%, air_date 0%.
