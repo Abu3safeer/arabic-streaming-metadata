@@ -73,6 +73,11 @@
       return '<button class="chip' + (sel === x[0] ? " on" : "") + '" data-t="' + x[0] + '">' + x[1] + "</button>";
     }).join("") + "</div>";
   }
+  function posterChips(onlyNoPoster) {
+    var count = feed.titles.filter(function (t) { return !t.poster; }).length;
+    return '<div class="chips posters"><button class="chip' + (onlyNoPoster ? " on" : "") +
+      '" data-np="1">بدون بوستر<small>' + count + "</small></button></div>";
+  }
 
   // ---- routing ----
   function parseHash() {
@@ -91,10 +96,12 @@
     var p = r.q.get("p") || "", ty = r.q.get("type") || "", s = r.q.get("q") || "";
     var n = +r.q.get("n") || PAGE;
     var onlyFresh = r.q.get("fresh") === "1";
+    var onlyNoPoster = r.q.get("noposter") === "1";
     var list = feed.titles.filter(function (t) {
       if (p && t.p !== p) return false;
       if (ty && t.type !== ty) return false;
       if (onlyFresh && !sinceVisit(t)) return false;
+      if (onlyNoPoster && t.poster) return false;
       if (s) { var ns = norm(s); if (norm(t.t).indexOf(ns) < 0 && norm(t.te).indexOf(ns) < 0) return false; }
       return true;
     });
@@ -122,7 +129,7 @@
         (freshCount ? (onlyFresh ? '<a class="btn" href="' + link({ fresh: "" }) + '">عرض الكل</a>' : '<a class="btn" href="' + link({ fresh: "1" }) + '">اعرضها فقط</a>') : "") +
         "</div>";
     }
-    h += platformChips(p, base, true) + typeChips(ty);
+    h += platformChips(p, base, true) + typeChips(ty) + posterChips(onlyNoPoster);
     if (kind === "browse") {
       var sort2 = r.q.get("sort") || "recent";
       h += '<div class="chips sorts">' + [["recent", "الأحدث"], ["title", "أبجدي"], ["year", "سنة الإنتاج"]].map(function (x) {
@@ -137,6 +144,9 @@
     });
     app.querySelectorAll(".types .chip").forEach(function (b) {
       b.onclick = function () { location.hash = link({ type: b.dataset.t }); };
+    });
+    app.querySelectorAll(".posters .chip").forEach(function (b) {
+      b.onclick = function () { location.hash = link({ noposter: onlyNoPoster ? "" : "1" }); };
     });
     app.querySelectorAll(".sorts .chip").forEach(function (b) {
       b.onclick = function () { location.hash = link({ sort: b.dataset.s === "recent" ? "" : b.dataset.s }); };
