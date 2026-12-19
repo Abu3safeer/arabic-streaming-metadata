@@ -264,3 +264,6 @@ STC follow-up (user t172u/t173u: find another route, stc tv's own sources only):
 - Fixed C4 Cinta (82028366) from JustWatch exact Netflix URL match.
 - Improved TMDB query variants (compact titles like C 4 -> C4) for remaining 702 NF nulls; recovered 26 JustWatch exact-link posters + 2 strict TMDB posters (Naruto 2, Naruto 3, Dear John, Carrie, Security, The Foreigner, UnBroken, Alone, Animal Crackers, etc.).
 - NF now 11,797/12,471 posters; remaining null 674.
+
+## WCHT logo merge reverted (2026-12-19)
+- At user request, removed merged-logo derived WCHT posters and restored WCHT data/index to the pre-merge state (1,731 raw platform posters, 162 null per state/WCHT.bad_posters.json). Removed site/derived/WCHT and the WCHT mapping from state/external_posters.json.
