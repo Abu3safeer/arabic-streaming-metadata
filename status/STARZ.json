@@ -3,8 +3,8 @@
  "name": "STARZPLAY",
  "started_at": "2026-12-19T19:17:43+00:00",
  "runner": "local",
- "ok": true,
- "error": null,
+ "ok": false,
+ "error": "listing failed: HttpError: sitemap https://starzplay.com/tv-shows-sitemap-ar.xml -> HTTP 403 - previous data kept",
  "catalog": 2091,
  "fetched": 3,
  "changed": 3,
@@ -16,5 +16,8 @@
  "remaining": 0,
  "titles_total": 2095,
  "finished_at": "2026-12-19T19:17:51+00:00",
- "duration_s": 8
+ "duration_s": 8,
+ "blocked": true,
+ "blocked_since": "2026-12-28T22:41:43+00:00",
+ "last_attempt": "2026-12-28T22:41:43+00:00"
 }
