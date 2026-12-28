@@ -450,7 +450,9 @@ def main():
         print(json.dumps(rep, ensure_ascii=False, indent=1))
         return 0 if not error else 1
     save(REPORT, rep)
-    failed = cycle.post_process(os.path.join(cycle.LOGS, "agent-post")) if run.changed else []
+    post_logs = os.path.join(cycle.LOGS, "agent-post")
+    os.makedirs(post_logs, exist_ok=True)  # cycle.run_py opens post.log there; a fresh runner has no logs/ folder
+    failed = cycle.post_process(post_logs) if run.changed else []
     reason = cycle.unsafe_to_publish(failed)
     if reason:
         say("not published: %s" % reason)
