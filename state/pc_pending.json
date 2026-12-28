@@ -17,6 +17,15 @@
    "since": "2026-12-28T22:17:40+00:00",
    "last_seen": "2026-12-28T22:17:40+00:00",
    "attempts_github": 1
+  },
+  {
+   "platform": "TOD",
+   "source_id": "",
+   "title": null,
+   "reason": "blocked from GitHub: listing failed: HttpError: sitemap https://www.tod.tv/sitemap-ar-series.xml -> HTTP 403 - previous data kept",
+   "since": "2026-12-28T22:41:08+00:00",
+   "last_seen": "2026-12-28T22:41:08+00:00",
+   "attempts_github": 1
   }
  ],
  "note": "Work GitHub's servers could not do. The home PC does it on its next cycle and removes the entry; the agent does not retry these from GitHub."
