@@ -16,11 +16,11 @@
  "year": 2024,
  "genres": [
   "رياضة",
-  "برنامج حواري",
-  "كرة القدم"
+  "كرة القدم",
+  "برنامج حواري"
  ],
  "seasons_count": 3,
- "episodes_count": 225,
+ "episodes_count": 228,
  "seasons": [
   {
    "number": 1,
@@ -1662,9 +1662,39 @@
    "title": "يا مساء الأنوار",
    "episodes": [
     {
+     "number": 66,
+     "id": "49923644732936",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://shahid.mbc.net/mediaObject/faed76ce-b3bb-49a7-9c9c-eccbd33e8de0?height=360&width=640&croppingPoint=mc&version=1",
+     "url": "https://shahid.mbc.net/ar/player/episodes/يا-مساء-الأنوار-الموسم-2026-الحلقة-66/id-49923644732936",
+     "duration_sec": 3947,
+     "air_date": "2026-12-24"
+    },
+    {
+     "number": 65,
+     "id": "49923644732911",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://shahid.mbc.net/mediaObject/9289e4ba-7331-4919-adcc-51e441bbe13f?height=360&width=640&croppingPoint=mc&version=1",
+     "url": "https://shahid.mbc.net/ar/player/episodes/يا-مساء-الأنوار-الموسم-2026-الحلقة-65/id-49923644732911",
+     "duration_sec": 4021,
+     "air_date": "2026-12-23"
+    },
+    {
+     "number": 64,
+     "id": "49923644732886",
+     "title": "سعد سمير - شريف عبد الفضيل - ايمن اشرف - جمال حمزة",
+     "description": null,
+     "thumbnail": "https://shahid.mbc.net/mediaObject/e64a8eb0-109a-4a83-8c2f-016b75801b85?height=360&width=640&croppingPoint=mc&version=1",
+     "url": "https://shahid.mbc.net/ar/player/episodes/يا-مساء-الأنوار-الموسم-2026-الحلقة-64/id-49923644732886",
+     "duration_sec": 3978,
+     "air_date": "2026-12-17"
+    },
+    {
      "number": 63,
      "id": "49923644732861",
-     "title": null,
+     "title": "عبد العزيز عبد الشافي - فاروق جعفر - مجدي عبد الغني - حلمي طولان",
      "description": null,
      "thumbnail": "https://shahid.mbc.net/mediaObject/e8dcef18-7ada-4e9f-91fe-08f21d562ceb?height=360&width=640&croppingPoint=mc&version=1",
      "url": "https://shahid.mbc.net/ar/player/episodes/يا-مساء-الأنوار-الموسم-2026-الحلقة-63/id-49923644732861",
@@ -2306,5 +2336,5 @@
   }
  ],
  "source": "shahid-api",
- "fetched_at": "2026-12-17T22:41:08+00:00"
+ "fetched_at": "2026-12-28T22:33:44+00:00"
 }

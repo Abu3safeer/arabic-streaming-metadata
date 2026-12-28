@@ -16,11 +16,11 @@
  "year": 2025,
  "genres": [
   "سعودي",
-  "برنامج حواري",
-  "بودكاست"
+  "بودكاست",
+  "برنامج حواري"
  ],
  "seasons_count": 2,
- "episodes_count": 33,
+ "episodes_count": 35,
  "seasons": [
   {
    "number": 1,
@@ -363,6 +363,26 @@
      "url": "https://shahid.mbc.net/ar/player/episodes/هدى-وهن-الموسم-2-الحلقة-18/id-49924009754029",
      "duration_sec": 2300,
      "air_date": "2026-12-12"
+    },
+    {
+     "number": 19,
+     "id": "49924009754054",
+     "title": "ضحى العطيشان",
+     "description": null,
+     "thumbnail": "https://shahid.mbc.net/mediaObject/ce40bbdd-c827-4dc7-9f3c-5220bc4b7969?height=360&width=640&croppingPoint=mc&version=1",
+     "url": "https://shahid.mbc.net/ar/player/episodes/هدى-وهن-الموسم-2-الحلقة-19/id-49924009754054",
+     "duration_sec": 2972,
+     "air_date": "2026-12-19"
+    },
+    {
+     "number": 20,
+     "id": "49924009754079",
+     "title": "منى الخريص",
+     "description": null,
+     "thumbnail": "https://shahid.mbc.net/mediaObject/569b69fe-fb95-4ea7-8d17-635249a80955?height=360&width=640&croppingPoint=mc&version=1",
+     "url": "https://shahid.mbc.net/ar/player/episodes/هدى-وهن-الموسم-2-الحلقة-20/id-49924009754079",
+     "duration_sec": 2376,
+     "air_date": "2026-12-26"
     }
    ]
   }
@@ -375,5 +395,5 @@
   }
  ],
  "source": "shahid-api",
- "fetched_at": "2026-12-17T22:39:16+00:00"
+ "fetched_at": "2026-12-28T22:31:56+00:00"
 }

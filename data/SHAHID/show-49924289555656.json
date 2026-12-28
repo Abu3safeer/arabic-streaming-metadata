@@ -12,7 +12,7 @@
   "en": "Star power won't cut it in the kitchen! Celebrities trade the spotlight for the heat of the stove, where gruelling challenges and discerning chefs put their culinary chops to the test. Who'll taste VIP victory?"
  },
  "poster": "https://shahid.mbc.net/mediaObject/f0d3d41a-29f6-46c6-88f5-436428c88a23?height=900&width=600&croppingPoint=mc&version=1",
- "backdrop": "https://shahid.mbc.net/mediaObject/cf3de573-8f65-45a0-a7e6-41b2df946a75?height=1080&width=1920&croppingPoint=mc&version=1",
+ "backdrop": "https://shahid.mbc.net/mediaObject/40f25925-df6c-4296-b3d1-942458193725?height=1080&width=1920&croppingPoint=mc&version=1",
  "year": 2026,
  "genres": [
   "Top Chef VIP",
@@ -20,7 +20,7 @@
   "تلفزيون الواقع"
  ],
  "seasons_count": 1,
- "episodes_count": 3,
+ "episodes_count": 4,
  "seasons": [
   {
    "number": 1,
@@ -28,9 +28,19 @@
    "title": "توب شيف VIP",
    "episodes": [
     {
+     "number": 4,
+     "id": "49924281084476",
+     "title": "الحياة بكل ألوانها - اليوم الرابع",
+     "description": null,
+     "thumbnail": "https://shahid.mbc.net/mediaObject/50ece26e-d8fb-4886-b769-81238330dfcb?height=360&width=640&croppingPoint=mc&version=1",
+     "url": "https://shahid.mbc.net/ar/player/episodes/توب-شيف-VIP-الموسم-1-الحلقة-4/id-49924281084476",
+     "duration_sec": 3556,
+     "air_date": "2026-12-23"
+    },
+    {
      "number": 3,
      "id": "49924281084447",
-     "title": "شطائر اللحم",
+     "title": "شطائر اللحم - اليوم الثالث",
      "description": null,
      "thumbnail": "https://shahid.mbc.net/mediaObject/b34047fd-3f83-48f3-ba4f-e060bc8dfae7?height=360&width=640&croppingPoint=mc&version=1",
      "url": "https://shahid.mbc.net/ar/player/episodes/توب-شيف-VIP-الموسم-1-الحلقة-3/id-49924281084447",
@@ -40,7 +50,7 @@
     {
      "number": 2,
      "id": "49924281083818",
-     "title": "محاشي vs يخاني",
+     "title": "محاشي vs يخاني - اليوم الثاني",
      "description": null,
      "thumbnail": "https://shahid.mbc.net/mediaObject/80b2cd80-70ee-4012-9212-7fab8278ea7c?height=360&width=640&croppingPoint=mc&version=1",
      "url": "https://shahid.mbc.net/ar/player/episodes/توب-شيف-VIP-الموسم-1-الحلقة-2/id-49924281083818",
@@ -50,7 +60,7 @@
     {
      "number": 1,
      "id": "49924281082239",
-     "title": "خطف الأضواء",
+     "title": "خطف الأضواء - اليوم الأول",
      "description": null,
      "thumbnail": "https://shahid.mbc.net/mediaObject/97d68733-5695-453c-a599-82a10b0d6f60?height=360&width=640&croppingPoint=mc&version=1",
      "url": "https://shahid.mbc.net/ar/player/episodes/توب-شيف-VIP-الموسم-1-الحلقة-1/id-49924281082239",
@@ -105,5 +115,5 @@
   }
  ],
  "source": "shahid-api",
- "fetched_at": "2026-12-17T22:37:35+00:00"
+ "fetched_at": "2026-12-28T22:30:38+00:00"
 }

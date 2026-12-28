@@ -11,14 +11,14 @@
   "ar": "نظرة حصرية على العالم البراق لأكثر النجوم تألقا. كونوا على دراية بآخر صيحات أيقونات الموضة، واحصلوا على نصائح تمكنكم من التأنق بأسلوب نجومكم المفضلين.",
   "en": "An inside look into the glamorous world of the most stylish stars. Check out what the most influential models are up to and learn how to dress like your favourite celebs."
  },
- "poster": "https://shahid.mbc.net/mediaObject/05e3a323-6363-4177-9b7a-c3d59aedf69d?height=900&width=600&croppingPoint=mc&version=1",
- "backdrop": "https://shahid.mbc.net/mediaObject/5e04ff78-ba0d-4bd8-95f0-95b05eb1af2e?height=1080&width=1920&croppingPoint=mc&version=1",
+ "poster": "https://shahid.mbc.net/mediaObject/9df82851-73b9-4cf8-ac90-319105f4662f?height=900&width=600&croppingPoint=mc&version=1",
+ "backdrop": "https://shahid.mbc.net/mediaObject/b5b82be4-61a5-429f-ab8e-a1e893c40329?height=1080&width=1920&croppingPoint=mc&version=1",
  "year": 2017,
  "genres": [
   "معلومات ترفيهية"
  ],
- "seasons_count": 2,
- "episodes_count": 93,
+ "seasons_count": 3,
+ "episodes_count": 95,
  "seasons": [
   {
    "number": 5,
@@ -480,7 +480,7 @@
   {
    "number": 6,
    "id": "4632485634527",
-   "title": "Fashion Forward الموسم 6",
+   "title": "Fashion Forward ",
    "episodes": [
     {
      "number": 1,
@@ -963,6 +963,33 @@
      "air_date": "2026-12-14"
     }
    ]
+  },
+  {
+   "number": 7,
+   "id": "49923753191472",
+   "title": "Fashion Forward",
+   "episodes": [
+    {
+     "number": 1,
+     "id": "49923753201508",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://shahid.mbc.net/mediaObject/9694b04a-05a5-4d59-b65c-de9a7f82a937?height=360&width=640&croppingPoint=mc&version=1",
+     "url": "https://shahid.mbc.net/ar/player/episodes/Fashion-Forward-الموسم-7-الحلقة-1/id-49923753201508",
+     "duration_sec": 1494,
+     "air_date": "2026-12-21"
+    },
+    {
+     "number": 2,
+     "id": "49923753201533",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://shahid.mbc.net/mediaObject/a9bac336-4e8f-4e3c-a4c9-01c9c0a61417?height=360&width=640&croppingPoint=mc&version=1",
+     "url": "https://shahid.mbc.net/ar/player/episodes/Fashion-Forward-الموسم-7-الحلقة-2/id-49923753201533",
+     "duration_sec": 1452,
+     "air_date": "2026-12-28"
+    }
+   ]
   }
  ],
  "cast": [
@@ -981,5 +1008,5 @@
   }
  ],
  "source": "shahid-api",
- "fetched_at": "2026-12-16T15:30:30+00:00"
+ "fetched_at": "2026-12-28T22:37:23+00:00"
 }

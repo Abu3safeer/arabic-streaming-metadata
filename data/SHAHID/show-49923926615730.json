@@ -15,11 +15,11 @@
  "backdrop": "https://shahid.mbc.net/mediaObject/220d7d56-146a-4325-b8c0-84d5b00f9406?height=1080&width=1920&croppingPoint=mc&version=1",
  "year": 2026,
  "genres": [
-  "ثقافي",
-  "وثائقي"
+  "وثائقي",
+  "ثقافي"
  ],
  "seasons_count": 1,
- "episodes_count": 5,
+ "episodes_count": 8,
  "seasons": [
   {
    "number": 1,
@@ -75,6 +75,36 @@
      "url": "https://shahid.mbc.net/ar/player/episodes/ما-وراء-الصناعة-الموسم-1-الحلقة-5/id-49923926609900",
      "duration_sec": 1327,
      "air_date": "2026-12-15"
+    },
+    {
+     "number": 6,
+     "id": "49923926609926",
+     "title": "الصناعات البحرية",
+     "description": null,
+     "thumbnail": "https://shahid.mbc.net/mediaObject/829693cf-dc69-40b5-8909-f553d501ab42?height=360&width=640&croppingPoint=mc&version=1",
+     "url": "https://shahid.mbc.net/ar/player/episodes/ما-وراء-الصناعة-الموسم-1-الحلقة-6/id-49923926609926",
+     "duration_sec": 1100,
+     "air_date": "2026-12-18"
+    },
+    {
+     "number": 7,
+     "id": "49923926609952",
+     "title": "صناعة البتروكيماويات",
+     "description": null,
+     "thumbnail": "https://shahid.mbc.net/mediaObject/152c00ec-e3f3-4312-b9bf-138bc157a42d?height=360&width=640&croppingPoint=mc&version=1",
+     "url": "https://shahid.mbc.net/ar/player/episodes/ما-وراء-الصناعة-الموسم-1-الحلقة-7/id-49923926609952",
+     "duration_sec": 1286,
+     "air_date": "2026-12-21"
+    },
+    {
+     "number": 8,
+     "id": "49923926609978",
+     "title": "الأخيرة: الصناعات الغذائية",
+     "description": null,
+     "thumbnail": "https://shahid.mbc.net/mediaObject/0c0f274a-ee5d-4596-8d80-57f9ba90f85e?height=360&width=640&croppingPoint=mc&version=1",
+     "url": "https://shahid.mbc.net/ar/player/episodes/ما-وراء-الصناعة-الموسم-1-الحلقة-8/id-49923926609978",
+     "duration_sec": 1468,
+     "air_date": "2026-12-24"
     }
    ]
   }
@@ -87,5 +117,5 @@
   }
  ],
  "source": "shahid-api",
- "fetched_at": "2026-12-16T14:57:00+00:00"
+ "fetched_at": "2026-12-28T22:30:38+00:00"
 }

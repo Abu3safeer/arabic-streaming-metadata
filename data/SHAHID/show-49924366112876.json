@@ -14,7 +14,11 @@
  "poster": "https://shahid.mbc.net/mediaObject/f1b8290f-dccf-43af-a792-703dad651c71?height=900&width=600&croppingPoint=mc&version=1",
  "backdrop": "https://shahid.mbc.net/mediaObject/6c860357-14fd-4a6b-b14c-35bfc5b3a014?height=1080&width=1920&croppingPoint=mc&version=1",
  "year": 2026,
- "genres": [],
+ "genres": [
+  "رياضة",
+  "وثائقي",
+  "كرة القدم"
+ ],
  "seasons_count": 1,
  "episodes_count": 1,
  "seasons": [
@@ -26,7 +30,7 @@
     {
      "number": 1,
      "id": "49924366149001",
-     "title": null,
+     "title": "إن شاء الله يجلس",
      "description": null,
      "thumbnail": "https://shahid.mbc.net/mediaObject/b518a030-cab7-4c78-92a6-bb7f88a89fc4?height=360&width=640&croppingPoint=mc&version=1",
      "url": "https://shahid.mbc.net/ar/player/episodes/GEN34-الموسم-1-الحلقة-1/id-49924366149001",
@@ -39,5 +43,5 @@
  "cast": [],
  "crew": [],
  "source": "shahid-api",
- "fetched_at": "2026-12-19T19:17:36+00:00"
+ "fetched_at": "2026-12-28T22:30:38+00:00"
 }

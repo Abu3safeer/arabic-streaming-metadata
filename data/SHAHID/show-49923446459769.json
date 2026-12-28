@@ -19,7 +19,7 @@
   "رياضة"
  ],
  "seasons_count": 2,
- "episodes_count": 25,
+ "episodes_count": 26,
  "seasons": [
   {
    "number": 1,
@@ -276,12 +276,22 @@
     {
      "number": 12,
      "id": "49923497393348",
-     "title": "الأخيرة",
+     "title": null,
      "description": null,
      "thumbnail": "https://shahid.mbc.net/mediaObject/51b9170f-5510-4a46-b7d6-86f480ca775b?height=360&width=640&croppingPoint=mc&version=1",
      "url": "https://shahid.mbc.net/ar/player/episodes/Heroines-الموسم-2-الحلقة-12/id-49923497393348",
      "duration_sec": 1437,
      "air_date": "2026-11-30"
+    },
+    {
+     "number": 13,
+     "id": "49924366355820",
+     "title": "الأخيرة",
+     "description": null,
+     "thumbnail": "https://shahid.mbc.net/mediaObject/d9e03e8d-e586-49f2-9784-bf3d3cd017c9?height=360&width=640&croppingPoint=mc&version=1",
+     "url": "https://shahid.mbc.net/ar/player/episodes/Heroines-الموسم-2-الحلقة-13/id-49924366355820",
+     "duration_sec": 1435,
+     "air_date": "2026-12-21"
     }
    ]
   }
@@ -289,5 +299,5 @@
  "cast": [],
  "crew": [],
  "source": "shahid-api",
- "fetched_at": "2026-12-16T14:58:00+00:00"
+ "fetched_at": "2026-12-28T22:30:56+00:00"
 }
