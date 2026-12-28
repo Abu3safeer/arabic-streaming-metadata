@@ -1,0 +1,60 @@
+name: metadata-agent
+# DeepSeek fallback updater: runs when the maintainer's home PC (windows/cycle.py) is off.
+# Twice daily (10:00 and 22:00 Riyadh = 07:00 and 19:00 UTC), on POWER repository_dispatch, or manually.
+
+on:
+  schedule:
+    - cron: "0 7,19 * * *"
+  workflow_dispatch:
+  repository_dispatch:
+    types: [power-release]
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: metadata-agent
+  cancel-in-progress: false
+
+jobs:
+  agent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+      # agent.py commits through windows/cycle.py, which does not call configure_git() itself.
+      - name: Configure git
+        run: |
+          git config user.name "metadata-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config pull.rebase false
+      - name: Run agent
+        env:
+          DEEPINFRA_API_KEY: ${{ secrets.DEEPINFRA_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          case "$EVENT_NAME" in
+            schedule)
+              python agent/agent.py --event schedule
+              ;;
+            repository_dispatch)
+              python agent/agent.py --event power --payload "$GITHUB_EVENT_PATH"
+              ;;
+            workflow_dispatch)
+              python agent/agent.py --event manual
+              ;;
+            *)
+              echo "unexpected event: $EVENT_NAME" >&2
+              exit 1
+              ;;
+          esac
