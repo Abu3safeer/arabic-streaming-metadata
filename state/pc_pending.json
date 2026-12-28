@@ -35,6 +35,42 @@
    "since": "2026-12-28T22:41:40+00:00",
    "last_seen": "2026-12-28T22:41:40+00:00",
    "attempts_github": 1
+  },
+  {
+   "platform": "STARZ",
+   "source_id": "",
+   "title": null,
+   "reason": "blocked from GitHub: listing failed: HttpError: sitemap https://starzplay.com/tv-shows-sitemap-ar.xml -> HTTP 403 - previous data kept",
+   "since": "2026-12-28T22:41:54+00:00",
+   "last_seen": "2026-12-28T22:41:54+00:00",
+   "attempts_github": 1
+  },
+  {
+   "platform": "AMZN",
+   "source_id": "",
+   "title": null,
+   "reason": "Geo-blocked from GitHub runner; data stale since 2026-12-19T19:56Z (last refreshed by PC ~10 days ago). Needs a PC cycle to refresh.",
+   "since": "2026-12-28T22:42:00+00:00",
+   "last_seen": "2026-12-28T22:42:00+00:00",
+   "attempts_github": 1
+  },
+  {
+   "platform": "NF",
+   "source_id": "",
+   "title": null,
+   "reason": "Geo-blocked from GitHub runner; data stale since 2026-12-19T19:21Z (last refreshed by PC ~10 days ago). Needs a PC cycle to refresh.",
+   "since": "2026-12-28T22:42:00+00:00",
+   "last_seen": "2026-12-28T22:42:00+00:00",
+   "attempts_github": 1
+  },
+  {
+   "platform": "OSN",
+   "source_id": "",
+   "title": null,
+   "reason": "Geo-blocked from GitHub runner; data stale since 2026-12-17T21:43Z (oldest in the dataset). Needs a PC cycle to refresh.",
+   "since": "2026-12-28T22:42:00+00:00",
+   "last_seen": "2026-12-28T22:42:00+00:00",
+   "attempts_github": 1
   }
  ],
  "note": "Work GitHub's servers could not do. The home PC does it on its next cycle and removes the entry; the agent does not retry these from GitHub."
