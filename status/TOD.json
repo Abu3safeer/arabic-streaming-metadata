@@ -3,8 +3,8 @@
  "name": "TOD",
  "started_at": "2026-12-19T19:18:02+00:00",
  "runner": "local",
- "ok": true,
- "error": null,
+ "ok": false,
+ "error": "listing failed: HttpError: sitemap https://www.tod.tv/sitemap-ar-series.xml -> HTTP 403 - previous data kept",
  "catalog": 1276,
  "fetched": 18,
  "changed": 18,
@@ -16,5 +16,8 @@
  "remaining": 0,
  "titles_total": 1222,
  "finished_at": "2026-12-19T19:18:21+00:00",
- "duration_s": 19
+ "duration_s": 19,
+ "blocked": true,
+ "blocked_since": "2026-12-28T22:40:57+00:00",
+ "last_attempt": "2026-12-28T22:40:57+00:00"
 }
