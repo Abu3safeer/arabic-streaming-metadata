@@ -3,8 +3,8 @@
  "name": "Watch It",
  "started_at": "2026-12-17T21:43:21+00:00",
  "runner": "local",
- "ok": true,
- "error": null,
+ "ok": false,
+ "error": "RuntimeError: 25 consecutive failures, first: movies-1522: RuntimeError: HTTP 403 - previous data kept",
  "catalog": 1893,
  "fetched": 0,
  "changed": 0,
@@ -16,5 +16,8 @@
  "remaining": 0,
  "titles_total": 1893,
  "finished_at": "2026-12-17T21:43:44+00:00",
- "duration_s": 22
+ "duration_s": 22,
+ "blocked": true,
+ "blocked_since": "2026-12-28T22:03:23+00:00",
+ "last_attempt": "2026-12-28T22:03:23+00:00"
 }
