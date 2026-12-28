@@ -3,8 +3,8 @@
  "name": "Viu",
  "started_at": "2026-12-19T19:56:22+00:00",
  "runner": "local",
- "ok": true,
- "error": null,
+ "ok": false,
+ "error": "every title unavailable from this runner (geo-blocked?) - previous data kept",
  "catalog": 542,
  "fetched": 236,
  "changed": 236,
@@ -16,5 +16,8 @@
  "remaining": 0,
  "titles_total": 550,
  "finished_at": "2026-12-19T20:04:27+00:00",
- "duration_s": 485
+ "duration_s": 485,
+ "blocked": true,
+ "blocked_since": "2026-12-28T22:41:28+00:00",
+ "last_attempt": "2026-12-28T22:41:28+00:00"
 }
