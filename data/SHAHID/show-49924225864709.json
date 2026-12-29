@@ -15,11 +15,11 @@
  "backdrop": "https://shahid.mbc.net/mediaObject/634b7147-5b15-44e0-a61d-0cb5236a036e?height=1080&width=1920&croppingPoint=mc&version=1",
  "year": 2026,
  "genres": [
-  "برنامج حواري",
-  "بودكاست"
+  "بودكاست",
+  "برنامج حواري"
  ],
  "seasons_count": 1,
- "episodes_count": 1,
+ "episodes_count": 2,
  "seasons": [
   {
    "number": 1,
@@ -35,6 +35,16 @@
      "url": "https://shahid.mbc.net/ar/player/episodes/موهبة-الموسم-1-الحلقة-1/id-49924225840887",
      "duration_sec": 2510,
      "air_date": "2026-11-30"
+    },
+    {
+     "number": 2,
+     "id": "49924225864423",
+     "title": "التوأم الدكتور عبدالعزيز فاخوري والدكتور فيصل فاخوري",
+     "description": null,
+     "thumbnail": "https://shahid.mbc.net/mediaObject/7addf500-73e7-4b40-bca8-0a940ef20e23?height=360&width=640&croppingPoint=mc&version=1",
+     "url": "https://shahid.mbc.net/ar/player/episodes/موهبة-الموسم-1-الحلقة-2/id-49924225864423",
+     "duration_sec": 2905,
+     "air_date": "2026-12-29"
     }
    ]
   }
@@ -47,5 +57,5 @@
   }
  ],
  "source": "shahid-api",
- "fetched_at": "2026-12-16T14:57:00+00:00"
+ "fetched_at": "2026-12-29T21:25:53+00:00"
 }
