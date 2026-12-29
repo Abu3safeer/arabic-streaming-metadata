@@ -1,75 +1,12 @@
 {
  "items": [
   {
-   "platform": "WCHT",
-   "source_id": "",
-   "title": null,
-   "reason": "blocked from GitHub: RuntimeError: 25 consecutive failures, first: movies-1522: RuntimeError: HTTP 403 - previous data kept",
-   "since": "2026-12-28T22:03:35+00:00",
-   "last_seen": "2026-12-28T22:03:35+00:00",
-   "attempts_github": 1
-  },
-  {
    "platform": "ARBY",
    "source_id": "",
    "title": null,
    "reason": "blocked from GitHub: ModuleNotFoundError: No module named 'PIL' - previous data kept",
    "since": "2026-12-28T22:17:40+00:00",
    "last_seen": "2026-12-28T22:17:40+00:00",
-   "attempts_github": 1
-  },
-  {
-   "platform": "TOD",
-   "source_id": "",
-   "title": null,
-   "reason": "blocked from GitHub: listing failed: HttpError: sitemap https://www.tod.tv/sitemap-ar-series.xml -> HTTP 403 - previous data kept",
-   "since": "2026-12-28T22:41:08+00:00",
-   "last_seen": "2026-12-28T22:41:08+00:00",
-   "attempts_github": 1
-  },
-  {
-   "platform": "VIU",
-   "source_id": "",
-   "title": null,
-   "reason": "blocked from GitHub: every title unavailable from this runner (geo-blocked?) - previous data kept",
-   "since": "2026-12-28T22:41:40+00:00",
-   "last_seen": "2026-12-28T22:41:40+00:00",
-   "attempts_github": 1
-  },
-  {
-   "platform": "STARZ",
-   "source_id": "",
-   "title": null,
-   "reason": "blocked from GitHub: listing failed: HttpError: sitemap https://starzplay.com/tv-shows-sitemap-ar.xml -> HTTP 403 - previous data kept",
-   "since": "2026-12-28T22:41:54+00:00",
-   "last_seen": "2026-12-28T22:41:54+00:00",
-   "attempts_github": 1
-  },
-  {
-   "platform": "AMZN",
-   "source_id": "",
-   "title": null,
-   "reason": "Geo-blocked from GitHub runner; data stale since 2026-12-19T19:56Z (last refreshed by PC ~10 days ago). Needs a PC cycle to refresh.",
-   "since": "2026-12-28T22:42:00+00:00",
-   "last_seen": "2026-12-28T22:42:00+00:00",
-   "attempts_github": 1
-  },
-  {
-   "platform": "NF",
-   "source_id": "",
-   "title": null,
-   "reason": "Geo-blocked from GitHub runner; data stale since 2026-12-19T19:21Z (last refreshed by PC ~10 days ago). Needs a PC cycle to refresh.",
-   "since": "2026-12-28T22:42:00+00:00",
-   "last_seen": "2026-12-28T22:42:00+00:00",
-   "attempts_github": 1
-  },
-  {
-   "platform": "OSN",
-   "source_id": "",
-   "title": null,
-   "reason": "Geo-blocked from GitHub runner; data stale since 2026-12-17T21:43Z (oldest in the dataset). Needs a PC cycle to refresh.",
-   "since": "2026-12-28T22:42:00+00:00",
-   "last_seen": "2026-12-28T22:42:00+00:00",
    "attempts_github": 1
   }
  ],

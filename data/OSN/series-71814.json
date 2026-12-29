@@ -17,9 +17,26 @@
  "genres": [
   "سيارات"
  ],
- "seasons_count": 1,
- "episodes_count": 2,
+ "seasons_count": 2,
+ "episodes_count": 3,
  "seasons": [
+  {
+   "number": 1,
+   "id": "79230",
+   "title": "موسم 1",
+   "episodes": [
+    {
+     "number": 903,
+     "id": "79231",
+     "title": "موتو موريني كورسارو",
+     "description": "عودة موتو موريني مع الدراجة النارية كورسارو 1200. وأيضًا: هوندا سي بي آر 600 وكاواساكي زي إكس-6 آر ومهرجان إيطاليا في أوشرسليبن، ألمانيا.",
+     "thumbnail": "https://osn-artwork.anghcdn.co/landscape_cl_PR702722/3PS95144_QC.jpg",
+     "url": "https://osnplus.com/ar-sa/episode/moto-morini-corsaro-79231",
+     "duration_sec": 1200,
+     "air_date": "2018"
+    }
+   ]
+  },
   {
    "number": 2,
    "id": "71815",
@@ -57,5 +74,5 @@
  ],
  "source": "osn-series-page",
  "content_rating": "PG 15",
- "fetched_at": "2026-12-15T08:42:44+00:00"
+ "fetched_at": "2026-12-29T02:59:01+00:00"
 }
