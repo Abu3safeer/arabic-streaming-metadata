@@ -1,13 +1,11 @@
 name: metadata-agent
 # DeepSeek fallback updater: runs when the maintainer's home PC (windows/cycle.py) is off.
-# Twice daily (10:00 and 22:00 Riyadh = 07:00 and 19:00 UTC), on POWER repository_dispatch, or manually.
+# Twice daily (10:00 and 22:00 Riyadh = 07:00 and 19:00 UTC), or manually.
 
 on:
   schedule:
     - cron: "0 7,19 * * *"
   workflow_dispatch:
-  repository_dispatch:
-    types: [power-release]
 
 permissions:
   contents: write
@@ -46,9 +44,6 @@ jobs:
           case "$EVENT_NAME" in
             schedule)
               python agent/agent.py --event schedule
-              ;;
-            repository_dispatch)
-              python agent/agent.py --event power --payload "$GITHUB_EVENT_PATH"
               ;;
             workflow_dispatch)
               python agent/agent.py --event manual

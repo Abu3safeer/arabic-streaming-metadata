@@ -1,13 +1,12 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """DeepSeek agent that keeps the data up to date from GitHub Actions when the maintainer's machines are off.
 
   python agent/agent.py --event schedule            twice a day (cron): fallback scrape when the home PC is not running
-  python agent/agent.py --event power --payload f   new POWER releases: make sure each platform title is in data/
   python agent/agent.py --event manual              run by hand (workflow_dispatch)
   --dry-run                                         no scraping, no commit, no push (tests)
 
 The home PC (windows/cycle.py) stays the main scraper. This agent only scrapes when the PC has not finished a cycle
-in the last PC_FRESH_HOURS, or for a POWER release whose title is missing. Platforms that GitHub's servers cannot reach
+in the last PC_FRESH_HOURS. Platforms that GitHub's servers cannot reach
 (geo-blocked) are never retried here: they are written to state/pc_pending.json, and the PC clears them on its next run,
 so nothing is fetched twice.
 
@@ -16,16 +15,13 @@ as the PC cycle (post-processing, index must match the files). The API key comes
 is never written to the log or the repository.
 """
 import argparse
-import base64
 import datetime as dt
 import json
 import os
-import re
 import subprocess
 import sys
 import time
 import urllib.error
-import urllib.parse
 import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -35,7 +31,6 @@ os.environ.setdefault("CYCLE_RUNNER", "github-actions")
 import cycle  # noqa: E402  (the PC cycle: same git helpers, post-processing and publish checks)
 
 PENDING = os.path.join(ROOT, "state", "pc_pending.json")
-POWERQ = os.path.join(ROOT, "state", "power_queue.json")
 REPORT = os.path.join(ROOT, "status", "agent.json")
 PC_MARKER = os.path.join(ROOT, "windows", "last-run.json")
 
@@ -47,16 +42,6 @@ MAX_STEPS = 30
 MAX_TOKENS_RUN = 400_000     # prompt + completion tokens per run (cost cap)
 DEADLINE_MIN = 270           # GitHub job limit is 300 min
 MAX_BUDGET_MIN = 40
-
-# platform names as POWER's NFO writes them -> repository codes
-NFO_PLATFORM = {"NETFLIX": "NF", "SHAHID": "SHAHID", "OSN": "OSN", "OSN+": "OSN", "ORBIT NOW": "ORBIT", "ORBIT": "ORBIT",
-                "WIDEKHALIJI": "WK", "WIDE KHALIJI": "WK", "YANGO PLAY": "YANGO", "YANGO": "YANGO", "VIU": "VIU",
-                "DISNEY+": "DSNP", "DISNEY PLUS": "DSNP", "DISNEYPLUS": "DSNP", "AMAZON": "AMZN", "PRIME VIDEO": "AMZN",
-                "AMAZON PRIME": "AMZN", "AMAZON PRIME VIDEO": "AMZN", "STARZPLAY": "STARZ", "STARZ": "STARZ",
-                "DUBAI PLUS": "DP", "DUBAIPLUS": "DP", "WATCH IT": "WCHT", "WATCHIT": "WCHT", "APPLE TV+": "APTV",
-                "APPLE TV": "APTV", "APPLETV": "APTV", "TOD": "TOD", "STC TV": "STC", "STC": "STC", "STCTV": "STC",
-                "OULA": "OULA", "ALOULA": "OULA", "ALARBYPLUS": "ARBY", "ALARABYPLUS": "ARBY", "HILALPLAY": "HP",
-                "MARAYA": "MRYA", "NOORPLAY": "NP", "SHASHA": "SHA"}
 
 STEPS_LOG = []
 
@@ -97,63 +82,6 @@ def platform_status():
     return out
 
 
-def norm_platform(name):
-    n = (name or "").strip().upper()
-    if n in cycle.PLATFORMS:
-        return n
-    return NFO_PLATFORM.get(n)
-
-
-def find_title(platform, source_id):
-    """Is POWER's SOURCE ID one of the published titles? Ids are compared as written, as a path segment, and against
-    the title's url (POWER often writes 'series/<slug>/<id>' where the repository keeps '<id>')."""
-    sid = (source_id or "").strip().strip("/")
-    if not sid:
-        return None
-    by_id, by_num, urls = _index_maps(platform)
-    cands = {sid, sid.replace("/", "-")} | set(re.split(r"[/?&=]", sid))
-    for part in re.split(r"[/?&=]", sid):  # stc tv writes base64 urls: ".../ProgramAvailability/<number>"
-        if len(part) > 20 and re.fullmatch(r"[A-Za-z0-9+_-]+", part):
-            try:
-                cands |= set(re.findall(r"\d{6,}", base64.b64decode(part.rstrip("D") + "==", altchars=b"-_").decode("latin-1")))
-            except ValueError:
-                pass
-    nums = {n for c in cands for n in re.findall(r"\d{5,}", c)}
-    for c in cands:
-        if c in by_id:
-            return by_id[c]
-    for n in nums:
-        if n in by_num:
-            return by_num[n]
-    low = urllib.parse.unquote(sid).lower()
-    for url, rec in urls:  # e.g. disney+ 'entity-<uuid>', apple 'slug/umc.cmc...', alaraby 'shows/<slug>'
-        if low in url:
-            return rec
-    return None
-
-
-_MAPS = {}
-
-
-def _index_maps(platform):
-    """id -> title and digits-of-id -> title for data/<P>/index.json (cached per run)."""
-    if platform not in _MAPS:
-        idx = load(os.path.join(ROOT, "data", platform, "index.json"), {}) or {}
-        by_id, by_num, urls = {}, {}, []
-        for t in idx.get("titles") or []:
-            tid = str(t.get("id") or "")
-            if not tid:
-                continue
-            rec = {"id": tid, "file": "data/%s/%s" % (platform, t.get("file")), "title_ar": t.get("title_ar"),
-                   "title_en": t.get("title_en")}
-            by_id[tid] = rec
-            for n in re.findall(r"\d{5,}", tid):
-                by_num.setdefault(n, rec)
-            urls.append((urllib.parse.unquote(t.get("url") or "").lower(), rec))
-        _MAPS[platform] = (by_id, by_num, urls)
-    return _MAPS[platform]
-
-
 # ---------------------------------------------------------------- ledgers
 def pending_add(platform, source_id, reason, title=None):
     d = load(PENDING, {}) or {}
@@ -170,43 +98,6 @@ def pending_add(platform, source_id, reason, title=None):
     d["note"] = ("Work GitHub's servers could not do. The home PC does it on its next cycle and removes the entry; "
                  "the agent does not retry these from GitHub.")
     save(PENDING, d)
-
-
-def power_set(platform, source_id, **kw):
-    q = load(POWERQ, {}) or {}
-    items = q.setdefault("items", {})
-    k = "%s|%s" % (platform, source_id)
-    it = items.setdefault(k, {"platform": platform, "source_id": source_id, "first_seen": utcnow().isoformat()})
-    it.update(kw, updated=utcnow().isoformat())
-    save(POWERQ, q)
-    return it
-
-
-def power_open():
-    q = load(POWERQ, {}) or {}
-    return [v for v in (q.get("items") or {}).values() if v.get("state") not in ("found", "pc_pending", "unsupported")]
-
-
-def ingest_payload(path):
-    """repository_dispatch client_payload: {"items": [{"platform": "NETFLIX", "source_id": "81681626", "title": "..."}]}"""
-    if not path or not os.path.exists(path):
-        return 0
-    ev = load(path, {}) or {}
-    items = (ev.get("client_payload") or ev).get("items") or []
-    n = 0
-    for it in items[:500]:
-        p = norm_platform(it.get("platform"))
-        sid = str(it.get("source_id") or "").strip()
-        if not sid:
-            continue
-        if not p:
-            power_set(str(it.get("platform") or "?").upper(), sid, state="unsupported", title=it.get("title"),
-                      note="platform not covered by this repository")
-            continue
-        hit = find_title(p, sid)
-        power_set(p, sid, title=it.get("title"), state="found" if hit else "missing", file=hit and hit["file"])
-        n += 1
-    return n
 
 
 # ---------------------------------------------------------------- tools for the model
@@ -226,7 +117,7 @@ class Run:
         pend = load(PENDING, {}) or {}
         return {"now_utc": utcnow().isoformat(), "event": self.a.event, "home_pc": pc_state(),
                 "github_blocked_platforms": sorted(GITHUB_BLOCKED), "platforms": platform_status(),
-                "pc_pending": (pend.get("items") or [])[:60], "power_open": power_open()[:60],
+                "pc_pending": (pend.get("items") or [])[:60],
                 "minutes_left": int(self.minutes_left()), "already_scraped_this_run": self.scraped}
 
     def scrape_platform(self, platform, budget_min=30, reason=""):
@@ -248,7 +139,6 @@ class Run:
         cmd = [sys.executable, os.path.join(ROOT, "windows", "cycle.py"), "--platforms", p, "--rounds", "1",
                "--budget-min", str(int(b)), "--no-pull", "--no-push", "--no-reexec", "--parallel", "1"]
         rc = subprocess.call(cmd, cwd=ROOT, timeout=int(b * 60 + 40 * 60))
-        _MAPS.pop(p, None)  # the index changed
         last = load(cycle.LAST, {}) or {}
         res = dict((last.get("platforms") or {}).get(p) or {}, cycle_rc=rc, cycle_error=last.get("error"))
         if res.get("blocked"):
@@ -259,25 +149,9 @@ class Run:
         self.changed = True
         return self.scraped[p]
 
-    def check_power(self):
-        """Re-check every open POWER release against data/ after scraping."""
-        out = []
-        for it in power_open():
-            hit = find_title(it["platform"], it["source_id"])
-            if hit:
-                power_set(it["platform"], it["source_id"], state="found", file=hit["file"])
-                out.append({"platform": it["platform"], "source_id": it["source_id"], "found": hit["file"]})
-            else:
-                out.append({"platform": it["platform"], "source_id": it["source_id"], "found": None,
-                            "scraped_this_run": it["platform"] in self.scraped,
-                            "github_blocked": it["platform"] in GITHUB_BLOCKED})
-        return {"releases": out[:80], "open": len(out)}
-
     def send_to_pc(self, platform, source_id="", reason=""):
         p = (platform or "").upper()
         pending_add(p, source_id, reason or "needs the home PC")
-        if source_id:
-            power_set(p, source_id, state="pc_pending", note=reason)
         return {"ok": True}
 
     def finish(self, report_ar):
@@ -287,16 +161,14 @@ class Run:
 
 TOOLS = [
     {"type": "function", "function": {"name": "overview", "description": "Current state: home PC freshness, platform "
-     "statuses, the PC-pending ledger, open POWER releases, time left.", "parameters": {"type": "object", "properties": {}}}},
+     "statuses, the PC-pending ledger, time left.", "parameters": {"type": "object", "properties": {}}}},
     {"type": "function", "function": {"name": "scrape_platform", "description": "Scrape one platform from GitHub with the "
      "normal pipeline (new and changed titles first). Geo-blocked platforms are not scraped here: they go to the PC-pending "
      "ledger automatically.", "parameters": {"type": "object", "properties": {
          "platform": {"type": "string"}, "budget_min": {"type": "number", "description": "5-40 minutes"},
          "reason": {"type": "string"}}, "required": ["platform"]}}},
-    {"type": "function", "function": {"name": "check_power", "description": "Re-check the open POWER releases against "
-     "the published data.", "parameters": {"type": "object", "properties": {}}}},
     {"type": "function", "function": {"name": "send_to_pc", "description": "Record work only the home PC can do (a "
-     "platform, or one POWER title) so it is not retried from GitHub.", "parameters": {"type": "object", "properties": {
+     "platform, or one title) so it is not retried from GitHub.", "parameters": {"type": "object", "properties": {
          "platform": {"type": "string"}, "source_id": {"type": "string"}, "reason": {"type": "string"}},
          "required": ["platform", "reason"]}}},
     {"type": "function", "function": {"name": "finish", "description": "End the run with a short report in Arabic for "
@@ -310,9 +182,6 @@ Rules:
   call finish with a one-line report.
 - If the home PC is not alive, refresh the platforms that are not geo-blocked from GitHub, most stale first
   (oldest finished_at / last_attempt, or ok=false). Spend the time you have; leave 30 minutes spare.
-- For event "power": open POWER releases name a platform and its own title id. If the platform is not geo-blocked,
-  scrape that platform once (short budget), then call check_power. Anything still missing on a geo-blocked platform, or
-  still missing after a scrape, goes to send_to_pc with a clear reason. Never scrape the same platform twice in one run.
 - Never retry from GitHub what is already in pc_pending for the same platform, unless the reason says it was temporary.
 - Finish with a short Arabic report (Gulf dialect is fine): what was refreshed, how many titles changed, what waits for
   the PC and why. No keys, URLs of private systems or personal data in the report."""
@@ -418,8 +287,7 @@ def dispatch_pages():
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--event", default="manual", choices=["schedule", "power", "manual"])
-    ap.add_argument("--payload", default="")
+    ap.add_argument("--event", default="manual", choices=["schedule", "manual"])
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
     for s in (sys.stdout, sys.stderr):
@@ -429,21 +297,15 @@ def main():
             pass
     os.makedirs(cycle.LOGS, exist_ok=True)
     started = utcnow().isoformat()
-    n = ingest_payload(a.payload)
-    if n:
-        say("POWER releases received: %d" % n)
     run = Run(a)
     usage, error = {"prompt": 0, "completion": 0}, None
     try:
-        if a.event == "power" and not power_open():
-            run.report = "ÙƒÙ„ Ø¥ØµØ¯Ø§Ø±Ø§Øª POWER Ø§Ù„Ø¬Ø¯ÙŠØ¯Ø© Ù…ÙˆØ¬ÙˆØ¯Ø© ÙÙŠ Ø§Ù„Ø¨ÙŠØ§Ù†Ø§ØªØŒ Ù…Ø§ Ø§Ø­ØªØ§Ø¬ Ø³Ø­Ø¨."
-        else:
-            usage = agent_loop(run)
+        usage = agent_loop(run)
     except Exception as e:  # noqa: BLE001
         error = "%s: %s" % (type(e).__name__, e)
         say("agent failed: " + error)
     rep = {"started": started, "finished": utcnow().isoformat(), "event": a.event, "model": MODEL,
-           "home_pc": pc_state(), "scraped": run.scraped, "power_open": len(power_open()),
+           "home_pc": pc_state(), "scraped": run.scraped,
            "pc_pending": len((load(PENDING, {}) or {}).get("items") or []), "tokens": usage, "error": error,
            "report_ar": run.report, "steps": STEPS_LOG[-80:]}
     if a.dry_run:
