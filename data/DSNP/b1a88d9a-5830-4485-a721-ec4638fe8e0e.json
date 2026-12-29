@@ -13,15 +13,53 @@
  },
  "poster": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a05acb-bcfd-76ff-a17e-13d58e6c0de4/compose?format=jpeg&width=600",
  "backdrop": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a0b200-3fa2-7fb2-a9e0-2e95931ae839/compose?format=webp&width=2880",
- "year": null,
+ "year": 2026,
  "genres": [
   "كوميديا",
   "حيوانات وطبيعة",
   "وثائقيات قصيرة"
  ],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 3,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "934b6915-a216-4037-996f-b90f3d291285",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "6433e2e3-c46c-4fc9-b8fd-e6f29e78731a",
+     "title": "مختلفة بجرأة",
+     "description": "تعرّفوا إلى الحيوانات الغريبة التي تتبع نهجًا جريئًا ومختلفًا في الحياة.",
+     "thumbnail": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/019fe840-0596-7551-b907-67ca6fe36e26/compose?format=webp&width=640",
+     "url": null,
+     "duration_sec": null,
+     "air_date": null
+    },
+    {
+     "number": 2,
+     "id": "f38989c9-9f89-460e-aaa7-eb76123a5784",
+     "title": "صغار حيوانات مشاغبة",
+     "description": "تعرّفوا إلى أجرأ صغار مملكة الحيوان وأكثرها غرابة.",
+     "thumbnail": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/019fb42f-753a-7653-9a45-5f26c3f0bca3/compose?format=webp&width=640",
+     "url": null,
+     "duration_sec": null,
+     "air_date": null
+    },
+    {
+     "number": 3,
+     "id": "1fbf6c94-4fe0-4d96-8570-42cf79d9a84a",
+     "title": "آكلة شرهة",
+     "description": "تقدّم لكم حيوانات الطبيعة الغريبة دليلًا للعثور على الطعام في البرية.",
+     "thumbnail": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/019fe840-8474-7238-9b13-ff6ff9b7331f/compose?format=webp&width=640",
+     "url": null,
+     "duration_sec": null,
+     "air_date": null
+    }
+   ]
+  }
+ ],
  "cast": [
   {
    "name": "رايان رينولدز"
@@ -30,5 +68,5 @@
  "crew": [],
  "source": "disneyplus-page",
  "content_rating": "13+",
- "fetched_at": "2026-12-15T09:19:45+00:00"
+ "fetched_at": "2026-12-29T04:51:15+00:00"
 }

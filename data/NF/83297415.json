@@ -12,14 +12,43 @@
   "en": "Members of the band Tokio learn new skills and put them to the test while tackling hands-on environmental projects to better the planet."
  },
  "poster": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/AZa1nv6TyPwKK-TlkPrlO3yZ6Og/AAAABUn2LRbUVTa3vqVfh3UHcofo09k3xi2BTtSRt2Y69TqrTH2ITqdIFWlUnFM5JOkcAe3e1PC7NGcgR6wcIYsD5VzUjIGopIbC5injCiywlEBM6OLsNQB0jXjbgA6lnDHe-HGxeR0l-VBjhrPyWWW9Ww6BqRPeLsbNqgc8LKqaTw.jpg?r=571",
- "backdrop": "https://occ-0-1530-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbAa3w76NirIQ_qq8PDwywg12ia3Bo7zV8WFBKzCovkFKzdww5eWZgwhB-urisrkG3oESR3jBQ6jghlZxZkGztnvdD_84JfmpnuP.jpg?r=d39",
+ "backdrop": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbAa3w76NirIQ_qq8PDwywg12ia3Bo7zV8WFBKzCovkFKzdww5eWZgwhB-urisrkG3oESR3jBQ6jghlZxZkGztnvdD_84JfmpnuP.jpg?r=d39",
  "year": 2026,
  "genres": [
   "برامج منوعات"
  ],
- "seasons_count": null,
- "episodes_count": null,
- "seasons": [],
+ "seasons_count": 1,
+ "episodes_count": 2,
+ "seasons": [
+  {
+   "number": 1,
+   "id": "83297533",
+   "title": "The Tetsuwan Dash",
+   "episodes": [
+    {
+     "number": 2,
+     "id": "83297535",
+     "title": "Episode 2",
+     "description": " ",
+     "thumbnail": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/IECxc9nytJid-9KctTBNxVBdjj0/AAAABRmEwRB5cv-IllNmPy-9FMIVeDlBwNSwC3mpI3cdYo0pjReqXe7jEWfoeGSEj6rBwu3aGbbFFkN6pR-3c2ZGMmsVJXWy5H1Knj8.jpg?r=571",
+     "url": "https://www.netflix.com/watch/83297535",
+     "duration_sec": 2949,
+     "air_date": "2026-12-31",
+     "lang": "en"
+    },
+    {
+     "number": 1,
+     "id": "83297534",
+     "title": "حلقة 1",
+     "description": "Can trash become fashion? Joshima makes pants from a scrap car and pairs them with a fish-skin jacket to strut down the runway on the Shibuya streets.",
+     "thumbnail": "https://occ-0-1550-2773.1.nflxso.net/dnm/api/v6/a3hnUaZnndQ4IeGOdnyRTW4nDRA/AAAABddDOdFPmdZ581U6VgLYrBwU4aKuceiwIMs6v1pE38YJVPET8AvIYmBjxzsTojwUdn-c9iT8p0T_CkVREPXI_qqHJlTNlqBfWknxHTbV4a2hDwjnSvKHapFg.jpg?r=113",
+     "url": "https://www.netflix.com/watch/83297534",
+     "duration_sec": 2919,
+     "air_date": "2026-12-24"
+    }
+   ]
+  }
+ ],
  "cast": [
   {
    "name": "Shigeru Joshima"
@@ -42,5 +71,5 @@
  ],
  "crew": [],
  "source": "netflix-web+graphql",
- "fetched_at": "2026-12-16T16:46:27+00:00"
+ "fetched_at": "2026-12-29T04:54:21+00:00"
 }
