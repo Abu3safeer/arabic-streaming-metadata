@@ -1,26 +1,20 @@
 {
  "platform": "NF",
  "name": "Netflix",
- "started_at": "2026-12-29T02:49:56+00:00",
+ "started_at": "2026-12-30T01:00:39+00:00",
  "runner": "local",
  "ok": true,
  "error": null,
  "catalog": 26764,
- "fetched": 73,
- "changed": 73,
- "unavailable": 330,
- "failed": 14,
+ "fetched": 141,
+ "changed": 141,
+ "unavailable": 6883,
+ "failed": 0,
  "held": 0,
- "errors_sample": [
-  "81755749: NetflixError: graphql kept failing: IncompleteRead(121761 bytes read, 27839 more expected)",
-  "83455610: NetflixError: graphql kept failing: IncompleteRead(121761 bytes read, 31430 more expected)",
-  "82747066: NetflixError: graphql kept failing: IncompleteRead(113569 bytes read, 31855 more expected)",
-  "82747480: NetflixError: graphql kept failing: IncompleteRead(113569 bytes read, 31579 more expected)",
-  "82747358: NetflixError: graphql kept failing: IncompleteRead(113569 bytes read, 31181 more expected)"
- ],
+ "errors_sample": [],
  "held_sample": [],
  "remaining": 0,
- "titles_total": 12611,
- "finished_at": "2026-12-29T02:58:03+00:00",
- "duration_s": 487
+ "titles_total": 12794,
+ "finished_at": "2026-12-30T01:44:07+00:00",
+ "duration_s": 2607
 }

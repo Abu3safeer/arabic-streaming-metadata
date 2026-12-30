@@ -18,13 +18,13 @@
   "كوميديا",
   "رسوم متحركة"
  ],
- "seasons_count": 1,
- "episodes_count": 9,
+ "seasons_count": 2,
+ "episodes_count": 10,
  "seasons": [
   {
    "number": 1,
    "id": "96d98c1a-2120-4d86-a22b-c4c35bce3206",
-   "title": null,
+   "title": "الموسم 1",
    "episodes": [
     {
      "number": 1,
@@ -117,6 +117,23 @@
      "air_date": null
     }
    ]
+  },
+  {
+   "number": 2,
+   "id": "eb9d8e5b-337e-49a6-b3c5-c7128e91f96d",
+   "title": null,
+   "episodes": [
+    {
+     "number": 1,
+     "id": "63a5854c-72b4-49a8-b561-93faf9d5e127",
+     "title": "مجموعة حلقات عيد الميلاد",
+     "description": "مرح العيد مع بلوي وعائلتها",
+     "thumbnail": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a27bc8-d176-7661-90d5-f154a528b72e/compose?format=webp&width=640",
+     "url": null,
+     "duration_sec": null,
+     "air_date": null
+    }
+   ]
   }
  ],
  "cast": [
@@ -135,5 +152,5 @@
  ],
  "source": "disneyplus-page",
  "content_rating": "0+",
- "fetched_at": "2026-12-15T09:16:03+00:00"
+ "fetched_at": "2026-12-30T01:17:25+00:00"
 }
