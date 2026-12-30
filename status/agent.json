@@ -1,23 +1,23 @@
 {
- "started": "2026-12-29T15:30:37+00:00",
- "finished": "2026-12-29T15:30:40+00:00",
+ "started": "2026-12-30T00:00:08+00:00",
+ "finished": "2026-12-30T00:00:12+00:00",
  "event": "schedule",
  "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
  "home_pc": {
   "last_cycle": "2026-12-29T06:17:29+03:00",
-  "hours_ago": 12.2,
+  "hours_ago": 20.7,
   "alive": true
  },
  "scraped": {},
  "pc_pending": 1,
  "tokens": {
-  "prompt": 2709,
-  "completion": 260
+  "prompt": 2712,
+  "completion": 289
  },
  "error": null,
- "report_ar": "ما فيه شي محدّث من GitHub هالمرة: جهاز البيت شغّال وآخر دورة له قبل ~12 ساعة، فالسحب ماشي من عنده. الوحيد المعلّق عند الجهاز هو ARBY (مشكلة مكتبة الصور من GitHub) وبيتحدّث لما يشتغل الجهاز.",
+ "report_ar": "ما صار أي سحب من GitHub هالمرة لأن جهاز البيت شغال وآخر دورة له قبل ٢٠٫٧ ساعة، فالتحديث متروك له؛ بس ARBY لا يزال في قائمة انتظار الجهاز بسبب مشكلة المكتبة (PIL) وباقي المنصات كلها سليمة.",
  "steps": [
-  "15:30:38 tool overview({}) -> {\"now_utc\": \"2026-12-29T15:30:38+00:00\", \"event\": \"schedule\", \"home_pc\": {\"last_cycle\": \"2026-12-29T06:17:29+03:00\", \"hours_ago\": 12.2, \"alive\": true}, \"github_blocked_platforms\": [\"AMZN\", \"NF\", \"OSN\"], \"platforms\": {\"AMZN\": {\"ok\": true, \"finished_at\": \"2026-12-29T02:54:28+00:00\", \"remaining\": 0, \"t",
-  "15:30:40 tool finish({\"report_ar\": \"ما فيه شي محدّث من GitHub هالمرة: جهاز البيت شغّال وآخر دورة له قبل ~12 ساعة، فالسحب ماشي من عنده. الوحيد المعلّق عند الجهاز هو ARBY (مشكلة مكتبة الصور من GitHub) وبيتحدّث لما يشتغل الج) -> {\"ok\": true}"
+  "00:00:10 tool overview({}) -> {\"now_utc\": \"2026-12-30T00:00:10+00:00\", \"event\": \"schedule\", \"home_pc\": {\"last_cycle\": \"2026-12-29T06:17:29+03:00\", \"hours_ago\": 20.7, \"alive\": true}, \"github_blocked_platforms\": [\"AMZN\", \"NF\", \"OSN\"], \"platforms\": {\"AMZN\": {\"ok\": true, \"finished_at\": \"2026-12-29T02:54:28+00:00\", \"remaining\": 0, \"t",
+  "00:00:12 tool finish({\"report_ar\": \"ما صار أي سحب من GitHub هالمرة لأن جهاز البيت شغال وآخر دورة له قبل ٢٠٫٧ ساعة، فالتحديث متروك له؛ بس ARBY لا يزال في قائمة انتظار الجهاز بسبب مشكلة المكتبة (PIL) وباقي المنصات كلها سليم) -> {\"ok\": true}"
  ]
 }
