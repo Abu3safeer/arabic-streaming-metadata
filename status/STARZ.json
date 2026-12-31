@@ -1,20 +1,24 @@
 {
  "platform": "STARZ",
  "name": "STARZPLAY",
- "started_at": "2026-12-30T01:00:56+00:00",
+ "started_at": "2026-12-31T01:00:58+00:00",
  "runner": "local",
  "ok": true,
  "error": null,
  "catalog": 2074,
- "fetched": 1,
- "changed": 1,
- "unavailable": 0,
+ "fetched": 1973,
+ "changed": 207,
+ "unavailable": 6,
  "failed": 0,
- "held": 0,
+ "held": 3,
  "errors_sample": [],
- "held_sample": [],
+ "held_sample": [
+  "483620904128: lost episodes 22->16",
+  "460847656341: lost episodes 21->7",
+  "261236776359: lost poster"
+ ],
  "remaining": 0,
- "titles_total": 2212,
- "finished_at": "2026-12-30T01:02:07+00:00",
- "duration_s": 70
+ "titles_total": 2248,
+ "finished_at": "2026-12-31T01:37:06+00:00",
+ "duration_s": 2168
 }
