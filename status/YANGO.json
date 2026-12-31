@@ -1,23 +1,20 @@
 {
  "platform": "YANGO",
  "name": "Yango Play",
- "started_at": "2026-12-31T01:04:29+00:00",
+ "started_at": "2026-12-31T20:24:37+00:00",
  "runner": "local",
  "ok": true,
  "error": null,
  "catalog": 2068,
- "fetched": 2055,
- "changed": 13,
+ "fetched": 0,
+ "changed": 0,
  "unavailable": 0,
  "failed": 0,
- "held": 2,
+ "held": 0,
  "errors_sample": [],
- "held_sample": [
-  "4d108d3f6afe43aebc16cb2580494a2a: lost episodes 22->16",
-  "700481e0c4514542b6d4f1ac6be60667: lost episodes 4->0"
- ],
+ "held_sample": [],
  "remaining": 0,
  "titles_total": 2091,
- "finished_at": "2026-12-31T01:22:46+00:00",
- "duration_s": 1096
+ "finished_at": "2026-12-31T20:25:24+00:00",
+ "duration_s": 47
 }

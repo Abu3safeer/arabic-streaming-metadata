@@ -1,22 +1,20 @@
 {
  "platform": "SHAHID",
  "name": "Shahid",
- "started_at": "2026-12-31T01:04:32+00:00",
+ "started_at": "2026-12-31T20:24:38+00:00",
  "runner": "local",
  "ok": true,
  "error": null,
  "catalog": 4156,
- "fetched": 1407,
- "changed": 8,
- "unavailable": 54,
+ "fetched": 1391,
+ "changed": 10,
+ "unavailable": 30,
  "failed": 0,
- "held": 1,
+ "held": 0,
  "errors_sample": [],
- "held_sample": [
-  "show-1018213: lost episodes 26->13"
- ],
+ "held_sample": [],
  "remaining": 0,
- "titles_total": 4180,
- "finished_at": "2026-12-31T01:45:23+00:00",
- "duration_s": 2451
+ "titles_total": 4182,
+ "finished_at": "2026-12-31T20:44:31+00:00",
+ "duration_s": 1192
 }

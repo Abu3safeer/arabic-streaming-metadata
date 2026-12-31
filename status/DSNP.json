@@ -1,20 +1,22 @@
 {
  "platform": "DSNP",
  "name": "Disney+",
- "started_at": "2026-12-31T01:08:58+00:00",
+ "started_at": "2026-12-31T20:25:24+00:00",
  "runner": "local",
  "ok": true,
  "error": null,
  "catalog": 3071,
- "fetched": 157,
- "changed": 56,
+ "fetched": 0,
+ "changed": 0,
  "unavailable": 0,
  "failed": 0,
- "held": 0,
+ "held": 1,
  "errors_sample": [],
- "held_sample": [],
+ "held_sample": [
+  "314f14b4-b70a-4ec6-b634-2559f0b1f77e: lost description.ar, cast, crew"
+ ],
  "remaining": 0,
- "titles_total": 3096,
- "finished_at": "2026-12-31T01:11:48+00:00",
- "duration_s": 170
+ "titles_total": 3099,
+ "finished_at": "2026-12-31T20:26:42+00:00",
+ "duration_s": 77
 }

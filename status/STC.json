@@ -1,22 +1,20 @@
 {
  "platform": "STC",
  "name": "STC TV",
- "started_at": "2026-12-31T01:09:17+00:00",
+ "started_at": "2026-12-31T20:26:30+00:00",
  "runner": "local",
  "ok": true,
  "error": null,
  "catalog": 5029,
- "fetched": 3574,
- "changed": 387,
- "unavailable": 7,
+ "fetched": 692,
+ "changed": 92,
+ "unavailable": 20,
  "failed": 0,
- "held": 1,
+ "held": 0,
  "errors_sample": [],
- "held_sample": [
-  "series-520105000026: lost episodes 10->1"
- ],
+ "held_sample": [],
  "remaining": 0,
  "titles_total": 5244,
- "finished_at": "2026-12-31T01:49:44+00:00",
- "duration_s": 2426
+ "finished_at": "2026-12-31T20:35:29+00:00",
+ "duration_s": 539
 }
