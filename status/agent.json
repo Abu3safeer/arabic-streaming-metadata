@@ -1,23 +1,23 @@
 {
- "started": "2026-12-31T14:58:35+00:00",
- "finished": "2026-12-31T14:58:38+00:00",
+ "started": "2026-12-31T23:56:59+00:00",
+ "finished": "2026-12-31T23:57:00+00:00",
  "event": "schedule",
  "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
  "home_pc": {
-  "last_cycle": "2026-12-31T05:17:09+03:00",
-  "hours_ago": 12.7,
+  "last_cycle": "2027-01-01T00:15:06+03:00",
+  "hours_ago": 2.7,
   "alive": true
  },
  "scraped": {},
  "pc_pending": 0,
  "tokens": {
-  "prompt": 2564,
-  "completion": 259
+  "prompt": 2556,
+  "completion": 145
  },
  "error": null,
- "report_ar": "ما تم سحب أي شي من GitHub هالمرة لأن كمبيوترك شغال (آخر دورة قبل ~13 ساعة) وكل المنصات محدثة بنجاح — ولا شي ناقص ينتظر الجهاز.",
+ "report_ar": "الجهاز الرئيسي شغّال وآخر دورة له قبل ٢.٧ ساعة، فما سوّينا أي سحب من GitHub هالمرة؛ كل المنصات محدّثة وما في شي بالانتظار عند الجهاز.",
  "steps": [
-  "14:58:36 tool overview({}) -> {\"now_utc\": \"2026-12-31T14:58:36+00:00\", \"event\": \"schedule\", \"home_pc\": {\"last_cycle\": \"2026-12-31T05:17:09+03:00\", \"hours_ago\": 12.7, \"alive\": true}, \"github_blocked_platforms\": [\"AMZN\", \"NF\", \"OSN\"], \"platforms\": {\"AMZN\": {\"ok\": true, \"finished_at\": \"2026-12-31T01:02:44+00:00\", \"remaining\": 0, \"t",
-  "14:58:38 tool finish({\"report_ar\": \"ما تم سحب أي شي من GitHub هالمرة لأن كمبيوترك شغال (آخر دورة قبل ~13 ساعة) وكل المنصات محدثة بنجاح — ولا شي ناقص ينتظر الجهاز.\"}) -> {\"ok\": true}"
+  "23:56:59 tool overview({}) -> {\"now_utc\": \"2026-12-31T23:56:59+00:00\", \"event\": \"schedule\", \"home_pc\": {\"last_cycle\": \"2027-01-01T00:15:06+03:00\", \"hours_ago\": 2.7, \"alive\": true}, \"github_blocked_platforms\": [\"AMZN\", \"NF\", \"OSN\"], \"platforms\": {\"AMZN\": {\"ok\": true, \"finished_at\": \"2026-12-31T20:26:54+00:00\", \"remaining\": 0, \"ti",
+  "23:57:00 tool finish({\"report_ar\": \"الجهاز الرئيسي شغّال وآخر دورة له قبل ٢.٧ ساعة، فما سوّينا أي سحب من GitHub هالمرة؛ كل المنصات محدّثة وما في شي بالانتظار عند الجهاز.\"}) -> {\"ok\": true}"
  ]
 }
