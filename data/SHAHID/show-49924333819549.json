@@ -5,27 +5,59 @@
  "type": "series",
  "title": {
   "ar": "القاتل يرفع ايده",
-  "en": "El Qatel Yerfa' Eedo"
+  "en": "El Qatel Yerfa Eedo"
  },
  "description": {
   "ar": "حان وقت المشهد الأخير! يخطط كل من مخرج وممثلة تجمعهما قصة حب للتخلص من الآخر عبر الاستعانة بقتلة مأجورين. لكن حين تخرج الأمور عن السيطرة، تصبح فيلا مطلة على البحر مسرحا لمحاولات مرتبكة لإخفاء الأدلة.",
   "en": "Lights, camera, murder! A director and an actress in love hire hitmen to get rid of each other. But when their plan goes off script, a seaside villa becomes the stage for a chaotic cover-up."
  },
  "poster": "https://shahid.mbc.net/mediaObject/66e25885-b813-47e3-bf66-67fcca667ce7?height=900&width=600&croppingPoint=mc&version=1",
- "backdrop": "https://shahid.mbc.net/mediaObject/c2581db4-fad4-4e9e-93d7-f6d6e05ea387?height=1080&width=1920&croppingPoint=mc&version=1",
+ "backdrop": "https://shahid.mbc.net/mediaObject/bd30e1a5-3ae9-4895-8930-8d6b5fc395eb?height=1080&width=1920&croppingPoint=mc&version=1",
  "year": 2026,
  "genres": [
   "كوميدي",
-  "قريباً"
+  "قريباً",
+  "مصري"
  ],
  "seasons_count": 1,
- "episodes_count": 0,
+ "episodes_count": 3,
  "seasons": [
   {
    "number": 1,
    "id": "49924333753562",
    "title": "القاتل يرفع ايده",
-   "episodes": []
+   "episodes": [
+    {
+     "number": 1,
+     "id": "49924333823451",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://shahid.mbc.net/mediaObject/a6f503a8-7a10-4b1c-8a78-9aba5af7bdd0?height=360&width=640&croppingPoint=mc&version=1",
+     "url": "https://shahid.mbc.net/ar/player/episodes/القاتل-يرفع-ايده-الموسم-1-الحلقة-1/id-49924333823451",
+     "duration_sec": 0,
+     "air_date": "2027-01-02"
+    },
+    {
+     "number": 2,
+     "id": "49924333824050",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://shahid.mbc.net/mediaObject/a06a20f4-5e2e-4361-bf1f-68ec8e68a43b?height=360&width=640&croppingPoint=mc&version=1",
+     "url": "https://shahid.mbc.net/ar/player/episodes/القاتل-يرفع-ايده-الموسم-1-الحلقة-2/id-49924333824050",
+     "duration_sec": 0,
+     "air_date": "2027-01-02"
+    },
+    {
+     "number": 3,
+     "id": "49924333824079",
+     "title": null,
+     "description": null,
+     "thumbnail": "https://shahid.mbc.net/mediaObject/ec7b6a06-452d-4686-ac82-58aee490b25e?height=360&width=640&croppingPoint=mc&version=1",
+     "url": "https://shahid.mbc.net/ar/player/episodes/القاتل-يرفع-ايده-الموسم-1-الحلقة-3/id-49924333824079",
+     "duration_sec": 0,
+     "air_date": "2027-01-02"
+    }
+   ]
   }
  ],
  "cast": [
@@ -46,5 +78,5 @@
   }
  ],
  "source": "shahid-api",
- "fetched_at": "2026-12-17T21:51:49+00:00"
+ "fetched_at": "2027-01-01T01:07:03+00:00"
 }

@@ -1,7 +1,7 @@
 {
  "platform": "YANGO",
  "name": "Yango Play",
- "started_at": "2026-12-31T20:24:37+00:00",
+ "started_at": "2027-01-01T01:05:01+00:00",
  "runner": "local",
  "ok": true,
  "error": null,
@@ -10,11 +10,17 @@
  "changed": 0,
  "unavailable": 0,
  "failed": 0,
- "held": 0,
+ "held": 10,
  "errors_sample": [],
- "held_sample": [],
+ "held_sample": [
+  "064b3d8b9dc34d1abf8ac08bbb255880: lost poster",
+  "2ff763442e38437b908f76a6e0e5de60: lost poster",
+  "509435e3313a4904acc8358b1137cc90: lost poster",
+  "5dc00b24c29545e6802d935b043b8630: lost poster",
+  "9615a54305de484a8aa6d9726c4488d6: lost poster"
+ ],
  "remaining": 0,
  "titles_total": 2091,
- "finished_at": "2026-12-31T20:25:24+00:00",
- "duration_s": 47
+ "finished_at": "2027-01-01T01:06:42+00:00",
+ "duration_s": 101
 }

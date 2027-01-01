@@ -1,31 +1,26 @@
 {
  "platform": "NF",
  "name": "Netflix",
- "started_at": "2026-12-31T20:23:32+00:00",
+ "started_at": "2027-01-01T01:02:36+00:00",
  "runner": "local",
  "ok": true,
  "error": null,
  "catalog": 26764,
- "fetched": 2458,
- "changed": 2338,
- "unavailable": 878,
- "failed": 4,
- "held": 9,
- "errors_sample": [
-  "82669189: NetflixError: graphql kept failing: IncompleteRead(114688 bytes read, 22411 more expected)",
-  "82747773: NetflixError: graphql kept failing: IncompleteRead(113569 bytes read, 32501 more expected)",
-  "82747640: NetflixError: graphql kept failing: IncompleteRead(113569 bytes read, 32123 more expected)",
-  "82747903: NetflixError: graphql kept failing: IncompleteRead(113569 bytes read, 31892 more expected)"
- ],
+ "fetched": 2085,
+ "changed": 1957,
+ "unavailable": 780,
+ "failed": 0,
+ "held": 6,
+ "errors_sample": [],
  "held_sample": [
-  "70262639: lost year",
-  "11819086: lost year",
-  "80015347: lost poster",
-  "70034902: lost poster",
-  "81198938: lost year"
+  "81674658: lost year",
+  "70011215: lost year",
+  "70098903: lost year",
+  "81050943: lost title.en, description.en",
+  "81038345: lost year"
  ],
  "remaining": 0,
- "titles_total": 12925,
- "finished_at": "2026-12-31T21:05:57+00:00",
- "duration_s": 2544
+ "titles_total": 12927,
+ "finished_at": "2027-01-01T01:47:07+00:00",
+ "duration_s": 2671
 }
