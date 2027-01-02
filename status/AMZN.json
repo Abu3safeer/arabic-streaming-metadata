@@ -1,20 +1,26 @@
 {
  "platform": "AMZN",
  "name": "Amazon Prime Video",
- "started_at": "2027-01-01T01:02:35+00:00",
+ "started_at": "2027-01-02T01:00:13+00:00",
  "runner": "local",
  "ok": true,
  "error": null,
- "catalog": 19193,
- "fetched": 0,
- "changed": 0,
- "unavailable": 0,
+ "catalog": 19223,
+ "fetched": 2433,
+ "changed": 778,
+ "unavailable": 43,
  "failed": 0,
- "held": 0,
+ "held": 206,
  "errors_sample": [],
- "held_sample": [],
- "remaining": 0,
- "titles_total": 8132,
- "finished_at": "2027-01-01T01:08:41+00:00",
- "duration_s": 366
+ "held_sample": [
+  "0F5VDYH5ZBV6GEPJ4O395FZ3R0: lost poster",
+  "0F73RAEE0NUHJGLATFW5J055SQ: lost poster",
+  "0F73TYL6IHWEIW3Y7CB3WFDXM1: lost poster",
+  "0F7P2LAR5L75IGDUJGI2GGF8DS: lost poster",
+  "0F89T7Q2O3WYDPOTSTTWLMX3EQ: lost poster"
+ ],
+ "remaining": 122,
+ "titles_total": 8135,
+ "finished_at": "2027-01-02T01:42:11+00:00",
+ "duration_s": 2518
 }

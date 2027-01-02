@@ -1,20 +1,26 @@
 {
  "platform": "OSN",
  "name": "OSN+",
- "started_at": "2027-01-01T01:02:35+00:00",
+ "started_at": "2027-01-02T01:00:13+00:00",
  "runner": "local",
  "ok": true,
  "error": null,
- "catalog": 2255,
- "fetched": 2,
- "changed": 2,
+ "catalog": 2168,
+ "fetched": 409,
+ "changed": 99,
  "unavailable": 1,
  "failed": 0,
- "held": 0,
+ "held": 14,
  "errors_sample": [],
- "held_sample": [],
+ "held_sample": [
+  "series-1059: lost episodes 56->34",
+  "series-2130: lost episodes 18->12",
+  "series-1209: lost episodes 55->31",
+  "series-2526: lost episodes 122->70",
+  "series-2328: lost episodes 23->15"
+ ],
  "remaining": 0,
- "titles_total": 2273,
- "finished_at": "2027-01-01T01:04:30+00:00",
- "duration_s": 114
+ "titles_total": 2311,
+ "finished_at": "2027-01-02T01:12:30+00:00",
+ "duration_s": 737
 }

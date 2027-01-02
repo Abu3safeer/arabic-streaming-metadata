@@ -1,26 +1,28 @@
 {
  "platform": "NF",
  "name": "Netflix",
- "started_at": "2027-01-01T01:02:36+00:00",
+ "started_at": "2027-01-02T01:00:13+00:00",
  "runner": "local",
  "ok": true,
  "error": null,
- "catalog": 26764,
- "fetched": 2085,
- "changed": 1957,
- "unavailable": 780,
- "failed": 0,
- "held": 6,
- "errors_sample": [],
+ "catalog": 26635,
+ "fetched": 2467,
+ "changed": 2013,
+ "unavailable": 1130,
+ "failed": 1,
+ "held": 8,
+ "errors_sample": [
+  "81178339: RuntimeError: title page without title/description"
+ ],
  "held_sample": [
-  "81674658: lost year",
-  "70011215: lost year",
-  "70098903: lost year",
-  "81050943: lost title.en, description.en",
-  "81038345: lost year"
+  "82638253: lost title.en, description.en",
+  "81631823: lost year",
+  "70053460: lost year",
+  "82028366: lost poster",
+  "70138790: lost year"
  ],
  "remaining": 0,
- "titles_total": 12927,
- "finished_at": "2027-01-01T01:47:07+00:00",
- "duration_s": 2671
+ "titles_total": 12960,
+ "finished_at": "2027-01-02T01:43:04+00:00",
+ "duration_s": 2571
 }
