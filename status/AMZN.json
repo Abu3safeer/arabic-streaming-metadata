@@ -1,26 +1,26 @@
 {
  "platform": "AMZN",
  "name": "Amazon Prime Video",
- "started_at": "2027-01-02T01:00:13+00:00",
+ "started_at": "2027-01-02T01:52:42+00:00",
  "runner": "local",
  "ok": true,
  "error": null,
- "catalog": 19223,
- "fetched": 2433,
- "changed": 778,
- "unavailable": 43,
+ "catalog": 19346,
+ "fetched": 4432,
+ "changed": 1450,
+ "unavailable": 137,
  "failed": 0,
- "held": 206,
+ "held": 340,
  "errors_sample": [],
  "held_sample": [
-  "0F5VDYH5ZBV6GEPJ4O395FZ3R0: lost poster",
-  "0F73RAEE0NUHJGLATFW5J055SQ: lost poster",
-  "0F73TYL6IHWEIW3Y7CB3WFDXM1: lost poster",
-  "0F7P2LAR5L75IGDUJGI2GGF8DS: lost poster",
-  "0F89T7Q2O3WYDPOTSTTWLMX3EQ: lost poster"
+  "0K3E8C07Y98GU02OURGU9P8GSI: lost poster",
+  "0K3L87T7HEH1QEMLKI8VDO7168: lost poster",
+  "0K3PCXDLFW417ZHYZHW647XIJN: lost poster",
+  "0K4K7Z02BTM1YZFR265FNPK3CM: lost poster",
+  "0K6R5EQ8A3ZGROJ0IWU8JG527S: lost poster"
  ],
- "remaining": 122,
- "titles_total": 8135,
- "finished_at": "2027-01-02T01:42:11+00:00",
- "duration_s": 2518
+ "remaining": 213,
+ "titles_total": 8138,
+ "finished_at": "2027-01-02T02:32:47+00:00",
+ "duration_s": 2404
 }
